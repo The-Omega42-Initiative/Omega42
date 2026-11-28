@@ -1,0 +1,6 @@
+export function reciprocalSelfReference(){
+const m=x=>(x%9+9)%9,W=Array.from({length:81},(_,i)=>[i%9,Math.floor(i/9)]),A=([a,b])=>[b,m(a+b)],add=(a,b)=>a.map((v,i)=>m(v+b[i])),sub=(a,b)=>a.map((v,i)=>m(v-b[i])),J=([a,b])=>m(m(a*a+a*b-b*b)**2),eq=(a,b)=>a.every((v,i)=>v===b[i]);let matrices=0,preserving=0,checks=0;const census={};
+for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let c=0;c<9;c++)for(let d=0;d<9;d++){matrices++;const B=([x,y])=>[m(a*x+b*y),m(c*x+d*y)],T=x=>add(A(x),B(x));if(W.every(x=>J(T(x))===J(x))){preserving++;const det=m(a*(d+1)-(b+1)*(c+1));census[det]=(census[det]||0)+1}}
+for(const x0 of W)for(const m0 of W){let x=x0,r=m0;for(let i=0;i<2;i++){const b=[m(r[0]+r[1]),m(r[0]-r[1])],y=add(A(x),b),p=add(A(r),b),e=sub(y,p);r=add(p,[e[0],e[0]]);x=y;checks++}if(!eq(x,r))throw Error('sync')}
+return {matrices,preserving,determinantCensus:census,checks,pairs:6561,boundary:'All linear feedback matrices tested for synchronized norm preservation; synchronization exhaustively tested for one selected feedback, general proof algebraic.'};
+}
