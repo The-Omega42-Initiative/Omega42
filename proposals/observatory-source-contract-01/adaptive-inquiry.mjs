@@ -1,0 +1,8 @@
+export function adaptiveInquiry(){
+const mod=x=>(x%3+3)%3,D=n=>Array.from({length:6},(_,i)=>Math.floor(n/3**i)%3),E=a=>a.reduce((s,x,i)=>s+mod(x)*3**i,0),W=Array.from({length:729},(_,i)=>i),digits=W.map(D);
+function mul(a,b){const x=digits[a],y=digits[b],t=Array.from({length:3},()=>Array(5).fill(0));for(let i=0;i<6;i++)for(let j=0;j<6;j++)t[Math.floor(i/3)+Math.floor(j/3)][i%3+j%3]+=x[i]*y[j];for(let j=0;j<5;j++){t[0][j]+=t[2][j];t[1][j]+=t[2][j]}for(let i=0;i<2;i++)for(let j=4;j>=3;j--){t[i][j-2]+=t[i][j];t[i][j-3]-=t[i][j]}return E([...t[0].slice(0,3),...t[1].slice(0,3)])}
+function pow(a,n){let r=1;while(n){if(n%2)r=mul(r,a);a=mul(a,a);n=Math.floor(n/2)}return r}
+const A=W.map(x=>pow(x,104)),labels=[...new Set(A)],T=W.map(b=>Uint8Array.from(W,x=>labels.indexOf(A[E(digits[x].map((v,i)=>v+digits[b][i]))])));const hist={},levels={},leaves=new Set();let nodes=0;
+function walk(S,d){if(S.length===1){hist[d]=(hist[d]||0)+1;leaves.add(S[0]);return}let best=-1,score=Infinity;for(let b=0;b<729;b++){const c=new Uint16Array(8);for(const x of S)c[T[b][x]]++;let s=0;for(const n of c)if(n)s+=n*Math.log2(n);if(s<score-1e-10){score=s;best=b}}const groups=Array.from({length:8},()=>[]);for(const x of S)groups[T[best][x]].push(x);if(groups.some(g=>g.length===S.length))throw Error('no split');nodes++;levels[d]=(levels[d]||0)+1;for(const g of groups)if(g.length)walk(g,d+1)}
+walk(W,0);if(leaves.size!==729)throw Error('coverage');return {hist,levels,nodes,leaves:leaves.size,mean:Object.entries(hist).reduce((s,[d,n])=>s+Number(d)*n,0)/729,boundary:'Greedy entropy policy, uniform prior, noiseless exact probes, not globally optimality-certified.'};
+}
