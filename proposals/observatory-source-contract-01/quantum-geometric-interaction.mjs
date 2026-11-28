@@ -1,0 +1,9 @@
+export function interactionCensus(){
+const S=[0,1,2,4,5,7,8,10,11],Q=[[8,14,16,10,19,20,26,24,15],[1,18,20,23,8,17,16,7,4],[1,2,11,17,12,9,0,2,5],[23,14,11,10,0,18,21,3,4]],v=n=>[n%3,Math.floor(n/3)%3,Math.floor(n/9)],sub=(a,b)=>a.map((x,i)=>(x-b[i]+3)%3),key=(c,r,s)=>[c,r,s].join(','),edges=[];
+for(let c=0;c<4;c++)for(let r=0;r<9;r++)for(let s=0;s<9;s++){const k=sub(v(Q[c][r]),v(Q[c][s])),w=k.filter(Boolean).length;if(w&&S[r]-S[s]===w+1)edges.push({c,r,s,k,d:S[r]-S[s]})}
+const selected=new Set(edges.map(e=>key(e.c,e.r,e.s))),out=new Set(),inside=new Set(),hist={},closure=new Set(selected);let pairs=0,nonzero=0;
+for(const a of edges)for(const b of edges){pairs++;if(a.c!==b.c||a.s!==b.r)continue;nonzero++;const id=key(a.c,a.r,b.s);(selected.has(id)?inside:out).add(id);const d=S[a.r]-S[b.s];hist[d]=(hist[d]||0)+1;const k=sub(v(Q[a.c][a.r]),v(Q[a.c][b.s]));if(k.some((x,i)=>x!==(a.k[i]+b.k[i])%3))throw Error('momentum');}
+let change=true;while(change){change=false;const es=[...closure].map(x=>x.split(',').map(Number));for(const [c,r,s] of es)for(const [d,t,u] of es)if(c===d&&s===t&&!closure.has(key(c,r,u))){closure.add(key(c,r,u));change=true;}}
+const components=[];for(let c=0;c<4;c++){const groups=[];const seen=new Set();for(let r=0;r<9;r++){if(seen.has(r))continue;const q=[r];seen.add(r);for(let i=0;i<q.length;i++)for(const e of edges.filter(e=>e.c===c)){const n=e.r===q[i]?e.s:e.s===q[i]?e.r:-1;if(n>=0&&!seen.has(n)){seen.add(n);q.push(n)}}groups.push(q.length)}components.push(groups)}
+return {schema:'omega42.interaction.census.v1',selected:edges.length,pairs,nonzeroProducts:nonzero,inside:inside.size,outside:out.size,frequencyHistogram:hist,positiveClosure:closure.size,components,hermitianLieDimension:components.flat().reduce((s,n)=>s+n*n-1,0),boundary:'Positive transition products and Lie closure; no physical interaction Hamiltonian derived.'};
+}
