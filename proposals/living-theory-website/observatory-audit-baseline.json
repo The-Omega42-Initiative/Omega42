@@ -1,0 +1,1572 @@
+{
+  "schema_version": 1,
+  "source_commit": "bf72fe90290481fbdd0194a3b57cf060105f9540",
+  "register_blob": "5db44e140940ffb935a1ded423c9c4f7f69a528f",
+  "verdicts": [
+    "PASS",
+    "FAIL",
+    "INCONCLUSIVE",
+    "NOT_EXECUTED"
+  ],
+  "records": [
+    {
+      "id": "MF-01",
+      "certificate": "tools/space_prob.py",
+      "expected": "phi -> 5 + i, a ring isomorphism of Z[phi]/9 onto Z[i]/9",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-02",
+      "certificate": "tools/space_prob.py",
+      "expected": "the norm goes to x^2 + y^2",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-03",
+      "certificate": "tools/space_prob.py",
+      "expected": "phi^6 = 5 + 8 phi squares to -1",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-04",
+      "certificate": "tools/foundations.py",
+      "expected": "a square root of -1 in Z_3[phi] lifted to depth 12",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-05",
+      "certificate": "tools/foundations.py",
+      "expected": "621 null vectors mod 9",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-06",
+      "certificate": "tools/foundations.py",
+      "expected": "the interval is kept mod 81",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-07",
+      "certificate": "tools/foundations.py",
+      "expected": "A acts in SO+(3,1): proper and orthochronous",
+      "inherited_status": "CONDITIONAL on AP-SPACE",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-08",
+      "certificate": "tools/foundations.py",
+      "expected": "Pauli relations hold mod 9; A = 5(I - sz) + sx",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-09",
+      "certificate": "tools/cosmology.py",
+      "expected": "A^2 a boost: tanh(2 ln phi) = sqrt(5)/3",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-10",
+      "certificate": "tools/foundations.py",
+      "expected": "sector probabilities kept",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-11",
+      "certificate": "tools/foundations.py",
+      "expected": "exp(-iH) = U_T on every basis state",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-12",
+      "certificate": "tools/foundations.py",
+      "expected": "a sector-coupling step moves weight",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-13",
+      "certificate": "tools/foundations.py",
+      "expected": "the norm-class entropy is constant",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-14",
+      "certificate": "tools/foundations.py",
+      "expected": "Schwarzschild solves G = 0 in the interval signature",
+      "inherited_status": "CONDITIONAL on AP-SPACE, AP-METRIC",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-15",
+      "certificate": "tools/geometric.py",
+      "expected": "L_A in SO+(3,1), eigenvalues phi^2, phi^-2, -1, -1",
+      "inherited_status": "CONDITIONAL on AP-SPACE",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-16",
+      "certificate": "tools/geometric.py",
+      "expected": "spinor B = iA, det 1, B X B^dag = A X A^T",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-17",
+      "certificate": "tools/geometric.py",
+      "expected": "L_A mod 9 and order 12",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-18",
+      "certificate": "tools/geometric.py",
+      "expected": "geometric census 1 + 40x2 + 162x4 + 486x12",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-19",
+      "certificate": "tools/geometric.py",
+      "expected": "joint system 6642, zero multiplicity 694, order 24",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-20",
+      "certificate": "tools/geometric.py",
+      "expected": "null embedding s -> s s^T equivariant",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-21",
+      "certificate": "tools/geometric.py",
+      "expected": "spacelike period-2 eigenplane of L_A",
+      "inherited_status": "CONDITIONAL on AP-SPACE",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-22",
+      "certificate": "tools/geometric.py",
+      "expected": "Kottler G = -Lambda g",
+      "inherited_status": "CONDITIONAL on AP-SPACE, AP-METRIC",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-23",
+      "certificate": "tools/geometric.py",
+      "expected": "null recurrence N_k",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-24",
+      "certificate": "tools/geometric.py",
+      "expected": "Hensel roots +-r12 mod 3^12",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-25",
+      "certificate": "tools/beyond.py",
+      "expected": "H-51 equivariant and null at depths 1/2 to 3",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-26",
+      "certificate": "tools/beyond.py",
+      "expected": "H-51 null census = layer formula, m = 1 to 6",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-27",
+      "certificate": "tools/beyond.py",
+      "expected": "H-51 orders and class lengths to depth 20",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-28",
+      "certificate": "tools/beyond.py",
+      "expected": "places: split, inert, ramified periods and eigenlines",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-29",
+      "certificate": "tools/beyond.py",
+      "expected": "product formula over every place",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-30",
+      "certificate": "tools/beyond.py",
+      "expected": "class number formula L(1, chi5) = 2 ln phi / sqrt 5",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-31",
+      "certificate": "tools/beyond.py",
+      "expected": "worlds labelled by the norm up to sign",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-32",
+      "certificate": "tools/beyond.py",
+      "expected": "sigma(s) = 3s equivariant, injective, Q scaled by 9",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-33",
+      "certificate": "tools/beyond.py",
+      "expected": "3-adic time: v3(phi^8n - 1) = 1 + v3(n)",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-34",
+      "certificate": "tools/beyond.py",
+      "expected": "time average = projector onto sector-uniform states",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-35",
+      "certificate": "tools/beyond.py",
+      "expected": "unique expression: each primitive state generates the whole, units transitive and free",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-36",
+      "certificate": "tools/esoteric.py",
+      "expected": "the aspects are the elements of order 2, 3, 4, 6, 12 and 8",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-37",
+      "certificate": "tools/esoteric.py",
+      "expected": "the digits 4 and 5 five times each, every other digit twice",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-38",
+      "certificate": "tools/esoteric.py",
+      "expected": "the aettir are trine arcs, not the step-3 classes",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-39",
+      "certificate": "tools/fsg.py",
+      "expected": "V2.9 mod 3^4",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-40",
+      "certificate": "tools/fsg.py",
+      "expected": "V2.11 cocycle",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-41",
+      "certificate": "tools/fsg.py",
+      "expected": "V3.10 ramified mod 5^3",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-42",
+      "certificate": "tools/fsg.py",
+      "expected": "F.9 cubing lifts",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-43",
+      "certificate": "tools/fsg.py",
+      "expected": "D.3 complete invariant",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-44",
+      "certificate": "tools/fsg.py",
+      "expected": "D.4 the 3x24+8+1",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-45",
+      "certificate": "tools/fsg.py",
+      "expected": "U.2 mod 3^3",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-46",
+      "certificate": "tools/fsg.py",
+      "expected": "U.11 joint space mod 81",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-47",
+      "certificate": "tools/fsg.py",
+      "expected": "U.19 UG-16 defect cycles",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-48",
+      "certificate": "tools/fsg.py",
+      "expected": "U.5 char poly",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-49",
+      "certificate": "tools/omega_kit.py",
+      "expected": "MF-49 selection: 2 fails the antipode",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-50",
+      "certificate": "tools/omega_kit.py",
+      "expected": "M350 no Wall-Sun-Sun prime",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-51",
+      "certificate": "tools/omega_kit.py",
+      "expected": "M348 dial r=k",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-52",
+      "certificate": "tools/navcert.py",
+      "expected": "M369 every det-1 shear off the eigenline",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-53",
+      "certificate": "tools/foundations_check.py",
+      "expected": "MF-53 every shear",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-54",
+      "certificate": "tools/foundations_check.py",
+      "expected": "MF-54 invariant polynomials",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-55",
+      "certificate": "tools/foundations_check.py",
+      "expected": "MF-55 the powers of phi",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-56",
+      "certificate": "tools/foundations_check.py",
+      "expected": "MF-56 the projective order",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-57",
+      "certificate": "tools/handshake.py",
+      "expected": "[[0,1],[1,7]] reproduces every structural value",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-58",
+      "certificate": "tools/handshake.py",
+      "expected": "three rounds: the twin is refused in 200 of 200 conformance tests",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-59",
+      "certificate": "tools/einstein.py",
+      "expected": "light: (F_n, F_n+1) is a null ray",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-60",
+      "certificate": "tools/einstein.py",
+      "expected": "matter: A^n boosts a unit rest mass",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-61",
+      "certificate": "tools/einstein.py",
+      "expected": "shear: B fixes the light ray",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-62",
+      "certificate": "tools/einstein.py",
+      "expected": "geometry: A^2 has trace 3",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-63",
+      "certificate": "tools/einstein.py",
+      "expected": "mass: the norm map has interval",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-64",
+      "certificate": "tools/einstein.py",
+      "expected": "spin: mod 9 the image of the 81 states",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-65",
+      "certificate": "tools/resgrade.py",
+      "expected": "voices: the three 24-orbits carry mass^2",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-66",
+      "certificate": "tools/resgrade.py",
+      "expected": "cheap match: A and [[0,1],[1,7]]",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-67",
+      "certificate": "tools/hurwitz.py",
+      "expected": "triangle: the largest sum of three unit fractions",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-68",
+      "certificate": "tools/hurwitz.py",
+      "expected": "seven: <A, B> mod 7 is every matrix",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-69",
+      "certificate": "tools/hurwitz.py",
+      "expected": "lift: A^8 = I + 3M",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-70",
+      "certificate": "tools/hurwitz.py",
+      "expected": "frieze: the positive quiddity cycles of length 7",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-71",
+      "certificate": "tools/hurwitz.py",
+      "expected": "generate: B^2 A^2 = [[1, 1], [0, 1]] mod 7",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-72",
+      "certificate": "tools/hurwitz.py",
+      "expected": "check: modulo 7 the orders of A, the twin",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-73",
+      "certificate": "tools/bridges.py",
+      "expected": "wheel:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-74",
+      "certificate": "tools/bridges.py",
+      "expected": "e8:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-75",
+      "certificate": "tools/bridges.py",
+      "expected": "census:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-76",
+      "certificate": "tools/bridges.py",
+      "expected": "coxeter:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-77",
+      "certificate": "tools/bridges.py",
+      "expected": "hamming:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-78",
+      "certificate": "tools/bridges.py",
+      "expected": "e6:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-79",
+      "certificate": "tools/bridges.py",
+      "expected": "ladder:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-80",
+      "certificate": "tools/bridges.py",
+      "expected": "zfc:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-81",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "h4:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-82",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "quasicrystal:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-83",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "markov:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-84",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "knot:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-85",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "golden-shift:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-86",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "torus:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-87",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "zeckendorf:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-88",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "anyons:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-89",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "conformal:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-90",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "e8-masses:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-91",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "rogers-ramanujan:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-92",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "lee-yang:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-93",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "lorentz:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-94",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "hamiltonian:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-95",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "geodesic:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-96",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "koopman:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-97",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "symplectic:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-98",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "functor:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-99",
+      "certificate": "tools/geometry_physics.py",
+      "expected": "three-qubit:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-100",
+      "certificate": "tools/constructions.py",
+      "expected": "quantum-cat:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-101",
+      "certificate": "tools/constructions.py",
+      "expected": "pell:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-102",
+      "certificate": "tools/constructions.py",
+      "expected": "coxeter-adjoint:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-103",
+      "certificate": "tools/constructions.py",
+      "expected": "penrose:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-104",
+      "certificate": "tools/constructions.py",
+      "expected": "pr001:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-105",
+      "certificate": "tools/constructions.py",
+      "expected": "pr002:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-106",
+      "certificate": "tools/fields.py",
+      "expected": "hamming-adinkra:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-107",
+      "certificate": "tools/fields.py",
+      "expected": "adinkra-e8:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-108",
+      "certificate": "tools/fields.py",
+      "expected": "garden:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-109",
+      "certificate": "tools/fields.py",
+      "expected": "golay-adinkra:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-110",
+      "certificate": "tools/fields.py",
+      "expected": "adinkra-genus:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-111",
+      "certificate": "tools/fields.py",
+      "expected": "phyllotaxis:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-112",
+      "certificate": "tools/fields.py",
+      "expected": "drone:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-113",
+      "certificate": "tools/fields.py",
+      "expected": "leslie:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-114",
+      "certificate": "tools/fields.py",
+      "expected": "hueckel:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-115",
+      "certificate": "tools/fields.py",
+      "expected": "lame:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-116",
+      "certificate": "tools/fields.py",
+      "expected": "fibonacci-code:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-117",
+      "certificate": "tools/fields.py",
+      "expected": "maximal-evenness:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-118",
+      "certificate": "tools/fields.py",
+      "expected": "control:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-119",
+      "certificate": "tools/fields.py",
+      "expected": "next-generation:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-120",
+      "certificate": "tools/fields.py",
+      "expected": "leontief:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-121",
+      "certificate": "tools/fields.py",
+      "expected": "conservation:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-122",
+      "certificate": "tools/fields.py",
+      "expected": "euclidean-rhythm:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-123",
+      "certificate": "tools/fields.py",
+      "expected": "capacity:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-124",
+      "certificate": "tools/structures.py",
+      "expected": "e6-cubic:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-125",
+      "certificate": "tools/structures.py",
+      "expected": "adinkra-dashings:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-126",
+      "certificate": "tools/structures.py",
+      "expected": "equivalence-tester:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-127",
+      "certificate": "tools/fibonacci_hamiltonian.py",
+      "expected": "fib-substitution:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-128",
+      "certificate": "tools/fibonacci_hamiltonian.py",
+      "expected": "trace-map:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-129",
+      "certificate": "tools/fibonacci_hamiltonian.py",
+      "expected": "fricke-vogt:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-130",
+      "certificate": "tools/fibonacci_hamiltonian.py",
+      "expected": "six-cycle:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-131",
+      "certificate": "tools/fibonacci_hamiltonian.py",
+      "expected": "gap-labels:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-132",
+      "certificate": "tools/fibonacci_hamiltonian.py",
+      "expected": "cantor-scaling:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-133",
+      "certificate": "tools/fibonacci_hamiltonian.py",
+      "expected": "escape:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-134",
+      "certificate": "tools/structures.py",
+      "expected": "tester-extended:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-135",
+      "certificate": "tools/relativity.py",
+      "expected": "mass-shell:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-136",
+      "certificate": "tools/relativity.py",
+      "expected": "golden-boost:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-137",
+      "certificate": "tools/relativity.py",
+      "expected": "lucas-boosts:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-138",
+      "certificate": "tools/relativity.py",
+      "expected": "half-boost:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-139",
+      "certificate": "tools/relativity.py",
+      "expected": "q-axis:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-140",
+      "certificate": "tools/relativity.py",
+      "expected": "three-kinds:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-141",
+      "certificate": "tools/relativity.py",
+      "expected": "wigner:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-142",
+      "certificate": "tools/relativity.py",
+      "expected": "aliasing:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-143",
+      "certificate": "tools/relativity.py",
+      "expected": "spinor:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-144",
+      "certificate": "tools/relativity.py",
+      "expected": "three-plus-one:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-145",
+      "certificate": "tools/optics.py",
+      "expected": "quarter-wave-cycle:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-146",
+      "certificate": "tools/optics.py",
+      "expected": "optical-invariant:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-147",
+      "certificate": "tools/optics.py",
+      "expected": "localization:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-148",
+      "certificate": "tools/optics.py",
+      "expected": "period-24-mod-9:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-149",
+      "certificate": "tools/relativity.py",
+      "expected": "golden-ring-boost:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-150",
+      "certificate": "tools/relativity.py",
+      "expected": "golden-rotation:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-151",
+      "certificate": "tools/waves.py",
+      "expected": "offdiagonal-invariant:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-152",
+      "certificate": "tools/waves.py",
+      "expected": "acoustic-duality:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-153",
+      "certificate": "tools/waves.py",
+      "expected": "shared-six-cycle:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-154",
+      "certificate": "tools/waves.py",
+      "expected": "pump-charge:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-155",
+      "certificate": "tools/waves.py",
+      "expected": "mod9-equivariance:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-156",
+      "certificate": "tools/waves.py",
+      "expected": "one-automorphism:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-157",
+      "certificate": "tools/spectra.py",
+      "expected": "trace-mod-3k:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-158",
+      "certificate": "tools/spectra.py",
+      "expected": "scaling-law:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-159",
+      "certificate": "tools/spectra.py",
+      "expected": "gap-convergence:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-160",
+      "certificate": "tools/quasicrystal2d.py",
+      "expected": "square-fibonacci:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-161",
+      "certificate": "tools/quasicrystal2d.py",
+      "expected": "penrose-tiles:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-162",
+      "certificate": "tools/quasicrystal2d.py",
+      "expected": "penrose-zero-modes:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-163",
+      "certificate": "tools/validation.py",
+      "expected": "period-pattern:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-164",
+      "certificate": "tools/validation.py",
+      "expected": "fixed-point-law:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-165",
+      "certificate": "tools/validation.py",
+      "expected": "census-243:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-166",
+      "certificate": "tools/validation.py",
+      "expected": "orbit-distribution:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-167",
+      "certificate": "tools/validation.py",
+      "expected": "penrose-rank:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-168",
+      "certificate": "tools/validation.py",
+      "expected": "diffraction:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-169",
+      "certificate": "tools/validation.py",
+      "expected": "weak-gaps:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-170",
+      "certificate": "tools/validation.py",
+      "expected": "scaling-fit:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-171",
+      "certificate": "tools/wave_atlas.py",
+      "expected": "chern-torus:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-172",
+      "certificate": "tools/wave_atlas.py",
+      "expected": "golden-contrast:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-173",
+      "certificate": "tools/wave_atlas.py",
+      "expected": "six-cycle-record:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-174",
+      "certificate": "tools/wave_atlas.py",
+      "expected": "bands-rotations:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-175",
+      "certificate": "tools/wave_atlas.py",
+      "expected": "matrix-groups:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-176",
+      "certificate": "tools/wave_atlas.py",
+      "expected": "free-group-inverse:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-177",
+      "certificate": "tools/quantum.py",
+      "expected": "fusion-law:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-178",
+      "certificate": "tools/quantum.py",
+      "expected": "wigner-81:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-179",
+      "certificate": "tools/quantum.py",
+      "expected": "law-time-reversal:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-180",
+      "certificate": "tools/quantum.py",
+      "expected": "law-complementarity:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-181",
+      "certificate": "tools/quantum.py",
+      "expected": "negativity:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-182",
+      "certificate": "tools/quantum.py",
+      "expected": "spin-cover:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-183",
+      "certificate": "tools/quantum.py",
+      "expected": "not-two-qutrits:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-184",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "norm-fiber:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-185",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "simple-spectrum:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-186",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "explicit-kernel:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-187",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "qutrit:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-188",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "kcbs-golden:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-189",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "bell-81:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-190",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "relative-phase:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-191",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "two-exponents:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-192",
+      "certificate": "tools/quantum_foundations.py",
+      "expected": "quantum-walk:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-193",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "aperture-optimal:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-194",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "aperture-mod7:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-195",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "harmonics:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-196",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "coherence:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-197",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "memory:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-198",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "renormalization:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-199",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "collective:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-200",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "partition:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-201",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "observer-bound:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-202",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "native-phases:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-203",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "split-11:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-204",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "half-turn:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-205",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "multipliers:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-206",
+      "certificate": "tools/cobuilder_math.py",
+      "expected": "least-triangle:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-207",
+      "certificate": "tools/tower_math.py",
+      "expected": "observe-depth5:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-208",
+      "certificate": "tools/tower_math.py",
+      "expected": "observe-depth6:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-209",
+      "certificate": "tools/tower_math.py",
+      "expected": "generating-sets:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-210",
+      "certificate": "tools/tower_math.py",
+      "expected": "avc-distance:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-211",
+      "certificate": "tools/tower_math.py",
+      "expected": "acs-lower:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-212",
+      "certificate": "tools/tower_math.py",
+      "expected": "acs-linear:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-213",
+      "certificate": "tools/tower_math.py",
+      "expected": "infinite-tower:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-214",
+      "certificate": "tools/tower_math.py",
+      "expected": "descent:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-215",
+      "certificate": "tools/tower_numeric.py",
+      "expected": "o31-exclusion:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-216",
+      "certificate": "tools/tower_math.py",
+      "expected": "commutant-limit:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-217",
+      "certificate": "tools/tower_numeric.py",
+      "expected": "adaptive-depth6:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-218",
+      "certificate": "tools/tower_math.py",
+      "expected": "golden-split:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-219",
+      "certificate": "tools/tower_math.py",
+      "expected": "ring-design:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-220",
+      "certificate": "tools/tower_math.py",
+      "expected": "memory-limit:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    },
+    {
+      "id": "MF-221",
+      "certificate": "tools/tower_numeric.py",
+      "expected": "seven-plus-one:",
+      "inherited_status": "EXACT",
+      "verdict": "NOT_EXECUTED"
+    }
+  ],
+  "required_audit_fields": [
+    "id",
+    "source_commit",
+    "certificate",
+    "command",
+    "environment",
+    "expected",
+    "actual",
+    "verdict",
+    "limitations"
+  ],
+  "policy": "Independent verdicts are separate from inherited classifications. No automatic ratification. Do not execute untrusted submissions. Inspect certificate source in isolation before execution."
+}
