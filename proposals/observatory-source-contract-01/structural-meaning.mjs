@@ -1,0 +1,7 @@
+export function structuralMeaning(){
+const states=Array.from({length:728},(_,i)=>({h:Math.floor(i/7),r:i%7}));
+const observations={none:x=>0,identity:x=>x.h,phase:x=>x.r,full:x=>7*x.h+x.r,mixed:x=>(x.h+x.r)%7,partial:x=>x.r===0?0:1};
+const tasks={regulate:x=>(7-x.r)%7,identify:x=>x.h};
+const entropy=counts=>{const n=counts.reduce((a,b)=>a+b,0);return counts.reduce((s,c)=>s-(c?c/n*Math.log2(c/n):0),0)};
+const out={};for(const [name,obs] of Object.entries(observations)){const groups=new Map();for(const x of states){const o=obs(x);if(!groups.has(o))groups.set(o,[]);groups.get(o).push(x)}const row={information:entropy([...groups.values()].map(g=>g.length))};for(const [task,fn] of Object.entries(tasks)){let success=0,conditional=0;for(const g of groups.values()){const counts=new Map();for(const x of g){const a=fn(x);counts.set(a,(counts.get(a)||0)+1)}success+=Math.max(...counts.values());conditional+=g.length/728*entropy([...counts.values()])}row[task]={success,probability:success/728,conditionalEntropy:conditional}}out[name]=row}return {states:728,observations:6,tasks:2,results:out,boundary:'Uniform nonzero ensemble, exact-match task reward, chosen observations; product coordinates abstract the previously established field decomposition.'};
+}
