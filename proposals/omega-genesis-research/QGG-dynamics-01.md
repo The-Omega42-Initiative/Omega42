@@ -1,0 +1,5 @@
+# ΩQGG dynamics I
+Originator (verbatim): Agreed. Please continue.
+For nonzero k, P=I-kk^T/|k|². Gauge-invariant scalar constraint tr(Ph)=0 removes transverse trace; gauge quotient leaves two TT modes. Candidate reduced action S=1/2 integral sum (||dot hTT||²-c²|k|²||hTT||²) dt, yielding oscillator frequency c|k| and positive energy. Continuous time, positive kinetic metric and scalar constraint are design assumptions, not native derivations. Homogeneous sector unresolved. No full GR or quantization claim.
+Executed integer certificate: for k in {-1,0,1}³ excluding zero and six symmetric basis tensors, let s=k·k, B=sI-kk^T, M=BhB, Q=2sM-tr(M)B. Verified Qk=0 and tr Q=0 in all 156 cases. Q/(2s³) is TT projector. No numerical action integration performed.
+Proposed ΩSL UP.TT.PROJECT, UP.CONSTRAINT.TRACE, UP.DYNAMICS.OSCILLATOR. Claude review: derive constraints from unreduced action, reconcile prior gravitational records, investigate homogeneous sector and temporal discretization. No canonical changes. Consolidated record, not full transcript; archival backfill outstanding.
