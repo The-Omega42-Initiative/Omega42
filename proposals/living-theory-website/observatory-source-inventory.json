@@ -1,0 +1,1343 @@
+{
+  "schema": "omega42.observatory.inventory.v1",
+  "source": {
+    "ref": "main",
+    "path": "records/math/results.json",
+    "git_blob": "5db44e140940ffb935a1ded423c9c4f7f69a528f"
+  },
+  "count": 221,
+  "status_counts": {
+    "EXACT": 216,
+    "CONDITIONAL on AP-SPACE": 3,
+    "CONDITIONAL on AP-SPACE, AP-METRIC": 2
+  },
+  "verification": "SOURCE_REPORTED",
+  "records": [
+    {
+      "id": "MF-01",
+      "status": "EXACT",
+      "certificate_path": "tools/space_prob.py",
+      "expected": "phi -> 5 + i, a ring isomorphism of Z[phi]/9 onto Z[i]/9"
+    },
+    {
+      "id": "MF-02",
+      "status": "EXACT",
+      "certificate_path": "tools/space_prob.py",
+      "expected": "the norm goes to x^2 + y^2"
+    },
+    {
+      "id": "MF-03",
+      "status": "EXACT",
+      "certificate_path": "tools/space_prob.py",
+      "expected": "phi^6 = 5 + 8 phi squares to -1"
+    },
+    {
+      "id": "MF-04",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "a square root of -1 in Z_3[phi] lifted to depth 12"
+    },
+    {
+      "id": "MF-05",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "621 null vectors mod 9"
+    },
+    {
+      "id": "MF-06",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "the interval is kept mod 81"
+    },
+    {
+      "id": "MF-07",
+      "status": "CONDITIONAL on AP-SPACE",
+      "certificate_path": "tools/foundations.py",
+      "expected": "A acts in SO+(3,1): proper and orthochronous"
+    },
+    {
+      "id": "MF-08",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "Pauli relations hold mod 9; A = 5(I - sz) + sx"
+    },
+    {
+      "id": "MF-09",
+      "status": "EXACT",
+      "certificate_path": "tools/cosmology.py",
+      "expected": "A^2 a boost: tanh(2 ln phi) = sqrt(5)/3"
+    },
+    {
+      "id": "MF-10",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "sector probabilities kept"
+    },
+    {
+      "id": "MF-11",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "exp(-iH) = U_T on every basis state"
+    },
+    {
+      "id": "MF-12",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "a sector-coupling step moves weight"
+    },
+    {
+      "id": "MF-13",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations.py",
+      "expected": "the norm-class entropy is constant"
+    },
+    {
+      "id": "MF-14",
+      "status": "CONDITIONAL on AP-SPACE, AP-METRIC",
+      "certificate_path": "tools/foundations.py",
+      "expected": "Schwarzschild solves G = 0 in the interval signature"
+    },
+    {
+      "id": "MF-15",
+      "status": "CONDITIONAL on AP-SPACE",
+      "certificate_path": "tools/geometric.py",
+      "expected": "L_A in SO+(3,1), eigenvalues phi^2, phi^-2, -1, -1"
+    },
+    {
+      "id": "MF-16",
+      "status": "EXACT",
+      "certificate_path": "tools/geometric.py",
+      "expected": "spinor B = iA, det 1, B X B^dag = A X A^T"
+    },
+    {
+      "id": "MF-17",
+      "status": "EXACT",
+      "certificate_path": "tools/geometric.py",
+      "expected": "L_A mod 9 and order 12"
+    },
+    {
+      "id": "MF-18",
+      "status": "EXACT",
+      "certificate_path": "tools/geometric.py",
+      "expected": "geometric census 1 + 40x2 + 162x4 + 486x12"
+    },
+    {
+      "id": "MF-19",
+      "status": "EXACT",
+      "certificate_path": "tools/geometric.py",
+      "expected": "joint system 6642, zero multiplicity 694, order 24"
+    },
+    {
+      "id": "MF-20",
+      "status": "EXACT",
+      "certificate_path": "tools/geometric.py",
+      "expected": "null embedding s -> s s^T equivariant"
+    },
+    {
+      "id": "MF-21",
+      "status": "CONDITIONAL on AP-SPACE",
+      "certificate_path": "tools/geometric.py",
+      "expected": "spacelike period-2 eigenplane of L_A"
+    },
+    {
+      "id": "MF-22",
+      "status": "CONDITIONAL on AP-SPACE, AP-METRIC",
+      "certificate_path": "tools/geometric.py",
+      "expected": "Kottler G = -Lambda g"
+    },
+    {
+      "id": "MF-23",
+      "status": "EXACT",
+      "certificate_path": "tools/geometric.py",
+      "expected": "null recurrence N_k"
+    },
+    {
+      "id": "MF-24",
+      "status": "EXACT",
+      "certificate_path": "tools/geometric.py",
+      "expected": "Hensel roots +-r12 mod 3^12"
+    },
+    {
+      "id": "MF-25",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "H-51 equivariant and null at depths 1/2 to 3"
+    },
+    {
+      "id": "MF-26",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "H-51 null census = layer formula, m = 1 to 6"
+    },
+    {
+      "id": "MF-27",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "H-51 orders and class lengths to depth 20"
+    },
+    {
+      "id": "MF-28",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "places: split, inert, ramified periods and eigenlines"
+    },
+    {
+      "id": "MF-29",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "product formula over every place"
+    },
+    {
+      "id": "MF-30",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "class number formula L(1, chi5) = 2 ln phi / sqrt 5"
+    },
+    {
+      "id": "MF-31",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "worlds labelled by the norm up to sign"
+    },
+    {
+      "id": "MF-32",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "sigma(s) = 3s equivariant, injective, Q scaled by 9"
+    },
+    {
+      "id": "MF-33",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "3-adic time: v3(phi^8n - 1) = 1 + v3(n)"
+    },
+    {
+      "id": "MF-34",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "time average = projector onto sector-uniform states"
+    },
+    {
+      "id": "MF-35",
+      "status": "EXACT",
+      "certificate_path": "tools/beyond.py",
+      "expected": "unique expression: each primitive state generates the whole, units transitive and free"
+    },
+    {
+      "id": "MF-36",
+      "status": "EXACT",
+      "certificate_path": "tools/esoteric.py",
+      "expected": "the aspects are the elements of order 2, 3, 4, 6, 12 and 8"
+    },
+    {
+      "id": "MF-37",
+      "status": "EXACT",
+      "certificate_path": "tools/esoteric.py",
+      "expected": "the digits 4 and 5 five times each, every other digit twice"
+    },
+    {
+      "id": "MF-38",
+      "status": "EXACT",
+      "certificate_path": "tools/esoteric.py",
+      "expected": "the aettir are trine arcs, not the step-3 classes"
+    },
+    {
+      "id": "MF-39",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "V2.9 mod 3^4"
+    },
+    {
+      "id": "MF-40",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "V2.11 cocycle"
+    },
+    {
+      "id": "MF-41",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "V3.10 ramified mod 5^3"
+    },
+    {
+      "id": "MF-42",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "F.9 cubing lifts"
+    },
+    {
+      "id": "MF-43",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "D.3 complete invariant"
+    },
+    {
+      "id": "MF-44",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "D.4 the 3x24+8+1"
+    },
+    {
+      "id": "MF-45",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "U.2 mod 3^3"
+    },
+    {
+      "id": "MF-46",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "U.11 joint space mod 81"
+    },
+    {
+      "id": "MF-47",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "U.19 UG-16 defect cycles"
+    },
+    {
+      "id": "MF-48",
+      "status": "EXACT",
+      "certificate_path": "tools/fsg.py",
+      "expected": "U.5 char poly"
+    },
+    {
+      "id": "MF-49",
+      "status": "EXACT",
+      "certificate_path": "tools/omega_kit.py",
+      "expected": "MF-49 selection: 2 fails the antipode"
+    },
+    {
+      "id": "MF-50",
+      "status": "EXACT",
+      "certificate_path": "tools/omega_kit.py",
+      "expected": "M350 no Wall-Sun-Sun prime"
+    },
+    {
+      "id": "MF-51",
+      "status": "EXACT",
+      "certificate_path": "tools/omega_kit.py",
+      "expected": "M348 dial r=k"
+    },
+    {
+      "id": "MF-52",
+      "status": "EXACT",
+      "certificate_path": "tools/navcert.py",
+      "expected": "M369 every det-1 shear off the eigenline"
+    },
+    {
+      "id": "MF-53",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations_check.py",
+      "expected": "MF-53 every shear"
+    },
+    {
+      "id": "MF-54",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations_check.py",
+      "expected": "MF-54 invariant polynomials"
+    },
+    {
+      "id": "MF-55",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations_check.py",
+      "expected": "MF-55 the powers of phi"
+    },
+    {
+      "id": "MF-56",
+      "status": "EXACT",
+      "certificate_path": "tools/foundations_check.py",
+      "expected": "MF-56 the projective order"
+    },
+    {
+      "id": "MF-57",
+      "status": "EXACT",
+      "certificate_path": "tools/handshake.py",
+      "expected": "[[0,1],[1,7]] reproduces every structural value"
+    },
+    {
+      "id": "MF-58",
+      "status": "EXACT",
+      "certificate_path": "tools/handshake.py",
+      "expected": "three rounds: the twin is refused in 200 of 200 conformance tests"
+    },
+    {
+      "id": "MF-59",
+      "status": "EXACT",
+      "certificate_path": "tools/einstein.py",
+      "expected": "light: (F_n, F_n+1) is a null ray"
+    },
+    {
+      "id": "MF-60",
+      "status": "EXACT",
+      "certificate_path": "tools/einstein.py",
+      "expected": "matter: A^n boosts a unit rest mass"
+    },
+    {
+      "id": "MF-61",
+      "status": "EXACT",
+      "certificate_path": "tools/einstein.py",
+      "expected": "shear: B fixes the light ray"
+    },
+    {
+      "id": "MF-62",
+      "status": "EXACT",
+      "certificate_path": "tools/einstein.py",
+      "expected": "geometry: A^2 has trace 3"
+    },
+    {
+      "id": "MF-63",
+      "status": "EXACT",
+      "certificate_path": "tools/einstein.py",
+      "expected": "mass: the norm map has interval"
+    },
+    {
+      "id": "MF-64",
+      "status": "EXACT",
+      "certificate_path": "tools/einstein.py",
+      "expected": "spin: mod 9 the image of the 81 states"
+    },
+    {
+      "id": "MF-65",
+      "status": "EXACT",
+      "certificate_path": "tools/resgrade.py",
+      "expected": "voices: the three 24-orbits carry mass^2"
+    },
+    {
+      "id": "MF-66",
+      "status": "EXACT",
+      "certificate_path": "tools/resgrade.py",
+      "expected": "cheap match: A and [[0,1],[1,7]]"
+    },
+    {
+      "id": "MF-67",
+      "status": "EXACT",
+      "certificate_path": "tools/hurwitz.py",
+      "expected": "triangle: the largest sum of three unit fractions"
+    },
+    {
+      "id": "MF-68",
+      "status": "EXACT",
+      "certificate_path": "tools/hurwitz.py",
+      "expected": "seven: <A, B> mod 7 is every matrix"
+    },
+    {
+      "id": "MF-69",
+      "status": "EXACT",
+      "certificate_path": "tools/hurwitz.py",
+      "expected": "lift: A^8 = I + 3M"
+    },
+    {
+      "id": "MF-70",
+      "status": "EXACT",
+      "certificate_path": "tools/hurwitz.py",
+      "expected": "frieze: the positive quiddity cycles of length 7"
+    },
+    {
+      "id": "MF-71",
+      "status": "EXACT",
+      "certificate_path": "tools/hurwitz.py",
+      "expected": "generate: B^2 A^2 = [[1, 1], [0, 1]] mod 7"
+    },
+    {
+      "id": "MF-72",
+      "status": "EXACT",
+      "certificate_path": "tools/hurwitz.py",
+      "expected": "check: modulo 7 the orders of A, the twin"
+    },
+    {
+      "id": "MF-73",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "wheel:"
+    },
+    {
+      "id": "MF-74",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "e8:"
+    },
+    {
+      "id": "MF-75",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "census:"
+    },
+    {
+      "id": "MF-76",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "coxeter:"
+    },
+    {
+      "id": "MF-77",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "hamming:"
+    },
+    {
+      "id": "MF-78",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "e6:"
+    },
+    {
+      "id": "MF-79",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "ladder:"
+    },
+    {
+      "id": "MF-80",
+      "status": "EXACT",
+      "certificate_path": "tools/bridges.py",
+      "expected": "zfc:"
+    },
+    {
+      "id": "MF-81",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "h4:"
+    },
+    {
+      "id": "MF-82",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "quasicrystal:"
+    },
+    {
+      "id": "MF-83",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "markov:"
+    },
+    {
+      "id": "MF-84",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "knot:"
+    },
+    {
+      "id": "MF-85",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "golden-shift:"
+    },
+    {
+      "id": "MF-86",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "torus:"
+    },
+    {
+      "id": "MF-87",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "zeckendorf:"
+    },
+    {
+      "id": "MF-88",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "anyons:"
+    },
+    {
+      "id": "MF-89",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "conformal:"
+    },
+    {
+      "id": "MF-90",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "e8-masses:"
+    },
+    {
+      "id": "MF-91",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "rogers-ramanujan:"
+    },
+    {
+      "id": "MF-92",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "lee-yang:"
+    },
+    {
+      "id": "MF-93",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "lorentz:"
+    },
+    {
+      "id": "MF-94",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "hamiltonian:"
+    },
+    {
+      "id": "MF-95",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "geodesic:"
+    },
+    {
+      "id": "MF-96",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "koopman:"
+    },
+    {
+      "id": "MF-97",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "symplectic:"
+    },
+    {
+      "id": "MF-98",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "functor:"
+    },
+    {
+      "id": "MF-99",
+      "status": "EXACT",
+      "certificate_path": "tools/geometry_physics.py",
+      "expected": "three-qubit:"
+    },
+    {
+      "id": "MF-100",
+      "status": "EXACT",
+      "certificate_path": "tools/constructions.py",
+      "expected": "quantum-cat:"
+    },
+    {
+      "id": "MF-101",
+      "status": "EXACT",
+      "certificate_path": "tools/constructions.py",
+      "expected": "pell:"
+    },
+    {
+      "id": "MF-102",
+      "status": "EXACT",
+      "certificate_path": "tools/constructions.py",
+      "expected": "coxeter-adjoint:"
+    },
+    {
+      "id": "MF-103",
+      "status": "EXACT",
+      "certificate_path": "tools/constructions.py",
+      "expected": "penrose:"
+    },
+    {
+      "id": "MF-104",
+      "status": "EXACT",
+      "certificate_path": "tools/constructions.py",
+      "expected": "pr001:"
+    },
+    {
+      "id": "MF-105",
+      "status": "EXACT",
+      "certificate_path": "tools/constructions.py",
+      "expected": "pr002:"
+    },
+    {
+      "id": "MF-106",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "hamming-adinkra:"
+    },
+    {
+      "id": "MF-107",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "adinkra-e8:"
+    },
+    {
+      "id": "MF-108",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "garden:"
+    },
+    {
+      "id": "MF-109",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "golay-adinkra:"
+    },
+    {
+      "id": "MF-110",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "adinkra-genus:"
+    },
+    {
+      "id": "MF-111",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "phyllotaxis:"
+    },
+    {
+      "id": "MF-112",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "drone:"
+    },
+    {
+      "id": "MF-113",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "leslie:"
+    },
+    {
+      "id": "MF-114",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "hueckel:"
+    },
+    {
+      "id": "MF-115",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "lame:"
+    },
+    {
+      "id": "MF-116",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "fibonacci-code:"
+    },
+    {
+      "id": "MF-117",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "maximal-evenness:"
+    },
+    {
+      "id": "MF-118",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "control:"
+    },
+    {
+      "id": "MF-119",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "next-generation:"
+    },
+    {
+      "id": "MF-120",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "leontief:"
+    },
+    {
+      "id": "MF-121",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "conservation:"
+    },
+    {
+      "id": "MF-122",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "euclidean-rhythm:"
+    },
+    {
+      "id": "MF-123",
+      "status": "EXACT",
+      "certificate_path": "tools/fields.py",
+      "expected": "capacity:"
+    },
+    {
+      "id": "MF-124",
+      "status": "EXACT",
+      "certificate_path": "tools/structures.py",
+      "expected": "e6-cubic:"
+    },
+    {
+      "id": "MF-125",
+      "status": "EXACT",
+      "certificate_path": "tools/structures.py",
+      "expected": "adinkra-dashings:"
+    },
+    {
+      "id": "MF-126",
+      "status": "EXACT",
+      "certificate_path": "tools/structures.py",
+      "expected": "equivalence-tester:"
+    },
+    {
+      "id": "MF-127",
+      "status": "EXACT",
+      "certificate_path": "tools/fibonacci_hamiltonian.py",
+      "expected": "fib-substitution:"
+    },
+    {
+      "id": "MF-128",
+      "status": "EXACT",
+      "certificate_path": "tools/fibonacci_hamiltonian.py",
+      "expected": "trace-map:"
+    },
+    {
+      "id": "MF-129",
+      "status": "EXACT",
+      "certificate_path": "tools/fibonacci_hamiltonian.py",
+      "expected": "fricke-vogt:"
+    },
+    {
+      "id": "MF-130",
+      "status": "EXACT",
+      "certificate_path": "tools/fibonacci_hamiltonian.py",
+      "expected": "six-cycle:"
+    },
+    {
+      "id": "MF-131",
+      "status": "EXACT",
+      "certificate_path": "tools/fibonacci_hamiltonian.py",
+      "expected": "gap-labels:"
+    },
+    {
+      "id": "MF-132",
+      "status": "EXACT",
+      "certificate_path": "tools/fibonacci_hamiltonian.py",
+      "expected": "cantor-scaling:"
+    },
+    {
+      "id": "MF-133",
+      "status": "EXACT",
+      "certificate_path": "tools/fibonacci_hamiltonian.py",
+      "expected": "escape:"
+    },
+    {
+      "id": "MF-134",
+      "status": "EXACT",
+      "certificate_path": "tools/structures.py",
+      "expected": "tester-extended:"
+    },
+    {
+      "id": "MF-135",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "mass-shell:"
+    },
+    {
+      "id": "MF-136",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "golden-boost:"
+    },
+    {
+      "id": "MF-137",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "lucas-boosts:"
+    },
+    {
+      "id": "MF-138",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "half-boost:"
+    },
+    {
+      "id": "MF-139",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "q-axis:"
+    },
+    {
+      "id": "MF-140",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "three-kinds:"
+    },
+    {
+      "id": "MF-141",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "wigner:"
+    },
+    {
+      "id": "MF-142",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "aliasing:"
+    },
+    {
+      "id": "MF-143",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "spinor:"
+    },
+    {
+      "id": "MF-144",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "three-plus-one:"
+    },
+    {
+      "id": "MF-145",
+      "status": "EXACT",
+      "certificate_path": "tools/optics.py",
+      "expected": "quarter-wave-cycle:"
+    },
+    {
+      "id": "MF-146",
+      "status": "EXACT",
+      "certificate_path": "tools/optics.py",
+      "expected": "optical-invariant:"
+    },
+    {
+      "id": "MF-147",
+      "status": "EXACT",
+      "certificate_path": "tools/optics.py",
+      "expected": "localization:"
+    },
+    {
+      "id": "MF-148",
+      "status": "EXACT",
+      "certificate_path": "tools/optics.py",
+      "expected": "period-24-mod-9:"
+    },
+    {
+      "id": "MF-149",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "golden-ring-boost:"
+    },
+    {
+      "id": "MF-150",
+      "status": "EXACT",
+      "certificate_path": "tools/relativity.py",
+      "expected": "golden-rotation:"
+    },
+    {
+      "id": "MF-151",
+      "status": "EXACT",
+      "certificate_path": "tools/waves.py",
+      "expected": "offdiagonal-invariant:"
+    },
+    {
+      "id": "MF-152",
+      "status": "EXACT",
+      "certificate_path": "tools/waves.py",
+      "expected": "acoustic-duality:"
+    },
+    {
+      "id": "MF-153",
+      "status": "EXACT",
+      "certificate_path": "tools/waves.py",
+      "expected": "shared-six-cycle:"
+    },
+    {
+      "id": "MF-154",
+      "status": "EXACT",
+      "certificate_path": "tools/waves.py",
+      "expected": "pump-charge:"
+    },
+    {
+      "id": "MF-155",
+      "status": "EXACT",
+      "certificate_path": "tools/waves.py",
+      "expected": "mod9-equivariance:"
+    },
+    {
+      "id": "MF-156",
+      "status": "EXACT",
+      "certificate_path": "tools/waves.py",
+      "expected": "one-automorphism:"
+    },
+    {
+      "id": "MF-157",
+      "status": "EXACT",
+      "certificate_path": "tools/spectra.py",
+      "expected": "trace-mod-3k:"
+    },
+    {
+      "id": "MF-158",
+      "status": "EXACT",
+      "certificate_path": "tools/spectra.py",
+      "expected": "scaling-law:"
+    },
+    {
+      "id": "MF-159",
+      "status": "EXACT",
+      "certificate_path": "tools/spectra.py",
+      "expected": "gap-convergence:"
+    },
+    {
+      "id": "MF-160",
+      "status": "EXACT",
+      "certificate_path": "tools/quasicrystal2d.py",
+      "expected": "square-fibonacci:"
+    },
+    {
+      "id": "MF-161",
+      "status": "EXACT",
+      "certificate_path": "tools/quasicrystal2d.py",
+      "expected": "penrose-tiles:"
+    },
+    {
+      "id": "MF-162",
+      "status": "EXACT",
+      "certificate_path": "tools/quasicrystal2d.py",
+      "expected": "penrose-zero-modes:"
+    },
+    {
+      "id": "MF-163",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "period-pattern:"
+    },
+    {
+      "id": "MF-164",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "fixed-point-law:"
+    },
+    {
+      "id": "MF-165",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "census-243:"
+    },
+    {
+      "id": "MF-166",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "orbit-distribution:"
+    },
+    {
+      "id": "MF-167",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "penrose-rank:"
+    },
+    {
+      "id": "MF-168",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "diffraction:"
+    },
+    {
+      "id": "MF-169",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "weak-gaps:"
+    },
+    {
+      "id": "MF-170",
+      "status": "EXACT",
+      "certificate_path": "tools/validation.py",
+      "expected": "scaling-fit:"
+    },
+    {
+      "id": "MF-171",
+      "status": "EXACT",
+      "certificate_path": "tools/wave_atlas.py",
+      "expected": "chern-torus:"
+    },
+    {
+      "id": "MF-172",
+      "status": "EXACT",
+      "certificate_path": "tools/wave_atlas.py",
+      "expected": "golden-contrast:"
+    },
+    {
+      "id": "MF-173",
+      "status": "EXACT",
+      "certificate_path": "tools/wave_atlas.py",
+      "expected": "six-cycle-record:"
+    },
+    {
+      "id": "MF-174",
+      "status": "EXACT",
+      "certificate_path": "tools/wave_atlas.py",
+      "expected": "bands-rotations:"
+    },
+    {
+      "id": "MF-175",
+      "status": "EXACT",
+      "certificate_path": "tools/wave_atlas.py",
+      "expected": "matrix-groups:"
+    },
+    {
+      "id": "MF-176",
+      "status": "EXACT",
+      "certificate_path": "tools/wave_atlas.py",
+      "expected": "free-group-inverse:"
+    },
+    {
+      "id": "MF-177",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum.py",
+      "expected": "fusion-law:"
+    },
+    {
+      "id": "MF-178",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum.py",
+      "expected": "wigner-81:"
+    },
+    {
+      "id": "MF-179",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum.py",
+      "expected": "law-time-reversal:"
+    },
+    {
+      "id": "MF-180",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum.py",
+      "expected": "law-complementarity:"
+    },
+    {
+      "id": "MF-181",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum.py",
+      "expected": "negativity:"
+    },
+    {
+      "id": "MF-182",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum.py",
+      "expected": "spin-cover:"
+    },
+    {
+      "id": "MF-183",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum.py",
+      "expected": "not-two-qutrits:"
+    },
+    {
+      "id": "MF-184",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "norm-fiber:"
+    },
+    {
+      "id": "MF-185",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "simple-spectrum:"
+    },
+    {
+      "id": "MF-186",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "explicit-kernel:"
+    },
+    {
+      "id": "MF-187",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "qutrit:"
+    },
+    {
+      "id": "MF-188",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "kcbs-golden:"
+    },
+    {
+      "id": "MF-189",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "bell-81:"
+    },
+    {
+      "id": "MF-190",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "relative-phase:"
+    },
+    {
+      "id": "MF-191",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "two-exponents:"
+    },
+    {
+      "id": "MF-192",
+      "status": "EXACT",
+      "certificate_path": "tools/quantum_foundations.py",
+      "expected": "quantum-walk:"
+    },
+    {
+      "id": "MF-193",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "aperture-optimal:"
+    },
+    {
+      "id": "MF-194",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "aperture-mod7:"
+    },
+    {
+      "id": "MF-195",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "harmonics:"
+    },
+    {
+      "id": "MF-196",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "coherence:"
+    },
+    {
+      "id": "MF-197",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "memory:"
+    },
+    {
+      "id": "MF-198",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "renormalization:"
+    },
+    {
+      "id": "MF-199",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "collective:"
+    },
+    {
+      "id": "MF-200",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "partition:"
+    },
+    {
+      "id": "MF-201",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "observer-bound:"
+    },
+    {
+      "id": "MF-202",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "native-phases:"
+    },
+    {
+      "id": "MF-203",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "split-11:"
+    },
+    {
+      "id": "MF-204",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "half-turn:"
+    },
+    {
+      "id": "MF-205",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "multipliers:"
+    },
+    {
+      "id": "MF-206",
+      "status": "EXACT",
+      "certificate_path": "tools/cobuilder_math.py",
+      "expected": "least-triangle:"
+    },
+    {
+      "id": "MF-207",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "observe-depth5:"
+    },
+    {
+      "id": "MF-208",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "observe-depth6:"
+    },
+    {
+      "id": "MF-209",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "generating-sets:"
+    },
+    {
+      "id": "MF-210",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "avc-distance:"
+    },
+    {
+      "id": "MF-211",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "acs-lower:"
+    },
+    {
+      "id": "MF-212",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "acs-linear:"
+    },
+    {
+      "id": "MF-213",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "infinite-tower:"
+    },
+    {
+      "id": "MF-214",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "descent:"
+    },
+    {
+      "id": "MF-215",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_numeric.py",
+      "expected": "o31-exclusion:"
+    },
+    {
+      "id": "MF-216",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "commutant-limit:"
+    },
+    {
+      "id": "MF-217",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_numeric.py",
+      "expected": "adaptive-depth6:"
+    },
+    {
+      "id": "MF-218",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "golden-split:"
+    },
+    {
+      "id": "MF-219",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "ring-design:"
+    },
+    {
+      "id": "MF-220",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_math.py",
+      "expected": "memory-limit:"
+    },
+    {
+      "id": "MF-221",
+      "status": "EXACT",
+      "certificate_path": "tools/tower_numeric.py",
+      "expected": "seven-plus-one:"
+    }
+  ]
+}
