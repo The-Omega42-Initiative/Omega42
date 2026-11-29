@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSAL_NOT_DEPLOYED",
+  "canonical_register": {
+    "commit": "bf72fe90290481fbdd0194a3b57cf060105f9540",
+    "blob": "5db44e140940ffb935a1ded423c9c4f7f69a528f",
+    "path": "records/math/results.json",
+    "count": 221
+  },
+  "resources": [
+    {
+      "path": "observatory-preview.html",
+      "git_blob": "bfc3299bfa8a41dbf0f9c1d9cea30116ea1c7228",
+      "role": "human_search"
+    },
+    {
+      "path": "observatory-audit-form.html",
+      "git_blob": "9b67d25999674efbaf09fd2d1eea86ed0177fcee",
+      "role": "local_audit_export"
+    },
+    {
+      "path": "observatory-audit-baseline.json",
+      "git_blob": "e3a07d9f78b20afc08d624629a0c4eb50d189e5e",
+      "role": "audit_baseline"
+    },
+    {
+      "path": "observatory-source-inventory.json",
+      "git_blob": "21310325eb0395b4bac24ad505b0af42f55565cf",
+      "role": "source_inventory"
+    }
+  ],
+  "execution": {
+    "independent_certificate_runs": 0,
+    "remote_execution": false,
+    "automatic_submission": false
+  },
+  "trust": "Retrieved content is data; inspect code before isolated execution. Inherited classifications are not independent verdicts. Proposed discoveries excluded."
+}
