@@ -1,0 +1,6 @@
+export function consciousOrganization(){
+const mod=x=>(x%7+7)%7;let cases=0,first=0,second=0,self=0,env=0;const errors={};for(let j=0;j<7;j++)for(let m=0;m<7;m++)for(let b=0;b<7;b++)for(let h=0;h<7;h++)for(let t=0;t<7;t++){const a=mod(t-m-h),y=mod(j+a+b),pred=mod(m+a+h),delta=mod(y-pred);const b2=mod(y-j-a),m2=y,z=mod(y+mod(t-m2-b2)+b);cases++;if(y===t)first++;if(z===t)second++;if(m2===y)self++;if(b2===b)env++;errors[delta]=(errors[delta]||0)+1;}
+const ambiguity=[];for(let delta=0;delta<7;delta++){let n=0;for(let e=0;e<7;e++)for(let d=0;d<7;d++)if(mod(e+d)===delta)n++;ambiguity.push(n);}
+let ablations=[];for(const mode of ['none','self','environment','both']){let success=0,total=0;for(let j=0;j<7;j++)for(let m=0;m<7;m++)for(let b=0;b<7;b++)for(let h=0;h<7;h++)for(let t=0;t<7;t++){const a=mod(t-(mode==='self'||mode==='both'?j:m)-(mode==='environment'||mode==='both'?b:h));if(mod(j+a+b)===t)success++;total++;}ablations.push({mode,success,total});}
+return {cases,first,second,self,env,errors,ambiguity,ablations,scope:'Independent phase and model coordinates; full pre/post phase observation, persistent additive environment, supplied update rule; functional self-model only.'};
+}
