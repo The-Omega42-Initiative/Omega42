@@ -1,0 +1,7 @@
+export function generativeCreativity(){
+const mod=x=>(x%3+3)%3,Q=Array.from({length:9},(_,i)=>[i%3,Math.floor(i/3)]),terms=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2],[2,1],[1,2],[2,2]],evalp=(c,q)=>mod(c.reduce((s,v,i)=>s+v*q[0]**terms[i][0]*q[1]**terms[i][1],0)),hist=[],seen=new Set();let prev=1;
+for(let d=0;d<=4;d++){const ids=terms.map((t,i)=>t[0]+t[1]<=d?i:-1).filter(i=>i>=0),n=3**ids.length,S=new Set();for(let j=0;j<n;j++){const c=Array(9).fill(0);ids.forEach((id,k)=>c[id]=Math.floor(j/3**k)%3);S.add(Q.map(q=>evalp(c,q)).join(''))}if(S.size!==n)throw Error('collision');hist.push({degree:d,terms:ids.length,functions:S.size,newFunctions:S.size-(d===0?0:prev)});prev=S.size;}
+const targets=[q=>mod(q[0]+q[1]),q=>mod(q[0]*q[1]),q=>mod(q[0]**2*q[1]),q=>mod(q[0]**2*q[1]**2)],recovery=[];
+for(const target of targets){const signature=Q.map(target).join('');for(let d=0;d<=4;d++){const ids=terms.map((t,i)=>t[0]+t[1]<=d?i:-1).filter(i=>i>=0);let found=null;for(let j=0;j<3**ids.length;j++){const c=Array(9).fill(0);ids.forEach((id,k)=>c[id]=Math.floor(j/3**k)%3);if(Q.map(q=>evalp(c,q)).join('')===signature){found=c;break}}if(found){recovery.push({degree:d,coefficients:found,signature});break}}}
+return {hist,recovery,scope:'Scalar functions on F3 squared; generated reduced polynomial grammar, full truth-table evaluation.'};
+}
