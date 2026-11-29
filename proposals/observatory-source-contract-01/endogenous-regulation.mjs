@@ -1,0 +1,8 @@
+export function endogenousRegulation(){
+const m=x=>(x%3+3)%3,W=Array.from({length:729},(_,n)=>Array.from({length:6},(_,i)=>Math.floor(n/3**i)%3)),enc=a=>a.reduce((s,v,i)=>s+m(v)*3**i,0);
+function mul(a,b){const t=Array.from({length:3},()=>Array(5).fill(0));for(let i=0;i<6;i++)for(let j=0;j<6;j++)t[Math.floor(i/3)+Math.floor(j/3)][i%3+j%3]+=a[i]*b[j];for(let i=0;i<3;i++)for(let j=4;j>=3;j--){t[i][j-2]+=t[i][j];t[i][j-3]-=t[i][j]}for(let j=0;j<3;j++){t[0][j]+=t[2][j];t[1][j]+=t[2][j]}return [...t[0].slice(0,3),...t[1].slice(0,3)].map(m)}
+function pow(a,n){let b=W[1];while(n){if(n%2)b=mul(b,a);a=mul(a,a);n=Math.floor(n/2)}return b}
+const fibers=new Map(),pairs=new Set(),targets=W.slice(1).filter(x=>enc(pow(x,7))===1);let checks=0,unique=0;
+for(const x of W){const h=pow(x,105),r=pow(x,624),a=enc(h),b=enc(r);if(enc(mul(h,r))!==enc(x)||enc(pow(h,105))!==a||enc(pow(r,624))!==b)throw Error('projection');fibers.set(a,(fibers.get(a)||0)+1);pairs.add(a+','+b);checks++;if(enc(x)!==0){for(const t of targets){const y=mul(h,t);const c=mul(t,pow(r,6));if(enc(mul(x,c))!==enc(y)||enc(pow(y,105))!==a||enc(pow(y,624))!==enc(t))throw Error('regulation');unique++;}}}
+return {checks,targetChecks:unique,targets:targets.length,images:fibers.size,zeroFiber:fibers.get(0),nonzeroFiberSizes:[...new Set([...fibers.entries()].filter(([k])=>k!==0).map(([k,v])=>v))],jointRepresentations:pairs.size,boundary:'Target class is selected; projection loses phase unless retained. No autonomous objective selection.'};
+}
