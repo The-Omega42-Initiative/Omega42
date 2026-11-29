@@ -1,0 +1,5 @@
+export function evolutionaryExistence(){
+const mod=x=>(x%7+7)%7;let inheritance=0;for(let h=0;h<104;h++)for(let j=0;j<7;j++)for(let a=-1;a<=1;a++){const child=[h,mod(j+a)];if(child[0]===h)inheritance++;}
+const histories=[];for(const mutation of [0,0.05,0.15,1/3]){let p=[1,0,0,0,0,0,0];const history=[];for(let t=0;t<=30;t++){history.push({t,target:p[3],mean:p.reduce((s,x,j)=>s+x*(j===3?2:1),0)});const q=p.map((x,j)=>x*(j===3?2:1));const z=q.reduce((a,b)=>a+b);p=q.map((x,j)=>((1-2*mutation)*x+mutation*q[mod(j-1)]+mutation*q[mod(j+1)])/z);}histories.push({mutation,selected:history.filter(x=>[0,1,2,3,5,10,20,30].includes(x.t)),mass:p.reduce((a,b)=>a+b)});}
+return {inheritance,histories,scope:'Product-coordinate inheritance, deterministic infinite-population selection then symmetric nearest-neighbor mutation; assigned fitness, no biological reproduction claim.'};
+}
