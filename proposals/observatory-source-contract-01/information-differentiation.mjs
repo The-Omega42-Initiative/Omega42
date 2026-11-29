@@ -1,0 +1,6 @@
+export function informationDifferentiation(){
+const m=x=>(x%3+3)%3,vec=n=>[0,1,2].map(i=>Math.floor(n/3**i)%3),add=(u,v)=>vec(u).reduce((s,x,i)=>s+m(x+vec(v)[i])*3**i,0),rank=(u,v)=>{const a=vec(u),b=vec(v);return u===0&&v===0?0:a.some((x,i)=>b.some((y,j)=>m(x*y-a[j]*b[i])))?2:1};
+const W=Array.from({length:729},(_,i)=>[i%27,Math.floor(i/27)]),H=a=>{const c=new Map();for(const x of a)c.set(x,(c.get(x)||0)+1);return [...c.values()].reduce((s,n)=>s-n/a.length*Math.log2(n/a.length),0)};
+const cases={uniform:W,rank1:W.filter(([u,v])=>rank(u,v)===1),rank2:W.filter(([u,v])=>rank(u,v)===2),fixedRank2:[[1,3]],diagonal:W.filter(([u,v])=>u===v),independentRank2:W.filter(([u,v])=>[1,2].includes(u)&&[3,6].includes(v))};
+return Object.fromEntries(Object.entries(cases).map(([k,w])=>{const u=w.map(x=>x[0]),v=w.map(x=>x[1]),s=w.map(x=>add(...x)),h=H(w.map(x=>x.join(','))),hs=H(s),i1=hs+H(u)-H(w.map((x,i)=>u[i]+','+s[i])),i2=hs+H(v)-H(w.map((x,i)=>v[i]+','+s[i]));return [k,{n:w.length,rank2:w.filter(x=>rank(...x)===2).length,mutual:H(u)+H(v)-h,targetEntropy:hs,i1,i2,joint:hs,netSynergy:hs-i1-i2}]}));
+}
