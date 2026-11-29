@@ -1,0 +1,7 @@
+export function cooperativeExistence(){
+const Q=Array.from({length:27},(_,i)=>[i%3,Math.floor(i/3)%3,Math.floor(i/9)]),add=(a,b)=>a.map((v,i)=>(v+b[i])%3),key=a=>a.join(''),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0)%3;
+let checks=0;const profiles=[];for(const mode of ['none','A','B','both']){const groups=new Map();for(const u of Q)for(const v of Q){const k=mode==='none'?'':mode==='A'?key(u):mode==='B'?key(v):key(u)+key(v);if(!groups.has(k))groups.set(k,new Map());const g=groups.get(k),s=key(add(u,v));g.set(s,(g.get(s)||0)+1);checks++;}profiles.push({mode,classes:groups.size,correct:[...groups.values()].reduce((s,g)=>s+Math.max(...g.values()),0),total:729});}
+const coalitions=[];for(let mask=0;mask<8;mask++){const outputs=new Set(Q.map(q=>q.map((v,i)=>mask&(1<<i)?v:0).join('')));coalitions.push({mask,reachable:outputs.size});}
+let pairs=0,triads=0;const lines=new Set();for(const u of Q)for(const v of Q)if(key(u)!==key(v)){pairs++;const w=u.map((x,i)=>(6-x-v[i])%3);lines.add([key(u),key(v),key(w)].sort().join('|'));}triads=lines.size;
+return {profiles,checks,coalitions,pairs,triads,scope:'Uniform independent F27 additive coordinates; shared sum objective, exact communication, selected coordinate action subspaces.'};
+}
