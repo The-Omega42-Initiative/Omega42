@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "register": {
+    "path": "records/math/results.json",
+    "commit": "bf72fe90290481fbdd0194a3b57cf060105f9540",
+    "blob": "5db44e140940ffb935a1ded423c9c4f7f69a528f",
+    "status": "SOURCE_REPORTED"
+  },
+  "certificates": [
+    {
+      "name": "adaptive-inquiry",
+      "fn": "adaptiveInquiry",
+      "commit": "0d3d7c6dea9a355ae94ed232cd23231bc5c06f27",
+      "blob": "68bf3289430c2c3ea868006ede06f4d5efa76222",
+      "expected": {
+        "hist": {
+          "1": 1,
+          "3": 168,
+          "4": 560
+        },
+        "levels": {
+          "0": 1,
+          "1": 7,
+          "2": 49,
+          "3": 210
+        },
+        "nodes": 267,
+        "leaves": 729,
+        "mean": 3.765432098765432,
+        "boundary": "Greedy entropy policy, uniform prior, noiseless exact probes, not globally optimality-certified."
+      },
+      "path": "proposals/observatory-source-contract-01/adaptive-inquiry.mjs",
+      "classification": "PROPOSED",
+      "independentVerdict": null,
+      "referenceExecution": "CO_BUILDER_REPORTED",
+      "interface": "certificate-lab.html"
+    },
+    {
+      "name": "structural-selfhood",
+      "fn": "structuralSelfhood",
+      "commit": "cce4fdcbb9a2158130fe27ada34afb9c1ac221c6",
+      "blob": "97c86401d235498b98eadd312418c09d731ee895",
+      "expected": {
+        "orbits": [
+          {
+            "length": 1,
+            "J": 0,
+            "zero": true
+          },
+          {
+            "length": 24,
+            "J": 1,
+            "zero": false
+          },
+          {
+            "length": 24,
+            "J": 7,
+            "zero": false
+          },
+          {
+            "length": 8,
+            "J": 0,
+            "zero": false
+          },
+          {
+            "length": 24,
+            "J": 4,
+            "zero": false
+          }
+        ],
+        "checks": 6561,
+        "apertureCensus": {
+          "1:false": 1,
+          "81:true": 72,
+          "9:false": 8
+        },
+        "boundary": "Orbit identity is a mathematical equivalence, not subjective selfhood."
+      },
+      "path": "proposals/observatory-source-contract-01/structural-selfhood.mjs",
+      "classification": "PROPOSED",
+      "independentVerdict": null,
+      "referenceExecution": "CO_BUILDER_REPORTED",
+      "interface": "certificate-lab.html"
+    },
+    {
+      "name": "reciprocal-self-reference",
+      "fn": "reciprocalSelfReference",
+      "commit": "47269c60c33638d6262b551bff01a63c9e77f844",
+      "blob": "6b3c97afc467e935b5dfedb9d2a33473cde79977",
+      "expected": {
+        "matrices": 6561,
+        "preserving": 48,
+        "determinantCensus": {
+          "1": 24,
+          "8": 24
+        },
+        "checks": 13122,
+        "pairs": 6561,
+        "boundary": "All linear feedback matrices tested for synchronized norm preservation; synchronization exhaustively tested for one selected feedback, general proof algebraic."
+      },
+      "path": "proposals/observatory-source-contract-01/reciprocal-self-reference.mjs",
+      "classification": "PROPOSED",
+      "independentVerdict": null,
+      "referenceExecution": "CO_BUILDER_REPORTED",
+      "interface": "certificate-lab.html"
+    },
+    {
+      "name": "endogenous-agency",
+      "fn": "endogenousAgency",
+      "commit": "c90c361a50bdca8cdf4480ed82f22d991f7bd0ef",
+      "blob": "b247783fcfa3c85166daf4d8501ab8ba82fbfa70",
+      "expected": {
+        "schema": "omega42.endogenous.agency.v1",
+        "hist": {
+          "0": 9,
+          "1": 24,
+          "4": 24,
+          "7": 24
+        },
+        "ties": {
+          "9": 9,
+          "24": 72
+        },
+        "checks": 1944,
+        "boundary": "Invariant preservation is a selected objective; no derivation of intrinsic preference, agency or experience."
+      },
+      "path": "proposals/observatory-source-contract-01/endogenous-agency.mjs",
+      "classification": "PROPOSED",
+      "independentVerdict": null,
+      "referenceExecution": "CO_BUILDER_REPORTED",
+      "interface": "certificate-lab.html"
+    },
+    {
+      "name": "integrated-self-reference",
+      "fn": "integratedSelfReference",
+      "commit": "5d03873eaaa2c2a246b09d21c829cab00f73a419",
+      "blob": "c5441f89136a3850e9198825d3918bab83b5033e",
+      "expected": {
+        "hist": {
+          "0": 1,
+          "1": 104,
+          "2": 624
+        },
+        "trans": {
+          "0->0": 1,
+          "1->1": 50,
+          "2->2": 570,
+          "1->2": 54,
+          "2->1": 54
+        },
+        "checks": 729,
+        "images": 729,
+        "boundary": "Rank is relational separability, not a consciousness or causal integration measure. Shear is chosen, not uniquely derived."
+      },
+      "path": "proposals/observatory-source-contract-01/integrated-self-reference.mjs",
+      "classification": "PROPOSED",
+      "independentVerdict": null,
+      "referenceExecution": "CO_BUILDER_REPORTED",
+      "interface": "research-frontier.html"
+    },
+    {
+      "name": "generative-integration",
+      "fn": "generativeIntegration",
+      "commit": "b0171d69de6387697b139f3ee3322d4eabc6ca9f",
+      "blob": "afce896a4ad8308b88a9c5aa178e38ff11c53a7d",
+      "expected": {
+        "checks": 529984,
+        "hist": {
+          "[[\"1->1\",104],[\"2->2\",624]]": 104,
+          "[[\"1->2\",104],[\"2->1\",104],[\"2->2\",520]]": 624
+        },
+        "classes": {
+          "1": 104,
+          "301": 104,
+          "327": 104,
+          "410": 104,
+          "525": 104,
+          "578": 104,
+          "663": 104
+        },
+        "boundary": "Native multiplication generates tensor nonseparability relative to fixed subfields; no physical or experiential integration claim."
+      },
+      "path": "proposals/observatory-source-contract-01/generative-integration.mjs",
+      "classification": "PROPOSED",
+      "independentVerdict": null,
+      "referenceExecution": "CO_BUILDER_REPORTED",
+      "interface": "research-frontier.html"
+    }
+  ]
+}
