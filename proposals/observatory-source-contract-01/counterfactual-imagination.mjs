@@ -1,0 +1,7 @@
+export function counterfactualImagination(){
+const mod=x=>(x%7+7)%7,actions=[-1,0,1],hist=[],costs={};let paths=0,violations=0,greedyFailures=0,planningWins=0;
+for(let d=0;d<=7;d++){let counts=Array(7).fill(0);counts[0]=1;for(let t=0;t<d;t++){const next=Array(7).fill(0);for(let j=0;j<7;j++)for(const a of actions)next[mod(j+a)]+=counts[j];counts=next}hist.push({depth:d,paths:3**d,reachable:counts.filter(Boolean).length,counts});}
+for(let h=0;h<104;h++)for(let j=0;j<7;j++)for(let target=0;target<7;target++){const actual=[h,j];let best=Infinity;for(let d=0;d<=3;d++){for(let n=0;n<3**d;n++){let r=j;for(let t=0;t<d;t++)r=mod(r+actions[Math.floor(n/3**t)%3]);paths++;if(r===target)best=Math.min(best,d);if(actual[0]!==h||actual[1]!==j)violations++;}}const expected=Math.min(mod(target-j),mod(j-target));if(best!==expected)throw Error('distance');costs[best]=(costs[best]||0)+1;}
+for(let j=0;j<7;j++){const reward=r=>r===mod(j+2)?10:r===j?1:0;const greedy=actions.reduce((a,b)=>reward(mod(j+b))>reward(mod(j+a))?b:a,0);const g=mod(j+greedy);const g2=Math.max(...actions.map(a=>reward(mod(g+a))));const optimal=Math.max(...actions.flatMap(a=>actions.map(b=>reward(mod(j+a+b)))));if(g2<optimal)greedyFailures++;if(optimal>g2)planningWins++;}
+return {hist,costs,paths,violations,greedyFailures,planningWins,scope:'Product-coordinate simulation; restricted actions -1,0,1, chosen terminal reward; no independent endogenous memory demonstrated.'};
+}
