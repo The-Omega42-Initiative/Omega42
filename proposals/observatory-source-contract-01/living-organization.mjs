@@ -1,0 +1,6 @@
+export function livingOrganization(){
+const V=Array.from({length:27},(_,i)=>[i%3,Math.floor(i/3)%3,Math.floor(i/9)]),add=(a,b)=>a.map((x,i)=>(x+b[i])%3),neg=a=>a.map(x=>(3-x)%3),key=a=>a.join(''),sum=a=>a.reduce(add,[0,0,0]),sig=a=>a.map(key).join('|');let tests=0,closure=0,exact=0,located=0;const ambiguity=new Map();
+for(const u of V)for(const v of V){const x=[u,v,neg(add(u,v))];for(let i=0;i<3;i++)for(const e of V.slice(1)){const y=x.map((a,k)=>k===i?add(a,e):a);const s=sum(y);const z=y.map((a,k)=>k===0?add(a,neg(s)):a);const r=y.map((a,k)=>k===i?add(a,neg(s)):a);tests++;if(key(sum(z))==='000')closure++;if(sig(z)===sig(x))exact++;if(sig(r)===sig(x))located++;const k=sig(y);if(!ambiguity.has(k))ambiguity.set(k,new Set());ambiguity.get(k).add(sig(x));}}
+const resource=[];for(let B=0;B<=6;B++)for(let q=0;q<=2;q++){let b=B,alive=0;for(let t=0;t<12;t++){b=Math.min(B,b+q);if(b<1)break;b--;alive++;}resource.push({capacity:B,replenishment:q,completed:alive});}
+return {tests,closure,exact,located,damagedStates:ambiguity.size,preimageCounts:[...new Set([...ambiguity.values()].map(s=>s.size))],resource,scope:'Single nonzero constituent errors, fixed or known-location repair; chosen unit repair cost and replenishment model.'};
+}
