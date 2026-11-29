@@ -1,0 +1,6 @@
+# Investigation XLII — Collective metacognition
+29 November 2026 | CME-01 | Reconstructed research record, not verbatim
+
+Affine basis 0,e1,e2,e3 conceals six independent scalar quadratic corrections q=(x1(x1-1),x2(x2-1),x3(x3-1),x1x2,x1x3,x2x3). All 729 coefficient vectors vanish on original basis; 728 nonzero corrections. Diagnostic probes 2e1,2e2,2e3,e1+e2,e1+e3,e2+e3 give diagonal nonzero evaluations (2,2,2,1,1,1), identify all six coefficients. Six additional scalar probes necessary by cardinality; vector-valued corrections have 3^18 possibilities and same six vector probes suffice. Exhaustive scalar results: {"hist":{"0":1,"9":14,"12":102,"15":408,"18":192,"21":12},"remaining":[729,243,81,27,9,3,1],"signatures":729,"comparisons":19683}
+
+Framework-relative certainty differs from model adequacy. Proposed OmegaSL: Collective Epistemic Blindness, Diagnostic Complementarity, Model Adequacy, Blind Subspace, Framework Expansion, Collective Metacognition Profile. Supplied polynomial family, exact observations; no autonomous hypothesis invention or universal adequacy guarantee. MF49 unchanged; canonical integration and independent verification pending. Next: recursive framework expansion via polynomial degree hierarchy and inquiry cost.
