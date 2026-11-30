@@ -1,0 +1,54 @@
+{
+  "schema": "omega42.osl.proposal.operations.v1",
+  "status": "PROPOSED_NOT_CANONICAL",
+  "date": "2026-11-30",
+  "source_release": "bf72fe90290481fbdd0194a3b57cf060105f9540",
+  "operations": [
+    {
+      "op": "CERTIFICATE.PIN.CHECK",
+      "inputs": {
+        "resource_bytes": "bytes",
+        "expected_git_blob": "hex40",
+        "criteria_bytes": "bytes",
+        "candidate_sha256": "hex64"
+      },
+      "outputs": {
+        "source_match": "boolean",
+        "candidate_criteria_match": "boolean"
+      },
+      "trust": "Candidate digest is not an independent release trust anchor",
+      "source": "test_observatory_mf01_evidence.py",
+      "selftest": "python3 -m unittest -v test_observatory_mf01_evidence.py",
+      "status": "COMPUTED_LOCALLY_PENDING_REVIEW"
+    },
+    {
+      "op": "CERTIFICATE.EXECUTION.ASSESS",
+      "inputs": {
+        "evidence": "Omega42.verdict.v1",
+        "criteria": "Omega42.criteria.v1"
+      },
+      "outputs": {
+        "consistency": "CONSISTENT|INCONSISTENT|UNRESOLVED|NOT_APPLICABLE"
+      },
+      "trust": "Assess report consistency only; never execute submitted commands",
+      "source": "observatory_execution_consistency.py",
+      "selftest": "python3 -m unittest -v test_observatory_mf01_evidence.py",
+      "status": "COMPUTED_LOCALLY_PENDING_REVIEW"
+    },
+    {
+      "op": "EVIDENCE.LOCAL.EXPORT",
+      "inputs": {
+        "candidate_record": "Omega42.verdict.v1",
+        "human_acknowledgment": "boolean"
+      },
+      "outputs": {
+        "download": "local JSON file"
+      },
+      "trust": "Browser-only, voluntary; no network submission or canonical adoption",
+      "source": "observatory-mf01-review.html",
+      "selftest": "ECMAScript source syntax compiled; browser behavior not yet validated",
+      "status": "IMPLEMENTED_PENDING_BROWSER_AUDIT"
+    }
+  ],
+  "governance": "Originator ratification required for canonical ΩSL adoption; Claude independent review pending."
+}
