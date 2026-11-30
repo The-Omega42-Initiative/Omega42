@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "release_commit": "bf72fe90290481fbdd0194a3b57cf060105f9540",
+  "entries": [
+    {
+      "resource_blob": "2d413c848cb7f41362bcf057a9af8da70a2be1f2",
+      "resource_path": "tools/space_prob.py",
+      "command": "python3 tools/space_prob.py --selftest",
+      "mode": "exact",
+      "exit_code": 0,
+      "output": "phi -> 5 + i, a ring isomorphism of Z[phi]/9 onto Z[i]/9   PASS\nthe norm goes to x^2 + y^2                                 PASS\nphi^6 = 5 + 8 phi squares to -1                            PASS\n-1 has a square root in Z_3[phi] mod 3, 9, 27, 81          PASS\nthe 3 + 1 interval is kept, y goes to -y                   PASS\nuniform weights 8/27, 8/27, 8/27, 8/81, 1/81               PASS\nsector weights are kept by the law                         PASS\ntime average = orbit average                               PASS\nSPACE AND PROBABILITY SELFTEST: 8 of 8\n"
+    }
+  ]
+}
