@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omega42 Observatory · MF-01 Evidence Review</title>
+<style>
+:root{font-family:system-ui,sans-serif;line-height:1.6;color-scheme:light dark}body{max-width:780px;margin:auto;padding:20px}
+h1{line-height:1.2}a{color:LinkText}button{font:inherit;padding:.7em;border:1px solid #888;border-radius:8px;background:Canvas;color:CanvasText;cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,input:focus-visible{outline:3px solid #0284c7}
+pre,.panel{padding:14px;border:1px solid #8887;border-radius:8px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;max-height:330px;overflow:auto}.warning{border-left:4px solid #ca8a04;padding-left:12px}
+.status{font-weight:700}small{opacity:.82}
+</style></head><body><main>
+<p><a href="observatory-preview.html">← Open Mathematical Observatory</a></p>
+<p><small>RESEARCH PROPOSAL · NOT CANONICAL · HUMAN REVIEW REQUIRED</small></p>
+<h1>MF-01: First independently rerun certificate</h1>
+<p>Inspect the exact output of a locally executed, Git-blob-verified canonical certificate. This page <strong>does not run submitted code</strong>, send your data anywhere, publish evidence or grant ratification.</p>
+<div class="warning"><p>The digest below checks against a <em>candidate</em> pin supplied with this proposal, not an independently authenticated release anchor. A CONSISTENT record is not a mathematical proof or an independent Co-Builder review.</p></div>
+<h2>Recorded evidence</h2>
+<div class="panel" aria-live="polite">
+<p>Files: <strong id="loaded">Loading…</strong></p>
+<p>Candidate SHA-256 comparison: <strong id="digest">NOT CHECKED</strong></p>
+<p>Execution report: <strong id="verdict">NOT CHECKED</strong></p>
+<p>Evidence comparison: <strong id="match">UNRESOLVED</strong></p>
+</div>
+<p><a href="https://github.com/The-Omega42-Initiative/Omega42/blob/bf72fe90290481fbdd0194a3b57cf060105f9540/tools/space_prob.py">Inspect pinned source</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/blob/bf72fe90290481fbdd0194a3b57cf060105f9540/records/math/results.json">Inspect pinned mathematical register</a></p>
+<p><small>Source Git blob: <code>2d413c848cb7f41362bcf057a9af8da70a2be1f2</code></small></p>
+<h2>Recorded standard output</h2><pre id="out">Waiting for candidate evidence…</pre>
+<p id="timestamp"></p>
+<h2>Voluntary local export</h2>
+<label><input id="ack" type="checkbox"> I have reviewed the candidate status and understand that downloading is not approval.</label>
+<p><button id="download" disabled>Download evidence JSON</button> <button id="copy" disabled>Copy evidence JSON</button></p>
+<p id="feedback" role="status" aria-live="polite"></p>
+<details><summary>How to reproduce independently</summary>
+<pre>At pinned release bf72fe90290481fbdd0194a3b57cf060105f9540:
+Verify Git blob 2d413c848cb7f41362bcf057a9af8da70a2be1f2.
+Inspect the source and execute in a restricted environment:
+python3 tools/space_prob.py --selftest
+Expected final line: SPACE AND PROBABILITY SELFTEST: 8 of 8</pre>
+</details></main>
+<script>
+'use strict';
+const PIN='2ad3592d714773784bc66507294c294ba0ec54e4837895c9a3d4410223fe28c7';
+const RELEASE='bf72fe90290481fbdd0194a3b57cf060105f9540';
+const SOURCE='2d413c848cb7f41362bcf057a9af8da70a2be1f2';
+const $=id=>document.getElementById(id);
+let report=null,valid=false;
+async function digest(raw){const b=await crypto.subtle.digest('SHA-256',raw);return Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,'0')).join('');}
+async function load(){
+ try{
+  const [a,b]=await Promise.all([fetch('observatory-mf01-criteria.json',{cache:'no-store'}),fetch('observatory-mf01-execution.json',{cache:'no-store'})]);
+  if(!a.ok||!b.ok)throw Error('Candidate record files unavailable');
+  const raw=await a.arrayBuffer(), criteria=JSON.parse(new TextDecoder().decode(raw));
+  report=await b.json();const p=criteria.entries?.[0],e=report.evidence;
+  const pinned=await digest(raw)===PIN;
+  $('digest').textContent=pinned?'Matches candidate pin':'MISMATCH';
+  valid=Boolean(pinned&&criteria.release_commit===RELEASE&&report.release_commit===RELEASE&&report.resource_blob===SOURCE&&p?.resource_blob===SOURCE&&p.resource_path===report.resource_path&&p.command===e.command&&p.mode==='exact'&&p.exit_code===e.exit_code&&p.output===e.expected_output&&p.output===e.actual_output&&report.operation==='CERTIFICATE_EXECUTED'&&report.verdict==='PASS'&&report.record_id==='MF-01');
+  $('loaded').textContent='Loaded';$('verdict').textContent=report.verdict;$('match').textContent=valid?'CONSISTENT candidate':'UNRESOLVED';
+  $('out').textContent=e.actual_output||'(no output)';$('timestamp').textContent='Recorded UTC: '+(e.executed_at||'(missing)');
+  $('ack').addEventListener('change',()=>{$('download').disabled=$('copy').disabled=!(valid&&$('ack').checked)});
+ }catch(err){$('loaded').textContent='Unavailable';$('out').textContent=String(err.message);}
+}
+const body=()=>JSON.stringify(report,null,2)+'\n';
+$('download').addEventListener('click',()=>{if(!valid||!$('ack').checked)return;const u=URL.createObjectURL(new Blob([body()],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='Omega42-MF01-candidate-evidence.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);$('feedback').textContent='Download prepared locally; nothing submitted.';});
+$('copy').addEventListener('click',async()=>{if(!valid||!$('ack').checked)return;try{await navigator.clipboard.writeText(body());$('feedback').textContent='Copied locally.';}catch(e){$('feedback').textContent='Clipboard unavailable. Use download instead.';}});
+load();
+</script></body></html>
