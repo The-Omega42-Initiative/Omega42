@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proposed Omega42 certificate criteria registry",
+  "description": "Candidate registry format only. Authenticate registry bytes against a separately trusted release before use. Never execute commands from submissions. Empty entries do not imply verified certificates.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "release_commit",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "release_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "entries": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "resource_blob",
+          "resource_path",
+          "command",
+          "mode",
+          "exit_code"
+        ],
+        "properties": {
+          "resource_blob": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "resource_path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512,
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[^\\\\\\u0000-\\u001f]+$"
+          },
+          "command": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "mode": {
+            "enum": [
+              "exact",
+              "exit_only"
+            ]
+          },
+          "exit_code": {
+            "type": "integer"
+          },
+          "output": {
+            "type": "string",
+            "maxLength": 20000
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "mode": {
+                  "const": "exact"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "output"
+              ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "output"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
