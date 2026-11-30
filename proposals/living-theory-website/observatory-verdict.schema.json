@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Omega42 independent audit candidate evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "release_commit",
+    "manifest_blob",
+    "resource_path",
+    "resource_blob",
+    "operation",
+    "verdict",
+    "reviewer",
+    "evidence",
+    "record_id"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "release_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "manifest_blob": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "resource_blob": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "resource_path": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[^\\\\\\u0000-\\u001f]+$"
+    },
+    "record_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^MF-[0-9]+$"
+    },
+    "operation": {
+      "enum": [
+        "SOURCE_INSPECTED",
+        "INTEGRITY_CHECKED",
+        "CERTIFICATE_EXECUTED",
+        "PROOF_REVIEWED"
+      ]
+    },
+    "verdict": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT_RUN"
+      ]
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "notes"
+      ],
+      "properties": {
+        "notes": {
+          "type": "string",
+          "maxLength": 10000
+        },
+        "command": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "interpreter": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "expected_output": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "actual_output": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "exit_code": {
+          "type": "integer"
+        },
+        "executed_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "CERTIFICATE_EXECUTED"
+          },
+          "verdict": {
+            "enum": [
+              "PASS",
+              "FAIL"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "required": [
+              "command",
+              "interpreter",
+              "expected_output",
+              "actual_output",
+              "exit_code",
+              "executed_at"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "const": "NOT_RUN"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "exit_code"
+                  ]
+                },
+                {
+                  "required": [
+                    "executed_at"
+                  ]
+                },
+                {
+                  "required": [
+                    "actual_output"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "description": "Untrusted candidate evidence only. Schema validation is not authentication, execution, proof review, or ratification. Never execute submitted commands automatically."
+}
