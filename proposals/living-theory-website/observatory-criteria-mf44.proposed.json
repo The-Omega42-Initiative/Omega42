@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "release_commit": "a3a73c477af2c51a87c62057f515f5f294a5e36d",
+  "entries": [
+    {
+      "resource_blob": "d5a4198702322ef82a79a546a82eb22d604ff530",
+      "resource_path": "proposals/living-theory-website/mf44-independent-certificate.py",
+      "command": "python3 proposals/living-theory-website/mf44-independent-certificate.py",
+      "mode": "exact",
+      "exit_code": 0,
+      "output": "{1: 1, 8: 1, 24: 3} [[1, 8], [2, 7], [4, 5]]\n"
+    }
+  ]
+}
