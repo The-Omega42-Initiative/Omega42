@@ -1,0 +1,7 @@
+# The Omega42 Ambition Register
+Established 2026-12-01 by Originator directive. Research and strategic proposals, not canonical ratification.
+Preserve deliberations, dates, dependencies, obstacles, evidence, status and decisions. Status: concept, mathematical result, prototype, independently verified, commercially validated, or speculative. Never equate aspiration with discovery.
+Book-first priority remains. Public foundations and free introductory book; annual canonical editions; philosophical works and fiction; publishing, education, toys, software, API, consultancy, gaming, simulation, inventions, trust infrastructure, certification and developer ecosystem.
+Long horizon: spacetime discretization, wormhole traversal and physical teleportation are speculative; quantum state teleportation is distinct from matter transport. Digital person models do not establish consciousness transfer or secure encryption. Use revocable cryptographic credentials, not raw biometrics as keys.
+Free registration: optional, minimal information, no sale of personal data, aggregate usage statistics, consent and deletion, privacy by design, no mandatory account for free introductory material. Community: moderated, opt-in, portable data, user sovereignty, independent verification, no engagement manipulation.
+Historical backfill required: this initial index summarizes prior deliberations, not a complete transcript. Keep public records free of private identity and personal data. Originator retains ratification and veto.
