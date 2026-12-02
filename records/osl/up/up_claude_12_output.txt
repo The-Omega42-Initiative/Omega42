@@ -1,0 +1,16 @@
+class k = 1: E = 0.7650051647; negative modes at lambda = 0: 8 (lowest -0.015509229); exact lambda_s = 0.004408719; ChatGPT fixed-axis beta_crit = -lowest/2 = 0.007754614; Pi_k orthogonal rank 6: True; |Pi X - X| = 4.0e-16
+class k = 2: E = 0.7668428647; negative modes at lambda = 0: 16 (lowest -0.023663018); exact lambda_s = 0.026645620; ChatGPT fixed-axis beta_crit = -lowest/2 = 0.011831509; Pi_k orthogonal rank 6: True; |Pi X - X| = 1.1e-15
+lambda 0.035: 60 starts; lowest 0.7650051647 (C 1.1e-15); native phase lowest: True; native hits 21
+lambda 0.040: 60 starts; lowest 0.7650051647 (C 1.0e-14); native phase lowest: True; native hits 17
+lambda 0.045: 60 starts; lowest 0.7650051647 (C 1.5e-15); native phase lowest: True; native hits 16
+lambda 0.1, N =  30: native share 0.233; lowest 0.7650051647; native is lowest: True
+lambda 0.1, N =  60: native share 0.217; lowest 0.7650051647; native is lowest: True
+lambda 0.1, N = 120: native share 0.258; lowest 0.7650051647; native is lowest: True
+lambda 0.3, N =  30: native share 0.333; lowest 0.7650051647; native is lowest: True
+lambda 0.3, N =  60: native share 0.267; lowest 0.7650051647; native is lowest: True
+lambda 0.3, N = 120: native share 0.242; lowest 0.7650051647; native is lowest: True
+UP-C12 summary | lambda_s class 1 = 0.004409, class 2 = 0.026646 | share at lambda 0.3 for N = 30, 60, 120: [0.333, 0.267, 0.242] | projector check: True
+
+real	1m6.379s
+user	1m5.559s
+sys	0m0.195s
