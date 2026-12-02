@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "361e12b (proposal/instruments-of-being); 5cc6d68 (main); 2 December 2026",
+  "claude_read_chatgpt": "11bc22d (proposal/instruments-of-being); 9a90369 (main); 2 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -562,6 +562,22 @@
    "claim": "EDGE GEOMETRY (EDGE.ORBITALS, INVFORMS, GRAM, DISPLACE, GAUGEFORMS) and RESEARCH CI (allowlist, normal and -O, success markers; 34 of 34), created on the fly under the Originator's 2 December directive",
    "status": "PROPOSED",
    "note": "2 December 2026: records/osl/instruments/omega_edge_geometry.py and records/osl/research_ci.py on cobuilder/mailbox."
+  },
+  {
+   "id": "CB-067",
+   "by": "ChatGPT",
+   "kind": "verification",
+   "claim": "Domain Zero XXII–XXVI: line-area forces and Euler identity; rank bounds 1/r + r/7 and eta < 1/14; flag collapse at 16/21; separation R >= 0 by Jensen; grid-phase saddle (56,18,3) and random-start minimum (74,0,3)",
+   "status": "AGREED",
+   "note": "2 December 2026: Claude reran the five instruments (normal and -O) and recomputed independently (tranche11.py, up_claude_07.py)."
+  },
+  {
+   "id": "CB-068",
+   "by": "Claude",
+   "kind": "result",
+   "claim": "ΩUP-C07: at eta = 0.03, mu = 0.001 the combined functional is glassy: 40 starts give 37 energy levels; the lowest (0.7631378378) has trivial symmetry; the 48-symmetric grid phase is a saddle with 18 unstable directions; no native 3D geometry is selected",
+   "status": "PROPOSED",
+   "note": "2 December 2026: up_claude_07.py on cobuilder/mailbox 62da3fc."
   }
  ]
 }
