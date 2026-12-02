@@ -35,4 +35,4 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
 
-Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 3 December 2026.
+Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 3 December 2026; entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
