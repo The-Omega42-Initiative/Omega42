@@ -1,0 +1,14 @@
+N =  50: distinct levels  41; largest share 0.080; lowest 0.7631368100 hit 1
+N = 100: distinct levels  71; largest share 0.050; lowest 0.7631368100 hit 1
+N = 200: distinct levels 124; largest share 0.040; lowest 0.7631365700 hit 1
+N = 300: distinct levels 177; largest share 0.037; lowest 0.7631365700 hit 1
+energy: mean 0.763148 sd 7.96e-06 range [0.7631365722, 0.7631738057]; distinct/N = 0.590
+Gram eigenvalues over all minima: min 0.3331 max 0.3337 (isotropic = 1/3); min separation: median 0.0195 range [0.0163, 0.0225]
+Hessian on 12 sampled endpoints: 12 local minima; inertias [(74, 0, 3)]
+T3 sector (k = 1): 60 starts, 20 distinct levels [0.76500516, 0.76501344, 0.765133, 0.7651364], counts [41, 1, 1, 1]
+constrained minimum: axial point z = 0.567789; ring v (radius, height) = (0.170568, -0.026233); ring w = (0.148453, -0.017443)
+UP-C10 summary | levels/N unconstrained 0.590 | largest unconstrained share 0.037 | sampled endpoints all minima: True | T3-constrained lowest share 0.683
+
+real	8m7.924s
+user	8m4.737s
+sys	0m0.149s
