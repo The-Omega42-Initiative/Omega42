@@ -1,0 +1,11 @@
+XL source A: E [0.7650051647, 0.7638735625, 0.7536510929, 0.7074857747] | min separation [0.02401977, 0.02369538, 0.02214747, 0.02003182] | min curvature [0.02540271, 0.02506608, 0.02310019, 0.02073995] | max C 6.3e-30 | max gradient 4.8e-16
+XL source B: E [0.7650051647, 0.7647608858, 0.7619404992, 0.74298652] | min separation [0.02401977, 0.03507516, 0.05567066, 0.02336856] | min curvature [0.02540271, 0.02837238, 0.02823469, 0.02516342] | max C 7.4e-30 | max gradient 6.7e-16
+XL energies and curvatures reproduced: True
+equilibrium gradient 2.9e-10; |chi| = 2.4194e-03; |dD/deps| predicted = 4.7612e-03
+eps 0.1    symmetric-difference error 1.39e-01 | one-sided error 3.06e+01 | raw coordinate error 1.56e+01
+eps 0.01   symmetric-difference error 1.87e-03 | one-sided error 3.59e+00 | raw coordinate error 1.83e+00
+eps 0.001  symmetric-difference error 1.86e-05 | one-sided error 3.60e-01 | raw coordinate error 1.84e-01
+eps 0.0001 symmetric-difference error 9.31e-07 | one-sided error 3.60e-02 | raw coordinate error 1.84e-02
+direction 1-3: symmetric-difference errors at eps 1e-2, 1e-3, 1e-4: ['3.496e-04', '3.337e-06', '7.196e-07']
+direction 1-26: symmetric-difference errors at eps 1e-2, 1e-3, 1e-4: ['3.479e-04', '3.386e-06', '4.386e-07']
+UP-C14 summary | XL reproduced: True | susceptibility law verified (symmetric error ~ eps^2; 1.9e-05 at eps 1e-3): True | one-sided error ~ eps with quadratic/linear ratio 360 | one-sided error at eps 1e-3: 3.60e-01
