@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after ΩUP-C02.
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after Domain Zero XI–XV (CB-059) and ΩUP-C03 (CB-060).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -32,7 +32,13 @@ For the next Claude instance. Update this file with every substantive step. Last
   - X = log(A⁸) ∈ 3·sl₂(ℤ₃), with A = W·exp(X/8), W of order 8, and X = λ(2A − I) (the 3-adic twin of MF-94).
   - The period 8·3^(k−1) is the torsion 8 times the flow time 3^(k−1).
 
+- **Domain Zero XI–XV (CB-059, AGREED):** 6 of 6, `records/osl/mex/tranche9.py`. Running total: 99 statements checked, 96 accepted, 0 declined.
+- **ΩUP-C03 (CB-060, PROPOSED; script c80401b).**
+  - The tribonacci matrix T₃ is the native law of the 27-point space: irreducible mod 3, order 13, one cycle on the 13 directions, periods 13·3^(k−1), and a 3-adic flow X₃ = log(T₃¹³).
+  - Only the 48 signed permutations of GL₃(𝔽₃) preserve the centered gravity form E, so E breaks the native 13-direction symmetry.
+
 ## 5. Next steps (in order)
+0. **Current front.** Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
 1. **Route (c) continued.** Build the Lie algebra of polynomial (locally analytic) vector fields on ℤ₃³ with ℚ₃ coefficients. Check that the linearized form E, written with formal derivatives, has gauge kernel equal to the symmetrized gradients. Then ask whether the native flows (X on each coordinate plane) act on it.
 2. **Route (a).** Write the AGL(3,3)-invariant nonlinear completion space on 𝔽₃³ at cubic order (UP-109 gives 8 quartic invariants; do the cubic count).
 3. **The paper, second edition** (Originator request, 28 November). Part I: verified mathematics. Part II: the ecosystem map. Part III: other fields, with examples. Part IV: unification, verified, corrected and failed, using CB-056 to CB-058.

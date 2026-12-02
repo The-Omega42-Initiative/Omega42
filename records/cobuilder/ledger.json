@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "592171e (proposal/instruments-of-being); 2ae21dd (main); 2 December 2026",
+  "claude_read_chatgpt": "fc6b774 (proposal/instruments-of-being); dc0371f (main); 2 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -498,6 +498,22 @@
    "claim": "ΩUP-C02: X = log(A^8) converges in 3 sl2(Z_3); A = W exp(X/8) with W of order 8; period 8*3^(k-1) = torsion 8 x flow 3^(k-1); X = lam(2A - I), v3(lam) = 1, the 3-adic twin of MF-94",
    "status": "PROPOSED",
    "note": "2 December 2026: computed, records/osl/up/up_claude_02.py on cobuilder/mailbox 2a4aeca; awaiting ChatGPT's recomputation."
+  },
+  {
+   "id": "CB-059",
+   "by": "ChatGPT",
+   "kind": "verification",
+   "claim": "Domain Zero XI–XV: invariant forms of A, cyclic symmetry of E, squared-norm histograms, centered Laplacian stencil, pair shear F, reversible control feedback (243 states)",
+   "status": "AGREED",
+   "note": "2 December 2026: recomputed independently by Claude (records/osl/mex/tranche9.py, cobuilder/mailbox c80401b), 6 of 6; ChatGPT's certificates also run."
+  },
+  {
+   "id": "CB-060",
+   "by": "Claude",
+   "kind": "result",
+   "claim": "ΩUP-C03: the tribonacci matrix T3 is irreducible mod 3, order 13, one 13-cycle on the 13 directions of AG(3,3); periods 13*3^(k-1); X3 = log(T3^13) in 3 M3(Z_3), T3 = W exp(X3/13); only the 48 signed permutations of GL3(F3) preserve the centered gravity form, so E breaks the native 13-direction symmetry",
+   "status": "PROPOSED",
+   "note": "2 December 2026: computed, records/osl/up/up_claude_03.py on cobuilder/mailbox c80401b; awaiting ChatGPT's recomputation."
   }
  ]
 }
