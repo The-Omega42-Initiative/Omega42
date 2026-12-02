@@ -938,3 +938,17 @@ main, .companion, .csec, .companion .row, .companion .row > * {min-width:0;max-w
 .top .site-directory:not([open]) .nav{display:none}.top .site-directory .grp{min-width:0}.top .site-directory .grp>.head{font-weight:600;color:var(--gold);font-size:.9rem}.top .site-directory .menu{display:block;position:static;min-width:0;box-shadow:none;background:transparent;border:0;padding:0}.top .site-directory .menu a{white-space:normal;overflow-wrap:anywhere;padding:.45rem .25rem}.quick-search{font-size:.85rem;color:var(--fg)}
 @media(max-width:700px){.top .in{gap:.35rem .5rem}.site-directory summary{padding:.45rem .55rem;font-size:.75rem}.top .site-directory .nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;padding:.75rem}.quick-search{font-size:.75rem}.top .hdr-submit{display:none}}
 @media(max-width:340px){.top .site-directory .nav{grid-template-columns:1fr}}
+
+/* Omega42 environments: shared typography and controls, distinct accents. */
+body[data-environment]{--environment-accent:#b99a54}
+body[data-environment="observatory"]{--environment-accent:#48a9bd}
+body[data-environment="laboratory"]{--environment-accent:#8295dc}
+body[data-environment="library"]{--environment-accent:#c09a58}
+body[data-environment="atelier"]{--environment-accent:#ad82cf}
+body[data-environment="human"]{--environment-accent:#54a68b}
+body[data-environment="frontier"]{--environment-accent:#a28bd0}
+body[data-environment="intelligence"]{--environment-accent:#5ca9bc}
+body[data-environment]:not([data-environment="genesis"]) main{background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--environment-accent) 10%,transparent),transparent 32rem)}
+body[data-environment]:not([data-environment="genesis"]) main h1{border-inline-start:3px solid var(--environment-accent);padding-inline-start:clamp(.65rem,2vw,1.2rem)}
+body[data-environment] .top{border-bottom:2px solid var(--environment-accent)}
+body[data-environment] .nav a[aria-current="page"]{border-inline-start:2px solid var(--environment-accent);padding-inline-start:.5rem}
