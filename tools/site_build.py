@@ -309,9 +309,12 @@ def build(out, repo):
     for f in sorted(os.listdir(os.path.join(SITE, 'pages'))):
         src = open(os.path.join(SITE, 'pages', f), encoding='utf-8').read()
         m = re.match(r'<!--(\{.*?\})-->\n', src, re.S); meta = json.loads(m.group(1)); body = src[m.end():]
-        nav = nav_html(meta.get('nav'))
+        nav = nav_html(os.path.splitext(f)[0])
         page = layout.replace('{{TITLE}}', html.escape(meta['title'])).replace('{{DESC}}', html.escape(meta['desc'])).replace('{{NAV}}', nav) \
                      .replace('{{BODY}}', body).replace('{{SCRIPTS}}', ''.join('<script src="assets/%s"></script>' % s for s in meta.get('scripts', [])))
+        environments = {'observatory': 'observatory', 'open-mathematics': 'observatory', 'sky': 'observatory', 'elements': 'observatory', 'construct-x': 'laboratory', 'adaptor-lab': 'laboratory', 'workbench': 'laboratory', 'research-suite': 'laboratory', 'library': 'library', 'collection': 'library', 'catalogue': 'library', 'creative': 'atelier', 'imagination': 'atelier', 'aperture': 'human', 'consciousness': 'human', 'being-human': 'human', 'research': 'frontier', 'ambition': 'frontier', 'research-development': 'frontier', 'tome': 'intelligence', 'intelligence': 'intelligence', 'discovery-studio': 'intelligence'}
+        environment = environments.get(os.path.splitext(f)[0], 'genesis')
+        page = page.replace('<body>', '<body data-environment="%s">' % environment, 1)
         for k, v in subs.items(): page = page.replace(k, v)
         open(os.path.join(out, f), 'w', encoding='utf-8').write(page); pages.append(f)
 
