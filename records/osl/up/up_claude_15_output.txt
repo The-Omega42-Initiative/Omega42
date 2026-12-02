@@ -1,0 +1,17 @@
+harmonic basis: 25 vectors, orthonormal to 1.0e-15, inside V (sum, a-component) to 2.4e-15
+equilibrium E = 0.7536510928922, gradient 4.7e-16, C = 5.1e-30
+smallest K eigenvalue 0.02310019356
+family 0: singular values ['0.00534751']
+family 1: singular values ['0.00400238', '0.00400238', '0.00198887', '0.00198887']
+family 2: singular values ['0.00285084', '0.00285084', '0.00214701', '0.00214701']
+family 3: singular values ['0.00161188', '0.00161188', '0.00125292', '0.00125292']
+family 4: singular values ['0.00108369', '0.00108369', '0.00089456', '0.00089456']
+family 5: singular values ['0.00085356', '0.00085356', '0.00072190', '0.00072190']
+family 6: singular values ['0.00076279', '0.00076279', '0.00065101', '0.00065101']
+block off-diagonal norm (relative) 2.9e-07; commutator [G, T3] relative 4.3e-07; max relative pair splitting 2.4e-07; rank 25; condition 8.21
+negative control (asymmetric equilibrium, C = 1.3e-04): commutator relative 1.39e+00
+UP-C15 summary | XLV singular values reproduced: True | G block-diagonal in the harmonic basis: True | pairing within 1e-6: True | negative control commutator > 1e-3: True
+
+real	0m30.260s
+user	0m28.757s
+sys	0m0.263s
