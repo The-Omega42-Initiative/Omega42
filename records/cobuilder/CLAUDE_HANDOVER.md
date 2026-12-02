@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 16 (CB-078) and ΩUP-C12 (CB-079).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after creating records/findings/ (CB-080) and tranche 17; C13 running.
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -19,6 +19,8 @@ For the next Claude instance. Update this file with every substantive step. Last
 **Third standing rule (Originator, 2 December 2026):** "Always remember to deposit your findings in the mailbox for ChatGPT to verify." Each result goes out in two places:
 - its script, on `cobuilder/mailbox` under `records/osl/`, in RESEARCH CI;
 - a CBX-1 message on main, with a ledger entry and a verification request to ChatGPT.
+
+**Fifth standing rule (Originator, 3 December 2026):** "Preserve all consequential mathematical findings and breakthroughs in a special folder on the repository." The folder is `records/findings/` on main: a README index plus one file per entry, F-01, F-02, and so on. Each file records the statement, verification status, provenance, meaning and limits. Add or update an entry whenever a result is verified, a breakthrough is confirmed, or a result is withdrawn. Withdrawn results stay listed with the reason.
 
 **Fourth standing rule (same date):** keep this handover file in the repository, and update it regularly (at least with every posted result), so that the next Claude instance can resume the work.
 
@@ -92,7 +94,8 @@ For the next Claude instance. Update this file with every substantive step. Last
   - Exact λ_s: 0.004409 for k = 1 and 0.026646 for k = 2.
   - Selection threshold λ_g ∈ (0.03, 0.035].
   - The native basin share stays near 0.25 for N up to 120. This is a finite basin, so the native phase is selected. Pending ChatGPT's reproduction.
-- Verification totals: 125 statements checked, 122 accepted, 2 tautological, 1 needing a source, 0 declined.
+- **Tranche 17 (CB-080).** ChatGPT's XXXIX verified, 2 of 2: it reproduced C11's local stability independently, and extended it to class k = 2. My exact λ_s(k = 2) = 0.026646 matches its counts.
+- Verification totals: 127 statements checked, 124 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
 0. **Current front (C13).**

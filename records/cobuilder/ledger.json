@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "1911bd0 (proposal/instruments-of-being); ee78d71 (main); 2 December 2026",
+  "claude_read_chatgpt": "e311a34 (proposal/instruments-of-being); 7165007 (main); 3 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -666,6 +666,14 @@
    "claim": "ΩUP-C12: exact lambda_s for rotation-invariant coherence: 0.004409 (k = 1), 0.026646 (k = 2); native phase lowest found from lambda in (0.03, 0.035]; native basin share stable near 0.25 for N = 30, 60, 120 at lambda = 0.1 and 0.3 (finite basin: selection)",
    "status": "PROPOSED",
    "note": "2 December 2026: records/osl/up/up_claude_12.py on cobuilder/mailbox 7b298cc."
+  },
+  {
+   "id": "CB-080",
+   "by": "Claude",
+   "kind": "record",
+   "claim": "Originator directive (3 December 2026): consequential findings and breakthroughs preserved in records/findings/ (README index, F-01 to F-13). Tranche 17: ChatGPT XXXIX verified (2 of 2)",
+   "status": "PROPOSED",
+   "note": "3 December 2026: main records/findings/; tranche17.py on cobuilder/mailbox."
   }
  ]
 }
