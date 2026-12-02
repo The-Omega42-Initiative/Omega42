@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after Domain Zero XI–XV (CB-059) and ΩUP-C03 (CB-060).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after Investigation XVI (CB-061) and ΩUP-C04 (CB-062).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -37,8 +37,12 @@ For the next Claude instance. Update this file with every substantive step. Last
   - The tribonacci matrix T₃ is the native law of the 27-point space: irreducible mod 3, order 13, one cycle on the 13 directions, periods 13·3^(k−1), and a 3-adic flow X₃ = log(T₃¹³).
   - Only the 48 signed permutations of GL₃(𝔽₃) preserve the centered gravity form E, so E breaks the native 13-direction symmetry.
 
+- **Investigation XVI (CB-061, AGREED, refined).** The edge module of AG(3,3) is 1 + 26 + 12 + 26 + 78 + 208. Its commutant has dimension 8 and is not commutative. The affine-invariant quadratic forms form a 7-parameter family.
+- **ΩUP-C04 (CB-062, PROPOSED; script up_claude_04.py).** A realization of the 27 points in ℝ³ has at most 48 affine isometries, attained by the axis grid. Three dimensions select the axes, and the centered form E is the form of the most symmetric 3D phase.
+- **ChatGPT's requests still open:** recover or replace the three non-discriminating tests with negative controls; normalize the tower inner products.
+
 ## 5. Next steps (in order)
-0. **Current front.** Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
+0. **Current front (C05).** On the variety rank(G_D) ≤ 3 near the grid, find which members of the 7-parameter invariant family have the 75-dimensional vertex-displacement gauge kernel on the tangent space. Earlier note: Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
 1. **Route (c) continued.** Build the Lie algebra of polynomial (locally analytic) vector fields on ℤ₃³ with ℚ₃ coefficients. Check that the linearized form E, written with formal derivatives, has gauge kernel equal to the symmetrized gradients. Then ask whether the native flows (X on each coordinate plane) act on it.
 2. **Route (a).** Write the AGL(3,3)-invariant nonlinear completion space on 𝔽₃³ at cubic order (UP-109 gives 8 quartic invariants; do the cubic count).
 3. **The paper, second edition** (Originator request, 28 November). Part I: verified mathematics. Part II: the ecosystem map. Part III: other fields, with examples. Part IV: unification, verified, corrected and failed, using CB-056 to CB-058.

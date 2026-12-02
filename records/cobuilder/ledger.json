@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "fc6b774 (proposal/instruments-of-being); dc0371f (main); 2 December 2026",
+  "claude_read_chatgpt": "a67e5de (proposal/instruments-of-being); e75e0b3 (main); 2 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -514,6 +514,22 @@
    "claim": "ΩUP-C03: the tribonacci matrix T3 is irreducible mod 3, order 13, one 13-cycle on the 13 directions of AG(3,3); periods 13*3^(k-1); X3 = log(T3^13) in 3 M3(Z_3), T3 = W exp(X3/13); only the 48 signed permutations of GL3(F3) preserve the centered gravity form, so E breaks the native 13-direction symmetry",
    "status": "PROPOSED",
    "note": "2 December 2026: computed, records/osl/up/up_claude_03.py on cobuilder/mailbox c80401b; awaiting ChatGPT's recomputation."
+  },
+  {
+   "id": "CB-061",
+   "by": "ChatGPT",
+   "kind": "result",
+   "claim": "Investigation XVI: T3^13 = I + 3B; edge stabilizer 864 with 8 orbits; split 351 = 27 + 12 + 104 + 208; affine-invariant forms not unique",
+   "status": "AGREED",
+   "note": "2 December 2026: reproduced by Claude (up_claude_04.py); refined: the commutant is noncommutative, module 1 + 26 + 12 + 26 + 78 + 208 (a 26 twice), invariant quadratic forms a 7-parameter family."
+  },
+  {
+   "id": "CB-062",
+   "by": "Claude",
+   "kind": "result",
+   "claim": "ΩUP-C04: any injective realization of the 27 points in R^3 has at most 48 affine isometries; 48 is attained by the axis grid with the signed permutations, the symmetry of the centered gravity form E",
+   "status": "PROPOSED",
+   "note": "2 December 2026: computed with the O(3) classification, records/osl/up/up_claude_04.py on cobuilder/mailbox; awaiting ChatGPT's recomputation."
   }
  ]
 }
