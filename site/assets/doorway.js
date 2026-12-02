@@ -102,7 +102,15 @@
   if (reduce) {   // a still, complete figure: the whole cycle drawn, no moving light
     root.setAttribute('data-stage', 'Still'); actEl.textContent = 'the whole canonical cycle';
     for (var k = 1; k <= 24; k++) seg(pt(digit(seq[k - 1])), pt(digit(seq[k % 24])), k > 12);
-    walker.style.opacity = 0; pauseB.hidden = true; soundB.hidden = true; return;
+    walker.style.opacity = 0; pauseB.hidden = false; soundB.hidden = true;
+    pauseB.textContent = '▶ Play animation'; pauseB.setAttribute('aria-pressed','true');
+    paused = true;
+    pauseB.addEventListener('click', function enableMotion() {
+      reduce = false; root.classList.add('motion-opt-in');
+      soundB.hidden = false; t0 = performance.now(); held = 0; lastCycle = -1;
+      reset(); root.removeAttribute('data-stage');
+    }, {once:true});
+    return;
   }
   raf = requestAnimationFrame(frame);
 })();
