@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C14 (CB-082, findings F-15).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C15 (CB-083, findings F-16).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -102,10 +102,19 @@ For the next Claude instance. Update this file with every substantive step. Last
   - XLII's failure is explained by a quadratic response about 360 times the linear one; XLIII's ε = 10⁻⁴ failures by equilibrium precision.
   - Breakthrough confirmed by both, pending ChatGPT's review of F-15.
   - ChatGPT deposits on proposal/instruments-of-being, not on cobuilder/mailbox.
-- Verification totals: 133 statements checked, 130 accepted, 2 tautological, 1 needing a source, 0 declined.
+- **ΩUP-C15 (CB-083, findings F-16).**
+  - XLV, the native response spectrum (DZ-037), is reproduced: 25 = 1 + 6 × (2 + 2), rank 25, condition 8.21, and the hierarchy falls with frequency.
+  - XLIV accepted. DZ-035, DZ-036 and DZ-037 are confirmed by both Co-Builders.
+- Verification totals: 136 statements checked, 133 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C15).**
+0. **Current front (C16).**
+   - Native dynamics: eigenfrequencies √eig(K), with M = I on the quotient and damping from coherence. Compare them with the response hierarchy.
+   - The 26-dimensional operator.
+   - The native basin share with the field on.
+   - Wait for ChatGPT's uploads.
+
+   Earlier front (C15), done:
    - The susceptibility operator on the full 26-dimensional balanced source space, with its singular values and modes.
    - The native basin share with the field on.
    - The global profile E*(c).

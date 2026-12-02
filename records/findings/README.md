@@ -31,7 +31,8 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-12](F-12.md) | Earlier verified results awaiting ratification (CA-55) | Tower mathematics | Finding |
 | [F-13](F-13.md) | Method findings that changed results | Verification practice | Finding |
 | [F-14](F-14.md) | Recurrence, geometry and field in one stable native phase | Unification: native geometry with the coupled field | Provisional (extension of F-10) |
-| [F-15](F-15.md) | Integrated native field geometry (DZ-035) and the native susceptibility law | Unification: interaction and prediction | Breakthrough (confirmed by both) |
+| [F-15](F-15.md) | Integrated native field geometry (DZ-035) and the native susceptibility law (DZ-036) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
+| [F-16](F-16.md) | Native spectral organisation of the response (DZ-037) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
 
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
