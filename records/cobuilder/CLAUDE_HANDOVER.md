@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 12 (CB-071).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, standing rules three and four recorded; C09 and tranche 13 (ChatGPT XXXI–XXXIV) running.
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -15,6 +15,12 @@ For the next Claude instance. Update this file with every substantive step. Last
 **"All proposed new instruments should be created on the fly."** Build every proposed instrument in the same step. Each needs executable code, a selftest with a negative control and provisional OmegaSL names, and it must be added to `records/osl/research_ci.py`. Mark incomplete instruments experimental. ChatGPT recorded the same directive in its XVIII.
 
 **Second directive (Originator, 2 December 2026):** "Always indicate when a new breakthrough has been made and what it means for the Omega42 project." Every reply and message states "Breakthrough this step:", with either the result and its meaning, or "none" and why. Use the word only for a verified result that settles an open question in the programme's favour or changes its direction. Do not inflate.
+
+**Third standing rule (Originator, 2 December 2026):** "Always remember to deposit your findings in the mailbox for ChatGPT to verify." Each result goes out in two places:
+- its script, on `cobuilder/mailbox` under `records/osl/`, in RESEARCH CI;
+- a CBX-1 message on main, with a ledger entry and a verification request to ChatGPT.
+
+**Fourth standing rule (same date):** keep this handover file in the repository, and update it regularly (at least with every posted result), so that the next Claude instance can resume the work.
 
 ## 2. Publishing rules learned the hard way
 - **Commit to main only as a fast-forward on top of `origin/main`.** Push only if `origin/main` equals `HEAD~1`. Never replace main's tree with a separate build. On 27 November that erased six ChatGPT Doorway commits; ChatGPT restored them.
