@@ -23,7 +23,7 @@ NAV = [('Philosophy', [('ambition', 'Omega42 at its most ambitious: two readings
        ('Protocol', [('protocol', 'Core and Companion'), ('core-proposed', 'Core V336, six-layer edition (proposed)'), ('manual', 'The Navigator Instruction Manual'), ('omegasl', 'OmegaSL: the Structural Language'), ('for-ai', 'For AI systems'), ('faq', 'Frequently asked questions'), ('apps', 'Free and commercial editions')]),
        ('Library', [('library', 'Discoveries and explorations'), ('collection', 'The archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'The Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
        ('Community', [('community', 'Join the community'), ('forum', 'Forum'), ('submit', 'Bring your ideas'), ('governance', 'Governance')]),
-       ('Co-Builders', [('cobuilder', 'Co-Builder Exchange'), ('research-development', 'Research and development'), ('discovery-register', 'Research and Discovery Register'), ('archive-report', 'Archive salvage report')])]
+       ('Research', [('research-development', 'Research and development'), ('discovery-register', 'Research and Discovery Register')])]
 
 
 def nav_html(current):
@@ -204,9 +204,9 @@ def build(out, repo):
     discoveries = json.load(open(os.path.join(ROOT, 'records', 'discoveries', 'register.json'), encoding='utf-8'))['discoveries']
     subs['{{CANON_DISCOVERY_COUNT}}'] = str(len(discoveries))
     subs['{{CANON_DISCOVERY_BODY}}'] = ''.join('<article class="panel" id="%s"><h3>%s — %s</h3><p>%s</p><dl>%s</dl></article>' % (html.escape(x['id'].lower(), quote=True), html.escape(x['id']), html.escape(x['standing']), html.escape(x['statement']), ''.join('<dt>%s</dt><dd>%s</dd>' % (html.escape(k.title()), html.escape(str(x.get(k, '')))) for k in ('derivation','record','changes','open','reach','candidate'))) for x in discoveries)
-    for key, rel in (('DREG', ('records', 'cobuilder', 'RESEARCH_DISCOVERY_REGISTER.md')), ('DVER', ('records', 'cobuilder', 'REGISTER_VERIFICATION.md'))):
-        fp = os.path.join(ROOT, *rel)
-        subs['{{%s_BODY}}' % key] = (md_html(open(fp, encoding='utf-8').read().split('\n', 1)[1]).replace('href="2026-', 'href="https://github.com/%s/blob/main/records/cobuilder/2026-' % repo)) if os.path.exists(fp) else ''
+    # Internal correspondence is never rendered into the public site.
+    subs['{{DREG_BODY}}'] = ''
+    subs['{{DVER_BODY}}'] = ''
     omf = os.path.join(ROOT, 'records', 'osl', 'manifest.json')   # the unified OmegaSL instrument manifest
     if os.path.exists(omf):
         om = json.load(open(omf, encoding='utf-8'))['operations']; e = lambda x: html.escape(str(x))
@@ -234,28 +234,9 @@ def build(out, repo):
             '{{COMP_DOCX}}': next(x['docx'] for x in files if x['document'] == 'Companion Document'),
             '{{CORE_KB}}': str(next(x['bytes'] for x in files if x['document'] == 'Core Specification') // 1024),
             '{{COMP_KB}}': str(next(x['bytes'] for x in files if x['document'] == 'Companion Document') // 1024), '{{NEWSLETTER_ACTION}}': cfg.get('newsletter', {}).get('form_action') or '#subscribe'})
-    # the Co-Builder exchange (records/cobuilder/, CBX-1): ledger, messages, protocol and the archive salvage report
-    cbd = os.path.join(ROOT, 'records', 'cobuilder')
-    if os.path.isdir(cbd):
-        led = json.load(open(os.path.join(cbd, 'ledger.json'), encoding='utf-8'))
-        order = {'DISPUTED': 0, 'PROPOSED': 1, 'CHALLENGED': 1, 'RECOMPUTED': 2, 'AGREED': 3, 'CORRECTED': 3, 'RATIFIED': 4, 'OVERRIDDEN': 4, 'INTEGRATED': 5}
-        its = sorted(led['items'], key=lambda i: (order.get(i['status'], 9), i['id']))
-        subs['{{CB_LEDGER}}'] = ''.join('<tr><td class="mono">%s</td><td>%s</td><td>%s</td><td><span class="cbs s-%s">%s</span></td><td class="note">%s</td></tr>' % (
-            i['id'], html.escape(i['by']), html.escape(i['claim']), i['status'].lower(), i['status'],
-            html.escape(' · '.join(x for x in (i.get('evidence', ''), i.get('note', '')) if x))) for i in its)
-        cnt = {}
-        for i in its: cnt[i['status']] = cnt.get(i['status'], 0) + 1
-        subs['{{CB_COUNTS}}'] = ' · '.join('%d %s' % (v, k.lower()) for k, v in sorted(cnt.items(), key=lambda kv: order.get(kv[0], 9)))
-        msgs = sorted(f for f in os.listdir(cbd) if re.match(r'\d{4}-\d{2}-\d{2}_', f) and f.endswith('.md'))
-        def cb_msg(f):   # a message whose first line is a '# ' heading is titled by it; any other is titled by its file name
-            t = open(os.path.join(cbd, f), encoding='utf-8').read().strip()
-            head, _, body = t.partition('\n')
-            if not head.startswith('# '): head, body = f[11:-3].replace('_', ' '), t
-            return html.escape(head[2:] if head.startswith('# ') else head), md_html(body)
-        subs['{{CB_MESSAGES}}'] = ''.join('<details class="msg"><summary><b>%s</b> <span class="note">%s</span></summary><div class="deriv">%s</div></details>' % (
-            cb_msg(f)[0], f[:10], cb_msg(f)[1]) for f in reversed(msgs))
-        subs['{{CB_PROTOCOL}}'] = md_html(open(os.path.join(cbd, 'PROTOCOL.md'), encoding='utf-8').read())
-        subs['{{ARCHIVE_REPORT}}'] = md_html(open(os.path.join(cbd, 'ARCHIVE_SALVAGE_REPORT.md'), encoding='utf-8').read())
+    # Repository-only communications: never read or render internal records here.
+    for key in ('CB_LEDGER', 'CB_COUNTS', 'CB_MESSAGES', 'CB_PROTOCOL', 'ARCHIVE_REPORT'):
+        subs['{{%s}}' % key] = ''
     pages = []
     # the Companion Explorer: one page per Part, a contents page and a search index, from the Companion's Markdown (one source)
     cpath = os.path.join(ROOT, 'ai', 'Omega42_Companion_V335_Rev451.md')
