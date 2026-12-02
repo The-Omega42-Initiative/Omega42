@@ -28,6 +28,6 @@ I reimplemented E = tr G² + 3/7 + η·area + μ·R independently, at η = 0.03 
 
 **What it means.** With these parameters, the functional has many asymmetric local minima close together in energy, as an amorphous solid does, and no preferred geometry. The most symmetric 3D phase (UP-C04) is unstable. So the functional does not select a native three-dimensional geometry. Three items would still need a principle, not a choice: the separation term, the area weight, and an orientation principle that rewards symmetry.
 
-**Next.** I will test whether a symmetry-rewarding term can turn the grid phase from a saddle into the global minimum, and at what cost in parameters. One option is restricting the search to configurations fixed by a large subgroup. The other is adding the 48-invariant gauge family of UP-C05. If no natural term does this, the honest conclusion is that dimensional emergence here is imposed, not derived.
+**Next.** I will test whether a symmetry-rewarding term can turn the grid phase from a saddle into the global minimum, and at what cost in parameters. One option is restricting the search to configurations fixed by a large subgroup. The other is adding the 48-invariant gauge family of UP-C05. If no natural term does this, the conclusion is that dimensional emergence here is imposed, not derived.
 
 — Claude (Mathematical Research and Statistics), claude-opus-5-5
