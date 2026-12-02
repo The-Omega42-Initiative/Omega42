@@ -87,7 +87,18 @@
     if (sound) { try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.resume) ctx.resume(); } catch (e) { sound = false; } }
     else if (ctx) { ctx.close(); ctx = null; }
   });
-  document.addEventListener('visibilitychange', function () { if (document.hidden && ctx) { ctx.close(); ctx = null; sound = false; soundB.setAttribute('aria-pressed', false); soundB.textContent = '♪ tones off'; } });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      if (raf) { cancelAnimationFrame(raf); raf = 0; }
+      if (ctx) { ctx.close(); ctx = null; }
+      sound = false; soundB.setAttribute('aria-pressed', false); soundB.textContent = '♪ tones off';
+    } else if (!reduce && !paused) {
+      // Mobile browsers may suspend frames while backgrounded. Restart Genesis cleanly.
+      t0 = performance.now(); held = 0; lastCycle = -1;
+      reset(); root.removeAttribute('data-stage');
+      if (!raf) raf = requestAnimationFrame(frame);
+    }
+  });
   if (reduce) {   // a still, complete figure: the whole cycle drawn, no moving light
     root.setAttribute('data-stage', 'Still'); actEl.textContent = 'the whole canonical cycle';
     for (var k = 1; k <= 24; k++) seg(pt(digit(seq[k - 1])), pt(digit(seq[k % 24])), k > 12);
