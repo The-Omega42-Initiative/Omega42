@@ -905,3 +905,28 @@ main, .companion, .csec, .companion .row, .companion .row > * {min-width:0;max-w
 
 /* R37 experiment-first journey */
 .genesis h1{font-size:clamp(2.7rem,5.8vw,5.4rem)}.experiment-first{padding:clamp(1rem,3vw,2.5rem);border:1px solid var(--rule);border-radius:1.2rem;margin-block:2rem}.experiment-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem}.experiment-controls{display:grid;gap:.6rem;min-width:0}.experiment-controls input,.experiment-controls select{width:100%;min-width:0;box-sizing:border-box;padding:.6rem;font:inherit}.experiment-result{min-width:0;overflow-wrap:anywhere;border:1px solid var(--rule);padding:1rem;border-radius:.8rem}.experiment-options summary{cursor:pointer;font-weight:600;padding:.6rem 0}.experiment-options .ask-row{margin-block:.8rem}@media(max-width:700px){.experiment-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Responsive Genesis doorway: keep the entire orbit above the fold. */
+#doorway {scroll-margin-top: 7rem;}
+.top .in {padding-block:.4rem;gap:.45rem .7rem;}
+.top .nav {gap:.15rem .65rem;font-size:.75rem;}
+.doorway.genesis {padding:clamp(.65rem,2vh,1.5rem) clamp(.8rem,3vw,3rem) 1rem;}
+.gen-shell {align-items:start;gap:clamp(.8rem,2vw,2rem);}
+.genesis h1 {font-size:clamp(2.5rem,4.7vw,4.8rem);margin:.65rem 0;}
+.genesis .gen-lead {font-size:clamp(1.05rem,1.7vw,1.4rem);margin:.55rem 0;}
+.genesis .dw-sub {margin:.65rem 0;}
+.genesis .dw-downloads {margin:.8rem 0;}
+.gen-instrument {padding:.65rem;}
+.genesis .dw-stage {width:min(100%,29rem, max(9rem,calc(100vh - 15rem)));width:min(100%,29rem,max(9rem,calc(100svh - 15rem)));min-width:0;margin:.25rem auto;}
+.genesis .dw-enter b {font-size:clamp(1rem,2.4vw,2rem);}
+.genesis .dw-enter span {font-size:.6rem;letter-spacing:.12em;}
+@media(max-width:800px){
+ .gen-shell {grid-template-columns:minmax(0,1fr);gap:.8rem;}
+ .gen-instrument {grid-row:1;}
+ .genesis .dw-stage {width:min(100%,24rem,max(8rem,calc(100svh - 16rem)));}
+ .genesis h1 {font-size:clamp(2.4rem,10vw,4rem);}
+ .genesis .dw-enter b {font-size:clamp(1rem,5vw,1.8rem);}
+ .gen-topline {font-size:.62rem;}
+ #doorway {scroll-margin-top:9rem;}
+}
+@media(max-height:500px) and (min-width:801px){.genesis .dw-stage{width:min(100%,max(7rem,calc(100svh - 10rem)));}}
