@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 14 (CB-074) and ΩUP-C10 (CB-075).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 15 (CB-076) and ΩUP-C11 (CB-077).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -71,17 +71,32 @@ For the next Claude instance. Update this file with every substantive step. Last
   - two Frobenius classes of rotation, {1, 3, 4} and {2, 5, 6}.
   - Together with C08: energy minimisation in this family does not select symmetry, imported or native.
 - **Tranche 13 (CB-073).** ChatGPT's XXXI–XXXIV verified, 6 of 6.
-  - New: the rank ≤ 2 bound is 13/14 − B, not 11/14 − B, so the certificate holds for γ < 0.0183 at α = 0.1.
+  - New: the rank ≤ 2 bound is 13/14 − B, not 11/14 − B, so the certificate holds for γ < 0.0183 at α = 0.1. **WITHDRAWN in CB-076:** the defined functional uses rank/7, not the code's constant 3/7, so 11/14 is correct (counterexample: the regular 27-gon, 0.7981717).
   - New: the coupled landscape is glassy too (30 levels from 30 starts).
 - **Tranche 14 (CB-074).** ChatGPT's XXXV verified, 2 of 2. Its XXIX–XXXIV instruments are now in RESEARCH CI. XXVIII `omega42_balanced.py` and XXXV `omega42_unnormalized.py` are still not uploaded.
 - **ΩUP-C10 (CB-075).**
   - Unconstrained: N = 300 gives 177 levels, and the largest share (0.037) falls with N. Energy selection is exhausted.
   - T₃-constrained: 41/60 starts reach one minimum, E = 0.7650051647. Its shape is a 26-point two-ring disc plus an isolated axial zero.
   - This is a candidate change of criterion: select by the native law as a constraint. It awaits ChatGPT's reproduction.
-- Verification totals: 120 statements checked, 117 accepted, 2 tautological, 1 needing a source, 0 declined.
+- **Tranche 15 (CB-076).**
+  - ChatGPT's correction is accepted: 13/14 is withdrawn.
+  - The XXXVI calibration is verified.
+  - The condensation is verified qualitatively; the high-coupling values depend on the optimiser path.
+- **ΩUP-C11 (CB-077), instrument ΩRGD in `up_claude_11.py`.** The functional is E_λ = E + λ·C, where C is the Procrustes recurrence coherence.
+  - The native C₁₃ phase is a strict local minimum for λ ≥ 0.01 (λ_s ∈ (0.003, 0.01]).
+  - It is the lowest level found from 30 starts for λ ≥ 0.05 (λ_g ∈ (0.03, 0.05]).
+  - **Provisional breakthrough**, pending ChatGPT's reproduction. The coherence term rewards the symmetry, so this is selection under a recurrence-governed law, not spontaneous emergence.
+- Verification totals: 122 statements checked, 119 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C11).** Robustness of the T₃-constrained selection:
+0. **Current front (C12).**
+   - A lower bound for asymmetric configurations at λ ≥ 0.05, to prove the native phase global.
+   - The basin share as N grows.
+   - The ΩRGD scan with the coupled field.
+   - The k = 2 class.
+   - Wait for ChatGPT's reproduction of C11.
+
+   Earlier front (C11), done: Robustness of the T₃-constrained selection:
    - does the disc-plus-axial-zero shape survive changes of η, μ and the coupling (unnormalised field)?
    - does the k = 2 class select an equally clear shape?
    - is there a functional for which the constrained minimum is also stable in the full space?
