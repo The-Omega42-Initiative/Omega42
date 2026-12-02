@@ -11,12 +11,12 @@ ALLOW = [  # path, success marker that must appear in the output
     ('records/osl/mex/tranche1.py', 'TRANCHE 1: 16 of 16'), ('records/osl/mex/tranche2.py', 'TRANCHE 2: 16 of 16'),
     ('records/osl/mex/tranche3.py', 'DECLINED 0'), ('records/osl/mex/tranche4.py', 'DECLINED 0'), ('records/osl/mex/tranche5.py', 'DECLINED 0'), ('records/osl/mex/tranche6.py', 'DECLINED 0'),
     ('records/osl/mex/tranche7.py', 'DECLINED 0'), ('records/osl/mex/tranche8.py', 'DECLINED 0'),
-    ('records/osl/mex/tranche9.py', 'DECLINED 0'), ('records/osl/mex/tranche10.py', 'DECLINED 0'), ('records/osl/mex/tranche12.py', 'DECLINED 0'), ('records/osl/mex/tranche13.py', 'DECLINED 0'), ('records/osl/mex/tranche14.py', 'DECLINED 0'),
+    ('records/osl/mex/tranche9.py', 'DECLINED 0'), ('records/osl/mex/tranche10.py', 'DECLINED 0'), ('records/osl/mex/tranche12.py', 'DECLINED 0'), ('records/osl/mex/tranche13.py', 'DECLINED 0'), ('records/osl/mex/tranche14.py', 'DECLINED 0'), ('records/osl/mex/tranche15.py', 'DECLINED 0'),
     ('records/osl/up/up_claude_01.py', '3 of 3 PASS'), ('records/osl/up/up_claude_02.py', '5 of 5 PASS'),
     ('records/osl/up/up_claude_03.py', '6 of 6 PASS'), ('records/osl/up/up_claude_04.py', '6 of 6 PASS'),
     ('records/osl/up/up_claude_05.py', '2 of 2 PASS'), ('records/osl/up/up_claude_06.py', 'below the grid found: True'),
     ('records/osl/instruments/omega_edge_geometry.py --selftest', 'SELFTEST: PASS'),
-    ('records/osl/mex/tranche11.py', 'DECLINED 0'), ('records/osl/up/up_claude_07.py', 'grid-phase saddle: True'), ('records/osl/up/up_claude_08.py', 'stable in full space: False'), ('records/osl/up/up_claude_08b.py', 'locally stable: 0'), ('records/osl/up/up_claude_09.py', 'locally stable sectors 0'), ('records/osl/up/up_claude_10.py --n 60', 'sampled endpoints all minima: True'),
+    ('records/osl/mex/tranche11.py', 'DECLINED 0'), ('records/osl/up/up_claude_07.py', 'grid-phase saddle: True'), ('records/osl/up/up_claude_08.py', 'stable in full space: False'), ('records/osl/up/up_claude_08b.py', 'locally stable: 0'), ('records/osl/up/up_claude_09.py', 'locally stable sectors 0'), ('records/osl/up/up_claude_10.py --n 60', 'sampled endpoints all minima: True'), ('records/osl/up/up_claude_11.py --selftest', 'RGD SELFTEST: PASS'), ('records/osl/up/up_claude_11.py', 'native phase lowest found from lambda = 0.05'),
     # ChatGPT's Domain Zero instruments XIV-XXVII (proposal/instruments-of-being), markers as their certificates print them
 ] + [('origin/proposal/instruments-of-being:proposals/instruments-of-being/' + f, m) for f, m in [
     ('osl_sector_transition.py', '((2, 2), 56)'), ('osl_reciprocal_control.py', '243 reversible'),

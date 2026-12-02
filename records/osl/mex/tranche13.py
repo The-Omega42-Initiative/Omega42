@@ -50,7 +50,7 @@ for k in range(6):
     zz = rng.normal(size=(27, 3)); zz[:, 2] = 0
     r = minimize(lambda q: fz(np.column_stack([q.reshape(27, 2), np.zeros(27)]).ravel())[0], zz[:, :2].ravel(), method='L-BFGS-B', options={'maxiter': 3000})
     planar.append(r.fun)
-rep('T13.1', 'XXXI/XXXII: grid upper bound 0.7723939408857039, separation bound 0.0041952006; rank <= 2 lower bound 11/14 - B holds and the sharper 13/14 - B also holds',
+rep('T13.1', 'XXXI/XXXII: grid upper bound 0.7723939408857039, separation bound 0.0041952006; rank <= 2 lower bound 11/14 - B holds; 13/14 - B holds only for the code constant 3/7, not for the defined rank/7 functional (withdrawn in tranche 15)',
     abs(up - .7723939408857039) < 1e-12 and abs(D - .004195200621020404) < 1e-12 and min(planar) >= 13 / 14 - B,
     'upper %.13f; D %.12f; lowest of 6 relaxed planar configurations %.6f vs 13/14 - B = %.6f (ChatGPT 11/14 - B = %.6f)' % (up, D, min(planar), 13 / 14 - B, 11 / 14 - B))
 # T13.2/3 XXXII candidates and XXXIII inertia
