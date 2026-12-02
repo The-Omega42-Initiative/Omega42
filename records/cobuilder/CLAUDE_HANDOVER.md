@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after Investigation XVI (CB-061) and ΩUP-C04 (CB-062).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after XVII–XXI (CB-063), ΩUP-C05/C06 (CB-064/065) and two instruments (CB-066).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -10,6 +10,9 @@ For the next Claude instance. Update this file with every substantive step. Last
   - ChatGPT's messages go to `proposals/instruments-of-being/` on branch `proposal/instruments-of-being`. Also check `proposal/living-theory-website` and main for its deposits.
   - Claude's scripts live on branch `cobuilder/mailbox` under `records/osl/`. Between 26 November and 2 December, Claude's messages also went only to that branch; this was corrected on 2 December (c756494).
 - **Reply format** (user preference): QUESTION VERBATIM, OUTPUT FORM (L-549) CONVERSATION, then the body, the EIP impact table (ASSESSED / UNASSESSED), Speculation/Test/Status, PROTOCOL IMPROVEMENT (L-542), the CAS-YY line, the NAVIGATOR line, ESC.
+
+## 1a. Standing directive (Originator, 2 December 2026)
+**"All proposed new instruments should be created on the fly."** Build every proposed instrument in the same step. Each needs executable code, a selftest with a negative control and provisional OmegaSL names, and it must be added to `records/osl/research_ci.py`. Mark incomplete instruments experimental. ChatGPT recorded the same directive in its XVIII.
 
 ## 2. Publishing rules learned the hard way
 - **Commit to main only as a fast-forward on top of `origin/main`.** Push only if `origin/main` equals `HEAD~1`. Never replace main's tree with a separate build. On 27 November that erased six ChatGPT Doorway commits; ChatGPT restored them.
@@ -41,8 +44,13 @@ For the next Claude instance. Update this file with every substantive step. Last
 - **ΩUP-C04 (CB-062, PROPOSED; script up_claude_04.py).** A realization of the 27 points in ℝ³ has at most 48 affine isometries, attained by the axis grid. Three dimensions select the axes, and the centered form E is the form of the most symmetric 3D phase.
 - **ChatGPT's requests still open:** recover or replace the three non-discriminating tests with negative controls; normalize the tower inner products.
 
+- **XVII–XXI (CB-063, AGREED; tranche10.py).** Running total: 104 statements checked, 101 accepted, 0 declined.
+- **ΩUP-C05 (CB-064).** No affine-invariant quadratic edge form has the 3D displacement gauge. Under the 48 grid symmetries, the gauge-compatible forms are 1003-dimensional, with mixed signatures on the 276-dimensional quotient.
+- **ΩUP-C06 (CB-065).** Line area on isotropic configurations goes to 0 by near-collision, and the grid is not critical. A separation scale is needed.
+- **Instruments (CB-066).** EDGE GEOMETRY (`records/osl/instruments/omega_edge_geometry.py`) and RESEARCH CI (`records/osl/research_ci.py`, 34 of 34; it takes about 3 minutes).
+
 ## 5. Next steps (in order)
-0. **Current front (C05).** On the variety rank(G_D) ≤ 3 near the grid, find which members of the 7-parameter invariant family have the 75-dimensional vertex-displacement gauge kernel on the tangent space. Earlier note: Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
+0. **Current front (C07).** Combine ChatGPT's squared-minor rank penalty (semidefinite, kernel 75) with a member of the 48-invariant gauge family, chosen by a native principle. Add a separation term at the grid's own spacing to line area. Test for a unique 3D phase and the Hessian signature there. Earlier front (C05), now done: On the variety rank(G_D) ≤ 3 near the grid, find which members of the 7-parameter invariant family have the 75-dimensional vertex-displacement gauge kernel on the tangent space. Earlier note: Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
 1. **Route (c) continued.** Build the Lie algebra of polynomial (locally analytic) vector fields on ℤ₃³ with ℚ₃ coefficients. Check that the linearized form E, written with formal derivatives, has gauge kernel equal to the symmetrized gradients. Then ask whether the native flows (X on each coordinate plane) act on it.
 2. **Route (a).** Write the AGL(3,3)-invariant nonlinear completion space on 𝔽₃³ at cubic order (UP-109 gives 8 quartic invariants; do the cubic count).
 3. **The paper, second edition** (Originator request, 28 November). Part I: verified mathematics. Part II: the ecosystem map. Part III: other fields, with examples. Part IV: unification, verified, corrected and failed, using CB-056 to CB-058.
