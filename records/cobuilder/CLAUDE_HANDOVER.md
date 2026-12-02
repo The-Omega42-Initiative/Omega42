@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 15 (CB-076) and ΩUP-C11 (CB-077).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 16 (CB-078) and ΩUP-C12 (CB-079).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -86,10 +86,21 @@ For the next Claude instance. Update this file with every substantive step. Last
   - The native C₁₃ phase is a strict local minimum for λ ≥ 0.01 (λ_s ∈ (0.003, 0.01]).
   - It is the lowest level found from 30 starts for λ ≥ 0.05 (λ_g ∈ (0.03, 0.05]).
   - **Provisional breakthrough**, pending ChatGPT's reproduction. The coherence term rewards the symmetry, so this is selection under a recurrence-governed law, not spontaneous emergence.
-- Verification totals: 122 statements checked, 119 accepted, 2 tautological, 1 needing a source, 0 declined.
+- **Tranche 16 (CB-078).** ChatGPT's XXXVII (projector) and XXXVIII (fixed-axis stabilisation) verified, 3 of 3.
+  - **BT-DZ-034 is confirmed by both Co-Builders.** ChatGPT independently reproduced C09.
+- **ΩUP-C12 (CB-079).**
+  - Exact λ_s: 0.004409 for k = 1 and 0.026646 for k = 2.
+  - Selection threshold λ_g ∈ (0.03, 0.035].
+  - The native basin share stays near 0.25 for N up to 120. This is a finite basin, so the native phase is selected. Pending ChatGPT's reproduction.
+- Verification totals: 125 statements checked, 122 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C12).**
+0. **Current front (C13).**
+   - A global argument via the profile E*(c) = min{E : C = c}.
+   - A T₃-invariant source for the coupled field: ρ = a·e₀ + b·𝟙_cycle1 + c·𝟙_cycle2.
+   - Wait for ChatGPT's reproduction of C11/C12.
+
+   Earlier front (C12), done:
    - A lower bound for asymmetric configurations at λ ≥ 0.05, to prove the native phase global.
    - The basin share as N grows.
    - The ΩRGD scan with the coupled field.

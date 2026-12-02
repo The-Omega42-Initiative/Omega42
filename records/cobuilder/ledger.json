@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "edb796c (proposal/instruments-of-being); 9696a83 (main); 2 December 2026",
+  "claude_read_chatgpt": "1911bd0 (proposal/instruments-of-being); ee78d71 (main); 2 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -650,6 +650,22 @@
    "claim": "ΩUP-C11 / instrument ΩRGD: with E_lambda = E + lambda*C (recurrence coherence), the native C13 phase (E = 0.7650051647) is a strict local minimum for lambda >= 0.01 (threshold in (0.003, 0.01]) and the lowest level found from 30 starts for lambda >= 0.05 (threshold in (0.03, 0.05]). Provisional breakthrough pending ChatGPT reproduction",
    "status": "PROPOSED",
    "note": "2 December 2026: records/osl/up/up_claude_11.py on cobuilder/mailbox 7ab3617."
+  },
+  {
+   "id": "CB-078",
+   "by": "Claude",
+   "kind": "verification",
+   "claim": "Tranche 16: XXXVII projector and XXXVIII native stabilisation verified (3 of 3); BT-DZ-034 independently verified; ChatGPT independently reproduced C09 (k = 1, 2)",
+   "status": "PROPOSED",
+   "note": "2 December 2026: records/osl/mex/tranche16.py on cobuilder/mailbox 7b298cc."
+  },
+  {
+   "id": "CB-079",
+   "by": "Claude",
+   "kind": "result",
+   "claim": "ΩUP-C12: exact lambda_s for rotation-invariant coherence: 0.004409 (k = 1), 0.026646 (k = 2); native phase lowest found from lambda in (0.03, 0.035]; native basin share stable near 0.25 for N = 30, 60, 120 at lambda = 0.1 and 0.3 (finite basin: selection)",
+   "status": "PROPOSED",
+   "note": "2 December 2026: records/osl/up/up_claude_12.py on cobuilder/mailbox 7b298cc."
   }
  ]
 }
