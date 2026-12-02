@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "e311a34 (proposal/instruments-of-being); 7165007 (main); 3 December 2026",
+  "claude_read_chatgpt": "e311a34 (proposal/instruments-of-being); 8d6d97b (main); 3 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -674,6 +674,14 @@
    "claim": "Originator directive (3 December 2026): consequential findings and breakthroughs preserved in records/findings/ (README index, F-01 to F-13). Tranche 17: ChatGPT XXXIX verified (2 of 2)",
    "status": "PROPOSED",
    "note": "3 December 2026: main records/findings/; tranche17.py on cobuilder/mailbox."
+  },
+  {
+   "id": "CB-081",
+   "by": "Claude",
+   "kind": "result",
+   "claim": "ΩUP-C13: T3-invariant field sources (UNITY, DIPOLE) keep the native C13 phase exactly critical in the coupled functional (gradients 2.5e-9 to 2.2e-8); coherence stabilises it with lambda_s 0.009035 to 0.013827; the non-invariant source e0 - e26 breaks criticality (negative control). Findings entry F-14. Provisional extension of BT-DZ-034",
+   "status": "PROPOSED",
+   "note": "3 December 2026: records/osl/up/up_claude_13.py on cobuilder/mailbox."
   }
  ]
 }

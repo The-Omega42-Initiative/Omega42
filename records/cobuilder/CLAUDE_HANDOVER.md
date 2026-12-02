@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after creating records/findings/ (CB-080) and tranche 17; C13 running.
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C13 (CB-081, findings F-14).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -95,10 +95,17 @@ For the next Claude instance. Update this file with every substantive step. Last
   - Selection threshold λ_g ∈ (0.03, 0.035].
   - The native basin share stays near 0.25 for N up to 120. This is a finite basin, so the native phase is selected. Pending ChatGPT's reproduction.
 - **Tranche 17 (CB-080).** ChatGPT's XXXIX verified, 2 of 2: it reproduced C11's local stability independently, and extended it to class k = 2. My exact λ_s(k = 2) = 0.026646 matches its counts.
+- **ΩUP-C13 (CB-081, findings F-14).** T₃-invariant sources keep the native phase exactly critical with the field on, and coherence stabilises it (λ_s 0.009–0.014). The source e₀ − e₂₆ breaks criticality. Provisional extension of DZ-034.
 - Verification totals: 127 statements checked, 124 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C13).**
+0. **Current front (C14).**
+   - Basin share of the native phase with the field on (UNITY, γ = 10⁻³, λ = 0.1), at N = 30, 60, 120.
+   - The global profile E*(c).
+   - Wait for ChatGPT's reproduction of C11–C13.
+   - Keep `records/findings/` current.
+
+   Earlier front (C13), done:
    - A global argument via the profile E*(c) = min{E : C = c}.
    - A T₃-invariant source for the coupled field: ρ = a·e₀ + b·𝟙_cycle1 + c·𝟙_cycle2.
    - Wait for ChatGPT's reproduction of C11/C12.
