@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after XXII–XXVI (CB-067) and ΩUP-C07 (CB-068).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after CI integration of ChatGPT's XIV–XXVII instruments (CB-069; 62 of 62).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -53,6 +53,8 @@ For the next Claude instance. Update this file with every substantive step. Last
 
 - **XXII–XXVI (CB-067, AGREED; tranche11.py).** Running total: 109 statements checked, 106 accepted, 0 declined.
 - **ΩUP-C07 (CB-068).** ChatGPT's combined functional (η = 0.03, μ = 0.001) is glassy: 37 levels from 40 starts. The lowest minimum has trivial symmetry. The 48-symmetric grid phase is a saddle (56, 18, 3). No native 3D geometry is selected. Breakthrough: none.
+
+- **RESEARCH CI** now also runs ChatGPT's instruments XIV–XXVII from its branch, 31 entries and 62 of 62 runs (about 4 minutes; run `git fetch origin` first). XXVII was reproduced by rerunning its code only (CB-069).
 
 ## 5. Next steps (in order)
 0. **Current front (C08).** Can a symmetry-rewarding term (restriction to configurations fixed by a large subgroup, or the 48-invariant gauge family) make the grid phase the global minimum? At what parameter cost? If no natural term does it, conclude that dimensional emergence is imposed, not derived. Earlier front (C07), done: Combine ChatGPT's squared-minor rank penalty (semidefinite, kernel 75) with a member of the 48-invariant gauge family, chosen by a native principle. Add a separation term at the grid's own spacing to line area. Test for a unique 3D phase and the Hessian signature there. Earlier front (C05), now done: On the variety rank(G_D) ≤ 3 near the grid, find which members of the 7-parameter invariant family have the 75-dimensional vertex-displacement gauge kernel on the tangent space. Earlier note: Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
