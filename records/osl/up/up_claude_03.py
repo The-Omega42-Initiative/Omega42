@@ -67,7 +67,11 @@ rep('C03.4', 'T3^13 = I + 3C; X3 = log(T3^13) converges, lies in 3 M3(Z_3), has 
     all(int(c) % 3 == 0 for r in Nm for c in r) and sum(Xr[i][i] for i in range(3)) % Q == 0 and all(x % 3 == 0 for r in Xr for x in r) and [[red(c) for c in r] for r in E] == [[int(c) % Q for c in r] for r in Mex],
     'det T3 = 1; X3 commutes with T3 and is a polynomial in T3 (the commutant of an irreducible matrix)')
 W = mpow(T3, 27 ** 12 % (13 * 3 ** 12) if False else pow(27, 12), Q)       # 27^m = 1 mod 13 and -> 0 3-adically
-rep('C03.5', 'torsion split T3 = W exp(X3/13) with W of order 13 commuting with T3', mpow(W, 13, Q) == I3 and mm(W, T3, Q) == mm(T3, W, Q) and W != I3,
+X13 = [[Fr(c) / 13 for c in r] for r in Xr]; E13 = IF; P13 = IF
+for n in range(1, 60):
+    P13 = mmF(P13, X13); P13 = [[c / n for c in r] for r in P13]; E13 = [[E13[i][j] + P13[i][j] for j in range(3)] for i in range(3)]
+prod_ok = mm(W, [[red(c) for c in r] for r in E13], Q) == [[c % Q for c in r] for r in T3]
+rep('C03.5', 'torsion split T3 = W exp(X3/13) with W of order 13 commuting with T3 (product checked explicitly mod 3^12)', mpow(W, 13, Q) == I3 and mm(W, T3, Q) == mm(T3, W, Q) and W != I3 and prod_ok,
     'W = lim T3^(27^m); the period 13*3^(k-1) = 13 (torsion) x 3^(k-1) (flow), as for A')
 # which elements of GL3(F_3) preserve Hamming weight of momentum labels (the symbol |k|^2 = (3/4) weight)
 G = [M for M in (tuple(tuple(r) for r in (m[0:3], m[3:6], m[6:9])) for m in itertools.product(range(3), repeat=9))
