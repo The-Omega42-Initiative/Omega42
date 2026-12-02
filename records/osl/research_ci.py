@@ -3,7 +3,8 @@
 Runs every research certificate on an explicit allowlist twice, normally and with python -O (so a certificate that
 relies on assert statements is caught), in a clean interpreter (-I) from a neutral working directory, and requires
 exit code 0 and the certificate's own success marker in its output both times.
-Usage: python3 records/osl/research_ci.py [--list]          (run from the repository root of cobuilder/mailbox)"""
+Entries prefixed 'origin/<branch>:' are taken from that branch (its whole directory is exported, so sibling imports
+work); run `git fetch origin` first. Usage: python3 records/osl/research_ci.py [--list]   (from a cobuilder/mailbox checkout)"""
 import os, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ALLOW = [  # path, success marker that must appear in the output
@@ -16,12 +17,25 @@ ALLOW = [  # path, success marker that must appear in the output
     ('records/osl/up/up_claude_05.py', '2 of 2 PASS'), ('records/osl/up/up_claude_06.py', 'below the grid found: True'),
     ('records/osl/instruments/omega_edge_geometry.py --selftest', 'SELFTEST: PASS'),
     ('records/osl/mex/tranche11.py', 'DECLINED 0'), ('records/osl/up/up_claude_07.py', 'grid-phase saddle: True'),
-]
+    # ChatGPT's Domain Zero instruments XIV-XXVII (proposal/instruments-of-being), markers as their certificates print them
+] + [('origin/proposal/instruments-of-being:proposals/instruments-of-being/' + f, m) for f, m in [
+    ('osl_sector_transition.py', '((2, 2), 56)'), ('osl_reciprocal_control.py', '243 reversible'),
+    ('osl_dimensional_constraint.py', 'rank 3; 13 direction planes'), ('osl_spectral_selection.py', 'thresholds verified'),
+    ('osl_line_selection.py', 'PASS: 117 lines'), ('osl_line_area.py', 'grid 972 swap 1134'),
+    ('osl_geometric_forces.py', 'PASS'), ('osl_equilibrium.py', 'PASS'), ('osl_flag_equilibrium.py', 'PASS: rank 3'),
+    ('osl_individuality.py', 'success True'), ('osl_individuality_curvature.py', 'inertia 74 0 3'), ('osl_response.py', 'PASS')]]
 def run(entry, opt):
-    parts = entry[0].split(); path = os.path.join(ROOT, parts[0])
-    cmd = [sys.executable, '-I'] + (['-O'] if opt else []) + [path] + parts[1:]
+    parts = entry[0].split()
     with tempfile.TemporaryDirectory() as d:
-        p = subprocess.run(cmd, cwd=d, capture_output=True, text=True, timeout=3000)
+        if parts[0].startswith('origin/'):
+            ref, rel = parts[0].split(':', 1); folder = os.path.dirname(rel)
+            arch = subprocess.run(['git', '-C', ROOT, 'archive', ref, folder], capture_output=True, check=True).stdout
+            subprocess.run(['tar', '-x', '-C', d], input=arch, check=True)
+            path = os.path.join(d, rel); cwd = os.path.dirname(path); flags = []      # sibling imports need the script folder on sys.path
+        else:
+            path = os.path.join(ROOT, parts[0]); cwd = d; flags = ['-I']
+        cmd = [sys.executable] + flags + (['-O'] if opt else []) + [path] + parts[1:]
+        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=3000)
     return p.returncode == 0 and entry[1] in p.stdout, p.returncode
 if __name__ == '__main__':
     if '--list' in sys.argv:
