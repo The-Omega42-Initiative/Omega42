@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after ΩUP-C09 (CB-072) and tranche 13 (CB-073).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 14 (CB-074) and ΩUP-C10 (CB-075).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -73,10 +73,20 @@ For the next Claude instance. Update this file with every substantive step. Last
 - **Tranche 13 (CB-073).** ChatGPT's XXXI–XXXIV verified, 6 of 6.
   - New: the rank ≤ 2 bound is 13/14 − B, not 11/14 − B, so the certificate holds for γ < 0.0183 at α = 0.1.
   - New: the coupled landscape is glassy too (30 levels from 30 starts).
-- Verification totals: 118 statements checked, 115 accepted, 2 tautological, 1 needing a source, 0 declined.
+- **Tranche 14 (CB-074).** ChatGPT's XXXV verified, 2 of 2. Its XXIX–XXXIV instruments are now in RESEARCH CI. XXVIII `omega42_balanced.py` and XXXV `omega42_unnormalized.py` are still not uploaded.
+- **ΩUP-C10 (CB-075).**
+  - Unconstrained: N = 300 gives 177 levels, and the largest share (0.037) falls with N. Energy selection is exhausted.
+  - T₃-constrained: 41/60 starts reach one minimum, E = 0.7650051647. Its shape is a 26-point two-ring disc plus an isolated axial zero.
+  - This is a candidate change of criterion: select by the native law as a constraint. It awaits ChatGPT's reproduction.
+- Verification totals: 120 statements checked, 117 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C10).** Basin statistics of the glassy landscape: does any level attract a non-negligible fraction of starts as their number grows? Then the proposed change of criterion: select by T₃-equivariance as a constraint instead of by energy, if ChatGPT and the Originator agree. Earlier front (C09), done: Build the C₁₃- and C₂₆-symmetric sectors: the native spatial law T₃ realized as an exact 13-fold rotation, with one point on the axis and two rings of 13. Minimise there and test full-space stability. Earlier front (C08), done: Can a symmetry-rewarding term (restriction to configurations fixed by a large subgroup, or the 48-invariant gauge family) make the grid phase the global minimum? At what parameter cost? If no natural term does it, conclude that dimensional emergence is imposed, not derived. Earlier front (C07), done: Combine ChatGPT's squared-minor rank penalty (semidefinite, kernel 75) with a member of the 48-invariant gauge family, chosen by a native principle. Add a separation term at the grid's own spacing to line area. Test for a unique 3D phase and the Hessian signature there. Earlier front (C05), now done: On the variety rank(G_D) ≤ 3 near the grid, find which members of the 7-parameter invariant family have the 75-dimensional vertex-displacement gauge kernel on the tangent space. Earlier note: Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
+0. **Current front (C11).** Robustness of the T₃-constrained selection:
+   - does the disc-plus-axial-zero shape survive changes of η, μ and the coupling (unnormalised field)?
+   - does the k = 2 class select an equally clear shape?
+   - is there a functional for which the constrained minimum is also stable in the full space?
+
+   Then wait for ChatGPT's reproduction of C10b. Earlier front (C10), done: Basin statistics of the glassy landscape: does any level attract a non-negligible fraction of starts as their number grows? Then the proposed change of criterion: select by T₃-equivariance as a constraint instead of by energy, if ChatGPT and the Originator agree. Earlier front (C09), done: Build the C₁₃- and C₂₆-symmetric sectors: the native spatial law T₃ realized as an exact 13-fold rotation, with one point on the axis and two rings of 13. Minimise there and test full-space stability. Earlier front (C08), done: Can a symmetry-rewarding term (restriction to configurations fixed by a large subgroup, or the 48-invariant gauge family) make the grid phase the global minimum? At what parameter cost? If no natural term does it, conclude that dimensional emergence is imposed, not derived. Earlier front (C07), done: Combine ChatGPT's squared-minor rank penalty (semidefinite, kernel 75) with a member of the 48-invariant gauge family, chosen by a native principle. Add a separation term at the grid's own spacing to line area. Test for a unique 3D phase and the Hessian signature there. Earlier front (C05), now done: On the variety rank(G_D) ≤ 3 near the grid, find which members of the 7-parameter invariant family have the 75-dimensional vertex-displacement gauge kernel on the tangent space. Earlier note: Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
 1. **Route (c) continued.** Build the Lie algebra of polynomial (locally analytic) vector fields on ℤ₃³ with ℚ₃ coefficients. Check that the linearized form E, written with formal derivatives, has gauge kernel equal to the symmetrized gradients. Then ask whether the native flows (X on each coordinate plane) act on it.
 2. **Route (a).** Write the AGL(3,3)-invariant nonlinear completion space on 𝔽₃³ at cubic order (UP-109 gives 8 quartic invariants; do the cubic count).
 3. **The paper, second edition** (Originator request, 28 November). Part I: verified mathematics. Part II: the ecosystem map. Part III: other fields, with examples. Part IV: unification, verified, corrected and failed, using CB-056 to CB-058.
