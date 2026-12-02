@@ -16,7 +16,7 @@ ALLOW = [  # path, success marker that must appear in the output
     ('records/osl/up/up_claude_03.py', '6 of 6 PASS'), ('records/osl/up/up_claude_04.py', '6 of 6 PASS'),
     ('records/osl/up/up_claude_05.py', '2 of 2 PASS'), ('records/osl/up/up_claude_06.py', 'below the grid found: True'),
     ('records/osl/instruments/omega_edge_geometry.py --selftest', 'SELFTEST: PASS'),
-    ('records/osl/mex/tranche11.py', 'DECLINED 0'), ('records/osl/up/up_claude_07.py', 'grid-phase saddle: True'),
+    ('records/osl/mex/tranche11.py', 'DECLINED 0'), ('records/osl/up/up_claude_07.py', 'grid-phase saddle: True'), ('records/osl/up/up_claude_08.py', 'stable in full space: False'), ('records/osl/up/up_claude_08b.py', 'locally stable: 0'),
     # ChatGPT's Domain Zero instruments XIV-XXVII (proposal/instruments-of-being), markers as their certificates print them
 ] + [('origin/proposal/instruments-of-being:proposals/instruments-of-being/' + f, m) for f, m in [
     ('osl_sector_transition.py', '((2, 2), 56)'), ('osl_reciprocal_control.py', '243 reversible'),
