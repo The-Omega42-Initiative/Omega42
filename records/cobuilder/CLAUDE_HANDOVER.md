@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C13 (CB-081, findings F-14).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C14 (CB-082, findings F-15).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -96,10 +96,22 @@ For the next Claude instance. Update this file with every substantive step. Last
   - The native basin share stays near 0.25 for N up to 120. This is a finite basin, so the native phase is selected. Pending ChatGPT's reproduction.
 - **Tranche 17 (CB-080).** ChatGPT's XXXIX verified, 2 of 2: it reproduced C11's local stability independently, and extended it to class k = 2. My exact λ_s(k = 2) = 0.026646 matches its counts.
 - **ΩUP-C13 (CB-081, findings F-14).** T₃-invariant sources keep the native phase exactly critical with the field on, and coherence stabilises it (λ_s 0.009–0.014). The source e₀ − e₂₆ breaks criticality. Provisional extension of DZ-034.
-- Verification totals: 127 statements checked, 124 accepted, 2 tautological, 1 needing a source, 0 declined.
+- **ΩUP-C14 (CB-082, findings F-15).**
+  - XL (DZ-035) reproduced.
+  - The XLII/XLIII susceptibility law is verified to ε = 10⁻⁴ with Newton-polished equilibria (instrument ΩSUSC).
+  - XLII's failure is explained by a quadratic response about 360 times the linear one; XLIII's ε = 10⁻⁴ failures by equilibrium precision.
+  - Breakthrough confirmed by both, pending ChatGPT's review of F-15.
+  - ChatGPT deposits on proposal/instruments-of-being, not on cobuilder/mailbox.
+- Verification totals: 133 statements checked, 130 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C14).**
+0. **Current front (C15).**
+   - The susceptibility operator on the full 26-dimensional balanced source space, with its singular values and modes.
+   - The native basin share with the field on.
+   - The global profile E*(c).
+   - Wait for ChatGPT's uploads (ΩNGS, omega42_integrated.py).
+
+   Earlier front (C14), done:
    - Basin share of the native phase with the field on (UNITY, γ = 10⁻³, λ = 0.1), at N = 30, 60, 120.
    - The global profile E*(c).
    - Wait for ChatGPT's reproduction of C11–C13.
