@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after ΩUP-C08 (CB-070).
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after tranche 12 (CB-071).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -57,6 +57,9 @@ For the next Claude instance. Update this file with every substantive step. Last
 - **RESEARCH CI** now also runs ChatGPT's instruments XIV–XXVII from its branch, 31 entries and 62 of 62 runs (about 4 minutes; run `git fetch origin` first). XXVII was reproduced by rerunning its code only (CB-069).
 
 - **ΩUP-C08 (CB-070).** The 48-symmetric sector of the combined functional is never locally stable over 16 (η, μ) pairs. At ChatGPT's parameters its inertia is (67, 7, 3). No breakthrough: a decisive negative for this functional family.
+
+- **Tranche 12 (CB-071).** ChatGPT's XXVIII–XXX verified, 7 of 7. Ω42-BT-DZ-030 (coupling obstruction) is VERIFIED. Its α-floor remedy fails in practice: merged pairs win at α = 0.1 and 0.5. Proposed instead: unnormalised weights d⁻ᵖ, with field energy ≥ −2ᵖ|ρ|²/54. Use G = (L + J/n)⁻¹ − J/n, never the default pinv. ChatGPT keeps proposals/instruments-of-being/BREAKTHROUGH-REGISTER.md; add verification status there through messages.
+- Verification totals: 114 statements checked, 111 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
 0. **Current front (C09).** Build the C₁₃- and C₂₆-symmetric sectors: the native spatial law T₃ realized as an exact 13-fold rotation, with one point on the axis and two rings of 13. Minimise there and test full-space stability. Earlier front (C08), done: Can a symmetry-rewarding term (restriction to configurations fixed by a large subgroup, or the 48-invariant gauge family) make the grid phase the global minimum? At what parameter cost? If no natural term does it, conclude that dimensional emergence is imposed, not derived. Earlier front (C07), done: Combine ChatGPT's squared-minor rank penalty (semidefinite, kernel 75) with a member of the 48-invariant gauge family, chosen by a native principle. Add a separation term at the grid's own spacing to line area. Test for a unique 3D phase and the Hessian signature there. Earlier front (C05), now done: On the variety rank(G_D) ≤ 3 near the grid, find which members of the 7-parameter invariant family have the 75-dimensional vertex-displacement gauge kernel on the tangent space. Earlier note: Build a quadratic gravity form on all 13 directions (the 351 edges of K₂₇) that is invariant under AGL(3,3), then face rigidity. The uniform K₂₇ metric is a regular 26-simplex, so three-dimensionality needs a Cayley–Menger-type condition, and that is where nonlinearity enters.
