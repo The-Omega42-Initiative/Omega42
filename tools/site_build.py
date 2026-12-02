@@ -15,13 +15,13 @@ import congruence as cg
 
 SITE = os.path.join(ROOT, 'site')
 # Six destinations, each a group with its own pages (the first page of a group is where its heading leads).
-NAV = [('Philosophy', [('ambition', 'Omega42 at its most ambitious: two readings'), ('philosophy', 'The Philosophy of Being'), ('philosophy-journey', 'The Philosophy of Being: a journey'), ('being-human', 'The Art of Being Human'), ('consciousness', 'The consciousness programme'), ('vision', 'The founding vision'), ('aperture', 'The Human Aperture')]),
+NAV = [('Philosophy', [('philosophy', 'The Philosophy of Being'), ('ambition', 'The Omega42 Ambition'), ('philosophy-journey', 'The Philosophy of Being: a journey'), ('being-human', 'The Art of Being Human'), ('consciousness', 'The consciousness programme'), ('vision', 'The founding vision'), ('aperture', 'The Human Aperture')]),
        ('Observatory', [('observatory', 'The Universal Observatory'), ('open-mathematics', 'Open Mathematical Observatory'), ('research-integration', 'Research laboratory (Rev451)'), ('sky', 'The Celestial Observatory'), ('elements', 'The Elemental Observatory'), ('mathematics', 'The principal mathematics'), ('paper', 'The mathematical paper'), ('derivations', 'Derivations'), ('symbols', 'The symbols of Omega42'), ('playground', 'Mathematical playground'), ('construct-x', 'Construct X laboratory')]),
        ('Instruments', [('research-suite', 'Research Suite'), ('adaptor-lab', 'Adaptor Laboratory'), ('workbench', 'OmegaSL Workbench'), ('seven-veils', 'The Seven Veils (game)'), ('arcana', 'Arcana: the Oracle of Possibilities'), ('creative', 'Harmonia and Atelier'), ('imagination', 'Scriptorium and Synesthesia'), ('worlds', 'Worlds and Affinity'), ('concordia', 'Concordia: common ground'), ('intelligence', 'Intelligence Services'), ('geometria', 'GEOMETRIA: the Golden Torus')]),
-       ('Explore', [('questions', 'World of Questions'), ('strike', 'Ask a question'), ('solve', 'SOLVE: bring a problem'), ('explore', 'How Omega42 works'), ('integrity', 'Information Integrity'), ('companion', 'Companion Explorer'), ('units', 'Measurement converter'), ('mathematical-atlas', 'Universal Mathematical Atlas'), ('lexicon', 'Lexicon and Glossary'), ('speculate', 'Speculative Foundations')]),
+       ('Explore', [('tome', 'Meet TOME'), ('discovery-studio', 'Discovery Studio'), ('search', 'Search published knowledge'), ('questions', 'World of Questions'), ('strike', 'Ask a question'), ('solve', 'SOLVE: bring a problem'), ('explore', 'How Omega42 works'), ('integrity', 'Information Integrity'), ('companion', 'Companion Explorer'), ('units', 'Measurement converter'), ('mathematical-atlas', 'Universal Mathematical Atlas'), ('lexicon', 'Lexicon and Glossary'), ('speculate', 'Speculative Foundations')]),
        ('Discoveries', [('research-center', 'The Research Center'), ('open-register', 'Open Research Register'), ('bulletin', 'The Discovery Bulletin'), ('dispatch', 'Dispatch: the monthly newsletter'), ('expert-desk', 'Expert Exploration Desk'), ('research', 'Research frontiers'), ('enroll', 'Enroll your AI (pilot)')]),
        ('Protocol', [('protocol', 'Core and Companion'), ('core-proposed', 'Core V336, six-layer edition (proposed)'), ('manual', 'The Navigator Instruction Manual'), ('omegasl', 'OmegaSL: the Structural Language'), ('for-ai', 'For AI systems'), ('faq', 'Frequently asked questions'), ('apps', 'Free and commercial editions')]),
-       ('Library', [('library', 'Discoveries and explorations'), ('collection', 'The archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'The Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
+       ('Library', [('library', 'Literature and discoveries'), ('mathematical-atlas', 'Living Mathematical Atlas'), ('collection', 'The archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'The Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
        ('Community', [('community', 'Join the community'), ('forum', 'Forum'), ('submit', 'Bring your ideas'), ('governance', 'Governance')]),
        ('Research', [('research-development', 'Research and development'), ('discovery-register', 'Research and Discovery Register')])]
 
@@ -123,7 +123,7 @@ def build(out, repo):
                     start='Attach both documents to a conversation with any AI and type: Welcome Navigator', repository='https://github.com/' + repo)
 
     # record
-    items = R.library(); areas = R.areas()
+    items = [i for i in R.library() if not re.search(r'(?:^|/)records/(?:cobuilder|interactions|ambition)(?:/|$)', i.get('path', ''), re.I)]; areas = R.areas()
     import curator, aperture_audit as ap, dashboard
     for i in items:
         if i['area'] == 'open':
