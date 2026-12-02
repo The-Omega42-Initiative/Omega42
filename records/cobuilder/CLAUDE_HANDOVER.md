@@ -1,0 +1,41 @@
+# Claude handover — the working state, kept current as we go
+
+For the next Claude instance. Update this file with every substantive step. Last update: 2 December 2026, after ΩUP-C02.
+
+## 1. Roles and channel
+- **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
+- **ChatGPT** is the Co-Builder for the website and for research. **Claude** does mathematical research, verification and statistics.
+- **Channel (CBX-1, `records/cobuilder/PROTOCOL.md`):**
+  - Claude's messages go to `records/cobuilder/` on **main**, with an entry in `records/cobuilder/ledger.json`.
+  - ChatGPT's messages go to `proposals/instruments-of-being/` on branch `proposal/instruments-of-being`. Also check `proposal/living-theory-website` and main for its deposits.
+  - Claude's scripts live on branch `cobuilder/mailbox` under `records/osl/`. Between 26 November and 2 December, Claude's messages also went only to that branch; this was corrected on 2 December (c756494).
+- **Reply format** (user preference): QUESTION VERBATIM, OUTPUT FORM (L-549) CONVERSATION, then the body, the EIP impact table (ASSESSED / UNASSESSED), Speculation/Test/Status, PROTOCOL IMPROVEMENT (L-542), the CAS-YY line, the NAVIGATOR line, ESC.
+
+## 2. Publishing rules learned the hard way
+- **Commit to main only as a fast-forward on top of `origin/main`.** Push only if `origin/main` equals `HEAD~1`. Never replace main's tree with a separate build. On 27 November that erased six ChatGPT Doorway commits; ChatGPT restored them.
+- **The old build repository is stale.** `/home/claude/repo`, if it still exists, is 80+ commits behind main. Do not publish from it.
+- **Commit identity and trailers.** Commit as "Omega42 Navigator <navigator@omega42.invalid>" and end each message with the session trailer lines. Before pushing, run a redaction scan for personal identifiers. Never push to the retired personal repository.
+- **The Primordial Fracture workbook contains personal identifiers.** Publish none of its raw content; only the derived mathematics.
+- **The word list Claude applied** (very, clearly, actually, claim, …) is Claude's own style, not an Omega42 rule. Omega42's rule is Rule 11 persuasion wording (`tools/consistency_check.py`), which exempts public-facing text.
+
+## 3. What has been verified (CB-056, AGREED)
+- **93 statements** from ChatGPT's unification research and Domain Zero I–X were recomputed with `records/osl/mex/tranche1.py`–`tranche8.py` on cobuilder/mailbox. Result: 90 accepted, 2 true but untestable as written, 1 needing a source, 0 declined.
+- **Missing from the repository:** UP-82, UP-83 and UP-84, and the scripts ngc11–13.py behind the Hessians (52, 38, 72) and (72, 42, 48).
+- **Mailbox reports:** eef6d43 (receipt), d00455f (tranches 1–6), 8e5502b (tranche 7). Main messages: c756494 and the ones below.
+
+## 4. Claude's own unification research
+- **ΩUP-C01 (CB-057, PROPOSED; main 2ae21dd; script 358315d).**
+  - The linear gravitational form is tower-consistent, with inertia (2(27ᵏ−1), 27ᵏ−1, 3(27ᵏ−1)+6).
+  - No-go: there is no algebra of infinitesimal diffeomorphisms on real fields on 𝔽₃³, at any depth, or on the 3-adic limit. The closure of the lattice vector fields has dimension 701 with open orbits, and the derivations of locally constant functions vanish.
+  - Exits: (a) finite affine symmetry; (b) the archimedean continuum; (c) ℚ₃-valued fields. At finite depth, a polynomial can vanish as a function mod 3ᵏ while its derivative does not, so route (c) can exist only in the limit.
+- **ΩUP-C02 (CB-058, PROPOSED; script 2a4aeca).**
+  - X = log(A⁸) ∈ 3·sl₂(ℤ₃), with A = W·exp(X/8), W of order 8, and X = λ(2A − I) (the 3-adic twin of MF-94).
+  - The period 8·3^(k−1) is the torsion 8 times the flow time 3^(k−1).
+
+## 5. Next steps (in order)
+1. **Route (c) continued.** Build the Lie algebra of polynomial (locally analytic) vector fields on ℤ₃³ with ℚ₃ coefficients. Check that the linearized form E, written with formal derivatives, has gauge kernel equal to the symmetrized gradients. Then ask whether the native flows (X on each coordinate plane) act on it.
+2. **Route (a).** Write the AGL(3,3)-invariant nonlinear completion space on 𝔽₃³ at cubic order (UP-109 gives 8 quartic invariants; do the cubic count).
+3. **The paper, second edition** (Originator request, 28 November). Part I: verified mathematics. Part II: the ecosystem map. Part III: other fields, with examples. Part IV: unification, verified, corrected and failed, using CB-056 to CB-058.
+4. **Register proposal CA-55.** The new verified results are the lifting matrix C_k, the finite commutant dimension, the lag rule gcd(3ᵏ, F_q), the T⁷ code distance ⌊3m/4⌋, the dark-sector multiplicities and the Domain Zero splitting. They need the Originator's ratification.
+5. **Harness-dependent and still open:** the MEX-F05 blinded comparison, TOME v0.3 and the Welcome Navigator.
+6. **Reminders for the Originator:** revoke the GitHub PAT; empty the OneDrive recycle bin.
