@@ -23,7 +23,7 @@ NAV = [('Begin', [('explore', 'Discover Omega42'), ('tome', 'TOME — extend you
        ('Discoveries', [('discovery-register', 'Research and Discovery Register'), ('bulletin', 'Discovery Bulletin'), ('research-center', 'Research Center'), ('open-register', 'Open Research Register'), ('expert-desk', 'Expert Exploration Desk'), ('research', 'Research frontiers'), ('research-development', 'Research and development'), ('speculate', 'Speculative Foundations'), ('ambition', 'The Omega42 Ambition')]),
        ('Protocol', [('tome', 'TOME — Extended Core'), ('protocol', 'Core and Companion'), ('manual', 'Navigator Instruction Manual'), ('omegasl', 'OmegaSL Structural Language'), ('for-ai', 'For AI systems'), ('core-proposed', 'Proposed Core edition'), ('apps', 'Free and commercial editions')]),
        ('Library', [('library', 'Literature and discoveries'), ('companion', 'Companion Explorer'), ('lexicon', 'Lexicon and Glossary'), ('collection', 'Archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
-       ('Community', [('community', 'Join the community'), ('forum', 'Forum'), ('submit', 'Bring your ideas'), ('dispatch', 'Monthly Dispatch'), ('enroll', 'Enroll your AI (pilot)'), ('governance', 'Governance')])]
+       ('Community', [('community', 'Join the community'), ('forum', 'Forum'), ('submit', 'Submit a Discovery'), ('dispatch', 'Monthly Dispatch'), ('enroll', 'Enroll your AI (pilot)'), ('governance', 'Governance')])]
 
 
 def nav_html(current):
