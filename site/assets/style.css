@@ -930,3 +930,11 @@ main, .companion, .csec, .companion .row, .companion .row > * {min-width:0;max-w
  #doorway {scroll-margin-top:9rem;}
 }
 @media(max-height:500px) and (min-width:801px){.genesis .dw-stage{width:min(100%,max(7rem,calc(100svh - 10rem)));}}
+
+/* Shared exploration directory: native disclosure works with touch and keyboard. */
+.skip-content{position:fixed;top:0;left:1rem;transform:translateY(-150%);z-index:100;background:var(--raised);color:var(--fg);padding:.8rem;border-radius:.5rem}.skip-content:focus{transform:none}
+.site-directory{position:static;margin-left:auto;min-width:0}.site-directory summary{cursor:pointer;list-style:none;border:1px solid var(--muted);border-radius:.55rem;padding:.5rem .8rem;font-size:.85rem;color:var(--fg)}.site-directory summary::-webkit-details-marker{display:none}.site-directory summary::after{content:' +';color:var(--gold)}.site-directory[open] summary::after{content:' −'}
+.top .site-directory .nav{position:absolute;top:100%;left:0;right:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;background:var(--bg);padding:1rem clamp(1rem,4vw,3rem);max-height:70vh;max-height:70svh;overflow:auto;white-space:normal;border-bottom:1px solid var(--muted);box-shadow:0 16px 30px #0003}
+.top .site-directory:not([open]) .nav{display:none}.top .site-directory .grp{min-width:0}.top .site-directory .grp>.head{font-weight:600;color:var(--gold);font-size:.9rem}.top .site-directory .menu{display:block;position:static;min-width:0;box-shadow:none;background:transparent;border:0;padding:0}.top .site-directory .menu a{white-space:normal;overflow-wrap:anywhere;padding:.45rem .25rem}.quick-search{font-size:.85rem;color:var(--fg)}
+@media(max-width:700px){.top .in{gap:.35rem .5rem}.site-directory summary{padding:.45rem .55rem;font-size:.75rem}.top .site-directory .nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;padding:.75rem}.quick-search{font-size:.75rem}.top .hdr-submit{display:none}}
+@media(max-width:340px){.top .site-directory .nav{grid-template-columns:1fr}}
