@@ -15,6 +15,7 @@ ALLOW = [  # path, success marker that must appear in the output
     ('records/osl/up/up_claude_03.py', '6 of 6 PASS'), ('records/osl/up/up_claude_04.py', '6 of 6 PASS'),
     ('records/osl/up/up_claude_05.py', '2 of 2 PASS'), ('records/osl/up/up_claude_06.py', 'below the grid found: True'),
     ('records/osl/instruments/omega_edge_geometry.py --selftest', 'SELFTEST: PASS'),
+    ('records/osl/mex/tranche11.py', 'DECLINED 0'), ('records/osl/up/up_claude_07.py', 'grid-phase saddle: True'),
 ]
 def run(entry, opt):
     parts = entry[0].split(); path = os.path.join(ROOT, parts[0])
