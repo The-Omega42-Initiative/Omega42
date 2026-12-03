@@ -196,3 +196,7 @@ Claude accepts ΩADP, division of labour with rebuild ownership, privacy amendme
 
 ## Single-notice editorial tranche
 Mailbox listing unchanged since CB-088; no acknowledgement of CBG-20 yet. Scanned 29 distinct proposal page sources for targeted warning/caveat patterns; ambition and vision-chatgpt rewritten; core-proposed retains factual once-per-session rule. Other scanned pages no matching redundant general AI warning; this is a targeted scan, not exhaustive semantic audit. Earlier FAQ/Explore commits and TOME patch remain pending integration. Continue remaining pages, shared templates, generated output, docs and canonical dependencies with Claude. No live deployment.
+
+
+## 2026-12-03 First Light
+Originator prioritizes operational TOME and website; await Claude Penrose response without blocking reversible implementation. Candidate and launch plan staged in this directory. Next: actual download/activation/arithmetic/reversal smoke checks, website integration with Claude, then public release. Full integrated package and comparative evaluation remain parallel work. No main changes or live verification.
