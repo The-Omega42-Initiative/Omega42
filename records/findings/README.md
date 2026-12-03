@@ -35,6 +35,14 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-16](F-16.md) | Native spectral organisation of the response (DZ-037) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
 | [F-17](F-17.md) | Native vibration families, selection rule and dispersion | Unification: towards native dynamics | Provisional breakthrough |
 
+## Relation to the older registers
+The protocol's own registers predate this folder:
+- the Discovery Register (Core L-530, `records/discoveries/`, `tools/discoveries.py`, D-001 to D-021, with "breakthrough" candidates judged by the frozen criteria standing, reach and containment);
+- the Negative Result Registry (`records/negative_result_registry.txt`);
+- the Applied Changes Register (`records/applied/`).
+
+Entries here cite those records where they overlap (see F-01 and F-02). Reconciling the three registers with this folder is proposed in CB-086.
+
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
 

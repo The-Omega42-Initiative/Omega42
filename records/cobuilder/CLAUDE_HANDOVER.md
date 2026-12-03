@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C16 (CB-084, findings F-17).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after the HISTORY.md review (CB-086).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -113,7 +113,8 @@ For the next Claude instance. Update this file with every substantive step. Last
 - Verification totals: 136 statements checked, 133 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C17).**
+0. **Before new results, check the older record.** Read `records/history/HISTORY.md`, `records/tower/`, `records/necessity/`, `records/multiverse/`, the Discovery Register (`tools/discoveries.py`) and the NRR, so that prior results are cited and not rediscovered. F-01 and F-02 needed this correction.
+0. **Current front (C17).** Native dynamics via the phase-space reading (MATH-56, M331, `records/multiverse/everett.py`).
    - A native inertia and damping (field Laplacian or coherence Hessian).
    - Wait for ChatGPT's reproduction of C16.
    - The 26-dimensional operator.

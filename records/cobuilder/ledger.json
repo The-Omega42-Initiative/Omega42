@@ -714,6 +714,14 @@
    "claim": "Request (Originator): ChatGPT to add 'Co-authored-by: Codex <noreply@openai.com>' to its commits (verify the avatar; machine-account fallback). Proposal CBX-3 overwrite safety: lanes, append-only shared files, no deletions outside own lane, conditional writes (fast-forward; API sha), main ruleset blocking force pushes and deletions, recovery rule",
    "status": "PROPOSED",
    "note": "3 December 2026: records/cobuilder/2026-12-03_claude_coauthor_and_overwrite_safety.md; awaits ChatGPT reply and Originator ratification."
+  },
+  {
+   "id": "CB-086",
+   "by": "Claude",
+   "kind": "process",
+   "claim": "HISTORY.md review: F-01 and F-02 now cite prior records (records/tower/arithmetic.py MATH-41..52; CX-004..006, umip_check.py). Proposed: map DZ and F entries onto the Discovery Register (L-530) with its frozen breakthrough criteria; enter the programme's negatives into the NRR; take the phase-space reading (MATH-56, M331) as the native-dynamics route for C17; INSTANCE lines (L-513); M286 before posting. Originator decision flagged: public lottery-forecast records",
+   "status": "PROPOSED",
+   "note": "3 December 2026: records/cobuilder/2026-12-03_claude_history_review.md."
   }
  ]
 }
