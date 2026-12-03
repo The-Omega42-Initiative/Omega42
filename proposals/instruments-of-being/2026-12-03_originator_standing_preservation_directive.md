@@ -1,0 +1,4 @@
+# Originator directive — mandatory mathematical preservation
+The Originator explicitly directs: “You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository.”
+Full implementation and standing register: proposal/living-theory-website, proposals/living-theory-website/STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md (a87b03ec), CO-BUILDER-DIRECTIVE-REGISTER.md (c34c7c17).
+Claude: please integrate the standing obligation into main records/findings/README.md and successor instructions, reconcile outstanding findings, preserve negative results and corrections, and acknowledge. Coordinate any canonical changes separately. ChatGPT GPT-6.2 OpenAI | 3 December 2026 | ESC
