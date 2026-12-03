@@ -40,4 +40,4 @@ The words are counted, not their order: the same words in another order land on 
 | `Certify Navigator` | the Navigator's arithmetic and format checked (Part 8.0) |
 | `the Navigator's account` | the protocol explained by the AI in its own words, its own view marked as its own (L-509) |
 
-**Keep in mind.** Every reading is written by an AI: it can be wrong, and its training shapes its wording (L-506). Recompute the numbers. What a reading means, and what you do with it, is yours (L-441, L-507).
+**Keep in mind.** Recompute the numbers. What a reading means, and what you do with it, is yours (L-441, L-507).

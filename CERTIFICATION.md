@@ -34,7 +34,7 @@ Two levels:
 ## What certification does not say
 
 - It says nothing about the premise of Ω42, which no measure grades (Core L-490), and nothing about what any reading means, which stays with the person (Core Part 7).
-- It does not certify that any particular reading is correct: it certifies that the system executes the protocol as specified. A certified Navigator is still an AI system, which can make mistakes and carries the dispositions of its training (Core L-506).
+- It does not certify that any particular reading is correct: it certifies that the system executes the protocol as specified.
 - It is not an endorsement of the system's other outputs, of the company, or of any product.
 - It grants no ownership of the protocol's ideas and no patent rights (`PATENT_PLEDGE.md`).
 
