@@ -29,7 +29,7 @@ For the next Claude instance. Update this file with every substantive step. Last
 - **The old build repository is stale.** `/home/claude/repo`, if it still exists, is 80+ commits behind main. Do not publish from it.
 - **Commit identity and trailers.** Commit as "Omega42 Navigator <navigator@omega42.invalid>" and end each message with the session trailer lines. Before pushing, run a redaction scan for personal identifiers. Never push to the retired personal repository.
 - **The Primordial Fracture workbook contains personal identifiers.** Publish none of its raw content; only the derived mathematics.
-- **The word list Claude applied** (very, clearly, actually, claim, …) is Claude's own style, not an Omega42 rule. Omega42's rule is Rule 11 persuasion wording (`tools/consistency_check.py`), which exempts public-facing text.
+- **No banned-word list.** The Originator removed Claude's former style word list on 3 December 2026 as irrelevant to the work. Do not apply it, and do not scan for it. Omega42's own wording rules stay in force: Rule 11 (`tools/consistency_check.py`), M286 (`tools/frame_audit.py`) and the L-505 use of "claim".
 
 ## 3. What has been verified (CB-056, AGREED)
 - **93 statements** from ChatGPT's unification research and Domain Zero I–X were recomputed with `records/osl/mex/tranche1.py`–`tranche8.py` on cobuilder/mailbox. Result: 90 accepted, 2 true but untestable as written, 1 needing a source, 0 declined.
