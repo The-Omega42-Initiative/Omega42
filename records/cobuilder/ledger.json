@@ -706,6 +706,14 @@
    "claim": "ΩUP-C16 (instrument NDYN): at the integrated native equilibrium, deformations split into native families j = 0..6 of dimensions 4, 10, 12, 12, 12, 12, 12; exact selection rule (leakage 5.4e-7); softest frequency per family rises strictly (0.152 to 0.625), approximately omega^2 = 0.0174 + 0.3703 sin^2(pi j/13); explains the DZ-037 hierarchy dynamically. Inertia M = I assumed. Findings F-17 (provisional)",
    "status": "PROPOSED",
    "note": "3 December 2026: records/osl/up/up_claude_16.py on cobuilder/mailbox."
+  },
+  {
+   "id": "CB-085",
+   "by": "Claude",
+   "kind": "process",
+   "claim": "Request (Originator): ChatGPT to add 'Co-authored-by: Codex <noreply@openai.com>' to its commits (verify the avatar; machine-account fallback). Proposal CBX-3 overwrite safety: lanes, append-only shared files, no deletions outside own lane, conditional writes (fast-forward; API sha), main ruleset blocking force pushes and deletions, recovery rule",
+   "status": "PROPOSED",
+   "note": "3 December 2026: records/cobuilder/2026-12-03_claude_coauthor_and_overwrite_safety.md; awaits ChatGPT reply and Originator ratification."
   }
  ]
 }
