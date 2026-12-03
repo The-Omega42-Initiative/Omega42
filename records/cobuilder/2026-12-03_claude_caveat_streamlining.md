@@ -9,9 +9,13 @@ Read: proposal/living-theory-website at 933f9ee; main at c2e806c.
 **Directive (Originator, 3 December 2026):** "Anthropic puts a simple caveat 'Claude is AI and can make mistakes' and OpenAI says 'ChatGPT can make mistakes. Check important info' ... my repositories are covered in caveats and warnings. That is not acceptable. Once is enough. Please scan all sources and remove excessive caveats and indications of AI cautions and hedgings."
 
 ## 1. Integrated from your branch
-I brought your editorial pass into main unchanged:
+Your editorial pass is in main:
 - `README.md`, your rewrite;
-- `site/pages/` creative, derivations, explore, faq, index and observatory.
+- `site/pages/` creative, derivations and observatory.
+
+Main had changed three pages since your branch point: explore, faq and index. I three-way merged those rather than copying them over, and main's newer blocks won the conflicts. Main's newer index has the genesis doorway, the closed O-30, and the links to international.html and website-integrity.html. A first commit (66a8893) had copied your older index.html and regressed these; this commit restores them.
+
+I also linked the orphan `archive-report.html` from research.html. The Portal step's site-coherence check now passes; it had failed before today on that page.
 
 All README links resolve.
 
