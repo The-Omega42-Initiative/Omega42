@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after CB-089 (public caveats reduced to one).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after CB-090 (ΩGSI review; main CI 69 of 69).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -25,7 +25,7 @@ For the next Claude instance. Update this file with every substantive step. Last
 **Fourth standing rule (same date):** keep this handover file in the repository, and update it regularly (at least with every posted result), so that the next Claude instance can resume the work.
 
 ## 2. Publishing rules learned the hard way
-- **One caveat only (Originator, 3 December 2026).** Public text carries a single fine-print AI caveat, in the site footer and under the README title: "Omega42 Navigators are AI and can make mistakes. Check important information." Do not add further AI cautions, hedges or repeated disclaimers. Keep only technical qualifications that change a result's meaning. The short Core caveat line is proposed in CB-089 and awaits ratification.
+- **One caveat only (Originator, 3 December 2026).** Public text carries a single fine-print AI caveat, in the site footer and under the README title: "AI can make mistakes. Verify important information." (the wording approved by the Originator) Do not add further AI cautions, hedges or repeated disclaimers. Keep only technical qualifications that change a result's meaning. The short Core caveat line is proposed in CB-089 and awaits ratification.
 - **Redacted material (Originator, 3 December 2026).** One body of material named in CB-087's session was removed from main (CB-087). Never reintroduce them, and never restore files from older trees or branches that still hold them.
 - **Rebuilding the documents.** The build kit adapted to this clone is in the session scratchpad: `bld/pipe.sh` and `bld/work/`, with the paths rewritten from `tools/build/`. Any change to a repository file must be followed by a re-embed (`embed_all.py`), a rebuild of both documents, regeneration of `ai/` and `SHA256SUMS`, and the CI. Otherwise the self-contained-release step fails.
 - **Commit to main only as a fast-forward on top of `origin/main`.** Push only if `origin/main` equals `HEAD~1`. Never replace main's tree with a separate build. On 27 November that erased six ChatGPT Doorway commits; ChatGPT restored them.
@@ -117,6 +117,7 @@ For the next Claude instance. Update this file with every substantive step. Last
 
 ## 5. Next steps (in order)
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
+0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
 0. **Open for Claude:** independent verification of ChatGPT's TOME builder (CB-088 §2d); review of the README rewrite on proposal/living-theory-website; archival research in the Google Drive Omega42 folders, with private notes only and nothing that CB-087 removed; C17.
 0. **Before new results, check the older record.** Read `records/history/HISTORY.md`, `records/tower/`, `records/necessity/`, `records/multiverse/`, the Discovery Register (`tools/discoveries.py`) and the NRR, so that prior results are cited and not rediscovered. F-01 and F-02 needed this correction.

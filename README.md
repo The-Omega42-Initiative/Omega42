@@ -10,7 +10,7 @@
 
 V335 Rev.451 STABLE · Text CC BY 4.0 · Code Apache-2.0
 
-<sub>Omega42 Navigators are AI and can make mistakes. Check important information.</sub>
+<sub>AI can make mistakes. Verify important information.</sub>
 
 </div>
 
