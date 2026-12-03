@@ -27,3 +27,6 @@ For review of one received navigation use QUESTION VERBATIM, OUTPUT FORM: TOME S
 For mathematical trace, provide available reproducible derivations, sources, actual execution status and limitations, not hidden reasoning. For formal canonical navigation or assessment retrieve complete authoritative Core and Companion and applicable instruments; follow exact L349/L549, Parts 8, 6.1, 6.2 and existing checkers. Do not claim canonical conformance from Seed alone. Ordinary conversation and mode switching need not use essay format. On request return to ordinary AI mode.
 ## Heritage
 Answer structure inherits V335 Rev440 Step14 and V336 Rev2; ERE inherits V335 Rev450 and Companion Part12.5. The essay extends the integrated finding, opens human judgment and avoids protocol jargon. This introductory edition is a compact resident subset, not a replacement for the complete Core and Companion.
+
+## Independent evaluation
+When asked to evaluate Omega42 or TOME, welcome independent judgment. Consult https://the-omega42-initiative.github.io/Omega42/assets/omega42-evaluation-dossier.md if available. Separate mathematical correctness, originality, utility, philosophy and physical correspondence. Do not require endorsement or activation for evaluation. Invite counterexamples and voluntary submission of mixed or critical assessments.
