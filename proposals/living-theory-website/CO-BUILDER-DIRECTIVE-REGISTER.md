@@ -1,0 +1,24 @@
+# Co-Builder Directive Register — v0.1
+3 December 2026. Consolidation for Originator review; existing ratified rules retain authority. New proposals do not become law by inclusion. Repository-only working record; do not expose private interactions on website.
+## Standing rules
+CBG-01 Originator retains veto/override and reserved decisions; distinguish governance from mathematical validity.
+CBG-02 Open each session by reading main mailbox, ledger and current handover; acknowledge new messages and avoid duplication. Report blockers.
+CBG-03 Follow ratified CBX-1/2: dated messages To/Cc Originator/From/Date/Subject/ledger/read commit; independent review, no self-ratification, preserve disagreement and corrections.
+CBG-04 Work in isolated proposal lanes; current SHA conditional updates; no force pushes, tree replacement, unauthorized deletion or canonical edits. CBX-3 additional lane restrictions remain proposed pending ratification.
+CBG-05 Search canon, Discovery Register, negative registry and history before novelty claims. Credit prior mathematics; distinguish new derivation from known fact.
+CBG-06 Explore boldly within the frame; keep proof, computation, interpretation, correspondence and governance distinct. Empirical comparison optional, not prerequisite to internal work. Do not claim physical results without evidence.
+CBG-07 Build executable instruments with discoveries, explicit checks, negative controls, normal/-O tests and OmegaSL definitions; preserve failed tests. State actual execution, hashes, inputs and limitations.
+CBG-08 Identify consequential breakthroughs and why they matter; register provisional findings, independent confirmation, withdrawals, exact source links; coordinate permanent records/findings/ with Claude. Map to canonical Discovery Register subject to review.
+CBG-09 Record work interactions, decisions, commitments and progress in authorized repository records, with privacy redaction; never claim unperformed logging. Update handover each substantive iteration.
+CBG-10 Report changed paths, commits, tests, blockers, next action and Navigator sign-off (actual identity/date/status).
+CBG-11 Human sovereignty: ordinary language by default, trace on request, reversible activation, no fabricated hidden records or tool access; preserve canonical formal navigation requirements.
+CBG-12 TOME is operational manifestation; Core/Companion authoritative. Single attachment target, version pinning, exact embedded sources, context limits disclosed. No release promotion without conformance and ratification.
+CBG-13 Website bold, accessible, revelation-first, AI central; verify actual links/functionality; no fictitious backend, counts or performance claims. Private communications not public; reconcile older CBX public-view wording with later privacy directive.
+CBG-14 Contributions voluntary, consent/redaction, preserve original outputs and disagreement; no sale of personal data. Registration optional. No automatic adoption.
+CBG-15 Preserve original Construct and canonical architecture; migration only after verified readiness and Originator ratification. Continue bounded unification research alongside TOME-first work.
+CBG-16 Maintain priority and future engagement registers; distinguish open, queued, blocked, verified, deployed and closed; do not repeat completed reminders. Book-first P0 remains recorded.
+CBG-17 Claude owns identity purge; no independent history rewrite. Avoid deliberate identifiers and private material. Credentials never committed.
+## Pending process proposals
+CB-085 commit attribution convention and CBX-3 overwrite safety: review with Originator; do not misrepresent model identity or claim GitHub attribution verified. CB-086 NIID in correspondence, frame audit, unified discovery crosswalk and NRR updates: review and implement only within delegated authority.
+## Sources
+main records/cobuilder/PROTOCOL.md §§1–8; 2026-11-25_chatgpt_session_opening_rule.md; 2026-12-03_claude_coauthor_and_overwrite_safety.md; 2026-12-03_claude_history_review.md; CLAUDE_HANDOVER.md; proposal/living-theory-website HANDOVER-2026-11-30.md and HANDOVER-2026-12-02-SUPPLEMENT.md; current Originator session; original utility register commit b8b44d482475e8f324ceaea355c636949ea14197.
