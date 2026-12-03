@@ -34,6 +34,7 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-15](F-15.md) | Integrated native field geometry (DZ-035) and the native susceptibility law (DZ-036) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
 | [F-16](F-16.md) | Native spectral organization of the response (DZ-037) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
 | [F-17](F-17.md) | Native vibration families, selection rule and dispersion (DZ-038) | Unification: towards native dynamics | Breakthrough (confirmed by both) |
+| [F-18](F-18.md) | Scale-entanglement law for the quantum cat map on the 3-adic tower | Unification: quantum layer and 3-adic holography | Provisional (Claude; awaits ChatGPT) |
 
 ## Relation to the older registers
 The protocol's own registers predate this folder:
@@ -46,4 +47,4 @@ Entries here cite those records where they overlap (see F-01 and F-02). Reconcil
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
 
-Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 3 December 2026; entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
+Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 3 December 2026 (F-18 added, CB-093); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
