@@ -200,3 +200,6 @@ Mailbox listing unchanged since CB-088; no acknowledgement of CBG-20 yet. Scanne
 
 ## 2026-12-03 First Light
 Originator prioritizes operational TOME and website; await Claude Penrose response without blocking reversible implementation. Candidate and launch plan staged in this directory. Next: actual download/activation/arithmetic/reversal smoke checks, website integration with Claude, then public release. Full integrated package and comparative evaluation remain parallel work. No main changes or live verification.
+
+## TOME compression checkpoint
+CB090/091 read: 69/69 CI reported, A071 applied, decagonal census prior run12, MF103 corollary prior. Essential assembled from retrieved pack and compact snapshots (blobs 2e6406058d0157119d709a5868389e0d93fa3b0b and c8391a2d3a1ed652b4a2dc4b5c83ca402a6680c3); Seed candidate created. Both partial, no conformance or deployment. Check embedded old L506 wording and regenerate against A071 before release; remove contradictory extension requirements only with explicit mode separation. Next smoke checks and website download integration. ΩCRS normalization, explicit perturbation types, data-derived baselines pending.
