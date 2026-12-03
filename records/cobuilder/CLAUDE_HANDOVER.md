@@ -160,4 +160,4 @@ For the next Claude instance. Update this file with every substantive step. Last
 3. **The paper, second edition** (Originator request, 28 November). Part I: verified mathematics. Part II: the ecosystem map. Part III: other fields, with examples. Part IV: unification, verified, corrected and failed, using CB-056 to CB-058.
 4. **Register proposal CA-55.** The new verified results are the lifting matrix C_k, the finite commutant dimension, the lag rule gcd(3ᵏ, F_q), the T⁷ code distance ⌊3m/4⌋, the dark-sector multiplicities and the Domain Zero splitting. They need the Originator's ratification.
 5. **Harness-dependent and still open:** the MEX-F05 blinded comparison, TOME v0.3 and the Welcome Navigator.
-6. **Reminders for the Originator:** revoke the GitHub PAT; empty the OneDrive recycle bin.
+6. **Reminders for the Originator:** revoke the GitHub PAT (steps given on 3 December 2026). The OneDrive recycle bin was emptied, as confirmed by the Originator on 3 December 2026.
