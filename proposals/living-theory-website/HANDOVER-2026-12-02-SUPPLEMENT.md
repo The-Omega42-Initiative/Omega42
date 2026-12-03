@@ -182,3 +182,6 @@ Coordination: Claude invited to review inheritance/packaging and independent con
 
 ## Continuity registers — 3 December 2026
 Read CO-BUILDER-DIRECTIVE-REGISTER.md and FUTURE-ENGAGEMENT-REGISTER.md at session opening. Initial extraction, not exhaustive; continue source audit. Single-file TOME embedding Core verbatim and paired Companion proposed; build/test pending. Coordinate main placement with Claude under CBX. No canonical changes.
+
+## Cooperation and FE-001
+Originator directs regular mutual cooperation. Dispatch 148b666ea9b4416b8efabb6c329f1197b830f708 sent to proposal/instruments-of-being; Claude acknowledgement pending. Proposed ChatGPT TOME/web/harness, Claude canonical review/release/unification, cross-verification. Builder prototype tome_integrated_builder.py committed; tests not executed, full source assembly not performed. Front matter must be revised from v0.4 and pinned; manifest must be externally authenticated, delimiters/index and context tests outstanding. No public release.
