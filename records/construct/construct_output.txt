@@ -20,7 +20,7 @@ V. THE INTERVAL TEMPLATES [EXACT]
     h = 12: (2, 5) -> (7, 4)
     h = 16: (2, 5) -> (8, 5)
     h = 24: (2, 5) -> (2, 5)
-  these templates move a place of the family; they carry no information about any lottery draw, which a fair draw does not take from its past
+  these templates move a place of the family; they carry no information about a row that does not depend on its past
 VI. THE COUNTS [EXACT]
   27 domains x 26 nodes = 702 (the 702 nodes); 27 = 3^3, the modulus at which the tower has 14 loops (Core MATH-44)
 VII. THE 18 + 6 SPLIT IS THE RECONSTRUCTION OF A TEMPLATE [EXACT; after APE-238]

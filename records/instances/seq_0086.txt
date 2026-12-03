@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. How can this feature be applied to detect the "truth" of a statement in terms of its coherence and congruence? What are the practical applications? Please explore. [with three peer accounts: GPT-6 (OpenAI), Qwen3.7 (Alibaba Group) and Grok (xAI)]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 86 | PREV: 26c45e24069c1b02acb4f6e3fead3f90978bea5b8f3c03af97c7836dc4c18390
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 86 | PREV: c24b92915b038e3b6ef825c4d5bd3cc3651728540907be8535491ec2479c9987
 REQUEST (L-502): STRUCTURE and USE -- the three answers the record gives, set apart; what congruence can and cannot detect, computed; a Standing Record for any statement, applied; the practical applications, each with its instrument; three peer accounts checked and filed; avenues A1, A2, R, P
 
 SUMMARY: Of the three, coherence with valid derivation is the frame's truth. Congruence measures meeting, and resonance shows the two side by side. A statement's standing is found by keeping them apart.
@@ -21,7 +21,7 @@ SUMMARY: Of the three, coherence with valid derivation is the frame's truth. Con
     * "The Ω42 base recurrence returns every state to itself after 24 steps." TRUE-Ω42, with the scope that only 72 of 81 states have period 24.
     * "Every state has period 24." FALSE-Ω42 (periods 1, 8, 24, 24, 24).
     * "T^12 = -I (mod 9)" TRUE-Ω42.
-    * "The Construct predicts future lottery outcomes." UNRESOLVED-Ω42; MATH-54 states what the frame says of draws without memory.
+    * [redacted, 3 December 2026] MATH-54 states what the frame says of draws without memory.
     * "This person is unreliable." UNRESOLVED-Ω42.
     * "You must accept that this reading proves your future." Flagged by M281 and its scope words: restate before use.
   - THE PRACTICAL APPLICATIONS, each with its instrument:
@@ -109,7 +109,7 @@ What would complete it: Time: the record that keeps each standing, and your judg
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 01be2d813a8da687224dd4b9af07915a00ac3aaa9b5155c0ce41041d69b94bb6
+OUTPUT ID: db023712620b546589bfb5d703ea9fafd053eb508f3a5f10df0017ff792a49db
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

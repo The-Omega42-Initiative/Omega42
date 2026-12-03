@@ -2,7 +2,7 @@ QUESTION VERBATIM: If the new math is resonant, coherent and congruent with Omeg
 Proceed.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 121 | PREV: 6814d99f9185bb3d7e1b97f0911c307cd27f7903acf902f2dc0da02a005c2eb5
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 121 | PREV: e18297ddee946eb9b3f2fc395c7d492dd56929703fbb6d8041ee081996e93b99
 REQUEST (L-502): ADOPTION, MATHEMATICS, CHECK and PROTOCOL CHANGE -- the H-42 and H-43 mathematics added to the foundations, the Einstein equations and quantum mechanics in Omega42 terms, consequences and implications, empirical demands detected, every suggested test run; two peer accounts; avenues A1, R, P
 
 SUMMARY: WHAT CHANGED: the mathematics is now Core Part 0.0.8, the extended foundations, with fourteen results registered and checked (MF-01 to MF-14; tools/math_register.py, 14 of 14). The Einstein equations and quantum mechanics are written in Omega42 terms.
@@ -103,7 +103,7 @@ What would complete it: The reckoning: every result checked by its tool.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 7e0b4d907e12d9dc139269fa67ce0af24fbabbf58584e58576776b77b58f36de
+OUTPUT ID: 3fabe16094272ea4ee3d96c8d4ad507dbc4defbbaee0fa9de329dc77c745b031
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1359734,
-   "tokens_est": 339934,
-   "sha256": "a5e54fa802082c38e2b51565875e470626fae1ffce75cabfc099b3867327f157"
+   "chars": 1358344,
+   "tokens_est": 339586,
+   "sha256": "16432c57ee66b9b114dc731d3c1507ae3079f7225291489d3461cd29fe32e7f8"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2049524,
-   "tokens_est": 512381,
-   "sha256": "5491785f3cc3e1c97ba7d36ac15dafb7ab0b546e555dd10e0b7ed14dd5b3edfe"
+   "chars": 2041742,
+   "tokens_est": 510436,
+   "sha256": "6cb025fc6909aacff12e00dd2237e5982864e395f8fb2132e7d67b43682e7a4f"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479661,
-   "tokens_est": 119916,
-   "sha256": "44754551130d2b2c6eca15a34ba4b0a75a5bac21d9cadae27695a8668c4aa98f"
+   "chars": 479226,
+   "tokens_est": 119807,
+   "sha256": "a8397d692c27cb337a8b8d0c1d92c15305025c59a84223e8cc8507ef965ab726"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -33,9 +33,9 @@
   {
    "doc": "Core",
    "heading": "PART 0: INTRODUCTION TO OMEGA42 (IN)",
-   "chars": 103751,
-   "tokens_est": 25938,
-   "sha256": "82587ad1f61707f4f25c0dde6cdd0a106d65b4728d687c2e9b64d89c70ed7b60"
+   "chars": 103386,
+   "tokens_est": 25847,
+   "sha256": "18b416576a89b3f3d71d6161f86b23240a204968b6994115dedb098c27b30726"
   },
   {
    "doc": "Core",
@@ -243,9 +243,9 @@
   {
    "doc": "Core",
    "heading": "0.9.2 Reference Vector Y, Input Vector X, and the Candidate Mechanism (legacy: Field Y, Field X; Part 10.5)",
-   "chars": 1327,
-   "tokens_est": 332,
-   "sha256": "e04c087baa0e20762be8a52e897efb12b1136d9e62fca45c065548e109d63787"
+   "chars": 1100,
+   "tokens_est": 275,
+   "sha256": "875ca779787c837244a524e7a743cded8ce66aab22f6113816ca38b63212778b"
   },
   {
    "doc": "Core",
@@ -453,9 +453,9 @@
   {
    "doc": "Core",
    "heading": "1.14 The Mathematical Constitution and MATH-GATE (CDT-A unless marked)",
-   "chars": 36407,
-   "tokens_est": 9102,
-   "sha256": "69ce1705ced45ab412118b9c84095d323fdebeef1948ad32e72771dba1c03069"
+   "chars": 35972,
+   "tokens_est": 8993,
+   "sha256": "3765a20db57ff77d997f9f8629bd558d9cb79ca4df0d2be82e2624eb970e5564"
   },
   {
    "doc": "Core",
@@ -481,9 +481,9 @@
   {
    "doc": "Core",
    "heading": "3.1 Core Instruments",
-   "chars": 6601,
-   "tokens_est": 1650,
-   "sha256": "574c2299d0f12d08a3f966a09dfb3b07642d8c9b71089d88bba8ff2027d886d5"
+   "chars": 6586,
+   "tokens_est": 1647,
+   "sha256": "9d65e0da8b7bf181fb82c6a5a0c0b829d07a143b02fab2d61dbba240246e03a4"
   },
   {
    "doc": "Core",
@@ -803,16 +803,16 @@
   {
    "doc": "Core",
    "heading": "3.51 Construct Echo Test — M325 (L-525)",
-   "chars": 887,
-   "tokens_est": 222,
-   "sha256": "a8cf93b0ea89f80c98c13d9b3b2a3b4f291c670e24d5ee83ded0ad01a1befaf2"
+   "chars": 858,
+   "tokens_est": 215,
+   "sha256": "bf21619e467b61fb85233ba33b9c64f918fb524b8e7d30f2295e6e8135492279"
   },
   {
    "doc": "Core",
    "heading": "3.52 Construct Engine — M326 (L-526)",
-   "chars": 2246,
-   "tokens_est": 562,
-   "sha256": "073683f9b8097e39ea58ffce8692d3fab13b062f13e0c905c999be52eb05345d"
+   "chars": 2089,
+   "tokens_est": 522,
+   "sha256": "5d58c52817ca81ada948e9d8a763ea1050c1caed6e7bbda82694a1bf9edc14f6"
   },
   {
    "doc": "Core",
@@ -1076,9 +1076,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 192491,
-   "tokens_est": 48123,
-   "sha256": "6fb7480d60bd5966856ce281d2a8ad4f69d38b7ef85aabe6b88e2f6e38460366"
+   "chars": 192329,
+   "tokens_est": 48082,
+   "sha256": "baa00ddf88c7c1d7ea4df5f1ddd9a108c87a51730a21d36c6bf75aca25df6ef8"
   },
   {
    "doc": "Core",
@@ -1321,9 +1321,9 @@
   {
    "doc": "Companion",
    "heading": "PART 0: FREQUENTLY ASKED QUESTIONS",
-   "chars": 33978,
-   "tokens_est": 8495,
-   "sha256": "ffc46ebf6b3565bb7c0efd87a66759ee03463c6b1125f42ec6f4b5cec3c0be37"
+   "chars": 33835,
+   "tokens_est": 8459,
+   "sha256": "195a4f15a287acd6b041321ed17bbdc3efbd9960a2ab806ad73f4059594d7d1f"
   },
   {
    "doc": "Companion",
@@ -2630,37 +2630,51 @@
   {
    "doc": "Companion",
    "heading": "PART 104: THE CONSTRUCT, THE FIRST INSTRUMENT, READ THROUGH OMEGA42 [the arithmetic CDT-A, records/construct/construct.py in CI; the uses CDT-B; APE-234 to APE-",
-   "chars": 4313,
-   "tokens_est": 1078,
-   "sha256": "263d1e682640f24391d4b1aa7b2f4aaf416eae7bd69e3ddda3a6d3e006d864b5"
+   "chars": 3781,
+   "tokens_est": 945,
+   "sha256": "23344a4ad6f21cceb4f686aaf5552eae3b691146a8a5516a62cf837d20ab4dd3"
   },
   {
    "doc": "Companion",
-   "heading": "PART 105: THE CONSTRUCT OVER THE SOUTH AFRICAN LOTTO, AND ITS PLACE IN THE STRUCTURE [the counts CDT-A, records/construct/sa_lotto.py and construct.py in CI; th",
-   "chars": 6179,
-   "tokens_est": 1545,
-   "sha256": "7f4fa822cc3bbc2f3cc1a9e947018e21eacbc8318ac43a07580e6a1e1d51bda4"
+   "heading": "PART 105: [REDACTED, 3 DECEMBER 2026]",
+   "chars": 88,
+   "tokens_est": 22,
+   "sha256": "96aba10fded6e2fa471b81b3e18c717551e94fa4e0102b83aa57877efdc1dc41"
   },
   {
    "doc": "Companion",
    "heading": "PART 106: THE DOCUMENTS RECEIVED SINCE THE DEPTH DISCOVERY, AUDITED [the counts EXACT; the method lexical and stated; the three gaps closed here]",
-   "chars": 2822,
-   "tokens_est": 706,
-   "sha256": "38a9d15257580ed27b1918ba539a065a2f1e0261462974dbd64d2f91268d7a22"
+   "chars": 2138,
+   "tokens_est": 535,
+   "sha256": "c421e9d08cd3b74f553655c93501de501e8be95bb24405d1c293f526a6933574"
+  },
+  {
+   "doc": "Companion",
+   "heading": "106.5 Every request has its answer. [redacted, 3 December 2026]",
+   "chars": 408,
+   "tokens_est": 102,
+   "sha256": "d8de6e63468324c5f0d39f3782f73859583b80f7e030c0ead7572a10fa1af16f"
   },
   {
    "doc": "Companion",
    "heading": "PART 107: THE CONSTRUCT WORKBOOK READ EXACTLY, EVERY DOMAIN WHERE A DRAW IS RECORDED, AND THE CONSTRUCT KEPT AS AN ASSISTANT [the counts CDT-A, records/construc",
-   "chars": 10249,
-   "tokens_est": 2562,
-   "sha256": "28013297236f41f9f4c6089ebb322d25f9570e8ef5e89c5b6245e0ed26ac55de"
+   "chars": 0,
+   "tokens_est": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "doc": "Companion",
+   "heading": "107.1 Scope. [redacted, 3 December 2026] This Part records each in turn.",
+   "chars": 8873,
+   "tokens_est": 2218,
+   "sha256": "0d24e2dc1438b7bcbcad5aa724669f49e393c96c2d0a4e6ffc2a2f2cb63688e8"
   },
   {
    "doc": "Companion",
    "heading": "PART 108: EVERY INSTRUMENT BY ITS CONTEXT, THE GATE OF THE CONSTRUCT ENGINE, AND AN IMAGE FOR INTRODUCTION [the counts CDT-A, tools/instrument_triggers.py and t",
-   "chars": 11134,
-   "tokens_est": 2784,
-   "sha256": "f66e5a8c299947a7a97de13c57236439875d7f06fca7798ee60e8452be2bb763"
+   "chars": 10976,
+   "tokens_est": 2744,
+   "sha256": "7384635aeb068db3d90b43f2c315f7254c11cd22ab70eb245a7a7a99bfa846a0"
   },
   {
    "doc": "Companion",
@@ -2693,9 +2707,9 @@
   {
    "doc": "Companion",
    "heading": "PART 112: THE CONSTRUCT ADOPTED INTO AN INTEGRATED Ω42 SYSTEM [Core L-528; the Integration Standard appraised; the features added, in CI; APE-257]",
-   "chars": 4866,
-   "tokens_est": 1217,
-   "sha256": "8abd5bdbae01403d333f3dee09efa1e057a61a60d26f1d00d28572d7ac469737"
+   "chars": 4754,
+   "tokens_est": 1189,
+   "sha256": "f456d1dc37a2a8583012a5e809a572415da8812ba5bef5bc815838d325c8fb65"
   },
   {
    "doc": "Companion",
@@ -2777,9 +2791,9 @@
   {
    "doc": "Companion",
    "heading": "PART 123: STANDING ADOPTION, AND THE SCAN FOR SUPERSEDED CONCEPTS [Core L-530, L-531; Core Part 12, item 34; PROTOCOL]",
-   "chars": 4985,
-   "tokens_est": 1246,
-   "sha256": "ad71a6feb00477348dfc97dd654f7b7d9a7c2a6c0951d078cbaaa16f07a0b607"
+   "chars": 4184,
+   "tokens_est": 1046,
+   "sha256": "c0c9536464012f6eabbd7356c818fae648022f8638980487f458ddeef6cad76a"
   },
   {
    "doc": "Companion",
@@ -2875,9 +2889,9 @@
   {
    "doc": "Companion",
    "heading": "PART 137: TRUTH WITHIN THE FRAME — HOW COHERENCE, CONGRUENCE AND RESONANCE APPLY TO A STATEMENT [Core L-455, L-486, L-489, L-514, Core Part 3.59 (M333), M310, M",
-   "chars": 6741,
-   "tokens_est": 1685,
-   "sha256": "5a5f2da5dd8737736da337443198276e4b97b7be09555dbe62a595effa8ceb01"
+   "chars": 6624,
+   "tokens_est": 1656,
+   "sha256": "773713a3d34693ef1bb9c836890e869eeea4aa69c19d80da0897dedd2cd20b3a"
   },
   {
    "doc": "Companion",
@@ -2889,9 +2903,9 @@
   {
    "doc": "Companion",
    "heading": "PART 139: THE MECHANISM WITH THE CONSTRUCT AND WITHOUT IT — WHAT STAYED THE SAME, WHAT WAS ADDED, AND WHAT IT MEANS FOR THE EARLIER PARTS [Core L-525, L-526, L-",
-   "chars": 6026,
-   "tokens_est": 1507,
-   "sha256": "e42b379767e08b5dd9da0d2274df3a3c8be322f9cf4717f0b7e33da19741e602"
+   "chars": 5383,
+   "tokens_est": 1346,
+   "sha256": "33d60abd0db8dc432d9d91daef3990d7c009e2d55c7b2814ad51a4956fcbd3ed"
   },
   {
    "doc": "Companion",
@@ -3078,9 +3092,9 @@
   {
    "doc": "Companion",
    "heading": "PART 153: CONVICTION, NOVELTY AND THE PLACE OF SCIENCE — A SCRUTINY OF THE PROTOCOL, AND ITS BOLDER VOICE [Core front matter, IN-00, L-532, Appendix S.9; APE-34",
-   "chars": 5538,
-   "tokens_est": 1385,
-   "sha256": "6c51aa69b5994233a1392b3a60f8963d3649b45852d84bae94c1e3f435f2e002"
+   "chars": 5348,
+   "tokens_est": 1337,
+   "sha256": "5e63092035601933873646f948dc253c6704094d5342e9d00a0bf497ab7073b7"
   },
   {
    "doc": "Companion",
@@ -3344,9 +3358,9 @@
   {
    "doc": "Companion",
    "heading": "PART 184: Ω42 CERTIFIES [Core L-550; tools/certify.py; records/certificates/]",
-   "chars": 3558,
-   "tokens_est": 890,
-   "sha256": "6d24c32a1f7adcf08766e1f4af8063f5a5709f63193401ecc169a71fdc92fd67"
+   "chars": 3368,
+   "tokens_est": 842,
+   "sha256": "dafbbfd059cedd8c2a925f58b32ccad1c9585cc190c2bf21d2709c7b2a4a94f9"
   },
   {
    "doc": "Companion",
@@ -5073,9 +5087,9 @@
   {
    "doc": "Companion",
    "heading": "216.2.1 Omega42 is pre-semantic structural mapping. Three positive clarifications distinguish it from neighboring frameworks.",
-   "chars": 2659,
-   "tokens_est": 665,
-   "sha256": "73459ab4f9470310143690b1ea566971dee218797f02d43eb336a4baec7701a2"
+   "chars": 2423,
+   "tokens_est": 606,
+   "sha256": "4b068909915d29795ad2d14e58450986758f9936681f35851eadd020c810423a"
   },
   {
    "doc": "Companion",
@@ -5374,9 +5388,9 @@
   {
    "doc": "Companion",
    "heading": "APPLIED PROTOCOL EXPLORATIONS (APE COMMONS)",
-   "chars": 166171,
-   "tokens_est": 41543,
-   "sha256": "47956cbb5ba059f42d25aa950294fb3dd9dfcb7f8c00a075d29a40b17ffffae0"
+   "chars": 164893,
+   "tokens_est": 41223,
+   "sha256": "6d6b7439b4c4ff33d09f8eec0163b1c70522e54adf98b96211bd37cecccb79db"
   },
   {
    "doc": "Companion",
@@ -5472,9 +5486,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 14616,
-   "tokens_est": 3654,
-   "sha256": "71657920876d260325dddfe0f6738ef3ebfb6313736b5ae3c01883b72263ce05"
+   "chars": 14482,
+   "tokens_est": 3621,
+   "sha256": "bda0c1a0ffe8bbe41c02112fa9812fd5d76d7ecfbf5f51cb917143c9136de584"
   },
   {
    "doc": "Companion",
@@ -5486,9 +5500,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 200230,
-   "tokens_est": 50058,
-   "sha256": "dba552b1e225329d035b345241c80971e839177db9536734168faf6674bf7e89"
+   "chars": 204791,
+   "tokens_est": 51198,
+   "sha256": "d31e56db4526734e72742a5f76ddc2b282a2d98123e01c287c680de0941d7dac"
   }
  ]
 }

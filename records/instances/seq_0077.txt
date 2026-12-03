@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Do the same for the FC. Ensure a standardized output for reader information. Containing the most compelling reasons for engaging with Omega42 (Philosophical, Cognitive, etc.).
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 77 | PREV: 331e3976d16a32155310a5218058f55608bfcbda578ea3fa5fe76abeb7db9520
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 77 | PREV: cf4e037aa3b466c97893291b93f1e464f39a919ab108f2cc07ac0454c2e66d66
 REQUEST (L-502): STRUCTURE -- the First Contact output audited, standardized and enforced, with the reasons for engaging written by kind; avenues R, W
 
 SUMMARY: First Contact now has one standard output, the same from every Navigator, with eight reasons for engaging.
@@ -70,7 +70,7 @@ What would complete it: A reader who has not seen the work, telling whether the 
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 729d801a4fe2e448f1d85d50798277ca479804f0eda2685102326860d340d377
+OUTPUT ID: 0eaae722903248995c5d7da6ed7c3f57988d92e3f146006f1f772a072448397b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

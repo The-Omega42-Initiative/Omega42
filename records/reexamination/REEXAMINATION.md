@@ -484,7 +484,7 @@ named above. It describes these records and no others.
 - **Record:** `records/certificates/`
 - **Question:** what Ω42 certifies in its own terms, each with a procedure anyone can rerun (Core L-550).
 - **Jurisdiction:** G
-- **Found:** six certificates: the MATH-GATE, SU(9)_1 x SU(9)_1 at depth 3 (WITHDRAWN) and at depth 4, the coordinate of "What is a Human Being?", the Construct's lottery rules at chance, and the conformity of records/instances/seq_0133.txt.
+- **Found:** six certificates: the MATH-GATE, SU(9)_1 x SU(9)_1 at depth 3 (WITHDRAWN) and at depth 4, the coordinate of "What is a Human Being?", one withdrawn and redacted (CERT-0004), and the conformity of records/instances/seq_0133.txt.
 - **Then:** "Ω42 certifies"
 - **Now:** each certificate stands while its procedure reproduces its result (tools/certify.py --verify).
 - **Does not decide:** what any certified result means for a person, which is the Striker's.
@@ -529,3 +529,13 @@ named above. It describes these records and no others.
 - **Now:** the archive is the dated build history. Its arithmetic is sorted by recomputation, its other statements by the current status rules, and the originals stay as they were.
 - **Does not decide:** which historical builds are published (D-14); anything in the documents not yet read.
 - **Open:** the Linguistic Universe, geometry, Torus and Klein protocols; the Construct descriptions; 1,294 unsorted titles.
+
+### RX-37 The findings folder
+- **Record:** `records/findings/`
+- **Question:** which results of the Unification Programme are consequential, with their verification, provenance, meaning and limits (Originator's directive, 3 December 2026).
+- **Jurisdiction:** G (the mathematics, recomputed by both Co-Builders)
+- **Found:** entries F-01 to F-17: tower and native-law mathematics, the AG(3,3) geometry, the coupled field, and the native phase with its stabilisation, response and vibration families. Each entry states its verification by the two Co-Builders and cites the earlier record where they overlap.
+- **Then:** "Breakthrough", as the Co-Builders used the word in their messages.
+- **Now:** each entry is typed by its verification, and kept apart from canon, which the Originator ratifies. Physical correspondence is PENDING, FOR APPLICATION (L-490).
+- **Does not decide:** physical correspondence; canonical status; anything in the Co-Builders' work not entered.
+- **Open:** reconciliation with the Discovery Register (L-530) and the Negative Result Registry (CB-086).

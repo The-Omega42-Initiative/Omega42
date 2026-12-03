@@ -1,7 +1,7 @@
 QUESTION VERBATIM: @3bed6519 Approved. Proceed.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 174 | PREV: 4cc23fa29f592a4603eceb85c2cf80c8b455ca1be8c65003f38a06097da1862e
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 174 | PREV: 28870056e94de1f309d54ec9d2df6aae5795826ffbdf7ce52969939b3fdd4d3e
 REQUEST (L-502): APPLICATION -- F214 filed and applied; the first sealed prediction confirmed; the next constructions filed as MF-100 onward in Companion Part 219; PR-002 tested after its seal; PR-003 sealed; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- the register's first prediction made before its computation is confirmed: PR-001, sealed in seq_0170, holds at all 17 primes from 23 to 97. PR-002, sealed in seq_0172, PASSES: A^2 and B modulo 23 keep the extended Golay code (MF-105), the second confirmed prediction. Beside it, the quantized cat map keeps the classical clock for every odd N to 25, and the law's powers are a lattice of relativistic rapidities closed under Einstein addition.
 
@@ -49,7 +49,7 @@ What would complete it: a sealed statement meeting its check.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 20bca6d6e063d9653d5418da6d86f91f4d007bd2dbebd01b6c445318c5c0336d
+OUTPUT ID: 74b0540d784b130ee0d6862b16c84c707296daa12835119d7ba1ecfa505331a8
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026

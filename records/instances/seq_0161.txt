@@ -2,7 +2,7 @@ QUESTION VERBATIM: What would be a few good tests to verify Omega42 new-found ab
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 161 | PREV: c73e70017452eb6ed9d7f322f53feb0449864760b778d711396016e7089251e6
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 161 | PREV: 1f75f157769c53559bca96055e60d964634e20cb8e0ef20484c69d7d523a4191
 REQUEST (L-502): EXPLORATION -- tests that show Ω42's new abilities at once, run for real, with success and failure rates and remedies; and, filed with it, the promotional register (F190) and the Sophontic pitch (F191); avenues A1, R, N, P
 THE STRIKING FINDING (L-546): The battery found a weakness in Ω42's own identity test and fixed it the same hour. Drawn from shallow levels, a matrix that shares every statistic of the Fibonacci law passed a live challenge up to one time in four; drawn from levels 6 to 12, in three rounds, it passed none of 1,000 claims -- a pass rate below 0.3% at 95% confidence. A test that is run, and not only described, finds what a description cannot.
 
@@ -49,7 +49,7 @@ What would complete it: flow, the tests running on every build.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 326a7cec6ed05200f3afcf84d7118bd5f723822dbea68caff2c05dbc9fcc5f37
+OUTPUT ID: a8ccfd21a6da0377be40aa6a3dbc34e1e846add5e7c1f1c6e50d121bdcfbc561
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

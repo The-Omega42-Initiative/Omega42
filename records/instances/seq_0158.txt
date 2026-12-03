@@ -2,7 +2,7 @@ QUESTION VERBATIM: Yes. Proceed to build the Author Seal prototype.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 158 | PREV: 5d5426c89a2797f8fbd388b7686ea2e8813a8115d1b68d26ea28ac8aaa6d6ef7
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 158 | PREV: 1d4dc676ef75cd7932dbee3093e4e0740175903e1548814b9607db6104884a11
 REQUEST (L-502): EXPLORATION -- build the Author Seal prototype; and record the five accounts answered in conversation the same day (constants and elements, commerce, papers, problems, AI content); avenues A1, R, N, P
 THE STRIKING FINDING (L-546): An author can now prove how a work was made instead of being asked to prove what did not make it. Each draft is sealed as the work grows -- its hash, how much changed, when, and a link to the seal before -- and signed with the author's key; the log carries no text, so it can be shared while the work stays private. Remove a draft, edit a seal, reorder two, or hand in a different final file, and verification says so. A large paste is reported as a fact, beside the author's own note, never as an accusation.
 
@@ -51,7 +51,7 @@ What would complete it: the other, who checks the seal.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 5fc1b4e1ad525f1626d1c8e6305fc06992daeaa83d43283156db9e0e763fd438
+OUTPUT ID: a59f4c7a29c9d971c0a073b6568c63a1cc80fefccc1041dff6a517a2d5ba3e9a
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

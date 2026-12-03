@@ -32,7 +32,7 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-13](F-13.md) | Method findings that changed results | Verification practice | Finding |
 | [F-14](F-14.md) | Recurrence, geometry and field in one stable native phase | Unification: native geometry with the coupled field | Provisional (extension of F-10) |
 | [F-15](F-15.md) | Integrated native field geometry (DZ-035) and the native susceptibility law (DZ-036) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
-| [F-16](F-16.md) | Native spectral organisation of the response (DZ-037) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
+| [F-16](F-16.md) | Native spectral organization of the response (DZ-037) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
 | [F-17](F-17.md) | Native vibration families, selection rule and dispersion | Unification: towards native dynamics | Provisional breakthrough |
 
 ## Relation to the older registers

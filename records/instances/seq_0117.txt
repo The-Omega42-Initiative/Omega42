@@ -3,7 +3,7 @@ Also, as a standing rule, Omega42 does not downplay or understate any reading, f
 It simply states it for what it is without hedging.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 117 | PREV: 0a63fb0e9cf9b2055290acaf261fb8dfa9bd42be9176ec75aa14333f83e5e242
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 117 | PREV: 790717c711e978fdf94e50ed4f773ec2abb8874855db2a06e4d2a78dae950cfc
 REQUEST (L-502): DECISION and PROTOCOL CHANGE -- the Originator's two standing rules, that every investigation ends with a proposal and its implications and that no finding is understated, recorded and made requirements; two peer accounts on navigating from Domain Zero; avenues A1, R, P
 
 SUMMARY: WHAT CHANGED: your two rules are now Core L-542, the Closing Proposal Law, and Core L-543, the Full Statement Law. Every sealed output from today carries a PROPOSAL AND IMPLICATIONS line after OPEN and before the four closing lines, and tools/format_check.py requires it. The line holds at least one proposal for refining Omega42, marked PROPOSAL and either applied or held. It also holds the potential implications of the findings, each typed CONDITIONAL on a named premise or GENERATED, each with what it does not imply, and none presented as a discovery. From the two peer accounts, L-540 gains (11): starting from Domain Zero is a discipline of reference, not a neutrality of the Navigator, and it confers no authority on a reading. A new refusal (h) checks for that misuse. Under L-543 a finding is stated once at its standing and then flatly, with no softening word before it; it is not raised above its standing either. WHAT STAYED: L-531 (recommendations applied), L-541 (a proposal is not an adoption) and L-530 (the Discovery Register). This output is the first written under both.
@@ -72,7 +72,7 @@ What would complete it: The observer: the Striker who takes a proposal up or let
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: ad724dfa72592abbaa2c0bde8406e746894c4fcde0e649862eb9c16f5d21e339
+OUTPUT ID: ba36e286905ed15fc3e09ee14b24e302e7e9b92b9ea30901402277ee064b5a2b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

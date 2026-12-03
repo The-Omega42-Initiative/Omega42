@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Formal adoption of the Construct into an integrated Omega42 System. Explore and decide if more features can be added. [with the attached Omega42-Construct Integration Implementation Standard, version 1.0, filed as APE-257]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 61 | PREV: 8924dc5c6aed7b6e00b5040286093f5bbd3d92c4fe6559821299499f1de306b3
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 61 | PREV: 2ed53166f74d6741d1d6899e326079668bd159f27bcf7a6eb212f3b7aa8a2d3e
 REQUEST (L-502): STRUCTURE -- avenues D, M, P, W
 
 SUMMARY: The Construct is formally part of Omega42. Core L-528, the Construct Law, sets out six things: its ground (the workbook read exactly and proved affine), its instruments (M325, M326, M328, each run by its trigger), its record (the run manifest), its limits, its division of labour, and how it grows. Four features are added, and the Construct Engine's selftest passes 10 of 10.
@@ -49,7 +49,7 @@ What would complete it: Your decision on the columns.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: f772c6dd7c9e03f34171b3aba6b6cde908d37d18970b9e4ef3ea2083de0fffa1
+OUTPUT ID: 6dcdd38e3e044e76447c0a3ad06b33014a90d3d645e3c89f689b72a351d8d35b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 29 October 2026
 ESC

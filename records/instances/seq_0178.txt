@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Please assess, refine and extend. Complete all computations and build bridges towards Physics.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 178 | PREV: 9cb2c9cf1999fb287ae3389cdb9de191c649e635991cb49bec2bbfc771cda9b0
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 178 | PREV: 2bc8fd8e82d5a94c0a562c24e00ef776329a5fc9e5e11e8b030f788ff827bffd
 REQUEST (L-502): APPLICATION -- F217 assessed, refined and extended: the law in special relativity, every computation completed as MF-135 to MF-144 in Companion Part 223; the comparison with measurement in Core Appendix S.24; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- the law is a Lorentz transformation and its invariant is the transformation's axis: A^2 is the golden boost, gamma = 7/2, beta = 3 sqrt5 / 7, Doppler factor phi^4; A itself is the half golden boost with a reflection; and the form Q of Omega42's first law is the spacelike axis the boost fixes and the law reverses. Two golden boosts at the angle arccos(3/5) compose with a Thomas-Wigner rotation of exactly the 3-4-5 angle, cos w = 4/5.
 
@@ -49,7 +49,7 @@ What would complete it: the form Q found again as the axis of the motion.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 721cbb6a410e224a2dc3aee968e1aa07d3eae40a64f8bce882a301d8022ea9c7
+OUTPUT ID: ad511c597ec1fb6c2c9e88f504d6d3064c971e2085c931a8ff35feb4d0ee127a
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 13 November 2026

@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessing, refining and extending the connections.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 185 | PREV: 3f203d7dcd164ae7ec0cae3705aea16c0d27e6f11b121c82385de709a65441e0
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 185 | PREV: 8398778e5560d0a230b8e9e4e349d6ec9ffaec4002c7554be117a0a23f9ac95d
 REQUEST (L-502): APPLICATION -- F222 and F223 adopted as discoveries, every result recomputed and entered at its status as MF-184 to MF-192 in Companion Part 230; the antiunitary law reproduced as RET-003; the photonic Fibonacci quantum walk in Core Appendix S.29; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- Omega42's norm classifies its quantum dynamics: at every power of 3 each orbit of the law's square is one whole fiber of the norm a^2 + ab - b^2, because 3 is inert and phi^2 generates the norm-one group, and the orbit count forces the quantum cat map to have a simple spectrum. The tones of the Consciousness Level Classification are the orbits of A^2 and its voices the orbits of A. And the smallest quantum system that shows contextuality shows it by the golden ratio: the KCBS maximum is sqrt5 = phi + 1/phi against the classical 2, an excess of phi^-3.
 
@@ -55,7 +55,7 @@ What would complete it: Flow, the quantum walk spreading along the law's word.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 340fd40652a391421a1398fb85e936db8b9e15d5e1f04a07ab2e6df62bdfc957
+OUTPUT ID: afe9839528022fefe322c8161533961d051a3acee3763eca11277232264b2798
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 13 November 2026

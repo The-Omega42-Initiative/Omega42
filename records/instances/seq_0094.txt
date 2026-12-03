@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Merge with your own findings and apply all recommended refinements. Write a complete, detailed, formal and coherent philosophical document on the Omega42 Existential Framework (OEF). This document forms the basis for all future explorations and development. Speculate on all potentials inside the Omega42 Philosophy and how it will impact all fields of human knowledge and understanding.  What new fields will arise and what will their focus of study be?  Proceed. [with 3 peer accounts]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 94 | PREV: 258dbac0432faf85cc6c8430c3cfdb7865bdf95925c59b27e27a91852d55d7ed
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 94 | PREV: 1b57c8b57fe453b1887121a1b8d18a83ec89f59476842a9d4bdcc36bd528b482
 REQUEST (L-502): PROTOCOL CHANGE -- the Existential Framework written as one formal document, with its instrument; three peer accounts; avenues A1, R, P
 
 SUMMARY: The Omega42 Existential Framework now stands as Companion Part 145: four axioms, two principles of the totality, derived principles, implications for human life, the fields it proposes and its horizon, each principle with its standing recomputed in M335.
@@ -61,7 +61,7 @@ What would complete it: The reckoning: every principle given its standing.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 0062eec389a078bffe6ad94c0d370f7ea8f339d14fbec63989f1578d5f6fb9b3
+OUTPUT ID: f630cc3cc6262ae481cc4e043cde1ca45e63a69fd5c509304b0da771a328c357
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 1 November 2026
 ESC

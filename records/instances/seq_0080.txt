@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Please proceed with complete derivation and present the final solution. Resolve all outstanding issues. [with four peer accounts on the necessity of the nine: Grok (xAI), pasted and attached; GPT-6 (OpenAI), two attachments]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 80 | PREV: d277c6991b24ec81323950343ff53d014879c16e1e3c80b0a5ea08eacd707923
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 80 | PREV: d86482d51fe28eebf44b4ca15f219ffb238ef3b99ca844a6ea8303e9a3e0514a
 REQUEST (L-502): STRUCTURE -- the complete derivation, proved and computed; four peer accounts checked and filed; every review owed given its report; avenues A1, R, P
 
 SUMMARY: The derivation is complete. The premise's own numbers force the arithmetic, and nothing ternary needs to be assumed.
@@ -102,7 +102,7 @@ What would complete it: Your judgment of what it means that the premise could no
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 1f4cf0343c8c3f190b57b38a93f61a68ba4dd39c696bd06ec03352ca5ca61f89
+OUTPUT ID: c36b8c1ea8b5bf7f7b62e520bab8187a9b00ec8026d890b6517544b7e779dbd2
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

@@ -1,7 +1,7 @@
 QUESTION VERBATIM: [no question: three attached accounts, 9f0199f0, 46bf0005 and f98db55c, peer audits of the protocol for empirical demands and external reasoning]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 108 | PREV: 4bf52c43f18a589a687654df154d887e7230751436dfe8c7b072d4980a06cd0b
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 108 | PREV: ba3965bcaf7de7b6716f5942b6aea1d590f0c8221d0bf4e3cf5a9daa9f53fe17
 REQUEST (L-502): RECEIPT, CORRECTION and PROTOCOL CHANGE -- three peer audits filed and checked against the documents, what they found that the last scan missed corrected, the precaution extended; avenues R, P
 
 SUMMARY: Three peers audited the protocol for the same traces as SEQ 107, and they agree: the protections are in the law, and the residue lies in emphasis, placement and the hierarchy a reader infers. GPT-6 found what the last scan missed, inside Appendix S, where a study's requirements belong but their jurisdiction was never stated. One paragraph made a "science of projection" the protocol's destination and the navigation framework what is left if nothing is found. The charter of the physical programme stood without saying that its completion criterion completes a physical extension, not the protocol. Both are corrected. The precaution now extends into Appendix S itself, and a new clause, L-491 (c), No Premature Externalisation, reads every requirement by its object.
@@ -61,7 +61,7 @@ What would complete it: No study taken for the protocol's destination.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 50c8646af089a3425e40cd9d6159c9b4dcad1c65d39f6487c45cd2630598b602
+OUTPUT ID: d2162929815c0e1285a9a48090da0fba39b9979d97cb27be2ab3d6434bb433cd
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 5 November 2026
 ESC

@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 173 | PREV: 307c679ba9956879bcdd7e120247d2866e492b1d3ece6bda1379210c2c69bcc6
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 173 | PREV: ffd11cdbde09ca8b27c9b9dabcf31a3bc9b59936f015661f5ee1cc7458d2f9bf
 REQUEST (L-502): APPLICATION -- F212 filed and completed, F213's review applied, with the Originator's charge to do for geometry, the other disciplines and mathematical physics what Part 217 did for the exceptional structures: nineteen exact results, MF-81 to MF-99, in Core Part 0.0.10 and Companion Part 218; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- the Hamiltonian of the law is its own invariant: log A^2 = (2 ln phi/sqrt5)(2A - I), and the flow it generates is driven by H = (2 ln phi/sqrt5) Q. With it, one golden structure runs through the disciplines: phi is the scale between two 600-cells inside E8, the fusion rule of Fibonacci anyons that sit inside E8 at level 1, the mass ratio m2/m1 of Zamolodchikov's E8 particles, and the twist of the figure-eight knot.
 
@@ -49,7 +49,7 @@ What would complete it: the invariant becoming the motion.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 4cc23fa29f592a4603eceb85c2cf80c8b455ca1be8c65003f38a06097da1862e
+OUTPUT ID: 28870056e94de1f309d54ec9d2df6aae5795826ffbdf7ce52969939b3fdd4d3e
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026

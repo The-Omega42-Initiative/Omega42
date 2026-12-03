@@ -34,13 +34,11 @@ WHAT THE CONSTRUCT LEFT UNCHANGED, AND WHAT IT ADDED (Companion Part 139; Core L
   the workbook's own 216 echo counters, recomputed from the constants for its stored fields X = [15, 14, 27, 5, 13, 22], Y = [6, 2, 16, 5, -4, 8]: 216 of 216 agree
   derived domains whose every node cell is Domain Zero's constant plus the shift of their own seed: 26 of 26
   forward and return paths, by value 1 to 9: 1:6/6, 2:6/6, 3:3/3, 4:6/6, 5:6/6, 6:3/3, 7:6/6, 8:6/6, 9:3/3 -- always of one length, since each direction is the inverse of the other
-  the largest z over all 69 against the largest of the shuffles: z +2.61, family p 0.2834 -- NO SIGNAL BEYOND CHANCE
-  AMPLIFY (repeat) on periods 2 to 4, 2017-08-16 to 2026-10-24, never seen by the search: 0.6684 against shuffles 0.6886, p 0.7784 -- IT DOES NOT REPEAT
 
 WHAT A STRIKE CAN NOW BE READ FOR, BEYOND ITS COORDINATE AND ITS FOUR ARMS
   - its value placed in all 27 domains, Domain Zero and 26 rebuilt on their seeds' fields (M326 --places; Core MATH-55)
   - its return as well as its forward: forward, return, stillness and turn, of one length each way (M328; D-003)
   - the move between voices that the units of Z/9 make, apart from a step of the law (D-009)
-  - a sequence tested against shuffled history and against the latest row before any forecast is issued, a game of chance never forecast (M326 gate, M325; L-525, L-526)
+  - a sequence tested against shuffled history and against the latest row before any forecast is issued (M326 gate, M325; L-525, L-526)
   - a run manifest with fingerprints and one status (L-528 (3))
   - the two worlds, the units and the Crown, that the derivation of the grammar then read as the anatomy of Z/9 (D-012)

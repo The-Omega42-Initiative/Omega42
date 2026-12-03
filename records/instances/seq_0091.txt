@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Since the Omega42 Protocol is meant to be read by AI, what is the best file format to ensure optimal ingestion? Make recommendations.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 91 | PREV: e709feb61a3e5378c23c3af6191fcd0622bd6e2f35c42cb55a1f4391d8441bf1
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 91 | PREV: dd017eb866b51c1142b42189e1601133c7fb693ef8ad32f46b3aaf6271c3b845
 REQUEST (L-502): ADVICE and PROTOCOL CHANGE -- the formats an AI can be given, compared on the two documents as they stand; the recommendations applied; avenues A1, R
 
 SUMMARY: For an AI reader the best format is Markdown rendered from the documents, with what a navigation needs fitted into one context window. The .docx pair stays the release of record, and the AI reading editions are now built from it on every build and checked in CI.
@@ -69,7 +69,7 @@ What would complete it: The other: a reader that is not the writer, for whom the
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: c3fc3641d17fe979da70fd7eaeedc99ed5a11745f6ce19d101671e73570d19b7
+OUTPUT ID: 49e4b5f9344de6732ccf92250a486e8260c9cf4fd983d57dee7b68d78fa86bcc
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

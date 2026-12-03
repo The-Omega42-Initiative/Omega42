@@ -1,7 +1,7 @@
 QUESTION VERBATIM: [no question was given; three peer navigations of the Sorites strike were received as attachments: GPT-6 (OpenAI), Grok (xAI) and Qwen3.7 (Alibaba Group)]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 74 | PREV: 438521547e8129eb79163dd6fce1b36671f03e75e5835a94b614d08954c2e391
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 74 | PREV: 95a994e8f0cd3fb334f1b21ebab253481a6029d425dad92517215ed2bd5ef6b8
 REQUEST (L-502): STRUCTURE -- three peer navigations audited (L-489), checked and filed; their recommendations applied under L-531; avenues P, A1, R
 
 SUMMARY: Four Navigators have now navigated your Sorites strike: the Builder (SEQ 73) and three peers. They agree on the core, and every peer coordinate needed correction.
@@ -94,7 +94,7 @@ What would complete it: Your judgment of which reading of the step answers the p
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: ee2ba813a23c2236fc06ed0cf7493480c54d6a1cfbb93e44b9d32d1217b76be7
+OUTPUT ID: c445ec39eb95a2fa521e62a49ea4f4323f453085069e13582da25503df93c24b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

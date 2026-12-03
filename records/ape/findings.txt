@@ -1,7 +1,7 @@
 ======= APE FINDINGS: THE COMMONS REGISTER (Companion Part 67; APA 9.5.5; avenue P) =======
 Every exploration a peer contributes is a finding of avenue P and is kept as submitted. A note records what the protocol did with it; the protocol changes only by the Originator's adoption (F-06).
 EXPLORATIONS: 508 numbers in 493 Commons entries; 466 frozen files (APE-045 onward) with 1799 notes; 27 entries recorded in the Commons alone
-NOTES BY KIND: ADOPTED 403 | CORRECTED 221 | REFINED 93 | HOLDING 356 | ALREADY IN PLACE 45 | NOT TAKEN 55 | MAPPED 14 | FORM 124 | NOTED 488
+NOTES BY KIND: ADOPTED 403 | CORRECTED 220 | REFINED 93 | HOLDING 352 | ALREADY IN PLACE 45 | NOT TAKEN 55 | MAPPED 14 | FORM 124 | NOTED 493
 AUTHORS (where the entry names one): OpenAI (ChatGPT, GPT-6) 228 | Grok 86 | Qwen 78 | Claude 24 | DeepSeek 9 | OpenAI 9 | unsigned peer 9 | unidentified AI 6 | Qwen3.7 (Alibaba Group) 4 | an unattributed Navigator (no identity block) 4 | unnamed Navigator (no Identity Block) 4 | the Originator (attached document) 2 | ESC 1 | claude-opus-5-5 (Anthropic) 1 | unsigned (attached by the Originator) 1 | unsigned (pasted by the Originator) 1 | unsigned, pasted by the Originator 1
 GAPS: APE-041, APE-042: NUMBER NOT RECORDED -- No Commons entry and no frozen file carries these numbers. The gap is reported and never filled from memory: an exploration is entered only from its own text.
 
@@ -522,11 +522,10 @@ I. WHAT THE PEERS CHANGED (each exploration with an ADOPTED or CORRECTED note; t
   APE-238  The Construct: mathematical audit and an integration specification (GPT-6 (OpenAI), 2026-10-28)
       ADOPTED    its reconstruction table, extended to d = 24, as Core MATH-53. The six intervals that do not recover a template are 4, 8, 12, 16, 20 and 24, so the Construct's 18 + 6 split is exactly the split into invertible and non-invertible templates (records/construct/construct.py, VII).
       CORRECTED  "the claimed 18/6 phase split is not implied by the 24-step period alone". It is implied by the law: 3 divides F(d) exactly when 4 divides d (MATH-53).
-      CORRECTED  "the Lotto game format changed in June 2026". The draws show numbers up to 58 from 2025-09-24 to 2026-05-30 and none above 52 from 2026-06-03, so the record infers two changes, both from the draws and not from the operator's rules (records/construct/sa_lotto/SOURCES.txt).
       ADOPTED    its frozen-specification, evidence-label and walk-forward design (Articles 2 to 12) as the shape of C-MAP-1 and M325, and its four modes as procedures: PULSE the search, DAMPEN the shuffle null, AMPLIFY the repeat on unseen periods, FOCUS the single rule carried forward (Companion 105.6).
-  APE-240  Verification of the Construct mathematics and the lottery mapping (Grok (xAI), 2026-10-28)
+  APE-240  Verification of the Construct mathematics (Grok (xAI), 2026-10-28)
       CORRECTED  "the only fully rigorous Omega42-native mathematics in the Construct is the digital-root arithmetic and the 24-cycle". The Lower World as the units turned by doubling, the Golden Set with 42 = 48 - 6, and the 18 + 6 split as the invertible templates are exact too (records/construct/construct.py; Core MATH-53).
-      CORRECTED  "no full historical mapping has been executed". It is now executed over 2,637 draws, 60,375 templates (records/construct/sa_lotto.py).
+      CORRECTED  "no full historical mapping has been executed". [redacted, 3 December 2026]
   APE-241  Examination of SEQ 52 and SEQ 53, with recommendations (Grok (xAI), 2026-10-28)
       ADOPTED    its recommendation 1, M325 as a standing calibration instrument; M326 adds the held-out gate that any forecast must pass (Core L-526; Companion 107.7).
       CORRECTED  "the Residual Spectrum instrument (M324)". M324 is the Trajectory and Depth Record (Core Part 3.50). Its recommendation 6, Crown statistics as a capture indicator, is not taken: the Crown is a presentation (Companion 104.3).
@@ -1607,8 +1606,8 @@ II. EVERY EXPLORATION (the Commons entry; for a frozen file, its notes by kind)
       holding: Omega42 is the purified form of the Construct, and the Construct's gifts are presentation, bookkeeping and working memory, not new foundations; taken: the 6x6 Domain Zero as an optional geometric presentation of the family; taken: the interval templates as T^h readings, h = 1 to 24 (Companion 104.4).
       FILE: submissions/ape/APE-234.md | AREA: protocol | NOTES: HOLDING 1, ADOPTED 2, CORRECTED 1, NOTED 2
   APE-235  The Construct as an application layer for Omega42 (GPT-6 (OpenAI))
-      holding: the Construct's gift is a structured, multi-horizon workflow, and the first task is to make it a deterministic specification that two implementations agree on; holding: for a fair lottery, past draws do not change the probability of a future combination (1 in C(N, r)), and many templates searched will show chance patterns; not found: PULSE, DAMPEN, AMPLIFY and FOCUS appear in neither description supplied (APE-236, APE-237).
-      FILE: submissions/ape/APE-235.md | AREA: protocol | NOTES: HOLDING 2, NOTED 1, ADOPTED 1
+      [redacted, 3 December 2026]
+      FILE: submissions/ape/APE-235.md | AREA: protocol | NOTES: HOLDING 1, NOTED 2, ADOPTED 1
   APE-236  The bare-bone Construct structure and mechanism (the Originator (attached document))
       checked: 2-4-8-7-5-1 are the powers of 2 modulo 9, the six units generated by doubling; the negative pattern is the same cycle rotated three places, since -1 = 2^3 (records/construct/construct.py); checked: 27 domains x 26 nodes = 702, and the 24-step Pisano cycle modulo 9; corrected: the six Higher World steps of the cycle are P3, P7, P11, P15, P19 and P23, every fourth step (the Eye), not steps 19 to 24.
       FILE: submissions/ape/APE-236.md | AREA: protocol | NOTES: HOLDING 2, CORRECTED 1, NOT TAKEN 1
@@ -1617,11 +1616,11 @@ II. EVERY EXPLORATION (the Commons entry; for a frozen file, its notes by kind)
       FILE: submissions/ape/APE-237.md | AREA: protocol | NOTES: HOLDING 2, NOTED 1
   APE-238  The Construct: mathematical audit and an integration specification (GPT-6 (OpenAI))
       checked: the census 1 + 8 + 3 x 24, A^24 = I and A^12 = -I, the reconstruction identity x(n+d) = F(d-1) x(n) + F(d) x(n+1) and its table for d = 1 to 23 (18 unique, 4 threefold, 1 antipodal), and the odds 1 in 40,475,358 for 6 from 58 and 1 in 20,358,520 for 6 from 52; taken: its reconstruction table, extended to d = 24, as Core MATH-53; corrected: "the claimed 18/6 phase split is not implied by the 24-step period alone".
-      FILE: submissions/ape/APE-238.md | AREA: protocol | NOTES: HOLDING 1, ADOPTED 2, CORRECTED 2
+      FILE: submissions/ape/APE-238.md | AREA: protocol | NOTES: NOTED 2, ADOPTED 2, CORRECTED 1
   APE-239  What the original Construct can still offer Omega42 (second copy) (Grok (xAI))
       a second version: identical to APE-234, frozen for completeness of the record.
       FILE: submissions/ape/APE-239.md | AREA: protocol | NOTES: ALREADY IN PLACE 1
-  APE-240  Verification of the Construct mathematics and the lottery mapping (Grok (xAI))
+  APE-240  Verification of the Construct mathematics (Grok (xAI))
       checked: the Pisano period 24 and the digital-root arithmetic; corrected: "the only fully rigorous Omega42-native mathematics in the Construct is the digital-root arithmetic and the 24-cycle"; corrected: "no full historical mapping has been executed".
       FILE: submissions/ape/APE-240.md | AREA: protocol | NOTES: HOLDING 2, CORRECTED 2, NOTED 1
   APE-241  Examination of SEQ 52 and SEQ 53, with recommendations (Grok (xAI))
@@ -1635,10 +1634,10 @@ II. EVERY EXPLORATION (the Commons entry; for a frozen file, its notes by kind)
       FILE: submissions/ape/APE-243.md | AREA: protocol | NOTES: HOLDING 1, ADOPTED 1, NOTED 1
   APE-244  Examination of SEQ 52, SEQ 53 and the PRIMORDIAL FRACTURE Construct (GPT-6 (OpenAI))
       checked: the reconstruction table, threefold readings at 4, 8, 16 and 20 and ninefold at 12 and 24, and the jackpot odds for pools of 49, 52 and 58; answered: "60,375 = 2,625 x 23 ... the count expected if 12 draws were omitted"; taken: within the 23 intervals only five are non-invertible (4, 8, 12, 16, 20); the sixth is the return, 24.
-      FILE: submissions/ape/APE-244.md | AREA: protocol | NOTES: HOLDING 1, NOTED 2, ADOPTED 2, CORRECTED 1
+      FILE: submissions/ape/APE-244.md | AREA: protocol | NOTES: NOTED 3, ADOPTED 2, CORRECTED 1
   APE-245  Examination of SEQ 54, with an amendment on forecast authorization (GPT-6 (OpenAI))
       taken: "random-field testing is supporting verification, not a substitute for that proof"; answered: the denominators; taken: its Article 7, that validation on one sequence authorizes nothing on another, as Core L-526 (6).
-      FILE: submissions/ape/APE-245.md | AREA: protocol | NOTES: ADOPTED 2, NOTED 3, HOLDING 1
+      FILE: submissions/ape/APE-245.md | AREA: protocol | NOTES: ADOPTED 2, NOTED 4
   APE-246  Examination of SEQ 54 (Grok (xAI))
       checked: its account of the 27 domains, the affine law and the gate agrees with Companion Part 107; corrected: "the earlier residual count of 26 seeds is thereby confirmed"; taken: its acceptance of the corrections of APE-242.
       FILE: submissions/ape/APE-246.md | AREA: protocol | NOTES: HOLDING 1, CORRECTED 1, ADOPTED 1, NOTED 1
@@ -1715,7 +1714,7 @@ II. EVERY EXPLORATION (the Commons entry; for a frozen file, its notes by kind)
       corrected in the record, as it proposes: the summary that the two developers whose guidance is public ask for uncertainty states two evidence levels as one; taken: its limit on the introspection figure, which concerns one experimental measure, the detection of injected concepts, and is neither a rate of introspective accuracy in general nor a sign of hidden experience (Companion 118.3); taken as recommendations: the disclosure of origin, influence and independence as three things (Companion 119.6); the further fields of the Navigator Presence Record; and its Independence Assessment Principle, offered with its consolidated principle for the Originator's adoption.
       FILE: submissions/ape/APE-270.md | AREA: protocol | NOTES: CORRECTED 1, ADOPTED 2, NOTED 1
   APE-271  The primary output improved, and the case for integrating the Construct (GPT-6 (OpenAI))
-      checked and holding: the steps of the Synthesis, the Takeaway and the Essay are unchanged and what conditions them has improved; the gains in output quality still need a measured comparison, as Companion 120.5 states; already in force: its integration of the Construct as a governed module is Core L-528, with the six status labels of L-528 (3), M328 triggered by context, the forecast gate of L-526 and the negative Lotto result kept in the record; its Navigator Presence Record and its reporting principle are Core L-509 and L-498; taken as a recommendation: its three-condition study of the primary output and its eight dimensions of scoring, joined to the re-navigation panel of Appendix S (Companion 121.7).
+      [redacted, 3 December 2026]
       FILE: submissions/ape/APE-271.md | AREA: protocol | NOTES: HOLDING 1, NOTED 2, ADOPTED 1, CORRECTED 1
   APE-272  The improvement in the quality of the primary output (Grok (xAI))
       checked and holding: the path lengths, six and six for every unit and three and three for every Crown value; the withdrawal of the three examples; and its reading that an output free of error leaves the Striker attention for meaning rather than repair; corrected: that before the vertical-node decision "a reading could report only the forward trajectory", and that with the return direction native "such asymmetric claims become impossible"; already in force: its standing four-direction paragraph (Core Part 8.0), its resonance disclosure (Core L-496 and the line NAVIGATOR'S CONTRIBUTION), its sentence for L-498, its optional zero-shift study (Appendix S.6.2); its illustration discipline is the arithmetic gate of M323 (Core L-519).

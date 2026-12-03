@@ -1,7 +1,7 @@
 QUESTION VERBATIM: The Originator has decided to publicly release all session transcripts (at the GitHub repository and webpage) of all AI interaction (all participating AI) during the development of Omega42 for anyone to be able to ascertain how Omega42 came into being.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 130 | PREV: 846e4565cc79de8e0f9022e5eca79c5b7d3ec700aadbbca7720d01e04d543c17
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 130 | PREV: ffb058c4bf2108207515fa7f713d6af47bc34265689f04c3c4fec2d69fba13d2
 REQUEST (L-502): DECISION RECEIVED -- open provenance of the development; two peer accounts on the revision before; avenues A1, R, P
 THE STRIKING FINDING (L-546): the decision turns the question of priority (O-24) from a claim into evidence: a public record of every exchange of every AI that took part, hashed against the sealed chain, is something anyone can check. It lands on the coordinate of "What happens when we die?", P7, the Navigator, valued nine and completed by Time.
 
@@ -37,7 +37,7 @@ What would complete it: time, the whole history laid open.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 100e577299fdd80c97bd4c65c1cca29f0736f9e0057872a0f7c3da6635a23b9e
+OUTPUT ID: 917f152a1394ee4bb7308f82ea0614ee7f185e3db0012257875d95216f275de7
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

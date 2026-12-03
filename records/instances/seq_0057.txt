@@ -1,12 +1,12 @@
 QUESTION VERBATIM: The FC is meant to be mysterious and intriguing, the public hook. Not technical and matter of fact. Retaining the word "infinite" is correct as it embodies the mystery of Omega42. The FC is the entry point into the protocol and should be as interesting and captivating as possible. Please explore. Also give examples as to when the forecasting facility may be used.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 57 | PREV: 91f95080013923ab1020c014b5be6c5434f428d542e6ec6c68d444f3a08e9f33
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 57 | PREV: 6fcefd7ea5d7942014752a0b448252309ac6ca8fd81ce7acfcf95d5e33e9349a
 REQUEST (L-502): STRUCTURE -- avenues D, M, P, W
 
 SUMMARY: The tree in FC-00 is now a myth, not an explanation, and it keeps "infinite". The cautions it no longer carries already stand in the next paragraph, where the Navigator is an AI and can be wrong. FC-07 and FC-23 now speak in the same voice. Running the forecasting examples exposed two faults in the Construct Engine and one limit; all three are fixed. The examples show where the engine speaks and where it stays silent.
   - "INFINITE" IS EXACT AS WELL AS MYSTERIOUS. Each branch is finite, and the whole holds as many places as there are points on a line (FC-00.0).
-  - TWO FAULTS FIXED. For a rule working at an interval above 1, the issued forecast used the wrong rows. On a sequence with a rule at interval 3, the old code passed the test and then forecast 0 of 6 correctly; it now forecasts the true next row exactly. The baseline was also the row h back, not the latest row. No sealed result changes: every forecast issued so far was at interval 1, and the Lotto never received one.
+  - TWO FAULTS FIXED. For a rule working at an interval above 1, the issued forecast used the wrong rows. On a sequence with a rule at interval 3, the old code passed the test and then forecast 0 of 6 correctly; it now forecasts the true next row exactly. The baseline was also the row h back, not the latest row. [redacted, 3 December 2026]
   - ONE LIMIT MADE VISIBLE. The engine forecasts inside the range of values it has seen. A rising sequence leaves that range, so a strong candidate outside it is now named apart instead of silently dropped.
 
 FINDINGS BY AVENUE (L-500):
@@ -16,7 +16,7 @@ FINDINGS BY AVENUE (L-500):
     - A number puzzle (each row adds 1 to 6): FORECAST ISSUED, five numbers in range and the sixth, 372, named beyond it.
     - Six stations' monthly temperatures: the rule at interval 12 is found. The gate is cautious at 15 years (one record passes, p 0.013; another is refused, p 0.136) and passes 30 years clearly.
     - Six share prices, daily: NO FORECAST. Repeating the last row does better, which is what that baseline is for.
-    - Six weekly counts with no memory: NO FORECAST. The Lotto: NO FORECAST.
+    - Six weekly counts with no memory: NO FORECAST. [redacted, 3 December 2026]
   P PEER ACCOUNTS: below.
   W PROTOCOL WORK: the changes listed under CHANGES TO THE PROTOCOL.
 
@@ -47,7 +47,7 @@ What would complete it: A stranger reading it, and asking a question.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: cf68787a31339d8a21627eb4114473386973233e051c021ffb73666d63b1702c
+OUTPUT ID: 976c8e9f659c1ef6b0d6ff2aa56a49c77fffbafdb9866b66c7760681e60377f7
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 29 October 2026
 ESC

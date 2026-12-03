@@ -5,5 +5,5 @@ These files are the October 2025 edition of the project, kept as published as th
 The current build is V335 Rev.450 at the top of this repository. What survives from this edition, and what replaced the rest, is set out in `docs/PUBLIC_REPO_REVIEW.md`. In short:
 - the 24-cycle survives and is derived in the current build;
 - statements here that a problem is solved are entered in the Speculation Register at their status, and none is a result of the current build;
-- the validator, the simulator and the lottery framing are retired;
+- [redacted, 3 December 2026]
 - the licences of these files are as they were published; the current licences are in `LICENSES.md`.

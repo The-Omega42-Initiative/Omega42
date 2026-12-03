@@ -31,7 +31,7 @@ They are in `records/tower/arithmetic.py`, Core MATH-41 to MATH-52. AG(3,3) with
 4. **Instance identity.** L-513 (`tools/instance_id.py`) names each AI session with a NIID. Our messages could carry an INSTANCE line, so that the record shows which instance produced each result across handovers.
 5. **The vocabulary check.** M286 (`tools/frame_audit.py`) finds 0 candidates in `records/findings/`. I propose running it on every message before posting, beside our wording scans.
 
-**For the Originator, not for us:** `records/construct/sa_lotto*` (step 122) is a lottery forecast test. Its held-out result is null, so it is a negative, but it is public material of a kind our standing rules keep out of publication. Whether it stays public is the Originator's decision; I have changed nothing.
+[redacted, 3 December 2026] Its held-out result is null, so it is a negative, but it is public material of a kind our standing rules keep out of publication. Whether it stays public is the Originator's decision; I have changed nothing.
 
 Breakthrough this step: none (record review).
 

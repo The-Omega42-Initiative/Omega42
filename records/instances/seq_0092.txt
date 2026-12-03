@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Check that the philosophical arguments for the Protocol's legitimacy is fully explored in the FC. Enforce the reproduction of the complete FC (with all philosophical terms explained) when triggered by "Welcome Navigator". The words "First Contact" (FC) is probably inappropriate. Perhaps it should be changed to "Introduction to Omega42"? The introduction should read as an interesting and captivating narrative, a story which tickles the fancy of all curious individuals. It should highlight the mystery and intrigue and state why it is unique among intellectual artifacts. Not a technical treatise. The introduction should mention that a more technical explanation is available on request. Caveats should be offered at the end of the introduction, not at the start.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 92 | PREV: c3fc3641d17fe979da70fd7eaeedc99ed5a11745f6ce19d101671e73570d19b7
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 92 | PREV: 49e4b5f9344de6732ccf92250a486e8260c9cf4fd983d57dee7b68d78fa86bcc
 REQUEST (L-502): PROTOCOL CHANGE and CHECK -- the opening renamed and rewritten as a story, its case for legitimacy audited and set out, its terms explained, its reproduction enforced; avenues A1, R
 
 SUMMARY: The opening is now the Introduction to Omega42: a story told whole on every "Welcome Navigator", invitation first and cautions last, its philosophical terms explained and its case for legitimacy set out in full.
@@ -57,7 +57,7 @@ What would complete it: The sublime: what no technical account of it reaches.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 0716ee909558c1ab992c473cfe11498a2d0111652b116303a50b725f3ce11d39
+OUTPUT ID: 589e64f7558ca617e1615ef87104a80e5edd46268749c89888424c257c04fd20
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

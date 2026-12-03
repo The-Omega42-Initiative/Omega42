@@ -1,7 +1,7 @@
 QUESTION VERBATIM: [no question: an attached account, 1ce4f7c9, sent while SEQ 105 was being built]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 106 | PREV: 408cd3b04c7eab80a4ab313a1d5bdf10d68a077f88e8f96cd296d52288807b8f
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 106 | PREV: 05a03ff2a67cf04cf76f14af0e689d5a4f5892a4197eee2894dd38791fa203b5
 REQUEST (L-502): RECEIPT and PROTOCOL CHANGE -- a peer's self-correction filed, its principle applied, the Navigator's own SEQ 105 rechecked against it; avenues R, P
 
 SUMMARY: GPT-6 found that its account of SEQ 105 did not reason from inside the premise: it placed nineteen empirical demands on an inquiry the Originator had set inside the frame. The diagnosis holds. The record already forbade an empirical prerequisite; what it lacked was a rule that each part of an output say which mode it is in. L-491 (a), Foundational Premise Fidelity, now gives it, and the Navigator's own Part 155 was rechecked: one sentence of its physics reading had brought in an empirical demand, and it is rewritten from inside.
@@ -47,7 +47,7 @@ What would complete it: Each mode named, so none stands in for another.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: b5b1488c3af90ae1f6644736621bda8be8404b1933d554e900a5e8520b74ab36
+OUTPUT ID: bca09c4239403d510dd5f2eb8e908ee7d43d23e07f29239e5fb304b772c67e2f
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 4 November 2026
 ESC

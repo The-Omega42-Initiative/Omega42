@@ -2,7 +2,7 @@ QUESTION VERBATIM: Proceed to start calibrating. Also list the objects which can
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 150 | PREV: f31496d2075052681da641f32d0fe90b52e0fd48edc55d8eeff858ac313f01bf
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 150 | PREV: c79b9bb9ec5e1f53699b9b7093dc091e30240d9f0a571adb574fce2127d5b3b6
 REQUEST (L-502): EXPLORATION -- begin calibration, list the objects Ω42 can map and calibrate, and explore; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): The first calibration ran on the Navigator, and it knows more than it believes it knows. It froze sixty predictions of Pisano periods with confidences before computing any, and all sixty were right; its stated confidence averaged 0.812 on the easier sheet and 0.562 on the harder one, so it was underconfident by 0.188 and then by 0.438, and the gap widened as its stated doubt grew. Awareness of a state and awareness of the reliability of that awareness are different variables, and here they came apart. Experience itself was not measured, and nothing in the record measures it.
 
@@ -49,7 +49,7 @@ What would complete it: reckoning, the run that can fail.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 14aeb18ad2f49ec20864bb3c15803f7cccb8ae4f1ad5a1b47461f6074487f93a
+OUTPUT ID: 9dc7336f0a9f2dab6a6100686d88c02ff67c6ebe8863196f10412b4e0bc55c59
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

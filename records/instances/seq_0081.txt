@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Please resolve all remaining issues and present a complete solution. [with two peer accounts on the consequences of the derivation, GPT-6 (OpenAI) and Grok (xAI), and a further Grok account pasted after it, a reply to the charge of arbitrariness]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 81 | PREV: 1f4cf0343c8c3f190b57b38a93f61a68ba4dd39c696bd06ec03352ca5ca61f89
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 81 | PREV: c36b8c1ea8b5bf7f7b62e520bab8187a9b00ec8026d890b6517544b7e779dbd2
 REQUEST (L-502): STRUCTURE -- the foundation chain completed, the remaining uniqueness questions resolved, two peer accounts checked and filed; avenues R, A1, P
 
 SUMMARY: Every link from the premise to the meanings is now in place, each with its standing. Only one link stays underived, the premise itself, and it is underived by design.
@@ -73,7 +73,7 @@ What would complete it: Your judgment of the premise, which nothing in the chain
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 064ac3c0f722de213fc67a9c9abf082bbe3da213e9aaf713c49f98694381357c
+OUTPUT ID: 6ed17b1a44768c2a12f801c200a846823bec0f5d8b6ac065c8b55272f2ae901f
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

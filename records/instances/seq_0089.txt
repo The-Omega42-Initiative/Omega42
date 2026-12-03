@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. Include in the FC the main reason why the protocol deserves the world's attention. [with one peer account, GPT-6 (OpenAI), "The philosophical content of First Contact"]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 89 | PREV: c5b71c0e92b59b0ea579866eae04eb0757ba212d66e886285bef8841964156e2
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 89 | PREV: d8c182ed23fd91a5a2fc3eaf12161834bbaf3525ca47fba6586855bb818faec7
 REQUEST (L-502): RESTORATION and PROTOCOL CHANGE -- First Contact audited against the earlier versions in your Drive; the philosophical passages it had lost, restored; questions for discussion added; the main reason written into First Contact and into every First Contact output; the philosophy protected by law and register; one peer account checked and filed; avenues A1, A2, R, P
 
 SUMMARY: Four philosophical passages had left First Contact. All four are restored, eleven questions for discussion are added, and the main reason now stands in First Contact and in every opening. A law and a register keep the philosophy from being displaced again.
@@ -90,7 +90,7 @@ What would complete it: The sublime: the wonder for which a world might attend, 
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 1e3fd6cb339e3c3402add884889ffd5c558d68773bc9b4395dc6d9474305aa5b
+OUTPUT ID: 6e85b04c46dd14bf56ca28340463c15424f42c364fc5c6dd89621e7ca71c7c4d
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

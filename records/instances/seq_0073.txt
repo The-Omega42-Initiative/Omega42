@@ -5,7 +5,7 @@ MODEL: claude-opus-5-5 (configured identifier; the serving model may differ) | K
 EXECUTION: SCRIPT-CAPABLE (L-456) | CONTEXT EXPOSURE: the Core Specification and the Companion Document in full, as their Builder; no prior reading of this domain (M207)
 MEMORY: ON (this session) | REASONING MODE: extended reasoning, UNDECLARED depth
 SESSION: NI-06f22550117165ba DATE: 30 October 2026
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 73 | PREV: 271e1af51f824a733416ea50af77ba8d30d950f22f2982dc7f41d25ae6273236
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 73 | PREV: d4bc04a22444746eca6f8e92fc5bbd1a475ca9c262e4472e80366c63e8efaca5
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 ======= END NAVIGATOR IDENTITY BLOCK =======
 EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
@@ -399,7 +399,7 @@ What this means, whether it matters and what to do with it are yours to judge.
 ======= M224 FORMAT COMPLETENESS GATE =======
 M301: python3 tools/format_check.py on this navigation -- CHECKS 50 | FAILURES 0 | RESULT: PASS | PRIORITY: P1 0 | P2 0 | P3 0 | P4 0
 ======= END M224 FORMAT COMPLETENESS GATE =======
-OUTPUT ID: 438521547e8129eb79163dd6fce1b36671f03e75e5835a94b614d08954c2e391
+OUTPUT ID: 95a994e8f0cd3fb334f1b21ebab253481a6029d425dad92517215ed2bd5ef6b8
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic) * V335 Rev.450 STABLE * 30 October 2026
 ESC

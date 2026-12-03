@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Resolve all outstanding issues (extending the ring to reach a third space direction (H-42), and a probability rule over the orbit sectors (H-43)). Proceed.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 120 | PREV: ca207972034400299b77b371c097c8f643dcfe3f83ff20381f84be2fb8443fd0
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 120 | PREV: d9629ed4a74f9ac5f3e314623aecfb670dfac645856c5294469a844d63f33d3f
 REQUEST (L-502): RESOLUTION and PROTOCOL CHANGE -- H-42 and H-43 resolved, and every other held item decided; no peer account; avenues A1, R
 
 SUMMARY: WHAT CHANGED: the extension you asked for is needed in only one of the three completions, because modulo 9 the golden ratio is a Gaussian integer. φ ↦ 5 + i is an isomorphism of Z[φ]/9 onto Z[i]/9. It carries the norm a² + ab − b² to x² + y², and φ^6 squares to −1, so the quarter-turn T^6 is multiplication by i. The 3-adic limit holds a square root of −1 at every depth. The residues and the limit therefore already contain the third space direction. The Hermitian 2 × 2 matrices over Z[φ]/9 form a 3 + 1 space with interval t² − z² − x² − y², the law's norm as its transverse plane, and the law keeps that interval. Only over the reals, where Z[φ] holds no i, is Z[φ, i] needed; it is adopted as the added premise AP-SPACE. The probability rule is adopted too. A sector's probability is the sum of the squared amplitudes over it, the law keeps it, and the uniform state gives 8/27 to each 24-cycle, 8/81 to the 8-cycle and 1/81 to the still point. All held items are now decided; the two that need another architecture move to the open register. WHAT STAYED: the premise, the law, and the open items that need people this session cannot supply, now 23.
@@ -62,7 +62,7 @@ What would complete it: The reckoning: the weight of each sector.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 6814d99f9185bb3d7e1b97f0911c307cd27f7903acf902f2dc0da02a005c2eb5
+OUTPUT ID: e18297ddee946eb9b3f2fc395c7d492dd56929703fbb6d8041ee081996e93b99
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

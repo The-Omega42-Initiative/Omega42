@@ -1,7 +1,7 @@
 QUESTION VERBATIM: @ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 172 | PREV: 2a8537d262e68db45ae5c1f56dd6a015a6c4e98f9809bbf511ce3bb5c4a94a06
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 172 | PREV: e6f27545064a71b945492da078256a8bfb7512ae8c8a655378276fc6b8621a33
 REQUEST (L-502): APPLICATION -- F211 filed and completed: Omega42 joined to E8, E7, E6 and the foundations of mathematics by eight exact results, MF-73 to MF-80, in Core Part 0.0.10 and Companion Part 217; the second prediction sealed before its check; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- Omega42's law is a polynomial in the Coxeter element of E8. On the icosian E8, a Coxeter element C of order 30 commutes with multiplication by phi, and I + C^12 + C^-12 = phi as integer matrices. E8 modulo 9 is four copies of Omega42's state space, with the census 1 + 820 x 8 + 1,793,340 x 24, and the law's group modulo 7 acts on E8 and E7 through the Hamming code.
 
@@ -49,7 +49,7 @@ What would complete it: Omega42's census found again inside E8.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 307c679ba9956879bcdd7e120247d2866e492b1d3ece6bda1379210c2c69bcc6
+OUTPUT ID: ffd11cdbde09ca8b27c9b9dabcf31a3bc9b59936f015661f5ee1cc7458d2f9bf
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026

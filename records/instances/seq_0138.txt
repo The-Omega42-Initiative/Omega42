@@ -2,7 +2,7 @@ QUESTION VERBATIM: "SU(9)₁×SU(9)₁: CERTIFIED at depth 3, with depth 4 waiti
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 138 | PREV: f56f5c423f23aa9c4ba395deb7802f9fc85d502fcbb8d009f890bbba1cb6ba18
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 138 | PREV: b8d1bebacc585c10c9c9af8cbded2513a547d4a615b571556e725c063b7814be
 REQUEST (L-502): PROTOCOL -- why a certificate held SU(9)_1 x SU(9)_1 at depth 3 with depth 4 "waiting on blind test 03"; avenues A1, R, N
 THE STRIKING FINDING (L-546): the wait was never in the structure. The depth scale is structural -- its depths "descriptions, not gates" -- and run 11 had already computed everything depth 4 asks of SU(9)_1 x SU(9)_1: its spins are the golden form, the law T is one of its time-reversal symmetries, the eight of order 24 generate the cyclic group of T, and its symmetries sort its 81 anyons into the family's five orbits. One clause of one criterion held it back: that the identification be made blind, by someone who did not build it -- a condition on who finds a structure, not on the structure. That clause now stands in the Scientific Appendix, where tests belong, and Ω42 counts the first object at depth 4.
 
@@ -43,7 +43,7 @@ What would complete it: flow, the correspondence carried into what is observed.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 7c3e0b88d32383be2074f0dafa8a21fdb16c081c4a08f252922c30af9306bf80
+OUTPUT ID: fb0b01db2f1dc1ab645fc7b00652987791d644f48923234d6cb0c0000de0787b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

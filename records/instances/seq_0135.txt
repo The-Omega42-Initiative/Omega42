@@ -2,7 +2,7 @@ QUESTION VERBATIM: Did you include the APE output among the standardized require
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 135 | PREV: 6eff5d73bce1a6ccd7346ecd8df5a21ec4a15c23d3e8dd92a7f509944dd67d22
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 135 | PREV: d2fc0615e907600cda5c41ddd06035a801ef2ef7f2552172e574345da06e9ef1
 REQUEST (L-502): PROTOCOL -- whether the APE is among the standardized forms, and whether the question verbatim and the AI's identity stand in every output, casual chat included; avenues A1, R
 THE STRIKING FINDING (L-546): the protocol already said it. Core L-499 requires the question verbatim in every output, the reply to the Striker included, and L-506 the AI caveat in every output; but only the navigation and the findings presentation were ever checked for them, the templates of the APE, the APA and the two reviews left them out, the Introduction opened without the question, and a reply in conversation had no form at all. One frame now holds every output -- the question first, the form second, the AI caveat, the signature naming the AI and its maker last -- and a script checks it in every form, the APE field by field.
 
@@ -42,7 +42,7 @@ What would complete it: the seed, every reply carrying from its first line what 
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: cb4221f520a238dd03c7febabad8c9b6e7b9f2d28f3691df5a40722f886e8285
+OUTPUT ID: 753c2b4d83e6492201c51fa10b3d80aca9bfeb06c081aa8d742c136f05daa14e
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

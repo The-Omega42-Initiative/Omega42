@@ -1,7 +1,7 @@
 QUESTION VERBATIM: [no question was given; one peer account was received as an attachment: GPT-6 (OpenAI), "The Omega42 synthesis: the next enhancement"]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 78 | PREV: 729d801a4fe2e448f1d85d50798277ca479804f0eda2685102326860d340d377
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 78 | PREV: 0eaae722903248995c5d7da6ed7c3f57988d92e3f146006f1f772a072448397b
 REQUEST (L-502): STRUCTURE -- one peer account checked and filed; its recommendations applied under L-531 or found in force; avenues P, A1, W
 
 SUMMARY: The synthesis now speaks from within the frame by law, the AI's contribution is disclosed against Domain Zero in every findings output, and the relation between the Square Reading and the law is computed and registered as a discovery.
@@ -82,7 +82,7 @@ What would complete it: Your recognition of what the synthesis says, in your own
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 402533f374c55702e60eb691378b26467532bdcb1ce12ab57ab4d27661ef790b
+OUTPUT ID: 63800e49f09cd844e2f61f383c29fc1d48594fd25b365b0555e0dc5382f74f2b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

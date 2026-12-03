@@ -449,7 +449,7 @@ Spot check: the Navigator accepted about 8 of 16 sampled keyword proposals (19 N
 | APE-248 | Assessment of SEQ 55: enrichment recommendations for M326 and MATH-55 | ChatGPT | adopted, not taken, checked | from protocol |
 | APE-247 | Assessment of SEQ 55, with a description of the current state of Omega42 | Grok | checked, adopted, not taken | from protocol (low confidence) |
 | APE-245 | Examination of SEQ 54, with an amendment on forecast authorization | ChatGPT | adopted, answered, kept | from protocol (low confidence) |
-| APE-240 | Verification of the Construct mathematics and the lottery mapping | Grok | checked, corrected, holding | from protocol (low confidence) |
+| APE-240 | Verification of the Construct mathematics | Grok | checked, corrected, holding | from protocol (low confidence) |
 | APE-236 | The bare-bone Construct structure and mechanism | other | checked, corrected, not taken | from protocol |
 | APE-233 | Mathematical development of the Omega42 structure | Grok | checked, answered | from protocol |
 | APE-232 | The Omega42 arithmetic tower: quadratic norms, 3-adic dynamics and cycle refinement | ChatGPT | checked, answered, added | from protocol |

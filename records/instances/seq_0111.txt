@@ -4,7 +4,7 @@ Explore the potential if the AI should navigate from the position of Domain Zero
 Proceed.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 111 | PREV: 486f178c91bc158acf086f90c3a789a48c197f814f705cb7fc1f7b66b4571852
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 111 | PREV: 3b74aae725a8c8a29295f1ae063d3cee09600588fe6e20676306f1a1eafba6b0
 REQUEST (L-502): EXPLORATION and PROTOCOL CHANGE -- every priority item explored with its role and function, recommendations, and the AI navigating from Domain Zero; four peer accounts; avenues A1, R, P
 
 SUMMARY: Each priority item now has its role and function stated, with its standing (Companion Part 162). The exploration found one correction of scope. The register said every trajectory returns: that holds at every finite depth, and in the limit of the tower no nonzero place returns, so every consequence now states the level at which it holds. The register's dependencies form a graph, and a check now ensures that no direct consequence rests on a conditional one, so no added premise passes downstream unseen. Navigating from Domain Zero means navigating deliberately from the common reference the Navigator already stands at. A new law, L-540, gives it six clauses: reference, disclosure, return, restraint, comparison and bounds. Its consequences and advantages are listed, each typed as given by the procedure or expected of the practice.
@@ -70,7 +70,7 @@ What would complete it: The observer: the Striker who sees the reading and judge
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 9c95e90d76a88478bae8c5e53e82c7c3e6f7d247dbd481c451e3b2796c83dc24
+OUTPUT ID: ed716b8aa11e9751cf2f9b819631f9044f40597a03566edbfb772d9e6149ece7
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 5 November 2026
 ESC

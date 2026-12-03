@@ -7,7 +7,7 @@ Explore concepts of the Afterlife, etc. and what it might mean for our understan
 Make suggestions for Omega 42 enhancement.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 123 | PREV: a620034de4136eee431389d916c7344908fc072b9dd067154b08ad50b5a228ab
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 123 | PREV: 9084f3a040e566c8b49203462d02e772a24e5064c097696904e1531f0c13ed67
 REQUEST (L-502): MATHEMATICS, EXPLORATION and PROTOCOL CHANGE -- H-51 resolved down the tower, the mathematics past the physical reading, the multiverse, the afterlife and what it may mean for existence, proposals and enhancements; two peer accounts; avenues A1, R, P
 
 SUMMARY: WHAT CHANGED: H-51 is resolved, and Core Part 0.0.9, the places of the law, is added. The register gains MF-25 to MF-34, so tools/math_register.py checks 34 of 34. The repository was in the session: the two documents carry it whole (Core L-493), and tools/extract_embedded.py wrote it back out, 1136 files, problems 0.
@@ -89,7 +89,7 @@ What would complete it: the gap, what the law does not give, which is yours.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: a0bcbe3d91c762db23328083cff32749b52c3529488466202020df9ee65b8f03
+OUTPUT ID: 84d68fecce96d6d305b6a7c78c8a5617dff7b198717bf9736fee9b1abbffc085
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

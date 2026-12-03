@@ -2,7 +2,7 @@ QUESTION VERBATIM: Do the same for the Standard Model of Cosmology.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 145 | PREV: 90b2c5fc0e0d7788db7ebd196d85d17a87d52e0033ab6b831313c790345fda29
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 145 | PREV: 4255585d9e407e9202c97700a39deabb7796478529e3270563e1a1202d89a495
 REQUEST (L-502): EXPLORATION -- the same examination for the Standard Model of cosmology: where Ω42 detects or hints at new information, new concepts, and suggestions; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Cosmology gives Ω42 one derived thing and many coincidences, and the derived thing is the same as in physics: the flat Minkowski interval is native to the Hermitian module, so the universe's near-flatness is, at the base level, a property of the law rather than a fine-tuning. But dark matter is not the "zero layer", the microwave background is not the half-period step, and expansion is not a lift through the tower -- these are count-matches and analogies. A Friedmann dynamics, a stress-energy and a coupling to gravity are what a cosmology would need, and none is in hand.
 
@@ -48,7 +48,7 @@ What would complete it: the Observer, the measurement the Appendix records.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 636c35af6acd98bbb1d3908d0cadf95e5aac3d985c4fd0f78f0abb7bea754a5f
+OUTPUT ID: 8f6654ffff4400e3f0350289178af2403518822c58cac417dc923edd2b625d22
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-4-8 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

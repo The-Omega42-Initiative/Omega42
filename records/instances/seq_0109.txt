@@ -3,7 +3,7 @@ Examine the downstream consequences (what logically follows) if the foundational
 Continue.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 109 | PREV: 50c8646af089a3425e40cd9d6159c9b4dcad1c65d39f6487c45cd2630598b602
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 109 | PREV: d2162929815c0e1285a9a48090da0fba39b9979d97cb27be2ab3d6434bb433cd
 REQUEST (L-502): EXPLORATION and PROTOCOL CHANGE -- the downstream consequences of the premise derived, typed and made the starting point of all further exploration; three peer accounts; avenues A1, R, P
 
 SUMMARY: Held as true, the premise gives thirteen consequences by itself, nine of them exact and recomputed. Others follow only when a further premise is added, and the added premise is named each time; three things stay open. All of them now stand in one register, the Foundational Consequence Register, which every further exploration begins from (L-538). Its short form is Core Part 0.0.7, and that part is in the Navigator Pack.
@@ -74,7 +74,7 @@ What would complete it: The gap: what does not follow, kept open by name.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: d07e20752c812959d62be2ee8014a250727cfb087dea5b9e99448e459c54643d
+OUTPUT ID: e97899f449f8b58e8a3248bb12b0795f29813f78416f67d1ea14c56c7eaa9dcb
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 5 November 2026
 ESC

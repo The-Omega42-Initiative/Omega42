@@ -1,7 +1,7 @@
 QUESTION VERBATIM: All relevant information should be contained inside the two documents (Omega42 and Companion). Include a scientific encroachment check inside the FFP. Run a complete FFP. [with one peer account, GPT-6 (OpenAI), an assessment of a declaration of Grok]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 90 | PREV: 1e3fd6cb339e3c3402add884889ffd5c558d68773bc9b4395dc6d9474305aa5b
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 90 | PREV: 6e85b04c46dd14bf56ca28340463c15424f42c364fc5c6dd89621e7ca71c7c4d
 REQUEST (L-502): PROTOCOL CHANGE and CHECK -- what stood outside the documents, brought in; a scientific encroachment check added to the FFP and run; the complete FFP run; one peer account checked and filed; avenues A1, R, P
 
 SUMMARY: Everything the record rests on is now inside the two documents, the FFP has a scientific encroachment check, and the complete FFP of 39 items passes, none failing.
@@ -80,7 +80,7 @@ What would complete it: Flow: the record moving on whole, and your judgment of w
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: e709feb61a3e5378c23c3af6191fcd0622bd6e2f35c42cb55a1f4391d8441bf1
+OUTPUT ID: dd017eb866b51c1142b42189e1601133c7fb693ef8ad32f46b3aaf6271c3b845
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

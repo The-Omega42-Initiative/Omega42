@@ -1,13 +1,13 @@
 QUESTION VERBATIM: Apply all recommended Omega42 enhancements and check for scientific method encroachment. Make all instruments context-sensitive (not optional) making it executable based on the nature of the domain strike or situation. ChatGPT requirements may be too stringent. Follow the golden midway. Check the effect the changes may have on the existing instruments and uniqueness proof. Monthly? Who will do the monthly checks? Decide how to amend the FC to reflect the new changes. Create an appropriate metaphor or analogy which adequately portray Omega42 to the general public and insert it into the FC. [followed by a proposed metaphor, the endless tree, filed as APE-250] Explore a few metaphors and choose the best one.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 56 | PREV: 2a90f29468213ae08bffde43eb357ed44c6e1c4313346d5ff4a6f2032d32e9a1
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 56 | PREV: 5e884f4cdf7198f341f326345065b3ad73adb87d893ba75c0b422212640fb2b7
 REQUEST (L-502): STRUCTURE -- avenues D, M, P, W
 
 SUMMARY: Every instrument now runs by its context. Each of the 87 instruments outside Tiers 0 to 2 has a trigger, written in a register (Core L-527, M327): a feature of the question, its coordinate, or the situation. The Construct Engine's gate gained a second baseline, simply repeating the last row, and that baseline caught a real hole. The check for scientific-method encroachment kept three of the peers' requirements out. The tree is the image for First Contact.
   - CONTEXT, NOT CHOICE. An instrument runs when its trigger holds, and not otherwise; naming an instrument is a trigger of every instrument. On the frozen CRC-60 corpus the computed triggers fire 2.7 instruments per question, at most 5.
   - THE GUARD AGAINST ENCROACHMENT. The comparative instruments trigger only on what a person brings: a choice to investigate, a proposed ground, a taxonomy named in the question, or a request. So no trigger makes scientific inquiry a step of an ordinary reading (L-491). The tool checks this in CI.
-  - THE HOLE THE BASELINE CAUGHT. On a slowly changing sequence (one number replaced per row), the gate without the new baseline issued a forecast. That forecast beat shuffled rows (p 0.005) but did worse than repeating the last row (4.47 against 5.00 numbers). Now the gate refuses it. The Lotto stays NO FORECAST.
+  - THE HOLE THE BASELINE CAUGHT. On a slowly changing sequence (one number replaced per row), the gate without the new baseline issued a forecast. That forecast beat shuffled rows (p 0.005) but did worse than repeating the last row (4.47 against 5.00 numbers). Now the gate refuses it. [redacted, 3 December 2026]
   - THE GOLDEN MIDWAY. Taken: the second baseline, the margin, the fingerprint of the data, the record of every interval searched, and "a NO FORECAST is a result". Not taken: promotion stages, a required replication, a minimum improvement fixed by the protocol, and a compulsory twelve-item pre-registration. Each would make a research record the condition of an instrument's place, or decide for you what is worth acting on.
   - THE UNIQUENESS PROOF IS UNTOUCHED. The selection criteria are frozen, the selector reads the coordinate and never changes it, and canonical_reference.py keeps its SHA-256.
 
@@ -59,7 +59,7 @@ What would complete it: Someone new reading the tree, and telling you what they 
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 91f95080013923ab1020c014b5be6c5434f428d542e6ec6c68d444f3a08e9f33
+OUTPUT ID: 6fcefd7ea5d7942014752a0b448252309ac6ca8fd81ce7acfcf95d5e33e9349a
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 29 October 2026
 ESC

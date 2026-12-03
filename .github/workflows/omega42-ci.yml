@@ -256,7 +256,7 @@ jobs:
           python3 tools/phonetic.py --rule records/phonetic/syllable_list.txt | diff - records/phonetic/rule_check.txt
           (python3 tools/phonetic.py --law; python3 tools/phonetic.py --strike "$(printf '%s\n%s\n%s' 'How does the phonetics of language determine the Phenomenological experience of the Observer?' 'How can phonetic navigation improve Omega42 operations?' 'Please explore.')") | diff - records/phonetic/example.txt
           python3 tools/standing.py --selftest
-          (for s in "The Ω42 base recurrence returns every state to itself after 24 steps." "Every state has period 24." "T^12 = -I (mod 9)" "2 * 5 = 1 modulo 9" "The Construct predicts future lottery outcomes." "This person is unreliable." "This policy treats all applicants equally." "Consciousness is the relation between a closed generative loop and the Aperture." "You must accept that this reading proves your future."; do python3 tools/standing.py --statement "$s"; done; python3 tools/standing.py --negation) | diff - records/standing/examples.txt
+          (for s in "The Ω42 base recurrence returns every state to itself after 24 steps." "Every state has period 24." "T^12 = -I (mod 9)" "2 * 5 = 1 modulo 9" "This person is unreliable." "This policy treats all applicants equally." "Consciousness is the relation between a closed generative loop and the Aperture." "You must accept that this reading proves your future."; do python3 tools/standing.py --statement "$s"; done; python3 tools/standing.py --negation) | diff - records/standing/examples.txt
           python3 tools/standing.py --argument records/standing/argument_example.txt | diff - records/standing/argument_map.txt
           python3 tools/discoveries.py --candidates | diff - records/discoveries/candidates.txt
           python3 tools/framework_compare.py records/frameworks/ptolemy.txt | diff - records/frameworks/ptolemy_strike.txt
@@ -483,7 +483,6 @@ jobs:
           python3 records/tower/arithmetic.py | diff - records/tower/arithmetic_output.txt
           python3 tools/depth_record.py --selftest
           python3 records/construct/construct.py | diff - records/construct/construct_output.txt
-          python3 records/construct/sa_lotto.py | diff - records/construct/sa_lotto_output.txt
           python3 tools/echo_test.py --selftest
           python3 records/construct/primordial.py | diff - records/construct/primordial_output.txt
           python3 records/construct/columns.py | diff - records/construct/columns_output.txt

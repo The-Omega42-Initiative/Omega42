@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Scan the Omega42 documents for traces of revision history, AI meta-commentaries, repetition, etc. Relegate all scientific matters to the Scientific Appendix. Run a complete FFP. [scope chosen when asked: "Number 1 (Whole sections)"; "All History. Also include these checks as routine in the FFP."; with two peer assessments of SEQ 67: Grok (xAI), pasted, filed as APE-269; GPT-6 (OpenAI), attachment 1d424a1e, filed as APE-270]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 68 | PREV: e4252e74a54787492c79938f8906a8af074757ebf804acb4266b4a6b5d83cd55
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 68 | PREV: 850716aaa9285cfb03e1970f43c9a417069a84bba3e25317373765a6d745025a
 REQUEST (L-502): STRUCTURE -- avenues D, P; the documents scanned, revised and checked
 
 SUMMARY: Both bodies now state only current facts, the science stands in Appendix S, and the four checks run in every FFP and in CI. Core Part 12 now has 37 items.
@@ -91,7 +91,7 @@ What would complete it: A reader outside the work who finds what the checks did 
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 14205bdd03424ccf265a918f533bfadd919d0a64fe90d6e0cd29f45d9e6b0f98
+OUTPUT ID: 4ec544d7d1ff821ae4de78ec5f0b030ca29d159d75fbacfb3c31fe3e4750a212
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

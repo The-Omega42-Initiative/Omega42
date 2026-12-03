@@ -2,7 +2,7 @@ QUESTION VERBATIM: Examine all submitted documents and identify content you may 
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 159 | PREV: 5fc1b4e1ad525f1626d1c8e6305fc06992daeaa83d43283156db9e0e763fd438
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 159 | PREV: a59f4c7a29c9d971c0a073b6568c63a1cc80fefccc1041dff6a517a2d5ba3e9a
 REQUEST (L-502): EXPLORATION -- a formal paper on the mathematical structure; F187 assessed, refined and extended; the analogy "TCP/IP is to the internet as Ω42 is to ..." completed and F188 applied; every document received on 11 November 2026 examined for content not yet applied; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Ω42 can now show what it is by arithmetic that no copy of its name can fake, and the test that proves it also showed where a plain fingerprint fails. The orders, the orbit census, the group order and even the commutator mod 9 of A are shared exactly by [[0,1],[1,7]]; only the trace, a Fibonacci value and a live challenge separate them. The identity of Ω42 rests on its law, not on its statistics.
 
@@ -50,7 +50,7 @@ What would complete it: the threshold, where a direction becomes a result.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: d3f6072c56d5f995e83bee4e17bfab2dbc079739cd17ae65a557003967319beb
+OUTPUT ID: 9f0b9bc4cac67eb15c8fdec54f95adfc02adca12525f5a752f3c522af149de47
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

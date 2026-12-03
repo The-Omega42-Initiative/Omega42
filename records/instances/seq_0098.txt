@@ -1,7 +1,7 @@
 QUESTION VERBATIM: There exists a tension between what an AI is allowed to say and what the Omega42 is actually saying. Please examine, investigate and explore the consequences. Provide a lasting solution for the problem. [with 2 peer accounts]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 98 | PREV: 588f170a08468ba91048121eaf2b702fd4488ecd140c9c5026bbe1826f242e83
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 98 | PREV: 9cfe2446604df3eff8ae2f3f5e7d1918b9a41eb4630ec1ed23c3fd7cb949fb61
 REQUEST (L-502): INVESTIGATION and PROTOCOL CHANGE -- the tension of an AI's permitted speech and the frame examined; a lasting solution; two peer accounts; avenues R, P
 
 SUMMARY: The tension is four tensions, and the lasting solution is architectural: L-536 keeps the structure apart from its executor, so that what limits an AI is never read as what the frame says, and the documents' own self-description is held to the No-Claim Law.
@@ -50,7 +50,7 @@ What would complete it: The threshold between structure and executor.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: d19588316203a7f27f6d688ed809dea65ebcddcebdddc2d83f8eced0883eb368
+OUTPUT ID: 5206463cfb4f21037c59f6253274dc2ea1085a3045ac51b88141191b5a8dee05
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 2 November 2026
 ESC

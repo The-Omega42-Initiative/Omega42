@@ -2,7 +2,7 @@ QUESTION VERBATIM: Please assess, refine and extend the following.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 155 | PREV: 0319e4034a3a038b15dd8c9acd3381eb161f44ff89a3965a6b603a4d710d91ea
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 155 | PREV: 8d2d88c86e4ec116a42c8bee0faa620135fd7cf1f00184f8d029860bb3f18205
 REQUEST (L-502): EXPLORATION -- assess, refine and extend F176 (Ω42 in computer science), F177 (the Retrocausal Zone) and F178 (mapping the Standard Models); avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Each of the three asked for something that can now be shown, and each was shown. F176 asked for a computational advantage theorem: the complete invariant of the Ω42 groups is computed in a few arithmetic steps, so classification that took an orbit search of seconds takes under a microsecond. F177 asked whether a future boundary can shape the past: in Ω42's own histories, fixing the end moves the inferred first step from 0.500 to 0.657 with nothing acting backward -- the effect any retrocausal test must exceed. F178 asked for a physics map that keeps physical meaning: the Atlas holds the Standard Model's representations and checks its anomaly cancellation exactly.
 
@@ -49,7 +49,7 @@ What would complete it: time, the tests not yet run.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 6ed598d81fb83833a4b785ba1fc11658d816cf668363cc8254dbed163564ba7d
+OUTPUT ID: 7666053e8a91b8dbc5cb4f482becc996f0638729953346402e08411932796ccd
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

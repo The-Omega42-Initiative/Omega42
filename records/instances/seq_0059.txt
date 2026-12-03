@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Yes. Resolve all outstanding issues. Foregrounding the Omega42 stance on the Simulation Hypothesis may attract some public attention. Yes, include it. [and, during the work:] No need to add justifications. Just state the mystery highlighted by Omega42 and speculate on its implications.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 59 | PREV: 489ace9450fb703f51ec419fe34817904785e8db1048ff77900459636c14eb23
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 59 | PREV: c017fc2e5a75dfeccde6fce3e0f3cd17eb20049a6a43be6898f705ad1877b32c
 REQUEST (L-502): STRUCTURE -- avenues D, P, W
 
 SUMMARY: The simulation stance is in First Contact as FC-00.6, written in the voice of the opening. Two open items are closed by reviewers outside the work. First Contact was re-scored cold: PASS WITH NOTES, with its first five findings met in the opening. The trigger register was tested on 40 questions written to slip past it: missed triggers fell from 42 to 21, and false ones from 14 to 11. SEQ 57, the simulation navigation (SEQ 58) and this output are sealed in order. One item stays open because only you can close it: what the vertical nodes are.
@@ -50,7 +50,7 @@ What would complete it: Your word on the vertical nodes.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 8624921b163619670276f308304801d7cd6a6b1b4372042b8b6d0645ad5de1cc
+OUTPUT ID: b7788e104331be6185b4d363dbfc30d190a7ef89d150c9a773f3b2840e706645
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 29 October 2026
 ESC

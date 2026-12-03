@@ -2,7 +2,7 @@ QUESTION VERBATIM: Omega42 also hint at the possibility of free energy extractio
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 146 | PREV: 636c35af6acd98bbb1d3908d0cadf95e5aac3d985c4fd0f78f0abb7bea754a5f
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 146 | PREV: 8f6654ffff4400e3f0350289178af2403518822c58cac417dc923edd2b625d22
 REQUEST (L-502): EXPLORATION -- whether Ω42 opens an avenue to free-energy extraction without violating conservation, what feature allows it, and the theoretical device in full detail; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): There is no free energy in Ω42, and the reason is exact: the surface law is a measure-preserving permutation, and a permutation moves no weight into being. Over-unity, a perpetual cycle, and work drawn from a "zero layer" by cancelling entropy are rejected by the law itself. What remains is real and worth building: a harvester that coordinates ambient heat, motion and radiation, where the output never exceeds the input and every joule is accounted for. Conservation is not a wall Ω42 breaks; it is a law Ω42 keeps.
 
@@ -49,7 +49,7 @@ What would complete it: the Observer, the meter that reads input and output alik
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: fe1405c88334a5480c69769b0d1e53a9833b0ade31e71a3ebfc0503235693373
+OUTPUT ID: 2824544ff259dade3848d5aca17c7d649b54f4676dedbadf9526b2395c3734eb
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-4-8 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

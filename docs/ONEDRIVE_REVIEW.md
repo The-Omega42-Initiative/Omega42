@@ -26,7 +26,7 @@ The register `records/archive/onedrive_register.json` lists 1,310 files and 66 f
 | AI essays, answers and transcripts | 110 | 54 |
 | Book chapters and appendices | 76 | 9 |
 | Construct versions (v2.2 to v12.0) | 33 | 28 |
-| Lottery and prediction | 16 | 3 |
+| Prediction | 16 | 3 |
 | Spreadsheets | 15 | 0 |
 | Navigator and referee editions | 11 | 8 |
 | Prompts, code | 13 | 5 |
@@ -35,7 +35,7 @@ The register `records/archive/onedrive_register.json` lists 1,310 files and 66 f
 Of 1,310 files, 583 (45%) share a title with a Google Drive item. The rest are OneDrive only: chiefly the book manuscripts, the 2025 Construct theory drafts, the spreadsheets of the original Excel construct, and 87 untitled drafts. 164 titles name an AI system as author or source. 81 titles announce a proof, derivation, unification or solved problem.
 
 Three dated layers show in the titles:
-1. **2020 to 2025, the Construct.** The Excel construct, lottery analysis, and the Construct, RTCM and THQT theories.
+1. [redacted, 3 December 2026]
 2. **Late 2025 to April 2026, the Ω42 Construct and Domain 0.** Construct versions 2 to 12, Domain 0 protocols, and the books.
 3. **April to September 2026, the Protocol.** V81 to V335 Rev.440, the formal and constitutional papers, the GIM, Klein, Torus and Linguistic Universe editions, and the Philosophical Foundations.
 
@@ -72,10 +72,10 @@ This proposal (7 September 2026, against Rev.432) would show companion readings 
 
 1. **Security, now.** The Documents folder holds a file whose title says it contains a GitHub personal access token. It was not opened. Revoke that token in GitHub settings, create a new one if needed, and delete the file. Credentials do not belong in documents.
 2. **One source of truth.** The repository is canonical; OneDrive and Google Drive are archives. Copy the V335 Rev.450 Core and Companion from the repository over the older OneDrive exports once ESC ratifies them.
-3. **Fill the empty folders or remove them.** If kept, file each item by the archive classes A to E (`docs/ARCHIVE_POLICY.md`): Protocol — Current (class A), Protocol — Archive (B), The Construct and Formal Papers (C), Domain Navigations (D), Essays and Introductions (E). Origin — Lottery Data stays private.
+3. **Fill the empty folders or remove them.** If kept, file each item by the archive classes A to E (`docs/ARCHIVE_POLICY.md`): Protocol — Current (class A), Protocol — Archive (B), The Construct and Formal Papers (C), Domain Navigations (D), Essays and Introductions (E). Origin — [redacted, 3 December 2026] stays private.
 4. **Do not import the Imports folder.** It duplicates the Google Drive register.
 5. **Public release, one family at a time, marked HISTORICAL.** First candidates: the Construct versions 2 to 12 (the origin of the 24-cycle as a construct), and the Philosophical Foundations documents. The book manuscripts and AI transcripts stay private until ESC reviews them.
-6. **Keep private:** lottery material, personal files, letters to named people, the account of the discovery (it names the Originator), and every document announcing a proof or a solved problem that has not passed a registered test.
+6. [redacted, 3 December 2026]
 7. **Withdraw** the circulant-graph paper and correct the antipodal wording in the 24-cycle test. Both are recorded here; the originals are unchanged.
 8. **Register before running.** Any statement in the archive that is to enter Ω42 first goes into the STP register with its criterion, as RC-01 and AR-01 did.
 
@@ -95,7 +95,7 @@ ESC approved the filing (D-16). The Navigator moved 970 items within OneDrive th
 | Meta and licensing | 26 |
 | NCF proposals | 20 |
 | Provenance | 13 |
-| Origin — Lottery Data | 7 |
+| Origin — [redacted, 3 December 2026] | 7 |
 | Protocol — Current | 2 |
 
 In Google Drive the same scheme now stands under one parent folder, Omega42 Archive (Protocol — Current, Protocol — Archive, The Construct, Formal Papers, Domain Navigations, Essays and Introductions, To review). Seven items were filed there: four protocol builds into Protocol — Archive, a duplicate build into To review, the Construct project folder (with its contents) into The Construct, and the Imports folder into To review. The Drive search index lags behind moves, so the loose files left at the top level are the next pass.

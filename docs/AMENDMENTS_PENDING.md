@@ -29,7 +29,7 @@ L-455 governs truth: a result is true in Ω42 when it coheres with the frame and
 CT-S6 changes from a prohibition to a typed position. A physical theory is a declared extension of the existential framework. Its status is marked (CDT-A/B/C), and its empirical program lives in Appendix S. EP-01 holds: navigation does not wait on trials.
 
 ## CA-06: Construct repurposed (Companion)
-- Lottery prediction is retired as an objective. The Construct's layers are repurposed as: cycle detector and seasonal forecaster (template bank), tolerance and drift monitor (Field Y/X), balanced schedules (Lower World Latin square), structured perspective navigation (27 lenses), the 702-node address space for the deposit facility, and a teaching lab.
+- [redacted, 3 December 2026] The Construct's layers are repurposed as: cycle detector and seasonal forecaster (template bank), tolerance and drift monitor (Field Y/X), balanced schedules (Lower World Latin square), structured perspective navigation (27 lenses), the 702-node address space for the deposit facility, and a teaching lab.
 - Positional coverage (x_i tested against y_i − U) is adopted beside the native pooled block, because the pooled block cannot detect drift.
 - Reference implementation: `tools/construct_core.py`. Formal description: the Docs artifact "The Construct: Formal Description and Repurposed Uses".
 

@@ -46,8 +46,7 @@ def main():
     L.append('(4) WHAT THE CONSTRUCT ADDED, FROM ITS DIFFED OUTPUTS [EXACT]')
     po = open(rel('records', 'construct', 'primordial_output.txt'), encoding='utf-8').read()
     co = open(rel('records', 'construct', 'columns_output.txt'), encoding='utf-8').read()
-    so = open(rel('records', 'construct', 'sa_lotto_output.txt'), encoding='utf-8').read()
-    for pat, src_ in ((r'echo regions: .*', po), (r'the workbook\'s own 216 echo counters.*', po), (r'derived domains whose every node cell .*', co), (r'forward and return paths, by value .*', co), (r'the largest z over all 69 .*', so), (r'AMPLIFY \(repeat\).*', so)):
+    for pat, src_ in ((r'echo regions: .*', po), (r'the workbook\'s own 216 echo counters.*', po), (r'derived domains whose every node cell .*', co), (r'forward and return paths, by value .*', co)):
         m = re.search(pat, src_)
         L.append('  ' + (m.group(0).strip() if m else 'NOT FOUND: ' + pat))
     L.append('')
@@ -55,7 +54,7 @@ def main():
     for x in ('its value placed in all 27 domains, Domain Zero and 26 rebuilt on their seeds\' fields (M326 --places; Core MATH-55)',
               'its return as well as its forward: forward, return, stillness and turn, of one length each way (M328; D-003)',
               'the move between voices that the units of Z/9 make, apart from a step of the law (D-009)',
-              'a sequence tested against shuffled history and against the latest row before any forecast is issued, a game of chance never forecast (M326 gate, M325; L-525, L-526)',
+              'a sequence tested against shuffled history and against the latest row before any forecast is issued (M326 gate, M325; L-525, L-526)',
               'a run manifest with fingerprints and one status (L-528 (3))',
               'the two worlds, the units and the Crown, that the derivation of the grammar then read as the anatomy of Z/9 (D-012)'):
         L.append('  - ' + x)

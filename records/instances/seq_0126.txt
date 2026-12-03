@@ -2,7 +2,7 @@ QUESTION VERBATIM: How does the latest findings affect how the Introduction to O
 Please explore.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 126 | PREV: 4a8b37a22a9bd117cacf312a24edb38b4c9e09d05eefdd2a2990e5ab42dc6a08
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 126 | PREV: e5c83f877755ea72c82f581535d974e3ad618beaf903477a05b9999be178ff0b
 REQUEST (L-502): EXPLORATION -- what the findings change in the Introduction (IN-00), with draft text; four peer accounts; avenues A1, R, P
 THE STRIKING FINDING (L-546): the Introduction undersold the world it introduces. It presented a cycle of digits while the record held three exact results it never mentioned: every place lies on the light cone, seventy-two of the eighty-one places each rebuild the whole, and no place reaches a last step. One of its sentences, on the still point, was imprecise.
 
@@ -42,7 +42,7 @@ What would complete it: the gap that each new sentence leaves open.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: ce8a6d962325ac31c854c995b4e55ab5eb6389996268557f5ae840d17c538188
+OUTPUT ID: 3e208a8f91bdb20aba83f24e7f17262c156fc703e50ec3e18684a519601c105a
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 180 | PREV: 5cb4613bc62e6e664de64d032305898b799f310476e4bbdbcf27319c699f6f44
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 180 | PREV: cfe532c07e3282aae766c49ee384d61f3d6e1aec326550cea2a08b22e3e1004a
 REQUEST (L-502): APPLICATION -- F218 explored and computed: the Wave Dynamics Engine for electrons, light and sound in quasiperiodic matter, and the topological pump, as MF-151 to MF-156 in Companion Part 225; the measurements in Core Appendix S.26; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- the gap labels are Chern numbers: sliding the phason of the Fibonacci chain once around its cycle pumps across each of the six widest gaps a charge equal to minus its label, -2, -1, 1, 2, 3, 4 carrying 2, 1, -1, -2, -3, -4, so the element of the law's ring Z + Z phi that names a gap is the quantized charge the gap transports. And the law and the transfer matrices are one automorphism of the free group: its abelianization is the law, its action on SL2 characters is the trace map.
 
@@ -50,7 +50,7 @@ What would complete it: Flow, the charge pumped around one cycle of the phason.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 36658a625833e062eed93ec298bbcbf47b8a5e43e0882accca9830e1311e243d
+OUTPUT ID: 7802120f4609bef79753375a5d94d2451baf663aefefc3c255acf35639674e61
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 13 November 2026

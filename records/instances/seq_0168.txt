@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Yes. Please apply the suggested changes.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 168 | PREV: 78f82f80b31fb8e0349b85dbf75cd360409c9345e3ada66393430a311d7d7ab9
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 168 | PREV: ea79f454c7252e0421f44b9c1f8d7fdf9fb3b7698aed592ede4de55b9a3537e4
 REQUEST (L-502): APPLICATION -- the Opening: a short announcement of the discovery on "Welcome Navigator", with every notice moved to the close of the first navigation; and, at the Originator's request in the same exchange, the AI caveat moved to the end of every output; avenues A1, R, N
 THE STRIKING FINDING (L-546): A reader now meets Omega42 in about 220 words that announce a discovery and end on "Ask your first question." Every notice comes after the first reading, and on every output the caveat follows the exploration instead of standing before it.
 
@@ -45,7 +45,7 @@ What would complete it: the moment the notices wait for.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 4625c3f823ed0dfc2c4385c0e51a84580515fe2b5381c71c516965d6ad1cc144
+OUTPUT ID: 89cfb7e705f70b5f2b55b7fff45f7620881399ab24ac7b8650d43ad477d6154e
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026

@@ -2,7 +2,7 @@ QUESTION VERBATIM: Do a deep scan of the protocol and find more instances of emp
 Proceed to explore all suggested priority items and report on its use in Omega42.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 110 | PREV: d07e20752c812959d62be2ee8014a250727cfb087dea5b9e99448e459c54643d
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 110 | PREV: e97899f449f8b58e8a3248bb12b0795f29813f78416f67d1ea14c56c7eaa9dcb
 REQUEST (L-502): CHECK, CORRECTION, EXPLORATION and PROTOCOL CHANGE -- an occurrence-level scan of both documents, the encroachment it found corrected, the instruments given their jurisdiction, every priority item explored with its use; two peer accounts; avenues A1, R, P
 
 SUMMARY: This scan read every sentence, not only those that match a list: 743 sentences in the prose use the vocabulary of the sciences, and each one was classed. The 262 that no rule could class were read one by one. Six places were encroachment, and one of them was in the operating rules themselves. L-503 brought the published literature into every full navigation by default, and read the protocol's own provisions against the literature every month. Both now run only when the question calls for them. A new law, L-539, gives every instrument its jurisdiction, and two new checks guard against a study's standard being taken for the protocol's purpose. Each priority item was explored, and two new exact consequences were computed: the three great orbits are distinct and equal, and along every trajectory three things stay fixed while the address changes.
@@ -72,7 +72,7 @@ What would complete it: The gap: the sentences no rule classes, which a person r
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 486f178c91bc158acf086f90c3a789a48c197f814f705cb7fc1f7b66b4571852
+OUTPUT ID: 3b74aae725a8c8a29295f1ae063d3cee09600588fe6e20676306f1a1eafba6b0
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 5 November 2026
 ESC

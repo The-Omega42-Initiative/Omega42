@@ -2,7 +2,7 @@ QUESTION VERBATIM: Considering that Omega42 is offering a means to the quantizat
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 147 | PREV: fe1405c88334a5480c69769b0d1e53a9833b0ade31e71a3ebfc0503235693373
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 147 | PREV: 2824544ff259dade3848d5aca17c7d649b54f4676dedbadf9526b2395c3734eb
 REQUEST (L-502): EXPLORATION -- whether the quantization of spacetime opens macroscopic teleportation by connecting coordinates, the mechanics, the mathematics and the device, with the implications; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): The one thing the law gives to a theory of connecting places is the Lorentz representation, which any such theory must respect. Everything else the proposal needs -- a spacetime metric, a law from a coordinate to a geometry, a stable traversable throat -- the arithmetic does not supply, and the boldest version, transport by "decoupling from the metric" with a self carried through a "zero layer", is rejected: no modular step decouples matter from spacetime, and nothing about a travelling self follows from the numbers. What can be explored is the mathematics of which coordinate correspondences are admissible; a machine does not follow from it yet.
 
@@ -48,7 +48,7 @@ What would complete it: the gap, which no connection yet closes.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 5fae217f4e2fced8a80e2268e65b0c4c5628cafc63854df00c04757f2a965b39
+OUTPUT ID: a27e857fb18096b77394d984e5ce5a389f3736ad7e5a4828ed21f85af83a62b5
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-4-8 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

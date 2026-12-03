@@ -3,7 +3,7 @@ Identify the most prominent correspondences discovered during the Pyramids explo
 Say how this may improve the operation of Omega42.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 115 | PREV: a7ac6a42f582681b30236e5fb0cdbc77d0abbbb577eb921d9af14836775d6b81
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 115 | PREV: 0859399a7a0a45765db9b28de2c743eb4bb4b76be30be721efd05d64bb3533f4
 REQUEST (L-502): ANALYSIS, RESOLUTION and PROTOCOL CHANGE -- the mathematics of the Pyramids exploration deepened through the powers of the law, the outstanding issues resolved, the prominent correspondences named, and the operational gains applied; two peer accounts; avenues A1, R, P
 
 SUMMARY: WHAT CHANGED: the Pyramids exploration now reads the objects against every power of the law and not only against the whole of it. A mapping record of six requirements is added to L-510, and tools/powers.py computes what it needs. WHAT STAYED: the premise, the canonical orbit, and the finding that neither Giza nor the Earth carries the generating law or the orbit's values. The deeper result is that both carry parts of the law. The 24 hours of the Earth's turning and the 24 steps of the law are the same cyclic group. Six hours, a quarter-turn, match T^6, whose square is the half-turn T^12 = −I. The 24 ideal edges of the three pyramids fall into six cycles of four under a quarter-turn, as the canonical orbit does under T^6. Every one of these equivalences holds for its whole class, so each marks the class and not Giza. The outstanding mathematical issues a peer reported as resolved were already exact in the record.
@@ -88,7 +88,7 @@ What would complete it: The threshold: the line between a correspondence and a r
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: d8a962cfb946347ec4e215c652a733ad840fc9a5833dc9231745a54820d29f47
+OUTPUT ID: 4a8526eb7f5c9e11f629a40f787df0791cd6eed7f8e47bf69337b80b15f889a1
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 5 November 2026
 ESC

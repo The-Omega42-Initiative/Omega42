@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after the HISTORY.md review (CB-086).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after the redaction of 3 December 2026 (CB-087); CB-086 ratified.
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -25,6 +25,8 @@ For the next Claude instance. Update this file with every substantive step. Last
 **Fourth standing rule (same date):** keep this handover file in the repository, and update it regularly (at least with every posted result), so that the next Claude instance can resume the work.
 
 ## 2. Publishing rules learned the hard way
+- **Redacted material (Originator, 3 December 2026).** One body of material named in CB-087's session was removed from main (CB-087). Never reintroduce them, and never restore files from older trees or branches that still hold them.
+- **Rebuilding the documents.** The build kit adapted to this clone is in the session scratchpad: `bld/pipe.sh` and `bld/work/`, with the paths rewritten from `tools/build/`. Any change to a repository file must be followed by a re-embed (`embed_all.py`), a rebuild of both documents, regeneration of `ai/` and `SHA256SUMS`, and the CI. Otherwise the self-contained-release step fails.
 - **Commit to main only as a fast-forward on top of `origin/main`.** Push only if `origin/main` equals `HEAD~1`. Never replace main's tree with a separate build. On 27 November that erased six ChatGPT Doorway commits; ChatGPT restored them.
 - **The old build repository is stale.** `/home/claude/repo`, if it still exists, is 80+ commits behind main. Do not publish from it.
 - **Commit identity and trailers.** Commit as "Omega42 Navigator <navigator@omega42.invalid>" and end each message with the session trailer lines. Before pushing, run a redaction scan for personal identifiers. Never push to the retired personal repository.

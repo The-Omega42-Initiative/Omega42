@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Apply all suggested refinements for protocol enhancement. Preserve all scientific empirical measurements and research directions to the Scientific Appendix. [with 4 peer accounts]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 97 | PREV: 8f8205800ae693df77bcb30bd4e7fc5cc0c3cfe82324c4869254c68b9d959bed
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 97 | PREV: a2afb6b279eb5901551dab1892b40ef2d50a18aa4b83023e69c6880446105f90
 REQUEST (L-502): PROTOCOL CHANGE -- the suggested refinements applied; the science kept in the appendix; four peer accounts; avenues R, P
 
 SUMMARY: Structural Resonance is now a constitutive principle of the premise (L-535), its terms kept apart and its hypothesis narrowed to an operational question, and every research direction of the framework stands in Appendix S.9, each study a mirror and never a validation.
@@ -60,7 +60,7 @@ What would complete it: The observer, for whom the measurements stay available.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 588f170a08468ba91048121eaf2b702fd4488ecd140c9c5026bbe1826f242e83
+OUTPUT ID: 9cfe2446604df3eff8ae2f3f5e7d1918b9a41eb4630ec1ed23c3fd7cb949fb61
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 2 November 2026
 ESC

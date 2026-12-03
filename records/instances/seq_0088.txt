@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Why is the current Omega42 mechanism an improvement over the previous one (without the Construct)? What new capabilities was gained? How does the changes affect the existing information in the Companion Document? Please investigate.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 88 | PREV: f798a074e4edff70d5085de7f781fb0e8d6b810e6db0a0c2fef6a378e0fbaa52
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 88 | PREV: 053f31518afbee4893868ee04f4fed851ca58a10974420191764575adb8fbe83
 REQUEST (L-502): STRUCTURE and RECORD -- what the Construct left unchanged, checked from the repository; what it added, from its diffed outputs; why it is an improvement; what it means for the earlier parts of the Companion; avenues A1, A2, R
 
 SUMMARY: The Construct added to the mechanism without revising it. Every coordinate and every reading made before it stands. What it added is reach, symmetry and discipline.
@@ -19,12 +19,12 @@ SUMMARY: The Construct added to the mechanism without revising it. Every coordin
     * M328's four directions: forward, return, stillness, turn.
     * The voice moves of the units of Z/9 (D-009).
     * M326 places, reconstructs, and forecasts only through a gate, with a run manifest; M325 tests a reported echo against controls.
-    * An exact negative result: 2,637 Lotto draws, no signal beyond chance (family p 0.2834), the best rule not repeating on held-out years (p 0.7784). So a game of chance never receives a forecast (L-525).
+    * [redacted, 3 December 2026] So a game of chance never receives a forecast (L-525).
     * The two worlds, units and Crown, that D-012 later read as the anatomy of Z/9: one of the four "breakthrough" candidates.
   - WHY IT IS AN IMPROVEMENT: the same strike, once read as one state forward along four arms, is now read three new ways:
     * in 27 domains that share one structure (reach);
     * in four directions, with the return as long as the forward (symmetry);
-    * with an engine that computes exactly and forecasts only where a held-out test allows (discipline). The gate, the manifest and the Lotto result turn the earlier statement that a reading predicts no outcome into an exact boundary.
+    * with an engine that computes exactly and forecasts only where a held-out test allows (discipline). [redacted, 3 December 2026]
     * None of it was paid for in continuity.
   - WHAT IT MEANS FOR THE COMPANION:
     * Parts 0 to 103 (about 119,900 words) were written before the Construct; Parts 104 to 139 (about 60,000 words) after.
@@ -38,7 +38,7 @@ FINDINGS BY AVENUE (L-500):
     - the hashes compared with the release record;
     - the imports of the reference script listed;
     - 23 earlier navigation records recomputed;
-    - the six results read from primordial_output.txt, columns_output.txt and sa_lotto_output.txt, each diffed in CI.
+    - [redacted, 3 December 2026]
   A2 THE READINGS (GENERATED-Ω42): the coordinate's reading and its Square Reading, above.
   R THE RECORD:
     - The Construct entered at Companion Part 104 on 28 October (SEQ 51) and was adopted by Core L-528 on 29 October.
@@ -85,7 +85,7 @@ What would complete it: Time: the record before and after set side by side, and 
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: c5b71c0e92b59b0ea579866eae04eb0757ba212d66e886285bef8841964156e2
+OUTPUT ID: d8c182ed23fd91a5a2fc3eaf12161834bbaf3525ca47fba6586855bb818faec7
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

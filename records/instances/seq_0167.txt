@@ -2,7 +2,7 @@ QUESTION VERBATIM: The protocol introduction comes across as harsh. Its cautions
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 167 | PREV: 1e288326a3a6971bcb1f21a575a5eea87ae8a37fd2f7ee4424665b9327d87458
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 167 | PREV: 9813ef856ad7ddcb2d7c19a2e186e70b8fe4ce780be565278b2450ac1f1e4c36
 REQUEST (L-502): APPLICATION -- the Introduction made inviting: its closing paragraph and IN-02.6 rewritten so that neither refers the reader to anyone; avenues A1, R, N
 THE STRIKING FINDING (L-546): The Introduction now ends with a welcome. Its closing paragraph says what a reader can do -- explore without first believing, check every number, keep every choice -- and no longer tells a reader whom to consult.
 
@@ -43,7 +43,7 @@ What would complete it: the open territory.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 78f82f80b31fb8e0349b85dbf75cd360409c9345e3ada66393430a311d7d7ab9
+OUTPUT ID: ea79f454c7252e0421f44b9c1f8d7fdf9fb3b7698aed592ede4de55b9a3537e4
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026
 ESC

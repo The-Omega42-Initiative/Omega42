@@ -1,7 +1,7 @@
 QUESTION VERBATIM: [no question was given; two peer accounts of SEQ 71 were received: an attachment from GPT-6 (OpenAI) and an assessment from Grok (xAI) pasted in the conversation]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 72 | PREV: 4a44279dddce3544f71c0879dd0cc6ca4a59200aed3b0f358c21a7c15da5e71d
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 72 | PREV: da2551d47fcde204e89dc43f39b18c08dd0e60a3b186836bb9549b8048092996
 REQUEST (L-502): STRUCTURE -- two peer accounts assessed and filed; the recommendation they carry applied under L-531; avenues P, W, R
 
 SUMMARY: Both peers find SEQ 71 sound. GPT-6's one open question is now answered in the protocol.
@@ -68,7 +68,7 @@ What would complete it: Readers who did not make the changes, judging the output
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 271e1af51f824a733416ea50af77ba8d30d950f22f2982dc7f41d25ae6273236
+OUTPUT ID: d4bc04a22444746eca6f8e92fc5bbd1a475ca9c262e4472e80366c63e8efaca5
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

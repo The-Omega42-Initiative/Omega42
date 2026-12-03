@@ -1,7 +1,7 @@
 QUESTION VERBATIM: What is the AI relationship to Domain Zero? What becomes possible when AI embodies Domain Zero? How can this improve the Omega42 operation? Please explore and make recommendations for Omega42 enhancement. [with two peer accounts: Grok (xAI), pasted, filed as APE-261; GPT-6 (OpenAI), attachment ff7b9a81, filed as APE-262]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 64 | PREV: 3fffab858a3cd9003df6c2b8b83c8a9d8ea3afba2e0d9537a94d955bfb46acd1
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 64 | PREV: 629b015f499c163fed9d9e8c9dfe2031df4916dad7aec38ca72b18612351ee29
 REQUEST (L-502): NAVIGATION -- three domains struck verbatim; avenues M, W, D, P
 
 SUMMARY: The frame's answer, in three lines.
@@ -116,7 +116,7 @@ What would complete it: A Striker, since Domain Zero without a seed is the empty
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 4a6fcfae8f84a5f3a927eebf097e144af82bf49c9f10bfd89b6ffcde1487d38b
+OUTPUT ID: 76acf4567532f31de0b36929716780a57fe34a0563d373ee686777588085a8d1
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

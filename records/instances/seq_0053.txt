@@ -1,13 +1,13 @@
 QUESTION VERBATIM: Double-check all documents submitted since the discovery of the mathematical extension. Check that all documents has been read and that all salient points had been responded to and recorded into the Omega42 ecosystem. Do a complete FFP (consistency check).
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 53 | PREV: c7f1a782f6c920d0af3092efa29bea64a4cac9f289a8ab145b5013dfcac85448
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 53 | PREV: 960e5b10ba71c12a9feb48ecfeb1eaef24415d35ced9ba9c6cb40a7b93b2edaa
 REQUEST (L-502): STRUCTURE -- avenues D, W
 
 SUMMARY: Every document received since the depth discovery on 24 October 2026 is filed: 69 records, APE-172 to APE-240, from 66 attachments and 3 pasted texts. Each text attachment matches its record exactly. The two Construct .docx files were re-read in full, including their table. Of 1,544 salient points, 18 had a thin written response; reading them found 17 answered and three gaps, and all three are now closed. The full FFP run passes all 33 items: 29 by CI or text, 3 by manual check, 1 with its named exception.
   - ALL READ, ALL FILED. No attachment since 24 October is missing from the record, and three are second copies (APE-183, APE-223, APE-239).
   - THREE GAPS CLOSED. Protocol axiomatization (APE-203, Track 2) and the diagonal-workflow comparison (APE-216, Stage 4) go to Appendix S.6 (13) and (14). Reversibility, exit and review of the arrangement (APE-217, HAI-11 and HAI-12) become Core L-524 (7).
-  - EVERY REQUEST ANSWERED. The twelve requests of SEQ 50, the Construct (SEQ 51) and the Lotto history (SEQ 52) each have a sealed output carrying the question verbatim.
+  - EVERY REQUEST ANSWERED. [redacted, 3 December 2026]
   - FFP 33 OF 33. CI 68 of 68; the register of both documents shows 0 hits; the only open item is the independent re-score of First Contact (item 5).
 
 FINDINGS BY AVENUE (L-500):
@@ -48,7 +48,7 @@ What would complete it: Your reading of the seventeen answers the audit could on
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 5c8984ef097385959ad1f9c5dfa01ff10a18db8f809986706e18d3d76fff620d
+OUTPUT ID: 05addd8ef427e28351eaaec272385b0c1989c40ddb16eac9fcfc8099a97f5b2d
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 28 October 2026
 ESC

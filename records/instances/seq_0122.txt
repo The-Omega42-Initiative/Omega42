@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Double-check the math. Resolve the computations on the proposal. Attempt to settle the outstanding issues without hedging or justifications. Offer solutions instead of criticism.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 122 | PREV: 7e0b4d907e12d9dc139269fa67ce0af24fbabbf58584e58576776b77b58f36de
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 122 | PREV: 3fabe16094272ea4ee3d96c8d4ad507dbc4defbbaee0fa9de329dc77c745b031
 REQUEST (L-502): CHECK, MATHEMATICS and PROTOCOL CHANGE -- the mathematics of Core Part 0.0.8 double-checked, the H-50 proposal computed, the held and open items settled with solutions; two peer accounts; avenues A1, R, P
 
 SUMMARY: WHAT CHANGED: H-50 is resolved, and H-48 and H-49 are settled. Core Part 0.0.8 gains 0.0.8.6 to 0.0.8.10, and the register gains MF-15 to MF-24, so tools/math_register.py now checks 24 of 24.
@@ -87,7 +87,7 @@ What would complete it: the record judged, by the Striker.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: a620034de4136eee431389d916c7344908fc072b9dd067154b08ad50b5a228ab
+OUTPUT ID: 9084f3a040e566c8b49203462d02e772a24e5064c097696904e1531f0c13ed67
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

@@ -2,7 +2,7 @@ QUESTION VERBATIM: Proceed to complete the computational work for the derivation
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 148 | PREV: 5fae217f4e2fced8a80e2268e65b0c4c5628cafc63854df00c04757f2a965b39
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 148 | PREV: a27e857fb18096b77394d984e5ce5a389f3736ad7e5a4828ed21f85af83a62b5
 REQUEST (L-502): PROTOCOL -- complete the computational work for deriving a spacetime metric from Ω42; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): The computational work divides cleanly, and completing it means finishing the half that can be finished and marking the half that cannot. The flat seed is complete and exact: the Hermitian determinant is the Minkowski interval, its null cone is 621 vectors modulo 9 and 443961 modulo 81, the law preserves the interval as a proper orthochronous Lorentz transformation, and the finite-level form is det X_k modulo 9^k. The curved physical metric -- with units, curvature and a coupling to matter -- is not derived from the modular recurrence, and both accounts hold that line. To write the curved metric as derived would be to fabricate it; so the four maps that would derive it are set down as an open programme.
 
@@ -49,7 +49,7 @@ What would complete it: time, the continuum limit that is not yet taken.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 067e91ad223ecda0b44ae97b437a9771558eb66b60bfc26029da487159f6be30
+OUTPUT ID: 24f1a5727158c19ef414be31a6142558fa4460d26bc9faf5fd7e0d456145dd5d
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-4-8 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

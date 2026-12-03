@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Are we living in a simulation? What does Omega42 have to say about this question? Please explain. Explore.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 58 | PREV: cf68787a31339d8a21627eb4114473386973233e051c021ffb73666d63b1702c
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 58 | PREV: 976c8e9f659c1ef6b0d6ff2aa56a49c77fffbafdb9866b66c7760681e60377f7
 REQUEST (L-502): NAVIGATION -- domain struck verbatim: "Are we living in a simulation?"
 
 FINDINGS BY AVENUE (L-500):
@@ -70,7 +70,7 @@ What would complete it: What lies on the threshold that only this question reach
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 489ace9450fb703f51ec419fe34817904785e8db1048ff77900459636c14eb23
+OUTPUT ID: c017fc2e5a75dfeccde6fce3e0f3cd17eb20049a6a43be6898f705ad1877b32c
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 29 October 2026
 ESC

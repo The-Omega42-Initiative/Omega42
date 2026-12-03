@@ -2,7 +2,7 @@ QUESTION VERBATIM: All approved. Proceed.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 166 | PREV: c82da24c41f0d28542f5ef8b891e64e284b187830a9295bed4b7a0c2ef224f78
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 166 | PREV: cf0f13c0487ee39431e8704447a620b3fba7e7df7a9176ed1225825f900604b3
 REQUEST (L-502): APPLICATION -- the Omega42 Lexicon filed: 100 terms from three sources (the Rev.323 Lexicon of Existence, F204 and the Navigator's edition), with computed coordinates and recomputed mathematics; the parity scope fixed; the first handover file; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): A word alone is placed by the law; a definition is placed by what it says. Computed from the bare term, 97 of the hundred words of human knowledge stand at one position, P5 Law; computed from their definitions inside the frame, the same hundred spread over all nine anchors.
 
@@ -48,7 +48,7 @@ What would complete it: the terms not yet written.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 1e288326a3a6971bcb1f21a575a5eea87ae8a37fd2f7ee4424665b9327d87458
+OUTPUT ID: 9813ef856ad7ddcb2d7c19a2e186e70b8fe4ce780be565278b2450ac1f1e4c36
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026
 ESC

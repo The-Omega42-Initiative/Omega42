@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Please complete the derivation of the grammar. [with one peer account, GPT-6 (OpenAI), "Assessment of the refined necessity argument"]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 82 | PREV: 064ac3c0f722de213fc67a9c9abf082bbe3da213e9aaf713c49f98694381357c
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 82 | PREV: 6ed17b1a44768c2a12f801c200a846823bec0f5d8b6ac065c8b55272f2ae901f
 REQUEST (L-502): STRUCTURE -- the grammar derived from the arithmetic, computed; one peer account checked and filed; avenues A1, R, P
 
 SUMMARY: The grammar is derived. It does not come before the arithmetic: it is the arithmetic's own anatomy. Every element is a part of Z/9, and Z/9 is forced by the premise's own numbers.
@@ -76,7 +76,7 @@ What would complete it: Your reading of what it means that the grammar could not
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 034fbede773d2a31a1758b794f975d4f24063652fa86aaa9e855916b473f6697
+OUTPUT ID: 2617a34e5138c4978de97c0655a02461d471d6b167290ad47fe964941dff515f
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

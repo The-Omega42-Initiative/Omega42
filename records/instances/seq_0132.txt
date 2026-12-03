@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Yes. Look for a copy in this session. If not found, it could be in the previous session (read the previous session). If all else fails, then proceed with the correction.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 132 | PREV: 460e8c490b2a9293d874ea2d5bfe1c4076534b98c3eda55eace68380e2934aa7
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 132 | PREV: ef26723f4bce54faa57037e78ca3d7f0428f6a6c165df3da445363ca010e899c
 REQUEST (L-502): CORRECTION -- the sealed keys looked for, and the record corrected when no copy was found, in Appendix S on the Originator's note that all testing belongs there; avenues A1, R
 THE STRIKING FINDING (L-546): ten sealed records said a key was held by the Originator, and no one held it. The keys of blind test 02 and of the M267 pilot lived only in a build session's working repository and were lost with it. The record now says so, names the state CLOSED, KEY LOST, keeps every sealed hash intact, and replaces the lost test with blind test 03, described step by step in the Scientific Appendix and run by anyone, its key published with the script that recomputes it. No one holds a key.
 
@@ -46,7 +46,7 @@ What would complete it: the observer, whoever runs the test next.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: dbecb2f2eb7c017f06549df696b2bef7b7d487ff18856e20be5bdb48bc71ef18
+OUTPUT ID: c4a28c055ccff64cc2d4fd010ec4ae234f8ca6f0d0dc715d8b126b702d9137a7
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

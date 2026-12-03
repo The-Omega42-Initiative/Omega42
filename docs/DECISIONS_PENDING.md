@@ -107,8 +107,8 @@ Each open decision is listed on its own, so that a decision on one never implies
 
 ## D-15 The October 2025 public repository
 - **RATIFIED by ESC, 19 November 2026:** the migration into the existing public repository, its history kept: the October 2025 state tagged v2025.10-historical and kept under archive/2025-10/, the V335 tree on top. The account of the discovery stays where it already is, in the archive.
-- **Facts:** the public repository holds the October 2025 edition: 17 files, one commit, under the Originator's personal account. Its README links to 11 files that do not exist; its validator rejects its own example and accepts an empty input; its simulator draws random lottery numbers; four licences conflict (`docs/PUBLIC_REPO_REVIEW.md`).
-- **Recommended:** keep the founding PDFs and the 24-cycle as the historical origin (archive/2025-10/, marked HISTORICAL); replace everything else with the V335 tree in one commit after tagging the old state; remove the lottery framing and the unsourced quotation; enter its statements of results into the Speculation Register.
+- **Facts:** the public repository holds the October 2025 edition: 17 files, one commit, under the Originator's personal account. [redacted, 3 December 2026]
+- [redacted, 3 December 2026]
 - **For ESC:** (1) approve the migration; (2) where the project lives (the present address carries the Originator's full name; planned: an organization account); (3) whether the account of the discovery stays public.
 - **Normative:** no.
 

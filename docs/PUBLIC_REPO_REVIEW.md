@@ -6,12 +6,12 @@ The public repository holds the October 2025 edition of the project (one commit,
 
 | File | Kind | Finding |
 |---|---|---|
-| README.md (898 lines) | Front page under the name "Unified Construct Theory" | 11 of 11 links into `docs/`, `LICENSE` and `CONTRIBUTING.md` point to files that do not exist. The badges and clone commands name an organization and a site that do not exist. The status reads "peer-review-ready" with an arXiv placeholder. Lottery prediction is given as the original use case. It closes with a quotation attributed to Tesla, for which no primary source is known |
-| UNIFIED_CONSTRUCT_THEORY_COMPLETE.md (4,289 lines) | Theory text | Section titles state results as settled: "The Hard Problem Solved", "Measurement Problem Solved", "Binding Problem Solved". It derives the fine-structure constant to 1% and describes lottery-draw validation |
+| README.md (898 lines) | Front page under the name "Unified Construct Theory" | [redacted, 3 December 2026] |
+| UNIFIED_CONSTRUCT_THEORY_COMPLETE.md (4,289 lines) | Theory text | [redacted, 3 December 2026] |
 | Omega42_TOE_v2.0_Complete.md (1,136 lines) | Theory text (CC BY-SA 4.0 in its header) | Contains a "Riemann Hypothesis — Coherence Field Proof" and "Galactic Communication Protocols". The integrity section promises a SHA-256 but holds the placeholder `{SHA256_PLACEHOLDER}` |
 | UCT_APPLICATIONS_COMPENDIUM.md | Applications | Builds on the two texts above |
 | omega_42_validation_engine.py (87 lines) | Truth and ethics "validator" | Rechecked here: the file's own example input returns **False**, because P(12) = 1 − e¹ = −1.718. An **empty input returns True**. The checks test numbers the caller supplies, not the content of a response. `dS % 9 == 0` already implies `dr9(dS) = 9`, so the second test is redundant |
-| simulator.html, index.html | Web pages | The simulator draws `Math.floor(Math.random() * 59) + 1`, the range of a 59-ball lottery. index.html mentions lottery six times |
+| simulator.html, index.html | Web pages | [redacted, 3 December 2026] |
 | core/ | Site stubs | `logo.png` is 0 bytes, `style.css` holds one comment, `main.js` holds one comment |
 | 7 PDFs (2 to 12 pages) | Founding documents | Core Construct, TOE for academics, Problem Index V4, Functionalities v3, Truth and Ethics Engines V3, License V1.1, and the account of the discovery |
 
@@ -31,7 +31,7 @@ Licensing is in conflict: the README says MIT and "All rights reserved under MIT
 | README with "solved", "peer-review-ready" and broken links | README with status tiers, every link checked in CI | A reader can check every statement and every link |
 | omega_42_validation_engine.py | tools/ with selftests run in CI (69 steps) | The old engine fails its own example and passes an empty input |
 | simulator.html with random draws | site/ built by tools/site_build.py; construct_x_lab | Computations come from the law, not from random numbers |
-| Lottery use case | Removed | Draws are independent by design; the framing invites financial harm and undermines every other result |
+| [redacted, 3 December 2026] | Removed | Draws are independent by design; the framing invites financial harm and undermines every other result |
 | "Solved" results (hard problem, measurement, Riemann, fine-structure) | Speculation Register entries, each UNVERIFIED until a registered test | Status follows evidence (STP) |
 | Four conflicting licences | LICENSE, LICENSES.md, CITATION.cff | One answer to "may I use this?" |
 | Tesla quotation | Removed | No primary source |

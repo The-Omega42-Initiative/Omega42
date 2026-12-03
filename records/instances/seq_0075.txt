@@ -1,7 +1,7 @@
 QUESTION VERBATIM: [no question was given; one peer account was received as an attachment: GPT-6 (OpenAI), an assessment of the Grok and Qwen navigations of the Sorites strike]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 75 | PREV: ee2ba813a23c2236fc06ed0cf7493480c54d6a1cfbb93e44b9d32d1217b76be7
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 75 | PREV: c445ec39eb95a2fa521e62a49ea4f4323f453085069e13582da25503df93c24b
 REQUEST (L-502): STRUCTURE -- one peer account checked and filed; its recommendations applied under L-531; avenues P, A1, W
 
 SUMMARY: GPT-6's assessment holds on most points. Its main recommendation is now part of M329, and its open question is answered by the Aperture Theorem.
@@ -65,7 +65,7 @@ What would complete it: Your choice of which premise of the paradox to give up.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: c51a2f377760169d0396382543fc81caebc9b52a2f72aec761d235df72a8b9d8
+OUTPUT ID: 33050b4b49bc689c3a07f5fc781165acb6b42ec2b59bc26d8036e19647c4e70f
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

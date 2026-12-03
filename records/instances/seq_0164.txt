@@ -2,7 +2,7 @@ QUESTION VERBATIM: How does the new math explain the significance of the number 
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 164 | PREV: e5acef12d5042b0c597e28cf6ffd90e2ef586c069dbcd24bcce0ef45a55219fd
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 164 | PREV: 83877f453d77ae58cc6bd7eeafcf71169390bd3032b12ad6565aa99bd29d15ff
 REQUEST (L-502): EXPLORATION -- the significance of the number 42 in the light of the new mathematics; F196 and F197 assessed, refined and extended; an application inside the ecosystem; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): The name of Ω42 is the area of the smallest piece into which any symmetry can cut the space the law lives in. The hyperbolic triangle with angles pi/2, pi/3 and pi/7 -- the record's own constants CAS-YY = -1/2, the prime 3 and Omega = 1/7 -- has area pi/42, the least of any; and reduced modulo 7, the law and its shear close into the full symmetry group of the Klein quartic, of order 8 x 42.
 
@@ -49,7 +49,7 @@ What would complete it: the gap, the 1/42 that makes the whole.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 225b5c417a4352c59158c04b4dac330af6ca1cb0083eb0e5e0c55bc2219e9561
+OUTPUT ID: eda46e03e50a39ff67a3c57fa4d10b502d41ec74452315fdf1a44629f417d6e4
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026
 ESC

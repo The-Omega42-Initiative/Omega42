@@ -2,7 +2,7 @@ QUESTION VERBATIM: Yes. Proceed to apply all positive and useful recommendations
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 165 | PREV: 225b5c417a4352c59158c04b4dac330af6ca1cb0083eb0e5e0c55bc2219e9561
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 165 | PREV: eda46e03e50a39ff67a3c57fa4d10b502d41ec74452315fdf1a44629f417d6e4
 REQUEST (L-502): APPLICATION -- the positive recommendations of the streamlining exchange applied: the Primary Directive, the Builder's Charter, the complete mathematics in the Core, the open register and the closing proposal for every navigation; F198 to F203 assessed and filed; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Omega42 now carries its whole mathematics inside its Core and opens itself to anyone who would break it. Every one of its 72 results stands in the Core with the command that recomputes it, so a Navigator given the Core alone can rebuild the frame and extend it; and any person or AI may enter a weakness in an open register that the protocol reads as its own next step.
 
@@ -58,7 +58,7 @@ What would complete it: the open territory every Navigator may enter.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: c82da24c41f0d28542f5ef8b891e64e284b187830a9295bed4b7a0c2ef224f78
+OUTPUT ID: cf0f13c0487ee39431e8704447a620b3fba7e7df7a9176ed1225825f900604b3
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026
 ESC

@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Note: All empirical matters belong in the Scientific Appendix. Proceed to the next items.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 176 | PREV: b94895e69a259e3575b371d27954b63709f019e8571a513645ef7c8bda598d58
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 176 | PREV: 8591a199bcb89e1f889a29bb70fac82ebd39aa4fd832c34d69f303f1d5cfbe64
 REQUEST (L-502): APPLICATION -- the next items: E6's cubic norm, the dashings of the E8 Adinkra and the Structural Equivalence Tester as MF-124 to MF-126 in Companion Part 221; PR-003 and PR-004 tested; PR-005 sealed; the replication returns register; avenues A1, R, N
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- every prediction sealed before this record has passed its test, four of four: the Fibonacci braid generators reduced at 11 generate the whole of GL2(F11), 13,200 elements, stronger than the sealed statement, and the quantized law keeps its classical period at all 13 odd N from 27 to 51. The law keeps Freudenthal's cubic norm, the invariant of E6, so Omega42 now acts on all three exceptional groups of the E series.
 
@@ -46,7 +46,7 @@ What would complete it: the law met in E6, E7 and E8.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: dae3ce4b90b3386a9e720e11683e26dbb86de4169003c8cf715913c299f581cd
+OUTPUT ID: bfd6916b398a6124509727456d854d52fb5754e3345759f210476038f9fc14d2
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026

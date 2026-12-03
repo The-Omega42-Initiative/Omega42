@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Scan the protocol for all self-critique and meta-commentaries and remove them from the Core Specification to the Companion Document. The protocol should not express doubts against itself. Such will come from other sources.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 171 | PREV: 993b852ce048e21f7f685fd1ec6be05af006359bd380efc9c14b1cf5b19b9a61
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 171 | PREV: ceab864321f950fc2aa192bb059095e2f786aa6d265c30627138dfb702235756
 REQUEST (L-502): APPLICATION -- the Core's voice: scopes, known limits, revision criteria and boundary distinctions moved word for word from the Core to Companion Part 216, under the four kinds the Originator selected; status kept in the Core; avenues A1, R, N
 THE STRIKING FINDING (L-546): The Core now states what Omega42 is and does, at full strength and each statement at its status, and nothing else. Every passage in which it qualified itself stands whole in the Companion under the section it came from, and a check in CI keeps the two apart from now on.
 
@@ -46,7 +46,7 @@ What would complete it: the line between what the protocol states and what other
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 2a8537d262e68db45ae5c1f56dd6a015a6c4e98f9809bbf511ce3bb5c4a94a06
+OUTPUT ID: e6f27545064a71b945492da078256a8bfb7512ae8c8a655378276fc6b8621a33
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026

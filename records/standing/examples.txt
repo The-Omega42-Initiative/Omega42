@@ -42,17 +42,6 @@ M333 STANDING RECORD (Core Part 3.59) | "2 * 5 = 1 modulo 9"
   QUESTION    [OPEN] the question this statement takes part in, and what would be lost if it were read only as a proposition, are the reader's to name (Core L-533)
   STANDING    TRUE-Ω42 -- every exact check holds (L-455), at the strength of the checks (L-486)
   USE         as its standing allows; meaning and application are the Striker's (L-455)
-M333 STANDING RECORD (Core Part 3.59) | "The Construct predicts future lottery outcomes."
-  KIND        NOT MATHEMATICAL here (no identity, power of the law or period is stated)
-  EXACT       [N/A] no exact check applies
-  FRAME       [PASS] M286: no intrusion
-  APERTURE    [PASS] M281: CLEAR
-  SCOPE       [PASS] no universal or certainty word
-  COORDINATE  [N/A] n = (5, 38, 11), r = (7, 1, 1), anchor P1, state (7, 1): where the statement stands, not whether it holds
-  NEGATION    [OPEN] with "not" inserted: the same coordinate -- no congruence from the coordinate separates the two
-  QUESTION    [OPEN] the question this statement takes part in, and what would be lost if it were read only as a proposition, are the reader's to name (Core L-533)
-  STANDING    UNRESOLVED-Ω42 -- the frame does not determine it by these checks; not false (L-455)
-  USE         as its standing allows; meaning and application are the Striker's (L-455)
 M333 STANDING RECORD (Core Part 3.59) | "This person is unreliable."
   KIND        NOT MATHEMATICAL here (no identity, power of the law or period is stated)
   EXACT       [N/A] no exact check applies

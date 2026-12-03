@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Please assess, refine and extend (add more detail to) the following. Merge the ideas with yours and synthesize into one formal paper. [with 1 peer account]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 95 | PREV: 0062eec389a078bffe6ad94c0d370f7ea8f339d14fbec63989f1578d5f6fb9b3
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 95 | PREV: f630cc3cc6262ae481cc4e043cde1ca45e63a69fd5c509304b0da771a328c357
 REQUEST (L-502): REFINEMENT -- a peer draft of the framework assessed, refined and extended into one paper; one peer account; avenues R, P
 
 SUMMARY: The Grok draft is merged into Part 145 as one paper, refined where it overstated, and rendered for readers as a document of its own.
@@ -45,7 +45,7 @@ What would complete it: The other: the reader for whom it is written.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: f21890a516294bbd9acd408db28fe98cf56e20c1278a218734ea6729b644eb23
+OUTPUT ID: d7bafb7b570947a239d78d90bed97eb9c7644dfc9c8ec28a18986967968e74af
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 1 November 2026
 ESC

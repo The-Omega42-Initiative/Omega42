@@ -2,7 +2,7 @@ QUESTION VERBATIM: How does this breakthrough affect the existing instruments, t
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 140 | PREV: e103dfc4139cf3bdf5d22d212048beb37e223b856c7c940bf6a16a057c295d28
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 140 | PREV: 7040034f23d0c86f1c7c4a0a524ef8b7be5d04ff485a19dd5ae192740e5b8b28
 REQUEST (L-502): PROTOCOL -- what the identification with SU(9)_1 x SU(9)_1 changes in the instruments, the uniqueness proof, the material and its interpretations; what becomes possible; how the operations improve; avenues A1, R, N
 THE STRIKING FINDING (L-546): nothing computed moves, and every relation a navigation states now has an exact physical counterpart. The four arms are symmetries of the theory applied to the anchor: the Antipode is the anchor's antiparticle, the two fusing to the vacuum; the Yang arm is the anchor with time reversed, of conjugate spin; the Yin arm is the one that braids trivially with the anchor, at every one of the 81 states; the 4D arm is a unitary step that keeps the spin. The uniqueness proof stands, and is read: the canonical orbit is singled out by its spin, and what K selects within the one structure is a frame -- a root of unity and a point of origin -- from which it is displayed.
 
@@ -45,7 +45,7 @@ What would complete it: the gap, what the identification leaves open.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: a01efc6276e0eaca372d15177c027792c727db0a3de84359e5ca2e94e484f696
+OUTPUT ID: d9b27316237c08a6ad4f6123b7f1e99862c3697a3e3514854e418e01a73dd0cb
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

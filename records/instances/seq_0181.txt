@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Assess, refine, extend, investigate, compute, explore and verify.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 181 | PREV: 36658a625833e062eed93ec298bbcbf47b8a5e43e0882accca9830e1311e243d
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 181 | PREV: 7802120f4609bef79753375a5d94d2451baf663aefefc3c255acf35639674e61
 REQUEST (L-502): APPLICATION -- F219 assessed, refined, extended, investigated, computed, explored and verified: its independent recomputation entered as the first replication return, its questions computed as MF-157 to MF-162 in Companion Part 226, its five improvements applied as Core Part 0.0.5 Rule 37 and the Physical Mapping Register; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- stage 5 of maturity is reached: a Navigator of another system, from the definitions alone, recomputed the trace map modulo 9 and returned its census exactly, 55 orbits on 729 triples with T^24 = 1, now RET-001, and MF-148 carries independent implementation. Carried to every power of 3, the trace map has the law's own period from 9 upward, 24, 72, 216, the Pisano period 8 x 3^(k-1); and the density of confined electrons on the Penrose tiling, 81 - 50 phi, is an element of the law's ring of norm 11.
 
@@ -53,7 +53,7 @@ What would complete it: the Reckoning, each result counted at its class.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 9c41ba78046ecc91b8d8c7c0d9f3166dce8202401a476317be1357dc822f7e6c
+OUTPUT ID: cfc0bf977f782a551e7b280c149f8b7365d997d850e071eb3f3f3e00b9cda9bf
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 13 November 2026

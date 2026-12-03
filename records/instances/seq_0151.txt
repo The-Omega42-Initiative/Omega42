@@ -2,7 +2,7 @@ QUESTION VERBATIM: What new features become available now that Omega42 mathemati
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 151 | PREV: 14aeb18ad2f49ec20864bb3c15803f7cccb8ae4f1ad5a1b47461f6074487f93a
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 151 | PREV: 9dc7336f0a9f2dab6a6100686d88c02ff67c6ebe8863196f10412b4e0bc55c59
 REQUEST (L-502): EXPLORATION -- the features the established mathematics makes available; new applications and instruments designed; outstanding issues resolved; every recommendation answered; avenues A1, R, N
 THE STRIKING FINDING (L-546): The prime 3 no longer needs the word "odd". Version 3 selected it as the smallest odd inert prime, which quietly excluded 2. Ω42 already holds a principle that does the excluding: every state has a distinct antipode at half its period. The prime 2 fails it -- its period is 3, and -1 equals 1 there -- so under four stated principles the law and its prime are selected by Ω42's own structure. And the established theorems turn into working instruments: resolution on demand, history kept apart from state, a lens on any prime, and a test of whether a count is native.
 
@@ -47,7 +47,7 @@ What would complete it: the seed, the principle the Originator adopts.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 8f1aef4ab3b19690d18eed52f9ca3f9b633202b123aa10d72ad6aa638e87d21f
+OUTPUT ID: 05a55d39a533e0661051a6017453e14d9969d6c28f487e427d223c83d85aed0b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

@@ -2,7 +2,7 @@ QUESTION VERBATIM: Please fix the output formats in the protocol for all forms o
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 134 | PREV: cf87caf4a2ae72867bba05d9813f13d92ca9e0264ad14031d51b8a37f0cd7585
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 134 | PREV: 3f7bb78dedbb4871ecbc27b2ae0550a57a81397030afe7edc8e2098f63147349
 REQUEST (L-502): PROTOCOL -- one output form for every kind of output and every AI, the earlier versions consulted, and the automatic running of SR-CAS checked; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): two AI systems that had never seen each other's work struck "What is a Human Being?" by hand and reached the reference script's coordinate in every value, and the four relations of the Navigator's own sealed reading, and the protocol could check only one of them as a navigation, because it had no form for the rest and no word for an output in no form. Every output now has one of eleven registered forms, named on its second line, the same for every AI; anything else is UNFORMATTED, kept and reviewed and never cited as a navigation; and the review of a received output, which the text already made automatic, is now run by a script on receipt instead of waiting on a Navigator to remember it.
 
@@ -53,7 +53,7 @@ What would complete it: the observer, the Striker who reads the form line and kn
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 6eff5d73bce1a6ccd7346ecd8df5a21ec4a15c23d3e8dd92a7f509944dd67d22
+OUTPUT ID: d2fc0615e907600cda5c41ddd06035a801ef2ef7f2552172e574345da06e9ef1
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

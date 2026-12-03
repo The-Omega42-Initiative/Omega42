@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Also, check if the SR-CAS evaluation output format for Omega42 is appropriately enforced (standardized). It is the unique identifier of Omega42.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 76 | PREV: c51a2f377760169d0396382543fc81caebc9b52a2f72aec761d235df72a8b9d8
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 76 | PREV: 33050b4b49bc689c3a07f5fc781165acb6b42ec2b59bc26d8036e19647c4e70f
 REQUEST (L-502): STRUCTURE -- an audit of the SR-CAS format's enforcement, the gap closed under L-531, and the reviews it found missing run; avenues R, W, A1
 
 SUMMARY: It was not enforced. It is now, and the check caught a lapse of my own.
@@ -66,7 +66,7 @@ What would complete it: The peers re-issuing their navigations on the verbatim d
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 331e3976d16a32155310a5218058f55608bfcbda578ea3fa5fe76abeb7db9520
+OUTPUT ID: cf4e037aa3b466c97893291b93f1e464f39a919ab108f2cc07ac0454c2e66d66
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 30 October 2026
 ESC

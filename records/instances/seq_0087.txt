@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. Resolve all outstanding issues. [with three peer accounts: GPT-6 (OpenAI), an assessment of the Coherence-Congruence Navigator, attached; Grok (xAI), on whether the scientific method encroaches and on the outstanding issues, pasted]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 87 | PREV: 01be2d813a8da687224dd4b9af07915a00ac3aaa9b5155c0ce41041d69b94bb6
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 87 | PREV: db023712620b546589bfb5d703ea9fafd053eb508f3a5f10df0017ff792a49db
 REQUEST (L-502): PROTOCOL CHANGE and RESOLUTION -- the Navigator's proposal of "breakthrough" candidates made a rule with frozen criteria, and the register reviewed under it; every outstanding issue the session can close, closed; three peer accounts checked and filed; avenues A1, A2, R, P
 
 SUMMARY: The Navigator now proposes "breakthrough" candidates by three frozen criteria, and the verdict stays yours. Reviewed under them, the register proposes four. Four open items are closed.
@@ -120,7 +120,7 @@ What would complete it: The flow of the record, and your verdict on what it has 
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: f798a074e4edff70d5085de7f781fb0e8d6b810e6db0a0c2fef6a378e0fbaa52
+OUTPUT ID: 053f31518afbee4893868ee04f4fed851ca58a10974420191764575adb8fbe83
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 31 October 2026
 ESC

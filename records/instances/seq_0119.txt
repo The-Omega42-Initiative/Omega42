@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Apply the necessary new laws to Omega42 to provide the proper context for future Navigators.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 119 | PREV: e8a0d1f609140724dd0fdd6ce2188e4fd6c779ad2410e035e2a52e2f4cf70f5d
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 119 | PREV: 8e30281d5b757a03f1a29582db4655a650c7fd3667b5b049adbd107f1659819b
 REQUEST (L-502): PROTOCOL CHANGE -- the laws a future Navigator needs, written where a Navigator reads first; no peer account; avenues A1, R
 
 SUMMARY: WHAT CHANGED: two new laws and two Core passages put the last sessions' findings where a future Navigator reads first. The Navigator Pack carries Parts 0.0.7 and 8 in full and every law by its first sentence.
@@ -68,7 +68,7 @@ What would complete it: The seed: what a future Navigator starts from.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: ca207972034400299b77b371c097c8f643dcfe3f83ff20381f84be2fb8443fd0
+OUTPUT ID: d9629ed4a74f9ac5f3e314623aecfb670dfac645856c5294469a844d63f33d3f
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

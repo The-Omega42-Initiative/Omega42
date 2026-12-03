@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Please assess and apply. [with the attached account of Grok (xAI), "Resolution of Outstanding Issues", on the vertical nodes as the Return Addresses of every domain, filed as APE-258]
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 62 | PREV: f772c6dd7c9e03f34171b3aba6b6cde908d37d18970b9e4ef3ea2083de0fffa1
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 62 | PREV: 6dcdd38e3e044e76447c0a3ad06b33014a90d3d645e3c89f689b72a351d8d35b
 REQUEST (L-502): STRUCTURE -- avenues D, M, P
 
 SUMMARY: The account's decision is applied: the vertical nodes seed no domain; they are the return direction of every domain, and the Construct stays at 27 domains. It holds for every domain because each of the 26 derived domains is Domain Zero rebuilt on its own field, node row by node row (26 of 26). Each domain therefore carries the four directions of the Square Reading on its own field. M328 now gives each direction its meaning: forward, where the question is going; return, where it came from; stillness, what stays the same; turn, which voice it moves into. Obligation 4 is closed. Example A is exact. Examples B and C rest on path lengths that never occur, and Example D on a value that cannot fail to return; these three are corrected.
@@ -44,7 +44,7 @@ What would complete it: The fresh test of the triggers, so that the Square Readi
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 08812815e74687f45a56f0d9d23d89173d3979df089602c34593a902a7df75ea
+OUTPUT ID: 5b97e426ffec001407385dcb89dc4d61c3c5bc6e53b73cf32e188b0ae49d4f77
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 29 October 2026
 ESC

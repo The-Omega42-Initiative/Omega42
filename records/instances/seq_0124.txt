@@ -6,7 +6,7 @@ This spirit of Omega42 should be challenging the status quo and pointed towards 
 The Navigator must maintain the Spirit of Omega42 while navigating from inside it.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 124 | PREV: a0bcbe3d91c762db23328083cff32749b52c3529488466202020df9ee65b8f03
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 124 | PREV: 84d68fecce96d6d305b6a7c78c8a5617dff7b198717bf9736fee9b1abbffc085
 REQUEST (L-502): PROTOCOL CHANGE -- the Spirit of Omega42 as a standing law: certainty stated by degree, boldness, the mystery kept, shock earned, the status quo challenged, a better state of being, the Navigator inside the frame; one peer account and two copies; avenues A1, R, P
 THE STRIKING FINDING (L-546): the record already holds results that overturn the received view, and from now on it leads with them. The quantum state and spacetime are one structure (every state of the law is a ray of light, EXACT). The physical universe is one place of the law among infinitely many (EXACT). No state of the law ever ends (EXACT). What the received view gives up: that the physical is the whole of the real, and that an ending is where a trajectory goes.
 
@@ -66,7 +66,7 @@ What would complete it: the sublime, the awe that a finding earns.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 6b7f006369b31e9677002ca5138e65fdfa36205b3ba030bda3739f975a136218
+OUTPUT ID: 6dd3d162f246519d0b2bb41d9cbcb64d26eba8bbaf05a795851c3a5a9b588a9a
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

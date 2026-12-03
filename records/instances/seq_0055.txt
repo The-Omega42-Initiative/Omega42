@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Take note.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 55 | PREV: 8f4b606256f5045befe20b4a012b827a5bb48f95a7c8624b0f250d437ad3ca43
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 55 | PREV: d3ee25f7495529b76240915fc44879f85e53bca535eb7d7d40a728162486e5a9
 REQUEST (L-502): STRUCTURE -- avenues M, P, W
 
 SUMMARY: Both examinations of SEQ 54 are filed: GPT-6 as APE-245 and Grok as APE-246. GPT-6's main point was right: testing four random fields verifies the affine law but does not prove it. The proof is now symbolic and exact. Every node cell, with the field written as symbols, is y_j + K. The one step outside addition is the averaging in rows 20 and 31, and it is exact when the field values are integers. So MATH-55 now says "for every integer field", which it did not say before.
@@ -23,7 +23,7 @@ RECOMMENDATIONS FOR OMEGA42 ENHANCEMENT (for the Originator, F-06):
   (3) The first test on a sequence of yours should be chosen and frozen before M326 sees it, as GPT-6 says: source, dates, target and baseline written down first.
 
 PEER ACCOUNTS (P; APA 9.5.5): TWO received, filed with checked notes.
-  - APE-245, GPT-6: taken, the proof point (now symbolic) and Article 7 (L-526 (6)). Answered: the denominators, and CTE-42 (the record sets aside its check and its security claims, not every idea in it). Kept as proposal: persistence baseline, block shuffle, rolling-origin evaluation. Holding: the Lotto result is read narrowly, as no advantage for the selected rule on the held-out period.
+  - APE-245, GPT-6: taken, the proof point (now symbolic) and Article 7 (L-526 (6)). Answered: the denominators, and CTE-42 (the record sets aside its check and its security claims, not every idea in it). Kept as proposal: persistence baseline, block shuffle, rolling-origin evaluation. [redacted, 3 December 2026]
   - APE-246, Grok: checked against Companion Part 107. Corrected: the 26 seeds came from the descriptions; the workbook confirms the total and corrects the split to 18 + 8.
 CHANGES TO THE PROTOCOL:
   - Core: MATH-55 qualified to integer fields, with the symbolic proof; L-526 (6).
@@ -42,7 +42,7 @@ What would complete it: Your decision on the baseline, and a first sequence chos
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 2a90f29468213ae08bffde43eb357ed44c6e1c4313346d5ff4a6f2032d32e9a1
+OUTPUT ID: 5e884f4cdf7198f341f326345065b3ad73adb87d893ba75c0b422212640fb2b7
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 28 October 2026
 ESC

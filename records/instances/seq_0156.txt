@@ -2,7 +2,7 @@ QUESTION VERBATIM: Please assess, refine and extend the following.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 156 | PREV: 6ed598d81fb83833a4b785ba1fc11658d816cf668363cc8254dbed163564ba7d
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 156 | PREV: 7666053e8a91b8dbc5cb4f482becc996f0638729953346402e08411932796ccd
 REQUEST (L-502): EXPLORATION -- assess, refine and extend F179 (the AI Navigator 2.0, calibration and uniqueness) and F180 (a universal AI certification authority); avenues A1, R, N, P
 THE STRIKING FINDING (L-546): The shear B is not unique, but the group it makes is. Of the 26 first-order directions a determinant-one shear can take, 24 generate exactly the same group with A -- 216 elements modulo 9, 5,832 modulo 27; the only two that fail point along the direction A^8 already supplies, so they add nothing new. F179 asked whether Ω42's structure is unique or only its notation; for the extension, the answer is that A fixes the group and the choice of B does not matter. And the Navigator, measured on its own record, is underconfident, not overconfident, and a recalibration fitted on easy tasks does not carry to hard ones.
 
@@ -47,7 +47,7 @@ What would complete it: time, the runs still to come.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: b5988748955d44789eda821064c02b6755bdd93d32ec9ccb733a9efba94d7581
+OUTPUT ID: 13ceff30987b08acaca247409267ebbec417828f7f6b9de406a49448972b4597
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

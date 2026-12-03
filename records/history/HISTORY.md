@@ -730,11 +730,11 @@ records/tower/arithmetic.py (the law as multiplication by phi and Q as its norm;
 
 records/construct/construct.py and its output, diffed in CI (the Lower World as the units of Z/9 turned by doubling, the Higher World as the Crown, the Golden Set and 42 = 48 - 6, the 18 + 6 split with the Higher World steps every fourth step, the interval templates as T^h, the counts); tools/depth_record.py --bank (the interval bank with the faces), selftest 8 of 8 in CI; Companion Part 104; Core Part 3.50 status; APE-234 to APE-237; SEQ 51; the instance chain SEQ 1 to 51 in CI.
 
-## 122. The Construct over the South African Lotto
+## 122. A step redacted at the Originator's direction
 
 *28 October 2026*
 
-records/construct/sa_lotto/draws.csv (2,637 draws, 2000-03-11 to 2026-10-24) and SOURCES.txt; records/construct/sa_lotto.py and its output, diffed in CI (the data checks; the 23 orbits read as the 23 intervals, C-MAP-1, with 60,375 exact template reconstructions and their SHA-256; the residues against the pools; the forecast test against 2,000 shuffles with the family correction; the selection on 2000 to 2017 tested on 2017 to 2026); records/construct/construct.py section VII (the 18 + 6 split as the invertible templates); tools/echo_test.py (M325) with its negative and positive controls in CI; Core MATH-53, MATH-54, L-525 and Part 3.51; Companion Part 105; APE-238 to APE-240; SEQ 52; the instance chain SEQ 1 to 52 in CI.
+[redacted, 3 December 2026] Core MATH-53, MATH-54, L-525 and Part 3.51; Companion Part 105; APE-238 to APE-240; SEQ 52; the instance chain SEQ 1 to 52 in CI.
 
 ## 123. The audit of the documents received since the depth discovery, and the full FFP
 

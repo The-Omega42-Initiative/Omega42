@@ -8,8 +8,7 @@ matches are counted. The same rules are run on the rows shuffled, and a rule sho
 shuffles after correction for all 69 tests, by the maximum statistic over the family.
 
 It is a calibration instrument: on a sequence with no memory it must report NO SIGNAL, and on a sequence that obeys
-one of the rules it must report a SIGNAL. The selftest runs both controls. The reference record is the South African
-Lotto history, records/construct/sa_lotto.py.
+one of the rules it must report a SIGNAL. The selftest runs both controls.
     python3 tools/echo_test.py --file rows.csv [--shuffles 1000]    # one row per line, integers separated by commas
     python3 tools/echo_test.py --selftest
 Needs numpy.

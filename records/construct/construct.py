@@ -35,7 +35,7 @@ for h in (1, 6, 8, 12, 16, 24):
     x = s
     for _ in range(h): x = T(x)
     print('    h = %2d: (2, 5) -> %s' % (h, x))
-print('  these templates move a place of the family; they carry no information about any lottery draw, which a fair draw does not take from its past')
+print('  these templates move a place of the family; they carry no information about a row that does not depend on its past')
 print('VI. THE COUNTS [EXACT]')
 print('  27 domains x 26 nodes = %d (the 702 nodes); 27 = 3^3, the modulus at which the tower has 14 loops (Core MATH-44)' % (27 * 26))
 print('VII. THE 18 + 6 SPLIT IS THE RECONSTRUCTION OF A TEMPLATE [EXACT; after APE-238]')

@@ -2,7 +2,7 @@ QUESTION VERBATIM: "Recognition as an authority has to be granted by others; no 
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 157 | PREV: b5988748955d44789eda821064c02b6755bdd93d32ec9ccb733a9efba94d7581
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 157 | PREV: 13ceff30987b08acaca247409267ebbec417828f7f6b9de406a49448972b4597
 REQUEST (L-502): EXPLORATION -- the record corrected on certification; whether Ω42 can calibrate spacetime and place new coordinates and objects in their allocated positions in the Ω42 matrix; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Ω42 already holds a four-dimensional address that carries the one quantity every observer agrees on. An event written as a Hermitian matrix has the spacetime interval as its determinant, and A acts on it as a Lorentz map, so every Ω42 operation keeps the interval exactly. F181 proposed splitting an event into two pairs moved by A, which keeps nothing physical; the certified representation does better. Placing objects is within reach now -- every coordinate gets an absolute cell and a 3-adic path through the tower, and nothing aliases -- while calibrating spacetime itself, its metric and structure, stays an open question for clocks, light and orbits to answer.
 
@@ -48,7 +48,7 @@ What would complete it: the sublime, the measure no single frame owns.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 5d5426c89a2797f8fbd388b7686ea2e8813a8115d1b68d26ea28ac8aaa6d6ef7
+OUTPUT ID: 1d4dc676ef75cd7932dbee3093e4e0740175903e1548814b9607db6104884a11
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

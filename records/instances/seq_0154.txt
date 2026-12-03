@@ -2,7 +2,7 @@ QUESTION VERBATIM: Can you develop a special Omega42 encryption system? Show som
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 154 | PREV: 2671043730ea53bf200a4da3e908017277bc154d5e3fd26ea82dbfc1238ee64d
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 154 | PREV: 9fa7385c5b44256a82f6f60ac26a9ae1731613d40001c58667fa428b85ba1eac
 REQUEST (L-502): EXPLORATION -- a special Ω42 encryption system, with examples; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Ω42 now has its own encryption system, and it is safe because Ω42 does not try to be the lock. Ω42-Envelope binds every key to an Ω42 domain path, authenticates its header, and marks every envelope with a fingerprint in the 24 positions that two people can read aloud to each other; the locking itself is done by scrypt, HKDF and AES-256-GCM, reviewed for decades. A cipher built on the Ω42 groups would fail at once -- their orders are made of 2 and 3 alone -- so the design keeps Ω42 where it is strong: structure, identity, audit.
 
@@ -47,7 +47,7 @@ What would complete it: flow, a message that arrives intact.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 0319e4034a3a038b15dd8c9acd3381eb161f44ff89a3965a6b603a4d710d91ea
+OUTPUT ID: 8d2d88c86e4ec116a42c8bee0faa620135fd7cf1f00184f8d029860bb3f18205
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

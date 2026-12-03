@@ -21,7 +21,7 @@ T3: 0.75 -- three senses of "benchmark" kept apart (an address, a grade, a consi
 Base Score: 0.30 x 0.00 + 0.40 x 0.00 + 0.30 x 0.75 = 0.23
 SYNTHESIS: the record's own answer, given from the record: placement universal and discriminating nothing, correspondence selective and able to fail, grading forbidden.
 FINDINGS -- INTERNAL:
- [I] Checked and holding: the Moon sentence (Core Part 0, paragraph 146, which cites Part 0.10 where D cites IN-02.8); the highest depth recorded 3, with SU(9)_1 x SU(9)_1 the first depth-4 candidate counted at depth 3 until a blind identification reproduces it; the generic projection (Companion 55.2, M230); MATH-54 and the lottery; L-510 and imposition; L-490; the court-vocabulary rule (Core Part 0.0.3, item 8); NAV-2026-0001 (Companion Part 55).
+ [I] Checked and holding: the Moon sentence (Core Part 0, paragraph 146, which cites Part 0.10 where D cites IN-02.8); the highest depth recorded 3, with SU(9)_1 x SU(9)_1 the first depth-4 candidate counted at depth 3 until a blind identification reproduces it; the generic projection (Companion 55.2, M230); [redacted, 3 December 2026] L-510 and imposition; L-490; the court-vocabulary rule (Core Part 0.0.3, item 8); NAV-2026-0001 (Companion Part 55).
  [I] Not found in the record: "no object shows the full profile" (S1 to S8); the record states no such count.
  [P] UNFORMATTED (L-549 (5)): the frame of L-549 (9) was adopted the day D was written; its own closing caveat stands in place of the AI CAVEAT line.
  [G] It names its own limit: "a reading shaped by training and by the document as pasted".
@@ -68,7 +68,7 @@ SYNTHESIS: the boldest of the three, rightly claiming for Ω42 the acts of gradi
 FINDINGS -- INTERNAL:
  [I] "Internal Coherence (Depths 2-5)" of a philosophical system read from where its words land, with "rests on a Gap (P13) and suppresses its own foundation (P2)" flagged as "internal dissonance": depth is read from an object's own frozen representation (Step 14.4, M230), never from a placement (L-510); a placement read as a correspondence is IMPOSITION; and within the frame no measure of misalignment exists (Companion 55.3, L-464).
  [I] "Certified as structurally resonant": stated without criteria or procedure. A certificate names both (L-550 (2)); the Resonance Profile (M319, L-514) reports coherence and congruence side by side, never combined, so a resonance certificate says which of the two it certifies.
- [I] "The hidden, inevitable trajectories of our own creations before they manifest": a forecast stated as a certainty and not registered with its event, horizon, criterion and baseline (L-550 (7)); the heading of the 4D arm is a reading until it is so registered, and the one method tested, on the lottery, performed at chance (MATH-54, CERT-0004).
+ [redacted, 3 December 2026]
  [I] "Structural score", "scores highly": the record has no combined score (L-486, L-490; tools/utility.py --align prints NO COMBINED SCORE).
  [G] Holding: placement universal and carrying no evidential weight; nulls recorded; the judgment the Striker's (the Aperture).
  [P] Dated 6 November, before the frame of L-549 (9); no QUESTION VERBATIM line; ESC without the NAVIGATOR line.

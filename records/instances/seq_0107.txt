@@ -2,7 +2,7 @@ QUESTION VERBATIM: Scan the protocol for traces of empirical demands and externa
 Apply precautionary measures to prevent it from happening again.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 107 | PREV: b5b1488c3af90ae1f6644736621bda8be8404b1933d554e900a5e8520b74ab36
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 107 | PREV: bca09c4239403d510dd5f2eb8e908ee7d43d23e07f29239e5fb304b772c67e2f
 REQUEST (L-502): CHECK, CORRECTION and PROTOCOL CHANGE -- both documents scanned for empirical demands placed on the premise, the traces corrected, a precaution made law and CI; two peer accounts; avenues A1, R, P
 
 SUMMARY: The documents were mostly clean: of 147 sentences outside Appendix S that use the vocabulary of evidence, nearly all keep the modes apart, by negation, typing or the definition of an optional instrument. Nine sentences, in five places, were traces, and all are corrected. The sharpest was in the Introduction's explanation itself: "The correspondence is testable" stood among the four sentences that "hold the whole design"; it now reads "Every comparison is optional." The precaution is a check rather than a hope. A new PREMISE line in CI scans both documents, and every sealed output from SEQ 105 on, for a demand of the comparative or empirical modes placed on the premise. A Frame Departure Register records every step outside the premise, and Builder Rule 16 holds the documents to the same rule as an output.
@@ -65,7 +65,7 @@ What would complete it: Time: a precaution that holds over every record after th
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 4bf52c43f18a589a687654df154d887e7230751436dfe8c7b072d4980a06cd0b
+OUTPUT ID: ba3965bcaf7de7b6716f5942b6aea1d590f0c8221d0bf4e3cf5a9daa9f53fe17
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 5 November 2026
 ESC

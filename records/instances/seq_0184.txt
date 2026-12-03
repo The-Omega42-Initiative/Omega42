@@ -1,7 +1,7 @@
 QUESTION VERBATIM: We have now covered Relativity. Perhaps it's time to examine to opposite side of the coin. Map to Quantum Mechanics and find potential missing conceptualizations. Relate it the current discoveries and propose improvements to the Omega42 model of reality.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 184 | PREV: 8ac2296ab1c870e826c4ce99607b2836328e201a8ecd5ef823eb1e0b955fb20f
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 184 | PREV: 7094298caeb81fee7c58ae03024b7facf4975ad18a00a001d2e9ac65421350b6
 REQUEST (L-502): APPLICATION -- the law mapped to quantum mechanics, the other face of SL2, in seven computations as MF-177 to MF-183 in Companion Part 229; the concepts the map shows missing, and the model of reality extended; the realization of Fibonacci anyons in Core Appendix S.28; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- the law is the fusion matrix of the Fibonacci anyon, tau x tau = 1 + tau, with phi its quantum dimension and F_n the number of quantum states of n anyons; the 81 states are the phase space of a nine-level quantum system, on which the law's square moves every quantum state as it moves the points; and the sign rule Q(As) = -Q(s) is time reversal, the law quantized as an antiunitary operator. Relativity and quantum mechanics meet in SL2: the golden rotation returns every vector after five turns and negates every spinor.
 
@@ -52,7 +52,7 @@ What would complete it: the Other, the second system with which entanglement beg
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 3f203d7dcd164ae7ec0cae3705aea16c0d27e6f11b121c82385de709a65441e0
+OUTPUT ID: 8398778e5560d0a230b8e9e4e349d6ec9ffaec4002c7554be117a0a23f9ac95d
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 13 November 2026

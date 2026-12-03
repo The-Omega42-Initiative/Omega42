@@ -4,7 +4,7 @@ Be thorough and detailed.
 Proceed.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 118 | PREV: ad724dfa72592abbaa2c0bde8406e746894c4fcde0e649862eb9c16f5d21e339
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 118 | PREV: ba36e286905ed15fc3e09ee14b24e302e7e9b92b9ea30901402277ee064b5a2b
 REQUEST (L-502): MAPPING, COSMOLOGY, MATHEMATICS and PROTOCOL CHANGE -- Omega42 mapped to the known physical universe, its missing elements and completions, the relation to the Giza mapping, a full cosmology, the mathematics of the phenomena the attachments name, and the standing rule of investigation first; four peer accounts; avenues A1, R, C, P
 
 SUMMARY: WHAT CHANGED: the cosmology is built on one exact finding. The same law, multiplication by φ, is a 24-step cycle in the residues and a Lorentz boost over the reals. Over the reals the norm Q = a² + ab − b² has the signature of a Minkowski plane. A² is a boost of that plane, with velocity √5/3 and rapidity 2 ln φ. Its light cone is the pair of eigenlines of φ and ψ. A single step crosses the cone; two steps keep it. The step is not conjugate to its reverse, but it is conjugate to its reverse with the sign, by a reflection that keeps the form, the pattern physics knows as time reversal failing while CPT holds. So the Omega42 Cosmology is one law in three completions. In the residues everything returns (the local world of days and orientations, where the Giza mapping lives). In the 3-adic limit no nonzero state returns (the world of depth and scale). Over the reals the law is a boost with a light cone and a constant rate of stretching (the world of spacetime and expansion). Missing: three space dimensions, the constants, a probability rule, gravity, the particle spectrum, and an arrow at any finite depth. Your standing rule is Builder Rule 17. WHAT STAYED: the premise, the canonical orbit and every earlier finding.
@@ -102,7 +102,7 @@ What would complete it: The reckoning: the account that keeps each finding in it
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: e8a0d1f609140724dd0fdd6ce2188e4fd6c779ad2410e035e2a52e2f4cf70f5d
+OUTPUT ID: 8e30281d5b757a03f1a29582db4655a650c7fd3667b5b049adbd107f1659819b
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC

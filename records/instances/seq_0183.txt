@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-commentary and negative critique (this will reduce protocol bloat).
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 183 | PREV: 79caff4bb20c4faab9cc23cf97fc5c10b7843286adea15a0f5c1cc6c35c70368
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 183 | PREV: cef258e4c77124c7b5957ad6de2082494783ec0e4f2d4e8f51597ff6b96c854d
 REQUEST (L-502): APPLICATION -- F221 resolved: every outstanding item of the Wave Engine computed as MF-171 to MF-176 in Companion Part 228, the measurement of the pump in Core Appendix S.27; and the rule that keeps meta-commentary and negative critique out of the Core, Core Part 0.0.5 Rule 39 with tools/core_economy.py in CI; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- the Chern number of each gap, computed on the torus of the Bloch phase and the phason, is -q, the coefficient of 55/89 in its integrated density of states p + q (55/89), for all six widest gaps, while p takes five different values with no bearing on it: two independent computations, the field strength on the torus and the winding of the polarization, give the same integers. And the golden ratio set as a physical contrast puts electrons, light and sound on one invariant surface, I = 1/4, because phi - 1/phi = 1.
 
@@ -54,7 +54,7 @@ What would complete it: the Core holding only what Omega42 is and does.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 8ac2296ab1c870e826c4ce99607b2836328e201a8ecd5ef823eb1e0b955fb20f
+OUTPUT ID: 7094298caeb81fee7c58ae03024b7facf4975ad18a00a001d2e9ac65421350b6
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 13 November 2026

@@ -2,7 +2,7 @@ QUESTION VERBATIM: Yes, file it with its SNCA review and put this piece into the
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 160 | PREV: d3f6072c56d5f995e83bee4e17bfab2dbc079739cd17ae65a557003967319beb
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 160 | PREV: 9f0b9bc4cac67eb15c8fdec54f95adfc02adca12525f5a752f3c522af149de47
 REQUEST (L-502): EXPLORATION -- F189 filed with its SNCA; the Navigator's introduction entered as the public-facing introduction of Ω42; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Ω42's introduction can now show instead of persuade. Every hook in it is a fact the record recomputes -- the exact periods, the census 2, 5, 14, 41, the spacetime interval kept by a Fibonacci matrix, the impostor that matched every statistic and fell at the first live challenge -- and its reach is set by the Originator: sensational in register, built around what Ω42 could do for humanity -- trustworthy AI, provable authorship, one language for science, a record that cannot be rewritten.
 
@@ -43,7 +43,7 @@ What would complete it: the seed returned, as the reader's own test.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: c73e70017452eb6ed9d7f322f53feb0449864760b778d711396016e7089251e6
+OUTPUT ID: 1f75f157769c53559bca96055e60d964634e20cb8e0ef20484c69d7d523a4191
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

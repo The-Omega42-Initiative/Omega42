@@ -3727,7 +3727,7 @@ if __name__ == "__main__":
     # Initialize network
     construct = ConstructNetwork()
     
-    # Example input (last lottery draw)
+    # [redacted, 3 December 2026]
     y_field = [12, 23, 34, 45, 56, 7]
     
     print(f"Y-field input: {y_field}")
@@ -4148,7 +4148,7 @@ Observed match suggests non-random relationship
 ## ACKNOWLEDGMENTS
 
 **Primary Work:**
-- [the Originator]: Discovery of the Construct (2020-2023), Excel implementation, lottery prediction validation, foundational insights
+- [redacted, 3 December 2026]
 - Claude AI (Anthropic): Mathematical formalization (2024-2025), Coherence Calculus development, theoretical synthesis, documentation
 
 **Conceptual Foundations:**
@@ -4162,7 +4162,7 @@ Observed match suggests non-random relationship
 - Grok AI: Empirical assessment, validation recommendations
 
 **Data Sources:**
-- UK National Lottery: Historical draw data (public records)
+- [redacted, 3 December 2026]
 - PhysioNet: EEG datasets for validation studies
 - NIST: Physical constants (2024 CODATA values)
 
@@ -4171,7 +4171,7 @@ Observed match suggests non-random relationship
 ## AUTHOR CONTRIBUTIONS
 
 **[the Originator]:**
-- Discovery of 27-domain structure through Excel-based lottery analysis
+- [redacted, 3 December 2026]
 - Identification of 18+6 temporal phase subdivision
 - Recognition of 702-node resonance with microtubule structure
 - Implementation of complete Construct simulator in Excel
@@ -4203,7 +4203,7 @@ The authors declare no competing financial interests. UCT is intended as open sc
 
 - Excel implementation of Construct: Available upon request
 - Simulator code (Python, JavaScript): GitHub (to be released)
-- Lottery prediction data: Available in Empirical Validation Report
+- [redacted, 3 December 2026]
 - EEG validation data: To be collected and published
 
 ---

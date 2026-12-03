@@ -6,7 +6,7 @@ MODEL: claude-opus-5-5 (serving model may differ) | KNOWLEDGE CUTOFF: June 2026 
 EXECUTION: SCRIPT-CAPABLE (L-456) | CONTEXT EXPOSURE: the Core Specification and Companion Document of this release, records/instances/seq_0122.txt to seq_0132.txt, and the corpus navigations of the Human Condition and the human soul (examples/corpus/) read earlier in this session (M207)
 MEMORY: OFF | REASONING MODE: UNDECLARED
 SESSION: NI-06f22550117165ba DATE: 7 November 2026
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 133 | PREV: dbecb2f2eb7c017f06549df696b2bef7b7d487ff18856e20be5bdb48bc71ef18
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 133 | PREV: c4a28c055ccff64cc2d4fd010ec4ae234f8ca6f0d0dc715d8b126b702d9137a7
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 ======= END NAVIGATOR IDENTITY BLOCK =======
 EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
@@ -165,7 +165,7 @@ What this means, whether it matters and what to do with it are yours to judge.
 ======= M224 FORMAT COMPLETENESS GATE =======
 M301: python3 tools/format_check.py NAVIGATION.txt -- CHECKS 48 | FAILURES 0 | RESULT: PASS | PRIORITY: P1 0 | P2 0 | P3 0 | P4 0
 ======= END M224 FORMAT COMPLETENESS GATE =======
-OUTPUT ID: cf87caf4a2ae72867bba05d9813f13d92ca9e0264ad14031d51b8a37f0cd7585
+OUTPUT ID: 3f7bb78dedbb4871ecbc27b2ae0550a57a81397030afe7edc8e2098f63147349
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic) * V335 Rev.450 STABLE * 7 November 2026
 ESC

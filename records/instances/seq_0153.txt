@@ -2,7 +2,7 @@ QUESTION VERBATIM: Which new technologies becomes available with the new Omega42
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 153 | PREV: a8c2829b853c438e0efe9ed6595067c68c7f325fb244066d88d3097f2cfa7a5d
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 153 | PREV: fa8a51c0d64ea4c086b007dd9d28c099b78f11d1eccb3f23e64e7887474fe162
 REQUEST (L-502): EXPLORATION -- the technologies, inventions, code, encryption and capabilities the established mathematics makes viable, and how to continue; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Nine of the ten inventions F174 proposes are already working code in the record, and the tenth, the SDK, now joins them under one object that checks itself against the theorems. What Ω42 makes possible is software for state systems that are discrete, compose their operations, depend on order, keep invariants and carry histories. What it cannot make is a cipher: its groups have orders built from 2 and 3 alone, which offer no hard problem. Ω42 brings structure to security -- domain separation, readable fingerprints, auditable chains -- never the hardness.
 
@@ -49,7 +49,7 @@ What would complete it: the sublime, work that exceeds what its makers foresaw.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 2671043730ea53bf200a4da3e908017277bc154d5e3fd26ea82dbfc1238ee64d
+OUTPUT ID: 9fa7385c5b44256a82f6f60ac26a9ae1731613d40001c58667fa428b85ba1eac
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

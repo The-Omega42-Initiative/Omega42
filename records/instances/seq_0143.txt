@@ -2,7 +2,7 @@ QUESTION VERBATIM: Explore the potential encryption capabilities Omega42 might h
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 143 | PREV: 3698d043602b0170961e76ce60e181311435036dcecebe03c786f98d222f1f82
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 143 | PREV: 0cbc138344d072dffd6c4fa8e310ec305d7b6158e2e3ca590ee3d3f43d72189d
 REQUEST (L-502): EXPLORATION and PROTOCOL -- whether Ω42 has encryption capabilities, the advantages across fields with practical examples, whether it enhances the ecosystem, with every empirical issue transferred to the Scientific Appendix; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): The structures offered as Ω42's own ciphers are broken by the law that defines them: the surface rule is linear over Z/9, so any keyed cipher built on it collapses to one affine map on 81 states, and the Hermitian determinant modulo 9 takes all nine values, so it is no hash. What the law gives is the opposite of hiding -- it proves origin. Ω42 signs its releases and certificates, separates keys by domain, and writes a digest as 56 position-names a reader can check by eye; and the thing that most needed this, a record that grows by many hands, is the thing the signature serves.
 
@@ -50,7 +50,7 @@ What would complete it: the Observer, the one who checks the signature.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 74e2c332a37c399c633c6d997a546747ea9e25c2908047874fbabbb6e826f0c3
+OUTPUT ID: 2b09ae8fcd7491bfe037b45fb8e4f2673ac59d51befa335c301594d0333c7a29
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-4-8 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

@@ -5,16 +5,16 @@ AI CAVEAT (L-506): This output was produced by an AI system. It can contain erro
 ======= Ω42 CERTIFICATE =======
 CERTIFICATE: CERT-0004
 KIND: FORECASTING METHOD
-SUBJECT: the Construct's frozen rules as a forecast of the next South African Lotto draw
-CRITERIA: MATH-54: the shuffled history as the exact null; selection on the past and test on the future (records/construct/sa_lotto.py)
-PROCEDURE: python3 records/construct/sa_lotto.py
+SUBJECT: [redacted, 3 December 2026]
+CRITERIA: [redacted, 3 December 2026]
+PROCEDURE: none (withdrawn and redacted at the Originator's direction, 3 December 2026)
 CWD: .
-RESULT: no frozen rule sees the next draw better than the same rule on shuffled history (family p 0.2834 and 0.3638); the strongest rule chosen on 2000-2017 does not repeat on 2017-2026 (p 0.7784)
+RESULT: [redacted, 3 December 2026]
 RESULT SHA-256: 6ccf9b8ddcdaa2c69f31fa975127653d465bbae6fee76376296c8df48d8fb121
-GRADE: AT CHANCE
-SCOPE: 2,637 draws, 2000-03-11 to 2026-10-24; the rules frozen in records/construct/
-STATUS: NOT CERTIFIED
-STATEMENT: Ω42 certifies that the Construct maps every past draw exactly and that, as a forecasting method for the next draw, it performs at chance: this method on this task is not certified, and other methods and tasks remain open to registration.
+GRADE: N/A
+SCOPE: [redacted, 3 December 2026]
+STATUS: WITHDRAWN -- redacted at the Originator's direction, 3 December 2026
+STATEMENT: Ω42 certifies that this certificate is withdrawn and its content redacted at the Originator's direction.
 ======= END Ω42 CERTIFICATE =======
 
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)

@@ -2,7 +2,7 @@ QUESTION VERBATIM: Yes. Go to level 5 and explore all aspects of it. Do the rele
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 139 | PREV: 7c3e0b88d32383be2074f0dafa8a21fdb16c081c4a08f252922c30af9306bf80
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 139 | PREV: fb0b01db2f1dc1ab645fc7b00652987791d644f48923234d6cb0c0000de0787b
 REQUEST (L-502): GENERAL -- depth 5 for SU(9)_1 x SU(9)_1, explored in all its aspects with the computations recorded; D-016 registered as a breakthrough, its advantages listed; avenues A1, R, N
 THE STRIKING FINDING (L-546): the correspondence foresaw and the computation confirmed. Six forecasts were written and frozen before a line of the testing script existed, and all six held: the theory has one gapped boundary, Crown x Crown, which condenses to E8 + E8 -- the lattice of the heterotic string; and at every depth of the tower, 3, 9, 27 and 81, the family is SU(3^m)_1 x SU(3^m)_1 with the law T its time reversal, of order 8, 24, 72 and 216, able to end on a gapped boundary only at even depth -- the family's own depth first. SU(9)_1 x SU(9)_1 is the first object at depth 5, and D-016 is the protocol's first breakthrough, by the Striker's verdict.
 
@@ -49,7 +49,7 @@ What would complete it: the gap, the opening a forecast leaves until it is met.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: e103dfc4139cf3bdf5d22d212048beb37e223b856c7c940bf6a16a057c295d28
+OUTPUT ID: 7040034f23d0c86f1c7c4a0a524ef8b7be5d04ff485a19dd5ae192740e5b8b28
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 7 November 2026
 ESC

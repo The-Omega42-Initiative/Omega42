@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Yes. Please proceed.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 170 | PREV: ff7cabdb9ce4b3eb4fb447ab9f38651926b72ed3e8dd69a4db5630128815297f
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 170 | PREV: 707b72c33358b43687ffd2077b6d29c884659bdda2fb84937bc9affb04978941
 REQUEST (L-502): APPLICATION -- F210 filed: universal cognition and the architecture of existence as a research domain, the cognitive primitives recomputed on the 81 roots, the Discovery Significance Index with its first scores, and the first prediction sealed before its check; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Every primitive of cognition that F210 names has an exact counterpart in the law's own arithmetic -- distinction, relationship, transformation, persistence, integration and self-return -- and all six recompute on one table of 81 roots. With this record Omega42 also seals its first prediction before computing it: for every prime from 23 to 97 the law and its shear generate the full group of determinant +-1.
 
@@ -47,7 +47,7 @@ What would complete it: the threshold where the prediction is tested.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 993b852ce048e21f7f685fd1ec6be05af006359bd380efc9c14b1cf5b19b9a61
+OUTPUT ID: ceab864321f950fc2aa192bb059095e2f786aa6d265c30627138dfb702235756
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 12 November 2026

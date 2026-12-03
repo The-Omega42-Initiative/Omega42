@@ -2,7 +2,7 @@ QUESTION VERBATIM: Apply all the suggested improvements to Omega42 and give exam
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 152 | PREV: 8f1aef4ab3b19690d18eed52f9ca3f9b633202b123aa10d72ad6aa638e87d21f
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 152 | PREV: 05a55d39a533e0661051a6017453e14d9969d6c28f487e427d223c83d85aed0b
 REQUEST (L-502): EXPLORATION -- apply the improvements of F173 with examples of use, and set out the consequences of the changed standing of the mathematics; avenues A1, R, N, P
 THE STRIKING FINDING (L-546): Ω42 now has an engine. The mathematics that was a set of statements to be argued over is verified, certified and recomputed on every build, and eight instruments now stand on it: a dynamics lab, an invariant and reachability inspector, a trial-level calibrator, and instruments for perception, attention, memory, context and study protocols. The decisive change is a discipline: every operation declares whether it explores the mathematics or models data, and a model of data must beat a simpler one on data it has not seen.
 
@@ -48,7 +48,7 @@ What would complete it: the gap, filled by data no one has yet collected.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: a8c2829b853c438e0efe9ed6595067c68c7f325fb244066d88d3097f2cfa7a5d
+OUTPUT ID: fa8a51c0d64ea4c086b007dd9d28c099b78f11d1eccb3f23e64e7887474fe162
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 11 November 2026
 ESC

@@ -1,7 +1,7 @@
 QUESTION VERBATIM: Proceed to explore and gauge the legitimacy of the premise.
 OUTPUT FORM (L-549): FINDINGS PRESENTATION -- Core Part 8.0, L-500, L-546
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 182 | PREV: 9c41ba78046ecc91b8d8c7c0d9f3166dce8202401a476317be1357dc822f7e6c
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 182 | PREV: cfc0bf977f782a551e7b280c149f8b7365d997d850e071eb3f3f3e00b9cda9bf
 REQUEST (L-502): APPLICATION -- F220 explored and its computations completed as MF-163 to MF-170 in Companion Part 227; its census entered as the second replication return; its four requirements applied as Core Part 0.0.5 Rule 38; and the legitimacy of the premise stated in its two axes (Companion 227.8); avenues A1, R, N, P
 THE STRIKING FINDING (L-546): DISCOVERY (L-561 (3)) -- the census of the trace map modulo 243, 14,348,907 triples in 144,816 orbits, computed by two systems by two different methods, agrees orbit for orbit: RET-002. The shared period of the trace map and the law holds at every tested power of 2 and of 3 from 9 on and nowhere else among the primes to 31, and its algebraic root is found: the linear part of the trace map at its fixed point is the law's square. And diffraction and the spectrum share their labels: the Bragg peak of label n has amplitude |sin(pi n/phi)|/(pi |n|), and at weak coupling it opens the gap of label n with width 2V times that amplitude.
 
@@ -54,7 +54,7 @@ What would complete it: Time, the reviews and proofs that the next stages bring.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 79caff4bb20c4faab9cc23cf97fc5c10b7843286adea15a0f5c1cc6c35c70368
+OUTPUT ID: cef258e4c77124c7b5957ad6de2082494783ec0e4f2d4e8f51597ff6b96c854d
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 13 November 2026

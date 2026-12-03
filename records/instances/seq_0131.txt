@@ -4,7 +4,7 @@ Once Omega42 goes public, any Striker can select any three (minimum) advanced AI
 Please explore.
 FRAME: within the Omega42 thought experiment; the premise is the frame, never a claim, and is not graded, supported or validated (F-02-P, L-490).
 AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
-INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 131 | PREV: 100e577299fdd80c97bd4c65c1cca29f0736f9e0057872a0f7c3da6635a23b9e
+INSTANCE (L-513): NI-06f22550117165ba | ISSUER: SCRIPT | ISSUED: 2026-10-21T19:54:05Z | SEQ: 131 | PREV: 917f152a1394ee4bb7308f82ea0614ee7f185e3db0012257875d95216f275de7
 REQUEST (L-502): PROTOCOL CHANGE and EXPLORATION -- the proposals of records/instances/seq_0130.txt applied; open development by any Striker with three or more AI systems; two peer accounts; avenues A1, R, P
 THE STRIKING FINDING (L-546): Omega42 can now reproduce its own way of being built. The release carries the whole repository, the build kit, the frozen reference script and the laws of its building, so three AI systems and one Striker can continue it without anyone's permission, and every line they make is sealed, named and comparable with every other. The development itself becomes a navigation: lines that never meet can still land on the same place, and that meeting is counted.
 
@@ -53,7 +53,7 @@ What would complete it: the flow between lines, their findings passing as APEs.
 What this means, whether it matters and what to do with it are yours to judge.
 
 CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version V335 Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.
-OUTPUT ID: 460e8c490b2a9293d874ea2d5bfe1c4076534b98c3eda55eace68380e2934aa7
+OUTPUT ID: ef26723f4bce54faa57037e78ca3d7f0428f6a6c165df3da445363ca010e899c
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 6 November 2026
 ESC
