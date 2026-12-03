@@ -19,7 +19,8 @@ the signature last. Standard library only.
 import hashlib, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, 'records', 'navigator_accounts', 'register.json')
-CAVEAT = 'AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.'
+CAVEAT = 'AI CAVEAT (L-506): AI can make mistakes. Verify important information.'   # from 3 December 2026
+CAVEAT_OLD = 'AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.'
 CLOSE = 'What this means, whether it matters and what to do with it are yours to judge.'
 PERS = re.compile(r"\b(very|truly|deeply|deepest|remarkabl[ey]|powerful(?:ly)?|beautiful(?:ly)?|extraordinar(?:y|ily)|crucial(?:ly)?|absolutely|perfectly|brilliant|revolutionary|unprecedented|groundbreaking|breakthrough|transformative|fascinating|exciting|stunning|amazing|incredibl[ey]|obviously|interestingly|surprisingly|magnificent|dramatic(?:ally)?|game-chang\w*|must-read|unique(?:ly)?)\b", re.I)
 CNEG = re.compile(r"\b(not|no|never|nor|without|none|nothing|neither|cannot|isn't|doesn't)\b", re.I)
@@ -44,7 +45,7 @@ def check(text):
     lines = [l for l in text.split('\n')]
     nonblank = [l for l in lines if l.strip()]
     add(nonblank and nonblank[0].startswith('QUESTION VERBATIM: '), 'QUESTION VERBATIM line first (L-499)')
-    add(CAVEAT in text or _once(text), 'AI CAVEAT line (L-506; from 21 November 2026 in a session\'s first output only)')
+    add(CAVEAT in text or CAVEAT_OLD in text or _once(text), 'AI CAVEAT line (L-506; from 21 November 2026 in a session\'s first output only)')
     add(re.search(r'DECLARED PRESSURE \(M207\):', text), 'declared pressure (M207)')
     add('SELF-ESTIMATED' in text, "the Navigator's own view labelled SELF-ESTIMATED")
     add(re.search(r'M267|Appendix S|comparative (studies|study|register)', text, re.I) and re.search(r'not yet run|NOT RUN|\bRUN\b|was run|optional|waits?', text), 'the comparative studies\' status stated (Appendix S; L-491)')
@@ -103,7 +104,7 @@ def selftest():
              ('a claim about the world fails', all(o for o, _ in check(t.replace('That supposition is the frame', 'This proves that the universe is the cycle. That supposition is the frame'))), False),
              ('a directive fails', all(o for o, _ in check(t.replace('Weigh the rest yourself.', 'You should believe the reading.'))), False),
              ('a comparison without its relation type fails', all(o for o, _ in check(t.replace('(sources register S05 and S06: DIFFERS)', '(sources register S05 and S06)'))), False),
-             ('a missing caveat fails', all(o for o, _ in check(t.replace(CAVEAT, ''))), False),
+             ('a missing caveat fails', all(o for o, _ in check(t.replace(CAVEAT, '').replace(CAVEAT_OLD, ''))), False),
              ('an unlabelled own view fails', all(o for o, _ in check(t.replace('SELF-ESTIMATED, ', ''))), False)]
     n = 0
     for name, got, want in cases:

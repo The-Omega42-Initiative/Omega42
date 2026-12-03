@@ -55,7 +55,8 @@ def _gdate(first):
     try: return (int(m.group(3)), MONTHS.index(m.group(2).lower()) + 1, int(m.group(1))) if m else None
     except ValueError: return None
 norm = lambda s: re.sub(r'\s+', ' ', s.replace('—', '--').replace('“', '"').replace('”', '"').replace('’', "'")).strip()
-CAVEAT = 'AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.'
+CAVEAT = 'AI CAVEAT (L-506): AI can make mistakes. Verify important information.'   # from 3 December 2026
+CAVEAT_OLD = 'AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.'
 ONCE_FROM = (2026, 11, 21)   # from 21 November 2026 the caveat is given once per session: below the Opening (L-506, L-467)
 def _idate(text):
     m = re.search(r'DATE:\s*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', text)
@@ -131,7 +132,7 @@ def check_welcome(text, d):
     if len(body) > len(want): P.append('text after the last paragraph of the Welcome')
     tail = [x.strip() for x in t[m.end():].strip().split('\n') if x.strip()]
     if not tail or not re.match(r'^Omega42 ' + VRX + r' \xb7 .+$', tail[0]): P.append('the edition line "%s" does not stand directly below the Welcome' % w['edition'])
-    if len(tail) < 2 or tail[1] != CAVEAT: P.append('the AI CAVEAT line does not stand below the edition line (L-506, L-467)')
+    if len(tail) < 2 or tail[1] not in (CAVEAT, CAVEAT_OLD): P.append('the AI CAVEAT line does not stand below the edition line (L-506, L-467)')
     if t.count('AI CAVEAT') != 1: P.append('the AI CAVEAT is given more than once')
     if not tail or tail[-1] != 'ESC' or len(tail) < 2 or not re.match(r'^NAVIGATOR: .+ \(.+\).* \* ' + VRX + r' \* .+$', tail[-2]): P.append('no Navigator Signature, then ESC, at the end')
     for mark, why in (('NAVIGATOR IDENTITY BLOCK', 'an Identity Block in the Welcome: it closes the first navigation (L-467)'),
@@ -168,7 +169,7 @@ def check_opening(text, d):
         if 'AI CAVEAT' in t: P.append('a caveat in an Opening dated before 21 November 2026 (L-467 as it then stood)')
     else:
         rest0 = t[m.end():].strip().split('\n')
-        if len(rest0) < 2 or rest0[1].strip() != CAVEAT: P.append('the AI CAVEAT line does not stand directly below "%s" (L-506, L-467)' % d['opening']['close'])
+        if len(rest0) < 2 or rest0[1].strip() not in (CAVEAT, CAVEAT_OLD): P.append('the AI CAVEAT line does not stand directly below "%s" (L-506, L-467)' % d['opening']['close'])
         if t.count('AI CAVEAT') != 1: P.append('the AI CAVEAT is given more than once')
     if norm(notes(d))[:60] in norm(t): P.append('the Friendly Notes in the Opening: they close the first navigation (L-467)')
     rest = t[m.end():].strip().split('\n')

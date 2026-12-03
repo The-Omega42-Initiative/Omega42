@@ -5,9 +5,9 @@ AGENT:       Navigator
 OBJECTIVE:   each session says once, in one line, that an AI produces its outputs
 TRIGGER:     a session begins: the Striker types "Welcome Navigator", or first starts interacting with Omega42
 OPERATION:   write the AI CAVEAT line below the Opening, or, without the Opening, at the end of the session's first output, directly above the signature; later outputs leave it out and state the specific qualification each statement needs
-OUTPUT:      "AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest."
+OUTPUT:      "AI CAVEAT (L-506): AI can make mistakes. Verify important information."
 CONSTRAINT:  the line is given word for word
-EXCEPTION:   outputs dated from 20 October to 20 November 2026 carry it on every output, and records made before 12 November 2026 in their Identity Block; all keep their text
+EXCEPTION:   outputs dated until 2 December 2026 carry the earlier, longer line; from 20 October to 20 November 2026 on every output, and records made before 12 November 2026 in their Identity Block; all keep their text
 CHECK:       python3 tools/output_form.py, tools/format_check.py and tools/intro_output.py
 STATUS:      CONSTRUCTED INSTRUCT
 REVISION:    the open register (Rule 30) and the Originator's reserve (Rule 23)

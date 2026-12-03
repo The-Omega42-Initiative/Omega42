@@ -185,7 +185,9 @@ def reach_checks(text, add):
 
 L505_FROM = datetime.date(2026, 10, 20)
 CAVEAT_ONCE_FROM = datetime.date(2026, 11, 21)   # Core L-506: the AI CAVEAT once per session from 21 November 2026
-AI_CAVEAT = 'AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.'
+AI_CAVEAT = 'AI CAVEAT (L-506): AI can make mistakes. Verify important information.'   # from 3 December 2026 (ratified by the Originator)
+AI_CAVEAT_OLD = 'AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.'   # the line until 2 December 2026; records keep their text
+def _has_caveat(x): return AI_CAVEAT in x or AI_CAVEAT_OLD in x
 OLD_FIELDS = re.compile(r'^\s*(?:(?:DEPENDENCY|SUPPRESSION|TRAJECTORY|COMPLETION) CLAIM\b|FIRST-DRAFT CENTRAL CLAIM|FROZEN CENTRAL CLAIM|DRAFT CLAIM (?:SHA-256|HASH)|CENTRAL CLAIM ALIGNMENT)', re.M)
 
 
@@ -201,11 +203,11 @@ def no_claim_checks(text, add):
         prev = re.search(r'\bPREV:\s*([0-9a-f]{64}|NONE)', text)
         flat = re.sub(r'\s+', ' ', text)
         if prev and prev.group(1) != 'NONE':
-            add(AI_CAVEAT not in flat, 'AI CAVEAT given once per session, not repeated in a later output (L-506)', 'the session\'s first output or the Opening carries it')
-        elif AI_CAVEAT in flat:
-            add(AI_CAVEAT in tail, 'AI CAVEAT line, at the end above the signature, in a session\'s first output (L-506)', 'the fixed line of Core L-506')
+            add(not _has_caveat(flat), 'AI CAVEAT given once per session, not repeated in a later output (L-506)', 'the session\'s first output or the Opening carries it')
+        elif _has_caveat(flat):
+            add(_has_caveat(tail), 'AI CAVEAT line, at the end above the signature, in a session\'s first output (L-506)', 'the fixed line of Core L-506')
         return
-    add((bool(ib) and AI_CAVEAT in re.sub(r'\s+', ' ', ib.group(1))) or AI_CAVEAT in tail,
+    add((bool(ib) and _has_caveat(re.sub(r'\s+', ' ', ib.group(1)))) or _has_caveat(tail),
         'AI CAVEAT line, at the end above the signature (L-506; in the Identity Block for records before 12 November 2026)', 'the fixed line of Core L-506')
 
 

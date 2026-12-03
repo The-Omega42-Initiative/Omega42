@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1358344,
-   "tokens_est": 339586,
-   "sha256": "16432c57ee66b9b114dc731d3c1507ae3079f7225291489d3461cd29fe32e7f8"
+   "chars": 1358147,
+   "tokens_est": 339537,
+   "sha256": "86465965674ce12db81ac3b70a33fc08f0426839f412182ab70bfc44b78a51ae"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2041994,
-   "tokens_est": 510499,
-   "sha256": "60e9be3ad1305b816cab0185609a5d0b61a3d9c6ef36600d7340891e3faea9a0"
+   "chars": 2042073,
+   "tokens_est": 510519,
+   "sha256": "3b51e80035297af58607f6518f14324a4eb6d8414814acd04f5e0f02b472d0d6"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479226,
+   "chars": 479228,
    "tokens_est": 119807,
-   "sha256": "a8397d692c27cb337a8b8d0c1d92c15305025c59a84223e8cc8507ef965ab726"
+   "sha256": "61ae86abbe5926bc2ca1bd3488c3337944b7ba67fd5a16dde141fceaf85e0eef"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -1076,9 +1076,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 192329,
-   "tokens_est": 48082,
-   "sha256": "baa00ddf88c7c1d7ea4df5f1ddd9a108c87a51730a21d36c6bf75aca25df6ef8"
+   "chars": 192261,
+   "tokens_est": 48065,
+   "sha256": "9ad14e4091369c7a3a7fcd11f0d3611f5ce799c2ea579bad6924eb92e3e7d0e1"
   },
   {
    "doc": "Core",
@@ -1209,9 +1209,9 @@
   {
    "doc": "Core",
    "heading": "9.5.2 APE Output Template",
-   "chars": 1970,
-   "tokens_est": 493,
-   "sha256": "79fa2dfe94b9726028184478c85fd1d4233d70b711095be88392cc17f2ea3f96"
+   "chars": 1841,
+   "tokens_est": 460,
+   "sha256": "3fe13b1d8fa37770ecd34b4618782a62136fb8dfa0228245f84a30c408ae91f5"
   },
   {
    "doc": "Core",
@@ -5500,9 +5500,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 205043,
-   "tokens_est": 51261,
-   "sha256": "03237ef7dab7e43f8f84f1cb0b8d9dd3b6750505d758be9134f79552b16c9191"
+   "chars": 205122,
+   "tokens_est": 51281,
+   "sha256": "4b6cdbff16609cd34ad77d96a1396d903c5503dd28077de5cf1790df8429af86"
   }
  ]
 }

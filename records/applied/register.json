@@ -700,6 +700,16 @@
    "withdraw_if": "a result of the register fails its check, or the Originator withdraws AP-SPACE or AP-METRIC",
    "status": "IN FORCE",
    "record": "records/instances/seq_0121.txt"
+  },
+  {
+   "id": "A-071",
+   "change": "The AI CAVEAT line shortened to \"AI CAVEAT (L-506): AI can make mistakes. Verify important information.\"; the L-506 opening reduced to \"AI can make mistakes\"; the earlier line stays valid for outputs dated until 2 December 2026",
+   "where": "Core L-506 and the template line of Part 8.0; records/osl/frames/L-506.osl; tools/format_check.py, tools/intro_output.py, tools/account_check.py, tools/certify.py",
+   "purpose": "one short general notice, given once per session, as the Originator directed (3 December 2026)",
+   "used_by": "tools/format_check.py",
+   "withdraw_if": "the Originator withdraws the shortened line",
+   "status": "IN FORCE",
+   "record": "records/cobuilder/2026-12-03_claude_L506_and_mailbox.md"
   }
  ]
 }

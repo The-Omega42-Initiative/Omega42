@@ -1,4 +1,4 @@
-THE APPLIED CHANGES REGISTER (Core L-531 (6)) -- 70 changes; each kept, revised or withdrawn by a later recorded change
+THE APPLIED CHANGES REGISTER (Core L-531 (6)) -- 71 changes; each kept, revised or withdrawn by a later recorded change
 
 A-001 [IN FORCE] The Discovery Law and the Discovery Register (Core L-530).
   for: a result new to the record is named once, with its standing, and not found twice under two wordings | exercised by: tools/discoveries.py, run in CI | withdraw if: no navigation or findings presentation enters or cites a discovery in the register
@@ -140,3 +140,5 @@ A-069 [IN FORCE] The third space direction and the probability rule: the Gaussia
   for: H-42 and H-43 resolved, each finding in its completion | exercised by: tools/space_prob.py, run in CI | withdraw if: a value of Part 173 is found not to recompute, or the Originator withdraws AP-SPACE or the rule
 A-070 [IN FORCE] The extended mathematical foundations: the dual ring, the Pauli algebra, the 3 + 1 module with the law in SO+(3,1), the Einstein equations and quantum mechanics in Omega42 terms, time and entropy; fourteen results registered and checked (Core Part 0.0.8; Companion Part 174; records/math/results.json; tools/foundations.py; tools/math_register.py).
   for: the mathematics of H-42 and H-43 is part of the native foundation, each result with its completion and check | exercised by: tools/math_register.py, run in CI | withdraw if: a result of the register fails its check, or the Originator withdraws AP-SPACE or AP-METRIC
+A-071 [IN FORCE] The AI CAVEAT line shortened to "AI CAVEAT (L-506): AI can make mistakes. Verify important information."; the L-506 opening reduced to "AI can make mistakes"; the earlier line stays valid for outputs dated until 2 December 2026 (Core L-506 and the template line of Part 8.0; records/osl/frames/L-506.osl; tools/format_check.py, tools/intro_output.py, tools/account_check.py, tools/certify.py).
+  for: one short general notice, given once per session, as the Originator directed (3 December 2026) | exercised by: tools/format_check.py, run in CI | withdraw if: the Originator withdraws the shortened line

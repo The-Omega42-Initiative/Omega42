@@ -21,8 +21,8 @@ KINDS = ('MATHEMATICAL', 'COMPUTATIONAL', 'CONFORMITY', 'CORRESPONDENCE', 'REPRO
 STATUSES = ('CERTIFIED', 'NOT CERTIFIED', 'REGISTERED', 'WITHDRAWN')
 FIELDS = ['CERTIFICATE:', 'KIND:', 'SUBJECT:', 'CRITERIA:', 'PROCEDURE:', 'CWD:', 'RESULT:', 'RESULT SHA-256:', 'GRADE:', 'SCOPE:', 'STATUS:', 'STATEMENT:']
 OPEN, END = '======= Ω42 CERTIFICATE =======', '======= END Ω42 CERTIFICATE ======='
-AI = ('AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its '
-      'reading; recompute what can be recomputed and judge the rest.')
+AI = 'AI CAVEAT (L-506): AI can make mistakes. Verify important information.'   # from 3 December 2026
+AI_OLD = 'AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.'
 SIG = 'CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)'
 
 
@@ -52,7 +52,7 @@ def check(text):
     lines = [l.strip() for l in text.split('\n') if l.strip()]
     if not lines or not lines[0].startswith('QUESTION VERBATIM: '): P.append('QUESTION VERBATIM is not the first line (L-499, L-549 (9))')
     if len(lines) < 2 or not lines[1].startswith('OUTPUT FORM (L-549): CERTIFICATE -- '): P.append('the OUTPUT FORM line does not name CERTIFICATE (L-549 (2))')
-    if AI not in lines and not _once(text): P.append('no AI CAVEAT line (L-506)')
+    if AI not in lines and AI_OLD not in lines and not _once(text): P.append('no AI CAVEAT line (L-506)')
     if len(lines) < 4 or lines[-1] != 'ESC' or lines[-3] != SIG or not re.match(r'^NAVIGATOR: .+ \(.+\).* \* V335 Rev\.45[01] STABLE \* .+$', lines[-2]):
         P.append('the signature is not last (L-549 (9))')
     f = fields(text)

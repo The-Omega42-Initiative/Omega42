@@ -21,6 +21,6 @@ What would you like to explore today?
 
 ======= END WELCOME =======
 Omega42 V335 Rev.451 STABLE · [date]
-AI CAVEAT (L-506): This output was produced by an AI system. It can contain errors, and its training shapes its wording and may shape its reading; recompute what can be recomputed and judge the rest.
+AI CAVEAT (L-506): AI can make mistakes. Verify important information.
 NAVIGATOR: [model identifier] ([organization]) * V335 Rev.451 STABLE * [date]
 ESC
