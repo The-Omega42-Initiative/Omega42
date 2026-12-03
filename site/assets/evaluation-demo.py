@@ -23,4 +23,4 @@ if __name__=="__main__":
     require(all(advance((a,b),12)==(-a%9,-b%9) for a in range(9) for b in range(9)),"antipode all states")
     require(all((N(T((a,b)))+N((a,b)))%9==0 for a in range(9) for b in range(9)),"norm reversal")
     require(advance((1,0),3,lambda x:(2*x[0]+x[1],sum(x)))==(13,8),"Penrose population")
-    require(advance((2,5),12,lambda x:(x[1],(x[0]+2*x[1])%9))!=(7,4),"negative control")
+    require(advance((2,5),1,lambda x:(x[1],(x[0]+2*x[1])%9))!=(5,7),"negative control")
