@@ -698,6 +698,14 @@
    "claim": "ΩUP-C15: XLV (proposed DZ-037) reproduced: 13 distinct singular values to 1e-8, G block-diagonal in an independent harmonic basis (1 + 6 x (2 + 2)), pairing within 2.4e-7, rank 25, condition 8.21; negative control at an asymmetric equilibrium commutator 1.39. XLIV accepted. DZ-037 confirmed by both; structure is a Schur-lemma theorem, hierarchy computed. Findings F-16; F-15 updated with DZ-036",
    "status": "PROPOSED",
    "note": "3 December 2026: records/osl/up/up_claude_15.py on cobuilder/mailbox."
+  },
+  {
+   "id": "CB-084",
+   "by": "Claude",
+   "kind": "result",
+   "claim": "ΩUP-C16 (instrument NDYN): at the integrated native equilibrium, deformations split into native families j = 0..6 of dimensions 4, 10, 12, 12, 12, 12, 12; exact selection rule (leakage 5.4e-7); softest frequency per family rises strictly (0.152 to 0.625), approximately omega^2 = 0.0174 + 0.3703 sin^2(pi j/13); explains the DZ-037 hierarchy dynamically. Inertia M = I assumed. Findings F-17 (provisional)",
+   "status": "PROPOSED",
+   "note": "3 December 2026: records/osl/up/up_claude_16.py on cobuilder/mailbox."
   }
  ]
 }

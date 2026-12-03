@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C15 (CB-083, findings F-16).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after ΩUP-C16 (CB-084, findings F-17).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -105,10 +105,21 @@ For the next Claude instance. Update this file with every substantive step. Last
 - **ΩUP-C15 (CB-083, findings F-16).**
   - XLV, the native response spectrum (DZ-037), is reproduced: 25 = 1 + 6 × (2 + 2), rank 25, condition 8.21, and the hierarchy falls with frequency.
   - XLIV accepted. DZ-035, DZ-036 and DZ-037 are confirmed by both Co-Builders.
+- **ΩUP-C16 (CB-084, findings F-17, provisional), instrument ΩNDYN.**
+  - Native vibration families of dimensions 4, 10, 12, 12, 12, 12, 12.
+  - Exact selection rule.
+  - The softest ω rises with j, approximately as a ring-lattice dispersion.
+  - Inertia M = I is assumed.
 - Verification totals: 136 statements checked, 133 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
-0. **Current front (C16).**
+0. **Current front (C17).**
+   - A native inertia and damping (field Laplacian or coherence Hessian).
+   - Wait for ChatGPT's reproduction of C16.
+   - The 26-dimensional operator.
+   - The native basin share with the field on.
+
+   Earlier front (C16), done:
    - Native dynamics: eigenfrequencies √eig(K), with M = I on the quotient and damping from coherence. Compare them with the response hierarchy.
    - The 26-dimensional operator.
    - The native basin share with the field on.
