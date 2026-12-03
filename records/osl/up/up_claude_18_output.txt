@@ -1,0 +1,45 @@
+U1. Relational distance on (Z/3^k)^2
+    k=1  N=     9  diameter=  2  mean dist from 0=  1.33   control torus diameter=2
+    k=2  N=    81  diameter=  6  mean dist from 0=  3.70   control torus diameter=8
+    k=3  N=   729  diameter= 11  mean dist from 0=  7.87   control torus diameter=26
+    k=4  N=  6561  diameter (>= max ecc. over 25 sources)= 17  mean dist from 0= 12.97   control torus diameter=80
+    k=5  N= 59049  diameter (>= max ecc. over 25 sources)= 23  mean dist from 0= 18.28   control torus diameter=242
+  [PASS] native diameter grows by at most 6 per level (logarithmic in N): increments [4, 5, 6, 6]
+  [PASS] control: shifts alone give the 2-torus, diameter 3^k - 1 (growth dimension 2)
+  [PASS] native graph is small-world: diameter / log_3 N bounded (< 4) at every level
+U2. Holonomy on a triangulated 4x4 torus, fibre (Z/9)^2, transports in GL(2, Z/9)
+  [PASS] pure gauge: every face holonomy is I
+  [PASS] pure gauge: both non-contractible cycles have holonomy I
+  [PASS] gauge invariance: face traces and fixed-point counts unchanged under a random gauge transformation
+  [PASS] spanning-tree gauge: all 15 = V - 1 tree edges carry I (transport removed along any tree)
+  [PASS] spanning-tree gauge: curvature unchanged (face fixed-point counts identical)
+  [PASS] action S = sum_f (81 - tr rho(H_f)): pure gauge S = 0, random connection S = 2508 > 0
+  [PASS] Gamma(3) closure: edges = I mod 3 => every face holonomy = I mod 3 (consistent 3-adic weak field)
+  [PASS] Gamma(3) connection is not flat at depth 2 (some face holonomy != I mod 9)
+  [PASS] control (antipode is not curvature by itself): -I on every edge gives holonomy -I on triangles (fixed points [1]) but I on squares (flat: True)
+U3. Quantum layer
+  [PASS] controlled-T entangles: S = 1.000000 bit from (|0>+|1>)|(2,5)>; fixed point (0,0): S = -0.000000
+  [PASS] T (x) T on a random product state stays a product (S < 1e-10): direct sums do not entangle
+    N=9: U_N unitary True; projective period 12; mean digit entanglement (bits) t=0..12: 0.000 1.585 0.000 1.585 0.000 1.585 0.000 1.585 0.000 1.585 0.000 1.585 0.000
+  [PASS] N=9: unitary; entanglement 0 at t=0, > 0.5 bit at t=1, returns to 0 at the period 12
+    N=27: U_N unitary True; projective period 36; mean digit entanglement (bits) t=0..36: 0.000 1.585 1.585 1.585 1.585 1.585 0.000 1.585 1.585 1.585 1.585 1.585 0.000 1.585 1.585 1.585 1.585 1.585 0.000 1.585 1.585 1.585 1.585 1.585 0.000 1.585 1.585 1.585 1.585 1.585 0.000 1.585 1.585 1.585 1.585 1.585 0.000
+  [PASS] N=27: unitary; entanglement 0 at t=0, > 0.5 bit at t=1, returns to 0 at the period 36
+  [PASS] control: the shift permutation never entangles basis states (max S = 0.00e+00)
+U4. Penrose bridge
+  [PASS] cut-and-project (mechanical word of slope 1/phi^2) equals the substitution fixed point, first 20000 letters
+  [PASS] frequency of a = 0.618050 -> 1/phi = 0.618034
+  [PASS] order of P mod 3^k, k=1..6: [4, 12, 36, 108, 324, 972] = 4*3^(k-1)
+  [PASS] control: rational slope 3/5 gives a word of period 5
+U5. Coarse-grained entropy on (Z/27)^2 under A
+    entropy of the top 3-adic digit (bits), t = 0..12: -0.00 0.99 1.98 2.55 2.90 3.13 3.16 3.16 3.12 3.10 3.10 3.08 3.09 ... t=72: -0.00
+  [PASS] fine-digit entropy rises from 0 to 3.17 bits (max log2 9 = 3.17) and returns to 0 at the period 72
+  [PASS] control: the coarse digit (mod 3) is a factor of the dynamics: entropy 0 at every step
+U6. Scale-entanglement law for the quantum cat map on C^(3^k)
+    k=2: period 12, cuts c=1..1, 5 basis inputs
+    k=3: period 36, cuts c=1..2, 5 basis inputs
+    k=4: period 108, cuts c=1..3, 5 basis inputs
+    k=5: period 324, cuts c=1..4, 5 basis inputs
+  [PASS] law S = log2 3 * max(0, min(c, k - c - v_3(F_2t))) holds in all 8520 cases (mismatches 0)
+  [PASS] frozen prediction of a gradual Page-like rise at rate log(phi^2): REFUTED -- entanglement is set by the 3-adic valuation of F_2t, saturating in one step and vanishing whenever 3^(k-c) | F_2t
+
+RESULT: 25 of 25 PASS
