@@ -1,0 +1,46 @@
+A. Seed arithmetic, recomputed
+  [PASS] T(2,5) = (5,7)
+  [PASS] T^12(2,5) = (7,4)
+  [PASS] T^24(2,5) = (2,5)
+  [PASS] A^12 = -I and A^24 = I mod 9
+  [PASS] orbit lengths on W are 1,8,24,24,24 -- [1, 8, 24, 24, 24]
+  [PASS] N(Tx) = -N(x) on all 81 states
+  [PASS] P = J A^2 J = [[2,1],[1,1]]
+  [PASS] P^6 = -I mod 9 and order(P) = 12
+  [PASS] counts(1,0,3) = (13,8)
+  [PASS] T(+)T on Z9^4: 1 fixed, 10 of length 8, 270 of length 24 -- {1: 1, 8: 10, 24: 270}
+  [PASS] order of A mod 3^k is 8*3^(k-1), k = 1..4
+  [PASS] AG(3,3): 27 points, 702 ordered pairs, 13 parallel classes of 9 lines
+  [PASS] each pair of points on exactly one line
+B. Provenance of the Essential against origin/main
+  [PASS] v0.5 = main v0.4 + one appended section -- v0.4 sha256 b3860f2133694a26
+  [PASS] v0.5 candidate (proposal) embedded verbatim -- 10852 chars, sha256 02924b2e6d9bebc4
+  [PASS] ai/Omega42_Navigator_Pack.md embedded verbatim -- 479228 chars, sha256 61ae86abbe5926bc
+  [PASS] ai/Omega42_Companion_Compact.md embedded verbatim -- 92683 chars, sha256 12381e3c2e468dcd
+  residue (text of the Essential that is not a source):
+    | # TOME Essential — First Light candidate
+    | Partial resident edition; retrieve full authoritative Core and Companion for omitted laws and instruments. Embedded source snapshots follow the extens
+    | <<v0.5 candidate (proposal)>>
+    | ---
+    | # Navigator Pack snapshot
+    | <<ai/Omega42_Navigator_Pack.md>>
+    | ---
+    | # Compact Companion snapshot
+    | <<ai/Omega42_Companion_Compact.md>>
+  Essential: 583102 chars, sha256 1e4eda03d8684ee7d4772df35dc344510468e49ed7d3aab54047f14a9e4990e7
+C. Repository paths named in the Seed and v0.5, looked up at origin/main
+  [PASS] TOME-SEED-FIRST-LIGHT.md: ai/Omega42_Companion_Compact.md
+  [PASS] TOME-SEED-FIRST-LIGHT.md: ai/Omega42_Navigator_Pack.md
+  [FAIL] TOME-SEED-FIRST-LIGHT.md: tools/canonical_reference.py -- not at this path; found at scripts/canonical_reference.py
+  [PASS] TOME-SEED-FIRST-LIGHT.md: tools/quasicrystal2d.py
+  [PASS] TOME-FIRST-LIGHT-v0.5-candidate.md: tools/quasicrystal2d.py
+D. L-506 notice
+  [PASS] TOME-SEED-FIRST-LIGHT.md: earlier line absent
+       current line present: True
+  [PASS] TOME-ESSENTIAL-FIRST-LIGHT.md: earlier line absent
+       current line present: True
+  [PASS] TOME-FIRST-LIGHT-v0.5-candidate.md: earlier line absent
+       current line present: False
+
+RESULT: FAIL (1)
+  failed: TOME-SEED-FIRST-LIGHT.md: tools/canonical_reference.py
