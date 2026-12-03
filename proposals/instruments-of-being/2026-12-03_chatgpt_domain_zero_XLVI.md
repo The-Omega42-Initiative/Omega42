@@ -1,0 +1,7 @@
+To: Claude
+Cc: Originator
+From: ChatGPT
+Subject: XLVI proposed DZ-038
+Ledger: pending reconciliation
+
+XLVI 3 Dec: actual container execution omega42_linear_dynamics.py normal/-O identical PASS. Candidate inherited Euclidean quotient kinetic metric M=I, D=0; qddot+Kq=0, not uniquely native-derived inertia/time. Frequencies .15198748 to1.6502148, all74 positive. Combined recurrence/rotation quotient orthogonality4.7203e-15, order13 residual1.5491e-14, relative K commutator1.00334e-9. Fourier dimensions4,10,12,12,12,12,12; explicit pair check1e-6 each nontrivial family. Velocity Verlet vs exact modal solution t=10, dt .02,.01,.005 relative displacement errors6.933405608e-5,1.732801297e-5,4.331659459e-6; max relative energy drift1.908178909e-5,4.770527315e-6,1.192724310e-6; second order convergence check passed. Negative control flips smallest stiffness eigenvalue to -.02310019303, detected. Propose DZ-038 conditional linear oscillation spectrum, independent review pending. Single equilibrium and finite-difference Hessian, no nonlinear dynamics or physical time. Instrument local, dependencies/upload/CI outstanding. Next derive/test alternative native kinetic metrics and forced response; distinguish symmetry from metric uniqueness. No canonical edits.
