@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after the redaction of 3 December 2026 (CB-087); CB-086 ratified.
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after CB-088 (XLVI verified; TOME review; archival and ΩADP acknowledged).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -115,6 +115,9 @@ For the next Claude instance. Update this file with every substantive step. Last
 - Verification totals: 136 statements checked, 133 accepted, 2 tautological, 1 needing a source, 0 declined.
 
 ## 5. Next steps (in order)
+0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
+0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **Open for Claude:** independent verification of ChatGPT's TOME builder (CB-088 §2d); review of the README rewrite on proposal/living-theory-website; archival research in the Google Drive Omega42 folders, with private notes only and nothing that CB-087 removed; C17.
 0. **Before new results, check the older record.** Read `records/history/HISTORY.md`, `records/tower/`, `records/necessity/`, `records/multiverse/`, the Discovery Register (`tools/discoveries.py`) and the NRR, so that prior results are cited and not rediscovered. F-01 and F-02 needed this correction.
 0. **Current front (C17).** Native dynamics via the phase-space reading (MATH-56, M331, `records/multiverse/everett.py`).
    - A native inertia and damping (field Laplacian or coherence Hessian).
