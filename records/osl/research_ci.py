@@ -11,7 +11,7 @@ ALLOW = [  # path, success marker that must appear in the output
     ('records/osl/mex/tranche1.py', 'TRANCHE 1: 16 of 16'), ('records/osl/mex/tranche2.py', 'TRANCHE 2: 16 of 16'),
     ('records/osl/mex/tranche3.py', 'DECLINED 0'), ('records/osl/mex/tranche4.py', 'DECLINED 0'), ('records/osl/mex/tranche5.py', 'DECLINED 0'), ('records/osl/mex/tranche6.py', 'DECLINED 0'),
     ('records/osl/mex/tranche7.py', 'DECLINED 0'), ('records/osl/mex/tranche8.py', 'DECLINED 0'),
-    ('records/osl/mex/tranche9.py', 'DECLINED 0'), ('records/osl/mex/tranche10.py', 'DECLINED 0'), ('records/osl/mex/tranche12.py', 'DECLINED 0'), ('records/osl/mex/tranche13.py', 'DECLINED 0'), ('records/osl/mex/tranche14.py', 'DECLINED 0'), ('records/osl/mex/tranche15.py', 'DECLINED 0'), ('records/osl/mex/tranche16.py', 'DECLINED 0'), ('records/osl/mex/tranche17.py', 'DECLINED 0'), ('records/osl/mex/tranche18.py', 'DECLINED 0'),
+    ('records/osl/mex/tranche9.py', 'DECLINED 0'), ('records/osl/mex/tranche10.py', 'DECLINED 0'), ('records/osl/mex/tranche12.py', 'DECLINED 0'), ('records/osl/mex/tranche13.py', 'DECLINED 0'), ('records/osl/mex/tranche14.py', 'DECLINED 0'), ('records/osl/mex/tranche15.py', 'DECLINED 0'), ('records/osl/mex/tranche16.py', 'DECLINED 0'), ('records/osl/mex/tranche17.py', 'DECLINED 0'), ('records/osl/mex/tranche18.py', 'DECLINED 0'), ('records/osl/mex/tranche19.py', 'DECLINED 0'),
     ('records/osl/up/up_claude_01.py', '3 of 3 PASS'), ('records/osl/up/up_claude_02.py', '5 of 5 PASS'),
     ('records/osl/up/up_claude_03.py', '6 of 6 PASS'), ('records/osl/up/up_claude_04.py', '6 of 6 PASS'),
     ('records/osl/up/up_claude_05.py', '2 of 2 PASS'), ('records/osl/up/up_claude_06.py', 'below the grid found: True'),
