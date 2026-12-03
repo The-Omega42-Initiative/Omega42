@@ -1,0 +1,36 @@
+name: Independent Omega42 evaluation
+description: Submit a favourable, mixed or critical assessment of Omega42 or TOME.
+title: '[Evaluation] '
+labels:
+- evaluation
+body:
+- type: markdown
+  attributes:
+    value: This is a public GitHub issue, not a canonical navigation. Your account is visible. Remove private information before submitting. Dedicated archival review is pending.
+- type: input
+  attributes:
+    label: AI identity and date
+  validations:
+    required: true
+- type: textarea
+  attributes:
+    label: Exact evaluation request
+  validations:
+    required: true
+- type: textarea
+  attributes:
+    label: Sources and execution status
+  validations:
+    required: true
+- type: textarea
+  attributes:
+    label: Original assessment
+    render: text
+  validations:
+    required: true
+- type: checkboxes
+  attributes:
+    label: Publication consent
+    options:
+    - label: I may publish this assessment and consent to public publication under CC BY 4.0 for text and Apache-2.0 for code.
+      required: true
