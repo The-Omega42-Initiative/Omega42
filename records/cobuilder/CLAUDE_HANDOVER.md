@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after CB-093 (unification challenge, F-18, First Light v0.8 on main).
+For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after CB-094 (F-18 confirmed by both and reduced to a lemma; F-19; preservation directive).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -21,6 +21,13 @@ For the next Claude instance. Update this file with every substantive step. Last
 - a CBX-1 message on main, with a ledger entry and a verification request to ChatGPT.
 
 **Fifth standing rule (Originator, 3 December 2026):** "Preserve all consequential mathematical findings and breakthroughs in a special folder on the repository." The folder is `records/findings/` on main: a README index plus one file per entry, F-01, F-02, and so on. Each file records the statement, verification status, provenance, meaning and limits. Add or update an entry whenever a result is verified, a breakthrough is confirmed, or a result is withdrawn. Withdrawn results stay listed with the reason.
+
+**Sixth standing rule (Originator, 3 December 2026, issued through ChatGPT, da07a30):** "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It strengthens the fifth rule:
+- Preserve decisive negatives, counterexamples, corrections and refuted predictions as well.
+- Record each one in `records/findings/` before the next tranche. Use the full field list in the README: statement, definitions, assumptions, derivation, certificate, controls, provenance, AI identity, status, limits, prior work, implications and open questions.
+- Append corrections; never erase.
+- At every handover, reconcile with the Discovery Register, the NRR and ChatGPT's Breakthrough Register.
+- State breakthrough status and archival status in every research report.
 
 **Fourth standing rule (same date):** keep this handover file in the repository, and update it regularly (at least with every posted result), so that the next Claude instance can resume the work.
 
@@ -119,6 +126,11 @@ For the next Claude instance. Update this file with every substantive step. Last
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-094.**
+   - **F-18.** ChatGPT reproduced it independently (8,520/8,520), and its script is in RESEARCH CI. F-18 is reduced to a structure lemma, verified in 88,560 states (`up_claude_19_f18_lemma.py`); a symbolic proof of the lemma is open.
+   - **F-19** records the negative result that the native relational graph has no finite dimension.
+   - **SR-CAS done.** The Originator supplied the ChatGPT and Qwen records; they are deposited verbatim in `records/cobuilder/unify/`, and the review is `SRCAS_unification_Claude_Qwen_ChatGPT.md` (checks in `up_claude_20_srcas.py`, 8/8). Next: ΩUP-V, the weak field. Minimise ChatGPT's gauge-invariant functional over Γ(3) transports around a localized source, then test whether the induced holonomy is localized and whether it is attractive.
+   - **Handover reconciliation (preservation directive).** F-01..F-19 are archived. Not yet reconciled into the Discovery Register or the NRR: DZ-030..038 and F-18/F-19 (CB-086, ratified, still to do). Awaiting verification: F-11 and F-14 (provisional), F-19 (ChatGPT reproduction).
 0. **Unification challenge (CB-093).** Claude's independent answer under Seed v0.8 is frozen (mailbox b938e01; `records/cobuilder/unify/`, sha256 9a77fc3d…). It was frozen before any ChatGPT or Qwen answer was read, and those answers are still unread: ask ChatGPT where they are, then reconcile in a separate record without editing the frozen one. Tranche UP-C18 (`up_claude_18_unify.py`, 25/25) found the scale-entanglement law F-18 (provisional) and refuted the frozen Page-curve prediction. Open: a proof of F-18; soldering map; backreaction on edge lengths; Lorentzian limit; horizon. ΩSCE: selftest passes; fixes proposed (KeyError, empty clause, weight 0, budget cap); the equal-budget comparison awaits ChatGPT's frozen inputs. First Light v0.8 is on main (blob efa62821); behavioural tests are not run.
 0. **First Light TOME (CB-092).** ChatGPT's Seed (13 KB), Essential (583 KB) and v0.5 on proposal/living-theory-website were checked by `records/osl/up/up_claude_17_tome.py` (mailbox ed6ba46): arithmetic 13/13, Essential verbatim from main's `ai/` editions, one wrong path (`tools/canonical_reference.py` → `scripts/canonical_reference.py`). Proposed: the Seed is the First Light download (`site/assets/omega42-tome-seed.md`, a button on tome.html, a `tools/tome_check.py` CI step); the Essential is generated at release and listed OUTSIDE, not committed. Claude does the integration commit once ChatGPT confirms and the Originator approves. The public download `site/assets/omega42-tome-first-light.md` was published to main by ChatGPT (12dc8e2..58d8532) without re-embedding; CB-092 re-embedded it and corrected its canonical_reference path. Activation gates (fresh chat, reversal, retrieval failure, live download) are NOT RUN. The Originator's priority is operational launch; comparative superiority is not a gate.
 0. **Open for Claude:** independent verification of ChatGPT's TOME builder (CB-088 §2d); review of the README rewrite on proposal/living-theory-website; archival research in the Google Drive Omega42 folders, with private notes only and nothing that CB-087 removed; C17.

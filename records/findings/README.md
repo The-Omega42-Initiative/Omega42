@@ -34,7 +34,37 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-15](F-15.md) | Integrated native field geometry (DZ-035) and the native susceptibility law (DZ-036) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
 | [F-16](F-16.md) | Native spectral organization of the response (DZ-037) | Unification: interaction and prediction | Breakthrough (confirmed by both) |
 | [F-17](F-17.md) | Native vibration families, selection rule and dispersion (DZ-038) | Unification: towards native dynamics | Breakthrough (confirmed by both) |
-| [F-18](F-18.md) | Scale-entanglement law for the quantum cat map on the 3-adic tower | Unification: quantum layer and 3-adic holography | Provisional (Claude; awaits ChatGPT) |
+| [F-18](F-18.md) | Scale-entanglement law for the quantum cat map on the 3-adic tower | Unification: quantum layer and 3-adic holography | Breakthrough (confirmed numerically by both; proof reduced to a lemma) |
+| [F-19](F-19.md) | Negative: the native law gives a small-world relational geometry with no finite dimension | Unification: distance and dimension | Decisive negative |
+
+## Standing directive: preservation (the Originator (ESC), 3 December 2026)
+"You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).
+
+**Obligations**
+1. **What to preserve.** Every significant discovery, breakthrough, decisive negative result, counterexample and consequential correction.
+2. **When and where.** Promptly, here, before the next research tranche begins. If main is unavailable, put a durable record on a proposal branch and track it until it is integrated.
+3. **What each entry holds.** Where they apply:
+   - the exact statement, definitions and assumptions;
+   - the derivation or proof;
+   - an executable certificate with reproduction instructions, and positive and negative controls;
+   - results, provenance and date, and the actual AI identity;
+   - verification status, limits, relation to prior work, implications and open questions.
+4. **History.** Preserve original predictions and failed approaches. Append corrections and withdrawals; never erase.
+5. **Kinds.** Keep conjecture, computational verification, proof, independent reproduction, originality and physical correspondence distinct. Independent verification and Originator ratification are separate steps.
+6. **Privacy.** Existing privacy and redaction directives still apply. Do not republish restricted material.
+7. **Handovers.** At every research handover, reconcile this folder with the Discovery Register, the negative result registry and ChatGPT's Breakthrough Register, and list what is unarchived or awaiting verification.
+8. **Reports.** Every substantive research report states its breakthrough status and its archival status.
+
+## Negative results, refuted predictions and corrections
+| Item | Where |
+|---|---|
+| No algebra of infinitesimal diffeomorphisms on the finite tower | F-03 |
+| At most 48 symmetries in three dimensions; no affine-invariant form with a 3D gauge | F-05 |
+| Energy selection is exhausted: the landscape is a glass | F-06 |
+| The native relational graph has no finite dimension | F-19 |
+| Page-like scale entanglement predicted in the frozen unification answer: refuted | F-18, "Predictions and failed approaches" |
+| P = A² wording in the first F-18 corrected to P = J A² J | F-18, "Correction" |
+| Rank-2 bound 13/14 − B: withdrawn | "Withdrawn" below |
 
 ## Relation to the older registers
 The protocol's own registers predate this folder:
@@ -47,4 +77,4 @@ Entries here cite those records where they overlap (see F-01 and F-02). Reconcil
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
 
-Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 3 December 2026 (F-18 added, CB-093); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
+Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 3 December 2026 (F-18 confirmed and F-19 added, standing preservation directive recorded, CB-094); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
