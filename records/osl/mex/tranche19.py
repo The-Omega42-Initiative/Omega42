@@ -12,7 +12,7 @@ def mpow(M, n, m=None):
     return R
 order = next(n for n in range(1, 100) if (mpow(P, n, 9) == np.eye(2, dtype=object)).all())
 neg = (mpow(P, 6, 9) == (-np.eye(2, dtype=int)) % 9).all()
-rep('T19.2', 'new: mod 9 the Penrose population matrix has order 12 and P^6 = -I (from A^24 = I, A^12 = -I mod 9): tile counts mod 9 run through the even phases of the canonical cycle', order == 12 and neg, 'order %d; P^6 = -I mod 9: %s' % (order, neg))
+rep('T19.2', 'corollary of MF-103 and A^12 = -I (mod 9): the Penrose population matrix has order 12 and P^6 = -I (from A^24 = I, A^12 = -I mod 9): tile counts mod 9 run through the even phases of the canonical cycle', order == 12 and neg, 'order %d; P^6 = -I mod 9: %s' % (order, neg))
 v = np.array([1, 0], dtype=object)
 for _ in range(40): v = mpow(P, 1) @ v
 phi = (1 + 5 ** 0.5) / 2
