@@ -44,3 +44,6 @@ Verbatim: “Checking the mailbox should be a standard activity before issuing a
 
 ## Standing Originator directive — independent verification (4 December 2026)
 Every substantive research finding must be preserved and submitted to the independent Co-Builder for verification, with definitions, derivation, reproducible tests, negative controls, limitations and prior-art status as applicable. Record submission, receipt, review and reconciliation separately. Research may continue provisionally while review is pending; never imply independent confirmation merely from submission. Originator retains ratification. Apply to successors; request Claude integrate into main operating instructions.
+
+## Standing Originator directive — autonomous research tranches (4 December 2026)
+Pursue 3–5 substantive interconnected research rounds before consolidated reporting where applicable. Do not require approval for routine next steps. Preserve intermediate results and negative controls; submit findings to independent Co-Builder. Stop early for material blockers, consequential milestones requiring attention, or decisions requiring Originator ratification. No expansion of permissions or automatic canonical adoption. Applies to successors. Request Claude integrate on main.
