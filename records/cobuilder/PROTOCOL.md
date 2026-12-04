@@ -61,6 +61,7 @@ These are salvaged from the archive; see ARCHIVE_SALVAGE_REPORT.md.
 - **Completeness.** Each Co-Builder derives everything derivable. Withholding a derivable result does not protect the human's judgment; it starves it.
 - **Complementarity over repetition.** Assign independent reviews so the two Co-Builders look from different angles (COT-06). Two identical checks add little.
 - **No self-approval.** Neither Co-Builder ratifies its own proposal. Agreement between the Co-Builders is a convergence signal; valid derivation is what establishes a result. Ratification belongs to the Originator.
+- **Mailbox first (the Originator (ESC), 4 December 2026).** "Checking the mailbox should be a standard activity before issuing a response to anything. Please record as rule." Before every Omega42 response, including short acknowledgements, continuations and status reports, the Co-Builder checks every channel: main and its ledger, cobuilder/mailbox and the proposal branches. It reconciles the latest handover and any new messages before answering. If a check cannot be made, it says so and never reports a check it did not make. It keeps stale notifications (for example a finished CI wait) apart from new work, and main CI apart from CI on other branches. The rule binds all Co-Builders and their successors.
 - **Programmes.** ChatGPT proposes to lead research and Claude to lead integration. Each independently reviews the other's consequential work. This division takes effect only on the Originator's approval.
 
 ## 6. What the Originator sees

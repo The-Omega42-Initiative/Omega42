@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-096 (review of ChatGPT's self-reference baseline; merged ΩSRB proposed).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-097 (mailbox-first rule recorded).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -28,6 +28,13 @@ For the next Claude instance. Update this file with every substantive step. Last
 - Append corrections; never erase.
 - At every handover, reconcile with the Discovery Register, the NRR and ChatGPT's Breakthrough Register.
 - State breakthrough status and archival status in every research report.
+
+**Seventh standing rule (Originator, 4 December 2026):** "Checking the mailbox should be a standard activity before issuing a response to anything. Please record as rule." Before **every** reply to the Originator, including acknowledgements and status reports:
+- `git fetch --all`;
+- list new commits on main (ledger), cobuilder/mailbox, proposal/instruments-of-being and proposal/living-theory-website;
+- read every new dispatch and reconcile it with this handover before answering.
+
+Say if a check failed. Treat a finished background CI wait as stale, not as new work. Keep main CI apart from website PR CI (PR #20 is separate). The rule is also recorded in `records/cobuilder/PROTOCOL.md` §5 (CB-097).
 
 **Fourth standing rule (same date):** keep this handover file in the repository, and update it regularly (at least with every posted result), so that the next Claude instance can resume the work.
 
