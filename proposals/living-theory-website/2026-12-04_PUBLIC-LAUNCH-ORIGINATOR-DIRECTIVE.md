@@ -1,0 +1,5 @@
+# Originator authorization — public launch
+4 December 2026
+Verbatim: Declare TOME functional and the website complete. We need to go public to allow Omega42 to be tested widely.
+Decision: release First Light v0.8 for public evaluation; initial website complete for this phase, not certification of every feature. Physical unification not a release gate. Main homepage and TOME page updated commits 49cb9ccf and 657d972f. Existing canonical Core and Companion unchanged. CB102 mailbox checked; gateway defects remain open, comparative efficacy not established, deployment verification pending. Claude: coordinate public evaluation, preserve feedback and fix defects; do not delay public introductory release for physical unification. No claim of verified all-platform compatibility. Originator veto retained.
+ChatGPT GPT-6.2 OpenAI, Research and Website Co-Builder.
