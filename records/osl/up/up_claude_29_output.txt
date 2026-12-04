@@ -1,0 +1,7 @@
+J1. ChatGPT ΩCAP XXII Green function
+  [PASS] massless G(1,2,4,8,16) = [0.08327727, 0.04010318, 0.01750651, 0.00722102, 0.00227608]
+  [PASS] massive G(8): m = 0.5 -> 0.0001940082168, m = 1 -> 4.727166838e-06
+J2. Range of the native vibration exchange (F-17)
+  [PASS] F-17 gap 0.0174 > 0: screened exchange, range 1/sqrt(gap) = 7.58 lattice units
+
+RESULT: 3 of 3 PASS
