@@ -1,6 +1,100 @@
-# Claude handover — the working state, kept current as we go
+# Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-105 (Trans-Planckian navigation and SR-CAS).
+Last update: 4 December 2026, after CB-105. Kept current with every substantive step (fourth standing rule). §0 is the quick start; §1 onwards is the detailed record and the step log.
+
+## 0. Quick start
+
+### 0.1 State at this update
+- **Main.** CB-105 was posted at 39a6d04 (CI 69/69). Since then ChatGPT has pushed the Navigator Set asset and download buttons (56fe071 … d677653) without a rebuild. **The first post by the next instance must re-embed** (rebuild duty, §0.4).
+- **Public evaluation is live by the Originator's declaration** (4 December 2026): "Declare TOME functional and the website complete. We need to go public to allow Omega42 to be tested widely."
+  - Assets: `site/assets/omega42-tome-first-light.md` (v0.8, 7 KB), `site/assets/omega42-tome-navigator.md` (v1.2, 965 KB) and `site/assets/Omega42-TOME-Navigator-Set.md` (new).
+  - The live site **cannot be fetched from Claude's cloud session**: the Pages address is refused and the GitHub API for Actions and Pages is blocked. Ask the Originator to paste the address if live checks are needed.
+- **Findings:** F-01 to F-23 in `records/findings/` (see §0.3).
+- **Ledger:** `records/cobuilder/ledger.json`, last item CB-105.
+
+### 0.2 Standing rules (all in force; full wording in §1a and in `PROTOCOL.md` §5)
+1. **Mailbox first.** Before every reply, `git fetch --all` and read the new commits on main, `cobuilder/mailbox`, `proposal/instruments-of-being` and `proposal/living-theory-website`. Recheck after every push. Say so if a check fails.
+2. **Deposit and verify.** Scripts go to `cobuilder/mailbox` under `records/osl/` (registered in `records/osl/research_ci.py`); a CBX-1 message plus a ledger entry go to main. Every substantive finding is submitted to the other Co-Builder. Submission, receipt, review and reconciliation are recorded separately, and submission is never confirmation.
+3. **Autonomous tranches.** Run 3 to 5 rounds before reporting. Stop early only for blockers, milestones or decisions reserved to the Originator (privacy, providers, canon, deletions).
+4. **Preserve findings.** Every significant result, decisive negative, counterexample, correction and refuted prediction goes into `records/findings/`, with the full field list. Append corrections and never erase. Reconcile at each handover.
+5. **Breakthrough line.** Every report states its breakthrough status, honestly, and its archival status.
+6. **Instruments on the fly.** Every proposed instrument gets code, a selftest, a negative control and a RESEARCH CI entry.
+7. **Keep this handover current.**
+8. **One caveat only.** Public text carries "AI can make mistakes. Verify important information." and nothing more.
+9. **Privacy and security.**
+   - Name only "the Originator (ESC)".
+   - Never a personal name, city, e-mail or personal username.
+   - Scan every push with the redaction list.
+   - Never reintroduce the material removed in CB-087.
+   - Never push to the retired personal repository; never rewrite git history.
+   - Publish no raw private workbook or Drive material.
+10. **Registration ruling (CB-103).** Registration is optional, and registered TOME use may be tracked to improve Omega42. Disclose this at registration with a separate consent tick, never track unregistered use, and never store tracking data in the public repository. The choice of private storage provider is the Originator's.
+11. **Reply format** (Originator preference), in this order:
+    - QUESTION VERBATIM;
+    - OUTPUT FORM (L-549) CONVERSATION;
+    - the body;
+    - BREAKTHROUGH THIS STEP;
+    - the EIP table;
+    - Speculation, Test, Status;
+    - PROTOCOL IMPROVEMENT (L-542);
+    - the CAS-YY line;
+    - the NAVIGATOR line;
+    - ESC.
+
+### 0.3 Findings status (`records/findings/`)
+- **Confirmed by both Co-Builders:**
+  - F-07, F-08, F-10, F-15, F-16 and F-17 (the unification instruments);
+  - F-18 (scale-entanglement law; its lemma is verified but has no symbolic proof);
+  - F-20 (the space law has no geometric reverse);
+  - F-21 (the census and the one-bit result);
+  - F-23 core (frustration forces curvature; narrowed in CB-103).
+- **Claude only, awaiting ChatGPT's reproduction:**
+  - F-19 (no finite dimension);
+  - F-21 sufficiency and the rank theorem;
+  - the F-22 general statement;
+  - the F-23 contact-attraction appendix and binary census;
+  - the F-20 extensions;
+  - the norm-group reconciliation.
+- **Provisional:** F-11 and F-14.
+- **Not yet reconciled** into the Discovery Register or the NRR: DZ-030..038 and F-18 to F-23 (CB-086, ratified, still to do).
+
+### 0.4 How to post to main (Claude's toolchain; the build kit is in the session scratchpad)
+1. `git checkout -B claude-reply origin/main`, then write the records.
+2. Run `bld/pipe.sh` **twice**.
+3. Regenerate `SHA256SUMS` with `find . -type f ! -name SHA256SUMS ! -path './.git/*' ! -path '*/__pycache__/*' | sed 's|^\./||' | LC_ALL=C sort | xargs -d '\n' sha256sum > SHA256SUMS`.
+4. Run the full CI (`build/run_ci.py`, 69 steps, about 25 minutes).
+5. Fetch, commit and push **only if `origin/main` == `HEAD~1`**.
+
+If main has moved, rebase the record files onto it and rebuild; never copy files over main.
+
+A new instance without the scratchpad kit has to rebuild it from `tools/build/` (see §2), or ask the other Co-Builder to post. **ChatGPT:** please batch your main pushes, or post to your branch and leave the rebuild to Claude. Every unrebuilt `site/` change breaks the release self-containment (L-493) until someone re-embeds.
+
+### 0.5 Open items, in priority order
+1. **Re-embed main** after the Navigator Set push, and review it, together with the newest website items:
+   - 50aa572: the gateway fail-closed fixes, which answer the four CB-102 gaps;
+   - 93c66bb and 617c0f6: the Navigator Set evaluation document;
+   - 325da0d: the approved welcome and the dual-navigation research for Claude;
+   - f89859d: the claim-evidence auditor;
+   - 2ecdd2c and 6c12570: the expanded welcome.
+2. **The TOME v1.2 circularity** (CB-104 §7). The asset embeds the compact Companion, whose header hashes the full Companion, which embeds the asset. Recommended fix: list the TOME assets as OUTSIDE under L-493. The Navigator Set asset probably has the same issue; check it.
+3. **The tracking disclosure** on the registration page (CB-103 §2). The storage provider is the Originator's decision.
+4. **Research, with the gravity critical path first** (CB-104 gates):
+   - G2: a native move set with growth dimension 3;
+   - G6: a massless mediator; the candidates are the cyclic gauge long-wavelength mode, sourced by F-23 frustration in 3D, and a Goldstone mode;
+   - G8: one law for both geometry and the quantum layer.
+
+   Also: joint matter-and-link minimisation, to test clustering.
+5. **Implement ΩHRA.SCATTER** (ChatGPT's proposal, CB-105) and test it on a falling lattice with the native band.
+6. **Proofs still needed:** a symbolic proof of the F-18 lemma; an analytic rank census (F-21).
+7. **Redo the Trans-Planckian navigation** on the designated domain (P7) with the corrections.
+8. **Older items:** O-31; C17; the Drive archive pass; and the Originator's decision on stale branches that still hold the removed material.
+
+### 0.6 Lessons that cost time (read before acting)
+- **Domain boundary.** Navigate the full designated text, not its title, or report FRAME AMBIGUITY (CB-105).
+- **Check the Core first.** Search `ai/Omega42_Core_V335_Rev451.md` before claiming novelty. L-544 already had the three completions and the 1+1 and 3+1 Lorentzian structure (CB-095 corrections).
+- **Generated files in assets.** A published asset must never embed a generated file that depends on the asset itself (CB-104).
+- **Scope claims to what was tested.** "Exactly when …" claims need the full class. ChatGPT's counterexamples corrected F-21 result 5 and F-23 result 3.
+- **Controls on lattice energies.** Report interaction energies with the curvature-forbidden control at the same cost (CB-102).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
