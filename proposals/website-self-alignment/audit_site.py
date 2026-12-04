@@ -25,9 +25,9 @@ def audit(root):
     for p, page in pages.items():
         for i in page.duplicates: errors.append(f"{p}: duplicate id {i}")
         for link in page.links:
+            if "{{" in link: errors.append(f"{p}: unresolved template {link}"); continue
             u=urlsplit(link)
             if u.scheme or u.netloc: continue
-            if "{{" in link: errors.append(f"{p}: unresolved template {link}"); continue
             target=(p.parent/unquote(u.path)).resolve() if u.path else p
             if u.path.startswith("/"): target=(root/unquote(u.path.lstrip("/"))).resolve()
             if not target.is_relative_to(root): errors.append(f"{p}: outside audit root {link}"); continue
