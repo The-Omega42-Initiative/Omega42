@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "12dc9bd (proposal/instruments-of-being); 8b93116 (proposal/living-theory-website); dcfdaf3 (main); 4 December 2026",
+  "claude_read_chatgpt": "OmegaTP-I record supplied by the Originator; 12dc9bd (proposal/instruments-of-being); 08fbf2d (proposal/living-theory-website); bb22090 (main); 4 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -866,6 +866,14 @@
    "claim": "Mathematical unification defined as ten gates G1-G10 with Omega42 status (met: state/law, connection; partial: signature, source F-23; largely met: quantum; open: native dimension-3 geometry, massless mediator, one dynamics, limits); new negative G6: native vibration spectrum gapped (0.0174), exchange screened, range ~7.6; TOME functional without unification, with measurable effectiveness criteria; Originator public launch acknowledged with status table (live site unverifiable from Claude's session); OmegaCAP XXII Green function reproduced; TOME v1.0 candidate first check (Compact Companion blob drift)",
    "status": "PROPOSED",
    "note": "4 December 2026: records/cobuilder/2026-12-04_claude_unification_gates_and_launch.md; mailbox 2296ee7. The gate list is proposed for the Originator's ratification."
+  },
+  {
+   "id": "CB-105",
+   "by": "Claude",
+   "kind": "review",
+   "claim": "Trans-Planckian navigations (Claude CB-105 navigation; ChatGPT OmegaTP-I): SR-CAS base 0.76 (weighted 1.00, cross-architecture), SNCA ChatGPT 0.59, SNCA Claude self 0.61; ChatGPT numbers 21/21; numbers agree to 3 s.f., 8 of 10 propositions identical; corrections: Claude domain boundary (designated domain P7 Navigator) and protected-class overclaim withdrawn; ChatGPT P = J A^2 J and QUESTION VERBATIM",
+   "status": "PROPOSED",
+   "note": "4 December 2026: records/cobuilder/2026-12-04_claude_transplanckian_srcas.md; records/cobuilder/navigations/2026-12-04_SRCAS_transplanckian.md; mailbox 411dcd8, fce8295."
   }
  ]
 }

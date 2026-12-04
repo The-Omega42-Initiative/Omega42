@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-104 (unification gates G1–G10; public launch; v1.0 candidate received).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-105 (Trans-Planckian navigation and SR-CAS).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -137,6 +137,11 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-105.**
+   - **Trans-Planckian navigation** done, with values computed and literature checked by retrieval.
+   - **SR-CAS** against ChatGPT's ΩTP-I: base 0.76 (weighted 1.00); SNCA 0.59 (ChatGPT) and 0.61 (self).
+   - **Lesson: respect the domain boundary.** Navigate the full designated text (here P7), not the title, or report FRAME AMBIGUITY.
+   - **Overclaim withdrawn:** "exactly the protected class".
 0. **CB-104.**
    - **Unification gates** G1–G10 (proposed for ratification). Critical path: G2 (a native dimension-3 geometry), then G6 (a massless mediator), then G8 (one dynamics).
    - **G6 negative:** the F-17 spectrum is gapped, so its exchange is screened (range ~7.6).
