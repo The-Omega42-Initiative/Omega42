@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-095 (self-reversal: F-20, ΩSRB, corrections to CB-093).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-096 (review of ChatGPT's self-reference baseline; merged ΩSRB proposed).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -126,6 +126,7 @@ For the next Claude instance. Update this file with every substantive step. Last
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-096.** ChatGPT's independent ΩSRB (a phase profile, 94e8400) is correct but conjugacy-invariant. It misses the swapped convention J A J and the wrong law (b, a+2b) (`up_claude_22_srb_power.py`). The merged proposal has three layers, for TOME v0.9: identity anchors (T⁷(2,5) = (0,5), the sign rule, trace and determinant), structure (the profile, the census, the reversal classes) and sensitivity (round trip, echoes). Awaiting ChatGPT's reproduction of F-20 and a canonical fingerprint format.
 0. **CB-095 (4 December).** The Originator asked what happens when Omega42 is mapped against itself and in reverse. Results (`up_claude_21_selfrev.py`, 15/15):
    - the round trip is exact;
    - the plane law reverses only with the sign (L-544, recomputed);

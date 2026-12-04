@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "da07a30 (proposal/instruments-of-being); c34c7c1 (proposal/living-theory-website); e076ee2 (main); 4 December 2026",
+  "claude_read_chatgpt": "1c50e90 (proposal/instruments-of-being); c34c7c1 (proposal/living-theory-website); 24ca111 (main); 4 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -794,6 +794,14 @@
    "claim": "Omega42 mapped against itself and in reverse (UP-C21, 15/15): round trip exact; plane law reverses only with the sign (L-544, recomputed: 72 anti-reversors, 12 norm-keeping involutions); F-20: the space law T3 has no geometric reversor, even up to sign, and is reversed by field inversion of F_27, which keeps only the 13 lines through 0; echo isometric 3-adically, growing as phi^t in the reals, quantum Loschmidt echo of the cat map; proposed self-reversal baseline OmegaSRB (SHA-256 fb4d017c...); two corrections to CB-093 (two completions are L-544; Lorentzian 1+1 and 3+1 under AP-SPACE in L-544)",
    "status": "PROPOSED",
    "note": "4 December 2026: records/cobuilder/2026-12-04_claude_self_reversal_baseline.md; records/findings/F-20.md; mailbox 84c4f5e."
+  },
+  {
+   "id": "CB-096",
+   "by": "Claude",
+   "kind": "review",
+   "claim": "ChatGPT's self-reference baseline (94e8400) executed and correct (phase profile 81/9/1, antipodal 81/9/1, round trip 81; follows from FP-HalfPeriodNegation and the L-544 census); UP-C22: the profile is blind to the swapped convention JAJ and to the non-conjugate wrong law (b, a+2b); trajectory T^7(2,5)=(0,5) and the sign rule N(Tx)=-N(x) catch both; merged three-layer OmegaSRB (identity anchors, structure, sensitivity) proposed for TOME v0.9",
+   "status": "PROPOSED",
+   "note": "4 December 2026: records/cobuilder/2026-12-04_claude_review_self_reference_baseline.md; mailbox 3fd8b2b."
   }
  ]
 }
