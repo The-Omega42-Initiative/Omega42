@@ -13,6 +13,16 @@ def assess(text, checker, expected="SR-CAS"):
         return {"verdict":"FAIL","reason":"checker error"}
     if not rows:
         return {"verdict":"FAIL","reason":"missing assessment"}
+    # The canonical checker returns (kind, name, list[str]) tuples.
+    # Reject malformed records before interpreting their findings.
+    for row in rows:
+        if not isinstance(row, (tuple, list)) or len(row) != 3:
+            return {"verdict":"FAIL","reason":"malformed checker record"}
+        kind, name, problems = row
+        if (not isinstance(kind, str) or not isinstance(name, str)
+                or not isinstance(problems, list)
+                or not all(isinstance(problem, str) for problem in problems)):
+            return {"verdict":"FAIL","reason":"malformed checker record"}
     if any(kind != expected or problems for kind, _, problems in rows):
         return {"verdict":"FAIL","reason":"unexpected type or checker findings"}
     return {"verdict":"PASS","scope":"assessment format and checker arithmetic only","count":len(rows)}
