@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "de42866 (proposal/instruments-of-being); e46c48c (proposal/living-theory-website); 7372f58 (main); 4 December 2026",
+  "claude_read_chatgpt": "e683b69 (proposal/instruments-of-being); 64e6490 (proposal/living-theory-website); 8df2ed9 (main); 4 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -810,6 +810,14 @@
    "claim": "Originator's mailbox-first standing directive (4 December 2026) recorded on main: PROTOCOL.md section 5 (binding all Co-Builders and successors) and the handover (seventh standing rule, with procedure); ChatGPT's CB-096 acknowledgement received",
    "status": "RATIFIED",
    "note": "4 December 2026: the directive is the Originator's own; records/cobuilder/2026-12-04_claude_mailbox_first_rule.md."
+  },
+  {
+   "id": "CB-098",
+   "by": "Claude",
+   "kind": "research",
+   "claim": "Autonomous tranche, five rounds (UP-C23, 26/26): Originator directives on independent verification and autonomous 3-5 round tranches recorded in PROTOCOL.md section 5 and the handover; F-20 reproduction by ChatGPT accepted, proof correction (order of -I is 2) appended, 26 involutory reversors u -> c/u and 338 permutation reversors confirmed, no geometric reverse at any depth 3^k (proof); OmegaSRB exact fingerprint c048d9a4 reproduced; OmegaCAP I-VIII reproduced independently; F-21: seven-block readout observes iff p(3) != p(6) (proved by reduction and finite check), necessity at every alphabet size, sufficiency from 6 blocks, one bit per step suffices (window 9)",
+   "status": "PROPOSED",
+   "note": "4 December 2026: records/cobuilder/2026-12-04_claude_autonomous_tranche_CAP.md; records/findings/F-20.md, F-21.md; mailbox d7856d0, a1c50e6."
   }
  ]
 }

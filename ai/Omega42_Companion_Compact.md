@@ -1,6 +1,6 @@
 # Ω42 Companion Document — compact edition for small context windows
 
-Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md` (SHA-256 3407c14c926b8eee), itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx. Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
+Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md` (SHA-256 72ccf4eac58d7ab9), itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx. Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
 
 Every line below the rule is a verbatim excerpt; nothing is paraphrased. Each Part shows its heading with its status label, the size of the full Part, and its opening sentences. To read a Part in full, retrieve it by its heading from the full edition; `ai/manifest.json` lists every section with its size and SHA-256. Where this edition and the full text differ in force, the full text governs. Status labels: CDT-A discovered and verified, CDT-B constructed and chosen, CDT-C generated within the frame.
 

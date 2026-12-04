@@ -36,7 +36,8 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-17](F-17.md) | Native vibration families, selection rule and dispersion (DZ-038) | Unification: towards native dynamics | Breakthrough (confirmed by both) |
 | [F-18](F-18.md) | Scale-entanglement law for the quantum cat map on the 3-adic tower | Unification: quantum layer and 3-adic holography | Breakthrough (confirmed numerically by both; proof reduced to a lemma) |
 | [F-19](F-19.md) | Negative: the native law gives a small-world relational geometry with no finite dimension | Unification: distance and dimension | Decisive negative |
-| [F-20](F-20.md) | The space law has no geometric reverse: its reversal is arithmetic | Native law: time reversal | Finding with proof (Claude; awaits ChatGPT) |
+| [F-20](F-20.md) | The space law has no geometric reverse: its reversal is arithmetic | Native law: time reversal | Finding with proof (reproduced by ChatGPT) |
+| [F-21](F-21.md) | Observability of partition readouts: the antipodal blind spot, and one bit suffices | Observation and the Aperture | Finding (census confirmed by both; sufficiency proof and one-bit result by Claude, awaiting ChatGPT) |
 
 ## Standing directive: preservation (the Originator (ESC), 3 December 2026)
 "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).
@@ -65,6 +66,8 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | The native relational graph has no finite dimension | F-19 |
 | Page-like scale entanglement predicted in the frozen unification answer: refuted | F-18, "Predictions and failed approaches" |
 | P = A² wording in the first F-18 corrected to P = J A² J | F-18, "Correction" |
+| F-20 proof: "−T₃^e has order 26" fails for e = 0 (order 2); conclusion unchanged | F-20, "Independent reproduction and extensions" |
+| Readouts that merge 3 and 6 can never see the Antipode within 3S | F-21 |
 | Rank-2 bound 13/14 − B: withdrawn | "Withdrawn" below |
 | CB-093 and the SR-CAS listed "the two completions" as Claude's own contribution; it is prior record (Core L-544, three completions) | `records/cobuilder/unify/SRCAS_unification_Claude_Qwen_ChatGPT.md`, "Correction" |
 | The frozen answer said Lorentzian signature is "not supplied"; the Core has A² as a Lorentz boost of the norm plane (1+1) and a 3+1 interval on Hermitian matrices under AP-SPACE (L-544 (17), (21)) | same file, "Correction" |
@@ -80,4 +83,4 @@ Entries here cite those records where they overlap (see F-01 and F-02). Reconcil
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
 
-Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 4 December 2026 (F-20 added, two corrections to CB-093 recorded, CB-095); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
+Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 4 December 2026 (F-20 reproduced and extended, F-21 added, CB-098); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).

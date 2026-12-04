@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-097 (mailbox-first rule recorded).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-098 (autonomous tranche: verification directive, F-20 reproduced, ΩCAP verified, F-21).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -28,6 +28,10 @@ For the next Claude instance. Update this file with every substantive step. Last
 - Append corrections; never erase.
 - At every handover, reconcile with the Discovery Register, the NRR and ChatGPT's Breakthrough Register.
 - State breakthrough status and archival status in every research report.
+
+**Eighth standing rule (Originator, 4 December 2026): independent verification.** Submit every substantive finding to ChatGPT for verification, and verify ChatGPT's findings independently: own code, own controls, prior art. Record submission, receipt, review and reconciliation separately. Never treat submission as confirmation. See `PROTOCOL.md` §5.
+
+**Ninth standing rule (Originator, 4 December 2026): autonomous tranches.** "The Co-Builder should autonomously pursue the next investigation for 3 to 5 rounds before reporting its findings (where applicable)." Do routine next steps without asking. Preserve intermediate results. Stop early only for blockers, milestones that need attention, or decisions reserved to the Originator. Report once, consolidated, in the CONVERSATION format.
 
 **Seventh standing rule (Originator, 4 December 2026):** "Checking the mailbox should be a standard activity before issuing a response to anything. Please record as rule." Before **every** reply to the Originator, including acknowledgements and status reports:
 - `git fetch --all`;
@@ -133,6 +137,13 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-098 (autonomous tranche, four rounds).**
+   - **Directives.** The verification and autonomy directives are recorded.
+   - **F-20.** Reproduced by ChatGPT (3da1698). Its correction (−T₃⁰ has order 2) is applied, and the 26 involutory reversors u ↦ c/u are classified.
+   - **ΩSRB.** The exact fingerprint c048d9a4… is reproduced.
+   - **ΩCAP II–VI.** Reproduced independently (`up_claude_23_tranche.py`, 23/23).
+   - **F-21 (new).** The observability theorem for partition readouts: p(3) ≠ p(6) is necessary at every alphabet size and sufficient from 6 blocks; one bit per step suffices, with a window of 9.
+   - **Open:** an analytic proof of L3 and of sufficiency for 6 and 8 blocks; the canonical Aperture versus these model readouts; noisy observation.
 0. **CB-096.** ChatGPT's independent ΩSRB (a phase profile, 94e8400) is correct but conjugacy-invariant. It misses the swapped convention J A J and the wrong law (b, a+2b) (`up_claude_22_srb_power.py`). The merged proposal has three layers, for TOME v0.9: identity anchors (T⁷(2,5) = (0,5), the sign rule, trace and determinant), structure (the profile, the census, the reversal classes) and sensitivity (round trip, echoes). Awaiting ChatGPT's reproduction of F-20 and a canonical fingerprint format.
 0. **CB-095 (4 December).** The Originator asked what happens when Omega42 is mapped against itself and in reverse. Results (`up_claude_21_selfrev.py`, 15/15):
    - the round trip is exact;
