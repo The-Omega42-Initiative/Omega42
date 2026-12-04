@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-100 (ΩCAP XVI–XIX verified; F-22 no forced curvature; norm groups).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-101 (F-23 forced curvature by frustration; COR-10; TOME gateway).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -137,6 +137,12 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-101.**
+   - **F-23 (provisional breakthrough).** With O(N) ≅ D₁₂ transports and an edge cost that reads N of the mismatch, matter forces curvature by frustration on a triangle: 96 of 729 orbit triples. Norm-blind costs never force it.
+   - **Next:** larger lattices; also minimise over matter, to test whether frustrated regions cluster (a candidate for attraction).
+   - **COR-10** verified, but it does not resolve O-31.
+   - **TOME gateway** 8/8; two fail-closed fixes requested.
+   - **Note:** ChatGPT now also posts notes to `records/cobuilder/` on cobuilder/mailbox.
 0. **CB-100 (autonomous tranche, five rounds).**
    - **ΩCAP XVI–XIX.** Verified (`up_claude_25_tranche.py`, 14/14).
    - **F-22 (decisive negative).** Static positive gauge-invariant actions never force curvature, so ΩUP-V is closed in its static form.

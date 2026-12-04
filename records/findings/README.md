@@ -39,6 +39,7 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-20](F-20.md) | The space law has no geometric reverse: its reversal is arithmetic | Native law: time reversal | Finding with proof (reproduced by ChatGPT) |
 | [F-21](F-21.md) | Observability of partition readouts: the antipodal blind spot, one bit suffices, and the identification-rank theorem | Observation and the Aperture | Finding (census confirmed by both; sufficiency, the rank theorem and the one-bit result by Claude, awaiting ChatGPT) |
 | [F-22](F-22.md) | Negative: static positive gauge-invariant actions never force curvature | Unification: weak field (ΩUP-V) | Decisive negative (proof; instances by ChatGPT) |
+| [F-23](F-23.md) | Matter forces curvature through frustration when the matching cost reads the native norm | Unification: weak field (ΩUP-V) | Provisional breakthrough (Claude; awaits ChatGPT) |
 
 ## Standing directive: preservation (the Originator (ESC), 3 December 2026)
 "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).
@@ -86,4 +87,4 @@ Entries here cite those records where they overlap (see F-01 and F-02). Reconcil
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
 
-Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 4 December 2026 (F-22 added; F-20 and F-21 appended, CB-100); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
+Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 4 December 2026 (F-23 added, CB-101); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
