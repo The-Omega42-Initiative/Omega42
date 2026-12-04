@@ -40,5 +40,11 @@ C7. All partitions of Z/9: necessity, sufficiency by alphabet size, minimal aper
   [PASS] necessity at every alphabet size: no observing readout has p(3) = p(6)
   [PASS] sufficiency holds exactly from 6 blocks up (6: 2380, 7: 434, 8: 35, 9: 1) and fails below (5: 1, 4: 9, 3: 19, 2: 8 separating readouts stay blind)
   [PASS] one bit suffices: 120 of 255 two-block readouts observe all 81 states; the shortest needs 9 steps (the information bound is 7)
+C8. ΩCAP VII and VIII: quotient periods, prefix horizon, descent of state functions
+    descent counts: {'norm': 462, 'norm squared': 462, '3S membership': 462, 'still point': 461, 'period': 461, 'orbit': 461, 'first coordinate': 434}
+    class periods (period: classes): {((1, 1), (8, 8), (24, 72)): 434, ((1, 1), (4, 4), (24, 72)): 27, ((1, 1), (24, 72)): 1}
+  [PASS] descent: norm, norm squared and 3S membership in all 462; still point, period and orbit in 461; first coordinate in 434
+  [PASS] quotient periods: 434 x {1:1, 8:1, 24:3} classes-by-orbit (81), 27 with the 8-cycle seen as period 4, 1 with 3S collapsed
+  [PASS] shortest consecutive prefix reaching the full-period classes: {3: 1, 5: 332, 6: 120, 7: 6, 8: 3}
 
-RESULT: 23 of 23 PASS
+RESULT: 26 of 26 PASS

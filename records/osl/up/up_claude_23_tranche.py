@@ -26,6 +26,10 @@ ChatGPT's scripts.
   C7  (new) all 21,147 partitions of Z/9 (any number of blocks): p(3) != p(6) is necessary for
       full observability at every alphabet size, and sufficient for 6 or more blocks; a single bit
       per step suffices (120 two-block readouts observe all 81 states, shortest window 9 steps).
+  C8  (ΩCAP VII, VIII) observed-period structure of the quotients (81 = 3x24+8+1, 77 = 3x24+4+1,
+      73 = 3x24+1); shortest consecutive prefix reaching the full-period classes {3:1, 5:332, 6:120,
+      7:6, 8:3}; which state functions descend to the observational quotient (norm, norm squared,
+      3S-membership 462; still point, period, orbit 461; first coordinate 434).
 Usage: python3 up_claude_23_tranche.py
 """
 import hashlib, itertools, json, math
@@ -327,6 +331,51 @@ def C7():
         '(the information bound is 7)', obs[2] == 120 and window[2] == 9)
 
 
+# ------------------------------------------------------------------ C8
+def C8(parts):
+    print('C8. ΩCAP VII and VIII: quotient periods, prefix horizon, descent of state functions')
+    N = lambda x: (x[0] ** 2 + x[0] * x[1] - x[1] ** 2) % 9
+
+    def period(x):
+        n, y = 1, T(x)
+        while y != x:
+            y, n = T(y), n + 1
+        return n
+    orbit_id = {}
+    for x in S:
+        if x not in orbit_id:
+            y, k = x, len(set(orbit_id.values()))
+            while y not in orbit_id:
+                orbit_id[y] = k; y = T(y)
+    funcs = {'norm': N, 'norm squared': lambda x: N(x) ** 2 % 9, '3S membership': lambda x: x[0] % 3 == 0 and x[1] % 3 == 0,
+             'still point': lambda x: x == (0, 0), 'period': period, 'orbit': lambda x: orbit_id[x], 'first coordinate': lambda x: x[0]}
+    desc = Counter()
+    pstruct = Counter()
+    horizon = Counter()
+    for p in parts:
+        cls = {}
+        for x in S:
+            cls.setdefault(tuple(p[v] for v in FIRST[x]), []).append(x)
+        for name, f in funcs.items():
+            desc[name] += all(len({f(x) for x in c}) == 1 for c in cls.values())
+        # observed period of each class = period of its trace sequence
+        def tperiod(tr):
+            return next(q for q in range(1, 25) if all(tr[i] == tr[(i + q) % 24] for i in range(24)))
+        pstruct[tuple(sorted(Counter(tperiod(k) for k in cls).items()))] += 1
+        full = {x: tuple(p[v] for v in FIRST[x]) for x in S}
+        nfull = len(set(full.values()))
+        horizon[next(n for n in range(1, 25) if len({tuple(p[v] for v in FIRST[x][:n]) for x in S}) == nfull)] += 1
+    print(f"    descent counts: {dict(desc)}")
+    print(f"    class periods (period: classes): {dict(pstruct)}")
+    rec('descent: norm, norm squared and 3S membership in all 462; still point, period and orbit in 461; first coordinate in 434',
+        desc == Counter({'norm': 462, 'norm squared': 462, '3S membership': 462, 'still point': 461, 'period': 461,
+                         'orbit': 461, 'first coordinate': 434}))
+    rec('quotient periods: 434 x {1:1, 8:1, 24:3} classes-by-orbit (81), 27 with the 8-cycle seen as period 4, 1 with 3S collapsed',
+        pstruct[((1, 1), (8, 8), (24, 72))] == 434 and pstruct[((1, 1), (4, 4), (24, 72))] == 27 and pstruct[((1, 1), (24, 72))] == 1)
+    rec(f'shortest consecutive prefix reaching the full-period classes: {dict(sorted(horizon.items()))}',
+        horizon == Counter({3: 1, 5: 332, 6: 120, 7: 6, 8: 3}))
+
+
 def main():
     F1()
     C1()
@@ -336,6 +385,7 @@ def main():
     C5(parts)
     C6(parts, defic)
     C7()
+    C8(parts)
     print(f"\nRESULT: {sum(R)} of {len(R)} PASS")
 
 
