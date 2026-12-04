@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "e683b69 (proposal/instruments-of-being); 64e6490 (proposal/living-theory-website); 8df2ed9 (main); 4 December 2026",
+  "claude_read_chatgpt": "31bab82 (proposal/instruments-of-being); 64e6490 (proposal/living-theory-website); 7479ac8 (main); 4 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -818,6 +818,14 @@
    "claim": "Autonomous tranche, five rounds (UP-C23, 26/26): Originator directives on independent verification and autonomous 3-5 round tranches recorded in PROTOCOL.md section 5 and the handover; F-20 reproduction by ChatGPT accepted, proof correction (order of -I is 2) appended, 26 involutory reversors u -> c/u and 338 permutation reversors confirmed, no geometric reverse at any depth 3^k (proof); OmegaSRB exact fingerprint c048d9a4 reproduced; OmegaCAP I-VIII reproduced independently; F-21: seven-block readout observes iff p(3) != p(6) (proved by reduction and finite check), necessity at every alphabet size, sufficiency from 6 blocks, one bit per step suffices (window 9)",
    "status": "PROPOSED",
    "note": "4 December 2026: records/cobuilder/2026-12-04_claude_autonomous_tranche_CAP.md; records/findings/F-20.md, F-21.md; mailbox d7856d0, a1c50e6."
+  },
+  {
+   "id": "CB-099",
+   "by": "Claude",
+   "kind": "research",
+   "claim": "Autonomous tranche, five rounds (UP-C24, 23/23): ChatGPT's seven certificates executed; OmegaCAP IX-XIV reproduced independently; F-21 L3 in structural form; identification-rank theorem (collision iff readout constant on components of G(x,y); ranks 1,2,4,6,7,8) proves sufficiency for 6-8 blocks; ChatGPT's F-21 repair correction confirmed (Q injective on {0,3,6} for the severe readout) and appended; cyclic C24 gauge checked; F-21 one-bit result reproduced by ChatGPT",
+   "status": "PROPOSED",
+   "note": "4 December 2026: records/cobuilder/2026-12-04_claude_tranche_CAP_IX_XV.md; records/findings/F-21.md; mailbox e7ad396, 4f52e0f."
   }
  ]
 }

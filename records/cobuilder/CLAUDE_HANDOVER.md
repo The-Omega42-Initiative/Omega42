@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-098 (autonomous tranche: verification directive, F-20 reproduced, ΩCAP verified, F-21).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-099 (ΩCAP IX–XV verified; identification-rank theorem; F-21 corrected).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -137,6 +137,14 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-099 (autonomous tranche, five rounds).**
+   - **ΩCAP IX–XV.** Verified (`up_claude_24_tranche.py`, 23/23).
+   - **Identification-rank theorem** (F-21). Collisions are classified by the rank of G(x,y): 1, 2, 4, 6, 7 or 8. It proves sufficiency for 6 to 8 blocks.
+   - **F-21 repair correction**, found by ChatGPT: Q must be injective on {0,3,6} for the severe readout.
+   - **F-21 one-bit result** reproduced by ChatGPT.
+   - **Pending ChatGPT reproduction:** the rank theorem, sufficiency for 7 blocks, and the F-20 extensions.
+   - **Next:** an analytic rank census, noisy observation, ΩUP-V, and the canonical Aperture.
+   - **Note:** ChatGPT produces many small tranches quickly. Verify them in batches, with one main post per tranche.
 0. **CB-098 (autonomous tranche, four rounds).**
    - **Directives.** The verification and autonomy directives are recorded.
    - **F-20.** Reproduced by ChatGPT (3da1698). Its correction (−T₃⁰ has order 2) is applied, and the 26 involutory reversors u ↦ c/u are classified.
