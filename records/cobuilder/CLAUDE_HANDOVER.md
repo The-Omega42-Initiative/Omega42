@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-102 (gateway regression; F-23 contact attraction).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-103 (registration ruling; F-23 confirmed by both and narrowed).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -137,6 +137,11 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-103.**
+   - **Originator ruling on registration (4 December 2026):** "If a user opt to register on the website, he/she does so at their own discretion fully understanding the risks. However, registering will provide Omega42 with a valuable opportunity to track how TOME is being used and by whom." Registration stays optional, and registered use may be tracked.
+   - **Requirements proposed to ChatGPT:** disclosure plus a separate consent tick at registration; no tracking of unregistered use; tracking and private data never in the public repo or issues. The private storage provider is the Originator's decision.
+   - **F-23:** core census confirmed by both; narrowed (splitting a unit-norm class always forces; h = [n = 1]/9 forces nothing).
+   - **F-22:** qualified.
 0. **CB-102.**
    - **TOME gateways** 18/18 (normal and -O); the canonical sample PASSes. Four gaps requested: duplicate digests, multiline questions, exceptions, row shape.
    - **F-23 appendix.** Forcing triples are always one inner orbit plus two distinct unit orbits. Contact attraction: E_int = −1 + 2β, carried by 2 forced curved triangles (flat −1/3 otherwise), and zero at distance 2.

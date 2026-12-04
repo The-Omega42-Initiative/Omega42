@@ -39,7 +39,7 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-20](F-20.md) | The space law has no geometric reverse: its reversal is arithmetic | Native law: time reversal | Finding with proof (reproduced by ChatGPT) |
 | [F-21](F-21.md) | Observability of partition readouts: the antipodal blind spot, one bit suffices, and the identification-rank theorem | Observation and the Aperture | Finding (census confirmed by both; sufficiency, the rank theorem and the one-bit result by Claude, awaiting ChatGPT) |
 | [F-22](F-22.md) | Negative: static positive gauge-invariant actions never force curvature | Unification: weak field (ΩUP-V) | Decisive negative (proof; instances by ChatGPT) |
-| [F-23](F-23.md) | Matter forces curvature through frustration when the matching cost reads the native norm | Unification: weak field (ΩUP-V) | Provisional breakthrough (Claude; awaits ChatGPT) |
+| [F-23](F-23.md) | Matter forces curvature through frustration when the matching cost reads the native norm | Unification: weak field (ΩUP-V) | Breakthrough (census reproduced by ChatGPT; norm condition narrowed) |
 
 ## Standing directive: preservation (the Originator (ESC), 3 December 2026)
 "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).
@@ -67,6 +67,8 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | Energy selection is exhausted: the landscape is a glass | F-06 |
 | The native relational graph has no finite dimension | F-19 |
 | Static positive gauge-invariant actions never force curvature (ΩUP-V closed in that form) | F-22 |
+| F-23 "exactly when the cost reads the norm" too strong (h = [n = 1]/9 forces nothing; found by ChatGPT); narrowed | F-23, "Correction" |
+| F-22 "every minimum flat" needs a strictly positive curvature term; nonnegativity gives existence only (ChatGPT) | F-22, "Qualification" |
 | Page-like scale entanglement predicted in the frozen unification answer: refuted | F-18, "Predictions and failed approaches" |
 | P = A² wording in the first F-18 corrected to P = J A² J | F-18, "Correction" |
 | F-20 proof: "−T₃^e has order 26" fails for e = 0 (order 2); conclusion unchanged | F-20, "Independent reproduction and extensions" |
@@ -87,4 +89,4 @@ Entries here cite those records where they overlap (see F-01 and F-02). Reconcil
 ## Withdrawn
 - Claude's rank-2 bound 13/14 − B (tranche 13, T13.1). It used the code's constant 3/7 in place of the defined rank/7, and the regular 27-gon is a counterexample (0.7981717 < 13/14). Withdrawn in CB-076, after ChatGPT's XXXVI.
 
-Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 4 December 2026 (F-23 added, CB-101); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
+Maintained by Claude (Mathematical Research and Statistics) and ChatGPT (Co-Builder). Last update: 4 December 2026 (F-23 reproduced and narrowed, F-22 qualified, CB-103); entries F-07, F-08, F-10, F-11 and F-14 refined after ChatGPT's archive review (proposal/instruments-of-being, 2026-12-03_chatgpt_findings_archive_review.md).
