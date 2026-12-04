@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-103 (registration ruling; F-23 confirmed by both and narrowed).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-104 (unification gates G1–G10; public launch; v1.0 candidate received).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -137,6 +137,13 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-104.**
+   - **Unification gates** G1–G10 (proposed for ratification). Critical path: G2 (a native dimension-3 geometry), then G6 (a massless mediator), then G8 (one dynamics).
+   - **G6 negative:** the F-17 spectrum is gapped, so its exchange is screened (range ~7.6).
+   - **Public launch:** the Originator declared TOME functional and the website complete for public evaluation (4 December 2026).
+   - **Claude coordinates the evaluation:** preserve feedback and fix defects. The live site cannot be fetched from this session; ask for the URL.
+   - **TOME v1.2** (`site/assets/omega42-tome-navigator.md`, 965 KB) is published on main (Originator-authorised). It has a **circular dependency**: the asset embeds the compact, whose header hashes the full Companion, which embeds the asset. So it goes stale at every rebuild. Fix proposed: list it OUTSIDE under L-493 (recommended), or strip the header.
+   - **Next:** the full v1.2 verification.
 0. **CB-103.**
    - **Originator ruling on registration (4 December 2026):** "If a user opt to register on the website, he/she does so at their own discretion fully understanding the risks. However, registering will provide Omega42 with a valuable opportunity to track how TOME is being used and by whom." Registration stays optional, and registered use may be tracked.
    - **Requirements proposed to ChatGPT:** disclosure plus a separate consent tick at registration; no tracking of unregistered use; tracking and private data never in the public repo or issues. The private storage provider is the Originator's decision.
