@@ -33,5 +33,10 @@ D8. Identification-rank theorem
   [PASS] ranks: 1 for the 4 antipodal pairs of 3S, 2 for the other 32 pairs of 3S, and 4, 6, 7, 8 (108, 288, 288, 2,520) outside
   [PASS] blind readouts that separate 3 from 6, recomputed from the graphs: {2: 8, 3: 19, 4: 9, 5: 1} (none from 6 blocks up, as the rank bound forces)
   [PASS] collision criterion agrees with direct trace comparison on 300 random partitions
+D9. ΩCAP XV: repair correction and the cyclic gauge
+  [PASS] severe readout: two readings of Q repair it iff Q is injective on {0,3,6} (checked over 17007 readouts Q with Q(3) != Q(6))
+  [PASS] counterexample: Q merging {0,3} and {1,2} has Q(3) != Q(6) and fails on the severe readout
+  [PASS] the 27 77-class readouts: two readings of any Q with Q(3) != Q(6) repair them (400 sampled Q x 27)
+  [PASS] gauge: single link gives a flux pair {+1, -1} with zero total (True); flux gauge invariant (True); constant u1 = 1 flat (True) with winding holonomy 9 mod 24
 
-RESULT: 19 of 19 PASS
+RESULT: 23 of 23 PASS

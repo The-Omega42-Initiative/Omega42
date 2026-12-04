@@ -27,6 +27,11 @@
       at most 9 - k; so for k >= 6 only ranks 1 and 2 can collide, both needing p(3) = p(6): this proves
       F-21's sufficiency for 6, 7, 8 blocks at once, and the census of blind separating readouts below 6
       blocks is recomputed from the rank-4+ graphs.
+  D9  (ΩCAP XV) repair correction: two consecutive readings of Q repair the severe (73-class) readout iff Q
+      is injective on {0,3,6} -- Q(3) != Q(6) alone is not enough (counterexample merging {0,3},{1,2});
+      for the 27 77-class readouts Q(3) != Q(6) suffices. Cyclic C24 gauge on the 9x9 torus: plaquette
+      flux gauge invariant, a single link gives a +1/-1 flux pair with zero total, constant u1 = 1 is flat
+      with winding holonomy 9 mod 24.
 Usage: python3 up_claude_24_tranche.py
 """
 import itertools, math
@@ -256,8 +261,48 @@ def D8():
     rec('collision criterion agrees with direct trace comparison on 300 random partitions', agree)
 
 
+def D9():
+    print('D9. ΩCAP XV: repair correction and the cyclic gauge')
+    m, S = W(2)
+    F = {x: firsts(x, 9, 24) for x in S}
+    parts = [pt for pt in _all_partitions() if max(pt) == 6]
+    defic = [pt for pt in parts if pt[3] == pt[6]]
+    severe = [pt for pt in defic if pt[0] == pt[3]]
+    four = [pt for pt in defic if pt[0] != pt[3]]
+    full = lambda pt, x: tuple(pt[v] for v in F[x])
+    def repairs(pt, Q):
+        return all(len({(full(pt, x), Q[F[x][t]], Q[F[x][t + 1]]) for x in S}) == 81 for t in range(23))
+    Qs = [q for q in _all_partitions() if q[3] != q[6]]
+    sev_ok = all(repairs(severe[0], q) == (len({q[0], q[3], q[6]}) == 3) for q in Qs)
+    rec(f'severe readout: two readings of Q repair it iff Q is injective on {{0,3,6}} (checked over {len(Qs)} readouts Q with Q(3) != Q(6))',
+        len(severe) == 1 and sev_ok)
+    bad = (0, 1, 1, 0, 2, 3, 4, 5, 6)
+    rec('counterexample: Q merging {0,3} and {1,2} has Q(3) != Q(6) and fails on the severe readout', not repairs(severe[0], bad))
+    rnd = __import__('random').Random(15)
+    sample = rnd.sample(Qs, 400)
+    four_ok = all(repairs(pt, q) for pt in four for q in sample)
+    rec(f'the 27 77-class readouts: two readings of any Q with Q(3) != Q(6) repair them (400 sampled Q x 27)', len(four) == 27 and four_ok)
+    # cyclic C24 gauge on the torus Z9^2
+    L = 9
+    def flux(u1, u2, x, y):
+        return (u1[(x, y)] + u2[((x + 1) % L, y)] - u1[(x, (y + 1) % L)] - u2[(x, y)]) % 24
+    zero = {(x, y): 0 for x in range(L) for y in range(L)}
+    u1 = dict(zero); u1[(0, 0)] = 1
+    fl = {(x, y): flux(u1, zero, x, y) for x in range(L) for y in range(L)}
+    pair = sorted(v for v in fl.values() if v) == [1, 23] and sum(fl.values()) % 24 == 0
+    g = {(x, y): rnd.randrange(24) for x in range(L) for y in range(L)}
+    v1 = {(x, y): (u1[(x, y)] + g[((x + 1) % L, y)] - g[(x, y)]) % 24 for x in range(L) for y in range(L)}
+    v2 = {(x, y): (g[(x, (y + 1) % L)] - g[(x, y)]) % 24 for x in range(L) for y in range(L)}
+    inv = all(flux(v1, v2, x, y) == fl[(x, y)] for x in range(L) for y in range(L))
+    c1 = {(x, y): 1 for x in range(L) for y in range(L)}
+    flat = all(flux(c1, zero, x, y) == 0 for x in range(L) for y in range(L))
+    wind = sum(c1[(x, 0)] for x in range(L)) % 24
+    rec(f'gauge: single link gives a flux pair {{+1, -1}} with zero total ({pair}); flux gauge invariant ({inv}); '
+        f'constant u1 = 1 flat ({flat}) with winding holonomy {wind} mod 24', pair and inv and flat and wind == 9)
+
+
 def main():
-    D1(); D2(); D3(); D4(); D5_D6(); D7(); D8()
+    D1(); D2(); D3(); D4(); D5_D6(); D7(); D8(); D9()
     print(f"\nRESULT: {sum(R)} of {len(R)} PASS")
 
 
