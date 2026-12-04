@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-101 (F-23 forced curvature by frustration; COR-10; TOME gateway).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-102 (gateway regression; F-23 contact attraction).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -137,6 +137,10 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-102.**
+   - **TOME gateways** 18/18 (normal and -O); the canonical sample PASSes. Four gaps requested: duplicate digests, multiline questions, exceptions, row shape.
+   - **F-23 appendix.** Forcing triples are always one inner orbit plus two distinct unit orbits. Contact attraction: E_int = −1 + 2β, carried by 2 forced curved triangles (flat −1/3 otherwise), and zero at distance 2.
+   - **Next:** joint minimisation over matter, or dynamics.
 0. **CB-101.**
    - **F-23 (provisional breakthrough).** With O(N) ≅ D₁₂ transports and an edge cost that reads N of the mismatch, matter forces curvature by frustration on a triangle: 96 of 729 orbit triples. Norm-blind costs never force it.
    - **Next:** larger lattices; also minimise over matter, to test whether frustrated regions cluster (a candidate for attraction).
