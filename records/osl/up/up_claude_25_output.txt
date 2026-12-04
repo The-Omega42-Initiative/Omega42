@@ -16,5 +16,12 @@ E5. No forced curvature in static positive gauge-invariant actions (ΩUP-V, nega
   [PASS] for 200 random matter fields, transporting the field (u = ds) gives action 0 with every plaquette flat
   [PASS] all 576 holonomy sectors contain a flat configuration, so fixing topology forces no local curvature
   [PASS] an imposed neutral target J (+1, -1) is realized exactly, giving curvature only where it was put in
+E6. Structure of the rank census (F-21)
+    one in 3S              ranks {8: 648}
+    both in 3S             ranks {1: 4, 2: 32}
+    units, x = -y mod 3    ranks {4: 36, 6: 72, 7: 216}
+    units, x = y mod 3     ranks {4: 72, 6: 216}
+    units, otherwise       ranks {7: 72, 8: 1872}
+  [PASS] rank by pair type: one in 3S -> {8}; both in 3S -> {1, 2}; units x = y mod 3 -> {4, 6}; units x = -y mod 3 -> {4, 6, 7}; other units -> {7, 8}
 
-RESULT: 13 of 13 PASS
+RESULT: 14 of 14 PASS

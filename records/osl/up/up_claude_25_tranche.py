@@ -20,6 +20,10 @@ and the no-forced-curvature theorem for static positive gauge-invariant actions 
             minimum class contains a flat configuration and matter never forces curvature. Checked on the XVII
             action for 200 random site fields on a 3 x 3 torus, and in every winding sector. Curvature appears
             only when imposed (a prescribed flux J, ΩGD) -- static positive actions cannot model attraction.
+  E6  (F-21, structure of the rank census) the rank of G(x,y) by pair type: one state in 3S and the other a
+      unit -> always 8; both in 3S -> 1 or 2; both units with x = y mod 3 -> 4 or 6; both units with
+      x = -y mod 3 -> 4, 6 or 7; both units otherwise -> 7 or 8. So rank <= 4 needs x = +-y mod 3: the
+      coarse (mod 3) agreement is what makes a pair cheap to confuse.
 Usage: python3 up_claude_25_tranche.py
 """
 import itertools, math, random
@@ -226,8 +230,49 @@ def E5():
     rec('an imposed neutral target J (+1, -1) is realized exactly, giving curvature only where it was put in', realized)
 
 
+def E6():
+    print('E6. Structure of the rank census (F-21)')
+    S = [(a, b) for a in range(9) for b in range(9)]
+    F = {}
+    for x in S:
+        out, z = [], x
+        for _ in range(24):
+            out.append(z[0]); z = (z[1], (z[0] + z[1]) % 9)
+        F[x] = out
+    in3 = lambda x: x[0] % 3 == 0 and x[1] % 3 == 0
+    def rank(x, y):
+        par = list(range(9))
+        def f(i):
+            while par[i] != i:
+                i = par[i]
+            return i
+        for u, v in zip(F[x], F[y]):
+            if u != v:
+                par[f(u)] = f(v)
+        return 9 - len({f(i) for i in range(9)})
+    tab = {}
+    for x, y in itertools.combinations(S, 2):
+        if in3(x) != in3(y):
+            key = 'one in 3S'
+        elif in3(x):
+            key = 'both in 3S'
+        elif (x[0] - y[0]) % 3 == 0 and (x[1] - y[1]) % 3 == 0:
+            key = 'units, x = y mod 3'
+        elif (x[0] + y[0]) % 3 == 0 and (x[1] + y[1]) % 3 == 0:
+            key = 'units, x = -y mod 3'
+        else:
+            key = 'units, otherwise'
+        tab.setdefault(key, Counter())[rank(x, y)] += 1
+    for k, v in tab.items():
+        print(f"    {k:22s} ranks {dict(sorted(v.items()))}")
+    rec('rank by pair type: one in 3S -> {8}; both in 3S -> {1, 2}; units x = y mod 3 -> {4, 6}; '
+        'units x = -y mod 3 -> {4, 6, 7}; other units -> {7, 8}',
+        set(tab['one in 3S']) == {8} and set(tab['both in 3S']) == {1, 2} and set(tab['units, x = y mod 3']) == {4, 6}
+        and set(tab['units, x = -y mod 3']) == {4, 6, 7} and set(tab['units, otherwise']) == {7, 8})
+
+
 def main():
-    E1(); E2(); E3(); E4(); E5()
+    E1(); E2(); E3(); E4(); E5(); E6()
     print(f"\nRESULT: {sum(R)} of {len(R)} PASS")
 
 
