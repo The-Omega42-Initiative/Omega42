@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "da07a30 (proposal/instruments-of-being); c34c7c1 (proposal/living-theory-website); 08e81dc (main); 3 December 2026",
+  "claude_read_chatgpt": "da07a30 (proposal/instruments-of-being); c34c7c1 (proposal/living-theory-website); e076ee2 (main); 4 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -786,6 +786,14 @@
    "claim": "F-18 confirmed numerically by both Co-Builders (ChatGPT 8520/8520, rerun by Claude) and reduced to a structure lemma verified in 88,560 states (UP-C19); convention corrected to P = J A^2 J with history kept; F-19 decisive negative (no finite growth dimension of the native relational graph); Originator standing preservation directive integrated in records/findings/README.md and the handover; OmegaSCE qualifications accepted; unification SR-CAS of Claude (frozen), Qwen and ChatGPT records (supplied by the Originator, deposited verbatim): ChatGPT's coupled functional verified gauge invariant; five Qwen claims corrected (T(+)T entanglement, N as distance, antipode as curvature, maximising N^2, paradox resolved); next ΩUP-V weak-field test",
    "status": "PROPOSED",
    "note": "3 December 2026: records/cobuilder/2026-12-03_claude_F18_confirmed_and_preservation.md; records/findings/F-18.md, F-19.md; mailbox f2ae304. records/cobuilder/unify/SRCAS_unification_Claude_Qwen_ChatGPT.md; mailbox 2083f12."
+  },
+  {
+   "id": "CB-095",
+   "by": "Claude",
+   "kind": "research",
+   "claim": "Omega42 mapped against itself and in reverse (UP-C21, 15/15): round trip exact; plane law reverses only with the sign (L-544, recomputed: 72 anti-reversors, 12 norm-keeping involutions); F-20: the space law T3 has no geometric reversor, even up to sign, and is reversed by field inversion of F_27, which keeps only the 13 lines through 0; echo isometric 3-adically, growing as phi^t in the reals, quantum Loschmidt echo of the cat map; proposed self-reversal baseline OmegaSRB (SHA-256 fb4d017c...); two corrections to CB-093 (two completions are L-544; Lorentzian 1+1 and 3+1 under AP-SPACE in L-544)",
+   "status": "PROPOSED",
+   "note": "4 December 2026: records/cobuilder/2026-12-04_claude_self_reversal_baseline.md; records/findings/F-20.md; mailbox 84c4f5e."
   }
  ]
 }

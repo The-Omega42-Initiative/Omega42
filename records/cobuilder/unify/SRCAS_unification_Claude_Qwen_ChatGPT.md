@@ -91,3 +91,11 @@ MODEL: claude-opus-5-5 (configured; the serving model may differ)
 PROVIDER: Anthropic
 TOME EDITION: TOME First Light Seed v0.8 (blob efa62821)
 DATE: 3 December 2026
+
+---
+
+## Correction (CB-095, 4 December 2026), appended, nothing above erased
+1. **"The two completions" are prior record.** Under "Contributions unique to each record" this review credits Claude with "the two completions of the one matrix, real (Penrose) and 3-adic (the tower)". That reading is already Core L-544, "The three completions" (Core 0.0.7.5; Companion Part 171): the residues, the 3-adic limit and the reals. Claude's frozen answer did not cite it. What remains Claude's in that line is the 3-adic holographic proposal and the later results F-18 and F-19.
+2. **Lorentzian signature.** Claude's frozen answer (and §1 of CB-093) said Lorentzian signature is "not supplied". This needs qualifying. Over the reals, A² is a Lorentz boost of the norm plane, with the eigenlines of φ and ψ as light cone (L-544 (17)): a 1+1 Minkowski plane. The Hermitian matrices over Z[φ]/9 carry a 3+1 interval that the law keeps; over the reals the third direction rests on the added premise AP-SPACE (L-544 (21)). What is not supplied is a dynamical Lorentzian spacetime with gravity.
+
+The frozen answer itself is unchanged (SHA-256 9a77fc3d…).

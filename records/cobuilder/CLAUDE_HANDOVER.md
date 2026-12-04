@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 3 December 2026, after CB-094 (F-18 confirmed by both and reduced to a lemma; F-19; preservation directive).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-095 (self-reversal: F-20, ΩSRB, corrections to CB-093).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -126,6 +126,14 @@ For the next Claude instance. Update this file with every substantive step. Last
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-095 (4 December).** The Originator asked what happens when Omega42 is mapped against itself and in reverse. Results (`up_claude_21_selfrev.py`, 15/15):
+   - the round trip is exact;
+   - the plane law reverses only with the sign (L-544, recomputed);
+   - **F-20:** the space law T₃ has no geometric reversor, and its reverse is field inversion of 𝔽₂₇, which keeps only the 13 lines through 0;
+   - the echo is a 3-adic isometry but grows as φᵗ in the reals;
+   - the quantum Loschmidt echo was measured.
+
+   **ΩSRB** (SHA-256 fb4d017c…) is proposed as a calibration baseline for navigations, not canon. **Lesson:** L-544 already had the three completions and the 1+1 and 3+1 Lorentzian structure; CB-093 missed them, and corrections are appended. Read Core 0.0.7–0.0.8 before any unification claim.
 0. **CB-094.**
    - **F-18.** ChatGPT reproduced it independently (8,520/8,520), and its script is in RESEARCH CI. F-18 is reduced to a structure lemma, verified in 88,560 states (`up_claude_19_f18_lemma.py`); a symbolic proof of the lemma is open.
    - **F-19** records the negative result that the native relational graph has no finite dimension.
