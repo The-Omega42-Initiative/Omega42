@@ -1,0 +1,14 @@
+T_H        = 6.1345e-08 K
+omega_0    = 8.0313e+03 rad/s   (k_B T_H / hbar = kappa / 2pi: 8.0313e+03)
+kappa      = 5.0462e+04 1/s
+omega_Pl   = 1.8549e+43 rad/s
+R = omega_Pl / omega_0 = 2.3095e+39;  ln R = 90.638 e-folds
+Delta t    = ln R / kappa = 1.7962e-03 s
+r_s        = 2.9705e+03 m;  kappa / omega_Pl = 2.7205e-39
+S_BH / k_B = 1.0612e+77;  in ternary digits S/ln3 = 9.6590e+76
+t_evap     = 6.7292e+74 s = 2.1323e+67 yr (standard estimate 5120 pi G^2 M^3 / (hbar c^4), massless emission only)
+--- Omega42 native readings ---
+A-steps (stretch phi each) to cover ln R: 188.35;  cat-map steps (phi^2): 94.18
+3-adic depth needed to hold the ratio R: k = ceil(log3 R) = 83  (3^83 = 3.991e+39)
+period of A at that depth 8*3^(k-1) = 1.0642e+40 steps; of P = A^2: 5.3211e+39
+native vibration band (F-17): omega in [0.1319, 0.6227] native units; ratio 4.720; bounded -> no trans-band modes

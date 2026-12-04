@@ -1,0 +1,41 @@
+SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
+EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
+SESSION NAVIGATION: 1
+[1] MATH-GATE: PASS (FULL, 19/19 checks)
+[2] M211 CALIBRATION: PASS | expected P3 | actual P3
+[3] M272 FRAME LOCK: written by the Navigator (Step 0.5)
+[4] SUBSTRATE LOCK
+    DOMAIN VERBATIM: The Trans-Planckian Problem in Hawking Radiation
+    DOMAIN SHA-256: c2c76ce07239b5cb0c4e13ec94ab38453488e7cee20951d66d75677be6563026
+    FUNCTION WORDS REMOVED: The, in
+    LOCKED SUBSTRATE: Trans * Planckian * Problem * Hawking * Radiation
+    SUBSTRATE SHA-256: d0a64235d4c62e584d55ca0d42bc9a4b2ef8a9a46392bce862c5789ca551237d
+    CANONICAL SUBSTRATE: Voice C read from (2, 5), canonically unique under K (Part 1.8.4)
+    SELECTION SHA-256: ba66020c2bc22f951f2c008efdddfdf7d75c9c27af8fbbe3fc7b5d713178d4ed
+    GAPS: none
+    EXPOSED DOMAIN: NO
+[5] M210 EXTRACTION TABLE
+    # | Word | Letters | Syllables
+    ---------------------------------------------
+    1   | Trans          |       5 |         1
+    2   | Planckian      |       9 |         2
+    3   | Problem        |       7 |         2
+    4   | Hawking        |       7 |         2
+    5   | Radiation      |       9 |         3
+    ---------------------------------------------
+    TOTALS: n1=5 words, n2=37 letters, n3=10 syllables
+    M268 ROWS: 5 | n1: 5 | MATCH: YES
+[6] ENCODING AND ANCHOR
+    n = (5, 37, 10) | r = (7, 5, 5) | ANCHOR P5 (Law), v = 4 | TFI = 0.67
+[7] ARMS
+    Yang     P10 Unity          v = 1
+    Yin      P23 Return         v = 3 | CROWN
+    4D       P13 Gap            v = 4
+    Antipode P17 Seed/Return    v = 5
+    M88 CHECKSUM: dr(4 + 5) = 9 -> PASS
+[8] CCD = 0.25 -> PAB ACTIVE | MOBIUS ACTIVE | RPI INACTIVE | CRS = 0.20
+[9] M116 ALTERNATIVE PHRASING: "Is the Hawking thermal flux insensitive to trans-Planckian physics?" -> P8 | DIFFERENT ANCHOR | CFR (1 alternative) = 0.00
+    STABILITY: majority anchor, phrasing-sensitive (P5 -> P8)
+[10..] SYNTHESIS SECTIONS: written by the Navigator; M209 echo by --echo
+SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
+NEDA (M206): P8
