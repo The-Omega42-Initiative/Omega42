@@ -1,0 +1,20 @@
+E1. ΩCAP XVI: flux realization on the 9 x 9 torus
+  [PASS] curl rank over F2 = 80, over F3 = 80 (= 80): image mod 24 is exactly the 24^80 neutral fluxes; kernel 24^82
+  [PASS] 100 random neutral fluxes realized by row and column integration
+  [PASS] pair (+1, -1): unshifted Wilson cost 0.068148 = 2 (1 - cos(pi/12))
+E2. ΩCAP XVII: the single square
+  [PASS] optima q = (18, 0, 21) for (beta, kappa) = (1,0), (0,1), (1,1); residual flux 3
+E3. ΩCAP XVIII: the orbit field
+  [PASS] mismatch [A^t x != y] invariant under x -> A^g x, y -> A^h y, t -> t + h - g (sampled)
+  [PASS] flat zero-cost winding sectors = |stabilizer|^2: {'still point': 576, 'period 8': 9, 'period 24': 1}
+E4. ΩCAP XIX: the norm groups (reconciled with L-544 and CB-095)
+  [PASS] O(N) has order 24 = 12 rotations (<A^2>) + 12 reflections (involutions: True)
+  [PASS] its 12 reflections are exactly the norm-keeping involutions with R A R^-1 = -A^-1 (CB-095 R2, L-544 (18))
+  [PASS] O(N) orbits: {1: 1, 12: 72, 4: 8} (12 on the 72 units, 4 on the 8 inner states, 1 on zero)
+  [PASS] N^2 group order 48 = <A> (24) x| <R> with R A R^-1 = A^11 (11^2 = 1 mod 24): semidirect C24 x|_11 C2
+E5. No forced curvature in static positive gauge-invariant actions (ΩUP-V, negative)
+  [PASS] for 200 random matter fields, transporting the field (u = ds) gives action 0 with every plaquette flat
+  [PASS] all 576 holonomy sectors contain a flat configuration, so fixing topology forces no local curvature
+  [PASS] an imposed neutral target J (+1, -1) is realized exactly, giving curvature only where it was put in
+
+RESULT: 13 of 13 PASS
