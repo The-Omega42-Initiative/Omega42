@@ -1,0 +1,30 @@
+"""Proposed TOME admission adapter. Run from a trusted checkout; never execute submissions."""
+import argparse
+import json
+from pathlib import Path
+import sys
+
+def assess(text, checker, expected="SR-CAS"):
+    if expected not in ("SR-CAS", "SNCA"):
+        raise ValueError("unknown assessment type")
+    rows = checker(text)
+    if not rows:
+        return {"verdict":"FAIL","reason":"missing assessment"}
+    if any(kind != expected or problems for kind, _, problems in rows):
+        return {"verdict":"FAIL","reason":"unexpected type or checker findings"}
+    return {"verdict":"PASS","scope":"assessment format and checker arithmetic only","count":len(rows)}
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("checkout",type=Path)
+    p.add_argument("submission",type=Path)
+    p.add_argument("--expected",choices=["SR-CAS","SNCA"],default="SR-CAS")
+    a=p.parse_args()
+    sys.path.insert(0,str(a.checkout.resolve()/"tools"))
+    from srcas_check import check
+    result=assess(a.submission.read_text(encoding="utf-8"),check,a.expected)
+    print(json.dumps(result,sort_keys=True))
+    return 0 if result["verdict"]=="PASS" else 1
+
+if __name__=="__main__":
+    sys.exit(main())
