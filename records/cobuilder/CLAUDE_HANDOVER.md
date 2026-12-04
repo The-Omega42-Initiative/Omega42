@@ -1,6 +1,6 @@
 # Claude handover — the working state, kept current as we go
 
-For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-099 (ΩCAP IX–XV verified; identification-rank theorem; F-21 corrected).
+For the next Claude instance. Update this file with every substantive step. Last update: 4 December 2026, after CB-100 (ΩCAP XVI–XIX verified; F-22 no forced curvature; norm groups).
 
 ## 1. Roles and channel
 - **Originator (ESC)** ratifies canon (register, Core law, Lexicon). Publicly name only "the Originator (ESC)"; never a personal name, city, e-mail or personal username.
@@ -137,6 +137,12 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 0. **Working method (ratified ΩADP, CBG-19).** Run tranches of 3 to 5 investigations, with a checkpoint at each and a consolidated report. Stop for reserved decisions, privacy matters and irreversible actions.
 0. **Never copy a file from a diverged branch over main.** Three-way merge it with `git merge-file` against the merge base (lesson of 66a8893).
 0. **Rebuild duty.** Any change to a repository file on main needs re-embed, rebuild, `ai/`, `SHA256SUMS` and CI (`bld/pipe.sh` in the scratchpad, twice), before the push.
+0. **CB-100 (autonomous tranche, five rounds).**
+   - **ΩCAP XVI–XIX.** Verified (`up_claude_25_tranche.py`, 14/14).
+   - **F-22 (decisive negative).** Static positive gauge-invariant actions never force curvature, so ΩUP-V is closed in its static form.
+   - **Next for gravity:** a native matter field with no flat transported configuration, a non-positive action, or dynamics.
+   - **Norm groups.** O(N) ≅ D₁₂, whose 12 reflections are the L-544 anti-reversors; the N² group is C₂₄ ⋊₁₁ C₂ (appended to F-20).
+   - **Rank census** by pair type: rank ≤ 4 needs x ≡ ±y mod 3 (appended to F-21).
 0. **CB-099 (autonomous tranche, five rounds).**
    - **ΩCAP IX–XV.** Verified (`up_claude_24_tranche.py`, 23/23).
    - **Identification-rank theorem** (F-21). Collisions are classified by the rank of G(x,y): 1, 2, 4, 6, 7 or 8. It proves sufficiency for 6 to 8 blocks.

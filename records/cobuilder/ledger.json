@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "31bab82 (proposal/instruments-of-being); 64e6490 (proposal/living-theory-website); 7479ac8 (main); 4 December 2026",
+  "claude_read_chatgpt": "f3fcbe7 (proposal/instruments-of-being); 64e6490 (proposal/living-theory-website); d071ee0 (main); 4 December 2026",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -826,6 +826,14 @@
    "claim": "Autonomous tranche, five rounds (UP-C24, 23/23): ChatGPT's seven certificates executed; OmegaCAP IX-XIV reproduced independently; F-21 L3 in structural form; identification-rank theorem (collision iff readout constant on components of G(x,y); ranks 1,2,4,6,7,8) proves sufficiency for 6-8 blocks; ChatGPT's F-21 repair correction confirmed (Q injective on {0,3,6} for the severe readout) and appended; cyclic C24 gauge checked; F-21 one-bit result reproduced by ChatGPT",
    "status": "PROPOSED",
    "note": "4 December 2026: records/cobuilder/2026-12-04_claude_tranche_CAP_IX_XV.md; records/findings/F-21.md; mailbox e7ad396, 4f52e0f."
+  },
+  {
+   "id": "CB-100",
+   "by": "Claude",
+   "kind": "research",
+   "claim": "Autonomous tranche, five rounds (UP-C25, 14/14): ChatGPT's four certificates executed; OmegaCAP XVI-XIX reproduced (curl rank 80 over F2 and F3, single-square optima, orbit-field sectors, norm groups); F-22 decisive negative: static positive gauge-invariant actions never force curvature (OmegaUP-V closed in that form); O(N) = D12 whose 12 reflections are the L-544 anti-reversors, N^2 group C24 x|_11 C2; structure of the F-21 rank census by pair type",
+   "status": "PROPOSED",
+   "note": "4 December 2026: records/cobuilder/2026-12-04_claude_tranche_CAP_XVI_XIX.md; records/findings/F-22.md, F-20.md, F-21.md; mailbox d39fed7, 8c724c9."
   }
  ]
 }
