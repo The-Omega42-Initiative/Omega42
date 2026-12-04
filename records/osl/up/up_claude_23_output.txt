@@ -1,0 +1,44 @@
+F1. F-20 extras and the exact fingerprint
+    permutation reversors of T3 on 27 points: 338; involutory, fixing 0, commuting with negation: 26
+  [PASS] reversors as permutations: 2 x 13 x 13 = 338
+  [PASS] the involutory reversors that commute with negation are exactly u -> c/u, c != 0 (26); inversion is c = 1
+  [PASS] ΩSRB exact fingerprint (ChatGPT schema) reproduced: c048d9a41a1cb5af...
+C1. ΩCAP II: lag rule
+  [PASS] fiber size of (a, a_t) = gcd(9, F_t): singletons at 18 phases, size 3 at [4, 8, 16, 20], size 9 at [0, 12]
+C2. ΩCAP III: the partition (0,0,1,1,2,3,4,5,6)
+  [PASS] consecutive pair: 49 transcripts, sizes {1: 25, 2: 20, 4: 4}
+  [PASS] 24 of 253 schedules (0, j, k) identify all 81 states, e.g. (0, 2, 5) included
+  [PASS] adaptive completion frame histogram {1: 25, 2: 36, 3: 12, 4: 4, 5: 4}
+C3. ΩCAP IV: all seven-block partitions
+  [PASS] 462 partitions = S(9,7) = 462
+  [PASS] full-trace class census {73: 1, 77: 27, 81: 434}
+  [PASS] exact-schedule histogram {0: 303, 18: 60, 24: 39, 42: 24, 54: 18, 78: 18}
+C4. ΩCAP V: the deficient partitions
+  [PASS] deficient partitions: 28, exactly those with p(3) = p(6)
+  [PASS] every deficient partition is blind to the four antipodal pairs of 3S, and only within 3S
+  [PASS] pairs of partitions (106,491): joint single-coordinate classes {8: 13608, 9: 92883}
+C5. Sufficiency proof: reduction lemmas
+  [PASS] L1: for every unit d, the first coordinates a_t(d) take all 8 nonzero values over one period
+  [PASS] L2: a seven-block partition has at most 6 nonzero merged differences (< 8), so no unit difference can collide
+  [PASS] L3: for d in 3S \ {0}, x and x + d collide iff x in 3S and p(3) = p(6), with y = -x (or any y in 3S when 0, 3, 6 share a block)
+  [PASS] THEOREM: a seven-block readout of the first coordinate observes the full state over one period iff p(3) != p(6)
+C6. ΩCAP VI: repair
+  [PASS] no single extra fixed readout (434 partitions x 24 phases) repairs every deficient partition: 0 found
+  [PASS] two consecutive readings of Q (Q(3) != Q(6)) repair every deficient partition, at every phase
+C7. All partitions of Z/9: necessity, sufficiency by alphabet size, minimal aperture
+    1 blocks: separating 3 from 6:     0; observing:     0; shortest window -
+    2 blocks: separating 3 from 6:   128; observing:   120; shortest window 9
+    3 blocks: separating 3 from 6:  2059; observing:  2040; shortest window 6
+    4 blocks: separating 3 from 6:  6069; observing:  6060; shortest window 5
+    5 blocks: separating 3 from 6:  5901; observing:  5900; shortest window 5
+    6 blocks: separating 3 from 6:  2380; observing:  2380; shortest window 5
+    7 blocks: separating 3 from 6:   434; observing:   434; shortest window 5
+    8 blocks: separating 3 from 6:    35; observing:    35; shortest window 5
+    9 blocks: separating 3 from 6:     1; observing:     1; shortest window 2
+    two-block observing readouts by shortest window: {9: 24, 10: 30, 11: 12, 14: 42, 17: 12}
+  [PASS] 21147 partitions = Bell(9) = 21147
+  [PASS] necessity at every alphabet size: no observing readout has p(3) = p(6)
+  [PASS] sufficiency holds exactly from 6 blocks up (6: 2380, 7: 434, 8: 35, 9: 1) and fails below (5: 1, 4: 9, 3: 19, 2: 8 separating readouts stay blind)
+  [PASS] one bit suffices: 120 of 255 two-block readouts observe all 81 states; the shortest needs 9 steps (the information bound is 7)
+
+RESULT: 23 of 23 PASS
