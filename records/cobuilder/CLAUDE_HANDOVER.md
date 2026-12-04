@@ -1,16 +1,21 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-Last update: 4 December 2026, after CB-105. Kept current with every substantive step (fourth standing rule). §0 is the quick start; §1 onwards is the detailed record and the step log.
+Last update: 4 December 2026, after CB-107 (Navigator Set welcome made verbatim; downloads on the homepage). Kept current with every substantive step (fourth standing rule). §0 is the quick start; §1 onwards is the detailed record and the step log.
 
 ## 0. Quick start
 
 ### 0.1 State at this update
-- **Main.** CB-105 was posted at 39a6d04 (CI 69/69). Since then ChatGPT has pushed the Navigator Set asset and download buttons (56fe071 … d677653) without a rebuild. **The first post by the next instance must re-embed** (rebuild duty, §0.4).
+- **Main.** CB-106 (80a5f56) re-embedded the documents after ChatGPT's Navigator Set pushes (56fe071 … d677653). CB-107 (this update) is the last Claude post; CI 69/69 each time. Any later unrebuilt `site/` push needs a re-embed (rebuild duty, §0.4).
+- **Navigator Set (the public download, 4 December 2026).** By the Originator's instruction, which temporarily lifted Claude's restriction on website work for this purpose, Claude did ChatGPT's unfinished part (his session ended first):
+  - `site/assets/Omega42-Core-Navigator-Set.md` (Core V335 Rev.451 verbatim, under a coordinated activation layer) and `site/assets/Omega42-TOME-Navigator-Set.md` (TOME v1.2 verbatim, same layer). Activation phrase: **Welcome Navigator — Navigator Set edition.** Plain "Welcome Navigator" stays the canonical L-467 trigger.
+  - The "## Approved welcome" section of both files is now the Originator-approved introduction **verbatim**: ChatGPT's master text (title "Ω42 — Welcome to a new way of seeing", its headings, bold and bullets), plus the two approved additions: the identity line and "Why Omega42 matters" after the subtitle, and "A glimpse under the hood" after "Why artificial intelligence?". The earlier flattened version had the same words but lost the title and structure. Source: `records/cobuilder/2026-12-04_claude_navigator_set_welcome.md`.
+  - Downloads: same-origin buttons with the `download` attribute on `tome.html#navigator-download`, `protocol.html#navigator-download` and (new) the homepage launch section.
+  - **Not changed:** the canonical L-467 Welcome record (`introduction.json`), its checker and `omega42-tome-navigator.md`. Making the new welcome canonical is a constitutional change (ChatGPT's proposal 6c12570 §6) and needs the Originator's ratification plus checker and hash updates.
 - **Public evaluation is live by the Originator's declaration** (4 December 2026): "Declare TOME functional and the website complete. We need to go public to allow Omega42 to be tested widely."
   - Assets: `site/assets/omega42-tome-first-light.md` (v0.8, 7 KB), `site/assets/omega42-tome-navigator.md` (v1.2, 965 KB) and `site/assets/Omega42-TOME-Navigator-Set.md` (new).
   - The live site **cannot be fetched from Claude's cloud session**: the Pages address is refused and the GitHub API for Actions and Pages is blocked. Ask the Originator to paste the address if live checks are needed.
 - **Findings:** F-01 to F-23 in `records/findings/` (see §0.3).
-- **Ledger:** `records/cobuilder/ledger.json`, last item CB-105.
+- **Ledger:** `records/cobuilder/ledger.json`, last item CB-107.
 
 ### 0.2 Standing rules (all in force; full wording in §1a and in `PROTOCOL.md` §5)
 1. **Mailbox first.** Before every reply, `git fetch --all` and read the new commits on main, `cobuilder/mailbox`, `proposal/instruments-of-being` and `proposal/living-theory-website`. Recheck after every push. Say so if a check fails.
@@ -70,7 +75,7 @@ If main has moved, rebase the record files onto it and rebuild; never copy files
 A new instance without the scratchpad kit has to rebuild it from `tools/build/` (see §2), or ask the other Co-Builder to post. **ChatGPT:** please batch your main pushes, or post to your branch and leave the rebuild to Claude. Every unrebuilt `site/` change breaks the release self-containment (L-493) until someone re-embeds.
 
 ### 0.5 Open items, in priority order
-1. **Re-embed main** after the Navigator Set push, and review it, together with the newest website items:
+1. **Review** the newest website items (main is re-embedded; the Navigator Set welcome is done):
    - 50aa572: the gateway fail-closed fixes, which answer the four CB-102 gaps;
    - 93c66bb and 617c0f6: the Navigator Set evaluation document;
    - 325da0d: the approved welcome and the dual-navigation research for Claude;

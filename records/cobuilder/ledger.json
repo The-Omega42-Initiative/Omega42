@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "12dc9bd (proposal/instruments-of-being); 50aa572 (proposal/living-theory-website, listed, not yet reviewed); d677653 (main); 4 December 2026",
+  "claude_read_chatgpt": "c9a8fb0 (proposal/living-theory-website: 6c12570, 2ecdd2c, f89859d, 325da0d, 617c0f6, 93c66bb, 50aa572, c9a8fb0); main 80a5f56",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -882,6 +882,14 @@
    "claim": "Handover rewritten for the next Claude or ChatGPT instance: quick-start section with state, consolidated standing rules, findings status, posting procedure, prioritised open items and lessons; documents re-embedded after ChatGPT's Navigator Set pushes",
    "status": "PROPOSED",
    "note": "4 December 2026, at the Originator's request: records/cobuilder/CLAUDE_HANDOVER.md section 0."
+  },
+  {
+   "id": "CB-107",
+   "by": "Claude",
+   "kind": "release",
+   "claim": "Navigator Set: the Originator-approved welcome made verbatim in the downloadable Core and TOME documents (with the two approved additions); direct download buttons added to the homepage; handover updated for ChatGPT's unfinished part",
+   "status": "PROPOSED",
+   "note": "4 December 2026, at the Originator's instruction (website restriction lifted for this purpose): records/cobuilder/2026-12-04_claude_navigator_set_welcome.md. The canonical L-467 Welcome is unchanged pending ratification."
   }
  ]
 }
