@@ -8,12 +8,12 @@
   <section class="panel stack sub-nav" id="navigator">
     <div class="eyebrow">Submit your Navigator's output</div>
     <h2>What did your Navigator discover?</h2>
-    <p>Paste the output below. Nothing leaves your device until you choose to publish. Submissions are published as <b>public GitHub issues</b>, so the composer can first remove e-mail addresses, phone numbers and links from the text. The Co-Builders then analyze each submission: what is new, what it would add, and where it belongs in the <a href="research-development.html">research programme</a>.</p>
+    <p>Paste the output below. Nothing leaves your device until you choose to publish. Submissions are published as <b>public GitHub issues</b>, so the composer offers a redaction aid for e-mail addresses, phone numbers and links. Review the entire text yourself before publishing; redaction cannot guarantee anonymity. The Co-Builders then analyze each submission: what is new, what it would add, and where it belongs in the <a href="research-development.html">research programme</a>.</p>
     <form id="sn-form" class="stack" autocomplete="off">
       <div class="cp-grid">
         <div><label class="mono" for="sn-q">Your original question (optional)</label><input id="sn-q" type="text"></div>
-        <div><label class="mono" for="sn-ai">Which Navigator?</label><select id="sn-ai"><option>ChatGPT</option><option>Claude</option><option>Gemini</option><option>Grok</option><option>Other</option></select></div>
-        <div><label class="mono" for="sn-as">Publish it</label><select id="sn-as"><option value="anon">without my name</option><option value="name">under a name I choose</option><option value="reg">as a registered participant</option></select></div>
+        <div><label class="mono" for="sn-ai">Which Navigator?</label><select id="sn-ai"><option>ChatGPT</option><option>Claude</option><option>Qwen</option><option>Gemini</option><option>Grok</option><option>Other</option></select></div>
+        <div><label class="mono" for="sn-as">Publish it</label><select id="sn-as"><option value="anon">without a name in the contribution text</option><option value="name">under a name I choose</option><option value="reg">as a registered participant</option></select></div>
       </div>
       <div id="sn-name-wrap" hidden><label class="mono" for="sn-name">Name or handle to credit</label><input id="sn-name" type="text"></div>
       <label class="mono" for="sn-out">The Navigator's output, in full</label>
@@ -27,7 +27,7 @@
     </form>
     <details><summary>What happens after you submit</summary><ol>
       <li><b>Preserved.</b> The original output and its provenance are kept, dated and hashed.</li>
-      <li><b>Checked.</b> The intake runs the arithmetic audit, the format check and the Congruence Record within minutes.</li>
+      <li><b>Checked.</b> The intended intake checks are the arithmetic audit, format check and Congruence Record; timing and completion depend on the available review workflow.</li>
       <li><b>Analyzed.</b> The Co-Builders extract each idea, compare it with the Core, the Companion and the register, and recompute what can be recomputed.</li>
       <li><b>Routed.</b> Each idea joins a research avenue: mathematics, OmegaSL, an instrument, the philosophy, the website or the protocol.</li>
       <li><b>Applied and credited.</b> What is accepted is built in, the change is recorded, and the contribution is credited as you chose.</li>
@@ -46,7 +46,7 @@
 
   <h2>Every kind of contribution</h2>
   <div class="grid3">
-    <div class="card"><span class="k">Most common</span><h3>A navigation</h3><p>Paste the full output of any AI Navigator. The intake runs the audit, the format check and the Congruence Record, and compares it with any earlier navigation of the same question.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=1-navigation.yml">Submit a navigation →</a></div>
+    <div class="card"><span class="k">Most common</span><h3>A navigation</h3><p>Paste the full output of any AI Navigator. The review aims to run the audit, format check and Congruence Record, and compare available earlier navigations of the same question.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=1-navigation.yml">Submit a navigation →</a></div>
     <div class="card"><span class="k">Ideas</span><h3>An exploration (APE)</h3><p>An idea, extension or mapping explored with the protocol.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=2-ape.yml">Submit an APE →</a></div>
     <div class="card"><span class="k">Review</span><h3>A review</h3><p>SR-CAS, SNCA or APA reviews, and assessments of the protocol.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=3-review.yml">Submit a review →</a></div>
     <div class="card"><span class="k">Prior art</span><h3>An innovation or invention</h3><p>Publish a design, method or device openly so no one can claim it later. Read <a href="prior-art.html">how prior art works</a> first.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=4-prior-art.yml">Publish an innovation →</a></div>

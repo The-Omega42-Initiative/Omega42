@@ -952,3 +952,11 @@ body[data-environment]:not([data-environment="genesis"]) main{background:radial-
 body[data-environment]:not([data-environment="genesis"]) main h1{border-inline-start:3px solid var(--environment-accent);padding-inline-start:clamp(.65rem,2vw,1.2rem)}
 body[data-environment] .top{border-bottom:2px solid var(--environment-accent)}
 body[data-environment] .nav a[aria-current="page"]{border-inline-start:2px solid var(--environment-accent);padding-inline-start:.5rem}
+
+/* Self-alignment: shared presentation levels; existing theme tokens retained. */
+#alignment .card, #exploration-levels .card, .alignment-cards .card { border-top: 3px solid var(--gold); gap: .75rem; }
+#alignment .card a, #exploration-levels .card a, .alignment-cards .card a { overflow-wrap: anywhere; }
+nav[aria-label="Exploration levels"] { margin-bottom: 1.5rem; padding: .65rem .8rem; border-block: 1px solid var(--rule); }
+nav[aria-label="Exploration levels"] a { display: inline-block; padding: .3rem .15rem; }
+#exploration-levels, #meaning-conservation, #self-alignment { scroll-margin-top: 8rem; }
+@media (max-width: 700px) { #alignment .grid3, #exploration-levels .grid3, .alignment-cards { grid-template-columns: minmax(0,1fr); } }

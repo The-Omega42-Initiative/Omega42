@@ -1,0 +1,25 @@
+name: Website alignment preview
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'proposal/website-self-alignment' || github.ref_name == 'proposal/website-self-alignment'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Auditor controls
+        run: python3 proposals/website-self-alignment/test_audit_site.py
+      - name: Generate website
+        run: python3 tools/site_build.py --out _site --repo "$GITHUB_REPOSITORY" --branch "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}"
+      - name: Audit generated website
+        run: python3 proposals/website-self-alignment/audit_site.py _site
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alignment-preview
+          path: _site
+          if-no-files-found: ignore
