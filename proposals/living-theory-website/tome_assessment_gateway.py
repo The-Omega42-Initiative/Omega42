@@ -7,7 +7,10 @@ import sys
 def assess(text, checker, expected="SR-CAS"):
     if expected not in ("SR-CAS", "SNCA"):
         raise ValueError("unknown assessment type")
-    rows = checker(text)
+    try:
+        rows = list(checker(text))
+    except Exception:
+        return {"verdict":"FAIL","reason":"checker error"}
     if not rows:
         return {"verdict":"FAIL","reason":"missing assessment"}
     if any(kind != expected or problems for kind, _, problems in rows):
@@ -22,7 +25,10 @@ def main():
     a=p.parse_args()
     sys.path.insert(0,str(a.checkout.resolve()/"tools"))
     from srcas_check import check
-    result=assess(a.submission.read_text(encoding="utf-8"),check,a.expected)
+    try:
+        result=assess(a.submission.read_text(encoding="utf-8"),check,a.expected)
+    except (OSError, UnicodeError):
+        result={"verdict":"FAIL","reason":"submission read error"}
     print(json.dumps(result,sort_keys=True))
     return 0 if result["verdict"]=="PASS" else 1
 
