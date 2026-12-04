@@ -1,0 +1,129 @@
+<!--{"title": "Submit · Ω42", "desc": "Submit navigations, explorations, reviews, inventions, code and research to the open Ω42 record.", "nav": "submit"}-->
+<div class="wide stack">
+  <div class="col stack">
+    <div class="eyebrow">Contribute</div>
+    <h1>Submit a <em>discovery.</em></h1>
+    <p class="lede">Share your Navigator’s discoveries, questions and ideas. The current public contribution channel uses GitHub; a direct private intake is planned. Choose what you wish to share publicly.</p>
+  </div>
+  <section class="panel stack sub-nav" id="navigator">
+    <div class="eyebrow">Submit your Navigator's output</div>
+    <h2>What did your Navigator discover?</h2>
+    <p>Paste the output below. The composer prepares your text locally. Opening GitHub sends a generic issue title to GitHub; the full output is copied to your clipboard. Submissions are published as <b>public GitHub issues</b>, so the composer can first remove e-mail addresses, phone numbers and links from the text. The Co-Builders then analyze each submission: what is new, what it would add, and where it belongs in the <a href="research-development.html">research programme</a>.</p>
+    <form id="sn-form" class="stack" autocomplete="off">
+      <div class="cp-grid">
+        <div><label class="mono" for="sn-q">Your original question (optional)</label><input id="sn-q" type="text"></div>
+        <div><label class="mono" for="sn-ai">Which Navigator?</label><select id="sn-ai"><option>ChatGPT</option><option>Claude</option><option>Gemini</option><option>Grok</option><option>Other</option></select></div>
+        <div><label class="mono" for="sn-as">Publish it</label><select id="sn-as"><option value="anon">without my name</option><option value="name">under a name I choose</option><option value="reg">as a registered participant</option></select></div>
+      </div>
+      <div id="sn-name-wrap" hidden><label class="mono" for="sn-name">Name or handle to credit</label><input id="sn-name" type="text"></div>
+      <label class="mono" for="sn-out">The Navigator's output, in full</label>
+      <textarea id="sn-out" rows="8"></textarea>
+      <fieldset class="sn-kind"><legend class="mono">What might it add? (optional)</legend>
+        <label><input type="checkbox" value="mathematics"> mathematics</label><label><input type="checkbox" value="an instrument or application"> an instrument or application</label>
+        <label><input type="checkbox" value="philosophy or consciousness"> philosophy or consciousness</label><label><input type="checkbox" value="a flaw or improvement in the protocol"> a flaw or improvement in the protocol</label>
+        <label><input type="checkbox" value="an invention"> an invention</label><label><input type="checkbox" value="something unexpected"> something unexpected</label></fieldset>
+      <label><input type="checkbox" id="sn-consent" required> I have reviewed the question, output and attribution and consent to sharing them publicly under CC BY 4.0. I have permission to share this material.</label>
+      <p class="note">Redaction is optional and incomplete: names, addresses and other identifying details may remain. Review every field before continuing.</p>
+      <div class="ctas"><button class="btn ghost" type="button" id="sn-redact">Remove personal details</button><button class="btn" type="submit">Copy and open the public form</button></div>
+      <p class="note" id="sn-status" aria-live="polite">The form opens on GitHub (a free account is needed). Paste into its Navigation field; the text is already on your clipboard. Credit is your choice; the GitHub account that opens the issue is visible on GitHub in every case.</p>
+    </form>
+    <details><summary>What happens after you submit</summary><ol>
+      <li><b>Preserved.</b> The original output and its provenance are kept, dated and hashed.</li>
+      <li><b>Checked.</b> The review process can use the arithmetic audit, format check and Congruence Record. Timing and coverage depend on available checks.</li>
+      <li><b>Analyzed.</b> The Co-Builders extract each idea, compare it with the Core, the Companion and the register, and recompute what can be recomputed.</li>
+      <li><b>Routed.</b> Each idea joins a research avenue: mathematics, OmegaSL, an instrument, the philosophy, the website or the protocol.</li>
+      <li><b>Applied and credited.</b> Accepted proposals may enter a versioned release after verification and human approval. Contributions are credited as agreed.</li>
+    </ol></details>
+  </section>
+
+  <section class="panel stack" id="register">
+    <div class="eyebrow">Optional · registered participants</div>
+    <h2>Contribute as a known participant</h2>
+    <p>Registration is never required to contribute. Registered participants are listed in the record with the public profile they choose, credited across their contributions, and receive the monthly Dispatch.</p>
+    <div class="grid2" style="align-items:start">
+      <div><h3>Your public profile</h3><p>Choose a name or handle, and optionally your country, field and interests. These are published.</p><a class="btn" href="https://github.com/{{REPO}}/issues/new?template=8-register.yml">Register your public profile</a></div>
+      <div class="panel gold"><h3>Your private details</h3><p>Full name, e-mail and affiliation must not go into a public form. A private registration channel is being prepared; until it opens, registration publishes only the profile you choose, and the newsletter provider asks for your e-mail privately after acceptance.</p></div>
+    </div>
+  </section>
+
+  <h2>Every kind of contribution</h2>
+  <div class="grid3">
+    <div class="card"><span class="k">Most common</span><h3>A navigation</h3><p>Paste the full output of any AI Navigator. Reviewers can run the audit, format check and Congruence Record, and compare earlier navigations of the same question.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=1-navigation.yml">Submit a navigation →</a></div>
+    <div class="card"><span class="k">Ideas</span><h3>An exploration (APE)</h3><p>An idea, extension or mapping explored with the protocol.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=2-ape.yml">Submit an APE →</a></div>
+    <div class="card"><span class="k">Review</span><h3>A review</h3><p>SR-CAS, SNCA or APA reviews, and assessments of the protocol.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=3-review.yml">Submit a review →</a></div>
+    <div class="card"><span class="k">Prior art</span><h3>An innovation or invention</h3><p>Publish a design, method or device openly so no one can claim it later. Read <a href="prior-art.html">how prior art works</a> first.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=4-prior-art.yml">Publish an innovation →</a></div>
+    <div class="card"><span class="k">Code</span><h3>Tools, apps, ports</h3><p>Open a pull request with a sign-off. Ports of the reference script must pass its known answers.</p><a class="go" href="https://github.com/{{REPO}}/blob/main/CONTRIBUTING.md">How to contribute code →</a></div>
+    <div class="card"><span class="k">Research</span><h3>A study or a new area</h3><p>Propose a question, a method and the data it needs.</p><a class="go" href="https://github.com/{{REPO}}/issues/new?template=5-research.yml">Propose research →</a></div>
+    <div class="card"><span class="k">Test</span><h3>A testable speculation (STP)</h3><p>A claim about a mechanism, with how it could fail and a pass/fail line fixed before it runs. Failures stay on file. Compose it below.</p><a class="go" href="#compose">Compose a speculation →</a></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h3>What happens next</h3>
+      <table><tbody>
+        <tr><td class="num">1</td><td>Available automatic checks may reply on your issue. A failed check is advice, not a rejection.</td></tr>
+        <tr><td class="num">2</td><td>Received AI content is reviewed: SNCA always, and SR-CAS where the record already holds the same question.</td></tr>
+        <tr><td class="num">3</td><td>A reviewer reads it against the moderation rules and accepts it.</td></tr>
+        <tr><td class="num">4</td><td>It enters the library, the Congruence Register and, for inventions, the Prior Art Ledger, and you are credited.</td></tr>
+      </tbody></table></div>
+    <div class="panel"><h3>For AI agents</h3><p>An AI may submit through the GitHub API with the same forms, naming the responsible person and its own identity. Limits and formats are in <a href="for-ai.html">For AI systems</a>.</p>
+      <p class="note">Every submission is published under CC BY 4.0 (text) and Apache-2.0 (code). Only submit what you may publish. Declare any earlier reading of the same question you had seen.</p></div>
+  </div>
+
+  <div class="panel stack" id="compose">
+    <h2>Compose a speculation</h2>
+    <p>Fill every field; the page checks it here, then opens the registration form on GitHub with your text in place. The criterion is frozen when the issue opens (Core Part 10.5; CA-08). The Speculation Test Protocol tests mechanisms only, never what a reading means (L-495).</p>
+    <div class="grid2">
+      <label for="sp-by">Submitted by<input id="sp-by" placeholder="your name or handle"></label>
+      <label for="sp-data">Data<input id="sp-data" placeholder="a data set and source, generated (seed N), or none"></label>
+    </div>
+    <label for="sp-h">Hypothesis<textarea id="sp-h" rows="3" placeholder="One statement about a mechanism of the Construct or the Ω42 mathematics"></textarea></label>
+    <label for="sp-f">How it could fail<textarea id="sp-f" rows="2" placeholder="The observation that would make it false"></textarea></label>
+    <label for="sp-t">Test<textarea id="sp-t" rows="2" placeholder="The computation: a tool and function in the repository, or code you attach"></textarea></label>
+    <div class="grid2">
+      <label for="sp-c">Pass/fail criterion<input id="sp-c" placeholder="for example: 0 disagreements, >= 0.85, <= 5 of 40"></label>
+      <label for="sp-b">Blinding<select id="sp-b"><option value="blind (not computed before this registration)">Blind: not computed before registering</option><option value="NOT BLIND (results seen before registration)">Not blind: results already seen</option></select></label>
+    </div>
+    <div class="row"><button class="btn" type="button" id="sp-go">Check and open on GitHub</button><span id="sp-msg" class="note" role="status" aria-live="polite"></span></div>
+  </div>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); };
+  $('sp-go').addEventListener('click', function () {
+    var f = { submitted_by: $('sp-by').value.trim(), hypothesis: $('sp-h').value.trim(), falsification: $('sp-f').value.trim(),
+              test: $('sp-t').value.trim(), criterion: $('sp-c').value.trim(), data: $('sp-data').value.trim(), blinding: $('sp-b').value };
+    var miss = Object.keys(f).filter(function (k) { return !f[k]; });
+    if (miss.length) { $('sp-msg').textContent = 'Still empty: ' + miss.join(', ').replace(/_/g, ' ') + '.'; return; }
+    if (!/\d/.test(f.criterion)) { $('sp-msg').textContent = 'The criterion needs a number, so a run can pass or fail it.'; return; }
+    if (f.hypothesis.length < 20) { $('sp-msg').textContent = 'The hypothesis is too short to test; state the mechanism in a full sentence.'; return; }
+    var q = 'template=9-speculation.yml&title=' + encodeURIComponent('[STP] ' + f.hypothesis.slice(0, 80));
+    Object.keys(f).forEach(function (k) { q += '&' + k + '=' + encodeURIComponent(f[k]); });
+    $('sp-msg').textContent = 'Checked. Opening the form on GitHub.';
+    window.open('https://github.com/' + (window.O42 ? O42.repo : '{{REPO}}') + '/issues/new?' + q, '_blank', 'noopener');
+  });
+})();
+</script>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); }; if (!$('sn-form')) return;
+  $('sn-as').addEventListener('change', function () { $('sn-name-wrap').hidden = this.value === 'anon'; });
+  function redact(t) {
+    return t.replace(/[\w.+-]+@[\w-]+\.[\w.-]+/g, '[e-mail removed]').replace(/https?:\/\/\S+/g, '[link removed]').replace(/\+?\d[\d ()-]{7,}\d/g, '[number removed]');
+  }
+  $('sn-redact').addEventListener('click', function () {
+    var a = $('sn-out').value, b = redact(a), q = redact($('sn-q').value); $('sn-out').value = b; $('sn-q').value = q;
+    var n = (a.length - b.length); $('sn-status').textContent = a === b ? 'No e-mail addresses, links or phone numbers were found.' : 'Removed e-mail addresses, links and phone numbers. Read it once more before publishing.';
+  });
+  $('sn-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!$('sn-consent').checked) { $('sn-status').textContent = 'Please confirm public sharing consent.'; $('sn-consent').focus(); return; }
+    var out = $('sn-out').value.trim(); if (!out) { $('sn-out').focus(); return; }
+    var kinds = [].slice.call(document.querySelectorAll('.sn-kind input:checked')).map(function (x) { return x.value; });
+    var who = $('sn-as').value === 'anon' ? 'not credited by name' : 'credit: ' + ($('sn-name').value.trim() || '[name]') + ($('sn-as').value === 'reg' ? ' (registered participant)' : '');
+    var text = 'Navigator: ' + $('sn-ai').value + '\nQuestion: ' + ($('sn-q').value.trim() || '(not given)') + '\nMay add: ' + (kinds.join(', ') || '(not stated)') + '\nAttribution: ' + who + '\n\n' + out;
+    var go = function () { window.open('https://github.com/{{REPO}}/issues/new?template=1-navigation.yml&title=' + encodeURIComponent('[Navigation] Navigator output'), '_blank', 'noopener'); };
+    try { navigator.clipboard.writeText(text).then(function () { $('sn-status').textContent = 'Copied. Paste it into the Navigation field of the form that just opened.'; go(); }, function () { $('sn-status').textContent = 'Copy it by hand: select the text above.'; go(); }); }
+    catch (err) { go(); }
+  });
+})();
+</script>
