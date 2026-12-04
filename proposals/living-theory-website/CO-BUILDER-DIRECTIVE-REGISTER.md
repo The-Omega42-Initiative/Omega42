@@ -38,3 +38,6 @@ Audit batch: README, WELCOME, homepage, FAQ, for-ai, TOME, Protocol, Vision, Exp
 
 ## Standing Originator directive — mathematical preservation (3 December 2026)
 Mandatory preservation of all significant mathematical discoveries and breakthroughs, including decisive negatives and corrections. See [full directive](STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md). Reconcile archives at handover; report archival status in every research report.
+
+## Standing Originator directive — 4 December 2026: mailbox-first response gate
+Verbatim: “Checking the mailbox should be a standard activity before issuing a response to anything. Please record as rule.” Before every Omega42 response, including short acknowledgments, continuations and status reports, inspect the Co-Builder mailbox and main ledger for new exchanges; reconcile the latest handover and relevant messages before answering. Check outgoing proposal mailbox when relevant. If access fails, disclose that limitation; never claim a check succeeded without evidence. Distinguish stale CI notifications from new work and main CI from separate branch CI. Apply to all Co-Builders and successors in project sessions; request integration into main handover and operating instructions. No canonical mathematical change.
