@@ -8,6 +8,10 @@ def assess_navigation(text, expected_question, check_one, verify_id):
     result["verbatim"] = "PASS" if len(questions) >= 2 and all(q == expected_question for q in questions) and lines[0].startswith("QUESTION VERBATIM") else "FAIL"
     try:
         domain, checks, advisory, script = check_one(text)
+        if not isinstance(domain, str) or not isinstance(checks, (list, tuple)):
+            raise ValueError("Malformed canonical checker result")
+        if any(not isinstance(row, (list, tuple)) or len(row) < 2 or type(row[1]) is not bool for row in checks):
+            raise ValueError("Malformed canonical checker finding")
     except Exception:
         return {**result, "canonical": "ERROR", "verdict": "FAIL", "output_integrity": "NOT_RUN"}
     result["domain"] = "PASS" if domain == expected_question else "FAIL"
