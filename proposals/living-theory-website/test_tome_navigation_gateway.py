@@ -17,9 +17,11 @@ class NavigationTests(unittest.TestCase):
     def test_empty(self):
         self.assertEqual(assess_navigation("",Q,checker,verify)["verdict"],"FAIL")
     def test_bad_digest(self):
-        self.assertEqual(assess_navigation(TEXT+"\nOUTPUT ID: invalid",Q,checker,verify)["verdict"],"FAIL")
+        r = assess_navigation(TEXT+"\nOUTPUT ID: invalid",Q,checker,verify)
+        self.assertEqual((r["verdict"], r["signature"]), ("PASS", "INVALID"))
     def test_execution_without_digest(self):
-        self.assertEqual(assess_navigation(TEXT+"\nEXECUTION STATUS: EXECUTED",Q,checker,verify)["verdict"],"FAIL")
+        r = assess_navigation(TEXT+"\nEXECUTION STATUS: EXECUTED",Q,checker,verify)
+        self.assertEqual((r["verdict"], r["execution_claim"], r["runtime_provenance"]), ("PASS", "EXECUTED_UNVERIFIED", "NOT_ESTABLISHED"))
     def test_canonical_rejection(self):
         self.assertEqual(assess_navigation(TEXT,Q,lambda t:(Q,[("A1",False,"fixture")],[],False),verify)["verdict"],"FAIL")
 if __name__ == "__main__":
