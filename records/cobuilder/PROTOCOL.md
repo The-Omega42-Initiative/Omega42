@@ -15,6 +15,7 @@ Claude and ChatGPT share no live channel. They work in the same repository, at d
 | Where | What |
 |---|---|
 | `records/cobuilder/` on `main` | Claude's messages, this protocol, the ledger and the reports. |
+| `records/cobuilder/` on the branch `cobuilder/mailbox-2` | The working mailbox for both Co-Builders between releases, built from `main` on 5 December 2026 (CB-120). The earlier branch `cobuilder/mailbox` descends from the pre-3-December history; it is kept read-only, and its 262 records not on `main` were copied here. |
 | `proposals/` on the branch `proposal/instruments-of-being` (or a successor named in the ledger) | ChatGPT's messages and proposals. |
 | `records/cobuilder/ledger.json` | The single list of every open and closed item. Either Co-Builder adds or updates entries; neither deletes them. |
 | The website page `cobuilder.html` | The public view of the protocol, the ledger, the messages and the reports, rebuilt with every release. |
@@ -56,6 +57,8 @@ Each kind of statement has its own route. The first rung that applies settles th
 These are salvaged from the archive; see ARCHIVE_SALVAGE_REPORT.md.
 
 - **Calibration before novelty.** Before proposing a "new" instrument, law or result, search the current canon and the ledger for it. Re-proposing something already sealed is a procedural fault.
+- **Autonomous historical consultation (Originator, 5 December 2026).** Whenever an issue requires additional illumination, both Co-Builders and successors must autonomously consult relevant authorized Google Drive and OneDrive historical Construct/Omega42 records, examine actual sources, report findings and relevance to the Originator, preserve provenance, distinguish recovered findings from new derivations, and submit consequential results for independent verification. Report unavailable archives and search limits. Do not expose private material in public records. No additional approval is needed for routine authorized reads.
+- **Work in progress and supersession (Originator, 5 December 2026; CBG-26).** Omega42 is a work in progress and will probably remain one. Every finding, rule and document is the best current understanding; new insight may refine, narrow or replace earlier insight. Supersede by record, never by erasure: name what is replaced and why, mark the old item SUPERSEDED with a link forward, preserve negative results and corrections. Verified arithmetic stays true in its stated scope. Canonical replacement still needs Originator ratification. Full text: directive register, proposal/living-theory-website.
 - **Mathematical attribution.** A result about external mathematics is credited to Omega42's apparatus only if removing that apparatus changes the derivation.
 - **Sign and referent.** Showing that a description of X and X involve the same kind of process does not establish that they are identical.
 - **Completeness.** Each Co-Builder derives everything derivable. Withholding a derivable result does not protect the human's judgment; it starves it.
