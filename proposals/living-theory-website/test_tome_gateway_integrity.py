@@ -134,5 +134,17 @@ class GatewayIntegrity(unittest.TestCase):
                 bad = lambda _, d=detail: (Q, [("A1 anchor", False, d), ("A2 arms", True, "ok")], [], None)
                 self.assertEqual(assess_navigation(TEXT, Q, bad, lambda _: True)["verdict"], "FAIL")
 
+    def test_missing_anchor_cannot_be_replaced_by_other_math(self):
+        for rows in ([("A2 arms", True)], [("A4 layer 1", True)], [("A10 unrelated", True)], [("A1fake", True)]):
+            with self.subTest(rows=rows):
+                result = assess_navigation(TEXT, Q, lambda _: (Q, rows, [], None), lambda _: True)
+                self.assertEqual(result["mathematics"], "FAIL")
+                self.assertEqual(result["verdict"], "FAIL")
+
+    def test_digest_does_not_establish_runtime_provenance(self):
+        result = assess_navigation(TEXT + "\nEXECUTION STATUS: EXECUTED", Q, checker, lambda _: True)
+        self.assertEqual(result["signature"], "VERIFIED")
+        self.assertEqual(result["runtime_provenance"], "NOT_ESTABLISHED")
+
 if __name__ == "__main__":
     unittest.main()
