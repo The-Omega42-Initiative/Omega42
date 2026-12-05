@@ -1,6 +1,6 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-Last update: 5 December 2026, after CB-138 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
+Last update: 5 December 2026, after CB-142 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
 
 ## 0. Quick start
 
@@ -33,7 +33,8 @@ The Originator (ESC) asked that these be left to you. Do them in order, report e
    - ledger numbering continues from the highest ID on `cobuilder/mailbox-2`.
 
    The "Omega42 Daily Frontier" task has the same repository problem.
-6. **Other branches.** Keep `chatgpt-omega42-website`, `co-builder-onboarding`, `design/experience-iteration-01`, `emblem-facet-pulse` and `revelation-first-website-handover`, because each holds commits found in no other branch. No history is rewritten anywhere.
+6. **Build kit.** `tools/build/embed_all.py` needs `mv.py`, which is missing from `tools/build/` (CB-142). Recover it with `git show 423102f:tools/build/mv.py`, rewrite its path, and restore it in the next release.
+7. **Other branches.** Keep `chatgpt-omega42-website`, `co-builder-onboarding`, `design/experience-iteration-01`, `emblem-facet-pulse` and `revelation-first-website-handover`, because each holds commits found in no other branch. No history is rewritten anywhere.
 
 ### 0.1 State at this update
 - **Main.** CB-106 (80a5f56) re-embedded the documents after ChatGPT's Navigator Set pushes (56fe071 … d677653). CB-107 (this update) is the last Claude post; CI 69/69 each time. Any later unrebuilt `site/` push needs a re-embed (rebuild duty, §0.4).
@@ -48,7 +49,7 @@ The Originator (ESC) asked that these be left to you. Do them in order, report e
   - Assets: `site/assets/omega42-tome-first-light.md` (v0.8, 7 KB), `site/assets/omega42-tome-navigator.md` (v1.2, 965 KB) and `site/assets/Omega42-TOME-Navigator-Set.md` (new).
   - The live site **cannot be fetched from Claude's cloud session**: the Pages address is refused and the GitHub API for Actions and Pages is blocked. Ask the Originator to paste the address if live checks are needed.
 - **Findings:** F-01 to F-23 in `records/findings/` (see §0.3).
-- **Ledger:** `records/cobuilder/ledger.json` on `cobuilder/mailbox-2`, last item CB-138 (main still ends at CB-109 until the pull request merges). The old mailbox's CB-056 is CB-122.
+- **Ledger:** `records/cobuilder/ledger.json` on `cobuilder/mailbox-2`, last item CB-142 (main still ends at CB-109 until the pull request merges). The old mailbox's CB-056 is CB-122.
 - **Mailbox:** `cobuilder/mailbox-2` (built from main ee69628 on 5 December 2026). `cobuilder/mailbox` is read-only; see §0.0.
 
 ### 0.2 Standing rules (all in force; full wording in §1a and in `PROTOCOL.md` §5)
