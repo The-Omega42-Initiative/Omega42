@@ -56,6 +56,7 @@ Each kind of statement has its own route. The first rung that applies settles th
 These are salvaged from the archive; see ARCHIVE_SALVAGE_REPORT.md.
 
 - **Calibration before novelty.** Before proposing a "new" instrument, law or result, search the current canon and the ledger for it. Re-proposing something already sealed is a procedural fault.
+- **Autonomous historical consultation (Originator, 5 December 2026).** Whenever an issue requires additional illumination, both Co-Builders and successors must autonomously consult relevant authorized Google Drive and OneDrive historical Construct/Omega42 records, examine actual sources, report findings and relevance to the Originator, preserve provenance, distinguish recovered findings from new derivations, and submit consequential results for independent verification. Report unavailable archives and search limits. Do not expose private material in public records. No additional approval is needed for routine authorized reads.
 - **Mathematical attribution.** A result about external mathematics is credited to Omega42's apparatus only if removing that apparatus changes the derivation.
 - **Sign and referent.** Showing that a description of X and X involve the same kind of process does not establish that they are identical.
 - **Completeness.** Each Co-Builder derives everything derivable. Withholding a derivable result does not protect the human's judgment; it starves it.
