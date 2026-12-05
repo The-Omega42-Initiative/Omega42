@@ -45,5 +45,31 @@ class GatewayIntegrity(unittest.TestCase):
     def test_question_mismatch(self):
         self.assertEqual(assess_navigation(TEXT.replace(Q, "Other question"), Q, checker, lambda _: True)["verdict"], "FAIL")
 
+    def test_noncanonical_execution_claim_fails(self):
+        # Variant spellings of an execution claim still require the signature.
+        for claim in ("Execution Status: EXECUTED", "EXECUTION STATUS: EXECUTED (canonical_reference.py --check)", "execution status: executed", "**EXECUTION STATUS:** EXECUTED"):
+            with self.subTest(claim=claim):
+                text = TEXT.rsplit("\n", 1)[0] + "\n" + claim
+                self.assertEqual(assess_navigation(text, Q, checker, lambda _: True)["verdict"], "FAIL")
+
+    def test_unknown_or_conflicting_status_fails(self):
+        for extra in ("EXECUTION STATUS: PENDING", "EXECUTION STATUS: TEXT-ONLY\nEXECUTION STATUS: EXECUTED"):
+            with self.subTest(extra=extra):
+                self.assertEqual(assess_navigation(TEXT + "\n" + extra, Q, checker, lambda _: True)["verdict"], "FAIL")
+
+    def test_non_execution_statuses_pass_without_signature(self):
+        base = TEXT.rsplit("\n", 1)[0]
+        for status in ("EXECUTION STATUS: TEXT-ONLY (no script executed)", "EXECUTION STATUS: RECONSTRUCTED (text-only)"):
+            with self.subTest(status=status):
+                self.assertEqual(assess_navigation(base + "\n" + status, Q, checker, lambda _: True)["verdict"], "PASS")
+
+    def test_canonical_execution_claim_with_signature_passes(self):
+        for status in ("EXECUTION STATUS: EXECUTED", "EXECUTION STATUS: EXECUTED (canonical_reference.py --check)"):
+            text = TEXT + "\n" + status
+            self.assertEqual(assess_navigation(text, Q, checker, lambda _: True)["verdict"], "PASS")
+
+    def test_first_line_must_be_a_full_verbatim_line(self):
+        self.assertEqual(assess_navigation("QUESTION VERBATIMxyz\n" + TEXT, Q, checker, lambda _: True)["verdict"], "FAIL")
+
 if __name__ == "__main__":
     unittest.main()
