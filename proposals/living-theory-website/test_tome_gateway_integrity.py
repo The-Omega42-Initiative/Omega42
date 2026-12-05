@@ -146,5 +146,15 @@ class GatewayIntegrity(unittest.TestCase):
         self.assertEqual(result["signature"], "VERIFIED")
         self.assertEqual(result["runtime_provenance"], "NOT_ESTABLISHED")
 
+    def test_spacing_and_line_breaks_in_the_question_are_folded(self):
+        for asked in (Q + " ", "  " + Q, "What is\ncoherence?", "What  is coherence?", "What is\r\ncoherence?"):
+            with self.subTest(asked=asked):
+                self.assertEqual(assess_navigation(TEXT, asked, checker, lambda _: True)["domain"], "PASS")
+
+    def test_words_punctuation_and_case_still_compared_exactly(self):
+        for asked in ("What is coherence", "what is coherence?", "What is cohesion?"):
+            with self.subTest(asked=asked):
+                self.assertEqual(assess_navigation(TEXT, asked, checker, lambda _: True)["verdict"], "FAIL")
+
 if __name__ == "__main__":
     unittest.main()
