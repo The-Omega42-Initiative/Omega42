@@ -41,11 +41,12 @@ def assess_navigation(text, expected_question, check_one, verify_id):
     if any(word not in ("EXECUTED", "TEXT-ONLY", "RECONSTRUCTED") for word in statuses) or len(set(statuses)) > 1:
         result["execution_claim"] = "MALFORMED"
     elif "EXECUTED" in statuses:
-        # An execution claim is established only by a verified signature; otherwise it is reported as unverified.
+        # A digest binds content, not runtime provenance; execution remains a claim.
         result["execution_claim"] = "EXECUTED" if signature == "VERIFIED" else "EXECUTED_UNVERIFIED"
+        result["runtime_provenance"] = "NOT_ESTABLISHED"
     else:
         result["execution_claim"] = "NOT_ESTABLISHED"
     if signature != "VERIFIED":
-        result["recommendation"] = "Accepted on the mathematics; a verified OUTPUT ID signature is preferred and recommended."
+        result["recommendation"] = "A verified OUTPUT ID is preferred and recommended; see the separate admission verdict."
     result["verdict"] = "PASS" if all(result[k] == "PASS" for k in ("verbatim", "domain", "canonical")) and result["execution_claim"] != "MALFORMED" else "FAIL"
     return result
