@@ -41,7 +41,7 @@ def assess_navigation(text, expected_question, check_one, verify_id):
     result["format_findings"] = [row for row in checks if is_format(row[0]) and not row[1]]
     result["not_reported"] = [row for row in math_rows if omitted(row)]
     stated = [row for row in math_rows if not omitted(row)]
-    anchor_ok = any(str(row[0]).startswith("A1") and row[1] for row in stated) or not any(str(row[0]).startswith("A1") for row in checks)
+    anchor_ok = any(re.match(r"^A1(?:\s|$)", str(row[0])) and row[1] for row in stated)
     result["mathematics"] = "PASS" if stated and anchor_ok and all(row[1] for row in stated) else "FAIL"
     result["checks"] = checks
     result["advisory"] = advisory
