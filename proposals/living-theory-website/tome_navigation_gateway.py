@@ -20,7 +20,7 @@ def assess_navigation(text, expected_question, check_one, verify_id):
     result["advisory"] = advisory
     ids = re.findall(r"^[ \t]*OUTPUT ID:.*$", text, re.M)
     try:
-        result["output_integrity"] = ("PASS" if len(ids) == 1 and verify_id(text) else "FAIL") if ids else "NOT_RUN"
+        result["output_integrity"] = ("PASS" if len(ids) == 1 and verify_id(text) is True else "FAIL") if ids else "NOT_RUN"
     except Exception:
         result["output_integrity"] = "FAIL"
     result["execution_claim"] = "EXECUTED" if re.search(r"^\s*EXECUTION STATUS: EXECUTED\s*$", text, re.M) else "NOT_ESTABLISHED"
