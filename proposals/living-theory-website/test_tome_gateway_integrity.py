@@ -151,10 +151,17 @@ class GatewayIntegrity(unittest.TestCase):
             with self.subTest(asked=asked):
                 self.assertEqual(assess_navigation(TEXT, asked, checker, lambda _: True)["domain"], "PASS")
 
-    def test_words_punctuation_and_case_still_compared_exactly(self):
-        for asked in ("What is coherence", "what is coherence?", "What is cohesion?"):
+    def test_words_and_punctuation_still_compared_exactly(self):
+        for asked in ("What is coherence", "What is cohesion?", "What is coherence!"):
             with self.subTest(asked=asked):
                 self.assertEqual(assess_navigation(TEXT, asked, checker, lambda _: True)["verdict"], "FAIL")
+
+    def test_case_and_unicode_form_follow_l348(self):
+        for asked in ("what is coherence?", "WHAT IS COHERENCE?", "What is cohe\u0301rence?".replace("e\u0301", "e")):
+            with self.subTest(asked=asked):
+                self.assertEqual(assess_navigation(TEXT, asked, checker, lambda _: True)["domain"], "PASS")
+        nfd = lambda _: ("Qu'est-ce que la conscience\u0301 ?", [("A1 anchor", True)], [], None)
+        self.assertEqual(assess_navigation(TEXT, "Qu'est-ce que la conscienc\u00e9 ?", nfd, lambda _: True)["domain"], "PASS")
 
 if __name__ == "__main__":
     unittest.main()

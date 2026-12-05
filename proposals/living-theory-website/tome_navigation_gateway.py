@@ -1,5 +1,6 @@
 """Proposed TOME navigation gateway; canonical checkers supplied by trusted checkout."""
 import re
+import unicodedata
 
 def assess_navigation(text, expected_question, check_one, verify_id):
     result = {"scope": "navigation arithmetic, format and output integrity only"}
@@ -17,10 +18,13 @@ def assess_navigation(text, expected_question, check_one, verify_id):
             raise ValueError("Malformed canonical checker finding")
     except Exception:
         return {**result, "canonical": "ERROR", "verdict": "FAIL", "output_integrity": "NOT_RUN"}
-    # Spacing and line breaks are compared folded: the canonical counts split on whitespace, so the folded
-    # and unfolded forms carry identical mathematics. Words, punctuation and letter case are compared exactly.
-    fold = lambda q: " ".join(q.split())
-    result["domain"] = "PASS" if fold(domain) == fold(expected_question) else "FAIL"
+    # Question identity per L-348 / L-414 (canonical_domain_form): Unicode NFC, every run of whitespace
+    # collapsed, ends trimmed, case-folded -- the differences the canon permits between two verbatim copies.
+    # Words and punctuation are compared exactly. (Canonical counts are invariant under all of these.)
+    def same_question(a, b):
+        form = lambda q: re.sub(r"\s+", " ", unicodedata.normalize("NFC", q)).strip().casefold()
+        return form(a) == form(b)
+    result["domain"] = "PASS" if same_question(domain, expected_question) else "FAIL"
     result["canonical"] = "PASS" if checks and all(row[1] for row in checks) else "FAIL"
     # Originator ruling, 5 Dec 2026: "All that matters is mathematical legitimacy."
     # Format rows (A3, or a row labelled "format") are reported; every other row is mathematical and must pass.
