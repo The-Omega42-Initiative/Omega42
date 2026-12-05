@@ -47,3 +47,10 @@ Every substantive research finding must be preserved and submitted to the indepe
 
 ## Standing Originator directive — autonomous research tranches (4 December 2026)
 Pursue 3–5 substantive interconnected research rounds before consolidated reporting where applicable. Do not require approval for routine next steps. Preserve intermediate results and negative controls; submit findings to independent Co-Builder. Stop early for material blockers, consequential milestones requiring attention, or decisions requiring Originator ratification. No expansion of permissions or automatic canonical adoption. Applies to successors. Request Claude integrate on main.
+
+## Proposed supplementary guidelines — 5 December 2026
+CBG-21 — Preserve route identity and provenance. Core and TOME outputs must remain separately inspectable; same-session comparison is not independent reproduction. Record missing evidence as UNKNOWN. Agreement never overrides failed mathematical verification.
+CBG-22 — Compare typed claims with explicit scope, assumptions, representation and witnesses. Distinguish equivalence, complementary coverage, contradiction and unsupported interpretation. Resonance is a separately defined signal, not proof. No arbitrary legitimacy percentages.
+CBG-23 — Preserve the conversational spirit: introduce significance before terminology; check capabilities before welcoming; expose mathematical trace on request without omitting required operations. Keep technical and human-facing layers distinct.
+CBG-24 — Test claimed AI enhancement against matched ordinary, generic structured and alternative mathematical controls. Freeze tasks and grading before confirmatory runs; report negative outcomes and distinguish rediscovery from novelty.
+These additions are proposed process refinements, not canonical amendments. Originator retains ratification.
