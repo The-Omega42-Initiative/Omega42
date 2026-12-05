@@ -5,7 +5,7 @@ from tome_navigation_gateway import assess_navigation
 Q = "What is coherence?"
 TEXT = f"QUESTION VERBATIM: {Q}\nQUESTION VERBATIM (L-499): {Q}\nOUTPUT ID: example"
 def checker(text):
-    return Q, [("format", True)], [], None
+    return Q, [("A1 anchor", True), ("A2 arms", True), ("A3 format", True), ("A4 layer 1", True)], [], None
 
 class GatewayIntegrity(unittest.TestCase):
     def test_valid_fixture(self):
@@ -51,8 +51,9 @@ class GatewayIntegrity(unittest.TestCase):
         self.assertEqual(result["execution_claim"], "EXECUTED_UNVERIFIED")
         self.assertEqual(result["verdict"], "PASS")
 
-    def test_question_mismatch(self):
-        self.assertEqual(assess_navigation(TEXT.replace(Q, "Other question"), Q, checker, lambda _: True)["verdict"], "FAIL")
+    def test_mathematics_for_a_different_question_fails(self):
+        other = lambda _: ("Other question", [("A1 anchor", True), ("A4 layer 1", True)], [], None)
+        self.assertEqual(assess_navigation(TEXT, Q, other, lambda _: True)["verdict"], "FAIL")
 
     def test_variant_execution_claims_are_never_treated_as_verified(self):
         for claim in ("Execution Status: EXECUTED", "EXECUTION STATUS: EXECUTED (canonical_reference.py --check)", "execution status: executed", "**EXECUTION STATUS:** EXECUTED"):
@@ -64,10 +65,11 @@ class GatewayIntegrity(unittest.TestCase):
         bad = lambda _: (Q, [("arithmetic", False)], [], None)
         self.assertEqual(assess_navigation(TEXT, Q, bad, lambda _: True)["verdict"], "FAIL")
 
-    def test_unknown_or_conflicting_status_fails(self):
+    def test_unknown_or_conflicting_status_is_reported(self):
         for extra in ("EXECUTION STATUS: PENDING", "EXECUTION STATUS: TEXT-ONLY\nEXECUTION STATUS: EXECUTED"):
             with self.subTest(extra=extra):
-                self.assertEqual(assess_navigation(TEXT + "\n" + extra, Q, checker, lambda _: True)["verdict"], "FAIL")
+                result = assess_navigation(TEXT + "\n" + extra, Q, checker, lambda _: True)
+                self.assertEqual((result["execution_claim"], result["verdict"]), ("MALFORMED", "PASS"))
 
     def test_non_execution_statuses_pass_without_signature(self):
         base = TEXT.rsplit("\n", 1)[0]
@@ -88,8 +90,49 @@ class GatewayIntegrity(unittest.TestCase):
         self.assertIn("recommendation", result)
 
 
-    def test_first_line_must_be_a_full_verbatim_line(self):
-        self.assertEqual(assess_navigation("QUESTION VERBATIMxyz\n" + TEXT, Q, checker, lambda _: True)["verdict"], "FAIL")
+    def test_malformed_first_line_is_reported(self):
+        result = assess_navigation("QUESTION VERBATIMxyz\n" + TEXT, Q, checker, lambda _: True)
+        self.assertEqual((result["verbatim"], result["verdict"]), ("FAIL", "PASS"))
+
+    def test_format_failure_alone_is_reported_not_decisive(self):
+        fmt = lambda _: (Q, [("A1 anchor", True), ("A2 arms", True), ("A3 format", False, "layout"), ("A4 layer 1", True)], [], None)
+        result = assess_navigation(TEXT, Q, fmt, lambda _: True)
+        self.assertEqual((result["verdict"], result["mathematics"], result["canonical"]), ("PASS", "PASS", "FAIL"))
+        self.assertEqual(len(result["format_findings"]), 1)
+
+    def test_any_mathematical_failure_is_decisive(self):
+        for label in ("A1 anchor", "A2 arms", "A4 layer 1", "unlabelled check"):
+            with self.subTest(label=label):
+                bad = lambda _, l=label: (Q, [(l, False), ("A3 format", True)], [], None)
+                self.assertEqual(assess_navigation(TEXT, Q, bad, lambda _: True)["verdict"], "FAIL")
+
+    def test_format_rows_alone_do_not_establish_mathematics(self):
+        only_fmt = lambda _: (Q, [("A3 format", True)], [], None)
+        self.assertEqual(assess_navigation(TEXT, Q, only_fmt, lambda _: True)["verdict"], "FAIL")
+
+    def test_layout_and_status_wording_are_not_decisive(self):
+        for text in ("QUESTION VERBATIMxyz\n" + TEXT, TEXT + "\nEXECUTION STATUS: PENDING"):
+            with self.subTest(text=text[-30:]):
+                self.assertEqual(assess_navigation(text, Q, checker, lambda _: True)["verdict"], "PASS")
+
+    def test_omitted_values_are_reported_not_decisive(self):
+        omit = lambda _: (Q, [("A1 anchor", True, "ok"), ("A2 arms", False, "Yang PNone (recomputed P7); Yin PNone (recomputed P20)"),
+                              ("A3 format", False, "x"), ("A4 layer 1", False, "no (1) INTERNAL line found")], [], None)
+        result = assess_navigation(TEXT, Q, omit, lambda _: True)
+        self.assertEqual((result["verdict"], len(result["not_reported"])), ("PASS", 2))
+
+    def test_wrongly_stated_values_fail(self):
+        for row in (("A2 arms", False, "Yang P3 (recomputed P7)"), ("A2 arms", False, "Yang PNone (recomputed P7); Yin P2 (recomputed P20)"),
+                    ("A4 layer 1", False, "norm 4 (recomputed 5)")):
+            with self.subTest(row=row):
+                bad = lambda _, r=row: (Q, [("A1 anchor", True, "ok"), r], [], None)
+                self.assertEqual(assess_navigation(TEXT, Q, bad, lambda _: True)["verdict"], "FAIL")
+
+    def test_anchor_must_be_reported_and_correct(self):
+        for detail in ("reported PNone, recomputed P5", "reported P4, recomputed P5"):
+            with self.subTest(detail=detail):
+                bad = lambda _, d=detail: (Q, [("A1 anchor", False, d), ("A2 arms", True, "ok")], [], None)
+                self.assertEqual(assess_navigation(TEXT, Q, bad, lambda _: True)["verdict"], "FAIL")
 
 if __name__ == "__main__":
     unittest.main()

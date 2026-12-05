@@ -19,6 +19,30 @@ def assess_navigation(text, expected_question, check_one, verify_id):
         return {**result, "canonical": "ERROR", "verdict": "FAIL", "output_integrity": "NOT_RUN"}
     result["domain"] = "PASS" if domain == expected_question else "FAIL"
     result["canonical"] = "PASS" if checks and all(row[1] for row in checks) else "FAIL"
+    # Originator ruling, 5 Dec 2026: "All that matters is mathematical legitimacy."
+    # Format rows (A3, or a row labelled "format") are reported; every other row is mathematical and must pass.
+    # Unrecognised rows count as mathematical (fail closed).
+    is_format = lambda label: str(label).startswith("A3") or str(label).strip().lower() == "format"
+    # A value the navigation omits is not a mathematical error; a value it states wrongly is.
+    # Omission is recognised only for the canonical checker's own omission messages (fail closed otherwise),
+    # and the anchor (A1) must always be reported and correct.
+    def omitted(row):
+        label, ok = str(row[0]), row[1]
+        detail = str(row[2]) if len(row) > 2 else ""
+        if ok or label.startswith("A1"):
+            return False
+        if label.startswith("A4"):
+            return detail == "no (1) INTERNAL line found"
+        if label.startswith("A2"):
+            items = [part.strip() for part in detail.split(";") if part.strip()]
+            return bool(items) and all(re.match(r"\S+ PNone \(recomputed P\d+\)$", part) for part in items)
+        return False
+    math_rows = [row for row in checks if not is_format(row[0])]
+    result["format_findings"] = [row for row in checks if is_format(row[0]) and not row[1]]
+    result["not_reported"] = [row for row in math_rows if omitted(row)]
+    stated = [row for row in math_rows if not omitted(row)]
+    anchor_ok = any(str(row[0]).startswith("A1") and row[1] for row in stated) or not any(str(row[0]).startswith("A1") for row in checks)
+    result["mathematics"] = "PASS" if stated and anchor_ok and all(row[1] for row in stated) else "FAIL"
     result["checks"] = checks
     result["advisory"] = advisory
     # Originator ruling, 5 Dec 2026: a navigation whose mathematics checks out is accepted regardless of
@@ -48,5 +72,7 @@ def assess_navigation(text, expected_question, check_one, verify_id):
         result["execution_claim"] = "NOT_ESTABLISHED"
     if signature != "VERIFIED":
         result["recommendation"] = "A verified OUTPUT ID is preferred and recommended; see the separate admission verdict."
-    result["verdict"] = "PASS" if all(result[k] == "PASS" for k in ("verbatim", "domain", "canonical")) and result["execution_claim"] != "MALFORMED" else "FAIL"
+    # Admission rests on mathematical legitimacy only: the recomputed mathematics passes, for the question asked.
+    # Verbatim layout, format rows, execution-status wording and signature are reported, never decisive.
+    result["verdict"] = "PASS" if result["mathematics"] == "PASS" and result["domain"] == "PASS" else "FAIL"
     return result
