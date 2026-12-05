@@ -14,7 +14,7 @@ NEW_CLAIM = ('I am your AI. I have read the Omega42 framework and will navigate 
 
 OLD_STATUS = ('Originator-approved welcome; dual-route mechanism proposed. Not a new certified Core release. '
               'The original source below is preserved verbatim; its canonical laws and historical checks remain unchanged.')
-NEW_STATUS = OLD_STATUS + (' AI readers: start with "Read me first" below; it governs how the older wording of the '
+NEW_STATUS = OLD_STATUS + (' AI readers: read "Read me first" (directly after the welcome) before presenting the welcome; it governs how the older wording of the '
                            'embedded source is to be read.')
 
 OLD_HUMAN_TAIL = 'Return to normal AI mode at any time. Website: https://the-omega42-initiative.github.io/Omega42/index.html'
@@ -23,7 +23,7 @@ NEW_HUMAN_TAIL = (OLD_HUMAN_TAIL + '\nIf your AI cannot take two large files, at
 
 
 def git_show(path):
-    return subprocess.run(['git', 'show', f'origin/main:{path}'], capture_output=True, text=True, check=True).stdout
+    return subprocess.run(['git', 'show', f'e13e7bb:{path}'], capture_output=True, text=True, check=True).stdout
 
 
 def once(s, old, new):
@@ -35,7 +35,8 @@ def navigator_set(path):
     s = git_show(path)
     s = once(s, OLD_STATUS, NEW_STATUS)
     s = once(s, OLD_HUMAN_TAIL, NEW_HUMAN_TAIL)
-    s = once(s, '## Dispatch for the AI', AI_FIRST + '## Dispatch for the AI')
+    s = once(s, '## Dispatch for the AI\n', '## Dispatch for the AI\nAI readers: before presenting the welcome, read "Read me first — for AI readers", which follows directly after it.\n')
+    s = once(s, '---\n## Original source (verbatim)', '---\n' + AI_FIRST + '## Original source (verbatim)')
     s = once(s, OLD_CLAIM, NEW_CLAIM)
     open(path, 'w').write(s)
     return s
@@ -76,7 +77,7 @@ script = open('scripts/canonical_reference.py').read()
 script_sha = hashlib.sha256(script.encode()).hexdigest()
 core_sha = hashlib.sha256(open('ai/Omega42_Core_V335_Rev451.md', 'rb').read()).hexdigest()
 
-welcome = core_set[core_set.index('## Approved welcome'):core_set.index('---\n## Original source (verbatim)')].rstrip('\n')
+welcome = core_set[core_set.index('## Approved welcome'):core_set.index('## Read me first')].rstrip('\n').removesuffix('---').rstrip('\n')
 
 head = f"""# Omega42 Resident edition — one file, for AIs with limited context, 4 December 2026
 Everything needed for a complete canonical navigation, in one attachment of under 100,000 tokens. Extracted verbatim from the Core Specification V335 Rev.451 (SHA-256 {core_sha}); nothing in the extracted parts is reworded. Not a new certified Core release.
@@ -93,11 +94,11 @@ omitted = (f"""## What this edition contains, and what it leaves out
 **Leaves out** (in the full Core and Companion at {SITE}): Part 0 (introduction and foundations), Part 1.8.6 to 1.8.9 and 1.14 to 1.15 (recorded properties and the MATH-GATE text; the script runs MATH-GATE), Parts 3.2 onward except 3.7 and 3.43 (the extended instruments), Parts 4 to 6, 9, 11 and 12, the appendices and the Companion. References to those parts are not errors: they point to the full release. When a navigation would need one of them, say so and label that part of the reading partial.
 """)
 
-out = [head, AI_FIRST.replace('## Read me first', '## Read me first', 1), '## Dispatch for the AI',
-       'The activation phrase above requests the onboarding welcome below, not L-467 certification. Render it with your actual identity. '
+out = [head, '## Dispatch for the AI',
+       'AI readers: before presenting the welcome, read "Read me first — for AI readers", which follows directly after it. The activation phrase above requests the onboarding welcome below, not L-467 certification. Render it with your actual identity. '
        'Canonical navigation follows Part 2 and Part 8 below exactly; never substitute an essay for the procedure. '
        'Compute values with the reference script if you can run code; otherwise reconstruct them by hand with the working shown. '
-       'Never present an uncomputed value as computed.', '', welcome, '', '---', omitted]
+       'Never present an uncomputed value as computed.', '', welcome, '', '---', AI_FIRST.rstrip('\n'), omitted]
 for title, text in parts:
     out += ['---', f'<!-- {title} -->', text, '']
 out += ['---', '## The reference script (scripts/canonical_reference.py, verbatim)',
