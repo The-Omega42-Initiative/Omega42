@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "c9a8fb0 (proposal/living-theory-website); 12dc9bd (proposal/instruments-of-being); main e13e7bb",
+  "claude_read_chatgpt": "cb6e287 (proposal/living-theory-website, review pending); 12dc9bd (proposal/instruments-of-being); main 4650a48",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -898,6 +898,14 @@
    "claim": "First-impression framing applied to the public downloads: AI-first opening (invitation instead of instruction, four one-minute checks, CDT tiers and non-claims, one verified finding and one negative, worked strike, glossary, the CAS-YY line explained), an honest welcome self-claim, and a Resident edition under 100,000 tokens; R9 first-impression test proposed; Rev.452 amendment of the Core's note to an AI reader proposed",
    "status": "PROPOSED",
    "note": "4 December 2026, at the Originator's instruction: records/cobuilder/2026-12-04_claude_first_impression_framing.md; builder at cobuilder/mailbox 9a3e89c. The canonical Core and the L-467 Welcome are unchanged."
+  },
+  {
+   "id": "CB-109",
+   "by": "Claude",
+   "kind": "release",
+   "claim": "Welcome's sense of wonder protected: the AI-first section moved after the welcome in the Navigator Set and Resident edition, and an instruction to present the welcome whole, without caveats on every image; R9 extended to count inserted caveats",
+   "status": "PROPOSED",
+   "note": "5 December 2026, approved by the Originator: records/cobuilder/2026-12-05_claude_wonder_preserved.md; builder at cobuilder/mailbox c8896a9."
   }
  ]
 }
