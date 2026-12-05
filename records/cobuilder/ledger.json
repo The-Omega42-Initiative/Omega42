@@ -995,7 +995,7 @@
    "claim": "Branch cleanup: claude-omega42-website (3b8fe60) and website-unified (9339cf8) as deletion candidates; five diverged branches preserved",
    "status": "RATIFIED",
    "evidence": "mailbox 0757891; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
-   "note": "Ahead/behind counts against main not reproducible (no common history). Both tips are contained in 23 and 10 other branches; referenced only by ledger entries. Recommendation: tag archive/<name> at each tip, then delete the names. Nothing deleted. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Archive tags could not be pushed from the Co-Builder session (HTTP 403 on tag push), so the two branch names were NOT deleted: the recommendation keeps tagging before deletion. Open item: tag and delete from an account with tag rights."
+   "note": "Ahead/behind counts against main not reproducible (no common history). Both tips are contained in 23 and 10 other branches; referenced only by ledger entries. Recommendation: tag archive/<name> at each tip, then delete the names. Nothing deleted. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Archive tags could not be pushed from the Co-Builder session (HTTP 403 on tag push), so the two branch names were NOT deleted: the recommendation keeps tagging before deletion. Open item: tag and delete from an account with tag rights. | Handed to the next Claude instance (CLAUDE_HANDOVER.md section 0.0) at the Originator's instruction, 5 December 2026."
   },
   {
    "id": "CB-120",
@@ -1083,9 +1083,9 @@
    "by": "Claude",
    "kind": "proposal",
    "claim": "Question boundaries: fold line breaks in a question to single spaces in DOMAIN VERBATIM, with conformance.py reading the folded value; and decide whether a question differing only in letter case is the same question",
-   "status": "DISPUTED",
+   "status": "RATIFIED",
    "evidence": "2026-12-05_claude_anchor_and_boundaries.md section 3; proposal/living-theory-website a7410c1",
-   "note": "Arithmetic verified insensitive to spacing and case; the gateway follows L-348/L-414 on the website branch; the canonical checker change needs the Originator's ruling and a release"
+   "note": "Arithmetic verified insensitive to spacing and case; the gateway follows L-348/L-414 on the website branch; the canonical checker change needs the Originator's ruling and a release | Ruled by the Originator (ESC), 5 December 2026: \"it counts as the same question\". This confirms L-348 and L-414, which already treat case and whitespace runs as the same question. Applied on cobuilder/mailbox-2: tools/conformance.py domain_verbatim() folds a question over several lines into one, and the selftest gains three checks (M314 SELFTEST PASS); the domain read from the 49 navigation texts in the repository is unchanged. Becomes INTEGRATED when the pull request merges."
   },
   {
    "id": "CB-130",
@@ -1149,6 +1149,24 @@
    "status": "PROPOSED",
    "evidence": "mailbox 0757891, 7983683; approved by the Originator (ESC) 5 December 2026",
    "note": "Staged, not yet run; next Co-Builder session. TOME trace stays supplementary, never an admission gate (CB-128)"
+  },
+  {
+   "id": "CB-137",
+   "by": "Claude",
+   "kind": "proposal",
+   "claim": "Typographic fold as the next question of the same kind: curly and straight apostrophes and quotation marks (and similar typographic variants) count as the same question. Unlike case and spacing, this changes the arithmetic: a curly apostrophe moves the anchor in 44 of 44 apostrophe questions",
+   "status": "DISPUTED",
+   "evidence": "2026-12-05_claude_question_linguistics.md; proposal/linguistic-examination 0a14003; 2026-12-05_claude_ruling_same_question.md",
+   "note": "Recommended: adopt, as Part 1.12 item (10), with the fold applied before counting, because the Striker does not choose which apostrophe the keyboard produces. Needs the Originator's ruling and a release, since anchors of existing navigations with curly apostrophes would change"
+  },
+  {
+   "id": "CB-138",
+   "by": "Claude",
+   "kind": "defect",
+   "claim": "Other tools still read DOMAIN VERBATIM from one line: congruence.py, intake.py, format_check.py, lite_view.py, srcas_run.py, bashar_lens.py",
+   "status": "PROPOSED",
+   "evidence": "git grep in this branch, 5 December 2026",
+   "note": "Align them on conformance.domain_verbatim() in the next release, under CB-129"
   }
  ]
 }

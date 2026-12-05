@@ -86,10 +86,37 @@ def layer1(text):
                 stratum=m.group(5), half=m.group(6).replace('−', '-'))
 
 
+_FIELD = re.compile(r'^\s*(?:[A-Z][A-Z0-9 ()/\-]*:|\(\d+\)|[-*=_]{3,}\s*$|#)')
+
+
+def domain_verbatim(text):
+    """The DOMAIN VERBATIM value, with a question that runs over several lines
+    folded to single spaces (CB-129, ratified by the Originator (ESC) on
+    5 December 2026; L-348 and L-414 already treat whitespace runs as one
+    space). The value runs from the label to the first blank line or the next
+    field label, so a one-line value reads exactly as before. A value written
+    on the line after an empty label is read too, as before."""
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        k = line.find('DOMAIN VERBATIM:')
+        if k < 0: continue
+        parts, first = [], line[k + len('DOMAIN VERBATIM:'):].strip()
+        j = i + 1
+        if not first:
+            while j < len(lines) and not lines[j].strip(): j += 1
+            if j >= len(lines) or _FIELD.match(lines[j]): return None
+            first, j = lines[j].strip(), j + 1
+        parts.append(first)
+        while j < len(lines) and lines[j].strip() and not _FIELD.match(lines[j]):
+            parts.append(lines[j].strip()); j += 1
+        return ' '.join(' '.join(parts).split())
+    return None
+
+
 def check_one(text):
-    d = re.search(r'DOMAIN VERBATIM:\s*(.+)', text)
-    if not d: return None, [('A0', False, 'no DOMAIN VERBATIM line')], [], False
-    dom = d.group(1).strip(); e = expected(dom); res = []
+    dom = domain_verbatim(text)
+    if not dom: return None, [('A0', False, 'no DOMAIN VERBATIM line')], [], False
+    e = expected(dom); res = []
     rep = cg.reported_anchor(text)
     res.append(('A1 anchor', rep == e['anchor'], 'reported P%s, recomputed P%d' % (rep, e['anchor'])))
     ra = reported_arms(text)
@@ -154,6 +181,10 @@ def selftest():
         txt, verdict = report([p])
         check('one navigation outside the set is not compatibility', verdict == 'NOT YET COMPATIBLE' and 'OUTSIDE SET' in txt)
     e = expected('Is the protocol a computer application? If so, what kind of application will it be?')
+    two = sample.replace('DOMAIN VERBATIM: What is the Human Condition?', 'DOMAIN VERBATIM: What is the\nHuman Condition?', 1)
+    check('a question over two lines reads as one (CB-129)', two != sample and domain_verbatim(two) == domain_verbatim(sample) == 'What is the Human Condition?')
+    check('a two-line question passes A1 like the one-line form', dict((r[0], r[1]) for r in check_one(two)[1])['A1 anchor'])
+    check('letter case does not change the recomputed values (CB-129)', expected('what is the human condition?') == expected('What is the Human Condition?'))
     check('CF-03 recomputes to P3, state (3, 5) on Voice A, norm 8, MANIFEST', e['anchor'] == 3 and e['state'] == (3, 5) and e['voice'] == 'Voice A' and e['norm'] == 8 and e['half'] == 'MANIFEST')
     print('M314 SELFTEST: %s' % ('PASS' if ok else 'FAIL'))
     return ok

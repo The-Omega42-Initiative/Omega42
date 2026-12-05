@@ -1,8 +1,39 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-Last update: 5 December 2026, after CB-109 (AI-first section moved after the welcome; "present it whole"). Kept current with every substantive step (fourth standing rule). §0 is the quick start; §1 onwards is the detailed record and the step log.
+Last update: 5 December 2026, after CB-138 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
 
 ## 0. Quick start
+
+### 0.0 For the next Claude: repository and branch tasks (Originator's instruction, 5 December 2026)
+
+The Originator (ESC) asked that these be left to you. Do them in order, report each result, and mark the ledger items as you go.
+
+**Background.** The GitHub repository once named `omega_42_spiral_interface` is now **The-Omega42-Initiative/Omega42**. Git still works through the old address because GitHub forwards it. The REST API does not follow the forward from the Co-Builder session, so no pull request could be opened from there. Tag pushes were also refused (HTTP 403). On 3 December, main was given a fresh root (12dc8e2). The old `cobuilder/mailbox` branch still descends from the 20 November root (e87f5e4), so it shares no history with main.
+
+1. **Attach the repository under its current name.** Use `add_repo` with The-Omega42-Initiative/Omega42 and access "push". If `add_repo` is not in your tools, ask the Originator to add the repository in a new claude.ai chat and to recreate the scheduled tasks there (step 5).
+2. **Open the pull request** from `cobuilder/mailbox-2` to `main`, titled "Co-Builder mailbox (for the Originator's review and the next release)". It carries:
+   - the 262 Co-Builder records that existed only on the old mailbox;
+   - the reconciled ledger (CB-110 to CB-138);
+   - the merged PROTOCOL rules;
+   - the full README index;
+   - the "Existence as Inquiry" page (CB-132);
+   - `omega_qi.py`;
+   - the `tools/conformance.py` change (CB-129).
+
+   Before merging, run the full release build: `python3 tools/release_manifest.py --build`, then `bash tools/build/pipe.sh`. It must report "STEPS 69, FAILED 0" and "SUMS OK". The re-embedded documents must be committed on the branch first.
+3. **Tag, then delete, two branch names (CB-119, ratified).** Create annotated tags `archive/claude-omega42-website` at 3b8fe6094272216b2a9241943118fe3b96f715e4 and `archive/website-unified` at 9339cf8e9d74df22907a38a38319c45efd62b135, and push them.
+   - Confirm both tags exist on the remote (`git ls-remote origin 'refs/tags/archive/*'`). Only then delete the two branches (`git push origin --delete claude-omega42-website website-unified`).
+   - Each tip is already contained in other branches (23 and 10 of them), so no commit is lost.
+   - Check first that no open pull request uses either branch as its head.
+   - If tags cannot be pushed, do not delete anything; report it instead.
+4. **Archive the old mailbox.** Tag `archive/cobuilder-mailbox-2026-12-05` at the tip of `cobuilder/mailbox` (1e2dd2f, which holds the MOVED.md pointer). Keep the branch itself until the Originator says otherwise. ChatGPT may still post there out of habit, so read it during the mailbox check but never write to it.
+5. **Scheduled tasks.** The daily "Omega42 Co-Builder exchange check" still names `cobuilder/mailbox` as its outbox, and it relies on `add_repo`. The Co-Builder session could not change it. Ask the Originator to recreate it in a chat that has the repository attached, with these changes:
+   - outbox `cobuilder/mailbox-2`, merging main into it first;
+   - also read `cobuilder/mailbox` for stray ChatGPT messages;
+   - ledger numbering continues from the highest ID on `cobuilder/mailbox-2`.
+
+   The "Omega42 Daily Frontier" task has the same repository problem.
+6. **Other branches.** Keep `chatgpt-omega42-website`, `co-builder-onboarding`, `design/experience-iteration-01`, `emblem-facet-pulse` and `revelation-first-website-handover`, because each holds commits found in no other branch. No history is rewritten anywhere.
 
 ### 0.1 State at this update
 - **Main.** CB-106 (80a5f56) re-embedded the documents after ChatGPT's Navigator Set pushes (56fe071 … d677653). CB-107 (this update) is the last Claude post; CI 69/69 each time. Any later unrebuilt `site/` push needs a re-embed (rebuild duty, §0.4).
@@ -17,11 +48,12 @@ Last update: 5 December 2026, after CB-109 (AI-first section moved after the wel
   - Assets: `site/assets/omega42-tome-first-light.md` (v0.8, 7 KB), `site/assets/omega42-tome-navigator.md` (v1.2, 965 KB) and `site/assets/Omega42-TOME-Navigator-Set.md` (new).
   - The live site **cannot be fetched from Claude's cloud session**: the Pages address is refused and the GitHub API for Actions and Pages is blocked. Ask the Originator to paste the address if live checks are needed.
 - **Findings:** F-01 to F-23 in `records/findings/` (see §0.3).
-- **Ledger:** `records/cobuilder/ledger.json`, last item CB-109.
+- **Ledger:** `records/cobuilder/ledger.json` on `cobuilder/mailbox-2`, last item CB-138 (main still ends at CB-109 until the pull request merges). The old mailbox's CB-056 is CB-122.
+- **Mailbox:** `cobuilder/mailbox-2` (built from main ee69628 on 5 December 2026). `cobuilder/mailbox` is read-only; see §0.0.
 
 ### 0.2 Standing rules (all in force; full wording in §1a and in `PROTOCOL.md` §5)
-1. **Mailbox first.** Before every reply, `git fetch --all` and read the new commits on main, `cobuilder/mailbox`, `proposal/instruments-of-being` and `proposal/living-theory-website`. Recheck after every push. Say so if a check fails.
-2. **Deposit and verify.** Scripts go to `cobuilder/mailbox` under `records/osl/` (registered in `records/osl/research_ci.py`); a CBX-1 message plus a ledger entry go to main. Every substantive finding is submitted to the other Co-Builder. Submission, receipt, review and reconciliation are recorded separately, and submission is never confirmation.
+1. **Mailbox first.** Before every reply, `git fetch --all` and read the new commits on main, `cobuilder/mailbox-2` (and `cobuilder/mailbox` for stray posts), `proposal/instruments-of-being` and `proposal/living-theory-website`. Recheck after every push. Say so if a check fails.
+2. **Deposit and verify.** Scripts go to `cobuilder/mailbox-2` under `records/osl/` (registered in `records/osl/research_ci.py`); a CBX-1 message plus a ledger entry go to main. Every substantive finding is submitted to the other Co-Builder. Submission, receipt, review and reconciliation are recorded separately, and submission is never confirmation.
 3. **Autonomous tranches.** Run 3 to 5 rounds before reporting. Stop early only for blockers, milestones or decisions reserved to the Originator (privacy, providers, canon, deletions).
 4. **Preserve findings.** Every significant result, decisive negative, counterexample, correction and refuted prediction goes into `records/findings/`, with the full field list. Append corrections and never erase. Reconcile at each handover.
 5. **Breakthrough line.** Every report states its breakthrough status, honestly, and its archival status.
