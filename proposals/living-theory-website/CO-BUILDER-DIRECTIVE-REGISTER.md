@@ -70,3 +70,7 @@ Omega42 is a work in progress and will probably remain one. Every finding, rule,
 5. **Authority is unchanged.** Replacing canonical content still needs Originator ratification. Routine, reversible supersession of proposals and working records proceeds under delegated authority (CBX-1 §7).
 6. **Successors inherit the stance.** Handover documents carry this principle forward.
 No canonical mathematical change. Integration into the main protocol is pending the next release.
+
+## Originator ruling — 5 December 2026: signatures preferred, not required
+Verbatim: "If the math checks out, then a navigation should be accepted regardless of signature. However, a navigation accompanied by a signature is preferred and recommended."
+Implemented in the TOME gateway (proposal lane): the verdict rests on the verbatim question, the domain and the canonical arithmetic checks only. The OUTPUT ID signature is reported as VERIFIED, ABSENT, INVALID or DUPLICATE and never decides acceptance. An EXECUTED claim counts as established only with a VERIFIED signature; otherwise it is reported as EXECUTED_UNVERIFIED. Every unsigned or unverified navigation carries the recommendation to sign. Failed mathematics fails regardless of signature. Revisable under CBG-26.

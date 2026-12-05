@@ -21,18 +21,31 @@ def assess_navigation(text, expected_question, check_one, verify_id):
     result["canonical"] = "PASS" if checks and all(row[1] for row in checks) else "FAIL"
     result["checks"] = checks
     result["advisory"] = advisory
+    # Originator ruling, 5 Dec 2026: a navigation whose mathematics checks out is accepted regardless of
+    # signature. A verified signature is preferred and recommended; its state is reported, never a gate.
     ids = re.findall(r"^[ \t]*OUTPUT ID:.*$", text, re.M)
-    try:
-        result["output_integrity"] = ("PASS" if len(ids) == 1 and verify_id(text) is True else "FAIL") if ids else "NOT_RUN"
-    except Exception:
-        result["output_integrity"] = "FAIL"
-    # Status word is read case-insensitively; a trailing note such as "(canonical_reference.py ...)" is allowed.
-    # EXECUTED requires a verified OUTPUT ID; TEXT-ONLY and RECONSTRUCTED claim no execution; anything else is malformed.
+    if not ids:
+        signature = "ABSENT"
+    elif len(ids) > 1:
+        signature = "DUPLICATE"
+    else:
+        try:
+            signature = "VERIFIED" if verify_id(text) is True else "INVALID"
+        except Exception:
+            signature = "INVALID"
+    result["signature"] = signature
+    result["output_integrity"] = {"VERIFIED": "PASS", "ABSENT": "NOT_RUN"}.get(signature, "FAIL")
+    # Status word read case-insensitively; a trailing note such as "(canonical_reference.py ...)" is allowed.
     statuses = [m.group(1).upper() for line in lines
                 if (m := re.match(r"(?i)\s*\**\s*execution\s+status\s*:\**\s*([A-Za-z-]+)", line))]
     if any(word not in ("EXECUTED", "TEXT-ONLY", "RECONSTRUCTED") for word in statuses) or len(set(statuses)) > 1:
         result["execution_claim"] = "MALFORMED"
+    elif "EXECUTED" in statuses:
+        # An execution claim is established only by a verified signature; otherwise it is reported as unverified.
+        result["execution_claim"] = "EXECUTED" if signature == "VERIFIED" else "EXECUTED_UNVERIFIED"
     else:
-        result["execution_claim"] = "EXECUTED" if "EXECUTED" in statuses else "NOT_ESTABLISHED"
-    result["verdict"] = "PASS" if all(result[k] == "PASS" for k in ("verbatim", "domain", "canonical")) and result["output_integrity"] != "FAIL" and result["execution_claim"] != "MALFORMED" and (result["execution_claim"] != "EXECUTED" or result["output_integrity"] == "PASS") else "FAIL"
+        result["execution_claim"] = "NOT_ESTABLISHED"
+    if signature != "VERIFIED":
+        result["recommendation"] = "Accepted on the mathematics; a verified OUTPUT ID signature is preferred and recommended."
+    result["verdict"] = "PASS" if all(result[k] == "PASS" for k in ("verbatim", "domain", "canonical")) and result["execution_claim"] != "MALFORMED" else "FAIL"
     return result

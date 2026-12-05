@@ -32,25 +32,37 @@ class GatewayIntegrity(unittest.TestCase):
                 self.assertEqual(result["verdict"], "FAIL")
 
     def test_truthy_signature_not_boolean(self):
+        # Not a verified signature: accepted on the mathematics, reported INVALID, never VERIFIED.
         for value in (1, "PASS", [True], None, False):
-            self.assertEqual(assess_navigation(TEXT, Q, checker, lambda _: value)["verdict"], "FAIL")
+            with self.subTest(value=value):
+                result = assess_navigation(TEXT, Q, checker, lambda _: value)
+                self.assertEqual(result["signature"], "INVALID")
+                self.assertEqual(result["verdict"], "PASS")
+                self.assertIn("recommendation", result)
 
     def test_duplicate_signature(self):
-        self.assertEqual(assess_navigation(TEXT + "\nOUTPUT ID: second", Q, checker, lambda _: True)["verdict"], "FAIL")
+        result = assess_navigation(TEXT + "\nOUTPUT ID: second", Q, checker, lambda _: True)
+        self.assertEqual(result["signature"], "DUPLICATE")
+        self.assertEqual(result["verdict"], "PASS")
 
-    def test_execution_requires_signature(self):
+    def test_execution_claim_without_signature_is_unverified(self):
         text = TEXT.rsplit("\n", 1)[0] + "\nEXECUTION STATUS: EXECUTED"
-        self.assertEqual(assess_navigation(text, Q, checker, lambda _: True)["verdict"], "FAIL")
+        result = assess_navigation(text, Q, checker, lambda _: True)
+        self.assertEqual(result["execution_claim"], "EXECUTED_UNVERIFIED")
+        self.assertEqual(result["verdict"], "PASS")
 
     def test_question_mismatch(self):
         self.assertEqual(assess_navigation(TEXT.replace(Q, "Other question"), Q, checker, lambda _: True)["verdict"], "FAIL")
 
-    def test_noncanonical_execution_claim_fails(self):
-        # Variant spellings of an execution claim still require the signature.
+    def test_variant_execution_claims_are_never_treated_as_verified(self):
         for claim in ("Execution Status: EXECUTED", "EXECUTION STATUS: EXECUTED (canonical_reference.py --check)", "execution status: executed", "**EXECUTION STATUS:** EXECUTED"):
             with self.subTest(claim=claim):
                 text = TEXT.rsplit("\n", 1)[0] + "\n" + claim
-                self.assertEqual(assess_navigation(text, Q, checker, lambda _: True)["verdict"], "FAIL")
+                self.assertEqual(assess_navigation(text, Q, checker, lambda _: True)["execution_claim"], "EXECUTED_UNVERIFIED")
+
+    def test_math_failure_fails_even_with_signature(self):
+        bad = lambda _: (Q, [("arithmetic", False)], [], None)
+        self.assertEqual(assess_navigation(TEXT, Q, bad, lambda _: True)["verdict"], "FAIL")
 
     def test_unknown_or_conflicting_status_fails(self):
         for extra in ("EXECUTION STATUS: PENDING", "EXECUTION STATUS: TEXT-ONLY\nEXECUTION STATUS: EXECUTED"):
@@ -65,8 +77,16 @@ class GatewayIntegrity(unittest.TestCase):
 
     def test_canonical_execution_claim_with_signature_passes(self):
         for status in ("EXECUTION STATUS: EXECUTED", "EXECUTION STATUS: EXECUTED (canonical_reference.py --check)"):
-            text = TEXT + "\n" + status
-            self.assertEqual(assess_navigation(text, Q, checker, lambda _: True)["verdict"], "PASS")
+            with self.subTest(status=status):
+                result = assess_navigation(TEXT + "\n" + status, Q, checker, lambda _: True)
+                self.assertEqual((result["verdict"], result["signature"], result["execution_claim"]), ("PASS", "VERIFIED", "EXECUTED"))
+                self.assertNotIn("recommendation", result)
+
+    def test_unsigned_navigation_is_accepted_with_recommendation(self):
+        result = assess_navigation(TEXT.rsplit("\n", 1)[0], Q, checker, lambda _: True)
+        self.assertEqual((result["verdict"], result["signature"]), ("PASS", "ABSENT"))
+        self.assertIn("recommendation", result)
+
 
     def test_first_line_must_be_a_full_verbatim_line(self):
         self.assertEqual(assess_navigation("QUESTION VERBATIMxyz\n" + TEXT, Q, checker, lambda _: True)["verdict"], "FAIL")
