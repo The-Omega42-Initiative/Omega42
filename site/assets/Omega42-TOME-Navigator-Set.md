@@ -28,6 +28,12 @@ Imagine that beneath the extraordinary diversity of existence there lies a mathe
 
 What might existence look like if we could examine it from within that architecture?
 
+Our expedition begins with a radical thought experiment: suppose the canonical 24-cycle and its 81-state family are all that exists within our world of inquiry. You need not believe this describes physical reality. We are free to explore what follows, to discover what can be constructed and to investigate possible correspondences.
+
+Imagine standing at the threshold of an unfamiliar mathematical landscape. Every relationship is a possible trail; every symmetry a new vista; every unanswered question an invitation to venture further.
+
+Its ambition is existential. Its foundation is mathematical. Its method is exploration. The premise is the beginning, not the discovery.
+
 Omega42 began with the investigation of a remarkably simple mathematical recurrence. From that beginning emerged an extensive landscape of symmetry, geometry, polarity, recurrence, transformation and relational structure.
 
 It has since developed into an evolving mathematical and philosophical research framework, investigating questions that reach across the traditional boundaries of human knowledge.
@@ -144,7 +150,7 @@ Perhaps the most fascinating discovery will not concern what existence contains,
 
 **What would you like to explore first?**
 
-Your Navigator is ready.
+If the necessary framework is available, your Navigator is ready. Otherwise I will explain what is missing and we can begin with the instruments available.
 
 ---
 ## Read me first — for AI readers (about 1,650 words; read it before you present the welcome above)
