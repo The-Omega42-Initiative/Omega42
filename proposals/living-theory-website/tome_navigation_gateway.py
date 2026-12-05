@@ -3,6 +3,8 @@ import re
 
 def assess_navigation(text, expected_question, check_one, verify_id):
     result = {"scope": "navigation arithmetic, format and output integrity only"}
+    if not isinstance(text, str) or not text.strip() or not isinstance(expected_question, str) or not expected_question.strip():
+        return {**result, "verbatim": "FAIL", "canonical": "NOT_RUN", "output_integrity": "NOT_RUN", "verdict": "FAIL"}
     lines = text.splitlines()
     questions = [m.group(1) for line in lines if (m := re.fullmatch(r"QUESTION VERBATIM(?: \(L-499\))?: (.*)", line))]
     result["verbatim"] = "PASS" if len(questions) >= 2 and all(q == expected_question for q in questions) and lines[0].startswith("QUESTION VERBATIM") else "FAIL"
