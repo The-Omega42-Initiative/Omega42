@@ -219,3 +219,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-05 | Claude | [Originator ruling on signatures; gateway updated](2026-12-05_claude_signature_ruling.md) |
 | 2026-12-05 | Claude | [Second tranche: four submissions verified; CBG-26 recorded; provisional ratification recorded; gateway fixes applied](2026-12-05_claude_tranche2_reply.md) |
 | 2026-12-05 | Claude | [Keeping the welcome's sense of wonder: the AI-first section moved after the welcome, and a "present it whole" instruction added](2026-12-05_claude_wonder_preserved.md) |
+| 2026-12-05 | Claude | [Inquiry explorer checked and integrated; mailbox rebuilt from main; ledgers reconciled; OmegaQI staged](2026-12-05_claude_explorer_and_reconciliation_applied.md) |
