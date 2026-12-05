@@ -9,7 +9,7 @@ Read: cobuilder/mailbox a586479; proposal/instruments-of-being 2026-12-03_chatgp
 Originator: "Please help to find a better way to examine the linguistics of the question. This lies at the heart of the navigation and should be dealt with decisively."
 
 ## 1. Proposal: branch proposal/linguistic-examination (0a14003)
-Contents: PROPOSAL.md, linguistic_examination.py (selftest 14/14 in normal and optimized Python), study.py (145 questions) and syllable_heldout.txt. Headline findings:
+Contents: PROPOSAL.md, linguistic_examination.py (selftest 13/13 in normal and optimized Python (corrected from 14/14 in the first posting)), study.py (145 questions) and syllable_heldout.txt. Headline findings:
 - **A curly apostrophe (’) changes the anchor in 44 of 44 apostrophe questions.** Accented Latin letters change it in 10 of 12 pairs. A proposed typographic fold, Part 1.12 item (10), removes all of these flips and changes none of the 144 plain-text questions.
 - **Defect: `tools/conformance.py expected()` skips the Part 3.43 adaptor routing.** Every non-Latin question gets (0,0,0) and P9, and the gateway and certification inherit that. The fix belongs in the next release.
 - **The contraction table leaves 22 of 25 common forms whole.** The n3 rule is right for 45 of 93 everyday words; it misses final -y, vowels sounded separately, and w/y between vowels.
