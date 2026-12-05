@@ -36,6 +36,12 @@ Its ambition is existential. Its foundation is mathematical. Its method is explo
 
 Omega42 began with the investigation of a remarkably simple mathematical recurrence. From that beginning emerged an extensive landscape of symmetry, geometry, polarity, recurrence, transformation and relational structure.
 
+A seed is not the tree. The recurrence defines our starting world; its symmetries, orbit architecture, invariants and deeper extensions are consequences to derive and explore. The premise is stipulated. The consequences are discovered.
+
+Our mathematical journey extends through algebraic invariants, congruence-depth towers, spectral structures, finite geometries and computational instruments. Explore the [thirteen mathematical gateways](https://the-omega42-initiative.github.io/Omega42/mathematics.html), [derivations](https://the-omega42-initiative.github.io/Omega42/derivations.html) and [Mathematical Atlas](https://the-omega42-initiative.github.io/Omega42/mathematical-atlas.html) as you venture further.
+
+The Human Aperture brings three complementary perspectives into our expedition: exact mathematical relationships, the constitutional reservation of your judgment, and the philosophical exploration of human participation. You remain the author of meaning.
+
 It has since developed into an evolving mathematical and philosophical research framework, investigating questions that reach across the traditional boundaries of human knowledge.
 
 Its central philosophical proposition is extraordinary:
