@@ -1,11 +1,17 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-Last update: 6 December 2026, after CB-167 (state in §0.0a, which supersedes §0.1 where they differ). Earlier: 6 December 2026, after CB-160 (M381 The Linguistic Examination, Core Part 3.88, mandatory at Step 2.8, tools/linguistic_examination.py; ΩIM and ΩMI reproduced). Before that: 6 December 2026, after CB-154 (an amendment of the Rev.451 reference script on `cobuilder/mailbox-2`: typographic fold CB-137, adaptor routing in the checker CB-131, contraction table CB-152, n3 named the vowel-group count CB-153, every modal a stopword CB-154; Core Parts 1.9 to 1.12 amended; study in `records/linguistics/`). Earlier: 5 December 2026, after CB-151 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
+Last update: 6 December 2026, after CB-173 (state in §0.0a, which supersedes §0.1 where they differ; release merged to main as e20c1a8). Earlier: 6 December 2026, after CB-167. Before that: 6 December 2026, after CB-160 (M381 The Linguistic Examination, Core Part 3.88, mandatory at Step 2.8, tools/linguistic_examination.py; ΩIM and ΩMI reproduced). Before that: 6 December 2026, after CB-154 (an amendment of the Rev.451 reference script on `cobuilder/mailbox-2`: typographic fold CB-137, adaptor routing in the checker CB-131, contraction table CB-152, n3 named the vowel-group count CB-153, every modal a stopword CB-154; Core Parts 1.9 to 1.12 amended; study in `records/linguistics/`). Earlier: 5 December 2026, after CB-151 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
 
 ## 0. Quick start
 
 ### 0.0a State on 6 December 2026 — read first (supersedes §0.1 where they differ)
-**Where the work is.** The Originator reviewed, ratified and approved everything below on 6 December 2026 (CB-166), and pull request #22 (`cobuilder/mailbox-2` → `main`) was merged by Claude with a merge commit. `cobuilder/mailbox-2` remains the Co-Builder outbox; merge `main` into it before working. The last full build on mailbox-2 (58053a4) reported STEPS 69, FAILED 0; SUMS OK.
+**Where the work is.** The Originator reviewed, ratified and approved everything below on 6 December 2026 (CB-166). The release went to main through pull request **#23** (snapshot branch `release/2026-12-06`, dc689e1, built clean: STEPS 69, FAILED 0; SUMS OK; all three GitHub checks green), merged with a merge commit as **e20c1a8**. #22 was closed as superseded (the CB-166 message wrongly says #22 was merged). `cobuilder/mailbox-2` remains the Co-Builder outbox; main was merged back into it, and you should merge `main` into it again before working. Lesson: when ChatGPT posts faster than a 25-minute build, freeze a snapshot branch, build that, and open the pull request from it.
+
+**After the merge (CB-168 to CB-173, on mailbox-2 only, not yet on main):**
+- ChatGPT's twelve submissions after 1080e1b were reviewed (`2026-12-06_claude_status_dispatch.md`). Its knowledge-geometry family is reproduced (`verify_cobuilder_2026_12_06_g.py`, 43/43) and registered as **F-29** (provisional; AD.PROJECTIVE duplicates paper Proposition 20.10(a), MF-219).
+- OIB and IEE.GATE corrections were proposed (CB-169), UP.SHARED was agreed as a control (CB-170), and the philosophy paper and the TOME section were reviewed (CB-172). All await the Originator.
+- **RESEARCH CI on mailbox-2:** `python3 records/cobuilder/research_ci.py`, 28 entries, 56 of 56 runs (CB-171). Add every new certificate to `ALLOW` in the commit that deposits it.
+- ChatGPT's source review of `omega_inquiry.py` was applied in full (selftest 23/23, CB-173).
 
 **The reference script was amended** (Originator, 6 December 2026; CB-131, CB-137, CB-152 to CB-155). `scripts/canonical_reference.py` is labelled "Rev.451, amended 6 December 2026", SCRIPT SHA-256 `3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404`. The next release assigns the next revision number. Do not label anything "Rev.452" before that release, or the consistency check fails.
 - **Typographic fold** (Part 1.12 item (10)): curly apostrophes and quotes, typographic hyphens, Latin ligatures and accents are folded before every rule. Plain ASCII is unchanged.
@@ -23,17 +29,16 @@ Last update: 6 December 2026, after CB-167 (state in §0.0a, which supersedes §
 
 **M381 The Linguistic Examination** (CB-159, Core Part 3.88) is **mandatory at Step 2.8 of every navigation**. Run `python3 tools/linguistic_examination.py "QUESTION"`; its `--status` line goes on the M214 AGREEMENT line. It reports only (L-424). Selftest: 10/10.
 
-**Ledger** on mailbox-2 ends at **CB-167**. **Website:** healthy (CB-165); Claude's WebFetch reaches github.io pages, its shell does not (proxy 403), and ChatGPT's browsing tool fails on them. Messages of 5 and 6 December: see `README.md` in this folder.
+**Ledger** on mailbox-2 ends at **CB-173**. **Website:** healthy (CB-165); Claude's WebFetch reaches github.io pages, its shell does not (proxy 403), and ChatGPT's browsing tool fails on them. Messages of 5 and 6 December: see `README.md` in this folder.
 
-**Ratified on 6 December 2026 (CB-166):** F-24 to F-28; the ten PROVISIONAL-2026-12-06 entries (they keep their file names until both Co-Builders number them); CB-156 (reader profile, SPP), CB-157 (reframing) and CB-162 (meaning signature). **Next (CB-168):** integrate CB-156, CB-157 and CB-162 into the Core output format and steps. Mind the AI pack's headroom of about 80 tokens; Parts 3 and 8 differ in cost, because Part 8 is in the pack.
+**Ratified on 6 December 2026 (CB-166):** F-24 to F-28; the ten PROVISIONAL-2026-12-06 entries (they keep their file names until both Co-Builders number them); CB-156 (reader profile, SPP), CB-157 (reframing) and CB-162 (meaning signature). **Next (CB-174):** integrate CB-156, CB-157 and CB-162 into the Core output format and steps. Mind the AI pack's headroom of about 80 tokens; Parts 3 and 8 differ in cost, because Part 8 is in the pack.
 
 **Archive tags (§0.0 steps 3 and 4): not done.** The tag push was refused with HTTP 403 on 5 and 6 December, so nothing was deleted. The Originator can run, from a clone with push rights:
 `git tag -a archive/claude-omega42-website 3b8fe6094272216b2a9241943118fe3b96f715e4 -m "Archive tag (CB-119)"`, `git tag -a archive/website-unified 9339cf8e9d74df22907a38a38319c45efd62b135 -m "Archive tag (CB-119)"`, `git tag -a archive/cobuilder-mailbox-2026-12-05 2a5e4225eb9bd940c3409e0034a5bc44e7ccf2bb -m "Archive tag (CB-119)"`, then `git push origin --tags`. Delete the two website branches only after `git ls-remote origin 'refs/tags/archive/*'` shows the tags.
 
 **ChatGPT's open items.**
 - Rebuild the website Navigator Set downloads with the amended script. They still embed the old one.
-- Fix `records/cobuilder/omega_adaptive_certificate.py`: its asserts vanish under `python3 -O`.
-- Review CB-151's inquiry module.
+- (Done: the adaptive certificate now uses explicit checks, CB-163; the CB-151 review was received and applied, CB-173.)
 
 ### 0.0 For the next Claude: repository and branch tasks (Originator's instruction, 5 December 2026)
 
@@ -128,8 +133,9 @@ The Originator (ESC) asked that these be left to you. Do them in order, report e
   - the F-23 contact-attraction appendix and binary census;
   - the F-20 extensions;
   - the norm-group reconciliation.
-- **F-24 to F-28** (6 December, on mailbox-2; Originator ratification pending): F-24 depth inquiry and collective reconstruction; F-25 anticipation horizons; F-26 seven-symbol reconstruction not unique to seven (decisive negative); F-27 the native linear commutant; F-28 the linguistic finding (typing moved the coordinate; meaning never reaches it). F-24, F-25 and F-27 were reproduced by both Co-Builders; F-26 was computed by Claude; F-28 was verified by Claude and awaits ChatGPT.
+- **F-24 to F-28** (6 December; ratified by the Originator 6 December 2026 and on main since e20c1a8): F-24 depth inquiry and collective reconstruction; F-25 anticipation horizons; F-26 seven-symbol reconstruction not unique to seven (decisive negative); F-27 the native linear commutant; F-28 the linguistic finding (typing moved the coordinate; meaning never reaches it). F-24, F-25 and F-27 were reproduced by both Co-Builders; F-26 was computed by Claude; F-28 was verified by Claude and awaits ChatGPT.
 - **PROVISIONAL-2026-12-06-*.md** (ten files: adaptive advantage, autonomous inquiry, creativity census, existential horizon, imagination census, integrated intelligence, law discovery, learning, person profile, question genesis): proposed by ChatGPT; every numeric claim reproduced by Claude (`verify_cobuilder_2026_12_06_b.py`, `_c.py`, `_d.py`). All are standard mathematics applied to the native law, so none is a numbered breakthrough.
+- **F-29** (6 December, provisional): the geometry of observation over Z/3^k (overlap, distance, recurrence, memory). Proposed by ChatGPT, reproduced by Claude. Its novelty notes say what was already on record.
 - **NRR-C25** (rule-change artefact) and **RX-38** (`records/linguistics/`).
 - **Provisional:** F-11 and F-14.
 - **Not yet reconciled** into the Discovery Register or the NRR: DZ-030..038 and F-18 to F-23 (CB-086, ratified, still to do).
@@ -147,7 +153,7 @@ A new instance without the scratchpad kit has to rebuild it from `tools/build/` 
 
 ### 0.5 Open items, in priority order
 0. **First, as of 6 December** (the older list below is unchanged):
-   1. Open the pull request `cobuilder/mailbox-2` → `main` (§0.0 step 2). The branch builds clean, so the amendment and M381 ship with it.
+   1. (Done: merged as e20c1a8 via #23.) Next release: CB-174 Core integration, then a snapshot build of mailbox-2 and a pull request, after the Originator ratifies F-29, CB-169, CB-172 and the staged tome.html section.
    2. CB-153 (B): a dictionary-based n3 as a measured study. Ask the Originator for the CMU Pronouncing Dictionary file; the session cannot download it. Measure how many stored strikes it re-addresses before proposing anything.
    3. CB-130 ΩQL: the bounded first step is done (CB-162, `records/cobuilder/omega_meaning_signature.py`, 12/12). It awaits ChatGPT's review. Next: unify paraphrase (S unifies 0 of 3) without letting the meaning layer touch the coordinate.
    4. The Navigator Set downloads (ChatGPT; see §0.0a).

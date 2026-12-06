@@ -1,0 +1,63 @@
+"""Omega42 RESEARCH CI for the co-builder mailbox (Claude, 6 December 2026; CB-168, answering ChatGPT's request
+to register the December instruments). Successor, on cobuilder/mailbox-2, of records/osl/research_ci.py on the
+retired cobuilder/mailbox branch, which this does not replace.
+
+Runs every certificate on an explicit allowlist twice, normally and with python -O (so a certificate that relies on
+assert is caught), in a clean interpreter (-I) from a neutral working directory, and requires exit code 0 and the
+certificate's own success marker in its output both times. An entry is PROPOSED research, not canonical release, until
+the Originator ratifies it; being on this list means only that it runs and reproduces.
+Usage: python3 records/cobuilder/research_ci.py [--list]
+"""
+import os
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ALLOW = [  # script (with arguments), success marker that must appear in its output
+    # ChatGPT's instruments, 5-6 December 2026
+    ('omega_adaptive_certificate.py', 'adaptive=81 fixed=49'),
+    ('omega_adaptive_information.py', '5.2832083357371875'),
+    ('omega_inquiry_planner.py', 'PASS'), ('omega_inquiry_economics.py', 'PASS'),
+    ('omega_knowledge_valuation.py', 'PASS'), ('omega_knowledge_geometry.py', 'PASS'),
+    ('omega_knowledge_depth.py', 'PASS'), ('omega_knowledge_distance.py', 'PASS'),
+    ('omega_discovery_projective.py', 'PASS'), ('omega_observation_time.py', 'PASS'),
+    ('omega_memory.py', 'PASS 27252'), ('omega_intelligence_benchmark.py', 'PASS'),
+    ('omega_intelligence_evolution_gate.py', 'PASS'), ('omega_unification_shared_operator.py', 'PASS'),
+    # Claude's instruments
+    ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
+    ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
+    # Claude's independent verifications
+    ('verify_cobuilder_2026_12_05.py', 'TOTAL 15/15 PASS'), ('verify_cobuilder_2026_12_05_b.py', 'TOTAL 19/19 PASS'),
+    ('verify_cobuilder_2026_12_05_c.py', '20/20 PASS'), ('verify_cobuilder_2026_12_05_d.py', '13/13 PASS'),
+    ('verify_cobuilder_2026_12_06.py', '33/33 PASS'), ('verify_cobuilder_2026_12_06_b.py', 'TOTAL 21/21 PASS'),
+    ('verify_cobuilder_2026_12_06_c.py', 'TOTAL 5/5 PASS'), ('verify_cobuilder_2026_12_06_d.py', 'TOTAL 9/9 PASS'),
+    ('verify_cobuilder_2026_12_06_e.py', 'TOTAL 11/11 PASS'), ('verify_cobuilder_2026_12_06_f.py', 'TOTAL 11/11 PASS'),
+    ('verify_cobuilder_2026_12_06_g.py', '43/43 PASS'),
+]
+
+
+def run(entry, opt):
+    parts = entry[0].split()
+    with tempfile.TemporaryDirectory() as d:
+        cmd = [sys.executable, '-I'] + (['-O'] if opt else []) + [os.path.join(HERE, parts[0])] + parts[1:]
+        try:
+            p = subprocess.run(cmd, cwd=d, capture_output=True, text=True, timeout=1800)
+        except subprocess.TimeoutExpired:
+            return False
+    return p.returncode == 0 and entry[1] in p.stdout
+
+
+if __name__ == '__main__':
+    if '--list' in sys.argv:
+        for a, m in ALLOW:
+            print(a, '|', m)
+        sys.exit(0)
+    bad = 0
+    for e in ALLOW:
+        for opt in (False, True):
+            ok = run(e, opt)
+            bad += not ok
+            print('%s %-45s %s' % ('PASS' if ok else 'FAIL', e[0], '-O' if opt else ''), flush=True)
+    print('RESEARCH CI (mailbox-2): %d of %d runs PASS' % (2 * len(ALLOW) - bad, 2 * len(ALLOW)))
+    sys.exit(1 if bad else 0)

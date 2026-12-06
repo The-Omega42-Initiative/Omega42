@@ -36,6 +36,8 @@ OPERATIONS
 
 Each operation is exercised by --selftest, with negative controls (a constant
 readout and an invariant readout) and the numbers verified on 5 and 6 December.
+Input validation (priors, horizon, costs, mode, custom spaces, impossible fibres)
+added on ChatGPT's source review of CB-151 (6 December 2026; CB-173).
 """
 import os
 import sys
@@ -50,14 +52,44 @@ LINE = "formal result; it says nothing about perception or consciousness"
 
 
 class InquirySpace:
+    """The states and the step map. A custom space is checked on construction (ChatGPT's review of CB-151): the
+    step must map the states into themselves (closure, else ValueError), and self.bijective records whether it
+    permutes them, which predict() needs before it claims to keep cardinality. self.native is True only for the
+    default law on the full space (Z/3^k)^2, the one case in which linear_depth() applies."""
     def __init__(self, k=2, step=None, states=None):
+        if type(k) is not int or k < 1:
+            raise ValueError("k must be a positive integer")
         self.k = k
         self.m = 3 ** k
-        self.states = states or qi.space(self.m)
+        self.native = step is None and states is None
+        self.states = list(states) if states is not None else qi.space(self.m)
         self.step = step or qi.fib_step(self.m)
+        if not self.states:
+            raise ValueError("empty state space")
+        members = set(self.states)
+        images = [self.step(x) for x in self.states]
+        if any(y not in members for y in images):
+            raise ValueError("step is not closed on the states")
+        self.bijective = len(set(images)) == len(members)
 
     def uniform(self):
         return {x: Fraction(1, len(self.states)) for x in self.states}
+
+
+def _prior(space, prior):
+    """Default to uniform; otherwise require a probability distribution on the space: keys are states,
+    masses are nonnegative and sum to 1 (exactly for Fractions, within 1e-12 for floats)."""
+    if prior is None:
+        return space.uniform()
+    members = set(space.states)
+    if any(x not in members for x in prior):
+        raise ValueError("prior has mass outside the state space")
+    if any(p < 0 for p in prior.values()):
+        raise ValueError("negative prior mass")
+    total = sum(prior.values())
+    if not (total == 1 or abs(float(total) - 1) < 1e-12):
+        raise ValueError("prior does not sum to 1")
+    return {x: prior.get(x, 0) for x in space.states}
 
 
 def _histories(space, readout, n, states):
@@ -69,6 +101,8 @@ def _histories(space, readout, n, states):
 
 def _entropy(masses):
     tot = sum(masses)
+    if tot == 0:
+        return 0.0
     return -sum(float(p / tot) * log2(p / tot) for p in masses if p)
 
 
@@ -77,12 +111,13 @@ def _H_split(space, readout, n, prior):
     for x, h in _histories(space, readout, n, space.states).items():
         groups[h].append(prior[x])
     hy = _entropy([sum(g) for g in groups.values()])
-    res = sum(float(sum(g)) * _entropy(g) for g in groups.values())
+    res = sum(float(sum(g)) * _entropy(g) for g in groups.values() if sum(g) > 0)   # zero-mass groups skipped
     return hy, res, sorted((len(g) for g in groups.values()), reverse=True)
 
 
 def linear_depth(k, u, v):
-    """CB-143: r = min(v3(u), v3(v), k) and the counts it fixes."""
+    """CB-143: r = min(v3(u), v3(v), k) and the counts it fixes. Valid only for the native law on the full space
+    (Z/3^k)^2 under the uniform prior; residual_bits is the uniform residual entropy."""
     m = 3 ** k
 
     def v3(n):
@@ -93,13 +128,20 @@ def linear_depth(k, u, v):
             r += 1
         return r
     r = min(v3(u), v3(v))
-    return {"r": r, "first": 3 ** (k - r), "final": 3 ** (2 * (k - r)), "fibre": 3 ** (2 * r), "residual_bits": 2 * r * log2(3)}
+    return {"r": r, "first": 3 ** (k - r), "final": 3 ** (2 * (k - r)), "fibre": 3 ** (2 * r), "residual_bits": 2 * r * log2(3),
+            "assumes": "native law, full space (Z/3^k)^2, uniform prior"}
 
 
 # QI.HISTORY
 def profile(space, readout, prior=None, horizon=None, linear=None):
-    prior = prior or space.uniform()
+    prior = _prior(space, prior)
+    if horizon is not None and (type(horizon) is not int or horizon < 1):
+        raise ValueError("horizon must be an integer >= 1")
+    if linear is not None and not space.native:
+        raise ValueError("the linear report applies only to the native law on the full space")
     counts, depth, final = qi.history_profile(readout, space.states, space.step)
+    stabilized = depth          # the depth at which the partition stops refining
+    truncated = horizon is not None and horizon < depth
     if horizon is not None:
         depth = min(depth, horizon)
         counts = counts[:depth]
@@ -111,7 +153,8 @@ def profile(space, readout, prior=None, horizon=None, linear=None):
         H_Y.append(hy)
         H_res.append(res)
     out = {"counts": counts, "depth": depth, "final": final, "fibre_profile": fibres,
-           "H_Y": H_Y, "H_residual": H_res, "statement": LINE}
+           "H_Y": H_Y, "H_residual": H_res, "truncated": truncated, "stabilization_depth": stabilized,
+           "statement": LINE}
     if linear is not None:
         out["linear"] = linear_depth(space.k, *linear)
     return out
@@ -119,17 +162,22 @@ def profile(space, readout, prior=None, horizon=None, linear=None):
 
 # IC.GAIN
 def gain(space, readout, prior=None, given=None):
-    prior = prior or space.uniform()
+    """Raises ValueError on an impossible fibre (no prior mass), rather than reporting 0 bits."""
+    prior = _prior(space, prior)
     F = given if given is not None else space.states
     mass = Counter()
     for x in F:
         mass[readout(x)] += prior[x]
+    if sum(mass.values()) == 0:
+        raise ValueError("impossible fibre: no prior mass on the given states")
     return _entropy(list(mass.values()))
 
 
 # IC.SPLIT
 def information_split(space, readout, n, prior=None):
-    prior = prior or space.uniform()
+    prior = _prior(space, prior)
+    if type(n) is not int or n < 1:
+        raise ValueError("n must be an integer >= 1")
     _, depth, _ = qi.history_profile(readout, space.states, space.step)
     hy_n, _, _ = _H_split(space, readout, n, prior)
     hy_d, res_d, _ = _H_split(space, readout, max(depth, n), prior)
@@ -141,7 +189,11 @@ def information_split(space, readout, n, prior=None):
 def select(space, fibre, candidates, prior=None, cost=None, mode="greedy"):
     """Rank candidates on a fibre. mode 'greedy' ranks by gain; 'per_cost' by gain / cost.
     A greedy choice is reported as greedy: it is not in general globally optimal (CIC-05, 26 November)."""
-    prior = prior or space.uniform()
+    if mode not in ("greedy", "per_cost"):
+        raise ValueError("mode must be 'greedy' or 'per_cost'")
+    if cost is not None and (set(cost) != set(candidates) or any(Fraction(c) <= 0 for c in cost.values())):
+        raise ValueError("cost must give every candidate a positive cost")
+    prior = _prior(space, prior)
     rows = []
     for name, q in candidates.items():
         g = gain(space, q, prior, fibre)
@@ -155,6 +207,7 @@ def select(space, fibre, candidates, prior=None, cost=None, mode="greedy"):
 
 # AN.PREDICT / AN.UPDATE / AN.HORIZON
 def predict(space, fibre):
+    """Push a fibre forward one step. Keeps cardinality only when space.bijective (always for the native law)."""
     return [space.step(x) for x in fibre]
 
 
@@ -210,7 +263,7 @@ def selftest():
     ok.append(("negative control: constant readout gives 1 class, 0 bits", pc["counts"] == [1] and pc["H_Y"] == [0.0]))
     ok.append(("negative control: norm (Q o T = -Q) never refines; 7 classes; H below log2 7", pn["depth"] == 1 and pn["final"] == 7 and pn["H_Y"][0] < log2(7)))
     ok.append(("linear_depth matches CB-143 for (3, 6) at k=2: r=1, first 3, final 9, fibre 9",
-               linear_depth(2, 3, 6) == {"r": 1, "first": 3, "final": 9, "fibre": 9, "residual_bits": 2 * log2(3)}
+               {k: v for k, v in linear_depth(2, 3, 6).items() if k != "assumes"} == {"r": 1, "first": 3, "final": 9, "fibre": 9, "residual_bits": 2 * log2(3)}
                and len(qi.partition(lambda x: (3 * x[0] + 6 * x[1]) % 9, S.states, 2, S.step)) == 9))
     hist = Counter(linear_depth(2, u, v)["final"] for u, v in S.states)
     ok.append(("linear census at k=2 from linear_depth: {81:72, 9:8, 1:1}", dict(hist) == {81: 72, 9: 8, 1: 1}))
@@ -247,6 +300,35 @@ def selftest():
     except ValueError:
         impossible = True
     ok.append(("UPDATE mass: an impossible response raises instead of returning an empty posterior", impossible))
+
+    def raises(f):
+        try:
+            f()
+        except ValueError:
+            return True
+        return False
+    ok.append(("REVIEW (CB-151, ChatGPT): bad priors refused: mass outside the space, negative mass, total not 1",
+               raises(lambda: gain(S, a, prior={(99, 99): Fraction(1)}))
+               and raises(lambda: gain(S, a, prior={**S.uniform(), (0, 0): Fraction(-1)}))
+               and raises(lambda: gain(S, a, prior={x: Fraction(1, 80) for x in S.states}))))
+    point = {x: (Fraction(1) if x == (1, 1) else Fraction(0)) for x in S.states}
+    ok.append(("REVIEW: an impossible fibre raises in IC.GAIN; zero-mass groups are skipped in the split",
+               raises(lambda: gain(S, a, prior=point, given=update(S, S.states, a, 0)))
+               and abs(information_split(S, a, 1, point)["H_X"]) < 1e-12))
+    ph = profile(S, seven, horizon=2)
+    ok.append(("REVIEW: horizon 2 on the mod-7 readout is reported as truncated (stabilizes at 6); horizon 0 refused",
+               ph["truncated"] and ph["stabilization_depth"] == 6 and ph["counts"] == [7, 49]
+               and not profile(S, a)["truncated"] and raises(lambda: profile(S, a, horizon=0))))
+    ok.append(("REVIEW: unknown mode, a missing cost and a nonpositive cost are refused",
+               raises(lambda: select(S, F, cands, mode="best"))
+               and raises(lambda: select(S, F, cands, cost={"a": 1}))
+               and raises(lambda: select(S, F, cands, cost={"a": 1, "b": 0, "norm": 1, "constant": 1}))))
+    sq = InquirySpace(2, step=lambda x: ((x[0] * x[0]) % 9, x[1]))
+    ok.append(("REVIEW: custom spaces checked: an open step is refused; a non-bijective step is flagged; "
+               "the linear report is refused off the native law",
+               raises(lambda: InquirySpace(2, step=lambda x: (x[0] + 1, x[1])))
+               and not sq.bijective and S.bijective and S.native and not sq.native
+               and raises(lambda: profile(sq, a, linear=(1, 0)))))
 
     for name, good in ok:
         print(("PASS " if good else "FAIL ") + name)
