@@ -89,6 +89,14 @@ NRR-C24  2026-10-24  The Navigator's own error, found at the Originator's reques
          comparative results. Ten sentences of the three sealed outputs are kept as written (L-520). The Companion and Core
          prose is retyped: comparative studies stay optional in Appendix S, each in its own scope, and none decides the
          protocol, its premise, its coordinate or its readings. M286 now flags the pattern (TRIAL).
+NRR-C25  2026-12-06  A census movement caused by a rule change is not a finding. The amendment of 6 December 2026 made every modal verb a
+         stopword (CB-154), a rule chosen by its re-addressing count before any census was computed. The frameworks
+         census moved with it: the Jewish atlas went from SEVENTH 9 (chance 0.065) to SEVENTH 10 (chance 0.018) because
+         "shall" left "That which hath been is that which shall be"; the Neoplatonic and Leibnizian atlases each gained a
+         SEVENTH line. The M319 PROXIMITY figures moved too (Neoplatonic 11 to 36, Leibnizian 22 to 49, Jewish 93 to 74,
+         Islamic 5 to 0; Companion 83.3). The figure 0.018, and every such movement, is not evidence for an atlas or
+         the seventh; any reading of it is POST-HOC (M230). records/manifestation/lens_phases.txt;
+         records/resonance/proximity.txt; records/linguistics/study.txt; RX-38.
 READING NOTE 2026-10-16 (Core L-490, L-491; records/reexamination/REEXAMINATION.md RX-27). Entries above are kept as
 written. Their "tier n" reads Congruence Depth n. Each entry describes where the structure was not found in one
 representation. No entry is a failure of Omega42 or a judgment on its premise, which no comparison grades.

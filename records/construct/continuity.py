@@ -40,8 +40,14 @@ def main():
         m = re.search(r'n1=(\d+) words, n2=(\d+) letters, n3=(\d+)', t)
         if not m: continue
         n = cr.navigate(d['domain']); tot += 1; ok = (n['n1'], n['n2'], n['n3']) == tuple(int(x) for x in m.groups()); same += ok
-        L.append('  %s (%s, %s): stated %s, recomputed (%d, %d, %d), anchor P%d: %s' % (d['id'], d['accepted_utc'][:10], d.get('execution', '?'), '(%s, %s, %s)' % m.groups(), n['n1'], n['n2'], n['n3'], n['anchor'], 'SAME' if ok else 'DIFFERENT, a count made by hand by a TEXT-ONLY Navigator' if 'TEXT' in d.get('execution', '') else 'DIFFERENT'))
-    sc = [x for x in L if x.startswith('  NAV-') and 'TEXT-ONLY' not in x]
+        amended = False
+        if not ok:   # the amendment of 6 December 2026 (CB-154): recount with may, might, must and shall counted again
+            sw = cr.CANONICAL_STOPWORDS; cr.CANONICAL_STOPWORDS = sw - {'may', 'might', 'must', 'shall'}
+            o = cr.navigate(d['domain']); cr.CANONICAL_STOPWORDS = sw
+            if (o['n1'], o['n2'], o['n3']) == tuple(int(x) for x in m.groups()):
+                amended = True
+        L.append('  %s (%s, %s): stated %s, recomputed (%d, %d, %d), anchor P%d: %s' % (d['id'], d['accepted_utc'][:10], d.get('execution', '?'), '(%s, %s, %s)' % m.groups(), n['n1'], n['n2'], n['n3'], n['anchor'], 'SAME' if ok else 'DIFFERENT under the amended counting rules of 6 December 2026 (every modal verb a stopword, CB-154); the stated counts are those of the rules it was counted under' if amended else 'DIFFERENT, a count made by hand by a TEXT-ONLY Navigator' if 'TEXT' in d.get('execution', '') else 'DIFFERENT'))
+    sc = [x for x in L if x.startswith('  NAV-') and 'TEXT-ONLY' not in x and 'amended counting rules' not in x]
     L.append('  %d of %d recompute to their stated counts; of the counts made by the script, %d of %d' % (same, tot, sum('SAME' in x for x in sc), len(sc)))
     L.append('(4) WHAT THE CONSTRUCT ADDED, FROM ITS DIFFED OUTPUTS [EXACT]')
     po = open(rel('records', 'construct', 'primordial_output.txt'), encoding='utf-8').read()

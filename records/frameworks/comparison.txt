@@ -133,19 +133,19 @@
   ISL 10         | We are nearer to him than his jugular vein.              | P3  Desire       | state (3, 8) Voice B | E13 n1 6: state 1/9, anchor 73/81
   ISL 11         | Show us the straight path.                               | P2  Generator    | state (2, 0) Voice B | E13 n1 4: state 1/9, anchor 73/81
   ISL 12         | Lo! we are Allah's and lo! unto Him we are returning.    | P4  Unity        | state (4, 1) Voice A | E13 n1 8: state 1/9, anchor 73/81
-  ISL 13         | As We began the first creation, We shall repeat it.      | P8  Generation   | state (8, 3) Voice C | E13 n1 7: state 1/9, anchor 73/81
-  ISL 14         | There remaineth but the Countenance of thy Lord of Might and Glory. | P8  Generation   | state (8, 3) Voice C | E13 n1 7: state 1/9, anchor 73/81
-  LINKS: ISL 1 rests on ISL 8; ISL 2 rests on ISL 8; ISL 7 rests on ISL 13; ISL 7 rests on ISL 14; ISL 9 rests on ISL 8; ISL 10 rests on ISL 13; ISL 10 rests on ISL 14; ISL 11 rests on ISL 8
-  COVERAGE    4   P(null >= observed) = 0.749 | given word counts (E13) = 0.783
-  HOME        5   P(null >= observed) = 0.406 | given word counts (E13) = 0.313
+  ISL 13         | As We began the first creation, We shall repeat it.      | P3  Desire       | state (3, 5) Voice A | E13 n1 6: state 1/9, anchor 73/81
+  ISL 14         | There remaineth but the Countenance of thy Lord of Might and Glory. | P5  Law          | state (3, 5) Voice A | E13 n1 6: state 1/9, anchor 1/81
+  LINKS: ISL 1 rests on ISL 8; ISL 2 rests on ISL 8; ISL 9 rests on ISL 8; ISL 11 rests on ISL 8
+  COVERAGE    4   P(null >= observed) = 0.749 | given word counts (E13) = 0.872
+  HOME        3   P(null >= observed) = 0.832 | given word counts (E13) = 0.782
   SEEDS       0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  LINKS       8   P(null >= observed) = 0.682 | given word counts (E13) = 0.972
+  LINKS       4   P(null >= observed) = 0.958 | given word counts (E13) = 0.986
   MIRRORS     0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  ANCHORS     6   P(null >= observed) = 0.972 | given word counts (E13) = 0.990
+  ANCHORS     6   P(null >= observed) = 0.972 | given word counts (E13) = 0.495
 
 === HINDU (13 statements) ===
   HIN 1          | In the beginning there was that only which is, one only, without a second. | P4  Unity        | state (4, 8) Voice C | E13 n1 8: state 1/9, anchor 73/81
-  HIN 2          | It thought, may I be many, may I grow forth.             | P4  Unity        | state (4, 5) Voice C | E13 n1 8: state 1/9, anchor 73/81
+  HIN 2          | It thought, may I be many, may I grow forth.             | P3  Desire       | state (3, 2) Voice C | E13 n1 6: state 1/9, anchor 73/81
   HIN 3          | It is the Self, and thou art it.                         | P6  Seed/Causal  | state (6, 1) Voice B | E13 n1 3: state 1/9, anchor 73/81
   HIN 4          | That from whence these beings are born, that by which, when born, they live, that into which they enter at their death, try to know that. | P3  Desire       | state (3, 7) Voice A | E13 n1 15: state 1/9, anchor 73/81
   HIN 5          | That is Brahman.                                         | P5  Law          | state (5, 8) Voice A | E13 n1 1: state 1/9, anchor 73/81
@@ -158,10 +158,10 @@
   HIN 12         | I am born age after age.                                 | P7  Navigator    | state (7, 2) Voice B | E13 n1 5: state 1/9, anchor 73/81
   HIN 13         | On attaining to me there is no re-birth.                 | P7  Navigator    | state (7, 7) Voice B | E13 n1 5: state 1/9, anchor 73/81
   LINKS: HIN 8 rests on HIN 3; HIN 10 rests on HIN 9; HIN 10 rests on HIN 12; HIN 10 rests on HIN 13; HIN 11 rests on HIN 3
-  COVERAGE    3   P(null >= observed) = 0.996 | given word counts (E13) = 0.996
-  HOME        3   P(null >= observed) = 0.789 | given word counts (E13) = 0.863
+  COVERAGE    3   P(null >= observed) = 0.996 | given word counts (E13) = 0.998
+  HOME        3   P(null >= observed) = 0.789 | given word counts (E13) = 0.810
   SEEDS       0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  LINKS       5   P(null >= observed) = 0.858 | given word counts (E13) = 0.821
+  LINKS       5   P(null >= observed) = 0.858 | given word counts (E13) = 0.822
   MIRRORS     0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
   ANCHORS     7   P(null >= observed) = 0.731 | given word counts (E13) = 0.848
 
@@ -169,7 +169,7 @@
   BUD 1          | All that we are is the result of what we have thought.   | P8  Generation   | state (3, 8) Voice B | E13 n1 6: state 1/9, anchor 1/81
   BUD 2          | Pain follows him, as the wheel follows the foot of the ox that draws the carriage. | P9  Fixpoint     | state (0, 0) Fix | SEED | E13 n1 9: state 1/9, anchor 73/81
   BUD 3          | Hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule. | P5  Law          | state (5, 6) Voice A | E13 n1 10: state 1/9, anchor 73/81
-  BUD 4          | Looking for the maker of this tabernacle, I shall have to run through a course of many births. | P1  Fixpoint     | state (1, 2) Voice A | E13 n1 11: state 1/9, anchor 73/81
+  BUD 4          | Looking for the maker of this tabernacle, I shall have to run through a course of many births. | P5  Law          | state (5, 4) Voice C | E13 n1 10: state 1/9, anchor 73/81
   BUD 5          | Painful is birth again and again.                        | P2  Generator    | state (2, 2) Voice B | E13 n1 4: state 1/9, anchor 73/81
   BUD 6          | But now, maker of the tabernacle, thou hast been seen; thou shalt not make up this tabernacle again. | P6  Seed/Causal  | state (6, 3) Wheel | E13 n1 12: state 1/9, anchor 73/81
   BUD 7          | Self is the lord of self, who else could be the lord?    | P7  Navigator    | state (7, 5) Voice B | E13 n1 5: state 1/9, anchor 73/81
@@ -179,13 +179,13 @@
   BUD 11         | All created things perish.                               | P6  Seed/Causal  | state (6, 5) Voice B | E13 n1 3: state 1/9, anchor 73/81
   BUD 12         | All created things are grief and pain.                   | P2  Generator    | state (2, 2) Voice B | E13 n1 4: state 1/9, anchor 73/81
   BUD 13         | All forms are unreal.                                    | P1  Fixpoint     | state (1, 1) Voice A | SEED | E13 n1 2: state 1/9, anchor 73/81
-  LINKS: BUD 4 rests on BUD 6; BUD 4 rests on BUD 10; BUD 4 rests on BUD 11; BUD 5 rests on BUD 7; BUD 9 rests on BUD 2; BUD 9 rests on BUD 8; BUD 12 rests on BUD 7; BUD 13 rests on BUD 6; BUD 13 rests on BUD 10; BUD 13 rests on BUD 11
-  COVERAGE    4   P(null >= observed) = 0.713 | given word counts (E13) = 0.846
-  HOME        3   P(null >= observed) = 0.789 | given word counts (E13) = 0.667
-  SEEDS       2   P(null >= observed) = 0.191 | given word counts (E13) = 0.352
-  LINKS      10   P(null >= observed) = 0.260 | given word counts (E13) = 0.708
+  LINKS: BUD 5 rests on BUD 7; BUD 9 rests on BUD 2; BUD 9 rests on BUD 8; BUD 12 rests on BUD 7; BUD 13 rests on BUD 6; BUD 13 rests on BUD 10; BUD 13 rests on BUD 11
+  COVERAGE    4   P(null >= observed) = 0.713 | given word counts (E13) = 0.849
+  HOME        4   P(null >= observed) = 0.566 | given word counts (E13) = 0.497
+  SEEDS       2   P(null >= observed) = 0.191 | given word counts (E13) = 0.262
+  LINKS       7   P(null >= observed) = 0.651 | given word counts (E13) = 0.800
   MIRRORS     0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  ANCHORS     8   P(null >= observed) = 0.324 | given word counts (E13) = 0.176
+  ANCHORS     8   P(null >= observed) = 0.324 | given word counts (E13) = 0.198
 
 === JEWISH (13 statements) ===
   JEW 1          | In the beginning God created the heaven and the earth.   | P7  Navigator    | state (7, 6) Voice A | E13 n1 5: state 1/9, anchor 73/81
@@ -200,32 +200,32 @@
   JEW 10         | Declaring the end from the beginning.                    | P6  Seed/Causal  | state (6, 6) Wheel | E13 n1 3: state 1/9, anchor 73/81
   JEW 11         | One generation passeth away, and another generation cometh; and the earth abideth for ever. | P5  Law          | state (5, 0) Voice C | E13 n1 10: state 1/9, anchor 73/81
   JEW 12         | The wind goeth toward the south, and turneth about unto the north; it turneth about continually in its circuit. | P8  Generation   | state (5, 8) Voice A | E13 n1 10: state 1/9, anchor 1/81
-  JEW 13         | That which hath been is that which shall be.             | P2  Generator    | state (2, 5) Voice C | SEED | E13 n1 4: state 1/9, anchor 73/81
-  LINKS: JEW 5 rests on JEW 8; JEW 6 rests on JEW 1; JEW 6 rests on JEW 3; JEW 6 rests on JEW 7; JEW 13 rests on JEW 1; JEW 13 rests on JEW 3; JEW 13 rests on JEW 7
-  COVERAGE    4   P(null >= observed) = 0.713 | given word counts (E13) = 0.466
+  JEW 13         | That which hath been is that which shall be.             | P6  Seed/Causal  | state (6, 7) Voice C | E13 n1 3: state 1/9, anchor 73/81
+  LINKS: JEW 5 rests on JEW 8; JEW 6 rests on JEW 1; JEW 6 rests on JEW 3; JEW 6 rests on JEW 7
+  COVERAGE    4   P(null >= observed) = 0.713 | given word counts (E13) = 0.634
   HOME        5   P(null >= observed) = 0.335 | given word counts (E13) = 0.503
-  SEEDS       1   P(null >= observed) = 0.562 | given word counts (E13) = 0.375
-  LINKS       7   P(null >= observed) = 0.651 | given word counts (E13) = 0.652
-  MIRRORS     3   P(null >= observed) = 0.068 | given word counts (E13) = 0.089
-  ANCHORS     7   P(null >= observed) = 0.731 | given word counts (E13) = 0.804
+  SEEDS       0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
+  LINKS       4   P(null >= observed) = 0.925 | given word counts (E13) = 0.904
+  MIRRORS     3   P(null >= observed) = 0.068 | given word counts (E13) = 0.050
+  ANCHORS     7   P(null >= observed) = 0.731 | given word counts (E13) = 0.845
 
 === NEOPLATONIC (9 statements) ===
   NEO 1          | The One is all things and no one of them.                | P2  Generator    | state (2, 8) Voice A | E13 n1 4: state 1/9, anchor 73/81
   NEO 2          | The source of all things is not all things.              | P6  Seed/Causal  | state (6, 0) Wheel | E13 n1 3: state 1/9, anchor 73/81
   NEO 3          | Seeking nothing, possessing nothing, lacking nothing, the One is perfect. | P4  Unity        | state (4, 5) Voice C | E13 n1 8: state 1/9, anchor 73/81
   NEO 4          | In our metaphor, it has overflowed, and its exuberance has produced the new. | P4  Unity        | state (4, 6) Voice B | E13 n1 8: state 1/9, anchor 73/81
-  NEO 5          | The source must be no Being but Being's generator.       | P6  Seed/Causal  | state (6, 5) Voice B | E13 n1 3: state 1/9, anchor 73/81
+  NEO 5          | The source must be no Being but Being's generator.       | P1  Fixpoint     | state (1, 3) Voice B | SEED | E13 n1 2: state 1/9, anchor 73/81
   NEO 6          | This product has turned again to its begetter and been filled and has become its contemplator. | P9  Fixpoint     | state (0, 1) Voice A | E13 n1 9: state 1/9, anchor 73/81
   NEO 7          | They will know their source and Principle since by principle they see principle. | P2  Generator    | state (5, 2) Voice B | E13 n1 10: state 1/9, anchor 1/81
   NEO 8          | This is the life of gods and of the godlike and blessed among men. | P3  Desire       | state (3, 6) Wheel | E13 n1 6: state 1/9, anchor 73/81
   NEO 9          | The passing of solitary to solitary.                     | P6  Seed/Causal  | state (6, 7) Voice C | E13 n1 3: state 1/9, anchor 73/81
-  LINKS: NEO 3 rests on NEO 6; NEO 4 rests on NEO 6
-  COVERAGE    4   P(null >= observed) = 0.517 | given word counts (E13) = 0.680
-  HOME        2   P(null >= observed) = 0.797 | given word counts (E13) = 0.874
-  SEEDS       0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  LINKS       2   P(null >= observed) = 0.861 | given word counts (E13) = 0.873
+  LINKS: NEO 3 rests on NEO 6; NEO 4 rests on NEO 6; NEO 5 rests on NEO 2; NEO 5 rests on NEO 9
+  COVERAGE    4   P(null >= observed) = 0.517 | given word counts (E13) = 0.652
+  HOME        2   P(null >= observed) = 0.797 | given word counts (E13) = 0.873
+  SEEDS       1   P(null >= observed) = 0.437 | given word counts (E13) = 0.454
+  LINKS       4   P(null >= observed) = 0.508 | given word counts (E13) = 0.767
   MIRRORS     0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  ANCHORS     5   P(null >= observed) = 0.936 | given word counts (E13) = 0.989
+  ANCHORS     6   P(null >= observed) = 0.664 | given word counts (E13) = 0.971
 
 === STOIC (9 statements) ===
   STO 1          | Constantly regard the universe as one living being, having one substance and one soul. | P5  Law          | state (5, 2) Voice B | E13 n1 10: state 1/9, anchor 73/81
@@ -250,16 +250,16 @@
   SPI 2          | That thing is called free, which exists solely by the necessity of its own nature. | P4  Unity        | state (4, 1) Voice A | E13 n1 8: state 1/9, anchor 73/81
   SPI 3          | Besides God no substance can be granted or conceived.    | P7  Navigator    | state (7, 4) Voice C | E13 n1 5: state 1/9, anchor 73/81
   SPI 4          | Whatsoever is, is in God, and without God nothing can be, or be conceived. | P6  Seed/Causal  | state (3, 6) Wheel | E13 n1 6: state 1/9, anchor 1/81
-  SPI 5          | From the necessity of the divine nature must follow an infinite number of things in infinite ways. | P5  Law          | state (5, 0) Voice C | E13 n1 10: state 1/9, anchor 73/81
+  SPI 5          | From the necessity of the divine nature must follow an infinite number of things in infinite ways. | P9  Fixpoint     | state (0, 7) Voice B | E13 n1 9: state 1/9, anchor 73/81
   SPI 6          | God is the indwelling and not the transient cause of all things. | P7  Navigator    | state (7, 3) Voice C | E13 n1 5: state 1/9, anchor 73/81
   SPI 7          | Nothing in the universe is contingent.                   | P6  Seed/Causal  | state (6, 8) Voice C | E13 n1 3: state 1/9, anchor 73/81
   SPI 8          | Things could not have been brought into being by God in any manner or in any order different from that which has in fact obtained. | P1  Fixpoint     | state (1, 3) Voice B | SEED | E13 n1 11: state 1/9, anchor 73/81
   SPI 9          | The order and connection of ideas is the same as the order and connection of things. | P3  Desire       | state (3, 7) Voice A | E13 n1 6: state 1/9, anchor 73/81
-  LINKS: SPI 8 rests on SPI 4; SPI 8 rests on SPI 7
-  COVERAGE    4   P(null >= observed) = 0.517 | given word counts (E13) = 0.614
-  HOME        5   P(null >= observed) = 0.094 | given word counts (E13) = 0.082
-  SEEDS       1   P(null >= observed) = 0.437 | given word counts (E13) = 0.387
-  LINKS       2   P(null >= observed) = 0.861 | given word counts (E13) = 0.358
+  LINKS: SPI 2 rests on SPI 5; SPI 8 rests on SPI 4; SPI 8 rests on SPI 7
+  COVERAGE    4   P(null >= observed) = 0.517 | given word counts (E13) = 0.652
+  HOME        4   P(null >= observed) = 0.261 | given word counts (E13) = 0.176
+  SEEDS       1   P(null >= observed) = 0.437 | given word counts (E13) = 0.455
+  LINKS       3   P(null >= observed) = 0.696 | given word counts (E13) = 0.341
   MIRRORS     0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
   ANCHORS     6   P(null >= observed) = 0.664 | given word counts (E13) = 0.821
 
@@ -282,20 +282,20 @@
   ANCHORS     5   P(null >= observed) = 0.936 | given word counts (E13) = 0.994
 
 === LEIBNIZIAN (7 statements) ===
-  LEI 1          | The Monad, of which we shall here speak, is nothing but a simple substance. | P6  Seed/Causal  | state (0, 6) Wheel | E13 n1 9: state 1/9, anchor 1/81
+  LEI 1          | The Monad, of which we shall here speak, is nothing but a simple substance. | P4  Unity        | state (4, 8) Voice C | E13 n1 8: state 1/9, anchor 73/81
   LEI 2          | The Monads have no windows, through which anything could come in or go out. | P9  Fixpoint     | state (0, 5) Voice C | E13 n1 9: state 1/9, anchor 73/81
   LEI 3          | God alone is the primary unity or original simple substance. | P8  Generation   | state (8, 8) Voice A | E13 n1 7: state 1/9, anchor 73/81
   LEI 4          | It is a perpetual living mirror of the universe.         | P2  Generator    | state (2, 1) Voice B | E13 n1 4: state 1/9, anchor 73/81
   LEI 5          | They agree with each other in virtue of the pre-established harmony between all substances. | P9  Fixpoint     | state (0, 2) Voice B | E13 n1 9: state 1/9, anchor 73/81
   LEI 6          | There can be no fact real or existing, no statement true, unless there be a sufficient reason. | P5  Law          | state (5, 8) Voice A | E13 n1 10: state 1/9, anchor 73/81
   LEI 7          | Truths of reasoning are necessary and their opposite is impossible. | P3  Desire       | state (3, 1) Voice C | E13 n1 6: state 1/9, anchor 73/81
-  LINKS: LEI 7 rests on LEI 3
-  COVERAGE    4   P(null >= observed) = 0.352 | given word counts (E13) = 0.460
-  HOME        2   P(null >= observed) = 0.664 | given word counts (E13) = 0.611
+  LINKS: LEI 1 rests on LEI 2; LEI 1 rests on LEI 5; LEI 7 rests on LEI 3
+  COVERAGE    3   P(null >= observed) = 0.907 | given word counts (E13) = 0.923
+  HOME        3   P(null >= observed) = 0.345 | given word counts (E13) = 0.389
   SEEDS       0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  LINKS       1   P(null >= observed) = 0.838 | given word counts (E13) = 0.886
+  LINKS       3   P(null >= observed) = 0.360 | given word counts (E13) = 0.745
   MIRRORS     0   P(null >= observed) = 1.000 | given word counts (E13) = 1.000
-  ANCHORS     6   P(null >= observed) = 0.304 | given word counts (E13) = 0.117
+  ANCHORS     6   P(null >= observed) = 0.304 | given word counts (E13) = 0.751
 
 === PYTHAGOREAN (9 statements) ===
   PYT 1          | Numbers are by nature the first.                         | P6  Seed/Causal  | state (6, 0) Wheel | E13 n1 3: state 1/9, anchor 73/81
@@ -317,7 +317,7 @@
 
 === HERACLITEAN (10 statements) ===
   HER 1          | All things are one.                                      | P1  Fixpoint     | state (1, 0) Voice A | E13 n1 2: state 1/9, anchor 73/81
-  HER 2          | It was ever, is now, and ever shall be an ever-living Fire, with measures of it kindling, and measures going out. | P6  Seed/Causal  | state (6, 4) Voice A | E13 n1 12: state 1/9, anchor 73/81
+  HER 2          | It was ever, is now, and ever shall be an ever-living Fire, with measures of it kindling, and measures going out. | P1  Fixpoint     | state (1, 6) Voice C | E13 n1 11: state 1/9, anchor 73/81
   HER 3          | The way up and the way down is one and the same.         | P7  Navigator    | state (7, 3) Voice C | E13 n1 5: state 1/9, anchor 73/81
   HER 4          | All things are an exchange for Fire, and Fire for all things. | P7  Navigator    | state (7, 5) Voice B | E13 n1 5: state 1/9, anchor 73/81
   HER 5          | It is an attunement of opposite tensions, like that of the bow and the lyre. | P3  Desire       | state (3, 5) Voice A | E13 n1 6: state 1/9, anchor 73/81
@@ -326,13 +326,13 @@
   HER 8          | In the circumference of a circle the beginning and end are common. | P7  Navigator    | state (7, 5) Voice B | E13 n1 5: state 1/9, anchor 73/81
   HER 9          | Man's character is his fate.                             | P2  Generator    | state (2, 5) Voice C | SEED | E13 n1 4: state 1/9, anchor 73/81
   HER 10         | You cannot step twice into the same rivers.              | P2  Generator    | state (2, 0) Voice B | E13 n1 4: state 1/9, anchor 73/81
-  LINKS: HER 1 rests on HER 2; HER 6 rests on HER 3; HER 6 rests on HER 4; HER 6 rests on HER 8; HER 7 rests on HER 3; HER 7 rests on HER 4; HER 7 rests on HER 8; HER 9 rests on HER 3; HER 9 rests on HER 4; HER 9 rests on HER 8; HER 10 rests on HER 3; HER 10 rests on HER 4; HER 10 rests on HER 8
-  COVERAGE    3   P(null >= observed) = 0.980 | given word counts (E13) = 0.975
-  HOME        2   P(null >= observed) = 0.846 | given word counts (E13) = 0.688
-  SEEDS       1   P(null >= observed) = 0.472 | given word counts (E13) = 0.514
-  LINKS      13   P(null >= observed) = 0.002 | given word counts (E13) = 0.043
-  MIRRORS     3   P(null >= observed) = 0.017 | given word counts (E13) = 0.107
-  ANCHORS     5   P(null >= observed) = 0.969 | given word counts (E13) = 0.940
+  LINKS: HER 6 rests on HER 3; HER 6 rests on HER 4; HER 6 rests on HER 8; HER 7 rests on HER 3; HER 7 rests on HER 4; HER 7 rests on HER 8; HER 9 rests on HER 3; HER 9 rests on HER 4; HER 9 rests on HER 8; HER 10 rests on HER 3; HER 10 rests on HER 4; HER 10 rests on HER 8
+  COVERAGE    3   P(null >= observed) = 0.980 | given word counts (E13) = 0.964
+  HOME        3   P(null >= observed) = 0.609 | given word counts (E13) = 0.389
+  SEEDS       1   P(null >= observed) = 0.472 | given word counts (E13) = 0.623
+  LINKS      12   P(null >= observed) = 0.005 | given word counts (E13) = 0.068
+  MIRRORS     2   P(null >= observed) = 0.107 | given word counts (E13) = 0.319
+  ANCHORS     4   P(null >= observed) = 0.999 | given word counts (E13) = 0.999
 
 === KAUFFMAN (9 statements) ===
   KAU 1          | A distinction is the first act, and from it a world of marked and unmarked states arises. | P4  Unity        | state (4, 7) Voice B | E13 n1 8: state 1/9, anchor 73/81

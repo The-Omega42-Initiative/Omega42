@@ -37,6 +37,7 @@ import frame_audit as fa
 import output_id as oi
 import manifestation as mf
 import consciousness as cs
+import adaptors
 
 SET = os.path.join(ROOT, 'records', 'conformance', 'practice_set.txt')
 ARMS = (('Yang', 5), ('Yin', 18), ('4D', 8), ('Antipode', 12))
@@ -51,13 +52,24 @@ def load_set(path=SET):
 
 
 def expected(domain):
-    x = cr.navigate(domain)
-    a, r1, r2, r3, tfi = cr.determine_anchor(x['n1'], x['n2'], x['n3'])
+    # Part 3.43 routing first (CB-131, Originator 6 December 2026): Latin text is counted by the canonical
+    # extraction; a script with an adaptor is counted by that adaptor; a script with none is held ZERO-COUNT,
+    # with no coordinate. Before this fix every non-Latin domain was given (0, 0, 0) and P9.
+    rt = adaptors.route(domain)
+    if rt['route'] == 'ZERO-COUNT':
+        return dict(route='ZERO-COUNT', adaptor=None, reason=rt['reason'], n=None, anchor=None,
+                    arms={k: None for k, _ in ARMS}, state=None, voice=None, norm=None, stratum=None, half=None)
+    if rt['route'] == 'ADAPTED':
+        n = tuple(adaptors.COUNTERS[rt['adaptor']](domain))
+    else:
+        x = cr.navigate(domain)
+        n = (x['n1'], x['n2'], x['n3'])
+    a, r1, r2, r3, tfi = cr.determine_anchor(*n)
     s = (r1 % 9, r2 % 9)
     stratum, half, loop = mf.classify(s)
     voice = cg.sig(domain)['voice']
-    return dict(n=(x['n1'], x['n2'], x['n3']), anchor=a, arms={k: (a + o) % 24 for k, o in ARMS}, state=s, voice=voice,
-                norm=mf.N(s), stratum=stratum, half=half)
+    return dict(route=rt['route'], adaptor=rt['adaptor'], n=n, anchor=a, arms={k: (a + o) % 24 for k, o in ARMS},
+                state=s, voice=voice, norm=mf.N(s), stratum=stratum, half=half)
 
 
 def key_text(path=SET):
@@ -118,10 +130,18 @@ def check_one(text):
     if not dom: return None, [('A0', False, 'no DOMAIN VERBATIM line')], [], False
     e = expected(dom); res = []
     rep = cg.reported_anchor(text)
-    res.append(('A1 anchor', rep == e['anchor'], 'reported P%s, recomputed P%d' % (rep, e['anchor'])))
-    ra = reported_arms(text)
-    bad = ['%s P%s (recomputed P%d)' % (k, ra[k], e['arms'][k]) for k, _ in ARMS if ra[k] != e['arms'][k]]
-    res.append(('A2 arms', not bad, '; '.join(bad) or 'all four match'))
+    if e['route'] == 'ZERO-COUNT':
+        # Part 3.43: no coordinate exists; a navigation that reports one has computed a value the canon withholds.
+        res.append(('A1 anchor', rep is None, 'ZERO-COUNT (Part 3.43): no coordinate; reported P%s' % rep))
+        ra = reported_arms(text)
+        bad = ['%s P%s (none exists)' % (k, ra[k]) for k, _ in ARMS if ra[k] is not None]
+        res.append(('A2 arms', not bad, '; '.join(bad) or 'none reported, as required'))
+    else:
+        via = '' if e['route'] == 'CANONICAL' else ' via %s' % e['adaptor']
+        res.append(('A1 anchor', rep == e['anchor'], 'reported P%s, recomputed P%d%s' % (rep, e['anchor'], via)))
+        ra = reported_arms(text)
+        bad = ['%s P%s (recomputed P%d)' % (k, ra[k], e['arms'][k]) for k, _ in ARMS if ra[k] != e['arms'][k]]
+        res.append(('A2 arms', not bad, '; '.join(bad) or 'all four match'))
     fails = [r for r in fc.check(text) if r[0] == 'FAIL']
     res.append(('A3 format', not fails, '; '.join('%s%s' % (f[1], (': ' + f[2]) if f[2] else '') for f in fails) or 'PASS'))
     l1 = layer1(text)
@@ -185,6 +205,15 @@ def selftest():
     check('a question over two lines reads as one (CB-129)', two != sample and domain_verbatim(two) == domain_verbatim(sample) == 'What is the Human Condition?')
     check('a two-line question passes A1 like the one-line form', dict((r[0], r[1]) for r in check_one(two)[1])['A1 anchor'])
     check('letter case does not change the recomputed values (CB-129)', expected('what is the human condition?') == expected('What is the Human Condition?'))
+    # CB-131: Part 3.43 routing; CB-137: typographic fold (Rev.452)
+    check('a Latin domain is counted canonically (CB-131)', expected('What is love?')['route'] == 'CANONICAL')
+    ru = expected('Что такое сознание?')
+    check('a Cyrillic domain is counted by its adaptor, not given P9 (CB-131)', ru['route'] == 'ADAPTED' and ru['adaptor'] == 'RU-CYRL-1' and ru['n'] != (0, 0, 0))
+    zc = expected('什么是意识？')
+    check('a script with no adaptor is ZERO-COUNT with no coordinate (CB-131)', zc['route'] == 'ZERO-COUNT' and zc['anchor'] is None)
+    check('a ZERO-COUNT navigation reporting an anchor fails A1 (CB-131)', not dict((r[0], r[1]) for r in check_one(sample.replace(dom, '什么是意识？'))[1])['A1 anchor'])
+    check('curly and straight apostrophes give one coordinate (CB-137)', expected('Why don\u2019t we dream?') == expected("Why don't we dream?"))
+    check('accented and plain Latin spellings give one coordinate (CB-137)', expected('What is na\u00efve realism?') == expected('What is naive realism?'))
     check('CF-03 recomputes to P3, state (3, 5) on Voice A, norm 8, MANIFEST', e['anchor'] == 3 and e['state'] == (3, 5) and e['voice'] == 'Voice A' and e['norm'] == 8 and e['half'] == 'MANIFEST')
     print('M314 SELFTEST: %s' % ('PASS' if ok else 'FAIL'))
     return ok

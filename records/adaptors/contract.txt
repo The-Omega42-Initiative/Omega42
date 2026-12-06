@@ -1,5 +1,5 @@
 M317 ADAPTOR CONTRACT (L-501; Core Part 3.43) -- 9 adaptors
-EN-CANON v450  CANONICAL scripts LATIN | layers content words / letters / syllables | tests 2 | null: UNIFORM-729
+EN-CANON v451  CANONICAL scripts LATIN | layers content words / letters / syllables | tests 2 | null: UNIFORM-729
 KO-HANGUL-1 v1  COMPANION scripts HANGUL | layers eojeol / syllable blocks / jamo | tests 4 | null: HANGUL-STRUCTURAL-1
 DE-LATN-1 v1  COMPANION scripts LATIN (declared) | layers content words / letters / syllables (vowel groups) | tests 3 | null: UNIFORM-729
 FR-LATN-1 v1  COMPANION scripts LATIN (declared) | layers content words / letters / syllables (vowel groups, silent final e) | tests 3 | null: UNIFORM-729

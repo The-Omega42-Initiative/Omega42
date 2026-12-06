@@ -164,7 +164,9 @@ def selftest():
     check('E13: given r1, the anchor is r1 in 73 of 81 triples', all(sum(x['anchor'] == r for x in v) == 73 for r, v in by.items()))
     check('E13: given r1, each state (r1, r2) holds 9 of 81 triples', all(sum(x['state'] == (r % 9, k % 9) for x in v) == 9 for r, v in by.items() for k in range(1, 10)))
     one = [strike('That which hath been is that which shall be')]
-    check('E13: the APE-131 case -- four content words, state (2, 5) at 1/9 given n1', one[0]['n1'] == 4 and one[0]['state'] == (2, 5) and e13_rates(one[0])[0] == '1/9')
+    # Rev.452 (CB-154): shall is a stopword, so APE-131's sentence now has three content words; the APE record keeps
+    # its Rev.449 reading (four words, state (2, 5)) and is re-derived before any comparison (M270).
+    check('E13: the APE-131 case under Rev.452 -- three content words, state (6, 7) at 1/9 given n1', one[0]['n1'] == 3 and one[0]['state'] == (6, 7) and e13_rates(one[0])[0] == '1/9')
     import tempfile
     f = tempfile.NamedTemporaryFile('w', suffix='.txt', delete=False); f.write('# t\nA 1 | One.\nA 2 | Two.\nA 3 | Three.\nA 4 | Four.\nA 5 | Five.\nA 6 | Six.\n'); f.close()
     five = ['ANCHOR=A 1', 'YANG=A 2', 'YIN=A 3', '4D=A 4', 'ANTIPODE=A 5']

@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1358147,
-   "tokens_est": 339537,
-   "sha256": "86465965674ce12db81ac3b70a33fc08f0426839f412182ab70bfc44b78a51ae"
+   "chars": 1358876,
+   "tokens_est": 339719,
+   "sha256": "dd6ab6ff8a8db33b0951a1672cf014e732f962aa837498724893f6df48c71fbd"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2079282,
-   "tokens_est": 519821,
-   "sha256": "8c1fc7e27de61c112979bf73564a1391429cbdaf3d141655fcceb32a971984c3"
+   "chars": 2081634,
+   "tokens_est": 520409,
+   "sha256": "83a08af37d5bd811dd92c5f21249ed61405d6255d99e7c81f953692e57fe5874"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479228,
-   "tokens_est": 119807,
-   "sha256": "61ae86abbe5926bc2ca1bd3488c3337944b7ba67fd5a16dde141fceaf85e0eef"
+   "chars": 479957,
+   "tokens_est": 119990,
+   "sha256": "942565dc90f5c7ea3c5cab33e9bede32feedb7e522faa2ababcf153d038106b6"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -418,30 +418,30 @@
   {
    "doc": "Core",
    "heading": "1.9 Canonical Stopword List (frozen)",
-   "chars": 2514,
-   "tokens_est": 629,
-   "sha256": "440ffee41c9163b127e1f3d9f739c7e69498a4dea03d55e42a4430731817d45d"
+   "chars": 2260,
+   "tokens_est": 565,
+   "sha256": "6b6228e4c151cd48c079a912f030681615663052ea4b92cfce32a87312a14657"
   },
   {
    "doc": "Core",
    "heading": "1.10 Canonical Contraction Table (frozen)",
-   "chars": 852,
-   "tokens_est": 213,
-   "sha256": "ed5db3a70aabc79d748568bb23fb833c724a23a72579b57c92c3ae9d9b9e1f06"
+   "chars": 1297,
+   "tokens_est": 324,
+   "sha256": "86c4a90c55322e946d3616e16ac1c31e12a36c21ae9ef2f5ebecd27c0f12fbfb"
   },
   {
    "doc": "Core",
    "heading": "1.11 Canonical Syllable-Counting Rule (frozen)",
-   "chars": 1880,
-   "tokens_est": 470,
-   "sha256": "b51b18dc176483eb8111bb0f8168551f799304ad5ca91f61b43d8a8bc054ea3a"
+   "chars": 2008,
+   "tokens_est": 502,
+   "sha256": "a04ed34ea0dfe80f3867a11024e5708956c5ebff73b79902e4e1a920248f06ee"
   },
   {
    "doc": "Core",
    "heading": "1.12 Canonical Pre-Processing Rules for Non-Alphabetic Characters (frozen)",
-   "chars": 4707,
-   "tokens_est": 1177,
-   "sha256": "fc5fc07068693e4630ee2cb0109386ab981a31a51782f9f67d44d9795eb653a3"
+   "chars": 5117,
+   "tokens_est": 1279,
+   "sha256": "629def1ba7283d9c7e7796cf2360559f4d38464954fabf506ffcf97b634af90e"
   },
   {
    "doc": "Core",
@@ -1162,7 +1162,7 @@
    "heading": "8.5 Sample Navigation (format exemplar)",
    "chars": 28451,
    "tokens_est": 7113,
-   "sha256": "d73b2dabcd8c26321bdc452d88563624b4ad0dc6df7bf49ef8d5153c1284688f"
+   "sha256": "5162366a4fa6686348718bf323d46b778a8fd557057815fb2a094599ff7369a9"
   },
   {
    "doc": "Core",
@@ -1246,7 +1246,7 @@
    "heading": "PART 11: CANONICAL REFERENCE IMPLEMENTATION",
    "chars": 9212,
    "tokens_est": 2303,
-   "sha256": "a4b50bad762df5fb7d02bb192235bc1a8c097545835f2701fa5a37bca162f1bc"
+   "sha256": "bc2c3fbae5f703f893d6a1bbb43cea9cd76dd488849669a49b375125d08728ba"
   },
   {
    "doc": "Core",
@@ -2422,7 +2422,7 @@
    "heading": "PART 83: ONE FIGURE, PROXIMITY — AND THE OUTSTANDING ISSUES RESOLVED [PROTOCOL for M319 and L-514]",
    "chars": 3873,
    "tokens_est": 968,
-   "sha256": "508946fbe2357912909f51c9fcd44202da07f72e69d9f5ca52359e2cf4a14cd5"
+   "sha256": "87a9755dd647c3150c52bf7e7c3c42f5e49c0c8e7c70dc7b8f828d08209bdcca"
   },
   {
    "doc": "Companion",
@@ -5486,9 +5486,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 18067,
-   "tokens_est": 4517,
-   "sha256": "e17d302db53d53b12d356f0950044b61a797babee9c6ddaff9cc3771d5772598"
+   "chars": 18226,
+   "tokens_est": 4557,
+   "sha256": "427cdd01af71f67b70be61ff562fb8769911fb52c9356e4cf42dbb2e760b0ca3"
   },
   {
    "doc": "Companion",
@@ -5500,9 +5500,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 238746,
-   "tokens_est": 59687,
-   "sha256": "89159f6ddf92a8ba61de74c4278f551f2e96c9b673c13fbbc90925ff3dbd3e9b"
+   "chars": 240939,
+   "tokens_est": 60235,
+   "sha256": "5677eabdff7a6559db8cb1b368323bcf5ec106edb7b0f1ea19e9eb925d9daf8d"
   }
  ]
 }

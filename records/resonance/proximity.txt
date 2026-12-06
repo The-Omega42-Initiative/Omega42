@@ -2,17 +2,17 @@
 PROXIMITY: out of 100 chance look-alikes, how many the idea or object is closer to the structure of Omega42 than. 50 is chance; 100 closer than every one; 0 farther than every one. For an idea the look-alikes are random atlases with its own word counts; for an object, its frozen class. Listed in the order of the register, never ranked. For the rest -- fit, reading integrity, placement, robustness, provenance, times chance -- ask for the detail (python3 tools/resonance.py --detail [NAME]).
 
   Christian    PROXIMITY  16
-  Islamic      PROXIMITY   5
-  Hindu        PROXIMITY   4
-  Buddhist     PROXIMITY  44
-  Jewish       PROXIMITY  93
-  Neoplatonic  PROXIMITY  11
+  Islamic      PROXIMITY   0
+  Hindu        PROXIMITY   6
+  Buddhist     PROXIMITY  52
+  Jewish       PROXIMITY  74
+  Neoplatonic  PROXIMITY  36
   Stoic        PROXIMITY  72
-  Spinozist    PROXIMITY  89
+  Spinozist    PROXIMITY  85
   Taoist       PROXIMITY  66
-  Leibnizian   PROXIMITY  22
+  Leibnizian   PROXIMITY  49
   Pythagorean  PROXIMITY   1
-  Heraclitean  PROXIMITY  95
+  Heraclitean  PROXIMITY  91
   Kauffman     PROXIMITY   7
   Penrose      PROXIMITY  27
   Wolfram      PROXIMITY  60

@@ -539,3 +539,17 @@ named above. It describes these records and no others.
 - **Now:** each entry is typed by its verification, and kept apart from canon, which the Originator ratifies. Physical correspondence is PENDING, FOR APPLICATION (L-490).
 - **Does not decide:** physical correspondence; canonical status; anything in the Co-Builders' work not entered.
 - **Open:** reconciliation with the Discovery Register (L-530) and the Negative Result Registry (CB-086).
+
+### RX-38 The linguistics of the question
+- **Record:** `records/linguistics/`
+- **Question:** how a question's surface becomes its three counts, and which differences of typing, spelling and wording move the coordinate (Originator, 5 and 6 December 2026; CB-131, CB-137, CB-152 to CB-154).
+- **Jurisdiction:** G (the counts, recomputed before and after the amendment of 6 December 2026)
+- **Found:**
+  - Under Rev.449 a curly apostrophe moved the anchor in 44 of 44 apostrophe questions, and an accent in 10 of 12 spelling pairs; under the amended script in none.
+  - The amendment re-addresses 24 of the 222 questions stored on 6 December 2026, all through the modal verbs; the typographic fold and the contraction table alone move none.
+  - The count does not read negation, quantity, modality or word order.
+  - The frameworks census moves with the modal rule: the Jewish atlas goes from SEVENTH 9 (chance 0.065) to SEVENTH 10 (chance 0.018), and the Neoplatonic and Leibnizian atlases each gain a SEVENTH line, and the M319 PROXIMITY figures move (Neoplatonic 11 to 36, Leibnizian 22 to 49, Jewish 93 to 74). The rule was fixed by its re-addressing count before this census was computed (CB-154); the movement is a consequence of the rule, not a finding.
+- **Then:** n3 was called the syllable count; "a navigation recorded under an earlier SCRIPT SHA-256 is re-derived under the current script before any comparison" (M270).
+- **Now:** n3 is the vowel-group count of Part 1.11; earlier navigations keep the script hash they ran under and are re-derived before comparison.
+- **Does not decide:** what a question means; whether a dictionary syllable count would serve better (CB-153 (B)); any census reading.
+- **Open:** a pronunciation-dictionary n3 as a measured study; the meaning layer (CB-130).

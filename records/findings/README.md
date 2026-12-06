@@ -45,6 +45,7 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-25](F-25.md) | Anticipation horizons and information-preserving transport | Inquiry and native algebra | Finding — independently reproduced |
 | [F-26](F-26.md) | Seven-symbol reconstruction is not unique to seven | Inquiry and native algebra | Decisive negative for tested connection — independently computed by Claude |
 | [F-27](F-27.md) | Native linear commutant and contraction | Inquiry and native algebra | Finding — independently reproduced |
+| [F-28](F-28.md) | What the count reads: typing moved the coordinate, and meaning never reached it | Substrate extraction; linguistics of the question | Finding (decisive negative and correction; verified by Claude, awaiting ChatGPT) |
 
 ## Standing directive: preservation (the Originator (ESC), 3 December 2026)
 "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).

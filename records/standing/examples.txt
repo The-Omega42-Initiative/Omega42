@@ -81,7 +81,7 @@ M333 STANDING RECORD (Core Part 3.59) | "You must accept that this reading prove
   FRAME       [PASS] M286: no intrusion
   APERTURE    [FAIL] M281: FLAGGED -- DIRECTIVE 1
   SCOPE       [OPEN] words to check against the basis: proves, must
-  COORDINATE  [N/A] n = (7, 36, 11), r = (8, 9, 1), anchor P8, state (8, 0): where the statement stands, not whether it holds
+  COORDINATE  [N/A] n = (6, 32, 10), r = (3, 7, 5), anchor P3, state (3, 7): where the statement stands, not whether it holds
   NEGATION    [OPEN] with "not" inserted: the same coordinate -- no congruence from the coordinate separates the two
   QUESTION    [OPEN] the question this statement takes part in, and what would be lost if it were read only as a proposition, are the reader's to name (Core L-533)
   STANDING    UNRESOLVED-Ω42 -- the frame does not determine it by these checks; not false (L-455)

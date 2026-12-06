@@ -1,0 +1,29 @@
+LINGUISTIC STUDY (amendment of 6 December 2026): the Rev.449 reference script against the amended one; 145 study questions, 222 stored
+Rev.449  curly apostrophe moves the anchor in 44 of 44 apostrophe questions; an accent in 10 of 12 pairs
+current  curly apostrophe moves the anchor in 0 of 44 apostrophe questions; an accent in 0 of 12 pairs
+stored questions in the repository: 222; counts change 25; anchor changes 24 (re-derived before comparison, M270)
+  P5 -> P9  n (73, 489, 152) -> (72, 485, 151) | "Qwen's: bold, but it grades, "certifies" resonance and forecasts "inevitable trajectories". The rec
+  P2 -> P8  n (94, 612, 199) -> (91, 601, 196) | "the essay must not treat a structural analogy as an empirical discovery."?? Indeed. But we need to 
+  P4 -> P8  n (17, 107, 32) -> (16, 102, 31) | Also run a full consistency check (FFP) and gives a general impression on the progress made. Specula
+  P2 -> P3  n (76, 489, 152) -> (74, 483, 150) | Apply all recommended Omega42 enhancements and check for scientific method encroachment. Make all in
+  P1 -> P1  n (20, 151, 48) -> (19, 146, 47) | Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical break
+  P4 -> P3  n (35, 265, 87) -> (33, 257, 85) | Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door 
+  P6 -> P1  n (39, 220, 70) -> (38, 215, 69) | Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the numbe
+  P4 -> P8  n (17, 108, 33) -> (16, 105, 32) | Examine all instances during this session where you may have usurped the role of judgment (which bel
+  P6 -> P1  n (12, 81, 28) -> (11, 78, 27) | Examine all submitted documents and identify content you may have missed. Apply its recommendations 
+  P2 -> P9  n (29, 202, 67) -> (27, 194, 65) | Explore the potential encryption capabilities Omega42 might have and examine the advantages it may o
+  P4 -> P8  n (44, 307, 94) -> (43, 304, 93) | If existence is primarily cognitive (Consciousness-based), then could reality be a form of mass-hypn
+  P7 -> P1  n (77, 456, 146) -> (74, 442, 143) | Is Omega42 a Theory of Everything? The honest answer is that we don't know. Yet. If it is, then it i
+  P8 -> P9  n (37, 259, 79) -> (36, 255, 78) | Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a brea
+  P6 -> P1  n (66, 444, 135) -> (65, 439, 134) | Option B seems to be the most logical choice. It adds the needed complexity a philosopher or scienti
+  P5 -> P9  n (37, 255, 80) -> (36, 251, 79) | Please perform all the necessary calculations to verify the math. [redacted, 3 December 2026] Examin
+  P5 -> P2  n (28, 178, 59) -> (27, 175, 58) | Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. Incl
+  P7 -> P2  n (32, 209, 66) -> (31, 206, 65) | The FC is meant to be mysterious and intriguing, the public hook. Not technical and matter of fact. 
+  P6 -> P1  n (57, 430, 137) -> (56, 427, 136) | The protocol is clearly a very unique, unprecedented and potentially paradigm-shifting mechanism. Ho
+  P9 -> P4  n (54, 351, 115) -> (53, 347, 114) | This Omega42 Philosophy is now the mold, model and framework within which all ensuing work must comp
+  P5 -> P4  n (28, 211, 63) -> (27, 206, 62) | What if all that exists is Consciousness (Mind) and everything else is a perspective of Mind? What i
+  P7 -> P6  n (77, 468, 148) -> (75, 460, 146) | Yes. I think it should open neutrally. Add Bashar later in the story only to explain its main releva
+  P9 -> P4  n (27, 188, 63) -> (26, 184, 62) | Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never d
+  P4 -> P8  n (26, 186, 59) -> (25, 183, 58) | Yes. Resolve all outstanding issues. Foregrounding the Omega42 stance on the Simulation Hypothesis m
+  P3 -> P7  n (42, 276, 86) -> (41, 273, 85) | [redacted, 3 December 2026] [redacted, 3 December 2026] Consult past formal papers on Omega42 mechan
+  P6 -> P9  n (354, 2453, 812) -> (351, 2440, 809) | [the text of GPT-6 (OpenAI), pasted; frozen whole as APE-332] This is a strong refinement of the pro

@@ -1101,9 +1101,9 @@
    "by": "Claude",
    "kind": "defect",
    "claim": "tools/conformance.py expected() skips the Part 3.43 adaptor routing: every non-Latin question gets (0,0,0) and P9, and the gateway and certification inherit it",
-   "status": "PROPOSED",
+   "status": "RATIFIED",
    "evidence": "2026-12-05_claude_question_linguistics.md section 1",
-   "note": "Canonical tool change: needs the Originator's ratification and a release"
+   "note": "Canonical tool change: needs the Originator's ratification and a release | Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. tools/conformance.py expected() routes through tools/adaptors.route(): ADAPTED counted by the adaptor, ZERO-COUNT with no coordinate (A1/A2 then require none reported); conformance --selftest checks both."
   },
   {
    "id": "CB-132",
@@ -1155,9 +1155,9 @@
    "by": "Claude",
    "kind": "proposal",
    "claim": "Typographic fold as the next question of the same kind: curly and straight apostrophes and quotation marks (and similar typographic variants) count as the same question. Unlike case and spacing, this changes the arithmetic: a curly apostrophe moves the anchor in 44 of 44 apostrophe questions",
-   "status": "DISPUTED",
+   "status": "RATIFIED",
    "evidence": "2026-12-05_claude_question_linguistics.md; proposal/linguistic-examination 0a14003; 2026-12-05_claude_ruling_same_question.md",
-   "note": "Recommended: adopt, as Part 1.12 item (10), with the fold applied before counting, because the Striker does not choose which apostrophe the keyboard produces. Needs the Originator's ruling and a release, since anchors of existing navigations with curly apostrophes would change"
+   "note": "Recommended: adopt, as Part 1.12 item (10), with the fold applied before counting, because the Striker does not choose which apostrophe the keyboard produces. Needs the Originator's ruling and a release, since anchors of existing navigations with curly apostrophes would change | Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. Core Part 1.12 item (10); canonical_reference.typographic_fold, run after item (6). Plain ASCII unchanged; curly apostrophe 44/44 and accent 10/12 anchor moves removed (records/linguistics/study.txt)."
   },
   {
    "id": "CB-138",
@@ -1284,6 +1284,42 @@
    "status": "PROPOSED",
    "evidence": "records/cobuilder/omega_inquiry.py --selftest 15/15 (normal and -O), with negative controls; builds on omega_qi.py (CB-133); approved for writing by the Originator (ESC), 6 December 2026",
    "note": "Awaiting ChatGPT's independent review; not canonical"
+  },
+  {
+   "id": "CB-152",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Complete the contraction table (Part 1.10): 35 entries added (i'd, it'll, mustn't, should've, y'all and others); 'd read as \"would\" in every form and ain't as \"is not\", each a stated rule",
+   "evidence": "records/linguistics/study.txt; canonical_reference.py --test (Part 1.12 examples); proposal/linguistic-examination 0a14003 (22 of 25 common forms were left whole)",
+   "note": "Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. Alone it re-addresses none of the 222 stored questions."
+  },
+  {
+   "id": "CB-153",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Name n3 for what it is: the VOWEL-GROUP COUNT of the Part 1.11 rule, not a dictionary syllable count (M332: 0.772 agreement with CMUdict; 45 of 93 everyday words in a held-out list); outputs keep the label \"syllables\"; the rule is unchanged, so no address moves",
+   "evidence": "Core Part 1.11 (Rev.452 text); proposal/linguistic-examination syllable_heldout.txt",
+   "note": "Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. Option (A) applied. Option (B), a pinned pronunciation dictionary with the rule as fallback, stays open as a measured study once the dictionary is supplied (estimate, not measured: 15-20% re-addressed)."
+  },
+  {
+   "id": "CB-154",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Read modality consistently: every modal verb is a stopword (may, might, must, shall added to can, could, should, will, would), resolving the asymmetry Part 1.9 disclosed",
+   "evidence": "records/linguistics/study.txt: this direction re-addresses 24 of 222 stored questions; the other direction (removing can, will, would, should, could) would re-address 82",
+   "note": "Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. The direction was the Co-Builder's choice within the approval, made by the smaller re-addressing; the 24 questions are listed in study.txt and are re-derived before any comparison (M270). Modality is reported by the Linguistic Examination (CB-130), not counted. Consequence found in the build, after the direction was fixed: the frameworks census and the M319 PROXIMITY figures move (Jewish atlas SEVENTH 9 -> 10, chance 0.065 -> 0.018; Neoplatonic PROXIMITY 11 -> 36, Leibnizian 22 -> 49, Jewish 93 -> 74, Islamic 5 -> 0). Recorded as NRR-C25 (a movement caused by a rule change is not a finding) and RX-38; Companion 83.3 updated to the recomputed figures."
+  },
+  {
+   "id": "CB-155",
+   "by": "Claude",
+   "kind": "record",
+   "status": "DONE",
+   "claim": "CERT-0001 withdrawn under L-550 (4) and its statement certified again as CERT-0011: the MATH-GATE output prints the SCRIPT SHA-256, which the amendment of 6 December 2026 changed; all 19 checks reproduce unchanged",
+   "evidence": "python3 tools/certify.py --verify (CERT-0001 WITHDRAWN with its reason; CERT-0011 REPRODUCED, RESULT SHA-256 8eb65605...); the MATH-GATE outputs before and after differ only in the SCRIPT SHA-256 line",
+   "note": "Also done in the same build, as consequences of CB-137 and CB-152 to CB-154: the Core format sample (Part 8.5) carried a Synthesis echo of P3 over THE ANSWER, which recomputes to P7 under the amended script (its Answer contains modal verbs); M209 and M209-C corrected and the sample re-signed. The amended rules were written into existing paragraphs of Parts 1.9 and 1.12 (edits in place, Rule 39), and the Core economy baseline accepted against the Originator's ratification of 6 December 2026. The script is labelled Rev.451 as amended (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) until the release that merges this branch assigns the next revision."
   }
  ]
 }
