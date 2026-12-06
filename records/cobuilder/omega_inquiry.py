@@ -162,6 +162,29 @@ def update(space, fibre, readout, response):
     return [x for x in fibre if readout(x) == response]
 
 
+def predict_mass(space, mass):
+    """Push a (possibly nonuniform) distribution {state: probability} one step through the law: the mass of every
+    state moves to its image, and masses landing on one image add (so a non-bijective step is handled too).
+    Added on ChatGPT's review of CB-151 (6 December 2026); predict() is kept for compatibility."""
+    out = {}
+    for x, p in mass.items():
+        if p < 0:
+            raise ValueError("negative mass")
+        y = space.step(x)
+        out[y] = out.get(y, 0) + p
+    return out
+
+
+def update_mass(space, mass, readout, response):
+    """Condition {state: probability} on readout(x) == response and renormalize. An impossible response (no mass)
+    raises ValueError rather than returning an empty or undefined posterior."""
+    kept = {x: p for x, p in mass.items() if readout(x) == response and p > 0}
+    total = sum(kept.values())
+    if total == 0:
+        raise ValueError("impossible response: no prior mass is consistent with it")
+    return {x: p / total for x, p in kept.items()}
+
+
 def horizon_count(k, n):
     m = 3 ** k
     f, g = 0, 1
@@ -212,6 +235,19 @@ def selftest():
                and [n for n in range(25) if horizon_count(2, n) == 3] == [4, 8, 16, 20]))
     S3 = InquirySpace(3)
     ok.append(("depth k=3: readout a reconstructs 729 states in 2 readings", profile(S3, a)["counts"] == [27, 729]))
+    m0 = {x: (Fraction(1, 18) if x[0] == 0 else Fraction(1, 144)) for x in S.states}   # nonuniform prior: half the mass on a == 0
+    m1 = predict_mass(S, m0)
+    ok.append(("PREDICT mass: total mass preserved and every mass moved to its image (nonuniform prior)",
+               sum(m1.values()) == 1 and all(m1[S.step(x)] == p for x, p in m0.items())))
+    post = update_mass(S, m0, a, 0)
+    ok.append(("UPDATE mass: posterior on a == 0 is renormalized, uniform over its 9 states",
+               sum(post.values()) == 1 and len(post) == 9 and len(set(post.values())) == 1))
+    try:
+        update_mass(S, {x: (1 if x == (1, 1) else 0) for x in S.states}, a, 0); impossible = False
+    except ValueError:
+        impossible = True
+    ok.append(("UPDATE mass: an impossible response raises instead of returning an empty posterior", impossible))
+
     for name, good in ok:
         print(("PASS " if good else "FAIL ") + name)
     print(f"{sum(g for _, g in ok)}/{len(ok)} PASS")

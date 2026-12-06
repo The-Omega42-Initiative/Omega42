@@ -9,6 +9,8 @@ normalized text (the typographic fold, contractions and possessives of SPNP), so
     POLARITY  NEG if the count of negators is odd, else POS
     QUANTITY  the quantifier classes present: UNIVERSAL, EXISTENTIAL, NONE
     MODALITY  the modal classes present: POSSIBILITY, NECESSITY, PREDICTION
+    OPS       the operators (NEG, quantifier and modal classes) in the order written, so that scope is kept:
+              "not all" (OPS NEG > UNIVERSAL) is told from "all ... not" (UNIVERSAL > NEG); added on ChatGPT's review
     ORDER     the content words in the order written (the direction C cannot read, L-510)
 
 S is supplementary: it never changes C, the domain of record or any finding, and it decides no admission (L-424).
@@ -49,10 +51,14 @@ def signature(q):
     qtype = first.upper() if first in QWORDS else "YES-NO" if first in AUX else "STATEMENT"
     neg = sum(1 for w in t if w in NEGATORS)
     order = tuple(w for w in t if w not in cr.CANONICAL_STOPWORDS and w not in QWORDS and w not in NEGATORS)
+    ops = []
+    for w in t:
+        labels = (["NEG"] if w in NEGATORS else []) + [k for k, v in QUANT.items() if w in v] + [k for k, v in MODAL.items() if w in v]
+        ops.extend(lab for lab in labels if not (lab == "NONE" and "NEG" in labels))   # "no" is NEG and NONE: keep NEG once
     return (qtype, "NEG" if neg % 2 else "POS",
             tuple(sorted(k for k, v in QUANT.items() if any(w in v for w in t))),
             tuple(sorted(k for k, v in MODAL.items() if any(w in v for w in t))),
-            order)
+            tuple(ops), order)
 
 
 def coordinate(q):
@@ -62,8 +68,8 @@ def coordinate(q):
 
 def show(q):
     s = signature(q)
-    return "S = QTYPE %s | POLARITY %s | QUANTITY %s | MODALITY %s | ORDER %s   (C: n = %s, anchor P%d)" % (
-        s[0], s[1], ",".join(s[2]) or "-", ",".join(s[3]) or "-", " > ".join(s[4]) or "-", coordinate(q)[:3], coordinate(q)[3])
+    return "S = QTYPE %s | POLARITY %s | QUANTITY %s | MODALITY %s | OPS %s | ORDER %s   (C: n = %s, anchor P%d)" % (
+        s[0], s[1], ",".join(s[2]) or "-", ",".join(s[3]) or "-", " > ".join(s[4]) or "-", " > ".join(s[5]) or "-", coordinate(q)[:3], coordinate(q)[3])
 
 
 # minimal pairs on which C collides; S must separate every one
@@ -74,6 +80,8 @@ SEPARATE = [
     ("Can I be free?", "Must I be free?"),                                    # modality (both stopwords since CB-154)
     ("Does the mind create the world?", "Does the world create the mind?"),   # direction (L-510)
     ("Is God love?", "Is love God?"),
+    ("Do not all people suffer?", "Do all people not suffer?"),             # scope of negation (ChatGPT's review)
+    ("Must all people not suffer?", "Must not all people suffer?"),           # scope of negation over a quantifier, under a modal
 ]
 # one meaning, different typing or contraction; S must agree on every one
 INVARIANT = [

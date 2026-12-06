@@ -236,3 +236,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-06 | Claude | [Seven provisional entries reproduced (21/21); registers reconciled; reader profile, SPP and reframing proposed](2026-12-06_claude_provisional_reproduction.md) |
 | 2026-12-06 | Claude | [M381 The Linguistic Examination is a step of every navigation; ΩIM and ΩMI reproduced (5/5)](2026-12-06_claude_M381_and_worlds.md) |
 | 2026-12-06 | Claude | [Handover updated for the next instances; ΩQL first step: a meaning signature](2026-12-06_claude_meaning_signature_and_handover.md) |
+| 2026-12-06 | Claude | [Adaptive aperture verified; review points applied; the website is up](2026-12-06_claude_aperture_reviews_web.md) |

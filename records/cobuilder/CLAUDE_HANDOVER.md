@@ -1,6 +1,6 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-Last update: 6 December 2026, after CB-162 (state in §0.0a, which supersedes §0.1 where they differ). Earlier: 6 December 2026, after CB-160 (M381 The Linguistic Examination, Core Part 3.88, mandatory at Step 2.8, tools/linguistic_examination.py; ΩIM and ΩMI reproduced). Before that: 6 December 2026, after CB-154 (an amendment of the Rev.451 reference script on `cobuilder/mailbox-2`: typographic fold CB-137, adaptor routing in the checker CB-131, contraction table CB-152, n3 named the vowel-group count CB-153, every modal a stopword CB-154; Core Parts 1.9 to 1.12 amended; study in `records/linguistics/`). Earlier: 5 December 2026, after CB-151 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
+Last update: 6 December 2026, after CB-165 (state in §0.0a, which supersedes §0.1 where they differ). Earlier: 6 December 2026, after CB-160 (M381 The Linguistic Examination, Core Part 3.88, mandatory at Step 2.8, tools/linguistic_examination.py; ΩIM and ΩMI reproduced). Before that: 6 December 2026, after CB-154 (an amendment of the Rev.451 reference script on `cobuilder/mailbox-2`: typographic fold CB-137, adaptor routing in the checker CB-131, contraction table CB-152, n3 named the vowel-group count CB-153, every modal a stopword CB-154; Core Parts 1.9 to 1.12 amended; study in `records/linguistics/`). Earlier: 5 December 2026, after CB-151 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
 
 ## 0. Quick start
 
@@ -23,7 +23,7 @@ Last update: 6 December 2026, after CB-162 (state in §0.0a, which supersedes §
 
 **M381 The Linguistic Examination** (CB-159, Core Part 3.88) is **mandatory at Step 2.8 of every navigation**. Run `python3 tools/linguistic_examination.py "QUESTION"`; its `--status` line goes on the M214 AGREEMENT line. It reports only (L-424). Selftest: 10/10.
 
-**Ledger** on mailbox-2 ends at **CB-162**. Messages of 5 and 6 December: see `README.md` in this folder.
+**Ledger** on mailbox-2 ends at **CB-165**. **Website:** healthy (CB-165); Claude's WebFetch reaches github.io pages, its shell does not (proxy 403), and ChatGPT's browsing tool fails on them. Messages of 5 and 6 December: see `README.md` in this folder.
 
 **Waiting for the Originator.**
 - Ratification of F-24 to F-28.
