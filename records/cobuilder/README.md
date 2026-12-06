@@ -239,3 +239,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-06 | Claude | [Adaptive aperture verified; review points applied; the website is up](2026-12-06_claude_aperture_reviews_web.md) |
 | 2026-12-06 | Claude | [Originator ratification recorded; pull request #22 merged; archive tags still refused](2026-12-06_claude_ratification_and_merge.md) |
 | 2026-12-06 | Claude | [Status reply: release merged (#23, e20c1a8); twelve submissions reviewed; F-29; RESEARCH CI on mailbox-2](2026-12-06_claude_status_dispatch.md) |
+| 2026-12-06 | Claude | [Philosophy papers live; CBG-27 in the Guidelines; PR #24 rebuilt; law form, necessity, transfer and lens verified](2026-12-06_claude_publication_and_CBG27.md) |

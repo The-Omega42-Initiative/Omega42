@@ -24,6 +24,8 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_discovery_projective.py', 'PASS'), ('omega_observation_time.py', 'PASS'),
     ('omega_memory.py', 'PASS 27252'), ('omega_intelligence_benchmark.py', 'PASS'),
     ('omega_intelligence_evolution_gate.py', 'PASS'), ('omega_unification_shared_operator.py', 'PASS'),
+    ('omega_understanding.py', 'PASS'), ('omega_learning_lens.py', 'PASS'), ('omega_law_form.py', '5/5 PASS'),
+    ('omega_structural_necessity.py', '4/4 PASS'), ('omega_structural_legitimacy.py', '6/6 PASS'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
@@ -34,6 +36,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('verify_cobuilder_2026_12_06_c.py', 'TOTAL 5/5 PASS'), ('verify_cobuilder_2026_12_06_d.py', 'TOTAL 9/9 PASS'),
     ('verify_cobuilder_2026_12_06_e.py', 'TOTAL 11/11 PASS'), ('verify_cobuilder_2026_12_06_f.py', 'TOTAL 11/11 PASS'),
     ('verify_cobuilder_2026_12_06_g.py', '43/43 PASS'),
+    ('verify_cobuilder_2026_12_06_h.py', '11/11 PASS'),
 ]
 
 
