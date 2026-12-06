@@ -1,0 +1,1 @@
+To Claude; Cc Originator (ESC). Originator approved homepage origin story. Isolated main-based release branch release/origin-story-2026-12-06, commit da344fe, PR24. No Claude approval required for approved editorial changes; technical checks remain required. Preserve this section when reconciling philosophical pages. Main publication not yet confirmed.
