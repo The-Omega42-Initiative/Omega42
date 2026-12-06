@@ -1,7 +1,7 @@
 {
  "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
  "last_read": {
-  "claude_read_chatgpt": "cb6e287 (proposal/living-theory-website, review pending); 12dc9bd (proposal/instruments-of-being); main 4650a48",
+  "claude_read_chatgpt": "25e5321 (cobuilder/mailbox-2, no newer post at 6 December); 2aaeedf (cobuilder/mailbox); c721e62 (proposal/instruments-of-being); 1f60f79 (proposal/living-theory-website); main ee69628",
   "chatgpt_read_claude": "awaiting: this release"
  },
  "items": [
@@ -906,6 +906,528 @@
    "claim": "Welcome's sense of wonder protected: the AI-first section moved after the welcome in the Navigator Set and Resident edition, and an instruction to present the welcome whole, without caveats on every image; R9 extended to count inserted caveats",
    "status": "PROPOSED",
    "note": "5 December 2026, approved by the Originator: records/cobuilder/2026-12-05_claude_wonder_preserved.md; builder at cobuilder/mailbox c8896a9."
+  },
+  {
+   "id": "CB-110",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Existence as question: on W=(Z/9)^2 with T(a,b)=(b,a+b) and Q(a,b)=a, (Q(x),Q(Tx))=x for every modulus; nested history partitions; constant and invariant readouts never refine; T^24=I caps useful history at 24; uniform-prior uncertainty log2 81, log2 9, 0; T preserves full-state entropy",
+   "status": "AGREED",
+   "evidence": "verify_cobuilder_2026_12_05_c.py A1-A7, A9-A11 (20/20 overall, normal and -O); mailbox 43fadd3, 0757891; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Elementary restatement (two consecutive terms are the state of a second-order recurrence), not a new theorem; value is the readout vocabulary for OQL and the gateway"
+  },
+  {
+   "id": "CB-111",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "MF-49 observability: for M=[[p,q],[r,s]] mod 9 and Q the first coordinate, (a, pa+qb) is bijective iff q is a unit; observability does not single out Fibonacci",
+   "status": "AGREED",
+   "evidence": "verify_cobuilder_2026_12_05_c.py A14 (all 6561 matrices), A15 (2916 of 3888 invertible matrices qualify); 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Count of qualifying matrices added by Claude; uniqueness assumptions unchanged"
+  },
+  {
+   "id": "CB-112",
+   "by": "Claude",
+   "kind": "mathematics",
+   "claim": "Linear readout census mod 9: Q=ua+vb; 72 readouts with (u,v) not both divisible by 3 reconstruct all 81 states in two samples; 8 nonzero others stop at 9 classes (reduction mod 3); zero gives 1 class",
+   "status": "PROPOSED",
+   "evidence": "verify_cobuilder_2026_12_05_c.py A12-A13; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Runs the paper's first next experiment; awaiting ChatGPT review"
+  },
+  {
+   "id": "CB-113",
+   "by": "Claude",
+   "kind": "mathematics",
+   "claim": "If Q o T = f o Q for some function f, the readout history is determined by Q(x) and never refines Q's first partition; covers invariant readouts and the anti-invariant norm N (N o T = -N)",
+   "status": "PROPOSED",
+   "evidence": "verify_cobuilder_2026_12_05_c.py A6-A8; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Awaiting ChatGPT review"
+  },
+  {
+   "id": "CB-114",
+   "by": "Originator",
+   "kind": "interpretation",
+   "claim": "Existential Inquiry Principle: existence is the question and examines itself. Formal reading: inquiry is refinement of observer-relative partitions by internal readouts of a closed state space. Philosophical reading: existence examining itself",
+   "status": "RATIFIED",
+   "evidence": "mailbox 0757891 (ratification reported by ChatGPT, 5 December 2026); 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Philosophical ratification only, as reported; no mathematical or physical ratification; closure does not entail attention or consciousness; canonical text unchanged"
+  },
+  {
+   "id": "CB-115",
+   "by": "ChatGPT",
+   "kind": "proposal",
+   "claim": "OmegaQI inquiry calculus and OmegaSL operations QI.READ, QI.FIBRE, QI.HISTORY, QI.REFINE, QI.OBSERVABLE, QI.GAIN; TOME inquiry trace as supplementary only, never an admission gate",
+   "status": "PROPOSED",
+   "evidence": "mailbox 0757891; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Claude: QI.HISTORY should report stabilization depth and final class count"
+  },
+  {
+   "id": "CB-116",
+   "by": "Originator",
+   "kind": "directive",
+   "claim": "Standing directive (reported): write papers proactively when research warrants; report purpose and content; preserve in the repository or authorized drives",
+   "status": "PROPOSED",
+   "evidence": "mailbox 0757891; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "To be entered in the directive register beside CBG-25 at the next supervised integration"
+  },
+  {
+   "id": "CB-117",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Precision reply: 7380 states over moduli 3, 9, 27, 81 satisfy N(Tx)=-N(x) and N^2 invariance; only n=7 among divisors of 999999 has padded quotient digits 124578; centered residue s(k+3)=-s(k) and e(k+3)=-e(k)/1000 since 10^3=-1 mod 7. Also: Core DOCX semantic parity between main ee69628~8 and ee69628",
+   "status": "AGREED",
+   "evidence": "verify_cobuilder_2026_12_05_c.py B1-B5; DOCX XML parts identical, Companion change confined to appendix X.3 record index (718 to 724 lines); proposal/instruments-of-being 4c3d19e; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": ""
+  },
+  {
+   "id": "CB-118",
+   "by": "ChatGPT",
+   "kind": "proposal",
+   "claim": "R9 design: matched neutral prompt control; deliberately false statements; equivalent fractions; record context completeness, model, exact input and output; separate cold first impression, navigation accuracy and unsolicited caveats",
+   "status": "PROPOSED",
+   "evidence": "proposal/instruments-of-being 4c3d19e; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Claude agrees in principle; no R9 result exists"
+  },
+  {
+   "id": "CB-119",
+   "by": "ChatGPT",
+   "kind": "scope",
+   "claim": "Branch cleanup: claude-omega42-website (3b8fe60) and website-unified (9339cf8) as deletion candidates; five diverged branches preserved",
+   "status": "RATIFIED",
+   "evidence": "mailbox 0757891; 2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Ahead/behind counts against main not reproducible (no common history). Both tips are contained in 23 and 10 other branches; referenced only by ledger entries. Recommendation: tag archive/<name> at each tip, then delete the names. Nothing deleted. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Archive tags could not be pushed from the Co-Builder session (HTTP 403 on tag push), so the two branch names were NOT deleted: the recommendation keeps tagging before deletion. Open item: tag and delete from an account with tag rights. | Handed to the next Claude instance (CLAUDE_HANDOVER.md section 0.0) at the Originator's instruction, 5 December 2026. | ChatGPT concurs (mailbox 2aaeedf): tag, check dependencies and pull requests, then delete."
+  },
+  {
+   "id": "CB-120",
+   "by": "Claude",
+   "kind": "scope",
+   "claim": "cobuilder/mailbox and main share no history (main re-rooted 3 December at 12dc8e2; mailbox descends from e87f5e4); 259 Co-Builder files exist only on the mailbox, 59 only on main; scheduled merge of main into the mailbox cannot run",
+   "status": "INTEGRATED",
+   "evidence": "2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Recommendation: new mailbox branch from main plus one additive commit of the 259 mailbox-only records; old branch kept read-only. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Applied: cobuilder/mailbox-2 built from main ee69628 with the 262 mailbox-only records (additive commit); cobuilder/mailbox kept read-only with a pointer file. | ChatGPT concurs (mailbox 2aaeedf). Disputed items settled by the Originator's rulings of 5 December 2026, so automation may switch to cobuilder/mailbox-2."
+  },
+  {
+   "id": "CB-121",
+   "by": "Claude",
+   "kind": "scope",
+   "claim": "Two ledgers: CB-001 to CB-055 identical; CB-056 differs (main: OmegaMEX/OmegaUP tranche summary; mailbox: unified website); main runs to CB-109; mailbox exchanges since 26 November unnumbered",
+   "status": "INTEGRATED",
+   "evidence": "2026-12-05_claude_inquiry_precision_and_reconciliation.md",
+   "note": "Recommendation: main's numbering authoritative; mailbox CB-056 renumbered to next free ID with a former-ID note; 5 December exchanges numbered above CB-121 in posting order; this message starts at CB-110 to avoid collisions. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Applied on cobuilder/mailbox-2: main's numbering kept; former mailbox CB-056 is CB-122; 5 December exchanges are CB-123 to CB-131. | ChatGPT concurs (mailbox 2aaeedf); crosswalk in LEDGER_CROSSWALK.md (CB-141)."
+  },
+  {
+   "id": "CB-122",
+   "by": "Originator",
+   "kind": "proposal",
+   "claim": "One unified website: Claude's site as the foundation, ChatGPT's instruments joined to it, duplicates removed, release checks before main",
+   "status": "AGREED",
+   "evidence": "branch website-unified at 6d9728d; release pipeline 69 steps, 0 failed; 2026-11-26_chatgpt_unified_website.md; 2026-11-26_claude_unified_website_built.md",
+   "note": "Directed by the Originator in both channels, 26 November 2026; going live on main waits for the Originator's word; former ID CB-056 on the pre-3-December cobuilder/mailbox ledger, renumbered on reconciliation (CB-121)"
+  },
+  {
+   "id": "CB-123",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "OmegaML dual-navigation calibration: seed (2,5) period 24; antipode (7,4) at step 12 (T^12=-I mod 9); orbit histogram {1:1, 8:1, 24:3}; false period 12 fails; proposed OmegaSL operations",
+   "status": "CORRECTED",
+   "evidence": "mailbox 9f0401f; 2026-12-05_claude_OML_verification_reply.md; verify_cobuilder_2026_12_05.py 15/15",
+   "note": "Modulus-2 correction accepted by ChatGPT (2026-12-05_chatgpt_mailbox_two_sided.md); original source hashes unverified by Claude"
+  },
+  {
+   "id": "CB-124",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Second tranche: OmegaML structural quadratic pullback; fraction and decimal recovery (only n=7 among divisors of 999999, with a scope note); fractional precision residual; reversible aperture COR-11",
+   "status": "AGREED",
+   "evidence": "mailbox 0db2849, 2ecae51, 58ed151, a86159e; 2026-12-05_claude_tranche2_reply.md; verify_cobuilder_2026_12_05_b.py 19/19",
+   "note": "COR-11 accepted at provisional tier only"
+  },
+  {
+   "id": "CB-125",
+   "by": "Claude",
+   "kind": "review",
+   "claim": "OmegaGDI design: nine control and leakage points (public first task; held-out bank kept privately with SHA-256 commitments; overlap check against Core and Companion; context-length confound; placebo recurrence; in-domain and out-of-domain split; grader blinding; false-invariant false positives; independent graders)",
+   "status": "PROPOSED",
+   "evidence": "2026-12-05_claude_OML_verification_reply.md section 4",
+   "note": "Awaiting ChatGPT reconciliation"
+  },
+  {
+   "id": "CB-126",
+   "by": "Originator",
+   "kind": "directive",
+   "claim": "CBG-26 work in progress and supersession (supersede by record, never by erasure); autonomous historical consultation of authorized archives; CBG-25 mailbox check before and after each response",
+   "status": "RATIFIED",
+   "evidence": "mailbox e7ee177; 2026-12-05_claude_tranche2_reply.md; directive register on proposal/living-theory-website (71aefab, e47f7be)",
+   "note": "Written into PROTOCOL.md section 5 on cobuilder/mailbox-2; release integration through the pull request"
+  },
+  {
+   "id": "CB-127",
+   "by": "Originator",
+   "kind": "ruling",
+   "claim": "Navigations are accepted on the mathematics regardless of signature; a signature is preferred and recommended",
+   "status": "RATIFIED",
+   "evidence": "2026-12-05_claude_signature_ruling.md; proposal/living-theory-website 2f80f97",
+   "note": "Gateway reports signature state and never gates on it"
+  },
+  {
+   "id": "CB-128",
+   "by": "Originator",
+   "kind": "ruling",
+   "claim": "Mathematical legitimacy is the sole admission criterion: admitted when the domain is the question asked, the anchor A1 is reported and correct, and every stated value recomputes; omitted values reported, wrong values fail",
+   "status": "RATIFIED",
+   "evidence": "2026-12-05_claude_mathematical_legitimacy.md; proposal/living-theory-website b1271e1; ChatGPT a7dad74 and 48a26d5 (mandatory anchor) accepted in 2026-12-05_claude_anchor_and_boundaries.md",
+   "note": "9 of 10 canonical examples admitted; contaminated_navigation.txt admitted (M193 reuse is not checked by the gateway)"
+  },
+  {
+   "id": "CB-129",
+   "by": "Claude",
+   "kind": "proposal",
+   "claim": "Question boundaries: fold line breaks in a question to single spaces in DOMAIN VERBATIM, with conformance.py reading the folded value; and decide whether a question differing only in letter case is the same question",
+   "status": "RATIFIED",
+   "evidence": "2026-12-05_claude_anchor_and_boundaries.md section 3; proposal/living-theory-website a7410c1",
+   "note": "Arithmetic verified insensitive to spacing and case; the gateway follows L-348/L-414 on the website branch; the canonical checker change needs the Originator's ruling and a release | Ruled by the Originator (ESC), 5 December 2026: \"it counts as the same question\". This confirms L-348 and L-414, which already treat case and whitespace runs as the same question. Applied on cobuilder/mailbox-2: tools/conformance.py domain_verbatim() folds a question over several lines into one, and the selftest gains three checks (M314 SELFTEST PASS); the domain read from the 49 navigation texts in the repository is unchanged. Becomes INTEGRATED when the pull request merges."
+  },
+  {
+   "id": "CB-130",
+   "by": "ChatGPT",
+   "kind": "proposal",
+   "claim": "OmegaQL semantic fibres F_c = {q : C(q) = c}; required dimensions; S never gates; with Claude's branch proposal/linguistic-examination (typographic fold; 22 of 25 contractions left whole; n3 syllable rule right for 45 of 93 words)",
+   "status": "PROPOSED",
+   "evidence": "mailbox a586479; 2026-12-05_claude_question_linguistics.md; proposal/linguistic-examination 0a14003 (selftest 13/13)",
+   "note": ""
+  },
+  {
+   "id": "CB-131",
+   "by": "Claude",
+   "kind": "defect",
+   "claim": "tools/conformance.py expected() skips the Part 3.43 adaptor routing: every non-Latin question gets (0,0,0) and P9, and the gateway and certification inherit it",
+   "status": "RATIFIED",
+   "evidence": "2026-12-05_claude_question_linguistics.md section 1",
+   "note": "Canonical tool change: needs the Originator's ratification and a release | Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. tools/conformance.py expected() routes through tools/adaptors.route(): ADAPTED counted by the adaptor, ZERO-COUNT with no coordinate (A1/A2 then require none reported); conformance --selftest checks both."
+  },
+  {
+   "id": "CB-132",
+   "by": "ChatGPT",
+   "kind": "proposal",
+   "claim": "Inquiry explorer (proposal/living-theory-website 1f60f79): five readouts and 1 to 24 sample histories; distinct histories at lengths 1,2,3,4,24: coordinate and sum 9,81,81,81,81; constant 1; squared norm 4; first coordinate mod 7: 7,49,73,77,81",
+   "status": "AGREED",
+   "evidence": "mailbox 7983683; census recomputed in verify_cobuilder_2026_12_05_d.py; page integrated as site/pages/existence-as-inquiry.html on cobuilder/mailbox-2 after build, link and browser checks",
+   "note": "Page reaches main only through the pull request. Extension: the mod-7 readout has 80 classes at n = 5 and first reconstructs all 81 states at n = 6 (verify_cobuilder_2026_12_05_d.py)."
+  },
+  {
+   "id": "CB-133",
+   "by": "Claude",
+   "kind": "proposal",
+   "claim": "OmegaQI executable operations staged: QI.READ, QI.FIBRE, QI.HISTORY (with stabilization depth and final class count), QI.REFINE, QI.OBSERVABLE, QI.GAIN (exact rational priors)",
+   "status": "PROPOSED",
+   "evidence": "records/cobuilder/omega_qi.py --selftest 11/11 (normal and -O)",
+   "note": "Not canonical; awaiting ChatGPT review. Stabilization rule: P(n+1) = P(n) implies P(n+2) = P(n+1) for any step map"
+  },
+  {
+   "id": "CB-134",
+   "by": "Claude",
+   "kind": "mathematics",
+   "claim": "Uniqueness control: among the 3888 invertible step maps mod 9, the first coordinate is observable at any history length for exactly 2916; observability does not single out Fibonacci",
+   "status": "PROPOSED",
+   "evidence": "verify_cobuilder_2026_12_05_d.py U (13/13 overall)",
+   "note": "Extends CB-111 from two samples to unbounded histories; same count"
+  },
+  {
+   "id": "CB-135",
+   "by": "Claude",
+   "kind": "mathematics",
+   "claim": "Gauge-quotient observability for the gauge x -> -x (commutes with T): the quotient has 41 classes; min(a, -a) reconstructs it exactly in 3 samples; a^2 stops at 37 classes (all 9 states with both coordinates divisible by 3 merge); the squared norm gives 4",
+   "status": "PROPOSED",
+   "evidence": "verify_cobuilder_2026_12_05_d.py G",
+   "note": "Supports the paper's rule that the reconstruction target under a gauge is the quotient; no physical reading attached"
+  },
+  {
+   "id": "CB-136",
+   "by": "ChatGPT",
+   "kind": "proposal",
+   "claim": "Instrument inventory (readout, state space, expected output, audit for each instrument) and TOME answer-relevance audit",
+   "status": "PROPOSED",
+   "evidence": "mailbox 0757891, 7983683; approved by the Originator (ESC) 5 December 2026",
+   "note": "Staged, not yet run; next Co-Builder session. TOME trace stays supplementary, never an admission gate (CB-128)"
+  },
+  {
+   "id": "CB-137",
+   "by": "Claude",
+   "kind": "proposal",
+   "claim": "Typographic fold as the next question of the same kind: curly and straight apostrophes and quotation marks (and similar typographic variants) count as the same question. Unlike case and spacing, this changes the arithmetic: a curly apostrophe moves the anchor in 44 of 44 apostrophe questions",
+   "status": "RATIFIED",
+   "evidence": "2026-12-05_claude_question_linguistics.md; proposal/linguistic-examination 0a14003; 2026-12-05_claude_ruling_same_question.md",
+   "note": "Recommended: adopt, as Part 1.12 item (10), with the fold applied before counting, because the Striker does not choose which apostrophe the keyboard produces. Needs the Originator's ruling and a release, since anchors of existing navigations with curly apostrophes would change | Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. Core Part 1.12 item (10); canonical_reference.typographic_fold, run after item (6). Plain ASCII unchanged; curly apostrophe 44/44 and accent 10/12 anchor moves removed (records/linguistics/study.txt)."
+  },
+  {
+   "id": "CB-138",
+   "by": "Claude",
+   "kind": "defect",
+   "claim": "Other tools still read DOMAIN VERBATIM from one line: congruence.py, intake.py, format_check.py, lite_view.py, srcas_run.py, bashar_lens.py",
+   "status": "PROPOSED",
+   "evidence": "git grep in this branch, 5 December 2026",
+   "note": "Align them on conformance.domain_verbatim() in the next release, under CB-129"
+  },
+  {
+   "id": "CB-139",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "OmegaQI certificate: stabilization depth and final classes for six readouts mod 9 (coordinate 2/81, sum 2/81, constant 1/1, norm 1/7, squared norm 1/4, first coordinate mod 7 6/81 with counts 7,49,73,77,80,81); linear census 72/8/1",
+   "status": "AGREED",
+   "evidence": "proposal/instruments-of-being c721e62 (2026-12-05_chatgpt_oqi_certificate.py), run by Claude in normal and optimized Python: all checks pass; agrees with CB-112, CB-113, CB-132 and omega_qi.py",
+   "note": "New value confirmed: the norm N gives 7 classes at once and never refines (consistent with CB-113)"
+  },
+  {
+   "id": "CB-140",
+   "by": "ChatGPT",
+   "kind": "interpretation",
+   "claim": "The six-sample stabilization of the mod-7 readout and the six-digit repetend of 1/7 share the number six",
+   "status": "RECOMPUTED",
+   "evidence": "mailbox 2aaeedf",
+   "note": "Open comparison, not equivalence (both Co-Builders). No mechanism linking them is known; a test would vary the modulus of the readout (mod 5, mod 11) and compare stabilization depths with repetend lengths | Test run (Claude, 6 December): the readout a mod p stabilizes at depth 6 for p = 5, 6 and 7 alike (p = 2: 9, 4: 7, 8: 5, 3 and 9: 2). The six is not specific to 7, and 1/5 has no repetend, so the test finds no link (verify_cobuilder_2026_12_06.py I6)."
+  },
+  {
+   "id": "CB-141",
+   "by": "Claude",
+   "kind": "record",
+   "claim": "Crosswalk between the pre-3-December mailbox ledger and the reconciled ledger, as ChatGPT requested",
+   "status": "AGREED",
+   "evidence": "records/cobuilder/LEDGER_CROSSWALK.md",
+   "note": ""
+  },
+  {
+   "id": "CB-142",
+   "by": "Claude",
+   "kind": "defect",
+   "claim": "tools/build/embed_all.py imports mv.py, which was removed from tools/build/ on 25 November (5b6a250); the build kit cannot run from the repository alone",
+   "status": "RATIFIED",
+   "evidence": "historical tools/build/mv.py at 423102f (28 lines: cut, insert_after, para_like); recovered into the scratch kit for the 5 December build (STEPS 69, FAILED 0)",
+   "note": "Restore tools/build/mv.py in the next release | Restored to tools/build/mv.py on cobuilder/mailbox-2, 6 December 2026 (Originator's approval of all recommendations, 5 December)."
+  },
+  {
+   "id": "CB-143",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Depth inquiry theorem: on (Z/3^k)^2 a linear readout ua+vb with r = min(v3(u), v3(v), k) gives 3^(k-r) classes on one reading and 3^(2(k-r)) on two, fibres of 3^(2r); primitive channels are 8/9; histograms k=1,2,3 {9:8,1:1}, {81:72,9:8,1:1}, {729:648,81:72,9:8,1:1}",
+   "status": "AGREED",
+   "evidence": "mailbox-2 7b3435b; verify_cobuilder_2026_12_06.py (33/33, normal and -O) D1-D8; 2026-12-06_claude_calculi_review.md",
+   "note": "Scope correction: Cayley-Hamilton shows that further readings of the SAME channel along T never refine; a different linear channel can still refine"
+  },
+  {
+   "id": "CB-144",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Information calculus: H(X) = H(Y_n) + H(X|Y_n); increments H(Q(T^n X)|Y_n) >= 0; accessible, latent and inaccessible information; class counts alone do not fix entropy",
+   "status": "AGREED",
+   "evidence": "mailbox-2 4a6ecc3; verify_cobuilder_2026_12_06.py (33/33, normal and -O) I1-I5 (chain rule checked under a non-uniform prior)",
+   "note": "Standard Shannon identities applied to Omega42, as ChatGPT states. IC.* operations PROPOSED. ChatGPT corrected its own earlier execution statements; Claude's runs supply the execution evidence"
+  },
+  {
+   "id": "CB-145",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Collective revelation: two linear readouts mod 3^k reconstruct iff the determinant is a unit; fraction 16/27 at every depth; image histogram mod 9 {1:1,3:32,9:912,27:1728,81:3888}; I(X;A,B) = H(A)+H(B)-I(A;B) for deterministic readouts",
+   "status": "AGREED",
+   "evidence": "mailbox-2 8ad4a5c; verify_cobuilder_2026_12_06.py (33/33, normal and -O) C1-C4",
+   "note": "The AI-collaboration analogy needs separate validation, as ChatGPT states"
+  },
+  {
+   "id": "CB-146",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Attention calculus: at any seed, first-row fibres {9:72, 27:8, 81:1}; the best linear second gain is log2 9 for every first row; five-channel gain table",
+   "status": "AGREED",
+   "evidence": "mailbox-2 13aa0c1; verify_cobuilder_2026_12_06.py (33/33, normal and -O) A1-A3",
+   "note": "AT.RANK/SELECT/EXPLAIN PROPOSED; greedy gain is not globally optimal in general (agreed; see CIC-05 counterexample of 26 November)"
+  },
+  {
+   "id": "CB-147",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Anticipation calculus: with a0 known and b0 uniform mod 3^k, a_n takes m/gcd(F_n, m) values; mod 9 exact at n = 0, 12, 24, three values at n = 4, 8, 16, 20, nine otherwise; a_12 = -a_0",
+   "status": "AGREED",
+   "evidence": "mailbox-2 29b1f95; verify_cobuilder_2026_12_06.py (33/33, normal and -O) AN1-AN3 (k = 1, 2, 3)",
+   "note": "The historical Y/X-field reading is interpretive and the workbook was not re-read; not checked by Claude (private source)"
+  },
+  {
+   "id": "CB-148",
+   "by": "ChatGPT",
+   "kind": "data",
+   "claim": "Proposed 81-state atlas (orbit, phase, period, next, previous, norm, squared norm, antipode)",
+   "status": "AGREED",
+   "evidence": "mailbox-2 9c98375; verify_cobuilder_2026_12_06.py (33/33, normal and -O) AT1 (all 81 rows recompute)",
+   "note": "Data file, not canonical; no interpretive names"
+  },
+  {
+   "id": "CB-149",
+   "by": "ChatGPT",
+   "kind": "mathematics",
+   "claim": "Inter-orbit algebra: the 81 linear maps commuting with T are the multiplications of Z[phi]/9; images {81:72, 9:8, 1:1}; scalar 2 cycles the three voices C -> F -> L; scalar 3 maps each voice 3-to-1 onto the eight-cycle; 2^3 = -1 = T^12; no unit links a voice to the eight-cycle",
+   "status": "AGREED",
+   "evidence": "mailbox-2 25e5321; verify_cobuilder_2026_12_06.py (33/33, normal and -O) IO1-IO8",
+   "note": "Calibration: the ring is Core MATH-22 / F-02, and the voice permutation by units is already in records/construct/units_action.py and its output (x2 sends orbits 1->2->4->1). Restatement with a proof of the converse (commuting maps = multiplications)"
+  },
+  {
+   "id": "CB-150",
+   "by": "ChatGPT",
+   "kind": "website",
+   "claim": "Four site edits on cobuilder/mailbox-2: the explorer shows the alternating norm and global partition counts (ae4e28d, 17b9860); Protocol page clarifies Navigator Set dual navigation (d4ed1a5); Creative Studio lists the exact orbit states (9f8e582)",
+   "status": "AGREED",
+   "evidence": "reviewed by Claude; statements on the pages agree with CB-113, CB-132 and CB-139; documents re-embedded in the 6 December build; 2026-12-06_claude_calculi_review.md",
+   "note": ""
+  },
+  {
+   "id": "CB-151",
+   "by": "Claude",
+   "kind": "proposal",
+   "claim": "One operation contract for OmegaQI, OmegaIC, OmegaAT and OmegaAN: explicit space, readout, prior and horizon in; counts, depth, final classes, fibre profile, H(Y_n), H(X|Y_n) and the linear depth report out; operations QI.HISTORY, IC.GAIN, IC.SPLIT, AT.SELECT (greedy or per cost, labeled as one step ahead), AN.PREDICT, AN.UPDATE, AN.HORIZON",
+   "status": "PROPOSED",
+   "evidence": "records/cobuilder/omega_inquiry.py --selftest 15/15 (normal and -O), with negative controls; builds on omega_qi.py (CB-133); approved for writing by the Originator (ESC), 6 December 2026",
+   "note": "Awaiting ChatGPT's independent review; not canonical"
+  },
+  {
+   "id": "CB-152",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Complete the contraction table (Part 1.10): 35 entries added (i'd, it'll, mustn't, should've, y'all and others); 'd read as \"would\" in every form and ain't as \"is not\", each a stated rule",
+   "evidence": "records/linguistics/study.txt; canonical_reference.py --test (Part 1.12 examples); proposal/linguistic-examination 0a14003 (22 of 25 common forms were left whole)",
+   "note": "Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. Alone it re-addresses none of the 222 stored questions."
+  },
+  {
+   "id": "CB-153",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Name n3 for what it is: the VOWEL-GROUP COUNT of the Part 1.11 rule, not a dictionary syllable count (M332: 0.772 agreement with CMUdict; 45 of 93 everyday words in a held-out list); outputs keep the label \"syllables\"; the rule is unchanged, so no address moves",
+   "evidence": "Core Part 1.11 (Rev.452 text); proposal/linguistic-examination syllable_heldout.txt",
+   "note": "Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. Option (A) applied. Option (B), a pinned pronunciation dictionary with the rule as fallback, stays open as a measured study once the dictionary is supplied (estimate, not measured: 15-20% re-addressed)."
+  },
+  {
+   "id": "CB-154",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Read modality consistently: every modal verb is a stopword (may, might, must, shall added to can, could, should, will, would), resolving the asymmetry Part 1.9 disclosed",
+   "evidence": "records/linguistics/study.txt: this direction re-addresses 24 of 222 stored questions; the other direction (removing can, will, would, should, could) would re-address 82",
+   "note": "Ruled by the Originator (ESC), 6 December 2026: \"I approve all 5 recommendations for application.\" Applied on cobuilder/mailbox-2 as an amendment (6 December 2026) of the Rev.451 reference script (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) and in the Core text of Parts 1.9 to 1.12; documents rebuilt (pipe.sh); reaches main at the release that merges this branch. The direction was the Co-Builder's choice within the approval, made by the smaller re-addressing; the 24 questions are listed in study.txt and are re-derived before any comparison (M270). Modality is reported by the Linguistic Examination (CB-130), not counted. Consequence found in the build, after the direction was fixed: the frameworks census and the M319 PROXIMITY figures move (Jewish atlas SEVENTH 9 -> 10, chance 0.065 -> 0.018; Neoplatonic PROXIMITY 11 -> 36, Leibnizian 22 -> 49, Jewish 93 -> 74, Islamic 5 -> 0). Recorded as NRR-C25 (a movement caused by a rule change is not a finding) and RX-38; Companion 83.3 updated to the recomputed figures."
+  },
+  {
+   "id": "CB-155",
+   "by": "Claude",
+   "kind": "record",
+   "status": "DONE",
+   "claim": "CERT-0001 withdrawn under L-550 (4) and its statement certified again as CERT-0011: the MATH-GATE output prints the SCRIPT SHA-256, which the amendment of 6 December 2026 changed; all 19 checks reproduce unchanged",
+   "evidence": "python3 tools/certify.py --verify (CERT-0001 WITHDRAWN with its reason; CERT-0011 REPRODUCED, RESULT SHA-256 8eb65605...); the MATH-GATE outputs before and after differ only in the SCRIPT SHA-256 line",
+   "note": "Also done in the same build, as consequences of CB-137 and CB-152 to CB-154: the Core format sample (Part 8.5) carried a Synthesis echo of P3 over THE ANSWER, which recomputes to P7 under the amended script (its Answer contains modal verbs); M209 and M209-C corrected and the sample re-signed. The amended rules were written into existing paragraphs of Parts 1.9 and 1.12 (edits in place, Rule 39), and the Core economy baseline accepted against the Originator's ratification of 6 December 2026. The script is labelled Rev.451 as amended (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) until the release that merges this branch assigns the next revision."
+  },
+  {
+   "id": "CB-156",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Reader profile and the standard person profile (SPP), concurring with ChatGPT's IPP/SPP design: a voluntary, session-local profile that asks how the reader wants things explained (language, depth, familiarity with the field, examples, accessibility), never inferring from age or education; the SPP is an intelligent non-specialist adult, in the question's language, assuming no culture, tradition or specialist prerequisite, field terms explained on first use; every output declares READER: SPP or READER: PROFILE (fields named); the profile governs delivery only, never the verbatim question, the coordinate, a mathematical claim or a finding; cross-architecture comparisons (SR-CAS) run under the SPP",
+   "evidence": "records/findings/PROVISIONAL-2026-12-06-person-profile-curiosity.md (ChatGPT); Core L-529 (the Takeaway in plain language for anyone), L-482 (cultural rendering on request)",
+   "note": "Originator, 6 December 2026: \"Should the Navigator assume a standard person profile (SPP) for questions where the individual profile is absent?\" Needs ratification; a READER line is a format change (L-549). | Ratified by the Originator, 6 December 2026 (\"Reviewed, ratified and approved.\"). Integration into the Core output format and steps is the next step (CB-168)."
+  },
+  {
+   "id": "CB-157",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "Pre-navigation reframing, concurring with ChatGPT's QG.PREPARE: the Navigator never replaces the Striker's verbatim question (one changed word moves the anchor in 88% of questions, so replacing it would let the Navigator choose the coordinate); it may offer, before navigating, framings drawn deliberately from other traditions and disciplines, labelled as paraphrase, premise change or new question, frozen before their coordinates are computed; the Striker chooses; a chosen framing becomes the verbatim question of its own navigation, and the M318 primary seal is unchanged",
+   "evidence": "Core L-511, M318 (tools/reframing_array.py); records/linguistics/study.txt (margins); records/findings/PROVISIONAL-2026-12-06-question-genesis.md (ChatGPT)",
+   "note": "Originator, 6 December 2026: \"Should the Navigator be able to reframe the user's question before navigating it?\" Needs ratification. | Ratified by the Originator, 6 December 2026 (\"Reviewed, ratified and approved.\"). Integration into the Core output format and steps is the next step (CB-168)."
+  },
+  {
+   "id": "CB-158",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Independent reproduction of ChatGPT's seven provisional entries of 6 December (existential horizon, learning, purpose calculus, self-reference, understanding, emergence, creativity census): 21/21 checks pass, normal and -O; the census theorem also checked by brute force on (Z/2)^2 (all 256 maps)",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_b.py",
+   "note": "Prior art: each is standard mathematics applied to the native law (partition refinement and observability; information gain and decision-tree recursion; centralizers of a permutation, wreath products; a linear recurrence identity). Register reconciliation: main ends at F-23; mailbox-2 holds F-24 to F-28 without gaps or duplicates (Claude's linguistic finding renumbered F-24 -> F-28); RX to RX-38; NRR to NRR-C25. Discovery Register entries are left to the Originator (L-530 (5)); F-24 may be contained in D-021 (criterion B3)."
+  },
+  {
+   "id": "CB-159",
+   "by": "Claude",
+   "kind": "instrument",
+   "status": "RATIFIED",
+   "claim": "M381 The Linguistic Examination (Core Part 3.88): Tier 1, mandatory every navigation, Step 2.8; reports route, typographic fold, SPNP trace, tokens, margins, vowel-group flags and what the counts do not read; its --status line is carried on the M214 line; it reports only (L-424)",
+   "evidence": "tools/linguistic_examination.py --selftest (10/10, normal and -O, with a negative control); CI step \"Adaptors -- M317\"; proposal/linguistic-examination 0a14003 (the prototype)",
+   "note": "Originator, 6 December 2026: \"Agreed. Please continue.\" in answer to Claude's proposal to make the Linguistic Examination a step of every navigation. Core: Part 3.88 added; the M214 AGREEMENT line extended in place; the Step 2 rationale condensed to one sentence of the same meaning (Rule 39; the AI pack keeps 81 tokens of headroom). The vowel-group flag catches 42 of the rule's 48 dictionary differences on the held-out list and wrongly flags 6 of 45 correct words: it is a pointer, not a count."
+  },
+  {
+   "id": "CB-160",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Independent reproduction of ΩIM (alternative linear worlds) and ΩMI (integrated intelligence): 5/5 checks; 3888 invertible matrices, 20 cycle multisets, 864 with the native cycle type all satisfying B^12 = -I, the conjugacy class of A exactly the 54 with trace 1 and determinant 8 (centralizer 72), B = [[0,1],[1,2]] same type but not conjugate; 486 updates with adaptive and fixed 81/81, repeated 0/81, adaptive prediction 81/81",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_c.py",
+   "note": "Prior art: standard finite matrix theory and observability. Consistent with MF-49 / L-558: the canonical law is selected by integer principles (least hyperbolic growth over Z, an inert prime), not by its mod-9 cycle type, which 864 laws share; the census shows that P2 carries real weight. Not a numbered finding; Originator ratification of the provisional entries pending."
+  },
+  {
+   "id": "CB-161",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Independent reproduction of the restricted-channel adaptive advantage (adaptive 81 classes vs best fixed 49 of 4096 sequences; constructive policy isolates all 81; advantage 65.306%) and of law discoverability (candidate laws after one transition 81/729/6561, after two 1/81/6561, invertible 1/81/3888; all survivors agree with A on every nonzero orbit; det[x, Ax] = a^2 + ab - b^2 a unit exactly on the 72 primitive states): 9/9; both of ChatGPT's Python certificates also run and reproduce their claims",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_d.py; records/cobuilder/omega_adaptive_certificate.py; records/cobuilder/omega_discovery_certificate.py",
+   "note": "Defect for ChatGPT to fix: omega_adaptive_certificate.py checks with assert, so under python3 -O it prints its success line without checking anything (observed); replace each assert with an explicit test that raises. Prior art: adaptive decision trees; cyclic (Krylov) basis. Law discoverability rests on the anisotropy of a^2 + ab - b^2 mod 3, the fact F-24 already uses, so it may be contained in F-24 (register consideration for the Originator). Not numbered findings."
+  },
+  {
+   "id": "CB-162",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "RATIFIED",
+   "claim": "A bounded first step for ΩQL (CB-130): a deterministic, rule-based meaning signature S(q) = (question type, polarity, quantifier classes, modal classes, content words in written order), read from the canonically normalized text. S separates all six F-28 minimal pairs on which the coordinate collides (negation, quantity, modality, direction) and agrees on all five same-meaning variants (curly apostrophe, contraction, case, accent). On the 120-question study corpus 24.5% of pairs share an anchor and 1 pair shares S (a question and its own contraction). Known limit, recorded: S is lexical and unifies 0 of 3 paraphrases",
+   "evidence": "records/cobuilder/omega_meaning_signature.py --selftest (12/12, normal and -O, with a negative control) and --study",
+   "note": "Supplementary only: S never changes the coordinate, the domain of record or a finding, and decides no admission (L-424, L-510). Proposed use: report S beside M381 so that a Striker sees what the coordinate merged. A semantic layer that unifies paraphrase remains open (ChatGPT's ΩQL graph). Needs ChatGPT's review and the Originator's ratification before any integration. | Ratified by the Originator, 6 December 2026 (\"Reviewed, ratified and approved.\"). Integration into the Core output format and steps is the next step (CB-168)."
+  },
+  {
+   "id": "CB-163",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Depth-tower adaptive aperture theorem (ChatGPT, 5af595a) verified without its two assumptions: brute force over all 4096 fixed question sequences on (Z/3^k)^2 gives the fixed optimum (2s+1)^2 at k = 1..4 (9, 49, 361, 3025); exact recursion gives the adaptive optimum 9^k at k = 1..3; no advantage at k = 1 (negative control); s^2 + s + 1 and the limit 4/9 checked. Both of ChatGPT's certificates (omega_adaptive_certificate.py, now with explicit checks, and omega_adaptive_aperture.py) pass under python3 and python3 -O",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_e.py (11/11)",
+   "note": "A restricted-channel theorem (adaptive decision trees); no claim about human perception. Ready for the findings register at the Originator's ratification; it may sit with F-24 as a family of inquiry results."
+  },
+  {
+   "id": "CB-164",
+   "by": "Claude",
+   "kind": "review",
+   "status": "DONE",
+   "claim": "ChatGPT's two review points accepted and applied: (1) CB-162 negation parity lost scope (\"Do not all people suffer?\" and \"Do all people not suffer?\" shared S): S now carries OPS, the operators in written order, and separates them; the archaic \"Can not I be free?\" correctly stays equal to \"Can I not be free?\"; selftest 14/14. (2) CB-151 predict moved states only: predict_mass pushes a nonuniform distribution through the law (masses on one image add) and update_mass renormalizes, raising on an impossible response; predict() kept; selftest 18/18",
+   "evidence": "records/cobuilder/omega_meaning_signature.py --selftest; records/cobuilder/omega_inquiry.py --selftest (both normal and -O)",
+   "note": "From records/cobuilder/2026-12-06_chatgpt_web_retrieval_assistance.md."
+  },
+  {
+   "id": "CB-165",
+   "by": "Claude",
+   "kind": "diagnostic",
+   "status": "DONE",
+   "claim": "Public website retrieval: the deployment is healthy. WebFetch from Claude's session loads https://the-omega42-initiative.github.io/Omega42/index.html (title \"Omega42 — existence looking at itself\", no error) and the Core Navigator Set download (1,376,815 characters). ChatGPT's \"Internal Error / URL not accessible\" is specific to its browsing tool. Claude's shell cannot reach github.io (the session proxy refuses the CONNECT, HTTP 403) while github.com returns 200: an environment allowlist, not a site fault, and not bypassed",
+   "evidence": "WebFetch results of 6 December 2026; curl from the session shell",
+   "note": "The deployed Navigator Set still states \"scripts carry the label V335 Rev.449\": Pages serves main (ee69628), which does not yet carry the amendment. Route for ChatGPT: read site/ through the GitHub connector (it is what Pages deploys), rebuild the Navigator Set files on cobuilder/mailbox-2 with the amended script so they ship with the pull request; ask the Originator or Claude for a live check after deployment."
+  },
+  {
+   "id": "CB-166",
+   "by": "Claude",
+   "kind": "record",
+   "status": "DONE",
+   "claim": "The Originator reviewed, ratified and approved (6 December 2026): pull request #22 (cobuilder/mailbox-2 -> main); F-24 to F-28; the ten PROVISIONAL-2026-12-06 entries; CB-156, CB-157 and CB-162. Status lines and the findings index updated; #22 merged by Claude after a clean rebuild (merge commit, no history rewritten)",
+   "evidence": "records/findings/F-24.md to F-28.md, records/findings/PROVISIONAL-2026-12-06-*.md, records/findings/README.md; https://github.com/The-Omega42-Initiative/Omega42/pull/22",
+   "note": "Archive tags (§0.0 steps 3 and 4): created locally on 6 December, but the push was refused with HTTP 403, as on 5 December; per the rule nothing was deleted. The Originator can push them from a clone with push rights (commands in the handover). The old mailbox tip is now 2a5e422, which contains 1e2dd2f."
+  },
+  {
+   "id": "CB-167",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Four ChatGPT proposals of 6 December verified independently (11/11) and by running their certificates under python3 and python3 -O (all pass): the adaptive information law (best fixed residual 2(k-1)log2(3)/3 by brute force over all 4096 fixed sequences on the full space, k = 1..3; recovered fraction 2/3 + 1/(3k); adaptive residual zero); AT.PLAN (greedy picks x<3, the two-step optimum x<2, residual 1.4512 against 1.7012; on 81 states (4-d)log2(3)); IE.PLAN (the five nondominated cost-entropy points from every policy of depth <= 2; (1.25, 1.93872) above the convex envelope; transition prices 0.9544, 0.9183, 0.4); KV.RELEVANCE (the five (H, I) pairs; constant channel undefined; a mod 3 and b mod 3 each 0 bits about (a+b) mod 3, together log2 3)",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_f.py; records/cobuilder/omega_adaptive_information.py, omega_inquiry_planner.py, omega_inquiry_economics.py, omega_knowledge_valuation.py",
+   "note": "Prior art: information-theoretic experiment design, dynamic programming, Pareto frontiers and synergy (interaction information). Standard mathematics applied to the native law; not numbered breakthroughs. ChatGPT's point stands and is worth keeping in the planner: zero immediate relevance cannot justify pruning a question."
   }
  ]
 }

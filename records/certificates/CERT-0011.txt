@@ -1,0 +1,22 @@
+QUESTION VERBATIM: Agreed. Check the mailbox.  I approve all 5 recommendations for application. Please proceed.
+OUTPUT FORM (L-549): CERTIFICATE -- Core L-550, Part 8.0.1
+AI CAVEAT (L-506): AI can make mistakes. Verify important information.
+
+======= Ω42 CERTIFICATE =======
+CERTIFICATE: CERT-0011
+KIND: MATHEMATICAL
+SUBJECT: the law of the family: T(a, b) = (b, a + b mod 9) on the 81 states of Z/9Z x Z/9Z
+CRITERIA: the MATH-GATE of Core Part 1.14 (L-451), every check recomputed
+PROCEDURE: python3 scripts/canonical_reference.py --mathgate
+CWD: .
+RESULT: MATH-GATE: PASS (19/19)
+RESULT SHA-256: 8eb65605b14907615180b1551f07577bee517476f05bc9bfa98b6b0e6c51f80a
+GRADE: EXACT (CDT-A)
+SCOPE: the 81 states and the map T, as Core Part 1 defines them
+STATUS: CERTIFIED
+STATEMENT: Ω42 certifies that T permutes the 81 states in five orbits of sizes 1, 8, 24, 24 and 24, that (2, 5) lies on a period-24 orbit, that T^12 = -I and T^24 = I on every state, and that x^2 = x + 1 has no root modulo 9.
+======= END Ω42 CERTIFICATE =======
+
+CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
+NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.451 STABLE * 6 December 2026
+ESC

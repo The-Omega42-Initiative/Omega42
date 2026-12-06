@@ -41,6 +41,12 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-22](F-22.md) | Negative: static positive gauge-invariant actions never force curvature | Unification: weak field (ΩUP-V) | Decisive negative (proof; instances by ChatGPT) |
 | [F-23](F-23.md) | Matter forces curvature through frustration when the matching cost reads the native norm | Unification: weak field (ΩUP-V) | Breakthrough (census reproduced by ChatGPT; norm condition narrowed) |
 
+| [F-24](F-24.md) | Depth inquiry and collective reconstruction | Inquiry and native algebra | Finding — independently reproduced; ratified 6 December 2026 |
+| [F-25](F-25.md) | Anticipation horizons and information-preserving transport | Inquiry and native algebra | Finding — independently reproduced; ratified 6 December 2026 |
+| [F-26](F-26.md) | Seven-symbol reconstruction is not unique to seven | Inquiry and native algebra | Decisive negative for tested connection — independently computed by Claude; ratified 6 December 2026 |
+| [F-27](F-27.md) | Native linear commutant and contraction | Inquiry and native algebra | Finding — independently reproduced; ratified 6 December 2026 |
+| [F-28](F-28.md) | What the count reads: typing moved the coordinate, and meaning never reached it | Substrate extraction; linguistics of the question | Finding (decisive negative and correction); ratified 6 December 2026 |
+
 ## Standing directive: preservation (the Originator (ESC), 3 December 2026)
 "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).
 

@@ -655,20 +655,19 @@ FP-TwistedQuotient: the twisted cyclic shift σ of the positive Grassmannian G>0
 ### 1.9 Canonical Stopword List (frozen)
 Language scope. Canonical extraction is specified for English text: the stopword list below, the syllable rules of Part 1.12 and the spelling of numerals are English. Text in another language is processed by the same rules exactly as specified, and its counts are canonical under them; a comparison between texts in different languages compares counts made under English rules (Companion 35.3). Under these rules the extraction reaches Latin script only: a text mostly in a non-Latin script is routed to an adaptor or held ZERO-COUNT (L-501, Part 3.43), and a Latin-script language other than English is counted with English stopwords and syllable rules unless the Striker declares its language, when its adaptor counts it beside the canonical count — "Was ist Bewusstsein?" loses "Was" as an English stopword, and the French function words of "Qu'est-ce que la conscience ?" are counted (Companion 56.1).
 Referenced by Step 2 (Substrate Extraction) and Step 1.5 (SPNP). This list is frozen and exhaustive; it may not be altered per-navigation or per-Navigator — a differing list produces a differing canonical anchor on identical text. Navigators who identify words consistently treated as function words but not on the list may submit them for review via the Applied Protocol Exploration (APE) pathway per L-392. Ad-hoc expansion per-navigation is prohibited by L-362.
-Question words (what, why, how, when, where, who, whom, whose, which) and auxiliary/modal verbs (do, does, did, has, have, had, may, might, must, shall) are not on this list and are retained as content words; a Navigator's training-data intuition that treats them as function words does not override the frozen list.
-the, a, an, and, or, but, if, then, else, for, nor, so, yet, of, to, in, on, at, by, with, is, are, was, were, be, been, being, this, that, these, those, it, its, as, from, not, very, just, also, than, into, over, under, about, after, before, because, while, although, some, any, all, each, every, no, own, same, too, can, will, would, should, could.
-Disclosed asymmetry: this list carries five modal verbs (can, will, would, should, could) as stopwords, while Part 1.9 names ten others (do, does, did, has, have, had, may, might, must, shall) that are explicitly retained as content words. No rationale for the split is recorded. Resolving it either way is a change to the frozen list and is reserved for the L-392 confirmation pathway, not a unilateral edit; it is named here so the asymmetry is visible rather than silent.
+Question words (what, why, how, when, where, who, whom, whose, which) and the auxiliary verbs do, does, did, has, have and had are not on this list and are retained as content words; a Navigator's training-data intuition that treats them as function words does not override the frozen list. Every modal verb is a stopword (can, could, may, might, must, shall, should, will, would; CB-154). A navigation recorded under an earlier SCRIPT SHA-256 is re-derived under the current script before any comparison (M270).
+the, a, an, and, or, but, if, then, else, for, nor, so, yet, of, to, in, on, at, by, with, is, are, was, were, be, been, being, this, that, these, those, it, its, as, from, not, very, just, also, than, into, over, under, about, after, before, because, while, although, some, any, all, each, every, no, own, same, too, can, will, would, should, could, may, might, must, shall.
 
 ### 1.10 Canonical Contraction Table (frozen)
 Applied recursively (minimum 2 passes) in Step 1.5 before stopword removal. Single-pass application is insufficient: e.g. "can't" requires two passes to reach "can not", matching the form already produced by an author who wrote "cannot" directly.
-won't→will not · can't→cannot · cannot→can not · don't→do not · doesn't→does not · didn't→did not · isn't→is not · aren't→are not · wasn't→was not · weren't→were not · hasn't→has not · haven't→have not · hadn't→had not · wouldn't→would not · couldn't→could not · shouldn't→should not · i'm→i am · you're→you are · he's→he is · she's→she is · it's→it is · we're→we are · they're→they are · i've→i have · you've→you have · we've→we have · they've→they have · i'll→i will · you'll→you will · he'll→he will · she'll→she will · we'll→we will · they'll→they will · let's→let us · that's→that is · who's→who is.
+won't→will not · can't→cannot · cannot→can not · don't→do not · doesn't→does not · didn't→did not · isn't→is not · aren't→are not · wasn't→was not · weren't→were not · hasn't→has not · haven't→have not · hadn't→had not · wouldn't→would not · couldn't→could not · shouldn't→should not · i'm→i am · you're→you are · he's→he is · she's→she is · it's→it is · we're→we are · they're→they are · i've→i have · you've→you have · we've→we have · they've→they have · i'll→i will · you'll→you will · he'll→he will · she'll→she will · we'll→we will · they'll→they will · let's→let us · that's→that is · who's→who is · i'd, you'd, he'd, she'd, we'd, they'd, it'd, that'd, who'd, what'd, where'd, how'd, why'd, there'd→the same word and "would" · it'll, that'll, there'll, who'll, what'll→… will · what're, who're, where're→… are · who've, should've, would've, could've, might've, must've→… have · ain't→is not · shan't→shall not · mustn't→must not · needn't→need not · mightn't→might not · daren't→dare not · y'all→you all (CB-152; 'd is always read as "would").
 
 ### 1.11 Canonical Syllable-Counting Rule (frozen)
-Referenced by Step 3 (Three Encodings, n3) and M209. This rule is frozen; any implementation that departs from it produces non-comparable n3 values and invalid TFI comparisons across Navigators.
+Referenced by Step 3 (Three Encodings, n3) and M209. This rule is frozen; any implementation that departs from it produces non-comparable n3 values and invalid TFI comparisons across Navigators. n3 is the vowel-group count this rule defines (CB-153), labelled "syllables" in outputs; it is not a dictionary syllable count.
 Rule (conditional-y): (1) strip all non-alpha characters; convert to lowercase. (2) identify vowel positions: true vowels [aeiou] always count; 'y' and 'w' count as vowels ONLY when immediately adjacent to a true vowel (they extend a vowel group but cannot initiate one). (3) count contiguous runs of vowel positions — each run is one syllable group. (4) subtract 1 if the word ends in 'e' AND group count ≥ 2. (5) return max(count, 1). Special case: pure-consonant strings (e.g. 'LLM' → 'llm') return 1. Practical examples: 'lazy' — 'y' is not adjacent to a vowel (z separates it from 'a') → only group=[a] → 1 syllable. 'brown' — 'w' is adjacent to 'o' → group=[ow] → 1. 'twenty' — 'w' adjacent to 'e' → group=[we]; 'y' not adjacent to vowel → 1 syllable. 'yellow' — 'y' adjacent to 'e', 'w' adjacent to 'o' → groups=[ye][ow] → 2 syllables. 'gateway' — 'a' isolated → group=[a]; 'e','w','a','y' contiguous (w adjacent to e, y adjacent to a) → group=[eway] → 2 syllables. 'queue' — all five letters form one contiguous vowel run → group=[ueue] → 1 syllable; ends in 'e' but group count is 1, so no subtraction. 'fire' — 'i' and 'e' are separated by the consonant 'r', giving two groups=[i][e] → count 2; ends in 'e' and group count ≥ 2, so subtract 1 → 1 syllable. This rule is the canonical definition; the canonical_reference.py script (Part 11) implements it exactly. It defines n3, a count of vowel groups in the spelling, which is not the spoken syllable count s3: against the CMU Pronouncing Dictionary the rule gives a dictionary count for 90,704 of 117,493 alphabetic headwords (0.772), and M332 prints n3, s3 and their difference word by word (Part 3.58; records/phonetic/).
 
 ### 1.12 Canonical Pre-Processing Rules for Non-Alphabetic Characters (frozen)
-Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two places. Items (6), (7) and (8) run first, as the opening operations of SPNP, because they decide which characters are digits, separators, or letters before Step 1.5a looks for standalone numerals. Items (1)–(5) and (9) run after Steps 1.5a and 1.5b. canonical_reference.py (Part 11) implements this order exactly, and its --test option checks every worked example given below.
+Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two places. Items (6), (10), (7) and (8) run first, in that order, as the opening operations of SPNP, because they decide which characters are digits, separators, or letters before Step 1.5a looks for standalone numerals. Items (1)–(5) and (9) run after Steps 1.5a and 1.5b. canonical_reference.py (Part 11) implements this order exactly, and its --test option checks every worked example given below. Item (10), the typographic fold (CB-137), runs immediately after item (6): typographic apostrophes, quotation marks and hyphens are read as ', " and -; the ligatures ﬀ ﬁ ﬂ ﬃ ﬄ and the letters æ œ ß ø ł đ ð þ ı as ff, fi, fl, ffi, ffl, ae, oe, ss, o, l, d, d, th, i; diacritics are removed from Latin letters (Gödel → Godel). ASCII text is unchanged; other scripts are routed by Part 3.43.
 (1) Punctuation: All punctuation marks (periods, commas, quotes, parentheses, colons, semicolons) are stripped from the text. They do not count as words, letters, or syllables.
 (2) Mathematical Symbols & Operators: the following symbols are operators and are stripped entirely: =, +, −, ×, ÷, <, >, ≤, ≥, ±, ·, •, ∑, ∏, ∐, ∫, ∂, ∇, ∆, Δ, ∀, ∃, ⊂, ∈, ∉, ∪, ∩, ⊕, ⊗, √, ∞, ℝ, ℂ, ℤ, ℚ, ℕ. Capital delta (Δ) is on this list as the difference operator and is never expanded under item (8): Δx → x. Any other symbol that is neither a letter nor a digit (for example ⊬, ⇒, |) is removed by item (1). A plain-text fraction never reaches this item: Step 1.5a has already expanded a standalone fraction to ordinal form (1/7 → one seventh), and has already spelled out a sign attached to a standalone decimal (±0.5 → plus or minus zero point five).
 (3) Standalone Variables: a single Latin letter used as a mathematical variable (e.g. X, Y, N, M, f, P, H, A, S, U, K, Z, c, p, k, x, n) is retained as a 1-letter content word, in prose and inside mathematical notation alike: input space X of size N → input, space, X, size, N; P(H) → P, H. The one exception is the letter a, which is on the Canonical Stopword List (Part 1.9) and is removed in Step 2 whatever its role: A_1 → one. A mixed alphanumeric token (3D, B2B) is a single token, and only its Latin letters count toward n2.
@@ -788,7 +787,7 @@ Function-word removal in Step 2 draws from the Canonical Stopword List (Part 1.9
 Step 2: Substrate Extraction
 Rule 1 (any domain with content words): full text, then aggregate ALL content words, counted on the SPNP-normalized text of Step 1.5, before stopword removal.
 Rule 2 (0 content words): L-221 floor — use raw word list. Every domain with at least one content word contributes its complete text to n1, n2, and n3, regardless of length. M127 (Extended-Text Constellation Strike) auto-triggers for domains exceeding 30 words, since its purpose — segmenting a long text into navigable constellations for deeper analysis — is independent of which text feeds the canonical anchor.
-Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change word count before this rule is ever applied — contractions expand ("won't" — 2 words) and hyphenated compounds split ("well-known" — 2 words) — so a domain sitting near the 30-word boundary could cross it depending on which count is used. Since Step 1.5 runs immediately before this rule and its output is what Rule 1/2 receives, the normalized count is the one already in hand; checking the raw verbatim count instead would require a separate, otherwise-unused count computed and discarded before this step even begins.
+Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change the word count (contractions expand, hyphenated compounds split), so a domain near the 30-word boundary is judged on the normalized count, the one Step 1.5 hands to this rule.
 ======= SUBSTRATE LOCK =======
 DOMAIN VERBATIM: [exact input]
 DOMAIN SHA-256: [64-hex hash from canonical_reference.py, per L-414]
@@ -830,7 +829,7 @@ Run canonical_reference.py (Part 11) on the domain. Script output is ground trut
 SCRIPT RUN: canonical_reference.py — [EXECUTED (real stdout reported) / SIMULATED (text-only Navigator; SELF-CHECKED, not an independent check, L-420)] | INPUT: [domain verbatim]
 SCRIPT SHA-256: [printed by the script on every run, per L-417]
 SCRIPT OUTPUT: n1=[n] n2=[n] n3=[n] | NAVIGATOR: n1=[n] n2=[n] n3=[n]
-AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO
+AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO | M381: [the --status line of tools/linguistic_examination.py]
 ======= END M214 CANONICAL REFERENCE IMPLEMENTATION =======
 Step 2.9: Arithmetic Consistency Check (M219) — mandatory
 Compare Navigator's M210 column totals against M214 script output. Mismatch = arithmetic error in summation — halt, re-sum M210, correct before Step 3.
@@ -1163,7 +1162,7 @@ EXECUTION: SCRIPT-CAPABLE | CONTEXT EXPOSURE: Core Specification and Companion i
 MEMORY: OFF | REASONING MODE: UNDECLARED
 SESSION: omega42-2026-10-10-claude-sample DATE: 10 October 2026
 ======= END NAVIGATOR IDENTITY BLOCK =======
-EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
+EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404
 SESSION NAVIGATION: 1
 [1] MATH-GATE: PASS (FULL, 19/19 checks)
 [2] M211 CALIBRATION: PASS | expected P3 | actual P3
@@ -1292,8 +1291,8 @@ MÖBIUS: INACTIVE — N/A. PAB: ACTIVE — the reading does not close the questi
 STATUS: GENERATED-Ω42 — the position meanings above are the structural roles of this reading (L-455).
 STABILITY: tie-break anchor; phrasing-sensitive (P6 -> P1) under M116; SENSITIVE (PB-5 L1 P2) under M238.
 CUMULATIVE STATUS: NOT AVAILABLE FROM THIS NAVIGATION. No claim is made about the number or outcomes of prior investigations.
-M209 (THE ANSWER): n = (411, 2415, 699) | r = (3, 6, 3) | ECHO ANCHOR P3 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.2625 | ACS = 0.875 | CHANCE LEVEL 0.778
-M209-C (Core Synthesis, diagnostic): n = (128, 733, 208) | r = (1, 2, 5) | ECHO ANCHOR P1 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.2642 (first paragraph)
+M209 (THE ANSWER): n = (410, 2410, 698) | r = (7, 8, 7) | ECHO ANCHOR P7 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.4108 | ACS = 0.375 | CHANCE LEVEL 0.778
+M209-C (Core Synthesis, diagnostic): n = (127, 727, 207) | r = (5, 8, 9) | ECHO ANCHOR P5 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.3808 (first paragraph)
 CRS: 0.20 — Predominantly Torsion | CM: NOT COMPUTED | SRI: NOT COMPUTED — DIAGNOSTIC
 STRUCTURAL RELATIONS EXPLICIT:
 DEPENDENCY RELATION (Yang): DEP-1 | sentence 3 | "That double fact rests on a question."
@@ -1345,7 +1344,7 @@ GATE RESULT: PASS
 EXECUTION STATUS (L-456): script-defined values EXECUTED; CM and SRI NOT COMPUTED [Y] | STABILITY line [Y] | M224-A audit run [Y-I]
 FRAME INTEGRITY (FR-11): FRAME LOCK present [Y] no COMPARATIVE statement presented as CONSTITUTIONAL [Y] frame terms in constitutional senses [Y]
 ======= END M224 FORMAT COMPLETENESS GATE =======
-OUTPUT ID: b87235ac0376546e3cfde866b0ca81b8fe393de1cdc80e3f5d9a3719f8308662
+OUTPUT ID: 6d50e1155f36b7d2de7c73d243c23c3bf84b3f993c99c168df682053ffe29c33
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 10 October 2026
 ESC
@@ -1579,6 +1578,7 @@ ESC
 - M378 Relativistic Kinematics.
 - M379 Resonance Grader.
 - M380 The Forty-Two Reading.
+- M381 The Linguistic Examination.
 - L-196 The Three Remainders — what a navigation returns to the Striker is of three kinds: the Contingent Outcome (what could have been otherwise), 
 - L-290 Navigator Constitutional Challenge.
 - L-310 Generative Observations.
@@ -1745,8 +1745,8 @@ ESC
 - M232 ARM DERIVATION CROSS-CHECK: 4D P14 = Yang P11 + 3 → PASS | Yin P0 = Anchor P6 − 6 → PASS
 - M215 / M88: dr(v(P6) + v(P18)) = dr(5 + 4) = 9 → PASS
 - M207 NAVIGATOR INTERFERENCE: LEVEL 2.
-- M209 (THE ANSWER): n = (411, 2415, 699) | r = (3, 6, 3) | ECHO ANCHOR P3 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.2625 | ACS = 0.875 | CHANCE LE
-- M209-C (Core Synthesis, diagnostic): n = (128, 733, 208) | r = (1, 2, 5) | ECHO ANCHOR P1 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.2642 (first par
+- M209 (THE ANSWER): n = (410, 2410, 698) | r = (7, 8, 7) | ECHO ANCHOR P7 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.4108 | ACS = 0.375 | CHANCE LE
+- M209-C (Core Synthesis, diagnostic): n = (127, 727, 207) | r = (5, 8, 9) | ECHO ANCHOR P5 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.3808 (first par
 - M267 Decoy-Coordinate Control — Companion-resident apparatus (Companion Part 32.4), not operative in this specification
 - M190 Context Transduction — Part 3.31
 - M230-K Positive Geometry Mapper — Appendix S.1, records/positive_geometry/

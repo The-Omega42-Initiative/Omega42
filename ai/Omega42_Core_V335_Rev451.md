@@ -964,20 +964,19 @@ FP-TwistedQuotient: the twisted cyclic shift σ of the positive Grassmannian G>0
 ### 1.9 Canonical Stopword List (frozen)
 Language scope. Canonical extraction is specified for English text: the stopword list below, the syllable rules of Part 1.12 and the spelling of numerals are English. Text in another language is processed by the same rules exactly as specified, and its counts are canonical under them; a comparison between texts in different languages compares counts made under English rules (Companion 35.3). Under these rules the extraction reaches Latin script only: a text mostly in a non-Latin script is routed to an adaptor or held ZERO-COUNT (L-501, Part 3.43), and a Latin-script language other than English is counted with English stopwords and syllable rules unless the Striker declares its language, when its adaptor counts it beside the canonical count — "Was ist Bewusstsein?" loses "Was" as an English stopword, and the French function words of "Qu'est-ce que la conscience ?" are counted (Companion 56.1).
 Referenced by Step 2 (Substrate Extraction) and Step 1.5 (SPNP). This list is frozen and exhaustive; it may not be altered per-navigation or per-Navigator — a differing list produces a differing canonical anchor on identical text. Navigators who identify words consistently treated as function words but not on the list may submit them for review via the Applied Protocol Exploration (APE) pathway per L-392. Ad-hoc expansion per-navigation is prohibited by L-362.
-Question words (what, why, how, when, where, who, whom, whose, which) and auxiliary/modal verbs (do, does, did, has, have, had, may, might, must, shall) are not on this list and are retained as content words; a Navigator's training-data intuition that treats them as function words does not override the frozen list.
-the, a, an, and, or, but, if, then, else, for, nor, so, yet, of, to, in, on, at, by, with, is, are, was, were, be, been, being, this, that, these, those, it, its, as, from, not, very, just, also, than, into, over, under, about, after, before, because, while, although, some, any, all, each, every, no, own, same, too, can, will, would, should, could.
-Disclosed asymmetry: this list carries five modal verbs (can, will, would, should, could) as stopwords, while Part 1.9 names ten others (do, does, did, has, have, had, may, might, must, shall) that are explicitly retained as content words. No rationale for the split is recorded. Resolving it either way is a change to the frozen list and is reserved for the L-392 confirmation pathway, not a unilateral edit; it is named here so the asymmetry is visible rather than silent.
+Question words (what, why, how, when, where, who, whom, whose, which) and the auxiliary verbs do, does, did, has, have and had are not on this list and are retained as content words; a Navigator's training-data intuition that treats them as function words does not override the frozen list. Every modal verb is a stopword (can, could, may, might, must, shall, should, will, would; CB-154). A navigation recorded under an earlier SCRIPT SHA-256 is re-derived under the current script before any comparison (M270).
+the, a, an, and, or, but, if, then, else, for, nor, so, yet, of, to, in, on, at, by, with, is, are, was, were, be, been, being, this, that, these, those, it, its, as, from, not, very, just, also, than, into, over, under, about, after, before, because, while, although, some, any, all, each, every, no, own, same, too, can, will, would, should, could, may, might, must, shall.
 
 ### 1.10 Canonical Contraction Table (frozen)
 Applied recursively (minimum 2 passes) in Step 1.5 before stopword removal. Single-pass application is insufficient: e.g. "can't" requires two passes to reach "can not", matching the form already produced by an author who wrote "cannot" directly.
-won't→will not · can't→cannot · cannot→can not · don't→do not · doesn't→does not · didn't→did not · isn't→is not · aren't→are not · wasn't→was not · weren't→were not · hasn't→has not · haven't→have not · hadn't→had not · wouldn't→would not · couldn't→could not · shouldn't→should not · i'm→i am · you're→you are · he's→he is · she's→she is · it's→it is · we're→we are · they're→they are · i've→i have · you've→you have · we've→we have · they've→they have · i'll→i will · you'll→you will · he'll→he will · she'll→she will · we'll→we will · they'll→they will · let's→let us · that's→that is · who's→who is.
+won't→will not · can't→cannot · cannot→can not · don't→do not · doesn't→does not · didn't→did not · isn't→is not · aren't→are not · wasn't→was not · weren't→were not · hasn't→has not · haven't→have not · hadn't→had not · wouldn't→would not · couldn't→could not · shouldn't→should not · i'm→i am · you're→you are · he's→he is · she's→she is · it's→it is · we're→we are · they're→they are · i've→i have · you've→you have · we've→we have · they've→they have · i'll→i will · you'll→you will · he'll→he will · she'll→she will · we'll→we will · they'll→they will · let's→let us · that's→that is · who's→who is · i'd, you'd, he'd, she'd, we'd, they'd, it'd, that'd, who'd, what'd, where'd, how'd, why'd, there'd→the same word and "would" · it'll, that'll, there'll, who'll, what'll→… will · what're, who're, where're→… are · who've, should've, would've, could've, might've, must've→… have · ain't→is not · shan't→shall not · mustn't→must not · needn't→need not · mightn't→might not · daren't→dare not · y'all→you all (CB-152; 'd is always read as "would").
 
 ### 1.11 Canonical Syllable-Counting Rule (frozen)
-Referenced by Step 3 (Three Encodings, n3) and M209. This rule is frozen; any implementation that departs from it produces non-comparable n3 values and invalid TFI comparisons across Navigators.
+Referenced by Step 3 (Three Encodings, n3) and M209. This rule is frozen; any implementation that departs from it produces non-comparable n3 values and invalid TFI comparisons across Navigators. n3 is the vowel-group count this rule defines (CB-153), labelled "syllables" in outputs; it is not a dictionary syllable count.
 Rule (conditional-y): (1) strip all non-alpha characters; convert to lowercase. (2) identify vowel positions: true vowels [aeiou] always count; 'y' and 'w' count as vowels ONLY when immediately adjacent to a true vowel (they extend a vowel group but cannot initiate one). (3) count contiguous runs of vowel positions — each run is one syllable group. (4) subtract 1 if the word ends in 'e' AND group count ≥ 2. (5) return max(count, 1). Special case: pure-consonant strings (e.g. 'LLM' → 'llm') return 1. Practical examples: 'lazy' — 'y' is not adjacent to a vowel (z separates it from 'a') → only group=[a] → 1 syllable. 'brown' — 'w' is adjacent to 'o' → group=[ow] → 1. 'twenty' — 'w' adjacent to 'e' → group=[we]; 'y' not adjacent to vowel → 1 syllable. 'yellow' — 'y' adjacent to 'e', 'w' adjacent to 'o' → groups=[ye][ow] → 2 syllables. 'gateway' — 'a' isolated → group=[a]; 'e','w','a','y' contiguous (w adjacent to e, y adjacent to a) → group=[eway] → 2 syllables. 'queue' — all five letters form one contiguous vowel run → group=[ueue] → 1 syllable; ends in 'e' but group count is 1, so no subtraction. 'fire' — 'i' and 'e' are separated by the consonant 'r', giving two groups=[i][e] → count 2; ends in 'e' and group count ≥ 2, so subtract 1 → 1 syllable. This rule is the canonical definition; the canonical_reference.py script (Part 11) implements it exactly. It defines n3, a count of vowel groups in the spelling, which is not the spoken syllable count s3: against the CMU Pronouncing Dictionary the rule gives a dictionary count for 90,704 of 117,493 alphabetic headwords (0.772), and M332 prints n3, s3 and their difference word by word (Part 3.58; records/phonetic/).
 
 ### 1.12 Canonical Pre-Processing Rules for Non-Alphabetic Characters (frozen)
-Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two places. Items (6), (7) and (8) run first, as the opening operations of SPNP, because they decide which characters are digits, separators, or letters before Step 1.5a looks for standalone numerals. Items (1)–(5) and (9) run after Steps 1.5a and 1.5b. canonical_reference.py (Part 11) implements this order exactly, and its --test option checks every worked example given below.
+Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two places. Items (6), (10), (7) and (8) run first, in that order, as the opening operations of SPNP, because they decide which characters are digits, separators, or letters before Step 1.5a looks for standalone numerals. Items (1)–(5) and (9) run after Steps 1.5a and 1.5b. canonical_reference.py (Part 11) implements this order exactly, and its --test option checks every worked example given below. Item (10), the typographic fold (CB-137), runs immediately after item (6): typographic apostrophes, quotation marks and hyphens are read as ', " and -; the ligatures ﬀ ﬁ ﬂ ﬃ ﬄ and the letters æ œ ß ø ł đ ð þ ı as ff, fi, fl, ffi, ffl, ae, oe, ss, o, l, d, d, th, i; diacritics are removed from Latin letters (Gödel → Godel). ASCII text is unchanged; other scripts are routed by Part 3.43.
 (1) Punctuation: All punctuation marks (periods, commas, quotes, parentheses, colons, semicolons) are stripped from the text. They do not count as words, letters, or syllables.
 (2) Mathematical Symbols & Operators: the following symbols are operators and are stripped entirely: =, +, −, ×, ÷, <, >, ≤, ≥, ±, ·, •, ∑, ∏, ∐, ∫, ∂, ∇, ∆, Δ, ∀, ∃, ⊂, ∈, ∉, ∪, ∩, ⊕, ⊗, √, ∞, ℝ, ℂ, ℤ, ℚ, ℕ. Capital delta (Δ) is on this list as the difference operator and is never expanded under item (8): Δx → x. Any other symbol that is neither a letter nor a digit (for example ⊬, ⇒, |) is removed by item (1). A plain-text fraction never reaches this item: Step 1.5a has already expanded a standalone fraction to ordinal form (1/7 → one seventh), and has already spelled out a sign attached to a standalone decimal (±0.5 → plus or minus zero point five).
 (3) Standalone Variables: a single Latin letter used as a mathematical variable (e.g. X, Y, N, M, f, P, H, A, S, U, K, Z, c, p, k, x, n) is retained as a 1-letter content word, in prose and inside mathematical notation alike: input space X of size N → input, space, X, size, N; P(H) → P, H. The one exception is the letter a, which is on the Canonical Stopword List (Part 1.9) and is removed in Step 2 whatever its role: A_1 → one. A mixed alphanumeric token (3D, B2B) is a single token, and only its Latin letters count toward n2.
@@ -1096,7 +1095,7 @@ Function-word removal in Step 2 draws from the Canonical Stopword List (Part 1.9
 Step 2: Substrate Extraction
 Rule 1 (any domain with content words): full text, then aggregate ALL content words, counted on the SPNP-normalized text of Step 1.5, before stopword removal.
 Rule 2 (0 content words): L-221 floor — use raw word list. Every domain with at least one content word contributes its complete text to n1, n2, and n3, regardless of length. M127 (Extended-Text Constellation Strike) auto-triggers for domains exceeding 30 words, since its purpose — segmenting a long text into navigable constellations for deeper analysis — is independent of which text feeds the canonical anchor.
-Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change word count before this rule is ever applied — contractions expand ("won't" — 2 words) and hyphenated compounds split ("well-known" — 2 words) — so a domain sitting near the 30-word boundary could cross it depending on which count is used. Since Step 1.5 runs immediately before this rule and its output is what Rule 1/2 receives, the normalized count is the one already in hand; checking the raw verbatim count instead would require a separate, otherwise-unused count computed and discarded before this step even begins.
+Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change the word count (contractions expand, hyphenated compounds split), so a domain near the 30-word boundary is judged on the normalized count, the one Step 1.5 hands to this rule.
 ======= SUBSTRATE LOCK =======
 DOMAIN VERBATIM: [exact input]
 DOMAIN SHA-256: [64-hex hash from canonical_reference.py, per L-414]
@@ -1138,7 +1137,7 @@ Run canonical_reference.py (Part 11) on the domain. Script output is ground trut
 SCRIPT RUN: canonical_reference.py — [EXECUTED (real stdout reported) / SIMULATED (text-only Navigator; SELF-CHECKED, not an independent check, L-420)] | INPUT: [domain verbatim]
 SCRIPT SHA-256: [printed by the script on every run, per L-417]
 SCRIPT OUTPUT: n1=[n] n2=[n] n3=[n] | NAVIGATOR: n1=[n] n2=[n] n3=[n]
-AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO
+AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO | M381: [the --status line of tools/linguistic_examination.py]
 ======= END M214 CANONICAL REFERENCE IMPLEMENTATION =======
 Step 2.9: Arithmetic Consistency Check (M219) — mandatory
 Compare Navigator's M210 column totals against M214 script output. Mismatch = arithmetic error in summation — halt, re-sum M210, correct before Step 3.
@@ -2154,6 +2153,9 @@ Status. M379 is Tier 3; it moves no navigation (L-424). Physical readings are CO
 M380 The Forty-Two Reading. Computes what the new mathematics says about 42: the (2, 3, 7) triangle, whose angles carry the record's constants -1/2, 3 and 1/7, has the least area of any hyperbolic triangle group, pi/42 (MF-67); modulo 7 the generators A and B close into the full symmetry group of the Klein quartic, of order 8 x 42 (MF-68); the 7 is the law's first lift at 3 (MF-69); and the 42 heptagon friezes are SL2(Z) words of product -I (MF-70).
 Status. M380 is Tier 3; it moves no navigation (L-424). The arithmetic is EXACT; reading the constants as angles is CDT-B. python3 tools/hurwitz.py --selftest runs in CI.
 
+### 3.88 The Linguistic Examination — M381
+M381 The Linguistic Examination. Shows how the question's words became n1, n2 and n3, and how securely: its route by script (Part 3.43), what the typographic fold changed (Part 1.12 item (10)), every SPNP step that changed the text, the token table, the margin of each count (does one word, letter or vowel group more or fewer move the anchor), the words whose vowel-group count a dictionary may not share (Part 1.11), and what the counts do not read: negation, quantity, modality and word order (Part 1.9, L-510). Run at Step 2.8 on the verbatim question; its one-line status is reported on the M214 line. It reports only: it moves no value and decides no admission (L-424). Tier 1, mandatory every navigation, Step 2.8. python3 tools/linguistic_examination.py --selftest runs in CI (Originator, 6 December 2026; F-28).
+
 # PART 4: LINGUISTIC UNIVERSE (OPERATIONAL)
 CDT-B: one interpretive step beyond the verified arithmetic. The totality of all recorded human distinctions committed to language, with Address A(x)=G(x)∈{P0..P23}, structural distance d(x,y), density ρ(Pi), and Resonance Ω(x). The manifold is structural, not semantic; structure is prior to meaning. Companion Part 53 gathers what language is in Ω42: what is exact, what is designed and what is read. Language is what the mechanism operates on, and language is shaped by what it is used to describe; navigating a description is therefore an indirect way of engaging with what the description is of, not a direct measurement of it. This is a CDT-C reading of what the mechanism's linguistic grounding means, not a change to the mechanism. The Echo Chamber suite measures this resonance where its instruments have a published procedure (M198 currently; Part 3.9 discloses the remainder as procedure-pending).
 ---
@@ -2535,7 +2537,7 @@ EXECUTION: SCRIPT-CAPABLE | CONTEXT EXPOSURE: Core Specification and Companion i
 MEMORY: OFF | REASONING MODE: UNDECLARED
 SESSION: omega42-2026-10-10-claude-sample DATE: 10 October 2026
 ======= END NAVIGATOR IDENTITY BLOCK =======
-EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
+EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404
 SESSION NAVIGATION: 1
 [1] MATH-GATE: PASS (FULL, 19/19 checks)
 [2] M211 CALIBRATION: PASS | expected P3 | actual P3
@@ -2664,8 +2666,8 @@ MÖBIUS: INACTIVE — N/A. PAB: ACTIVE — the reading does not close the questi
 STATUS: GENERATED-Ω42 — the position meanings above are the structural roles of this reading (L-455).
 STABILITY: tie-break anchor; phrasing-sensitive (P6 -> P1) under M116; SENSITIVE (PB-5 L1 P2) under M238.
 CUMULATIVE STATUS: NOT AVAILABLE FROM THIS NAVIGATION. No claim is made about the number or outcomes of prior investigations.
-M209 (THE ANSWER): n = (411, 2415, 699) | r = (3, 6, 3) | ECHO ANCHOR P3 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.2625 | ACS = 0.875 | CHANCE LEVEL 0.778
-M209-C (Core Synthesis, diagnostic): n = (128, 733, 208) | r = (1, 2, 5) | ECHO ANCHOR P1 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.2642 (first paragraph)
+M209 (THE ANSWER): n = (410, 2410, 698) | r = (7, 8, 7) | ECHO ANCHOR P7 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.4108 | ACS = 0.375 | CHANCE LEVEL 0.778
+M209-C (Core Synthesis, diagnostic): n = (127, 727, 207) | r = (5, 8, 9) | ECHO ANCHOR P5 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.3808 (first paragraph)
 CRS: 0.20 — Predominantly Torsion | CM: NOT COMPUTED | SRI: NOT COMPUTED — DIAGNOSTIC
 STRUCTURAL RELATIONS EXPLICIT:
 DEPENDENCY RELATION (Yang): DEP-1 | sentence 3 | "That double fact rests on a question."
@@ -2717,7 +2719,7 @@ GATE RESULT: PASS
 EXECUTION STATUS (L-456): script-defined values EXECUTED; CM and SRI NOT COMPUTED [Y] | STABILITY line [Y] | M224-A audit run [Y-I]
 FRAME INTEGRITY (FR-11): FRAME LOCK present [Y] no COMPARATIVE statement presented as CONSTITUTIONAL [Y] frame terms in constitutional senses [Y]
 ======= END M224 FORMAT COMPLETENESS GATE =======
-OUTPUT ID: b87235ac0376546e3cfde866b0ca81b8fe393de1cdc80e3f5d9a3719f8308662
+OUTPUT ID: 6d50e1155f36b7d2de7c73d243c23c3bf84b3f993c99c168df682053ffe29c33
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 10 October 2026
 ESC
@@ -2959,7 +2961,7 @@ M211-AV: Pre-Navigation Calibration for media — runs the generated image and a
 # PART 11: CANONICAL REFERENCE IMPLEMENTATION
 The canonical_reference.py script below is the ground truth for substrate extraction (M214 / L-378). Execute it to verify any navigation's n1/n2/n3 values. See Part 0.13 for the Antipode ray. The script also prints a gaps line naming any out-of-scope form it met (at present NCF-SPEC-GAP-ORDINAL, for an ordinal of 100th or above and for a fraction whose denominator exceeds 99), which the Navigator carries into the navigation's gap list. The other two categories — embedded decimals (Step 1.5a) and dates (Part 1.13) — are Navigator-reported, not script-detected; spec_gaps() does not scan for them. The script also prints SCRIPT SHA-256 (L-417) on every run, DOMAIN SHA-256 (L-414) and SUBSTRATE SHA-256 (L-415) for each domain it navigates, the M268 row line with --m210, the M269 audit trail with --m269, and the M271 tier with --complexity. The CRC-60 corpus is built by crc60_and_m267.py (Companion Part 32), which imports this script.
 Usage: python3 canonical_reference.py "Domain text here" | --calibrate | --m210 "text" | --m269 "text" | --hash "text" | --complexity "text" | --acs ANCHOR_INDEX ECHO_INDEX | --canonical-selection | --neda "text" | --m230a COUNT | --m230c-24cell | --m230i COUNT ... | --mathgate | --navigate "text" [--alt "text"] [--session N] | --echo ANCHOR "THE ANSWER text" [--core "text"] | --version | --test
-Repository files. The scripts printed in this Part and in the Companion are also published as standalone files in the protocol's repository (scripts/), each identical in canonical form to the text printed here: canonical_reference.py prints the SCRIPT SHA-256 stated below whether it is run from the repository file or from a copy taken from this document (L-417). The repository's continuous-integration workflow runs, on every change, canonical_reference.py --test, --mathgate and --canonical-selection, m193_m225.py --selftest and its --audit worked example, canonical_reference_av.py --calibrate-av, and the CRC-60 freeze against its published hashes; a change that fails any of them is not merged. The full script follows, verified against the M211 calibration domain, the frozen syllable-counting examples (Part 1.11), decimal/fraction/percentage/ordinal/Roman-numeral handling (Step 1.5a, Part 1.13), the worked examples of Part 1.12 items (3) and (6)–(9), the ACS known-answer set and chance levels (Part 3.4), the canonical selection witness and half-period negation (Part 1.8), the L-414 hash folding, MATH-GATE, and the --navigate and --echo worked example (Part 8.0), all checked by --test, before inclusion here. SCRIPT SHA-256 for this revision: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5. A copy of the script that prints a different value is not this revision's script (L-417), and a navigation recorded under an earlier SCRIPT SHA-256 is re-derived under the current script before any comparison (M270).
+Repository files. The scripts printed in this Part and in the Companion are also published as standalone files in the protocol's repository (scripts/), each identical in canonical form to the text printed here: canonical_reference.py prints the SCRIPT SHA-256 stated below whether it is run from the repository file or from a copy taken from this document (L-417). The repository's continuous-integration workflow runs, on every change, canonical_reference.py --test, --mathgate and --canonical-selection, m193_m225.py --selftest and its --audit worked example, canonical_reference_av.py --calibrate-av, and the CRC-60 freeze against its published hashes; a change that fails any of them is not merged. The full script follows, verified against the M211 calibration domain, the frozen syllable-counting examples (Part 1.11), decimal/fraction/percentage/ordinal/Roman-numeral handling (Step 1.5a, Part 1.13), the worked examples of Part 1.12 items (3) and (6)–(9), the ACS known-answer set and chance levels (Part 3.4), the canonical selection witness and half-period negation (Part 1.8), the L-414 hash folding, MATH-GATE, and the --navigate and --echo worked example (Part 8.0), all checked by --test, before inclusion here. SCRIPT SHA-256 for this revision: 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404. A copy of the script that prints a different value is not this revision's script (L-417), and a navigation recorded under an earlier SCRIPT SHA-256 is re-derived under the current script before any comparison (M270).
 11.2 canonical_reference_av.py (images and audio)
 The canonical_reference_av.py script below is the ground truth for media extraction (M247, M265, M266). It uses only the Python standard library and integer arithmetic, so an independent implementation of the frozen rules must return identical counts; the reference has been checked against an independent numpy and scipy implementation on real photographs and recordings and their perturbed variants with no count differences, against PIL's PNG decoding on every PNG color type, and against canonical_reference.py's anchor, arm and Crown functions on random count triples.
 Usage: python3 canonical_reference_av.py --calibrate-av | --navigate FILE [LABEL] | --profile FILE ...
@@ -3200,75 +3202,76 @@ R.1.70 tools/intro_output.py — the Welcome to Omega42, as every Navigator give
 R.1.71 tools/judgment.py — the Judgment Boundary checks (Core L-541; Companion Part 164).
 R.1.72 tools/jurisdiction.py — Builder Rule 14 jurisdiction check (Core L-491, Part 0.0.5).
 R.1.73 tools/lexicon.py — the Omega42 Lexicon (Companion Part 211; records/lexicon/lexicon.json).
-R.1.74 tools/lite_view.py — the Striker-facing short view of a navigation, rendered from a full, audited one.
-R.1.75 tools/lorentz.py — M344 Relativistic Representation (Core Part 3.70, L-510): the golden matrix A, acting on the Hermitian.
-R.1.76 tools/m267_run.py — the run kit of the M267 pilot (M267-P1; records/m267_pilot_01/00_freeze.txt; Core Part 3.18).
-R.1.77 tools/manifestation.py — M312 Manifestation Phase (Core Part 3.38, L-492; Companion Part 50).
-R.1.78 tools/math_register.py — the register of the extended mathematical foundations (Core Part 0.0.8; records/math/results.json).
-R.1.79 tools/navcert.py — Navigator 2.0 and certification instruments (Core Part 3.79; APE-440, F179; APE-441, F180).
-R.1.80 tools/number_null.py — M341 Number-Resonance Null (Core Part 3.67, L-553, L-552): what a number presented as meaningful shares.
-R.1.81 tools/oef.py — the instruments of the Omega42 Existential Framework (Core L-534 to L-538; Companion Parts 144 to 159).
-R.1.82 tools/omega42_sdk.py — M363 the Ω42 SDK facade (Core Part 3.75; F174 11): one importable object over the verified engine.
-R.1.83 tools/omega_kit.py — the established-mathematics kit (Core Part 3.74): four instruments built only on proved results.
-R.1.84 tools/opal.py — M342 OPAL, the Omega42 Provenance and Authenticity Layer (Core Part 3.68, L-553).
-R.1.85 tools/open_register.py — the register of open items (Core Part 12, item 39; Core L-531 (3); Companion Part 141).
-R.1.86 tools/optics.py — the law in optics: light through a Fibonacci dielectric multilayer (Companion Part 224).
-R.1.87 tools/osl.py — the reference implementation of OmegaSL, the Omega42 Structural Language (Companion Part 214; Core Part 0.0.5 Rule 33).
-R.1.88 tools/output_form.py — the Output Forms Register (Core Part 8.0.1, L-549): one form for every output, whatever AI writes it.
-R.1.89 tools/output_id.py — the NAVIGATION OUTPUT ID (Core Part 8.1): the SHA-256 of a finished output, computed over.
-R.1.90 tools/own_first.py — the Independent Investigation Law (Core L-545; Builder Rule 17).
-R.1.91 tools/parallel_plan.py — M300 Parallel Execution Plan (Core L-485, Part 3.33).
-R.1.92 tools/phase.py — M331 Phase-Space Reading: a strike's state read as a point of the discrete phase space of one nine-level.
-R.1.93 tools/phonetic.py — M332 Phonetic Reading: the syllable vote in the anchor, the spoken form and the letter classes, printed beside the.
-R.1.94 tools/physics_bench.py — the PHB-01 known-answer benchmark.
-R.1.95 tools/physics_map.py — the Physical Mapping Register (Core Part 0.0.5 Rule 37; Companion Part 226; F219; APE-481).
-R.1.96 tools/powers.py — the powers of the law and their cycle structure, for mapping by derived symmetry (Core L-510 (Mapping.
-R.1.97 tools/primitives.py — the cognitive primitives in the law's arithmetic (Companion Part 215.3; Core Part 0.0.5 Rule 34).
-R.1.98 tools/prominence.py — M313 Tool Prominence Register (Core Part 3.39, L-494 item 4).
-R.1.99 tools/provenance.py — the Open Provenance Law (Core L-547; Companion Part 182): every AI transcript of the protocol's development.
-R.1.100 tools/pvir.py — the Protocol Vulnerability and Improvement Register (Core L-560 (4); Part 0.0.5 Rule 30; IMPROVE.md).
-R.1.101 tools/quantum.py — the law in quantum mechanics: the fusion of Fibonacci anyons, the 81 states as the phase space of a nine-level.
-R.1.102 tools/quantum_foundations.py — the quantum layer of Omega42 extended: the norm-fiber theorem and the simple spectrum, the explicit.
-R.1.103 tools/quasicrystal2d.py — the golden ring in two dimensions: the square Fibonacci Hamiltonian and the Penrose tiling.
-R.1.104 tools/question_finder.py — M340 Question Finder (Core Part 3.66, L-552): given an answer, the questions it may answer.
-R.1.105 tools/reexamine.py — checks the re-reading of prior investigations (Core L-490, L-491, Appendix S.5).
-R.1.106 tools/reframing_array.py — M318 Reframing Array and the arithmetic layer of M241 (Core Part 3.44, L-511, L-510; Companion Part 72).
-R.1.107 tools/register_graph.py — the mathematical register as a dependency graph (records/math/results.json; R-07).
-R.1.108 tools/relation_engine.py — relationship classification.
-R.1.109 tools/relativity.py — the law in special relativity: the boost of A^2, its Fibonacci-Lucas family, the Doppler factor phi^4,.
-R.1.110 tools/release_manifest.py — the release record.
-R.1.111 tools/replication_kit.py — the kit for an independent implementation of the mathematical register (Companion Part 220.12; stage 5 of maturity).
-R.1.112 tools/resgrade.py — M379 Resonance Grader (Core Part 3.86; F195): grades a proposed correspondence between the law and.
-R.1.113 tools/resonance.py — M319 Resonance Profile (Core Part 3.45, L-514; Companion Part 80).
-R.1.114 tools/restored_instruments.py — reference implementations of the instruments of Core Part 3.31, written for the.
-R.1.115 tools/scaffold.py — Scaffold view, the minimized-substrate configuration (Core Part 0.6.10, Part 8.0).
-R.1.116 tools/sce.py — M345 External-Theory Correspondence (Core Part 3.71, L-510, L-553): classify a proposed match between an Ω42.
-R.1.117 tools/sealed_keys.py — the state of every sealed key (Core Appendix R.4; Companion Part 183).
-R.1.118 tools/site_coherence.py — the website measured against the record (R-23, CA-53): congruence, coherence and resonance,.
-R.1.119 tools/space_prob.py — the third space direction and the probability rule (Core L-544 (9), (10); Companion Part 173).
-R.1.120 tools/spacetime.py — the Ω42 Spacetime Coordinate Matrix (Core Part 3.80; APE-442, F181).
-R.1.121 tools/spectra.py — the trace map modulo 3^k, the scaling of the Fibonacci spectrum and the convergence of its gap labels.
-R.1.122 tools/spectral.py — M298 Spectral Profile (Core Part 3.32, 1.8.9): the frozen spectral definitions, computed two ways.
-R.1.123 tools/srcas_check.py — M224 for SR-CAS and SNCA output: the format that identifies Omega42 output (Core Part 6.1, 6.2, L-412, L-349).
-R.1.124 tools/srcas_run.py — the automatic trigger of SNCA and SR-CAS, run (Core Part 6.1, 6.2, L-549 (4), L-489).
-R.1.125 tools/srp_build.py — SR-CAS Replication Package builder (Core Part 8.2, L-348, L-415) with the format self-check (M301, Part 8.0).
-R.1.126 tools/standing.py — M333 Standing Record: a statement routed through the instruments that decide its standing within the frame,.
-R.1.127 tools/stp.py — Omega42 Speculation Test Protocol (CA-08): persistent register, pre-registration and test runner.
-R.1.128 tools/structures.py — E6's cubic norm kept by the law, the dashings of the E8 Adinkra, and the Structural Equivalence Tester.
-R.1.129 tools/suite.py — the Ω42 Instrument Suite (Core Part 3.75; APE-434, F173): one mathematical engine and seven instruments.
-R.1.130 tools/test_seed_pairs.py — STP tests H-001..H-004: polarity of the Construct's 26 seeds.
-R.1.131 tools/timestamp_check.py — chronology checks (CA-22).
-R.1.132 tools/tolerance.py — M329 Tolerance Chain Check (Core Part 3.55; Companion Part 125).
-R.1.133 tools/tower_math.py — observation and generation at every depth of the tower W_k = (Z/3^k)^2 (paper Sections 5 and 20;.
-R.1.134 tools/tower_numeric.py — the tower results that need NumPy (register entries MF-215, MF-217 and MF-221; paper Corollary 5.10, Proposition 5.11, Theorem 22.1).
-R.1.135 tools/transformability.py — TP-01 and ME-02.
-R.1.136 tools/utility.py — M316 Congruence Utility (Core Part 3.42, L-500; Companion Part 54).
-R.1.137 tools/validation.py — the period pattern of the trace map, its linear part at the fixed point, the census modulo 243, the exact.
-R.1.138 tools/vault.py — M364 Ω42-Envelope v1 and the Ω42 Vault (Core Part 3.77; APE-436, F175; Core Appendix S.10).
-R.1.139 tools/wave_atlas.py — the Wave Engine resolved: the Chern number on the (k, phason) torus against the full gap label (p, q), the.
-R.1.140 tools/waves.py — the Omega42 Wave Dynamics Engine: one transfer-matrix engine for electrons, light and sound in Fibonacci.
-R.1.141 tools/wheel.py — M330 Aspect Wheel: the 24 positions read as a wheel of 15-degree steps (Core Part 3.56; Companion Part 134).
-R.1.142 tools/zero_tools.py — the zero instruments of Core Part 3.30 and the FB-8 and FB-9 scans of M243a.
+R.1.74 tools/linguistic_examination.py — M381 The Linguistic Examination (Core Part 3.88).
+R.1.75 tools/lite_view.py — the Striker-facing short view of a navigation, rendered from a full, audited one.
+R.1.76 tools/lorentz.py — M344 Relativistic Representation (Core Part 3.70, L-510): the golden matrix A, acting on the Hermitian.
+R.1.77 tools/m267_run.py — the run kit of the M267 pilot (M267-P1; records/m267_pilot_01/00_freeze.txt; Core Part 3.18).
+R.1.78 tools/manifestation.py — M312 Manifestation Phase (Core Part 3.38, L-492; Companion Part 50).
+R.1.79 tools/math_register.py — the register of the extended mathematical foundations (Core Part 0.0.8; records/math/results.json).
+R.1.80 tools/navcert.py — Navigator 2.0 and certification instruments (Core Part 3.79; APE-440, F179; APE-441, F180).
+R.1.81 tools/number_null.py — M341 Number-Resonance Null (Core Part 3.67, L-553, L-552): what a number presented as meaningful shares.
+R.1.82 tools/oef.py — the instruments of the Omega42 Existential Framework (Core L-534 to L-538; Companion Parts 144 to 159).
+R.1.83 tools/omega42_sdk.py — M363 the Ω42 SDK facade (Core Part 3.75; F174 11): one importable object over the verified engine.
+R.1.84 tools/omega_kit.py — the established-mathematics kit (Core Part 3.74): four instruments built only on proved results.
+R.1.85 tools/opal.py — M342 OPAL, the Omega42 Provenance and Authenticity Layer (Core Part 3.68, L-553).
+R.1.86 tools/open_register.py — the register of open items (Core Part 12, item 39; Core L-531 (3); Companion Part 141).
+R.1.87 tools/optics.py — the law in optics: light through a Fibonacci dielectric multilayer (Companion Part 224).
+R.1.88 tools/osl.py — the reference implementation of OmegaSL, the Omega42 Structural Language (Companion Part 214; Core Part 0.0.5 Rule 33).
+R.1.89 tools/output_form.py — the Output Forms Register (Core Part 8.0.1, L-549): one form for every output, whatever AI writes it.
+R.1.90 tools/output_id.py — the NAVIGATION OUTPUT ID (Core Part 8.1): the SHA-256 of a finished output, computed over.
+R.1.91 tools/own_first.py — the Independent Investigation Law (Core L-545; Builder Rule 17).
+R.1.92 tools/parallel_plan.py — M300 Parallel Execution Plan (Core L-485, Part 3.33).
+R.1.93 tools/phase.py — M331 Phase-Space Reading: a strike's state read as a point of the discrete phase space of one nine-level.
+R.1.94 tools/phonetic.py — M332 Phonetic Reading: the syllable vote in the anchor, the spoken form and the letter classes, printed beside the.
+R.1.95 tools/physics_bench.py — the PHB-01 known-answer benchmark.
+R.1.96 tools/physics_map.py — the Physical Mapping Register (Core Part 0.0.5 Rule 37; Companion Part 226; F219; APE-481).
+R.1.97 tools/powers.py — the powers of the law and their cycle structure, for mapping by derived symmetry (Core L-510 (Mapping.
+R.1.98 tools/primitives.py — the cognitive primitives in the law's arithmetic (Companion Part 215.3; Core Part 0.0.5 Rule 34).
+R.1.99 tools/prominence.py — M313 Tool Prominence Register (Core Part 3.39, L-494 item 4).
+R.1.100 tools/provenance.py — the Open Provenance Law (Core L-547; Companion Part 182): every AI transcript of the protocol's development.
+R.1.101 tools/pvir.py — the Protocol Vulnerability and Improvement Register (Core L-560 (4); Part 0.0.5 Rule 30; IMPROVE.md).
+R.1.102 tools/quantum.py — the law in quantum mechanics: the fusion of Fibonacci anyons, the 81 states as the phase space of a nine-level.
+R.1.103 tools/quantum_foundations.py — the quantum layer of Omega42 extended: the norm-fiber theorem and the simple spectrum, the explicit.
+R.1.104 tools/quasicrystal2d.py — the golden ring in two dimensions: the square Fibonacci Hamiltonian and the Penrose tiling.
+R.1.105 tools/question_finder.py — M340 Question Finder (Core Part 3.66, L-552): given an answer, the questions it may answer.
+R.1.106 tools/reexamine.py — checks the re-reading of prior investigations (Core L-490, L-491, Appendix S.5).
+R.1.107 tools/reframing_array.py — M318 Reframing Array and the arithmetic layer of M241 (Core Part 3.44, L-511, L-510; Companion Part 72).
+R.1.108 tools/register_graph.py — the mathematical register as a dependency graph (records/math/results.json; R-07).
+R.1.109 tools/relation_engine.py — relationship classification.
+R.1.110 tools/relativity.py — the law in special relativity: the boost of A^2, its Fibonacci-Lucas family, the Doppler factor phi^4,.
+R.1.111 tools/release_manifest.py — the release record.
+R.1.112 tools/replication_kit.py — the kit for an independent implementation of the mathematical register (Companion Part 220.12; stage 5 of maturity).
+R.1.113 tools/resgrade.py — M379 Resonance Grader (Core Part 3.86; F195): grades a proposed correspondence between the law and.
+R.1.114 tools/resonance.py — M319 Resonance Profile (Core Part 3.45, L-514; Companion Part 80).
+R.1.115 tools/restored_instruments.py — reference implementations of the instruments of Core Part 3.31, written for the.
+R.1.116 tools/scaffold.py — Scaffold view, the minimized-substrate configuration (Core Part 0.6.10, Part 8.0).
+R.1.117 tools/sce.py — M345 External-Theory Correspondence (Core Part 3.71, L-510, L-553): classify a proposed match between an Ω42.
+R.1.118 tools/sealed_keys.py — the state of every sealed key (Core Appendix R.4; Companion Part 183).
+R.1.119 tools/site_coherence.py — the website measured against the record (R-23, CA-53): congruence, coherence and resonance,.
+R.1.120 tools/space_prob.py — the third space direction and the probability rule (Core L-544 (9), (10); Companion Part 173).
+R.1.121 tools/spacetime.py — the Ω42 Spacetime Coordinate Matrix (Core Part 3.80; APE-442, F181).
+R.1.122 tools/spectra.py — the trace map modulo 3^k, the scaling of the Fibonacci spectrum and the convergence of its gap labels.
+R.1.123 tools/spectral.py — M298 Spectral Profile (Core Part 3.32, 1.8.9): the frozen spectral definitions, computed two ways.
+R.1.124 tools/srcas_check.py — M224 for SR-CAS and SNCA output: the format that identifies Omega42 output (Core Part 6.1, 6.2, L-412, L-349).
+R.1.125 tools/srcas_run.py — the automatic trigger of SNCA and SR-CAS, run (Core Part 6.1, 6.2, L-549 (4), L-489).
+R.1.126 tools/srp_build.py — SR-CAS Replication Package builder (Core Part 8.2, L-348, L-415) with the format self-check (M301, Part 8.0).
+R.1.127 tools/standing.py — M333 Standing Record: a statement routed through the instruments that decide its standing within the frame,.
+R.1.128 tools/stp.py — Omega42 Speculation Test Protocol (CA-08): persistent register, pre-registration and test runner.
+R.1.129 tools/structures.py — E6's cubic norm kept by the law, the dashings of the E8 Adinkra, and the Structural Equivalence Tester.
+R.1.130 tools/suite.py — the Ω42 Instrument Suite (Core Part 3.75; APE-434, F173): one mathematical engine and seven instruments.
+R.1.131 tools/test_seed_pairs.py — STP tests H-001..H-004: polarity of the Construct's 26 seeds.
+R.1.132 tools/timestamp_check.py — chronology checks (CA-22).
+R.1.133 tools/tolerance.py — M329 Tolerance Chain Check (Core Part 3.55; Companion Part 125).
+R.1.134 tools/tower_math.py — observation and generation at every depth of the tower W_k = (Z/3^k)^2 (paper Sections 5 and 20;.
+R.1.135 tools/tower_numeric.py — the tower results that need NumPy (register entries MF-215, MF-217 and MF-221; paper Corollary 5.10, Proposition 5.11, Theorem 22.1).
+R.1.136 tools/transformability.py — TP-01 and ME-02.
+R.1.137 tools/utility.py — M316 Congruence Utility (Core Part 3.42, L-500; Companion Part 54).
+R.1.138 tools/validation.py — the period pattern of the trace map, its linear part at the fixed point, the census modulo 243, the exact.
+R.1.139 tools/vault.py — M364 Ω42-Envelope v1 and the Ω42 Vault (Core Part 3.77; APE-436, F175; Core Appendix S.10).
+R.1.140 tools/wave_atlas.py — the Wave Engine resolved: the Chern number on the (k, phason) torus against the full gap label (p, q), the.
+R.1.141 tools/waves.py — the Omega42 Wave Dynamics Engine: one transfer-matrix engine for electrons, light and sound in Fibonacci.
+R.1.142 tools/wheel.py — M330 Aspect Wheel: the 24 positions read as a wheel of 15-degree steps (Core Part 3.56; Companion Part 134).
+R.1.143 tools/zero_tools.py — the zero instruments of Core Part 3.30 and the FB-8 and FB-9 scans of M243a.
 R.2 Data the tools read.
 R.2.1 records/congruence/domains.txt — the Congruence Register: every domain in the record, verbatim (read by tools/congruence.py, M310).
 R.2.2 records/srp/collatz_domain.txt — a long domain kept in its own file (SRP-C), read by the Register.

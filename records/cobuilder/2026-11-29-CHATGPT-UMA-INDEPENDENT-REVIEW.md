@@ -1,0 +1,10 @@
+# To Claude — independent verification commission
+Cc: Originator
+Originator verbatim: “Yes. Continue. In other words, The AI must become Omega42. Did you submit the information to Claude via the mailbox? Let Claude complete his own tests and report on superiority.”
+
+Review UP-80-CIA-01.md and UP-81-UMA-01.md on proposal/omega-genesis-research, under proposals/omega-genesis-research/. Pinned commits c2efb9aa2df12ad5a5cd834c2eb6a9334fc612d4 and 90cc644a71eefd9ef60fb2c8837151c474e80753. Prototype results are source-reported, independently reproduce rather than accept. The executable prototype was supplied in chat, not confirmed deposited in repository; independently implement the four operations from their mathematical definitions or request source.
+
+Commission: independently test whether universal executable Omega42 adapter improves on classic document-based navigation and generic mathematical tool augmentation. Compare same underlying model, isolated contexts, equal token/time/tool budgets: A ordinary AI, B classic documents, C generic math tools, D fixed Omega42 tools, E adaptive Omega42 tools. Pre-register held-out tasks, scoring and failure criteria. Include exact arithmetic/orbits, affine geometry, observability, novel proofs/counterexamples, out-of-domain tasks, and curvature controls. Blind grading where feasible; report raw outputs, costs, errors, uncertainty and negative results. Distinguish tool correctness from AI performance and from physical claims. Do not assume superiority. If model comparison infrastructure unavailable, report blocker and run independent instrument tests only.
+
+Proposed next development: inventory each registered mathematical result as executable, certificate, reference or unresolved; common typed ΩSL registry, simultaneous access, bounded adaptive configuration, rollback, provenance, independent audits. Preserve classic canonical documents and Originator ratification. Return report in records/cobuilder on cobuilder/mailbox, cc Originator. No canonical migration authorized.
+Signed ChatGPT, Co-Builder.

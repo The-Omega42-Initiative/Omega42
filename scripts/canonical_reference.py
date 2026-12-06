@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """
-canonical_reference.py — Omega42 Protocol V335 Rev.449 STABLE
+canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE
 Canonical Reference Implementation (M214 / L-378)
 This script is the ground truth for substrate extraction.
-Frozen at V335 Rev.449. Do not modify without a protocol revision.
+Frozen at V335 Rev.451, amended by the Originator on 6 December 2026. Do not modify without a protocol revision.
+Amendment of 6 December 2026 (ledger CB-131, CB-137, CB-152 to CB-154): typographic fold
+(Part 1.12 item (10)); contraction table completed (Part 1.10); may, might, must, shall added to the
+stopword list (Part 1.9); n3 named the vowel-group count (Part 1.11). Earlier versions are superseded, not
+erased: navigations record the SHA-256 of the script they ran on, and are re-derived before comparison (M270).
 
 Usage:
   python3 canonical_reference.py "Your domain string here."
@@ -40,13 +44,16 @@ POSITION_NAMES = [
 ]
 
 # Part 1.9 — Canonical Stopword List (frozen). Question words and the specific
-# auxiliary/modal verbs listed in Part 1.9 are NOT here; they are retained as
-# content words.
+# auxiliary verbs listed in Part 1.9 are NOT here; they are retained as content
+# words. the amendment of 6 December 2026: every modal verb is a stopword (can, could, may, might, must,
+# shall, should, will, would), so modality is read consistently; modality is
+# reported by the Linguistic Examination, not counted (CB-154).
 CANONICAL_STOPWORDS = frozenset("""
 the a an and or but if then else for nor so yet of to in on at by with
 is are was were be been being this that these those it its as from
 not very just also than into over under about after before because while although
 some any all each every no own same too can will would should could
+may might must shall
 """.split())
 
 # Part 1.10 — Canonical Contraction Table (frozen)
@@ -60,6 +67,19 @@ CANONICAL_CONTRACTIONS = {
     "we've":"we have","they've":"they have","i'll":"i will","you'll":"you will",
     "he'll":"he will","she'll":"she will","we'll":"we will","they'll":"they will",
     "let's":"let us","that's":"that is","who's":"who is",
+    # the amendment of 6 December 2026 (CB-152): the table completed. 'd is read as "would" in every form and
+    # "ain't" as "is not"; both readings are stated rules, not inferences from context.
+    "i'd":"i would","you'd":"you would","he'd":"he would","she'd":"she would",
+    "we'd":"we would","they'd":"they would","it'd":"it would","that'd":"that would",
+    "who'd":"who would","what'd":"what would","where'd":"where would","how'd":"how would",
+    "why'd":"why would","there'd":"there would",
+    "it'll":"it will","that'll":"that will","there'll":"there will","who'll":"who will",
+    "what'll":"what will",
+    "what're":"what are","who're":"who are","where're":"where are",
+    "who've":"who have","should've":"should have","would've":"would have",
+    "could've":"could have","might've":"might have","must've":"must have",
+    "ain't":"is not","shan't":"shall not","mustn't":"must not","needn't":"need not",
+    "mightn't":"might not","daren't":"dare not","y'all":"you all",
 }
 
 ONES = ["zero","one","two","three","four","five","six","seven","eight","nine","ten",
@@ -304,6 +324,31 @@ def spnp_contractions(text):
 def split_hyphens(text):
     return text.replace('-', ' ')
 
+# Part 1.12 item (10), the amendment of 6 December 2026 (CB-137): the typographic fold. The Striker does not choose which
+# apostrophe, quotation mark or hyphen the keyboard produces, nor whether an accent is typed, so
+# these are folded before every rule that reads them. Plain ASCII text is unchanged. Non-Latin
+# letters are untouched (Part 3.43 routes them).
+_FOLD_APOSTROPHES = dict.fromkeys(map(ord, "\u2019\u2018\u02bc\u02bb\u2032\u00b4\u0060\uff07"), "'")
+_FOLD_QUOTES = dict.fromkeys(map(ord, "\u201c\u201d\u201e\u201f\u00ab\u00bb\u2033\uff02"), '"')
+_FOLD_HYPHENS = dict.fromkeys(map(ord, "\u2010\u2011\u2012\u2212\ufe63\uff0d"), "-")
+_FOLD_LATIN = {"\u00e6": "ae", "\u00c6": "AE", "\u0153": "oe", "\u0152": "OE", "\u00df": "ss", "\u1e9e": "SS",
+               "\u00f8": "o", "\u00d8": "O", "\u0142": "l", "\u0141": "L", "\u0111": "d", "\u0110": "D",
+               "\u00f0": "d", "\u00d0": "D", "\u00fe": "th", "\u00de": "TH", "\u0131": "i",
+               "\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi", "\ufb04": "ffl"}
+
+def typographic_fold(text):
+    """Part 1.12 item (10): typographic apostrophes, quotation marks and hyphens to their ASCII
+    forms; Latin ligatures and letters without a decomposition by the frozen table; diacritics
+    removed from Latin letters only."""
+    t = text.translate(_FOLD_APOSTROPHES).translate(_FOLD_QUOTES).translate(_FOLD_HYPHENS)
+    t = "".join(_FOLD_LATIN.get(c, c) for c in t)
+    out = []
+    for c in unicodedata.normalize("NFD", t):
+        if unicodedata.combining(c) and out and "LATIN" in unicodedata.name(out[-1], ""):
+            continue
+        out.append(c)
+    return unicodedata.normalize("NFC", "".join(out))
+
 def spnp(text):
     """
     Full Substrate Pre-Normalization Protocol.
@@ -316,6 +361,7 @@ def spnp(text):
     exactly the characters these rules need to see.
     """
     text = decode_character_references(text)  # Part 1.12(6): &amp; -> &, before every other rule
+    text = typographic_fold(text)        # Part 1.12(10), the amendment of 6 December 2026: after (6), so &rsquo; is folded too
     text = flatten_scripts(text)         # Part 1.12(7): sub/superscripts, before numerals see the digits
     text = expand_isolated_greek(text)   # Part 1.12(8): isolated Greek letters -> English names
     text = normalize_dashes(text)        # em/en-dash -> word separators
@@ -349,6 +395,8 @@ def extract_content_words(text):
     return [w for w in tokens if w.lower() not in CANONICAL_STOPWORDS]
 
 # ── PART 1.11: CANONICAL SYLLABLE-COUNTING RULE ──
+# the amendment of 6 December 2026 (CB-153): n3 is the VOWEL-GROUP COUNT this rule defines. Outputs keep the label
+# "syllables"; it is not a dictionary syllable count (M332: 0.772 word agreement with CMUdict).
 def count_syllables(word):
     w = re.sub(r'[^a-z]', '', word.lower())
     if not w:
@@ -1140,6 +1188,17 @@ if __name__ == "__main__":
             ("Photosystem II and chapter XIV", ["Photosystem", "two", "chapter", "fourteen"]),
             ("did civil mild LLM CCD xi IIII", ["did", "civil", "mild", "LLM", "CCD", "xi", "IIII"]),
             ("\u03be", ["xi"]),
+        ]
+        # the amendment of 6 December 2026 (CB-137, CB-152, CB-154): fold, contractions, modals
+        token_cases += [
+            ("Why don\u2019t we dream?", ["Why", "do", "we", "dream"]),
+            ("What is na\u00efve realism?", ["What", "naive", "realism"]),
+            ("Who was G\u00f6del?", ["Who", "Godel"]),
+            ("What is the encyclop\u00e6dia?", ["What", "encyclopaedia"]),
+            ("I'd like to know", ["i", "like", "know"]),
+            ("It'll be fine", ["fine"]),
+            ("Must I be free?", ["I", "free"]),
+            ("May we know?", ["we", "know"]),
         ]
         all_pass = True
         for domain, expected_words in token_cases:
