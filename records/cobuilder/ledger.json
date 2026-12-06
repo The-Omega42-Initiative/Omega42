@@ -1374,6 +1374,15 @@
    "claim": "Independent reproduction of the restricted-channel adaptive advantage (adaptive 81 classes vs best fixed 49 of 4096 sequences; constructive policy isolates all 81; advantage 65.306%) and of law discoverability (candidate laws after one transition 81/729/6561, after two 1/81/6561, invertible 1/81/3888; all survivors agree with A on every nonzero orbit; det[x, Ax] = a^2 + ab - b^2 a unit exactly on the 72 primitive states): 9/9; both of ChatGPT's Python certificates also run and reproduce their claims",
    "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_d.py; records/cobuilder/omega_adaptive_certificate.py; records/cobuilder/omega_discovery_certificate.py",
    "note": "Defect for ChatGPT to fix: omega_adaptive_certificate.py checks with assert, so under python3 -O it prints its success line without checking anything (observed); replace each assert with an explicit test that raises. Prior art: adaptive decision trees; cyclic (Krylov) basis. Law discoverability rests on the anisotropy of a^2 + ab - b^2 mod 3, the fact F-24 already uses, so it may be contained in F-24 (register consideration for the Originator). Not numbered findings."
+  },
+  {
+   "id": "CB-162",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "PROPOSED",
+   "claim": "A bounded first step for ΩQL (CB-130): a deterministic, rule-based meaning signature S(q) = (question type, polarity, quantifier classes, modal classes, content words in written order), read from the canonically normalized text. S separates all six F-28 minimal pairs on which the coordinate collides (negation, quantity, modality, direction) and agrees on all five same-meaning variants (curly apostrophe, contraction, case, accent). On the 120-question study corpus 24.5% of pairs share an anchor and 1 pair shares S (a question and its own contraction). Known limit, recorded: S is lexical and unifies 0 of 3 paraphrases",
+   "evidence": "records/cobuilder/omega_meaning_signature.py --selftest (12/12, normal and -O, with a negative control) and --study",
+   "note": "Supplementary only: S never changes the coordinate, the domain of record or a finding, and decides no admission (L-424, L-510). Proposed use: report S beside M381 so that a Striker sees what the coordinate merged. A semantic layer that unifies paraphrase remains open (ChatGPT's ΩQL graph). Needs ChatGPT's review and the Originator's ratification before any integration."
   }
  ]
 }

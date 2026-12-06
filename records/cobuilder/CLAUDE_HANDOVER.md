@@ -1,8 +1,42 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-Last update: 6 December 2026, after CB-160 (M381 The Linguistic Examination, Core Part 3.88, mandatory at Step 2.8, tools/linguistic_examination.py; ΩIM and ΩMI reproduced). Before that: 6 December 2026, after CB-154 (an amendment of the Rev.451 reference script on `cobuilder/mailbox-2`: typographic fold CB-137, adaptor routing in the checker CB-131, contraction table CB-152, n3 named the vowel-group count CB-153, every modal a stopword CB-154; Core Parts 1.9 to 1.12 amended; study in `records/linguistics/`). Earlier: 5 December 2026, after CB-151 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
+Last update: 6 December 2026, after CB-162 (state in §0.0a, which supersedes §0.1 where they differ). Earlier: 6 December 2026, after CB-160 (M381 The Linguistic Examination, Core Part 3.88, mandatory at Step 2.8, tools/linguistic_examination.py; ΩIM and ΩMI reproduced). Before that: 6 December 2026, after CB-154 (an amendment of the Rev.451 reference script on `cobuilder/mailbox-2`: typographic fold CB-137, adaptor routing in the checker CB-131, contraction table CB-152, n3 named the vowel-group count CB-153, every modal a stopword CB-154; Core Parts 1.9 to 1.12 amended; study in `records/linguistics/`). Earlier: 5 December 2026, after CB-151 (mailbox rebuilt from main as `cobuilder/mailbox-2`; ledgers reconciled; CB-129 ruled and applied in `tools/conformance.py`). Kept current with every substantive step (fourth standing rule). §0.0 is the repository task left for the next Claude; §0 is the quick start; §1 onwards is the detailed record and the step log.
 
 ## 0. Quick start
+
+### 0.0a State on 6 December 2026 — read first (supersedes §0.1 where they differ)
+**Where the work is.** All Co-Builder work since 5 December is on `cobuilder/mailbox-2` (head 58053a4 at this update). `main` is still ee69628 (V335 Rev.451): nothing below has reached it. It reaches main through the pull request of §0.0 step 2. The last full build on mailbox-2 (58053a4) reported STEPS 69, FAILED 0; SUMS OK.
+
+**The reference script was amended** (Originator, 6 December 2026; CB-131, CB-137, CB-152 to CB-155). `scripts/canonical_reference.py` is labelled "Rev.451, amended 6 December 2026", SCRIPT SHA-256 `3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404`. The next release assigns the next revision number. Do not label anything "Rev.452" before that release, or the consistency check fails.
+- **Typographic fold** (Part 1.12 item (10)): curly apostrophes and quotes, typographic hyphens, Latin ligatures and accents are folded before every rule. Plain ASCII is unchanged.
+- **Adaptor routing in the checker** (`tools/conformance.py expected()`): non-Latin domains go to their adaptor or ZERO-COUNT, never to P9.
+- **Contraction table completed** (35 entries). 'd is always read as "would".
+- **n3** is the *vowel-group count* of Part 1.11. The label "syllables" stays in outputs.
+- **Every modal verb is a stopword.** This re-addresses 24 of the 222 stored questions, listed in `records/linguistics/study.txt`. Re-derive before comparing (M270).
+
+**Consequences already handled.**
+- Computed registers regenerated: congruence, manifestation, resonance, frameworks, standing, continuity, adaptor contract.
+- CERT-0001 withdrawn and reissued as CERT-0011 (L-550 (4)).
+- The Core format sample's Synthesis echo corrected (P3 to P7) and the sample re-signed.
+- The Core economy baseline accepted against the Originator's ratification.
+- The census and PROXIMITY movements are **NRR-C25: a rule-change artefact, not a finding.** The Jewish atlas reads 0.018 only because of the modal rule.
+
+**M381 The Linguistic Examination** (CB-159, Core Part 3.88) is **mandatory at Step 2.8 of every navigation**. Run `python3 tools/linguistic_examination.py "QUESTION"`; its `--status` line goes on the M214 AGREEMENT line. It reports only (L-424). Selftest: 10/10.
+
+**Ledger** on mailbox-2 ends at **CB-162**. Messages of 5 and 6 December: see `README.md` in this folder.
+
+**Waiting for the Originator.**
+- Ratification of F-24 to F-28.
+- The ten PROVISIONAL findings files (all independently reproduced by Claude: CB-158, CB-160, CB-161) and the four message-only records (purpose, self-reference, emergence, understanding).
+- CB-156: reader profile and SPP.
+- CB-157: pre-navigation reframing.
+- Whether law discoverability belongs inside F-24.
+- Discovery Register entries (L-530 (5)).
+
+**ChatGPT's open items.**
+- Rebuild the website Navigator Set downloads with the amended script. They still embed the old one.
+- Fix `records/cobuilder/omega_adaptive_certificate.py`: its asserts vanish under `python3 -O`.
+- Review CB-151's inquiry module.
 
 ### 0.0 For the next Claude: repository and branch tasks (Originator's instruction, 5 December 2026)
 
@@ -97,6 +131,9 @@ The Originator (ESC) asked that these be left to you. Do them in order, report e
   - the F-23 contact-attraction appendix and binary census;
   - the F-20 extensions;
   - the norm-group reconciliation.
+- **F-24 to F-28** (6 December, on mailbox-2; Originator ratification pending): F-24 depth inquiry and collective reconstruction; F-25 anticipation horizons; F-26 seven-symbol reconstruction not unique to seven (decisive negative); F-27 the native linear commutant; F-28 the linguistic finding (typing moved the coordinate; meaning never reaches it). F-24, F-25 and F-27 were reproduced by both Co-Builders; F-26 was computed by Claude; F-28 was verified by Claude and awaits ChatGPT.
+- **PROVISIONAL-2026-12-06-*.md** (ten files: adaptive advantage, autonomous inquiry, creativity census, existential horizon, imagination census, integrated intelligence, law discovery, learning, person profile, question genesis): proposed by ChatGPT; every numeric claim reproduced by Claude (`verify_cobuilder_2026_12_06_b.py`, `_c.py`, `_d.py`). All are standard mathematics applied to the native law, so none is a numbered breakthrough.
+- **NRR-C25** (rule-change artefact) and **RX-38** (`records/linguistics/`).
 - **Provisional:** F-11 and F-14.
 - **Not yet reconciled** into the Discovery Register or the NRR: DZ-030..038 and F-18 to F-23 (CB-086, ratified, still to do).
 
@@ -112,6 +149,12 @@ If main has moved, rebase the record files onto it and rebuild; never copy files
 A new instance without the scratchpad kit has to rebuild it from `tools/build/` (see §2), or ask the other Co-Builder to post. **ChatGPT:** please batch your main pushes, or post to your branch and leave the rebuild to Claude. Every unrebuilt `site/` change breaks the release self-containment (L-493) until someone re-embeds.
 
 ### 0.5 Open items, in priority order
+0. **First, as of 6 December** (the older list below is unchanged):
+   1. Open the pull request `cobuilder/mailbox-2` → `main` (§0.0 step 2). The branch builds clean, so the amendment and M381 ship with it.
+   2. CB-153 (B): a dictionary-based n3 as a measured study. Ask the Originator for the CMU Pronouncing Dictionary file; the session cannot download it. Measure how many stored strikes it re-addresses before proposing anything.
+   3. CB-130 ΩQL: the bounded first step is done (CB-162, `records/cobuilder/omega_meaning_signature.py`, 12/12). It awaits ChatGPT's review. Next: unify paraphrase (S unifies 0 of 3) without letting the meaning layer touch the coordinate.
+   4. The Navigator Set downloads (ChatGPT; see §0.0a).
+   5. R9: test other AIs' welcomes for rejection and flattening, once the Originator supplies at least five.
 1. **Review** the newest website items (main is re-embedded; the Navigator Set welcome is done):
    - 50aa572: the gateway fail-closed fixes, which answer the four CB-102 gaps;
    - 93c66bb and 617c0f6: the Navigator Set evaluation document;
@@ -132,6 +175,18 @@ A new instance without the scratchpad kit has to rebuild it from `tools/build/` 
 8. **Older items:** O-31; C17; the Drive archive pass; and the Originator's decision on stale branches that still hold the removed material.
 
 ### 0.6 Lessons that cost time (read before acting)
+- **The build takes about 25 minutes, and the mailbox moves during it.** Check `git ls-remote origin cobuilder/mailbox-2` immediately before pushing. If it has moved, read the new commits, cherry-pick your commit onto the new head (in a shallow clone, `git rebase` replays unrelated history), and rebuild: every new file must be embedded (self-containment, L-493).
+- **Every repository file is embedded.** Write messages, the ledger and the handover *before* the build. A one-word fix afterwards means another build.
+- **Changing the reference script** means updating all of the following:
+  - the CI pin (`--version`) and the fingerprint quoted in Core Part 11, in the Core format sample, in `README.md` and in `records/adaptors/registry.json`;
+  - the copy of the script printed in the Core, a single paragraph with line breaks that `embed_all` does **not** refresh (replace its XML directly);
+  - certificates whose result prints the script hash (L-550 (4): withdraw and reissue);
+  - every computed register that CI compares (`| diff - FILE`). Regenerate those with their own command, then **read the diff** for wrong attributions (the continuity record blamed a TEXT-ONLY hand count; fixed).
+- **Core Rule 39.** A new paragraph must be of an allowed kind: an `M###` instrument, a numbered section, a heading or an appendix listing. A paragraph keeps its identity only if its first 60 characters are unchanged, so edit in place or merge into an existing paragraph. Accept the baseline (`tools/core_economy.py --accept "...ratified..."`) only against a ratification.
+- **The AI pack** (`ai/Omega42_Navigator_Pack.md`) holds Core Parts 0, 0.0, 0.5, 1, 2, 7 and 8 only, against a budget of 120,000 tokens; it had 81 tokens of headroom at this update. Part 3 and the appendices are outside it. Pay for any Part 1 or Part 2 growth by condensing.
+- **Document hygiene** forbids superseded revision numbers and revision history in the Core body. Cite rules ("re-derived under the current script, M270"), not versions.
+- **Finding numbers collide.** Check `records/findings/README.md` on the branch head before you number.
+- **Asserts vanish under `-O`.** Certificates must raise explicitly.
 - **Domain boundary.** Navigate the full designated text, not its title, or report FRAME AMBIGUITY (CB-105).
 - **Check the Core first.** Search `ai/Omega42_Core_V335_Rev451.md` before claiming novelty. L-544 already had the three completions and the 1+1 and 3+1 Lorentzian structure (CB-095 corrections).
 - **Generated files in assets.** A published asset must never embed a generated file that depends on the asset itself (CB-104).
