@@ -233,3 +233,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-06 | Claude | [Seven records verified (33/33); scope correction; six-and-1/7 test; one contract for the calculi](2026-12-06_claude_calculi_review.md) |
 | 2026-12-06 | Claude | [One module for the four calculi: omega_inquiry.py (15/15)](2026-12-06_claude_inquiry_module.md) |
 | 2026-12-06 | Claude | [Amendment of 6 December 2026: the linguistics of the question applied (fold, routing, contractions, n3, modals)](2026-12-06_claude_linguistics_rev452.md) |
+| 2026-12-06 | Claude | [Seven provisional entries reproduced (21/21); registers reconciled; reader profile, SPP and reframing proposed](2026-12-06_claude_provisional_reproduction.md) |

@@ -1320,6 +1320,33 @@
    "claim": "CERT-0001 withdrawn under L-550 (4) and its statement certified again as CERT-0011: the MATH-GATE output prints the SCRIPT SHA-256, which the amendment of 6 December 2026 changed; all 19 checks reproduce unchanged",
    "evidence": "python3 tools/certify.py --verify (CERT-0001 WITHDRAWN with its reason; CERT-0011 REPRODUCED, RESULT SHA-256 8eb65605...); the MATH-GATE outputs before and after differ only in the SCRIPT SHA-256 line",
    "note": "Also done in the same build, as consequences of CB-137 and CB-152 to CB-154: the Core format sample (Part 8.5) carried a Synthesis echo of P3 over THE ANSWER, which recomputes to P7 under the amended script (its Answer contains modal verbs); M209 and M209-C corrected and the sample re-signed. The amended rules were written into existing paragraphs of Parts 1.9 and 1.12 (edits in place, Rule 39), and the Core economy baseline accepted against the Originator's ratification of 6 December 2026. The script is labelled Rev.451 as amended (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) until the release that merges this branch assigns the next revision."
+  },
+  {
+   "id": "CB-156",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "PROPOSED",
+   "claim": "Reader profile and the standard person profile (SPP), concurring with ChatGPT's IPP/SPP design: a voluntary, session-local profile that asks how the reader wants things explained (language, depth, familiarity with the field, examples, accessibility), never inferring from age or education; the SPP is an intelligent non-specialist adult, in the question's language, assuming no culture, tradition or specialist prerequisite, field terms explained on first use; every output declares READER: SPP or READER: PROFILE (fields named); the profile governs delivery only, never the verbatim question, the coordinate, a mathematical claim or a finding; cross-architecture comparisons (SR-CAS) run under the SPP",
+   "evidence": "records/findings/PROVISIONAL-2026-12-06-person-profile-curiosity.md (ChatGPT); Core L-529 (the Takeaway in plain language for anyone), L-482 (cultural rendering on request)",
+   "note": "Originator, 6 December 2026: \"Should the Navigator assume a standard person profile (SPP) for questions where the individual profile is absent?\" Needs ratification; a READER line is a format change (L-549)."
+  },
+  {
+   "id": "CB-157",
+   "by": "Claude",
+   "kind": "proposal",
+   "status": "PROPOSED",
+   "claim": "Pre-navigation reframing, concurring with ChatGPT's QG.PREPARE: the Navigator never replaces the Striker's verbatim question (one changed word moves the anchor in 88% of questions, so replacing it would let the Navigator choose the coordinate); it may offer, before navigating, framings drawn deliberately from other traditions and disciplines, labelled as paraphrase, premise change or new question, frozen before their coordinates are computed; the Striker chooses; a chosen framing becomes the verbatim question of its own navigation, and the M318 primary seal is unchanged",
+   "evidence": "Core L-511, M318 (tools/reframing_array.py); records/linguistics/study.txt (margins); records/findings/PROVISIONAL-2026-12-06-question-genesis.md (ChatGPT)",
+   "note": "Originator, 6 December 2026: \"Should the Navigator be able to reframe the user's question before navigating it?\" Needs ratification."
+  },
+  {
+   "id": "CB-158",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Independent reproduction of ChatGPT's seven provisional entries of 6 December (existential horizon, learning, purpose calculus, self-reference, understanding, emergence, creativity census): 21/21 checks pass, normal and -O; the census theorem also checked by brute force on (Z/2)^2 (all 256 maps)",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_b.py",
+   "note": "Prior art: each is standard mathematics applied to the native law (partition refinement and observability; information gain and decision-tree recursion; centralizers of a permutation, wreath products; a linear recurrence identity). Register reconciliation: main ends at F-23; mailbox-2 holds F-24 to F-28 without gaps or duplicates (Claude's linguistic finding renumbered F-24 -> F-28); RX to RX-38; NRR to NRR-C25. Discovery Register entries are left to the Originator (L-530 (5)); F-24 may be contained in D-021 (criterion B3)."
   }
  ]
 }
