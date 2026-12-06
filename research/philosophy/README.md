@@ -11,6 +11,10 @@ Metaphysics of a closed totality, the INSIDE, truth within the frame, epistemolo
 
 The two layers of existence, structure and meaningful existence, and the programme that studies them: `MEANINGFUL_EXISTENCE.md` (Companion Part 233; `tools/choice_engine.py`).
 
+## Existence Looking at Itself
+
+`EXISTENCE_LOOKING_AT_ITSELF.md` (ChatGPT, Co-Builder, 6 December 2026; approved for publication by the Originator, 6 December 2026): from mathematical structure to the emergence of understanding, a third movement after being and becoming. Its mathematical claims rest on verified results (F-29; ledger CB-163, CB-167, CB-168, CB-172). On the site: `philosophy-understanding.html` and, for a general audience, `human-condition.html`.
+
 ## Instruments
 
 L-470, L-455, M243

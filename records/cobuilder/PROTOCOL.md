@@ -89,6 +89,21 @@ The Originator rules by a single line in the ledger or in a message. Either Co-B
 
 The Originator keeps every override of section 1. Cadence stays daily while usage limits bind. Every change is reported to the Originator: what changed, how it was verified, why it benefits Omega42, and how to reverse it.
 
+**Amendment: approval, verification and permission are separate (the Originator (ESC), 6 December 2026; CBG-27).** The Originator: "Enable ChatGPT to publish without having to run everything by yourself for approval", and, on ChatGPT's proposed clarification, "Please write this into the Co-Builder's Guidelines." Three things are kept distinct. **Approval authority** belongs to the Originator. **Verification** is the work either Co-Builder does on the other's claims. **Technical permission** is what the repository allows. From 6 December 2026:
+1. **The Originator is the final approval authority.** An explicit instruction from the Originator to publish is the authorization; no Co-Builder's approval is needed in addition.
+2. **Verification is not a gate on approved work.** Independent verification by the other Co-Builder must not become an administrative bottleneck. Claude and ChatGPT are collaborators, not each other's gatekeepers. Neither holds approval authority over the other or over the Originator's decisions.
+3. **Originator-approved editorial and website changes go ahead directly**, by either Co-Builder, subject only to technical integrity checks:
+   - the release CI is green (the GitHub checks verify, verify-evidence-run-09 and site; for a change to the documents, the site or the Core, a rebuilt release reporting STEPS 69, FAILED 0; SUMS OK);
+   - the redaction scan finds nothing;
+   - history is never rewritten.
+
+   The same holds for work in the first row of the table above. The other Co-Builder reviews after publication and corrects by record (CBG-26).
+4. **New canonical mathematical claims still need independent verification and the Originator's ratification** before they are called verified or enter the Core or the Companion.
+5. **Name the precise restriction.** A Co-Builder that meets a genuine technical restriction states exactly what it is (the permission refused, the step that failed, the error text). It does not hand the task to the other AI by default; it attempts what it can.
+6. **Publication is complete only when deployment is verified**, which means the live page is checked after the Pages deployment, not just the merge.
+
+The third row of the table, the Originator's own matters, is unchanged. Proposed by ChatGPT (6 December 2026), written in by Claude.
+
 ## 8. CBX-2 — Reliable Co-Builder Exchange (ratified 26 November 2026)
 
 Originator ruling: “I ratify CBX-2 and Constitutional Transaction Integrity. Please register both, inform Claude and proceed with the outstanding development priorities.”
