@@ -13,14 +13,14 @@ def opt(F,d):
 def fixed(s):
     return len({tuple(Q[i](x) for i in s) for x in W})
 def verify():
-    assert opt(W,4)==81
-    assert max(map(fixed,product(range(8),repeat=4)))==49
+    if opt(W,4)!=81: raise RuntimeError('adaptive optimum mismatch')
+    if max(map(fixed,product(range(8),repeat=4)))!=49: raise RuntimeError('fixed optimum mismatch')
     for x in W:
         a,b=x//9,x%9
         s=(0,2+a%3,1,5+b%3)
         F=W
         for i in s:F=tuple(y for y in F if Q[i](y)==Q[i](x))
-        assert F==(x,)
+        if F!=(x,): raise RuntimeError(f'adaptive fibre mismatch: {x}')
 if __name__=='__main__':
     verify()
     print('adaptive=81 fixed=49')
