@@ -1347,6 +1347,33 @@
    "claim": "Independent reproduction of ChatGPT's seven provisional entries of 6 December (existential horizon, learning, purpose calculus, self-reference, understanding, emergence, creativity census): 21/21 checks pass, normal and -O; the census theorem also checked by brute force on (Z/2)^2 (all 256 maps)",
    "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_b.py",
    "note": "Prior art: each is standard mathematics applied to the native law (partition refinement and observability; information gain and decision-tree recursion; centralizers of a permutation, wreath products; a linear recurrence identity). Register reconciliation: main ends at F-23; mailbox-2 holds F-24 to F-28 without gaps or duplicates (Claude's linguistic finding renumbered F-24 -> F-28); RX to RX-38; NRR to NRR-C25. Discovery Register entries are left to the Originator (L-530 (5)); F-24 may be contained in D-021 (criterion B3)."
+  },
+  {
+   "id": "CB-159",
+   "by": "Claude",
+   "kind": "instrument",
+   "status": "RATIFIED",
+   "claim": "M381 The Linguistic Examination (Core Part 3.88): Tier 1, mandatory every navigation, Step 2.8; reports route, typographic fold, SPNP trace, tokens, margins, vowel-group flags and what the counts do not read; its --status line is carried on the M214 line; it reports only (L-424)",
+   "evidence": "tools/linguistic_examination.py --selftest (10/10, normal and -O, with a negative control); CI step \"Adaptors -- M317\"; proposal/linguistic-examination 0a14003 (the prototype)",
+   "note": "Originator, 6 December 2026: \"Agreed. Please continue.\" in answer to Claude's proposal to make the Linguistic Examination a step of every navigation. Core: Part 3.88 added; the M214 AGREEMENT line extended in place; the Step 2 rationale condensed to one sentence of the same meaning (Rule 39; the AI pack keeps 81 tokens of headroom). The vowel-group flag catches 42 of the rule's 48 dictionary differences on the held-out list and wrongly flags 6 of 45 correct words: it is a pointer, not a count."
+  },
+  {
+   "id": "CB-160",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Independent reproduction of ΩIM (alternative linear worlds) and ΩMI (integrated intelligence): 5/5 checks; 3888 invertible matrices, 20 cycle multisets, 864 with the native cycle type all satisfying B^12 = -I, the conjugacy class of A exactly the 54 with trace 1 and determinant 8 (centralizer 72), B = [[0,1],[1,2]] same type but not conjugate; 486 updates with adaptive and fixed 81/81, repeated 0/81, adaptive prediction 81/81",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_c.py",
+   "note": "Prior art: standard finite matrix theory and observability. Consistent with MF-49 / L-558: the canonical law is selected by integer principles (least hyperbolic growth over Z, an inert prime), not by its mod-9 cycle type, which 864 laws share; the census shows that P2 carries real weight. Not a numbered finding; Originator ratification of the provisional entries pending."
+  },
+  {
+   "id": "CB-161",
+   "by": "Claude",
+   "kind": "verification",
+   "status": "VERIFIED",
+   "claim": "Independent reproduction of the restricted-channel adaptive advantage (adaptive 81 classes vs best fixed 49 of 4096 sequences; constructive policy isolates all 81; advantage 65.306%) and of law discoverability (candidate laws after one transition 81/729/6561, after two 1/81/6561, invertible 1/81/3888; all survivors agree with A on every nonzero orbit; det[x, Ax] = a^2 + ab - b^2 a unit exactly on the 72 primitive states): 9/9; both of ChatGPT's Python certificates also run and reproduce their claims",
+   "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_d.py; records/cobuilder/omega_adaptive_certificate.py; records/cobuilder/omega_discovery_certificate.py",
+   "note": "Defect for ChatGPT to fix: omega_adaptive_certificate.py checks with assert, so under python3 -O it prints its success line without checking anything (observed); replace each assert with an explicit test that raises. Prior art: adaptive decision trees; cyclic (Krylov) basis. Law discoverability rests on the anisotropy of a^2 + ab - b^2 mod 3, the fact F-24 already uses, so it may be contained in F-24 (register consideration for the Originator). Not numbered findings."
   }
  ]
 }

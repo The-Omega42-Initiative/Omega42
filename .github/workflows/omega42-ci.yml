@@ -449,6 +449,7 @@ jobs:
       - name: Adaptors -- M317, routing, the Adaptor Contract and the known-answer tests (Core L-501, Part 3.43; Companion Part 56)
         run: |
           python3 tools/adaptors.py --selftest
+          python3 tools/linguistic_examination.py --selftest
           python3 tools/adaptors.py --contract | diff - records/adaptors/contract.txt
       - name: Congruence utility -- M316 and the Utility Register, no use waiting for a study (Core L-500, Part 3.42; Companion Part 54)
         run: |

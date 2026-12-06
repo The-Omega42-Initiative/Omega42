@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1358876,
-   "tokens_est": 339719,
-   "sha256": "dd6ab6ff8a8db33b0951a1672cf014e732f962aa837498724893f6df48c71fbd"
+   "chars": 1359551,
+   "tokens_est": 339888,
+   "sha256": "3974ffc959d9c22a48b1c426b1de2569be8634a67184bc98a81fa36f3c137201"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2081634,
-   "tokens_est": 520409,
-   "sha256": "83a08af37d5bd811dd92c5f21249ed61405d6255d99e7c81f953692e57fe5874"
+   "chars": 2082978,
+   "tokens_est": 520745,
+   "sha256": "45c9ec92137c6301ffdefec5dbba8cfc8369e4c287de2cf5f0e90682412a950a"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479957,
-   "tokens_est": 119990,
-   "sha256": "942565dc90f5c7ea3c5cab33e9bede32feedb7e522faa2ababcf153d038106b6"
+   "chars": 479710,
+   "tokens_est": 119928,
+   "sha256": "34f9fe1ef66c047c04f2450708a6f09bfcfbd287b1bd91e0c29281b7aa85a267"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -467,9 +467,9 @@
   {
    "doc": "Core",
    "heading": "PART 2: NAVIGATION MECHANISM",
-   "chars": 84543,
-   "tokens_est": 21136,
-   "sha256": "13b581da27902d37820df81e75469ac7775bf327e8c5a0a3e92c536a46b2919f"
+   "chars": 84261,
+   "tokens_est": 21065,
+   "sha256": "3dfff8236366ce549fc70dbf23091c32f8136874189b247b8c3412c7bc2b9890"
   },
   {
    "doc": "Core",
@@ -1054,6 +1054,13 @@
   },
   {
    "doc": "Core",
+   "heading": "3.88 The Linguistic Examination — M381",
+   "chars": 821,
+   "tokens_est": 205,
+   "sha256": "1142b8abb26617cebfb5d9d2e45dca91ec0c153d22e36dedb1e9baad4e68961d"
+  },
+  {
+   "doc": "Core",
    "heading": "PART 4: LINGUISTIC UNIVERSE (OPERATIONAL)",
    "chars": 913,
    "tokens_est": 228,
@@ -1293,9 +1300,9 @@
   {
    "doc": "Core",
    "heading": "APPENDIX R: REFERENCE TOOLS, DATA AND REGISTERS [REFERENCE — L-493]",
-   "chars": 34271,
-   "tokens_est": 8568,
-   "sha256": "4770d3b21a933c63ff2af5d6f1d2af9c6701b38d864e2b839a3a71ea2c5b321c"
+   "chars": 34363,
+   "tokens_est": 8591,
+   "sha256": "725b3514da21d0d11ae8be610af2fb1fe19dc32c05ab9fac60beef0d67fad18a"
   },
   {
    "doc": "Companion",
@@ -5486,9 +5493,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 18226,
-   "tokens_est": 4557,
-   "sha256": "427cdd01af71f67b70be61ff562fb8769911fb52c9356e4cf42dbb2e760b0ca3"
+   "chars": 18905,
+   "tokens_est": 4726,
+   "sha256": "48ee1a746ea4f826ccc9e3b3f576342c1d057b7282d0a79b975da33c4b8813ad"
   },
   {
    "doc": "Companion",
@@ -5500,9 +5507,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 240939,
-   "tokens_est": 60235,
-   "sha256": "5677eabdff7a6559db8cb1b368323bcf5ec106edb7b0f1ea19e9eb925d9daf8d"
+   "chars": 241604,
+   "tokens_est": 60401,
+   "sha256": "1466fe6c8c42672d66549e7ecbf41ad7df0e1562677b08b1634ea57f45e20fb6"
   }
  ]
 }

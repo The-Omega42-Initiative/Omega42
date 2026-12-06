@@ -787,7 +787,7 @@ Function-word removal in Step 2 draws from the Canonical Stopword List (Part 1.9
 Step 2: Substrate Extraction
 Rule 1 (any domain with content words): full text, then aggregate ALL content words, counted on the SPNP-normalized text of Step 1.5, before stopword removal.
 Rule 2 (0 content words): L-221 floor — use raw word list. Every domain with at least one content word contributes its complete text to n1, n2, and n3, regardless of length. M127 (Extended-Text Constellation Strike) auto-triggers for domains exceeding 30 words, since its purpose — segmenting a long text into navigable constellations for deeper analysis — is independent of which text feeds the canonical anchor.
-Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change word count before this rule is ever applied — contractions expand ("won't" — 2 words) and hyphenated compounds split ("well-known" — 2 words) — so a domain sitting near the 30-word boundary could cross it depending on which count is used. Since Step 1.5 runs immediately before this rule and its output is what Rule 1/2 receives, the normalized count is the one already in hand; checking the raw verbatim count instead would require a separate, otherwise-unused count computed and discarded before this step even begins.
+Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change the word count (contractions expand, hyphenated compounds split), so a domain near the 30-word boundary is judged on the normalized count, the one Step 1.5 hands to this rule.
 ======= SUBSTRATE LOCK =======
 DOMAIN VERBATIM: [exact input]
 DOMAIN SHA-256: [64-hex hash from canonical_reference.py, per L-414]
@@ -829,7 +829,7 @@ Run canonical_reference.py (Part 11) on the domain. Script output is ground trut
 SCRIPT RUN: canonical_reference.py — [EXECUTED (real stdout reported) / SIMULATED (text-only Navigator; SELF-CHECKED, not an independent check, L-420)] | INPUT: [domain verbatim]
 SCRIPT SHA-256: [printed by the script on every run, per L-417]
 SCRIPT OUTPUT: n1=[n] n2=[n] n3=[n] | NAVIGATOR: n1=[n] n2=[n] n3=[n]
-AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO
+AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO | M381: [the --status line of tools/linguistic_examination.py]
 ======= END M214 CANONICAL REFERENCE IMPLEMENTATION =======
 Step 2.9: Arithmetic Consistency Check (M219) — mandatory
 Compare Navigator's M210 column totals against M214 script output. Mismatch = arithmetic error in summation — halt, re-sum M210, correct before Step 3.
@@ -1578,6 +1578,7 @@ ESC
 - M378 Relativistic Kinematics.
 - M379 Resonance Grader.
 - M380 The Forty-Two Reading.
+- M381 The Linguistic Examination.
 - L-196 The Three Remainders — what a navigation returns to the Striker is of three kinds: the Contingent Outcome (what could have been otherwise), 
 - L-290 Navigator Constitutional Challenge.
 - L-310 Generative Observations.
