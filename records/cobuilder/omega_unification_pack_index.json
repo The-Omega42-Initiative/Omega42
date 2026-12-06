@@ -1,0 +1,25 @@
+{
+  "status": "proposed research pack index, not self-contained",
+  "gates": [
+    {
+      "id": "G2",
+      "task": "derive locality",
+      "negative": "native small-world graph F19"
+    },
+    {
+      "id": "G6",
+      "task": "derive gapless mediator",
+      "negative": "native gapped Hessian UP-C29"
+    },
+    {
+      "id": "G8",
+      "task": "derive common dynamics",
+      "negative": "separate premises"
+    }
+  ],
+  "sources": [
+    "records/cobuilder/2026-12-04_claude_unification_gates_and_launch.md",
+    "records/cobuilder/omega_unification_shared_operator.py"
+  ],
+  "next": "test native move sets against growth, symmetry and spectral criteria; chosen cubic lattice is control only"
+}
