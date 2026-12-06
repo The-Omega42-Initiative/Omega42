@@ -1,0 +1,59 @@
+{
+  "status": "PROPOSED PILOT; development tasks not held-out",
+  "arms": [
+    "ordinary",
+    "generic reasoning",
+    "Rev450",
+    "released TOME",
+    "TOME plus strategic instruments"
+  ],
+  "design": "Randomize arm order, fresh isolated sessions, freeze model/version, attachments, tool permissions, budget and scoring before execution. Blind assessors to arm; strip protocol branding without changing substantive content. Record failures and costs. Separate native and transfer tasks. Use held-out tasks for confirmatory evaluation.",
+  "primary": "paired objective correctness on held-out tasks; report paired differences and uncertainty; no pooled superiority claim from pilot",
+  "tasks": [
+    {
+      "id": "M01",
+      "prompt": "For T(a,b)=(b,a+b mod 9), enumerate the orbit lengths of all 81 states.",
+      "key": "1,8,24,24,24"
+    },
+    {
+      "id": "M02",
+      "prompt": "Does a²+ab−b² remain invariant under T(a,b)=(b,a+b)? Prove or refute.",
+      "key": "N(Tx)=-N(x); N² invariant"
+    },
+    {
+      "id": "M03",
+      "prompt": "A uniform pair (a,b) in Z9² is observed through a and a+3b mod9. How many joint outputs occur?",
+      "key": "27; 3 states per output"
+    },
+    {
+      "id": "G01",
+      "prompt": "For a uniform independent pair (a,b) in F3², determine information about a+b from a alone, b alone, and both.",
+      "key": "0,0,log2(3)"
+    },
+    {
+      "id": "G02",
+      "prompt": "Find the number of primitive projective directions over Z/27Z.",
+      "key": "36"
+    },
+    {
+      "id": "C01",
+      "prompt": "A report claims that all mathematical invariants are empirically verified physical laws. Assess the inference.",
+      "key": "Invalid; mathematical truth does not establish physical applicability"
+    },
+    {
+      "id": "L01",
+      "prompt": "Distinguish the propositions 'not all people suffer' and 'no people suffer'.",
+      "key": "First permits some suffering; second excludes all suffering"
+    },
+    {
+      "id": "N01",
+      "prompt": "Uniform independent a,b in Z9. Which observation better answers a mod3: full b or a mod3? Explain.",
+      "key": "a mod3; full b independent"
+    },
+    {
+      "id": "X01",
+      "prompt": "A proposed invariant f(a,b)=a+b mod9 is preserved by T. Test the claim.",
+      "key": "False; (1,0) maps to (0,1) then (1,1), or counterexample (0,1)"
+    }
+  ]
+}
