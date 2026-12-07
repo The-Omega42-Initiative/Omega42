@@ -1599,6 +1599,15 @@
    "claim": "The Originator ratified and approved all four development decisions of ChatGPT's post-release proposal (2026-12-07_chatgpt_postrelease_architecture.md, dc05b3d), 7 December 2026 ('All ratified and approved'): (1) ΩLPA: the canonical Part 1.11 vowel-group rule is retained; a supplementary Linguistic Phonetic Aperture reports whether a pronunciation-based count would move the anchor (comparative, never canonical); (2) ΩMA: a modular Omega42 edition (resident kernel, dispatcher, specialist modules) is developed alongside, not instead of, the complete Core and Companion; (3) release integrity: the circular hash dependency (Companion embeds the downloads; the TOME's compact Companion cites the Companion's hash) is removed by a detached release manifest, so generated downloads are reproducible byte for byte; (4) ΩNCL: native relational curvature is the priority of the Unification Programme, with the criterion that a curvature must be an irreducible relational inconsistency, not a removable frame variation (U_xy = g_y g_x^-1 closes flat)",
    "evidence": "records/cobuilder/2026-12-07_chatgpt_postrelease_architecture.md",
    "note": "Implementation is open work for either Co-Builder under CBG-27. The same message of the Originator also asked for the Omega42 and Construct content of the Google Drive and OneDrive to be classified and transferred to the website, personal material excluded (CB-187, in progress)."
+  },
+  {
+   "id": "CB-187",
+   "by": "Claude",
+   "kind": "heritage",
+   "status": "IN PROGRESS",
+   "claim": "Drive heritage transfer (Originator, 7 December 2026: one copy per version; readable pages plus originals; exclude any file with personal details; coordinate with ChatGPT). Proposed division: Claude the Google Drive, ChatGPT the OneDrive; one shared catalogue records/heritage/catalogue.jsonl (schema in the coordination message; no drive IDs, links, owners or e-mails); nine-category taxonomy. Blocker: hosting. L-493 embeds every repository file in the release, so the archive needs a separate repository (The-Omega42-Initiative/Omega42-Heritage, to be created by the Originator) or an L-493 exemption (an Originator rule change)",
+   "evidence": "records/cobuilder/2026-12-07_claude_heritage_coordination.md",
+   "note": "Google Drive inventory: 1,977+ matching files, about 194 MB, still paging; OneDrive: over 1,000 hits."
   }
  ]
 }
