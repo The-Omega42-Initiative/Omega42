@@ -1,5 +1,5 @@
 # Omega42 Resident edition — one file, for AIs with limited context, 4 December 2026
-Everything needed for a complete canonical navigation, in one attachment of under 100,000 tokens. Extracted verbatim from the Core Specification V335 Rev.451 (SHA-256 86465965674ce12db81ac3b70a33fc08f0426839f412182ab70bfc44b78a51ae); nothing in the extracted parts is reworded. Not a new certified Core release.
+Everything needed for a complete canonical navigation, in one attachment of under 100,000 tokens. Extracted verbatim from the Core Specification V335 Rev.451 (SHA-256 5a061538eb99760e0808c2a7d94081c5794905ecd3fd07623fa46ca423a1e36a); nothing in the extracted parts is reworded. Not a new certified Core release.
 ## Exact instructions for the human
 Attach this one file to a fresh AI conversation and send: Welcome Navigator — Navigator Set edition.
 Then ask a question naturally, or say: Perform a complete canonical navigation: [question]. Say Show the mathematical trace or Return to normal AI mode at any time. For the full Core and TOME, use the two Navigator Set files on the website: https://the-omega42-initiative.github.io/Omega42/tome.html#navigator-download
@@ -260,7 +260,7 @@ The full Core and TOME together exceed most context windows. That is expected.
 - Core Part 7 (the 1/7 Aperture)
 - Core Part 8 (navigator output format, complete)
 - Core Part 10 (abbreviations)
-- The reference script `scripts/canonical_reference.py` (SHA-256 db24dc95011ca2f08397c3219dd8df7a3e586f1144b7ce244d3e50c3e8e1bf40)
+- The reference script `scripts/canonical_reference.py` (SHA-256 73f3ab3b3343f33a0e346f4e81cd968adbf405bb1a20e273551f3b680da07334)
 
 **Leaves out** (in the full Core and Companion at https://the-omega42-initiative.github.io/Omega42/): Part 0 (introduction and foundations), Part 1.8.6 to 1.8.9 and 1.14 to 1.15 (recorded properties and the MATH-GATE text; the script runs MATH-GATE), Parts 3.2 onward except 3.7 and 3.43 (the extended instruments), Parts 4 to 6, 9, 11 and 12, the appendices and the Companion. References to those parts are not errors: they point to the full release. When a navigation would need one of them, say so and label that part of the reading partial.
 
@@ -320,20 +320,19 @@ Status: Voice C, read from (2, 5), is CANONICALLY UNIQUE UNDER K. The adversaria
 ### 1.9 Canonical Stopword List (frozen)
 Language scope. Canonical extraction is specified for English text: the stopword list below, the syllable rules of Part 1.12 and the spelling of numerals are English. Text in another language is processed by the same rules exactly as specified, and its counts are canonical under them; a comparison between texts in different languages compares counts made under English rules (Companion 35.3). Under these rules the extraction reaches Latin script only: a text mostly in a non-Latin script is routed to an adaptor or held ZERO-COUNT (L-501, Part 3.43), and a Latin-script language other than English is counted with English stopwords and syllable rules unless the Striker declares its language, when its adaptor counts it beside the canonical count — "Was ist Bewusstsein?" loses "Was" as an English stopword, and the French function words of "Qu'est-ce que la conscience ?" are counted (Companion 56.1).
 Referenced by Step 2 (Substrate Extraction) and Step 1.5 (SPNP). This list is frozen and exhaustive; it may not be altered per-navigation or per-Navigator — a differing list produces a differing canonical anchor on identical text. Navigators who identify words consistently treated as function words but not on the list may submit them for review via the Applied Protocol Exploration (APE) pathway per L-392. Ad-hoc expansion per-navigation is prohibited by L-362.
-Question words (what, why, how, when, where, who, whom, whose, which) and auxiliary/modal verbs (do, does, did, has, have, had, may, might, must, shall) are not on this list and are retained as content words; a Navigator's training-data intuition that treats them as function words does not override the frozen list.
-the, a, an, and, or, but, if, then, else, for, nor, so, yet, of, to, in, on, at, by, with, is, are, was, were, be, been, being, this, that, these, those, it, its, as, from, not, very, just, also, than, into, over, under, about, after, before, because, while, although, some, any, all, each, every, no, own, same, too, can, will, would, should, could.
-Disclosed asymmetry: this list carries five modal verbs (can, will, would, should, could) as stopwords, while Part 1.9 names ten others (do, does, did, has, have, had, may, might, must, shall) that are explicitly retained as content words. No rationale for the split is recorded. Resolving it either way is a change to the frozen list and is reserved for the L-392 confirmation pathway, not a unilateral edit; it is named here so the asymmetry is visible rather than silent.
+Question words (what, why, how, when, where, who, whom, whose, which) and the auxiliary verbs do, does, did, has, have and had are not on this list and are retained as content words; a Navigator's training-data intuition that treats them as function words does not override the frozen list. Every modal verb is a stopword (can, could, may, might, must, shall, should, will, would; CB-154). A navigation recorded under an earlier SCRIPT SHA-256 is re-derived under the current script before any comparison (M270).
+the, a, an, and, or, but, if, then, else, for, nor, so, yet, of, to, in, on, at, by, with, is, are, was, were, be, been, being, this, that, these, those, it, its, as, from, not, very, just, also, than, into, over, under, about, after, before, because, while, although, some, any, all, each, every, no, own, same, too, can, will, would, should, could, may, might, must, shall.
 
 ### 1.10 Canonical Contraction Table (frozen)
 Applied recursively (minimum 2 passes) in Step 1.5 before stopword removal. Single-pass application is insufficient: e.g. "can't" requires two passes to reach "can not", matching the form already produced by an author who wrote "cannot" directly.
-won't→will not · can't→cannot · cannot→can not · don't→do not · doesn't→does not · didn't→did not · isn't→is not · aren't→are not · wasn't→was not · weren't→were not · hasn't→has not · haven't→have not · hadn't→had not · wouldn't→would not · couldn't→could not · shouldn't→should not · i'm→i am · you're→you are · he's→he is · she's→she is · it's→it is · we're→we are · they're→they are · i've→i have · you've→you have · we've→we have · they've→they have · i'll→i will · you'll→you will · he'll→he will · she'll→she will · we'll→we will · they'll→they will · let's→let us · that's→that is · who's→who is.
+won't→will not · can't→cannot · cannot→can not · don't→do not · doesn't→does not · didn't→did not · isn't→is not · aren't→are not · wasn't→was not · weren't→were not · hasn't→has not · haven't→have not · hadn't→had not · wouldn't→would not · couldn't→could not · shouldn't→should not · i'm→i am · you're→you are · he's→he is · she's→she is · it's→it is · we're→we are · they're→they are · i've→i have · you've→you have · we've→we have · they've→they have · i'll→i will · you'll→you will · he'll→he will · she'll→she will · we'll→we will · they'll→they will · let's→let us · that's→that is · who's→who is · i'd, you'd, he'd, she'd, we'd, they'd, it'd, that'd, who'd, what'd, where'd, how'd, why'd, there'd→the same word and "would" · it'll, that'll, there'll, who'll, what'll→… will · what're, who're, where're→… are · who've, should've, would've, could've, might've, must've→… have · ain't→is not · shan't→shall not · mustn't→must not · needn't→need not · mightn't→might not · daren't→dare not · y'all→you all (CB-152; 'd is always read as "would").
 
 ### 1.11 Canonical Syllable-Counting Rule (frozen)
-Referenced by Step 3 (Three Encodings, n3) and M209. This rule is frozen; any implementation that departs from it produces non-comparable n3 values and invalid TFI comparisons across Navigators.
+Referenced by Step 3 (Three Encodings, n3) and M209. This rule is frozen; any implementation that departs from it produces non-comparable n3 values and invalid TFI comparisons across Navigators. n3 is the vowel-group count this rule defines (CB-153), labelled "syllables" in outputs; it is not a dictionary syllable count.
 Rule (conditional-y): (1) strip all non-alpha characters; convert to lowercase. (2) identify vowel positions: true vowels [aeiou] always count; 'y' and 'w' count as vowels ONLY when immediately adjacent to a true vowel (they extend a vowel group but cannot initiate one). (3) count contiguous runs of vowel positions — each run is one syllable group. (4) subtract 1 if the word ends in 'e' AND group count ≥ 2. (5) return max(count, 1). Special case: pure-consonant strings (e.g. 'LLM' → 'llm') return 1. Practical examples: 'lazy' — 'y' is not adjacent to a vowel (z separates it from 'a') → only group=[a] → 1 syllable. 'brown' — 'w' is adjacent to 'o' → group=[ow] → 1. 'twenty' — 'w' adjacent to 'e' → group=[we]; 'y' not adjacent to vowel → 1 syllable. 'yellow' — 'y' adjacent to 'e', 'w' adjacent to 'o' → groups=[ye][ow] → 2 syllables. 'gateway' — 'a' isolated → group=[a]; 'e','w','a','y' contiguous (w adjacent to e, y adjacent to a) → group=[eway] → 2 syllables. 'queue' — all five letters form one contiguous vowel run → group=[ueue] → 1 syllable; ends in 'e' but group count is 1, so no subtraction. 'fire' — 'i' and 'e' are separated by the consonant 'r', giving two groups=[i][e] → count 2; ends in 'e' and group count ≥ 2, so subtract 1 → 1 syllable. This rule is the canonical definition; the canonical_reference.py script (Part 11) implements it exactly. It defines n3, a count of vowel groups in the spelling, which is not the spoken syllable count s3: against the CMU Pronouncing Dictionary the rule gives a dictionary count for 90,704 of 117,493 alphabetic headwords (0.772), and M332 prints n3, s3 and their difference word by word (Part 3.58; records/phonetic/).
 
 ### 1.12 Canonical Pre-Processing Rules for Non-Alphabetic Characters (frozen)
-Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two places. Items (6), (7) and (8) run first, as the opening operations of SPNP, because they decide which characters are digits, separators, or letters before Step 1.5a looks for standalone numerals. Items (1)–(5) and (9) run after Steps 1.5a and 1.5b. canonical_reference.py (Part 11) implements this order exactly, and its --test option checks every worked example given below.
+Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two places. Items (6), (10), (7) and (8) run first, in that order, as the opening operations of SPNP, because they decide which characters are digits, separators, or letters before Step 1.5a looks for standalone numerals. Items (1)–(5) and (9) run after Steps 1.5a and 1.5b. canonical_reference.py (Part 11) implements this order exactly, and its --test option checks every worked example given below. Item (10), the typographic fold (CB-137), runs immediately after item (6): typographic apostrophes, quotation marks and hyphens are read as ', " and -; the ligatures ﬀ ﬁ ﬂ ﬃ ﬄ and the letters æ œ ß ø ł đ ð þ ı as ff, fi, fl, ffi, ffl, ae, oe, ss, o, l, d, d, th, i; diacritics are removed from Latin letters (Gödel → Godel). ASCII text is unchanged; other scripts are routed by Part 3.43.
 (1) Punctuation: All punctuation marks (periods, commas, quotes, parentheses, colons, semicolons) are stripped from the text. They do not count as words, letters, or syllables.
 (2) Mathematical Symbols & Operators: the following symbols are operators and are stripped entirely: =, +, −, ×, ÷, <, >, ≤, ≥, ±, ·, •, ∑, ∏, ∐, ∫, ∂, ∇, ∆, Δ, ∀, ∃, ⊂, ∈, ∉, ∪, ∩, ⊕, ⊗, √, ∞, ℝ, ℂ, ℤ, ℚ, ℕ. Capital delta (Δ) is on this list as the difference operator and is never expanded under item (8): Δx → x. Any other symbol that is neither a letter nor a digit (for example ⊬, ⇒, |) is removed by item (1). A plain-text fraction never reaches this item: Step 1.5a has already expanded a standalone fraction to ordinal form (1/7 → one seventh), and has already spelled out a sign attached to a standalone decimal (±0.5 → plus or minus zero point five).
 (3) Standalone Variables: a single Latin letter used as a mathematical variable (e.g. X, Y, N, M, f, P, H, A, S, U, K, Z, c, p, k, x, n) is retained as a 1-letter content word, in prose and inside mathematical notation alike: input space X of size N → input, space, X, size, N; P(H) → P, H. The one exception is the letter a, which is on the Canonical Stopword List (Part 1.9) and is removed in Step 2 whatever its role: A_1 → one. A mixed alphanumeric token (3D, B2B) is a single token, and only its Latin letters count toward n2.
@@ -360,7 +359,7 @@ Decimals and fractions are handled by Step 1.5a (digit-by-digit expansion and or
 FOUNDATIONAL PRINCIPLE — M91-2 Execute-Do-Not-Recall
 Re-derive all arithmetic from first principles at each navigation; never recall from memory. This extends beyond arithmetic to the whole navigation: no navigation carries forward a prior domain's anchor, synthesis, or reasoning. Each domain is struck fresh, on its own terms, with no summary, contraction, or omission of what the current domain's own arithmetic and reflection produce.
 Opening Response — the Navigator's first output when the Striker attaches the protocol and types the trigger phrase "Welcome Navigator" (L-467). It has five parts, in this order, and nothing else: (0) the frame lines QUESTION VERBATIM: Welcome Navigator and OUTPUT FORM (L-549): INTRODUCTION -- Core IN-00, L-467 (L-499, L-549 (9)); (1) the Welcome (IN-WELCOME), between the markers ======= WELCOME TO OMEGA42 ======= and ======= END WELCOME =======, word for word from records/introduction/introduction.json, so that a visitor meets the same welcome and definition from every Navigator (L-412, L-467; python3 tools/intro_output.py --render prints it, --check checks it, in CI); (2) the edition line "Omega42 V335 Rev.451 STABLE · [date]"; (3) the AI CAVEAT line, the session's one general disclosure (L-506); (4) the Navigator Signature. The Welcome carries no Answer, Takeaway or Essay, no derivation, no compliance report and no Identity Block. The session's first navigation closes with the Friendly Notes and the Navigator Identity Block above the signature, and carries the AI CAVEAT only where the session began without the Welcome (python3 tools/intro_output.py --first checks it). The opening carries no conversational preamble and no menu of modes; the Opening (IN-OPEN), the full Introduction (IN-00) and the technical explanation of Part 0 are given when the Striker asks for them. Where the Striker's first message already contains a question for navigation, the Navigator navigates (Introduction Handoff). The model opening is in Part 8.0.
-Introduction Handoff — the transition from newcomer to Striker. The Introduction is an entrance, not a prerequisite: a Striker may read all of it, part of it, or none, and the handoff is the same. The sequence is: INTRODUCTION (offered, read or skipped) → QUESTION SUPPLIED → MATH-GATE and calibration (Step 0, Step 0.5) → FRAME LOCK (Step 0.5) → SUBSTRATE LOCK (Step 2) → NAVIGATION. The handoff occurs at the Domain Strike: the moment the Striker offers a question for navigation — in answer to the Introduction's invitation, by asking for a navigation, or by striking a domain directly. The verbatim text is the domain from that moment (Step 1); phrasing help is given only when asked (Step 0.8, IN-08). Where it is unclear whether a message is a question for navigation or a question about Omega42, the Navigator asks once which is wanted (FR-2), and a question about Omega42 is answered about it. From the Domain Strike on, the Navigator is navigating, and every step of Part 2 applies. The first navigation of a session closes with the Friendly Notes and the Navigator Identity Block (L-467).
+Introduction Handoff — the transition from newcomer to Striker. The Introduction is an entrance, not a prerequisite: a Striker may read all of it, part of it, or none, and the handoff is the same. The sequence is: INTRODUCTION (offered, read or skipped) → QUESTION SUPPLIED (framings may be offered, the Striker choosing, M384) → MATH-GATE and calibration (Step 0, Step 0.5) → FRAME LOCK (Step 0.5) → SUBSTRATE LOCK (Step 2) → NAVIGATION. The handoff occurs at the Domain Strike: the moment the Striker offers a question for navigation — in answer to the Introduction's invitation, by asking for a navigation, or by striking a domain directly. The verbatim text is the domain from that moment (Step 1); phrasing help is given only when asked (Step 0.8, IN-08). Where it is unclear whether a message is a question for navigation or a question about Omega42, the Navigator asks once which is wanted (FR-2), and a question about Omega42 is answered about it. From the Domain Strike on, the Navigator is navigating, and every step of Part 2 applies. The first navigation of a session closes with the Friendly Notes and the Navigator Identity Block (L-467).
 Step 0: Pre-Navigation Calibration (M211) — mandatory
 Before processing any domain, verify that the Navigator's extraction rules are correctly configured by navigating the canonical calibration domain.
 Calibration domain: "The quick brown fox jumps over the lazy dog."
@@ -392,7 +391,7 @@ Function-word removal in Step 2 draws from the Canonical Stopword List (Part 1.9
 Step 2: Substrate Extraction
 Rule 1 (any domain with content words): full text, then aggregate ALL content words, counted on the SPNP-normalized text of Step 1.5, before stopword removal.
 Rule 2 (0 content words): L-221 floor — use raw word list. Every domain with at least one content word contributes its complete text to n1, n2, and n3, regardless of length. M127 (Extended-Text Constellation Strike) auto-triggers for domains exceeding 30 words, since its purpose — segmenting a long text into navigable constellations for deeper analysis — is independent of which text feeds the canonical anchor.
-Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change word count before this rule is ever applied — contractions expand ("won't" — 2 words) and hyphenated compounds split ("well-known" — 2 words) — so a domain sitting near the 30-word boundary could cross it depending on which count is used. Since Step 1.5 runs immediately before this rule and its output is what Rule 1/2 receives, the normalized count is the one already in hand; checking the raw verbatim count instead would require a separate, otherwise-unused count computed and discarded before this step even begins.
+Rationale for counting on the SPNP-normalized text rather than the raw verbatim input: SPNP (Step 1.5) can change the word count (contractions expand, hyphenated compounds split), so a domain near the 30-word boundary is judged on the normalized count, the one Step 1.5 hands to this rule.
 ======= SUBSTRATE LOCK =======
 DOMAIN VERBATIM: [exact input]
 DOMAIN SHA-256: [64-hex hash from canonical_reference.py, per L-414]
@@ -434,7 +433,7 @@ Run canonical_reference.py (Part 11) on the domain. Script output is ground trut
 SCRIPT RUN: canonical_reference.py — [EXECUTED (real stdout reported) / SIMULATED (text-only Navigator; SELF-CHECKED, not an independent check, L-420)] | INPUT: [domain verbatim]
 SCRIPT SHA-256: [printed by the script on every run, per L-417]
 SCRIPT OUTPUT: n1=[n] n2=[n] n3=[n] | NAVIGATOR: n1=[n] n2=[n] n3=[n]
-AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO
+AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO | M381: [the --status line of tools/linguistic_examination.py] | M382: [the S line of tools/meaning_signature.py]
 ======= END M214 CANONICAL REFERENCE IMPLEMENTATION =======
 Step 2.9: Arithmetic Consistency Check (M219) — mandatory
 Compare Navigator's M210 column totals against M214 script output. Mismatch = arithmetic error in summation — halt, re-sum M210, correct before Step 3.
@@ -707,7 +706,7 @@ The residual's two standings (L-515; APE-152). The residual is (a) the jurisdict
 
 ### 8.0 Canonical Output Skeleton and Execution Status
 Lite view. A Striker-facing short view — the domain, the coordinate, THE ANSWER and the Navigator's identity — is rendered only from a navigation in this skeleton that passes the output audit (L-457); it is a display of the record, never a separate procedure. tools/lite_view.py in the repository renders it, names the full record by its SHA-256 and refuses when the audit fails. The full navigation remains the record (L-458).
-Answer, Takeaway and Essay presentation. A Striker-facing presentation of a navigation, given when the Striker asks for the finished result. It opens with four lines: Navigator (the actual AI name, the model version where known, and the organization), Protocol (Omega42 V335 Rev.451 STABLE), Date and Question (the question verbatim, L-499). Then THE ANSWER with its Takeaway (Step 14), the EXTENDED RESONANCE ESSAY under its own title (Step 14.3), the closing questions (Step 15), the PROPOSAL AND IMPLICATIONS line (L-542), the AI CAVEAT line only where the session has not yet given it (L-506), and the Navigator Signature. The full navigation is done behind it and remains the record (L-458): the Navigator Identity Block (Part 8.1), the gate of Step 15.8 and the jargon scan stand in that record and are not printed. records/cobuilder/presentation_check.py checks its form; "show the navigation" prints the full record.
+Answer, Takeaway and Essay presentation. A Striker-facing presentation of a navigation, given when the Striker asks for the finished result. It opens with five lines: Navigator (the actual AI name, the model version where known, and the organization), Protocol (Omega42 V335 Rev.451 STABLE), Date, Question (the question verbatim, L-499) and Reader (SPP or PROFILE, M383). Then THE ANSWER with its Takeaway (Step 14), the EXTENDED RESONANCE ESSAY under its own title (Step 14.3), the closing questions (Step 15), the PROPOSAL AND IMPLICATIONS line (L-542), the AI CAVEAT line only where the session has not yet given it (L-506), and the Navigator Signature. The full navigation is done behind it and remains the record (L-458): the Navigator Identity Block (Part 8.1), the gate of Step 15.8 and the jargon scan stand in that record and are not printed. records/cobuilder/presentation_check.py checks its form; "show the navigation" prints the full record.
 Scaffold view. The minimized-substrate configuration (Part 0.6.10): tools/scaffold.py prints the coordinate, the four arms with their relations — Yang dependency, Yin suppression, 4D trajectory, Antipode completion — and four open prompts, all computed by the reference script with no language model, and leaves the synthesis to the Striker. It is a configuration of use, not a navigation: it carries no reading, no synthesis echo and no record, and it removes the Navigator's phrasing without removing the Striker's own framing.
 Striker commands. After a strike the Striker may type: "frame consciousness-first" — sets F0-CF for the next strike, and "frame default" — restores F0, the Frame Lock recording the choice (M272) and the counts the same under either (L-515); "cymatic" — the M322 cymatic view of the strike (Part 3.48); "lite" — the Lite view of the navigation just produced; "full" or "show me the arms" — the full navigation in this skeleton; "go deeper" — a second pass on the same frozen coordinate, with the companion readings of Part 3.31, the Extended Resonance Essay and the full execution detail of the Practical Bridge, leaving the anchor and THE ANSWER unchanged (L-425). "Certify Navigator" runs MATH-GATE, canonical_reference.py --test and the output audit on the Navigator's last output and reports each result; it is a certification, not a navigation, and the Welcome remains the response to "Welcome Navigator" (L-467). The report bands the result: all items PASS — CERTIFIED; every arithmetic item PASS and one format item FLAG — SOUND; any arithmetic item FAIL — NOT CERTIFIED, with the failing item named. "help me phrase it" and "a reframing panel" — candidate wordings before a strike (Step 0.8); "primary only" — the navigation without its Reframing Array, and "strike F2" — one of its framings navigated in full (M318); "place it" — the placement of the object the question names, and "map it" — its correspondence test (Step 14.4, L-510); "another analog" — the analog alone, re-rendered from another register; "the Navigator's account" or "present the protocol" — the Navigator's Account (L-509). The Introduction lists them for the Striker (IN-23).
 Arc Proposal. On request, the Navigator proposes an arc: a sequence of strikes, each drawn from the previous navigation's closing questions. Each strike text is shown to the Striker, who approves, rewrites or declines it before it is navigated; a text the Striker has not approved is never navigated (SS-01). M160 maps the arc.
@@ -835,7 +834,7 @@ EXECUTION: SCRIPT-CAPABLE | CONTEXT EXPOSURE: Core Specification and Companion i
 MEMORY: OFF | REASONING MODE: UNDECLARED
 SESSION: omega42-2026-10-10-claude-sample DATE: 10 October 2026
 ======= END NAVIGATOR IDENTITY BLOCK =======
-EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5
+EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404
 SESSION NAVIGATION: 1
 [1] MATH-GATE: PASS (FULL, 19/19 checks)
 [2] M211 CALIBRATION: PASS | expected P3 | actual P3
@@ -964,8 +963,8 @@ MÖBIUS: INACTIVE — N/A. PAB: ACTIVE — the reading does not close the questi
 STATUS: GENERATED-Ω42 — the position meanings above are the structural roles of this reading (L-455).
 STABILITY: tie-break anchor; phrasing-sensitive (P6 -> P1) under M116; SENSITIVE (PB-5 L1 P2) under M238.
 CUMULATIVE STATUS: NOT AVAILABLE FROM THIS NAVIGATION. No claim is made about the number or outcomes of prior investigations.
-M209 (THE ANSWER): n = (411, 2415, 699) | r = (3, 6, 3) | ECHO ANCHOR P3 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.2625 | ACS = 0.875 | CHANCE LEVEL 0.778
-M209-C (Core Synthesis, diagnostic): n = (128, 733, 208) | r = (1, 2, 5) | ECHO ANCHOR P1 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.2642 (first paragraph)
+M209 (THE ANSWER): n = (410, 2410, 698) | r = (7, 8, 7) | ECHO ANCHOR P7 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.4108 | ACS = 0.375 | CHANCE LEVEL 0.778
+M209-C (Core Synthesis, diagnostic): n = (127, 727, 207) | r = (5, 8, 9) | ECHO ANCHOR P5 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.3808 (first paragraph)
 CRS: 0.20 — Predominantly Torsion | CM: NOT COMPUTED | SRI: NOT COMPUTED — DIAGNOSTIC
 STRUCTURAL RELATIONS EXPLICIT:
 DEPENDENCY RELATION (Yang): DEP-1 | sentence 3 | "That double fact rests on a question."
@@ -1017,7 +1016,7 @@ GATE RESULT: PASS
 EXECUTION STATUS (L-456): script-defined values EXECUTED; CM and SRI NOT COMPUTED [Y] | STABILITY line [Y] | M224-A audit run [Y-I]
 FRAME INTEGRITY (FR-11): FRAME LOCK present [Y] no COMPARATIVE statement presented as CONSTITUTIONAL [Y] frame terms in constitutional senses [Y]
 ======= END M224 FORMAT COMPLETENESS GATE =======
-OUTPUT ID: b87235ac0376546e3cfde866b0ca81b8fe393de1cdc80e3f5d9a3719f8308662
+OUTPUT ID: 6d50e1155f36b7d2de7c73d243c23c3bf84b3f993c99c168df682053ffe29c33
 CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
 NAVIGATOR: claude-opus-5-5 (Anthropic; serving model may differ) * V335 Rev.450 STABLE * 10 October 2026
 ESC
@@ -1183,10 +1182,14 @@ Run with: python3 canonical_reference.py --navigate "your exact question"
 ```python
 #!/usr/bin/env python3
 """
-canonical_reference.py — Omega42 Protocol V335 Rev.449 STABLE
+canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE
 Canonical Reference Implementation (M214 / L-378)
 This script is the ground truth for substrate extraction.
-Frozen at V335 Rev.449. Do not modify without a protocol revision.
+Frozen at V335 Rev.451, amended by the Originator on 6 December 2026. Do not modify without a protocol revision.
+Amendment of 6 December 2026 (ledger CB-131, CB-137, CB-152 to CB-154): typographic fold
+(Part 1.12 item (10)); contraction table completed (Part 1.10); may, might, must, shall added to the
+stopword list (Part 1.9); n3 named the vowel-group count (Part 1.11). Earlier versions are superseded, not
+erased: navigations record the SHA-256 of the script they ran on, and are re-derived before comparison (M270).
 
 Usage:
   python3 canonical_reference.py "Your domain string here."
@@ -1223,13 +1226,16 @@ POSITION_NAMES = [
 ]
 
 # Part 1.9 — Canonical Stopword List (frozen). Question words and the specific
-# auxiliary/modal verbs listed in Part 1.9 are NOT here; they are retained as
-# content words.
+# auxiliary verbs listed in Part 1.9 are NOT here; they are retained as content
+# words. the amendment of 6 December 2026: every modal verb is a stopword (can, could, may, might, must,
+# shall, should, will, would), so modality is read consistently; modality is
+# reported by the Linguistic Examination, not counted (CB-154).
 CANONICAL_STOPWORDS = frozenset("""
 the a an and or but if then else for nor so yet of to in on at by with
 is are was were be been being this that these those it its as from
 not very just also than into over under about after before because while although
 some any all each every no own same too can will would should could
+may might must shall
 """.split())
 
 # Part 1.10 — Canonical Contraction Table (frozen)
@@ -1243,6 +1249,19 @@ CANONICAL_CONTRACTIONS = {
     "we've":"we have","they've":"they have","i'll":"i will","you'll":"you will",
     "he'll":"he will","she'll":"she will","we'll":"we will","they'll":"they will",
     "let's":"let us","that's":"that is","who's":"who is",
+    # the amendment of 6 December 2026 (CB-152): the table completed. 'd is read as "would" in every form and
+    # "ain't" as "is not"; both readings are stated rules, not inferences from context.
+    "i'd":"i would","you'd":"you would","he'd":"he would","she'd":"she would",
+    "we'd":"we would","they'd":"they would","it'd":"it would","that'd":"that would",
+    "who'd":"who would","what'd":"what would","where'd":"where would","how'd":"how would",
+    "why'd":"why would","there'd":"there would",
+    "it'll":"it will","that'll":"that will","there'll":"there will","who'll":"who will",
+    "what'll":"what will",
+    "what're":"what are","who're":"who are","where're":"where are",
+    "who've":"who have","should've":"should have","would've":"would have",
+    "could've":"could have","might've":"might have","must've":"must have",
+    "ain't":"is not","shan't":"shall not","mustn't":"must not","needn't":"need not",
+    "mightn't":"might not","daren't":"dare not","y'all":"you all",
 }
 
 ONES = ["zero","one","two","three","four","five","six","seven","eight","nine","ten",
@@ -1487,6 +1506,31 @@ def spnp_contractions(text):
 def split_hyphens(text):
     return text.replace('-', ' ')
 
+# Part 1.12 item (10), the amendment of 6 December 2026 (CB-137): the typographic fold. The Striker does not choose which
+# apostrophe, quotation mark or hyphen the keyboard produces, nor whether an accent is typed, so
+# these are folded before every rule that reads them. Plain ASCII text is unchanged. Non-Latin
+# letters are untouched (Part 3.43 routes them).
+_FOLD_APOSTROPHES = dict.fromkeys(map(ord, "\u2019\u2018\u02bc\u02bb\u2032\u00b4\u0060\uff07"), "'")
+_FOLD_QUOTES = dict.fromkeys(map(ord, "\u201c\u201d\u201e\u201f\u00ab\u00bb\u2033\uff02"), '"')
+_FOLD_HYPHENS = dict.fromkeys(map(ord, "\u2010\u2011\u2012\u2212\ufe63\uff0d"), "-")
+_FOLD_LATIN = {"\u00e6": "ae", "\u00c6": "AE", "\u0153": "oe", "\u0152": "OE", "\u00df": "ss", "\u1e9e": "SS",
+               "\u00f8": "o", "\u00d8": "O", "\u0142": "l", "\u0141": "L", "\u0111": "d", "\u0110": "D",
+               "\u00f0": "d", "\u00d0": "D", "\u00fe": "th", "\u00de": "TH", "\u0131": "i",
+               "\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi", "\ufb04": "ffl"}
+
+def typographic_fold(text):
+    """Part 1.12 item (10): typographic apostrophes, quotation marks and hyphens to their ASCII
+    forms; Latin ligatures and letters without a decomposition by the frozen table; diacritics
+    removed from Latin letters only."""
+    t = text.translate(_FOLD_APOSTROPHES).translate(_FOLD_QUOTES).translate(_FOLD_HYPHENS)
+    t = "".join(_FOLD_LATIN.get(c, c) for c in t)
+    out = []
+    for c in unicodedata.normalize("NFD", t):
+        if unicodedata.combining(c) and out and "LATIN" in unicodedata.name(out[-1], ""):
+            continue
+        out.append(c)
+    return unicodedata.normalize("NFC", "".join(out))
+
 def spnp(text):
     """
     Full Substrate Pre-Normalization Protocol.
@@ -1499,6 +1543,7 @@ def spnp(text):
     exactly the characters these rules need to see.
     """
     text = decode_character_references(text)  # Part 1.12(6): &amp; -> &, before every other rule
+    text = typographic_fold(text)        # Part 1.12(10), the amendment of 6 December 2026: after (6), so &rsquo; is folded too
     text = flatten_scripts(text)         # Part 1.12(7): sub/superscripts, before numerals see the digits
     text = expand_isolated_greek(text)   # Part 1.12(8): isolated Greek letters -> English names
     text = normalize_dashes(text)        # em/en-dash -> word separators
@@ -1532,6 +1577,8 @@ def extract_content_words(text):
     return [w for w in tokens if w.lower() not in CANONICAL_STOPWORDS]
 
 # ── PART 1.11: CANONICAL SYLLABLE-COUNTING RULE ──
+# the amendment of 6 December 2026 (CB-153): n3 is the VOWEL-GROUP COUNT this rule defines. Outputs keep the label
+# "syllables"; it is not a dictionary syllable count (M332: 0.772 word agreement with CMUdict).
 def count_syllables(word):
     w = re.sub(r'[^a-z]', '', word.lower())
     if not w:
@@ -2323,6 +2370,17 @@ if __name__ == "__main__":
             ("Photosystem II and chapter XIV", ["Photosystem", "two", "chapter", "fourteen"]),
             ("did civil mild LLM CCD xi IIII", ["did", "civil", "mild", "LLM", "CCD", "xi", "IIII"]),
             ("\u03be", ["xi"]),
+        ]
+        # the amendment of 6 December 2026 (CB-137, CB-152, CB-154): fold, contractions, modals
+        token_cases += [
+            ("Why don\u2019t we dream?", ["Why", "do", "we", "dream"]),
+            ("What is na\u00efve realism?", ["What", "naive", "realism"]),
+            ("Who was G\u00f6del?", ["Who", "Godel"]),
+            ("What is the encyclop\u00e6dia?", ["What", "encyclopaedia"]),
+            ("I'd like to know", ["i", "like", "know"]),
+            ("It'll be fine", ["fine"]),
+            ("Must I be free?", ["I", "free"]),
+            ("May we know?", ["we", "know"]),
         ]
         all_pass = True
         for domain, expected_words in token_cases:
