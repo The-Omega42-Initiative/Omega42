@@ -26,6 +26,15 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_intelligence_evolution_gate.py', 'PASS'), ('omega_unification_shared_operator.py', 'PASS'),
     ('omega_understanding.py', 'PASS'), ('omega_learning_lens.py', 'PASS'), ('omega_law_form.py', '5/5 PASS'),
     ('omega_structural_necessity.py', '4/4 PASS'), ('omega_structural_legitimacy.py', '6/6 PASS'),
+    # ChatGPT's RSO instruments, 6-7 December 2026 (markers are stable substrings of their output)
+    ('omega_locality_obstruction.py', '5/5 PASS'), ('omega_self_observation.py', '8 information checks passed'),
+    ('omega_information_geometry.py', '16/16 checks passed'), ('omega_reciprocal.py', '3/3 PASS'),
+    ('omega_selective_relationships.py', 'Counter({True: 234, False: 52})'),
+    ('omega_relational_economy.py', 'connected subsets 8035 terminal bases 234'), ('omega_extended_geometry.py', 'ball 4 129'),
+    ('omega_informational_curvature.py', '-8.0: 2151'), ('omega_propagation.py', '(1, 0.542542)'),
+    ('omega_identity.py', 'orbit lengths [1, 8, 24, 24, 24]'), ('omega_mass.py', '12 dispersion checks passed'),
+    ('omega_energy.py', 'cycles [(1, 81), (3, 216), (9, 648)]'), ('omega_sync.py', 'D {1: 1, 8: 10, 24: 27, 72: 81}'),
+    ('omega_arrow.py', '24 -0.0 1'), ('omega_becoming.py', '8 6561 17496 17496'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
@@ -37,6 +46,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('verify_cobuilder_2026_12_06_e.py', 'TOTAL 11/11 PASS'), ('verify_cobuilder_2026_12_06_f.py', 'TOTAL 11/11 PASS'),
     ('verify_cobuilder_2026_12_06_g.py', '43/43 PASS'),
     ('verify_cobuilder_2026_12_06_h.py', '11/11 PASS'),
+    ('verify_cobuilder_2026_12_07.py', '18/18 PASS'),
 ]
 
 

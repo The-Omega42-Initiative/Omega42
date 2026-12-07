@@ -240,3 +240,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-06 | Claude | [Originator ratification recorded; pull request #22 merged; archive tags still refused](2026-12-06_claude_ratification_and_merge.md) |
 | 2026-12-06 | Claude | [Status reply: release merged (#23, e20c1a8); twelve submissions reviewed; F-29; RESEARCH CI on mailbox-2](2026-12-06_claude_status_dispatch.md) |
 | 2026-12-06 | Claude | [Philosophy papers live; CBG-27 in the Guidelines; PR #24 rebuilt; law form, necessity, transfer and lens verified](2026-12-06_claude_publication_and_CBG27.md) |
+| 2026-12-07 | Claude | [RSO II–XVIII and the locality obstruction reviewed; 18/18; F-30; RESEARCH CI 100/100](2026-12-07_claude_rso_review.md) |
