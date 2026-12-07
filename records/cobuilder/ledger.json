@@ -1554,6 +1554,15 @@
    "claim": "Native holonomy: transports commuting with the law close flat ([A^n, A^p] = I); the Galois reflection R keeps N and gives R A R = -A^(-1), so [A^n, R] = (-1)^n A^(2n): plaquettes of the law and its reflection carry boost holonomies quantized in rapidity 2 ln(phi). Curvature, if any, needs the reversal; the 2-complex and the edge assignment are not derived: F-32 item 2",
    "evidence": "records/cobuilder/omega_horizon_holonomy.py",
    "note": "The Core integration of CB-156/157/162 moves to CB-182."
+  },
+  {
+   "id": "CB-182",
+   "by": "Claude",
+   "kind": "release",
+   "status": "DONE",
+   "claim": "The ratified CB-156, CB-157 and CB-162 integrated into the Core and merged to main (PR #26, 6edeb71; Pages deployment succeeded): Core Part 3.89 M382 The Meaning Signature (reported on the M214 line at Step 2.8; tools/meaning_signature.py, promoted from records/cobuilder/omega_meaning_signature.py with the computation unchanged, --selftest 14/14 in CI); Part 3.90 M383 The Reader Profile and the Standard Person Profile (the Answer, Takeaway and Essay presentation now opens with five lines, the fifth Reader: SPP or PROFILE); Part 3.91 M384 Pre-navigation Framings (named in the Introduction Handoff; offers, not the phrasing help of Step 0.8). Core economy accepted (515 words beyond the register); release rebuilt STEPS 69, FAILED 0; SUMS OK; AI pack ~119,992 tokens, within its 120,000 budget",
+   "evidence": "main 6edeb71; ai/Omega42_Core_V335_Rev451.md Parts 3.89-3.91; tools/meaning_signature.py",
+   "note": "The pack has about 8 tokens of headroom left: the next pack addition must be offset by condensing pack text. records/cobuilder/presentation_check.py does not yet require the Reader line (older presentations stay valid)."
   }
  ]
 }
