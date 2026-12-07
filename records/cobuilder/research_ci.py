@@ -35,6 +35,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_identity.py', 'orbit lengths [1, 8, 24, 24, 24]'), ('omega_mass.py', '12 dispersion checks passed'),
     ('omega_energy.py', 'cycles [(1, 81), (3, 216), (9, 648)]'), ('omega_sync.py', 'D {1: 1, 8: 10, 24: 27, 72: 81}'),
     ('omega_arrow.py', '24 -0.0 1'), ('omega_becoming.py', '8 6561 17496 17496'),
+    ('omega_anticipation.py', 'depth 4 phases 216 PASS'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
