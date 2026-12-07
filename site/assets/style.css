@@ -965,3 +965,7 @@ body[data-environment] .nav a[aria-current="page"]{border-inline-start:2px solid
 #welcome .grid2 > * { border:1px solid var(--rule); border-radius:.8rem; padding:1rem; }
 @media(max-width:600px){#welcome .ctas > *{flex:1 1 100%;} #welcome .grid2{grid-template-columns:1fr;} }
 @media(prefers-reduced-motion:reduce){#welcome *,#welcome *::before,#welcome *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
+
+#heritage input,#heritage select{box-sizing:border-box;width:100%;min-width:0;font:inherit;padding:.8rem;border:1px solid var(--muted);border-radius:.6rem;background:var(--bg);color:var(--fg)}
+#heritage .heritage-record[hidden]{display:none!important}
+#heritage .heritage-record{min-width:0;overflow-wrap:anywhere}
