@@ -450,6 +450,7 @@ jobs:
         run: |
           python3 tools/adaptors.py --selftest
           python3 tools/linguistic_examination.py --selftest
+          python3 tools/meaning_signature.py --selftest
           python3 tools/adaptors.py --contract | diff - records/adaptors/contract.txt
       - name: Congruence utility -- M316 and the Utility Register, no use waiting for a study (Core L-500, Part 3.42; Companion Part 54)
         run: |

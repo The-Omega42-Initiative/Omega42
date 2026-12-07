@@ -2,9 +2,9 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1359551,
-   "tokens_est": 339888,
-   "sha256": "3974ffc959d9c22a48b1c426b1de2569be8634a67184bc98a81fa36f3c137201"
+   "chars": 1362262,
+   "tokens_est": 340566,
+   "sha256": "07f904ea6be2898445910c1575d9b7b3fc595836be7ab7bbe29b4bf1828cc8b4"
   },
   "Omega42_Companion_V335_Rev451.md": {
    "chars": 2086712,
@@ -12,9 +12,9 @@
    "sha256": "38116103d87aa17e538e5e040eda273167bf5607744182754065981091f63acf"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479710,
-   "tokens_est": 119928,
-   "sha256": "34f9fe1ef66c047c04f2450708a6f09bfcfbd287b1bd91e0c29281b7aa85a267"
+   "chars": 479967,
+   "tokens_est": 119992,
+   "sha256": "2656da22b7f2b06b4fd20b144737737fc0954cdfc548af825124dcff03a30813"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -467,9 +467,9 @@
   {
    "doc": "Core",
    "heading": "PART 2: NAVIGATION MECHANISM",
-   "chars": 84261,
-   "tokens_est": 21065,
-   "sha256": "3dfff8236366ce549fc70dbf23091c32f8136874189b247b8c3412c7bc2b9890"
+   "chars": 84366,
+   "tokens_est": 21092,
+   "sha256": "b74b2ee912a417283e9d544e704b245f1197ea88a0196fb1492ee841b1de4ea8"
   },
   {
    "doc": "Core",
@@ -1061,6 +1061,27 @@
   },
   {
    "doc": "Core",
+   "heading": "3.89 The Meaning Signature — M382",
+   "chars": 756,
+   "tokens_est": 189,
+   "sha256": "7838244b177fe7b65272cda807c37c16beee37e197c79b967b1123c1d4c0113d"
+  },
+  {
+   "doc": "Core",
+   "heading": "3.90 The Reader Profile — M383",
+   "chars": 880,
+   "tokens_est": 220,
+   "sha256": "94952deada8958f4b038cf96c6b45d86e018bcf27044010fd3e824ccfca7abe6"
+  },
+  {
+   "doc": "Core",
+   "heading": "3.91 Pre-navigation Framings — M384",
+   "chars": 704,
+   "tokens_est": 176,
+   "sha256": "7e4d00ff383b397a6046b4e3d134417dd67f15271fefc3853c81f982e43185d4"
+  },
+  {
+   "doc": "Core",
    "heading": "PART 4: LINGUISTIC UNIVERSE (OPERATIONAL)",
    "chars": 913,
    "tokens_est": 228,
@@ -1132,9 +1153,9 @@
   {
    "doc": "Core",
    "heading": "8.0 Canonical Output Skeleton and Execution Status",
-   "chars": 24138,
-   "tokens_est": 6035,
-   "sha256": "297b2ee073ac83f4614709284dfb384e9c1311333bb237d8ebe3ce5a6e491ae5"
+   "chars": 24169,
+   "tokens_est": 6042,
+   "sha256": "24c94dc266a58a63173297c26d8990e50e1b4c58c9328ad6694cf277f9a5fb2b"
   },
   {
    "doc": "Core",
@@ -1300,9 +1321,9 @@
   {
    "doc": "Core",
    "heading": "APPENDIX R: REFERENCE TOOLS, DATA AND REGISTERS [REFERENCE — L-493]",
-   "chars": 34363,
-   "tokens_est": 8591,
-   "sha256": "725b3514da21d0d11ae8be610af2fb1fe19dc32c05ab9fac60beef0d67fad18a"
+   "chars": 34482,
+   "tokens_est": 8621,
+   "sha256": "8c34ba22eaedbd758001a77bbb55af974300171bc22d1a8f8c8c4d983a1b3817"
   },
   {
    "doc": "Companion",
