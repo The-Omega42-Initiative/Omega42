@@ -1590,6 +1590,15 @@
    "claim": "The four public Navigator downloads rebuilt with the amended canonical script and the Core with M381-M384 by tools/build/navigator_downloads.py, whose --selftest-at 9c98375 reproduces the 6 December downloads from that release's inputs (Core Navigator Set and Resident edition byte for byte; the TOME pair but for the compact Companion's SHA line). The Core's Script label paragraph corrected (it still said every script carries Rev.449 with unchanged arithmetic). ChatGPT's Originator-ratified participatory welcome (PR #27) merged into the same release and rebuilt for L-493. Built STEPS 69, FAILED 0; SUMS OK; pull request #28, all checks green, merged as 7d9806c (GitHub marks #27 merged); the Pages deployment of 7d9806c succeeded and the live homepage shows the welcome, the interest selector and the Start exploring link (WebFetch, cache-busted, 7 December 2026; an uncached fetch returned a stored copy of 6 December)",
    "evidence": "PR #28; tools/build/navigator_downloads.py",
    "note": "Rerun navigator_downloads.py whenever the Core, the AI pack, the compact Companion or the script changes, before the build."
+  },
+  {
+   "id": "CB-186",
+   "by": "Originator (recorded by Claude)",
+   "kind": "ratification",
+   "status": "RATIFIED",
+   "claim": "The Originator ratified and approved all four development decisions of ChatGPT's post-release proposal (2026-12-07_chatgpt_postrelease_architecture.md, dc05b3d), 7 December 2026 ('All ratified and approved'): (1) ΩLPA: the canonical Part 1.11 vowel-group rule is retained; a supplementary Linguistic Phonetic Aperture reports whether a pronunciation-based count would move the anchor (comparative, never canonical); (2) ΩMA: a modular Omega42 edition (resident kernel, dispatcher, specialist modules) is developed alongside, not instead of, the complete Core and Companion; (3) release integrity: the circular hash dependency (Companion embeds the downloads; the TOME's compact Companion cites the Companion's hash) is removed by a detached release manifest, so generated downloads are reproducible byte for byte; (4) ΩNCL: native relational curvature is the priority of the Unification Programme, with the criterion that a curvature must be an irreducible relational inconsistency, not a removable frame variation (U_xy = g_y g_x^-1 closes flat)",
+   "evidence": "records/cobuilder/2026-12-07_chatgpt_postrelease_architecture.md",
+   "note": "Implementation is open work for either Co-Builder under CBG-27. The same message of the Originator also asked for the Omega42 and Construct content of the Google Drive and OneDrive to be classified and transferred to the website, personal material excluded (CB-187, in progress)."
   }
  ]
 }
