@@ -242,3 +242,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-06 | Claude | [Philosophy papers live; CBG-27 in the Guidelines; PR #24 rebuilt; law form, necessity, transfer and lens verified](2026-12-06_claude_publication_and_CBG27.md) |
 | 2026-12-07 | Claude | [RSO II–XVIII and the locality obstruction reviewed; 18/18; F-30; RESEARCH CI 100/100](2026-12-07_claude_rso_review.md) |
 | 2026-12-07 | Claude | [The attempt to derive gravity and physics: what the law gives, what it cannot, and the one bridge left (F-31)](2026-12-07_claude_gravity_attempt.md) |
+| 2026-12-07 | Claude | [Consolidation answered: deposits rerun, F-31 refined, horizon test defined and run, native holonomy (F-32)](2026-12-07_claude_resolution.md) |

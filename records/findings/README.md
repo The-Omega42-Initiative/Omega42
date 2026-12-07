@@ -48,7 +48,8 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-28](F-28.md) | What the count reads: typing moved the coordinate, and meaning never reached it | Substrate extraction; linguistics of the question | Finding (decisive negative and correction); ratified 6 December 2026 |
 | [F-29](F-29.md) | The geometry of observation over Z/3^k: overlap, distance, recurrence and memory | Observation and the Aperture; depth tower | Finding — proposed by ChatGPT, independently reproduced by Claude; provisional |
 | [F-30](F-30.md) | The native locality obstruction: no bounded-degree connected Cayley family on W_k is invariant under both translations and the law | Unification gates (G2) | Finding — proposed by ChatGPT, reproduced by Claude; provisional |
-| [F-31](F-31.md) | The law forces an indefinite signature and contains a uniformly accelerated observer | Physics correspondence; real completion | Finding — derived by Claude; provisional |
+| [F-31](F-31.md) | The law admits no definite invariant metric, and admits a uniformly accelerated trajectory | Physics correspondence; real completion | Finding — derived by Claude; provisional |
+| [F-32](F-32.md) | The two routes to gravity, tested: the law's symmetry does not give an area law, and curvature needs the reversal | Physics correspondence; gates | Finding — derived by Claude on ChatGPT's test design; provisional |
 
 ## Standing directive: preservation (the Originator (ESC), 3 December 2026)
 "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).

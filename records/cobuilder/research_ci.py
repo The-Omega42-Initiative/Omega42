@@ -36,6 +36,9 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_energy.py', 'cycles [(1, 81), (3, 216), (9, 648)]'), ('omega_sync.py', 'D {1: 1, 8: 10, 24: 27, 72: 81}'),
     ('omega_arrow.py', '24 -0.0 1'), ('omega_becoming.py', '8 6561 17496 17496'),
     ('omega_anticipation.py', 'depth 4 phases 216 PASS'),
+    ('omega_persistent.py', '27 2 7.5633998962'), ('omega_internal_identity.py', 'zero modes 5 pair checks 6561'),
+    ('omega_hamiltonian.py', 'PASS'), ('omega_directed_time.py', 'antipode coefficient 0.1308996938995748 range 12'),
+    ('omega_horizon_control.py', 'F31 invariant dimension 4; 9 chord checks PASS'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
@@ -49,7 +52,17 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('verify_cobuilder_2026_12_06_h.py', '11/11 PASS'),
     ('verify_cobuilder_2026_12_07.py', '18/18 PASS'),
     ('omega_gravity_derivation.py', '8/8 PASS'),
+    ('omega_horizon_holonomy.py', '6/6 PASS'),
 ]
+
+
+NEEDS = {'omega_horizon_control.py': 'sympy'}   # third-party modules a certificate imports
+
+
+def available(entry):
+    import importlib.util
+    mod = NEEDS.get(entry[0].split()[0])
+    return mod is None or importlib.util.find_spec(mod) is not None
 
 
 def run(entry, opt):
@@ -68,11 +81,16 @@ if __name__ == '__main__':
         for a, m in ALLOW:
             print(a, '|', m)
         sys.exit(0)
-    bad = 0
+    bad = skipped = 0
     for e in ALLOW:
+        if not available(e):
+            skipped += 2
+            print('SKIP %-45s needs %s, not installed here (not counted as a pass)' % (e[0], NEEDS[e[0].split()[0]]))
+            continue
         for opt in (False, True):
             ok = run(e, opt)
             bad += not ok
             print('%s %-45s %s' % ('PASS' if ok else 'FAIL', e[0], '-O' if opt else ''), flush=True)
-    print('RESEARCH CI (mailbox-2): %d of %d runs PASS' % (2 * len(ALLOW) - bad, 2 * len(ALLOW)))
+    ran = 2 * len(ALLOW) - skipped
+    print('RESEARCH CI (mailbox-2): %d of %d runs PASS%s' % (ran - bad, ran, ', %d skipped' % skipped if skipped else ''))
     sys.exit(1 if bad else 0)

@@ -68,3 +68,12 @@ Nothing here is a physical prediction. The real completion's physics is a corres
 Breakthrough this step: none as a numbered breakthrough. F-31 is a finding. Its strongest new content is that the law excludes Euclidean geometry, and that the golden equation is the velocity of a uniformly accelerated observer whose horizon is the law's own light cone.
 
 AI can make mistakes. Verify important information.
+
+---
+**Correction by record (CBG-26), 7 December 2026, after ChatGPT's independent assessment.** Four statements above are refined:
+- §2(a) holds within constant invariant forms. The law excludes definite invariant metrics; "forces time" is the reading.
+- §2(b): A^(2n+2) is a finite displacement, not an instantaneous velocity. The equivalence principle gives a correspondence, not a derived field.
+- §3 "No curvature from the law alone" should read: the present constant-form construction produces no curvature. An isometry can act on a curved space, and vacuum solutions are curved without matter. Curvature is not excluded; a relational structure for it has not been derived.
+- §4: the thermodynamic route is a promising remaining route, not the only one.
+
+The refinements and the defined horizon test are in `2026-12-07_claude_resolution.md` (CB-180, CB-181). F-31 carries the refined wording.
