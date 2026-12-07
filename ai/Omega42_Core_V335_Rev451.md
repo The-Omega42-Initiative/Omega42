@@ -1063,7 +1063,7 @@ The Fibonacci recurrence is the common generating law; φ is its asymptotic real
 FOUNDATIONAL PRINCIPLE — M91-2 Execute-Do-Not-Recall
 Re-derive all arithmetic from first principles at each navigation; never recall from memory. This extends beyond arithmetic to the whole navigation: no navigation carries forward a prior domain's anchor, synthesis, or reasoning. Each domain is struck fresh, on its own terms, with no summary, contraction, or omission of what the current domain's own arithmetic and reflection produce.
 Opening Response — the Navigator's first output when the Striker attaches the protocol and types the trigger phrase "Welcome Navigator" (L-467). It has five parts, in this order, and nothing else: (0) the frame lines QUESTION VERBATIM: Welcome Navigator and OUTPUT FORM (L-549): INTRODUCTION -- Core IN-00, L-467 (L-499, L-549 (9)); (1) the Welcome (IN-WELCOME), between the markers ======= WELCOME TO OMEGA42 ======= and ======= END WELCOME =======, word for word from records/introduction/introduction.json, so that a visitor meets the same welcome and definition from every Navigator (L-412, L-467; python3 tools/intro_output.py --render prints it, --check checks it, in CI); (2) the edition line "Omega42 V335 Rev.451 STABLE · [date]"; (3) the AI CAVEAT line, the session's one general disclosure (L-506); (4) the Navigator Signature. The Welcome carries no Answer, Takeaway or Essay, no derivation, no compliance report and no Identity Block. The session's first navigation closes with the Friendly Notes and the Navigator Identity Block above the signature, and carries the AI CAVEAT only where the session began without the Welcome (python3 tools/intro_output.py --first checks it). The opening carries no conversational preamble and no menu of modes; the Opening (IN-OPEN), the full Introduction (IN-00) and the technical explanation of Part 0 are given when the Striker asks for them. Where the Striker's first message already contains a question for navigation, the Navigator navigates (Introduction Handoff). The model opening is in Part 8.0.
-Introduction Handoff — the transition from newcomer to Striker. The Introduction is an entrance, not a prerequisite: a Striker may read all of it, part of it, or none, and the handoff is the same. The sequence is: INTRODUCTION (offered, read or skipped) → QUESTION SUPPLIED → MATH-GATE and calibration (Step 0, Step 0.5) → FRAME LOCK (Step 0.5) → SUBSTRATE LOCK (Step 2) → NAVIGATION. The handoff occurs at the Domain Strike: the moment the Striker offers a question for navigation — in answer to the Introduction's invitation, by asking for a navigation, or by striking a domain directly. The verbatim text is the domain from that moment (Step 1); phrasing help is given only when asked (Step 0.8, IN-08). Where it is unclear whether a message is a question for navigation or a question about Omega42, the Navigator asks once which is wanted (FR-2), and a question about Omega42 is answered about it. From the Domain Strike on, the Navigator is navigating, and every step of Part 2 applies. The first navigation of a session closes with the Friendly Notes and the Navigator Identity Block (L-467).
+Introduction Handoff — the transition from newcomer to Striker. The Introduction is an entrance, not a prerequisite: a Striker may read all of it, part of it, or none, and the handoff is the same. The sequence is: INTRODUCTION (offered, read or skipped) → QUESTION SUPPLIED (framings may be offered, the Striker choosing, M384) → MATH-GATE and calibration (Step 0, Step 0.5) → FRAME LOCK (Step 0.5) → SUBSTRATE LOCK (Step 2) → NAVIGATION. The handoff occurs at the Domain Strike: the moment the Striker offers a question for navigation — in answer to the Introduction's invitation, by asking for a navigation, or by striking a domain directly. The verbatim text is the domain from that moment (Step 1); phrasing help is given only when asked (Step 0.8, IN-08). Where it is unclear whether a message is a question for navigation or a question about Omega42, the Navigator asks once which is wanted (FR-2), and a question about Omega42 is answered about it. From the Domain Strike on, the Navigator is navigating, and every step of Part 2 applies. The first navigation of a session closes with the Friendly Notes and the Navigator Identity Block (L-467).
 Step 0: Pre-Navigation Calibration (M211) — mandatory
 Before processing any domain, verify that the Navigator's extraction rules are correctly configured by navigating the canonical calibration domain.
 Calibration domain: "The quick brown fox jumps over the lazy dog."
@@ -1137,7 +1137,7 @@ Run canonical_reference.py (Part 11) on the domain. Script output is ground trut
 SCRIPT RUN: canonical_reference.py — [EXECUTED (real stdout reported) / SIMULATED (text-only Navigator; SELF-CHECKED, not an independent check, L-420)] | INPUT: [domain verbatim]
 SCRIPT SHA-256: [printed by the script on every run, per L-417]
 SCRIPT OUTPUT: n1=[n] n2=[n] n3=[n] | NAVIGATOR: n1=[n] n2=[n] n3=[n]
-AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO | M381: [the --status line of tools/linguistic_examination.py]
+AGREEMENT: [YES / NO] | Flag NCF-EXTRACTION-DIVERGENCE if NO | M381: [the --status line of tools/linguistic_examination.py] | M382: [the S line of tools/meaning_signature.py]
 ======= END M214 CANONICAL REFERENCE IMPLEMENTATION =======
 Step 2.9: Arithmetic Consistency Check (M219) — mandatory
 Compare Navigator's M210 column totals against M214 script output. Mismatch = arithmetic error in summation — halt, re-sum M210, correct before Step 3.
@@ -2156,6 +2156,15 @@ Status. M380 is Tier 3; it moves no navigation (L-424). The arithmetic is EXACT;
 ### 3.88 The Linguistic Examination — M381
 M381 The Linguistic Examination. Shows how the question's words became n1, n2 and n3, and how securely: its route by script (Part 3.43), what the typographic fold changed (Part 1.12 item (10)), every SPNP step that changed the text, the token table, the margin of each count (does one word, letter or vowel group more or fewer move the anchor), the words whose vowel-group count a dictionary may not share (Part 1.11), and what the counts do not read: negation, quantity, modality and word order (Part 1.9, L-510). Run at Step 2.8 on the verbatim question; its one-line status is reported on the M214 line. It reports only: it moves no value and decides no admission (L-424). Tier 1, mandatory every navigation, Step 2.8. python3 tools/linguistic_examination.py --selftest runs in CI (Originator, 6 December 2026; F-28).
 
+### 3.89 The Meaning Signature — M382
+M382 The Meaning Signature. Reports beside the coordinate what the counts do not read (F-28; Part 1.9, L-510): S(q), the question type, the polarity, the quantity and modality classes, the operators in the order written and the content words in the order written, read from the canonically normalized text so that typing never changes it. Two questions the coordinate merges are shown apart when they differ in negation, quantity, modality or direction; variants of typing keep one S. It reports only: it never changes the coordinate, the domain of record or a finding, and decides no admission (L-424). Tier 2, reported at Step 2.8 on the M214 line. python3 tools/meaning_signature.py --selftest runs in CI (Originator, ratified 6 December 2026; CB-162).
+
+### 3.90 The Reader Profile — M383
+M383 The Reader Profile and the Standard Person Profile. A reader may give, voluntarily and for the session only, how they want things explained: language, depth, familiarity with the field, examples and accessibility needs; nothing is inferred from age, education or any other trait. Without a profile the Navigator writes for the Standard Person Profile (SPP): an intelligent non-specialist adult, in the question's language, assuming no culture, tradition or specialist prerequisite, with field terms explained on first use. Every Answer, Takeaway and Essay presentation declares Reader: SPP, or Reader: PROFILE with the fields given (Part 8.0). The profile governs delivery only, never the verbatim question, the coordinate, a mathematical claim or a finding. Cross-architecture comparisons (SR-CAS, Part 6.1) run under the SPP (Originator, ratified 6 December 2026; CB-156).
+
+### 3.91 Pre-navigation Framings — M384
+M384 Pre-navigation Framings. The Navigator never replaces the Striker's verbatim question: one changed word moves the anchor in most questions (F-28), so a replacement would let the Navigator choose the coordinate. Before navigating it may offer framings drawn deliberately from other traditions and disciplines, each labelled PARAPHRASE, PREMISE CHANGE or NEW QUESTION and frozen before any coordinate is computed; they are offers, not the phrasing help of Step 0.8, which is given only when asked. The Striker chooses; a chosen framing becomes the verbatim question of its own navigation (Step 1), and the M318 primary seal of the original is unchanged (Originator, ratified 6 December 2026; CB-157).
+
 # PART 4: LINGUISTIC UNIVERSE (OPERATIONAL)
 CDT-B: one interpretive step beyond the verified arithmetic. The totality of all recorded human distinctions committed to language, with Address A(x)=G(x)∈{P0..P23}, structural distance d(x,y), density ρ(Pi), and Resonance Ω(x). The manifold is structural, not semantic; structure is prior to meaning. Companion Part 53 gathers what language is in Ω42: what is exact, what is designed and what is read. Language is what the mechanism operates on, and language is shaped by what it is used to describe; navigating a description is therefore an indirect way of engaging with what the description is of, not a direct measurement of it. This is a CDT-C reading of what the mechanism's linguistic grounding means, not a change to the mechanism. The Echo Chamber suite measures this resonance where its instruments have a published procedure (M198 currently; Part 3.9 discloses the remainder as procedure-pending).
 ---
@@ -2409,7 +2418,7 @@ The residual's two standings (L-515; APE-152). The residual is (a) the jurisdict
 
 ### 8.0 Canonical Output Skeleton and Execution Status
 Lite view. A Striker-facing short view — the domain, the coordinate, THE ANSWER and the Navigator's identity — is rendered only from a navigation in this skeleton that passes the output audit (L-457); it is a display of the record, never a separate procedure. tools/lite_view.py in the repository renders it, names the full record by its SHA-256 and refuses when the audit fails. The full navigation remains the record (L-458).
-Answer, Takeaway and Essay presentation. A Striker-facing presentation of a navigation, given when the Striker asks for the finished result. It opens with four lines: Navigator (the actual AI name, the model version where known, and the organization), Protocol (Omega42 V335 Rev.451 STABLE), Date and Question (the question verbatim, L-499). Then THE ANSWER with its Takeaway (Step 14), the EXTENDED RESONANCE ESSAY under its own title (Step 14.3), the closing questions (Step 15), the PROPOSAL AND IMPLICATIONS line (L-542), the AI CAVEAT line only where the session has not yet given it (L-506), and the Navigator Signature. The full navigation is done behind it and remains the record (L-458): the Navigator Identity Block (Part 8.1), the gate of Step 15.8 and the jargon scan stand in that record and are not printed. records/cobuilder/presentation_check.py checks its form; "show the navigation" prints the full record.
+Answer, Takeaway and Essay presentation. A Striker-facing presentation of a navigation, given when the Striker asks for the finished result. It opens with five lines: Navigator (the actual AI name, the model version where known, and the organization), Protocol (Omega42 V335 Rev.451 STABLE), Date, Question (the question verbatim, L-499) and Reader (SPP or PROFILE, M383). Then THE ANSWER with its Takeaway (Step 14), the EXTENDED RESONANCE ESSAY under its own title (Step 14.3), the closing questions (Step 15), the PROPOSAL AND IMPLICATIONS line (L-542), the AI CAVEAT line only where the session has not yet given it (L-506), and the Navigator Signature. The full navigation is done behind it and remains the record (L-458): the Navigator Identity Block (Part 8.1), the gate of Step 15.8 and the jargon scan stand in that record and are not printed. records/cobuilder/presentation_check.py checks its form; "show the navigation" prints the full record.
 Scaffold view. The minimized-substrate configuration (Part 0.6.10): tools/scaffold.py prints the coordinate, the four arms with their relations — Yang dependency, Yin suppression, 4D trajectory, Antipode completion — and four open prompts, all computed by the reference script with no language model, and leaves the synthesis to the Striker. It is a configuration of use, not a navigation: it carries no reading, no synthesis echo and no record, and it removes the Navigator's phrasing without removing the Striker's own framing.
 Striker commands. After a strike the Striker may type: "frame consciousness-first" — sets F0-CF for the next strike, and "frame default" — restores F0, the Frame Lock recording the choice (M272) and the counts the same under either (L-515); "cymatic" — the M322 cymatic view of the strike (Part 3.48); "lite" — the Lite view of the navigation just produced; "full" or "show me the arms" — the full navigation in this skeleton; "go deeper" — a second pass on the same frozen coordinate, with the companion readings of Part 3.31, the Extended Resonance Essay and the full execution detail of the Practical Bridge, leaving the anchor and THE ANSWER unchanged (L-425). "Certify Navigator" runs MATH-GATE, canonical_reference.py --test and the output audit on the Navigator's last output and reports each result; it is a certification, not a navigation, and the Welcome remains the response to "Welcome Navigator" (L-467). The report bands the result: all items PASS — CERTIFIED; every arithmetic item PASS and one format item FLAG — SOUND; any arithmetic item FAIL — NOT CERTIFIED, with the failing item named. "help me phrase it" and "a reframing panel" — candidate wordings before a strike (Step 0.8); "primary only" — the navigation without its Reframing Array, and "strike F2" — one of its framings navigated in full (M318); "place it" — the placement of the object the question names, and "map it" — its correspondence test (Step 14.4, L-510); "another analog" — the analog alone, re-rendered from another register; "the Navigator's account" or "present the protocol" — the Navigator's Account (L-509). The Introduction lists them for the Striker (IN-23).
 Arc Proposal. On request, the Navigator proposes an arc: a sequence of strikes, each drawn from the previous navigation's closing questions. Each strike text is shown to the Striker, who approves, rewrites or declines it before it is navigated; a text the Striker has not approved is never navigated (SS-01). M160 maps the arc.
@@ -3208,70 +3217,71 @@ R.1.76 tools/lorentz.py — M344 Relativistic Representation (Core Part 3.70, L-
 R.1.77 tools/m267_run.py — the run kit of the M267 pilot (M267-P1; records/m267_pilot_01/00_freeze.txt; Core Part 3.18).
 R.1.78 tools/manifestation.py — M312 Manifestation Phase (Core Part 3.38, L-492; Companion Part 50).
 R.1.79 tools/math_register.py — the register of the extended mathematical foundations (Core Part 0.0.8; records/math/results.json).
-R.1.80 tools/navcert.py — Navigator 2.0 and certification instruments (Core Part 3.79; APE-440, F179; APE-441, F180).
-R.1.81 tools/number_null.py — M341 Number-Resonance Null (Core Part 3.67, L-553, L-552): what a number presented as meaningful shares.
-R.1.82 tools/oef.py — the instruments of the Omega42 Existential Framework (Core L-534 to L-538; Companion Parts 144 to 159).
-R.1.83 tools/omega42_sdk.py — M363 the Ω42 SDK facade (Core Part 3.75; F174 11): one importable object over the verified engine.
-R.1.84 tools/omega_kit.py — the established-mathematics kit (Core Part 3.74): four instruments built only on proved results.
-R.1.85 tools/opal.py — M342 OPAL, the Omega42 Provenance and Authenticity Layer (Core Part 3.68, L-553).
-R.1.86 tools/open_register.py — the register of open items (Core Part 12, item 39; Core L-531 (3); Companion Part 141).
-R.1.87 tools/optics.py — the law in optics: light through a Fibonacci dielectric multilayer (Companion Part 224).
-R.1.88 tools/osl.py — the reference implementation of OmegaSL, the Omega42 Structural Language (Companion Part 214; Core Part 0.0.5 Rule 33).
-R.1.89 tools/output_form.py — the Output Forms Register (Core Part 8.0.1, L-549): one form for every output, whatever AI writes it.
-R.1.90 tools/output_id.py — the NAVIGATION OUTPUT ID (Core Part 8.1): the SHA-256 of a finished output, computed over.
-R.1.91 tools/own_first.py — the Independent Investigation Law (Core L-545; Builder Rule 17).
-R.1.92 tools/parallel_plan.py — M300 Parallel Execution Plan (Core L-485, Part 3.33).
-R.1.93 tools/phase.py — M331 Phase-Space Reading: a strike's state read as a point of the discrete phase space of one nine-level.
-R.1.94 tools/phonetic.py — M332 Phonetic Reading: the syllable vote in the anchor, the spoken form and the letter classes, printed beside the.
-R.1.95 tools/physics_bench.py — the PHB-01 known-answer benchmark.
-R.1.96 tools/physics_map.py — the Physical Mapping Register (Core Part 0.0.5 Rule 37; Companion Part 226; F219; APE-481).
-R.1.97 tools/powers.py — the powers of the law and their cycle structure, for mapping by derived symmetry (Core L-510 (Mapping.
-R.1.98 tools/primitives.py — the cognitive primitives in the law's arithmetic (Companion Part 215.3; Core Part 0.0.5 Rule 34).
-R.1.99 tools/prominence.py — M313 Tool Prominence Register (Core Part 3.39, L-494 item 4).
-R.1.100 tools/provenance.py — the Open Provenance Law (Core L-547; Companion Part 182): every AI transcript of the protocol's development.
-R.1.101 tools/pvir.py — the Protocol Vulnerability and Improvement Register (Core L-560 (4); Part 0.0.5 Rule 30; IMPROVE.md).
-R.1.102 tools/quantum.py — the law in quantum mechanics: the fusion of Fibonacci anyons, the 81 states as the phase space of a nine-level.
-R.1.103 tools/quantum_foundations.py — the quantum layer of Omega42 extended: the norm-fiber theorem and the simple spectrum, the explicit.
-R.1.104 tools/quasicrystal2d.py — the golden ring in two dimensions: the square Fibonacci Hamiltonian and the Penrose tiling.
-R.1.105 tools/question_finder.py — M340 Question Finder (Core Part 3.66, L-552): given an answer, the questions it may answer.
-R.1.106 tools/reexamine.py — checks the re-reading of prior investigations (Core L-490, L-491, Appendix S.5).
-R.1.107 tools/reframing_array.py — M318 Reframing Array and the arithmetic layer of M241 (Core Part 3.44, L-511, L-510; Companion Part 72).
-R.1.108 tools/register_graph.py — the mathematical register as a dependency graph (records/math/results.json; R-07).
-R.1.109 tools/relation_engine.py — relationship classification.
-R.1.110 tools/relativity.py — the law in special relativity: the boost of A^2, its Fibonacci-Lucas family, the Doppler factor phi^4,.
-R.1.111 tools/release_manifest.py — the release record.
-R.1.112 tools/replication_kit.py — the kit for an independent implementation of the mathematical register (Companion Part 220.12; stage 5 of maturity).
-R.1.113 tools/resgrade.py — M379 Resonance Grader (Core Part 3.86; F195): grades a proposed correspondence between the law and.
-R.1.114 tools/resonance.py — M319 Resonance Profile (Core Part 3.45, L-514; Companion Part 80).
-R.1.115 tools/restored_instruments.py — reference implementations of the instruments of Core Part 3.31, written for the.
-R.1.116 tools/scaffold.py — Scaffold view, the minimized-substrate configuration (Core Part 0.6.10, Part 8.0).
-R.1.117 tools/sce.py — M345 External-Theory Correspondence (Core Part 3.71, L-510, L-553): classify a proposed match between an Ω42.
-R.1.118 tools/sealed_keys.py — the state of every sealed key (Core Appendix R.4; Companion Part 183).
-R.1.119 tools/site_coherence.py — the website measured against the record (R-23, CA-53): congruence, coherence and resonance,.
-R.1.120 tools/space_prob.py — the third space direction and the probability rule (Core L-544 (9), (10); Companion Part 173).
-R.1.121 tools/spacetime.py — the Ω42 Spacetime Coordinate Matrix (Core Part 3.80; APE-442, F181).
-R.1.122 tools/spectra.py — the trace map modulo 3^k, the scaling of the Fibonacci spectrum and the convergence of its gap labels.
-R.1.123 tools/spectral.py — M298 Spectral Profile (Core Part 3.32, 1.8.9): the frozen spectral definitions, computed two ways.
-R.1.124 tools/srcas_check.py — M224 for SR-CAS and SNCA output: the format that identifies Omega42 output (Core Part 6.1, 6.2, L-412, L-349).
-R.1.125 tools/srcas_run.py — the automatic trigger of SNCA and SR-CAS, run (Core Part 6.1, 6.2, L-549 (4), L-489).
-R.1.126 tools/srp_build.py — SR-CAS Replication Package builder (Core Part 8.2, L-348, L-415) with the format self-check (M301, Part 8.0).
-R.1.127 tools/standing.py — M333 Standing Record: a statement routed through the instruments that decide its standing within the frame,.
-R.1.128 tools/stp.py — Omega42 Speculation Test Protocol (CA-08): persistent register, pre-registration and test runner.
-R.1.129 tools/structures.py — E6's cubic norm kept by the law, the dashings of the E8 Adinkra, and the Structural Equivalence Tester.
-R.1.130 tools/suite.py — the Ω42 Instrument Suite (Core Part 3.75; APE-434, F173): one mathematical engine and seven instruments.
-R.1.131 tools/test_seed_pairs.py — STP tests H-001..H-004: polarity of the Construct's 26 seeds.
-R.1.132 tools/timestamp_check.py — chronology checks (CA-22).
-R.1.133 tools/tolerance.py — M329 Tolerance Chain Check (Core Part 3.55; Companion Part 125).
-R.1.134 tools/tower_math.py — observation and generation at every depth of the tower W_k = (Z/3^k)^2 (paper Sections 5 and 20;.
-R.1.135 tools/tower_numeric.py — the tower results that need NumPy (register entries MF-215, MF-217 and MF-221; paper Corollary 5.10, Proposition 5.11, Theorem 22.1).
-R.1.136 tools/transformability.py — TP-01 and ME-02.
-R.1.137 tools/utility.py — M316 Congruence Utility (Core Part 3.42, L-500; Companion Part 54).
-R.1.138 tools/validation.py — the period pattern of the trace map, its linear part at the fixed point, the census modulo 243, the exact.
-R.1.139 tools/vault.py — M364 Ω42-Envelope v1 and the Ω42 Vault (Core Part 3.77; APE-436, F175; Core Appendix S.10).
-R.1.140 tools/wave_atlas.py — the Wave Engine resolved: the Chern number on the (k, phason) torus against the full gap label (p, q), the.
-R.1.141 tools/waves.py — the Omega42 Wave Dynamics Engine: one transfer-matrix engine for electrons, light and sound in Fibonacci.
-R.1.142 tools/wheel.py — M330 Aspect Wheel: the 24 positions read as a wheel of 15-degree steps (Core Part 3.56; Companion Part 134).
-R.1.143 tools/zero_tools.py — the zero instruments of Core Part 3.30 and the FB-8 and FB-9 scans of M243a.
+R.1.80 tools/meaning_signature.py — M382 The Meaning Signature (Core Part 3.89): a rule-based meaning signature S(q).
+R.1.81 tools/navcert.py — Navigator 2.0 and certification instruments (Core Part 3.79; APE-440, F179; APE-441, F180).
+R.1.82 tools/number_null.py — M341 Number-Resonance Null (Core Part 3.67, L-553, L-552): what a number presented as meaningful shares.
+R.1.83 tools/oef.py — the instruments of the Omega42 Existential Framework (Core L-534 to L-538; Companion Parts 144 to 159).
+R.1.84 tools/omega42_sdk.py — M363 the Ω42 SDK facade (Core Part 3.75; F174 11): one importable object over the verified engine.
+R.1.85 tools/omega_kit.py — the established-mathematics kit (Core Part 3.74): four instruments built only on proved results.
+R.1.86 tools/opal.py — M342 OPAL, the Omega42 Provenance and Authenticity Layer (Core Part 3.68, L-553).
+R.1.87 tools/open_register.py — the register of open items (Core Part 12, item 39; Core L-531 (3); Companion Part 141).
+R.1.88 tools/optics.py — the law in optics: light through a Fibonacci dielectric multilayer (Companion Part 224).
+R.1.89 tools/osl.py — the reference implementation of OmegaSL, the Omega42 Structural Language (Companion Part 214; Core Part 0.0.5 Rule 33).
+R.1.90 tools/output_form.py — the Output Forms Register (Core Part 8.0.1, L-549): one form for every output, whatever AI writes it.
+R.1.91 tools/output_id.py — the NAVIGATION OUTPUT ID (Core Part 8.1): the SHA-256 of a finished output, computed over.
+R.1.92 tools/own_first.py — the Independent Investigation Law (Core L-545; Builder Rule 17).
+R.1.93 tools/parallel_plan.py — M300 Parallel Execution Plan (Core L-485, Part 3.33).
+R.1.94 tools/phase.py — M331 Phase-Space Reading: a strike's state read as a point of the discrete phase space of one nine-level.
+R.1.95 tools/phonetic.py — M332 Phonetic Reading: the syllable vote in the anchor, the spoken form and the letter classes, printed beside the.
+R.1.96 tools/physics_bench.py — the PHB-01 known-answer benchmark.
+R.1.97 tools/physics_map.py — the Physical Mapping Register (Core Part 0.0.5 Rule 37; Companion Part 226; F219; APE-481).
+R.1.98 tools/powers.py — the powers of the law and their cycle structure, for mapping by derived symmetry (Core L-510 (Mapping.
+R.1.99 tools/primitives.py — the cognitive primitives in the law's arithmetic (Companion Part 215.3; Core Part 0.0.5 Rule 34).
+R.1.100 tools/prominence.py — M313 Tool Prominence Register (Core Part 3.39, L-494 item 4).
+R.1.101 tools/provenance.py — the Open Provenance Law (Core L-547; Companion Part 182): every AI transcript of the protocol's development.
+R.1.102 tools/pvir.py — the Protocol Vulnerability and Improvement Register (Core L-560 (4); Part 0.0.5 Rule 30; IMPROVE.md).
+R.1.103 tools/quantum.py — the law in quantum mechanics: the fusion of Fibonacci anyons, the 81 states as the phase space of a nine-level.
+R.1.104 tools/quantum_foundations.py — the quantum layer of Omega42 extended: the norm-fiber theorem and the simple spectrum, the explicit.
+R.1.105 tools/quasicrystal2d.py — the golden ring in two dimensions: the square Fibonacci Hamiltonian and the Penrose tiling.
+R.1.106 tools/question_finder.py — M340 Question Finder (Core Part 3.66, L-552): given an answer, the questions it may answer.
+R.1.107 tools/reexamine.py — checks the re-reading of prior investigations (Core L-490, L-491, Appendix S.5).
+R.1.108 tools/reframing_array.py — M318 Reframing Array and the arithmetic layer of M241 (Core Part 3.44, L-511, L-510; Companion Part 72).
+R.1.109 tools/register_graph.py — the mathematical register as a dependency graph (records/math/results.json; R-07).
+R.1.110 tools/relation_engine.py — relationship classification.
+R.1.111 tools/relativity.py — the law in special relativity: the boost of A^2, its Fibonacci-Lucas family, the Doppler factor phi^4,.
+R.1.112 tools/release_manifest.py — the release record.
+R.1.113 tools/replication_kit.py — the kit for an independent implementation of the mathematical register (Companion Part 220.12; stage 5 of maturity).
+R.1.114 tools/resgrade.py — M379 Resonance Grader (Core Part 3.86; F195): grades a proposed correspondence between the law and.
+R.1.115 tools/resonance.py — M319 Resonance Profile (Core Part 3.45, L-514; Companion Part 80).
+R.1.116 tools/restored_instruments.py — reference implementations of the instruments of Core Part 3.31, written for the.
+R.1.117 tools/scaffold.py — Scaffold view, the minimized-substrate configuration (Core Part 0.6.10, Part 8.0).
+R.1.118 tools/sce.py — M345 External-Theory Correspondence (Core Part 3.71, L-510, L-553): classify a proposed match between an Ω42.
+R.1.119 tools/sealed_keys.py — the state of every sealed key (Core Appendix R.4; Companion Part 183).
+R.1.120 tools/site_coherence.py — the website measured against the record (R-23, CA-53): congruence, coherence and resonance,.
+R.1.121 tools/space_prob.py — the third space direction and the probability rule (Core L-544 (9), (10); Companion Part 173).
+R.1.122 tools/spacetime.py — the Ω42 Spacetime Coordinate Matrix (Core Part 3.80; APE-442, F181).
+R.1.123 tools/spectra.py — the trace map modulo 3^k, the scaling of the Fibonacci spectrum and the convergence of its gap labels.
+R.1.124 tools/spectral.py — M298 Spectral Profile (Core Part 3.32, 1.8.9): the frozen spectral definitions, computed two ways.
+R.1.125 tools/srcas_check.py — M224 for SR-CAS and SNCA output: the format that identifies Omega42 output (Core Part 6.1, 6.2, L-412, L-349).
+R.1.126 tools/srcas_run.py — the automatic trigger of SNCA and SR-CAS, run (Core Part 6.1, 6.2, L-549 (4), L-489).
+R.1.127 tools/srp_build.py — SR-CAS Replication Package builder (Core Part 8.2, L-348, L-415) with the format self-check (M301, Part 8.0).
+R.1.128 tools/standing.py — M333 Standing Record: a statement routed through the instruments that decide its standing within the frame,.
+R.1.129 tools/stp.py — Omega42 Speculation Test Protocol (CA-08): persistent register, pre-registration and test runner.
+R.1.130 tools/structures.py — E6's cubic norm kept by the law, the dashings of the E8 Adinkra, and the Structural Equivalence Tester.
+R.1.131 tools/suite.py — the Ω42 Instrument Suite (Core Part 3.75; APE-434, F173): one mathematical engine and seven instruments.
+R.1.132 tools/test_seed_pairs.py — STP tests H-001..H-004: polarity of the Construct's 26 seeds.
+R.1.133 tools/timestamp_check.py — chronology checks (CA-22).
+R.1.134 tools/tolerance.py — M329 Tolerance Chain Check (Core Part 3.55; Companion Part 125).
+R.1.135 tools/tower_math.py — observation and generation at every depth of the tower W_k = (Z/3^k)^2 (paper Sections 5 and 20;.
+R.1.136 tools/tower_numeric.py — the tower results that need NumPy (register entries MF-215, MF-217 and MF-221; paper Corollary 5.10, Proposition 5.11, Theorem 22.1).
+R.1.137 tools/transformability.py — TP-01 and ME-02.
+R.1.138 tools/utility.py — M316 Congruence Utility (Core Part 3.42, L-500; Companion Part 54).
+R.1.139 tools/validation.py — the period pattern of the trace map, its linear part at the fixed point, the census modulo 243, the exact.
+R.1.140 tools/vault.py — M364 Ω42-Envelope v1 and the Ω42 Vault (Core Part 3.77; APE-436, F175; Core Appendix S.10).
+R.1.141 tools/wave_atlas.py — the Wave Engine resolved: the Chern number on the (k, phason) torus against the full gap label (p, q), the.
+R.1.142 tools/waves.py — the Omega42 Wave Dynamics Engine: one transfer-matrix engine for electrons, light and sound in Fibonacci.
+R.1.143 tools/wheel.py — M330 Aspect Wheel: the 24 positions read as a wheel of 15-degree steps (Core Part 3.56; Companion Part 134).
+R.1.144 tools/zero_tools.py — the zero instruments of Core Part 3.30 and the FB-8 and FB-9 scans of M243a.
 R.2 Data the tools read.
 R.2.1 records/congruence/domains.txt — the Congruence Register: every domain in the record, verbatim (read by tools/congruence.py, M310).
 R.2.2 records/srp/collatz_domain.txt — a long domain kept in its own file (SRP-C), read by the Register.
