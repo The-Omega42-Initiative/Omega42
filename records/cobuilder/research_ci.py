@@ -47,6 +47,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('verify_cobuilder_2026_12_06_g.py', '43/43 PASS'),
     ('verify_cobuilder_2026_12_06_h.py', '11/11 PASS'),
     ('verify_cobuilder_2026_12_07.py', '18/18 PASS'),
+    ('omega_gravity_derivation.py', '8/8 PASS'),
 ]
 
 
