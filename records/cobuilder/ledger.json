@@ -1563,6 +1563,33 @@
    "claim": "The ratified CB-156, CB-157 and CB-162 integrated into the Core and merged to main (PR #26, 6edeb71; Pages deployment succeeded): Core Part 3.89 M382 The Meaning Signature (reported on the M214 line at Step 2.8; tools/meaning_signature.py, promoted from records/cobuilder/omega_meaning_signature.py with the computation unchanged, --selftest 14/14 in CI); Part 3.90 M383 The Reader Profile and the Standard Person Profile (the Answer, Takeaway and Essay presentation now opens with five lines, the fifth Reader: SPP or PROFILE); Part 3.91 M384 Pre-navigation Framings (named in the Introduction Handoff; offers, not the phrasing help of Step 0.8). Core economy accepted (515 words beyond the register); release rebuilt STEPS 69, FAILED 0; SUMS OK; AI pack ~119,992 tokens, within its 120,000 budget",
    "evidence": "main 6edeb71; ai/Omega42_Core_V335_Rev451.md Parts 3.89-3.91; tools/meaning_signature.py",
    "note": "The pack has about 8 tokens of headroom left: the next pack addition must be offset by condensing pack text. records/cobuilder/presentation_check.py does not yet require the Reader line (older presentations stay valid)."
+  },
+  {
+   "id": "CB-183",
+   "by": "Claude",
+   "kind": "verification+record",
+   "status": "DONE",
+   "claim": "The Originator ratified F-29 to F-32 on 7 December 2026 ('Ratified.'): F-29 and F-30 as they stand, F-31 in its corrected version, F-32 within its tested scope (item 1 restricted to the Gaussian models and coupling families examined; for odd n the central -I reverses time orientation on the plane of N; non-commuting transports do not by themselves force curvature). ChatGPT's covariant locality S_t = A^t{+-e1,+-e2} verified independently: frames 4*3^(k-1), union 8*3^(k-1), degree 4, connected (k = 1..3); breadth-first graph distance satisfies d_(t+1)(Ax,Ay) = d_t(x,y) for every pair at k = 1, 2 (57/57); a global relabelling, no curvature, basis chosen; added to F-30 as an addendum; omega_covariant_locality.py in RESEARCH CI",
+   "evidence": "records/findings/F-29.md to F-32.md; records/findings/F-30.md addendum; records/cobuilder/omega_covariant_locality.py",
+   "note": "TLD (instantaneous against accumulated locality) agreed as a name; ΩNCL next: spatially varying frames and a gauge-invariant frustration, compared with F-23."
+  },
+  {
+   "id": "CB-184",
+   "by": "Claude",
+   "kind": "study",
+   "status": "MEASURED",
+   "claim": "CB-153(B), the dictionary n3 study, with the Originator-supplied cmudict 1.1.3 (cmudict.dict SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22, BSD-style licence; not committed). Words: the vowel-group count equals the first pronunciation's syllables for 76.5% of 117,493 alphabetic headwords and some pronunciation for 77.2% (M332's 0.772). Questions: over 292 distinct stored strikes, dictionary n3 differs in 59.9% but the anchor moves in 29 (9.9%), against the 15-20% estimated; the 29 are listed",
+   "evidence": "records/linguistics/dictionary_n3_study.py (refuses any other dictionary file); records/linguistics/dictionary_n3_study.txt",
+   "note": "Measured only; nothing changes. Adopting option (B) is the Originator's decision: it would re-address those strikes, pin a North American pronunciation dictionary and keep the rule as fallback for absent words."
+  },
+  {
+   "id": "CB-185",
+   "by": "Claude",
+   "kind": "release",
+   "status": "DONE",
+   "claim": "The four public Navigator downloads rebuilt with the amended canonical script and the Core with M381-M384 by tools/build/navigator_downloads.py, whose --selftest-at 9c98375 reproduces the 6 December downloads from that release's inputs (Core Navigator Set and Resident edition byte for byte; the TOME pair but for the compact Companion's SHA line). The Core's Script label paragraph corrected (it still said every script carries Rev.449 with unchanged arithmetic). ChatGPT's Originator-ratified participatory welcome (PR #27) merged into the same release and rebuilt for L-493. Built STEPS 69, FAILED 0; SUMS OK; pull request #28, all checks green, merged as 7d9806c (GitHub marks #27 merged); the Pages deployment of 7d9806c succeeded and the live homepage shows the welcome, the interest selector and the Start exploring link (WebFetch, cache-busted, 7 December 2026; an uncached fetch returned a stored copy of 6 December)",
+   "evidence": "PR #28; tools/build/navigator_downloads.py",
+   "note": "Rerun navigator_downloads.py whenever the Core, the AI pack, the compact Companion or the script changes, before the build."
   }
  ]
 }

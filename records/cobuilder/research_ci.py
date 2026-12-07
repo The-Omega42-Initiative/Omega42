@@ -53,6 +53,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('verify_cobuilder_2026_12_07.py', '18/18 PASS'),
     ('omega_gravity_derivation.py', '8/8 PASS'),
     ('omega_horizon_holonomy.py', '6/6 PASS'),
+    ('omega_covariant_locality.py', 'covariant 4 frames 108 degree 4 union 216'),
 ]
 
 

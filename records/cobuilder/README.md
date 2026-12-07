@@ -244,3 +244,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-07 | Claude | [The attempt to derive gravity and physics: what the law gives, what it cannot, and the one bridge left (F-31)](2026-12-07_claude_gravity_attempt.md) |
 | 2026-12-07 | Claude | [Consolidation answered: deposits rerun, F-31 refined, horizon test defined and run, native holonomy (F-32)](2026-12-07_claude_resolution.md) |
 | 2026-12-07 | Claude | [CB-182: M382, M383 (SPP) and M384 integrated into the Core and live (main 6edeb71)](2026-12-07_claude_core_integration.md) |
+| 2026-12-07 | Claude | [F-29 to F-32 ratified; covariant locality verified; dictionary n3 study; Navigator downloads rebuilt; #27 shipped in #28](2026-12-07_claude_ratification_dictionary_downloads.md) |
