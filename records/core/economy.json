@@ -1,6 +1,6 @@
 {
 "_about": "The fingerprint of the Core prose at the last sealed record (Core Part 0.0.5 Rule 39): a hash of every paragraph and its opening of 60 characters. Written by python3 tools/core_economy.py --accept.",
-"record": "M382 Meaning Signature, M383 Reader Profile and SPP, M384 Pre-navigation Framings (CB-162, CB-156, CB-157), ratified by the Originator, 6 December 2026; integrated as CB-182",
+"record": "Script label corrected for the amended reference script; Navigator downloads rebuilt (CB-183)",
 "paragraphs": 3207,
 "hashes": [
 "001c0f751710d5780353",
@@ -2020,7 +2020,6 @@
 "a1beb25a1ebb1d4b46dd",
 "a1cdb95d03bb304ffaf1",
 "a1cf76043925440b4134",
-"a2497c4841d84ba2b8f5",
 "a2768437c7fc5ae01447",
 "a2ac7dc4e1c7f152dace",
 "a2baf009b9f42bbcd9da",
@@ -2894,6 +2893,7 @@
 "e5fc04e3beac24ac4516",
 "e6051e59e5d24c5220af",
 "e60ab3259880aeca38ea",
+"e61836404ce96b9f63f0",
 "e621dbd4489bc5ef68d3",
 "e655905e8d29b43d57c7",
 "e6594ebdb018f15269d2",

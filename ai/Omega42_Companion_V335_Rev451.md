@@ -6172,12 +6172,13 @@ X.6.72 tools/build/dump.py — import sys; sys.path.insert(0,'/home/claude'); fr
 X.6.73 tools/build/dx.py — import re, html.
 X.6.74 tools/build/embed_all.py — Builder: (re)embed every file the release requires (Core L-493). Idempotent: removes and rebuilds the appendices.
 X.6.75 tools/build/mv.py — mv.py -- the paragraph moves of the build kit, imported by embed_all.py: cut a range of paragraphs, insert XML after a paragraph, and write new paragraphs in the style of an existing one (tools/build/README.md).
-X.6.76 tools/build/pipe.sh — set -e.
-X.6.77 tools/build/prebuild.sh — set -e.
-X.6.78 tools/build/rebuild.sh — set -e.
-X.6.79 tools/build/run_ci.py — import yaml, subprocess, sys, re.
-X.6.80 tools/build/seal.py — import subprocess, re, sys.
-X.6.81 tools/lab_selftest.js — website code (lab_selftest.js).
+X.6.76 tools/build/navigator_downloads.py — navigator_downloads.py -- rebuild the four public Navigator downloads from the release they ship with.
+X.6.77 tools/build/pipe.sh — set -e.
+X.6.78 tools/build/prebuild.sh — set -e.
+X.6.79 tools/build/rebuild.sh — set -e.
+X.6.80 tools/build/run_ci.py — import yaml, subprocess, sys, re.
+X.6.81 tools/build/seal.py — import subprocess, re, sys.
+X.6.82 tools/lab_selftest.js — website code (lab_selftest.js).
 ---
 CAS-YY = −1/2 | Omega = 1/7 | (CAS-YY × Omega = −1/14)
 COMPANION DOCUMENT: Philosophy and Theory * V335 Rev.451 STABLE * 26 November 2026
