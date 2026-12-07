@@ -1,5 +1,4 @@
 """Provisional readiness and discovery certificate; standard library."""
-from collections import Counter
 from itertools import product
 def require(ok,msg):
     if not ok: raise RuntimeError(msg)
@@ -20,6 +19,8 @@ def check():
     det=(a-1)*(d-1)-b*c
     require(det!=0,"finite-real obstruction")
     # Negative control: the identity map on the modular module is equivariant.
-    require(all(step(x,9)==step(x,9) for x in product(range(9),repeat=2)),"modular control")
+    f=lambda x: ((2*x[0])%9,(2*x[1])%9)
+    require(f((1,0))!=(0,0),"nonzero control")
+    require(all(f(step(x,9))==step(f(x),9) for x in product(range(9),repeat=2)),"modular control")
     print("PASS: antipode, closure, 81 norm checks; det(A^24-I) =",det)
 if __name__=="__main__": check()
