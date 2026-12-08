@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0aj — CB-220 ΩARD v0.5, 8 December 2026
+
+Solver-independent mathematical certificate checker preserved at 986765df; both isolated Python modes pass 27 controls. Exact grid and clock certificate bytes at d1add812 and ef050fe5; separate checker-only directory verifies both against pinned requests without v0.4. Report 850a55bc, PROVISIONAL-CB-220. Mathematical validity conditional on model, trusted request provenance; not proof of dual execution or authentication. Next bind certificates to trusted review-event replay and dependency revocation, held-out inputs. CB-215 L-493 and local DNS still block release; no launch. CB-188–220 independent review queue open.
+
+
 ## 0.0ai — CB-219 ΩARD v0.4, 8 December 2026
 
 Actual dual-route typed executor archived at f804440a: exact rational case14 DC nodal/edge-KKT flow agreement, exact conservation and reconstructed potential checks; clock integer sqrt/polynomial bisection rational enclosure width <=1e-50. Both isolated modes pass 21 controls, identical hashes, remote blob matches. See report 025e33fc and PROVISIONAL-CB-219. Fixed operation IDs, standard models, no physical unification claim, uncalibrated cost and incomplete input bounds. Next full certificate bytes, contract hardening, selection/replay integration and held-out cases. CB-215 candidate unchanged, local DNS still fails; L-493 rebuild, full pinned replay and behavioral qualification outstanding. Launch held, independent review queue CB-188–219 open.
