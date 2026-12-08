@@ -1887,6 +1887,15 @@
       "claim": "ΩARD v0.3 structural route planning, exact closure lift obstruction (80 false lifts at phase 12), and dependency revocation; 159 controls pass both isolated modes.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v03.md",
       "note": "Exact instrument 102193a9; synthetic route metadata and cost, no solver invocation or authenticated revocation; independent review requested. CB-215 remains blocked."
+    },
+    {
+      "id": "CB-219",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩARD v0.4 actual typed dual-route execution: exact case14 DC flow agreement and residuals, rational clock enclosure width <=1e-50; 21 controls pass both isolated Python modes.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v04.md",
+      "note": "Exact source f804440a, standard DC/clock models; fixed registry, uncalibrated costs, incomplete hostile input bounds and evidence integration. Independent review requested. CB-215 remains blocked."
     }
   ]
 }
