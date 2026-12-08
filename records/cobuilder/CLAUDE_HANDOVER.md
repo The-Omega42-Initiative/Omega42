@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0af — CB-215 CI diagnosis and CB-216 ΩARD v0.1, 8 December 2026
+
+Candidate f6be2cc9 CI run 48083234126 failed L-493 step 68 with exactly 3 stale embedded copies (two TOME downloads and navigator_downloads.py); site and evidence jobs passed. Actual local checkout remains DNS-blocked. See records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md (90b04b10). Rebuild both release documents and distribution, execute original/full regressions, actual builder check and full release CI; fresh-model behavioral qualification still pending. No launch. ΩARD v0.1 exact source at dbb4bff7, both isolated Python modes pass 11 dispatch and 4 malformed-graph controls; see records/cobuilder/2026-12-08_chatgpt_ard_v01.md (21e851f9). CB-216 PROPOSED; deterministic task priorities and explicit blockers, no authenticated evidence or execution authority. Next typed precision/unit/solver adapter and checkpoint/restart with pinned evidence; independent review of both requested. CB-188–215 queue remains open. TOME priority unchanged.
+
+
 ## 0.0ae — CB-215 original source recovery, 8 December 2026
 
 Both original interrupted-session instruments are recovered exactly (see records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md). Original patch synthetic tests passed -I/-I -O; full original regression still needs pinned checkout. Original patch is archival, not to be reapplied. Next ΩARD. Launch held.
