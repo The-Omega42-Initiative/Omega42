@@ -35,3 +35,6 @@ Comparative evaluation: omega_trial.py and COMPARATIVE_TRIAL.md. Synthetic machi
 
 
 Trial integrity correction: omega_trial_integrity.py, TRIAL_RUNBOOK.md and records-template.json. Use wrapper for actual trial, retain legacy omega_trial.py as dependency; externally retain commitments. No actual outcome yet.
+
+
+Native ray holonomy: omega_native_ray_holonomy.py; mod3 polar-pairing C4 and normalized C8 cover, depth pullback census. Conditional graph construction, not physical curvature.

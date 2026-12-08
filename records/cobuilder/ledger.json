@@ -1725,6 +1725,15 @@
       "claim": "Reproduced CB-199 route-key substitution gap; corrected via committed frozen packets, independent score seal and original mapping replay. Both local modes pass seven controls; synthetic CLI roundtrip passes. Trial runbook and empty template preserved.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_trial_integrity.md",
       "note": "Independent verification pending; no actual performance results. Original instrument retained, wrapper recommended for trials."
+    },
+    {
+      "id": "CB-201",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Native mod3 polar-pairing C4 sign holonomy −1 and normalized recurrence T=N(x)Ax traversing C8 double cover. Local normal/optimized checks passed; depth pullback dense, no physical curvature claim.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_native_ray_holonomy.md",
+      "note": "Independent review and novelty reconciliation pending."
     }
   ]
 }

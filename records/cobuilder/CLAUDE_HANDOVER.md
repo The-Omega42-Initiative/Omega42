@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0p — Native polar-pairing holonomy, 8 December 2026
+
+CB-201: mod3 C4 of distinct nonorthogonal projective rays has negative sign holonomy, normalized step T=N(x)Ax traverses C8 double cover with T⁴=-I,T⁸=I. Both local isolated modes passed. Depth pullback fibers enumerated 1–5, edge/square counts derived, degree 2·9^(k−1) not local. Graph/normalization chosen; no physical curvature, 2-complex or uniqueness. Read provisional finding and 2026-12-08_chatgpt_native_ray_holonomy.md. Independent review requested; prior CB-188–200 queue still open. Next sparse covariant full-depth lift and new invariant test, canonical replay and comparison trial pending. CI registered, full suite not run. Main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0o — Comparative trial integrity correction, 8 December 2026
 
 CB-200: reproduced CB-199 private-key substitution gap; preserve legacy and use omega_trial_integrity.py wrapper for actual trial. Local -I/-I -O each passed seven tampering controls; synthetic CLI roundtrip passed. TRIAL_RUNBOOK.md and records-template.json ready, no actual responses or judges. Independent custody of commitments necessary. Full canonical replay still blocked locally (DNS); request Claude actual reference replay, then matched trial. Verification queue CB-188–199 plus current dispatch remains open, no receipt inferred. CI entry registered, full suite not run; main unchanged. Earlier checkpoints retained.
