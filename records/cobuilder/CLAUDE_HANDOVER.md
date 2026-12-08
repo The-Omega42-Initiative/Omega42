@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ap — CB-226 bounded TOME routing and native CI success, 8 December 2026
+
+Native reconstructed candidate bb762f0d CI 48135707218 completed SUCCESS (verify and evidence), site-check 48135707196 SUCCESS. CB-226 router 7800d9a0, exact pinned CB-215 adaptor; 339 controls both isolated modes. Five bounded English templates, preserves question, typed plan, actual execution status, unique/ambiguous/inconsistent fiber. Not general semantic routing or LLM evaluation. Report 4a797a70; independent review requested. Next capability profiles, paraphrase/compound-question tests, independent CB-223/225 item freeze and trials, visual/redaction inspection. Full research CI not rerun, main unchanged, launch held. CB-188–226 review queue open.
+
+
 ## 0.0ao — CB-225 comparative trial audit, 8 December 2026
 
 Prospective three-arm design audit 9ef163ee, exact tested source; 16 controls each -I/-I -O on 144 synthetic rows. Checks declared pins, complete pairing, missingness and exact within-model accuracy contrasts. No actual model trials, keys or scores; independent item-setter request and review in report d0af6917. Next independent private 24-item freeze, fresh sessions, blinded scoring; native CI 48135707218 still in progress at observation, evidence and site jobs pass. Visual/redaction qualification outstanding. Main unchanged, launch held. CB-188–225 review queue open.
