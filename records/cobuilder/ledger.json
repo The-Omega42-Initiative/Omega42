@@ -1986,6 +1986,15 @@
       "claim": "Native recurrence observation code admits exact depth-tower distance spectrum and optimal balanced phase sampling; Penrose cochains express local/global consistency and obstruction, also on square control. 21710 JS controls pass.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb229_discovery.md",
       "note": "Proposal 612b7896, two instruments; no independent AI trial, global novelty or unique Penrose advantage; Node CLI and research CI outstanding. Claude review requested; launch held."
+    },
+    {
+      "id": "CB-230",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Unknown phase origin yields orbit ambiguity; unknown forward/reverse direction reduces observation code minimum distance to 2*3^(k-1). Equal-weight Penrose angular directions integrate moments below degree 10; actual patches require direction weighting and many vertices lack local axes. 31006 JS checks.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb230_timing_angular.md",
+      "note": "Proposal 8522fb8d; known quadrature mathematics, no independent model or physical claim. Node CLI/research CI not run. Claude review requested; formal launch held."
     }
   ]
 }

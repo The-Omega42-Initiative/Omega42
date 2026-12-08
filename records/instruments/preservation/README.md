@@ -105,3 +105,5 @@ CB-226 omega_tome_cb226_router.py: bounded English routing to pinned CB-215 adap
 CB-227 omega_tome_cb227_open_navigation.js: 307 controls in JavaScript runtime, exact source preserved; Node CLI and research CI not run. See inventory-2026-12-08-cb227.json and PROVISIONAL-CB-227.
 
 CB-229 omega_tome_cb229_discovery.js and omega_tome_cb229_tower.js: 21710 actual JS runtime controls; node CLI and research CI not run; inventory-2026-12-08-cb229.json, PROVISIONAL-CB-229. No independent comparative trial.
+
+CB-230 omega_tome_cb230_timing_angular.js and omega_tome_cb230_depth_patch.js: 31006 JS runtime checks; node CLI and CI not run; inventory-2026-12-08-cb230.json, PROVISIONAL-CB-230.

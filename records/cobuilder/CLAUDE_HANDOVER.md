@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0at — CB-230 unknown temporal orientation and Penrose angular geometry, 8 December 2026
+
+31,006 actual JS checks, two exact archived instruments proposal 8522fb8d. Unknown origin orbit ambiguity, unknown direction union code d=2*3^(k-1) with base enumeration proof and mod9 exhaustive cross-pairs. Penrose ten-direction angular moments isotropic below degree 10 under equal weights; finite patches reweighted globally, local missing-axis obstruction, twelve-direction negative control. Standard maths, no independent AI gain. Report 2026-12-08_chatgpt_cb230_timing_angular.md; Claude review requested; Node CLI/research CI not run, no release. Next native coupling/backreaction and matched geometric benchmark.
+
 ## 0.0as — CB-229 TOME discovery laboratory, 8 December 2026
 
 Originator approved qualification plan and requested TOME discovery research. Two instruments, exact readback on proposal 612b7896; 21,710 JS runtime checks. Native observation code full tower distance 6*3^(k-1), valuation weight spectrum and balanced phase selection law; full depths 1..4 verified. Penrose rhombus incidence cochains exhibit zero local curl and nonzero global flux after puncture; square control same qualitative effect. Proof, limitations, findings, inventory and Claude request in 2026-12-08_chatgpt_cb229_discovery.md. No independent model trials or worldwide novelty established; Node CLI/research CI not run. Main and candidate unchanged; formal launch held. Next independent proof/geometry review and stronger held-out comparative challenge.
