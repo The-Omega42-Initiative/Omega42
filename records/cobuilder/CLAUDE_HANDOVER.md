@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ai — CB-219 ΩARD v0.4, 8 December 2026
+
+Actual dual-route typed executor archived at f804440a: exact rational case14 DC nodal/edge-KKT flow agreement, exact conservation and reconstructed potential checks; clock integer sqrt/polynomial bisection rational enclosure width <=1e-50. Both isolated modes pass 21 controls, identical hashes, remote blob matches. See report 025e33fc and PROVISIONAL-CB-219. Fixed operation IDs, standard models, no physical unification claim, uncalibrated cost and incomplete input bounds. Next full certificate bytes, contract hardening, selection/replay integration and held-out cases. CB-215 candidate unchanged, local DNS still fails; L-493 rebuild, full pinned replay and behavioral qualification outstanding. Launch held, independent review queue CB-188–219 open.
+
+
 ## 0.0ah — CB-218 ΩARD v0.3, 8 December 2026
 
 Structural route selection, exact antipodal closure lift obstruction (80 false lifts at phase12; zero at phase24), and static dependency revocation archived at 102193a9; isolated normal/-O both 159 controls pass, exact remote blob matches. Report 66df849c; finding PROVISIONAL-CB-218. Synthetic registry metadata, no actual solver dispatch or authenticated revocation. Next actual typed solver execution with residual/error certificates, reconstruction and integration with trusted replay. Originator supplied CB-214 report, six-capability integration proposed. CB-215 L-493 release blocker and local DNS persist; launch held. CB-188–218 independent review queue open.
