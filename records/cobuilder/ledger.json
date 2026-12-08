@@ -1788,6 +1788,15 @@
       "claim": "Chosen sparse Gaussian susceptibility gives positive Green response, screened static attraction, T-cycle reduction and massless zero-mode obstruction. Local isolated normal/optimized 12 systems passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_sparse_response.md",
       "note": "Independent verification pending; distinct scalar ansatz, not holonomy dynamics or physical gravity."
+    },
+    {
+      "id": "CB-208",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Selected growing tribonacci orbit provides a third product direction with limiting spectral dimension 3; fixed finite domain fiber does not. Local normal/optimized numerical and orbit checks passed.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_spectral_dimension.md",
+      "note": "Independent verification pending; constructed product, not physical dimensional emergence."
     }
   ]
 }

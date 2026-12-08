@@ -56,3 +56,6 @@ Selector–matter response: omega_selector_matter.py; exact static pair minimiza
 
 
 Sparse Gaussian response: omega_sparse_response.py, NumPy required; inverse Hessian, screened attraction, T-cycle sector and zero-mode control. Chosen scalar model, not gravity.
+
+
+Spectral dimension: omega_spectral_dimension.py, NumPy required; fixed domain fiber versus growing tribonacci orbit product. Conditional construction, no physical dimension claim.

@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0w — Spectral dimension and growing tribonacci direction, 8 December 2026
+
+CB-208: omega_spectral_dimension.py; selected primitive T3 orbit period13q, first lift T3^13=4I mod9, constructed independent product C_(4q) x C_q x C_(13q) degree6. Spectral dimension tends to3 in t=q scaling; fixed 27/13 fiber tends to zero contribution. Local -I/-I -O pass 8 orbit depths, 7 scaling windows, 3 small matrix controls. Factor spectra, no full large graph. Product independence and orbit selection assumptions; no physical dimension or 1/r result. See provisional finding and 2026-12-08_chatgpt_spectral_dimension.md. Independent review requested; prior CB-188–207 queue open. Next neutralized 3D Green kernel and 2D control, nonproduct coupling. Full CI and release pending, main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0v — Sparse quotient susceptibility, 8 December 2026
 
 CB-207: omega_sparse_response.py; chosen positive-mu Gaussian field on CB-202 graph, inverse Hessian response, screened static attraction, exact T-cycle reduction and massless net-source obstruction. Actual local -I/-I -O identical, 12 FFT/Jacobi systems plus zero-mode control, NumPy dependency. Not derived from CB-206 selectors, no curvature dynamics or gravity. See provisional finding and 2026-12-08_chatgpt_sparse_response.md. Prior CB-188–206 queue open, verification requested. Next couple to holonomy, study depth scaling and dimensional limits. Full CI, canonical replay/trial and main integration pending. Earlier checkpoints retained.
