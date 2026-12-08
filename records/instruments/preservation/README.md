@@ -65,3 +65,6 @@ Green scaling: omega_green_scaling.py, NumPy required; compensated massless Gree
 
 
 Metric response: omega_metric_response.py, NumPy required; weighted and diagonal couplings, off-axis Green differences and metric control. Constant flat metric; not gravity.
+
+
+Responsive metric: omega_responsive_metric.py, NumPy required; norm-indexed conductivity, chosen warped continuum volume metric, flat and balanced probe controls. Not discrete curvature or physical gravity.

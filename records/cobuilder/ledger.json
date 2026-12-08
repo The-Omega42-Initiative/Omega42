@@ -1815,6 +1815,15 @@
       "claim": "Weighted and diagonally coupled recurrence tori admit metric-corrected approximate inverse-distance Green differences in tested axial and off-axis directions. Local isolated normal/optimized tests passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_metric_response.md",
       "note": "Independent verification pending; chosen constant weights, flat metric, no gravity or general isotropy claim."
+    },
+    {
+      "id": "CB-211",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Norm-indexed source-dependent conductance with chosen continuum volume metric admits nonzero warped curvature and altered balanced probe response; flat control distinguishes variable weights from curvature. Actual local normal/optimized tests pass.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_responsive_metric.md",
+      "note": "Independent verification pending; selected continuum model, not discrete holonomy, reciprocal dynamics or physical gravity."
     }
   ]
 }

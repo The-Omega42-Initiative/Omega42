@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0z — Norm-dependent responsive metric, 8 December 2026
+
+CB-211: omega_responsive_metric.py; squared norm indexes even transverse profile, source-driven chosen conductance, g=det(M) M^-1 with volume measure, nonzero continuum warped curvature and flat-coordinate control. Local -I/-I -O both pass 29520 modular checks, 4 curvature refinements, probe resistance comparisons and linear controls. Probe response increases ~11.7% at q243; no feedback of probe into geometry energy, discrete curvature or physical gravity. See provisional finding and 2026-12-08_chatgpt_responsive_metric.md. Independent review requested; CB-188–210 queue open. Next genuine joint variational response and stability, holonomy linkage. Full CI/release/canonical trial pending. Main unchanged; earlier checkpoints retained.
+
+
 ## 0.0y — Off-axis metric response, 8 December 2026
 
 CB-210: omega_metric_response.py; weights and diagonal e1+e3 coupling on CB-208 torus, M from symbol, effective metric Green difference. Both local -I/-I -O passed 42 FFT differences, 63 scaling comparisons plus residual/reflection checks. Final max errors uniform 0.4033%, weighted 1.0025%, diagonal 0.2635%; raw unit Euclidean control fails anisotropic models. Constant M flat; no physical gravity, joint-limit proof or intrinsic coupling. See provisional finding and 2026-12-08_chatgpt_metric_response.md. Independent review requested; prior CB-188–209 queue open. Next native norm-dependent inhomogeneous weights and covariance constraints, actual holonomy linkage. Full CI, release and canonical trial pending; main unchanged. Earlier checkpoints retained.
