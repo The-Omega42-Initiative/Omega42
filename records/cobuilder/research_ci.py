@@ -58,6 +58,9 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_ais_calibration.py', 'AIS COST PASS'),
     ('../instruments/preservation/omega_dual_parity.py', 'DUAL PARITY PASS 120 graphs; 0 false existence cases; 4 controls'),
     ('../instruments/preservation/omega_dnp_audit.py', 'DNP AUDIT PASS 6859 arithmetic cases; 6 claim cases; 3 rejection controls'),
+    ('../instruments/preservation/omega_dnp_benchmark.py', 'DNP BENCH PASS 5 fixtures; 3 typed mathematics cases; 1 rejection control'),
+    # Actual reference replay is pending; separate marker prevents fixture-only success.
+    ('../instruments/preservation/omega_dnp_benchmark.py --repository-reference', 'DNP REFERENCE MATCH 5 cases; math gate and calibration passed'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),

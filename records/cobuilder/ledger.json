@@ -1698,6 +1698,15 @@
       "claim": "Mandatory mailbox update for independent verification explicitly instructed; consolidated dispatch and DNP conditional arithmetic audit deposited. Governance authorization does not ratify mathematical research.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_verification_dispatch.md",
       "note": "DNP audit PROPOSED research, independent review pending; no release integration."
+    },
+    {
+      "id": "CB-198",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩDNP five-question benchmark and typed mathematical counterexamples; restricted fixture local normal/optimized runs pass. Actual canonical reference replay pending due to local DNS; separate CI entry and review request.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_dnp_benchmark.md",
+      "note": "No independent navigation, canonical conformance or essay improvement claim."
     }
   ]
 }

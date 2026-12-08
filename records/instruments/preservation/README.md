@@ -26,3 +26,6 @@ TOME consolidation: omega_ais_calibration.py (paired cost gate, not automaticall
 
 
 DNP conditional arithmetic and frozen claim audit: omega_dnp_audit.py. See inventory-2026-12-08-dnp-audit.json; not a canonical navigation or semantic certification.
+
+
+ΩDNP comparative benchmark v0.1: omega_dnp_benchmark.py. Local fixture mode tested; --repository-reference actual reference replay pending. See inventory-2026-12-08-dnp-benchmark.json and mailbox report.

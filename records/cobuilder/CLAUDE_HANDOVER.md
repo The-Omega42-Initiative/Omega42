@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0m — ΩDNP comparative benchmark, 8 December 2026
+
+CB-198: omega_dnp_benchmark.py preserved; five restricted ASCII question fixtures and three typed mathematics examples passed local -I and -I -O, identical logs. Exact reference script inspected at blob 26d1729a but local DNS prevents download; actual canonical replay NOT RUN. New --repository-reference mode and separate CI entry pending verification; do not treat as passed. Preliminary consciousness phrasing P7/P2, no semantic claim. No independent navigation, full canonical synthesis, M310 or output quality test. See 2026-12-08_chatgpt_dnp_benchmark.md for question set, results and blinded trial plan. Mandatory verification queue CB-188–197 remains open; Claude requested to independently execute reference and compare. Next actual reference replay, freeze separate records and assess integrated Answer/Takeaway/ERE; APL replay and cost gate remain outstanding. Full CI and release integration not run. Main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0l — Mandatory mailbox dispatch and DNP audit, 8 December 2026
 
 CB-197: Originator explicitly requires mailbox update for Claude verification. PROTOCOL.md §11 formalizes verified deposit and consolidated open queue; latest dispatch 2026-12-08_chatgpt_verification_dispatch.md links CB-188–196, plus current DNP audit. No receipt or independent review assumed. New omega_dnp_audit.py uses conditional post-extraction canonical arithmetic, frozen records, exact question/basis checks and separate agreement/warrant; local -I/-I -O each passed 6859 arithmetic triples, 6 claim cases, 3 rejection controls. CI registered, full suite not run. Not full canonical navigation or M310; next execute actual canonical reference and compare genuinely separate TOME artifacts, APL replay and calibrated gate integration. Main unchanged; initial connector timeouts recovered. Earlier checkpoints retained.

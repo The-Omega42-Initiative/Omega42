@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "33b5cb9a857042ad80790aee75d1fc872eff4e77",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_dnp_benchmark.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "90237789a2b4b4b335ea5693f2e91c82f9bfb85e",
+      "sha256": "57a7ab159524a5e9e71ed527df234650e5c8348e24aea86417640d1ac104b710",
+      "status": "local isolated normal/optimized passed; actual canonical replay and independent review pending",
+      "dependencies": "Python standard library; optional scripts/canonical_reference.py in repository",
+      "reproduce": "python3 -I records/instruments/preservation/omega_dnp_benchmark.py; repeat with -O; add --repository-reference for actual replay"
+    }
+  ]
+}
