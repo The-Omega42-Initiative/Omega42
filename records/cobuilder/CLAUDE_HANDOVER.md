@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ao — CB-225 comparative trial audit, 8 December 2026
+
+Prospective three-arm design audit 9ef163ee, exact tested source; 16 controls each -I/-I -O on 144 synthetic rows. Checks declared pins, complete pairing, missingness and exact within-model accuracy contrasts. No actual model trials, keys or scores; independent item-setter request and review in report d0af6917. Next independent private 24-item freeze, fresh sessions, blinded scoring; native CI 48135707218 still in progress at observation, evidence and site jobs pass. Visual/redaction qualification outstanding. Main unchanged, launch held. CB-188–225 review queue open.
+
+
 ## 0.0an — CB-224 full diagnostic CI and permanent candidate preservation, 8 December 2026
 
 CB-223 diagnostic run 48131780503 completed 69/69 original shell commands PASS; L-493 2234/2234 zero problems. Exact artifact ZIP 16200831005 independently audited both -I/-I -O via 74c76dd2; three target Git blobs match candidate. Preservation run 48135405568 SUCCESS (initial nested directory failure retained); only Companion and two checksum files changed, unrelated OOXML and masked XML byte-identical. Durable candidate bb762f0d on proposal/tome-reconstructed-cb224; same commit on proposal/tome-native-ci-cb224 via fast-forward. Native push runs not visible at first check; must confirm actual native CI, full visual/redaction review, independent verification and behavioural trials (CB-223 protocol). Report ffcffea4; PROVISIONAL-CB-224, inventory archived. Main/original candidate unchanged; no launch. CB-188–224 review queue open.
