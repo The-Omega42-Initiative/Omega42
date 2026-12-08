@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ae — CB-215 original source recovery, 8 December 2026
+
+Both original interrupted-session instruments are recovered exactly (see records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md). Original patch synthetic tests passed -I/-I -O; full original regression still needs pinned checkout. Original patch is archival, not to be reapplied. Next ΩARD. Launch held.
+
 ## 0.0ad — CB-215 distribution recovery, 8 December 2026
 
 Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455 recovered; seven manifest entries and all four generated texts match independent connector reconstruction; Resident hashes match; exact adaptor regression 729 oracle comparisons plus 10 controls passes -I and -I -O. See records/cobuilder/2026-12-08_chatgpt_cb215_distribution.md. Full Python builder/distribution replay and CI not run (local DNS blocks checkout); independent review and behavioural qualification outstanding. Main unchanged, formal launch held. Prior queue CB-188–214 still open. Next ΩARD provisional typed dispatch; retain TOME primary priority.

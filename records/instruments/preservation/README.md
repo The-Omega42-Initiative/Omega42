@@ -79,3 +79,5 @@ Localized response: omega_localized_response.py, NumPy/SciPy; TOME manual calibr
 TOME qualification: omega_tome_readiness.py, omega_realworld_pilot.py, omega_applied_benchmarks.py; source/iterator controls and typed practical applications. See inventory and mailbox. No automatic TOME certification or public release.
 
 CB-215: omega_tome_distribution_regression.py and exact omega_tome_cb215_adaptor.py; scoped selftest passed, full pinned replay pending. See inventory-2026-12-08-cb215.json and mailbox.
+
+CB-215 original recovered: omega_tome_cb215_regression.py and omega_tome_release_patch.py (archival, do not reapply). See inventory-2026-12-08-cb215-original.json.
