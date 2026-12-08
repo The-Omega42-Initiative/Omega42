@@ -25,13 +25,70 @@ SOURCES = ['scripts/canonical_reference.py', 'tools/quasicrystal2d.py', 'tools/c
 CORE = 'ai/Omega42_Core_V335_Rev451.md'
 
 
+
+# CB-215 proposed source/seed regeneration; hash actual UTF-8 file bytes.
+SEED = A + 'omega42-tome-first-light.md'
+MANIFEST = [SEED, 'ai/Omega42_Navigator_Pack.md',
+            'ai/Omega42_Companion_Compact.md', CORE, *SOURCES]
+MANIFEST_START = '## Source manifest\n'
+MANIFEST_END = '## Reading order\n'
+SEED_HEADING = '# Ω42 TOME First Light'
+FIBER_OLD = '''def fiber(p,observations):
+    if len(p)!=9 or any(type(v)!=int for v in p): raise ValueError("nine integer channel labels")
+    if any(type(t)!=int or type(y)!=int for t,y in observations): raise ValueError("integer phase and channel")
+    return [(a,b) for a in range(9) for b in range(9) if all(p[advance((a,b),t)[0]]==y for t,y in observations)]
+'''
+FIBER_NEW = '''def fiber(p,observations):
+    from itertools import islice
+    if not isinstance(p,(tuple,list)) or len(p)!=9 or any(type(v)!=int for v in p): raise ValueError("nine integer channel labels")
+    try: obs=tuple(islice(iter(observations),257))
+    except TypeError as exc: raise ValueError("observations must be iterable") from exc
+    if len(obs)>256: raise ValueError("observation limit")
+    if any(not isinstance(o,(tuple,list)) or len(o)!=2 or any(type(v)!=int for v in o) for o in obs): raise ValueError("integer phase and channel")
+    return [(a,b) for a in range(9) for b in range(9) if all(p[advance((a,b),t)[0]]==y for t,y in obs)]
+'''
+
+def git_blob(text):
+    data = text.encode('utf-8')
+    return hashlib.sha1(b'blob ' + str(len(data)).encode('ascii') + b'\0' + data).hexdigest()
+
+
+def unique_split(text, marker):
+    if text.count(marker) != 1:
+        raise ValueError('missing or duplicate marker: ' + marker.strip())
+    return text.split(marker, 1)
+
+
+def refresh_tome_layer(layer, read):
+    """Rebuild declared provenance and seed; apply the reviewed resident fix."""
+    pre, rest = unique_split(layer, MANIFEST_START)
+    old_rows, post = unique_split(rest, MANIFEST_END)
+    rows = [re.fullmatch(r'([^|]+) \| Git blob ([0-9a-f]{40})', line)
+            for line in old_rows.strip().splitlines()]
+    if any(m is None for m in rows) or [m.group(1) for m in rows] != MANIFEST:
+        raise ValueError('unexpected manifest schema')
+    seed_parts = re.split(r'(?m)^' + re.escape(SEED_HEADING), post)
+    if len(seed_parts) != 2 or not seed_parts[1].endswith('\n\n---\n'):
+        raise ValueError('unexpected embedded seed boundary')
+    seed = read(SEED).rstrip('\n')
+    if not seed.startswith(SEED_HEADING):
+        raise ValueError('unexpected authoritative seed heading')
+    if pre.count(FIBER_OLD) == 1 and FIBER_NEW not in pre:
+        pre = pre.replace(FIBER_OLD, FIBER_NEW, 1)
+    elif pre.count(FIBER_NEW) != 1 or FIBER_OLD in pre:
+        raise ValueError('unknown resident fiber version; review required')
+    manifest = ''.join(p + ' | Git blob ' + git_blob(read(p)) + '\n' for p in MANIFEST)
+    return pre + MANIFEST_START + manifest + MANIFEST_END + seed_parts[0] + seed + '\n\n---\n'
+
+
 def build(read):
     """read(path) -> text of an input at the release; returns {download: new text}."""
     core, pack, compact = read(CORE), read('ai/Omega42_Navigator_Pack.md'), read('ai/Omega42_Companion_Compact.md')
     out = {}
 
     old = read(TOME)
-    layer = old[:old.index('# Ω42 Navigator Pack')]
+    layer, _ = unique_split(old, '# Ω42 Navigator Pack')
+    layer = refresh_tome_layer(layer, read)
     p3 = core[core.index('# PART 3: INSTRUMENTS'):core.index('# PART 4')].rstrip('\n')
     body = pack.rstrip('\n') + '\n\n---\n' + p3 + '\n\n\n---\n' + compact.rstrip('\n') + '\n'
     for s in SOURCES:
@@ -90,11 +147,11 @@ if __name__ == '__main__':
             bad += not same
             print(('REPRODUCED ' if same else 'DIFFERS    ') + p)
         sys.exit(1 if bad else 0)
-    new = build(lambda p: open(p, encoding='utf-8').read())
-    stale = [p for p, t in new.items() if open(p, encoding='utf-8').read() != t]
+    new = build(lambda p: open(p, 'rb').read().decode('utf-8'))
+    stale = [p for p, t in new.items() if open(p, 'rb').read() != t.encode('utf-8')]
     if '--check' in sys.argv:
         print('NAVIGATOR DOWNLOADS: %s' % ('CURRENT' if not stale else 'OUT OF DATE: ' + ', '.join(stale)))
         sys.exit(1 if stale else 0)
     for p, t in new.items():
-        open(p, 'w', encoding='utf-8').write(t)
+        open(p, 'wb').write(t.encode('utf-8'))
     print('rebuilt: ' + ', '.join(stale) if stale else 'already current')
