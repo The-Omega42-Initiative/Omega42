@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ah — CB-218 ΩARD v0.3, 8 December 2026
+
+Structural route selection, exact antipodal closure lift obstruction (80 false lifts at phase12; zero at phase24), and static dependency revocation archived at 102193a9; isolated normal/-O both 159 controls pass, exact remote blob matches. Report 66df849c; finding PROVISIONAL-CB-218. Synthetic registry metadata, no actual solver dispatch or authenticated revocation. Next actual typed solver execution with residual/error certificates, reconstruction and integration with trusted replay. Originator supplied CB-214 report, six-capability integration proposed. CB-215 L-493 release blocker and local DNS persist; launch held. CB-188–218 independent review queue open.
+
+
 ## 0.0ag — CB-217 ΩARD v0.2, 8 December 2026
 
 Pinned evidence-bound replay and three typed TOME operations preserved at f553640c; normal/-O isolated Python both 24 controls pass, exact Git blob matched. Review fixture single-task, trusted pins externally supplied, no authentication or canonical navigation. See records/cobuilder/2026-12-08_chatgpt_ard_v02.md (30ffa153). Next multi-task policy validation, revocation propagation, bounded typed solver registry and fresh-model qualification. CB-215 unchanged; DNS checkout fails, exact CI release embedding blocker persists, no launch. CB-188–217 review queue remains open.
