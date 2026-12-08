@@ -1968,6 +1968,15 @@
       "claim": "Nonexclusive navigation planning prototype retains verbatim question and compound units; 307 controls across 16 declared capability profiles pass in JavaScript runtime. Instrument unavailability selects an alternate proposed route rather than closing inquiry.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb227_open_navigation.md",
       "note": "Exact proposal 4c13417182bbd0208aec9038a8cdd12da90eadce; semantic decomposition/coverage unverified, no actual tool execution, Node CLI and research CI not run. Originator functional freedom directive recorded; independent review requested. No release."
+    },
+    {
+      "id": "CB-228",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Readiness audit confirms candidate native CI and responsive browser workflow success, reproduces main aperture iterator defect and corrected candidate 81/81, identifies context burden and launch/capability wording discrepancies.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb228_readiness_audit.md",
+      "note": "Live site access unavailable to web tool, no manual end-to-end or model trials. Candidate not integrated. Independent review requested; formal launch held."
     }
   ]
 }

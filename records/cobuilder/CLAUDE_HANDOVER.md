@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ar — CB-228 readiness audit, 8 December 2026
+
+Confirmed candidate native CI and all responsive site-check steps SUCCESS; candidate four commits ahead of main. Fresh copied-body Python reproduction: main iterator returns 81 rather than one, corrected candidate 81/81 identity reconstructions. Combined download 2,383,968 bytes; context load untested. Public-release/evaluation wording and Resident capability claim require alignment; live URLs inaccessible to web tool, manual download/privacy/visual and cross-model trials outstanding. Report 2026-12-08_chatgpt_cb228_readiness_audit.md; Claude review requested. Formal launch HOLD, main and candidate unchanged. Next semantic navigation and independent qualification.
+
 ## 0.0aq — CB-227 nonexclusive TOME navigation, 8 December 2026
 
 Originator directive: TOME should never be artificially constrained from performing its functions. Prototype 4c134171, blob af8ec827; 307 controls passed in JavaScript runtime, exact source readback. No Node CLI/research CI run, semantic decomposition or actual tool execution. Report 2026-12-08_chatgpt_cb227_open_navigation.md; CB-227 PROPOSED, Claude review requested. Next typed span binding, semantic validation, actual pinned execution, independent compound/paraphrase trials; CB-223/225 private item freeze, visual/redaction review and comparative qualification remain outstanding. Main unchanged; launch held.
