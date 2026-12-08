@@ -8,3 +8,6 @@ First instrument: omega_recovery_algebra.py. Run python3 records/instruments/pre
 
 
 ΩIIP v0.1: see OMEGA_IIP.md, omega_iip.py and inventory-2026-12-08-iip.json. Run python3 -I records/instruments/preservation/omega_iip.py (repeat with -O). Research prototype; not canonical.
+
+
+ΩIIP-II: omega_sign_lift.py; exact conditional sign lifting and loop parity, see inventory-2026-12-08-sign-lift.json. Not a full quotient solver.

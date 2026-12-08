@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0g — ΩIIP-II sign lifting, 8 December 2026
+
+CB-192: exact parity criterion for lifting compatible antipodal quotient assignments; 2^c lifts for consistent nonzero components. Instrument records/instruments/preservation/omega_sign_lift.py, local isolated normal/-O both passed 160 seeded graphs, 144480 quotient assignments, 5734 spurious cases per mode. Mod9 A^12 cycle 1/41 liftable, A^24 cycle 41/41 and 81 source solutions. Provisional finding and CI entry saved, full suite not run. Independent review and novelty check pending. Next: factorized quotient enumeration, parity-aware boundary composition and end-to-end benchmark vs qualification v2, then original APL replay. Main unchanged, branch sync and release checks pending. Earlier checkpoints retained.
+
+
 ## 0.0f — ΩIIP checkpoint, 8 December 2026
 
 CB-191: ΩIIP v0.1 research proposal and instrument in records/instruments/preservation. Builds on R14 CMI and M327/M334/M336/M314. Local isolated normal/-O 11/11 each, imports recovered qualification v2. Antipodal quotient commutes with negation but 40 of 41 target classes fail to lift at mod9 for negation self-loop; formula at all depths. Provisional finding preserved, CI entry and archive index added. No canonical change; Claude independent review pending. Next derive efficient sign-lift algorithm, test on mixed graphs and compare actual source engine; recover remaining original APL executions. Main unchanged; full release checks and branch sync pending. Earlier checkpoints retained.
