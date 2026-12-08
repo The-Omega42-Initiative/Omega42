@@ -23,3 +23,6 @@ First instrument: omega_recovery_algebra.py. Run python3 records/instruments/pre
 
 
 TOME consolidation: omega_ais_calibration.py (paired cost gate, not automatically dispatched) and omega_dual_parity.py (typed two-route mathematical pilot, not canonical navigation). See inventory-2026-12-08-tome-consolidation.json.
+
+
+DNP conditional arithmetic and frozen claim audit: omega_dnp_audit.py. See inventory-2026-12-08-dnp-audit.json; not a canonical navigation or semantic certification.

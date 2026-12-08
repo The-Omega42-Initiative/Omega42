@@ -57,6 +57,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_fertility.py', '12 [({2: 3, 1: 2}, 2)'),
     ('../instruments/preservation/omega_ais_calibration.py', 'AIS COST PASS'),
     ('../instruments/preservation/omega_dual_parity.py', 'DUAL PARITY PASS 120 graphs; 0 false existence cases; 4 controls'),
+    ('../instruments/preservation/omega_dnp_audit.py', 'DNP AUDIT PASS 6859 arithmetic cases; 6 claim cases; 3 rejection controls'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),

@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0l — Mandatory mailbox dispatch and DNP audit, 8 December 2026
+
+CB-197: Originator explicitly requires mailbox update for Claude verification. PROTOCOL.md §11 formalizes verified deposit and consolidated open queue; latest dispatch 2026-12-08_chatgpt_verification_dispatch.md links CB-188–196, plus current DNP audit. No receipt or independent review assumed. New omega_dnp_audit.py uses conditional post-extraction canonical arithmetic, frozen records, exact question/basis checks and separate agreement/warrant; local -I/-I -O each passed 6859 arithmetic triples, 6 claim cases, 3 rejection controls. CI registered, full suite not run. Not full canonical navigation or M310; next execute actual canonical reference and compare genuinely separate TOME artifacts, APL replay and calibrated gate integration. Main unchanged; initial connector timeouts recovered. Earlier checkpoints retained.
+
+
 ## 0.0k — TOME consolidation, 8 December 2026
 
 CB-196: seven-item recovery queue from 7 Dec replayed exact repository sources, 14/14 exit zero identical outputs; census scripts report only. ΩAIS repeat 558+81 per mode; new conservative cost gate thresholds 13/23/159 for tested workload with 25% illustrative margin. Typed dual-route parity pilot 120 graphs plus four controls each mode; source and lifted counts match. Both instruments preserved, CI entries registered, full suite not run. Not canonical four-arm integration, not automatic cost dispatch, no independent AI review yet. Next actual dual-navigation claim audit and canonical integration, remaining APL replay, validate cost-gate integration. See mailbox report 2026-12-08_chatgpt_tome_consolidation.md. Main unchanged; earlier checkpoints retained.
