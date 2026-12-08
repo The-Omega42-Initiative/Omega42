@@ -81,3 +81,5 @@ TOME qualification: omega_tome_readiness.py, omega_realworld_pilot.py, omega_app
 CB-215: omega_tome_distribution_regression.py and exact omega_tome_cb215_adaptor.py; scoped selftest passed, full pinned replay pending. See inventory-2026-12-08-cb215.json and mailbox.
 
 CB-215 original recovered: omega_tome_cb215_regression.py and omega_tome_release_patch.py (archival, do not reapply). See inventory-2026-12-08-cb215-original.json.
+
+CB-216 ΩARD v0.1: omega_ard.py; deterministic priority and gate blocker dispatch, stdlib, both isolated modes pass. See inventory-2026-12-08-ard.json and PROVISIONAL-CB-216. No release authority.
