@@ -1896,6 +1896,15 @@
       "claim": "ΩARD v0.4 actual typed dual-route execution: exact case14 DC flow agreement and residuals, rational clock enclosure width <=1e-50; 21 controls pass both isolated Python modes.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v04.md",
       "note": "Exact source f804440a, standard DC/clock models; fixed registry, uncalibrated costs, incomplete hostile input bounds and evidence integration. Independent review requested. CB-215 remains blocked."
+    },
+    {
+      "id": "CB-220",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩARD v0.5 solver-independent mathematical witness validation for exact DC network and rational clock interval; both complete certificates archived; 27 controls pass both isolated modes.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v05.md",
+      "note": "Exact checker 986765df; both solver-free verification commands passed; externally trusted request pins required; no independent review receipt or release authorization. CB-215 remains blocked."
     }
   ]
 }
