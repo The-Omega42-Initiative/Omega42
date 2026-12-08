@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0al — CB-222 actual pinned TOME distribution regression, 8 December 2026
+
+Isolated diagnostic branch proposal/tome-qualification-cb222 workflow e35829d7, actual run 48128379894 SUCCESS: original and expanded CB-215 regressions both -I/-I -O, seven manifest entries, four downloads, source/body mutations, 729 adaptor oracle comparisons per mode, builder --check and --selftest-at all four reproduced. Candidate f6be2cc9 unchanged. Known-answer instrument a12263d5: 90 network orientation cases, 30 clock roots, 120 corrupt witnesses pass both isolated modes. Report f937719c and PROVISIONAL-CB-222. No blinded LLM trials. Local DNS still fails but remote checkout works. Next separate proposal release rebuild under L-493 without weakening checks, full release CI, redaction and fresh-model behavioural qualification. No main changes or launch. CB-188–222 independent review queue open.
+
+
 ## 0.0ak — CB-220 recovery and CB-221 ΩARD v0.6, 8 December 2026
 
 Interrupted CB-220 recovered fully; all three exact Git blobs match local, both 27-control tests rerun, byte-identical certificates regenerated, solver-free checker verifies both. CB-221 instrument 158e950b binds exact certificates to pinned policy/review replay and transitive revocation; both isolated modes 13 controls pass. Report 7cd749e3 and PROVISIONAL-CB-221. Synthetic reviewer events, not actual independent review; externally trusted pins, no authentication or release authority. Next focus CB-215 release rebuild capability and held-out TOME qualification; actual local DNS still blocks git checkout. Full release/CI outstanding, no launch. CB-188–221 review queue open.
