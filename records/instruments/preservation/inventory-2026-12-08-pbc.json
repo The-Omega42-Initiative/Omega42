@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "fbcedaee6db138c912d4098cab97b1d3f76294a6",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_pbc.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "da12b484a45d6d4eb6c5361c4e862c16d5833b89",
+      "sha256": "27598763d66b55a2ab01ac11ef7e554fd7cd092be1f529deabe9b1ef1897e91f",
+      "status": "actual local -I and -I -O passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_pbc.py; repeat with -O"
+    }
+  ]
+}

@@ -11,3 +11,6 @@ First instrument: omega_recovery_algebra.py. Run python3 records/instruments/pre
 
 
 ΩIIP-II: omega_sign_lift.py; exact conditional sign lifting and loop parity, see inventory-2026-12-08-sign-lift.json. Not a full quotient solver.
+
+
+ΩPBC v0.1: omega_pbc.py, exact weighted parity boundary certificates and legal gluing. See inventory-2026-12-08-pbc.json. Not a general constraint solver or full witness reconstruction.

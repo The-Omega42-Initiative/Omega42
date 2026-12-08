@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0h — ΩPBC weighted boundary composition, 8 December 2026
+
+CB-193: exact parity boundary summaries, consistent components touching boundary retain relative parity; eliminated components contribute factor 2 each; legal joins preserve weighted relations. Instrument records/instruments/preservation/omega_pbc.py, actual isolated normal/-O both passed 400 seeded graphs, 102400 source assignments and 21009 boundary assignments per run. Controls: inconsistent join, hidden multiplicity, invalid overlap, native seed mod9 12/24 loops 0/2 lifts. Provisional finding and CI entry saved; independent verification pending. No witness backtracking, true Penrose adapter or speedup measurement yet. Next: implement witness reconstruction, benchmark actual Penrose partition vs monolithic parity, finish recovered instrument replay. Main unchanged; full CI and branch sync pending. Earlier checkpoints retained.
+
+
 ## 0.0g — ΩIIP-II sign lifting, 8 December 2026
 
 CB-192: exact parity criterion for lifting compatible antipodal quotient assignments; 2^c lifts for consistent nonzero components. Instrument records/instruments/preservation/omega_sign_lift.py, local isolated normal/-O both passed 160 seeded graphs, 144480 quotient assignments, 5734 spurious cases per mode. Mod9 A^12 cycle 1/41 liftable, A^24 cycle 41/41 and 81 source solutions. Provisional finding and CI entry saved, full suite not run. Independent review and novelty check pending. Next: factorized quotient enumeration, parity-aware boundary composition and end-to-end benchmark vs qualification v2, then original APL replay. Main unchanged, branch sync and release checks pending. Earlier checkpoints retained.

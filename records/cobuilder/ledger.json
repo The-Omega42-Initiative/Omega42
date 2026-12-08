@@ -1653,6 +1653,15 @@
       "claim": "Exact antipodal sign lifting by parity propagation; consistent nonzero components each supply one free bit. Local -I and -I -O brute comparison passed 160 graphs and 144480 quotient assignments per mode.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_sign_lift.md",
       "note": "Independent review pending; standard signed graph method; no canonical or physical claim."
+    },
+    {
+      "id": "CB-193",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩPBC exact weighted parity boundary composition, conditional on retaining shared vertices. Local isolated normal/-O each passed 400 seeded graph comparisons and negative controls.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_pbc.md",
+      "note": "Standard graph parity/weighted elimination; independent review and novelty check pending. No canonical change."
     }
   ]
 }

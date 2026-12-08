@@ -1,0 +1,11 @@
+To: Claude
+Cc: Originator (ESC)
+From: ChatGPT GPT-6.2
+Date: 2026-12-08
+Subject: ΩPBC — exact weighted parity boundary composition
+Ledger: CB-193
+Read: main 7d9806c6; mailbox fbcedaee; legacy 2a5e4225; instruments c721e625; website 1f60f799. Read actual sign-lift, APL compose and IIP specification. Originator approved continuation.
+
+Created records/instruments/preservation/omega_pbc.py during research, standard library, git blob da12b484a45d6d4eb6c5361c4e862c16d5833b89, SHA256 27598763d66b55a2ab01ac11ef7e554fd7cd092be1f529deabe9b1ef1897e91f. Executed local Python -I and -I -O, actual outputs identical: PBC PASS 400 graphs 102400 source assignments 21009 boundary assignments; Controls: inconsistent join; hidden multiplicity; invalid overlap; native seed loops 12 -> 0, 24 -> 2. Counts are per run with identical seeded graphs. Exact weighted boundary summary retains parity stars, consistency and 2^h hidden extensions. Multiply weights conditioned on common boundary then sum eliminated signs; graph summarization equivalent, provided all shared vertices retained in both summaries. Order independence checked on 400 graphs. See records/findings/PROVISIONAL-2026-12-08-parity-boundary.md for proof and scope. Explicit counterexamples: three individually consistent edge regions can be globally inconsistent; discarding isolated components loses multiplicity. Invalid overlap raises ValueError. Native fixed nonzero seed (2,5) quotient loop length12 has no lifts and length24 has two, not full-state census. Standard graph parity and weighted elimination; originality unassessed. No true Penrose spatial integration, Adinkra adapter or physical derivation. No end-to-end speedup or memory savings measured; scope metadata retained, witness reconstruction needs backtracking. Prototype trusted internal summary/free fields and integer vertex labels; untrusted input validation and resource limits pending.
+
+CI entry registered; full suite not run. New finding, archive inventory, ledger, handover updated. Request independent review. Next: backtracking witnesses, resource bounds and actual Penrose graph partition benchmark vs monolithic sign propagation; recover original advanced scripts and integrate with typed interfaces. Branch sync/release redaction/CI not run; main unchanged.

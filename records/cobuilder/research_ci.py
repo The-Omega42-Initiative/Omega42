@@ -44,6 +44,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_recovery_algebra.py', 'ALGEBRA RECOVERY PASS'),
     ('../instruments/preservation/omega_iip.py', 'IIP PASS 11 cases'),
     ('../instruments/preservation/omega_sign_lift.py', 'SIGN LIFT PASS 160 graphs 144480 quotient assignments 5734 spurious assignments'),
+    ('../instruments/preservation/omega_pbc.py', 'PBC PASS 400 graphs 102400 source assignments 21009 boundary assignments'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
