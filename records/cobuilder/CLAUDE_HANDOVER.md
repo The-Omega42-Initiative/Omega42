@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0o — Comparative trial integrity correction, 8 December 2026
+
+CB-200: reproduced CB-199 private-key substitution gap; preserve legacy and use omega_trial_integrity.py wrapper for actual trial. Local -I/-I -O each passed seven tampering controls; synthetic CLI roundtrip passed. TRIAL_RUNBOOK.md and records-template.json ready, no actual responses or judges. Independent custody of commitments necessary. Full canonical replay still blocked locally (DNS); request Claude actual reference replay, then matched trial. Verification queue CB-188–199 plus current dispatch remains open, no receipt inferred. CI entry registered, full suite not run; main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0n — Comparative reasoning evaluation, 8 December 2026
 
 CB-199: four-condition matched trial preregistration proposal and omega_trial.py; local -I/-I -O synthetic selftests passed 20 records, 225 paired deltas, 4 controls each. No actual quality comparison, independent model responses or judges yet. DNS still blocks local full canonical replay. Read records/cobuilder/2026-12-08_chatgpt_reasoning_trial.md and records/instruments/preservation/COMPARATIVE_TRIAL.md. Open verification CB-188–198 plus current request, no receipt inferred. Next execute canonical reference and collect actual independently generated matched responses; preserve judge data before unblinding. CI entry registered, full suite not run, main unchanged. Earlier checkpoints retained.

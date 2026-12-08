@@ -32,3 +32,6 @@ DNP conditional arithmetic and frozen claim audit: omega_dnp_audit.py. See inven
 
 
 Comparative evaluation: omega_trial.py and COMPARATIVE_TRIAL.md. Synthetic machinery tests only; actual evaluation pending.
+
+
+Trial integrity correction: omega_trial_integrity.py, TRIAL_RUNBOOK.md and records-template.json. Use wrapper for actual trial, retain legacy omega_trial.py as dependency; externally retain commitments. No actual outcome yet.

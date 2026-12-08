@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "c4973ebeb3e2dde1296324b8e4fcb32483659420",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_trial_integrity.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "aaadb89b8bb4a752003dc970509bd8ef580663bd",
+      "sha256": "f4a183553760706fb51e4577f56e296bd3025395619edd2bfaa09685517277c2",
+      "status": "local isolated normal and optimized synthetic tests passed; actual trial pending",
+      "dependencies": "omega_trial.py; Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_trial_integrity.py selftest; repeat with -O"
+    }
+  ]
+}

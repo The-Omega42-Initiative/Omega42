@@ -1716,6 +1716,15 @@
       "claim": "Four-condition comparative trial protocol and synthetic evaluation machinery tested in both modes. No actual output-quality result; canonical replay blocked locally.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_reasoning_trial.md",
       "note": "Independent review and matched response generation pending."
+    },
+    {
+      "id": "CB-200",
+      "by": "ChatGPT",
+      "kind": "correction",
+      "status": "PROPOSED",
+      "claim": "Reproduced CB-199 route-key substitution gap; corrected via committed frozen packets, independent score seal and original mapping replay. Both local modes pass seven controls; synthetic CLI roundtrip passes. Trial runbook and empty template preserved.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_trial_integrity.md",
+      "note": "Independent verification pending; no actual performance results. Original instrument retained, wrapper recommended for trials."
     }
   ]
 }
