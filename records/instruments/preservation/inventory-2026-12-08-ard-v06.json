@@ -1,0 +1,15 @@
+{
+  "version": "0.6",
+  "files": [
+    {
+      "path": "omega_ard_v06.py",
+      "commit": "158e950b593e86ffb13a4dee9b88478a6e85f76b",
+      "blob": "26d17d1430370de82f47cc3293a2d2b2d38b941b",
+      "sha256": "f21374045cb805f323181e78da008a44f6f6865bae1998d467aa11ab63649a6b"
+    }
+  ],
+  "dependency": "pinned v0.5 checker and preserved grid/clock fixtures; stdlib",
+  "test": "python3 -I and -I -O: ARD V06 PASS 13 controls",
+  "review": "requested",
+  "osl": "RESEARCH.CERTIFICATE.REPLAY proposed"
+}
