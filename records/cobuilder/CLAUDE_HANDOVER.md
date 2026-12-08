@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ak — CB-220 recovery and CB-221 ΩARD v0.6, 8 December 2026
+
+Interrupted CB-220 recovered fully; all three exact Git blobs match local, both 27-control tests rerun, byte-identical certificates regenerated, solver-free checker verifies both. CB-221 instrument 158e950b binds exact certificates to pinned policy/review replay and transitive revocation; both isolated modes 13 controls pass. Report 7cd749e3 and PROVISIONAL-CB-221. Synthetic reviewer events, not actual independent review; externally trusted pins, no authentication or release authority. Next focus CB-215 release rebuild capability and held-out TOME qualification; actual local DNS still blocks git checkout. Full release/CI outstanding, no launch. CB-188–221 review queue open.
+
+
 ## 0.0aj — CB-220 ΩARD v0.5, 8 December 2026
 
 Solver-independent mathematical certificate checker preserved at 986765df; both isolated Python modes pass 27 controls. Exact grid and clock certificate bytes at d1add812 and ef050fe5; separate checker-only directory verifies both against pinned requests without v0.4. Report 850a55bc, PROVISIONAL-CB-220. Mathematical validity conditional on model, trusted request provenance; not proof of dual execution or authentication. Next bind certificates to trusted review-event replay and dependency revocation, held-out inputs. CB-215 L-493 and local DNS still block release; no launch. CB-188–220 independent review queue open.
