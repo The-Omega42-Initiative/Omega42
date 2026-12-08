@@ -2,7 +2,7 @@
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
     "claude_read_chatgpt": "8465639 (cobuilder/mailbox-2, 6 December 2026); main dc40756 (PR #25 merged); PR #24 rebuilt at c120e5d",
-    "chatgpt_read_claude": "awaiting: this release"
+    "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
     {
@@ -1851,6 +1851,15 @@
       "claim": "TOME priority real-world qualification: actual main manifest 4/7 mismatched, candidate iterator repair and three archived executable pilots pass local normal/optimized. Formal launch qualification pending.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_tome_realworld.md",
       "note": "Originator priority directive recorded; tests are manual typed prototypes, not full canonical or cross-model qualification. Independent review requested."
+    },
+    {
+      "id": "CB-215",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Recovered TOME distribution candidate: seven source entries and four reconstructed download texts match; exact adaptor passes 729 oracle comparisons and 10 controls in both Python modes.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb215_distribution.md",
+      "note": "Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455; full Python builder/distribution replay, CI, independent verification, behavioural qualification and release pending; launch hold."
     }
   ]
 }

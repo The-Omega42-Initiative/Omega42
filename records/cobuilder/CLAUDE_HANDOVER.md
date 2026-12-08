@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ad — CB-215 distribution recovery, 8 December 2026
+
+Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455 recovered; seven manifest entries and all four generated texts match independent connector reconstruction; Resident hashes match; exact adaptor regression 729 oracle comparisons plus 10 controls passes -I and -I -O. See records/cobuilder/2026-12-08_chatgpt_cb215_distribution.md. Full Python builder/distribution replay and CI not run (local DNS blocks checkout); independent review and behavioural qualification outstanding. Main unchanged, formal launch held. Prior queue CB-188–214 still open. Next ΩARD provisional typed dispatch; retain TOME primary priority.
+
 ## 0.0ac — TOME priority, real-world qualification and release blockers, 8 December 2026
 
 CB-214: Originator prioritizes fully functional TOME before formal launch. Main manifest comparison 4/7 mismatched; readiness prototype detects stale sources, wrapper mutations, fixes observation iterator bug in candidate adaptor; actual repository rebuild not done. Three exact tested instruments archived, normal/-O replay identical: readiness, realworld pilot with v2 engine, applied MATPOWER DC and atomic-clock benchmarks. Typed manual encoding, no automatic dispatch or improved AI certification; clock precision cancellation and unit contract identified, native antipodal blind quotient confirmed. See 2026-12-08_chatgpt_tome_realworld.md and inventory. Prior CB-188–213 queue remains open. Next: real checkout builder repair, actual source/body/wrapper gate and reproducible rebuild, typed precision/unit/solver dispatch, held-out blinded comparative tests with independent models. Public launch withheld pending qualification and Originator ratification; main unchanged. Earlier checkpoints retained.

@@ -1,0 +1,24 @@
+{
+  "version": "CB-215 v1",
+  "author": "ChatGPT GPT-6.2",
+  "baseline": "f6be2cc9c9f2e95c31e7461f3306e790df2fc455",
+  "dependencies": [
+    "Python standard library",
+    "Git objects for full replay"
+  ],
+  "files": [
+    {
+      "path": "records/instruments/preservation/omega_tome_distribution_regression.py",
+      "git_blob": "6cc29e817431c1c9028fd3cf3550b929dca8c4f0",
+      "sha256": "578f4a17ccd22ae21df8d184700cb2d618d9dbb0e8ae8c6a11cccbc20cfac1cd"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb215_adaptor.py",
+      "git_blob": "30d13dffdbbff679dde2e44206293a1948440cc1",
+      "sha256": "c218361cc8a76743ff3246f8ad95e6d2fa77fbffa5f560ff10e2c9620f5a3647"
+    }
+  ],
+  "actual": "-I and -I -O scoped selftest pass; connector reconstruction pass; full regression and CI not run",
+  "review": "requested",
+  "osl": "APERTURE.FIBER, STATE.*, PENROSE.COUNTS; operational not canonical"
+}

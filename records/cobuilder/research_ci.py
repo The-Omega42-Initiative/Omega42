@@ -79,6 +79,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_tome_readiness.py', 'TOME READINESS PASS 7 source mutations; 2 wrapper controls; 81 states/fibers; iterator and rejection controls'),
     ('../instruments/preservation/omega_realworld_pilot.py', 'REALWORLD PILOT PASS 4 cases; budget control'),
     ('../instruments/preservation/omega_applied_benchmarks.py', 'APPLIED BENCHMARK PASS 2 cases; numerical and negative controls'),
+    ('../instruments/preservation/omega_tome_distribution_regression.py --selftest', 'ADAPTOR PASS 729 oracle comparisons'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
