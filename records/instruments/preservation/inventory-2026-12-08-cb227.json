@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CB-227",
+  "date": "2026-12-08",
+  "baseline": "cdacb7f235fcde731d5c363ea8f73b609c352c41",
+  "proposal": "4c13417182bbd0208aec9038a8cdd12da90eadce",
+  "artifact": "records/instruments/preservation/omega_tome_cb227_open_navigation.js",
+  "git_blob": "af8ec827ff5c52bbd3cf403d7fce4b023212dde1",
+  "test": {
+    "runtime": "JavaScript tool runtime",
+    "controls": 307,
+    "result": "PASS",
+    "node_cli": "NOT RUN",
+    "research_ci": "NOT RUN"
+  },
+  "reproduction": "node records/instruments/preservation/omega_tome_cb227_open_navigation.js",
+  "review": "REQUESTED",
+  "release": "HELD"
+}

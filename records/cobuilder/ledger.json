@@ -1959,6 +1959,15 @@
       "claim": "Bounded English command routing covers five pinned TOME resident operations, checks representation, execution status, source and reconstruction; 339 controls pass both isolated Python modes. Native reconstructed-candidate CI and site-check completed success.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb226_router.md",
       "note": "Instrument 7800d9a0; controlled grammar only, no general semantic routing or comparative performance. Independent review requested; no launch."
+    },
+    {
+      "id": "CB-227",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Nonexclusive navigation planning prototype retains verbatim question and compound units; 307 controls across 16 declared capability profiles pass in JavaScript runtime. Instrument unavailability selects an alternate proposed route rather than closing inquiry.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb227_open_navigation.md",
+      "note": "Exact proposal 4c13417182bbd0208aec9038a8cdd12da90eadce; semantic decomposition/coverage unverified, no actual tool execution, Node CLI and research CI not run. Originator functional freedom directive recorded; independent review requested. No release."
     }
   ]
 }

@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0aq — CB-227 nonexclusive TOME navigation, 8 December 2026
+
+Originator directive: TOME should never be artificially constrained from performing its functions. Prototype 4c134171, blob af8ec827; 307 controls passed in JavaScript runtime, exact source readback. No Node CLI/research CI run, semantic decomposition or actual tool execution. Report 2026-12-08_chatgpt_cb227_open_navigation.md; CB-227 PROPOSED, Claude review requested. Next typed span binding, semantic validation, actual pinned execution, independent compound/paraphrase trials; CB-223/225 private item freeze, visual/redaction review and comparative qualification remain outstanding. Main unchanged; launch held.
+
+
 ## 0.0ap — CB-226 bounded TOME routing and native CI success, 8 December 2026
 
 Native reconstructed candidate bb762f0d CI 48135707218 completed SUCCESS (verify and evidence), site-check 48135707196 SUCCESS. CB-226 router 7800d9a0, exact pinned CB-215 adaptor; 339 controls both isolated modes. Five bounded English templates, preserves question, typed plan, actual execution status, unique/ambiguous/inconsistent fiber. Not general semantic routing or LLM evaluation. Report 4a797a70; independent review requested. Next capability profiles, paraphrase/compound-question tests, independent CB-223/225 item freeze and trials, visual/redaction inspection. Full research CI not rerun, main unchanged, launch held. CB-188–226 review queue open.

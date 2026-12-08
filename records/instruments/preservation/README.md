@@ -101,3 +101,5 @@ CB-224 omega_tome_cb224_artifact_audit.py: independent exact archive and OOXML/t
 CB-225 omega_tome_cb225_trial_audit.py --selftest: 16 controls pass both isolated modes, prospective trial record integrity only; see inventory-2026-12-08-cb225.json and PROVISIONAL-CB-225. No actual model trials.
 
 CB-226 omega_tome_cb226_router.py: bounded English routing to pinned CB-215 adaptor, 339 controls both isolated modes; see inventory-2026-12-08-cb226.json and PROVISIONAL-CB-226. General semantic navigation and fresh-model comparative qualification outstanding.
+
+CB-227 omega_tome_cb227_open_navigation.js: 307 controls in JavaScript runtime, exact source preserved; Node CLI and research CI not run. See inventory-2026-12-08-cb227.json and PROVISIONAL-CB-227.
