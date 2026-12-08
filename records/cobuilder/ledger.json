@@ -1770,6 +1770,15 @@
       "claim": "Exact selector-level variational threshold λ=2J and residual degeneracy under chosen energy. Local isolated normal/optimized pass 60 brute optima and depth2–8 pair tests.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_energy.md",
       "note": "Independent verification pending. Assumed effective energy, no physical dynamics or canonical claim."
+    },
+    {
+      "id": "CB-206",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact static selector–matter energy minimization; curvature threshold, conditional orientation selection and induced interaction with attractive, repulsive and zero controls. Local isolated normal/optimized tests passed.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_matter.md",
+      "note": "Independent verification pending; chosen effective coupling, not physical gravity."
     }
   ]
 }

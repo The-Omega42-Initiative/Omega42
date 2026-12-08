@@ -68,6 +68,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_local_polar.py', 'LOCAL POLAR PASS depths 2-5; 3 connections'),
     ('../instruments/preservation/omega_selector_tower.py', 'SELECTOR TOWER PASS depths 1-8'),
     ('../instruments/preservation/omega_selector_energy.py', 'SELECTOR ENERGY PASS 60 brute optima; 24672 assignments; depths 2-8'),
+    ('../instruments/preservation/omega_selector_matter.py', 'SELECTOR MATTER PASS'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),

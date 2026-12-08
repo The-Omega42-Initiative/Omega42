@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0u — Static selector–matter interaction, 8 December 2026
+
+CB-206: omega_selector_matter.py; chosen relative-selector energy with face reward g and edit discount h; exact response and V=E11−E10−E01+E00. Attraction, repulsion and zero controls; asymmetric occupation can lift degeneracy, symmetric cannot. Local isolated normal/-O both passed 13200 pair cases, 48 complete selector problems (12480 assignments), 112 placement optimizations. Not physical matter or spatial force, no dynamics; see provisional finding and 2026-12-08_chatgpt_selector_matter.md. CB-188–205 queue open, independent review requested. Next native coupling constraints, interpair response and prior susceptibility comparison. Full CI, canonical replay/trial pending; main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0t — Variational selector threshold, 8 December 2026
 
 CB-205: omega_selector_energy.py; assumed effective E=−J C+λ D, exact pairwise threshold λ=2J, maximal-parent degeneracies 2/3/1. Local isolated normal and -O both passed 60 brute optima, 24672 candidate assignments; pair solver depths2–8. Leading-digit convention is one of two minima below threshold, not unique; no physical dynamics/action derived. See 2026-12-08_chatgpt_selector_energy.md and provisional finding. CB-188–204 queue remains open, new verification request deposited. Next face-only gauge-invariant action and matter coupling, symmetry degeneracy. Full CI and canonical replay/trial pending. Main unchanged; earlier checkpoints retained.

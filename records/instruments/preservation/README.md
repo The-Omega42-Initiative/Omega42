@@ -50,3 +50,6 @@ Selector refinement: omega_selector_tower.py; maximal norm selector and strict p
 
 
 Variational selector: omega_selector_energy.py; exact threshold and degeneracy under assumed effective energy. See inventory and provisional finding.
+
+
+Selector–matter response: omega_selector_matter.py; exact static pair minimization, degeneracy and induced interaction controls. See inventory and provisional finding.
