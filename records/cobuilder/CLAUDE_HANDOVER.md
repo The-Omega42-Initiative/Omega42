@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0d — ΩRP recovery tranche I, 8 December 2026
+
+CB-189: all four known missing instrument sources recovered from file library, including qualification v1 and corrected v2. Exact bytes verified by Git blob IDs; five files preserved in records/cobuilder, v1 named omega_tome_qualification_v1.py (superseded). 10/10 local normal/-O executions, 2/2 isolated wrapper replays; wrapper registered in research CI, full suite not run. Report: 2026-12-08_chatgpt_tome_recovery_I.md. Five branch trees inspected; 13 additional scripts located, 11 reports retrieved; NRI and dual-navigation prototype also located. Next: execute 13 scripts, independently derive Adinkra/graded and positive cone formulas, reconcile novelty and integration, recover exact session prose if supplied. Main unchanged, branch sync and full release checks pending. Preserve previous checkpoints. ΩRCP approved by Originator.
+
+
 ## 0.0c — Research continuity checkpoint, 8 December 2026
 
 Originator directed creation of ΩRCP. Read `records/cobuilder/RESEARCH_CONTINUITY_PROTOCOL.md` and PROTOCOL.md §9 before work. Save immediately on consequential results, not at context exhaustion. CB-188 records authorization to create; independent protocol review and main release integration pending. Next priority: ΩRP recovery of interrupted advanced TOME work (Penrose lens/reuse/benchmark/PCG/PSI; Adinkra and graded recurrence; positive geometry; qualification; dual navigation/ΩUOS/ΩWOP). Previous Session.pdf has directives and some Claude reports but most assistant responses are blank. Inventory actual branch files and original conversation export if supplied; classify exact/partial/reconstructed/missing/superseded. Do not treat reported tests as newly executed. ΩORI work remains provisional; earlier checkpoint retained. Baseline mailbox d4a1e1c7; main 7d9806c6. Full release CI and branch sync not run.

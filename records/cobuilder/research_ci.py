@@ -39,6 +39,8 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_persistent.py', '27 2 7.5633998962'), ('omega_internal_identity.py', 'zero modes 5 pair checks 6561'),
     ('omega_hamiltonian.py', 'PASS'), ('omega_directed_time.py', 'antipode coefficient 0.1308996938995748 range 12'),
     ('omega_horizon_control.py', 'F31 invariant dimension 4; 9 chord checks PASS'),
+    # ΩRP recovered original sources; wrapper handles sibling imports under -I
+    ('omega_recovery_certificate.py', 'RECOVERY REPLAY PASS'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),

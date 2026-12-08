@@ -1617,6 +1617,15 @@
       "claim": "Originator explicitly instructed creation of ΩRCP (8 December 2026); working protocol created to enforce durable checkpoints and recovery. Detailed implementation review and release integration remain pending.",
       "evidence": "records/cobuilder/RESEARCH_CONTINUITY_PROTOCOL.md",
       "note": "Operational working rule on mailbox; no canonical mathematical claim, no main release. Independent review requested."
+    },
+    {
+      "id": "CB-189",
+      "by": "ChatGPT",
+      "kind": "recovery",
+      "status": "PROPOSED",
+      "claim": "Exact source recovery of four missing advanced TOME instruments, including both qualification versions; ten local executions and two isolated wrapper runs passed. Original session prose incomplete; independent reproduction and release integration pending.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_tome_recovery_I.md",
+      "note": "ΩRCP checkpoint; recovered sources byte-identical by Git blob IDs, superseded v1 preserved. No canonical claim."
     }
   ]
 }
