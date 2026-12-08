@@ -36,7 +36,11 @@ jobs:
           from pathlib import Path
           sys.path.insert(0,'tools')
           import extract_embedded as E
-          a=Path(os.environ['ART'])
+          root=Path(os.environ['ART'])
+          roots=list(root.rglob('BASELINE.txt'))
+          if len(roots)!=1: raise RuntimeError('artifact baseline inventory')
+          a=roots[0].parent
+          if any(p.is_file() and not p.is_relative_to(a) for p in root.rglob('*')): raise RuntimeError('extraneous artifact file')
           companion='docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx'
           files={companion:'b7702c05c6ee787144e1e88c32579e203d68a3ad0d777704e430ce2b3918bb36',
           'records/release_documents_SHA256.txt':'8f69395bb541e4d635b509aeb5082fe0fafcb2d0e244612cc0de6a6561d0c2ed',
