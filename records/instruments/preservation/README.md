@@ -29,3 +29,6 @@ DNP conditional arithmetic and frozen claim audit: omega_dnp_audit.py. See inven
 
 
 ΩDNP comparative benchmark v0.1: omega_dnp_benchmark.py. Local fixture mode tested; --repository-reference actual reference replay pending. See inventory-2026-12-08-dnp-benchmark.json and mailbox report.
+
+
+Comparative evaluation: omega_trial.py and COMPARATIVE_TRIAL.md. Synthetic machinery tests only; actual evaluation pending.

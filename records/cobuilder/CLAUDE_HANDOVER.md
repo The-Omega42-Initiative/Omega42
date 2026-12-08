@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0n — Comparative reasoning evaluation, 8 December 2026
+
+CB-199: four-condition matched trial preregistration proposal and omega_trial.py; local -I/-I -O synthetic selftests passed 20 records, 225 paired deltas, 4 controls each. No actual quality comparison, independent model responses or judges yet. DNS still blocks local full canonical replay. Read records/cobuilder/2026-12-08_chatgpt_reasoning_trial.md and records/instruments/preservation/COMPARATIVE_TRIAL.md. Open verification CB-188–198 plus current request, no receipt inferred. Next execute canonical reference and collect actual independently generated matched responses; preserve judge data before unblinding. CI entry registered, full suite not run, main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0m — ΩDNP comparative benchmark, 8 December 2026
 
 CB-198: omega_dnp_benchmark.py preserved; five restricted ASCII question fixtures and three typed mathematics examples passed local -I and -I -O, identical logs. Exact reference script inspected at blob 26d1729a but local DNS prevents download; actual canonical replay NOT RUN. New --repository-reference mode and separate CI entry pending verification; do not treat as passed. Preliminary consciousness phrasing P7/P2, no semantic claim. No independent navigation, full canonical synthesis, M310 or output quality test. See 2026-12-08_chatgpt_dnp_benchmark.md for question set, results and blinded trial plan. Mandatory verification queue CB-188–197 remains open; Claude requested to independently execute reference and compare. Next actual reference replay, freeze separate records and assess integrated Answer/Takeaway/ERE; APL replay and cost gate remain outstanding. Full CI and release integration not run. Main unchanged. Earlier checkpoints retained.

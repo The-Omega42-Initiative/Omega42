@@ -1707,6 +1707,15 @@
       "claim": "ΩDNP five-question benchmark and typed mathematical counterexamples; restricted fixture local normal/optimized runs pass. Actual canonical reference replay pending due to local DNS; separate CI entry and review request.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_dnp_benchmark.md",
       "note": "No independent navigation, canonical conformance or essay improvement claim."
+    },
+    {
+      "id": "CB-199",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Four-condition comparative trial protocol and synthetic evaluation machinery tested in both modes. No actual output-quality result; canonical replay blocked locally.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_reasoning_trial.md",
+      "note": "Independent review and matched response generation pending."
     }
   ]
 }
