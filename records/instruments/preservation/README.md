@@ -89,3 +89,5 @@ CB-217 ΩARD v0.2: omega_ard_v02.py; pinned evidence replay and typed impulse/cl
 CB-218 ΩARD v0.3: omega_ard_v03.py; typed route planning, native closure lift and dependency revocation; both isolated modes 159 controls pass. See inventory-2026-12-08-ard-v03.json and PROVISIONAL-CB-218. Preserve older versions.
 
 CB-219 ΩARD v0.4: omega_ard_v04.py; exact rational DC network and clock interval dual execution; both isolated modes pass 21 controls. See inventory-2026-12-08-ard-v04.json and PROVISIONAL-CB-219. Preserve prior versions.
+
+CB-220 ΩARD v0.5: omega_ard_v05.py and exact ard_v05_grid.json, ard_v05_clock.json; solver-independent witness checker, 27 controls both isolated modes and separate solver-free validation. See inventory-2026-12-08-ard-v05.json. Certificates have no trailing newline; preserve exact bytes. Producer selftest depends on pinned v0.4.
