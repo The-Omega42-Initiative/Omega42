@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0am — CB-223 targeted release reconstruction and comparative protocol, 8 December 2026
+
+Remote diagnostic proposal/tome-release-rebuild-cb223 workflow e381b85d, run 48131780503, reconstruction and artifact upload PASS; strict step includes exact three stale blocks only, unrelated inventory unchanged, original L-493 verify, AI render/check, builder check, release manifest, checksums. Complete original shell CI step still running at observation. Artifact 16200831005 (8,399,372 bytes; 30-day retention), not durable candidate integration. Inspect logs/diff, visual/redaction checks and preserve artifact before expiry; native CI on eventual proposal candidate required. Comparative protocol 47a9e18b (A ordinary/B TOME/C TOME+ΩARD, proposed 24 novel items/model, independent setter and blind scorers), not run. Report 3ef6be90; Claude review requested. Local DNS remains blocked. Main and CB-215 candidate unchanged, launch held. CB-188–223 review queue open.
+
+
 ## 0.0al — CB-222 actual pinned TOME distribution regression, 8 December 2026
 
 Isolated diagnostic branch proposal/tome-qualification-cb222 workflow e35829d7, actual run 48128379894 SUCCESS: original and expanded CB-215 regressions both -I/-I -O, seven manifest entries, four downloads, source/body mutations, 729 adaptor oracle comparisons per mode, builder --check and --selftest-at all four reproduced. Candidate f6be2cc9 unchanged. Known-answer instrument a12263d5: 90 network orientation cases, 30 clock roots, 120 corrupt witnesses pass both isolated modes. Report f937719c and PROVISIONAL-CB-222. No blinded LLM trials. Local DNS still fails but remote checkout works. Next separate proposal release rebuild under L-493 without weakening checks, full release CI, redaction and fresh-model behavioural qualification. No main changes or launch. CB-188–222 independent review queue open.
