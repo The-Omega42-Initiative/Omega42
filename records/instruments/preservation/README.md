@@ -99,3 +99,5 @@ CB-222 omega_tome_qualification_cb222.py: known-answer network/clock and corrupt
 CB-224 omega_tome_cb224_artifact_audit.py: independent exact archive and OOXML/three embedded source checks; both isolated modes PASS against artifact 16200831005. External pinned ZIP required; not unconditional research CI. Inventory-2026-12-08-cb224.json (lowercase inventory filename) records source and permanent proposal commit bb762f0d.
 
 CB-225 omega_tome_cb225_trial_audit.py --selftest: 16 controls pass both isolated modes, prospective trial record integrity only; see inventory-2026-12-08-cb225.json and PROVISIONAL-CB-225. No actual model trials.
+
+CB-226 omega_tome_cb226_router.py: bounded English routing to pinned CB-215 adaptor, 339 controls both isolated modes; see inventory-2026-12-08-cb226.json and PROVISIONAL-CB-226. General semantic navigation and fresh-model comparative qualification outstanding.
