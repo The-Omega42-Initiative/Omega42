@@ -1869,6 +1869,15 @@
       "claim": "ΩARD v0.1 deterministic task dispatch retains release-critical blockers during admissible fallback, enforces verified dependencies and explicit authorization; 15 controls pass in isolated normal and optimized Python.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v01.md",
       "note": "Exact instrument dbb4bff7, independent review requested. Caller-supplied status and authorization untrusted until authenticated; no launch authority or canonical integration."
+    },
+    {
+      "id": "CB-217",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩARD v0.2 pinned event replay reconstructs research state; typed impulse, clock and native closure prototypes; 24 controls pass both isolated Python modes.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v02.md",
+      "note": "Exact source f553640c; external trusted pins required, synthetic single-task review, no authenticated reviewer or production authorization. Independent review requested; CB-215 remains blocked."
     }
   ]
 }
