@@ -1859,7 +1859,7 @@
       "status": "PROPOSED",
       "claim": "Recovered TOME distribution candidate: seven source entries and four reconstructed download texts match; exact adaptor passes 729 oracle comparisons and 10 controls in both Python modes.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb215_distribution.md",
-      "note": "Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455; full Python builder/distribution replay, CI, independent verification, behavioural qualification and release pending; launch hold. Original patch and regression exact source recovered; patch synthetic selftest passed both modes; original checkout regression pending; see records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md. Actual candidate CI run 48083234126 fails L-493 step 68: three updated files not re-embedded; site and evidence checks pass. See records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md. Full replay/rebuild blocked by local DNS; no launch. CB-222 actual isolated remote pinned replay run 48128379894 SUCCESS: both full regression instruments both modes; builder --check and --selftest-at all four downloads PASS. L-493 release rebuild and behavioural qualification still pending. See CB-222 report."
+      "note": "Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455; full Python builder/distribution replay, CI, independent verification, behavioural qualification and release pending; launch hold. Original patch and regression exact source recovered; patch synthetic selftest passed both modes; original checkout regression pending; see records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md. Actual candidate CI run 48083234126 fails L-493 step 68: three updated files not re-embedded; site and evidence checks pass. See records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md. Full replay/rebuild blocked by local DNS; no launch. CB-222 actual isolated remote pinned replay run 48128379894 SUCCESS: both full regression instruments both modes; builder --check and --selftest-at all four downloads PASS. L-493 release rebuild and behavioural qualification still pending. See CB-222 report. CB-223 targeted remote reconstruction stage and artifact upload PASS (run 48131780503); complete CI, artifact review and candidate integration pending."
     },
     {
       "id": "CB-216",
@@ -1923,6 +1923,15 @@
       "claim": "Actual pinned CB-215 distribution regressions and builder replay pass remote diagnostic CI; new known-answer tests pass 90 network and 30 clock cases, reject 120 corrupt witnesses in both Python modes.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb222_qualification.md",
       "note": "Diagnostic branch run 48128379894, instrument a12263d5. No blinded model comparison or release rebuild; independent review requested; launch held."
+    },
+    {
+      "id": "CB-223",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Targeted remote release reconstruction stage passes original L-493, AI edition, distribution and checksum checks; diagnostic artifact uploaded. Comparative trial protocol preserved, not run.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb223_rebuild.md",
+      "note": "Workflow e381b85d, run 48131780503, artifact 16200831005 expires in 30 days; complete CI pending at observation; no visual/redaction review, no candidate/main integration. Independent review requested."
     }
   ]
 }
