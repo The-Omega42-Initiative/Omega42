@@ -87,6 +87,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_ard_v04.py', 'ARD V04 PASS 21 controls'),
     ('../instruments/preservation/omega_ard_v05.py', 'ARD V05 PASS 27 controls'),
     ('../instruments/preservation/omega_ard_v06.py', 'ARD V06 PASS 13 controls'),
+    ('../instruments/preservation/omega_tome_qualification_cb222.py', 'CB222 KNOWN ANSWER PASS 90 networks; 30 clock roots; 120 corrupted witnesses'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
