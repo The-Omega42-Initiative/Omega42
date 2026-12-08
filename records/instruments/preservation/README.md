@@ -93,3 +93,5 @@ CB-219 ΩARD v0.4: omega_ard_v04.py; exact rational DC network and clock interva
 CB-220 ΩARD v0.5: omega_ard_v05.py and exact ard_v05_grid.json, ard_v05_clock.json; solver-independent witness checker, 27 controls both isolated modes and separate solver-free validation. See inventory-2026-12-08-ard-v05.json. Certificates have no trailing newline; preserve exact bytes. Producer selftest depends on pinned v0.4.
 
 CB-221 ΩARD v0.6: omega_ard_v06.py; pinned v0.5 checker, certificate-bound event replay and revocation, both isolated modes 13 controls pass. See inventory-2026-12-08-ard-v06.json and PROVISIONAL-CB-221. Preserve prior versions.
+
+CB-222 omega_tome_qualification_cb222.py: known-answer network/clock and corrupted-witness tests, both isolated modes PASS; pinned remote distribution diagnostic workflow and successful run recorded in inventory-2026-12-08-cb222.json. No release qualification.
