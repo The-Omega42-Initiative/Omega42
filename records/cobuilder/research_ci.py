@@ -72,6 +72,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_sparse_response.py', 'SPARSE RESPONSE PASS 12 systems; massless control'),
     ('../instruments/preservation/omega_spectral_dimension.py', 'SPECTRAL DIMENSION PASS 8 orbit depths; 7 scaling windows; 3 matrix controls'),
     ('../instruments/preservation/omega_green_scaling.py', 'GREEN SCALING PASS 21 FFT differences; 3 scaling windows; 4 fixed-depth comparisons'),
+    ('../instruments/preservation/omega_metric_response.py', 'METRIC RESPONSE PASS 42 FFT differences; 63 scaling comparisons'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
@@ -90,7 +91,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
 ]
 
 
-NEEDS = {'omega_horizon_control.py': 'sympy', '../instruments/preservation/omega_sparse_response.py': 'numpy', '../instruments/preservation/omega_spectral_dimension.py': 'numpy', '../instruments/preservation/omega_green_scaling.py': 'numpy'}   # third-party modules a certificate imports
+NEEDS = {'omega_horizon_control.py': 'sympy', '../instruments/preservation/omega_sparse_response.py': 'numpy', '../instruments/preservation/omega_spectral_dimension.py': 'numpy', '../instruments/preservation/omega_green_scaling.py': 'numpy', '../instruments/preservation/omega_metric_response.py': 'numpy'}   # third-party modules a certificate imports
 
 
 def available(entry):

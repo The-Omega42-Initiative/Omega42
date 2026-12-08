@@ -1806,6 +1806,15 @@
       "claim": "Neutralized finite Green differences reproduce approximate inverse-distance behavior on constructed 3D product and logarithmic 2D control; exact partial Fourier formula and local FFT comparisons passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_green_scaling.md",
       "note": "Independent verification pending; standard product Laplacian behavior, no physical gravity or joint-limit proof."
+    },
+    {
+      "id": "CB-210",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Weighted and diagonally coupled recurrence tori admit metric-corrected approximate inverse-distance Green differences in tested axial and off-axis directions. Local isolated normal/optimized tests passed.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_metric_response.md",
+      "note": "Independent verification pending; chosen constant weights, flat metric, no gravity or general isotropy claim."
     }
   ]
 }

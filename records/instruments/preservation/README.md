@@ -62,3 +62,6 @@ Spectral dimension: omega_spectral_dimension.py, NumPy required; fixed domain fi
 
 
 Green scaling: omega_green_scaling.py, NumPy required; compensated massless Green differences on CB-208 product, 2D/3D comparison. Numerical evidence, not gravity.
+
+
+Metric response: omega_metric_response.py, NumPy required; weighted and diagonal couplings, off-axis Green differences and metric control. Constant flat metric; not gravity.

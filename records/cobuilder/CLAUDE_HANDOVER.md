@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0y — Off-axis metric response, 8 December 2026
+
+CB-210: omega_metric_response.py; weights and diagonal e1+e3 coupling on CB-208 torus, M from symbol, effective metric Green difference. Both local -I/-I -O passed 42 FFT differences, 63 scaling comparisons plus residual/reflection checks. Final max errors uniform 0.4033%, weighted 1.0025%, diagonal 0.2635%; raw unit Euclidean control fails anisotropic models. Constant M flat; no physical gravity, joint-limit proof or intrinsic coupling. See provisional finding and 2026-12-08_chatgpt_metric_response.md. Independent review requested; prior CB-188–209 queue open. Next native norm-dependent inhomogeneous weights and covariance constraints, actual holonomy linkage. Full CI, release and canonical trial pending; main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0x — Neutralized Green scaling, 8 December 2026
 
 CB-209: omega_green_scaling.py; exact finite partial Fourier difference formula for CB-208 product tori, compensated zero mode. 21 FFT differences/3 residual checks, 3 scaling windows and 4 fixed-depth comparisons pass local normal/-O identical. At q243 r12 axial 3D ratios within 0.404% of continuum inverse-distance difference, 2D logarithmic control within 1.680%. No full large graph, joint-limit proof, physical gravity or actual holonomy coupling. Initial sign error corrected by FFT check. See provisional finding and 2026-12-08_chatgpt_green_scaling.md. Independent verification requested; CB-188–208 queue open. Next finite-size error proof, off-axis/anisotropy tests and nonproduct coupling. Full CI/release pending, main unchanged. Earlier checkpoints retained.
