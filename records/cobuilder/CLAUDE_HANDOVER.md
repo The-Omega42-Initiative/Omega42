@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0r — Local polar holonomy and static covariance constraint, 8 December 2026
+
+CB-203: sparse CB-202 graph supports uniformly negative raw polar square holonomy, but odd transverse Wilson loops reverse under A, proving static gauge-covariance obstruction. General strip product implies even negative-face count, upper density (q-1)/q. Source-norm normalized connection is flat; chosen full-norm-square selector gives statically covariant nonflat connection, two negative faces per strip. Involution p(z)=(256z)^-1 classifies selector counts and attains upper bound. Local normal/-O tests identical, depths2–5, 88,560 face cases per mode, 520 selector masks in q3/q9. See 2026-12-08_chatgpt_local_polar.md and provisional finding. No physical curvature/unique selector or compatible inverse limit claimed; maximal count proof plus unit tests, not full graph enumeration. Next depth-compatible selectors, variational selection and dynamical coupling. Prior CB-188–202 queue open; canonical replay/trial pending. Independent review requested, CI registered, full suite not run, main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0q — Sparse normalized recurrence, 8 December 2026
 
 CB-202: T=N^-1 A on primitive states, invariant J=N-N^-1 labels q cycles; S=4I connects them. Antipodal quotient C_(4q) Cartesian C_q (q=1 C4), degree4 and A-covariant, global negative T loop but flat mixed squares. Proof and actual isolated normal/-O tests depths1–5 (59048 primitive state-depth instances per mode) preserved. Conditional graph, no physical curvature, F-30 unaffected in its own scope. See 2026-12-08_chatgpt_sparse_norm.md and provisional finding. Independent review requested; prior CB-188–201 queue open, canonical replay/trial pending. Next investigate sparse full-unit transports and local nonflatness or obstruction. Full CI not run, main unchanged. Earlier checkpoints retained.

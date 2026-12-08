@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "9cefb323cc13ac6949605fe0e8bfdc3bb9c8741c",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_local_polar.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "8a477caa80f29917c4820cf2563d7d3bc9c5f7a2",
+      "sha256": "dadcb8404211c4d39325fdcb486fed0adea4bf54ba43fc81343279744fd8fe9a",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library; mathematical CB-202 normal form",
+      "reproduce": "python3 -I records/instruments/preservation/omega_local_polar.py; repeat with -O"
+    }
+  ]
+}

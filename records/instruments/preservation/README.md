@@ -41,3 +41,6 @@ Native ray holonomy: omega_native_ray_holonomy.py; mod3 polar-pairing C4 and nor
 
 
 Sparse normalized recurrence: omega_sparse_norm.py; primitive invariant and degree-four antipodal graph, flat local squares and global orientation twist. See provisional finding and inventory.
+
+
+Local polar holonomy: omega_local_polar.py; three connections on sparse primitive quotient, odd-width obstruction and norm-selector count classification. See CB-203 provisional finding and inventory.

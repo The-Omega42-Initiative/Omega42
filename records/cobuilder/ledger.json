@@ -1743,6 +1743,15 @@
       "claim": "Full-depth normalized recurrence with complete primitive cycle invariant J; connected sparse A-covariant antipodal quotient, flat mixed squares and global Z2 holonomy. Actual local normal/optimized depth1–5 tests pass.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_sparse_norm.md",
       "note": "Independent verification and novelty review pending; no physical claim."
+    },
+    {
+      "id": "CB-203",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Sparse polar Z2 local holonomy, odd-width static covariance obstruction, and full-depth norm-selective covariant repair; exact selector count/density bound. Normal and optimized local depth2–5 tests passed.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_local_polar.md",
+      "note": "Independent verification pending. Chosen graph/connection, not physical gravity or inverse-limit claim."
     }
   ]
 }
