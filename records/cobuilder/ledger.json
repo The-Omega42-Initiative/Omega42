@@ -1680,6 +1680,15 @@
       "claim": "ΩAIS v0.1 selects direct/regional parity solver, uses structural cache keys and bounded LRU. Both modes passed 558 brute and 81 large queries plus controls. Conditional speed advantage; preparation cost exceeds prior heuristic estimates.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_ais.md",
       "note": "Independent review pending; heuristic not calibrated. No canonical integration."
+    },
+    {
+      "id": "CB-196",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Recovered seven-instrument queue replay, conservative ΩAIS cost gate and typed dual-route parity prototype. Exact-source replay 14/14; dual route 120 cases plus four controls per mode.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_tome_consolidation.md",
+      "note": "Independent review pending. Typed pilot, not canonical four-arm navigation; no release integration."
     }
   ]
 }

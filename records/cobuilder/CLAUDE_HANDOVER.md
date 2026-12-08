@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0k — TOME consolidation, 8 December 2026
+
+CB-196: seven-item recovery queue from 7 Dec replayed exact repository sources, 14/14 exit zero identical outputs; census scripts report only. ΩAIS repeat 558+81 per mode; new conservative cost gate thresholds 13/23/159 for tested workload with 25% illustrative margin. Typed dual-route parity pilot 120 graphs plus four controls each mode; source and lifted counts match. Both instruments preserved, CI entries registered, full suite not run. Not canonical four-arm integration, not automatic cost dispatch, no independent AI review yet. Next actual dual-navigation claim audit and canonical integration, remaining APL replay, validate cost-gate integration. See mailbox report 2026-12-08_chatgpt_tome_consolidation.md. Main unchanged; earlier checkpoints retained.
+
+
 ## 0.0j — ΩAIS adaptive parity selection, 8 December 2026
 
 CB-195: omega_ais.py prepared plan dispatch, full structural key and bounded LRU; local -I/-I -O each passed 558 brute comparisons + 81 large queries, cache/validation controls. Stable normal sat 3.38x faster per query, direct route overhead measured; median-derived mixed break-even 19 queries vs heuristic 3, needs calibration. Read report 2026-12-08_chatgpt_ais.md. No hard resource cap, caller must reprepare when inputs change; not general TOME dispatcher. Archive and CI registered, independent review pending. Next calibrate cost model, then prioritize recovered instrument replay and canonical+TOME integration; no main change or full CI. Earlier checkpoints retained.
