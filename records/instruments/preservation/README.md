@@ -83,3 +83,5 @@ CB-215: omega_tome_distribution_regression.py and exact omega_tome_cb215_adaptor
 CB-215 original recovered: omega_tome_cb215_regression.py and omega_tome_release_patch.py (archival, do not reapply). See inventory-2026-12-08-cb215-original.json.
 
 CB-216 ΩARD v0.1: omega_ard.py; deterministic priority and gate blocker dispatch, stdlib, both isolated modes pass. See inventory-2026-12-08-ard.json and PROVISIONAL-CB-216. No release authority.
+
+CB-217 ΩARD v0.2: omega_ard_v02.py; pinned evidence replay and typed impulse/clock/native closure; stdlib, 24 controls both isolated modes, see inventory-2026-12-08-ard-v02.json and PROVISIONAL-CB-217. Preserve v0.1. No authority or release claim.
