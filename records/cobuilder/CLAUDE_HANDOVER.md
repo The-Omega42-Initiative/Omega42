@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0x — Neutralized Green scaling, 8 December 2026
+
+CB-209: omega_green_scaling.py; exact finite partial Fourier difference formula for CB-208 product tori, compensated zero mode. 21 FFT differences/3 residual checks, 3 scaling windows and 4 fixed-depth comparisons pass local normal/-O identical. At q243 r12 axial 3D ratios within 0.404% of continuum inverse-distance difference, 2D logarithmic control within 1.680%. No full large graph, joint-limit proof, physical gravity or actual holonomy coupling. Initial sign error corrected by FFT check. See provisional finding and 2026-12-08_chatgpt_green_scaling.md. Independent verification requested; CB-188–208 queue open. Next finite-size error proof, off-axis/anisotropy tests and nonproduct coupling. Full CI/release pending, main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0w — Spectral dimension and growing tribonacci direction, 8 December 2026
 
 CB-208: omega_spectral_dimension.py; selected primitive T3 orbit period13q, first lift T3^13=4I mod9, constructed independent product C_(4q) x C_q x C_(13q) degree6. Spectral dimension tends to3 in t=q scaling; fixed 27/13 fiber tends to zero contribution. Local -I/-I -O pass 8 orbit depths, 7 scaling windows, 3 small matrix controls. Factor spectra, no full large graph. Product independence and orbit selection assumptions; no physical dimension or 1/r result. See provisional finding and 2026-12-08_chatgpt_spectral_dimension.md. Independent review requested; prior CB-188–207 queue open. Next neutralized 3D Green kernel and 2D control, nonproduct coupling. Full CI and release pending, main unchanged. Earlier checkpoints retained.

@@ -1797,6 +1797,15 @@
       "claim": "Selected growing tribonacci orbit provides a third product direction with limiting spectral dimension 3; fixed finite domain fiber does not. Local normal/optimized numerical and orbit checks passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_spectral_dimension.md",
       "note": "Independent verification pending; constructed product, not physical dimensional emergence."
+    },
+    {
+      "id": "CB-209",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Neutralized finite Green differences reproduce approximate inverse-distance behavior on constructed 3D product and logarithmic 2D control; exact partial Fourier formula and local FFT comparisons passed.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_green_scaling.md",
+      "note": "Independent verification pending; standard product Laplacian behavior, no physical gravity or joint-limit proof."
     }
   ]
 }

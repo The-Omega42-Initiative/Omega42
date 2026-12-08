@@ -59,3 +59,6 @@ Sparse Gaussian response: omega_sparse_response.py, NumPy required; inverse Hess
 
 
 Spectral dimension: omega_spectral_dimension.py, NumPy required; fixed domain fiber versus growing tribonacci orbit product. Conditional construction, no physical dimension claim.
+
+
+Green scaling: omega_green_scaling.py, NumPy required; compensated massless Green differences on CB-208 product, 2D/3D comparison. Numerical evidence, not gravity.
