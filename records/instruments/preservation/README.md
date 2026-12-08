@@ -97,3 +97,5 @@ CB-221 ΩARD v0.6: omega_ard_v06.py; pinned v0.5 checker, certificate-bound even
 CB-222 omega_tome_qualification_cb222.py: known-answer network/clock and corrupted-witness tests, both isolated modes PASS; pinned remote distribution diagnostic workflow and successful run recorded in inventory-2026-12-08-cb222.json. No release qualification.
 
 CB-224 omega_tome_cb224_artifact_audit.py: independent exact archive and OOXML/three embedded source checks; both isolated modes PASS against artifact 16200831005. External pinned ZIP required; not unconditional research CI. Inventory-2026-12-08-cb224.json (lowercase inventory filename) records source and permanent proposal commit bb762f0d.
+
+CB-225 omega_tome_cb225_trial_audit.py --selftest: 16 controls pass both isolated modes, prospective trial record integrity only; see inventory-2026-12-08-cb225.json and PROVISIONAL-CB-225. No actual model trials.
