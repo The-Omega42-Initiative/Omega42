@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0s — Selector refinement and interruption recovery, 8 December 2026
+
+CB-204: recovered CB-203 already committed e30d67b7, exact finding/report/source read. New omega_selector_tower.py maximal first-nonzero-ternary-digit selector and strict pullback obstruction; local -I/-I -O depths1–8 pass identical logs, selector-level only. One sign and two face signs change over fixed lower fiber per refinement. Not strictly compatible or physical curvature; no dynamical derivation. See 2026-12-08_chatgpt_selector_tower.md and provisional finding. Prior CB-188–203 queue open; independent review requested. Next variational selection and continuity; canonical replay/trial pending. Full CI not run, main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0r — Local polar holonomy and static covariance constraint, 8 December 2026
 
 CB-203: sparse CB-202 graph supports uniformly negative raw polar square holonomy, but odd transverse Wilson loops reverse under A, proving static gauge-covariance obstruction. General strip product implies even negative-face count, upper density (q-1)/q. Source-norm normalized connection is flat; chosen full-norm-square selector gives statically covariant nonflat connection, two negative faces per strip. Involution p(z)=(256z)^-1 classifies selector counts and attains upper bound. Local normal/-O tests identical, depths2–5, 88,560 face cases per mode, 520 selector masks in q3/q9. See 2026-12-08_chatgpt_local_polar.md and provisional finding. No physical curvature/unique selector or compatible inverse limit claimed; maximal count proof plus unit tests, not full graph enumeration. Next depth-compatible selectors, variational selection and dynamical coupling. Prior CB-188–202 queue open; canonical replay/trial pending. Independent review requested, CI registered, full suite not run, main unchanged. Earlier checkpoints retained.

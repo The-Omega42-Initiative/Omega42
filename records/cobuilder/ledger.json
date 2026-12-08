@@ -1752,6 +1752,15 @@
       "claim": "Sparse polar Z2 local holonomy, odd-width static covariance obstruction, and full-depth norm-selective covariant repair; exact selector count/density bound. Normal and optimized local depth2–5 tests passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_local_polar.md",
       "note": "Independent verification pending. Chosen graph/connection, not physical gravity or inverse-limit claim."
+    },
+    {
+      "id": "CB-204",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Maximal ternary leading-digit norm selector and strict pullback obstruction; one sign and two face signs change at each refinement. Local selector tests depths1–8 passed both modes. Interrupted CB-203 recovered.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_tower.md",
+      "note": "Independent verification pending; no physical or canonical claim."
     }
   ]
 }

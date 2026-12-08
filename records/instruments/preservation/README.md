@@ -44,3 +44,6 @@ Sparse normalized recurrence: omega_sparse_norm.py; primitive invariant and degr
 
 
 Local polar holonomy: omega_local_polar.py; three connections on sparse primitive quotient, odd-width obstruction and norm-selector count classification. See CB-203 provisional finding and inventory.
+
+
+Selector refinement: omega_selector_tower.py; maximal norm selector and strict pullback obstruction, selector-level tests depths1–8. See inventory and provisional finding.

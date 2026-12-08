@@ -66,6 +66,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_native_ray_holonomy.py', 'NATIVE RAY HOLONOMY PASS'),
     ('../instruments/preservation/omega_sparse_norm.py', 'SPARSE NORM PASS depths 1-5'),
     ('../instruments/preservation/omega_local_polar.py', 'LOCAL POLAR PASS depths 2-5; 3 connections'),
+    ('../instruments/preservation/omega_selector_tower.py', 'SELECTOR TOWER PASS depths 1-8'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
