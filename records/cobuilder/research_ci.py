@@ -47,6 +47,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_pbc.py', 'PBC PASS 400 graphs 102400 source assignments 21009 boundary assignments'),
     ('../instruments/preservation/omega_pbc_penrose.py', 'PBC PENROSE PASS 120 queries; 3 controls'),
     ('../instruments/preservation/omega_pbc_baseline.py', 'PBC BASELINE PASS 80 queries'),
+    ('../instruments/preservation/omega_ais.py', 'AIS BENCH PASS 81 queries'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),

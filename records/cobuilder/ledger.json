@@ -1671,6 +1671,15 @@
       "claim": "ΩPBC-II exact fixed-component contraction and witness reconstruction; conditional measured performance benefit, negative all-edge-variable control. Two instruments, 200 queries per mode and three controls passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_pbc_penrose.md",
       "note": "Independent verification pending; standard parity contraction, not uniquely Penrose. No canonical integration."
+    },
+    {
+      "id": "CB-195",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩAIS v0.1 selects direct/regional parity solver, uses structural cache keys and bounded LRU. Both modes passed 558 brute and 81 large queries plus controls. Conditional speed advantage; preparation cost exceeds prior heuristic estimates.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_ais.md",
+      "note": "Independent review pending; heuristic not calibrated. No canonical integration."
     }
   ]
 }

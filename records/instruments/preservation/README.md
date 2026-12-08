@@ -17,3 +17,6 @@ First instrument: omega_recovery_algebra.py. Run python3 records/instruments/pre
 
 
 ΩPBC-II: omega_pbc_penrose.py and omega_pbc_baseline.py; fixed-component contraction, witness reconstruction and conditional performance tests. See inventory-2026-12-08-pbc-penrose.json. No universal speedup.
+
+
+ΩAIS v0.1: omega_ais.py, bounded prepared parity plan cache and routing heuristic. See inventory-2026-12-08-ais.json and mailbox report. Cost threshold not calibrated; not general TOME dispatch.

@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0j — ΩAIS adaptive parity selection, 8 December 2026
+
+CB-195: omega_ais.py prepared plan dispatch, full structural key and bounded LRU; local -I/-I -O each passed 558 brute comparisons + 81 large queries, cache/validation controls. Stable normal sat 3.38x faster per query, direct route overhead measured; median-derived mixed break-even 19 queries vs heuristic 3, needs calibration. Read report 2026-12-08_chatgpt_ais.md. No hard resource cap, caller must reprepare when inputs change; not general TOME dispatcher. Archive and CI registered, independent review pending. Next calibrate cost model, then prioritize recovered instrument replay and canonical+TOME integration; no main change or full CI. Earlier checkpoints retained.
+
+
 ## 0.0i — ΩPBC-II computational benchmark, 8 December 2026
 
 CB-194: exact fixed-component contraction and full witness reconstruction. Two preserved instruments omega_pbc_penrose.py and omega_pbc_baseline.py; local -I/-I -O both passed 120+80 queries per mode, three additional controls. Penrose patch 3994 vertices -> 28 active roots under 6258 fixed edges; stronger direct cached adjacency comparator gives 3.02x median satisfiable witness speedup, but all edges variable slower (1.63x). Generic BFS bands, no Penrose uniqueness. Full raw outputs in mailbox report; provisional finding and CI entries saved. Next validated cache invalidation/adaptive dispatcher, stronger partition controls, original instrument recovery and TOME integration. Full CI, main sync and release pending; no canonical changes. Earlier checkpoints retained.
