@@ -87,3 +87,5 @@ CB-216 ΩARD v0.1: omega_ard.py; deterministic priority and gate blocker dispatc
 CB-217 ΩARD v0.2: omega_ard_v02.py; pinned evidence replay and typed impulse/clock/native closure; stdlib, 24 controls both isolated modes, see inventory-2026-12-08-ard-v02.json and PROVISIONAL-CB-217. Preserve v0.1. No authority or release claim.
 
 CB-218 ΩARD v0.3: omega_ard_v03.py; typed route planning, native closure lift and dependency revocation; both isolated modes 159 controls pass. See inventory-2026-12-08-ard-v03.json and PROVISIONAL-CB-218. Preserve older versions.
+
+CB-219 ΩARD v0.4: omega_ard_v04.py; exact rational DC network and clock interval dual execution; both isolated modes pass 21 controls. See inventory-2026-12-08-ard-v04.json and PROVISIONAL-CB-219. Preserve prior versions.
