@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0aa — Joint variational response, 8 December 2026
+
+CB-212: omega_joint_response.py; chosen affine conductance and balanced layer probe in CB-211 variant, joint energy, reduced Hessian bound 1−8t² on box and contraction, six coupled equilibria and three zero-probe controls pass actual local -I/-I -O identical. Resistance increases under feedback; implicit susceptibility verified numerically. Static sources, no time evolution, holonomy or gravity. See provisional finding and 2026-12-08_chatgpt_joint_response.md. Prior CB-188–211 queue open; independent verification requested. Next localized 3D sources, covariance and genuine matter dynamics. Full CI and canonical replay/trial pending, main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0z — Norm-dependent responsive metric, 8 December 2026
 
 CB-211: omega_responsive_metric.py; squared norm indexes even transverse profile, source-driven chosen conductance, g=det(M) M^-1 with volume measure, nonzero continuum warped curvature and flat-coordinate control. Local -I/-I -O both pass 29520 modular checks, 4 curvature refinements, probe resistance comparisons and linear controls. Probe response increases ~11.7% at q243; no feedback of probe into geometry energy, discrete curvature or physical gravity. See provisional finding and 2026-12-08_chatgpt_responsive_metric.md. Independent review requested; CB-188–210 queue open. Next genuine joint variational response and stability, holonomy linkage. Full CI/release/canonical trial pending. Main unchanged; earlier checkpoints retained.

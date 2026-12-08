@@ -68,3 +68,6 @@ Metric response: omega_metric_response.py, NumPy required; weighted and diagonal
 
 
 Responsive metric: omega_responsive_metric.py, NumPy required; norm-indexed conductivity, chosen warped continuum volume metric, flat and balanced probe controls. Not discrete curvature or physical gravity.
+
+
+Joint static response: omega_joint_response.py, NumPy required; stable constrained affine conductance model, probe feedback and implicit susceptibility. Not time dynamics or gravity.

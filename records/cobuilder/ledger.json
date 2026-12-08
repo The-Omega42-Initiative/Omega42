@@ -1824,6 +1824,15 @@
       "claim": "Norm-indexed source-dependent conductance with chosen continuum volume metric admits nonzero warped curvature and altered balanced probe response; flat control distinguishes variable weights from curvature. Actual local normal/optimized tests pass.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_responsive_metric.md",
       "note": "Independent verification pending; selected continuum model, not discrete holonomy, reciprocal dynamics or physical gravity."
+    },
+    {
+      "id": "CB-212",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Joint static norm-layer variational model with affine conductance, stable reduced Hessian bound and source feedback; six local coupled equilibria and three controls pass both execution modes.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_joint_response.md",
+      "note": "Independent verification pending; chosen model and constrained domain, no time evolution or physical gravity."
     }
   ]
 }
