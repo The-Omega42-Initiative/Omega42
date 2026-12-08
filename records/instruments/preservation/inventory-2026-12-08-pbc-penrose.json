@@ -1,0 +1,24 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "7d0330a458c2c8a72a09234c95bb0679ddf2d25f",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_pbc_penrose.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "60760985f9966f1e44c1028b8eaa1960cefcadab",
+      "sha256": "6c906df5248a202ba0ac00563c8132865dbd239a84197c178e879b98167fb12e",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python stdlib; records/cobuilder/omega_penrose_reuse.py; baseline also imports sibling omega_pbc_penrose.py",
+      "reproduce": "python3 -I records/instruments/preservation/omega_pbc_penrose.py; repeat with -O"
+    },
+    {
+      "path": "records/instruments/preservation/omega_pbc_baseline.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "960c062b0f6073e43d82d63cd7eec81995f5abe6",
+      "sha256": "c3dfef71baab93172035220a208e0b517de9905a53ed65c886c70167b65aabff",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python stdlib; records/cobuilder/omega_penrose_reuse.py; baseline also imports sibling omega_pbc_penrose.py",
+      "reproduce": "python3 -I records/instruments/preservation/omega_pbc_baseline.py; repeat with -O"
+    }
+  ]
+}

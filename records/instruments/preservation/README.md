@@ -14,3 +14,6 @@ First instrument: omega_recovery_algebra.py. Run python3 records/instruments/pre
 
 
 ΩPBC v0.1: omega_pbc.py, exact weighted parity boundary certificates and legal gluing. See inventory-2026-12-08-pbc.json. Not a general constraint solver or full witness reconstruction.
+
+
+ΩPBC-II: omega_pbc_penrose.py and omega_pbc_baseline.py; fixed-component contraction, witness reconstruction and conditional performance tests. See inventory-2026-12-08-pbc-penrose.json. No universal speedup.

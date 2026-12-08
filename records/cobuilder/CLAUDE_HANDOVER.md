@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0i — ΩPBC-II computational benchmark, 8 December 2026
+
+CB-194: exact fixed-component contraction and full witness reconstruction. Two preserved instruments omega_pbc_penrose.py and omega_pbc_baseline.py; local -I/-I -O both passed 120+80 queries per mode, three additional controls. Penrose patch 3994 vertices -> 28 active roots under 6258 fixed edges; stronger direct cached adjacency comparator gives 3.02x median satisfiable witness speedup, but all edges variable slower (1.63x). Generic BFS bands, no Penrose uniqueness. Full raw outputs in mailbox report; provisional finding and CI entries saved. Next validated cache invalidation/adaptive dispatcher, stronger partition controls, original instrument recovery and TOME integration. Full CI, main sync and release pending; no canonical changes. Earlier checkpoints retained.
+
+
 ## 0.0h — ΩPBC weighted boundary composition, 8 December 2026
 
 CB-193: exact parity boundary summaries, consistent components touching boundary retain relative parity; eliminated components contribute factor 2 each; legal joins preserve weighted relations. Instrument records/instruments/preservation/omega_pbc.py, actual isolated normal/-O both passed 400 seeded graphs, 102400 source assignments and 21009 boundary assignments per run. Controls: inconsistent join, hidden multiplicity, invalid overlap, native seed mod9 12/24 loops 0/2 lifts. Provisional finding and CI entry saved; independent verification pending. No witness backtracking, true Penrose adapter or speedup measurement yet. Next: implement witness reconstruction, benchmark actual Penrose partition vs monolithic parity, finish recovered instrument replay. Main unchanged; full CI and branch sync pending. Earlier checkpoints retained.
