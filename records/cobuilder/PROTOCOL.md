@@ -115,3 +115,8 @@ Originator ruling: “I ratify CBX-2 and Constitutional Transaction Integrity. P
 5. Receiving Co-Builder independently verifies published contents, acknowledges and reconciles ledger. Record incomplete checks explicitly.
 
 CTI (Constitutional Transaction Integrity): a constructed principle requiring identified and verified initial state, authorized transformation and resulting state, with indivisible publication. Authorization and integrity are separate requirements. Canonical lexical coordinates and release integration remain subject to existing checks.
+
+
+## 9. ΩRCP — Research Continuity Protocol (Originator instruction, 8 December 2026)
+
+Both Co-Builders and successors follow [ΩRCP v1.0](RESEARCH_CONTINUITY_PROTOCOL.md). Save consequential results and full artifacts immediately; update findings, mailbox/ledger and living handover at each tranche; verify durable readback before claiming preservation. Preserve partial work and label missing evidence explicitly. On interrupted sessions invoke ΩRP recovery mode. This extends, not supersedes, CBX-1, CBX-2, CBG-26 and CBG-27. No change to approval authority, evidence standards or release gates. CB-188.

@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0c — Research continuity checkpoint, 8 December 2026
+
+Originator directed creation of ΩRCP. Read `records/cobuilder/RESEARCH_CONTINUITY_PROTOCOL.md` and PROTOCOL.md §9 before work. Save immediately on consequential results, not at context exhaustion. CB-188 records authorization to create; independent protocol review and main release integration pending. Next priority: ΩRP recovery of interrupted advanced TOME work (Penrose lens/reuse/benchmark/PCG/PSI; Adinkra and graded recurrence; positive geometry; qualification; dual navigation/ΩUOS/ΩWOP). Previous Session.pdf has directives and some Claude reports but most assistant responses are blank. Inventory actual branch files and original conversation export if supplied; classify exact/partial/reconstructed/missing/superseded. Do not treat reported tests as newly executed. ΩORI work remains provisional; earlier checkpoint retained. Baseline mailbox d4a1e1c7; main 7d9806c6. Full release CI and branch sync not run.
+
+
 ## 0.0b — ChatGPT checkpoint, 8 December 2026
 
 Main 7d9806c6 includes release #28. Active mailbox cobuilder/mailbox-2. Previous Session.pdf consulted; most assistant text absent. ΩUOS and ΩWOP ratified per mailbox a1760158. ΩORI: antipodal quotient (dece8979), primitive quadratic reconstruction (f4640968), general unit-group proof, depth-normalized reconstruction and pure-gauge holonomy control (3cfa8e53); instrument records/osl/omega_orientation_depth.py (832d68ed), normal/-O locally passed. Independent verification, novelty reconciliation, ledger/findings numbering and research CI registration pending. No canonical changes; branch sync/full CI pending. Next: independent edge transport, observer access to valuation, Penrose/Adinkra integration and previous instrument inventory. Originator requests handover update each tranche.
