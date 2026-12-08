@@ -1,0 +1,87 @@
+name: Preserve verified CB-223 proposal (CB-224)
+on:
+  push:
+    branches: [proposal/tome-release-rebuild-cb223]
+    paths: ['.github/workflows/tome-preserve-cb224.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preserve:
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: proposal/tome-reconstructed-cb224
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48131780503
+          artifact-ids: 16200831005
+          path: ${{ runner.temp }}/cb224
+      - name: Verify exact artifacts and bounded diff before proposal-only commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = f6be2cc9c9f2e95c31e7461f3306e790df2fc455
+          test "$(git branch --show-current)" = proposal/tome-reconstructed-cb224
+          export ART="$RUNNER_TEMP/cb224"
+          python3 - <<'PY'
+          import os, hashlib, zipfile, re, sys, shutil
+          from pathlib import Path
+          sys.path.insert(0,'tools')
+          import extract_embedded as E
+          a=Path(os.environ['ART'])
+          companion='docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx'
+          files={companion:'b7702c05c6ee787144e1e88c32579e203d68a3ad0d777704e430ce2b3918bb36',
+          'records/release_documents_SHA256.txt':'8f69395bb541e4d635b509aeb5082fe0fafcb2d0e244612cc0de6a6561d0c2ed',
+          'SHA256SUMS':'5c383b771090458c56764a0e566101bb179c4b66efe478baee0455551519b458',
+          'BASELINE.txt':'29b79bdf68e7b526b8c462b770370fc8a7665698e574fbef23f32320e1ec7066'}
+          def need(x,m):
+              if not x: raise RuntimeError(m)
+          need({str(p.relative_to(a)) for p in a.rglob('*') if p.is_file()}==set(files),'artifact inventory')
+          for p,h in files.items(): need(hashlib.sha256((a/p).read_bytes()).hexdigest()==h,'artifact hash '+p)
+          targets={'site/assets/Omega42-TOME-Navigator-Set.md','site/assets/omega42-tome-navigator.md','tools/build/navigator_downloads.py'}
+          with zipfile.ZipFile(companion) as old, zipfile.ZipFile(a/companion) as new:
+              need(old.testzip() is None and new.testzip() is None,'zip CRC')
+              need(old.namelist()==new.namelist(),'OOXML inventory')
+              need(all(old.read(p)==new.read(p) for p in old.namelist() if p!='word/document.xml'),'unrelated OOXML part')
+              def masked(z):
+                  seen=set()
+                  def mask(m):
+                      p=m.group()
+                      for t in targets:
+                          if '# ===== '+t+' BEGIN =====' in p:
+                              need(t not in seen,'duplicate block')
+                              seen.add(t)
+                              first=re.search(r'<w:t(?: [^>]*)?>.*?</w:t>',p,re.S)
+                              last=list(re.finditer(r'</w:t>',p))[-1]
+                              return p[:first.start()]+'MASKED BLOCK '+t+p[last.end():]
+                      return p
+                  s=re.sub(r'<w:p[ >].*?</w:p>',mask,z.read('word/document.xml').decode(),flags=re.S)
+                  need(seen==targets,'target inventory')
+                  return s
+              need(masked(old)==masked(new),'non-target XML changed')
+          before=E.blocks([companion]); after=E.blocks([a/companion])
+          need(set(before)==set(after),'block inventory')
+          need({p for p in before if before[p]!=after[p]}==targets,'unexpected block differences')
+          for p in targets: need(after[p].encode()==Path(p).read_bytes(),'non-public source difference')
+          for p in files:
+              if p!='BASELINE.txt': shutil.copyfile(a/p,p)
+          print('CB224 exact artifact and three-block differential PASS')
+          PY
+          python3 tools/extract_embedded.py --verify . docs/*.docx
+          python3 tools/ai_edition.py --check
+          python3 tools/build/navigator_downloads.py --check
+          sha256sum -c SHA256SUMS --quiet
+          sha256sum -c records/release_documents_SHA256.txt
+          test "$(git diff --name-only | LC_ALL=C sort)" = "$(printf '%s\n' SHA256SUMS docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx records/release_documents_SHA256.txt | LC_ALL=C sort)"
+          git add -- SHA256SUMS docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx records/release_documents_SHA256.txt
+          git -c user.name='Omega42 diagnostic build' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'CB-224 preserve exact verified CB-223 rebuilt proposal artifacts'
+          git push origin HEAD:refs/heads/proposal/tome-reconstructed-cb224
+          git rev-parse HEAD
