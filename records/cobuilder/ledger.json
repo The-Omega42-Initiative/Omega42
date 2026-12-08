@@ -1941,6 +1941,15 @@
       "claim": "Actual CB-223 69/69 diagnostic CI commands pass, L-493 zero discrepancies; exact artifact independently audited both isolated modes and three changed files preserved at bb762f0d.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb224_preservation.md",
       "note": "Native separate-job CI pending; exact differential passes, visual/redaction and independent behavioural trials outstanding. Review requested, no launch."
+    },
+    {
+      "id": "CB-225",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Three-arm prospective trial audit checks frozen design, condition declarations, missingness and paired comparisons; 16 controls pass both isolated modes with 144 synthetic records.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb225_trial_audit.md",
+      "note": "Exact instrument 9ef163ee. No real model trials or comparative advantage established; independent item setter and reviewer requested. Native CI pending at observation."
     }
   ]
 }
