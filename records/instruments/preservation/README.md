@@ -5,3 +5,6 @@ Originator directive, 8 December 2026 (CB-190). Instruments are created on the f
 Existing 71 source paths are indexed at the immutable baseline commit and full Git blob SHA in inventory-2026-12-08.json. Resolve through pinned commits, not mutable branch filenames. This avoids duplicate embedding under L-493 and broken imports. New standalone instruments live here. Historical operational sources remain in place; append future versions, never erase prior references. This is a scoped inventory, not a complete historical census or verification certificate. Do not delete baseline history.
 
 First instrument: omega_recovery_algebra.py. Run python3 records/instruments/preservation/omega_recovery_algebra.py and python3 -O on the same path. Local outputs in both modes: 16,160,1456,13120 graded basis states; cone 40401,10100 positive; ALGEBRA RECOVERY PASS. Independent review pending.
+
+
+ΩIIP v0.1: see OMEGA_IIP.md, omega_iip.py and inventory-2026-12-08-iip.json. Run python3 -I records/instruments/preservation/omega_iip.py (repeat with -O). Research prototype; not canonical.

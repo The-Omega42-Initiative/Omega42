@@ -1635,6 +1635,15 @@
       "claim": "Dedicated instrument preservation folder and standing on-the-fly creation rule explicitly instructed by Originator. Archive created; scoped inventory and algebra audit deposited.",
       "evidence": "records/instruments/preservation/README.md",
       "note": "Independent mathematical review pending; no main release."
+    },
+    {
+      "id": "CB-191",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩIIP v0.1 checks equivariant transfer and exact source liftability using recovered qualification v2. Antipodal quotient admits 40 non-liftable classes in negation self-loop mod9; normal/optimized isolated tests 11 cases each.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_iip.md",
+      "note": "Independent verification and novelty assessment pending; no canonical integration."
     }
   ]
 }

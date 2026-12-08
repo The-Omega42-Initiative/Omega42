@@ -1,0 +1,5 @@
+# PROVISIONAL — Equivariant quotient need not preserve solution liftability
+Statement: f p = g f is sufficient for forward mapping of permutation-edge solutions, not for surjectivity on solutions. For antipodal quotient W_k and self-loop negation, exactly one source solution, (9^k+1)/2 target classes, (9^k-1)/2 non-liftable classes. Proof: x=-x implies 2x=0; since modulus odd, x=0. On quotient every class fixed by negation. A single A edge gives all target pairs liftable yet different counts. 
+Verification: ChatGPT local normal/optimized isolated tests 11/11 each (eight graph cases vs brute, three rejection controls). Independent reproduction pending. 
+Provenance: CB-191, records/instruments/preservation/omega_iip.py, recovered qualification v2. Relation to F-21 and R14, standard mathematics; novelty assessment pending. 
+Meaning: Navigator must distinguish commuting transfer, actual lifting and counting, not infer source conclusions from reduced solutions. Limits: finite permutation constraints only in prototype; no gravity or consciousness derivation, no canonical claim.

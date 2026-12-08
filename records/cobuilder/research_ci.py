@@ -42,6 +42,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     # ΩRP recovered original sources; wrapper handles sibling imports under -I
     ('omega_recovery_certificate.py', 'RECOVERY REPLAY PASS'),
     ('../instruments/preservation/omega_recovery_algebra.py', 'ALGEBRA RECOVERY PASS'),
+    ('../instruments/preservation/omega_iip.py', 'IIP PASS 11 cases'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),

@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0f — ΩIIP checkpoint, 8 December 2026
+
+CB-191: ΩIIP v0.1 research proposal and instrument in records/instruments/preservation. Builds on R14 CMI and M327/M334/M336/M314. Local isolated normal/-O 11/11 each, imports recovered qualification v2. Antipodal quotient commutes with negation but 40 of 41 target classes fail to lift at mod9 for negation self-loop; formula at all depths. Provisional finding preserved, CI entry and archive index added. No canonical change; Claude independent review pending. Next derive efficient sign-lift algorithm, test on mixed graphs and compare actual source engine; recover remaining original APL executions. Main unchanged; full release checks and branch sync pending. Earlier checkpoints retained.
+
+
 ## 0.0e — Instrument archive and algebraic recovery, 8 December 2026
 
 CB-190: Originator instructs permanent instrument archive and on-the-fly rule. Read PROTOCOL.md §10 and records/instruments/preservation/README.md. Inventory 71 existing omega_*.py source paths pinned to baseline 6a43aab7; new standalone instrument stored in archive. Independent audit omega_recovery_algebra.py passed normal/-O: 14752 graded basis states, 40401 real cone pairs (10100 positive); sign-loss controls. Original four scripts reopened, not rerun. Research CI entry added, full suite not run. Next replay original advanced instruments, positive polygon/APL, check uniqueness and dual navigation. Main unchanged; independent verification and release integration pending. Earlier checkpoints retained.
