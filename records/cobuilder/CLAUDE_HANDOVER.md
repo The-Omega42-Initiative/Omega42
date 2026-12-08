@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0e — Instrument archive and algebraic recovery, 8 December 2026
+
+CB-190: Originator instructs permanent instrument archive and on-the-fly rule. Read PROTOCOL.md §10 and records/instruments/preservation/README.md. Inventory 71 existing omega_*.py source paths pinned to baseline 6a43aab7; new standalone instrument stored in archive. Independent audit omega_recovery_algebra.py passed normal/-O: 14752 graded basis states, 40401 real cone pairs (10100 positive); sign-loss controls. Original four scripts reopened, not rerun. Research CI entry added, full suite not run. Next replay original advanced instruments, positive polygon/APL, check uniqueness and dual navigation. Main unchanged; independent verification and release integration pending. Earlier checkpoints retained.
+
+
 ## 0.0d — ΩRP recovery tranche I, 8 December 2026
 
 CB-189: all four known missing instrument sources recovered from file library, including qualification v1 and corrected v2. Exact bytes verified by Git blob IDs; five files preserved in records/cobuilder, v1 named omega_tome_qualification_v1.py (superseded). 10/10 local normal/-O executions, 2/2 isolated wrapper replays; wrapper registered in research CI, full suite not run. Report: 2026-12-08_chatgpt_tome_recovery_I.md. Five branch trees inspected; 13 additional scripts located, 11 reports retrieved; NRI and dual-navigation prototype also located. Next: execute 13 scripts, independently derive Adinkra/graded and positive cone formulas, reconcile novelty and integration, recover exact session prose if supplied. Main unchanged, branch sync and full release checks pending. Preserve previous checkpoints. ΩRCP approved by Originator.

@@ -120,3 +120,8 @@ CTI (Constitutional Transaction Integrity): a constructed principle requiring id
 ## 9. ΩRCP — Research Continuity Protocol (Originator instruction, 8 December 2026)
 
 Both Co-Builders and successors follow [ΩRCP v1.0](RESEARCH_CONTINUITY_PROTOCOL.md). Save consequential results and full artifacts immediately; update findings, mailbox/ledger and living handover at each tranche; verify durable readback before claiming preservation. Preserve partial work and label missing evidence explicitly. On interrupted sessions invoke ΩRP recovery mode. This extends, not supersedes, CBX-1, CBX-2, CBG-26 and CBG-27. No change to approval authority, evidence standards or release gates. CB-188.
+
+
+## 10. Instruments on the fly and permanent preservation (Originator, 8 December 2026)
+
+Whenever research identifies the need for a new mathematical, computational, analytical or navigational instrument, develop it during that investigation wherever technically feasible. Preserve executable source immediately in `records/instruments/preservation/` or its required operational location with an immutable archive reference. Register its version, purpose, definitions, dependencies, actual test results, negative controls, limitations, applicable research CI and ΩSL linkage; submit for independent verification and update the living handover under ΩRCP. Preserve superseded versions and failed attempts. If implementation is blocked, record the specification and precise blocker. No claim of execution without execution. This standing rule binds both Co-Builders and successors. CB-190.

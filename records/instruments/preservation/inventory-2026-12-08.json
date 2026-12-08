@@ -1,0 +1,440 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "date": "2026-12-08",
+  "scope": "omega_*.py research source paths under records/cobuilder and records/osl on pinned baseline; not every historical tool",
+  "baseline": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+  "entries": [
+    {
+      "path": "records/cobuilder/omega_adaptive_aperture.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "9b6f81ceb9810b635ab1506d762a9ed41f3c54d3",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_adaptive_certificate.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "bc69ca1c5fe46c9a0019d75a56357d05adbaa8f1",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_adaptive_information.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "e4042207f32c95674ff29abce2a2960d62646309",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_adinkra.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "b124d0a27c677be43d31b4a8e9085ab09d84c791",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_anticipation.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "0c0c11035249bc612d3417468ab116f56d2273de",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_apl_boundary.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "07047a35533eda8d70995844199d751827d01739",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_apl_compose.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "5e5a7d4668ed48b244e215a6a8d4c4514481afad",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_apl_holonomy.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "b28113fb865dac937ba8fe6bd6b28f0b10f24577",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_apl_native.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "da0e1139592c5d5eedf21ee1ffd0eea55b342006",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_apl_optimize.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "e14e90b8f6f0b3afcb56c2b0c310a1e5d004399d",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_arrow.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "d54956503857f4b4bef58b27bedebb09f39c28a1",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_becoming.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "07a8f9a02d7da36e5e5137663acf2cdb4ac9c912",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_covariant_locality.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "07ee5d84dd56d12ebd828af6e136ef236e0d43b1",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_directed_time.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "7e5ef9b3170b05b3a9916cc046d1f8db28a6a6dc",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_discovery_certificate.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "3ab98059202f5af9e0e16cae423933d0b65e4ac2",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_discovery_projective.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "a2e8b00ee8257c0d260c701d1c345617d9218f01",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_energy.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "d928a8387c8b9f445688a1e570732e195f73276a",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_extended_geometry.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "f3d756034a4f481a6eced53d4774e73ab2bf6066",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_extension_selection.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "825890088dedd3407497badc7edf3a2cd858d975",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_fertility.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "2b5f89895ce3b82911237aee83a7d9ad310a2c51",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_graded_recurrence.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "75528c7a6aa202f5261b8a71126799f62e95bc2e",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_gravity_derivation.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "42324021af65206a4bfe52bd7578d170ebb0a6f2",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_hamiltonian.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "a746cd9bd8642a84a4b90b3ee0dbc4c147428172",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_horizon_control.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "b22c665a2ecf6f4b9d75c6ec5c5531038786febf",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_horizon_holonomy.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "2f80dc90c83bca303f4dea697737517d8951a317",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_identity.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "425a2b613d87dee3417c6e8d492b2357f1001c58",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_information_geometry.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "e000eb8b8409c0a8771a6f1411e3744f24b26454",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_informational_curvature.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "148ae9e64522687f4a8ce6e239cf9fcc2faa4b7f",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_inquiry.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "6d0d82343b1d4e0e4753b256f126247b9afcfb07",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_inquiry_economics.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "b6bad3f0883ff71df666e41b45da9e03b45000e9",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_inquiry_planner.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "72c183e95c25ce1000c8cec91fd1dbf291382e71",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_intelligence_benchmark.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "1a77075943925b7f0a9cd9d60c60c9c136acf051",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_intelligence_evolution_gate.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "d92cc0ab9e0b26ba0880e2f6471bd379190574d2",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_internal_identity.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "6031bfd43ceea212802c606d0ee85b6ae44cc851",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_knowledge_depth.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "7eb331e8a199ef49949e90289ea710618cc71e54",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_knowledge_distance.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "4d58db456cb315d4df60da45ed54c611fcfe259a",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_knowledge_geometry.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "b90cfd60d88707a5f7def1a685efb4465253f847",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_knowledge_valuation.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "2682077539d4e1e1f7f14b53b9b7aac7a5b59136",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_law_form.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "1f01780708cfedab34f2c094b9a45a2562127847",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_learning_lens.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "55b250bf4227b9d30397a8605118267695e47ed2",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_locality_obstruction.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "89839987645c2e98cd1a2a39c31fe8a64a8bdef5",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_mass.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "e8257363ca01a1654a2d15e26542646cfdcce096",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_meaning_signature.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "9284e43ce3318f0287aa45e207de4df08674c29f",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_memory.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "759d2031a6538d11ecaf6218670dcbabac5711dc",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_native_positive_cone.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "bc55441fb97676e492d68def68812f84cdaf2bf7",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_navigator_readiness.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "be46b61f0bf064f1e917bc8f4c60b8f8825df203",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_nri.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "ef1001ba8f1eeddfa616fd0aebc3ece92413c75f",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_observation_time.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "0c0715bd0786ece3541b936d2c4cada3a8ba910f",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_pcg.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "81b2b492eb5ef65579b3dcf1fbe5262920debbcd",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_penrose_benchmark.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "5b625922a8d6452049360b835169df3c886dd693",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_penrose_lens.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "d5318b661ebb1be50a9105cbc0ba6396c85d6ae0",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_penrose_reuse.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "30daafe57f4adc38a0561949b6c01a5d33b87247",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_persistent.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "db9f9f62befc365ffc9c0d89980ea58d7d555536",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_positive_geometry.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "cbdcc69ab07fe1004e792b2b8724619579c5930c",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_propagation.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "3f1d5fbe680dc0bbfc1002246d67606d5cc12400",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_psi.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "3f7c2cbe612f59efb93f2755dc4853704053d7bf",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_qi.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "c931172dd2508622428f7e04e6539a49f2b3dc4f",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_reciprocal.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "c3d0b9a7e3617e01a3d98562f906364592043589",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_recovery_certificate.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "50cca672ed7c724060bb70c6d55ce96300b60fce",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_relational_economy.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "96dd65ff5ed4dbd09d8cea43e7e78c9ded281e17",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_selective_relationships.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "922d6a76c168c7b92489bc5dc9411415e46ea72e",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_self_observation.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "5fda29cf1189d322412d55a5e524e47dbd6fa65f",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_structural_legitimacy.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "f091b5197c268f4c19f8e739d73cbd676fb592a8",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_structural_necessity.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "53fbe5b0b3500970983303beeb48f34cf6e22fcc",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_sync.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "d2e1f0786c9b88496861842ad146adef50bb3d64",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_tome_qualification.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "4e3fa7a9c8e7b9b7bd0ea081f21339ac8a6f5aa6",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_tome_qualification_v1.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "cc3a4e327037912e990898bb12b4125bf856997f",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_understanding.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "f612eb6fcd7ecebe70b135c1b82b5d5e749d9f9a",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/cobuilder/omega_unification_shared_operator.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "f5c05357cb05be252980c81b6050ecc73e9eebdb",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/osl/omega_orientation.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "29fb42eeffc0f67d860edc30c930eb708f6e53f0",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/osl/omega_orientation_depth.py",
+      "commit": "6a43aab7aac6c6cbdcd2c75c42720b41b89514cb",
+      "git_blob": "b725fa849dc86389ae701a7cf5e36fc96b3b98b6",
+      "status": "source located; individual verification status not inferred"
+    },
+    {
+      "path": "records/instruments/preservation/omega_recovery_algebra.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "5ef2d3ceb8033d3d6fe4e3d0ff5793cce4fbdf68",
+      "status": "local normal and -O passed; independent review pending"
+    }
+  ]
+}

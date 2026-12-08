@@ -41,6 +41,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_horizon_control.py', 'F31 invariant dimension 4; 9 chord checks PASS'),
     # ΩRP recovered original sources; wrapper handles sibling imports under -I
     ('omega_recovery_certificate.py', 'RECOVERY REPLAY PASS'),
+    ('../instruments/preservation/omega_recovery_algebra.py', 'ALGEBRA RECOVERY PASS'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
