@@ -1734,6 +1734,15 @@
       "claim": "Native mod3 polar-pairing C4 sign holonomy −1 and normalized recurrence T=N(x)Ax traversing C8 double cover. Local normal/optimized checks passed; depth pullback dense, no physical curvature claim.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_native_ray_holonomy.md",
       "note": "Independent review and novelty reconciliation pending."
+    },
+    {
+      "id": "CB-202",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Full-depth normalized recurrence with complete primitive cycle invariant J; connected sparse A-covariant antipodal quotient, flat mixed squares and global Z2 holonomy. Actual local normal/optimized depth1–5 tests pass.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_sparse_norm.md",
+      "note": "Independent verification and novelty review pending; no physical claim."
     }
   ]
 }

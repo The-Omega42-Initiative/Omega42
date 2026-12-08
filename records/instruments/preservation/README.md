@@ -38,3 +38,6 @@ Trial integrity correction: omega_trial_integrity.py, TRIAL_RUNBOOK.md and recor
 
 
 Native ray holonomy: omega_native_ray_holonomy.py; mod3 polar-pairing C4 and normalized C8 cover, depth pullback census. Conditional graph construction, not physical curvature.
+
+
+Sparse normalized recurrence: omega_sparse_norm.py; primitive invariant and degree-four antipodal graph, flat local squares and global orientation twist. See provisional finding and inventory.

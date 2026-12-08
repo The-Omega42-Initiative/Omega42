@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "94fd5facbc5fde4b60de87c3194d10788d0a15f6",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_sparse_norm.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "7d00e0ac5c2e37dbdcc1786d8e6e71dacc650da4",
+      "sha256": "ba203808780b42133da953a421bf902202ac27265ffa4778241f9a45ab404ff6",
+      "status": "actual local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_sparse_norm.py; repeat with -O"
+    }
+  ]
+}
