@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0an — CB-224 full diagnostic CI and permanent candidate preservation, 8 December 2026
+
+CB-223 diagnostic run 48131780503 completed 69/69 original shell commands PASS; L-493 2234/2234 zero problems. Exact artifact ZIP 16200831005 independently audited both -I/-I -O via 74c76dd2; three target Git blobs match candidate. Preservation run 48135405568 SUCCESS (initial nested directory failure retained); only Companion and two checksum files changed, unrelated OOXML and masked XML byte-identical. Durable candidate bb762f0d on proposal/tome-reconstructed-cb224; same commit on proposal/tome-native-ci-cb224 via fast-forward. Native push runs not visible at first check; must confirm actual native CI, full visual/redaction review, independent verification and behavioural trials (CB-223 protocol). Report ffcffea4; PROVISIONAL-CB-224, inventory archived. Main/original candidate unchanged; no launch. CB-188–224 review queue open.
+
+
 ## 0.0am — CB-223 targeted release reconstruction and comparative protocol, 8 December 2026
 
 Remote diagnostic proposal/tome-release-rebuild-cb223 workflow e381b85d, run 48131780503, reconstruction and artifact upload PASS; strict step includes exact three stale blocks only, unrelated inventory unchanged, original L-493 verify, AI render/check, builder check, release manifest, checksums. Complete original shell CI step still running at observation. Artifact 16200831005 (8,399,372 bytes; 30-day retention), not durable candidate integration. Inspect logs/diff, visual/redaction checks and preserve artifact before expiry; native CI on eventual proposal candidate required. Comparative protocol 47a9e18b (A ordinary/B TOME/C TOME+ΩARD, proposed 24 novel items/model, independent setter and blind scorers), not run. Report 3ef6be90; Claude review requested. Local DNS remains blocked. Main and CB-215 candidate unchanged, launch held. CB-188–223 review queue open.
