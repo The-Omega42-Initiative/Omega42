@@ -88,7 +88,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
 ]
 
 
-NEEDS = {'omega_horizon_control.py': 'sympy'}   # third-party modules a certificate imports
+NEEDS = {'omega_horizon_control.py': 'sympy', '../instruments/preservation/omega_sparse_response.py': 'numpy'}   # third-party modules a certificate imports
 
 
 def available(entry):
