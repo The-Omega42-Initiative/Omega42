@@ -1,0 +1,27 @@
+{
+  "id": "CB-229",
+  "date": "2026-12-08",
+  "proposal_commit": "612b7896a4a99baf804fa0a60cdb6fe4e078c493",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb229_discovery.js",
+      "git_blob": "09da470797b5c5a0590a32c67f2158865720c9c6",
+      "command": "node records/instruments/preservation/omega_tome_cb229_discovery.js"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb229_tower.js",
+      "git_blob": "0c57cf687e546fa0f05dfde0fbf3c70c2d256ed1",
+      "command": "node records/instruments/preservation/omega_tome_cb229_tower.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": {
+    "coding": 11715,
+    "geometry": 2609,
+    "tower": 7386
+  },
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED",
+  "scope": "synthetic finite observation codes and cochains on approximate pentagrid and square patches"
+}

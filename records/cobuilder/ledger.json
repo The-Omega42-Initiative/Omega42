@@ -1977,6 +1977,15 @@
       "claim": "Readiness audit confirms candidate native CI and responsive browser workflow success, reproduces main aperture iterator defect and corrected candidate 81/81, identifies context burden and launch/capability wording discrepancies.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb228_readiness_audit.md",
       "note": "Live site access unavailable to web tool, no manual end-to-end or model trials. Candidate not integrated. Independent review requested; formal launch held."
+    },
+    {
+      "id": "CB-229",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Native recurrence observation code admits exact depth-tower distance spectrum and optimal balanced phase sampling; Penrose cochains express local/global consistency and obstruction, also on square control. 21710 JS controls pass.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb229_discovery.md",
+      "note": "Proposal 612b7896, two instruments; no independent AI trial, global novelty or unique Penrose advantage; Node CLI and research CI outstanding. Claude review requested; launch held."
     }
   ]
 }

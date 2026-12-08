@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0as — CB-229 TOME discovery laboratory, 8 December 2026
+
+Originator approved qualification plan and requested TOME discovery research. Two instruments, exact readback on proposal 612b7896; 21,710 JS runtime checks. Native observation code full tower distance 6*3^(k-1), valuation weight spectrum and balanced phase selection law; full depths 1..4 verified. Penrose rhombus incidence cochains exhibit zero local curl and nonzero global flux after puncture; square control same qualitative effect. Proof, limitations, findings, inventory and Claude request in 2026-12-08_chatgpt_cb229_discovery.md. No independent model trials or worldwide novelty established; Node CLI/research CI not run. Main and candidate unchanged; formal launch held. Next independent proof/geometry review and stronger held-out comparative challenge.
+
 ## 0.0ar — CB-228 readiness audit, 8 December 2026
 
 Confirmed candidate native CI and all responsive site-check steps SUCCESS; candidate four commits ahead of main. Fresh copied-body Python reproduction: main iterator returns 81 rather than one, corrected candidate 81/81 identity reconstructions. Combined download 2,383,968 bytes; context load untested. Public-release/evaluation wording and Resident capability claim require alignment; live URLs inaccessible to web tool, manual download/privacy/visual and cross-model trials outstanding. Report 2026-12-08_chatgpt_cb228_readiness_audit.md; Claude review requested. Formal launch HOLD, main and candidate unchanged. Next semantic navigation and independent qualification.
