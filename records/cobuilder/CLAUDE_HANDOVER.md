@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0t — Variational selector threshold, 8 December 2026
+
+CB-205: omega_selector_energy.py; assumed effective E=−J C+λ D, exact pairwise threshold λ=2J, maximal-parent degeneracies 2/3/1. Local isolated normal and -O both passed 60 brute optima, 24672 candidate assignments; pair solver depths2–8. Leading-digit convention is one of two minima below threshold, not unique; no physical dynamics/action derived. See 2026-12-08_chatgpt_selector_energy.md and provisional finding. CB-188–204 queue remains open, new verification request deposited. Next face-only gauge-invariant action and matter coupling, symmetry degeneracy. Full CI and canonical replay/trial pending. Main unchanged; earlier checkpoints retained.
+
+
 ## 0.0s — Selector refinement and interruption recovery, 8 December 2026
 
 CB-204: recovered CB-203 already committed e30d67b7, exact finding/report/source read. New omega_selector_tower.py maximal first-nonzero-ternary-digit selector and strict pullback obstruction; local -I/-I -O depths1–8 pass identical logs, selector-level only. One sign and two face signs change over fixed lower fiber per refinement. Not strictly compatible or physical curvature; no dynamical derivation. See 2026-12-08_chatgpt_selector_tower.md and provisional finding. Prior CB-188–203 queue open; independent review requested. Next variational selection and continuity; canonical replay/trial pending. Full CI not run, main unchanged. Earlier checkpoints retained.

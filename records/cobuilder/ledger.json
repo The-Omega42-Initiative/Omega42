@@ -1761,6 +1761,15 @@
       "claim": "Maximal ternary leading-digit norm selector and strict pullback obstruction; one sign and two face signs change at each refinement. Local selector tests depths1–8 passed both modes. Interrupted CB-203 recovered.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_tower.md",
       "note": "Independent verification pending; no physical or canonical claim."
+    },
+    {
+      "id": "CB-205",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact selector-level variational threshold λ=2J and residual degeneracy under chosen energy. Local isolated normal/optimized pass 60 brute optima and depth2–8 pair tests.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_energy.md",
+      "note": "Independent verification pending. Assumed effective energy, no physical dynamics or canonical claim."
     }
   ]
 }
