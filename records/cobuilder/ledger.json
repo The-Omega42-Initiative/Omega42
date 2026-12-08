@@ -1842,6 +1842,15 @@
       "claim": "Localized static 3D backreaction with sufficient constrained stability bound and transformed-source covariance. Executed partial TOME calibration and typed research workflow; local normal/optimized tests passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_localized_response.md",
       "note": "Independent verification pending; no full canonical TOME conformance, gravity or physical dynamics."
+    },
+    {
+      "id": "CB-214",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "TOME priority real-world qualification: actual main manifest 4/7 mismatched, candidate iterator repair and three archived executable pilots pass local normal/optimized. Formal launch qualification pending.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_tome_realworld.md",
+      "note": "Originator priority directive recorded; tests are manual typed prototypes, not full canonical or cross-model qualification. Independent review requested."
     }
   ]
 }

@@ -74,3 +74,6 @@ Joint static response: omega_joint_response.py, NumPy required; stable constrain
 
 
 Localized response: omega_localized_response.py, NumPy/SciPy; TOME manual calibration, typed static localized response and covariance. See inventory and provisional finding.
+
+
+TOME qualification: omega_tome_readiness.py, omega_realworld_pilot.py, omega_applied_benchmarks.py; source/iterator controls and typed practical applications. See inventory and mailbox. No automatic TOME certification or public release.

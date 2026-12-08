@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ac — TOME priority, real-world qualification and release blockers, 8 December 2026
+
+CB-214: Originator prioritizes fully functional TOME before formal launch. Main manifest comparison 4/7 mismatched; readiness prototype detects stale sources, wrapper mutations, fixes observation iterator bug in candidate adaptor; actual repository rebuild not done. Three exact tested instruments archived, normal/-O replay identical: readiness, realworld pilot with v2 engine, applied MATPOWER DC and atomic-clock benchmarks. Typed manual encoding, no automatic dispatch or improved AI certification; clock precision cancellation and unit contract identified, native antipodal blind quotient confirmed. See 2026-12-08_chatgpt_tome_realworld.md and inventory. Prior CB-188–213 queue remains open. Next: real checkout builder repair, actual source/body/wrapper gate and reproducible rebuild, typed precision/unit/solver dispatch, held-out blinded comparative tests with independent models. Public launch withheld pending qualification and Originator ratification; main unchanged. Earlier checkpoints retained.
+
+
 ## 0.0ab — TOME-assisted localized response, 8 December 2026
 
 CB-213: selected TOME v1.2 adaptor read, manually reconstructed kernel calibration executed, partial operational conformance only. omega_localized_response.py extends CB-212 to 3D balanced dipole; bound 1−24t², actual -I/-I -O identical four equilibria, four transformed-source covariance tests, two zero controls. Chosen static model, no gravity/holonomy. See provisional finding and 2026-12-08_chatgpt_localized_response.md. Record TOME operation trace in future tranches; no claim of full canonical navigation or validated superiority. Independent review requested; prior CB-188–212 queue open. Next multi-source interaction and actual holonomy linkage; full CI and canonical trials pending. Main unchanged.

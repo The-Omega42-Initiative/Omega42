@@ -76,6 +76,9 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_responsive_metric.py', 'RESPONSIVE METRIC PASS 4 depths; 4 curvature refinements; flat and linear controls'),
     ('../instruments/preservation/omega_joint_response.py', 'JOINT RESPONSE PASS 6 coupled equilibria; 3 zero-probe controls'),
     ('../instruments/preservation/omega_localized_response.py', 'LOCALIZED RESPONSE PASS 4 equilibria; 4 covariance controls; 2 zero controls'),
+    ('../instruments/preservation/omega_tome_readiness.py', 'TOME READINESS PASS 7 source mutations; 2 wrapper controls; 81 states/fibers; iterator and rejection controls'),
+    ('../instruments/preservation/omega_realworld_pilot.py', 'REALWORLD PILOT PASS 4 cases; budget control'),
+    ('../instruments/preservation/omega_applied_benchmarks.py', 'APPLIED BENCHMARK PASS 2 cases; numerical and negative controls'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
@@ -94,7 +97,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
 ]
 
 
-NEEDS = {'omega_horizon_control.py': 'sympy', '../instruments/preservation/omega_sparse_response.py': 'numpy', '../instruments/preservation/omega_spectral_dimension.py': 'numpy', '../instruments/preservation/omega_green_scaling.py': 'numpy', '../instruments/preservation/omega_metric_response.py': 'numpy', '../instruments/preservation/omega_responsive_metric.py': 'numpy', '../instruments/preservation/omega_joint_response.py': 'numpy', '../instruments/preservation/omega_localized_response.py': 'scipy'}   # third-party modules a certificate imports
+NEEDS = {'omega_horizon_control.py': 'sympy', '../instruments/preservation/omega_sparse_response.py': 'numpy', '../instruments/preservation/omega_spectral_dimension.py': 'numpy', '../instruments/preservation/omega_green_scaling.py': 'numpy', '../instruments/preservation/omega_metric_response.py': 'numpy', '../instruments/preservation/omega_responsive_metric.py': 'numpy', '../instruments/preservation/omega_joint_response.py': 'numpy', '../instruments/preservation/omega_localized_response.py': 'scipy', '../instruments/preservation/omega_applied_benchmarks.py': 'numpy'}   # third-party modules a certificate imports
 
 
 def available(entry):

@@ -1,0 +1,33 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "ad5e10901293f58aa4eab1d449001cc035345df0",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_tome_readiness.py",
+      "git_blob": "5ab727f425a5df3726c0dab9c803c417aab925a3",
+      "sha256": "b064881d6547a096fdea05faa783a1b2ba43ab66b08c77792a1ab36a13af359f",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_tome_readiness.py; repeat -O",
+      "marker": "TOME READINESS PASS 7 source mutations; 2 wrapper controls; 81 states/fibers; iterator and rejection controls"
+    },
+    {
+      "path": "records/instruments/preservation/omega_realworld_pilot.py",
+      "git_blob": "d49943fc513825477ab37edb3fe5465510fc44f2",
+      "sha256": "98c1761ed2c312a5e5a30cbf2549988b9549a08d5e16415b7170886d3382406f",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library; records/cobuilder/omega_tome_qualification.py v2",
+      "reproduce": "python3 -I records/instruments/preservation/omega_realworld_pilot.py; repeat -O",
+      "marker": "REALWORLD PILOT PASS 4 cases; budget control"
+    },
+    {
+      "path": "records/instruments/preservation/omega_applied_benchmarks.py",
+      "git_blob": "16a60cded664b8e7cd639aa940a0292a3aa493ef",
+      "sha256": "366d8153a5c9d426eaa3c7b587a920f3c20cb3a13b7f7c55d571588cd038a257",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python, NumPy",
+      "reproduce": "python3 -I records/instruments/preservation/omega_applied_benchmarks.py; repeat -O",
+      "marker": "APPLIED BENCHMARK PASS 2 cases; numerical and negative controls"
+    }
+  ]
+}
