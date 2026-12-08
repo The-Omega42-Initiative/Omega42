@@ -1859,7 +1859,7 @@
       "status": "PROPOSED",
       "claim": "Recovered TOME distribution candidate: seven source entries and four reconstructed download texts match; exact adaptor passes 729 oracle comparisons and 10 controls in both Python modes.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb215_distribution.md",
-      "note": "Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455; full Python builder/distribution replay, CI, independent verification, behavioural qualification and release pending; launch hold. Original patch and regression exact source recovered; patch synthetic selftest passed both modes; original checkout regression pending; see records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md. Actual candidate CI run 48083234126 fails L-493 step 68: three updated files not re-embedded; site and evidence checks pass. See records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md. Full replay/rebuild blocked by local DNS; no launch. CB-222 actual isolated remote pinned replay run 48128379894 SUCCESS: both full regression instruments both modes; builder --check and --selftest-at all four downloads PASS. L-493 release rebuild and behavioural qualification still pending. See CB-222 report. CB-223 targeted remote reconstruction stage and artifact upload PASS (run 48131780503); complete CI, artifact review and candidate integration pending. CB-224 full diagnostic 69/69 PASS, L-493 2234/2234 zero problems; exact rebuilt release files permanently preserved at bb762f0d. Native CI, visual/redaction, behavioural qualification pending."
+      "note": "Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455; full Python builder/distribution replay, CI, independent verification, behavioural qualification and release pending; launch hold. Original patch and regression exact source recovered; patch synthetic selftest passed both modes; original checkout regression pending; see records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md. Actual candidate CI run 48083234126 fails L-493 step 68: three updated files not re-embedded; site and evidence checks pass. See records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md. Full replay/rebuild blocked by local DNS; no launch. CB-222 actual isolated remote pinned replay run 48128379894 SUCCESS: both full regression instruments both modes; builder --check and --selftest-at all four downloads PASS. L-493 release rebuild and behavioural qualification still pending. See CB-222 report. CB-223 targeted remote reconstruction stage and artifact upload PASS (run 48131780503); complete CI, artifact review and candidate integration pending. CB-224 full diagnostic 69/69 PASS, L-493 2234/2234 zero problems; exact rebuilt release files permanently preserved at bb762f0d. Native CI, visual/redaction, behavioural qualification pending. CB-226: reconstructed candidate bb762f0d native CI run 48135707218 and site-check 48135707196 completed SUCCESS; visual/redaction and comparative trials remain outstanding."
     },
     {
       "id": "CB-216",
@@ -1940,7 +1940,7 @@
       "status": "PROPOSED",
       "claim": "Actual CB-223 69/69 diagnostic CI commands pass, L-493 zero discrepancies; exact artifact independently audited both isolated modes and three changed files preserved at bb762f0d.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb224_preservation.md",
-      "note": "Native separate-job CI pending; exact differential passes, visual/redaction and independent behavioural trials outstanding. Review requested, no launch."
+      "note": "Native separate-job CI pending; exact differential passes, visual/redaction and independent behavioural trials outstanding. Review requested, no launch. CB-226: reconstructed candidate bb762f0d native CI run 48135707218 and site-check 48135707196 completed SUCCESS; visual/redaction and comparative trials remain outstanding."
     },
     {
       "id": "CB-225",
@@ -1949,7 +1949,16 @@
       "status": "PROPOSED",
       "claim": "Three-arm prospective trial audit checks frozen design, condition declarations, missingness and paired comparisons; 16 controls pass both isolated modes with 144 synthetic records.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb225_trial_audit.md",
-      "note": "Exact instrument 9ef163ee. No real model trials or comparative advantage established; independent item setter and reviewer requested. Native CI pending at observation."
+      "note": "Exact instrument 9ef163ee. No real model trials or comparative advantage established; independent item setter and reviewer requested. Native CI pending at observation. CB-226: reconstructed candidate bb762f0d native CI run 48135707218 and site-check 48135707196 completed SUCCESS; visual/redaction and comparative trials remain outstanding."
+    },
+    {
+      "id": "CB-226",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Bounded English command routing covers five pinned TOME resident operations, checks representation, execution status, source and reconstruction; 339 controls pass both isolated Python modes. Native reconstructed-candidate CI and site-check completed success.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb226_router.md",
+      "note": "Instrument 7800d9a0; controlled grammar only, no general semantic routing or comparative performance. Independent review requested; no launch."
     }
   ]
 }
