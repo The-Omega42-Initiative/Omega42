@@ -1878,6 +1878,15 @@
       "claim": "ΩARD v0.2 pinned event replay reconstructs research state; typed impulse, clock and native closure prototypes; 24 controls pass both isolated Python modes.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v02.md",
       "note": "Exact source f553640c; external trusted pins required, synthetic single-task review, no authenticated reviewer or production authorization. Independent review requested; CB-215 remains blocked."
+    },
+    {
+      "id": "CB-218",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩARD v0.3 structural route planning, exact closure lift obstruction (80 false lifts at phase 12), and dependency revocation; 159 controls pass both isolated modes.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_ard_v03.md",
+      "note": "Exact instrument 102193a9; synthetic route metadata and cost, no solver invocation or authenticated revocation; independent review requested. CB-215 remains blocked."
     }
   ]
 }
