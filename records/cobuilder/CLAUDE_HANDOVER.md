@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0v — Sparse quotient susceptibility, 8 December 2026
+
+CB-207: omega_sparse_response.py; chosen positive-mu Gaussian field on CB-202 graph, inverse Hessian response, screened static attraction, exact T-cycle reduction and massless net-source obstruction. Actual local -I/-I -O identical, 12 FFT/Jacobi systems plus zero-mode control, NumPy dependency. Not derived from CB-206 selectors, no curvature dynamics or gravity. See provisional finding and 2026-12-08_chatgpt_sparse_response.md. Prior CB-188–206 queue open, verification requested. Next couple to holonomy, study depth scaling and dimensional limits. Full CI, canonical replay/trial and main integration pending. Earlier checkpoints retained.
+
+
 ## 0.0u — Static selector–matter interaction, 8 December 2026
 
 CB-206: omega_selector_matter.py; chosen relative-selector energy with face reward g and edit discount h; exact response and V=E11−E10−E01+E00. Attraction, repulsion and zero controls; asymmetric occupation can lift degeneracy, symmetric cannot. Local isolated normal/-O both passed 13200 pair cases, 48 complete selector problems (12480 assignments), 112 placement optimizations. Not physical matter or spatial force, no dynamics; see provisional finding and 2026-12-08_chatgpt_selector_matter.md. CB-188–205 queue open, independent review requested. Next native coupling constraints, interpair response and prior susceptibility comparison. Full CI, canonical replay/trial pending; main unchanged. Earlier checkpoints retained.

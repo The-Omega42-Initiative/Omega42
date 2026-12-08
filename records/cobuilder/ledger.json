@@ -1779,6 +1779,15 @@
       "claim": "Exact static selector–matter energy minimization; curvature threshold, conditional orientation selection and induced interaction with attractive, repulsive and zero controls. Local isolated normal/optimized tests passed.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_matter.md",
       "note": "Independent verification pending; chosen effective coupling, not physical gravity."
+    },
+    {
+      "id": "CB-207",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Chosen sparse Gaussian susceptibility gives positive Green response, screened static attraction, T-cycle reduction and massless zero-mode obstruction. Local isolated normal/optimized 12 systems passed.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_sparse_response.md",
+      "note": "Independent verification pending; distinct scalar ansatz, not holonomy dynamics or physical gravity."
     }
   ]
 }
