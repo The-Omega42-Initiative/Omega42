@@ -1,0 +1,116 @@
+name: TOME release reconstruction (CB-223 diagnostic)
+on:
+  push:
+    branches: [proposal/tome-release-rebuild-cb223]
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f6be2cc9c9f2e95c31e7461f3306e790df2fc455
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reconstruct exact stale embedded blocks only
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, html, re, zipfile, sys
+          sys.path.insert(0,'tools')
+          import extract_embedded as E
+          docs=sorted(Path('docs').glob('*.docx'))
+          targets={'site/assets/Omega42-TOME-Navigator-Set.md','site/assets/omega42-tome-navigator.md','tools/build/navigator_downloads.py'}
+          before=E.blocks(docs)
+          stale={p for p in before if Path(p).read_bytes()!=before[p].encode()}
+          if stale!=targets: raise RuntimeError(f'unexpected stale set: {stale}')
+          if set(E.required('.')) != set(before): raise RuntimeError('inventory mismatch')
+          found=set()
+          for doc in docs:
+              with zipfile.ZipFile(doc) as z:
+                  xml=z.read('word/document.xml').decode()
+                  def replace(m):
+                      p=m.group(0)
+                      # Match only the existing exact block header; never ordinary prose.
+                      hits=[name for name in targets if ('# ===== '+name+' BEGIN =====') in p]
+                      if not hits: return p
+                      if len(hits)!=1 or hits[0] in found: raise RuntimeError('ambiguous block')
+                      name=hits[0]
+                      first=re.search(r'<w:t(?: [^>]*)?>.*?</w:t>',p,re.S)
+                      if not first or html.unescape(re.sub(r'<[^>]*>','',first.group(0)))!='# ===== '+name+' BEGIN =====':
+                          raise RuntimeError('unexpected embedded block style')
+                      # Existing builder emits one paragraph, one run, line breaks.
+                      last=list(re.finditer(r'</w:t>',p))[-1].end()
+                      raw=Path(name).read_bytes().decode('utf-8')
+                      no_nl=not raw.endswith('\n')
+                      lines=['# ===== '+name+' BEGIN =====']+(raw if no_nl else raw[:-1]).split('\n')+['# ===== '+name+' END ====='+(' (no final newline)' if no_nl else '')]
+                      text=lambda s:'<w:t xml:space="preserve">'+html.escape(s,quote=False)+'</w:t>'
+                      body=text(lines[0])+''.join('<w:br/>'+ (text(s) if s else '') for s in lines[1:])
+                      found.add(name)
+                      return p[:first.start()]+body+p[last:]
+                  new=re.sub(r'<w:p[ >].*?</w:p>',replace,xml,flags=re.S)
+                  if new==xml: continue
+                  temp=doc.with_suffix('.tmp')
+                  with zipfile.ZipFile(temp,'w') as out:
+                      for info in z.infolist():
+                          out.writestr(info,new.encode() if info.filename=='word/document.xml' else z.read(info.filename))
+              if new!=xml: temp.replace(doc)
+          if found!=targets: raise RuntimeError('missing target')
+          after=E.blocks(docs)
+          if set(after)!=set(before) or any(before[p]!=after[p] for p in before if p not in targets):
+              raise RuntimeError('unrelated block changed')
+          for p in targets:
+              if after[p].encode()!=Path(p).read_bytes(): raise RuntimeError('wrong bytes')
+          print('CB223 EXACT BLOCK REBUILD PASS:',sorted(found))
+          hashes=Path('records/release_documents_SHA256.txt')
+          hashes.write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+str(p)+'\n' for p in docs))
+          PY
+          python3 tools/extract_embedded.py --verify . docs/*.docx
+          python3 tools/ai_edition.py --build
+          python3 tools/ai_edition.py --check
+          python3 tools/build/navigator_downloads.py --check
+          python3 tools/release_manifest.py --check
+          sha256sum -c records/release_documents_SHA256.txt
+          find . -type f ! -name SHA256SUMS ! -path './.git/*' ! -path '*/__pycache__/*' | sed 's|^\./||' | LC_ALL=C sort | xargs -d '\n' sha256sum > SHA256SUMS
+          sha256sum -c SHA256SUMS --quiet
+          echo SUMS OK
+          git diff --stat
+          git diff --name-only
+          # Export only changed tracked files, plus explicit baseline and checksums.
+          mkdir -p "$RUNNER_TEMP/cb223-candidate"
+          git diff --name-only -z | while IFS= read -r -d '' f; do
+            mkdir -p "$RUNNER_TEMP/cb223-candidate/$(dirname "$f")"
+            cp "$f" "$RUNNER_TEMP/cb223-candidate/$f"
+          done
+          git rev-parse HEAD > "$RUNNER_TEMP/cb223-candidate/BASELINE.txt"
+      - name: Upload diagnostic rebuild for independent review
+        uses: actions/upload-artifact@v4
+        with:
+          name: cb223-rebuilt-proposal-only
+          path: ${{ runner.temp }}/cb223-candidate
+          retention-days: 30
+      - name: Execute original release CI commands without editing workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy pyyaml
+          python3 - <<'PY'
+          import yaml, subprocess, os
+          from pathlib import Path
+          wf=yaml.safe_load(Path('.github/workflows/omega42-ci.yml').read_text())
+          steps=[s for j in wf['jobs'].values() for s in j['steps'] if 'run' in s]
+          failed=0
+          for s in steps:
+              r=subprocess.run(['bash','--noprofile','--norc','-eo','pipefail','-c',s['run']],env=dict(os.environ,GITHUB_WORKSPACE=os.getcwd()),capture_output=True,text=True)
+              print(('PASS ' if r.returncode==0 else 'FAIL ')+s.get('name',s['run'][:60]),flush=True)
+              if r.returncode: failed+=1; print(r.stdout[-2000:],r.stderr[-2000:],flush=True)
+          print(f'STEPS {len(steps)}, FAILED {failed}',flush=True)
+          if len(steps)!=69 or failed: raise SystemExit(1)
+          PY
