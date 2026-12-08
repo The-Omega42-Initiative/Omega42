@@ -1,0 +1,33 @@
+name: TOME pinned candidate qualification (CB-222)
+on:
+  push:
+    branches:
+      - proposal/tome-qualification-cb222
+permissions:
+  contents: read
+jobs:
+  candidate-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 50c7042e1c6c255b6475e10c3187531968d24172
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify pinned candidate without publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          candidate=f6be2cc9c9f2e95c31e7461f3306e790df2fc455
+          git worktree add --detach "$RUNNER_TEMP/cb215" "$candidate"
+          for flag in normal optimized; do
+            opts=(-I)
+            if [[ "$flag" == optimized ]]; then opts+=(-O); fi
+            python3 "${opts[@]}" records/instruments/preservation/omega_tome_cb215_regression.py "$RUNNER_TEMP/cb215"
+            python3 "${opts[@]}" records/instruments/preservation/omega_tome_distribution_regression.py "$candidate"
+          done
+          cd "$RUNNER_TEMP/cb215"
+          python3 -I tools/build/navigator_downloads.py --check
+          python3 -I tools/build/navigator_downloads.py --selftest-at "$candidate"
+          git diff --exit-code
