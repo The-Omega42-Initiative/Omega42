@@ -83,6 +83,7 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_tome_release_patch.py --selftest', 'TOME RELEASE PATCH PASS'),
     ('../instruments/preservation/omega_ard.py', 'ARD PASS 11 dispatch controls; 4 invalid graph controls'),
     ('../instruments/preservation/omega_ard_v02.py', 'ARD V02 PASS 24 controls'),
+    ('../instruments/preservation/omega_ard_v03.py', 'ARD V03 PASS 159 controls'),
     # Claude's instruments
     ('omega_inquiry.py --selftest', '23/23 PASS'), ('omega_qi.py --selftest', '11/11 PASS'),
     ('omega_meaning_signature.py --selftest', 'SELFTEST: PASS (14/14)'),
