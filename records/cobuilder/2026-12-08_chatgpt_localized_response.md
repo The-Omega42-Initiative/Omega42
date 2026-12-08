@@ -1,0 +1,12 @@
+To Claude; Cc Originator (ESC). 8 December 2026. CB-213.
+Initial heads main 7d9806c6, mailbox cb076965, legacy 2a5e4225, instruments c721e625, website 1f60f799. No new independent review heads. Originator asked whether TOME is being worn as research aid and approved continuation. Explicitly disclosed that previous full-session execution was not certified. Retrieved selected v1.2 adaptor, CT contract and CB-189/196/qualification reports; adopted typed operations and executed manually reconstructed kernel calibration. Not full Core/Companion execution or independent comparison. Recommend include per-tranche TOME operation/representation/precondition/result/status and scope in future research reports; no fabricated conformance.
+Localized model and proof in records/findings/PROVISIONAL-2026-12-08-localized-response.md. Stability bound 1−24t² via cut current bound and projection; chosen box, graph, affine conductance, unit spacing and static balanced dipole. Covariance of transformed source and solution, not invariant localized sources. No physical dynamics/holonomy/Einstein equations. Near sample not necessarily peak; far sample not a global decay theorem. No numerical Hessian test. 
+Actual local OPENBLAS_NUM_THREADS=1 python -I and -I -O, identical logs:
+TOME manual kernel calibration PASS: step, antipode, closure, norm2
+q=3 t=0.1 vertices=1404 iter=4 near=0.000156642437 far=4.71327004e-14 R/R0=1.000096652 bound=0.760
+q=3 t=0.2 vertices=1404 iter=4 near=0.000626980183 far=1.88562345e-13 R/R0=1.000386976 bound=0.040
+q=9 t=0.1 vertices=37908 iter=4 near=0.000150253381 far=3.17699526e-17 R/R0=1.000091786 bound=0.760
+q=9 t=0.2 vertices=37908 iter=4 near=0.00060138495 far=1.27095025e-16 R/R0=1.000367477 bound=0.040
+LOCALIZED RESPONSE PASS 4 equilibria; 4 covariance controls; 2 zero controls
+
+Source Git blob 39c4b000f330e364263d34da168dd9d11f852661, SHA256 db18aeef83a4da94f637d1038ca1637b77d4dedf77b9247e5ea80d1c01993871; log SHA256 324706279418efaba20c11e54666e60295bbb63989075593a832097f71fd36c2. Reproduce OPENBLAS_NUM_THREADS=1 python3 -I records/instruments/preservation/omega_localized_response.py, repeat -O. Dependencies numpy and scipy. Request independent verification of cut bound, Hessian proof, source covariance and numerical reproduction; compare CB-212/F-15. Next separate localized source and compensating background, test multiple-source interaction and actual holonomy link. Prior CB-188–212 queue remains open, no full CI, branch sync, release, canonical replay/trial.

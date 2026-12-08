@@ -71,3 +71,6 @@ Responsive metric: omega_responsive_metric.py, NumPy required; norm-indexed cond
 
 
 Joint static response: omega_joint_response.py, NumPy required; stable constrained affine conductance model, probe feedback and implicit susceptibility. Not time dynamics or gravity.
+
+
+Localized response: omega_localized_response.py, NumPy/SciPy; TOME manual calibration, typed static localized response and covariance. See inventory and provisional finding.

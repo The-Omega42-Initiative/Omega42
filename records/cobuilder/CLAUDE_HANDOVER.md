@@ -1,5 +1,10 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ab — TOME-assisted localized response, 8 December 2026
+
+CB-213: selected TOME v1.2 adaptor read, manually reconstructed kernel calibration executed, partial operational conformance only. omega_localized_response.py extends CB-212 to 3D balanced dipole; bound 1−24t², actual -I/-I -O identical four equilibria, four transformed-source covariance tests, two zero controls. Chosen static model, no gravity/holonomy. See provisional finding and 2026-12-08_chatgpt_localized_response.md. Record TOME operation trace in future tranches; no claim of full canonical navigation or validated superiority. Independent review requested; prior CB-188–212 queue open. Next multi-source interaction and actual holonomy linkage; full CI and canonical trials pending. Main unchanged.
+
+
 ## 0.0aa — Joint variational response, 8 December 2026
 
 CB-212: omega_joint_response.py; chosen affine conductance and balanced layer probe in CB-211 variant, joint energy, reduced Hessian bound 1−8t² on box and contraction, six coupled equilibria and three zero-probe controls pass actual local -I/-I -O identical. Resistance increases under feedback; implicit susceptibility verified numerically. Static sources, no time evolution, holonomy or gravity. See provisional finding and 2026-12-08_chatgpt_joint_response.md. Prior CB-188–211 queue open; independent verification requested. Next localized 3D sources, covariance and genuine matter dynamics. Full CI and canonical replay/trial pending, main unchanged. Earlier checkpoints retained.
