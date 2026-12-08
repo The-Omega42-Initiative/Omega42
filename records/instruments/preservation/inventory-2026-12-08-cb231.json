@@ -1,0 +1,17 @@
+{
+  "id": "CB-231",
+  "date": "2026-12-08",
+  "proposal_commit": "3784934361ce06f554460b30cd60c432f5f8a4cf",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb231_reciprocal.js",
+      "git_blob": "e64edbc1fa4dbfd7691552965062c7d7d196d9f4",
+      "command": "node records/instruments/preservation/omega_tome_cb231_reciprocal.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 4854,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

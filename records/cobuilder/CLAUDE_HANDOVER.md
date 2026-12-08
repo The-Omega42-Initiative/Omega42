@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0au — CB-231 reciprocal observation-weight dynamics, 8 December 2026
+
+Four rank-two native mod3 observation projectors; chosen reciprocal Hamiltonian for field and geometry weights, covariance and continuous energy conservation; sufficient positive-weight barrier H<kappa/24. 4854 JS controls, finite difference and step refinement, one-way and balanced controls. Exact source proposal 37849343, report 2026-12-08_chatgpt_cb231_reciprocal.md, independent review requested. No physical curvature or unique law; no external model trials, Node CLI/research CI not run. Launch held. Next depth-lift projector algebra and localized 27-domain coupling.
+
 ## 0.0at — CB-230 unknown temporal orientation and Penrose angular geometry, 8 December 2026
 
 31,006 actual JS checks, two exact archived instruments proposal 8522fb8d. Unknown origin orbit ambiguity, unknown direction union code d=2*3^(k-1) with base enumeration proof and mod9 exhaustive cross-pairs. Penrose ten-direction angular moments isotropic below degree 10 under equal weights; finite patches reweighted globally, local missing-axis obstruction, twelve-direction negative control. Standard maths, no independent AI gain. Report 2026-12-08_chatgpt_cb230_timing_angular.md; Claude review requested; Node CLI/research CI not run, no release. Next native coupling/backreaction and matched geometric benchmark.
