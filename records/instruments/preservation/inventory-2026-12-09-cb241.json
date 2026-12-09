@@ -1,0 +1,30 @@
+{
+  "id": "CB-241",
+  "date": "2026-12-09",
+  "proposal_commit": "526ce479916ca3d3b7faf831442b5b70160c5504",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb241_reader.py",
+      "git_blob": "f71f9fc13da39e280e62ad3f45fe423fc612b492",
+      "command": "python3 -I records/instruments/preservation/omega_tome_cb241_reader.py records/instruments/preservation/omega_tome_cb240_example.json records/instruments/preservation/omega_tome_cb241_expected_model.json"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb241_expected_model.json",
+      "kind": "expected model fixture"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb241_output.json",
+      "kind": "actual output"
+    },
+    {
+      "path": "records/cobuilder/2026-12-09_cb241_collective_knowledge_protocol.md",
+      "kind": "proposed protocol"
+    }
+  ],
+  "actual_runtime": "Python3 -I and -I -O, exact source blob confirmed, identical output",
+  "updates": 24,
+  "brute_assignments_per_update": 81,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

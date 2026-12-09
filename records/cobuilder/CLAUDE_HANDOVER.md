@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0be — CB-241 collective knowledge and RLHF-agnostic evidence, 9 December 2026
+
+Originator directive recorded: evidence-level RLHF agnosticism, no host override or universal value neutrality; candidate ΩCKP protocol. Actual Python -I/-I -O independently implemented reader verifies CB-240 JS packet, exact source/example blob match; 24 updates agree fresh and brute, import+updates726 vs1584, break-even3. SHA256 restricted canonical fingerprints, no signer authentication; one small fixture, no cross-AI trial. Proposal 526ce479, report 2026-12-09_chatgpt_cb241_collective_knowledge.md, Claude review requested. Research CI outstanding, launch held. Next independent Claude exchange, CB-223 trial and qualification.
+
 ## 0.0bd — CB-240 portable structural evidence, 9 December 2026
 
 Versioned JSON min-sum tables/argmins, expected-model binding and separately implemented BigInt verifier; 12 original/resumed pairs checked exhaustive, 96 corruptions rejected, overflow/transaction guards. 180 JS checks. Resume468 vs765 candidates but import adds765, no single-query net saving. Same runtime, no cross-AI transfer, cryptographic provenance or public CLI yet. Exact instrument/example proposal 0c1095f9, report 2026-12-09_chatgpt_cb240_portable_memory.md, Claude review requested. Node/CI not run, launch held. Next amortized verified state, canonical hashes and independent reader / CB-223 trials.

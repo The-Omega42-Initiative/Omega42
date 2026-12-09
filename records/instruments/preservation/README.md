@@ -127,3 +127,5 @@ CB-238 omega_tome_cb238_structural_memory.js: 1158 JS controls, 12 exact complet
 CB-239 omega_tome_cb239_incremental.js: 1273 JS controls (actualChecks), 60 updates/fresh controls; Node/CI not run; inventory-2026-12-09-cb239.json, PROVISIONAL-CB-239.
 
 CB-240 omega_tome_cb240_portable_memory.js and omega_tome_cb240_example.json: 180 JS controls, 12 transfer cases, 96 corruption rejections; Node/CI not run; inventory-2026-12-09-cb240.json, PROVISIONAL-CB-240.
+
+CB-241 omega_tome_cb241_reader.py: actual Python -I/-I -O, 24 updates, cross-language original fixture, log and expected model archived; inventory-2026-12-09-cb241.json, PROVISIONAL-CB-241.

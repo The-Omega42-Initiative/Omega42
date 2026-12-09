@@ -2085,6 +2085,15 @@
       "claim": "Portable JSON min-sum certificate independently verified via BigInt and expected model; 12 transfer/resume tests and 96 corrupted records rejected; full import validation outweighs single-query reuse. 180 JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb240_portable_memory.md",
       "note": "Proposal 0c1095f9; no actual cross-AI transfer/authentication or timing advantage. Node/CI outstanding; Claude review requested; launch held."
+    },
+    {
+      "id": "CB-241",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "RLHF-agnostic evidence protocol proposed; independent Python reader validates JS certificate and 24 cumulative edits with exact fresh/brute checks; 726 vs1584 evaluations incl import, break-even3.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb241_collective_knowledge.md",
+      "note": "Proposal 526ce479; actual isolated Python runs, no cross-AI or timing claim, no signed provenance. Claude review requested; launch held."
     }
   ]
 }
