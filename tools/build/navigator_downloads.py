@@ -56,6 +56,17 @@ def refresh_tome_layer(layer, read):
     return parts[0] + seed + '\n\n---\n'
 
 
+def with_welcome(layer, welcome):
+    """Put the Originator-approved conversational welcome (the pinned master) into a download's layer (CB-275)."""
+    if welcome is None:
+        return layer
+    start, end = '## Approved welcome\n', '\n---\n'
+    pre, rest = layer.split(start, 1)
+    _, post = rest.split(end, 1)
+    layer = pre + start + welcome + end + post
+    return layer.replace('A small piece of exact mathematics', 'An exact mathematical foundation', 1)
+
+
 def build(read):
     """read(path) -> text of an input at the release; returns {download: new text}."""
     core, pack, compact = read(CORE), read('ai/Omega42_Navigator_Pack.md'), read('ai/Omega42_Companion_Compact.md')
@@ -71,22 +82,16 @@ def build(read):
 
     # Restore the Originator-approved conversational welcome from the pinned master.
     # Historical --selftest-at releases predate this source and retain their own layer.
+    # Mandatory for a current build; only a historical --selftest-at release may predate the master.
     try:
         welcome = read('records/introduction/drafts/approved_navigator_welcome.md')
-    except (FileNotFoundError, subprocess.CalledProcessError):
+    except subprocess.CalledProcessError:
         welcome = None
     for path, inner in ((TOME_SET, out[TOME]), (CORE_SET, core)):
         old = read(path)
         mark = '## Original source (verbatim)\n'
         layer = old[:old.index(mark) + len(mark)]
-        if welcome is not None:
-            start = '## Approved welcome\n'
-            end = '\n---\n'
-            pre, rest = layer.split(start, 1)
-            _, post = rest.split(end, 1)
-            layer = pre + start + welcome + end + post
-            layer = layer.replace('A small piece of exact mathematics', 'An exact mathematical foundation', 1)
-        out[path] = layer + inner
+        out[path] = with_welcome(layer, welcome) + inner
 
     old = read(RES)
     L = core.split('\n')
@@ -107,7 +112,7 @@ def build(read):
              ('Core Part 8 (navigator output format, complete)', block('# PART 8:', '# PART 9')),
              ('Core Part 10 (abbreviations)', block('# PART 10:', '## PART 10.5'))]
     script = read('scripts/canonical_reference.py')
-    layer = old[:old.index('---\n<!-- Core Part 1.1 to 1.8')]
+    layer = with_welcome(old[:old.index('---\n<!-- Core Part 1.1 to 1.8')], welcome)
     layer = re.sub(r'\(SHA-256 [0-9a-f]{64}\); nothing in the extracted',
                    '(SHA-256 %s); nothing in the extracted' % hashlib.sha256(core.encode()).hexdigest(), layer)
     layer = re.sub(r'`scripts/canonical_reference.py` \(SHA-256 [0-9a-f]{64}\)',

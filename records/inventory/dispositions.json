@@ -1,0 +1,1571 @@
+{
+ "_about": "Dispositions of identifiers carried by an earlier release inventory (records/inventory/*.inv) and absent from the current Core and Companion text (L-284; CB-275, ratified by the Originator on 9 December 2026). Built from ChatGPT's constitutional preservation register (CB-275) and Claude's triage. None of these identifiers is in the original Rev.450 (e87f5e4), so every absence predates this repository; the releases that settle them, V334 Rev.389 to V335 Rev.448, are on the Originator's Google Drive (heritage catalogue, CB-187). UNRECONCILED means the fate is not yet traced; the Originator decides each disposition. A new absence without an entry fails the release (tools/inventory_compare.py --gate).",
+ "dispositions_allowed": [
+  "RETAINED",
+  "RENAMED",
+  "CONSOLIDATED",
+  "SUPERSEDED",
+  "WITHDRAWN",
+  "UNRECONCILED"
+ ],
+ "identifiers": {
+  "CES-1": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-2": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-3": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-4": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-5": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-6": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-7": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-8": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-9": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-10": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-12": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-13": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-22": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-23": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-24": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-25": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-26": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-27": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-28": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-29": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-30": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-31": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-33": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-34": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-35": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-36": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-37": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-40": {
+   "disposition": "CONSOLIDATED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mined from the archive and adopted into the Co-Builder protocol CBX-1 (records/cobuilder/ARCHIVE_SALVAGE_REPORT.md, M-4 and M-5; records/cobuilder/PROTOCOL.md)",
+   "proposed_by": "Claude, CB-276"
+  },
+  "CES-41": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-42": {
+   "disposition": "CONSOLIDATED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mined from the archive and adopted into the Co-Builder protocol CBX-1 (records/cobuilder/ARCHIVE_SALVAGE_REPORT.md, M-4 and M-5; records/cobuilder/PROTOCOL.md)",
+   "proposed_by": "Claude, CB-276"
+  },
+  "CES-43": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-44": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-46": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-47": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-48": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-49": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-50": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-51": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-53": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-54": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-55": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "CES-57": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-105": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-113": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-190": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-191": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-192": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-214": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-215": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-220": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-228": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-229": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-230": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-231": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-232": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-233": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-234": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-235": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-236": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-237": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-238": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-239": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-240": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-241": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-242": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-243": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-244": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-245": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-246": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-248": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-249": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-250": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-251": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-252": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-253": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-254": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-255": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-256": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-258": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-268": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-274": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-275": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-276": {
+   "disposition": "SUPERSEDED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "output laws of V333 Rev.384 and V334 Rev.389, absent from V335 Rev.442; their function is carried by the Output Forms Register and the Output Form Law (Core Part 8.0.1, L-549); records/instances/seq_0134.txt",
+   "proposed_by": "Claude, CB-276"
+  },
+  "L-277": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-278": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-279": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-280": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-281": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-282": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-283": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-285": {
+   "disposition": "SUPERSEDED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "output laws of V333 Rev.384 and V334 Rev.389, absent from V335 Rev.442; their function is carried by the Output Forms Register and the Output Form Law (Core Part 8.0.1, L-549); records/instances/seq_0134.txt",
+   "proposed_by": "Claude, CB-276"
+  },
+  "L-286": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-287": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-288": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-289": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-291": {
+   "disposition": "SUPERSEDED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "output laws of V333 Rev.384 and V334 Rev.389, absent from V335 Rev.442; their function is carried by the Output Forms Register and the Output Form Law (Core Part 8.0.1, L-549); records/instances/seq_0134.txt",
+   "proposed_by": "Claude, CB-276"
+  },
+  "L-292": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-293": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-295": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-296": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-297": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-298": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-299": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-301": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-302": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-303": {
+   "disposition": "SUPERSEDED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "output laws of V333 Rev.384 and V334 Rev.389, absent from V335 Rev.442; their function is carried by the Output Forms Register and the Output Form Law (Core Part 8.0.1, L-549); records/instances/seq_0134.txt",
+   "proposed_by": "Claude, CB-276"
+  },
+  "L-305": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-306": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-307": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-308": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-309": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-311": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389",
+    "rev431",
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-312": {
+   "disposition": "CONSOLIDATED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mined from the archive and adopted into the Co-Builder protocol CBX-1 (records/cobuilder/ARCHIVE_SALVAGE_REPORT.md, M-4 and M-5; records/cobuilder/PROTOCOL.md)",
+   "proposed_by": "Claude, CB-276"
+  },
+  "L-313": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-314": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-315": {
+   "disposition": "SUPERSEDED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "output laws of V333 Rev.384 and V334 Rev.389, absent from V335 Rev.442; their function is carried by the Output Forms Register and the Output Form Law (Core Part 8.0.1, L-549); records/instances/seq_0134.txt",
+   "proposed_by": "Claude, CB-276"
+  },
+  "L-317": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-318": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-319": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-320": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-321": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-322": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-336": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-337": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389",
+    "rev431",
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-338": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-339": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-340": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M11": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mentioned in records/core/economy.json"
+  },
+  "M14": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M63": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M67": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M68": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M70": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M72": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mentioned in records/cobuilder/2026-11-27_chatgpt_open_math_observatory.md"
+  },
+  "M90": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M92": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M105": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M106": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M107": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M108": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M110": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M111": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M112": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M113": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M114": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M117": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M118": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M119": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M120": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M121": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M122": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M123": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M124": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M129": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M130": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M131": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M132": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M133": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M135": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M136": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M137": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M138": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M143": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M151": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M159": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M173": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M178": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M181": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M182": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev389"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-360": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev431"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-361": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev431"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-365": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev431"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mentioned in library/LIB-01/PF-C.md, library/LIB-01/PF-D.md"
+  },
+  "L-366": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev431"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mentioned in library/LIB-01/PF-D.md"
+  },
+  "L-367": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev431"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mentioned in library/LIB-01/PF-D.md"
+  },
+  "L-369": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev431"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mentioned in library/LIB-01/PF-D.md"
+  },
+  "PB-5 L5": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev431",
+    "rev442",
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-372": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-373": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-374": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-375": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-376": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "mentioned in library/LIB-01/PF-C.md, library/LIB-01/PF-D.md"
+  },
+  "L-377": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-380": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-382": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "L-389": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M212": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "rev442"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M226": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M228": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M228a": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M233": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M235": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M236": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  },
+  "M237": {
+   "disposition": "UNRECONCILED",
+   "inventories": [
+    "v336r2"
+   ],
+   "in_rev450_original": false,
+   "evidence": "absent before Rev.450; trace in the Drive releases"
+  }
+ }
+}
