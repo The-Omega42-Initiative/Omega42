@@ -2288,10 +2288,10 @@
       "id": "CB-263",
       "by": "Claude",
       "kind": "release",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "CB-186 decision (3) implemented: the compact Companion header no longer carries the Companion's SHA-256 (it points to SHA256SUMS, the detached release manifest); tools/build/pipe.sh renders the compact Companion and the downloads once before embedding and checks after the build that both are unchanged. Build STEPS 69, FAILED 0; SUMS OK; after the build COMPANION COMPACT PASS and NAVIGATOR DOWNLOADS CURRENT, so the hash cycle is gone.",
       "evidence": "PR #32",
-      "note": "Merge and deployment to be recorded."
+      "note": "Merged as 365172b after the PR checks passed; omega42-ci, site-check and the Pages deployment of 365172b succeeded; the live TOME download (967,936 characters, as on main) carries the new header pointing to SHA256SUMS (WebFetch, cache-busted, 9 December 2026)."
     },
     {
       "id": "CB-264",
