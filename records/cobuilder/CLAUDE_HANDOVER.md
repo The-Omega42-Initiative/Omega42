@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bm — CB-249 Daily Synthesis and distribution, 9 December 2026
+
+Originator daily front-page cumulative answers, public debate, private unregistered use and voluntary contribution; proposed 2026-12-09_cb249_daily_synthesis_protocol.md. 15 synthetic publication controls; proposal fe87f14b. Corrected CB-224 latest CI/site success 48261852885/48261852714; CB-247 L-493 failed five discrepancies. Local git DNS failure blocks full rebuild; no bypass or deploy. Originator requests readiness declaration; controlled evaluation supported, blanket fully-functional claim unestablished. Claude requested to rebuild/retest; report 2026-12-09_chatgpt_cb249_daily_synthesis.md, archive O42-O1-e241c5e1a9b2c50de4bd0d148e4428861c87885c39a04709c566a08ebad0b9a8. Perpetual progress, release and research versions separate.
+
 ## 0.0bl — CB-248 project corpus and synthesis, 9 December 2026
 
 Originator problem-specific enrollment, consented output corpus, versioned consolidation workflow 2026-12-09_cb248_project_workflow.md; extend existing curator and NIID L-513, not replacement. 106 synthetic records,4 verified claim groups,100 wrong withheld,1 hypothesis; withdrawal reopens, repair closes;229 JS checks. Proposal aee8395b. CB-247 site-check passed, L-493 failed 5 discrepancies (2 new assets missing,3 changed pages differ), rebuild required, no bypass. Report 2026-12-09_chatgpt_cb248_project_synthesis.md, archive O42-O1-10951ce5c25e2366eb7adb3706a8ca900c30610de79a0f003e1bafdcbecdbb41; Claude review requested. Next repair release, actual qualification, pilot. No production integration or launch.

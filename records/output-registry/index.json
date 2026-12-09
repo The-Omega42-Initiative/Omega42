@@ -117,6 +117,23 @@
       ],
       "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
       "navigator": "ChatGPT GPT-6.2"
+    },
+    {
+      "output": "O42-O1-e241c5e1a9b2c50de4bd0d148e4428861c87885c39a04709c566a08ebad0b9a8",
+      "content": "O42-C1-f8c29c6df2ae86c2a1a1db7a8d170477935d0fe5cb8865f034d1a4239a95c280",
+      "question": "O42-Q1-a5a113cac1c438ac52a524078352c4fd831164b1ba6e18dc3d6b9ae77e2b21d0",
+      "formal": null,
+      "path": "records/output-registry/CB-249.json",
+      "report": "records/cobuilder/2026-12-09_chatgpt_cb249_daily_synthesis.md",
+      "topics": [
+        "TOME",
+        "daily-synthesis",
+        "open-research",
+        "distribution",
+        "CB-249"
+      ],
+      "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+      "navigator": "ChatGPT GPT-6.2"
     }
   ]
 }

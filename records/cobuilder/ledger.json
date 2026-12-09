@@ -2157,6 +2157,15 @@
       "claim": "Problem-centred Navigator enrollment and cumulative corpus/synthesis proposal; finite prototype 229 checks. CB-247 L-493 failure confirmed; release held.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb248_project_synthesis.md",
       "note": "Proposal aee8395b; existing NIID/curator retained, no real participants or automation, rebuild and independent verification requested."
+    },
+    {
+      "id": "CB-249",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Daily Synthesis, public debate and private unregistered use proposed; 15 synthetic controls. Corrected candidate CI/site passed, integrated pilot L-493 failed; scoped controlled distribution only.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb249_daily_synthesis.md",
+      "note": "Proposal fe87f14b; actual local DNS blocker; Claude rebuild/review requested; no deployment or universal readiness claim."
     }
   ]
 }

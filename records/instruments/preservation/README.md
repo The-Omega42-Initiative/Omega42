@@ -141,3 +141,5 @@ CB-245 omega_tome_cb245_uncertainty_dispatch.js: 19926 JS controls; 162 adaptive
 CB-246 omega_tome_cb246_collective.js and direct.js: 138 JS checks plus direct control; inventory-2026-12-09-cb246.json, PROVISIONAL-CB-246.
 
 CB-248 omega_tome_cb248_project_synthesis.js: 229 JS checks; synthetic corpus, inventory-2026-12-09-cb248.json, PROVISIONAL-CB-248.
+
+CB-249 omega_tome_cb249_daily_synthesis.js: 15 synthetic checks; inventory-2026-12-09-cb249.json, PROVISIONAL-CB-249.
