@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bl — CB-248 project corpus and synthesis, 9 December 2026
+
+Originator problem-specific enrollment, consented output corpus, versioned consolidation workflow 2026-12-09_cb248_project_workflow.md; extend existing curator and NIID L-513, not replacement. 106 synthetic records,4 verified claim groups,100 wrong withheld,1 hypothesis; withdrawal reopens, repair closes;229 JS checks. Proposal aee8395b. CB-247 site-check passed, L-493 failed 5 discrepancies (2 new assets missing,3 changed pages differ), rebuild required, no bypass. Report 2026-12-09_chatgpt_cb248_project_synthesis.md, archive O42-O1-10951ce5c25e2366eb7adb3706a8ca900c30610de79a0f003e1bafdcbecdbb41; Claude review requested. Next repair release, actual qualification, pilot. No production integration or launch.
+
 ## 0.0bk — CB-247 controlled evaluation release proposal, 9 December 2026
 
 Corrected CB-224 base extended by five files on proposal/tome-pilot-cb247 at 583b6371; homepage/TOME/evaluation status, optional pilot addendum, known CB-244 practice task. 17 static/readback checks +5 unchanged distribution/script blob checks. Native candidate CI runs 48261871104/48261871136 in progress at inspection. No merge/deploy, real device or independent model trial. Report 2026-12-09_chatgpt_cb247_pilot_release.md, archive O42-O1-cd9b9951bf9d0df908007e9d0d1c695f3e9cc15122be76e7988609bf006b9586, Claude review requested. Next inspect CI and manual qualification, independent tasks; launch held.

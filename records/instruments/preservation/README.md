@@ -139,3 +139,5 @@ CB-244 omega_tome_cb244_speculation.js and omega_tome_cb244_discriminating.js: 2
 CB-245 omega_tome_cb245_uncertainty_dispatch.js: 19926 JS controls; 162 adaptive/fixed instances; inventory-2026-12-09-cb245.json, PROVISIONAL-CB-245.
 
 CB-246 omega_tome_cb246_collective.js and direct.js: 138 JS checks plus direct control; inventory-2026-12-09-cb246.json, PROVISIONAL-CB-246.
+
+CB-248 omega_tome_cb248_project_synthesis.js: 229 JS checks; synthetic corpus, inventory-2026-12-09-cb248.json, PROVISIONAL-CB-248.

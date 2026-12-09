@@ -2148,6 +2148,15 @@
       "claim": "Controlled evaluation proposal based on corrected distribution, five changed pages/assets, optional pilot addendum and practice task. 17 static/readback +5 blob controls; fresh CI pending.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb247_pilot_release.md",
       "note": "Candidate 583b6371; no merge/deploy or independent AI evaluation; Claude review requested."
+    },
+    {
+      "id": "CB-248",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Problem-centred Navigator enrollment and cumulative corpus/synthesis proposal; finite prototype 229 checks. CB-247 L-493 failure confirmed; release held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb248_project_synthesis.md",
+      "note": "Proposal aee8395b; existing NIID/curator retained, no real participants or automation, rebuild and independent verification requested."
     }
   ]
 }

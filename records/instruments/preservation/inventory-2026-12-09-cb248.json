@@ -1,0 +1,19 @@
+{
+  "id": "CB-248",
+  "date": "2026-12-09",
+  "proposal_commit": "aee8395b8295536c03e83197e8fdf2d8767b5810",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb248_project_synthesis.js",
+      "git_blob": "76560f6575a4967262fd9a4a2ac6e566eda07caf",
+      "command": "node records/instruments/preservation/omega_tome_cb248_project_synthesis.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 229,
+  "synthetic_records": 106,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED",
+  "checkpoint": "records/output-registry/CB-248.json"
+}
