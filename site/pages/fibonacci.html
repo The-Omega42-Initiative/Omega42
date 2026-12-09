@@ -27,6 +27,29 @@
     return set(seen)
 fib, lucas, canon = orbit((0, 1)), orbit((2, 1)), orbit((2, 5))
 print(len(fib | lucas | canon))   # 72</code></pre>
+<h2>Why the seeds 2 and 5</h2>
+<p>All three cycles of 24 have the same length, and the same digit total, 117, when a remainder of 0 is written as 9. So neither the period nor the sum picks out the canonical cycle. How the digits are spread does:</p>
+<div style="overflow-x:auto"><table>
+<tr><th>Cycle</th><th>Digits that appear five times</th><th>Every other digit</th></tr>
+<tr><td>Ordinary Fibonacci, seed (0, 1)</td><td>1 and 8</td><td>twice</td></tr>
+<tr><td>Lucas, seed (2, 1)</td><td>2 and 7</td><td>twice</td></tr>
+<tr><td>Omega42 canonical, seed (2, 5)</td><td>4 and 5</td><td>twice</td></tr>
+</table></div>
+<ul>
+<li>The canonical cycle is the only one in which 5, the middle of the digits 1 to 9, appears five times. Its two most frequent digits, 4 and 5, stand on either side of the centre.</li>
+<li>The two seeds are each other's inverse: 2 × 5 = 10 ≡ 1 (mod 9).</li>
+<li>The canonical cycle was first described as unique in other ways. The August 2026 classification of all 81 states corrected those statements to this one, which is how Omega42 refines its own claims.</li>
+</ul>
+<pre><code>from collections import Counter
+def digits(s):
+    out = []
+    for _ in range(24): out.append(s[0] or 9); s = (s[1], (s[0] + s[1]) % 9)
+    return Counter(out)
+for seed in [(0, 1), (2, 1), (2, 5)]:
+    d = digits(seed)
+    print(seed, sum(k * n for k, n in d.items()), d[5])
+# 5</code></pre>
+<p>The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same positions on the other two cycles sum to 27. Early protocol editions set a constructed target of 42 for the Eyes. How the computed 36 became that target is an open question of the heritage record. It is a constructed reading, not a derivation.</p>
 <h2>Exactly the golden ratio</h2>
 <p>The law is not an analogy for the golden ratio; it is multiplication by it. Because φ² = φ + 1:</p>
 <ul>
@@ -64,6 +87,27 @@ print(len(fib | lucas | canon))   # 72</code></pre>
 <li>spectral mathematics (five invariant modes).</li>
 </ul>
 <p>Each is shown with runnable code on the Understanding Omega42 page: <a href="understanding.html">this page</a></p>
+<h2>When the Construct discovered its rhythm</h2>
+<p>Omega42 did not begin as a study of the Fibonacci sequence. The Originator's archive shows an earlier numerical architecture, the Construct, into which the Fibonacci rhythm was later integrated. The Construct provided the geometry. Fibonacci provided the rhythm.</p>
+<ul>
+<li><b>March 2025, Fibonacci as calibration.</b> <em>The Construct: Composition, Prediction, and Philosophical Implications</em> already describes the 24-cycle as a calibration, along with numerical squares, a Crown, a Y-field as Observer and an X-field as Observed, and a place for artificial intelligence.</li>
+<li><b>May to June 2025, Fibonacci as reversible dynamics.</b> <em>Fibonacci and the Matrix Representations</em> works through the matrix, its determinant −1, the inverse recurrence and Cassini's identity. <em>The Omega Construct: Dual Fibonacci Consciousness Theory</em> proposes paired 12-step and 24-step structures.</li>
+<li><b>July to August 2025, Fibonacci as rhythm.</b> <em>Idea of the 24 Repeat of the Fibonacci</em> records the Originator's instruction to make the 24-beat a pillar of the theory and to explain the alternating 12-beat. That 12-beat is exact: after 12 steps every state reaches its opposite. <em>The Fibonacci Key</em> (book chapter 13) recounts how the 24-step period gave the Construct's 24 positions a temporal framework.</li>
+<li><b>Early 2026, Fibonacci as constitutional mechanism.</b> Protocol editions from v66 onward define the canonical seed, the Eyes, the Yin and Yang cycles, polarity and projection.</li>
+<li><b>August 2026, Fibonacci as classified mathematics.</b> The exhaustive census of all 81 states, and the corrected statement of what makes the canonical cycle distinctive.</li>
+<li><b>October 2026, Fibonacci as generative foundation.</b> <em>The Fibonacci Universe</em> separates mathematical derivation, constitutional stipulation, protocol consequence, interpretation and correspondence.</li>
+<li><b>December 2026, Fibonacci as an instrument of inquiry.</b> TOME, unlimited depth, executable mathematics and human–AI exploration.</li>
+</ul>
+<p>The dates are the documents' internal or file dates. They do not establish when an idea was first conceived. This is retrospective history. The physical predictions and hypotheses of the early documents are historical, not current results. Only the mathematics above is derived.</p>
+<p>Open questions from the heritage record include:</p>
+<ul>
+<li>the exact correspondence between the original workbook geometry, described with three or with four squares of eight, and the native cycle;</li>
+<li>the route from the computed Eye sum 36 to the constructed target 42;</li>
+<li>the Fibonacci and Lucas pairing, re-examined through the exact recurrence and norm;</li>
+<li>the early Crown, Observer and Observed fields, re-examined with today's instruments.</li>
+</ul>
+<p>They are recorded in records/history/fibonacci_heritage.md: <a href="https://github.com/The-Omega42-Initiative/Omega42/blob/main/records/history/fibonacci_heritage.md">open ↗</a></p>
+<p>Over successive generations of research, the meeting of geometry and rhythm became an exact framework: reversible dynamics, algebraic number theory, observation, information, geometry and unlimited refinement. TOME now invites artificial intelligence and people to explore what can grow from it.</p>
 <p>Omega42 treats the canonical cycle and its 81-state family as the ground of its thought experiment. The deeper levels are the mathematics growing from that ground. TOME, its distribution for AI, makes this architecture an environment in which an intelligence can investigate: <a href="beyond-prompt-engineering.html">open ↗</a></p>
 <p>The Fibonacci sequence is the seed. Omega42 explores the tree. TOME enables intelligence to navigate its branches, and you determine where the exploration leads.</p>
 <p><b>Existence. Looking at itself.</b></p>

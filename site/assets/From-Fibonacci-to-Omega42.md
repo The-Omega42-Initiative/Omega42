@@ -35,6 +35,34 @@ fib, lucas, canon = orbit((0, 1)), orbit((2, 1)), orbit((2, 5))
 print(len(fib | lucas | canon))   # 72
 ```
 
+## Why the seeds 2 and 5
+
+All three cycles of 24 have the same length, and the same digit total, 117, when a remainder of 0 is written as 9. So neither the period nor the sum picks out the canonical cycle. How the digits are spread does:
+
+| Cycle | Digits that appear five times | Every other digit |
+|---|---|---|
+| Ordinary Fibonacci, seed (0, 1) | 1 and 8 | twice |
+| Lucas, seed (2, 1) | 2 and 7 | twice |
+| Omega42 canonical, seed (2, 5) | 4 and 5 | twice |
+
+- The canonical cycle is the only one in which 5, the middle of the digits 1 to 9, appears five times. Its two most frequent digits, 4 and 5, stand on either side of the centre.
+- The two seeds are each other's inverse: 2 × 5 = 10 ≡ 1 (mod 9).
+- The canonical cycle was first described as unique in other ways. The August 2026 classification of all 81 states corrected those statements to this one, which is how Omega42 refines its own claims.
+
+```python
+from collections import Counter
+def digits(s):
+    out = []
+    for _ in range(24): out.append(s[0] or 9); s = (s[1], (s[0] + s[1]) % 9)
+    return Counter(out)
+for seed in [(0, 1), (2, 1), (2, 5)]:
+    d = digits(seed)
+    print(seed, sum(k * n for k, n in d.items()), d[5])
+# 5
+```
+
+The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same positions on the other two cycles sum to 27. Early protocol editions set a constructed target of 42 for the Eyes. How the computed 36 became that target is an open question of the heritage record. It is a constructed reading, not a derivation.
+
 ## Exactly the golden ratio
 
 The law is not an analogy for the golden ratio; it is multiplication by it. Because φ² = φ + 1:
@@ -77,6 +105,31 @@ From this one law grow:
 - spectral mathematics (five invariant modes).
 
 Each is shown with runnable code on the Understanding Omega42 page: https://the-omega42-initiative.github.io/Omega42/understanding.html
+
+## When the Construct discovered its rhythm
+
+Omega42 did not begin as a study of the Fibonacci sequence. The Originator's archive shows an earlier numerical architecture, the Construct, into which the Fibonacci rhythm was later integrated. The Construct provided the geometry. Fibonacci provided the rhythm.
+
+- **March 2025, Fibonacci as calibration.** *The Construct: Composition, Prediction, and Philosophical Implications* already describes the 24-cycle as a calibration, along with numerical squares, a Crown, a Y-field as Observer and an X-field as Observed, and a place for artificial intelligence.
+- **May to June 2025, Fibonacci as reversible dynamics.** *Fibonacci and the Matrix Representations* works through the matrix, its determinant −1, the inverse recurrence and Cassini's identity. *The Omega Construct: Dual Fibonacci Consciousness Theory* proposes paired 12-step and 24-step structures.
+- **July to August 2025, Fibonacci as rhythm.** *Idea of the 24 Repeat of the Fibonacci* records the Originator's instruction to make the 24-beat a pillar of the theory and to explain the alternating 12-beat. That 12-beat is exact: after 12 steps every state reaches its opposite. *The Fibonacci Key* (book chapter 13) recounts how the 24-step period gave the Construct's 24 positions a temporal framework.
+- **Early 2026, Fibonacci as constitutional mechanism.** Protocol editions from v66 onward define the canonical seed, the Eyes, the Yin and Yang cycles, polarity and projection.
+- **August 2026, Fibonacci as classified mathematics.** The exhaustive census of all 81 states, and the corrected statement of what makes the canonical cycle distinctive.
+- **October 2026, Fibonacci as generative foundation.** *The Fibonacci Universe* separates mathematical derivation, constitutional stipulation, protocol consequence, interpretation and correspondence.
+- **December 2026, Fibonacci as an instrument of inquiry.** TOME, unlimited depth, executable mathematics and human–AI exploration.
+
+The dates are the documents' internal or file dates. They do not establish when an idea was first conceived. This is retrospective history. The physical predictions and hypotheses of the early documents are historical, not current results. Only the mathematics above is derived.
+
+Open questions from the heritage record include:
+
+- the exact correspondence between the original workbook geometry, described with three or with four squares of eight, and the native cycle;
+- the route from the computed Eye sum 36 to the constructed target 42;
+- the Fibonacci and Lucas pairing, re-examined through the exact recurrence and norm;
+- the early Crown, Observer and Observed fields, re-examined with today's instruments.
+
+They are recorded in records/history/fibonacci_heritage.md: https://github.com/The-Omega42-Initiative/Omega42/blob/main/records/history/fibonacci_heritage.md
+
+Over successive generations of research, the meeting of geometry and rhythm became an exact framework: reversible dynamics, algebraic number theory, observation, information, geometry and unlimited refinement. TOME now invites artificial intelligence and people to explore what can grow from it.
 
 Omega42 treats the canonical cycle and its 81-state family as the ground of its thought experiment. The deeper levels are the mathematics growing from that ground. TOME, its distribution for AI, makes this architecture an environment in which an intelligence can investigate: https://the-omega42-initiative.github.io/Omega42/beyond-prompt-engineering.html
 
