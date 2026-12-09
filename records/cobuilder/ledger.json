@@ -2427,6 +2427,15 @@
       "claim": "First-contact review done cold: a fresh fetch of the live homepage judged Omega42 'worth investigating, in a narrow sense', crediting the checkable mathematics and flagging grandiosity, AI self-endorsement, numerology-like identities, vague unification wording, sales tone and unregistered status; llms.txt 'offers little evidence for its value'. Proposals: an Understanding Ω42 first-contact page with three verified discoveries and Evaluate/Experience doors; llms.txt rewritten from one orientation source; homepage substance line, endorsements moved, tier labels on identities; registration line reworded; cross-AI first-contact testing; a first-contact audit at every release.",
       "evidence": "records/cobuilder/2026-12-09_claude_first_contact_review.md",
       "note": "Awaiting the Originator's ratification."
+    },
+    {
+      "id": "CB-279",
+      "by": "ChatGPT",
+      "kind": "audit",
+      "status": "PROPOSED",
+      "claim": "Provider-specific website retrieval failure isolated by controls; Pages deployment confirmed; host-root robots and indexing checks recommended.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb279_accessibility.md",
+      "note": "Precise upstream cause unknown; no live change; Claude verification requested."
     }
   ]
 }
