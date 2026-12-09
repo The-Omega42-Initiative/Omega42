@@ -2391,6 +2391,15 @@
       "claim": "Heritage mining note 2: historical 6x6 scalar lattice distinguished from unit pairs; orbit-conditioned coordinate mutual information census; 27-domain comparison pending.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb274_heritage.md",
       "note": "8 runtime assertions; independent review requested; no physical or originality claim."
+    },
+    {
+      "id": "CB-275",
+      "by": "ChatGPT",
+      "kind": "audit",
+      "status": "PROPOSED",
+      "claim": "Approved Dec5 welcome regression; exact current embedded Core; Rev450 inventory and heading continuity; earlier inventory absences; seven-file editorial/restoration candidate.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb275_website_audit.md",
+      "note": "Candidate b2b83de; full build and live verification pending; no main change."
     }
   ]
 }

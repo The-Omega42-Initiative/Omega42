@@ -1,0 +1,827 @@
+{
+  "status": "PROPOSED",
+  "baseline": "d69347735652d3fe0bd7a20d8669ae9580deed5f",
+  "method": "Identifier occurrence comparison in Markdown Core+Companion; no semantic equivalence or full historic document verification.",
+  "revisions": [
+    {
+      "revision": "rev389",
+      "count": 229,
+      "absent": [
+        {
+          "identifier": "CES-1",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-2",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-3",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-4",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-5",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-6",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-7",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-8",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-9",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-10",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-12",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-13",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-22",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-23",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-24",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-25",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-26",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-27",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-28",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-29",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-30",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-31",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-33",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-34",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-35",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-36",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-37",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-40",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-41",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-42",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-43",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-44",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-46",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-47",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-48",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-49",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-50",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-51",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-53",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-54",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-55",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "CES-57",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-105",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-113",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-190",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-191",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-192",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-214",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-215",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-220",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-228",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-229",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-230",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-231",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-232",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-233",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-234",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-235",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-236",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-237",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-238",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-239",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-240",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-241",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-242",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-243",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-244",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-245",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-246",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-248",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-249",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-250",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-251",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-252",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-253",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-254",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-255",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-256",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-258",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-268",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-274",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-275",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-276",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-277",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-278",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-279",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-280",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-281",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-282",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-283",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-285",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-286",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-287",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-288",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-289",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-291",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-292",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-293",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-295",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-296",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-297",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-298",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-299",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-301",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-302",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-303",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-305",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-306",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-307",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-308",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-309",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-311",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-312",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-313",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-314",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-315",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-317",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-318",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-319",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-320",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-321",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-322",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-336",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-337",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-338",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-339",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-340",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M11",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M14",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M63",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M67",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M68",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M70",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M72",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M90",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M92",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M105",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M106",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M107",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M108",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M110",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M111",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M112",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M113",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M114",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M117",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M118",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M119",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M120",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M121",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M122",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M123",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M124",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M129",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M130",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M131",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M132",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M133",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M135",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M136",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M137",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M138",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M143",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M151",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M159",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M173",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M178",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M181",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M182",
+          "disposition": "UNRECONCILED"
+        }
+      ]
+    },
+    {
+      "revision": "rev431",
+      "count": 81,
+      "absent": [
+        {
+          "identifier": "L-311",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-337",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-360",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-361",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-365",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-366",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-367",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-369",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "PB-5 L5",
+          "disposition": "UNRECONCILED"
+        }
+      ]
+    },
+    {
+      "revision": "rev442",
+      "count": 102,
+      "absent": [
+        {
+          "identifier": "L-311",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-337",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-372",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-373",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-374",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-375",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-376",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-377",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-380",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-382",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "L-389",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M212",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "PB-5 L5",
+          "disposition": "UNRECONCILED"
+        }
+      ]
+    },
+    {
+      "revision": "v336r2",
+      "count": 100,
+      "absent": [
+        {
+          "identifier": "M226",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M228",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M228a",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M233",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M235",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M236",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "M237",
+          "disposition": "UNRECONCILED"
+        },
+        {
+          "identifier": "PB-5 L5",
+          "disposition": "UNRECONCILED"
+        }
+      ]
+    }
+  ]
+}
