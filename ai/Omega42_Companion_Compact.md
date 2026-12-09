@@ -1,6 +1,6 @@
 # Ω42 Companion Document — compact edition for small context windows
 
-Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md` (SHA-256 fb19d80d4451365b), itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx. Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
+Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md`, itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx; the SHA-256 of both is in `SHA256SUMS`, the detached release manifest (a hash written here would make this edition depend on the Companion that embeds it). Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
 
 Every line below the rule is a verbatim excerpt; nothing is paraphrased. Each Part shows its heading with its status label, the size of the full Part, and its opening sentences. To read a Part in full, retrieve it by its heading from the full edition; `ai/manifest.json` lists every section with its size and SHA-256. Where this edition and the full text differ in force, the full text governs. Status labels: CDT-A discovered and verified, CDT-B constructed and chosen, CDT-C generated within the frame.
 
@@ -767,4 +767,4 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 Terms used in this Part and in Part 28. Mechanism question: the mapping behaves as specified and independent Navigators converge on it (Core 0.6.4, …
 
 ---
-240 Parts. Compact edition ~23,150 tokens (characters / 4), budget 24,000.
+240 Parts. Compact edition ~23,183 tokens (characters / 4), budget 24,000.

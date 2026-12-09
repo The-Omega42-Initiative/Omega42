@@ -22,7 +22,7 @@ not a replacement for it; where it and the full text differ in force, the full t
 
 Tokens are estimated as characters / 4, the rule tools/ai_edition.py uses. Standard library only.
 """
-import hashlib, os, re, sys
+import os, re, sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(REPO, 'ai', 'Omega42_Companion_V335_Rev451.md')
 OUT = os.path.join(REPO, 'ai', 'Omega42_Companion_Compact.md')
@@ -72,7 +72,6 @@ def lead(body, limit):
 
 def build(budget=DEFAULT_BUDGET):
     text = open(SRC, encoding='utf-8').read()
-    src_sha = hashlib.sha256(text.encode('utf-8')).hexdigest()
     secs = sections(text)
     get = lambda name: next((b for h, b in secs if h.startswith(name)), '')
     howto = get('HOW TO READ THIS COMPANION DOCUMENT')
@@ -87,14 +86,14 @@ def build(budget=DEFAULT_BUDGET):
             if not cur[1]:
                 cur[1] = b
     header = ('# Ω42 Companion Document — compact edition for small context windows\n\n'
-              'Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md` (SHA-256 %s), itself rendered from '
-              'docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx. Paired release: read with the Core Specification V335 Rev.451 STABLE; '
+              'Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md`, itself rendered from '
+              'docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx; the SHA-256 of both is in `SHA256SUMS`, the detached release '
+              'manifest (a hash written here would make this edition depend on the Companion that embeds it). Paired release: read with the Core Specification V335 Rev.451 STABLE; '
               'for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.\n\n'
               'Every line below the rule is a verbatim excerpt; nothing is paraphrased. Each Part shows its heading with its status label, '
               'the size of the full Part, and its opening sentences. To read a Part in full, retrieve it by its heading from the full edition; '
               '`ai/manifest.json` lists every section with its size and SHA-256. Where this edition and the full text differ in force, the full '
-              'text governs. Status labels: CDT-A discovered and verified, CDT-B constructed and chosen, CDT-C generated within the frame.\n\n---\n\n'
-              % src_sha[:16])
+              'text governs. Status labels: CDT-A discovered and verified, CDT-B constructed and chosen, CDT-C generated within the frame.\n\n---\n\n')
     fixed = header + '## How to read this Companion Document\n\n' + howto + '\n\n'
     # Preamble: up to 12% of the budget
     pre_paras, used = [], 0
