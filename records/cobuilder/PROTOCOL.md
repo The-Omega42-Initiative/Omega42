@@ -175,3 +175,16 @@ At least once in every few research tranches, and whenever new historical materi
 - a status of CANDIDATE.
 
 Historical documents are a source of questions, not of evidence. Their claims, including AI-generated figures or results, are unverified until re-derived. Personal material is never quoted or published (CB-187). A candidate becomes research only through the usual ledger, verification and ratification path. New terms or distinctive meanings found there go to the Living Lexicon (section 13; CB-267, CB-268). Each note says which portions remain unread, so that successive notes cover the whole record. This adds no approval gate. CB-272.
+
+## 15. Presentation and preservation (Originator, ratified 9 December 2026; CB-275, CB-276)
+
+The Originator ratified ChatGPT's recommended rules ("Please apply all corrections. Ratified."):
+
+1. **Preservation of authorial intent.** Originator-approved introductions are protected against unauthorized paraphrasing, abridgement and replacement. The approved conversational welcome is kept as a master, `records/introduction/drafts/approved_navigator_welcome.md`. `tools/build/navigator_downloads.py` writes it into every Navigator download at each build, and the master is mandatory for a current build.
+2. **Constitutional continuity.** No historical instrument or constitutional provision disappears without a recorded disposition. The categories are RETAINED, RENAMED, CONSOLIDATED, SUPERSEDED, WITHDRAWN and UNRECONCILED, kept in `records/inventory/dispositions.json`. `tools/inventory_compare.py --gate` fails a release on any new absence without one. Unreconciled items are recovery priorities, and the Originator decides each disposition (L-284).
+3. **Positive mathematical presentation.** Established mathematical results are stated directly and confidently.
+4. **Exploratory freedom.** Omega42's ambitions are not diminished by habitual AI caution.
+5. **Proportionate qualification.** A necessary qualification of evidence is concise and placed where it is relevant. It does not repeatedly interrupt the exploratory narrative, and it never replaces a positive statement of what is established. The one standing public caveat remains "AI can make mistakes. Verify important information."
+6. **No premature closure.** An unresolved question is an invitation to investigate, not a reason to end legitimate exploration.
+
+In short: state the mathematics confidently, the ambition boldly and the research status precisely.

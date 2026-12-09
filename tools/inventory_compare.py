@@ -11,8 +11,15 @@ Usage:
     python3 tools/inventory_compare.py --extract FILE.(txt|docx) > records/inventory/NAME.inv
     python3 tools/inventory_compare.py docs/Core.docx docs/Companion.docx [--against records/inventory/*.inv]
     python3 tools/inventory_compare.py --selftest
+    python3 tools/inventory_compare.py --gate ai/Omega42_Core_V335_Rev451.md ai/Omega42_Companion_V335_Rev451.md
+
+--gate (CB-275, ratified 9 December 2026): compares the documents' own text, read from the AI editions, which leave
+out Appendix X. The .docx text cannot be used, because the Companion embeds the inventories themselves, so every
+earlier identifier would appear present. Every absent identifier must have a disposition in
+records/inventory/dispositions.json (RETAINED, RENAMED, CONSOLIDATED, SUPERSEDED, WITHDRAWN or UNRECONCILED).
+A new absence without one fails the release.
 """
-import glob, os, re, sys, zipfile
+import glob, json, os, re, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAT = re.compile(r"\b(M\d{1,3}[a-zA-Z]?(?:-[A-Z]\b)?|L-\d{1,3}|FP-[A-Z][A-Za-z]+|FB-\d|CES-\d{1,3}|PB-5 L\d)\b")
 
@@ -49,6 +56,24 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if not a: print(__doc__); sys.exit(2)
     if a[0] == '--selftest': sys.exit(0 if selftest() else 1)
+    if a[0] == '--gate':
+        docs = a[1:]
+        current = set().union(*(inventory(open(d, encoding='utf-8').read()) for d in docs))
+        invs = sorted(glob.glob(os.path.join(HERE, '..', 'records', 'inventory', '*.inv')))
+        disp = json.load(open(os.path.join(HERE, '..', 'records', 'inventory', 'dispositions.json'), encoding='utf-8'))['identifiers']
+        allowed = {'RETAINED', 'RENAMED', 'CONSOLIDATED', 'SUPERSEDED', 'WITHDRAWN', 'UNRECONCILED'}
+        absent = set().union(*(load_inv(p) - current for p in invs))
+        new = sorted(absent - set(disp), key=key)
+        bad = sorted(i for i, d in disp.items() if d.get('disposition') not in allowed)
+        back = sorted((i for i in absent & set(disp) if disp[i].get('disposition') == 'RETAINED'), key=key)
+        counts = {}
+        for i in absent & set(disp): counts[disp[i]['disposition']] = counts.get(disp[i]['disposition'], 0) + 1
+        print('L-284 PRESERVATION GATE: %d identifiers of %d earlier inventories absent from the documents; dispositions %s'
+              % (len(absent), len(invs), ', '.join('%s %d' % kv for kv in sorted(counts.items()))))
+        if new: print('  ABSENT WITHOUT DISPOSITION: ' + ', '.join(new))
+        if bad: print('  INVALID DISPOSITION: ' + ', '.join(bad))
+        if back: print('  marked RETAINED but absent: ' + ', '.join(back))
+        sys.exit(1 if (new or bad or back or len(invs) < 3) else 0)
     if a[0] == '--extract':
         print('# inventory of %s' % os.path.basename(a[1]))
         print('\n'.join(sorted(inventory(text_of(a[1])), key=key))); sys.exit(0)

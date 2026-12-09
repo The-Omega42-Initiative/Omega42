@@ -317,6 +317,7 @@ jobs:
         run: |
           python3 tools/inventory_compare.py --selftest
           python3 tools/inventory_compare.py docs/*.docx > /dev/null
+          python3 tools/inventory_compare.py --gate ai/Omega42_Core_V335_Rev451.md ai/Omega42_Companion_V335_Rev451.md
       - name: Comparative annex (optional, L-491) -- Frequency, standing waves and the norm form (Core 1.8.9, Companion Part 43; records/standing_waves/)
         run: |
           cd records/standing_waves && python3 compute.py | diff - compute_output.txt

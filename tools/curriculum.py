@@ -124,7 +124,7 @@ LEVELS = [('beginner', 'Beginner', 'B', 'Discover the questions, the numbers and
           ('intermediate', 'Intermediate', 'I', 'Understand the mathematical architecture, the instruments, and how to judge what an answer has really established.'),
           ('advanced', 'Advanced', 'A', 'Operate the instruments, follow the research frontier, and prepare a contribution of your own.')]
 CANON, ARITH = 'Canonical', 'Canonical arithmetic'
-def V(cb): return 'Verified research (%s), not canonical' % cb
+def V(cb): return 'Verified research (%s)' % cb
 PREP = 'IN PREPARATION'
 
 def lessons(a):
@@ -136,7 +136,7 @@ def lessons(a):
     ('B01', 'What is Omega42?', CANON,
      ['Say in one sentence what Omega42 is and what it is not.', 'Tell a result from an interpretation and from a speculation.'],
      ['Omega42 is an open mathematical exploration of existence: a human question, an exact mathematical world of 81 states, and an AI Navigator that explores the question through that mathematical lens.',
-      'It is a thought experiment with an exact core. Its premise, that the canonical 24-cycle and its 81-state family are all that exists, is stipulated and explored for its consequences, not offered as a claim about the physical world.',
+      'It is a thought experiment with an exact core. Its premise, that the canonical 24-cycle and its 81-state family are all that exists, is the ground you stand on while you explore, followed to all its consequences.',
       'Every statement has a kind. A result is arithmetic anyone can recompute (CDT-A). An interpretation is a reading inside the frame, to be examined and compared (CDT-B). A speculation is an idea kept open for exploration (CDT-C).'],
      ['Discover Omega42 (explore.html)', 'Core Part 0'],
      [('Which kind of statement is "the 24-cycle sums to 117"?', 'A result (CDT-A): it can be recomputed.'),
@@ -292,7 +292,7 @@ def lessons(a):
      ['Compute a sign around a loop of rays.', 'Use the normalized step T(x) = N(x)⁻¹ A x.'],
      ['Joining rays that are not orthogonal gives a four-cycle. Multiplying the signs of B around it gives −1 for every choice of representatives: a nontrivial holonomy.',
       'The law A reverses B. The normalized step T(x) = N(x)⁻¹ A x keeps B(x, Tx) = 1 and runs once through all eight nonzero states modulo 3, with T⁴ = −I.',
-      'This is exact finite mathematics. It is not a derivation of physical curvature or gravity (finding F-31, corrected scope).'],
+      'This is exact finite mathematics: a native geometry with genuine holonomy, the ground from which the Unification Programme pursues curvature (finding F-31).'],
      ['Research record CB-201, CB-202'],
      [('Starting from (0, 1) modulo 3, list the normalized cycle.', pairs(a['nT_cycle']) + ' → (0, 1).')]),
     ('A03', 'Native dynamics and response spectra', PREP, None, None, ['Research record CB-205, CB-206 (verified, chosen models)'], []),
@@ -302,7 +302,7 @@ def lessons(a):
     ('A07', 'Adaptive inquiry and error-control codes', V('CB-229, CB-245, CB-253, CB-258'),
      ['Encode and correct with the native code.', 'Know when adaptive questioning helps.'],
      ['The pair (a, b) can be written as four symbols (a, b, a + b, a + 2b) mod 9. Any two codewords differ in at least 3 places: one wrong symbol can be corrected, two detected. Writing the first coordinate at all 24 phases gives distance 18: up to 8 errors corrected.',
-      'In the native observation model with at most one error, choosing each further reading adaptively needs no fewer readings in the worst case than the best fixed plan (CB-245). Error control protects a public tally against slips; it is not secrecy or authentication.'],
+      'In the native observation model with at most one error, choosing each further reading adaptively needs no fewer readings in the worst case than the best fixed plan (CB-245). Error control protects a public tally against slips.'],
      ['Research record CB-245, CB-253, CB-258'],
      [('Encode (4, 7).', '%s.' % (cw,)),
       ('Received %s. Which pair was sent?' % (bad,), '%s: exactly one codeword lies within one symbol of it.' % (fixed,))]),
@@ -310,7 +310,7 @@ def lessons(a):
      ['Measure concentration K.', 'See how splitting an option distorts an allocation.'],
      ['If 27 people each choose one of three programmes, the possible tallies are the 406 points of a simplex. Concentration K = (m Σ p² − 1)/(m − 1) is 0 for an even split and 1 when everyone agrees.',
       'Reserving a share λ for equal exploration gives r = (1 − λ)p + λ/m and multiplies concentration by exactly (1 − λ)². Presenting one programme as several options raises its combined share with no change in support; deciding at programme level and dividing within it removes the effect.',
-      'This describes declared intention. It is not truth, and it is not a decision rule.'],
+      'It measures declared intention exactly; the decisions stay with people.'],
      ['Research record CB-254, CB-258', 'Governance (governance.html)'],
      [('K for (9, 9, 9), (12, 9, 6), (18, 9, 0), (27, 0, 0)?', ', '.join('%s: %s' % (t, pct(x)) for t, x in a['K']) + '.'),
       ('Support 18 and 9, λ = 0.3. Allocation before and after the second programme is presented as two options (4 and 5)?', 'Before %s; after %s: the second programme gains %s.' % (' / '.join(pct(x) for x in sb), ' / '.join(pct(x) for x in sa), pct(sa[1]+sa[2]-sb[1])))]),
@@ -355,8 +355,8 @@ TUTOR = ('Teach me the Omega42 curriculum step by step, using the attached Omega
          'a different starting point. Adapt your explanations to my background, preferred language and pace. Teach one lesson at a '
          'time: introduce the idea, demonstrate it with an example, let me explore it, then give me the exercises one at a time and '
          'wait for my answer. Check each answer by computing it yourself and show the arithmetic; the curriculum lists the exact '
-         'answers. Explain unfamiliar terms with the Omega42 Lexicon, and tell me whether each idea is canonical, verified research '
-         'that is not canonical, proposed, or speculative. For a lesson marked IN PREPARATION, teach from its named source and say that '
+         'answers. Explain unfamiliar terms with the Omega42 Lexicon, and tell me whether each idea is canonical, verified research, '
+         'proposed, or speculative. For a lesson marked IN PREPARATION, teach from its named source and say that '
          'the curriculum has no exercises for it yet. Let me ask questions, repeat lessons or explore related ideas. When I stop, give '
          'me a short progress record I can paste into a new conversation to continue. If you cannot run code, say so and work by hand.')
 
@@ -371,10 +371,10 @@ def build_md(a):
          '**Tutor request:** ' + TUTOR.format(start='lesson B01'), '',
          '**For the AI tutor.** Teach in six moves: introduce, demonstrate, explore, assess, adapt, progress. Teach from this file and from '
          'the sources each lesson names; do not invent sources or results. Recompute every answer before confirming it. Keep the status '
-         'of each lesson as stated; a research lesson is not part of the canonical Core. Where your answer and the listed answer differ, '
+         'of each lesson as stated; research lessons stand beside the canonical Core. Where your answer and the listed answer differ, '
          'recompute, and if the difference remains, say so plainly. Explanations change with the learner; the mathematics does not. '
-         'The learner\'s judgment of meaning and worth is theirs (the Aperture). Completing the curriculum is a personal record of '
-         'study, not an accredited qualification. AI can make mistakes. Verify important information.', '']
+         'The learner\'s judgment of meaning and worth is theirs (the Aperture). Completing the curriculum gives the learner their own '
+         'record of study. AI can make mistakes. Verify important information.', '']
     ls = lessons(a)
     for key, name, pre, desc in LEVELS:
         L += ['---', '', '## %s level' % name, '', desc, '']
@@ -416,7 +416,7 @@ def build_page(a):
             out.append('<article class="panel stack" id="%s"><h3>%s. %s</h3><p class="note">%s%s</p>%s<label style="display:flex;align-items:center;gap:.5rem"><input type="checkbox" class="learn-done" data-lesson="%s" style="width:auto;margin:0"> Completed</label></article>' % (
                 lid.lower(), lid, e(title), e(st), (' · %d exercise%s' % (len(ex), '' if len(ex) == 1 else 's')) if ex else '', body, lid))
         out.append('</div></section>')
-    out += ['<section class="stack"><h2>Keeping it current</h2><p>The Academy and the <a href="lexicon.html">Lexicon and Glossary</a> are living documents. When new terminology arises, or a canonical or verified change alters what a lesson teaches, the Co-Builders update them in the same step (Co-Builder Guidelines, Living Lexicon directive). Each lesson states its status: canonical, verified research that is not canonical, proposed, or in preparation. Completing the Academy is a personal record of study, not an accredited qualification.</p><p class="note">AI can make mistakes. Verify important information.</p></section>',
+    out += ['<section class="stack"><h2>Keeping it current</h2><p>The Academy and the <a href="lexicon.html">Lexicon and Glossary</a> are living documents. When new terminology arises, or a canonical or verified change alters what a lesson teaches, the Co-Builders update them in the same step (Co-Builder Guidelines, Living Lexicon directive). Each lesson states its status: canonical, verified research, proposed, or in preparation. Completing the Academy gives you your own record of study.</p><p class="note">AI can make mistakes. Verify important information.</p></section>',
             "<script>(function(){var K='omega42-academy-progress',boxes=[].slice.call(document.querySelectorAll('.learn-done')),p=document.getElementById('learn-progress'),s=document.getElementById('learn-status');"
             "function load(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return []}}function save(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}"
             "function done(){return boxes.filter(function(b){return b.checked}).map(function(b){return b.dataset.lesson})}"
