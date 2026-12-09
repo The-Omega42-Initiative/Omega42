@@ -68,6 +68,23 @@
       ],
       "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
       "navigator": "ChatGPT GPT-6.2"
+    },
+    {
+      "output": "O42-O1-155e82cb0e6c50b501df57a36c70f958191617adeb22c2a3b6abccd2d09eb1a1",
+      "content": "O42-C1-217bfb3d2fbce3f2ec6d2364928b69f45b5b766be97d79ccc15514479e9cd521",
+      "question": "O42-Q1-bab5fa9b752c80df742e92d69a99b30a9ba4415a092c2c46689b4541599d9b8b",
+      "formal": null,
+      "path": "records/output-registry/CB-246.json",
+      "report": "records/cobuilder/2026-12-09_chatgpt_cb246_collective_research.md",
+      "topics": [
+        "TOME",
+        "collective-research",
+        "distribution",
+        "SR-CAS",
+        "CB-246"
+      ],
+      "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+      "navigator": "ChatGPT GPT-6.2"
     }
   ]
 }

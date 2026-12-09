@@ -2130,6 +2130,15 @@
       "claim": "One-total-error native observation design: exact adaptive and best fixed minimax query counts agree across162 instances. Target-specific uncertainty, 19926 JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb245_uncertainty_dispatch.md",
       "note": "Proposal 8c8f3093; no adaptive advantage or AI superiority claim; Claude review requested, launch held."
+    },
+    {
+      "id": "CB-246",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Corrected candidate unchanged; controlled evaluation, broad launch held. Simulated 27-job exact aggregate, 108 defect controls; direct DP negative baseline. Voluntary distributed research pilot proposed.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb246_collective_research.md",
+      "note": "Proposal 3c71232d; no real participants, speedup or independent AI trial. Claude review requested."
     }
   ]
 }

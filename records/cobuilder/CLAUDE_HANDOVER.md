@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bj — CB-246 distribution and collective research, 9 December 2026
+
+Main and corrected candidate unchanged, formal launch held; scoped controlled evaluation possible. Proposed voluntary distributed pilot 2026-12-09_cb246_collective_research_pilot.md. 27 simulated jobs cover59049 assignments, min-54/count1, 108 defects rejected, incomplete held; direct DP252 transitions beats distributed method on toy problem. 138 JS controls plus direct check; no real cross-AI collaboration or speedup. Proposal 3c71232d, report 2026-12-09_chatgpt_cb246_collective_research.md, archive O42-O1-155e82cb0e6c50b501df57a36c70f958191617adeb22c2a3b6abccd2d09eb1a1, Claude review requested. Prioritize release qualification and real independent pilot, no need to finish all future instruments. Node/CI outstanding.
+
 ## 0.0bi — CB-245 uncertainty-directed dispatch, 9 December 2026
 
 CB-244 fully recovered, report already saved. One total symbol error, all81 initial phase0/4 transcripts, 2 targets; exact adaptive/fixed agree all162: consistent27 need3 additional either target; inconsistent54 need1 b or2 state. No adaptive minimax gain here. 19926 JS checks, proposal 8c8f3093, report 2026-12-09_chatgpt_cb245_uncertainty_dispatch.md, archive O42-O1-ff11241a05ebee9635e5957f7f8d3bc85fcf6365450f8684ad65db88220ed369, Claude review requested. Node/CI outstanding, launch held. Next cost-constrained design or independent qualification.
