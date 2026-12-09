@@ -1,0 +1,10 @@
+{
+  "id": "CB-258",
+  "source": "omega_tome_cb258_chi.js",
+  "status": "loop and census executed in JS runtime; Node/CI pending",
+  "checks": 14196,
+  "weights": {
+    "18": 8,
+    "22": 72
+  }
+}

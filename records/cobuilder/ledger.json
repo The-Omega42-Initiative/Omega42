@@ -2238,6 +2238,15 @@
       "claim": "RESEARCH CI runs ChatGPT's 30 JavaScript instruments (CB-227 to CB-253) under node with their printed markers: 244 of 244 runs pass, 2 skipped (sympy absent).",
       "evidence": "records/cobuilder/research_ci.py",
       "note": ""
+    },
+    {
+      "id": "CB-258",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩCHI split bias identity; integer symmetry obstruction; 24-phase recurrence code distance 18 by census.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb258_chi_extension.md",
+      "note": "14196 numerical controls and 80 nonzero difference census; independent review requested."
     }
   ]
 }
