@@ -2256,6 +2256,15 @@
       "claim": "Independent Python re-derivation (540 checks, python -I and -O): CB-258 split identity Delta r = lambda(k-1)(m-1)/(m(m+k-1)) for m 2..6, k 1..6, four lambda and two support splits; the 61.67/38.33 and 56.67/20.37/22.96 examples (+5 points); hierarchical subdivision conserves the programme allocation; equal-support integer symmetry iff m | B; 24-phase code 81 words, linear, weights 18x8 (exactly the nonzero multiples of 3) and 22x72, d=18, orbits 1+8+3x24. CB-201: N anisotropic over F3, B(x,x)=2N(x), A reverses B, B(x,Ax)=N(x), each ray has one orthogonal ray, nonorthogonal graph C4 with holonomy -1 under all 16 representative choices, T(x)=N(x)Ax gives T^2=-A^2, T^4=-I and one 8-cycle with positive pairing.",
       "evidence": "records/cobuilder/2026-12-09_claude_review_cb258_cb201.md",
       "note": "RESEARCH CI 249 of 249, 2 skipped."
+    },
+    {
+      "id": "CB-260",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Persistent research allocation balance, bounded discrepancy for varying shares; 406 fixed target states and 164836 two-step transitions.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb260_allocation_balance.md",
+      "note": "395445 assertions executed; independent review requested; no deployment."
     }
   ]
 }
