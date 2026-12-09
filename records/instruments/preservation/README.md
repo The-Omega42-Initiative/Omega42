@@ -113,3 +113,5 @@ CB-231 omega_tome_cb231_reciprocal.js: 4854 JS runtime checks, node CLI and CI n
 CB-232 omega_tome_cb232_depth_curvature.js: 4826 JS runtime checks, Node CLI and CI not run; inventory-2026-12-09-cb232.json, PROVISIONAL-CB-232.
 
 CB-233 omega_tome_cb233_native_triplets.js: 20627 JS runtime checks, Node CLI and CI not run; inventory-2026-12-09-cb233.json, PROVISIONAL-CB-233.
+
+CB-234 omega_tome_cb234_orientation_multiface.js and omega_tome_cb234_flat_certificate.js: 315 JS controls and 59049 flat candidates, Node/CI not run; inventory-2026-12-09-cb234.json, PROVISIONAL-CB-234.

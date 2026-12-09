@@ -1,0 +1,27 @@
+{
+  "id": "CB-234",
+  "date": "2026-12-09",
+  "proposal_commit": "d6dcb1088e73e2a1b78fd395dcd7fd2c0c60ec45",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb234_orientation_multiface.js",
+      "git_blob": "f6892a6462610e143366a123332f17ed36fed54e",
+      "command": "node records/instruments/preservation/omega_tome_cb234_orientation_multiface.js"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb234_flat_certificate.js",
+      "git_blob": "47db064645aca421112ebf325483d556135a3fd5",
+      "command": "node records/instruments/preservation/omega_tome_cb234_flat_certificate.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": {
+    "orientation": 225,
+    "geometry": 79,
+    "flat_certificate": 11
+  },
+  "flat_candidates": 59049,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

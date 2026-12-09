@@ -2022,6 +2022,15 @@
       "claim": "Oriented native observation-sector cyclic translation gives exact complex structure, but no global A-commuting J on base mean-zero field. Chosen Z3 triplet face model has exact curvature threshold K=6. 20627 JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb233_native_triplets.md",
       "note": "Proposal 3a2b4c9b; orientation and static gauge model assumptions, no native physical matter or comparative AI claim. Node/CI outstanding; Claude review requested; launch held."
+    },
+    {
+      "id": "CB-234",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Minimal global complex extension alternates with depth; orientation cover doubles projective period. Chosen fixed-profile 27-domain Z3 model exact ground energy min(36+12K,72), transition K=3; local descent traps and mobile heuristic controls.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb234_orientation_multiface.md",
+      "note": "Proposal d6dcb108; 315 explicit JS checks, 59049 flat candidates. No physical unification or comparative AI claim. Node/CI outstanding; Claude review requested; launch held."
     }
   ]
 }

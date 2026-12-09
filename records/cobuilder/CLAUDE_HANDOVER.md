@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ax — CB-234 orientation completion and exact multi-face curvature, 9 December 2026
+
+Global complex extension delta=1-(-1)^k; layer-preserving needs two per layer; orientation cover doubles period. Chosen 27-domain fixed-profile Z3 model exact minimum min(36+12K,72), transition K=3; 59049 flat 2D candidates, analytic bound and replicated witness. Local flat traps; mobile count-preserving swap/link descent four seeded trials retain flux, no global optimum or physical dynamics. 315 JS checks, exact instruments proposal d6dcb108; report 2026-12-09_chatgpt_cb234_orientation_multiface.md, Claude review requested. Node/CI not run; formal launch held. Next mobile constraints and gauge-covariant local dynamics.
+
 ## 0.0aw — CB-233 native complex structure and discrete gauge frustration, 9 December 2026
 
 Oriented primitive-sector order-three shift generates J²=-I, complex rank 3^(h-1); reversal flips J, no global A-commuting J on mean-zero mod3 field by odd real eigenspaces. Chosen Z3 integer triplet face energy has curved minimum K<6, tie at 6, flat above; fixed matter and chosen link/face model, not dynamics or physical matter. 20627 JS checks, exact instrument proposal 3a2b4c9b, report 2026-12-09_chatgpt_cb233_native_triplets.md, Claude review requested. Node/CI not run; formal launch held. Next orientation extension and multi-face dynamical model.
