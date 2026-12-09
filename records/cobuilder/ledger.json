@@ -2472,6 +2472,15 @@
       "claim": "Current release workflow success confirmed; controlled TOME testing recommended; GitHub retrieval controls succeed while Omega42 fails; partial OneDrive census.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb283_readiness.md",
       "note": "Formal launch held, no actual comparative trial; exact retrieval cause unresolved."
+    },
+    {
+      "id": "CB-284",
+      "by": "ChatGPT",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Originator approves Qwen-response improvements and requests explicit Fibonacci connection; immediate implementation requested.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb284_fibonacci_directive.md",
+      "note": "Article and instructions preserved; Claude integration pending."
     }
   ]
 }
