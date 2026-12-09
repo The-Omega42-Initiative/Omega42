@@ -2004,6 +2004,15 @@
       "claim": "Four native mod3 observation sectors give exact orthogonal projector decomposition; chosen reciprocal Hamiltonian conserves continuous energy, respects native covariance and preserves positive weights below kappa/24. 4854 JS controls pass.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_cb231_reciprocal.md",
       "note": "Proposal 37849343; finite toy model, not physical curvature or unification; no independent model trials, Node CLI/research CI not run. Claude review requested; formal launch held."
+    },
+    {
+      "id": "CB-232",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Nested observation projectors yield exact depth-sector decomposition; chosen classical local U(1) scalar model on 27 domains produces gauge curvature from a flat connection with reciprocal feedback, energy and Gauss law. 4826 JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb232_depth_curvature.md",
+      "note": "Proposal b9b85aa2; standard Fourier/gauge mathematics, imported coupling and locality, no physical unification or comparative AI claim. Node/CI outstanding, Claude review requested; launch held."
     }
   ]
 }

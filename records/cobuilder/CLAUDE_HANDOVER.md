@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0av — CB-232 depth observation sectors and local gauge curvature, 9 December 2026
+
+Primitive-line minus parent projection yields orthogonal depth sectors, ranks 2*3^(h-1), count 4*3^(h-1); Fourier proof, checks k<=4. Chosen classical scalar U(1) Hamiltonian on 27-domain torus generates nonzero plaquette curvature from initially flat connection and local phase current; continuous energy/Gauss, numerical convergence, real/frozen controls. Native A3 transports basis family, not fixed basis; no physical spacetime curvature or link between depth sectors and scalar matter derived. 4826 JS checks; exact instrument proposal b9b85aa2, report 2026-12-09_chatgpt_cb232_depth_curvature.md, Claude review requested; Node/CI not run, formal launch held. Next native source and metric vs gauge distinction.
+
 ## 0.0au — CB-231 reciprocal observation-weight dynamics, 8 December 2026
 
 Four rank-two native mod3 observation projectors; chosen reciprocal Hamiltonian for field and geometry weights, covariance and continuous energy conservation; sufficient positive-weight barrier H<kappa/24. 4854 JS controls, finite difference and step refinement, one-way and balanced controls. Exact source proposal 37849343, report 2026-12-08_chatgpt_cb231_reciprocal.md, independent review requested. No physical curvature or unique law; no external model trials, Node CLI/research CI not run. Launch held. Next depth-lift projector algebra and localized 27-domain coupling.
