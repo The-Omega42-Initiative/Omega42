@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ba — CB-237 Penrose inflation exact elimination, 9 December 2026
+
+Actual Robinson triangle hierarchy, 5/13/34/89-node dual graphs, arbitrary three-state pair costs; exact inflation/median/min-fill elimination. n89 inflation W523029 width10 vs min-fill W9273 width5; conventional wins by work proxy, no unique Penrose benefit. Square matched vertices not edges, n89 both width-limited. 36 exact runs, 4 unexecuted, 501 JS checks. Exact instrument proposal 0b5ae8ee, report 2026-12-09_chatgpt_cb237_inflation_elimination.md, Claude review requested. Node/CI not run; formal launch held. Next adaptive cost routing and labeled boundary reuse or independent comparative trials.
+
 ## 0.0az — CB-236 Penrose spatial escape and graph-cut control, 9 December 2026
 
 Matched vertex counts 302/779, nearly matched edges; actual approximate pentagrid vs square. Generic spatial median hierarchy improves single search 8/8 Penrose, 4/8 square; both beat random hierarchy 4/8; exact spatial 0/8 and 1/8. Conventional graph cut certifies all16; ΩARD should route suitable binary submodular energy to exact solver. No inflation hierarchy, unique Penrose advantage or independent AI trial. 50560 JS checks, proposal 7800bdd2, report 2026-12-09_chatgpt_cb236_penrose_escape.md, Claude review requested. Node/CI not run, release held. Next actual inflation/non-submodular benchmark or independent comparative trials.

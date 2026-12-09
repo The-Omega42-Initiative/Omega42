@@ -119,3 +119,5 @@ CB-234 omega_tome_cb234_orientation_multiface.js and omega_tome_cb234_flat_certi
 CB-235 omega_tome_cb235_structural_escape.js and omega_tome_cb235_orbit_escape.js: 949 JS controls; 15 exact solves; Node/CI not run; inventory-2026-12-09-cb235.json, PROVISIONAL-CB-235.
 
 CB-236 omega_tome_cb236_penrose_escape.js: 50560 JS controls, 16 certified cut optima; Node/CI not run; inventory-2026-12-09-cb236.json, PROVISIONAL-CB-236.
+
+CB-237 omega_tome_cb237_inflation_elimination.js: 501 JS controls, 36 exact runs, 4 width-limited; Node/CI not run; inventory-2026-12-09-cb237.json, PROVISIONAL-CB-237.

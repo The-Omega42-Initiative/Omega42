@@ -2049,6 +2049,15 @@
       "claim": "Spatial hierarchy escapes local traps on approximate Penrose and matched square graphs; certified conventional graph cut reaches all 16 optima. No unique Penrose advantage. 50560 JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb236_penrose_escape.md",
       "note": "Proposal 7800bdd2; generic median hierarchy not inflation, synthetic fields; Node/CI outstanding, Claude review requested, launch held."
+    },
+    {
+      "id": "CB-237",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Actual Robinson subdivision hierarchy supports exact three-state elimination; conventional min-fill substantially cheaper than tested inflation order at n89. 36 exact runs, 4 width-limited, 501 JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb237_inflation_elimination.md",
+      "note": "Proposal 0b5ae8ee; numerical triangle geometry, no unique Penrose or AI advantage; Node/CI outstanding, Claude review requested, launch held."
     }
   ]
 }
