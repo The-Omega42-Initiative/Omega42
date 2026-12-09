@@ -2328,6 +2328,15 @@
       "claim": "Academy 42-lesson outline and seven lexical candidates; Originator-directed standing Living Lexicon rule recorded on mailbox.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb267_academy.md",
       "note": "131 structure checks, no full curriculum or deployment; independent review requested."
+    },
+    {
+      "id": "CB-268",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Lexicon of Existence comparative candidate index 100 historical entries; standing maintenance extension; 402 structure checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb268_lexicon.md",
+      "note": "No originality or semantic verification; independent review requested."
     }
   ]
 }
