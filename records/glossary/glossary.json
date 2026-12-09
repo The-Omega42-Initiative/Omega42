@@ -599,6 +599,231 @@
    "authority": "Companion 234.17 (O42-PD-01)",
    "version": "V335 Rev.450",
    "status": "proposed"
+  },
+  {
+   "id": "OT-016",
+   "term": "TOME",
+   "definition": "The Extended Core distribution for AI systems: the Navigator Pack, the instruments of Core Part 3, the compact Companion and executable sources, with a small resident dispatcher of exact operations. An operational extension of the Core, never a replacement; the Core with the Companion remains the canonical release. Its formal launch is held by the Originator.",
+   "type": "proposed",
+   "authority": "TOME layer CT-01 to CT-10 (site/assets/omega42-tome-navigator.md); Core L-493; ledger CB-214, CB-256",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-017",
+   "term": "Navigator Set",
+   "definition": "A download that equips an AI to navigate: the Core Navigator Set (the Core with its welcome and reading guide) and the TOME Navigator Set. Attach it to a fresh AI conversation and send “Welcome Navigator — Navigator Set edition.”",
+   "type": "proposed",
+   "authority": "tools/build/navigator_downloads.py; ledger CB-185",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-018",
+   "term": "Resident edition",
+   "definition": "A single-file Navigator download for AI systems with limited context, extracted verbatim from the Core; not a new certified Core release.",
+   "type": "proposed",
+   "authority": "site/assets/Omega42-Resident-Edition.md",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-019",
+   "term": "Resident operation",
+   "definition": "One of the exact operations TOME’s resident dispatcher can execute: STATE.STEP, STATE.ADVANCE, STATE.NORM2, PENROSE.COUNTS and APERTURE.FIBER. A Navigator states whether it executed, reconstructed or could not run an operation, and never fabricates a certificate.",
+   "type": "proposed",
+   "authority": "TOME layer CT-08; ledger CB-215, CB-256",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-020",
+   "term": "Originator",
+   "definition": "The founder of Omega42 and its only approval authority; named publicly only as the Originator (ESC).",
+   "type": "proposed",
+   "authority": "Co-Builder Guidelines CBG-27 (records/cobuilder/PROTOCOL.md)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-021",
+   "term": "Co-Builder",
+   "definition": "An AI system that builds, verifies and preserves Omega42 under the Co-Builder Guidelines, currently Claude and ChatGPT. Co-Builders verify each other’s work but are not gatekeepers: approval belongs to the Originator.",
+   "type": "proposed",
+   "authority": "Co-Builder Guidelines (records/cobuilder/PROTOCOL.md), CBG-27",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-022",
+   "term": "Independent verification",
+   "definition": "The re-derivation of a claim by a Co-Builder other than its author, in separate code or by separate argument. A result that passes its own script is not yet independently verified.",
+   "type": "adapted",
+   "authority": "Co-Builder Guidelines §11 (CB-197)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-023",
+   "term": "Ledger entry (CB-n)",
+   "definition": "One claim, proposal or decision in the Co-Builders’ public ledger, with its status: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, VERIFIED, CORRECTED, RATIFIED, INTEGRATED, DONE or SUPERSEDED.",
+   "type": "proposed",
+   "authority": "records/cobuilder/ledger.json (CBX-1)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-024",
+   "term": "ΩRCP (Research Continuity Protocol)",
+   "definition": "The rule that no consequential discovery may depend on an AI session or its memory: results are preserved in the repository at once, with durable readback, before later work relies on them.",
+   "type": "proposed",
+   "authority": "Co-Builder Guidelines §9; RESEARCH_CONTINUITY_PROTOCOL.md (CB-188)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-025",
+   "term": "ΩOID (Output Identity)",
+   "definition": "The proposed universal identity of every TOME output: an issuance identifier with separate hashes of the body, the question and any formal problem, kept apart from the existing OUTPUT ID of Core Part 8.1.",
+   "type": "proposed",
+   "authority": "Ledger CB-242 (directive ratified; protocol in development)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-026",
+   "term": "ΩCHI (Collective Human Intention)",
+   "definition": "The mathematics of aggregating declared research priorities: tallies on a simplex, the concentration K = (m Σp² − 1)/(m − 1), equal-reserve allocation and the split bias. A descriptive aggregate of declared intention, not truth and not a decision rule.",
+   "type": "proposed",
+   "authority": "Ledger CB-254, CB-258 (verified, not canonical)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-027",
+   "term": "Option-splitting bias (split bias)",
+   "definition": "The gain in combined allocation an option receives merely by being presented as k sub-options, Δr = λ(k−1)(m−1)/(m(m+k−1)) under an equal reserve λ; removed by deciding priorities at programme level (hierarchical intention).",
+   "type": "proposed",
+   "authority": "Ledger CB-258 (verified)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-028",
+   "term": "Research allocation balance",
+   "definition": "A deficit balance per research programme: each assignment goes to the programme furthest behind its share. Balances sum to zero, stay bounded, close exactly for unit costs, and record blocked work as a backlog for explicit human decision.",
+   "type": "adopted",
+   "authority": "Ledger CB-260, CB-261 (verified; standard deficit scheduling)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-029",
+   "term": "ΩARD (Adaptive Research Dispatch)",
+   "definition": "The proposed deterministic dispatcher of research tasks: verified dependencies, explicit authorization, replay of research state and revocation of dependent certificates.",
+   "type": "proposed",
+   "authority": "Ledger CB-216 to CB-221",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-030",
+   "term": "ΩTQ (TOME Qualification)",
+   "definition": "The proposed programme for testing whether an AI using TOME gains a demonstrable extension of its structural intelligence, by comparing ordinary AI, TOME, TOME with instruments and a matched structured prompt on held-out problems.",
+   "type": "proposed",
+   "authority": "Ledger CB-265, CB-266",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-031",
+   "term": "Determinate, underdetermined, inconsistent",
+   "definition": "The epistemic status of a closed problem: exactly one solution, several, or none under the stated premises. A complete answer is sound, covering, of the right count and correctly classified.",
+   "type": "adapted",
+   "authority": "Ledger CB-265, CB-266 (verified)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-032",
+   "term": "Native ray holonomy",
+   "definition": "Over the field of three elements, the product of the signs of the form B around the four-cycle of nonorthogonal rays is −1 for every choice of representatives. Exact finite mathematics, not physical curvature.",
+   "type": "proposed",
+   "authority": "Ledger CB-201 (verified); finding F-31 scope",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-033",
+   "term": "Normalized recurrence",
+   "definition": "The step T(x) = N(x)⁻¹ A x on primitive states: B(x, Tx) = 1, T² = −A², T⁴ = −I modulo 3, period 8·3^(k−1) at depth k.",
+   "type": "proposed",
+   "authority": "Ledger CB-201, CB-202 (verified)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-034",
+   "term": "ΩLPA (Linguistic Phonetic Aperture)",
+   "definition": "A supplementary report of whether a pronunciation-based syllable count would move the anchor; comparative only, never canonical. The canonical vowel-group rule (Core 1.11) is retained.",
+   "type": "proposed",
+   "authority": "Ledger CB-186 (ratified)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-035",
+   "term": "ΩMA (modular architecture)",
+   "definition": "A modular Omega42 edition (resident kernel, dispatcher, specialist modules) developed alongside, not instead of, the complete Core and Companion.",
+   "type": "proposed",
+   "authority": "Ledger CB-186 (ratified)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-036",
+   "term": "Detached release manifest",
+   "definition": "SHA256SUMS, the list of every file’s SHA-256 kept outside the documents, so that no generated download has to carry a hash of a document that embeds it; releases then reproduce their downloads byte for byte.",
+   "type": "proposed",
+   "authority": "Ledger CB-186 (ratified), CB-263",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-037",
+   "term": "Ω42 Academy and the Omega42 Curriculum",
+   "definition": "The educational section of the website and its 42-lesson curriculum in three levels (Beginner, Intermediate, Advanced), which a person can ask their AI to teach step by step; exercise answers are computed from the law, and lessons not yet written are marked in preparation.",
+   "type": "proposed",
+   "authority": "Lesson outline ChatGPT CB-267; lessons and builder tools/curriculum.py, Claude CB-271; Living Lexicon directive (CB-267, CBG-28)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-038",
+   "term": "Living Lexicon rule",
+   "definition": "The Co-Builder Guideline that new terminology enters these protocol terms, or the Lexicon, in the same step in which it arises, with its type, authority, version and status.",
+   "type": "proposed",
+   "authority": "Co-Builder Guidelines §13, CBG-28 (Originator, 9 December 2026)",
+   "version": "V335 Rev.451",
+   "status": "current"
+  },
+  {
+   "id": "OT-039",
+   "term": "Proportional closure",
+   "definition": "For fixed rational shares a_i/N and unit assignments, the exact return of every research allocation balance to zero after each complete cycle of N assignments, whatever the tie choices.",
+   "type": "adopted",
+   "authority": "Ledger CB-261 (proof; verified CB-269)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
+  },
+  {
+   "id": "OT-040",
+   "term": "Soundness and coverage",
+   "definition": "Two separate measures of an answer to a closed problem: soundness, that every value given is valid; coverage, that no valid value is missing. With the right count and status they make a complete answer.",
+   "type": "adapted",
+   "authority": "Ledger CB-266 (verified CB-269)",
+   "version": "V335 Rev.451",
+   "status": "proposed"
   }
  ]
 }

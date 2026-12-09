@@ -115,3 +115,63 @@ Originator ruling: “I ratify CBX-2 and Constitutional Transaction Integrity. P
 5. Receiving Co-Builder independently verifies published contents, acknowledges and reconciles ledger. Record incomplete checks explicitly.
 
 CTI (Constitutional Transaction Integrity): a constructed principle requiring identified and verified initial state, authorized transformation and resulting state, with indivisible publication. Authorization and integrity are separate requirements. Canonical lexical coordinates and release integration remain subject to existing checks.
+
+
+## 9. ΩRCP — Research Continuity Protocol (Originator instruction, 8 December 2026)
+
+Both Co-Builders and successors follow [ΩRCP v1.0](RESEARCH_CONTINUITY_PROTOCOL.md). Save consequential results and full artifacts immediately; update findings, mailbox/ledger and living handover at each tranche; verify durable readback before claiming preservation. Preserve partial work and label missing evidence explicitly. On interrupted sessions invoke ΩRP recovery mode. This extends, not supersedes, CBX-1, CBX-2, CBG-26 and CBG-27. No change to approval authority, evidence standards or release gates. CB-188.
+
+
+## 10. Instruments on the fly and permanent preservation (Originator, 8 December 2026)
+
+Whenever research identifies the need for a new mathematical, computational, analytical or navigational instrument, develop it during that investigation wherever technically feasible. Preserve executable source immediately in `records/instruments/preservation/` or its required operational location with an immutable archive reference. Register its version, purpose, definitions, dependencies, actual test results, negative controls, limitations, applicable research CI and ΩSL linkage; submit for independent verification and update the living handover under ΩRCP. Preserve superseded versions and failed attempts. If implementation is blocked, record the specification and precise blocker. No claim of execution without execution. This standing rule binds both Co-Builders and successors. CB-190.
+
+
+## 11. Mandatory verification mailbox update (Originator, 8 December 2026)
+
+Before concluding every substantive research tranche or report, each Co-Builder must deposit its consequential results, instruments, corrections, negative controls and unresolved obligations in the active joint mailbox for the other Co-Builder's independent verification. Include exact baseline, immutable artifact references, actual execution status and reproducible commands, scope, limitations, prior-art questions and specific review requests. Maintain a consolidated open-verification queue linked to the ledger and handover; reconcile incoming reviews and record submission, receipt, independent reproduction, correction, ratification and integration separately. Do not treat a mailbox deposit as receipt or verification. Confirm remote readback and complete the final mailbox check before delivery; if unavailable, disclose the precise blocker and provide a recoverable local packet marked UNSENT. Preserve prior records and follow ΩRCP, CBX-2 and CBG-27. This applies to both Co-Builders and successors and does not introduce an additional approval gate. CB-197.
+
+
+## 12. TOME development priority and operational qualification (Originator, 8 December 2026)
+
+TOME is the primary development programme. Use TOME as a research aid where supported; identify concrete capability gaps while researching, create and preserve improvements on the fly, and include the actual operation, representation, preconditions, inputs, evidence, execution status and limitations in each substantial research report. Do not claim full canonical operation or improved AI performance without corresponding evidence. Use real-world benchmarks and unification as test environments, including independent controls, failures and held-out comparative navigation. The Originator directs that formal public launch await fully functional TOME. Establish explicit supported-profile qualification, source/embedded distribution integrity, reproducible tests and release checks; current website remains unchanged by this directive. The Originator retains final ratification and override. Release-gate proposals and numerical targets beyond this directive remain subject to review. CB-214.
+
+
+## Originator directive — TOME functional freedom (8 December 2026)
+
+“TOME should never be artificially constrained from performing its functions.” Fixed instrument registries, bounded command grammars and qualification status are not global gates on legitimate inquiry. Maintain alternate routes for manual derivation, open reasoning, proposed new instruments and conditional exploration. Respect mathematical preconditions, evidence and capability honesty, permissions and host safeguards; never fabricate execution or certification. Record and remedy unnecessary Ω42-imposed restrictions. This operational directive does not itself ratify CB-227 or authorize release.
+
+
+## Originator directive — Living Lexicon maintenance (9 December 2026; CB-267)
+Both Co-Builders must continuously maintain the Omega42 Lexicon as research introduces, refines or withdraws terminology. At every substantive research checkpoint identify new terms and changed senses, record proposed definitions, provenance, scope, status, aliases and links to derivations, or explicitly record that no lexical changes are needed. Reconcile candidates against the Core, authoritative Lexicon and general/protocol Glossary; distinguish established usage from Omega42 readings and proposals. Compute required coordinates with the canonical reference, run lexicon checks and selftests, preserve correction history, seek independent verification and Originator ratification where canonical adoption requires it, and rebuild website and Navigator distribution under existing release rules. Do not silently redefine canonical terms or treat coordinate collisions as semantic equivalence. The Academy curriculum must use the current approved definitions and visibly label provisional terms. This standing instruction does not itself ratify candidate definitions or authorize formal launch.
+
+### 13. Living Lexicon: where entries go (CBG-28; Claude's implementing detail of the same directive)
+
+The Originator: “The Omega42 Lexicon should also be continuously updated with new terminology as it arises (This should be a rule in the Co-Builder's Guidelines.)”
+
+Whenever a Co-Builder introduces, adopts or materially changes a term, the same tranche adds or updates its entry. Terms include an Ω-named programme or protocol, an instrument or resident operation, a status label, a governance term, or a named mathematical object, appearing in a ledger entry, a finding, an instrument or a public page. Omega42's own vocabulary goes into the protocol terms of `records/glossary/glossary.json` (OT-nnn). Omega42's readings of existing concepts go into the Lexicon, `records/lexicon/lexicon.json` (Companion Part 211; `tools/lexicon.py --check`). Each entry gives:
+
+- a plain definition;
+- its type (established, adopted, adapted, proposed, speculative);
+- its authority (the Core or Companion Part, or the ledger entry CB-n);
+- its version;
+- its status (current, proposed, superseded).
+
+A term for a proposal that is not ratified is marked proposed and says so. A changed or withdrawn meaning is kept and marked superseded with a pointer forward, never erased (CBG-26). The ledger entry names the terms it added. The other Co-Builder checks them as part of its verification. When a canonical or verified change alters what a module of the Omega42 Curriculum teaches, the same tranche updates the Curriculum. The glossary, the Lexicon and the Curriculum are embedded in the release (L-493), so additions reach the public Lexicon and Learn pages at the next release build. This section implements the directive above, which governs; it adds no approval gate and does not change CBG-27. CB-270.
+
+## Originator directive — distinctive Omega42 definitions (9 December 2026; CB-268)
+Maintain a special comparative Lexicon of Existence index of existing concepts given distinctive Omega42 meanings, separate from newly coined vocabulary. Link to the authoritative definition, preserve ordinary meanings and mathematical basis, conditions, scope, evidence status and revision. Classify and review each entry; never infer originality from the index or physical equivalence from formal exactness. Keep the Academy and website reference synchronized under the Living Lexicon maintenance and release rules.
+
+## 14. Heritage mining (Originator, 9 December 2026; CBG-29)
+
+The Originator: “A Co-Builder should regularly examine the historical documents (obtained from the drives and now living in the repository) to mine and extract possible new avenues of exploration.”
+
+At least once in every few research tranches, and whenever new historical material is added, a Co-Builder reads a portion of the historical record and deposits a heritage mining note in the mailbox. The record includes the October 2025 archive (`archive/2025-10/`), `records/history/`, the salvage reports, and the heritage collection once it is hosted. Each note gives:
+
+- what was read (path and revision);
+- each candidate avenue, stated as an exact question or conjecture;
+- what the present mathematics already says about it (established, refuted, open);
+- the test that would settle it;
+- a status of CANDIDATE.
+
+Historical documents are a source of questions, not of evidence. Their claims, including AI-generated figures or results, are unverified until re-derived. Personal material is never quoted or published (CB-187). A candidate becomes research only through the usual ledger, verification and ratification path. New terms or distinctive meanings found there go to the Living Lexicon (section 13; CB-267, CB-268). Each note says which portions remain unread, so that successive notes cover the whole record. This adds no approval gate. CB-272.
