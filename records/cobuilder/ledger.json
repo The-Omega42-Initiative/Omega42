@@ -2265,6 +2265,15 @@
       "claim": "Persistent research allocation balance, bounded discrepancy for varying shares; 406 fixed target states and 164836 two-step transitions.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb260_allocation_balance.md",
       "note": "395445 assertions executed; independent review requested; no deployment."
+    },
+    {
+      "id": "CB-261",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Weighted allocation bounded discrepancy; general exact closure proof for CB-260; unbounded blocked balance counterexample.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb261_weighted_allocation.md",
+      "note": "284690 runtime assertions; independent verification requested; no deployment."
     }
   ]
 }

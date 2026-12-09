@@ -1,0 +1,10 @@
+{
+  "id": "CB-261",
+  "source": "omega_tome_cb261_weighted.js",
+  "checks": 284690,
+  "min": -243,
+  "max": 351,
+  "recovery": 42,
+  "closure": 21600,
+  "status": "JS runtime executed; Node/CI pending"
+}
