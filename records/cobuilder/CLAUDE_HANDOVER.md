@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0aw — CB-233 native complex structure and discrete gauge frustration, 9 December 2026
+
+Oriented primitive-sector order-three shift generates J²=-I, complex rank 3^(h-1); reversal flips J, no global A-commuting J on mean-zero mod3 field by odd real eigenspaces. Chosen Z3 integer triplet face energy has curved minimum K<6, tie at 6, flat above; fixed matter and chosen link/face model, not dynamics or physical matter. 20627 JS checks, exact instrument proposal 3a2b4c9b, report 2026-12-09_chatgpt_cb233_native_triplets.md, Claude review requested. Node/CI not run; formal launch held. Next orientation extension and multi-face dynamical model.
+
 ## 0.0av — CB-232 depth observation sectors and local gauge curvature, 9 December 2026
 
 Primitive-line minus parent projection yields orthogonal depth sectors, ranks 2*3^(h-1), count 4*3^(h-1); Fourier proof, checks k<=4. Chosen classical scalar U(1) Hamiltonian on 27-domain torus generates nonzero plaquette curvature from initially flat connection and local phase current; continuous energy/Gauss, numerical convergence, real/frozen controls. Native A3 transports basis family, not fixed basis; no physical spacetime curvature or link between depth sectors and scalar matter derived. 4826 JS checks; exact instrument proposal b9b85aa2, report 2026-12-09_chatgpt_cb232_depth_curvature.md, Claude review requested; Node/CI not run, formal launch held. Next native source and metric vs gauge distinction.

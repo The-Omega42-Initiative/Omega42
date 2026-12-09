@@ -111,3 +111,5 @@ CB-230 omega_tome_cb230_timing_angular.js and omega_tome_cb230_depth_patch.js: 3
 CB-231 omega_tome_cb231_reciprocal.js: 4854 JS runtime checks, node CLI and CI not run; inventory-2026-12-08-cb231.json, PROVISIONAL-CB-231.
 
 CB-232 omega_tome_cb232_depth_curvature.js: 4826 JS runtime checks, Node CLI and CI not run; inventory-2026-12-09-cb232.json, PROVISIONAL-CB-232.
+
+CB-233 omega_tome_cb233_native_triplets.js: 20627 JS runtime checks, Node CLI and CI not run; inventory-2026-12-09-cb233.json, PROVISIONAL-CB-233.

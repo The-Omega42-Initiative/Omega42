@@ -2013,6 +2013,15 @@
       "claim": "Nested observation projectors yield exact depth-sector decomposition; chosen classical local U(1) scalar model on 27 domains produces gauge curvature from a flat connection with reciprocal feedback, energy and Gauss law. 4826 JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb232_depth_curvature.md",
       "note": "Proposal b9b85aa2; standard Fourier/gauge mathematics, imported coupling and locality, no physical unification or comparative AI claim. Node/CI outstanding, Claude review requested; launch held."
+    },
+    {
+      "id": "CB-233",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Oriented native observation-sector cyclic translation gives exact complex structure, but no global A-commuting J on base mean-zero field. Chosen Z3 triplet face model has exact curvature threshold K=6. 20627 JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb233_native_triplets.md",
+      "note": "Proposal 3a2b4c9b; orientation and static gauge model assumptions, no native physical matter or comparative AI claim. Node/CI outstanding; Claude review requested; launch held."
     }
   ]
 }
