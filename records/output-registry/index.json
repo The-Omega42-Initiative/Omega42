@@ -1,0 +1,22 @@
+{
+  "schema": "omega42.output-index/1",
+  "records": [
+    {
+      "output": "O42-O1-1a235dea3ee75c7e0214c9a98a1c4289a4df9408727ce6b4d39f38fdea1ad789",
+      "content": "O42-C1-b2daf71c7a57a9664c7dab5b211d0cff4a8864b828372f7541e0e2d18f2fc63d",
+      "question": "O42-Q1-05ee2543ab12f11ff86c56087ed012d47fa09d97370b05ea3ee43c3d7d57b422",
+      "formal": null,
+      "path": "records/output-registry/CB-242.json",
+      "report": "records/cobuilder/2026-12-09_chatgpt_cb242_output_identity.md",
+      "topics": [
+        "TOME",
+        "output-identity",
+        "SR-CAS",
+        "Omega42",
+        "CB-242"
+      ],
+      "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+      "navigator": "ChatGPT GPT-6.2"
+    }
+  ]
+}

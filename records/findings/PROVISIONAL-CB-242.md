@@ -1,0 +1,2 @@
+# PROVISIONAL-CB-242 — Universal TOME output identity
+PROPOSED. Extend legacy OUTPUT ID without replacing it; issuance/content/verbatim-question/optional explicit formal-model identifiers and immutable lineage. 42 actual JS checks and 2 Python hashlib cross-checks; search, duplicate, conflict, tamper and Unicode controls. Initial archived abstract and index, no production integration, allocator or signatures. records/cobuilder/2026-12-09_chatgpt_cb242_output_identity.md; records/cobuilder/2026-12-09_cb242_output_identity_protocol.md. Independent review pending, launch held.

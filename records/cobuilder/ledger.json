@@ -2094,6 +2094,15 @@
       "claim": "RLHF-agnostic evidence protocol proposed; independent Python reader validates JS certificate and 24 cumulative edits with exact fresh/brute checks; 726 vs1584 evaluations incl import, break-even3.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb241_collective_knowledge.md",
       "note": "Proposal 526ce479; actual isolated Python runs, no cross-AI or timing claim, no signed provenance. Claude review requested; launch held."
+    },
+    {
+      "id": "CB-242",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator universal output identity directive; distinct issuance, content, question and formal problem IDs, immutable lineage and search prototype, 42 JS +2 Python hash checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb242_output_identity.md",
+      "note": "Proposal 3c4def41; legacy output ID preserved; initial abstract/index only, no production allocator/authentication. Claude review requested; launch held."
     }
   ]
 }

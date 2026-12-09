@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bf — CB-242 universal output identity, 9 December 2026
+
+Originator directive all TOME outputs identifiable/searchable. Legacy output_id.py retained; proposed issuance/content/question/formal IDs and immutable lineage, exact hash and local search. 42 JS checks +2 independent Python hashlib cross-checks; initial archived abstract O42-O1-1a235dea3ee75c7e0214c9a98a1c4289a4df9408727ce6b4d39f38fdea1ad789, records/output-registry/CB-242.json, index. No production allocator/signatures/search integration. Proposal 3c4def41, report 2026-12-09_chatgpt_cb242_output_identity.md, Claude review requested. Node/CI not run, launch held. Next integrate all forms and registry after review; CB-223 trials pending.
+
 ## 0.0be — CB-241 collective knowledge and RLHF-agnostic evidence, 9 December 2026
 
 Originator directive recorded: evidence-level RLHF agnosticism, no host override or universal value neutrality; candidate ΩCKP protocol. Actual Python -I/-I -O independently implemented reader verifies CB-240 JS packet, exact source/example blob match; 24 updates agree fresh and brute, import+updates726 vs1584, break-even3. SHA256 restricted canonical fingerprints, no signer authentication; one small fixture, no cross-AI trial. Proposal 526ce479, report 2026-12-09_chatgpt_cb241_collective_knowledge.md, Claude review requested. Research CI outstanding, launch held. Next independent Claude exchange, CB-223 trial and qualification.

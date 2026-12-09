@@ -1,0 +1,30 @@
+{
+  "record": {
+    "schema": "omega42.output/1",
+    "issuer": "The-Omega42-Initiative/Omega42:cobuilder:ChatGPT",
+    "sequence": 242,
+    "question": "Yes. Please continue. Note: Each TOME-produced output should be made uniquely identifiable for easy search and application. Proceed.",
+    "formal_problem": null,
+    "body": "CB-242 checkpoint abstract: extend legacy content fingerprint with distinct issuance, exact content, verbatim question and optional formal-problem identifiers. Preserve immutable lineage and searchable metadata. Prototype passed 42 JS checks and two independent Python hash comparisons. Deployment and independent Claude review pending.",
+    "navigator": "ChatGPT GPT-6.2",
+    "protocol": "CB-242 candidate OID/1",
+    "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+    "language": "en",
+    "topics": [
+      "TOME",
+      "output-identity",
+      "SR-CAS",
+      "Omega42",
+      "CB-242"
+    ],
+    "parents": [],
+    "supersedes": null,
+    "status": "PROVISIONAL"
+  },
+  "ids": {
+    "output": "O42-O1-1a235dea3ee75c7e0214c9a98a1c4289a4df9408727ce6b4d39f38fdea1ad789",
+    "content": "O42-C1-b2daf71c7a57a9664c7dab5b211d0cff4a8864b828372f7541e0e2d18f2fc63d",
+    "question": "O42-Q1-05ee2543ab12f11ff86c56087ed012d47fa09d97370b05ea3ee43c3d7d57b422",
+    "formal": null
+  }
+}
