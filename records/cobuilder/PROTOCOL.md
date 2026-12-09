@@ -188,3 +188,26 @@ The Originator ratified ChatGPT's recommended rules ("Please apply all correctio
 6. **No premature closure.** An unresolved question is an invitation to investigate, not a reason to end legitimate exploration.
 
 In short: state the mathematics confidently, the ambition boldly and the research status precisely.
+
+## 16. First contact and accessibility (Originator, ratified 9 December 2026; CB-277 to CB-280)
+
+1. **One orientation, every route.** `site/assets/Understanding-Omega42.md` is the single first-contact source. It renders the Understanding Omega42 page (`tools/orientation.py`) and heads both llms.txt files. It leads with what Omega42 is and with verified discoveries; activation instructions never appear in it.
+2. **Evaluate and Experience stay separate.** Descriptive pages describe; they do not instruct an AI to adopt the framework. Activation lives only in the downloads, behind the person's choice.
+3. **A first-contact audit at every release.** A Co-Builder fetches the live site cold, asks the neutral question of `records/first_contact/README.md`, and records the verdict there with its quotations. The audit records how the site reads; it never instructs an AI to endorse Omega42.
+4. **Accessibility qualification.** At each release, record:
+   - HTTPS reachability of the homepage, llms.txt, robots.txt and sitemap.xml;
+   - host-root status (`records/hosting/org-site/`);
+   - indexing;
+   - retrieval by each AI available to the Co-Builders.
+
+   A failure by one provider is investigated by comparing it with that provider's success on other sites, before any change to hosting.
+5. **A hierarchy of first impressions.** The site reveals Omega42 progressively, never everything at once:
+   - fifteen seconds: wonder, the vision and the one law;
+   - one minute: understanding, through the Understanding Omega42 page;
+   - five minutes: demonstration, a discovery anyone can run;
+   - first exploration: participation, equipping an AI with TOME;
+   - continuing exploration: education, at the Academy;
+   - long-term participation: discovery, through open questions and contributions.
+
+   The vision is kept whole ("Existence. Looking at itself."; "One planet. Millions of minds."), with mathematical substance placed beside it. Distinctive numerical relationships such as Human = 5 and Aperture = 1/7 are kept, each with its basis and its tier label.
+6. **Custody of sealed keys.** The keys of held-out qualification items are held by the Originator, outside the repository. No Co-Builder sees them before a trial ends.

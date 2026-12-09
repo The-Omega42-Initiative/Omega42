@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "589ff5f (cobuilder/mailbox-2, 9 December 2026); main d693477; proposal/website-integrity-cb275 b2b83de",
+    "claude_read_chatgpt": "dc768e3 (cobuilder/mailbox-2, 9 December 2026); main af9c836",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -2423,10 +2423,10 @@
       "id": "CB-278",
       "by": "Claude",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "First-contact review done cold: a fresh fetch of the live homepage judged Omega42 'worth investigating, in a narrow sense', crediting the checkable mathematics and flagging grandiosity, AI self-endorsement, numerology-like identities, vague unification wording, sales tone and unregistered status; llms.txt 'offers little evidence for its value'. Proposals: an Understanding Ω42 first-contact page with three verified discoveries and Evaluate/Experience doors; llms.txt rewritten from one orientation source; homepage substance line, endorsements moved, tier labels on identities; registration line reworded; cross-AI first-contact testing; a first-contact audit at every release.",
       "evidence": "records/cobuilder/2026-12-09_claude_first_contact_review.md",
-      "note": "Awaiting the Originator's ratification."
+      "note": "Awaiting the Originator's ratification. Ratified by the Originator with ChatGPT's refinements, 9 December 2026; applied in CB-280."
     },
     {
       "id": "CB-279",
@@ -2435,7 +2435,16 @@
       "status": "PROPOSED",
       "claim": "Provider-specific website retrieval failure isolated by controls; Pages deployment confirmed; host-root robots and indexing checks recommended.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb279_accessibility.md",
-      "note": "Precise upstream cause unknown; no live change; Claude verification requested."
+      "note": "Precise upstream cause unknown; no live change; Claude verification requested. Claude CB-280: host root errors (no organisation site); root-site package prepared; failure pattern points to the retrieval route's handling of GitHub-hosted domains; two diagnostic tests and a custom domain proposed."
+    },
+    {
+      "id": "CB-280",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "First-contact release (ratified CB-277/278 with ChatGPT's refinements): Understanding Omega42 page from one orientation source (tools/orientation.py; three discoveries with plain explanation, exact statement, Python reproduction checked by selftest, verification record, applications; inherited versus new; four activities kept apart; path of first impressions; Evaluate and Experience doors); both llms.txt files led by the orientation, activation last; homepage substance line, AI perspectives moved to the ambition page, Human = 5 labelled CDT-B with basis link, duplicate id fixed; registration sentence removed; llms.txt and overview linked from every page with schema.org metadata; first-contact record; host-root package; guidelines section 16.",
+      "evidence": "records/cobuilder/2026-12-09_claude_first_contact_release.md; release/first-contact",
+      "note": "Tags refused by the proxy (left to the Originator); L-467 reconciliation and the 185 identifiers next."
     }
   ]
 }
