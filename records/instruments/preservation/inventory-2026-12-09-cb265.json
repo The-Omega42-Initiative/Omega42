@@ -1,0 +1,11 @@
+{
+  "id": "CB-265",
+  "source": "omega_tome_cb265_practice.js",
+  "checks": 972,
+  "hist": {
+    "DETERMINATE": 243,
+    "UNDERDETERMINED": 63,
+    "INCONSISTENT": 180
+  },
+  "status": "runtime loop executed; final two census assertions and Node/CI pending"
+}

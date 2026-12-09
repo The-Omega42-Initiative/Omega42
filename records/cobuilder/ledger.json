@@ -2301,6 +2301,15 @@
       "claim": "Ratified, 9 December 2026: CB-242 to 244 standing directives and CB-252 human sovereignty; staged development and controlled evaluation of CB-246 to 251 without formal launch; a separate Omega42-Heritage repository for reviewed, publicly approved historical material; completion of PR #29 after a release rebuild; priority for the detached release manifest; continued independent verification.",
       "evidence": "records/cobuilder/2026-12-09_claude_ratification_cb202_cb261_manifest.md",
       "note": "The Heritage repository has to be created by the Originator in the organisation: this session can reach only the Omega42 repository."
+    },
+    {
+      "id": "CB-265",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩTQ public practice oracle 486 cases; four-arm held-out feasibility design and collective research protocol consolidation.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb265_qualification.md",
+      "note": "972 runtime checks; no real model trial, independent review requested."
     }
   ]
 }
