@@ -2121,6 +2121,15 @@
       "claim": "Originator speculative conclusion directive; exact mod9 observation uncertainty classes and distinguishing predictions, 21610 JS checks and 729 invalid variants rejected; candidate protocol separates hypotheses and verified consequences.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb244_speculation.md",
       "note": "Proposal deb2d0ff; corrected failed noise-count assumption, no general model trial; Claude independent review requested; launch held."
+    },
+    {
+      "id": "CB-245",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "One-total-error native observation design: exact adaptive and best fixed minimax query counts agree across162 instances. Target-specific uncertainty, 19926 JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb245_uncertainty_dispatch.md",
+      "note": "Proposal 8c8f3093; no adaptive advantage or AI superiority claim; Claude review requested, launch held."
     }
   ]
 }

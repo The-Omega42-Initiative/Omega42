@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bi — CB-245 uncertainty-directed dispatch, 9 December 2026
+
+CB-244 fully recovered, report already saved. One total symbol error, all81 initial phase0/4 transcripts, 2 targets; exact adaptive/fixed agree all162: consistent27 need3 additional either target; inconsistent54 need1 b or2 state. No adaptive minimax gain here. 19926 JS checks, proposal 8c8f3093, report 2026-12-09_chatgpt_cb245_uncertainty_dispatch.md, archive O42-O1-ff11241a05ebee9635e5957f7f8d3bc85fcf6365450f8684ad65db88220ed369, Claude review requested. Node/CI outstanding, launch held. Next cost-constrained design or independent qualification.
+
 ## 0.0bh — CB-244 Speculative Conclusion, 9 December 2026
 
 Originator directive preserved: distinct speculative conclusion grounded in uncertainty, conditional predictions and falsifiers; explicit none warranted if no grounded possibility. Native mod9 pairs 216/48/12 by fiber size1/3/9, 18900 consistent fibers, 1404 ambiguous all separated by next observation. Separate phase5 test, error sensitivity, 729 defective variants rejected; 21610 JS checks. Archive O42-O1-a074c64d7fda5de016adb975e1903e11d0a2da908b3f49a400ff731ffc27bd3f, proposal deb2d0ff, report 2026-12-09_chatgpt_cb244_speculation.md, Claude review requested. Node/CI not run, launch held. Next independent trials and adaptive discriminating evidence comparison.

@@ -51,6 +51,23 @@
       ],
       "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
       "navigator": "ChatGPT GPT-6.2"
+    },
+    {
+      "output": "O42-O1-ff11241a05ebee9635e5957f7f8d3bc85fcf6365450f8684ad65db88220ed369",
+      "content": "O42-C1-4f832b36526554f253aaf421bcdc8ca97b3ae920a3ae9928b1eed41c4ba0b822",
+      "question": "O42-Q1-6ca7fb68e4f42fe1cda8ab5c9c784cd7fd2c7a10d67db5dc87dcaebecd288875",
+      "formal": null,
+      "path": "records/output-registry/CB-245.json",
+      "report": "records/cobuilder/2026-12-09_chatgpt_cb245_uncertainty_dispatch.md",
+      "topics": [
+        "TOME",
+        "uncertainty",
+        "adaptive-dispatch",
+        "observation",
+        "CB-245"
+      ],
+      "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+      "navigator": "ChatGPT GPT-6.2"
     }
   ]
 }

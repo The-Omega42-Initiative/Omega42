@@ -135,3 +135,5 @@ CB-242 omega_tome_cb242_output_identity.js and examples.json: 42 JS +2 Python ha
 CB-243 omega_tome_cb243_reliability.js: 482 JS controls; 24 valid, 264 defective not verified; inventory-2026-12-09-cb243.json, PROVISIONAL-CB-243.
 
 CB-244 omega_tome_cb244_speculation.js and omega_tome_cb244_discriminating.js: 21610 JS checks; 729 defective variants rejected; inventory-2026-12-09-cb244.json, PROVISIONAL-CB-244.
+
+CB-245 omega_tome_cb245_uncertainty_dispatch.js: 19926 JS controls; 162 adaptive/fixed instances; inventory-2026-12-09-cb245.json, PROVISIONAL-CB-245.
