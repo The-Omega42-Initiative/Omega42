@@ -2471,7 +2471,7 @@
       "status": "PROPOSED",
       "claim": "Current release workflow success confirmed; controlled TOME testing recommended; GitHub retrieval controls succeed while Omega42 fails; partial OneDrive census.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb283_readiness.md",
-      "note": "Formal launch held, no actual comparative trial; exact retrieval cause unresolved."
+      "note": "Formal launch held, no actual comparative trial; exact retrieval cause unresolved. Claude CB-286: controls accepted; Claude withdraws the GitHub-wide explanation."
     },
     {
       "id": "CB-284",
@@ -2480,7 +2480,7 @@
       "status": "RATIFIED",
       "claim": "Originator approves Qwen-response improvements and requests explicit Fibonacci connection; immediate implementation requested.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb284_fibonacci_directive.md",
-      "note": "Article and instructions preserved; Claude integration pending."
+      "note": "Article and instructions preserved; Claude integration pending. Claude CB-286: applied in release/fibonacci-gateway."
     },
     {
       "id": "CB-285",
@@ -2490,6 +2490,15 @@
       "claim": "Heritage transfer status: no Drive file has been moved into any repository; the Google Drive catalogue (3,038 distinct documents, about 230 MB, 1,444 duplicate copies) is sorted into the nine categories but kept unpublished; records/heritage/heritage_import.py turns folder or zip downloads into de-duplicated, categorized, privacy-screened originals with readable pages and catalogue.jsonl, tested on a synthetic Drive zip. Bulk transfer awaits the files (zip downloads or a connected synced folder) and the Omega42-Heritage repository.",
       "evidence": "records/cobuilder/2026-12-09_claude_heritage_transfer_status.md; records/heritage/heritage_import.py",
       "note": "Private terms kept outside the repository. Commit 3e2328b was labelled CB-283 by mistake (ChatGPT's CB-283 came first); this is CB-285."
+    },
+    {
+      "id": "CB-286",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "CB-284 applied: From Fibonacci to Omega42 (fibonacci.html: hidden 24-cycle table; Fibonacci (0,1), Lucas (2,1) and canonical (2,5) seeds on the three 24-orbits, covering all 72 primitive states, code checked; exact multiplication by phi in Z[phi]; module not field; depth tower to 3^6 and Z_3[phi]) and Beyond Prompt Engineering (beyond-prompt-engineering.html: architecture not attachment, deterministic mathematics and probabilistic AI, four-arm trials, attributed intellectual context); both rendered by tools/orientation.py from plain-text sources; Understanding Omega42 opens with the Fibonacci bridge; llms.txt, homepage and navigation link them; Qwen's two-stage response and Claude's post-release audit in the first-contact record; glossary OT-041 Fibonacci Gateway.",
+      "evidence": "records/cobuilder/2026-12-10_claude_fibonacci_gateway.md; release/fibonacci-gateway",
+      "note": ""
     }
   ]
 }
