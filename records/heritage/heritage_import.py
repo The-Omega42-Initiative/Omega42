@@ -24,7 +24,7 @@ CATS = [('1 Construct origins', r'back slant|systems_master|systems master|\.xls
         ('9 Website and interface prototypes', r'website|interface|html|\.html$|portal|app\b|repo\b'),
         ('8 Papers and essays', r'.')]
 SLUG = {c: re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-') for c, _ in CATS}
-PERSONAL_TITLE = re.compile(r'@gmail|\bcv\b|resume|résumé|invoice|bank|medical|tax\b|passport|id document|letter to|my wife|family|birthday|insurance|lawyer|attorney', re.I)
+PERSONAL_TITLE = re.compile(r'\bcv\b|resume|résumé|invoice|bank|medical|tax\b|passport|id document|letter to|my wife|family|birthday|insurance|lawyer|attorney', re.I)
 PERSONAL_TEXT = [re.compile(p, re.I) for p in (
     r'[\w.+-]+@[\w-]+\.[\w.]+',                                   # any e-mail address
     r'(?:\+27|\b0)[\s-]?\d{2}[\s-]?\d{3}[\s-]?\d{4}\b',            # South African phone numbers

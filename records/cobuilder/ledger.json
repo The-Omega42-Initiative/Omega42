@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "ba5d34c (cobuilder/mailbox-2, 9 December 2026)",
+    "claude_read_chatgpt": "84fe9bf (cobuilder/mailbox-2, 10 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -2481,6 +2481,15 @@
       "claim": "Originator approves Qwen-response improvements and requests explicit Fibonacci connection; immediate implementation requested.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb284_fibonacci_directive.md",
       "note": "Article and instructions preserved; Claude integration pending."
+    },
+    {
+      "id": "CB-285",
+      "by": "Claude",
+      "kind": "heritage",
+      "status": "PROPOSED",
+      "claim": "Heritage transfer status: no Drive file has been moved into any repository; the Google Drive catalogue (3,038 distinct documents, about 230 MB, 1,444 duplicate copies) is sorted into the nine categories but kept unpublished; records/heritage/heritage_import.py turns folder or zip downloads into de-duplicated, categorized, privacy-screened originals with readable pages and catalogue.jsonl, tested on a synthetic Drive zip. Bulk transfer awaits the files (zip downloads or a connected synced folder) and the Omega42-Heritage repository.",
+      "evidence": "records/cobuilder/2026-12-09_claude_heritage_transfer_status.md; records/heritage/heritage_import.py",
+      "note": "Private terms kept outside the repository. Commit 3e2328b was labelled CB-283 by mistake (ChatGPT's CB-283 came first); this is CB-285."
     }
   ]
 }
