@@ -2409,6 +2409,15 @@
       "claim": "Website integrity and preservation release: 345-page audit (0 broken links or anchors, no 390 px overflow, no script errors); two placeholder pages (cobuilder, archive-report) made real; hedging reframed on site-authored pages, the Academy and the downloads' framing section; Rev.450 original (e87f5e4) and final (f27b6c6) linked from history.html; ChatGPT's CB-275 corrections merged (approved 5 December welcome master, mandatory and extended to the Resident edition; presentation edits); the L-284 gate made real (AI editions, not .docx, which embeds the inventories) with records/inventory/dispositions.json (193 absences: 5 SUPERSEDED, 3 CONSOLIDATED, 185 UNRECONCILED, all predating Rev.450) and a CI step; guidelines section 15; explicit dispositions for 34 ChatGPT entries without a Claude note.",
       "evidence": "records/cobuilder/2026-12-09_claude_site_integrity_boldness.md; release/integrity-boldness",
       "note": "Canonical L-467 reconciliation ratified and queued as its own release."
+    },
+    {
+      "id": "CB-277",
+      "by": "ChatGPT",
+      "kind": "audit",
+      "status": "PROPOSED",
+      "claim": "First-contact AI audit; concise evidence-led overview and cold-start evaluation proposal; F-21 binary readout census reproduced.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb277_first_contact.md",
+      "note": "No live retrieval or actual independent AI evaluation; proposed only."
     }
   ]
 }
