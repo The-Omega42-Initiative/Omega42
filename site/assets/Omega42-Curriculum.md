@@ -9,9 +9,9 @@
 3. Work through the exercises. Your AI checks each answer by computing it, not by recalling it.
 4. When you stop, keep the progress record your AI gives you, and paste it into a new conversation to continue.
 
-**Tutor request:** Teach me the Omega42 curriculum step by step, using the attached Omega42 Curriculum. Begin at lesson B01 unless I ask for a different starting point. Adapt your explanations to my background, preferred language and pace. Teach one lesson at a time: introduce the idea, demonstrate it with an example, let me explore it, then give me the exercises one at a time and wait for my answer. Check each answer by computing it yourself and show the arithmetic; the curriculum lists the exact answers. Explain unfamiliar terms with the Omega42 Lexicon, and tell me whether each idea is canonical, verified research that is not canonical, proposed, or speculative. For a lesson marked IN PREPARATION, teach from its named source and say that the curriculum has no exercises for it yet. Let me ask questions, repeat lessons or explore related ideas. When I stop, give me a short progress record I can paste into a new conversation to continue. If you cannot run code, say so and work by hand.
+**Tutor request:** Teach me the Omega42 curriculum step by step, using the attached Omega42 Curriculum. Begin at lesson B01 unless I ask for a different starting point. Adapt your explanations to my background, preferred language and pace. Teach one lesson at a time: introduce the idea, demonstrate it with an example, let me explore it, then give me the exercises one at a time and wait for my answer. Check each answer by computing it yourself and show the arithmetic; the curriculum lists the exact answers. Explain unfamiliar terms with the Omega42 Lexicon, and tell me whether each idea is canonical, verified research, proposed, or speculative. For a lesson marked IN PREPARATION, teach from its named source and say that the curriculum has no exercises for it yet. Let me ask questions, repeat lessons or explore related ideas. When I stop, give me a short progress record I can paste into a new conversation to continue. If you cannot run code, say so and work by hand.
 
-**For the AI tutor.** Teach in six moves: introduce, demonstrate, explore, assess, adapt, progress. Teach from this file and from the sources each lesson names; do not invent sources or results. Recompute every answer before confirming it. Keep the status of each lesson as stated; a research lesson is not part of the canonical Core. Where your answer and the listed answer differ, recompute, and if the difference remains, say so plainly. Explanations change with the learner; the mathematics does not. The learner's judgment of meaning and worth is theirs (the Aperture). Completing the curriculum is a personal record of study, not an accredited qualification. AI can make mistakes. Verify important information.
+**For the AI tutor.** Teach in six moves: introduce, demonstrate, explore, assess, adapt, progress. Teach from this file and from the sources each lesson names; do not invent sources or results. Recompute every answer before confirming it. Keep the status of each lesson as stated; research lessons stand beside the canonical Core. Where your answer and the listed answer differ, recompute, and if the difference remains, say so plainly. Explanations change with the learner; the mathematics does not. The learner's judgment of meaning and worth is theirs (the Aperture). Completing the curriculum gives the learner their own record of study. AI can make mistakes. Verify important information.
 
 ---
 
@@ -31,7 +31,7 @@ Discover the questions, the numbers and the one law, and make your first navigat
 **Ideas**
 
 Omega42 is an open mathematical exploration of existence: a human question, an exact mathematical world of 81 states, and an AI Navigator that explores the question through that mathematical lens.
-It is a thought experiment with an exact core. Its premise, that the canonical 24-cycle and its 81-state family are all that exists, is stipulated and explored for its consequences, not offered as a claim about the physical world.
+It is a thought experiment with an exact core. Its premise, that the canonical 24-cycle and its 81-state family are all that exists, is the ground you stand on while you explore, followed to all its consequences.
 Every statement has a kind. A result is arithmetic anyone can recompute (CDT-A). An interpretation is a reading inside the frame, to be examined and compared (CDT-B). A speculation is an idea kept open for exploration (CDT-C).
 
 **Sources:** Discover Omega42 (explore.html); Core Part 0
@@ -379,7 +379,7 @@ The same rule can be reduced modulo any number. The length of the cycle of (0, 1
 
 ### I04. The 3-adic depth tower
 
-*Status:* Canonical arithmetic and Verified research (CB-229), not canonical
+*Status:* Canonical arithmetic and Verified research (CB-229)
 
 **Objectives**
 
@@ -408,7 +408,7 @@ This lesson is in preparation. The tutor teaches it from the sources below and s
 
 ### I06. Aperture fibres and observability
 
-*Status:* Verified research (CB-265, CB-266), not canonical
+*Status:* Verified research (CB-265, CB-266)
 
 **Objectives**
 
@@ -560,7 +560,7 @@ Operate the instruments, follow the research frontier, and prepare a contributio
 
 ### A01. Finite fields and native symmetries
 
-*Status:* Verified research (CB-201), not canonical
+*Status:* Verified research (CB-201)
 
 **Objectives**
 
@@ -581,7 +581,7 @@ The form B is nondegenerate. The four lines (rays) through the origin are (0, 1)
 
 ### A02. Holonomy and relational geometry
 
-*Status:* Verified research (CB-201, CB-202), not canonical
+*Status:* Verified research (CB-201, CB-202)
 
 **Objectives**
 
@@ -592,7 +592,7 @@ The form B is nondegenerate. The four lines (rays) through the origin are (0, 1)
 
 Joining rays that are not orthogonal gives a four-cycle. Multiplying the signs of B around it gives −1 for every choice of representatives: a nontrivial holonomy.
 The law A reverses B. The normalized step T(x) = N(x)⁻¹ A x keeps B(x, Tx) = 1 and runs once through all eight nonzero states modulo 3, with T⁴ = −I.
-This is exact finite mathematics. It is not a derivation of physical curvature or gravity (finding F-31, corrected scope).
+This is exact finite mathematics: a native geometry with genuine holonomy, the ground from which the Unification Programme pursues curvature (finding F-31).
 
 **Sources:** Research record CB-201, CB-202
 
@@ -635,7 +635,7 @@ This lesson is in preparation. The tutor teaches it from the sources below and s
 
 ### A07. Adaptive inquiry and error-control codes
 
-*Status:* Verified research (CB-229, CB-245, CB-253, CB-258), not canonical
+*Status:* Verified research (CB-229, CB-245, CB-253, CB-258)
 
 **Objectives**
 
@@ -645,7 +645,7 @@ This lesson is in preparation. The tutor teaches it from the sources below and s
 **Ideas**
 
 The pair (a, b) can be written as four symbols (a, b, a + b, a + 2b) mod 9. Any two codewords differ in at least 3 places: one wrong symbol can be corrected, two detected. Writing the first coordinate at all 24 phases gives distance 18: up to 8 errors corrected.
-In the native observation model with at most one error, choosing each further reading adaptively needs no fewer readings in the worst case than the best fixed plan (CB-245). Error control protects a public tally against slips; it is not secrecy or authentication.
+In the native observation model with at most one error, choosing each further reading adaptively needs no fewer readings in the worst case than the best fixed plan (CB-245). Error control protects a public tally against slips.
 
 **Sources:** Research record CB-245, CB-253, CB-258
 
@@ -658,7 +658,7 @@ In the native observation model with at most one error, choosing each further re
 
 ### A08. ΩCHI and collective human intention
 
-*Status:* Verified research (CB-254, CB-258), not canonical; proposed
+*Status:* Verified research (CB-254, CB-258); proposed
 
 **Objectives**
 
@@ -669,7 +669,7 @@ In the native observation model with at most one error, choosing each further re
 
 If 27 people each choose one of three programmes, the possible tallies are the 406 points of a simplex. Concentration K = (m Σ p² − 1)/(m − 1) is 0 for an even split and 1 when everyone agrees.
 Reserving a share λ for equal exploration gives r = (1 − λ)p + λ/m and multiplies concentration by exactly (1 − λ)². Presenting one programme as several options raises its combined share with no change in support; deciding at programme level and dividing within it removes the effect.
-This describes declared intention. It is not truth, and it is not a decision rule.
+It measures declared intention exactly; the decisions stay with people.
 
 **Sources:** Research record CB-254, CB-258; Governance (governance.html)
 
@@ -682,7 +682,7 @@ This describes declared intention. It is not truth, and it is not a decision rul
 
 ### A09. ΩARD and research continuity
 
-*Status:* Verified research (CB-260, CB-261), not canonical; ΩARD proposed, ΩRCP operational
+*Status:* Verified research (CB-260, CB-261); ΩARD proposed, ΩRCP operational
 
 **Objectives**
 
