@@ -26,7 +26,7 @@ Equip your AI with a mathematical lens. Ask about consciousness, physics, philos
 
 - **Explore in your browser:** visit the [website](https://the-omega42-initiative.github.io/Omega42/index.html) and try the interactive experiments.
 - **Bring Omega42 to your AI:** attach the Core and Companion from [docs/](docs/) and type **Welcome Navigator**.
-- **Meet TOME:** explore the [experimental mathematical exoskeleton](https://the-omega42-initiative.github.io/Omega42/tome.html), currently used alongside the Core and Companion. The integrated single-attachment edition is in development.
+- **Meet TOME:** equip your AI with the [mathematical exoskeleton](https://the-omega42-initiative.github.io/Omega42/tome.html). Choose the coordinated Core and TOME Navigator Set, the single-file Resident edition or First Light. Compare the complementary routes and contribute to operational qualification.
 - **Compute it yourself:** run the reference commands below.
 
 ## A world within a simple law

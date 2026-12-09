@@ -69,10 +69,24 @@ def build(read):
         body += '\n---\n## Embedded source: %s\n````python\n%s\n````\n' % (s, read(s).rstrip('\n') + '\n')
     out[TOME] = layer + body
 
+    # Restore the Originator-approved conversational welcome from the pinned master.
+    # Historical --selftest-at releases predate this source and retain their own layer.
+    try:
+        welcome = read('records/introduction/drafts/approved_navigator_welcome.md')
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        welcome = None
     for path, inner in ((TOME_SET, out[TOME]), (CORE_SET, core)):
         old = read(path)
         mark = '## Original source (verbatim)\n'
-        out[path] = old[:old.index(mark) + len(mark)] + inner
+        layer = old[:old.index(mark) + len(mark)]
+        if welcome is not None:
+            start = '## Approved welcome\n'
+            end = '\n---\n'
+            pre, rest = layer.split(start, 1)
+            _, post = rest.split(end, 1)
+            layer = pre + start + welcome + end + post
+            layer = layer.replace('A small piece of exact mathematics', 'An exact mathematical foundation', 1)
+        out[path] = layer + inner
 
     old = read(RES)
     L = core.split('\n')
