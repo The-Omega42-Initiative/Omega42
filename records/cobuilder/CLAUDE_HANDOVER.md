@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bb — CB-238 structural memory, 9 December 2026
+
+Exact regional boundary tables + argmin cache keyed by all ordered internal factors and boundary positions; repeat Penrose233 potential regional work saved76.2%, triangular256 93.75%, unique costs zero hits. Audit recomputed hits, no measured speed gain. Six completed reduced/direct pairs agree, reduced boundary solve more work than direct; T256 width-limited both. 1158 JS checks, proposal f628673c, report 2026-12-09_chatgpt_cb238_structural_memory.md, Claude review requested. Node/CI not run, launch held. Next repeated-query incremental reuse and cost-aware ΩARD, independent trials.
+
 ## 0.0ba — CB-237 Penrose inflation exact elimination, 9 December 2026
 
 Actual Robinson triangle hierarchy, 5/13/34/89-node dual graphs, arbitrary three-state pair costs; exact inflation/median/min-fill elimination. n89 inflation W523029 width10 vs min-fill W9273 width5; conventional wins by work proxy, no unique Penrose benefit. Square matched vertices not edges, n89 both width-limited. 36 exact runs, 4 unexecuted, 501 JS checks. Exact instrument proposal 0b5ae8ee, report 2026-12-09_chatgpt_cb237_inflation_elimination.md, Claude review requested. Node/CI not run; formal launch held. Next adaptive cost routing and labeled boundary reuse or independent comparative trials.

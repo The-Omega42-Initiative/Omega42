@@ -2058,6 +2058,15 @@
       "claim": "Actual Robinson subdivision hierarchy supports exact three-state elimination; conventional min-fill substantially cheaper than tested inflation order at n89. 36 exact runs, 4 width-limited, 501 JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb237_inflation_elimination.md",
       "note": "Proposal 0b5ae8ee; numerical triangle geometry, no unique Penrose or AI advantage; Node/CI outstanding, Claude review requested, launch held."
+    },
+    {
+      "id": "CB-238",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact labeled regional boundary cache validated; Penrose233 potential regional assignment savings 76.2%, triangular256 93.75%, unique costs zero hits. Direct min-fill wins complete-work proxy on completed pairs. 1158 JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb238_structural_memory.md",
+      "note": "Proposal f628673c; audit recomputes hits, no timing or Penrose-specific AI gain; Node/CI outstanding, Claude review requested, launch held."
     }
   ]
 }
