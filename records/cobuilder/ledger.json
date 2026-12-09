@@ -2319,6 +2319,15 @@
       "claim": "CB-265 full regression 974 checks; structured closed-answer scorer with synthetic negative controls and evaluation packet.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb266_scorer.md",
       "note": "2437 scorer assertions; public practice only; independent verification requested."
+    },
+    {
+      "id": "CB-267",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Academy 42-lesson outline and seven lexical candidates; Originator-directed standing Living Lexicon rule recorded on mailbox.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb267_academy.md",
+      "note": "131 structure checks, no full curriculum or deployment; independent review requested."
     }
   ]
 }
