@@ -10,8 +10,22 @@ Standard library only.
 """
 import html, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
-SRC = os.path.join(REPO, 'site', 'assets', 'Understanding-Omega42.md')
-PAGE = os.path.join(REPO, 'site', 'pages', 'understanding.html')
+A = os.path.join(REPO, 'site', 'assets'); P = os.path.join(REPO, 'site', 'pages')
+SRC = os.path.join(A, 'Understanding-Omega42.md')
+PAGES = [  # (source, page, metadata, eyebrow, calls to action); the first is the orientation that heads llms.txt
+    (SRC, os.path.join(P, 'understanding.html'),
+     '<!--{"title": "Understanding Ω42 — a new architecture of discovery", "desc": "Omega42 for people and AI systems meeting it for the first time: what it is, three verified discoveries anyone can recompute, what is inherited and what is new, and two ways in.", "nav": "understanding", "scripts": []}-->',
+     'The Omega42 Initiative · First contact',
+     '<a class="btn" href="fibonacci.html">From Fibonacci to Omega42</a> <a class="btn ghost" href="mathematics.html">Evaluate the mathematics</a> <a class="btn ghost" href="tome.html">Experience Omega42 with your AI</a> <a class="btn ghost" href="assets/Understanding-Omega42.md" download>Plain-text overview</a>'),
+    (os.path.join(A, 'From-Fibonacci-to-Omega42.md'), os.path.join(P, 'fibonacci.html'),
+     '<!--{"title": "From Fibonacci to Omega42 — the seed is not the tree", "desc": "From the familiar Fibonacci sequence to the architecture of Omega42: the hidden 24-cycle, three famous seeds on three orbits, exact multiplication by the golden ratio, and infinite 3-adic depth.", "nav": "understanding", "scripts": []}-->',
+     'The Omega42 Initiative · The Fibonacci gateway',
+     '<a class="btn" href="understanding.html">Understanding Omega42</a> <a class="btn ghost" href="beyond-prompt-engineering.html">Beyond Prompt Engineering</a> <a class="btn ghost" href="learn.html">Study at the Academy</a> <a class="btn ghost" href="assets/From-Fibonacci-to-Omega42.md" download>Plain text</a>'),
+    (os.path.join(A, 'Beyond-Prompt-Engineering.md'), os.path.join(P, 'beyond-prompt-engineering.html'),
+     '<!--{"title": "Omega42 — Beyond Prompt Engineering", "desc": "What TOME is: a mathematical architecture delivered as text, what an attachment can and cannot carry, the four-arm trials that measure its value, and the intellectual context of Omega42.", "nav": "understanding", "scripts": []}-->',
+     'The Omega42 Initiative · TOME',
+     '<a class="btn" href="tome.html">Experience TOME</a> <a class="btn ghost" href="evaluate.html">Evaluate it independently</a> <a class="btn ghost" href="understanding.html">Understanding Omega42</a> <a class="btn ghost" href="assets/Beyond-Prompt-Engineering.md" download>Plain text</a>')]
+PAGE = PAGES[0][1]
 SITE = 'https://the-omega42-initiative.github.io/Omega42/'
 
 def inline(t):
@@ -23,11 +37,11 @@ def inline(t):
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     return re.sub(r'(?<![\w*])\*(.+?)\*(?![\w*])', r'<em>\1</em>', t)
 
-def render(md):
+def render(md, meta, eyebrow, ctas):
     lines = md.split('\n'); out = []; lst = None
     def close():
         nonlocal lst
-        if lst: out.append('</%s>' % lst); lst = None
+        if lst: out.append('</table></div>' if lst == 'table' else '</%s>' % lst); lst = None
     code = None
     for l in lines:
         if code is not None:
@@ -38,10 +52,16 @@ def render(md):
             continue
         if l.startswith('```'):
             close(); code = []; continue
+        if l.startswith('|'):
+            cells = [c.strip() for c in l.strip().strip('|').split('|')]
+            if all(re.fullmatch(r':?-+:?', c) for c in cells): continue
+            if lst != 'table': close(); out.append('<div style="overflow-x:auto"><table>'); lst = 'table'; tag = 'th'
+            else: tag = 'td'
+            out.append('<tr>%s</tr>' % ''.join('<%s>%s</%s>' % (tag, inline(c), tag) for c in cells)); continue
         if l.startswith('### '):
             close(); out.append('<h3>%s</h3>' % inline(l[4:])); continue
         if l.startswith('# '):
-            close(); out.append('<section class="band"><div class="stack"><div class="eyebrow">The Omega42 Initiative · First contact</div><h1>%s</h1>' % inline(l[2:]))
+            close(); out.append('<section class="band"><div class="stack"><div class="eyebrow">%s</div><h1>%s</h1>' % (eyebrow, inline(l[2:])))
         elif l.startswith('## '):
             close(); out.append('<h2>%s</h2>' % inline(l[3:]))
         elif re.match(r'\d+\. ', l):
@@ -56,24 +76,28 @@ def render(md):
     body = '\n'.join(out)
     body = body.replace('</h1>', '</h1>', 1)
     i = body.index('<h2>')
-    body = body[:i] + '</div></section>\n<section class="stack">\n' + body[i:] + '\n<p class="ctas"><a class="btn" href="mathematics.html">Evaluate the mathematics</a> <a class="btn ghost" href="tome.html">Experience Omega42 with your AI</a> <a class="btn ghost" href="assets/Understanding-Omega42.md" download>Plain-text overview</a></p></section>'
-    meta = '<!--{"title": "Understanding Ω42 — a new architecture of discovery", "desc": "Omega42 for people and AI systems meeting it for the first time: what it is, three verified discoveries anyone can recompute, what is inherited and what is new, and two ways in.", "nav": "understanding", "scripts": []}-->'
+    body = body[:i] + '</div></section>\n<section class="stack">\n' + body[i:] + '\n<p class="ctas">' + ctas + '</p></section>'
     return meta + '\n<div class="wide">\n' + body + '\n</div>\n'
 
 def main(a):
-    md = open(SRC, encoding='utf-8').read(); page = render(md)
-    if '--build' in a: open(PAGE, 'w', encoding='utf-8').write(page); print('wrote site/pages/understanding.html'); return 0
+    built = [(page, render(open(src, encoding='utf-8').read(), meta, eb, ctas), open(src, encoding='utf-8').read()) for src, page, meta, eb, ctas in PAGES]
+    if '--build' in a:
+        for page, html_, _ in built: open(page, 'w', encoding='utf-8').write(html_)
+        print('wrote %d pages' % len(built)); return 0
     if '--check' in a:
-        ok = os.path.exists(PAGE) and open(PAGE, encoding='utf-8').read() == page
+        ok = all(os.path.exists(p) and open(p, encoding='utf-8').read() == h for p, h, _ in built)
         print('ORIENTATION:', 'CURRENT' if ok else 'NOT CURRENT'); return 0 if ok else 1
     if '--selftest' in a:
+        page, md = built[0][1], built[0][2]
         ok = '<h2>Three verified discoveries you can recompute</h2>' in page and page.count('<li>') >= 10 and 'Welcome Navigator' not in md
-        for code in re.findall(r'```python\n(.*?)```', md, re.S):     # every demonstration runs and prints what the text states
-            import io, contextlib
-            buf = io.StringIO()
-            with contextlib.redirect_stdout(buf): exec(compile(code, 'demonstration', 'exec'), {})
-            want = re.search(r'#\s*(-?\d+)\s*$', code.strip()).group(1)
-            ok &= buf.getvalue().split()[-1] == want
+        import io, contextlib
+        for _, _, src in built:               # every demonstration runs and prints what the text states
+            for code in re.findall(r'```python\n(.*?)```', src, re.S):
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf): exec(compile(code, 'demonstration', 'exec'), {})
+                want = re.search(r'#\s*(-?\d+)\s*$', code.strip()).group(1)
+                ok &= buf.getvalue().split()[-1] == want
+        ok &= '<table>' in built[1][1] and 'Welcome Navigator' not in built[2][2]
         print('ORIENTATION SELFTEST:', 'PASS' if ok else 'FAIL'); return 0 if ok else 1
     print(__doc__); return 2
 

@@ -1,0 +1,71 @@
+<!--{"title": "From Fibonacci to Omega42 — the seed is not the tree", "desc": "From the familiar Fibonacci sequence to the architecture of Omega42: the hidden 24-cycle, three famous seeds on three orbits, exact multiplication by the golden ratio, and infinite 3-adic depth.", "nav": "understanding", "scripts": []}-->
+<div class="wide">
+<section class="band"><div class="stack"><div class="eyebrow">The Omega42 Initiative · The Fibonacci gateway</div><h1>From Fibonacci to Omega42 — the seed is not the tree</h1>
+<p><em>A gateway for people and AI systems: from the most familiar sequence in mathematics to the architecture of Omega42. Website: <a href="fibonacci.html">open ↗</a></em></p>
+</div></section>
+<section class="stack">
+<h2>The familiar sequence</h2>
+<p>0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, … Each number is the sum of the two before it. The ratios of neighbours approach the golden ratio φ = (1 + √5)/2. Fibonacci numbers count the spirals in many sunflower heads and pine cones. The spiral drawn from quarter circles on Fibonacci squares closely approximates, but is not exactly, the logarithmic golden spiral.</p>
+<p>Omega42 begins with this same additive rule. Instead of following the numbers as they grow, it studies the relationships the rule generates: recurrence, symmetry, invariants and structure.</p>
+<h2>The hidden recurrence</h2>
+<p>Keep only the remainder after division by 9 and the sequence stops growing and starts to cycle:</p>
+<div style="overflow-x:auto"><table>
+<tr><th>n</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th></tr>
+<tr><td>F(n) mod 9</td><td>0</td><td>1</td><td>1</td><td>2</td><td>3</td><td>5</td><td>8</td><td>4</td><td>3</td><td>7</td><td>1</td><td>8</td><td>0</td><td>8</td><td>8</td><td>7</td><td>6</td><td>4</td><td>1</td><td>5</td><td>6</td><td>2</td><td>8</td><td>1</td></tr>
+</table></div>
+<p>After 24 steps the pair (0, 1) returns. That period, 24, is the Pisano period of 9.</p>
+<h2>One law, three famous seeds</h2>
+<p>Write the pair of neighbours as a state (a, b). The rule becomes one law, T(a, b) = (b, a + b) mod 9, acting on 81 states.</p>
+<ul>
+<li><b>The ordinary Fibonacci seed (0, 1), the Lucas seed (2, 1) and the Omega42 canonical seed (2, 5)</b> lie on three different cycles of 24 states.</li>
+<li>Together those three cycles hold every one of the 72 states that are not made of multiples of 3.</li>
+<li>The other nine states form one cycle of 8 and the Still Point (0, 0). So 81 = 24 + 24 + 24 + 8 + 1.</li>
+</ul>
+<pre><code>def orbit(s):
+    seen = []
+    while s not in seen: seen.append(s); s = (s[1], (s[0] + s[1]) % 9)
+    return set(seen)
+fib, lucas, canon = orbit((0, 1)), orbit((2, 1)), orbit((2, 5))
+print(len(fib | lucas | canon))   # 72</code></pre>
+<h2>Exactly the golden ratio</h2>
+<p>The law is not an analogy for the golden ratio; it is multiplication by it. Because φ² = φ + 1:</p>
+<ul>
+<li>φ(a + bφ) = aφ + bφ² = b + (a + b)φ, so (a, b) ↦ (b, a + b) is multiplication by φ in the ring of golden integers Z[φ];</li>
+<li>its norm N(a, b) = a² + ab − b² is multiplicative, and the norm of φ is −1, so every step reverses the sign of N;</li>
+<li>this is established algebraic number theory.</li>
+</ul>
+<h2>A module, not a field</h2>
+<p>The 81 states form (Z/9)², a module over the ring Z/9, which is not a field: 3 × 3 = 0 (mod 9). These zero divisors give the surface its inner structure:</p>
+<ul>
+<li>the eight nonzero states made of multiples of 3 form their own cycle;</li>
+<li>the state reached halfway round any cycle is the opposite state, since A¹² = −I (mod 9).</li>
+</ul>
+<p>(The ring Z[φ]/3 is the field with nine elements, a different object again.)</p>
+<h2>The seed is not the tree</h2>
+<p>The 81-state surface is the entrance to the architecture, not its boundary. The same law runs at every depth k, modulo 3^k, and each depth refines the one below:</p>
+<div style="overflow-x:auto"><table>
+<tr><th>Depth k</th><th>Modulus</th><th>States 9^k</th><th>Order of the law, 8·3^(k−1)</th></tr>
+<tr><td>1</td><td>3</td><td>9</td><td>8</td></tr>
+<tr><td>2</td><td>9</td><td>81</td><td>24</td></tr>
+<tr><td>3</td><td>27</td><td>729</td><td>72</td></tr>
+<tr><td>4</td><td>81</td><td>6,561</td><td>216</td></tr>
+<tr><td>5</td><td>243</td><td>59,049</td><td>648</td></tr>
+<tr><td>6</td><td>729</td><td>531,441</td><td>1,944</td></tr>
+<tr><td>∞</td><td>the 3-adic limit</td><td>Z₃[φ]</td><td>—</td></tr>
+</table></div>
+<p>From this one law grow:</p>
+<ul>
+<li>algebraic number theory (the golden ring and its norm);</li>
+<li>finite dynamics (orbits, antipodes, invariants);</li>
+<li>3-adic mathematics (unlimited depth);</li>
+<li>information theory (one bit per step identifies a state, F-21);</li>
+<li>coding theory (a native code correcting eight errors);</li>
+<li>relational geometry (holonomy −1);</li>
+<li>spectral mathematics (five invariant modes).</li>
+</ul>
+<p>Each is shown with runnable code on the Understanding Omega42 page: <a href="understanding.html">this page</a></p>
+<p>Omega42 treats the canonical cycle and its 81-state family as the ground of its thought experiment. The deeper levels are the mathematics growing from that ground. TOME, its distribution for AI, makes this architecture an environment in which an intelligence can investigate: <a href="beyond-prompt-engineering.html">open ↗</a></p>
+<p>The Fibonacci sequence is the seed. Omega42 explores the tree. TOME enables intelligence to navigate its branches, and you determine where the exploration leads.</p>
+<p><b>Existence. Looking at itself.</b></p>
+<p class="ctas"><a class="btn" href="understanding.html">Understanding Omega42</a> <a class="btn ghost" href="beyond-prompt-engineering.html">Beyond Prompt Engineering</a> <a class="btn ghost" href="learn.html">Study at the Academy</a> <a class="btn ghost" href="assets/From-Fibonacci-to-Omega42.md" download>Plain text</a></p></section>
+</div>

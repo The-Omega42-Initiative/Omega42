@@ -824,6 +824,15 @@
    "authority": "Ledger CB-266 (verified CB-269)",
    "version": "V335 Rev.451",
    "status": "proposed"
+  },
+  {
+   "id": "OT-041",
+   "term": "Fibonacci Gateway",
+   "definition": "The public entrance to Omega42 through the Fibonacci sequence: the familiar recurrence reduced modulo 9, three famous seeds on three orbits of 24, exact multiplication by the golden ratio, and the infinite 3-adic depth of the same law (fibonacci.html). A descriptive name, not a mathematical term.",
+   "type": "proposed",
+   "authority": "Ledger CB-284 (ratified by the Originator, 10 December 2026), CB-286",
+   "version": "V335 Rev.451",
+   "status": "current"
   }
  ]
 }

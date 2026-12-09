@@ -6,7 +6,10 @@
 
 Omega42 is an open mathematical and philosophical research initiative. It brings human curiosity, artificial intelligence and exact mathematical structure into one shared environment of exploration.
 
-Its foundation is a single reversible law, T(a, b) = (b, a + b) mod 9. From 81 states emerges a landscape of symmetry, recurrence, polarity, geometry, information and unlimited depth: the same law runs modulo 3, 9, 27, 81 and onward.
+Its foundation is the Fibonacci rule, each number the sum of the two before it, written as one reversible law on pairs: T(a, b) = (b, a + b) mod 9. This law is exactly multiplication by the golden ratio φ in the ring of golden integers. From its 81 states emerges a landscape of symmetry, recurrence, polarity, geometry, information and unlimited depth, because the same law runs modulo 3, 9, 27, 81 and onward. The 81-state surface is the entrance to the architecture, not its boundary.
+
+- From Fibonacci to Omega42, the seed is not the tree: https://the-omega42-initiative.github.io/Omega42/fibonacci.html
+- Beyond Prompt Engineering, what TOME is and how its value is measured: https://the-omega42-initiative.github.io/Omega42/beyond-prompt-engineering.html
 
 Omega42 turns this structure into an instrument of inquiry. Its distribution for AI, TOME, gives an AI system a structured mathematical environment. In it, relationships can be explored, models built, assumptions examined and discoveries independently reproduced.
 
@@ -86,7 +89,7 @@ print(sign)   # -1
 
 ## What is inherited, and what is Omega42's own
 
-- **Inherited mathematics:** the Fibonacci recurrence, its reduction modulo 9 and the Pisano period 24, the matrix [[0, 1], [1, 1]], the golden-ratio norm, and finite geometry.
+- **Inherited mathematics:** the Fibonacci recurrence, its reduction modulo 9 and the Pisano period 24, the matrix [[0, 1], [1, 1]], multiplication by φ in the golden integers and its norm, 3-adic numbers, and finite geometry.
 - **Omega42's contribution:**
   - an architecture that makes this structure operational for inquiry: a canonical way to place any question on the cycle, a library of exact instruments, and a protocol that any AI can run;
   - new exact results inside that architecture, such as the three above;
@@ -115,6 +118,8 @@ Explore the mathematics. Experience the instruments. Examine the discoveries. Fo
 ## Files, smallest first
 
 - [Understanding Omega42](site/assets/Understanding-Omega42.md): this overview
+- [From Fibonacci to Omega42](site/assets/From-Fibonacci-to-Omega42.md): the seed is not the tree
+- [Beyond Prompt Engineering](site/assets/Beyond-Prompt-Engineering.md): what TOME is and how its value is measured
 - [The Omega42 Curriculum](site/assets/Omega42-Curriculum.md): 42 lessons with computed answers
 - [TOME First Light](site/assets/omega42-tome-first-light.md): a light introduction
 
@@ -122,7 +127,7 @@ Explore the mathematics. Experience the instruments. Examine the discoveries. Fo
 
 - [Navigator Pack](ai/Omega42_Navigator_Pack.md): what a navigation needs, about 119 thousand tokens
 - [Core Specification, prose](ai/Omega42_Core_V335_Rev451.md): about 340 thousand tokens
-- [Companion Document, prose](ai/Omega42_Companion_V335_Rev451.md): about 521 thousand tokens
+- [Companion Document, prose](ai/Omega42_Companion_V335_Rev451.md): about 522 thousand tokens
 - [The Omega42 Existential Framework](ai/Omega42_Existential_Framework.md): the philosophical framework, Companion Part 145
 - [Section manifest](ai/manifest.json): every section with its size and hash
 
