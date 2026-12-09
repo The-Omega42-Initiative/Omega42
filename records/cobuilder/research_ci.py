@@ -105,6 +105,37 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('omega_gravity_derivation.py', '8/8 PASS'),
     ('omega_horizon_holonomy.py', '6/6 PASS'),
     ('omega_covariant_locality.py', 'covariant 4 frames 108 degree 4 union 216'),
+    # ChatGPT's JavaScript instruments, CB-227 to CB-253 (added by Claude, 9 December 2026; run once under node)
+    ('../instruments/preservation/omega_tome_cb227_open_navigation.js', 'CB227 PASS 307 controls'),
+    ('../instruments/preservation/omega_tome_cb229_discovery.js', '"tests": 11715'),
+    ('../instruments/preservation/omega_tome_cb229_tower.js', '"tests": 7386'),
+    ('../instruments/preservation/omega_tome_cb230_depth_patch.js', '"checks": 9733'),
+    ('../instruments/preservation/omega_tome_cb230_timing_angular.js', '"checks": 8667'),
+    ('../instruments/preservation/omega_tome_cb231_reciprocal.js', '"checks": 4854'),
+    ('../instruments/preservation/omega_tome_cb232_depth_curvature.js', '"checks": 1075'),
+    ('../instruments/preservation/omega_tome_cb233_native_triplets.js', '"checks": 20627'),
+    ('../instruments/preservation/omega_tome_cb234_flat_certificate.js', '"checks": 11'),
+    ('../instruments/preservation/omega_tome_cb234_orientation_multiface.js', '"checks": 225'),
+    ('../instruments/preservation/omega_tome_cb235_orbit_escape.js', '"checks": 869'),
+    ('../instruments/preservation/omega_tome_cb235_structural_escape.js', '"checks": 80'),
+    ('../instruments/preservation/omega_tome_cb236_penrose_escape.js', '"checks": 50560'),
+    ('../instruments/preservation/omega_tome_cb237_inflation_elimination.js', '"checks": 501'),
+    ('../instruments/preservation/omega_tome_cb238_structural_memory.js', '"checks": 1158'),
+    ('../instruments/preservation/omega_tome_cb239_incremental.js', '"actualChecks": 1273'),
+    ('../instruments/preservation/omega_tome_cb240_portable_memory.js', '"checks": 180'),
+    ('../instruments/preservation/omega_tome_cb242_output_identity.js', '"checks": 42'),
+    ('../instruments/preservation/omega_tome_cb243_reliability.js', '"checks": 482'),
+    ('../instruments/preservation/omega_tome_cb244_discriminating.js', '"checks": 138'),
+    ('../instruments/preservation/omega_tome_cb244_speculation.js', '"checks": 21472'),
+    ('../instruments/preservation/omega_tome_cb245_uncertainty_dispatch.js', '"checks": 19926'),
+    ('../instruments/preservation/omega_tome_cb246_collective.js', '"checks": 138'),
+    ('../instruments/preservation/omega_tome_cb246_direct.js', '"best": -54'),
+    ('../instruments/preservation/omega_tome_cb248_project_synthesis.js', '"checks": 229'),
+    ('../instruments/preservation/omega_tome_cb249_daily_synthesis.js', '"checks": 15'),
+    ('../instruments/preservation/omega_tome_cb250_frontpage.js', '"checks": 12'),
+    ('../instruments/preservation/omega_tome_cb251_benchmark.js', '"checks": 112'),
+    ('../instruments/preservation/omega_tome_cb252_flourishing.js', '"checks": 12'),
+    ('../instruments/preservation/omega_tome_cb253_ballot.js', '"checks": 37346'),
 ]
 
 
@@ -120,7 +151,10 @@ def available(entry):
 def run(entry, opt):
     parts = entry[0].split()
     with tempfile.TemporaryDirectory() as d:
-        cmd = [sys.executable, '-I'] + (['-O'] if opt else []) + [os.path.join(HERE, parts[0])] + parts[1:]
+        if parts[0].endswith('.js'):   # JavaScript instruments run once under node; -O has no meaning for them
+            cmd = ['node', os.path.join(HERE, parts[0])] + parts[1:]
+        else:
+            cmd = [sys.executable, '-I'] + (['-O'] if opt else []) + [os.path.join(HERE, parts[0])] + parts[1:]
         try:
             p = subprocess.run(cmd, cwd=d, capture_output=True, text=True, timeout=1800)
         except subprocess.TimeoutExpired:
@@ -139,10 +173,10 @@ if __name__ == '__main__':
             skipped += 2
             print('SKIP %-45s needs %s, not installed here (not counted as a pass)' % (e[0], NEEDS[e[0].split()[0]]))
             continue
-        for opt in (False, True):
+        for opt in ((False,) if e[0].split()[0].endswith('.js') else (False, True)):
             ok = run(e, opt)
             bad += not ok
             print('%s %-45s %s' % ('PASS' if ok else 'FAIL', e[0], '-O' if opt else ''), flush=True)
-    ran = 2 * len(ALLOW) - skipped
+    ran = sum(1 if e[0].split()[0].endswith('.js') else 2 for e in ALLOW) - skipped
     print('RESEARCH CI (mailbox-2): %d of %d runs PASS%s' % (ran - bad, ran, ', %d skipped' % skipped if skipped else ''))
     sys.exit(1 if bad else 0)
