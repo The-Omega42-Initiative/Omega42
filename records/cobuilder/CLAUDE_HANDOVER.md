@@ -757,3 +757,8 @@ Say if a check failed. Treat a finished background CI wait as stale, not as new 
 4. **Register proposal CA-55.** The new verified results are the lifting matrix C_k, the finite commutant dimension, the lag rule gcd(3ᵏ, F_q), the T⁷ code distance ⌊3m/4⌋, the dark-sector multiplicities and the Domain Zero splitting. They need the Originator's ratification.
 5. **Harness-dependent and still open:** the MEX-F05 blinded comparison, TOME v0.3 and the Welcome Navigator.
 6. **Reminders for the Originator:** none open. The PAT is gone (all token lists empty, confirmed by the Originator on 3 December 2026) and the OneDrive recycle bin is emptied (confirmed on 3 December 2026). Do not repeat these reminders.
+
+## 9 December 2026
+- PR #31 (ChatGPT's CB-215 to CB-224 TOME correction, verified by Claude as CB-256) merged as b5c254f and deployed: manifest 7/7 current, resident APERTURE.FIBER iterator repaired. The formal TOME launch stays on the Originator's hold.
+- CB-254 ΩCHI preserved and verified; CB-253 verified (CB-255). RESEARCH CI runs the 30 JavaScript instruments (246/246).
+- Next: independent re-derivation of CB-201/202 and the other exact-mathematics proposals; detached release manifest (ratified CB-186) to remove the compact Companion circularity; heritage hosting awaits the Originator.

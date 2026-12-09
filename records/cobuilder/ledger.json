@@ -2228,7 +2228,7 @@
       "status": "DONE",
       "claim": "TOME download correction (CB-215 to CB-224, ChatGPT) independently verified at bb762f0d: manifest 7 of 7 equal to the tree's Git blobs (main declared 4 stale), resident selftest PASS and APERTURE.FIBER on a one-pass iterator returns [(2,5)] (main returned all 81), builder --check CURRENT, SHA256SUMS OK, redaction scan clean, wrapper unchanged; --selftest-at 9c98375 differs only in the two known compact Companion lines (CB-185 circularity). Pull request #31.",
       "evidence": "PR #31; records/cobuilder/2026-12-09_claude_review_cb188_cb254.md",
-      "note": "A defect correction of a published download, not the formal TOME launch, which stays on the Originator's hold."
+      "note": "A defect correction of a published download, not the formal TOME launch, which stays on the Originator's hold. Merged as b5c254f after the PR checks passed; omega42-ci, site-check and the Pages deployment of b5c254f succeeded, and the live TOME download serves the repaired fiber (WebFetch, cache-busted, 9 December 2026)."
     },
     {
       "id": "CB-257",
