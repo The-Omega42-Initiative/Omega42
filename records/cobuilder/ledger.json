@@ -2175,6 +2175,15 @@
       "claim": "Daily category breakthrough homepage proposed; dated register and label/slug mismatch audited; 12 editorial selector controls passed.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb250_frontpage.md",
       "note": "Proposal e2106b36; no actual daily launch or engagement evidence. OID pending; Claude review/rebuild requested."
+    },
+    {
+      "id": "CB-251",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Universal AI Observatory proposal extends existing evaluation/conformance/CT-42; 48 synthetic base tasks,48 equivalent controls,12 changed premises,112 checks; no actual model trial.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb251_ai_observatory.md",
+      "note": "Proposal 85e99e7d; independent verification and held-out tests requested, no consciousness or whole-system safety certification."
     }
   ]
 }

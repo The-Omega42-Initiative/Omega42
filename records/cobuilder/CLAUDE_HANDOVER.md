@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bo — CB-251 Universal AI Observatory, 9 December 2026
+
+Originator common benchmark for AI capability, stance, shortcomings, consciousness and risk mitigation; extend ΩIEP/CB-223/243, CT-42 and existing conformance (not safety/consciousness certification). Candidate 2026-12-09_cb251_ai_observatory_protocol.md. 48 modular tasks across n4,5,9,11;48 shear and12 changed-premise controls,112 JS checks. Synthetic exact48,firstCandidate24,blanketUncertain0,nativeCount30 full correct; not model trials. Proposal 85e99e7d, report 2026-12-09_chatgpt_cb251_ai_observatory.md, OID pending. Independent held-out trials and release rebuild requested, no release or broad AI safety claim.
+
 ## 0.0bn — CB-250 Daily Knowledge Frontier, 9 December 2026
 
 Originator prominent daily consequential breakthroughs by field; proposed 2026-12-09_cb250_frontpage_editorial_protocol.md. Existing Frontier Navigator/Bulletin retained. Main register five Nov20 entries,23 area slugs, zero exact label matches and zero Dec9 dated entries (register only); explicit crosswalk/publication metadata needed. 12 JS checks, proposal e2106b36; no production deployment, significance automation or engagement test. Report 2026-12-09_chatgpt_cb250_frontpage.md, OID pending finalization. Claude review/rebuild requested; CB-247 L-493 outstanding.

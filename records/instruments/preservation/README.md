@@ -145,3 +145,5 @@ CB-248 omega_tome_cb248_project_synthesis.js: 229 JS checks; synthetic corpus, i
 CB-249 omega_tome_cb249_daily_synthesis.js: 15 synthetic checks; inventory-2026-12-09-cb249.json, PROVISIONAL-CB-249.
 
 CB-250 omega_tome_cb250_frontpage.js: 12 JS checks, pinned frontier register audit; inventory-2026-12-09-cb250.json, PROVISIONAL-CB-250.
+
+CB-251 omega_tome_cb251_benchmark.js: 112 JS checks; 48 synthetic base tasks and representation controls; inventory-2026-12-09-cb251.json, PROVISIONAL-CB-251.
