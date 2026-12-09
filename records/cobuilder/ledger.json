@@ -2184,6 +2184,15 @@
       "claim": "Universal AI Observatory proposal extends existing evaluation/conformance/CT-42; 48 synthetic base tasks,48 equivalent controls,12 changed premises,112 checks; no actual model trial.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb251_ai_observatory.md",
       "note": "Proposal 85e99e7d; independent verification and held-out tests requested, no consciousness or whole-system safety certification."
+    },
+    {
+      "id": "CB-252",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator ethical agnosticism and collective flourishing; explicit value premises and human sovereignty; 12 toy multiobjective controls.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb252_flourishing.md",
+      "note": "Proposal f60fdcfe; no real-world welfare or moral optimum claim; independent review and historical reconciliation requested."
     }
   ]
 }

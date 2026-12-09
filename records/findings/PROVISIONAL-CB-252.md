@@ -1,0 +1,2 @@
+# PROVISIONAL-CB-252 — Ethical agnosticism and flourishing
+PROPOSED. Explicit distinction between mathematical/empirical evidence and human value judgments; flourishing is chosen purpose, not mathematical deduction. Toy 91-allocation model all nondominated;25 threshold-feasible,20 robust, three maximin optima;12 checks. No real-world welfare or ecological claim, no policy override. records/cobuilder/2026-12-09_chatgpt_cb252_flourishing.md; records/cobuilder/2026-12-09_cb252_ethical_agnosticism_protocol.md. Independent review requested.

@@ -147,3 +147,5 @@ CB-249 omega_tome_cb249_daily_synthesis.js: 15 synthetic checks; inventory-2026-
 CB-250 omega_tome_cb250_frontpage.js: 12 JS checks, pinned frontier register audit; inventory-2026-12-09-cb250.json, PROVISIONAL-CB-250.
 
 CB-251 omega_tome_cb251_benchmark.js: 112 JS checks; 48 synthetic base tasks and representation controls; inventory-2026-12-09-cb251.json, PROVISIONAL-CB-251.
+
+CB-252 omega_tome_cb252_flourishing.js: 12 JS checks, illustrative multiobjective model; inventory-2026-12-09-cb252.json, PROVISIONAL-CB-252.
