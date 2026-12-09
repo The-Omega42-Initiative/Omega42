@@ -2067,6 +2067,15 @@
       "claim": "Exact labeled regional boundary cache validated; Penrose233 potential regional assignment savings 76.2%, triangular256 93.75%, unique costs zero hits. Direct min-fill wins complete-work proxy on completed pairs. 1158 JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb238_structural_memory.md",
       "note": "Proposal f628673c; audit recomputes hits, no timing or Penrose-specific AI gain; Node/CI outstanding, Claude review requested, launch held."
+    },
+    {
+      "id": "CB-239",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact incremental min-sum dependency propagation matches 60 fresh same-order controls; single edits save 85–89% candidate evaluations, all-changed none. 1273 actual JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb239_incremental.md",
+      "note": "Proposal 06c75788; standard message passing, no timing or AI superiority, Node/CI outstanding; Claude review requested, launch held."
     }
   ]
 }

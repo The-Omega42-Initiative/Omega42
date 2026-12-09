@@ -123,3 +123,5 @@ CB-236 omega_tome_cb236_penrose_escape.js: 50560 JS controls, 16 certified cut o
 CB-237 omega_tome_cb237_inflation_elimination.js: 501 JS controls, 36 exact runs, 4 width-limited; Node/CI not run; inventory-2026-12-09-cb237.json, PROVISIONAL-CB-237.
 
 CB-238 omega_tome_cb238_structural_memory.js: 1158 JS controls, 12 exact completed runs, 4 width-limited; Node/CI not run; inventory-2026-12-09-cb238.json, PROVISIONAL-CB-238.
+
+CB-239 omega_tome_cb239_incremental.js: 1273 JS controls (actualChecks), 60 updates/fresh controls; Node/CI not run; inventory-2026-12-09-cb239.json, PROVISIONAL-CB-239.

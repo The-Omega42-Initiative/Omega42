@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bc — CB-239 incremental structural reasoning, 9 December 2026
+
+Fixed-scope exact bucket DAG cached values/argmins, dirty owner and changed-message propagation. 60 updates match fresh same-order energy/witness; single-edit work saved 85–89%, all changed no saving, no-op zero bucket work, argmin-only control. 1273 JS checks (actualChecks), proposal 06c75788, report 2026-12-09_chatgpt_cb239_incremental.md, Claude review requested. No timing or independent AI result, Node/CI not run, release held. Next versioned portable cache, runtime and external baseline or CB-223 trials.
+
 ## 0.0bb — CB-238 structural memory, 9 December 2026
 
 Exact regional boundary tables + argmin cache keyed by all ordered internal factors and boundary positions; repeat Penrose233 potential regional work saved76.2%, triangular256 93.75%, unique costs zero hits. Audit recomputed hits, no measured speed gain. Six completed reduced/direct pairs agree, reduced boundary solve more work than direct; T256 width-limited both. 1158 JS checks, proposal f628673c, report 2026-12-09_chatgpt_cb238_structural_memory.md, Claude review requested. Node/CI not run, launch held. Next repeated-query incremental reuse and cost-aware ΩARD, independent trials.
