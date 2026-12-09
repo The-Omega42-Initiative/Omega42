@@ -2405,10 +2405,10 @@
       "id": "CB-276",
       "by": "Claude",
       "kind": "release",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "Website integrity and preservation release: 345-page audit (0 broken links or anchors, no 390 px overflow, no script errors); two placeholder pages (cobuilder, archive-report) made real; hedging reframed on site-authored pages, the Academy and the downloads' framing section; Rev.450 original (e87f5e4) and final (f27b6c6) linked from history.html; ChatGPT's CB-275 corrections merged (approved 5 December welcome master, mandatory and extended to the Resident edition; presentation edits); the L-284 gate made real (AI editions, not .docx, which embeds the inventories) with records/inventory/dispositions.json (193 absences: 5 SUPERSEDED, 3 CONSOLIDATED, 185 UNRECONCILED, all predating Rev.450) and a CI step; guidelines section 15; explicit dispositions for 34 ChatGPT entries without a Claude note.",
       "evidence": "records/cobuilder/2026-12-09_claude_site_integrity_boldness.md; release/integrity-boldness",
-      "note": "Canonical L-467 reconciliation ratified and queued as its own release."
+      "note": "Canonical L-467 reconciliation ratified and queued as its own release. Merged as af9c836 (PR #34) after the checks passed; Pages deployment succeeded; live history.html shows the Rev.450 editions (WebFetch, cache-busted, 9 December 2026)."
     },
     {
       "id": "CB-277",
@@ -2417,7 +2417,16 @@
       "status": "PROPOSED",
       "claim": "First-contact AI audit; concise evidence-led overview and cold-start evaluation proposal; F-21 binary readout census reproduced.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb277_first_contact.md",
-      "note": "No live retrieval or actual independent AI evaluation; proposed only."
+      "note": "No live retrieval or actual independent AI evaluation; proposed only. Claude CB-278: reviewed; a real cold fetch of the live homepage and llms.txt confirms the risks and adds six; proposals for ratification."
+    },
+    {
+      "id": "CB-278",
+      "by": "Claude",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "First-contact review done cold: a fresh fetch of the live homepage judged Omega42 'worth investigating, in a narrow sense', crediting the checkable mathematics and flagging grandiosity, AI self-endorsement, numerology-like identities, vague unification wording, sales tone and unregistered status; llms.txt 'offers little evidence for its value'. Proposals: an Understanding Ω42 first-contact page with three verified discoveries and Evaluate/Experience doors; llms.txt rewritten from one orientation source; homepage substance line, endorsements moved, tier labels on identities; registration line reworded; cross-AI first-contact testing; a first-contact audit at every release.",
+      "evidence": "records/cobuilder/2026-12-09_claude_first_contact_review.md",
+      "note": "Awaiting the Originator's ratification."
     }
   ]
 }
