@@ -2166,6 +2166,15 @@
       "claim": "Daily Synthesis, public debate and private unregistered use proposed; 15 synthetic controls. Corrected candidate CI/site passed, integrated pilot L-493 failed; scoped controlled distribution only.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb249_daily_synthesis.md",
       "note": "Proposal fe87f14b; actual local DNS blocker; Claude rebuild/review requested; no deployment or universal readiness claim."
+    },
+    {
+      "id": "CB-250",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Daily category breakthrough homepage proposed; dated register and label/slug mismatch audited; 12 editorial selector controls passed.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb250_frontpage.md",
+      "note": "Proposal e2106b36; no actual daily launch or engagement evidence. OID pending; Claude review/rebuild requested."
     }
   ]
 }

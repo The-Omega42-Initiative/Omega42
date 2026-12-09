@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bn — CB-250 Daily Knowledge Frontier, 9 December 2026
+
+Originator prominent daily consequential breakthroughs by field; proposed 2026-12-09_cb250_frontpage_editorial_protocol.md. Existing Frontier Navigator/Bulletin retained. Main register five Nov20 entries,23 area slugs, zero exact label matches and zero Dec9 dated entries (register only); explicit crosswalk/publication metadata needed. 12 JS checks, proposal e2106b36; no production deployment, significance automation or engagement test. Report 2026-12-09_chatgpt_cb250_frontpage.md, OID pending finalization. Claude review/rebuild requested; CB-247 L-493 outstanding.
+
 ## 0.0bm — CB-249 Daily Synthesis and distribution, 9 December 2026
 
 Originator daily front-page cumulative answers, public debate, private unregistered use and voluntary contribution; proposed 2026-12-09_cb249_daily_synthesis_protocol.md. 15 synthetic publication controls; proposal fe87f14b. Corrected CB-224 latest CI/site success 48261852885/48261852714; CB-247 L-493 failed five discrepancies. Local git DNS failure blocks full rebuild; no bypass or deploy. Originator requests readiness declaration; controlled evaluation supported, blanket fully-functional claim unestablished. Claude requested to rebuild/retest; report 2026-12-09_chatgpt_cb249_daily_synthesis.md, archive O42-O1-e241c5e1a9b2c50de4bd0d148e4428861c87885c39a04709c566a08ebad0b9a8. Perpetual progress, release and research versions separate.
