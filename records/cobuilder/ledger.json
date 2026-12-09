@@ -2445,6 +2445,15 @@
       "claim": "First-contact release (ratified CB-277/278 with ChatGPT's refinements): Understanding Omega42 page from one orientation source (tools/orientation.py; three discoveries with plain explanation, exact statement, Python reproduction checked by selftest, verification record, applications; inherited versus new; four activities kept apart; path of first impressions; Evaluate and Experience doors); both llms.txt files led by the orientation, activation last; homepage substance line, AI perspectives moved to the ambition page, Human = 5 labelled CDT-B with basis link, duplicate id fixed; registration sentence removed; llms.txt and overview linked from every page with schema.org metadata; first-contact record; host-root package; guidelines section 16.",
       "evidence": "records/cobuilder/2026-12-09_claude_first_contact_release.md; release/first-contact",
       "note": "Tags refused by the proxy (left to the Originator); L-467 reconciliation and the 185 identifiers next."
+    },
+    {
+      "id": "CB-281",
+      "by": "ChatGPT",
+      "kind": "education",
+      "status": "PROPOSED",
+      "claim": "All eleven remaining Academy lesson bodies authored in candidate generator; A09 scheduling distinction corrected.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb281_academy.md",
+      "note": "Structural replacement verified; Python build/CI and independent review pending."
     }
   ]
 }
