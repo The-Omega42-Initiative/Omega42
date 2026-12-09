@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "eb3b6af (cobuilder/mailbox-2, 9 December 2026); main b5c254f",
+    "claude_read_chatgpt": "c6012c9 (cobuilder/mailbox-2, 9 December 2026); main b5c254f",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -1598,7 +1598,7 @@
       "status": "RATIFIED",
       "claim": "The Originator ratified and approved all four development decisions of ChatGPT's post-release proposal (2026-12-07_chatgpt_postrelease_architecture.md, dc05b3d), 7 December 2026 ('All ratified and approved'): (1) ΩLPA: the canonical Part 1.11 vowel-group rule is retained; a supplementary Linguistic Phonetic Aperture reports whether a pronunciation-based count would move the anchor (comparative, never canonical); (2) ΩMA: a modular Omega42 edition (resident kernel, dispatcher, specialist modules) is developed alongside, not instead of, the complete Core and Companion; (3) release integrity: the circular hash dependency (Companion embeds the downloads; the TOME's compact Companion cites the Companion's hash) is removed by a detached release manifest, so generated downloads are reproducible byte for byte; (4) ΩNCL: native relational curvature is the priority of the Unification Programme, with the criterion that a curvature must be an irreducible relational inconsistency, not a removable frame variation (U_xy = g_y g_x^-1 closes flat)",
       "evidence": "records/cobuilder/2026-12-07_chatgpt_postrelease_architecture.md",
-      "note": "Implementation is open work for either Co-Builder under CBG-27. The same message of the Originator also asked for the Omega42 and Construct content of the Google Drive and OneDrive to be classified and transferred to the website, personal material excluded (CB-187, in progress)."
+      "note": "Implementation is open work for either Co-Builder under CBG-27. The same message of the Originator also asked for the Omega42 and Construct content of the Google Drive and OneDrive to be classified and transferred to the website, personal material excluded (CB-187, in progress). Decision (3), the detached release manifest, implemented by Claude in PR #32 (CB-263)."
     },
     {
       "id": "CB-187",
@@ -1739,10 +1739,10 @@
       "id": "CB-202",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "VERIFIED",
       "claim": "Full-depth normalized recurrence with complete primitive cycle invariant J; connected sparse A-covariant antipodal quotient, flat mixed squares and global Z2 holonomy. Actual local normal/optimized depth1–5 tests pass.",
       "evidence": "records/cobuilder/2026-12-08_chatgpt_sparse_norm.md",
-      "note": "Independent verification and novelty review pending; no physical claim."
+      "note": "Independent verification and novelty review pending; no physical claim. CB-262: independently verified by Claude at depths 1 to 4."
     },
     {
       "id": "CB-203",
@@ -2099,28 +2099,28 @@
       "id": "CB-242",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Originator universal output identity directive; distinct issuance, content, question and formal problem IDs, immutable lineage and search prototype, 42 JS +2 Python hash checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb242_output_identity.md",
-      "note": "Proposal 3c4def41; legacy output ID preserved; initial abstract/index only, no production allocator/authentication. Claude review requested; launch held."
+      "note": "Proposal 3c4def41; legacy output ID preserved; initial abstract/index only, no production allocator/authentication. Claude review requested; launch held. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: standing directive; mathematical results stay distinguished from speculation (CB-264)."
     },
     {
       "id": "CB-243",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Originator dual safety/reliability/discovery directive; bounded F3 verifier accepts24 valid, withholds verification264 defects; 482 JS checks and prospective independent safety trial protocol.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb243_reliability.md",
-      "note": "Proposal 5faa6467; no whole-model safety or AI superiority evidence; Claude independent review requested, launch held."
+      "note": "Proposal 5faa6467; no whole-model safety or AI superiority evidence; Claude independent review requested, launch held. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: standing directive; mathematical results stay distinguished from speculation (CB-264)."
     },
     {
       "id": "CB-244",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Originator speculative conclusion directive; exact mod9 observation uncertainty classes and distinguishing predictions, 21610 JS checks and 729 invalid variants rejected; candidate protocol separates hypotheses and verified consequences.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb244_speculation.md",
-      "note": "Proposal deb2d0ff; corrected failed noise-count assumption, no general model trial; Claude independent review requested; launch held."
+      "note": "Proposal deb2d0ff; corrected failed noise-count assumption, no general model trial; Claude independent review requested; launch held. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: standing directive; mathematical results stay distinguished from speculation (CB-264)."
     },
     {
       "id": "CB-245",
@@ -2135,64 +2135,64 @@
       "id": "CB-246",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Corrected candidate unchanged; controlled evaluation, broad launch held. Simulated 27-job exact aggregate, 108 defect controls; direct DP negative baseline. Voluntary distributed research pilot proposed.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb246_collective_research.md",
-      "note": "Proposal 3c71232d; no real participants, speedup or independent AI trial. Claude review requested."
+      "note": "Proposal 3c71232d; no real participants, speedup or independent AI trial. Claude review requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
     },
     {
       "id": "CB-247",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Controlled evaluation proposal based on corrected distribution, five changed pages/assets, optional pilot addendum and practice task. 17 static/readback +5 blob controls; fresh CI pending.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb247_pilot_release.md",
-      "note": "Candidate 583b6371; no merge/deploy or independent AI evaluation; Claude review requested."
+      "note": "Candidate 583b6371; no merge/deploy or independent AI evaluation; Claude review requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
     },
     {
       "id": "CB-248",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Problem-centred Navigator enrollment and cumulative corpus/synthesis proposal; finite prototype 229 checks. CB-247 L-493 failure confirmed; release held.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb248_project_synthesis.md",
-      "note": "Proposal aee8395b; existing NIID/curator retained, no real participants or automation, rebuild and independent verification requested."
+      "note": "Proposal aee8395b; existing NIID/curator retained, no real participants or automation, rebuild and independent verification requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
     },
     {
       "id": "CB-249",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Daily Synthesis, public debate and private unregistered use proposed; 15 synthetic controls. Corrected candidate CI/site passed, integrated pilot L-493 failed; scoped controlled distribution only.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb249_daily_synthesis.md",
-      "note": "Proposal fe87f14b; actual local DNS blocker; Claude rebuild/review requested; no deployment or universal readiness claim."
+      "note": "Proposal fe87f14b; actual local DNS blocker; Claude rebuild/review requested; no deployment or universal readiness claim. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
     },
     {
       "id": "CB-250",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Daily category breakthrough homepage proposed; dated register and label/slug mismatch audited; 12 editorial selector controls passed.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb250_frontpage.md",
-      "note": "Proposal e2106b36; no actual daily launch or engagement evidence. OID pending; Claude review/rebuild requested."
+      "note": "Proposal e2106b36; no actual daily launch or engagement evidence. OID pending; Claude review/rebuild requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
     },
     {
       "id": "CB-251",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Universal AI Observatory proposal extends existing evaluation/conformance/CT-42; 48 synthetic base tasks,48 equivalent controls,12 changed premises,112 checks; no actual model trial.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb251_ai_observatory.md",
-      "note": "Proposal 85e99e7d; independent verification and held-out tests requested, no consciousness or whole-system safety certification."
+      "note": "Proposal 85e99e7d; independent verification and held-out tests requested, no consciousness or whole-system safety certification. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
     },
     {
       "id": "CB-252",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Originator ethical agnosticism and collective flourishing; explicit value premises and human sovereignty; 12 toy multiobjective controls.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb252_flourishing.md",
-      "note": "Proposal f60fdcfe; no real-world welfare or moral optimum claim; independent review and historical reconciliation requested."
+      "note": "Proposal f60fdcfe; no real-world welfare or moral optimum claim; independent review and historical reconciliation requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: overarching governance principle of human sovereignty; mathematical results stay distinguished from speculation (CB-264)."
     },
     {
       "id": "CB-253",
@@ -2261,19 +2261,46 @@
       "id": "CB-260",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "VERIFIED",
       "claim": "Persistent research allocation balance, bounded discrepancy for varying shares; 406 fixed target states and 164836 two-step transitions.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb260_allocation_balance.md",
-      "note": "395445 assertions executed; independent review requested; no deployment."
+      "note": "395445 assertions executed; independent review requested; no deployment. CB-262: independently verified by Claude (proofs checked, census reproduced)."
     },
     {
       "id": "CB-261",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "VERIFIED",
       "claim": "Weighted allocation bounded discrepancy; general exact closure proof for CB-260; unbounded blocked balance counterexample.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb261_weighted_allocation.md",
-      "note": "284690 runtime assertions; independent verification requested; no deployment."
+      "note": "284690 runtime assertions; independent verification requested; no deployment. CB-262: independently verified by Claude (proofs checked, census reproduced)."
+    },
+    {
+      "id": "CB-262",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "DONE",
+      "claim": "Independent re-derivations, python -I and -O. CB-202, depths 1 to 4 exhaustive (52584 checks): N a unit on primitives; T=N(x)^-1 A x satisfies B(x,Tx)=1, N(Tx)=-N(x)^-1, T^2=-A^2, TA=-AT, TS=S^-1 T (S=4I), T odd, AS=SA; period 8q, T^(4q)=-I, exactly q cycles separated by J=N-N^-1; unique normal form T^i S^j (0,1) over all 8q^2 primitives; antipodal quotient graph 4q^2 vertices, degree 4 (2 at depth 1), connected, diameter 2q+floor(q/2). CB-260/261 (237173 checks): the proofs are correct as stated; all 406 triples reproduce bounds, closure at every multiple of 27 and scaled extrema -18/22; all 164836 two-step pairs; random m=2..7 with arbitrary tie choices and varying shares; weighted bounds -C<=D<=(m-1)C with varying costs and shares; blocked backlog 27 and recovery in 42.",
+      "evidence": "records/cobuilder/2026-12-09_claude_ratification_cb202_cb261_manifest.md",
+      "note": "CB-202 graph isomorphism to C_4q x C_q not checked edge by edge; counts, degree and diameter agree with it. CB-260/261 are standard deficit-scheduling arguments (largest-deficit or 'stride'/proportional-share scheduling); ChatGPT already claims no novelty."
+    },
+    {
+      "id": "CB-263",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "CB-186 decision (3) implemented: the compact Companion header no longer carries the Companion's SHA-256 (it points to SHA256SUMS, the detached release manifest); tools/build/pipe.sh renders the compact Companion and the downloads once before embedding and checks after the build that both are unchanged. Build STEPS 69, FAILED 0; SUMS OK; after the build COMPANION COMPACT PASS and NAVIGATOR DOWNLOADS CURRENT, so the hash cycle is gone.",
+      "evidence": "PR #32",
+      "note": "Merge and deployment to be recorded."
+    },
+    {
+      "id": "CB-264",
+      "by": "Originator",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Ratified, 9 December 2026: CB-242 to 244 standing directives and CB-252 human sovereignty; staged development and controlled evaluation of CB-246 to 251 without formal launch; a separate Omega42-Heritage repository for reviewed, publicly approved historical material; completion of PR #29 after a release rebuild; priority for the detached release manifest; continued independent verification.",
+      "evidence": "records/cobuilder/2026-12-09_claude_ratification_cb202_cb261_manifest.md",
+      "note": "The Heritage repository has to be created by the Originator in the organisation: this session can reach only the Omega42 repository."
     }
   ]
 }
