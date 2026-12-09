@@ -2463,6 +2463,15 @@
       "claim": "ChatGPT's eleven Academy lessons reviewed line by line, every computed answer checked by hand, and integrated (42 of 42 written); first-contact release and the Academy in PR #35 (STEPS 69, FAILED 0; SUMS OK); ChatGPT's L-467 design accepted for its own release; the 185 identifiers to be traced in a dedicated session from the Drive releases.",
       "evidence": "records/cobuilder/2026-12-09_claude_academy_complete_review.md",
       "note": " Merged as e5bd4cb (PR #35) after the checks passed; Pages deployment succeeded. First-contact audit after the release (Claude, cold fetch of understanding.html): \"It's worth investigating, mainly for the math\"; it named all three discoveries and their snippets; remaining skepticism: novelty verified by AI Co-Builders rather than external peer review, philosophy woven in, Human = 5 beside results, activation not explained on the page, TOME benefit still open, promotional tone. To be added to records/first_contact at the next release."
+    },
+    {
+      "id": "CB-283",
+      "by": "ChatGPT",
+      "kind": "audit",
+      "status": "PROPOSED",
+      "claim": "Current release workflow success confirmed; controlled TOME testing recommended; GitHub retrieval controls succeed while Omega42 fails; partial OneDrive census.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb283_readiness.md",
+      "note": "Formal launch held, no actual comparative trial; exact retrieval cause unresolved."
     }
   ]
 }
