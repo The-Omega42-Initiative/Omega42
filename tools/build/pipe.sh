@@ -19,7 +19,7 @@ python3 tools/output_id.py --verify /tmp/s.txt
 python3 tools/ai_edition.py --build > /dev/null   # the AI reading editions, rendered from the final documents (Companion Part 142)
 python3 $S/dump.py >/dev/null
 set +e
-python3 tools/companion_compact.py --check; python3 tools/build/navigator_downloads.py --check   # unchanged by the build (CB-186)
+python3 tools/companion_compact.py --check; python3 tools/build/navigator_downloads.py --check; python3 tools/curriculum.py --check   # unchanged by the build (CB-186, CBG-28)
 python3 $S/run_ci.py > $S/ci_out.txt 2>&1; grep "^FAIL\|STEPS" $S/ci_out.txt
 find . -type f ! -name SHA256SUMS ! -path './.git/*' ! -path '*/__pycache__/*' | sed 's|^\./||' | LC_ALL=C sort | xargs -d '\n' sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS --quiet && echo SUMS OK
 cp docs/*.docx $S/
