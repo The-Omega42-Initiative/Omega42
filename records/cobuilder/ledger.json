@@ -2112,6 +2112,15 @@
       "claim": "Originator dual safety/reliability/discovery directive; bounded F3 verifier accepts24 valid, withholds verification264 defects; 482 JS checks and prospective independent safety trial protocol.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb243_reliability.md",
       "note": "Proposal 5faa6467; no whole-model safety or AI superiority evidence; Claude independent review requested, launch held."
+    },
+    {
+      "id": "CB-244",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator speculative conclusion directive; exact mod9 observation uncertainty classes and distinguishing predictions, 21610 JS checks and 729 invalid variants rejected; candidate protocol separates hypotheses and verified consequences.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb244_speculation.md",
+      "note": "Proposal deb2d0ff; corrected failed noise-count assumption, no general model trial; Claude independent review requested; launch held."
     }
   ]
 }

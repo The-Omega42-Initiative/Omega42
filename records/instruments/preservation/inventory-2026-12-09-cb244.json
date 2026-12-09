@@ -1,0 +1,30 @@
+{
+  "id": "CB-244",
+  "date": "2026-12-09",
+  "proposal_commit": "deb2d0ff1a6a1cb31e048e527f06e7cf01c92728",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb244_speculation.js",
+      "git_blob": "ceeb258a44f120e2ce866a09f6e492f14cbfdb23",
+      "command": "node records/instruments/preservation/omega_tome_cb244_speculation.js"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb244_discriminating.js",
+      "git_blob": "441159d472aa17d17df3b5fe1f6c75f73abc86bf",
+      "command": "node records/instruments/preservation/omega_tome_cb244_discriminating.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": {
+    "conditional": 21472,
+    "discriminating": 138,
+    "total": 21610
+  },
+  "compatible_fibers": 18900,
+  "ambiguous_fibers": 1404,
+  "mutations_rejected": 729,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED",
+  "checkpoint": "records/output-registry/CB-244.json"
+}

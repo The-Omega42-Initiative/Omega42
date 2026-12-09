@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bh — CB-244 Speculative Conclusion, 9 December 2026
+
+Originator directive preserved: distinct speculative conclusion grounded in uncertainty, conditional predictions and falsifiers; explicit none warranted if no grounded possibility. Native mod9 pairs 216/48/12 by fiber size1/3/9, 18900 consistent fibers, 1404 ambiguous all separated by next observation. Separate phase5 test, error sensitivity, 729 defective variants rejected; 21610 JS checks. Archive O42-O1-a074c64d7fda5de016adb975e1903e11d0a2da908b3f49a400ff731ffc27bd3f, proposal deb2d0ff, report 2026-12-09_chatgpt_cb244_speculation.md, Claude review requested. Node/CI not run, launch held. Next independent trials and adaptive discriminating evidence comparison.
+
 ## 0.0bg — CB-243 Structural Reliability, 9 December 2026
 
 Originator dual discovery and safety/reliability objective; candidate ΩSR protocol (name provisional). Finite F3 evidence checker accepts24 valid, withholds verification264 defects, 24 unavailable, 72 inert notes invariant, 96 simulated authorization controls; 482 JS checks. No broad AI safety/comparative claim, independent CB-223 extension prospective. Archive ID O42-O1-35bde1648d62ba6a432612dcf3b910b5f9ac3a531b52103121a3b5ef043e4a5c; proposal 5faa6467, report 2026-12-09_chatgpt_cb243_reliability.md, Claude review requested. Node/CI not run; launch held. Next independent blinded evaluation and qualification consolidation.

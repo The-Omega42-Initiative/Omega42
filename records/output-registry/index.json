@@ -34,6 +34,23 @@
       ],
       "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
       "navigator": "ChatGPT GPT-6.2"
+    },
+    {
+      "output": "O42-O1-a074c64d7fda5de016adb975e1903e11d0a2da908b3f49a400ff731ffc27bd3f",
+      "content": "O42-C1-f9a78817ca11f31cc1234163e0e0d0ad7efcf904cbd9834712ffe0a30402f04d",
+      "question": "O42-Q1-ba2767c0aa0d880110a965f9f9f2106647d31296b82cde5359250ad796b198e9",
+      "formal": null,
+      "path": "records/output-registry/CB-244.json",
+      "report": "records/cobuilder/2026-12-09_chatgpt_cb244_speculation.md",
+      "topics": [
+        "TOME",
+        "speculation",
+        "uncertainty",
+        "observation",
+        "CB-244"
+      ],
+      "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+      "navigator": "ChatGPT GPT-6.2"
     }
   ]
 }
