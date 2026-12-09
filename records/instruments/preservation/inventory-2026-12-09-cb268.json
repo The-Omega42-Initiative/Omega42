@@ -1,0 +1,7 @@
+{
+  "id": "CB-268",
+  "source": "omega_lexicon_cb268_check.js",
+  "checks": 402,
+  "matched": 9,
+  "status": "equivalent JS runtime assertions executed; Node/CI pending"
+}

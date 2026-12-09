@@ -1,0 +1,1011 @@
+{
+  "version": "0.1-proposed",
+  "source": {
+    "commit": "0d17681d127c59aef0a06d53cbc8e8be192b275c",
+    "lexicon_blob": "a8e88e5b309d2bc4ec3c3ac2b3fb2a832f80590c",
+    "glossary_blob": "138e5c86a15aad1dc5292a64edd6a6160ce9a230"
+  },
+  "selection": "Historical first hundred entries are a review queue, not a certified list of original redefinitions. Entries 101–129 require separate classification; do not assume newly coined or ordinary meanings from numbering.",
+  "entries": [
+    {
+      "id": "LOE-001",
+      "lexicon_n": 1,
+      "term": "Number",
+      "field": "Mathematics and structure",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-002",
+      "lexicon_n": 2,
+      "term": "Zero",
+      "field": "Mathematics and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-003",
+      "lexicon_n": 3,
+      "term": "Infinity",
+      "field": "Mathematics and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-004",
+      "lexicon_n": 4,
+      "term": "Prime",
+      "field": "Mathematics and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-005",
+      "lexicon_n": 5,
+      "term": "Symmetry",
+      "field": "Mathematics and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": "GL-059",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-006",
+      "lexicon_n": 6,
+      "term": "Golden ratio",
+      "field": "Mathematics and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-007",
+      "lexicon_n": 7,
+      "term": "Invariant",
+      "field": "Mathematics and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": "GL-028",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-008",
+      "lexicon_n": 8,
+      "term": "Proof",
+      "field": "Mathematics and structure",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-009",
+      "lexicon_n": 9,
+      "term": "Spacetime",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-010",
+      "lexicon_n": 10,
+      "term": "Light",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-011",
+      "lexicon_n": 11,
+      "term": "Speed of light",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-012",
+      "lexicon_n": 12,
+      "term": "Mass",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-013",
+      "lexicon_n": 13,
+      "term": "Time",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-014",
+      "lexicon_n": 14,
+      "term": "Gravity",
+      "field": "Physics",
+      "source_status": "CONDITIONAL (AP-METRIC)",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-015",
+      "lexicon_n": 15,
+      "term": "Motion",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-016",
+      "lexicon_n": 16,
+      "term": "Spin",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-017",
+      "lexicon_n": 17,
+      "term": "Parity",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-018",
+      "lexicon_n": 18,
+      "term": "Entropy",
+      "field": "Physics",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": "GL-013",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-019",
+      "lexicon_n": 19,
+      "term": "Energy",
+      "field": "Physics",
+      "source_status": "READING",
+      "ordinary_glossary_id": "GL-012",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-020",
+      "lexicon_n": 20,
+      "term": "Measurement",
+      "field": "Physics",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-021",
+      "lexicon_n": 21,
+      "term": "Existence",
+      "field": "Philosophy",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-022",
+      "lexicon_n": 22,
+      "term": "Totality",
+      "field": "Philosophy",
+      "source_status": "READING",
+      "ordinary_glossary_id": "GL-063",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-023",
+      "lexicon_n": 23,
+      "term": "Outside",
+      "field": "Philosophy",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-024",
+      "lexicon_n": 24,
+      "term": "Causality",
+      "field": "Philosophy",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": "GL-004",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-025",
+      "lexicon_n": 25,
+      "term": "Retrocausality",
+      "field": "Philosophy",
+      "source_status": "CONSTRUCTED; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-026",
+      "lexicon_n": 26,
+      "term": "Truth",
+      "field": "Philosophy",
+      "source_status": "EXACT for the checks; CONSTRUCTED for the labels",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-027",
+      "lexicon_n": 27,
+      "term": "Identity",
+      "field": "Philosophy",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-028",
+      "lexicon_n": 28,
+      "term": "Necessity",
+      "field": "Philosophy",
+      "source_status": "EXACT for the counts; READING for necessity",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-029",
+      "lexicon_n": 29,
+      "term": "Duality",
+      "field": "Philosophy",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-030",
+      "lexicon_n": 30,
+      "term": "Wholeness",
+      "field": "Philosophy",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-031",
+      "lexicon_n": 31,
+      "term": "Consciousness",
+      "field": "Mind and psychology",
+      "source_status": "READING",
+      "ordinary_glossary_id": "GL-007",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-032",
+      "lexicon_n": 32,
+      "term": "Freewill",
+      "field": "Mind and psychology",
+      "source_status": "CONSTRUCTED; READING",
+      "ordinary_glossary_id": "GL-019",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-033",
+      "lexicon_n": 33,
+      "term": "Attention",
+      "field": "Mind and psychology",
+      "source_status": "EXACT for the coordinate",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-034",
+      "lexicon_n": 34,
+      "term": "Memory",
+      "field": "Mind and psychology",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-035",
+      "lexicon_n": 35,
+      "term": "Desire",
+      "field": "Mind and psychology",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-036",
+      "lexicon_n": 36,
+      "term": "Shadow",
+      "field": "Mind and psychology",
+      "source_status": "EXACT for the arm; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-037",
+      "lexicon_n": 37,
+      "term": "Observer",
+      "field": "Mind and psychology",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-038",
+      "lexicon_n": 38,
+      "term": "Confidence",
+      "field": "Mind and psychology",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-039",
+      "lexicon_n": 39,
+      "term": "Growth",
+      "field": "Life and biology",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-040",
+      "lexicon_n": 40,
+      "term": "Form",
+      "field": "Life and biology",
+      "source_status": "EXACT for the angle; READING for the link",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-041",
+      "lexicon_n": 41,
+      "term": "Life",
+      "field": "Life and biology",
+      "source_status": "EXACT for the periods; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-042",
+      "lexicon_n": 42,
+      "term": "Heredity",
+      "field": "Life and biology",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-043",
+      "lexicon_n": 43,
+      "term": "Evolution",
+      "field": "Life and biology",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-044",
+      "lexicon_n": 44,
+      "term": "Death",
+      "field": "Life and biology",
+      "source_status": "EXACT for the steps; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-045",
+      "lexicon_n": 45,
+      "term": "Information",
+      "field": "Information, language and society",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-046",
+      "lexicon_n": 46,
+      "term": "Question",
+      "field": "Information, language and society",
+      "source_status": "EXACT for the placement",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-047",
+      "lexicon_n": 47,
+      "term": "Language",
+      "field": "Information, language and society",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-048",
+      "lexicon_n": 48,
+      "term": "Meaning",
+      "field": "Information, language and society",
+      "source_status": "EXACT for the theorem; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-049",
+      "lexicon_n": 49,
+      "term": "Trust",
+      "field": "Information, language and society",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-050",
+      "lexicon_n": 50,
+      "term": "Collective",
+      "field": "Information, language and society",
+      "source_status": "CONSTRUCTED; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-051",
+      "lexicon_n": 51,
+      "term": "Distinction",
+      "field": "Distinction and structure",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-052",
+      "lexicon_n": 52,
+      "term": "Difference",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-053",
+      "lexicon_n": 53,
+      "term": "Relation",
+      "field": "Distinction and structure",
+      "source_status": "EXACT for the offsets; CONSTRUCTED for the names",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-054",
+      "lexicon_n": 54,
+      "term": "Structure",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-055",
+      "lexicon_n": 55,
+      "term": "Pattern",
+      "field": "Distinction and structure",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-056",
+      "lexicon_n": 56,
+      "term": "Process",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-057",
+      "lexicon_n": 57,
+      "term": "Event",
+      "field": "Distinction and structure",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-058",
+      "lexicon_n": 58,
+      "term": "Transformation",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-059",
+      "lexicon_n": 59,
+      "term": "System",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-060",
+      "lexicon_n": 60,
+      "term": "Emergence",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": "GL-011",
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-061",
+      "lexicon_n": 61,
+      "term": "Equilibrium",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-062",
+      "lexicon_n": 62,
+      "term": "Resonance",
+      "field": "Distinction and structure",
+      "source_status": "EXACT for the count; READING for resonance",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-063",
+      "lexicon_n": 63,
+      "term": "Boundary",
+      "field": "Distinction and structure",
+      "source_status": "CONSTRUCTED; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-064",
+      "lexicon_n": 64,
+      "term": "Limit",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-065",
+      "lexicon_n": 65,
+      "term": "Unity",
+      "field": "Distinction and structure",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-066",
+      "lexicon_n": 66,
+      "term": "Complexity",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-067",
+      "lexicon_n": 67,
+      "term": "Possibility",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-068",
+      "lexicon_n": 68,
+      "term": "Potential",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-069",
+      "lexicon_n": 69,
+      "term": "Contingency",
+      "field": "Distinction and structure",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-070",
+      "lexicon_n": 70,
+      "term": "Probability",
+      "field": "Distinction and structure",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-071",
+      "lexicon_n": 71,
+      "term": "Universe",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-072",
+      "lexicon_n": 72,
+      "term": "Matter",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-073",
+      "lexicon_n": 73,
+      "term": "Space",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-074",
+      "lexicon_n": 74,
+      "term": "Field",
+      "field": "Cosmos and matter",
+      "source_status": "CONDITIONAL (AP-METRIC)",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-075",
+      "lexicon_n": 75,
+      "term": "Quantum",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-076",
+      "lexicon_n": 76,
+      "term": "Particle",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT for the orbits; READING for particles",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-077",
+      "lexicon_n": 77,
+      "term": "Force",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-078",
+      "lexicon_n": 78,
+      "term": "Charge",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-079",
+      "lexicon_n": 79,
+      "term": "Vacuum",
+      "field": "Cosmos and matter",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-080",
+      "lexicon_n": 80,
+      "term": "Mind",
+      "field": "Mind and knowledge",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-081",
+      "lexicon_n": 81,
+      "term": "Cognition",
+      "field": "Mind and knowledge",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-082",
+      "lexicon_n": 82,
+      "term": "Perception",
+      "field": "Mind and knowledge",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-083",
+      "lexicon_n": 83,
+      "term": "Thought",
+      "field": "Mind and knowledge",
+      "source_status": "EXACT for paths; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-084",
+      "lexicon_n": 84,
+      "term": "Knowledge",
+      "field": "Mind and knowledge",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-085",
+      "lexicon_n": 85,
+      "term": "Intelligence",
+      "field": "Mind and knowledge",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-086",
+      "lexicon_n": 86,
+      "term": "Imagination",
+      "field": "Mind and knowledge",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-087",
+      "lexicon_n": 87,
+      "term": "Creativity",
+      "field": "Mind and knowledge",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-088",
+      "lexicon_n": 88,
+      "term": "Wisdom",
+      "field": "Mind and knowledge",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-089",
+      "lexicon_n": 89,
+      "term": "Organism",
+      "field": "Life, value and the ultimate",
+      "source_status": "EXACT for closure; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-090",
+      "lexicon_n": 90,
+      "term": "Homeostasis",
+      "field": "Life, value and the ultimate",
+      "source_status": "EXACT",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-091",
+      "lexicon_n": 91,
+      "term": "Value",
+      "field": "Life, value and the ultimate",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-092",
+      "lexicon_n": 92,
+      "term": "Ethics",
+      "field": "Life, value and the ultimate",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-093",
+      "lexicon_n": 93,
+      "term": "Beauty",
+      "field": "Life, value and the ultimate",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-094",
+      "lexicon_n": 94,
+      "term": "Love",
+      "field": "Life, value and the ultimate",
+      "source_status": "EXACT for the pairing; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-095",
+      "lexicon_n": 95,
+      "term": "Purpose",
+      "field": "Life, value and the ultimate",
+      "source_status": "EXACT for the offset; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-096",
+      "lexicon_n": 96,
+      "term": "Soul",
+      "field": "Life, value and the ultimate",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-097",
+      "lexicon_n": 97,
+      "term": "Eternity",
+      "field": "Life, value and the ultimate",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-098",
+      "lexicon_n": 98,
+      "term": "God",
+      "field": "Life, value and the ultimate",
+      "source_status": "READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-099",
+      "lexicon_n": 99,
+      "term": "Mathematics",
+      "field": "Life, value and the ultimate",
+      "source_status": "CONSTRUCTED",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    },
+    {
+      "id": "LOE-100",
+      "lexicon_n": 100,
+      "term": "Reality",
+      "field": "Life, value and the ultimate",
+      "source_status": "EXACT; READING",
+      "ordinary_glossary_id": null,
+      "classification": "candidate comparative review",
+      "scope_review": "PENDING"
+    }
+  ]
+}
