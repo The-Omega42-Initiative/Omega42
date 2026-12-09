@@ -2382,6 +2382,15 @@
       "claim": "Heritage mining note 1 (archive/2025-10 section structure): five candidate avenues restated as exact questions; two settled as exact standard facts and verified (H1: no R with R A R^-1 = A^-1 modulo 9, but the involution R(a,b)=(a,a-b) gives R A R = -A^-1 = A^11, 12 such involutions: time reversal only with the half turn; H2: the 36 unit pairs lie 12 in each 24-orbit in the rhythm UU.. because F(n) = 0 mod 3 iff 4 | n). Lexicon of Existence: the bases of ChatGPT's eight showcase entries verified; a mechanical first-pass class for all 129 entries from their canonical status (first 100: 43 adapted formal, 25 exact basis with reading, 15 reading, 13 constructed, 2 conditional, 2 exact with constructed names); entries 101 to 129 flagged as likely newly coined research terms for the emerging-terminology view.",
       "evidence": "records/cobuilder/2026-12-09_claude_heritage_mining_01.md; records/cobuilder/lexicon_of_existence_firstpass_cb273.json; verify_cobuilder_2026_12_09_g.py",
       "note": "First pass only; scope reviews remain PENDING. Originality not assessed."
+    },
+    {
+      "id": "CB-274",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Heritage mining note 2: historical 6x6 scalar lattice distinguished from unit pairs; orbit-conditioned coordinate mutual information census; 27-domain comparison pending.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb274_heritage.md",
+      "note": "8 runtime assertions; independent review requested; no physical or originality claim."
     }
   ]
 }
