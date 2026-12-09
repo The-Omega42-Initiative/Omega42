@@ -2513,10 +2513,10 @@
       "id": "CB-288",
       "by": "Claude",
       "kind": "release",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "CB-287 verified (Node instrument 12 assertions; Python recomputation of the census, digit sums 117, distributions, median-5 uniqueness of the canonical orbit, inverse seeds, Eyes 36 vs 27, A^12=-I) and applied: gateway sections 'Why the seeds 2 and 5' and 'When the Construct discovered its rhythm'; records/history/fibonacci_heritage.md with sources by title and seven open directions; history.html link. No drive identifiers published.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb288_fibonacci_heritage.md; PR #37",
-      "note": ""
+      "note": "Merged PR #37 (a55d9cb), pages success, verified live 10 Dec 2026. Cold fetch: core mathematics checkable and worth investigating; history labelled retrospective but shares a page with the mathematics; doubts: the constructed Eye target 42, self-referential sourcing, promotional closing."
     }
   ]
 }
