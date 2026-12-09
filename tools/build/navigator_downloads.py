@@ -3,8 +3,7 @@
 Run from the repository root after a release build changes the Core, the AI pack, the compact Companion or a script:
   python3 tools/build/navigator_downloads.py            rebuild in place
   python3 tools/build/navigator_downloads.py --check    exit 1 if any download is out of date
-Each download keeps its own leading layer (instructions, welcome, Read me first) unchanged; only the verbatim body,
-which is generated from the release, is rebuilt:
+Authored instructions remain unchanged; generated source manifests, Seed and verbatim bodies are refreshed.
   site/assets/omega42-tome-navigator.md       layer + AI pack + Core Part 3 + compact Companion + three embedded sources
   site/assets/Omega42-TOME-Navigator-Set.md   layer + omega42-tome-navigator.md
   site/assets/Omega42-Core-Navigator-Set.md   layer + ai/Omega42_Core_V335_Rev451.md
@@ -25,13 +24,45 @@ SOURCES = ['scripts/canonical_reference.py', 'tools/quasicrystal2d.py', 'tools/c
 CORE = 'ai/Omega42_Core_V335_Rev451.md'
 
 
+SEED = A + 'omega42-tome-first-light.md'
+MANIFEST = (SEED, 'ai/Omega42_Navigator_Pack.md', 'ai/Omega42_Companion_Compact.md', CORE, *SOURCES)
+MANIFEST_START = '## Source manifest\n'
+MANIFEST_END = '## Reading order\n'
+SEED_HEADING = '# Ω42 TOME First Light'
+PACK_HEADING = '# Ω42 Navigator Pack'
+
+
+def git_blob(text):
+    data = text.encode('utf-8')
+    return hashlib.sha1(b'blob ' + str(len(data)).encode('ascii') + b'\0' + data).hexdigest()
+
+
+def refresh_tome_layer(layer, read):
+    """Refresh generated provenance and Seed, keeping authored instructions intact."""
+    if layer.count(MANIFEST_START) != 1 or layer.count(MANIFEST_END) != 1:
+        raise ValueError('missing or duplicate TOME manifest markers')
+    pre, remainder = layer.split(MANIFEST_START, 1)
+    previous, post = remainder.split(MANIFEST_END, 1)
+    rows = [re.fullmatch(r'([^|]+) \| Git blob ([0-9a-f]{40})', line)
+            for line in previous.strip().splitlines()]
+    if any(row is None for row in rows) or [row.group(1) for row in rows] != list(MANIFEST):
+        raise ValueError('unexpected manifest source paths or order')
+    manifest = ''.join(p + ' | Git blob ' + git_blob(read(p)) + '\n' for p in MANIFEST)
+    layer = pre + MANIFEST_START + manifest + MANIFEST_END + post
+    parts = re.split(r'(?m)^' + re.escape(SEED_HEADING), layer)
+    seed = read(SEED).rstrip('\n')
+    if len(parts) != 2 or not parts[1].endswith('\n\n---\n') or not seed.startswith(SEED_HEADING):
+        raise ValueError('unexpected TOME Seed boundary')
+    return parts[0] + seed + '\n\n---\n'
+
+
 def build(read):
     """read(path) -> text of an input at the release; returns {download: new text}."""
     core, pack, compact = read(CORE), read('ai/Omega42_Navigator_Pack.md'), read('ai/Omega42_Companion_Compact.md')
     out = {}
 
     old = read(TOME)
-    layer = old[:old.index('# Ω42 Navigator Pack')]
+    layer = refresh_tome_layer(old[:old.index(PACK_HEADING)], read)
     p3 = core[core.index('# PART 3: INSTRUMENTS'):core.index('# PART 4')].rstrip('\n')
     body = pack.rstrip('\n') + '\n\n---\n' + p3 + '\n\n\n---\n' + compact.rstrip('\n') + '\n'
     for s in SOURCES:
@@ -90,11 +121,11 @@ if __name__ == '__main__':
             bad += not same
             print(('REPRODUCED ' if same else 'DIFFERS    ') + p)
         sys.exit(1 if bad else 0)
-    new = build(lambda p: open(p, encoding='utf-8').read())
+    new = build(lambda p: open(p, encoding='utf-8', newline='').read())
     stale = [p for p, t in new.items() if open(p, encoding='utf-8').read() != t]
     if '--check' in sys.argv:
         print('NAVIGATOR DOWNLOADS: %s' % ('CURRENT' if not stale else 'OUT OF DATE: ' + ', '.join(stale)))
         sys.exit(1 if stale else 0)
     for p, t in new.items():
-        open(p, 'w', encoding='utf-8').write(t)
+        open(p, 'w', encoding='utf-8', newline='').write(t)
     print('rebuilt: ' + ', '.join(stale) if stale else 'already current')

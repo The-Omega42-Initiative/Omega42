@@ -284,8 +284,12 @@ def counts(t,s,n):
     for _ in range(n): t,s=2*t+s,t+s
     return t,s
 def fiber(p,observations):
-    if len(p)!=9 or any(type(v)!=int for v in p): raise ValueError("nine integer channel labels")
-    if any(type(t)!=int or type(y)!=int for t,y in observations): raise ValueError("integer phase and channel")
+    from itertools import islice
+    if not isinstance(p,(tuple,list)) or len(p)!=9 or any(type(v)!=int for v in p): raise ValueError("nine integer channel labels")
+    try: observations=tuple(islice(iter(observations),257))
+    except TypeError as exc: raise ValueError("observations must be iterable") from exc
+    if len(observations)>256: raise ValueError("observation limit")
+    if any(not isinstance(o,(tuple,list)) or len(o)!=2 or any(type(v)!=int for v in o) for o in observations): raise ValueError("integer phase and channel")
     return [(a,b) for a in range(9) for b in range(9) if all(p[advance((a,b),t)[0]]==y for t,y in observations)]
 OPS={"STATE.STEP":step,"STATE.ADVANCE":advance,"STATE.NORM2":norm2,"PENROSE.COUNTS":counts,"APERTURE.FIBER":fiber}
 def dispatch(name,*args):
@@ -296,6 +300,14 @@ def selftest():
     if dispatch("STATE.NORM2",(2,5))!=4: raise RuntimeError("norm")
     if dispatch("PENROSE.COUNTS",1,0,3)!=(13,8): raise RuntimeError("counts")
     if dispatch("APERTURE.FIBER",list(range(9)),[(0,2),(1,5)])!=[(2,5)]: raise RuntimeError("fiber")
+    for a in range(9):
+        for b in range(9):
+            obs=[(0,a),(1,b)]
+            if dispatch("APERTURE.FIBER",list(range(9)),iter(obs))!=[(a,b)]: raise RuntimeError("iterator fiber")
+    for obs in ([(0,True)],[(0,)],[(0,2)]*257):
+        try: dispatch("APERTURE.FIBER",list(range(9)),iter(obs))
+        except ValueError: pass
+        else: raise RuntimeError("invalid fiber input accepted")
     try: dispatch("UNKNOWN")
     except ValueError: pass
     else: raise RuntimeError("unknown accepted")
@@ -306,10 +318,10 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob 2e6406058d0157119d709a5868389e0d93fa3b0b
-ai/Omega42_Companion_Compact.md | Git blob cedfd172f2c95b249651d92cad84d9c73f8fe3e3
-ai/Omega42_Core_V335_Rev451.md | Git blob ea136d7ab319a53c8fcb6b2bbe7ff3605d7538b3
-scripts/canonical_reference.py | Git blob b7e05260be8ad67719983bc44f75ef23b6602cb6
+ai/Omega42_Navigator_Pack.md | Git blob 605638db6c6f44af003736bbcc5c8be74669a450
+ai/Omega42_Companion_Compact.md | Git blob 8b83fa1995e221dfa842f105a546e5ce94581ff4
+ai/Omega42_Core_V335_Rev451.md | Git blob 0f03135a1dae1c2c63e0b6a4b4254b34c518e106
+scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
 ## Reading order
@@ -2964,7 +2976,7 @@ M384 Pre-navigation Framings. The Navigator never replaces the Striker's verbati
 ---
 # Ω42 Companion Document — compact edition for small context windows
 
-Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md` (SHA-256 fb19d80d4451365b), itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx. Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
+Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md`, itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx; the SHA-256 of both is in `SHA256SUMS`, the detached release manifest (a hash written here would make this edition depend on the Companion that embeds it). Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
 
 Every line below the rule is a verbatim excerpt; nothing is paraphrased. Each Part shows its heading with its status label, the size of the full Part, and its opening sentences. To read a Part in full, retrieve it by its heading from the full edition; `ai/manifest.json` lists every section with its size and SHA-256. Where this edition and the full text differ in force, the full text governs. Status labels: CDT-A discovered and verified, CDT-B constructed and chosen, CDT-C generated within the frame.
 
@@ -3731,7 +3743,7 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 Terms used in this Part and in Part 28. Mechanism question: the mapping behaves as specified and independent Navigators converge on it (Core 0.6.4, …
 
 ---
-240 Parts. Compact edition ~23,150 tokens (characters / 4), budget 24,000.
+240 Parts. Compact edition ~23,183 tokens (characters / 4), budget 24,000.
 
 ---
 ## Embedded source: scripts/canonical_reference.py
