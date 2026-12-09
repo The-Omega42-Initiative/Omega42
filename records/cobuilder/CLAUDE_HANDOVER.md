@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0ay — CB-235 ΩSE Structural Escape, 9 December 2026
+
+Exact 27-domain repeated-layer reduction via 3x3 periodic row transfer and replicated witness, 78732 candidate evaluations per exact solve. Original CB-234 global energy recovered, eight seeded cases: single/two-link 2/8 exact, orbit triple blocks 3/8, certified transfer 8/8. K=2 local 108 vs exact 60; triple blocks reach 60 in four moves, fail at K>=3. Nonrepeat explicitly unsupported, no runtime/AI superiority claim. 949 JS controls; proposal 8bdf5ddf, report 2026-12-09_chatgpt_cb235_structural_escape.md, Claude review requested. Node/CI not run, formal launch held. Next stronger conventional comparator, generalized detection, Penrose-specific hierarchical benchmark.
+
 ## 0.0ax — CB-234 orientation completion and exact multi-face curvature, 9 December 2026
 
 Global complex extension delta=1-(-1)^k; layer-preserving needs two per layer; orientation cover doubles period. Chosen 27-domain fixed-profile Z3 model exact minimum min(36+12K,72), transition K=3; 59049 flat 2D candidates, analytic bound and replicated witness. Local flat traps; mobile count-preserving swap/link descent four seeded trials retain flux, no global optimum or physical dynamics. 315 JS checks, exact instruments proposal d6dcb108; report 2026-12-09_chatgpt_cb234_orientation_multiface.md, Claude review requested. Node/CI not run; formal launch held. Next mobile constraints and gauge-covariant local dynamics.

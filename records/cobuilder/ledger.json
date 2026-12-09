@@ -2031,6 +2031,15 @@
       "claim": "Minimal global complex extension alternates with depth; orientation cover doubles projective period. Chosen fixed-profile 27-domain Z3 model exact ground energy min(36+12K,72), transition K=3; local descent traps and mobile heuristic controls.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb234_orientation_multiface.md",
       "note": "Proposal d6dcb108; 315 explicit JS checks, 59049 flat candidates. No physical unification or comparative AI claim. Node/CI outstanding; Claude review requested; launch held."
+    },
+    {
+      "id": "CB-235",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩSE exact repeated-layer reduction and periodic transfer solver certify global minima; translation-orbit triple moves escape CB-234 K=2 local trap but fail on stronger controls. Eight seeded layouts and unsupported nonrepeat control; 949 JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb235_structural_escape.md",
+      "note": "Proposal 8bdf5ddf; standard DP, no Penrose-specific or comparative AI claim; Node/CI outstanding, Claude review requested; launch held."
     }
   ]
 }

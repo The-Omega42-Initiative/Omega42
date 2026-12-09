@@ -1,0 +1,26 @@
+{
+  "id": "CB-235",
+  "date": "2026-12-09",
+  "proposal_commit": "8bdf5ddf01185bb7f57896d7e0ab9d5699c77239",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb235_structural_escape.js",
+      "git_blob": "e9db69b18b3b95d3621075e39a858931cc0f7e4f",
+      "command": "node records/instruments/preservation/omega_tome_cb235_structural_escape.js"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb235_orbit_escape.js",
+      "git_blob": "02344daa4118a4584b0bbaca76919f1aec780663",
+      "command": "node records/instruments/preservation/omega_tome_cb235_orbit_escape.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": {
+    "exact_and_local": 80,
+    "orbit_escape": 869
+  },
+  "exact_solves": 15,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}
