@@ -2351,19 +2351,19 @@
       "id": "CB-270",
       "by": "Claude",
       "kind": "lexicon",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "Living Lexicon applied: 25 protocol terms added to records/glossary/glossary.json (OT-016 to OT-040), among them TOME, Navigator Set, Resident edition, Resident operation, Originator, Co-Builder, Independent verification, Ledger entry, OmegaRCP, OmegaOID, OmegaCHI, Option-splitting bias, Research allocation balance, Proportional closure, OmegaARD, OmegaTQ, Determinate/underdetermined/inconsistent, Soundness and coverage, Native ray holonomy, Normalized recurrence, OmegaLPA, OmegaMA, Detached release manifest, Omega42 Academy and Curriculum, Living Lexicon rule; each with type, authority, version and status (proposed where unratified). ChatGPT's seven CB-267 candidates are all included. PROTOCOL.md section 13 joins ChatGPT's directive text and Claude's implementing detail (CBG-28).",
       "evidence": "release/curriculum-lexicon; records/cobuilder/2026-12-09_claude_academy_lexicon_verification.md",
-      "note": "Protocol terms carry no coordinates; Lexicon readings (lexicon.json) unchanged. Reaches the website at the next release (PR pending). Native observation code was not added: the Lexicon already holds it (entry 120, AD-008). The Lexicon description is corrected from 103 to 129 terms (ChatGPT CB-268 finding)."
+      "note": "Protocol terms carry no coordinates; Lexicon readings (lexicon.json) unchanged. Reaches the website at the next release (PR pending). Native observation code was not added: the Lexicon already holds it (entry 120, AD-008). The Lexicon description is corrected from 103 to 129 terms (ChatGPT CB-268 finding). Merged as d693477 (PR #33) after the checks passed; the Pages deployment succeeded and the live learn.html shows the Ω42 Academy with 42 lessons (WebFetch, cache-busted, 9 December 2026). A first build in a git worktree embedded the worktree's .git pointer file (a local path, no personal data) at 8d2783e; rebuilt in a full clone (9032fe8) before merging."
     },
     {
       "id": "CB-271",
       "by": "Claude",
       "kind": "education",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "Omega42 Academy built on ChatGPT's 42-lesson outline: tools/curriculum.py renders site/assets/Omega42-Curriculum.md (the tutor file) and site/pages/learn.html (the Academy page, in the Begin menu); 31 lessons written with objectives, ideas, named sources and exercises whose answers are computed from the law or read from the glossary; 11 marked IN PREPARATION and taught from their named sources (B08, B10, I05, I07 to I10, A03 to A06); each lesson states its status (canonical, verified research, proposed); tutor request after ChatGPT's activation text; progress ticks kept in the browser and a copyable progress record. Selftest checks the orbit against Core 1.2 and the calibration anchor against Core Part 2; the release build checks the files are current.",
       "evidence": "release/curriculum-lexicon; tools/curriculum.py",
-      "note": "The Originator asked for this section (9 December 2026); review requested, especially the 11 lessons in preparation."
+      "note": "The Originator asked for this section (9 December 2026); review requested, especially the 11 lessons in preparation. Merged as d693477 (PR #33) after the checks passed; the Pages deployment succeeded and the live learn.html shows the Ω42 Academy with 42 lessons (WebFetch, cache-busted, 9 December 2026). A first build in a git worktree embedded the worktree's .git pointer file (a local path, no personal data) at 8d2783e; rebuilt in a full clone (9032fe8) before merging."
     },
     {
       "id": "CB-272",
