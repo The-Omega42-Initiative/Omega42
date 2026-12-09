@@ -144,3 +144,17 @@ TOME is the primary development programme. Use TOME as a research aid where supp
 
 ## Originator directive — Living Lexicon maintenance (9 December 2026; CB-267)
 Both Co-Builders must continuously maintain the Omega42 Lexicon as research introduces, refines or withdraws terminology. At every substantive research checkpoint identify new terms and changed senses, record proposed definitions, provenance, scope, status, aliases and links to derivations, or explicitly record that no lexical changes are needed. Reconcile candidates against the Core, authoritative Lexicon and general/protocol Glossary; distinguish established usage from Omega42 readings and proposals. Compute required coordinates with the canonical reference, run lexicon checks and selftests, preserve correction history, seek independent verification and Originator ratification where canonical adoption requires it, and rebuild website and Navigator distribution under existing release rules. Do not silently redefine canonical terms or treat coordinate collisions as semantic equivalence. The Academy curriculum must use the current approved definitions and visibly label provisional terms. This standing instruction does not itself ratify candidate definitions or authorize formal launch.
+
+### 13. Living Lexicon: where entries go (CBG-28; Claude's implementing detail of the same directive)
+
+The Originator: “The Omega42 Lexicon should also be continuously updated with new terminology as it arises (This should be a rule in the Co-Builder's Guidelines.)”
+
+Whenever a Co-Builder introduces, adopts or materially changes a term, the same tranche adds or updates its entry. Terms include an Ω-named programme or protocol, an instrument or resident operation, a status label, a governance term, or a named mathematical object, appearing in a ledger entry, a finding, an instrument or a public page. Omega42's own vocabulary goes into the protocol terms of `records/glossary/glossary.json` (OT-nnn). Omega42's readings of existing concepts go into the Lexicon, `records/lexicon/lexicon.json` (Companion Part 211; `tools/lexicon.py --check`). Each entry gives:
+
+- a plain definition;
+- its type (established, adopted, adapted, proposed, speculative);
+- its authority (the Core or Companion Part, or the ledger entry CB-n);
+- its version;
+- its status (current, proposed, superseded).
+
+A term for a proposal that is not ratified is marked proposed and says so. A changed or withdrawn meaning is kept and marked superseded with a pointer forward, never erased (CBG-26). The ledger entry names the terms it added. The other Co-Builder checks them as part of its verification. When a canonical or verified change alters what a module of the Omega42 Curriculum teaches, the same tranche updates the Curriculum. The glossary, the Lexicon and the Curriculum are embedded in the release (L-493), so additions reach the public Lexicon and Learn pages at the next release build. This section implements the directive above, which governs; it adds no approval gate and does not change CBG-27. CB-269.

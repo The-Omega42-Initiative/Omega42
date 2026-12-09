@@ -106,6 +106,8 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('verify_cobuilder_2026_12_09_b.py', '540 checks PASS'),
     ('verify_cobuilder_2026_12_09_c.py', '52584 checks PASS'),
     ('verify_cobuilder_2026_12_09_d.py', '237173 checks PASS'),
+    ('verify_cobuilder_2026_12_09_e.py', '33838 checks PASS'),
+    ('verify_cobuilder_2026_12_09_f.py', '4126 checks PASS'),
     ('omega_gravity_derivation.py', '8/8 PASS'),
     ('omega_horizon_holonomy.py', '6/6 PASS'),
     ('omega_covariant_locality.py', 'covariant 4 frames 108 degree 4 union 216'),
@@ -142,6 +144,8 @@ ALLOW = [  # script (with arguments), success marker that must appear in its out
     ('../instruments/preservation/omega_tome_cb258_chi.js', 'checks: 14197'),
     ('../instruments/preservation/omega_tome_cb260_balance.js', '"checks":395445'),
     ('../instruments/preservation/omega_tome_cb261_weighted.js', '"checks":284690'),
+    ('../instruments/preservation/omega_tome_cb265_practice.js', '"checks":974'),
+    ('../instruments/preservation/omega_tome_cb266_scorer.js', '"checks":2437'),
     ('../instruments/preservation/omega_tome_cb253_ballot.js', '"checks": 37346'),
 ]
 
