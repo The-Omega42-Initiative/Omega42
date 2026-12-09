@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-omega42-initiative.github.io/Omega42/sitemap.xml

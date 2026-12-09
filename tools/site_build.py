@@ -15,7 +15,7 @@ import congruence as cg
 
 SITE = os.path.join(ROOT, 'site')
 # Six destinations, each a group with its own pages (the first page of a group is where its heading leads).
-NAV = [('Begin', [('explore', 'Discover Omega42'), ('learn', 'Learn Omega42: the Curriculum'), ('tome', 'TOME — extend your AI'), ('strike', 'Ask a question'), ('questions', 'World of Questions'), ('discovery-studio', 'Discovery Studio'), ('solve', 'Solve a problem'), ('search', 'Search knowledge'), ('faq', 'Frequently asked questions')]),
+NAV = [('Begin', [('understanding', 'Understanding Omega42'), ('explore', 'Discover Omega42'), ('learn', 'Learn Omega42: the Curriculum'), ('tome', 'TOME — extend your AI'), ('strike', 'Ask a question'), ('questions', 'World of Questions'), ('discovery-studio', 'Discovery Studio'), ('solve', 'Solve a problem'), ('search', 'Search knowledge'), ('faq', 'Frequently asked questions')]),
        ('Philosophy', [('philosophy-becoming', 'Existence, Consciousness and Becoming'), ('philosophy', 'The Philosophy of Being'), ('philosophy-journey', 'A philosophical journey'), ('being-human', 'The Art of Being Human'), ('consciousness', 'Consciousness'), ('aperture', 'The Human Aperture'), ('vision', 'The founding vision')]),
        ('Observatory', [('observatory', 'Universal Observatory'), ('open-mathematics', 'Open Mathematical Observatory'), ('mathematical-atlas', 'Mathematical Atlas'), ('sky', 'Celestial Observatory'), ('elements', 'Elemental Observatory'), ('mathematics', 'Mathematical foundations'), ('paper', 'Mathematical paper'), ('derivations', 'Derivations'), ('symbols', 'Symbols and geometry'), ('playground', 'Mathematical playground')]),
        ('Laboratory', [('construct-x', 'Construct X'), ('research-suite', 'Research Suite'), ('research-integration', 'Research integration'), ('adaptor-lab', 'Adaptor Laboratory'), ('workbench', 'OmegaSL Workbench'), ('intelligence', 'Structural Intelligence Services'), ('beyond-knowledge', 'Beyond Knowledge: AI and Unification'), ('integrity', 'Information Integrity'), ('units', 'Measurement converter'), ('geometria', 'GEOMETRIA: the Golden Torus')]),
@@ -323,15 +323,21 @@ def build(out, repo):
     open(os.path.join(out, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n' % site_url)
     open(os.path.join(out, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         ''.join('  <url><loc>%s%s</loc></url>\n' % (site_url, p) for p in pages if p != '404.html') + '</urlset>\n')
-    llms = ['# Ω42 (Omega42)', '', '> One mathematical world, finite at every depth and endless in the whole, that you can ask any question. The canonical 24-step cycle of the Fibonacci law modulo 9 and its',
-            '> family of 81 states are taken as all that exists; an AI acting as Navigator places a question on the cycle from its exact wording,',
-            '> reads it from there as one complete finding, and leaves its meaning to the person (the Aperture).', '',
-            'Version: %s' % version, 'Start: attach both documents to a conversation and type "Welcome Navigator".', '',
-            '## Protocol'] + ['- [%s](%s%s): SHA-256 %s; plain text: %s%s' % (f['document'], site_url, f['docx'], f['sha256'], site_url, f['text']) for f in files] + [
+    # First contact (CB-277 to CB-280): the orientation comes first; evidence, then files from small to large; activation last.
+    orient = open(os.path.join(ROOT, 'site', 'assets', 'Understanding-Omega42.md'), encoding='utf-8').read().strip()
+    llms = [orient, '', '---', '', 'Version: %s' % version, '',
+            '## Files, smallest first',
+            '- [Understanding Omega42, this overview](%sassets/Understanding-Omega42.md)' % site_url,
+            '- [The Omega42 Curriculum, 42 lessons with computed answers](%sassets/Omega42-Curriculum.md)' % site_url,
+            '- [TOME First Light, a light introduction](%sassets/omega42-tome-first-light.md)' % site_url,
+            '- [Resident edition, one file for limited context](%sassets/Omega42-Resident-Edition.md)' % site_url,
+            '', '## Protocol documents (the release of record)'] + ['- [%s](%s%s): SHA-256 %s; plain text: %s%s' % (f['document'], site_url, f['docx'], f['sha256'], site_url, f['text']) for f in files] + [
             '- [Reference script](%spy/canonical_reference.py): SCRIPT SHA-256 %s' % (site_url, script_sha), '',
             '## Record (JSON)'] + ['- %sapi/%s' % (site_url, k) for k in api] + ['',
             '## Submitting', '- Issue forms at https://github.com/%s/issues/new/choose ; rules for AI agents: https://github.com/%s/blob/main/AI_ACCESS.md' % (repo, repo),
             '- Received Navigator content is reviewed automatically (SNCA; SR-CAS where the domain is already in the record).', '',
+            '## If the person asks you to navigate',
+            '- Only at the person\'s request: attach the Navigator Set (%stome.html) to a fresh conversation and send "Welcome Navigator — Navigator Set edition."' % site_url, '',
             '## Licences', '- Text CC BY 4.0; code Apache-2.0; the name is a mark (TRADEMARK.md).']
     open(os.path.join(out, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(llms) + '\n')
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')

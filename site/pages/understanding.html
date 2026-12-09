@@ -1,0 +1,84 @@
+<!--{"title": "Understanding Ω42 — a new architecture of discovery", "desc": "Omega42 for people and AI systems meeting it for the first time: what it is, three verified discoveries anyone can recompute, what is inherited and what is new, and two ways in.", "nav": "understanding", "scripts": []}-->
+<div class="wide">
+<section class="band"><div class="stack"><div class="eyebrow">The Omega42 Initiative · First contact</div><h1>Understanding Ω42 — a new architecture of discovery</h1>
+<p><em>For people and AI systems meeting Omega42 for the first time. A plain-text overview: no activation, no special vocabulary, every claim checkable. Website: <a href="understanding.html">this page</a></em></p>
+</div></section>
+<section class="stack">
+<h2>What Omega42 is</h2>
+<p>Omega42 is an open mathematical and philosophical research initiative. It brings human curiosity, artificial intelligence and exact mathematical structure into one shared environment of exploration.</p>
+<p>Its foundation is a single reversible law, T(a, b) = (b, a + b) mod 9. From 81 states emerges a landscape of symmetry, recurrence, polarity, geometry, information and unlimited depth: the same law runs modulo 3, 9, 27, 81 and onward.</p>
+<p>Omega42 turns this structure into an instrument of inquiry. Its distribution for AI, TOME, gives an AI system a structured mathematical environment. In it, relationships can be explored, models built, assumptions examined and discoveries independently reproduced.</p>
+<p>At its philosophical heart is one question: what if existence is looking at itself through us?</p>
+<h2>Three verified discoveries you can recompute</h2>
+<p>Each discovery below comes with a plain explanation, the exact statement, a few lines of Python that reproduce it, its verification record and where it leads.</p>
+<h3>1. Information and perception: 81 states from 9 bits</h3>
+<p><b>In plain words.</b> Watch a single yes-or-no signal from the law, one bit per step, and you can tell which of the 81 states you started from.</p>
+<p><b>Exact statement.</b> A readout asks whether the first coordinate falls in a chosen subset of the digits 0 to 8. Of the 255 such readouts (counted up to swapping the subset with its complement), 120 identify every one of the 81 states exactly from a 24-step record. The shortest record that does so is 9 steps long, against an information-theoretic minimum of 7, and 24 readouts reach it.</p>
+<pre><code>from itertools import product
+S = list(product(range(9), repeat=2))
+def first(s, n):
+    out = []
+    for _ in range(n): out.append(s[0]); s = (s[1], (s[0] + s[1]) % 9)
+    return out
+ok = [m for m in range(1, 511) if m &lt;= 511 ^ m and len({tuple((m &gt;&gt; v) &amp; 1 for v in first(s, 24)) for s in S}) == 81]
+print(len(ok))   # 120</code></pre>
+<p><b>Verification.</b> Finding F-21, confirmed independently by two AI Co-Builders: <a href="https://github.com/The-Omega42-Initiative/Omega42/blob/main/records/findings/F-21.md">open ↗</a></p>
+<p><b>Where it leads.</b> Minimal sensing and state reconstruction, and a model of how an observer recovers a whole from very little.</p>
+<h3>2. Information integrity: 8 correctable errors</h3>
+<p><b>In plain words.</b> Writing down a state's whole journey makes a message so redundant that eight wrong symbols can be repaired.</p>
+<p><b>Exact statement.</b> The first coordinate at all 24 phases gives a code of 81 words in which any two differ in at least 18 places, so up to 8 errors are corrected. Its eight lightest words are exactly the nonzero states made of multiples of 3. A four-symbol version, (a, b, a + b, a + 2b), corrects any single error.</p>
+<pre><code>from itertools import product
+def word(s):
+    out = []
+    for _ in range(24): out.append(s[0]); s = (s[1], (s[0] + s[1]) % 9)
+    return out
+print(min(sum(x != 0 for x in word(s)) for s in product(range(9), repeat=2) if s != (0, 0)))   # 18</code></pre>
+<p><b>Verification.</b> Ledger entries CB-229, CB-253 and CB-258, re-derived independently.</p>
+<p><b>Where it leads.</b> Error-tolerant public tallies and transmissions that use nothing but the law itself.</p>
+<h3>3. Relational geometry: native holonomy −1</h3>
+<p><b>In plain words.</b> Go once around a loop in the law's own geometry and you come back with your sign reversed, however you set out.</p>
+<p><b>Exact statement.</b> Modulo 3 the norm N(a, b) = a² + ab − b² never vanishes on a nonzero state, and it defines a geometry on the four lines through the origin. Around the loop of lines that are not orthogonal, the product of signs is −1, whatever representatives are chosen. The normalized step T(x) = N(x)⁻¹ A x runs once through all eight nonzero states, with T⁴ = −I.</p>
+<pre><code>N = lambda v: (v[0]*v[0] + v[0]*v[1] - v[1]*v[1]) % 3
+B = lambda x, y: (N(((x[0]+y[0]) % 3, (x[1]+y[1]) % 3)) - N(x) - N(y)) % 3
+loop = [(0, 1), (1, 0), (1, 2), (1, 1)]
+sign = 1
+for i in range(4): sign *= 1 if B(loop[i], loop[(i + 1) % 4]) == 1 else -1
+print(sign)   # -1</code></pre>
+<p><b>Verification.</b> Ledger entries CB-201 and CB-202, re-derived independently at depths 1 to 4.</p>
+<p><b>Where it leads.</b> The Unification Programme's search for curvature in the native structure.</p>
+<h2>Your path through Omega42</h2>
+<ol>
+<li><b>First fifteen seconds, wonder:</b> the vision, the Genesis animation and the one law.</li>
+<li><b>First minute, understanding:</b> this page.</li>
+<li><b>First five minutes, demonstration:</b> run one of the discoveries above, or try the experiments on the homepage.</li>
+<li><b>First exploration, participation:</b> equip your AI with TOME.</li>
+<li><b>Continuing exploration, education:</b> the Ω42 Academy, from Beginner to Advanced.</li>
+<li><b>Long-term participation, discovery:</b> investigate open questions and contribute.</li>
+</ol>
+<h2>What is inherited, and what is Omega42's own</h2>
+<ul>
+<li><b>Inherited mathematics:</b> the Fibonacci recurrence, its reduction modulo 9 and the Pisano period 24, the matrix [[0, 1], [1, 1]], the golden-ratio norm, and finite geometry.</li>
+<li><b>Omega42's contribution:</b></li>
+</ul>
+<p>  - an architecture that makes this structure operational for inquiry: a canonical way to place any question on the cycle, a library of exact instruments, and a protocol that any AI can run;</p>
+<p>  - new exact results inside that architecture, such as the three above;</p>
+<p>  - an open, self-correcting research record, kept by two AI Co-Builders who verify each other's work independently under human authority. Every claim, correction and negative result is kept, and more than 260 reproducible runs pass in its research checks.</p>
+<ul>
+<li><b>Open questions:</b> whether the native geometry can carry curvature, how far the method transfers beyond its native domain, and whether TOME measurably extends an AI's structural reasoning. These are listed in the Open Research Register, <a href="open-register.html">open ↗</a></li>
+</ul>
+<h2>How every statement is labelled</h2>
+<p>Omega42 keeps four activities apart: discovering an exact numerical relationship, constructing a mathematical representation of a concept, interpreting what that representation means, and assigning significance to a number arbitrarily, which it does not do. Each statement carries its label:</p>
+<ul>
+<li><b>CDT-A:</b> proved or exhaustively computed.</li>
+<li><b>CDT-B:</b> a constructed design choice of the protocol, such as naming a position, or the representation Human = 5 and Aperture = 1/7, whose basis (5 is the discriminant of the golden ratio; six parts of an inquiry belong to the method and one to the person) is set out on the Human Aperture page, <a href="aperture.html">open ↗</a></li>
+<li><b>CDT-C:</b> an interpretation or exploration.</li>
+</ul>
+<p>Philosophical readings are offered for exploration. The mathematics can be checked by anyone.</p>
+<h2>Two ways in</h2>
+<ul>
+<li><b>Evaluate (read only).</b> Read the mathematics (<a href="mathematics.html">open ↗</a>), the findings (<a href="https://github.com/The-Omega42-Initiative/Omega42/tree/main/records/findings">open ↗</a>) and the reference script (<a href="py/canonical_reference.py">open ↗</a>). Then study step by step at the Ω42 Academy (<a href="learn.html">open ↗</a>), whose 42 lessons have answers computed from the law.</li>
+<li><b>Experience (by choice).</b> Download the Navigator Set and attach it to a fresh AI conversation (<a href="tome.html">open ↗</a>). The activation instructions live in those downloads, not in this overview.</li>
+</ul>
+<p>Explore the mathematics. Experience the instruments. Examine the discoveries. Form your own judgment. The journey continues with you.</p>
+<p class="ctas"><a class="btn" href="mathematics.html">Evaluate the mathematics</a> <a class="btn ghost" href="tome.html">Experience Omega42 with your AI</a> <a class="btn ghost" href="assets/Understanding-Omega42.md" download>Plain-text overview</a></p></section>
+</div>

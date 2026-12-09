@@ -132,8 +132,12 @@ def build(write=True):
            'editions': {k: {'chars': len(v), 'tokens_est': tok(v), 'sha256': hashlib.sha256(v.encode('utf-8')).hexdigest()} for k, v in files.items()},
            'sections': [{'doc': s['doc'], 'heading': s['heading'], 'chars': sum(len(t) + 1 for t in s['text']), 'tokens_est': tok('\n'.join(s['text'])), 'sha256': hashlib.sha256('\n'.join(s['text']).encode('utf-8')).hexdigest()} for s in secs_all]}
     files['manifest.json'] = json.dumps(man, indent=1, ensure_ascii=False) + '\n'
-    llms = ('# Omega42\n\n> A thought experiment and a navigation protocol: one structure, any question, your judgment. The release of record is the pair of .docx documents in docs/; '
-            'the editions below are renderings of them for AI readers.\n\n## Editions for AI readers\n\n'
+    orient = open(os.path.join(REPO, 'site', 'assets', 'Understanding-Omega42.md'), encoding='utf-8').read().strip()
+    llms = (orient + '\n\n---\n\n## Files, smallest first\n\n'
+            '- [Understanding Omega42](site/assets/Understanding-Omega42.md): this overview\n'
+            '- [The Omega42 Curriculum](site/assets/Omega42-Curriculum.md): 42 lessons with computed answers\n'
+            '- [TOME First Light](site/assets/omega42-tome-first-light.md): a light introduction\n\n'
+            '## Editions for AI readers (the full documents, rendered from the .docx release of record)\n\n'
             '- [Navigator Pack](ai/%s): what a navigation needs, about %d thousand tokens\n'
             '- [Core Specification, prose](ai/%s): about %d thousand tokens\n'
             '- [Companion Document, prose](ai/%s): about %d thousand tokens\n'

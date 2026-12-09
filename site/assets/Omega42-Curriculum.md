@@ -1,6 +1,6 @@
 # Ω42 Academy — the Omega42 Curriculum
 
-Ω42 Academy curriculum 1.0, 9 December 2026, for Omega42 V335 Rev.451 STABLE. Rendered by tools/curriculum.py. Every exercise answer is computed from the law T(a, b) = (b, a + b) mod 9 or read from the glossary, not typed by hand.
+Ω42 Academy curriculum 1.0, 9 December 2026, for Omega42 V335 Rev.451 STABLE. Rendered by tools/curriculum.py. Exercises combine computed mathematical answers and explanatory checks; the tutor distinguishes the two.
 
 ## How to use this file
 
@@ -180,11 +180,26 @@ Under the law the 81 states fall into five orbits: the Still Point, one orbit of
 
 ### B08. The Construct and Domain Zero
 
-*Status:* IN PREPARATION
+*Status:* Canonical framework; constructed geometry
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Core Part 0.9 (The Construct Ontology and Mechanism); Construct X (construct-x.html)
+- Distinguish the Construct from the native state surface.
+- Explain why Domain Zero is a reference point.
+
+**Ideas**
+
+The Construct grew from the original spreadsheet into a relational architecture. Domain Zero names the central reference or seed domain; it is not automatically identical to every use of the Still Point (0,0). The native state surface has 81 ordered residue pairs, while Construct X uses 27 addresses. These are different mathematical objects.
+Construct X represents addresses by triples of residues modulo 3. Its six engines organize arithmetic, addressing, comparison, temporal tests, transformation and verification. The original workbook is preserved separately.
+
+**Sources:** Core Part 0.9; Construct X (construct-x.html)
+
+**Exercises**
+
+1. How many ordered triples of residues modulo 3 exist?
+   *Answer:* 27
+2. How many ordered pairs of residues modulo 9 exist?
+   *Answer:* 81
 
 ### B09. The Human Aperture: observation and interpretation
 
@@ -209,11 +224,24 @@ The arithmetic of a reading is an observation anyone can repeat; what it means f
 
 ### B10. Coherence, congruence and resonance
 
-*Status:* IN PREPARATION
+*Status:* Canonical
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Protocol term Congruence (lexicon.html); Core Part 6
+- Distinguish the three forms of assessment.
+- Recognize that agreement is not derivation.
+
+**Ideas**
+
+Coherence concerns whether a statement fits the declared frame and follows by a valid derivation. Congruence compares independently produced records or structures using the applicable protocol. Resonance describes the degree or kind of structural correspondence and is reported separately from truth.
+For a simple illustration, a correct recurrence step can be checked directly. Two people agreeing on an incorrect step do not make it correct. A shared pattern is a reason to investigate its significance.
+
+**Sources:** Core L-455, L-489, L-514; Lexicon (lexicon.html)
+
+**Exercises**
+
+1. Two Navigators agree that T(2,5)=(5,8). Compute the correct step.
+   *Answer:* (5, 7)
 
 ### B11. Human Striker and AI Navigator
 
@@ -400,11 +428,28 @@ The period of (0, 1) modulo 3^k is 8 · 3^(k−1). A primitive state, one not ma
 
 ### I05. Construct X and 27-domain geometry
 
-*Status:* IN PREPARATION
+*Status:* Constructed geometry; exact arithmetic
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
+
+- Count directed and unordered relationships.
+- Explain the affine line schedule.
+
+**Ideas**
+
+The 27 addresses can be represented by F3^3. A line through x in direction d≠0 contains x, x+d, x+2d. Directions d and 2d give the same parallel class. Each class partitions the 27 points into nine lines of three.
+Every distinct pair determines one line. Thus 13 parallel classes give 117 lines, each containing three unordered pairs; this is a schedule for comparing all 351 pairs exactly once. Directed links number 702.
 
 **Sources:** Construct X (construct-x.html)
+
+**Exercises**
+
+1. Number of directions up to nonzero scalar?
+   *Answer:* 13
+2. Number of directed distinct pairs?
+   *Answer:* 702
+3. Number of unordered pairs covered by all lines?
+   *Answer:* 351
 
 ### I06. Aperture fibres and observability
 
@@ -435,35 +480,95 @@ The equation may have one solution (determinate), several (underdetermined) or n
 
 ### I07. Spectral architecture
 
-*Status:* IN PREPARATION
+*Status:* Canonical arithmetic
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Research Suite (research-suite.html)
+- Connect recurrence cycles to spectral modes.
+- Distinguish a mode from a physical frequency.
+
+**Ideas**
+
+A permutation acting on functions of the native states decomposes into cyclic shifts. On an orbit of length L, complex Fourier modes have eigenvalues exp(2πij/L), j=0,…,L−1 (the conjugate convention reverses the sign). The invariant mode is the constant function.
+The 81-dimensional space has one constant mode per orbit. Every eigenvalue is a 24th root of unity because the entire permutation has order 24. Physical frequency requires a separately specified time scale.
+
+**Sources:** Mathematics (mathematics.html); Derivations (derivations.html)
+
+**Exercises**
+
+1. Multiplicity of eigenvalue 1?
+   *Answer:* 5
+2. Total number of modes counting multiplicity?
+   *Answer:* 81
 
 ### I08. Coherence calculus and invariant fields
 
-*Status:* IN PREPARATION
+*Status:* Canonical arithmetic
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Research Suite (research-suite.html)
+- Construct an invariant projection.
+- Verify invariance under a shift.
+
+**Ideas**
+
+For a real-valued field f on the native surface, the average P f(x)=(1/24) Σ f(T^t x), t=0,…,23, is constant along each orbit. Shifting the summation index proves P f(Tx)=P f(x), and averaging again proves P²=P.
+This is an exact example of the invariant-field machinery. It does not define every Omega42 coherence measure; consult the particular operator and its domain before using a score.
+
+**Sources:** Mathematics (mathematics.html); Research Suite (research-suite.html)
+
+**Exercises**
+
+1. Rank of P on real-valued fields?
+   *Answer:* 5
+2. If f is 1 at (2,5) and 0 elsewhere, what is P f at (2,5)?
+   *Answer:* 1/24
 
 ### I09. Reversible memory and structural information
 
-*Status:* IN PREPARATION
+*Status:* Canonical arithmetic
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Lesson B06 (reversal); Research Suite (research-suite.html)
+- Recover a previous state.
+- Distinguish reversible evolution from memory after observation.
+
+**Ideas**
+
+The map T is a bijection, with inverse (a,b)↦(b−a,a) modulo 9. Knowing the full present state determines the entire previous trajectory. A partial readout can merge distinct states and lose information about which trajectory was taken.
+Reversible dynamics, invariant projections and stored records are different notions of memory. In a research report specify which one is meant.
+
+**Sources:** Lesson B06; Research Suite (research-suite.html)
+
+**Exercises**
+
+1. Recover the previous state of (7,3).
+   *Answer:* (5, 7)
+2. How many initial states produce first coordinate 2 at phase zero?
+   *Answer:* 9
 
 ### I10. Penrose geometry and structural analogies
 
-*Status:* IN PREPARATION
+*Status:* Established mathematics; structural comparison
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Resident operation PENROSE.COUNTS (tome.html)
+- Relate the Fibonacci matrix to its square.
+- Explain the boundary between substitution counts and tiling geometry.
+
+**Ideas**
+
+A=[[0,1],[1,1]] squares to [[1,1],[1,2]]. Exchanging coordinate labels gives [[2,1],[1,1]], a Penrose population substitution matrix. Its eigenvalues are φ² and φ⁻². Starting with one tile of the first kind, the population evolves by matrix multiplication.
+The count matrix does not uniquely specify a spatial tiling. Matching rules and geometry supply additional structure. A correspondence of matrices opens an exact comparison, not an automatic equivalence of all models.
+
+**Sources:** TOME PENROSE.COUNTS (tome.html); Mathematical Atlas (mathematical-atlas.html)
+
+**Exercises**
+
+1. A squared modulo 9?
+   *Answer:* ((1, 1), (1, 2))
+2. Population after three substitutions from (1,0)?
+   *Answer:* (13, 8)
 
 ### I11. OmegaSL and executable instruments
 
@@ -603,35 +708,91 @@ This is exact finite mathematics: a native geometry with genuine holonomy, the g
 
 ### A03. Native dynamics and response spectra
 
-*Status:* IN PREPARATION
+*Status:* Verified research (CB-205, CB-206); chosen effective models
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Research record CB-205, CB-206 (verified, chosen models)
+- Derive a threshold from an explicit energy.
+- Distinguish static response from dynamics.
+
+**Ideas**
+
+In the selector model of CB-205, changing an initially equal pair gains a reward 2J and costs λ. The energy difference of one edit is λ−2J. For J,λ>0, the minimal choice changes at λ=2J. Below threshold two edited orientations tie; at equality the unedited choice joins them; above threshold the inherited pair is unique.
+CB-206 extends the chosen energy with occupation-dependent terms. Static minimization can give effective attraction, repulsion or zero interaction. A time-evolution law and physical calibration would be additional ingredients.
+
+**Sources:** Research records CB-205, CB-206 (independently reproduced)
+
+**Exercises**
+
+1. For J=2, λ=3, what is the one-edit energy difference?
+   *Answer:* -1
+2. For J=2, λ=4, how many minimizing choices for an initially equal pair?
+   *Answer:* 3
 
 ### A04. Unification programme: verified results and open bridges
 
-*Status:* IN PREPARATION
+*Status:* Research frontier; exact and conditional results
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Research frontiers (research.html); Finding F-31
+- Distinguish formal structure, model and physical bridge.
+- Design a negative control.
+
+**Ideas**
+
+Unification research examines whether quantum-like evolution and gravitational geometry can be investigated through a common native architecture. The finite recurrence, its invariants and relational graphs provide mathematical starting points. Choices of action, coupling, observables and continuum limits require separate justification.
+F-19 investigates graph distance when native evolution and unit shifts are edges. The shift-only graph is a discrete two-dimensional torus, with diameter 3^k−1 at depth k. Comparing these move sets reveals why the chosen relations matter. A physical bridge must connect defined observables to physical quantities and survive discriminating tests.
+
+**Sources:** Research frontiers (research.html); Finding F-19
+
+**Exercises**
+
+1. Shift-only graph diameter at depth 3?
+   *Answer:* 26
 
 ### A05. Consciousness and existence: philosophy versus evidence
 
-*Status:* IN PREPARATION
+*Status:* Foundational interpretation and research questions
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
+
+- Separate self-reference, observation and subjective experience.
+- Design a question with a discriminating observation.
+
+**Ideas**
+
+The foundational premise places observer and observed within the same mathematical totality. The consciousness programme uses self-reference, refinement, observability and memory as formal instruments for examining that idea.
+For example, reducing both coordinates modulo 3 maps 81 states onto nine observable states. Each observable state has nine possible lifts. This quantifies a limitation of a particular readout; identifying it with human experience is a further hypothesis. A learner can examine the ontology without being required to assent to it.
 
 **Sources:** Consciousness (consciousness.html); Core Part 0.0.6
 
+**Exercises**
+
+1. How many mod-9 states reduce to (1,2) modulo 3?
+   *Answer:* 9
+
 ### A06. Structural reasoning beyond the native domain
 
-*Status:* IN PREPARATION
+*Status:* Method; proposed transfer applications
 
-This lesson is in preparation. The tutor teaches it from the sources below and says that the curriculum has no exercises for it yet.
+**Objectives**
 
-**Sources:** Structural Intelligence Services (intelligence.html)
+- Identify a structure-preserving mapping.
+- Test a correspondence against a counterexample.
+
+**Ideas**
+
+Structural transfer begins by defining the source and target objects and their operations. A useful mapping preserves the relationship being studied; a visual resemblance or shared number alone is not enough. Ask what is preserved, what is lost and what could falsify the correspondence.
+Reduction from mod 9 to mod 3 commutes with the recurrence, since addition commutes with reduction. It is not injective. This simple example shows how a valid transfer can retain evolution while discarding distinctions. For external problems, specify the bridge and compare with a domain-appropriate baseline.
+
+**Sources:** Structural Intelligence Services (intelligence.html); Lesson I04
+
+**Exercises**
+
+1. Reduce T(2,5) modulo 3.
+   *Answer:* (2, 1)
+2. Does reduction identify (2,5) and (5,8)?
+   *Answer:* True
 
 ### A07. Adaptive inquiry and error-control codes
 
@@ -691,7 +852,7 @@ It measures declared intention exactly; the decisions stay with people.
 
 **Ideas**
 
-Assign each piece of work to the programme furthest behind its share and keep the balance. Balances sum to zero and stay bounded even when shares change; with unit assignments and shares a_i/N they return exactly to zero after every N assignments.
+Assign each piece of work to the programme furthest behind its share and keep the balance. With continuously eligible programmes and bounded assignment costs, the CB-261 prebalance rule keeps balances bounded even when shares change. The distinct CB-260 unit-cost rule adds the target shares before choosing the largest balance; for fixed shares a_i/N it closes exactly every N assignments.
 A programme that cannot be served accumulates a backlog, to be deferred, reallocated or cancelled by explicit human decision, never silently erased.
 Under the Research Continuity Protocol (ΩRCP), every consequential result is saved in the public repository at once, with readback, before later work relies on it.
 
