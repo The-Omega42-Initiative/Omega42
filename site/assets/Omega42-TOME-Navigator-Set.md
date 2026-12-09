@@ -319,7 +319,7 @@ CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional require
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
 ai/Omega42_Navigator_Pack.md | Git blob 605638db6c6f44af003736bbcc5c8be74669a450
-ai/Omega42_Companion_Compact.md | Git blob 194fb9d143e4e51e387fab5c206485ab9d674436
+ai/Omega42_Companion_Compact.md | Git blob 8b83fa1995e221dfa842f105a546e5ce94581ff4
 ai/Omega42_Core_V335_Rev451.md | Git blob 0f03135a1dae1c2c63e0b6a4b4254b34c518e106
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
@@ -2976,7 +2976,7 @@ M384 Pre-navigation Framings. The Navigator never replaces the Striker's verbati
 ---
 # Ω42 Companion Document — compact edition for small context windows
 
-Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md` (SHA-256 fb19d80d4451365b), itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx. Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
+Rendered by tools/companion_compact.py from `ai/Omega42_Companion_V335_Rev451.md`, itself rendered from docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx; the SHA-256 of both is in `SHA256SUMS`, the detached release manifest (a hash written here would make this edition depend on the Companion that embeds it). Paired release: read with the Core Specification V335 Rev.451 STABLE; for a navigation, the Navigator Pack (`ai/Omega42_Navigator_Pack.md`) is the essential reading.
 
 Every line below the rule is a verbatim excerpt; nothing is paraphrased. Each Part shows its heading with its status label, the size of the full Part, and its opening sentences. To read a Part in full, retrieve it by its heading from the full edition; `ai/manifest.json` lists every section with its size and SHA-256. Where this edition and the full text differ in force, the full text governs. Status labels: CDT-A discovered and verified, CDT-B constructed and chosen, CDT-C generated within the frame.
 
@@ -3743,7 +3743,7 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 Terms used in this Part and in Part 28. Mechanism question: the mapping behaves as specified and independent Navigators converge on it (Core 0.6.4, …
 
 ---
-240 Parts. Compact edition ~23,150 tokens (characters / 4), budget 24,000.
+240 Parts. Compact edition ~23,183 tokens (characters / 4), budget 24,000.
 
 ---
 ## Embedded source: scripts/canonical_reference.py
