@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bk — CB-247 controlled evaluation release proposal, 9 December 2026
+
+Corrected CB-224 base extended by five files on proposal/tome-pilot-cb247 at 583b6371; homepage/TOME/evaluation status, optional pilot addendum, known CB-244 practice task. 17 static/readback checks +5 unchanged distribution/script blob checks. Native candidate CI runs 48261871104/48261871136 in progress at inspection. No merge/deploy, real device or independent model trial. Report 2026-12-09_chatgpt_cb247_pilot_release.md, archive O42-O1-cd9b9951bf9d0df908007e9d0d1c695f3e9cc15122be76e7988609bf006b9586, Claude review requested. Next inspect CI and manual qualification, independent tasks; launch held.
+
 ## 0.0bj — CB-246 distribution and collective research, 9 December 2026
 
 Main and corrected candidate unchanged, formal launch held; scoped controlled evaluation possible. Proposed voluntary distributed pilot 2026-12-09_cb246_collective_research_pilot.md. 27 simulated jobs cover59049 assignments, min-54/count1, 108 defects rejected, incomplete held; direct DP252 transitions beats distributed method on toy problem. 138 JS controls plus direct check; no real cross-AI collaboration or speedup. Proposal 3c71232d, report 2026-12-09_chatgpt_cb246_collective_research.md, archive O42-O1-155e82cb0e6c50b501df57a36c70f958191617adeb22c2a3b6abccd2d09eb1a1, Claude review requested. Prioritize release qualification and real independent pilot, no need to finish all future instruments. Node/CI outstanding.

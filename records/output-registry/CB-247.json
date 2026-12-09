@@ -1,0 +1,31 @@
+{
+  "record": {
+    "schema": "omega42.output/1",
+    "issuer": "The-Omega42-Initiative/Omega42:cobuilder:ChatGPT",
+    "sequence": 247,
+    "question": "Yes. Please continue.",
+    "formal_problem": null,
+    "body": "CB-247 checkpoint abstract: controlled evaluation proposal 583b6371 preserves corrected downloads and reference script, revises three pages and adds optional pilot instructions and a practice task. Seventeen static/readback checks passed; new CI in progress at inspection. Independent review and live-device testing pending; no launch.",
+    "navigator": "ChatGPT GPT-6.2",
+    "protocol": "CB-247 controlled evaluation candidate",
+    "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+    "language": "en",
+    "topics": [
+      "TOME",
+      "distribution",
+      "collective-research",
+      "CB-247"
+    ],
+    "parents": [
+      "O42-O1-155e82cb0e6c50b501df57a36c70f958191617adeb22c2a3b6abccd2d09eb1a1"
+    ],
+    "supersedes": null,
+    "status": "PROVISIONAL"
+  },
+  "ids": {
+    "output": "O42-O1-cd9b9951bf9d0df908007e9d0d1c695f3e9cc15122be76e7988609bf006b9586",
+    "content": "O42-C1-e6cdafa8f3ecfb051b6627b41ef3294e517c69ea632eaca8381ce5a4877ee067",
+    "question": "O42-Q1-b52f3071227f67d8a01c46ccb8fbe6ffb98fedcd364423428d2f4e5fe6d9c60f",
+    "formal": null
+  }
+}

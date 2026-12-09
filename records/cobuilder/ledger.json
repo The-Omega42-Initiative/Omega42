@@ -2139,6 +2139,15 @@
       "claim": "Corrected candidate unchanged; controlled evaluation, broad launch held. Simulated 27-job exact aggregate, 108 defect controls; direct DP negative baseline. Voluntary distributed research pilot proposed.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb246_collective_research.md",
       "note": "Proposal 3c71232d; no real participants, speedup or independent AI trial. Claude review requested."
+    },
+    {
+      "id": "CB-247",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Controlled evaluation proposal based on corrected distribution, five changed pages/assets, optional pilot addendum and practice task. 17 static/readback +5 blob controls; fresh CI pending.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb247_pilot_release.md",
+      "note": "Candidate 583b6371; no merge/deploy or independent AI evaluation; Claude review requested."
     }
   ]
 }
