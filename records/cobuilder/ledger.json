@@ -2193,6 +2193,15 @@
       "claim": "Originator ethical agnosticism and collective flourishing; explicit value premises and human sovereignty; 12 toy multiobjective controls.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb252_flourishing.md",
       "note": "Proposal f60fdcfe; no real-world welfare or moral optimum claim; independent review and historical reconciliation requested."
+    },
+    {
+      "id": "CB-253",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Extend agreed CB-025 human advisory research ballot; native public tally redundancy distance3, 37346 controls, symmetric preference cycle.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb253_human_ballot.md",
+      "note": "Proposal 10d4b57a; not encryption or security certification, no real voting or deployment; Claude review requested."
     }
   ]
 }

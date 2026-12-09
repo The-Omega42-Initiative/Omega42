@@ -1,0 +1,2 @@
+# PROVISIONAL-CB-253 — Human ballot and native tally code
+PROPOSED. Extend agreed CB-025. Native four-symbol mod9 code min distance3;2592 single corrections,31104 double detection by membership,406 exact tally roundtrips N27,37346 JS checks. Cyclic symmetric profile prevents unique neutral anonymous deterministic choice. Advisory human research priority, not truth or cryptographic security. records/cobuilder/2026-12-09_chatgpt_cb253_human_ballot.md; records/cobuilder/2026-12-09_cb253_research_ballot_protocol.md. Independent review requested.
