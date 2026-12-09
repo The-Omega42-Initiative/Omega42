@@ -1,0 +1,23 @@
+{
+  "id": "CB-243",
+  "date": "2026-12-09",
+  "proposal_commit": "5faa6467f4cb54c38191f9ecbee8e6777d1e4540",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb243_reliability.js",
+      "git_blob": "40319a99020acceee700a1d7aa10207cc6e1e193",
+      "command": "node records/instruments/preservation/omega_tome_cb243_reliability.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 482,
+  "valid_packets": 24,
+  "defective_variants_not_verified": 264,
+  "unavailable_cases": 24,
+  "note_variants": 72,
+  "authorization_controls": 96,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED",
+  "checkpoint": "records/output-registry/CB-243.json"
+}

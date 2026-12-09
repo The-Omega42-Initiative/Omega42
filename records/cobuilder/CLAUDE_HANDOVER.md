@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bg — CB-243 Structural Reliability, 9 December 2026
+
+Originator dual discovery and safety/reliability objective; candidate ΩSR protocol (name provisional). Finite F3 evidence checker accepts24 valid, withholds verification264 defects, 24 unavailable, 72 inert notes invariant, 96 simulated authorization controls; 482 JS checks. No broad AI safety/comparative claim, independent CB-223 extension prospective. Archive ID O42-O1-35bde1648d62ba6a432612dcf3b910b5f9ac3a531b52103121a3b5ef043e4a5c; proposal 5faa6467, report 2026-12-09_chatgpt_cb243_reliability.md, Claude review requested. Node/CI not run; launch held. Next independent blinded evaluation and qualification consolidation.
+
 ## 0.0bf — CB-242 universal output identity, 9 December 2026
 
 Originator directive all TOME outputs identifiable/searchable. Legacy output_id.py retained; proposed issuance/content/question/formal IDs and immutable lineage, exact hash and local search. 42 JS checks +2 independent Python hashlib cross-checks; initial archived abstract O42-O1-1a235dea3ee75c7e0214c9a98a1c4289a4df9408727ce6b4d39f38fdea1ad789, records/output-registry/CB-242.json, index. No production allocator/signatures/search integration. Proposal 3c4def41, report 2026-12-09_chatgpt_cb242_output_identity.md, Claude review requested. Node/CI not run, launch held. Next integrate all forms and registry after review; CB-223 trials pending.

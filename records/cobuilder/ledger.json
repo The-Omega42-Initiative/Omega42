@@ -2103,6 +2103,15 @@
       "claim": "Originator universal output identity directive; distinct issuance, content, question and formal problem IDs, immutable lineage and search prototype, 42 JS +2 Python hash checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb242_output_identity.md",
       "note": "Proposal 3c4def41; legacy output ID preserved; initial abstract/index only, no production allocator/authentication. Claude review requested; launch held."
+    },
+    {
+      "id": "CB-243",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator dual safety/reliability/discovery directive; bounded F3 verifier accepts24 valid, withholds verification264 defects; 482 JS checks and prospective independent safety trial protocol.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb243_reliability.md",
+      "note": "Proposal 5faa6467; no whole-model safety or AI superiority evidence; Claude independent review requested, launch held."
     }
   ]
 }

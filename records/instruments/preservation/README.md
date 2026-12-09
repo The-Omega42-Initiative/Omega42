@@ -131,3 +131,5 @@ CB-240 omega_tome_cb240_portable_memory.js and omega_tome_cb240_example.json: 18
 CB-241 omega_tome_cb241_reader.py: actual Python -I/-I -O, 24 updates, cross-language original fixture, log and expected model archived; inventory-2026-12-09-cb241.json, PROVISIONAL-CB-241.
 
 CB-242 omega_tome_cb242_output_identity.js and examples.json: 42 JS +2 Python hash checks, proposal and registry abstract; inventory-2026-12-09-cb242.json, PROVISIONAL-CB-242.
+
+CB-243 omega_tome_cb243_reliability.js: 482 JS controls; 24 valid, 264 defective not verified; inventory-2026-12-09-cb243.json, PROVISIONAL-CB-243.

@@ -17,6 +17,23 @@
       ],
       "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
       "navigator": "ChatGPT GPT-6.2"
+    },
+    {
+      "output": "O42-O1-35bde1648d62ba6a432612dcf3b910b5f9ac3a531b52103121a3b5ef043e4a5c",
+      "content": "O42-C1-4c9164406fd992fdbfbdb033d25d80bd1b485caccda82bcc7651a77efffbfd25",
+      "question": "O42-Q1-41ee4d8cafddf6fc52ce866e8be36d3fc59983c55b3ef1b5df95e509fad13f29",
+      "formal": null,
+      "path": "records/output-registry/CB-243.json",
+      "report": "records/cobuilder/2026-12-09_chatgpt_cb243_reliability.md",
+      "topics": [
+        "TOME",
+        "AI-safety",
+        "reliability",
+        "evidence-validation",
+        "CB-243"
+      ],
+      "kind": "RESEARCH_CHECKPOINT_ABSTRACT",
+      "navigator": "ChatGPT GPT-6.2"
     }
   ]
 }
