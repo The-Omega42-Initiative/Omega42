@@ -125,3 +125,5 @@ CB-237 omega_tome_cb237_inflation_elimination.js: 501 JS controls, 36 exact runs
 CB-238 omega_tome_cb238_structural_memory.js: 1158 JS controls, 12 exact completed runs, 4 width-limited; Node/CI not run; inventory-2026-12-09-cb238.json, PROVISIONAL-CB-238.
 
 CB-239 omega_tome_cb239_incremental.js: 1273 JS controls (actualChecks), 60 updates/fresh controls; Node/CI not run; inventory-2026-12-09-cb239.json, PROVISIONAL-CB-239.
+
+CB-240 omega_tome_cb240_portable_memory.js and omega_tome_cb240_example.json: 180 JS controls, 12 transfer cases, 96 corruption rejections; Node/CI not run; inventory-2026-12-09-cb240.json, PROVISIONAL-CB-240.

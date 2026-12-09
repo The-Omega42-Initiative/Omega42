@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0bd — CB-240 portable structural evidence, 9 December 2026
+
+Versioned JSON min-sum tables/argmins, expected-model binding and separately implemented BigInt verifier; 12 original/resumed pairs checked exhaustive, 96 corruptions rejected, overflow/transaction guards. 180 JS checks. Resume468 vs765 candidates but import adds765, no single-query net saving. Same runtime, no cross-AI transfer, cryptographic provenance or public CLI yet. Exact instrument/example proposal 0c1095f9, report 2026-12-09_chatgpt_cb240_portable_memory.md, Claude review requested. Node/CI not run, launch held. Next amortized verified state, canonical hashes and independent reader / CB-223 trials.
+
 ## 0.0bc — CB-239 incremental structural reasoning, 9 December 2026
 
 Fixed-scope exact bucket DAG cached values/argmins, dirty owner and changed-message propagation. 60 updates match fresh same-order energy/witness; single-edit work saved 85–89%, all changed no saving, no-op zero bucket work, argmin-only control. 1273 JS checks (actualChecks), proposal 06c75788, report 2026-12-09_chatgpt_cb239_incremental.md, Claude review requested. No timing or independent AI result, Node/CI not run, release held. Next versioned portable cache, runtime and external baseline or CB-223 trials.

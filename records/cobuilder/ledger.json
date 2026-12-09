@@ -2076,6 +2076,15 @@
       "claim": "Exact incremental min-sum dependency propagation matches 60 fresh same-order controls; single edits save 85–89% candidate evaluations, all-changed none. 1273 actual JS checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb239_incremental.md",
       "note": "Proposal 06c75788; standard message passing, no timing or AI superiority, Node/CI outstanding; Claude review requested, launch held."
+    },
+    {
+      "id": "CB-240",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Portable JSON min-sum certificate independently verified via BigInt and expected model; 12 transfer/resume tests and 96 corrupted records rejected; full import validation outweighs single-query reuse. 180 JS checks.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb240_portable_memory.md",
+      "note": "Proposal 0c1095f9; no actual cross-AI transfer/authentication or timing advantage. Node/CI outstanding; Claude review requested; launch held."
     }
   ]
 }

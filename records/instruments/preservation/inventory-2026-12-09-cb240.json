@@ -1,0 +1,24 @@
+{
+  "id": "CB-240",
+  "date": "2026-12-09",
+  "proposal_commit": "0c1095f929b6f5d55d6f62dafc948e2d9fcfd6a0",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb240_portable_memory.js",
+      "git_blob": "ad79410da8ab786dd78297ce7e386fd92f2b6bf5",
+      "command": "node records/instruments/preservation/omega_tome_cb240_portable_memory.js"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb240_example.json",
+      "git_blob": "7dfbf38af18a2db94f8d6f9edeed18131d770597",
+      "kind": "example certificate"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 180,
+  "transfer_cases": 12,
+  "corruption_rejections": 96,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}
