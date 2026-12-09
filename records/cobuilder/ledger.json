@@ -2310,6 +2310,15 @@
       "claim": "ΩTQ public practice oracle 486 cases; four-arm held-out feasibility design and collective research protocol consolidation.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb265_qualification.md",
       "note": "972 runtime checks; no real model trial, independent review requested."
+    },
+    {
+      "id": "CB-266",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "CB-265 full regression 974 checks; structured closed-answer scorer with synthetic negative controls and evaluation packet.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb266_scorer.md",
+      "note": "2437 scorer assertions; public practice only; independent verification requested."
     }
   ]
 }
