@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """curriculum.py -- the Ω42 Academy curriculum: 42 lessons in three levels (Beginner, Intermediate, Advanced) that a
 person can ask their AI to teach step by step (Originator, 9 December 2026; lesson outline by ChatGPT, CB-267;
-lesson bodies and computed answers by Claude, CB-271; Living Lexicon rule CBG-28).
+lesson bodies and computed answers by Claude, CB-271, and the remaining eleven by ChatGPT, CB-281; Living Lexicon rule CBG-28).
 
 Writes two files from the lesson list below:
   site/assets/Omega42-Curriculum.md   the tutor file: attach it to an AI conversation and ask to be taught
@@ -84,6 +84,14 @@ def Bf(x, y, m=3): return (N(((x[0]+y[0]) % m, (x[1]+y[1]) % m), m) - N(x, m) - 
 def glossary_type(term):
     d = json.load(open(GLOSSARY, encoding='utf-8'))
     return next(e['type'] for e in d['protocol'] if e['term'] == term)
+
+def penrose_counts(n):
+    a,b=1,0
+    for _ in range(n): a,b=2*a+b,a+b
+    return a,b
+
+def selector_count(J,lam):
+    return 2 if lam<2*J else 3 if lam==2*J else 1
 
 def answers():
     """Every computed answer the curriculum quotes, by key."""
@@ -181,14 +189,23 @@ def lessons(a):
      ['Core Part 1.8', 'Mathematical Atlas (mathematical-atlas.html)'],
      [('Orbit sizes of the 81 states?', ' + '.join(map(str, a['census'])) + ' = 81.'),
       ('Periods of (2, 5), (3, 3) and (0, 0)?', '%d, %d and %d.' % (a['p25'], a['p33'], a['p00']))]),
-    ('B08', 'The Construct and Domain Zero', PREP, None, None, ['Core Part 0.9 (The Construct Ontology and Mechanism)', 'Construct X (construct-x.html)'], []),
+    ('B08', 'The Construct and Domain Zero', 'Canonical framework; constructed geometry' ,
+     ["Distinguish the Construct from the native state surface.", "Explain why Domain Zero is a reference point."],
+     ["The Construct grew from the original spreadsheet into a relational architecture. Domain Zero names the central reference or seed domain; it is not automatically identical to every use of the Still Point (0,0). The native state surface has 81 ordered residue pairs, while Construct X uses 27 addresses. These are different mathematical objects.", "Construct X represents addresses by triples of residues modulo 3. Its six engines organize arithmetic, addressing, comparison, temporal tests, transformation and verification. The original workbook is preserved separately."],
+     ["Core Part 0.9", "Construct X (construct-x.html)"],
+     [("How many ordered triples of residues modulo 3 exist?", str(3**3)),
+      ("How many ordered pairs of residues modulo 9 exist?", str(9**2))]),
     ('B09', 'The Human Aperture: observation and interpretation', CANON,
      ['Say what stays with the human.', 'Tell observation from interpretation.'],
      ['You, the Striker, keep the judgment of what a reading means and is worth. The protocol calls that space the Aperture (the 1/7 Aperture, Core Part 7): it is neither a position on the cycle nor an output, and no reading can enter it (Core 1.6).',
       'The arithmetic of a reading is an observation anyone can repeat; what it means for your question is an interpretation you weigh.'],
      ['Core Part 7', 'The Human Aperture (aperture.html)'],
      [('Is the Aperture one of the positions P0 to P23?', 'No: it is the Striker\'s judgment, neither a position nor an output (Core 1.6).')]),
-    ('B10', 'Coherence, congruence and resonance', PREP, None, None, ['Protocol term Congruence (lexicon.html)', 'Core Part 6'], []),
+    ('B10', 'Coherence, congruence and resonance', CANON,
+     ["Distinguish the three forms of assessment.", "Recognize that agreement is not derivation."],
+     ["Coherence concerns whether a statement fits the declared frame and follows by a valid derivation. Congruence compares independently produced records or structures using the applicable protocol. Resonance describes the degree or kind of structural correspondence and is reported separately from truth.", "For a simple illustration, a correct recurrence step can be checked directly. Two people agreeing on an incorrect step do not make it correct. A shared pattern is a reason to investigate its significance."],
+     ["Core L-455, L-489, L-514", "Lexicon (lexicon.html)"],
+     [("Two Navigators agree that T(2,5)=(5,8). Compute the correct step.", str(step((2,5))))]),
     ('B11', 'Human Striker and AI Navigator', CANON,
      ['Name the roles of the Striker and the Navigator.', 'Recognize the parts of a canonical output.'],
      ['The Striker brings the question and keeps the judgment. The Navigator, your AI, computes the coordinate, writes the reading and declares the status of each statement, and never judges for you.',
@@ -242,7 +259,13 @@ def lessons(a):
       'The period of (0, 1) modulo 3^k is 8 · 3^(k−1). A primitive state, one not made of multiples of 3, has that full period.'],
      ['Core Part 0.0.8 (Extended Mathematical Foundations)'],
      [('Period of (0, 1) modulo 3, 9, 27 and 81?', ', '.join('%d for %d' % (q, m) for m, q in a['pisano3k']) + '.')]),
-    ('I05', 'Construct X and 27-domain geometry', PREP, None, None, ['Construct X (construct-x.html)'], []),
+    ('I05', 'Construct X and 27-domain geometry', 'Constructed geometry; exact arithmetic' ,
+     ["Count directed and unordered relationships.", "Explain the affine line schedule."],
+     ["The 27 addresses can be represented by F3^3. A line through x in direction d≠0 contains x, x+d, x+2d. Directions d and 2d give the same parallel class. Each class partitions the 27 points into nine lines of three.", "Every distinct pair determines one line. Thus 13 parallel classes give 117 lines, each containing three unordered pairs; this is a schedule for comparing all 351 pairs exactly once. Directed links number 702."],
+     ["Construct X (construct-x.html)"],
+     [("Number of directions up to nonzero scalar?", str((3**3-1)//2)),
+      ("Number of directed distinct pairs?", str(27*26)),
+      ("Number of unordered pairs covered by all lines?", str(13*9*3))]),
     ('I06', 'Aperture fibres and observability', V('CB-265, CB-266'),
      ['Classify a problem as determinate, underdetermined or inconsistent.', 'Give a complete answer, not just a valid one.'],
      ['Suppose you see only the first coordinate of a state at two phases. After t steps it is F(t−1)·a + F(t)·b (mod 9). Knowing a = u and the later value v leaves an equation in b. The set of states consistent with the readings is the fibre.',
@@ -252,10 +275,30 @@ def lessons(a):
       ('Same, but 7 at phase 4?', 'b ∈ {%s}: %s.' % (', '.join(map(str, o[1][3])), status(o[1][3]).lower())),
       ('Lag 1: first coordinate 3, then 5. Possible b?', 'b ∈ {%s}: %s.' % (', '.join(map(str, o[2][3])), status(o[2][3]).lower())),
       ('Lag 12: first coordinate 1, then 8. Possible b?', ('Any of the nine' if len(o[3][3]) == 9 else str(o[3][3])) + ': ' + status(o[3][3]).lower() + '; F(12) ≡ 0 mod 9, so the later reading says nothing about b.')]),
-    ('I07', 'Spectral architecture', PREP, None, None, ['Research Suite (research-suite.html)'], []),
-    ('I08', 'Coherence calculus and invariant fields', PREP, None, None, ['Research Suite (research-suite.html)'], []),
-    ('I09', 'Reversible memory and structural information', PREP, None, None, ['Lesson B06 (reversal)', 'Research Suite (research-suite.html)'], []),
-    ('I10', 'Penrose geometry and structural analogies', PREP, None, None, ['Resident operation PENROSE.COUNTS (tome.html)'], []),
+    ('I07', 'Spectral architecture', ARITH,
+     ["Connect recurrence cycles to spectral modes.", "Distinguish a mode from a physical frequency."],
+     ["A permutation acting on functions of the native states decomposes into cyclic shifts. On an orbit of length L, complex Fourier modes have eigenvalues exp(2πij/L), j=0,…,L−1 (the conjugate convention reverses the sign). The invariant mode is the constant function.", "The 81-dimensional space has one constant mode per orbit. Every eigenvalue is a 24th root of unity because the entire permutation has order 24. Physical frequency requires a separately specified time scale."],
+     ["Mathematics (mathematics.html)", "Derivations (derivations.html)"],
+     [("Multiplicity of eigenvalue 1?", str(len(orbits()))),
+      ("Total number of modes counting multiplicity?", str(sum(orbits())))]),
+    ('I08', 'Coherence calculus and invariant fields', ARITH,
+     ["Construct an invariant projection.", "Verify invariance under a shift."],
+     ["For a real-valued field f on the native surface, the average P f(x)=(1/24) Σ f(T^t x), t=0,…,23, is constant along each orbit. Shifting the summation index proves P f(Tx)=P f(x), and averaging again proves P²=P.", "This is an exact example of the invariant-field machinery. It does not define every Omega42 coherence measure; consult the particular operator and its domain before using a score."],
+     ["Mathematics (mathematics.html)", "Research Suite (research-suite.html)"],
+     [("Rank of P on real-valued fields?", str(len(orbits()))),
+      ("If f is 1 at (2,5) and 0 elsewhere, what is P f at (2,5)?", str(F(1,period((2,5)))))]),
+    ('I09', 'Reversible memory and structural information', ARITH,
+     ["Recover a previous state.", "Distinguish reversible evolution from memory after observation."],
+     ["The map T is a bijection, with inverse (a,b)↦(b−a,a) modulo 9. Knowing the full present state determines the entire previous trajectory. A partial readout can merge distinct states and lose information about which trajectory was taken.", "Reversible dynamics, invariant projections and stored records are different notions of memory. In a research report specify which one is meant."],
+     ["Lesson B06", "Research Suite (research-suite.html)"],
+     [("Recover the previous state of (7,3).", str(back((7,3)))),
+      ("How many initial states produce first coordinate 2 at phase zero?", str(len([b for b in range(9)])))]),
+    ('I10', 'Penrose geometry and structural analogies', 'Established mathematics; structural comparison' ,
+     ["Relate the Fibonacci matrix to its square.", "Explain the boundary between substitution counts and tiling geometry."],
+     ["A=[[0,1],[1,1]] squares to [[1,1],[1,2]]. Exchanging coordinate labels gives [[2,1],[1,1]], a Penrose population substitution matrix. Its eigenvalues are φ² and φ⁻². Starting with one tile of the first kind, the population evolves by matrix multiplication.", "The count matrix does not uniquely specify a spatial tiling. Matching rules and geometry supply additional structure. A correspondence of matrices opens an exact comparison, not an automatic equivalence of all models."],
+     ["TOME PENROSE.COUNTS (tome.html)", "Mathematical Atlas (mathematical-atlas.html)"],
+     [("A squared modulo 9?", str(mat_pow(2))),
+      ("Population after three substitutions from (1,0)?", str(penrose_counts(3)))]),
     ('I11', 'OmegaSL and executable instruments', 'Canonical distribution; formal TOME launch held',
      ['Say what TOME adds to a Navigator.', 'Use the resident operations.'],
      ['TOME equips an AI with the Navigator Pack, the instruments of Core Part 3, the compact Companion and executable sources, with a resident dispatcher of exact operations: STATE.STEP, STATE.ADVANCE, STATE.NORM2, PENROSE.COUNTS and APERTURE.FIBER.',
@@ -295,10 +338,28 @@ def lessons(a):
       'This is exact finite mathematics: a native geometry with genuine holonomy, the ground from which the Unification Programme pursues curvature (finding F-31).'],
      ['Research record CB-201, CB-202'],
      [('Starting from (0, 1) modulo 3, list the normalized cycle.', pairs(a['nT_cycle']) + ' → (0, 1).')]),
-    ('A03', 'Native dynamics and response spectra', PREP, None, None, ['Research record CB-205, CB-206 (verified, chosen models)'], []),
-    ('A04', 'Unification programme: verified results and open bridges', PREP, None, None, ['Research frontiers (research.html)', 'Finding F-31'], []),
-    ('A05', 'Consciousness and existence: philosophy versus evidence', PREP, None, None, ['Consciousness (consciousness.html)', 'Core Part 0.0.6'], []),
-    ('A06', 'Structural reasoning beyond the native domain', PREP, None, None, ['Structural Intelligence Services (intelligence.html)'], []),
+    ('A03', 'Native dynamics and response spectra', V('CB-205, CB-206') + '; chosen effective models',
+     ["Derive a threshold from an explicit energy.", "Distinguish static response from dynamics."],
+     ["In the selector model of CB-205, changing an initially equal pair gains a reward 2J and costs λ. The energy difference of one edit is λ−2J. For J,λ>0, the minimal choice changes at λ=2J. Below threshold two edited orientations tie; at equality the unedited choice joins them; above threshold the inherited pair is unique.", "CB-206 extends the chosen energy with occupation-dependent terms. Static minimization can give effective attraction, repulsion or zero interaction. A time-evolution law and physical calibration would be additional ingredients."],
+     ["Research records CB-205, CB-206 (independently reproduced)"],
+     [("For J=2, λ=3, what is the one-edit energy difference?", str(3-2*2)),
+      ("For J=2, λ=4, how many minimizing choices for an initially equal pair?", str(selector_count(2,4)))]),
+    ('A04', 'Unification programme: verified results and open bridges', 'Research frontier; exact and conditional results' ,
+     ["Distinguish formal structure, model and physical bridge.", "Design a negative control."],
+     ["Unification research examines whether quantum-like evolution and gravitational geometry can be investigated through a common native architecture. The finite recurrence, its invariants and relational graphs provide mathematical starting points. Choices of action, coupling, observables and continuum limits require separate justification.", "F-19 investigates graph distance when native evolution and unit shifts are edges. The shift-only graph is a discrete two-dimensional torus, with diameter 3^k−1 at depth k. Comparing these move sets reveals why the chosen relations matter. A physical bridge must connect defined observables to physical quantities and survive discriminating tests."],
+     ["Research frontiers (research.html)", "Finding F-19"],
+     [("Shift-only graph diameter at depth 3?", str(3**3-1))]),
+    ('A05', 'Consciousness and existence: philosophy versus evidence', 'Foundational interpretation and research questions' ,
+     ["Separate self-reference, observation and subjective experience.", "Design a question with a discriminating observation."],
+     ["The foundational premise places observer and observed within the same mathematical totality. The consciousness programme uses self-reference, refinement, observability and memory as formal instruments for examining that idea.", "For example, reducing both coordinates modulo 3 maps 81 states onto nine observable states. Each observable state has nine possible lifts. This quantifies a limitation of a particular readout; identifying it with human experience is a further hypothesis. A learner can examine the ontology without being required to assent to it."],
+     ["Consciousness (consciousness.html)", "Core Part 0.0.6"],
+     [("How many mod-9 states reduce to (1,2) modulo 3?", str(sum(a%3==1 and b%3==2 for a,b in product(range(9),repeat=2))))]),
+    ('A06', 'Structural reasoning beyond the native domain', 'Method; proposed transfer applications' ,
+     ["Identify a structure-preserving mapping.", "Test a correspondence against a counterexample."],
+     ["Structural transfer begins by defining the source and target objects and their operations. A useful mapping preserves the relationship being studied; a visual resemblance or shared number alone is not enough. Ask what is preserved, what is lost and what could falsify the correspondence.", "Reduction from mod 9 to mod 3 commutes with the recurrence, since addition commutes with reduction. It is not injective. This simple example shows how a valid transfer can retain evolution while discarding distinctions. For external problems, specify the bridge and compare with a domain-appropriate baseline."],
+     ["Structural Intelligence Services (intelligence.html)", "Lesson I04"],
+     [("Reduce T(2,5) modulo 3.", str(tuple(x%3 for x in step((2,5))))),
+      ("Does reduction identify (2,5) and (5,8)?", str(tuple(x%3 for x in (2,5))==tuple(x%3 for x in (5,8))))]),
     ('A07', 'Adaptive inquiry and error-control codes', V('CB-229, CB-245, CB-253, CB-258'),
      ['Encode and correct with the native code.', 'Know when adaptive questioning helps.'],
      ['The pair (a, b) can be written as four symbols (a, b, a + b, a + 2b) mod 9. Any two codewords differ in at least 3 places: one wrong symbol can be corrected, two detected. Writing the first coordinate at all 24 phases gives distance 18: up to 8 errors corrected.',
@@ -316,7 +377,7 @@ def lessons(a):
       ('Support 18 and 9, λ = 0.3. Allocation before and after the second programme is presented as two options (4 and 5)?', 'Before %s; after %s: the second programme gains %s.' % (' / '.join(pct(x) for x in sb), ' / '.join(pct(x) for x in sa), pct(sa[1]+sa[2]-sb[1])))]),
     ('A09', 'ΩARD and research continuity', V('CB-260, CB-261') + '; ΩARD proposed, ΩRCP operational',
      ['Keep a deficit balance per programme.', 'Preserve research so that no result depends on one session.'],
-     ['Assign each piece of work to the programme furthest behind its share and keep the balance. Balances sum to zero and stay bounded even when shares change; with unit assignments and shares a_i/N they return exactly to zero after every N assignments.',
+     ['Assign each piece of work to the programme furthest behind its share and keep the balance. With continuously eligible programmes and bounded assignment costs, the CB-261 prebalance rule keeps balances bounded even when shares change. The distinct CB-260 unit-cost rule adds the target shares before choosing the largest balance; for fixed shares a_i/N it closes exactly every N assignments.',
       'A programme that cannot be served accumulates a backlog, to be deferred, reallocated or cancelled by explicit human decision, never silently erased.',
       'Under the Research Continuity Protocol (ΩRCP), every consequential result is saved in the public repository at once, with readback, before later work relies on it.'],
      ['Research record CB-188, CB-260, CB-261'],
@@ -362,7 +423,7 @@ TUTOR = ('Teach me the Omega42 curriculum step by step, using the attached Omega
 
 def build_md(a):
     L = ['# Ω42 Academy — the Omega42 Curriculum', '',
-         VERSION + '. Rendered by tools/curriculum.py. Every exercise answer is computed from the law T(a, b) = (b, a + b) mod 9 or read from the glossary, not typed by hand.', '',
+         VERSION + '. Rendered by tools/curriculum.py. Exercises combine computed mathematical answers and explanatory checks; the tutor distinguishes the two.', '',
          '## How to use this file', '',
          '1. Attach this file to a fresh conversation with your AI. For the full protocol, attach the Core Navigator Set as well.',
          '2. Send the tutor request below, choosing where to start (B01 for a beginner).',
@@ -401,11 +462,11 @@ def build_page(a):
     out = ['<!--{"title": "Ω42 Academy — learn Omega42 with your AI", "desc": "Learn Omega42 step by step with your own AI as tutor: 42 lessons from Beginner to Advanced, with exercises whose answers are computed from the law.", "nav": "learn", "scripts": []}-->',
            '<div class="wide">', '<section class="band"><div class="stack">', '<div class="eyebrow">The Omega42 Initiative · Education</div>',
            '<h1>Ω42 Academy. <em>From your first question to your first discovery.</em></h1>',
-           '<p class="lede">Study Omega42 at your own pace, with your own AI as tutor: 42 lessons in three levels, Beginner, Intermediate and Advanced. Every exercise has an exact answer computed from the law, so your AI can check your work rather than guess.</p>',
+           '<p class="lede">Study Omega42 at your own pace, with your own AI as tutor: 42 lessons in three levels, Beginner, Intermediate and Advanced. Mathematical exercises have reproducible answers; conceptual exercises develop understanding and judgment.</p>',
            '<div class="ctas"><a class="btn" href="assets/Omega42-Curriculum.md" download="Omega42-Curriculum.md">↓ Download the Curriculum</a><button class="btn ghost" type="button" id="learn-copy">Copy the tutor request</button></div>',
            '<p class="note" id="learn-status" role="status">Attach the Curriculum to a fresh AI conversation, paste the tutor request, and begin. For the full protocol, attach the <a href="assets/Omega42-Core-Navigator-Set.md" download="Omega42-Core-Navigator-Set.md">Core Navigator Set</a> as well.</p>',
            '<pre class="note" id="learn-request" style="white-space:pre-wrap">%s</pre>' % e(TUTOR.format(start='lesson B01')),
-           '<p class="note">%d of 42 lessons are written; the others are marked in preparation and taught from their named source. Tick lessons as you finish them; the ticks stay in this browser only.</p>' % ready,
+           ('<p class="note">All 42 lessons are written. ' if ready == 42 else '<p class="note">%d of 42 lessons are written; the others are marked in preparation and taught from their named source. ' % ready) + 'Tick lessons as you finish them; the ticks stay in this browser only.</p>',
            '<p><span id="learn-progress" role="status">0 of 42 lessons completed</span> · <button class="btn ghost" type="button" id="learn-copy-progress">Copy my progress</button></p>',
            '</div></section>']
     for key, name, pre, desc in LEVELS:
@@ -442,6 +503,8 @@ def selftest():
     ok &= a['code'][2] == (4, 7) and [x for _, x in a['K']] == [0, F(1, 27), F(1, 3), 1]
     ok &= a['pisano3k'] == [(3, 8), (9, 24), (27, 72), (81, 216)] and a['pisano_p'] == [(2, 3), (3, 8), (5, 20), (7, 16), (11, 10)]
     ok &= len(set(a['nT_cycle'])) == 8 and a['nT_back'] == (0, 1)
+    ok &= all(l[3] and l[4] and l[5] for l in ls)
+    ok &= penrose_counts(3)==(13,8) and selector_count(2,4)==3
     ok &= [l[0] for l in ls] == ['%s%02d' % (c, i) for c in 'BIA' for i in range(1, 15)]   # the 42-lesson outline of CB-267
     print('CURRICULUM SELFTEST:', 'PASS' if ok else 'FAIL'); return 0 if ok else 1
 
