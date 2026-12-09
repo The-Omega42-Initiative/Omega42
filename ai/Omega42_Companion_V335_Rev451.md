@@ -5526,396 +5526,397 @@ X.3.603 records/golden_navigations/compute_further_output.txt — the output of 
 X.3.604 records/golden_navigations/compute_output.txt — the output of records/golden_navigations, reproduced by the embedded computation.
 X.3.605 records/ground_challenge_test_output.txt — the output of records, reproduced by the embedded computation.
 X.3.606 records/history/HISTORY.md — How Omega42 was built.
-X.3.607 records/hosting/org-site/README.md — Root of the host the-omega42-initiative.github.io (CB-280).
-X.3.608 records/hosting/org-site/index.html — a page of the website (index.html).
-X.3.609 records/hosting/org-site/robots.txt — User-agent:.
-X.3.610 records/hosting/org-site/sitemap.xml — the file records/hosting/org-site/sitemap.xml.
-X.3.611 records/howard/manuscripts.txt — MANUSCRIPT VERSION REGISTER -- "One Times One Equals Two" (Terrence DaShon Howard) (ADOPTED 23 October 2026, SEQ 36; APE-170).
-X.3.612 records/instances/seq_0022.txt — output SEQ 22 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.613 records/instances/seq_0023.txt — output SEQ 23 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.614 records/instances/seq_0024.txt — output SEQ 24 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.615 records/instances/seq_0025.txt — output SEQ 25 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.616 records/instances/seq_0026.txt — output SEQ 26 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.617 records/instances/seq_0027.txt — output SEQ 27 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.618 records/instances/seq_0028.txt — output SEQ 28 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.619 records/instances/seq_0029.txt — output SEQ 29 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.620 records/instances/seq_0030.txt — output SEQ 30 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.621 records/instances/seq_0031.txt — output SEQ 31 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.622 records/instances/seq_0032.txt — output SEQ 32 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.623 records/instances/seq_0033.txt — output SEQ 33 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.624 records/instances/seq_0034.txt — output SEQ 34 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.625 records/instances/seq_0035.txt — output SEQ 35 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.626 records/instances/seq_0036.txt — output SEQ 36 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.627 records/instances/seq_0037.txt — output SEQ 37 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.628 records/instances/seq_0038.txt — output SEQ 38 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.629 records/instances/seq_0039.txt — output SEQ 39 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.630 records/instances/seq_0040.txt — output SEQ 40 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.631 records/instances/seq_0041.txt — output SEQ 41 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.632 records/instances/seq_0042.txt — output SEQ 42 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.633 records/instances/seq_0043.txt — output SEQ 43 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.634 records/instances/seq_0044.txt — output SEQ 44 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.635 records/instances/seq_0045.txt — output SEQ 45 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.636 records/instances/seq_0046.txt — output SEQ 46 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.637 records/instances/seq_0047.txt — output SEQ 47 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.638 records/instances/seq_0048.txt — output SEQ 48 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.639 records/instances/seq_0049.txt — output SEQ 49 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.640 records/instances/seq_0050.txt — output SEQ 50 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.641 records/instances/seq_0051.txt — output SEQ 51 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.642 records/instances/seq_0052.txt — output SEQ 52 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.643 records/instances/seq_0053.txt — output SEQ 53 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.644 records/instances/seq_0054.txt — output SEQ 54 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.645 records/instances/seq_0055.txt — output SEQ 55 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.646 records/instances/seq_0056.txt — output SEQ 56 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.647 records/instances/seq_0057.txt — output SEQ 57 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.648 records/instances/seq_0058.txt — output SEQ 58 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.649 records/instances/seq_0059.txt — output SEQ 59 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.650 records/instances/seq_0060.txt — output SEQ 60 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.651 records/instances/seq_0061.txt — output SEQ 61 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.652 records/instances/seq_0062.txt — output SEQ 62 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.653 records/instances/seq_0063.txt — output SEQ 63 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.654 records/instances/seq_0064.txt — output SEQ 64 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.655 records/instances/seq_0065.txt — output SEQ 65 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.656 records/instances/seq_0066.txt — output SEQ 66 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.657 records/instances/seq_0067.txt — output SEQ 67 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.658 records/instances/seq_0068.txt — output SEQ 68 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.659 records/instances/seq_0069.txt — output SEQ 69 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.660 records/instances/seq_0070.txt — output SEQ 70 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.661 records/instances/seq_0071.txt — output SEQ 71 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.662 records/instances/seq_0072.txt — output SEQ 72 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.663 records/instances/seq_0073.txt — output SEQ 73 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.664 records/instances/seq_0074.txt — output SEQ 74 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.665 records/instances/seq_0075.txt — output SEQ 75 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.666 records/instances/seq_0076.txt — output SEQ 76 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.667 records/instances/seq_0077.txt — output SEQ 77 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.668 records/instances/seq_0078.txt — output SEQ 78 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.669 records/instances/seq_0079.txt — output SEQ 79 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.670 records/instances/seq_0080.txt — output SEQ 80 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.671 records/instances/seq_0081.txt — output SEQ 81 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.672 records/instances/seq_0082.txt — output SEQ 82 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.673 records/instances/seq_0083.txt — output SEQ 83 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.674 records/instances/seq_0084.txt — output SEQ 84 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.675 records/instances/seq_0085.txt — output SEQ 85 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.676 records/instances/seq_0086.txt — output SEQ 86 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.677 records/instances/seq_0087.txt — output SEQ 87 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.678 records/instances/seq_0088.txt — output SEQ 88 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.679 records/instances/seq_0089.txt — output SEQ 89 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.680 records/instances/seq_0090.txt — output SEQ 90 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.681 records/instances/seq_0091.txt — output SEQ 91 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.682 records/instances/seq_0092.txt — output SEQ 92 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.683 records/instances/seq_0093.txt — output SEQ 93 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.684 records/instances/seq_0094.txt — output SEQ 94 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.685 records/instances/seq_0095.txt — output SEQ 95 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.686 records/instances/seq_0096.txt — output SEQ 96 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.687 records/instances/seq_0097.txt — output SEQ 97 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.688 records/instances/seq_0098.txt — output SEQ 98 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.689 records/instances/seq_0099.txt — output SEQ 99 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.690 records/instances/seq_0100.txt — output SEQ 100 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.691 records/instances/seq_0101.txt — output SEQ 101 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.692 records/instances/seq_0102.txt — output SEQ 102 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.693 records/instances/seq_0103.txt — output SEQ 103 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.694 records/instances/seq_0104.txt — output SEQ 104 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.695 records/instances/seq_0105.txt — output SEQ 105 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.696 records/instances/seq_0106.txt — output SEQ 106 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.697 records/instances/seq_0107.txt — output SEQ 107 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.698 records/instances/seq_0108.txt — output SEQ 108 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.699 records/instances/seq_0109.txt — output SEQ 109 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.700 records/instances/seq_0110.txt — output SEQ 110 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.701 records/instances/seq_0111.txt — output SEQ 111 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.702 records/instances/seq_0112.txt — output SEQ 112 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.703 records/instances/seq_0113.txt — output SEQ 113 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.704 records/instances/seq_0114.txt — output SEQ 114 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.705 records/instances/seq_0115.txt — output SEQ 115 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.706 records/instances/seq_0116.txt — output SEQ 116 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.707 records/instances/seq_0117.txt — output SEQ 117 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.708 records/instances/seq_0118.txt — output SEQ 118 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.709 records/instances/seq_0119.txt — output SEQ 119 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.710 records/instances/seq_0120.txt — output SEQ 120 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.711 records/instances/seq_0121.txt — output SEQ 121 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.712 records/instances/seq_0122.txt — output SEQ 122 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.713 records/instances/seq_0123.txt — output SEQ 123 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.714 records/instances/seq_0124.txt — output SEQ 124 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.715 records/instances/seq_0125.txt — output SEQ 125 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.716 records/instances/seq_0126.txt — output SEQ 126 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.717 records/instances/seq_0127.txt — output SEQ 127 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.718 records/instances/seq_0128.txt — output SEQ 128 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.719 records/instances/seq_0129.txt — output SEQ 129 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.720 records/instances/seq_0130.txt — output SEQ 130 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.721 records/instances/seq_0131.txt — output SEQ 131 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.722 records/instances/seq_0132.txt — output SEQ 132 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.723 records/instances/seq_0133.txt — output SEQ 133 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.724 records/instances/seq_0134.txt — output SEQ 134 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.725 records/instances/seq_0135.txt — output SEQ 135 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.726 records/instances/seq_0136.txt — output SEQ 136 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.727 records/instances/seq_0137.txt — output SEQ 137 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.728 records/instances/seq_0138.txt — output SEQ 138 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.729 records/instances/seq_0139.txt — output SEQ 139 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.730 records/instances/seq_0140.txt — output SEQ 140 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.731 records/instances/seq_0141.txt — output SEQ 141 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.732 records/instances/seq_0142.txt — output SEQ 142 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.733 records/instances/seq_0143.txt — output SEQ 143 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.734 records/instances/seq_0144.txt — output SEQ 144 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.735 records/instances/seq_0145.txt — output SEQ 145 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.736 records/instances/seq_0146.txt — output SEQ 146 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.737 records/instances/seq_0147.txt — output SEQ 147 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.738 records/instances/seq_0148.txt — output SEQ 148 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.739 records/instances/seq_0149.txt — output SEQ 149 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.740 records/instances/seq_0150.txt — output SEQ 150 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.741 records/instances/seq_0151.txt — output SEQ 151 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.742 records/instances/seq_0152.txt — output SEQ 152 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.743 records/instances/seq_0153.txt — output SEQ 153 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.744 records/instances/seq_0154.txt — output SEQ 154 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.745 records/instances/seq_0155.txt — output SEQ 155 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.746 records/instances/seq_0156.txt — output SEQ 156 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.747 records/instances/seq_0157.txt — output SEQ 157 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.748 records/instances/seq_0158.txt — output SEQ 158 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.749 records/instances/seq_0159.txt — output SEQ 159 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.750 records/instances/seq_0160.txt — output SEQ 160 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.751 records/instances/seq_0161.txt — output SEQ 161 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.752 records/instances/seq_0162.txt — output SEQ 162 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.753 records/instances/seq_0163.txt — output SEQ 163 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.754 records/instances/seq_0164.txt — output SEQ 164 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.755 records/instances/seq_0165.txt — output SEQ 165 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.756 records/instances/seq_0166.txt — output SEQ 166 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.757 records/instances/seq_0167.txt — output SEQ 167 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.758 records/instances/seq_0168.txt — output SEQ 168 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.759 records/instances/seq_0169.txt — output SEQ 169 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.760 records/instances/seq_0170.txt — output SEQ 170 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.761 records/instances/seq_0171.txt — output SEQ 171 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.762 records/instances/seq_0172.txt — output SEQ 172 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.763 records/instances/seq_0173.txt — output SEQ 173 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.764 records/instances/seq_0174.txt — output SEQ 174 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.765 records/instances/seq_0175.txt — output SEQ 175 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.766 records/instances/seq_0176.txt — output SEQ 176 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.767 records/instances/seq_0177.txt — output SEQ 177 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.768 records/instances/seq_0178.txt — output SEQ 178 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.769 records/instances/seq_0179.txt — output SEQ 179 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.770 records/instances/seq_0180.txt — output SEQ 180 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.771 records/instances/seq_0181.txt — output SEQ 181 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.772 records/instances/seq_0182.txt — output SEQ 182 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.773 records/instances/seq_0183.txt — output SEQ 183 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.774 records/instances/seq_0184.txt — output SEQ 184 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.775 records/instances/seq_0185.txt — output SEQ 185 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.776 records/instruments/triggers.json — the data of records/instruments.
-X.3.777 records/introduction/audit.txt — INTRODUCTION: THE PHILOSOPHICAL AUDIT (Core L-533; Companion Part 140.3) -- 31 October 2026.
-X.3.778 records/introduction/drafts/approved_navigator_welcome.md — Ω42 — Welcome to a new way of seeing.
-X.3.779 records/introduction/drafts/earlier_opening.md — The opening of Core Part 0 as it stood before the Introduction to Omega42 (Core IN-00).
-X.3.780 records/introduction/drafts/introduction.md — Ω42 — Everything, in Eighty-One Places.
-X.3.781 records/introduction/drafts/opening_labels.json — the data of records/introduction/drafts.
-X.3.782 records/introduction/introduction.json — the data of records/introduction.
-X.3.783 records/introduction/legitimacy.json — the data of records/introduction.
-X.3.784 records/introduction/philosophy.json — the data of records/introduction.
-X.3.785 records/introduction/sources/rev442_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL, the stable release of 8 September 2026 (the Originator's Drive, modified 8 September 2026), Core Part 0 as read for records.
-X.3.786 records/introduction/sources/v336_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL = V336 Rev.2 STABLE, Co-Arising Edition (the Originator's Drive, 11 September 2026), Core Part 0 as read for records/first_c.
-X.3.787 records/inventory/dispositions.json — the data of records/inventory.
-X.3.788 records/inventory/rev389.inv — a release inventory (rev389.inv), read by tools/inventory_compare.py.
-X.3.789 records/inventory/rev431.inv — a release inventory (rev431.inv), read by tools/inventory_compare.py.
-X.3.790 records/inventory/rev442.inv — a release inventory (rev442.inv), read by tools/inventory_compare.py.
-X.3.791 records/inventory/v336r2.inv — a release inventory (v336r2.inv), read by tools/inventory_compare.py.
-X.3.792 records/lexicon/lexicon.json — the data of records/lexicon.
-X.3.793 records/library/register.json — the data of records/library.
-X.3.794 records/linguistics/study.txt — LINGUISTIC STUDY (amendment of 6 December 2026): the Rev.449 reference script against the amended one; 145 study questions, 222 stored.
-X.3.795 records/linguistics/study_corpus.txt — What is the meaning of life?.
-X.3.796 records/lynchpin/LAR-1.txt — LAR-1 -- THE LYNCHPIN ATLAS RULE (ADOPTED 23 October 2026, SEQ 36; proposed by APE-170, with Companion 97.5's additions).
-X.3.797 records/lynchpin/LAR-1_edges.txt — LAR-1 -- EDGE-SHARING, FROM THE PATENT'S TEXT (23 October 2026; US 11,117,065 B2, read at Google Patents).
-X.3.798 records/m267_pilot_01/00_freeze.txt — the M267 pilot freeze: the question, the twenty domains, the three conditions, the writers, the raters and the analysis, fixed before any reading (Core Part 3.18; Companion Part 71).
-X.3.799 records/m267_pilot_01/01_timestamp.txt — the freeze time of records/m267_pilot_01.
-X.3.800 records/m267_pilot_01/02_freeze_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
-X.3.801 records/m267_pilot_01/03_run_kit.txt — M267 PILOT 01 -- THE RUN KIT, FROZEN BEFORE ANY READING WAS WRITTEN (23 October 2026).
-X.3.802 records/m267_pilot_01/03_run_kit_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
-X.3.803 records/m267_pilot_01/KEY_LOST.txt — KEY LOST -- records/m267_pilot_01/key.txt.
-X.3.804 records/m267_pilot_01/SEALED_SHA256.txt — the M267 pilot: the hash of the sealed key (the key stays outside the documents while the pilot is open, Core Appendix R.4).
-X.3.805 records/m267_pilot_01/compute_output.txt — the output of records/m267_pilot_01, reproduced by the embedded computation.
-X.3.806 records/m267_pilot_01/navigator_brief.txt — the M267 pilot: the brief a writer receives, alone, in a fresh session.
-X.3.807 records/m267_pilot_01/rater_sheet.txt — the M267 pilot: the sheet a blind rater fills in.
-X.3.808 records/manifestation/compute_output.txt — the output of records/manifestation, reproduced by the embedded computation.
-X.3.809 records/mapping/giza_earth.json — the data of records/mapping.
-X.3.810 records/math/results.json — the data of records/math.
-X.3.811 records/math/status_uses.json — the data of records/math.
-X.3.812 records/multiverse/everett_output.txt — the output of records/multiverse, reproduced by the embedded computation.
-X.3.813 records/navcert/README.txt — records/navcert/ -- the Navigator's self-assessment (M370; Companion Part 201).
-X.3.814 records/navcert/navigator_self_assessment.json — the data of records/navcert.
-X.3.815 records/navigator_accounts/ACCOUNT-0001.md — QUESTION VERBATIM: "[the Navigator's Account of Omega42, written at the Originator's request]".
-X.3.816 records/navigator_accounts/register.json — the data of records/navigator_accounts.
-X.3.817 records/necessity/nine_output.txt — the output of records/necessity, reproduced by the embedded computation.
-X.3.818 records/nine_zero/compute_output.txt — the output of records/nine_zero, reproduced by the embedded computation.
-X.3.819 records/oef/cbr_example.txt — CONSTRAINT BOUNDARY REGISTER (M336; L-536).
-X.3.820 records/oef/congruence.json — the data of records/oef.
-X.3.821 records/oef/consensus_example.txt — PERSPECTIVE AND CONSENSUS REGISTER (M338; L-537).
-X.3.822 records/oef/consequences.json — the data of records/oef.
-X.3.823 records/oef/instrument_map.json — the data of records/oef.
-X.3.824 records/oef/law_review.json — the data of records/oef.
-X.3.825 records/oef/nested_example.txt — NESTED MANIFESTATION RECORD (M337; L-537).
-X.3.826 records/oef/transduction_example.txt — TRANSDUCTION RECORD (M334; L-536).
-X.3.827 records/opal/compute_output.txt — the output of records/opal, reproduced by the embedded computation.
-X.3.828 records/open/register.json — the data of records/open.
-X.3.829 records/open/register.txt — THE REGISTER OF OPEN ITEMS (Core Part 12, item 39) -- 33 items, each closed only when its condition is met by those named.
-X.3.830 records/osl/adaptor_rs.js — website code (adaptor_rs.js).
-X.3.831 records/osl/frames/L-467.osl — Core L-467, The Welcome Law, as an OmegaSL rule frame (pilot of Protocol v2.0). The English text of the Core is authoritative.
-X.3.832 records/osl/frames/L-506.osl — Core L-506, The AI Caveat Law (its placement clause), as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.833 records/osl/frames/L-542.osl — Core L-542, The Closing Proposal Law, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.834 records/osl/frames/L-549-9.osl — Core L-549 (9), One frame for every output, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.835 records/osl/frames/L-560.osl — Core L-560, The Primary Directive, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.836 records/osl/manifest.json — the data of records/osl.
-X.3.837 records/osl/suite/crosscheck.js — website code (crosscheck.js).
-X.3.838 records/parallel/example_schedule.txt — wave  1 (6 in parallel): B:freeze, BT:seal, MATH-GATE, o1:measure-freeze, pA:freeze, pB:freeze.
-X.3.839 records/parallel/isolation_result.txt — ISOLATION TEST -- every CI step of omega42-ci.yml (47 steps), 10 October 2026.
-X.3.840 records/phase/example.txt — M331 PHASE-SPACE READING (Core Part 3.57) | r = (3, 9, 5), anchor P3; state v = (3, 0), on Wheel (orbit of 8).
-X.3.841 records/phonetic/cmudict_check.txt — M332 THE SYLLABLE RULE AGAINST THE CMU PRONOUNCING DICTIONARY | cmudict.dict | 126052 headwords.
-X.3.842 records/phonetic/example.txt — M332 THE LAW OF THE PHONETIC VOTE | anchor = the majority of (r1, r2, r3), r1 when all differ (Core Part 1.4).
-X.3.843 records/phonetic/rule_check.txt — M332 THE SYLLABLE RULE AGAINST 87 WORDS WITH DICTIONARY COUNTS | agreement 57 of 87 = 0.655.
-X.3.844 records/phonetic/syllable_list.txt — Words with their syllable counts as standard dictionary syllabification gives them, entered by the Navigator on.
-X.3.845 records/physics/mappings.json — the data of records/physics.
-X.3.846 records/physics/relations.json — the data of records/physics.
-X.3.847 records/physics/relations_classified.json — the data of records/physics.
-X.3.848 records/pilot_01/00_freeze.txt — Omega42 PHYSICAL PILOT 01 -- METHOD CALIBRATION OF THE SPECTRAL SCREEN C11 (Core 3.32; Companion 43.8, stage 1).
-X.3.849 records/pilot_01/01_timestamp.txt — the freeze time of records/pilot_01.
-X.3.850 records/pilot_01/02_freeze_sha256.txt — a hash of records/pilot_01, stated before the result.
-X.3.851 records/pilot_01/03_ledger.txt — PILOT 01 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.852 records/pilot_01/compute_output.txt — the output of records/pilot_01, reproduced by the embedded computation.
-X.3.853 records/pilot_02/00_freeze.txt — Omega42 PHYSICAL PILOT 02 -- THE REVISED SPECTRAL SCREEN C11', WITH HELD-OUT NULL SYSTEMS.
-X.3.854 records/pilot_02/01_timestamp.txt — the freeze time of records/pilot_02.
-X.3.855 records/pilot_02/02_freeze_sha256.txt — a hash of records/pilot_02, stated before the result.
-X.3.856 records/pilot_02/03_ledger.txt — PILOT 02 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.857 records/pilot_02/compute_output.txt — the output of records/pilot_02, reproduced by the embedded computation.
-X.3.858 records/pilot_03/00_freeze.txt — Omega42 PHYSICAL PILOT 03 -- THE GOLDEN SCREEN, AND THE S4 TEST ON THE LEDGER'S NEAREST CANDIDATE.
-X.3.859 records/pilot_03/01_timestamp.txt — the freeze time of records/pilot_03.
-X.3.860 records/pilot_03/02_freeze_sha256.txt — a hash of records/pilot_03, stated before the result.
-X.3.861 records/pilot_03/03_ledger.txt — PILOT 03 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.862 records/pilot_03/compute_output.txt — the output of records/pilot_03, reproduced by the embedded computation.
-X.3.863 records/pilot_04/00_freeze.txt — Omega42 PHYSICAL PILOT 04 -- S5 FOR THE ANYON CANDIDATE: NULL THEORIES ON THE SAME LABEL GROUP.
-X.3.864 records/pilot_04/01_timestamp.txt — the freeze time of records/pilot_04.
-X.3.865 records/pilot_04/02_freeze_sha256.txt — a hash of records/pilot_04, stated before the result.
-X.3.866 records/pilot_04/03_ledger.txt — PILOT 04 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.867 records/pilot_04/compute_output.txt — the output of records/pilot_04, reproduced by the embedded computation.
-X.3.868 records/positive_geometry/compute_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
-X.3.869 records/positive_geometry/independent_check_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
-X.3.870 records/prior_art/README.md — Prior Art Ledger.
-X.3.871 records/prior_art/build_dates.json — the data of records/prior_art.
-X.3.872 records/prior_art/innovation_commons.json — the data of records/prior_art.
-X.3.873 records/prior_art/ledger.jsonl — the file records/prior_art/ledger.jsonl.
-X.3.874 records/provenance/attribution_2026-11-20.md — Attribution of relayed AI contributions, 20 November 2026.
-X.3.875 records/provenance/ledger.json — the Provenance and Contamination Ledger: each recorded provision with its origin and the Originator's degree (Core BF-10; Companion 24.7, Core Part 69).
-X.3.876 records/provenance/ledger.txt — the Provenance and Contamination Ledger as printed by tools/utility.py --provenance.
-X.3.877 records/provenance/transcripts.json — the data of records/provenance.
-X.3.878 records/pvir/register.json — the data of records/pvir.
-X.3.879 records/questions/register.json — the data of records/questions.
-X.3.880 records/relationships/register.json — the data of records/relationships.
-X.3.881 records/release_record_Rev450.txt — RELEASE RECORD -- Omega42 V335 Rev.450 STABLE | 9 October 2026.
-X.3.882 records/releases/manifest.json — the data of records/releases.
-X.3.883 records/resonance/cube_group_panel.txt — CUBE-GROUP PANEL -- FROZEN CLASS AND FEATURES (avenue 11; seq_0033 recommendation 3; FROZEN 23 October 2026, SEQ 36, before any score).
-X.3.884 records/resonance/cube_group_panel_output.txt — the output of records/resonance, reproduced by the embedded computation.
-X.3.885 records/restored_instruments/echo_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
-X.3.886 records/restored_instruments/human_condition_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
-X.3.887 records/restored_math/compute_output.txt — the output of records/restored_math, reproduced by the embedded computation.
-X.3.888 records/sessions/companion_parts_73_99_as_kept.txt — COMPANION PARTS 73 TO 99 AS KEPT IN SESSION FORM, BEFORE THEIR PRESENT-STATE REWRITE (23 October 2026).
-X.3.889 records/spectra/gaps_V1.5.json — the data of records/spectra.
-X.3.890 records/spectral_rivals/compute_output.txt — the output of records/spectral_rivals, reproduced by the embedded computation.
-X.3.891 records/spectral_rivals/ground_9.txt — GROUND mod 9 | period 24 | cycle census [(1, 1), (8, 1), (24, 3)].
-X.3.892 records/spectral_selection/compute_output.txt — the output of records/spectral_selection, reproduced by the embedded computation.
-X.3.893 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.894 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.895 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
-X.3.896 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
-X.3.897 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
-X.3.898 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
-X.3.899 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
-X.3.900 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
-X.3.901 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
-X.3.902 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
-X.3.903 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
-X.3.904 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
-X.3.905 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
-X.3.906 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
-X.3.907 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
-X.3.908 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
-X.3.909 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.910 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
-X.3.911 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
-X.3.912 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.913 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
-X.3.914 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
-X.3.915 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.916 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
-X.3.917 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
-X.3.918 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
-X.3.919 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
-X.3.920 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
-X.3.921 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
-X.3.922 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.923 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
-X.3.924 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
-X.3.925 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
-X.3.926 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
-X.3.927 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
-X.3.928 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
-X.3.929 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.930 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.931 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
-X.3.932 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
-X.3.933 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.934 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
-X.3.935 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
-X.3.936 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
-X.3.937 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
-X.3.938 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
-X.3.939 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
-X.3.940 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
-X.3.941 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
-X.3.942 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
-X.3.943 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
-X.3.944 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
-X.3.945 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
-X.3.946 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
-X.3.947 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
-X.3.948 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
-X.3.949 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
-X.3.950 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
-X.3.951 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.952 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.953 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
-X.3.954 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
-X.3.955 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
-X.3.956 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
-X.3.957 records/stp/registry.json — the data of records/stp.
-X.3.958 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.959 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
-X.3.960 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.961 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
-X.3.962 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.963 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
-X.3.964 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
-X.3.965 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
-X.3.966 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
-X.3.967 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
-X.3.968 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.969 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
-X.3.970 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
-X.3.971 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
-X.3.972 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
-X.3.973 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.974 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
-X.3.975 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
-X.3.976 records/suite/protocol_pilot.json — the data of records/suite.
-X.3.977 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
-X.3.978 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
-X.3.979 records/theory/foundations.json — the data of records/theory.
-X.3.980 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
-X.3.981 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.982 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.983 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
-X.3.984 records/units/units.json — the data of records/units.
-X.3.985 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
-X.3.986 records/vault/research_note.txt — Ω42 Research Note.
-X.3.987 records/vault/research_note.txt.o42 — "header": {.
-X.3.988 records/waves/models.json — the data of records/waves.
-X.3.989 records/waves/six_cycle.json — the data of records/waves.
-X.3.990 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
-X.3.991 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
-X.3.992 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
-X.3.993 records/zero_tools/control_negative.txt — Comment.
-X.3.994 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
-X.3.995 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
-X.3.996 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
+X.3.607 records/history/fibonacci_heritage.md — Fibonacci heritage: how the Construct met the Fibonacci rhythm (CB-287, CB-288).
+X.3.608 records/hosting/org-site/README.md — Root of the host the-omega42-initiative.github.io (CB-280).
+X.3.609 records/hosting/org-site/index.html — a page of the website (index.html).
+X.3.610 records/hosting/org-site/robots.txt — User-agent:.
+X.3.611 records/hosting/org-site/sitemap.xml — the file records/hosting/org-site/sitemap.xml.
+X.3.612 records/howard/manuscripts.txt — MANUSCRIPT VERSION REGISTER -- "One Times One Equals Two" (Terrence DaShon Howard) (ADOPTED 23 October 2026, SEQ 36; APE-170).
+X.3.613 records/instances/seq_0022.txt — output SEQ 22 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.614 records/instances/seq_0023.txt — output SEQ 23 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.615 records/instances/seq_0024.txt — output SEQ 24 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.616 records/instances/seq_0025.txt — output SEQ 25 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.617 records/instances/seq_0026.txt — output SEQ 26 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.618 records/instances/seq_0027.txt — output SEQ 27 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.619 records/instances/seq_0028.txt — output SEQ 28 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.620 records/instances/seq_0029.txt — output SEQ 29 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.621 records/instances/seq_0030.txt — output SEQ 30 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.622 records/instances/seq_0031.txt — output SEQ 31 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.623 records/instances/seq_0032.txt — output SEQ 32 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.624 records/instances/seq_0033.txt — output SEQ 33 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.625 records/instances/seq_0034.txt — output SEQ 34 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.626 records/instances/seq_0035.txt — output SEQ 35 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.627 records/instances/seq_0036.txt — output SEQ 36 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.628 records/instances/seq_0037.txt — output SEQ 37 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.629 records/instances/seq_0038.txt — output SEQ 38 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.630 records/instances/seq_0039.txt — output SEQ 39 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.631 records/instances/seq_0040.txt — output SEQ 40 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.632 records/instances/seq_0041.txt — output SEQ 41 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.633 records/instances/seq_0042.txt — output SEQ 42 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.634 records/instances/seq_0043.txt — output SEQ 43 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.635 records/instances/seq_0044.txt — output SEQ 44 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.636 records/instances/seq_0045.txt — output SEQ 45 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.637 records/instances/seq_0046.txt — output SEQ 46 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.638 records/instances/seq_0047.txt — output SEQ 47 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.639 records/instances/seq_0048.txt — output SEQ 48 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.640 records/instances/seq_0049.txt — output SEQ 49 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.641 records/instances/seq_0050.txt — output SEQ 50 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.642 records/instances/seq_0051.txt — output SEQ 51 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.643 records/instances/seq_0052.txt — output SEQ 52 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.644 records/instances/seq_0053.txt — output SEQ 53 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.645 records/instances/seq_0054.txt — output SEQ 54 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.646 records/instances/seq_0055.txt — output SEQ 55 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.647 records/instances/seq_0056.txt — output SEQ 56 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.648 records/instances/seq_0057.txt — output SEQ 57 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.649 records/instances/seq_0058.txt — output SEQ 58 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.650 records/instances/seq_0059.txt — output SEQ 59 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.651 records/instances/seq_0060.txt — output SEQ 60 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.652 records/instances/seq_0061.txt — output SEQ 61 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.653 records/instances/seq_0062.txt — output SEQ 62 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.654 records/instances/seq_0063.txt — output SEQ 63 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.655 records/instances/seq_0064.txt — output SEQ 64 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.656 records/instances/seq_0065.txt — output SEQ 65 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.657 records/instances/seq_0066.txt — output SEQ 66 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.658 records/instances/seq_0067.txt — output SEQ 67 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.659 records/instances/seq_0068.txt — output SEQ 68 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.660 records/instances/seq_0069.txt — output SEQ 69 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.661 records/instances/seq_0070.txt — output SEQ 70 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.662 records/instances/seq_0071.txt — output SEQ 71 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.663 records/instances/seq_0072.txt — output SEQ 72 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.664 records/instances/seq_0073.txt — output SEQ 73 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.665 records/instances/seq_0074.txt — output SEQ 74 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.666 records/instances/seq_0075.txt — output SEQ 75 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.667 records/instances/seq_0076.txt — output SEQ 76 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.668 records/instances/seq_0077.txt — output SEQ 77 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.669 records/instances/seq_0078.txt — output SEQ 78 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.670 records/instances/seq_0079.txt — output SEQ 79 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.671 records/instances/seq_0080.txt — output SEQ 80 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.672 records/instances/seq_0081.txt — output SEQ 81 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.673 records/instances/seq_0082.txt — output SEQ 82 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.674 records/instances/seq_0083.txt — output SEQ 83 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.675 records/instances/seq_0084.txt — output SEQ 84 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.676 records/instances/seq_0085.txt — output SEQ 85 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.677 records/instances/seq_0086.txt — output SEQ 86 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.678 records/instances/seq_0087.txt — output SEQ 87 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.679 records/instances/seq_0088.txt — output SEQ 88 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.680 records/instances/seq_0089.txt — output SEQ 89 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.681 records/instances/seq_0090.txt — output SEQ 90 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.682 records/instances/seq_0091.txt — output SEQ 91 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.683 records/instances/seq_0092.txt — output SEQ 92 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.684 records/instances/seq_0093.txt — output SEQ 93 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.685 records/instances/seq_0094.txt — output SEQ 94 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.686 records/instances/seq_0095.txt — output SEQ 95 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.687 records/instances/seq_0096.txt — output SEQ 96 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.688 records/instances/seq_0097.txt — output SEQ 97 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.689 records/instances/seq_0098.txt — output SEQ 98 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.690 records/instances/seq_0099.txt — output SEQ 99 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.691 records/instances/seq_0100.txt — output SEQ 100 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.692 records/instances/seq_0101.txt — output SEQ 101 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.693 records/instances/seq_0102.txt — output SEQ 102 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.694 records/instances/seq_0103.txt — output SEQ 103 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.695 records/instances/seq_0104.txt — output SEQ 104 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.696 records/instances/seq_0105.txt — output SEQ 105 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.697 records/instances/seq_0106.txt — output SEQ 106 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.698 records/instances/seq_0107.txt — output SEQ 107 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.699 records/instances/seq_0108.txt — output SEQ 108 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.700 records/instances/seq_0109.txt — output SEQ 109 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.701 records/instances/seq_0110.txt — output SEQ 110 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.702 records/instances/seq_0111.txt — output SEQ 111 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.703 records/instances/seq_0112.txt — output SEQ 112 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.704 records/instances/seq_0113.txt — output SEQ 113 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.705 records/instances/seq_0114.txt — output SEQ 114 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.706 records/instances/seq_0115.txt — output SEQ 115 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.707 records/instances/seq_0116.txt — output SEQ 116 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.708 records/instances/seq_0117.txt — output SEQ 117 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.709 records/instances/seq_0118.txt — output SEQ 118 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.710 records/instances/seq_0119.txt — output SEQ 119 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.711 records/instances/seq_0120.txt — output SEQ 120 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.712 records/instances/seq_0121.txt — output SEQ 121 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.713 records/instances/seq_0122.txt — output SEQ 122 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.714 records/instances/seq_0123.txt — output SEQ 123 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.715 records/instances/seq_0124.txt — output SEQ 124 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.716 records/instances/seq_0125.txt — output SEQ 125 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.717 records/instances/seq_0126.txt — output SEQ 126 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.718 records/instances/seq_0127.txt — output SEQ 127 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.719 records/instances/seq_0128.txt — output SEQ 128 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.720 records/instances/seq_0129.txt — output SEQ 129 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.721 records/instances/seq_0130.txt — output SEQ 130 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.722 records/instances/seq_0131.txt — output SEQ 131 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.723 records/instances/seq_0132.txt — output SEQ 132 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.724 records/instances/seq_0133.txt — output SEQ 133 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.725 records/instances/seq_0134.txt — output SEQ 134 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.726 records/instances/seq_0135.txt — output SEQ 135 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.727 records/instances/seq_0136.txt — output SEQ 136 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.728 records/instances/seq_0137.txt — output SEQ 137 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.729 records/instances/seq_0138.txt — output SEQ 138 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.730 records/instances/seq_0139.txt — output SEQ 139 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.731 records/instances/seq_0140.txt — output SEQ 140 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.732 records/instances/seq_0141.txt — output SEQ 141 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.733 records/instances/seq_0142.txt — output SEQ 142 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.734 records/instances/seq_0143.txt — output SEQ 143 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.735 records/instances/seq_0144.txt — output SEQ 144 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.736 records/instances/seq_0145.txt — output SEQ 145 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.737 records/instances/seq_0146.txt — output SEQ 146 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.738 records/instances/seq_0147.txt — output SEQ 147 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.739 records/instances/seq_0148.txt — output SEQ 148 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.740 records/instances/seq_0149.txt — output SEQ 149 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.741 records/instances/seq_0150.txt — output SEQ 150 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.742 records/instances/seq_0151.txt — output SEQ 151 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.743 records/instances/seq_0152.txt — output SEQ 152 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.744 records/instances/seq_0153.txt — output SEQ 153 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.745 records/instances/seq_0154.txt — output SEQ 154 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.746 records/instances/seq_0155.txt — output SEQ 155 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.747 records/instances/seq_0156.txt — output SEQ 156 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.748 records/instances/seq_0157.txt — output SEQ 157 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.749 records/instances/seq_0158.txt — output SEQ 158 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.750 records/instances/seq_0159.txt — output SEQ 159 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.751 records/instances/seq_0160.txt — output SEQ 160 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.752 records/instances/seq_0161.txt — output SEQ 161 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.753 records/instances/seq_0162.txt — output SEQ 162 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.754 records/instances/seq_0163.txt — output SEQ 163 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.755 records/instances/seq_0164.txt — output SEQ 164 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.756 records/instances/seq_0165.txt — output SEQ 165 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.757 records/instances/seq_0166.txt — output SEQ 166 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.758 records/instances/seq_0167.txt — output SEQ 167 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.759 records/instances/seq_0168.txt — output SEQ 168 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.760 records/instances/seq_0169.txt — output SEQ 169 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.761 records/instances/seq_0170.txt — output SEQ 170 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.762 records/instances/seq_0171.txt — output SEQ 171 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.763 records/instances/seq_0172.txt — output SEQ 172 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.764 records/instances/seq_0173.txt — output SEQ 173 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.765 records/instances/seq_0174.txt — output SEQ 174 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.766 records/instances/seq_0175.txt — output SEQ 175 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.767 records/instances/seq_0176.txt — output SEQ 176 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.768 records/instances/seq_0177.txt — output SEQ 177 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.769 records/instances/seq_0178.txt — output SEQ 178 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.770 records/instances/seq_0179.txt — output SEQ 179 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.771 records/instances/seq_0180.txt — output SEQ 180 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.772 records/instances/seq_0181.txt — output SEQ 181 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.773 records/instances/seq_0182.txt — output SEQ 182 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.774 records/instances/seq_0183.txt — output SEQ 183 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.775 records/instances/seq_0184.txt — output SEQ 184 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.776 records/instances/seq_0185.txt — output SEQ 185 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.777 records/instruments/triggers.json — the data of records/instruments.
+X.3.778 records/introduction/audit.txt — INTRODUCTION: THE PHILOSOPHICAL AUDIT (Core L-533; Companion Part 140.3) -- 31 October 2026.
+X.3.779 records/introduction/drafts/approved_navigator_welcome.md — Ω42 — Welcome to a new way of seeing.
+X.3.780 records/introduction/drafts/earlier_opening.md — The opening of Core Part 0 as it stood before the Introduction to Omega42 (Core IN-00).
+X.3.781 records/introduction/drafts/introduction.md — Ω42 — Everything, in Eighty-One Places.
+X.3.782 records/introduction/drafts/opening_labels.json — the data of records/introduction/drafts.
+X.3.783 records/introduction/introduction.json — the data of records/introduction.
+X.3.784 records/introduction/legitimacy.json — the data of records/introduction.
+X.3.785 records/introduction/philosophy.json — the data of records/introduction.
+X.3.786 records/introduction/sources/rev442_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL, the stable release of 8 September 2026 (the Originator's Drive, modified 8 September 2026), Core Part 0 as read for records.
+X.3.787 records/introduction/sources/v336_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL = V336 Rev.2 STABLE, Co-Arising Edition (the Originator's Drive, 11 September 2026), Core Part 0 as read for records/first_c.
+X.3.788 records/inventory/dispositions.json — the data of records/inventory.
+X.3.789 records/inventory/rev389.inv — a release inventory (rev389.inv), read by tools/inventory_compare.py.
+X.3.790 records/inventory/rev431.inv — a release inventory (rev431.inv), read by tools/inventory_compare.py.
+X.3.791 records/inventory/rev442.inv — a release inventory (rev442.inv), read by tools/inventory_compare.py.
+X.3.792 records/inventory/v336r2.inv — a release inventory (v336r2.inv), read by tools/inventory_compare.py.
+X.3.793 records/lexicon/lexicon.json — the data of records/lexicon.
+X.3.794 records/library/register.json — the data of records/library.
+X.3.795 records/linguistics/study.txt — LINGUISTIC STUDY (amendment of 6 December 2026): the Rev.449 reference script against the amended one; 145 study questions, 222 stored.
+X.3.796 records/linguistics/study_corpus.txt — What is the meaning of life?.
+X.3.797 records/lynchpin/LAR-1.txt — LAR-1 -- THE LYNCHPIN ATLAS RULE (ADOPTED 23 October 2026, SEQ 36; proposed by APE-170, with Companion 97.5's additions).
+X.3.798 records/lynchpin/LAR-1_edges.txt — LAR-1 -- EDGE-SHARING, FROM THE PATENT'S TEXT (23 October 2026; US 11,117,065 B2, read at Google Patents).
+X.3.799 records/m267_pilot_01/00_freeze.txt — the M267 pilot freeze: the question, the twenty domains, the three conditions, the writers, the raters and the analysis, fixed before any reading (Core Part 3.18; Companion Part 71).
+X.3.800 records/m267_pilot_01/01_timestamp.txt — the freeze time of records/m267_pilot_01.
+X.3.801 records/m267_pilot_01/02_freeze_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
+X.3.802 records/m267_pilot_01/03_run_kit.txt — M267 PILOT 01 -- THE RUN KIT, FROZEN BEFORE ANY READING WAS WRITTEN (23 October 2026).
+X.3.803 records/m267_pilot_01/03_run_kit_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
+X.3.804 records/m267_pilot_01/KEY_LOST.txt — KEY LOST -- records/m267_pilot_01/key.txt.
+X.3.805 records/m267_pilot_01/SEALED_SHA256.txt — the M267 pilot: the hash of the sealed key (the key stays outside the documents while the pilot is open, Core Appendix R.4).
+X.3.806 records/m267_pilot_01/compute_output.txt — the output of records/m267_pilot_01, reproduced by the embedded computation.
+X.3.807 records/m267_pilot_01/navigator_brief.txt — the M267 pilot: the brief a writer receives, alone, in a fresh session.
+X.3.808 records/m267_pilot_01/rater_sheet.txt — the M267 pilot: the sheet a blind rater fills in.
+X.3.809 records/manifestation/compute_output.txt — the output of records/manifestation, reproduced by the embedded computation.
+X.3.810 records/mapping/giza_earth.json — the data of records/mapping.
+X.3.811 records/math/results.json — the data of records/math.
+X.3.812 records/math/status_uses.json — the data of records/math.
+X.3.813 records/multiverse/everett_output.txt — the output of records/multiverse, reproduced by the embedded computation.
+X.3.814 records/navcert/README.txt — records/navcert/ -- the Navigator's self-assessment (M370; Companion Part 201).
+X.3.815 records/navcert/navigator_self_assessment.json — the data of records/navcert.
+X.3.816 records/navigator_accounts/ACCOUNT-0001.md — QUESTION VERBATIM: "[the Navigator's Account of Omega42, written at the Originator's request]".
+X.3.817 records/navigator_accounts/register.json — the data of records/navigator_accounts.
+X.3.818 records/necessity/nine_output.txt — the output of records/necessity, reproduced by the embedded computation.
+X.3.819 records/nine_zero/compute_output.txt — the output of records/nine_zero, reproduced by the embedded computation.
+X.3.820 records/oef/cbr_example.txt — CONSTRAINT BOUNDARY REGISTER (M336; L-536).
+X.3.821 records/oef/congruence.json — the data of records/oef.
+X.3.822 records/oef/consensus_example.txt — PERSPECTIVE AND CONSENSUS REGISTER (M338; L-537).
+X.3.823 records/oef/consequences.json — the data of records/oef.
+X.3.824 records/oef/instrument_map.json — the data of records/oef.
+X.3.825 records/oef/law_review.json — the data of records/oef.
+X.3.826 records/oef/nested_example.txt — NESTED MANIFESTATION RECORD (M337; L-537).
+X.3.827 records/oef/transduction_example.txt — TRANSDUCTION RECORD (M334; L-536).
+X.3.828 records/opal/compute_output.txt — the output of records/opal, reproduced by the embedded computation.
+X.3.829 records/open/register.json — the data of records/open.
+X.3.830 records/open/register.txt — THE REGISTER OF OPEN ITEMS (Core Part 12, item 39) -- 33 items, each closed only when its condition is met by those named.
+X.3.831 records/osl/adaptor_rs.js — website code (adaptor_rs.js).
+X.3.832 records/osl/frames/L-467.osl — Core L-467, The Welcome Law, as an OmegaSL rule frame (pilot of Protocol v2.0). The English text of the Core is authoritative.
+X.3.833 records/osl/frames/L-506.osl — Core L-506, The AI Caveat Law (its placement clause), as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.834 records/osl/frames/L-542.osl — Core L-542, The Closing Proposal Law, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.835 records/osl/frames/L-549-9.osl — Core L-549 (9), One frame for every output, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.836 records/osl/frames/L-560.osl — Core L-560, The Primary Directive, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.837 records/osl/manifest.json — the data of records/osl.
+X.3.838 records/osl/suite/crosscheck.js — website code (crosscheck.js).
+X.3.839 records/parallel/example_schedule.txt — wave  1 (6 in parallel): B:freeze, BT:seal, MATH-GATE, o1:measure-freeze, pA:freeze, pB:freeze.
+X.3.840 records/parallel/isolation_result.txt — ISOLATION TEST -- every CI step of omega42-ci.yml (47 steps), 10 October 2026.
+X.3.841 records/phase/example.txt — M331 PHASE-SPACE READING (Core Part 3.57) | r = (3, 9, 5), anchor P3; state v = (3, 0), on Wheel (orbit of 8).
+X.3.842 records/phonetic/cmudict_check.txt — M332 THE SYLLABLE RULE AGAINST THE CMU PRONOUNCING DICTIONARY | cmudict.dict | 126052 headwords.
+X.3.843 records/phonetic/example.txt — M332 THE LAW OF THE PHONETIC VOTE | anchor = the majority of (r1, r2, r3), r1 when all differ (Core Part 1.4).
+X.3.844 records/phonetic/rule_check.txt — M332 THE SYLLABLE RULE AGAINST 87 WORDS WITH DICTIONARY COUNTS | agreement 57 of 87 = 0.655.
+X.3.845 records/phonetic/syllable_list.txt — Words with their syllable counts as standard dictionary syllabification gives them, entered by the Navigator on.
+X.3.846 records/physics/mappings.json — the data of records/physics.
+X.3.847 records/physics/relations.json — the data of records/physics.
+X.3.848 records/physics/relations_classified.json — the data of records/physics.
+X.3.849 records/pilot_01/00_freeze.txt — Omega42 PHYSICAL PILOT 01 -- METHOD CALIBRATION OF THE SPECTRAL SCREEN C11 (Core 3.32; Companion 43.8, stage 1).
+X.3.850 records/pilot_01/01_timestamp.txt — the freeze time of records/pilot_01.
+X.3.851 records/pilot_01/02_freeze_sha256.txt — a hash of records/pilot_01, stated before the result.
+X.3.852 records/pilot_01/03_ledger.txt — PILOT 01 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.853 records/pilot_01/compute_output.txt — the output of records/pilot_01, reproduced by the embedded computation.
+X.3.854 records/pilot_02/00_freeze.txt — Omega42 PHYSICAL PILOT 02 -- THE REVISED SPECTRAL SCREEN C11', WITH HELD-OUT NULL SYSTEMS.
+X.3.855 records/pilot_02/01_timestamp.txt — the freeze time of records/pilot_02.
+X.3.856 records/pilot_02/02_freeze_sha256.txt — a hash of records/pilot_02, stated before the result.
+X.3.857 records/pilot_02/03_ledger.txt — PILOT 02 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.858 records/pilot_02/compute_output.txt — the output of records/pilot_02, reproduced by the embedded computation.
+X.3.859 records/pilot_03/00_freeze.txt — Omega42 PHYSICAL PILOT 03 -- THE GOLDEN SCREEN, AND THE S4 TEST ON THE LEDGER'S NEAREST CANDIDATE.
+X.3.860 records/pilot_03/01_timestamp.txt — the freeze time of records/pilot_03.
+X.3.861 records/pilot_03/02_freeze_sha256.txt — a hash of records/pilot_03, stated before the result.
+X.3.862 records/pilot_03/03_ledger.txt — PILOT 03 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.863 records/pilot_03/compute_output.txt — the output of records/pilot_03, reproduced by the embedded computation.
+X.3.864 records/pilot_04/00_freeze.txt — Omega42 PHYSICAL PILOT 04 -- S5 FOR THE ANYON CANDIDATE: NULL THEORIES ON THE SAME LABEL GROUP.
+X.3.865 records/pilot_04/01_timestamp.txt — the freeze time of records/pilot_04.
+X.3.866 records/pilot_04/02_freeze_sha256.txt — a hash of records/pilot_04, stated before the result.
+X.3.867 records/pilot_04/03_ledger.txt — PILOT 04 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.868 records/pilot_04/compute_output.txt — the output of records/pilot_04, reproduced by the embedded computation.
+X.3.869 records/positive_geometry/compute_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
+X.3.870 records/positive_geometry/independent_check_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
+X.3.871 records/prior_art/README.md — Prior Art Ledger.
+X.3.872 records/prior_art/build_dates.json — the data of records/prior_art.
+X.3.873 records/prior_art/innovation_commons.json — the data of records/prior_art.
+X.3.874 records/prior_art/ledger.jsonl — the file records/prior_art/ledger.jsonl.
+X.3.875 records/provenance/attribution_2026-11-20.md — Attribution of relayed AI contributions, 20 November 2026.
+X.3.876 records/provenance/ledger.json — the Provenance and Contamination Ledger: each recorded provision with its origin and the Originator's degree (Core BF-10; Companion 24.7, Core Part 69).
+X.3.877 records/provenance/ledger.txt — the Provenance and Contamination Ledger as printed by tools/utility.py --provenance.
+X.3.878 records/provenance/transcripts.json — the data of records/provenance.
+X.3.879 records/pvir/register.json — the data of records/pvir.
+X.3.880 records/questions/register.json — the data of records/questions.
+X.3.881 records/relationships/register.json — the data of records/relationships.
+X.3.882 records/release_record_Rev450.txt — RELEASE RECORD -- Omega42 V335 Rev.450 STABLE | 9 October 2026.
+X.3.883 records/releases/manifest.json — the data of records/releases.
+X.3.884 records/resonance/cube_group_panel.txt — CUBE-GROUP PANEL -- FROZEN CLASS AND FEATURES (avenue 11; seq_0033 recommendation 3; FROZEN 23 October 2026, SEQ 36, before any score).
+X.3.885 records/resonance/cube_group_panel_output.txt — the output of records/resonance, reproduced by the embedded computation.
+X.3.886 records/restored_instruments/echo_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
+X.3.887 records/restored_instruments/human_condition_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
+X.3.888 records/restored_math/compute_output.txt — the output of records/restored_math, reproduced by the embedded computation.
+X.3.889 records/sessions/companion_parts_73_99_as_kept.txt — COMPANION PARTS 73 TO 99 AS KEPT IN SESSION FORM, BEFORE THEIR PRESENT-STATE REWRITE (23 October 2026).
+X.3.890 records/spectra/gaps_V1.5.json — the data of records/spectra.
+X.3.891 records/spectral_rivals/compute_output.txt — the output of records/spectral_rivals, reproduced by the embedded computation.
+X.3.892 records/spectral_rivals/ground_9.txt — GROUND mod 9 | period 24 | cycle census [(1, 1), (8, 1), (24, 3)].
+X.3.893 records/spectral_selection/compute_output.txt — the output of records/spectral_selection, reproduced by the embedded computation.
+X.3.894 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.895 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.896 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
+X.3.897 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
+X.3.898 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
+X.3.899 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
+X.3.900 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
+X.3.901 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
+X.3.902 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
+X.3.903 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
+X.3.904 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
+X.3.905 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
+X.3.906 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
+X.3.907 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
+X.3.908 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
+X.3.909 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
+X.3.910 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.911 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
+X.3.912 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
+X.3.913 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.914 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
+X.3.915 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
+X.3.916 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.917 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
+X.3.918 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
+X.3.919 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
+X.3.920 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
+X.3.921 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
+X.3.922 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
+X.3.923 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.924 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
+X.3.925 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
+X.3.926 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
+X.3.927 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
+X.3.928 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
+X.3.929 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
+X.3.930 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.931 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.932 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
+X.3.933 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
+X.3.934 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.935 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
+X.3.936 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
+X.3.937 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
+X.3.938 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
+X.3.939 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
+X.3.940 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
+X.3.941 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
+X.3.942 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
+X.3.943 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
+X.3.944 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
+X.3.945 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
+X.3.946 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
+X.3.947 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
+X.3.948 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
+X.3.949 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
+X.3.950 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
+X.3.951 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
+X.3.952 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.953 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.954 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
+X.3.955 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
+X.3.956 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
+X.3.957 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
+X.3.958 records/stp/registry.json — the data of records/stp.
+X.3.959 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.960 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
+X.3.961 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.962 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
+X.3.963 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.964 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
+X.3.965 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
+X.3.966 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
+X.3.967 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
+X.3.968 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
+X.3.969 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.970 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
+X.3.971 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
+X.3.972 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
+X.3.973 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
+X.3.974 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.975 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
+X.3.976 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
+X.3.977 records/suite/protocol_pilot.json — the data of records/suite.
+X.3.978 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
+X.3.979 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
+X.3.980 records/theory/foundations.json — the data of records/theory.
+X.3.981 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
+X.3.982 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.983 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.984 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
+X.3.985 records/units/units.json — the data of records/units.
+X.3.986 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
+X.3.987 records/vault/research_note.txt — Ω42 Research Note.
+X.3.988 records/vault/research_note.txt.o42 — "header": {.
+X.3.989 records/waves/models.json — the data of records/waves.
+X.3.990 records/waves/six_cycle.json — the data of records/waves.
+X.3.991 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
+X.3.992 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
+X.3.993 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
+X.3.994 records/zero_tools/control_negative.txt — Comment.
+X.3.995 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
+X.3.996 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
+X.3.997 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
 X.4 The website: its configuration, layout, pages, styles, the in-browser Strike app and its tests.
 X.4.1 site/assets/Beyond-Prompt-Engineering.md — Omega42 — Beyond Prompt Engineering.
 X.4.2 site/assets/From-Fibonacci-to-Omega42.md — From Fibonacci to Omega42 — the seed is not the tree.
