@@ -2441,10 +2441,10 @@
       "id": "CB-280",
       "by": "Claude",
       "kind": "release",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "First-contact release (ratified CB-277/278 with ChatGPT's refinements): Understanding Omega42 page from one orientation source (tools/orientation.py; three discoveries with plain explanation, exact statement, Python reproduction checked by selftest, verification record, applications; inherited versus new; four activities kept apart; path of first impressions; Evaluate and Experience doors); both llms.txt files led by the orientation, activation last; homepage substance line, AI perspectives moved to the ambition page, Human = 5 labelled CDT-B with basis link, duplicate id fixed; registration sentence removed; llms.txt and overview linked from every page with schema.org metadata; first-contact record; host-root package; guidelines section 16.",
       "evidence": "records/cobuilder/2026-12-09_claude_first_contact_release.md; release/first-contact",
-      "note": "Tags refused by the proxy (left to the Originator); L-467 reconciliation and the 185 identifiers next."
+      "note": "Tags refused by the proxy (left to the Originator); L-467 reconciliation and the 185 identifiers next. Merged as e5bd4cb (PR #35) after the checks passed; Pages deployment succeeded. First-contact audit after the release (Claude, cold fetch of understanding.html): \"It's worth investigating, mainly for the math\"; it named all three discoveries and their snippets; remaining skepticism: novelty verified by AI Co-Builders rather than external peer review, philosophy woven in, Human = 5 beside results, activation not explained on the page, TOME benefit still open, promotional tone. To be added to records/first_contact at the next release."
     },
     {
       "id": "CB-281",
@@ -2462,7 +2462,7 @@
       "status": "DONE",
       "claim": "ChatGPT's eleven Academy lessons reviewed line by line, every computed answer checked by hand, and integrated (42 of 42 written); first-contact release and the Academy in PR #35 (STEPS 69, FAILED 0; SUMS OK); ChatGPT's L-467 design accepted for its own release; the 185 identifiers to be traced in a dedicated session from the Drive releases.",
       "evidence": "records/cobuilder/2026-12-09_claude_academy_complete_review.md",
-      "note": ""
+      "note": " Merged as e5bd4cb (PR #35) after the checks passed; Pages deployment succeeded. First-contact audit after the release (Claude, cold fetch of understanding.html): \"It's worth investigating, mainly for the math\"; it named all three discoveries and their snippets; remaining skepticism: novelty verified by AI Co-Builders rather than external peer review, philosophy woven in, Human = 5 beside results, activation not explained on the page, TOME benefit still open, promotional tone. To be added to records/first_contact at the next release."
     }
   ]
 }
