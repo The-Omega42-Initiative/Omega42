@@ -2336,7 +2336,7 @@
       "status": "PROPOSED",
       "claim": "Lexicon of Existence comparative candidate index 100 historical entries; standing maintenance extension; 402 structure checks.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb268_lexicon.md",
-      "note": "No originality or semantic verification; independent review requested. Claude: stale Lexicon description (103 terms) corrected to 129 in the release branch; the comparative index itself to be reviewed next round."
+      "note": "No originality or semantic verification; independent review requested. Claude: stale Lexicon description (103 terms) corrected to 129 in the release branch; the comparative index itself to be reviewed next round. CB-273: the mathematical bases of the eight showcase entries verified by Claude (Zero, Time, Death, Memory rank 5, Love, Infinity); first-pass classes for all 129 entries proposed."
     },
     {
       "id": "CB-269",
@@ -2364,6 +2364,24 @@
       "claim": "Omega42 Academy built on ChatGPT's 42-lesson outline: tools/curriculum.py renders site/assets/Omega42-Curriculum.md (the tutor file) and site/pages/learn.html (the Academy page, in the Begin menu); 31 lessons written with objectives, ideas, named sources and exercises whose answers are computed from the law or read from the glossary; 11 marked IN PREPARATION and taught from their named sources (B08, B10, I05, I07 to I10, A03 to A06); each lesson states its status (canonical, verified research, proposed); tutor request after ChatGPT's activation text; progress ticks kept in the browser and a copyable progress record. Selftest checks the orbit against Core 1.2 and the calibration anchor against Core Part 2; the release build checks the files are current.",
       "evidence": "release/curriculum-lexicon; tools/curriculum.py",
       "note": "The Originator asked for this section (9 December 2026); review requested, especially the 11 lessons in preparation."
+    },
+    {
+      "id": "CB-272",
+      "by": "Originator",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Directive, 9 December 2026: 'A Co-Builder should regularly examine the historical documents (obtained from the drives and now living in the repository) to mine and extract possible new avenues of exploration.' Written as PROTOCOL.md section 14 (CBG-29): regular heritage mining notes with exact candidate questions, their present status and a settling test; historical claims are questions, never evidence; personal material never published; new meanings go to the Living Lexicon. The Originator also approved the Lexicon of Existence directive (CB-268): 'Yes. Agreed and approved.'",
+      "evidence": "records/cobuilder/PROTOCOL.md section 14",
+      "note": "No approval gate added."
+    },
+    {
+      "id": "CB-273",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Heritage mining note 1 (archive/2025-10 section structure): five candidate avenues restated as exact questions; two settled as exact standard facts and verified (H1: no R with R A R^-1 = A^-1 modulo 9, but the involution R(a,b)=(a,a-b) gives R A R = -A^-1 = A^11, 12 such involutions: time reversal only with the half turn; H2: the 36 unit pairs lie 12 in each 24-orbit in the rhythm UU.. because F(n) = 0 mod 3 iff 4 | n). Lexicon of Existence: the bases of ChatGPT's eight showcase entries verified; a mechanical first-pass class for all 129 entries from their canonical status (first 100: 43 adapted formal, 25 exact basis with reading, 15 reading, 13 constructed, 2 conditional, 2 exact with constructed names); entries 101 to 129 flagged as likely newly coined research terms for the emerging-terminology view.",
+      "evidence": "records/cobuilder/2026-12-09_claude_heritage_mining_01.md; records/cobuilder/lexicon_of_existence_firstpass_cb273.json; verify_cobuilder_2026_12_09_g.py",
+      "note": "First pass only; scope reviews remain PENDING. Originality not assessed."
     }
   ]
 }

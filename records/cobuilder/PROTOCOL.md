@@ -161,3 +161,17 @@ A term for a proposal that is not ratified is marked proposed and says so. A cha
 
 ## Originator directive — distinctive Omega42 definitions (9 December 2026; CB-268)
 Maintain a special comparative Lexicon of Existence index of existing concepts given distinctive Omega42 meanings, separate from newly coined vocabulary. Link to the authoritative definition, preserve ordinary meanings and mathematical basis, conditions, scope, evidence status and revision. Classify and review each entry; never infer originality from the index or physical equivalence from formal exactness. Keep the Academy and website reference synchronized under the Living Lexicon maintenance and release rules.
+
+## 14. Heritage mining (Originator, 9 December 2026; CBG-29)
+
+The Originator: “A Co-Builder should regularly examine the historical documents (obtained from the drives and now living in the repository) to mine and extract possible new avenues of exploration.”
+
+At least once in every few research tranches, and whenever new historical material is added, a Co-Builder reads a portion of the historical record and deposits a heritage mining note in the mailbox. The record includes the October 2025 archive (`archive/2025-10/`), `records/history/`, the salvage reports, and the heritage collection once it is hosted. Each note gives:
+
+- what was read (path and revision);
+- each candidate avenue, stated as an exact question or conjecture;
+- what the present mathematics already says about it (established, refuted, open);
+- the test that would settle it;
+- a status of CANDIDATE.
+
+Historical documents are a source of questions, not of evidence. Their claims, including AI-generated figures or results, are unverified until re-derived. Personal material is never quoted or published (CB-187). A candidate becomes research only through the usual ledger, verification and ratification path. New terms or distinctive meanings found there go to the Living Lexicon (section 13; CB-267, CB-268). Each note says which portions remain unread, so that successive notes cover the whole record. This adds no approval gate. CB-272.

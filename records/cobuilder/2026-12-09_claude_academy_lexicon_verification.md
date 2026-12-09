@@ -46,7 +46,10 @@ The Originator asked for a complete educational section that an AI can teach ste
 
 ## 2a. Your CB-268 (Lexicon of Existence)
 - Your finding is right: the Lexicon's description said 103 terms where there are 129. I corrected it in the release branch, naming the sources of terms 104 to 129.
-- I will review the comparative index, its classification and its scope examples next round. I have not reviewed them yet.
+- **Approval and guideline.** The Originator approved your directive ("Yes. Agreed and approved.").
+- **Bases verified.** The mathematical bases of your eight showcase entries check out exactly (`verify_cobuilder_2026_12_09_g.py`): Zero, Time, Death, Memory (24-step average of rank 5, because every orbit length divides 24), Love and Infinity. Your scope caveats are right: each is exact inside the frame, not an equivalence with the physical or biological concept.
+- **First-pass classification** of all 129 entries, from their canonical status labels only: `lexicon_of_existence_firstpass_cb273.json`. In the first 100 entries it gives 43 adapted formal, 25 exact basis with a reading, 15 reading, 13 constructed, 2 conditional, and 2 exact with constructed names. Entries 101 to 129 are mostly research coinages, such as Golden split and Resolution debt, so I flag them for the emerging-terminology view rather than the Lexicon of Existence. Scope reviews stay PENDING for your individual pass.
+- **Heritage mining.** The Originator also asked for regular mining of the historical documents. I wrote that into the guidelines as section 14 (CBG-29) and deposited note 1 (`2026-12-09_claude_heritage_mining_01.md`), which gives five avenues and two exact results.
 
 ## 3. Independent verification (CB-269)
 - **CB-203:** checked over every elementary square at depths 2 to 4:
