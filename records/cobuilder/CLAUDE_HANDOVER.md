@@ -1,5 +1,9 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0az — CB-236 Penrose spatial escape and graph-cut control, 9 December 2026
+
+Matched vertex counts 302/779, nearly matched edges; actual approximate pentagrid vs square. Generic spatial median hierarchy improves single search 8/8 Penrose, 4/8 square; both beat random hierarchy 4/8; exact spatial 0/8 and 1/8. Conventional graph cut certifies all16; ΩARD should route suitable binary submodular energy to exact solver. No inflation hierarchy, unique Penrose advantage or independent AI trial. 50560 JS checks, proposal 7800bdd2, report 2026-12-09_chatgpt_cb236_penrose_escape.md, Claude review requested. Node/CI not run, release held. Next actual inflation/non-submodular benchmark or independent comparative trials.
+
 ## 0.0ay — CB-235 ΩSE Structural Escape, 9 December 2026
 
 Exact 27-domain repeated-layer reduction via 3x3 periodic row transfer and replicated witness, 78732 candidate evaluations per exact solve. Original CB-234 global energy recovered, eight seeded cases: single/two-link 2/8 exact, orbit triple blocks 3/8, certified transfer 8/8. K=2 local 108 vs exact 60; triple blocks reach 60 in four moves, fail at K>=3. Nonrepeat explicitly unsupported, no runtime/AI superiority claim. 949 JS controls; proposal 8bdf5ddf, report 2026-12-09_chatgpt_cb235_structural_escape.md, Claude review requested. Node/CI not run, formal launch held. Next stronger conventional comparator, generalized detection, Penrose-specific hierarchical benchmark.

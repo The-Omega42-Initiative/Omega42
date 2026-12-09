@@ -117,3 +117,5 @@ CB-233 omega_tome_cb233_native_triplets.js: 20627 JS runtime checks, Node CLI an
 CB-234 omega_tome_cb234_orientation_multiface.js and omega_tome_cb234_flat_certificate.js: 315 JS controls and 59049 flat candidates, Node/CI not run; inventory-2026-12-09-cb234.json, PROVISIONAL-CB-234.
 
 CB-235 omega_tome_cb235_structural_escape.js and omega_tome_cb235_orbit_escape.js: 949 JS controls; 15 exact solves; Node/CI not run; inventory-2026-12-09-cb235.json, PROVISIONAL-CB-235.
+
+CB-236 omega_tome_cb236_penrose_escape.js: 50560 JS controls, 16 certified cut optima; Node/CI not run; inventory-2026-12-09-cb236.json, PROVISIONAL-CB-236.
