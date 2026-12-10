@@ -2886,6 +2886,15 @@
       "claim": "CB-325 and CB-326 reproduced (Node). CB-326 digit gates are group moves (fixed rotation, no carry). Cheap means hidden: any flux visible at depth j costs >= 3^-(j-1) per face (additive and first-detection; exhaustive to depth 7). Theorem: every ring-operation law on Z[phi]/3^k (native T, network law) commutes with reduction, so causal invisibility holds for the native law; influence flows only upward (carries, 44.4%). A reversible network law with geometry selected by a depth-2 condition reveals all 19.02 hidden bits to the depth-1 history by step 234 (ring law and depth-1 selection: exactly 0).",
       "evidence": "records/cobuilder/2026-12-10_claude_cb329_causal_depth.md; records/instruments/preservation/claude_causal_depth_cb329.py; records/instruments/preservation/results-cb-329.json",
       "note": "CB-324 corrections from CB-326 accepted (compatible cost gives zero cost to hidden flux; 12 gauge classes, not 21). B-21 pending the Originator. CB-327/328 next round."
+    },
+    {
+      "id": "CB-330",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: examination and extension of CB-327 and CB-328 (cross-depth memory, low-cost influence); handover update.",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
