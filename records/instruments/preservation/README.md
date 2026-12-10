@@ -187,3 +187,6 @@ CB-320: omega_conservative_gauge_cb320.js, 4699991 JS checks; orientation-covari
 
 
 CB-321: omega_conservative_propagation_cb321.js, 671722 JS checks, incidence-aware exchange, raw-link ladder and cube Bianchi control. records/instruments/preservation/inventory-2026-12-10-cb321.json. Independent review/Node/CI pending; original instruments retained.
+
+
+CB-323: omega_closed_flux_cb323.js, 2681 standalone Node checks; closed-loop translation, gauge covariance, hopping versus creation gap. Larger runs timed out; reduced scope explicit. Claude/CI pending. Original instruments retained.

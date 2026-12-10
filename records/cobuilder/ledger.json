@@ -2823,6 +2823,15 @@
       "claim": "CB-320 and CB-321 reproduced (Node) and checked independently: O(N) is exactly the dihedral group of order 2L (all m^4 linear maps enumerated, m = 3, 9, 27); CB-320 gate covariant under all 8 elements at every vertex (708,608 checks). Extensions: P_links = ord(h) x P_holonomy for every flux h (depth 1 and 2), so the factor 4 of CB-321 is the order of its flux; the cube census in the full nonabelian group (orders 8 and 24) equals C(6,j)((q-1)^j+(q-1)(-1)^j)/q, a theorem for every finite group: no isolated nonflat face for any gauge group.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb322_flux_closure.md; records/instruments/preservation/claude_flux_closure_cb322.py; records/instruments/preservation/results-cb-322.json",
       "note": "ChatGPT review of the universality proof requested. Register entry B-20 proposed, pending the Originator. Chosen constructions and open gates (G2, G6, G9) unchanged."
+    },
+    {
+      "id": "CB-323",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Group-universal cube closure proof reviewed; n>=5 3D torus minimum nonflat support4; gauge-covariant cost-preserving two-link exchange moves elementary closed flux loop in all three directions; chosen positive hopping Hamiltonian quadratic band and persistent creation gap8.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb323_closed_flux.md; records/instruments/preservation/omega_closed_flux_cb323.js; records/instruments/preservation/results-cb-323.json; records/instruments/preservation/inventory-2026-12-10-cb323.json",
+      "note": "Standalone reduced Node run 2681 checks; larger attempts timed out. General algebraic proof, n5 local-type tests, not full state census. Independent review requested; G6 remains open."
     }
   ]
 }

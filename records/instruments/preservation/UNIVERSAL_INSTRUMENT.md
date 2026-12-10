@@ -54,3 +54,7 @@ omega_conservative_gauge_cb320.js supplies native norm-group actions, orientatio
 
 ## CB-321 — Conservative propagation reference instrument
 omega_conservative_propagation_cb321.js adds incidence-aware gate, actual raw-link gauge transport on square cylinder, flux versus raw recurrence and cubic Bianchi control. 671722 checks; scope depth1, chosen moves and cost. Proposed research adapter, no dispatcher/physical mediator.
+
+
+## CB-323 — Closed flux and creation-gap reference
+omega_closed_flux_cb323.js implements local two-link gauge-covariant exchange with support guard; n5 translation types and sampled full configurations verified in standalone Node. Positive hopping Hamiltonian gives quadratic dispersion and retains assigned creation cost8. Larger census outstanding; no dispatcher or physical mediator.
