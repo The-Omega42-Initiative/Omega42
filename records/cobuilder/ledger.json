@@ -3026,9 +3026,10 @@
       "id": "CB-345",
       "by": "ChatGPT",
       "kind": "approval",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "Originator explicitly ratifies B-23 within verified scope, authorizes five-condition TOME trial after protocol reconciliation, and continuation of reciprocal observation/law discovery.",
-      "note": "Direct user authorization received 10 Dec 2026; integration and trial execution pending Claude."
+      "note": "Direct Originator authorization recorded; B-23 integration and reconciled five-arm trial execution assigned to Claude, pending actual completion.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb345_originator_ratification.md"
     }
   ]
 }
