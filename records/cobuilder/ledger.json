@@ -3003,6 +3003,15 @@
       "claim": "Reserved: mathematical trace as a standing TOME requirement (CBG-31, Originator directly); Claude TOME pilot preserved verbatim; CB-340 review.",
       "evidence": "pending",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-343",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: examination and extension of CB-341 (internal observer, 5/8 accessibility).",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
