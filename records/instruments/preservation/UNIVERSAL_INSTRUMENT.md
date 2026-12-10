@@ -22,3 +22,7 @@ omega_universal_graph_cb309.js exports graphCore(n) n1..7 with adjacency, triang
 
 ## CB-310 — Covariant accessibility regression
 omega_covariant_accessibility_cb310.js independently reproduces CB309 original component counts and verifies expanded donor-set classification. 2191392 checks. Retain as standalone oracle for future shared graph and recurrence adapters. No dispatcher or shared recurrence solver yet.
+
+
+## CB-311 — Shared recurrence module implemented
+omega_universal_recurrence_cb311.js exports recurrence(input,core) with bounded exact F9 quotient enumeration and BigInt fiber counts. Test omega_symmetry_recurrence_cb311.js compares original CB297/306 full histograms and diamond census; 1648394 JS assertions. Node/CI and independent review pending. Graph adapter and dispatcher outstanding.

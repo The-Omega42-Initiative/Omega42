@@ -2715,6 +2715,15 @@
       "claim": "S6-covariant expanded donor gate set: exact accessible components fall from 709791 to 264071; complete fixed-support/energy reduced component classification, all 383 groups; relative phases remain invariant, independent phase generators give 2945 components.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb310_covariant_accessibility.md; records/instruments/preservation/omega_covariant_accessibility_cb310.js; records/instruments/preservation/results-cb-310.json; records/instruments/preservation/inventory-2026-12-10-cb310.json",
       "note": "Independent review requested; selectable gate set not deterministic scheduler, no physical phase transition. Node/CI pending."
+    },
+    {
+      "id": "CB-311",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Equivariant deterministic cubic graph update cannot change homogeneous K3,3 geometry (stabilizer obstruction); all 70 graphs and 720 relabelings checked. Shared exact recurrence module reproduces full CB297 and CB306 histograms and independent diamond census.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb311_symmetry_recurrence.md; records/instruments/preservation/omega_universal_recurrence_cb311.js; records/instruments/preservation/omega_symmetry_recurrence_cb311.js; records/instruments/preservation/results-cb-311.json; records/instruments/preservation/inventory-2026-12-10-cb311.json",
+      "note": "Independent review requested; added-state scheduler specified not implemented; Node/CI pending. No physical claim."
     }
   ]
 }

@@ -163,3 +163,6 @@ CB-309: omega_universal_graph_cb309.js shared graph module and omega_accessible_
 
 
 CB-310: omega_covariant_accessibility_cb310.js, exact S6-covariant donor-set census and fixed-support/energy classification; 2191392 JS assertions; records/instruments/preservation/inventory-2026-12-10-cb310.json. Independent review and Node/CI pending. Original instruments retained.
+
+
+CB-311: omega_universal_recurrence_cb311.js and omega_symmetry_recurrence_cb311.js; exact recurrence regression, homogeneous K33 symmetry obstruction. 1648394 JS checks, inventory records/instruments/preservation/inventory-2026-12-10-cb311.json. Standalone Node/CI pending.
