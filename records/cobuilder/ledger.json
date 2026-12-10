@@ -3089,9 +3089,9 @@
       "id": "CB-352",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Apply CB-351 (ratified): practical doorway and three entrances on the homepage, communication hierarchy, reasons by person, functionality with status labels, a choice explorer that collects no data; messaging evaluation recorded as a design, not deployed.",
-      "evidence": "records/cobuilder/2026-12-10_claude_cb350_cb352_philosophy_iv_and_public_appeal.md; PR #52",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb350_cb352_philosophy_iv_and_public_appeal.md; PR #52 (merge 045d322), live-verified 10 December 2026",
       "note": "Number reserved before work."
     }
   ]
