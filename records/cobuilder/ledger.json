@@ -2544,6 +2544,15 @@
       "claim": "CB-290 verified: census to depth 5 (each depth adds 3^(k-1) orbits of length 8*3^(k-1)); no nonzero periodic 3-adic vector since det(A^n - I) = 1 - L_n + (-1)^n != 0 for n >= 1; speculative essay's boundaries agreed.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb291_cb290_check.md",
       "note": ""
+    },
+    {
+      "id": "CB-292",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Fibonacci Universe central public question authorized; homepage proposal; independent-product complexity boundary and exact census.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb292_fibonacci_universe.md",
+      "note": "Public direction approved; mathematical reproduction and implementation review pending."
     }
   ]
 }
