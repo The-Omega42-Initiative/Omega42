@@ -2859,6 +2859,15 @@
       "claim": "CRT balanced-ternary additive curvature cost yields reversible, gauge-covariant depth-commuting donor exchange with minimum8/3^(k-1); first-detection fixed-exchange obstruction; exact projected autonomy theorem excludes hidden-to-coarse classical influence under complete projection closure.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb326_depth_compatible_dynamics.md; records/instruments/preservation/omega_depth_compatible_cb326.js; records/instruments/preservation/results-cb-326.json; records/instruments/preservation/inventory-2026-12-10-cb326.json",
       "note": "CB324 Wilson rational bound accepted within scope; raw vs conjugacy degeneracy distinction. Chosen additive cost and reduced sector, no physical mediator. Independent verification requested."
+    },
+    {
+      "id": "CB-327",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Conservative three-deep to one-shallow occupancy exchange breaks projected closure, even equal total cost; exact finite autonomous memory census n3,6,9, non-Markov coarse dynamics and compatible negative control.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb327_cross_depth_memory.md; records/instruments/preservation/omega_cross_depth_memory_cb327.js; records/instruments/preservation/results-cb-327.json; records/instruments/preservation/inventory-2026-12-10-cb327.json",
+      "note": "Independent review requested. Reduced model, not physical gauge mediator; fixed shallow creation costs remain."
     }
   ]
 }

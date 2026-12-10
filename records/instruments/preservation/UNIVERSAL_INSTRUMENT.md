@@ -66,3 +66,7 @@ omega_depth_curvature_cb325.js computes first-detection cost, exact normalized i
 
 ## CB-326 — Depth-compatible exchange reference
 omega_depth_compatible_cb326.js implements CRT/balanced ternary coordinates, additive weighted cost and independent level donor banks, verifies inverse, conservation, covariance and all projections. 646066 checks; restricted rotation sector; no physical mediator or full lattice.
+
+
+## CB-327 — Cross-depth memory reference
+omega_cross_depth_memory_cb327.js: exact reduced occupancy permutation, conservation, recurrence and conditional entropy histories. 22404 checks; no raw gauge lattice implementation.

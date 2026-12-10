@@ -196,3 +196,6 @@ CB-325: omega_depth_curvature_cb325.js, 317196 JS checks; depth-filtered cost, v
 
 
 CB-326: omega_depth_compatible_cb326.js, 646066 JS checks; balanced digit additive cost, exact projection commutation and causal invisibility. Node/CI and independent review pending.
+
+
+CB-327: omega_cross_depth_memory_cb327.js; 22404 checks, conservative occupancy exchange and memory. Independent review pending.
