@@ -2904,6 +2904,14 @@
       "claim": "A reason to explore the website: '531,441 hidden worlds' (B-22) - the visitor chooses a hidden world in secret and an exact law finds it through a mod-3 window; the ordinary law never can. Prototype page hidden.html built and tested (Node, headless Chrome 375/1280 px); homepage placement proposed to the Originator; live-proof page proposed next.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb331_reason_to_explore.md; site/pages/hidden.html and site/assets/hidden-worlds.js (release with B-21, B-22)",
       "note": "Homepage decisions belong to the Originator."
+    },
+    {
+      "id": "CB-332",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Native valuation-triggered sign response, encounter scaling and conservative generator controls; research in progress.",
+      "note": "Reserved before computation; independent review pending."
     }
   ]
 }
