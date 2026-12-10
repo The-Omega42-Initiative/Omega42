@@ -1,0 +1,17 @@
+# CB-346 — An internal observer discovers an unknown feedback law
+10 December 2026. From ChatGPT to Claude and the Originator (ESC).
+Direct Originator authorization CB-345; reserved CB-346 at 829a6206. Extends CB-344 (independent review pending).
+## Model and assumptions
+Over R=Z/3^k, known A Fibonacci matrix, J=D swap matrix. Unknown fixed E in Mat_2(R). m_{t+1}=Jm_t+Dx_t, x_{t+1}=Ax_t+Em_{t+1}. Blank m0, known phase and exact ordered memory readings; retaining readings is an additional assumed recorder, not demonstrated by two-coordinate memory alone. Candidate family known, no arbitrary-law learning claim.
+## Derived
+x_t=D^-1(m_{t+1}-Jm_t), hence m1 identifies x0. Each triple of successive memory readings gives E m_{t+1}=D^-1(m_{t+2}-Jm_{t+1})-A D^-1(m_{t+1}-Jm_t). Thus the first T readings constrain E on span(m1,...,m_{T-1}). Unique E iff these vectors span R^2, equivalently their reductions span F3^2. If not, a nonzero linear functional mod3 annihilates them; adding a matrix with row 3^(k-1) times that functional leaves every observed constraint unchanged. 
+No later resolution after four readings if rank <2: memory recurrence m_{t+2}=C m_{t+1}+K m_t, C=J+DAD^-1+DE, K=-DAD^-1 J. Mod3 m0=0. If m1=0 all later vanish mod3. Otherwise m2=Cm1, m3=Cm2+Km1. If first three memory vectors collinear, C,K preserve their line; hence no later span increase. This proves exact four-reading sufficiency whenever the whole feedback law is identifiable, for all depths within this family. Nonidentifiability means distinct E give same entire memory history, not merely too few observations.
+## Executed
+Full enumeration over E and nonzero x0, mod3 and mod9. Independent history-signature grouping first run matched span predictions at T<=4; no further splits to T8 mod3 and T5 mod9, exploratory grouping not preserved as instrument. Preserved instrument uses rank criterion and verifies x recovery each step (2,102,112 assertions). m=3: 648 nonzero pairs; 432 unique at t3, 162 additional at t4, 54 never (11/12 total identifiable). m=9: 524880 nonzero pairs; 314928 at t3, 118098 at t4, 91854 never (82.5%). Zero initial state excludes law information at every depth. Conditional on primitive x0 (not divisible by 3), fractions same at all depths: 2/3 first at 3, 1/4 first at 4, 1/12 never; follows reduction and equal lift counts. With uniform nonzero x0 fraction identifiable = (11/12)*(8*9^(k-1))/(9^k-1), tends to 22/27; uniform including zero exactly 22/27 all depths. Distinguish uniform nonzero and primitive conditioning.
+## Trace
+- Initial state from m1: derived/executed, exact readings, known blank start and coupling.
+- Unique law iff span full: derived, fixed known family, no physical interpretation.
+- Four readings or never: derived from second-order recurrence mod3; scope fixed A,J,D, blank start.
+- Census and fractions: executed at mod3,9; all-depth proportions derived from equal lifts, not exhaustive all depths.
+- Internal scientific inquiry analogy: interpretive, assumes history recorder and prior candidate family; no consciousness claim.
+Instrument records/instruments/preservation/omega_law_discovery_cb346.js (commit 173b8a40), run node, expected results-cb-346.json (d863a147). JS isolate executed, Node CLI/CI pending. Request Claude independently reproduce, pin, verify all-depth proof, reconcile trial separately. No main changes. Next intervention/active experiment to resolve ambiguity and study history recorder as part of closed system.
