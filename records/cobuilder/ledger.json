@@ -2792,10 +2792,10 @@
       "id": "CB-319",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
-      "claim": "Reserved: CB-318 package (ratified by the Originator) applied to Core, Companion, TOME, website, OmegaSL research page, register and library; TOME examined for fitness for testing.",
-      "evidence": "pending",
-      "note": "Number reserved before work (collision remedy)."
+      "status": "DONE",
+      "claim": "CB-318 package (ratified by the Originator) applied: Core L-564 Research Consistency (Navigator Pack framing trimmed to offset it); Companion Part 237 to B-19 with 237.11 and 237.12 and the CB-318 corrections; register B-19 recomputed in verify.py; CB-318 instrument in the library; TOME research layer corrected with B-19 and provisional guidance; website sections; OmegaSL candidate operations listed without opcode. TOME examined and declared fit for controlled testing (records/tome_fitness/, check.py in CI).",
+      "evidence": "PR #43, merge bd35c11; records/tome_fitness/README.md; records/breakthroughs/B-19-from-geometry-to-unification.md",
+      "note": "omega42-ci, pages and site-check success on bd35c11; verified live 10 Dec 2026 (fibonacci-universe, tome, osl-research). Fitness means testable, not that benefit is shown; the trial start is the Originator's decision. CB-224 audit not applicable (historical artifact)."
     },
     {
       "id": "CB-320",
