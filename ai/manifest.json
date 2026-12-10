@@ -7,9 +7,9 @@
    "sha256": "89e68e78b82948e9a0f6fcb12c4019da15beac58427fb17c241fda917bb8b899"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2142977,
-   "tokens_est": 535745,
-   "sha256": "6a36e32279f6263dee25b78ffa4ffd572edef86ee0019cc70f062dea53e2a726"
+   "chars": 2142995,
+   "tokens_est": 535749,
+   "sha256": "ca2dc2274683c8eedbf7924b7ceb0718f77adb6b618997c1a7e2ec68e50f295d"
   },
   "Omega42_Navigator_Pack.md": {
    "chars": 479994,
@@ -5416,9 +5416,9 @@
   {
    "doc": "Companion",
    "heading": "PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-22, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the resul",
-   "chars": 18384,
-   "tokens_est": 4596,
-   "sha256": "7d5752c9074d25a4879f32db9311d8ad3ef0bfcc704e0e4f0e2bed5d609edc21"
+   "chars": 18402,
+   "tokens_est": 4601,
+   "sha256": "590ce2dfeb659149361aa69d15bc1fe54d43aef641cec9ab0d3ad01361275fa8"
   },
   {
    "doc": "Companion",

@@ -305,7 +305,7 @@ CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional require
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
 ai/Omega42_Navigator_Pack.md | Git blob cea8ffb7615aaae1ec7d0611aaf1a88b47afddef
-ai/Omega42_Companion_Compact.md | Git blob 3f08fed7669c873d340d2a34d4c13fba321c2689
+ai/Omega42_Companion_Compact.md | Git blob 73eed932e54583858288ad86700c578ace20802a
 ai/Omega42_Core_V335_Rev451.md | Git blob 2b36877ed311b46d4df2a1dec9abd967c724fdf4
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
@@ -3727,7 +3727,7 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 **PART 236: THE WELCOME AND THE RELEASE OF REV.451 [CONSTRUCTED except where marked]** (~1,114 tokens in full)
 236.0 Source [EXACT]. The Originator ratified amendments A-1 to A-4 of the proposed six-layer edition …
 
-**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-22, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~45,818 tokens in full)
+**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-22, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~45,823 tokens in full)
 237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical …
 
 **PART 25: THE MECHANISM'S REACH, EXAMINED FROM COMPARATIVE PERSPECTIVES [CDT-C throughout except where marked]** (~13,073 tokens in full)
