@@ -70,3 +70,6 @@ omega_depth_compatible_cb326.js implements CRT/balanced ternary coordinates, add
 
 ## CB-327 — Cross-depth memory reference
 omega_cross_depth_memory_cb327.js: exact reduced occupancy permutation, conservation, recurrence and conditional entropy histories. 22404 checks; no raw gauge lattice implementation.
+
+
+CB-328: low-cost influence reference, conserved reduced phase register and encounter probability; not physical coupling or raw gauge model.

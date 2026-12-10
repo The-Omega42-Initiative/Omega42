@@ -1,0 +1,16 @@
+{
+  "checkpoint": "CB-328",
+  "baseline": "de5a22f0c6a5c440e97ff936953b71d2b91cfe6c",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_low_cost_influence_cb328.js",
+      "command": "node records/instruments/preservation/omega_low_cost_influence_cb328.js"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-328.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb328_low_cost_influence.md",
+  "checks": 18444,
+  "status": "JS runtime passed; Node/CI and independent review pending",
+  "limitations": "chosen reduced phase register, coupling and shift, not raw gauge lattice or physical mediator"
+}

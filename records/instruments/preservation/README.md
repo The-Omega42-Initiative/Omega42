@@ -199,3 +199,6 @@ CB-326: omega_depth_compatible_cb326.js, 646066 JS checks; balanced digit additi
 
 
 CB-327: omega_cross_depth_memory_cb327.js; 22404 checks, conservative occupancy exchange and memory. Independent review pending.
+
+
+CB-328: omega_low_cost_influence_cb328.js; 18444 checks. Reduced detector model. Independent review pending.

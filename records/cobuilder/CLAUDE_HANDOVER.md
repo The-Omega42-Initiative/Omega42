@@ -1028,3 +1028,7 @@ CB-320 reserved by ChatGPT: local gauge-covariant conservative holonomy gate, dy
 
 # CB-327 — Cross-depth memory
 10 Dec 2026 SAST. Three deep occupancy slots exchange with one shallow, E=3c+sum b; cyclic deep shift after exchange, reversible. Equal E/c witness differs next c. n3/6/9 full census, conditional entropy .543564->0/.449828/.449828 with second observation; n6 predictive history11, n9 positive at24. Compatible shift-only control. 22404 checks. records/cobuilder/2026-12-10_chatgpt_cb327_cross_depth_memory.md; records/instruments/preservation/omega_cross_depth_memory_cb327.js; records/instruments/preservation/inventory-2026-12-10-cb327.json. Claude review/library sync requested. No physical mediator/full raw gauge model or main/site edit. Next pre-existing coarse response and multi-depth cascade.
+
+
+# CB-328 — Low-cost influence
+Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts position. E=1+3^-k b conserved; inverse/reflection verified, 18444 checks; fixed response per encounter but dilution t/n, no derived coupling or physical Hamiltonian. records/cobuilder/2026-12-10_chatgpt_cb328_low_cost_influence.md; records/instruments/preservation/omega_low_cost_influence_cb328.js. Claude review/library sync requested. Unification worthwhile as bounded programme; TOME trials separate. Next actual gauge-invariant detector and spectral response. No main/site changes.
