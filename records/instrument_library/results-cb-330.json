@@ -1,0 +1,58 @@
+{
+ "checks": 368,
+ "A_cb327_memory": {
+  "3": {
+   "states": 16,
+   "H_one_observation": 0.5435644431995964,
+   "H_two_observations": 0.0,
+   "observations_for_exact_prediction": 2
+  },
+  "6": {
+   "states": 128,
+   "H_one_observation": 0.5435644431995964,
+   "H_two_observations": 0.4498282858107661,
+   "observations_for_exact_prediction": 11
+  },
+  "9": {
+   "states": 1024,
+   "H_one_observation": 0.5435644431995964,
+   "H_two_observations": 0.4498282858107661,
+   "observations_for_exact_prediction": 44
+  },
+  "12": {
+   "states": 8192,
+   "H_one_observation": 0.5435644431995964,
+   "H_two_observations": 0.4498282858107661,
+   "observations_for_exact_prediction": 95
+  },
+  "15": {
+   "states": 65536,
+   "H_one_observation": 0.5435644431995964,
+   "H_two_observations": 0.4498282858107661,
+   "observations_for_exact_prediction": 169
+  }
+ },
+ "B_norm_level_sets": {
+  "1": {
+   "L_k": 4,
+   "unit_norm_classes": 2,
+   "class_size": 4
+  },
+  "2": {
+   "L_k": 12,
+   "unit_norm_classes": 6,
+   "class_size": 12
+  },
+  "3": {
+   "L_k": 36,
+   "unit_norm_classes": 18,
+   "class_size": 36
+  },
+  "4": {
+   "L_k": 108,
+   "unit_norm_classes": 54,
+   "class_size": 108
+  }
+ },
+ "D_kickback": "odd Fourier mode of p maps |0>+|1> of the deep bit to |0>-|1>"
+}

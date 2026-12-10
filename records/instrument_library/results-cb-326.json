@@ -1,0 +1,194 @@
+{
+  "checks": 646066,
+  "rows": [
+    {
+      "k": 1,
+      "rotationOrder": 4,
+      "minLoopCost": 8,
+      "tests": 1536,
+      "active": 4,
+      "projectionChecks": 1536
+    },
+    {
+      "k": 2,
+      "rotationOrder": 12,
+      "minLoopCost": 2.6666666666666665,
+      "tests": 3072,
+      "active": 8,
+      "projectionChecks": 6144
+    },
+    {
+      "k": 3,
+      "rotationOrder": 36,
+      "minLoopCost": 0.8888888888888888,
+      "tests": 4608,
+      "active": 12,
+      "projectionChecks": 13824
+    },
+    {
+      "k": 4,
+      "rotationOrder": 108,
+      "minLoopCost": 0.2962962962962963,
+      "tests": 6144,
+      "active": 16,
+      "projectionChecks": 24576
+    },
+    {
+      "k": 5,
+      "rotationOrder": 324,
+      "minLoopCost": 0.09876543209876543,
+      "tests": 7680,
+      "active": 20,
+      "projectionChecks": 38400
+    },
+    {
+      "k": 6,
+      "rotationOrder": 972,
+      "minLoopCost": 0.03292181069958848,
+      "tests": 9216,
+      "active": 24,
+      "projectionChecks": 55296
+    },
+    {
+      "k": 7,
+      "rotationOrder": 2916,
+      "minLoopCost": 0.010973936899862825,
+      "tests": 10752,
+      "active": 28,
+      "projectionChecks": 75264
+    },
+    {
+      "k": 8,
+      "rotationOrder": 8748,
+      "minLoopCost": 0.003657978966620942,
+      "tests": 12288,
+      "active": 32,
+      "projectionChecks": 98304
+    }
+  ],
+  "noGo": {
+    "normalizedDenominator": 3,
+    "firstDetectionTotalBeforeNumerator": 32,
+    "firstDetectionTotalAfterNumerator": 24,
+    "missingNumerator": 8
+  },
+  "witness": {
+    "a": {
+      "d": [
+        0,
+        0
+      ],
+      "o": 0,
+      "b": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "b": {
+      "d": [
+        0,
+        1
+      ],
+      "o": 0,
+      "b": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "az": {
+      "d": [
+        1,
+        0
+      ],
+      "o": 0,
+      "b": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "bz": {
+      "d": [
+        1,
+        1
+      ],
+      "o": 0,
+      "b": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "scope": "rotation holonomy sector, based full norm-group conjugation, chosen additive digit weights and banks; no full raw lattice"
+}

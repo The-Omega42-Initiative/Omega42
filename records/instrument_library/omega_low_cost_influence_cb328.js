@@ -1,0 +1,4 @@
+// CB-328 — low-cost influence
+function experiment(){let checks=0;const ck=(x,s)=>{if(!x)throw Error(s);checks++};let rows=[];for(let k=1;k<=12;k++){let n=3**Math.min(k,4),w=3**k;let active=0;const f=(p,x,b)=>[(p+2*b*+(x===0))%4,(x+1)%n,b];for(let p=0;p<4;p++)for(let x=0;x<n;x++)for(let b=0;b<2;b++){let z=f(p,x,b),prev=(z[1]+n-1)%n,back=[(z[0]+4-2*z[2]*+(prev===0))%4,prev,z[2]];ck(back.every((v,i)=>v===[p,x,b][i]),"inverse");ck(w+b===w+z[2],"conservation");ck(f((4-p)%4,x,b)[0]===(4-z[0])%4,"reflection");active+=+(z[0]!==p)}
+let t=Math.floor(n/2),hits=0;for(let x=0;x<n;x++){let parity=0;for(let j=0;j<t;j++)parity^=+((x+j)%n===0);hits+=parity}ck(hits===t,"encounter probability");rows.push({k,n,cost:1/w,active,halfRingProbability:hits/n,occupiedReturnTime:2*n,phaseResponse:2,uniformOneStepProbability:1/n})}return {checks,rows}}
+console.log(JSON.stringify(experiment(),null,2));

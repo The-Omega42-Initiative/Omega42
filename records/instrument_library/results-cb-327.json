@@ -1,0 +1,442 @@
+{
+  "checks": 22404,
+  "rows": [
+    {
+      "n": 3,
+      "N": 16,
+      "transitions": [
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "triples": [
+        [
+          [
+            7,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ]
+        ]
+      ],
+      "conditionalH1": 0.5435644431995964,
+      "conditionalH2": 0,
+      "memoryBits": 0.5435644431995964,
+      "hist": {
+        "1": 2,
+        "2": 1,
+        "3": 4
+      },
+      "history": [
+        {
+          "len": 1,
+          "classes": 2,
+          "nextEntropy": 0.5435644431995964
+        },
+        {
+          "len": 2,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 3,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 4,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 5,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 6,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 7,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 8,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 9,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 10,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 11,
+          "classes": 4,
+          "nextEntropy": 0
+        },
+        {
+          "len": 12,
+          "classes": 4,
+          "nextEntropy": 0
+        }
+      ],
+      "witness": null
+    },
+    {
+      "n": 6,
+      "N": 128,
+      "transitions": [
+        [
+          56,
+          8
+        ],
+        [
+          8,
+          56
+        ]
+      ],
+      "triples": [
+        [
+          [
+            52,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            52
+          ]
+        ]
+      ],
+      "conditionalH1": 0.5435644431995964,
+      "conditionalH2": 0.44982828581076617,
+      "memoryBits": 0.09373615738883023,
+      "hist": {
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "6": 10,
+        "7": 2,
+        "9": 4
+      },
+      "history": [
+        {
+          "len": 1,
+          "classes": 2,
+          "nextEntropy": 0.5435644431995964
+        },
+        {
+          "len": 2,
+          "classes": 4,
+          "nextEntropy": 0.44982828581076617
+        },
+        {
+          "len": 3,
+          "classes": 8,
+          "nextEntropy": 0.4428853954487702
+        },
+        {
+          "len": 4,
+          "classes": 14,
+          "nextEntropy": 0.4353626377277253
+        },
+        {
+          "len": 5,
+          "classes": 22,
+          "nextEntropy": 0.3913372504120736
+        },
+        {
+          "len": 6,
+          "classes": 30,
+          "nextEntropy": 0.32873001028188575
+        },
+        {
+          "len": 7,
+          "classes": 40,
+          "nextEntropy": 0.0625
+        },
+        {
+          "len": 8,
+          "classes": 44,
+          "nextEntropy": 0.0625
+        },
+        {
+          "len": 9,
+          "classes": 48,
+          "nextEntropy": 0.03125
+        },
+        {
+          "len": 10,
+          "classes": 50,
+          "nextEntropy": 0.03125
+        },
+        {
+          "len": 11,
+          "classes": 52,
+          "nextEntropy": 0
+        },
+        {
+          "len": 12,
+          "classes": 52,
+          "nextEntropy": 0
+        },
+        {
+          "len": 13,
+          "classes": 52,
+          "nextEntropy": 0
+        },
+        {
+          "len": 14,
+          "classes": 52,
+          "nextEntropy": 0
+        },
+        {
+          "len": 15,
+          "classes": 52,
+          "nextEntropy": 0
+        },
+        {
+          "len": 16,
+          "classes": 52,
+          "nextEntropy": 0
+        },
+        {
+          "len": 17,
+          "classes": 52,
+          "nextEntropy": 0
+        },
+        {
+          "len": 18,
+          "classes": 52,
+          "nextEntropy": 0
+        }
+      ],
+      "witness": {
+        "a": 14,
+        "b": 22,
+        "Fa": 1,
+        "Fb": 44,
+        "E": 3
+      }
+    },
+    {
+      "n": 9,
+      "N": 1024,
+      "transitions": [
+        [
+          448,
+          64
+        ],
+        [
+          64,
+          448
+        ]
+      ],
+      "triples": [
+        [
+          [
+            416,
+            32
+          ],
+          [
+            32,
+            32
+          ]
+        ],
+        [
+          [
+            32,
+            32
+          ],
+          [
+            32,
+            416
+          ]
+        ]
+      ],
+      "conditionalH1": 0.5435644431995964,
+      "conditionalH2": 0.44982828581076617,
+      "memoryBits": 0.09373615738883023,
+      "hist": {
+        "1": 2,
+        "2": 1,
+        "3": 4,
+        "5": 2,
+        "9": 52,
+        "10": 2,
+        "12": 7,
+        "14": 1,
+        "15": 2,
+        "16": 1,
+        "24": 4,
+        "30": 2,
+        "42": 2,
+        "63": 2
+      },
+      "history": [
+        {
+          "len": 1,
+          "classes": 2,
+          "nextEntropy": 0.5435644431995964
+        },
+        {
+          "len": 2,
+          "classes": 4,
+          "nextEntropy": 0.44982828581076617
+        },
+        {
+          "len": 3,
+          "classes": 8,
+          "nextEntropy": 0.4428853954487702
+        },
+        {
+          "len": 4,
+          "classes": 14,
+          "nextEntropy": 0.4353626377277253
+        },
+        {
+          "len": 5,
+          "classes": 22,
+          "nextEntropy": 0.4343684632626649
+        },
+        {
+          "len": 6,
+          "classes": 34,
+          "nextEntropy": 0.43432874315147935
+        },
+        {
+          "len": 7,
+          "classes": 54,
+          "nextEntropy": 0.43432271158578983
+        },
+        {
+          "len": 8,
+          "classes": 88,
+          "nextEntropy": 0.399021749818699
+        },
+        {
+          "len": 9,
+          "classes": 116,
+          "nextEntropy": 0.35178561927632496
+        },
+        {
+          "len": 10,
+          "classes": 146,
+          "nextEntropy": 0.12485592675259663
+        },
+        {
+          "len": 11,
+          "classes": 168,
+          "nextEntropy": 0.12158121616515724
+        },
+        {
+          "len": 12,
+          "classes": 190,
+          "nextEntropy": 0.11164915305038248
+        },
+        {
+          "len": 13,
+          "classes": 212,
+          "nextEntropy": 0.10102573423482501
+        },
+        {
+          "len": 14,
+          "classes": 234,
+          "nextEntropy": 0.0980460270723559
+        },
+        {
+          "len": 15,
+          "classes": 258,
+          "nextEntropy": 0.09776925080267565
+        },
+        {
+          "len": 16,
+          "classes": 288,
+          "nextEntropy": 0.09629486115001262
+        },
+        {
+          "len": 17,
+          "classes": 322,
+          "nextEntropy": 0.0798257136782751
+        },
+        {
+          "len": 18,
+          "classes": 350,
+          "nextEntropy": 0.05786260333093812
+        },
+        {
+          "len": 19,
+          "classes": 368,
+          "nextEntropy": 0.03985619522766934
+        },
+        {
+          "len": 20,
+          "classes": 380,
+          "nextEntropy": 0.03985619522766934
+        },
+        {
+          "len": 21,
+          "classes": 392,
+          "nextEntropy": 0.03985619522766934
+        },
+        {
+          "len": 22,
+          "classes": 404,
+          "nextEntropy": 0.03838180557500631
+        },
+        {
+          "len": 23,
+          "classes": 416,
+          "nextEntropy": 0.03838180557500631
+        },
+        {
+          "len": 24,
+          "classes": 430,
+          "nextEntropy": 0.038105029305326055
+        }
+      ],
+      "witness": {
+        "a": 14,
+        "b": 22,
+        "Fa": 1,
+        "Fb": 44,
+        "E": 3
+      }
+    }
+  ]
+}

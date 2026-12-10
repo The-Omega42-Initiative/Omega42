@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CB-325",
+  "baseline": "20b68baf62eb54b7584ed8233ad4cacbf3eb2f72",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_depth_curvature_cb325.js",
+      "command": "node records/instruments/preservation/omega_depth_curvature_cb325.js",
+      "purpose": "Depth-filtered gauge cost and conservative exchange; projection negative control",
+      "runtime": "Node.js"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-325.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb325_depth_curvature.md",
+  "checks": 317196,
+  "status": "JS runtime passed twice; independent Node/CI pending",
+  "limitations": "chosen geometric weights and donor banks; four-face reduced sector; fixed-depth observer blind to lowest modes; projection conflict; no physical mediator"
+}

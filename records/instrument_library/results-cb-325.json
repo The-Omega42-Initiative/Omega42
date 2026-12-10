@@ -1,0 +1,213 @@
+{
+  "checks": 317196,
+  "rows": [
+    {
+      "k": 1,
+      "rotationOrder": 4,
+      "fullOrder": 8,
+      "hist": [
+        1,
+        7
+      ],
+      "minimumLoopCost": 8,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 7.999999999999998,
+      "angularNewlyInvisibleLoopCost": null,
+      "angularConflicts": 0,
+      "tests": 1536,
+      "active": 4
+    },
+    {
+      "k": 2,
+      "rotationOrder": 12,
+      "fullOrder": 24,
+      "hist": [
+        1,
+        21,
+        2
+      ],
+      "minimumLoopCost": 2.6666666666666665,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 1.0717967697244906,
+      "angularNewlyInvisibleLoopCost": 11.999999999999998,
+      "angularConflicts": 4,
+      "tests": 3072,
+      "active": 8
+    },
+    {
+      "k": 3,
+      "rotationOrder": 36,
+      "fullOrder": 72,
+      "hist": [
+        1,
+        63,
+        6,
+        2
+      ],
+      "minimumLoopCost": 0.8888888888888888,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 0.1215379759023355,
+      "angularNewlyInvisibleLoopCost": 11.999999999999998,
+      "angularConflicts": 16,
+      "tests": 4608,
+      "active": 12
+    },
+    {
+      "k": 4,
+      "rotationOrder": 108,
+      "fullOrder": 216,
+      "hist": [
+        1,
+        189,
+        18,
+        6,
+        2
+      ],
+      "minimumLoopCost": 0.2962962962962963,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 0.013534733829854333,
+      "angularNewlyInvisibleLoopCost": 11.999999999999998,
+      "angularConflicts": 52,
+      "tests": 6144,
+      "active": 16
+    },
+    {
+      "k": 5,
+      "rotationOrder": 324,
+      "fullOrder": 648,
+      "hist": [
+        1,
+        567,
+        54,
+        18,
+        6,
+        2
+      ],
+      "minimumLoopCost": 0.09876543209876543,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 0.0015042364119888085,
+      "angularNewlyInvisibleLoopCost": 11.999999999999998,
+      "angularConflicts": 160,
+      "tests": 7680,
+      "active": 20
+    },
+    {
+      "k": 6,
+      "rotationOrder": 972,
+      "fullOrder": 1944,
+      "hist": [
+        1,
+        1701,
+        162,
+        54,
+        18,
+        6,
+        2
+      ],
+      "minimumLoopCost": 0.03292181069958848,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 0.00016714203515409408,
+      "angularNewlyInvisibleLoopCost": 11.999999999999998,
+      "angularConflicts": 484,
+      "tests": 9216,
+      "active": 24
+    },
+    {
+      "k": 7,
+      "rotationOrder": 2916,
+      "fullOrder": 5832,
+      "hist": [
+        1,
+        5103,
+        486,
+        162,
+        54,
+        18,
+        6,
+        2
+      ],
+      "minimumLoopCost": 0.010973936899862825,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 0.00001857139472208296,
+      "angularNewlyInvisibleLoopCost": 11.999999999999998,
+      "angularConflicts": 1456,
+      "tests": 10752,
+      "active": 28
+    },
+    {
+      "k": 8,
+      "rotationOrder": 8748,
+      "fullOrder": 17496,
+      "hist": [
+        1,
+        15309,
+        1458,
+        486,
+        162,
+        54,
+        18,
+        6,
+        2
+      ],
+      "minimumLoopCost": 0.003657978966620942,
+      "coarseVisibleLoopMinimum": 8,
+      "angularPrimitiveLoopCost": 0.000002063489012118085,
+      "angularNewlyInvisibleLoopCost": 11.999999999999998,
+      "angularConflicts": 4372,
+      "tests": 12288,
+      "active": 32
+    }
+  ],
+  "projectionCounterexample": {
+    "fine": [
+      4,
+      0,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "fineAfter": [
+      4,
+      0,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "coarse": [
+      0,
+      0,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "coarseAfter": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "definition": "C=3^(1-first detection depth), C(identity)=0; exact integer numerator over 3^(k-1); E_loop=8C",
+  "note": "single-link four-face equal-based-holonomy reduction; donor banks chosen; no full lattice or physical derivation"
+}

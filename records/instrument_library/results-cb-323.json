@@ -1,0 +1,22 @@
+{
+  "checks": 2681,
+  "rows": [
+    {
+      "n": 5,
+      "vertices": 125,
+      "links": 375,
+      "faces": 375,
+      "gates": 1125,
+      "rawMove": 126,
+      "tests": 12,
+      "active": 6,
+      "fluxCreationCost": 8,
+      "hoppingGap": 1.381966011250105,
+      "scaledGap": 34.54915028125263,
+      "bandMax": 10.854101966249686,
+      "lowestCombinedEnergy": 8
+    }
+  ],
+  "model": "D4 raw links; 3D periodic cubic lattice; controlled covariant two-link exchange",
+  "gap": "dimensionless hopping energy, not creation energy"
+}

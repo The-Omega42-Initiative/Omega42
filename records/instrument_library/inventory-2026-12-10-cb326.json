@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CB-326",
+  "baseline": "b4d4fbd08e9111a114bb539197b1bfe0cd89d9db",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_depth_compatible_cb326.js",
+      "command": "node records/instruments/preservation/omega_depth_compatible_cb326.js",
+      "purpose": "CRT balanced-digit depth-compatible conserved exchange and coarse autonomy control",
+      "runtime": "Node.js"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-326.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb326_depth_compatible_dynamics.md",
+  "checks": 646066,
+  "status": "JS runtime passed; standalone Node/CI and Claude review pending",
+  "limitations": "rotation holonomy reduced sector, chosen additive cost and banks; no full lattice, physical mediator or general quantum invisibility claim"
+}

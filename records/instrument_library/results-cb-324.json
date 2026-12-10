@@ -1,0 +1,130 @@
+{
+ "checks": 34923,
+ "A_cb323_translation": {
+  "gates": 1125,
+  "translations": 15750,
+  "gauge_samples": 60
+ },
+ "B_minimum_support": {
+  "dual_girth": {
+   "3": 3,
+   "4": 4,
+   "5": 4,
+   "6": 4
+  },
+  "nonabelian_wrapped_line_3torus": [
+   1,
+   4,
+   1,
+   4
+  ]
+ },
+ "C_depth_cost": {
+  "1": {
+   "L": 4,
+   "cheapest_rotation_cost": 0.9999999999999999,
+   "kernel_cost_one_depth_down": 1.5,
+   "cost_ratio_projected_over_lifted_generator": 7.464101615137757
+  },
+  "2": {
+   "L": 12,
+   "cheapest_rotation_cost": 0.1339745962155613,
+   "kernel_cost_one_depth_down": 1.5,
+   "cost_ratio_projected_over_lifted_generator": 8.818616253620622
+  },
+  "3": {
+   "L": 36,
+   "cheapest_rotation_cost": 0.01519224698779198,
+   "kernel_cost_one_depth_down": 1.5,
+   "cost_ratio_projected_over_lifted_generator": 8.979709348568809
+  },
+  "4": {
+   "L": 108,
+   "cheapest_rotation_cost": 0.0016918417287318244,
+   "kernel_cost_one_depth_down": 1.5,
+   "cost_ratio_projected_over_lifted_generator": 8.9977437868052
+  },
+  "5": {
+   "L": 324,
+   "cheapest_rotation_cost": 0.0001880295514985475,
+   "kernel_cost_one_depth_down": 1.5,
+   "cost_ratio_projected_over_lifted_generator": 8.999749288713744
+  },
+  "6": {
+   "L": 972,
+   "cheapest_rotation_cost": 2.0892754394208346e-05,
+   "kernel_cost_one_depth_down": 1.5,
+   "cost_ratio_projected_over_lifted_generator": 8.999972142704511
+  }
+ },
+ "D_gap": [
+  {
+   "depth": 1,
+   "L": 4,
+   "tube_creation_cost": 3.9999999999999996,
+   "side_below_which_creation_is_cheaper_than_the_first_hop_level": null
+  },
+  {
+   "depth": 2,
+   "L": 12,
+   "tube_creation_cost": 0.5358983848622452,
+   "side_below_which_creation_is_cheaper_than_the_first_hop_level": 8
+  },
+  {
+   "depth": 3,
+   "L": 36,
+   "tube_creation_cost": 0.06076898795116792,
+   "side_below_which_creation_is_cheaper_than_the_first_hop_level": 25
+  },
+  {
+   "depth": 4,
+   "L": 108,
+   "tube_creation_cost": 0.0067673669149272975,
+   "side_below_which_creation_is_cheaper_than_the_first_hop_level": 76
+  },
+  {
+   "depth": 5,
+   "L": 324,
+   "tube_creation_cost": 0.00075211820599419,
+   "side_below_which_creation_is_cheaper_than_the_first_hop_level": 229
+  },
+  {
+   "depth": 6,
+   "L": 972,
+   "tube_creation_cost": 8.357101757683338e-05,
+   "side_below_which_creation_is_cheaper_than_the_first_hop_level": 687
+  }
+ ],
+ "E_rational_bound": {
+  "1": {
+   "L": 4,
+   "least_galois_average_face_cost": "1",
+   "least_rational_tube_cost": "4"
+  },
+  "2": {
+   "L": 12,
+   "least_galois_average_face_cost": "1/2",
+   "least_rational_tube_cost": "2"
+  },
+  "3": {
+   "L": 36,
+   "least_galois_average_face_cost": "1/2",
+   "least_rational_tube_cost": "2"
+  },
+  "4": {
+   "L": 108,
+   "least_galois_average_face_cost": "1/2",
+   "least_rational_tube_cost": "2"
+  },
+  "5": {
+   "L": 324,
+   "least_galois_average_face_cost": "1/2",
+   "least_rational_tube_cost": "2"
+  },
+  "6": {
+   "L": 972,
+   "least_galois_average_face_cost": "1/2",
+   "least_rational_tube_cost": "2"
+  }
+ }
+}

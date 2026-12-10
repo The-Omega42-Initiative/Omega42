@@ -1,0 +1,51 @@
+<!--{"title": "531,441 hidden worlds · Ω42", "desc": "531,441 worlds look exactly like this one. Choose one in secret and watch an exact Fibonacci law find it, computed live in your browser.", "nav": "fibonacci-universe", "scripts": ["hidden-worlds.js"]}-->
+<style>
+.hw-cells{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin:1.2rem 0}
+.hw-cell{width:5.5rem;height:5.5rem;border-radius:50%;border:2px solid var(--rule);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:1.4rem;transition:background .2s}
+.hw-cell[data-v="0"]{background:var(--night3)}.hw-cell[data-v="1"]{background:var(--blue)}.hw-cell[data-v="2"]{background:var(--violet)}
+.hw-cell[data-v="3"]{background:var(--cyan)}.hw-cell[data-v="4"]{background:var(--gold)}.hw-cell[data-v="5"]{background:var(--orange)}
+.hw-cell[data-v="6"]{background:var(--lime)}.hw-cell[data-v="7"]{background:var(--magenta)}.hw-cell[data-v="8"]{background:var(--gold-soft)}
+.hw-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:1rem;text-align:center}
+.hw-num{font-family:var(--mono);font-size:clamp(1.6rem,6vw,2.6rem);font-weight:600}
+.hw-track{height:.6rem;background:var(--surface);border-radius:.3rem;overflow:hidden;margin:1rem 0}
+.hw-bar{height:100%;width:0;background:var(--gold);transition:width .1s}
+.hw-controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.hw-controls input{font-family:var(--mono);font-size:1.05rem;padding:.4rem .6rem;width:min(100%,12.5rem);box-sizing:border-box}
+#hw-result{min-height:3em;font-size:1.1rem}
+</style>
+<div class="col stack">
+  <div class="eyebrow">The Fibonacci Universe · a live experiment</div>
+  <h1>531,441 worlds look exactly like <em>this one</em></h1>
+  <p class="lede">Three cells follow one exact Fibonacci law. You see each value only through a narrow window: its remainder modulo 3. Behind the window, every cell holds hidden digits, and 531,441 different hidden worlds show you exactly the same picture. Choose one of them in secret. Then watch.</p>
+
+  <div class="hw-cells" id="hw-cells" aria-label="The three cells as you can see them"><div class="hw-cell" data-v="7">?</div><div class="hw-cell" data-v="5">?</div><div class="hw-cell" data-v="1">?</div></div>
+
+  <div class="hw-stats">
+    <div><div class="hw-num" id="hw-count">531,441</div><div>worlds still possible</div></div>
+    <div><div class="hw-num" id="hw-bits">0.00</div><div>of 19.02 hidden bits revealed</div></div>
+    <div><div class="hw-num" id="hw-step">0</div><div>steps of time</div></div>
+  </div>
+  <div class="hw-track"><div class="hw-bar" id="hw-bar"></div></div>
+  <p id="hw-result" aria-live="polite"></p>
+
+  <label for="hw-secret">Your secret world: twelve hidden digits, each 0, 1 or 2 (leave empty and one is chosen at random)</label>
+  <div class="hw-controls">
+    <input id="hw-secret" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 210012201102" autocomplete="off">
+    <button class="btn ghost" id="hw-random" type="button">Choose for me</button>
+  </div>
+  <div class="hw-controls">
+    <button class="btn" id="hw-run" type="button">Run the law that reads depth</button>
+    <button class="btn ghost" id="hw-ordinary" type="button">Run the ordinary law</button>
+  </div>
+
+  <h2>What you are seeing</h2>
+  <p>Each cell holds a number a + bφ with a and b counted modulo 9, and the cells evolve by the network law x(t+1) = x(t−1) + x(t)(1 + S), where S is the sum of a cell's neighbours (Companion Part 237). You see only the remainders modulo 3, three of the nine possibilities. Every visible step rules out the hidden worlds that would have shown something different; the counter shows how many remain.</p>
+  <ul>
+    <li><strong>The ordinary law hides everything, for ever.</strong> It uses only addition and multiplication, and the remainder modulo 3 of a sum or product depends only on the remainders. So the hidden digits can never change what you see, and not one world is ever ruled out. This is a theorem, not a limit of the computer (CB-329).</li>
+    <li><strong>The law that reads depth reveals everything.</strong> Change one thing: let the cells connect as a triangle instead of a line whenever their first components add to a multiple of 9, a condition only the hidden digits can decide. The law stays exactly reversible, nothing is measured from outside, and your own view of the passing steps is enough to single out the world you chose, always within 234 steps.</li>
+  </ul>
+  <p><strong>Exact.</strong> All 531,441 worlds are evolved in your browser with whole-number arithmetic; the same counts are recomputed in the repository (records/instrument_library/claude_causal_depth_cb329.py, finding B-22).</p>
+  <p><strong>Interpretation.</strong> In a world governed by one exact law, what is hidden may stay hidden for ever, or be revealed completely by time alone. The difference is whether the law ever lets its depth decide anything. Whether our own world works like this is an open question, not a claim of this page.</p>
+  <p class="ctas"><a class="btn" href="fibonacci-universe.html">The Fibonacci Universe</a> <a class="btn ghost" href="https://github.com/{{REPO}}/tree/main/records/breakthroughs">The verified findings</a></p>
+  <p class="note">AI can make mistakes. Verify important information.</p>
+</div>
