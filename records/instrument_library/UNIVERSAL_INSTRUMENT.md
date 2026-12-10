@@ -14,3 +14,19 @@ Current status: architecture proposal and source inventory, NOT a completed univ
 
 ## CB-307 — First shared module (implemented prototype)
 omega_universal_core_cb307.js exposes core(m), explicit a+m*b encoding and arithmetic/norm/phi/inverse/unit/charge operations. Supported moduli 3,9,27,81. Consumer omega_triangle_exchange_cb307.js, run node records/instruments/preservation/omega_triangle_exchange_cb307.js. 570742 JS checks executed, standalone and independent review pending. Preserve both original files. No dispatcher yet. Next shared graph functions and regression adapters.
+
+
+## CB-309 — Shared graph module prototype
+omega_universal_graph_cb309.js exports graphCore(n) n1..7 with adjacency, triangles, switch proposals, twin classes and augmented Forman curvature. Consumer omega_accessible_geometry_cb309.js uses n6 (other sizes not qualified). 845800 JS checks, Node/CI pending. No dispatcher yet; preserve originals and test adapters.
+
+
+## CB-310 — Covariant accessibility regression
+omega_covariant_accessibility_cb310.js independently reproduces CB309 original component counts and verifies expanded donor-set classification. 2191392 checks. Retain as standalone oracle for future shared graph and recurrence adapters. No dispatcher or shared recurrence solver yet.
+
+
+## CB-311 — Shared recurrence module implemented
+omega_universal_recurrence_cb311.js exports recurrence(input,core) with bounded exact F9 quotient enumeration and BigInt fiber counts. Test omega_symmetry_recurrence_cb311.js compares original CB297/306 full histograms and diamond census; 1648394 JS assertions. Node/CI and independent review pending. Graph adapter and dispatcher outstanding.
+
+
+## CB-312 — Common-twin quotient adapter prototype
+omega_universal_quotient_cb312.js automatically identifies common independent classes and validates blocks; tested across all 32768 six-cell graphs. solveGraph routes eligible <=3-class input to recurrence, blocks larger quotient. Archived integration regression pending standalone execution. No general dispatcher yet.

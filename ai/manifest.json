@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1362576,
-   "tokens_est": 340644,
-   "sha256": "7b52412c504ab4d53838b2944b6d1215f7bf832dca80d6ba7310249ddef2c905"
+   "chars": 1364432,
+   "tokens_est": 341108,
+   "sha256": "61fa431db0046b3d544b4410c2276b88f85286f1dbc2aeb1caf0739c872d3624"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2115504,
-   "tokens_est": 528876,
-   "sha256": "53c0afb062d2884ae81f0d1d148ee1719f019f9ce3384f688641fba7712036f9"
+   "chars": 2125759,
+   "tokens_est": 531440,
+   "sha256": "f6fd609b3346552f720e144312f72700e3be59586edc5486cd76bf986f2a9a9c"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479967,
-   "tokens_est": 119992,
-   "sha256": "2656da22b7f2b06b4fd20b144737737fc0954cdfc548af825124dcff03a30813"
+   "chars": 481008,
+   "tokens_est": 120252,
+   "sha256": "edaa105a8e3428b39714b4fd8adec421beac3f9e089b5e0d636c6e5dc725dc6d"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -411,9 +411,9 @@
   {
    "doc": "Core",
    "heading": "1.8.9 Frequency and the norm form [CDT-A; records/standing_waves/compute.py]. Post-selection properties; none is a selection criterion (Part 1.8.3).",
-   "chars": 19650,
-   "tokens_est": 4913,
-   "sha256": "eb9642164de41debfefc5b8174cbb27212faae9eb94835454c7f21492edc9264"
+   "chars": 20542,
+   "tokens_est": 5136,
+   "sha256": "7e349de74a0372d7c9eba4ff926b3b9fb8b43580fc005ddd6a7a8cbe8aef0456"
   },
   {
    "doc": "Core",
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 192261,
-   "tokens_est": 48065,
-   "sha256": "9ad14e4091369c7a3a7fcd11f0d3611f5ce799c2ea579bad6924eb92e3e7d0e1"
+   "chars": 193225,
+   "tokens_est": 48306,
+   "sha256": "c217cc6e267f1a626292e8f0e806368ced4b83bab55fd38e08ffd84ac694f478"
   },
   {
    "doc": "Core",
@@ -5409,9 +5409,16 @@
   {
    "doc": "Companion",
    "heading": "PART 236: THE WELCOME AND THE RELEASE OF REV.451 [CONSTRUCTED except where marked]",
-   "chars": 4461,
-   "tokens_est": 1115,
-   "sha256": "7f1679ae9574eec0f2fbc68db6ef040cee221ae8a70482f772b7d8c949d62061"
+   "chars": 4457,
+   "tokens_est": 1114,
+   "sha256": "5528995a38937f14b757863c63ffb602b0a9113f6cc3567cb2a117a4b2581969"
+  },
+  {
+   "doc": "Companion",
+   "heading": "PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-16, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the resul",
+   "chars": 7802,
+   "tokens_est": 1951,
+   "sha256": "01ab4c6202b5fa27a0aac247210c9bf23729fe5ed79ae746e4b08e45cae00d36"
   },
   {
    "doc": "Companion",
@@ -5528,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 266316,
-   "tokens_est": 66579,
-   "sha256": "089d697aef6d006ab258c26aeefcb9da909ecca71c9606f53587237cb6cb4b95"
+   "chars": 268579,
+   "tokens_est": 67145,
+   "sha256": "112017603481b42993d338c059af8df111747b319d36247b82f8159958bbfe8d"
   }
  ]
 }

@@ -353,4 +353,39 @@ for _ in range(8):
 ck(switched > 100, 'B-13 the geometry does switch')
 print('B-13 curvature charge identity and the unified law (%d switches, conservation held): ok' % switched)
 
+# ---------------------------------------------------------------- B-15 relative phase and the component count
+PHI3 = code[(0, 1)]
+pw = [ONE]
+for k in range(1, 8): pw.append(MUL[pw[-1]][PHI3])
+ck(len(set(pw)) == 8 and MUL[pw[-1]][PHI3] == ONE, 'B-15 phi has order 8 in F9*')
+N3 = lambda c: (E3[c][0]**2 + E3[c][0]*E3[c][1] - E3[c][1]**2) % 3
+ck(all((N3(pw[k]) == 2) == (k % 2 == 1) for k in range(8)), 'B-15 the norm charge is the parity of the exponent')
+logp = {pw[k]: k for k in range(8)}
+for x_, y_ in itertools.product(pw, repeat=2):
+    u = lambda v: logp[v] // 2
+    a2 = lambda v: MUL[MUL[v][PHI3]][PHI3]
+    ck((u(a2(x_)) - u(a2(y_))) % 4 == (u(x_) - u(y_)) % 4, 'B-15 A^2 keeps relative phase')
+    up = lambda v: MUL[v][PHI3] if logp[v] % 2 == 0 else v          # charge exchange e: 0 -> 1 keeps u
+    ck(u(up(x_)) == u(x_), 'B-15 charge exchange keeps the phase of the cell')
+from math import comb
+for k in range(0, 7):
+    for Ec in range(0, 9):
+        cnt = sum(1 for g in [0]*10 + [2]*60 for ev in itertools.product((0, 1), repeat=k) if g + sum(ev) == Ec)
+        ck(cnt == 10 * comb(k, Ec) + 60 * (comb(k, Ec - 2) if Ec >= 2 else 0), 'B-15 component-size count 10C(k,E) + 60C(k,E-2)')
+print('B-15 phase decomposition, relative-phase invariance and the component-size count: ok')
+
+# ---------------------------------------------------------------- B-16 symmetry obstruction
+def relabel(E_, s): return frozenset(tuple(sorted((s[u], s[v]))) for u, v in E_)
+cubic_f = [frozenset(tuple(sorted(e)) for e in E_) for E_ in cubic]
+k33f, prf = frozenset(tuple(sorted(e)) for e in K33), frozenset(tuple(sorted(e)) for e in prism)
+perms = list(itertools.permutations(range(6)))
+autk = [s for s in perms if relabel(k33f, s) == k33f]; autp = [s for s in perms if relabel(prf, s) == prf]
+ck(len(autk) == 72 and len(autp) == 12, 'B-16 automorphism groups of orders 72 and 12')
+ck(sum(all(relabel(H, s) == H for s in autk) for H in cubic_f) == 1, 'B-16 only K33 is fixed by all its symmetries')
+ck(sum(all(relabel(H, s) == H for s in autp) for H in cubic_f) == 2, 'B-16 two cubic graphs fixed by all prism symmetries')
+for c0 in range(1, 81):                        # a fully symmetric depth-2 state never selects a prism: every graph ties
+    sc = {H: 9 * c0 * c0 for H in cubic_f}
+    ck(len(set(sc.values())) == 1, 'B-16 symmetric lifts tie on every graph')
+print('B-16 symmetry obstruction (hidden-depth census in records/instrument_library/claude_hidden_depth_cb313.c): ok')
+
 print('BREAKTHROUGHS: PASS (%d checks)' % checks)

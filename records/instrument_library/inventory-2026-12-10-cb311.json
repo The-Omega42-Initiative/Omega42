@@ -1,0 +1,32 @@
+{
+  "checkpoint": "CB-311",
+  "baseline": "d73295747e4212f3f030c309fa1e59e808d0a97e",
+  "author": "ChatGPT GPT-6.2",
+  "source_ref": "same commit as manifest",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_universal_recurrence_cb311.js",
+      "version": "0.1",
+      "purpose": "bounded exact F9 common-class recurrence census",
+      "dependencies": [
+        "records/instruments/preservation/omega_universal_core_cb307.js"
+      ]
+    },
+    {
+      "path": "records/instruments/preservation/omega_symmetry_recurrence_cb311.js",
+      "version": "1.0",
+      "dependencies": [
+        "records/instruments/preservation/omega_universal_recurrence_cb311.js",
+        "records/instruments/preservation/omega_universal_core_cb307.js",
+        "records/instruments/preservation/results-cb-297.json",
+        "records/instruments/preservation/results-cb-306.json"
+      ],
+      "command": "node records/instruments/preservation/omega_symmetry_recurrence_cb311.js",
+      "report": "records/cobuilder/2026-12-10_chatgpt_cb311_symmetry_recurrence.md",
+      "results": "records/instruments/preservation/results-cb-311.json"
+    }
+  ],
+  "checks": 1648394,
+  "status": "JS execution passed; standalone Node/CI and independent verification pending",
+  "limitations": "<=3 quotient classes, total<=24, fixed mode or specific aggregate trigger; no general scheduler"
+}
