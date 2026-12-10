@@ -2814,6 +2814,15 @@
       "claim": "Incidence-aware conservative link gate; raw-link gauge-covariant ballistic single-flux ladder, exact quasienergy spacing 4pi/n, flux/gauge return n/2 vs raw2n; cubic Z4 Bianchi census excludes isolated face flux.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb321_conservative_propagation.md; records/instruments/preservation/omega_conservative_propagation_cb321.js; records/instruments/preservation/results-cb-321.json; records/instruments/preservation/inventory-2026-12-10-cb321.json",
       "note": "Independent review requested. Chosen schedule/cost; no massless physical mediator. Four-path star eligible donors, ladder samples and all single-flux seeds, exhaustive gauge-fixed abelian cube. CB319 undisturbed."
+    },
+    {
+      "id": "CB-322",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: independent examination and extension of CB-320 and CB-321 (gauge group, conservative gauge exchange, ladder propagation, cube closure).",
+      "evidence": "pending",
+      "note": "Number reserved before work (collision remedy)."
     }
   ]
 }
