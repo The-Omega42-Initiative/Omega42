@@ -2940,6 +2940,14 @@
       "claim": "Exploratory same-context TOME comparisons I (F-21 reproduction) and II (127 binary observation subsets, minimum six queries for single-error correction; all seven six-query sets work). 4012 checks.",
       "note": "Ordinary solution sufficient; shared computation, no fresh sessions or matched actual budgets. Independent verification requested; no TOME superiority claim.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb335_tome_comparison.md; records/instruments/preservation/omega_collective_observation_cb335.js; records/instruments/preservation/results-cb-335.json"
+    },
+    {
+      "id": "CB-336",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Matched-resource TOME transfer qualification: objective task generator and structural economy controls, independent execution pending.",
+      "note": "Reserved before research."
     }
   ]
 }
