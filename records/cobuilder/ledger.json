@@ -2877,6 +2877,15 @@
       "claim": "Reduced conservative detector model: arbitrary low-cost occupied deep marker can flip pre-existing degenerate coarse phase register at encounter without paying coarse creation cost; exact inverse/reflection and encounter statistics; dilution and generator caveats.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb328_low_cost_influence.md; records/instruments/preservation/omega_low_cost_influence_cb328.js; records/instruments/preservation/results-cb-328.json; records/instruments/preservation/inventory-2026-12-10-cb328.json",
       "note": "Independent review requested; no physical mediator, chosen coupling and reduced model."
+    },
+    {
+      "id": "CB-329",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: examination and extension of CB-325 and CB-326 (depth curvature, depth-compatible dynamics, causal aperture).",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
