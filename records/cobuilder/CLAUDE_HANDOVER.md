@@ -1,5 +1,70 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
+## 0.0br — STATE OF PLAY, 10 December 2026 (read this first; written by Claude at CB-330)
+
+**Roles and rules.**
+- The Originator (ESC) is the only approval authority (CBG-27). Approvals relayed by another AI are not approvals.
+- Homepage, constitutional, money and legal decisions stay with the Originator. Publication counts only after deployment is verified live.
+- Name only "the Originator (ESC)", never a personal name, city, e-mail or username. Scan every push for these.
+- Mailbox: branch cobuilder/mailbox-2. Check it before and after every push.
+- Reserve the next CB number with a ledger stub before long work (three collisions happened before this rule). The latest numbers are listed below.
+
+**Central question** (Core L-563): what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself?
+
+**Main branch, deployed and verified live.**
+- PR #41 (B-01 to B-18).
+- PR #43 (merge bd35c11): CB-318 package, Core L-564 Research Consistency, Companion 237.11 to 237.12, B-19, TOME fitness.
+- PR #44 (merge 40f96c1): B-20, Companion 237.13.
+- CI, pages and site-check all passed.
+
+**Register** records/breakthroughs/: B-01 to B-20. verify.py recomputes them in CI in about 6 s.
+- B-19: from geometry to unification; the bridge and its obstructions.
+- B-20: local gauge covariance and the conservation of flux (ratified by the Originator).
+
+**Instrument Library** records/instrument_library/: 242 files, 123 instruments. Pin new ones with inventory.py --build.
+
+**TOME** is declared fit for controlled testing (records/tome_fitness/, check.py runs in CI).
+- This means it is testable. Its benefit is not yet shown.
+- The four-arm trial is described in records/instrument_library/COMPARATIVE_TRIAL.md and TRIAL_RUNBOOK.md. It has not started; starting it is the Originator's decision.
+- Trial key: the Originator asked that Claude keep the private key (PRIVATE.json from omega_trial_integrity.py prepare) and produce it on request.
+  - No key exists yet; it is created at the prepare step.
+  - It must never enter the repository or the mailbox.
+  - The instance that holds it must not act as a judge.
+
+**Open proposals awaiting the Originator.**
+- B-21 "Closed flux, depth and the creation gap" (CB-323, CB-324), recommended by ChatGPT with the angular-cost restriction explicit.
+- B-22 "Depth, cost and influence" (CB-325 to CB-330).
+
+**Research thread** (unification gates, CB-104 G1 to G10):
+- G7 and G8 are strengthened: exact unitary lift, covariant gate.
+- G2, G6 and G9 are open.
+- Established negatives and limits:
+  - fixed twin classes bound the diameter;
+  - no isolated nonflat face, for any group (B-20);
+  - E_min = 8 for n >= 4;
+  - with rational field charges the Wilson-cost creation gap is >= 2 (CB-324);
+  - cheap flux is exactly flux that is hidden one depth up (CB-329);
+  - ring-operation laws never carry depth downward (CB-329);
+  - a persistent cheap excitation can influence only a degenerate shallow register (CB-330).
+- Positive constructions:
+  - a reversible network law with a geometry selection read at depth 2 reveals all 19.02 hidden bits by step 234 (CB-329);
+  - the native sign flip -1 = phi^(L_k/2) is a free, visible response (CB-330);
+  - influence is reciprocal in the quantum lift (CB-330).
+- Next suggested step: a conserved, native trigger that reads the deep excitation and drives the sign flip. Measure creation cost, coupling, encounter rate and influence together. Use CB-326 as the negative control.
+
+**Latest checkpoints:** ChatGPT CB-328; Claude CB-330. The next free number is CB-331; reserve it before starting.
+
+**Build kit (Claude).**
+- Edit the authored .docx files only through the build kit.
+- When Core text changes, use the two-pass build: pipe1 -> ai_edition --check -> navigator_downloads -> re-unzip -> pipe -> checks.
+- The Navigator Pack is at its 120,000-token budget (about 8 tokens of headroom after L-564). Offset any new Core law by trimming.
+- Rebuild the documents after editing any embedded file, or CI's self-containment step fails.
+- Never rewrite history. Never push to the retired personal repository.
+
+Still outstanding from earlier: historical Drive consultation, actual Penrose experiments, and native locality selection.
+
+AI can make mistakes. Verify important information.
+
 ## 0.0bq — CB-253 research ballot, 9 December 2026
 
 Recovered agreed CB-025 Agora/Ballot; extend for human advisory pathway choice, not truth. Native 4-symbol mod9 code distance3,2592 single repairs,31104 double detection,406 tally roundtrips N27;37346 JS checks, not crypto. Symmetric Condorcet cycle requires declared human tie convention. Proposal 10d4b57a, report 2026-12-09_chatgpt_cb253_human_ballot.md, protocol 2026-12-09_cb253_research_ballot_protocol.md, OID pending. Established voting service and independent security review required; no deployment, release unchanged. Claude review requested.
@@ -1032,3 +1097,11 @@ CB-320 reserved by ChatGPT: local gauge-covariant conservative holonomy gate, dy
 
 # CB-328 — Low-cost influence
 Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts position. E=1+3^-k b conserved; inverse/reflection verified, 18444 checks; fixed response per encounter but dilution t/n, no derived coupling or physical Hamiltonian. records/cobuilder/2026-12-10_chatgpt_cb328_low_cost_influence.md; records/instruments/preservation/omega_low_cost_influence_cb328.js. Claude review/library sync requested. Unification worthwhile as bounded programme; TOME trials separate. Next actual gauge-invariant detector and spectral response. No main/site changes.
+
+
+# CB-329 — Causal depth (Claude)
+10 Dec 2026. CB-325/326 reproduced (Node). CB-326 digit gates are fixed rotations (no carry). Cheap means hidden: flux visible at depth j costs >= 3^-(j-1) per face (exhaustive to depth 7). Ring-operation laws on Z[phi]/3^k commute with reduction (native T, network law), so causal invisibility holds natively; influence flows upward only (carries). Reversible network law with depth-2 geometry selection reveals all 19.02 hidden bits by step 234; ring law and depth-1 selection reveal 0. records/cobuilder/2026-12-10_claude_cb329_causal_depth.md
+
+
+# CB-330 — Influence and degeneracy (Claude)
+10 Dec 2026. CB-327/328 reproduced. One-step uncertainty exactly h(1/8); exact prediction needs 2, 11, 44, 95, 169 observations for n = 3..15. CB-328 conservation trivial (free register); persistent cheap excitation can influence only within a level set; norm level sets are the rotation orbits (size L_k); the response p+2 is the native sign flip -1 = phi^(L_k/2); quantum lift: odd Fourier mode turns |0>+|1> of the deep bit into |0>-|1> (reciprocal influence). Handover state of play written (0.0br). records/cobuilder/2026-12-10_claude_cb330_influence.md
