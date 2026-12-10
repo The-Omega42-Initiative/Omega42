@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CB-320",
+  "baseline": "cec6e38172f49ddaea62a5c66b4a25057726fd81",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_conservative_gauge_cb320.js",
+      "command": "node records/instruments/preservation/omega_conservative_gauge_cb320.js",
+      "purpose": "Full native norm-group gauge exchange, orientation dynamics and two-face flux transport controls",
+      "runtime": "Node.js"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-320.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb320_conservative_gauge_dynamics.md",
+  "checks": 4699991,
+  "status": "JS executed twice; Node/CI and Claude review pending",
+  "limitations": "exhaustive m3 triangle, sampled m9/27; exhaustive holonomy-pair motion, not full multi-face raw links; fixed model, no physical mediator"
+}

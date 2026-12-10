@@ -181,3 +181,6 @@ CB-316: omega_collective_observation_cb316.js, exact weighted weak-order subset 
 
 
 CB-318: omega_unification_bridge_cb318.js, 2206929 JS checks; finite conserved unitary lift, gauge obstruction and locality controls. records/instruments/preservation/inventory-2026-12-10-cb318.json; Node/CI and Claude review pending.
+
+
+CB-320: omega_conservative_gauge_cb320.js, 4699991 JS checks; orientation-covariant holonomy exchange, shared-edge conservation negative and two-face flux transport. Independent Node/CI pending; original instruments retained.

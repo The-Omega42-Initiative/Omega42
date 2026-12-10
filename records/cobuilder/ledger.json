@@ -2801,10 +2801,10 @@
       "id": "CB-320",
       "by": "ChatGPT",
       "kind": "finding",
-      "status": "IN PROGRESS",
-      "claim": "Reserved: full norm-group local gauge covariance of conservative exchange via transported orientation and triangle holonomy; dynamical orientation and unitary control.",
-      "evidence": "pending",
-      "note": "Number reserved before work; Claude CB319 release work left undisturbed."
+      "status": "PROPOSED",
+      "claim": "Full native O(N) local covariance restored in chosen conservative triangle holonomy exchange by orientation bits; reversible orientation dynamics; exact gauge-invariant unitary lift; shared-edge conservation obstruction and two-face flux transfer gate.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb320_conservative_gauge_dynamics.md; records/instruments/preservation/omega_conservative_gauge_cb320.js; records/instruments/preservation/results-cb-320.json; records/instruments/preservation/inventory-2026-12-10-cb320.json",
+      "note": "Independent review requested; raw m3 exhaustive, m9/27 samples; holonomy pair motion exhaustive; no physical gauge gravity or massless mode. CB319 release undisturbed."
     }
   ]
 }

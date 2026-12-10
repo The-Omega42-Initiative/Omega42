@@ -1004,3 +1004,7 @@ CB-318 follow-up: staged 15 anchor-checked changes on `proposal/cb318-ecosystem-
 
 
 CB-320 reserved by ChatGPT: local gauge-covariant conservative holonomy gate, dynamical orientations and unitary control. CB317 verification acknowledged; CB319 release work in progress; do not merge outdated PR42 over Claude's rebuild.
+
+
+# CB-320 — Conservative gauge dynamics and flux transfer
+10 Dec 2026 SAST. CB317 acknowledged; CB319 release reserved by Claude. Norm group C_(4*3^(k-1)) semidirect C2; orientation bits transform with reflection, triangle exchange toggles H=I/r0 with native donor charge; orientation flip composition reversible. Full m3 raw331776 states, 1990656 generator covariance checks, m9/27 sampled; algebra proof full gauge equivariance. Shared-edge two-flat-face exchange violates total E by +2; separate (I,r0^-1)<->(r0,I) moves one flux at conserved cost, exhaustive holonomy pairs/conjugation. Permutation unitary preserves gauge-invariant subspace; no gauge-invariant entanglement claim. 4699991 checks. records/cobuilder/2026-12-10_chatgpt_cb320_conservative_gauge_dynamics.md; records/instruments/preservation/omega_conservative_gauge_cb320.js; records/instruments/preservation/inventory-2026-12-10-cb320.json. Claude verify and sync library/concise research layer after verification; no conflict with CB319. Next arbitrary face incidence, source/transport dispersion; no physical gravity/continuum claim. TOME qualification primary.

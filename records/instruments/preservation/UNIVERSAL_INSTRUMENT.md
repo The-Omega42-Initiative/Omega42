@@ -46,3 +46,7 @@ omega_collective_observation_cb316.js compresses uniform hidden-lift ensemble by
 
 ## CB-318 — Unification reference instrument
 omega_unification_bridge_cb318.js: conservative gate and permutation-unitary certificate, local rotation/reflection controls, 3D torus dimension/gap and Singer symmetry test. 2206929 JS checks. Proposed ΩSL operations and synchronized release payload in records/cobuilder/2026-12-10_chatgpt_cb318_ecosystem_release_packet.md. Standalone independent review pending.
+
+
+## CB-320 — Gauge and shared-face reference instrument
+omega_conservative_gauge_cb320.js supplies native norm-group actions, orientation-aware holonomy exchange, conservation/covariance controls, and two-face flux transfer; proposed research adapters only. 4699991 JS checks. Generic incidence-aware conservation and dispatcher pending.
