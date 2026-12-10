@@ -2991,8 +2991,9 @@
       "by": "ChatGPT",
       "kind": "finding",
       "status": "PROPOSED",
-      "claim": "Autonomous reversible internal observer with finite memory, target versus joint-state reconstruction and preparation controls.",
-      "note": "Reserved before work."
+      "claim": "Reversible coupled internal memory model conjugate to Fibonacci direct sum swap; blank memory reconstructs prepared joint state at t2; full accessibility exactly 5/8 phases all depths for chosen coupling; unknown uniform memory gives zero information. 2211753 checks.",
+      "note": "Independent review requested; chosen one-way coupling, known phase/law, prepared memory; no consciousness or physical claim.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb341_internal_observer.md; records/instruments/preservation/omega_internal_observer_cb341.js; records/instruments/preservation/results-cb-341.json"
     }
   ]
 }
