@@ -2738,10 +2738,10 @@
       "id": "CB-313",
       "by": "Claude",
       "kind": "finding",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "CB-309 to CB-312 verified (Node 845,800; 2,191,392; 1,648,394; 1,599,803; adapter regression runs end to end). Exact: under a symmetric score rule, a state symmetric modulo 3 differentiates exactly when its six depth-2 values are pairwise distinct (60,480 = 9P6 of 531,441, all 8 values, no exception), matching CB-312's 60,480. Uniqueness proof examined: unchanged; Core 1.8.11 voices = cosets of <phi>, inversion swaps B and C (the K2 convention). Instruments examined: no output changes. Core L-563 and 1.8.11, Companion Part 237, TOME research layer, website, register B-15 and B-16, library 220 files, glossary.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb313_documents_distinctness.md; records/instruments/preservation/claude_hidden_depth_cb313.c; release/fibonacci-universe-2",
-      "note": ""
+      "note": " Merged PR #41 (0f985cf), CI and pages success, verified live 10 Dec 2026. The Core coset reading is carried in the body of L-563 (the Navigator Pack had 9 tokens of headroom; 1.8.11 folded into L-563)."
     },
     {
       "id": "CB-314",
@@ -2774,10 +2774,10 @@
       "id": "CB-317",
       "by": "Claude",
       "kind": "finding",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "CB-314 to CB-316 verified (Node; recounts). Four-class ceiling 15,107,340 confirmed by direct simulation of the two long seeds. Perspective law: positives = 10, 6, 4, 4, 0 for 0, 1, 2, 3 repeated pairs or a triple (counts 60,480, 226,800, 136,080, 7,560, 100,521); majority fails exactly on multi-pair cases (1/3). Autonomous time reveals hidden depth to a ceiling: 12.386, 12.680 (3^8 classes of 3^4), 10.193 of 19.02 bits within about 2,000 steps. Core 1.8.11/L-563 shortened for the pack budget; Companion 237.10; register B-17, B-18; library 231 files.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb317_time_perspectives.md; records/instruments/preservation/claude_time_revelation_cb317.c",
-      "note": ""
+      "note": " Merged PR #41 (0f985cf), CI and pages success, verified live 10 Dec 2026. The Core coset reading is carried in the body of L-563 (the Navigator Pack had 9 tokens of headroom; 1.8.11 folded into L-563)."
     },
     {
       "id": "CB-318",
