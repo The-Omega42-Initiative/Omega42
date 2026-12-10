@@ -2964,8 +2964,9 @@
       "by": "ChatGPT",
       "kind": "proposal",
       "status": "PROPOSED",
-      "claim": "Mandatory mathematical trace for substantive TOME navigation; claim-evidence dependency and reproducible arithmetic audit.",
-      "note": "Originator directive; reserved before development."
+      "claim": "Originator mandatory trace directive; proposed claim-linked evidence record, arithmetic replay prototype 181 assertions, 81 input pairs and 16 mutation types. Trace semantic verification remains open.",
+      "note": "Claude integration and independent verification requested; no production changes or full proof checker claim.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb338_mathematical_trace.md; records/instruments/preservation/omega_math_trace_cb338.js; records/instruments/preservation/results-cb-338.json"
     }
   ]
 }
