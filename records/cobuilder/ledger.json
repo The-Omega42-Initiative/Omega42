@@ -3057,6 +3057,14 @@
       "claim": "The Omega42 Discovery Report published (ratified) with five factual corrections; homepage feature and menu; \"Any person. Any question. A new way of seeing.\" applied to the homepage, Discovery Portal, TOME page and TOME (design principles, mode switching, Penrose lens in plain words).",
       "evidence": "records/cobuilder/2026-12-10_claude_cb348_discovery_report.md; PR #50",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-349",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Philosophical document review and proposed synthesis: being, becoming, accessibility, reciprocal observation and law discovery.",
+      "note": "Reserved; editorial changes await Originator."
     }
   ]
 }
