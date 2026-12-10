@@ -50,3 +50,7 @@ omega_unification_bridge_cb318.js: conservative gate and permutation-unitary cer
 
 ## CB-320 — Gauge and shared-face reference instrument
 omega_conservative_gauge_cb320.js supplies native norm-group actions, orientation-aware holonomy exchange, conservation/covariance controls, and two-face flux transfer; proposed research adapters only. 4699991 JS checks. Generic incidence-aware conservation and dispatcher pending.
+
+
+## CB-321 — Conservative propagation reference instrument
+omega_conservative_propagation_cb321.js adds incidence-aware gate, actual raw-link gauge transport on square cylinder, flux versus raw recurrence and cubic Bianchi control. 671722 checks; scope depth1, chosen moves and cost. Proposed research adapter, no dispatcher/physical mediator.

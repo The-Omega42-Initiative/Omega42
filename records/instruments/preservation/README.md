@@ -184,3 +184,6 @@ CB-318: omega_unification_bridge_cb318.js, 2206929 JS checks; finite conserved u
 
 
 CB-320: omega_conservative_gauge_cb320.js, 4699991 JS checks; orientation-covariant holonomy exchange, shared-edge conservation negative and two-face flux transport. Independent Node/CI pending; original instruments retained.
+
+
+CB-321: omega_conservative_propagation_cb321.js, 671722 JS checks, incidence-aware exchange, raw-link ladder and cube Bianchi control. records/instruments/preservation/inventory-2026-12-10-cb321.json. Independent review/Node/CI pending; original instruments retained.
