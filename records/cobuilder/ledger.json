@@ -2891,10 +2891,10 @@
       "id": "CB-330",
       "by": "Claude",
       "kind": "finding",
-      "status": "IN PROGRESS",
-      "claim": "Reserved: examination and extension of CB-327 and CB-328 (cross-depth memory, low-cost influence); handover update.",
-      "evidence": "pending",
-      "note": "Number reserved before work."
+      "status": "DONE",
+      "claim": "CB-327/328 reproduced and re-implemented. One-step uncertainty exactly h(1/8); exact prediction needs 2, 11, 44, 95, 169 observations for n = 3..15 (about 0.75 n^2, observed). CB-328 conservation is trivial (free register): a persistent cheap excitation can influence only within a level set of the shallow cost; norm-cost level sets on units are the rotation orbits (size L_k). The response p -> p+2 is the native sign flip -1 = phi^(L_k/2), norm-preserving and visible at depth 1. Quantum lift: controlled shift has phases (-1)^(m b), so influence is reciprocal (phase kickback).",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb330_influence.md; records/instruments/preservation/claude_influence_cb330.py; records/instruments/preservation/results-cb-330.json; records/cobuilder/CLAUDE_HANDOVER.md (0.0br)",
+      "note": "Handover state of play updated at the Originator's request. B-21 and B-22 proposed, pending the Originator."
     }
   ]
 }
