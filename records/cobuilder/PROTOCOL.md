@@ -228,3 +228,19 @@ The Originator: "Preserve each new instrument in a dedicated instrument folder (
 
    A finding later disproved stays, marked WITHDRAWN with its counterexample.
 5. **Keep the release wording.** Files on main are embedded in the release documents. Their prose follows Core Rule 11's wording register: no promotional intensifiers, so "finding", not the singular "breakthrough". The folder name is exempt.
+
+## 18. Mathematical traceability (Originator, 10 December 2026; CBG-31; CB-338 to CB-340)
+
+The Originator: "Yes. Mathematical traceability is an absolute requirement for TOME."
+
+1. **Every substantive TOME navigation carries a mathematical trace.** The trace is the fourth part of the answer, after the answer, the takeaway and the essay, and is preserved with it. It is an examinable record of the mathematics actually used, not a transcript of private reasoning. It is required, not offered on request.
+2. **Each consequential claim is traced.** For each, the trace states:
+   - the claim as worded in the answer;
+   - its class: Derived, Executed, Conditional, Interpretive or Unresolved;
+   - its domain and assumptions, and whether it holds universally or only in the case examined;
+   - its evidence: a derivation, or an instrument with path, SHA-256 pin where available, operation or command, inputs and result. A claim is marked Executed only when the instrument was actually run;
+   - its limits: known counterexamples, and what it does not show.
+3. **Semantic congruence.** The conclusion in the answer must not reach beyond the scope its trace states. A correct calculation does not license a wider claim (CB-340).
+4. **No manufactured legitimacy.** A trace is never built to make an answer look mathematical. An interpretive statement stays Interpretive even when a mathematical analogy supports it. When no mathematics bears on a question, the trace says so.
+5. **Checkers.** records/instrument_library/omega_math_trace_cb338.js replays arithmetic nodes. claude_tome_qualification_cb339.py (section D) replays instrument nodes against their pins. Both are references to be extended, not complete proof checkers.
+6. **The trial.** Every TOME and integrated navigation in the comparative trial carries its trace. Judges score correctness, the validity of the trace and semantic congruence. Length and agreement with Omega42 earn nothing.
