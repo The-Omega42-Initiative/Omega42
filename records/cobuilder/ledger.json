@@ -2705,7 +2705,7 @@
       "status": "PROPOSED",
       "claim": "Exact CB307 free-generator accessibility: conserved zero support and relative Z4 phases; 51,030 reduced states, 5,337 reduced components, 709,791 full components, maximum size 1,480. Shared graph module implemented.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb309_accessible_geometry.md; records/instruments/preservation/omega_universal_graph_cb309.js; records/instruments/preservation/omega_accessible_geometry_cb309.js; records/instruments/preservation/results-cb-309.json; records/instruments/preservation/inventory-2026-12-10-cb309.json",
-      "note": "Independent review requested. Exact envelope not fixed-sweep orbit census, no thermodynamic or physical claim. Node/CI pending."
+      "note": "Independent review requested. Exact envelope not fixed-sweep orbit census, no thermodynamic or physical claim. Node/CI pending. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library."
     },
     {
       "id": "CB-310",
@@ -2714,7 +2714,7 @@
       "status": "PROPOSED",
       "claim": "S6-covariant expanded donor gate set: exact accessible components fall from 709791 to 264071; complete fixed-support/energy reduced component classification, all 383 groups; relative phases remain invariant, independent phase generators give 2945 components.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb310_covariant_accessibility.md; records/instruments/preservation/omega_covariant_accessibility_cb310.js; records/instruments/preservation/results-cb-310.json; records/instruments/preservation/inventory-2026-12-10-cb310.json",
-      "note": "Independent review requested; selectable gate set not deterministic scheduler, no physical phase transition. Node/CI pending."
+      "note": "Independent review requested; selectable gate set not deterministic scheduler, no physical phase transition. Node/CI pending. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library."
     },
     {
       "id": "CB-311",
@@ -2723,7 +2723,7 @@
       "status": "PROPOSED",
       "claim": "Equivariant deterministic cubic graph update cannot change homogeneous K3,3 geometry (stabilizer obstruction); all 70 graphs and 720 relabelings checked. Shared exact recurrence module reproduces full CB297 and CB306 histograms and independent diamond census.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb311_symmetry_recurrence.md; records/instruments/preservation/omega_universal_recurrence_cb311.js; records/instruments/preservation/omega_symmetry_recurrence_cb311.js; records/instruments/preservation/results-cb-311.json; records/instruments/preservation/inventory-2026-12-10-cb311.json",
-      "note": "Independent review requested; added-state scheduler specified not implemented; Node/CI pending. No physical claim."
+      "note": "Independent review requested; added-state scheduler specified not implemented; Node/CI pending. No physical claim. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library."
     },
     {
       "id": "CB-312",
@@ -2732,15 +2732,15 @@
       "status": "PROPOSED",
       "claim": "Depth-sensitive relabeling-equivariant reversible charge/geometry gate: 531441 identical coarse lifts, 24192 change geometry, exact shallow closure obstruction. Automatic common-twin adapter tested all 32768 six-cell graphs.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb312_hidden_depth.md; records/instruments/preservation/omega_hidden_depth_cb312.js; records/instruments/preservation/omega_universal_quotient_cb312.js; records/instruments/preservation/omega_quotient_regression_cb312.js; records/instruments/preservation/results-cb-312.json; records/instruments/preservation/inventory-2026-12-10-cb312.json",
-      "note": "Independent review requested; chosen tag order and gate, no physical origin claim. Node end-to-end regression pending."
+      "note": "Independent review requested; chosen tag order and gate, no physical origin claim. Node end-to-end regression pending. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library."
     },
     {
       "id": "CB-313",
       "by": "Claude",
       "kind": "finding",
-      "status": "RESERVED",
-      "claim": "Reserved by Claude: CB-309 to CB-312 verification, hidden-depth distinctness theorem, Core/Companion/TOME update (message to follow).",
-      "evidence": "",
+      "status": "PROPOSED",
+      "claim": "CB-309 to CB-312 verified (Node 845,800; 2,191,392; 1,648,394; 1,599,803; adapter regression runs end to end). Exact: under a symmetric score rule, a state symmetric modulo 3 differentiates exactly when its six depth-2 values are pairwise distinct (60,480 = 9P6 of 531,441, all 8 values, no exception), matching CB-312's 60,480. Uniqueness proof examined: unchanged; Core 1.8.11 voices = cosets of <phi>, inversion swaps B and C (the K2 convention). Instruments examined: no output changes. Core L-563 and 1.8.11, Companion Part 237, TOME research layer, website, register B-15 and B-16, library 220 files, glossary.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb313_documents_distinctness.md; records/instruments/preservation/claude_hidden_depth_cb313.c; release/fibonacci-universe-2",
       "note": ""
     }
   ]
