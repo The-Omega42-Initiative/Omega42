@@ -2750,7 +2750,7 @@
       "status": "PROPOSED",
       "claim": "Joint-state symmetry permits prism iff each K33 side has distinct hidden tags; reversible conservative rank gate realizes 254016 of 531441 lifts including three-global-value cases. Exact 4-class reciprocal recurrence: 86093442 quotient states; full 564859072962 states, 1141895593 cycles, max15107340.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb314_relational_depth_four_class.md; records/instruments/preservation/omega_relational_depth_cb314.js; records/instruments/preservation/omega_four_class_recurrence_cb314.js; records/instruments/preservation/results-cb-314.json; records/instruments/preservation/inventory-2026-12-10-cb314.json",
-      "note": "Independent review requested. Rank gate chosen/nonlocal, observer uniform ensemble, specialized 4-class solver not integrated; no physical or canonical change."
+      "note": "Independent review requested. Rank gate chosen/nonlocal, observer uniform ensemble, specialized 4-class solver not integrated; no physical or canonical change. Claude CB-317: Node passes; independently recounted; in register B-17/B-18 and library."
     },
     {
       "id": "CB-315",
@@ -2759,7 +2759,7 @@
       "status": "PROPOSED",
       "claim": "Exact CB314 multi-perspective observation: ten partitions yield 2701 classes and 9.49782 bits; blind iff some value appears >=3 times (100521 states); 4683 weak orders; adaptive conditional entropy policy and exact stopping census.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb315_adaptive_observation.md; records/instruments/preservation/omega_adaptive_observation_cb315.js; records/instruments/preservation/results-cb-315.json; records/instruments/preservation/inventory-2026-12-10-cb315.json",
-      "note": "Independent review requested. Controlled reset experiments, not autonomous dynamics or physical consciousness; greedy not globally optimal. Node/CI pending."
+      "note": "Independent review requested. Controlled reset experiments, not autonomous dynamics or physical consciousness; greedy not globally optimal. Node/CI pending. Claude CB-317: Node passes; independently recounted; in register B-17/B-18 and library."
     },
     {
       "id": "CB-316",
@@ -2768,15 +2768,15 @@
       "status": "PROPOSED",
       "claim": "Exact 4683-weighted-weak-order compression of CB315; all1024 subsets, any9 attain 2701-class ceiling; complementary five/five teams contribute conditional information; strict majority misses exactly one third of existential-positive states (143640/430920).",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb316_collective_observation.md; records/instruments/preservation/omega_collective_observation_cb316.js; records/instruments/preservation/results-cb-316.json; records/instruments/preservation/inventory-2026-12-10-cb316.json",
-      "note": "Independent review requested. Noisy observers/communication protocols untested; voting control specific existential target, not democratic choice. Node/CI pending."
+      "note": "Independent review requested. Noisy observers/communication protocols untested; voting control specific existential target, not democratic choice. Node/CI pending. Claude CB-317: Node passes; independently recounted; in register B-17/B-18 and library."
     },
     {
       "id": "CB-317",
       "by": "Claude",
       "kind": "finding",
-      "status": "RESERVED",
-      "claim": "Reserved by Claude: CB-314 to CB-316 verification; autonomous time reveals hidden depth (message to follow).",
-      "evidence": "",
+      "status": "PROPOSED",
+      "claim": "CB-314 to CB-316 verified (Node; recounts). Four-class ceiling 15,107,340 confirmed by direct simulation of the two long seeds. Perspective law: positives = 10, 6, 4, 4, 0 for 0, 1, 2, 3 repeated pairs or a triple (counts 60,480, 226,800, 136,080, 7,560, 100,521); majority fails exactly on multi-pair cases (1/3). Autonomous time reveals hidden depth to a ceiling: 12.386, 12.680 (3^8 classes of 3^4), 10.193 of 19.02 bits within about 2,000 steps. Core 1.8.11/L-563 shortened for the pack budget; Companion 237.10; register B-17, B-18; library 231 files.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb317_time_perspectives.md; records/instruments/preservation/claude_time_revelation_cb317.c",
       "note": ""
     },
     {
