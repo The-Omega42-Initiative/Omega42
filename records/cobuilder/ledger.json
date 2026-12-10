@@ -3030,6 +3030,14 @@
       "claim": "Originator explicitly ratifies B-23 within verified scope, authorizes five-condition TOME trial after protocol reconciliation, and continuation of reciprocal observation/law discovery.",
       "note": "Direct Originator authorization recorded; B-23 integration and reconciled five-arm trial execution assigned to Claude, pending actual completion.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb345_originator_ratification.md"
+    },
+    {
+      "id": "CB-346",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Unknown reciprocal law identification from internal memory histories, identifiability obstructions and depth lifting.",
+      "note": "Reserved before experiment; direct approval CB-345."
     }
   ]
 }
