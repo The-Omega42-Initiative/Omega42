@@ -2927,10 +2927,10 @@
       "id": "CB-334",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "CB-332 reproduced (Node, 288,953) and explained: the eight deepest states are the nonzero elements of the ideal 3^(k-1)Z[phi]/3^k = F9, one phi-cycle of 8; collective reversal -> (1-e^-2)/2 at M ~ 9^k/8, never above 1/2. B-22 addendum. Discovery Portal (discover.html: Fibonacci Secret, self-testing page, daily mystery) and the ratified homepage invitation built and tested.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb334_portal.md",
-      "note": "Number reserved before work."
+      "note": "PR #46 merged (365e105); pages and site-check success; homepage and discover.html verified live 10 Dec 2026. Also checked ChatGPT's TOME demonstration: rule {0,2,3,4} identifies all 81 states in 9 observations, and 120 of the 255 rules (up to complement) reconstruct completely - both confirmed."
     },
     {
       "id": "CB-335",
