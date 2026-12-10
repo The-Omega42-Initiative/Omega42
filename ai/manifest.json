@@ -7,9 +7,9 @@
    "sha256": "89e68e78b82948e9a0f6fcb12c4019da15beac58427fb17c241fda917bb8b899"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2142995,
-   "tokens_est": 535749,
-   "sha256": "ca2dc2274683c8eedbf7924b7ceb0718f77adb6b618997c1a7e2ec68e50f295d"
+   "chars": 2143968,
+   "tokens_est": 535992,
+   "sha256": "e2d5611ccaa9af91a714f78132702d35627ff15c23c2cf1dc71387fce27e70d7"
   },
   "Omega42_Navigator_Pack.md": {
    "chars": 479994,
@@ -5416,9 +5416,9 @@
   {
    "doc": "Companion",
    "heading": "PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-22, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the resul",
-   "chars": 18402,
-   "tokens_est": 4601,
-   "sha256": "590ce2dfeb659149361aa69d15bc1fe54d43aef641cec9ab0d3ad01361275fa8"
+   "chars": 18524,
+   "tokens_est": 4631,
+   "sha256": "94ec100b0df1bfbc8ab3915371ccea4624bd1a5bab5ed1535edfb00938750193"
   },
   {
    "doc": "Companion",
@@ -5521,9 +5521,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 27480,
-   "tokens_est": 6870,
-   "sha256": "4a144349d038eab4292558edf02433413ca79fd83f68e448eee8e686cff24e74"
+   "chars": 27667,
+   "tokens_est": 6917,
+   "sha256": "a9e406b40be4af3997aa0b94e23016507f98b2d6ab0e0d87a138ca0e99e1fa1a"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 274454,
-   "tokens_est": 68614,
-   "sha256": "e62c6b06d0222a801848959b49f92acf25c91969755a5474bb13eb74e1dedded"
+   "chars": 275118,
+   "tokens_est": 68780,
+   "sha256": "979a58140096ed69e4ac36b331a09f5ad83da1767095d3d24936a228d35d649e"
   }
  ]
 }

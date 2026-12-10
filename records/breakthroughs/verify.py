@@ -670,6 +670,9 @@ for k in range(3, 9):
     p = 8 / 9**k; M = round(9**k / 8)
     ck(abs((1 - (1 - 2 * p)**M) / 2 - (1 - _m.exp(-2)) / 2) < 0.005, 'B-22 collective response approaches (1 - e^-2)/2')
     ck(all((1 - (1 - 2 * p)**(M * r)) / 2 <= 0.5 for r in (1, 10, 100)), 'B-22 the net response never exceeds 1/2')
+Pf = lambda p, M: (1 - (1 - 2 * p)**M) / 2
+ck(Pf(Fraction(8, 9), 1) == Fraction(8, 9) and Pf(Fraction(8, 9), 3) > Fraction(1, 2), 'B-22 at depth 1 an odd number of encounters exceeds 1/2 (CB-337)')
+ck(all(Pf(Fraction(8, 81), M) <= Fraction(1, 2) for M in range(1, 40)), 'B-22 from depth 2 the response stays at or below 1/2')
 print('B-22 addendum: the eight deepest states and the collective limit: ok')
 
 print('BREAKTHROUGHS: PASS (%d checks)' % checks)
