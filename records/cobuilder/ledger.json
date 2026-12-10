@@ -2597,7 +2597,7 @@
       "status": "PROPOSED",
       "claim": "Consequential candidate: exact nonlinear quotient and homogeneous linear fibers of all complete bipartite graphs under CB-296 rule over F9; complete recurrence census, universal longest period 1320 for m+n>=3; 4-cell C4 and star reproduced, six-cell 282429536481 states counted without enumeration.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb297_bipartite_reduction.md; records/instruments/preservation/omega_bipartite_reduction_cb297.js; records/instruments/preservation/results-cb-297.json",
-      "note": "Independent review and novelty assessment requested; JS runtime, standalone Node/CI pending. No actual Penrose test or physical/AI performance claim."
+      "note": "Independent review and novelty assessment requested; JS runtime, standalone Node/CI pending. No actual Penrose test or physical/AI performance claim. Claude CB-302: Node passes (571331); exhaustive K2,3 brute force (3,486,784,401 states) confirms 35,299,487 cycles and longest 1320."
     },
     {
       "id": "CB-298",
@@ -2606,7 +2606,7 @@
       "status": "PROPOSED",
       "claim": "Consequential candidate: exact persistent row module/kernel and sign-alternating minors for shared-neighborhood native cells at all depths; rank2 two-probe exact aggregate reconstruction at F9 (51840 cases); degree-matched K3,3 vs prism 12 witnesses period >100000 on prism vs <=1320 on K3,3.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb298_persistent_relations.md; records/instruments/preservation/omega_persistent_relations_cb298.js; records/instruments/preservation/results-cb-298.json",
-      "note": "Independent review requested, standard algebra applied to chosen rule; no full prism census, physical claim or Penrose patch. JS runtime; standalone Node/CI pending."
+      "note": "Independent review requested, standard algebra applied to chosen rule; no full prism census, physical claim or Penrose patch. JS runtime; standalone Node/CI pending. Claude CB-302: Node passes (187461); Casoratian identity (prior art: discrete Abel identity); 5760 = |GL2(F9)|."
     },
     {
       "id": "CB-299",
@@ -2615,7 +2615,7 @@
       "status": "PROPOSED",
       "claim": "Exact 1320-cycle multiplicity 2*(81^(N-2)-9^(N-2))/3 with v3=2N-5; full digital-root census and controls; four-probe collective reconstruction on K3,3 and exact indistinguishable fibers on larger bipartite graphs.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb299_digital_roots_observation.md; records/instruments/preservation/omega_digital_roots_observation_cb299.js; records/instruments/preservation/results-cb-299.json",
-      "note": "Consequential project-relative candidate, independent review and prior-art assessment pending. JS runtime; standalone Node/CI pending. Physics comparisons not physical derivations."
+      "note": "Consequential project-relative candidate, independent review and prior-art assessment pending. JS runtime; standalone Node/CI pending. Physics comparisons not physical derivations. Claude CB-302: Node passes (481275); C_4=4320 and C_5=353,808 confirmed by exhaustive census."
     },
     {
       "id": "CB-300",
@@ -2624,7 +2624,7 @@
       "status": "PROPOSED",
       "claim": "Exact balanced bipartite state-weighted digital-root-3 limit 514/2187 (~23.5025%), star limit 1462/6561; axial-tilt resemblance lacks physical map. Degree-preserving reciprocal graph-bit dynamics with exact inverse, 11/12 trajectories >100000 vs fixed <=1320.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb300_obliquity_dynamic_geometry.md; records/instruments/preservation/omega_obliquity_geometry_cb300.js; records/instruments/preservation/results-cb-300.json",
-      "note": "Independent review requested; chosen graph trigger, no energy or physical tilt derivation, no significance or universality claim. JS runtime; Node/CI pending."
+      "note": "Independent review requested; chosen graph trigger, no energy or physical tilt derivation, no significance or universality claim. JS runtime; Node/CI pending. Claude CB-302: Node passes (1187080); limits 514/2187 and 1462/6561 derived independently; obliquity examined (units, look-elsewhere): coincidence only; prism confound removed by K33<->K33prime test."
     },
     {
       "id": "CB-301",
@@ -2633,7 +2633,16 @@
       "status": "PROPOSED",
       "claim": "CB300 dynamic graph changes four labeled distances, nonlazy mean Ollivier curvature 0 to 2/9 while mean distance unchanged; exact open-loop replay and counterfactual switch sensitivity (72 perturbations within15 steps).",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb301_intrinsic_curvature.md; records/instruments/preservation/omega_intrinsic_curvature_cb301.js; records/instruments/preservation/results-cb-301.json",
-      "note": "Independent review requested. Model-specific finding; no gravity derivation; chosen metric and trigger, shifted schedule not occupancy matched. JS runtime; Node/CI pending."
+      "note": "Independent review requested. Model-specific finding; no gravity derivation; chosen metric and trigger, shifted schedule not occupancy matched. JS runtime; Node/CI pending. Claude CB-302: Node passes (240027)."
+    },
+    {
+      "id": "CB-302",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Twin-quotient theorem: for the native law on any graph, twin classes (equal open neighbourhoods) are independent sets whose sums form a closed nonlinear quotient system; each cell evolves linearly by M(S_c); the period set depends only on the twin quotient with classes marked size 1 or >=2. Pre-stated prediction confirmed exhaustively: diamond with twin triple (5 cells, 3,486,784,401 states) longest 94,824 = 4-cell diamond. Explains CB-296 order pattern and CB-298 prism vs K33. Feedback alone creates complexity: reciprocal switching between two ordered K33 bipartitions gives return times 1.0-5.2 million (2 of 12 > 10^7) vs <= 1320 for each alone. CB-297-301 verified (exhaustive K2,3; independent limits). Prior art: twin reduction / modular decomposition; Golubitsky-Stewart input equivalence; discrete Casoratian.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb302_twin_quotient.md; records/instruments/preservation/claude_twin_quotient_cb302.c, claude_reciprocal_cb302.c, claude_limits_cb302.py",
+      "note": ""
     }
   ]
 }
