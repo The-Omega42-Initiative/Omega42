@@ -2972,10 +2972,10 @@
       "id": "CB-339",
       "by": "Claude",
       "kind": "finding",
-      "status": "IN PROGRESS",
-      "claim": "Reserved: examination and extension of CB-335 to CB-338 (TOME comparisons, transfer economy, evidence auditor, mathematical trace); CB-332 scope correction.",
-      "evidence": "pending",
-      "note": "Number reserved before work."
+      "status": "DONE",
+      "claim": "CB-335 to CB-338 reproduced (Node). Fano distance law d(S) = |S| - max_L |S n L| (all 127 and 32,767 selections); 7 of 35 four-question sets detect one error; four bits need 7 questions. CB-336 closed form checked (300 loops); frustration is a Z2 holonomy; planar least violations = minimum T-join (all 4,096 3x3 sign patterns); non-planar is NP-hard. CB-338 trace extended to instrument evidence (pin, command, expected output; four controls). CB-332 bound scope corrected (p <= 1/2, depth >= 2).",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb339_tome_qualification.md; records/instruments/preservation/claude_tome_qualification_cb339.py; records/instruments/preservation/results-cb-339.json",
+      "note": "Trace as a standing TOME requirement: awaiting the Originator’s direct confirmation (relayed directive, CBG-27). Trial coordination accepted with conditions (separate sessions on the Originator’s go-ahead; key holder does not judge; fifth control condition)."
     }
   ]
 }
