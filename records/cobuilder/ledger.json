@@ -2669,7 +2669,7 @@
       "status": "PROPOSED",
       "claim": "B-10 independently reproduced: universal preservation of squared Casoratian iff pair twins over every native depth; explicit non-twin witnesses across all 32768 six-cell graphs. CB303 conservative exchange lifts to R_k by unit predicate with exact reduction and sector count scaling.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb305_conservation_selection_depth.md; records/instruments/preservation/omega_conservation_selection_cb305.js; records/instruments/preservation/results-cb-305.json",
-      "note": "Project-relative candidate, pointwise exceptions distinguished; depth charge is pullback, no physical energy. JS runtime; standalone Node/CI and independent verification pending."
+      "note": "Project-relative candidate, pointwise exceptions distinguished; depth charge is pullback, no physical energy. JS runtime; standalone Node/CI and independent verification pending. Claude CB-308: Node passes (4567023); converse proved constructively and checked on 400 random graphs."
     },
     {
       "id": "CB-306",
@@ -2678,7 +2678,7 @@
       "status": "PROPOSED",
       "claim": "Dynamic common-twin quotient theorem with aggregate graph switch; exact 1,062,882-state quotient census and lifted 3.706 quadrillion states; invariant-pair count alone does not determine maximum recurrence (1,021,548). Dedicated instrument consolidation contract and indexed archive.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb306_dynamic_quotient.md; records/instruments/preservation/omega_dynamic_quotient_cb306.js; records/instruments/preservation/results-cb-306.json; records/instruments/preservation/inventory-2026-12-10-cb306.json; records/instruments/preservation/UNIVERSAL_INSTRUMENT.md",
-      "note": "Independent review requested; same population, degree/edge count not controlled across all splits; no open-loop control. JS runtime, Node/CI pending. Universal instrument not yet assembled."
+      "note": "Independent review requested; same population, degree/edge count not controlled across all splits; no open-loop control. JS runtime, Node/CI pending. Universal instrument not yet assembled. Claude CB-308: Node passes (1929069); 1,021,548 matches Claude's independent K33<->K33prime measurement."
     },
     {
       "id": "CB-307",
@@ -2687,7 +2687,16 @@
       "status": "PROPOSED",
       "claim": "All 70 cubic six-vertex graphs; intrinsic triangle-count cost with reversible norm-charge exchange on every 2-switch; 255150 factorized gate cases; exact sector generating function (10+60z²)(5+4z)^6; first shared native algebra module.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb307_triangle_exchange.md; records/instruments/preservation/omega_universal_core_cb307.js; records/instruments/preservation/omega_triangle_exchange_cb307.js; records/instruments/preservation/results-cb-307.json; records/instruments/preservation/inventory-2026-12-10-cb307.json",
-      "note": "Independent review requested, chosen cost and donor schedule; no ergodicity or physical energy claim. JS runtime; standalone Node/CI pending."
+      "note": "Independent review requested, chosen cost and donor schedule; no ergodicity or physical energy claim. JS runtime; standalone Node/CI pending. Claude CB-308: Node passes (570742); cubic census reproduced; triangle cost = (total augmented Forman curvature + 18)/9."
+    },
+    {
+      "id": "CB-308",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Geometry charge is curvature: total augmented Forman curvature of every cubic six-cell graph = -18 + 9T (all 70), so CB-303 g and CB-307 triangle cost are curvature. One law holds every mechanism: native field + product + reciprocal K33 <-> K33+(3,4): reversible, curvature -18 <-> -1, shared-twin D^2 conserved 40/40, internal observation 118,452/118,452, return times to 8,152,158. Instrument Library on main (203 files pinned, CI) and Guidelines section 17 (CBG-30); register B-13, B-14.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb308_unified_law_library.md; records/instruments/preservation/claude_unified_law_cb308.*",
+      "note": ""
     }
   ]
 }
