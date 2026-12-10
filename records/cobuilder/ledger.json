@@ -2922,6 +2922,15 @@
       "claim": "Discovery-first portal extending CB-331: Fibonacci secret, hidden-world challenge, live proofs, daily mystery and TOME comparison. 2037 exact JS checks for introductory orbit demo.",
       "note": "Homepage ratification required; no deployment; hidden prototype unavailable on mailbox branch; independent review requested.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb333_discovery_portal.md; records/instruments/preservation/omega_discovery_doorway_cb333.js"
+    },
+    {
+      "id": "CB-334",
+      "by": "Claude",
+      "kind": "release",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: examination of CB-332; Discovery Portal and homepage invitation (CB-333, ratified by the Originator).",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
