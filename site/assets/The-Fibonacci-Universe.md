@@ -198,7 +198,7 @@ The native interaction gives structured complexity: richer than the bare law, fa
 
 - **Cheap means hidden (B-21, B-22).** The curvature that costs least at great depth is exactly the curvature that a shallower observer sees as flat. With ordinary whole-number charges, no closed curvature can be created for less than a fixed minimum, however deep the arithmetic goes.
 - **The native law keeps depth out of sight.** Built only from addition and multiplication, it never lets hidden digits change what a shallow observer sees: two worlds that look alike now look alike for ever.
-- **One choice changes everything.** Let the geometry depend on a condition that only the hidden digits decide. Then, of 531,441 hidden worlds that all look the same, the observer's own view of the passing steps singles out the real one within 234 steps. You can watch it happen: [531,441 hidden worlds](hidden.html).
+- **One choice changes everything.** Let the geometry depend on a condition that only the hidden digits decide. Then, of 531,441 hidden worlds that all look the same, the observer's own view of the passing steps singles out the real one within 234 steps. You can watch it happen, and choose the hidden world yourself: https://the-omega42-initiative.github.io/Omega42/hidden.html
 - **Influence without cost acts on what is free.** A nearly costless hidden excitation can still flip the sign of a visible field, a change that costs nothing. In the quantum description it is changed in return.
 
 **Interpretation.** Under one exact law, what is hidden can stay hidden for ever or be revealed by time alone. The difference lies in whether the law ever lets its depth decide.
