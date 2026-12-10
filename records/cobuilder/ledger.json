@@ -2769,6 +2769,15 @@
       "claim": "Exact 4683-weighted-weak-order compression of CB315; all1024 subsets, any9 attain 2701-class ceiling; complementary five/five teams contribute conditional information; strict majority misses exactly one third of existential-positive states (143640/430920).",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb316_collective_observation.md; records/instruments/preservation/omega_collective_observation_cb316.js; records/instruments/preservation/results-cb-316.json; records/instruments/preservation/inventory-2026-12-10-cb316.json",
       "note": "Independent review requested. Noisy observers/communication protocols untested; voting control specific existential target, not democratic choice. Node/CI pending."
+    },
+    {
+      "id": "CB-317",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "RESERVED",
+      "claim": "Reserved by Claude: CB-314 to CB-316 verification; autonomous time reveals hidden depth (message to follow).",
+      "evidence": "",
+      "note": ""
     }
   ]
 }
