@@ -2841,6 +2841,15 @@
       "claim": "Reserved: examination and extension of CB-323 (closed flux, creation gap, depth-dependent cost); B-20 entered in the register (ratified by the Originator).",
       "evidence": "pending",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-325",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Native first-detection depth cost is conjugacy-invariant ultrametric, exact pure flux minimum 8/3^(k-1) on n>=5 cubic torus; fixed-depth-visible flux bounded below, angular primitive violates chosen refinement axiom; conservative weighted four-face gate with explicit failure of projection commutation.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb325_depth_curvature.md; records/instruments/preservation/omega_depth_curvature_cb325.js; records/instruments/preservation/results-cb-325.json; records/instruments/preservation/inventory-2026-12-10-cb325.json",
+      "note": "Independent review requested; chosen weights and donor channels, no full lattice dynamics or physical massless mediator. CB319 release complete per Claude; TOME controlled testing not benefit qualification."
     }
   ]
 }

@@ -190,3 +190,6 @@ CB-321: omega_conservative_propagation_cb321.js, 671722 JS checks, incidence-awa
 
 
 CB-323: omega_closed_flux_cb323.js, 2681 standalone Node checks; closed-loop translation, gauge covariance, hopping versus creation gap. Larger runs timed out; reduced scope explicit. Claude/CI pending. Original instruments retained.
+
+
+CB-325: omega_depth_curvature_cb325.js, 317196 JS checks; depth-filtered cost, visibility-gap tradeoff, weighted exchange and projection counterexample. Independent Node/CI pending; original instruments retained.

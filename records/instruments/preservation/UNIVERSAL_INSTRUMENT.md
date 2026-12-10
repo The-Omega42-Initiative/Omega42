@@ -58,3 +58,7 @@ omega_conservative_propagation_cb321.js adds incidence-aware gate, actual raw-li
 
 ## CB-323 — Closed flux and creation-gap reference
 omega_closed_flux_cb323.js implements local two-link gauge-covariant exchange with support guard; n5 translation types and sampled full configurations verified in standalone Node. Positive hopping Hamiltonian gives quadratic dispersion and retains assigned creation cost8. Larger census outstanding; no dispatcher or physical mediator.
+
+
+## CB-325 — Depth curvature reference
+omega_depth_curvature_cb325.js computes first-detection cost, exact normalized integers, gauge and projection controls, restricted four-face exchange. Cost compatible but gate does not commute with projection. 317196 JS checks; no general depth-consistent dynamics or physical mediator.
