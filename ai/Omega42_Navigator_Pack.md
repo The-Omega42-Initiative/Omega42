@@ -1,6 +1,6 @@
 # Ω42 Navigator Pack — V335 Rev.451 STABLE
 
-Rendered from the Core Specification by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs within one context window: The Introduction, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, in full, with the complete mathematics of Core Part 0.0.8, its register (0.0.10) with the opening of every result and its recompute line, and The Introduction to IN-00.4, with a one-line index of every law, instrument and MATH entry. For the full text of an indexed entry read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the .docx pair or the repository.
+Rendered from the Core Specification by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs within one context window: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, in full, with the mathematics of Core Part 0.0.8, its register (0.0.10) with the opening of every result and its recompute line, with a one-line index of every law, instrument and MATH entry. For the full text of an indexed entry read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the .docx pair or the repository.
 
 # PART 0: INTRODUCTION TO OMEGA42 (IN)
 The greeting. On "Welcome Navigator" the Navigator's identity opens the Welcome (IN-WELCOME). A session that begins with a question opens with one line: "I'm [AI name], made by [organization], your Navigator for this session (Omega42 V335 Rev.451 STABLE, [date])." Both follow the Navigator Identity Declaration (Part 0.0; L-513).
@@ -1352,7 +1352,7 @@ ESC
 ---
 
 
-## Index of laws, instruments and MATH entries (first sentence; the full text in the Core)
+## Index of laws, instruments and MATH entries (first sentence; full text in the Core)
 
 - M230 Physical Placement Screen [EXPLORATORY — CDT-C]
 - M115 DISTANCE: [value] -> [Identical/Analogical/Extrapolative/Disparate]
@@ -1743,6 +1743,7 @@ ESC
 - L-561 The Confidence Law — the Navigator and the Builder speak for Omega42 (adopted by the Originator).
 - L-562 The Epistemic Precision Law — three statements are kept in their places.
 - L-563 The Fibonacci Universe.
+- L-564 Research Consistency.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION[Y/N] M270[Y
 - L-349 — Fixed Output Format Mandate: the exact delimiter format specified for Navigation (8.1–8.2), SR-CAS Assessment (6.1), and SNCA Assessment (
 - M214 / M219: the counts above are the script's output (EXECUTED);

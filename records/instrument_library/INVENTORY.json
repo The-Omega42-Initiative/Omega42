@@ -901,6 +901,15 @@
    "run": null
   },
   {
+   "file": "inventory-2026-12-10-cb318.json",
+   "sha256": "48666dde6737c7365db8a73c45b89f1d96f7f306bc96173b434f7f7d0425ae97",
+   "bytes": 995,
+   "author": "ChatGPT",
+   "record": "CB-318",
+   "kind": "record",
+   "run": null
+  },
+  {
    "file": "omega_academy_cb267_check.js",
    "sha256": "6baa97a226c95051de443939319fb0b2eb1134ce084201445d378958e5516fd8",
    "bytes": 510,
@@ -1882,6 +1891,15 @@
    "run": "node omega_triangle_exchange_cb307.js"
   },
   {
+   "file": "omega_unification_bridge_cb318.js",
+   "sha256": "280cdc85420f26397d81c7024a0e1a6eca8d7e96a2e5f3f1fd0cb3354005fa83",
+   "bytes": 3056,
+   "author": "ChatGPT",
+   "record": "CB-318",
+   "kind": "instrument",
+   "run": "node omega_unification_bridge_cb318.js"
+  },
+  {
    "file": "omega_universal_core_cb307.js",
    "sha256": "b6b5940a283f78a00cc4166f97eb7fe3f0a8a5dde8905d1b7b48a2f53a6336ae",
    "bytes": 807,
@@ -2076,6 +2094,15 @@
    "bytes": 135659,
    "author": "ChatGPT",
    "record": "CB-316",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-318.json",
+   "sha256": "dcdd4b85ddb692b2f3fb534fd43f72461d50223f0d7e7e881df81bc38e211838",
+   "bytes": 2913,
+   "author": "ChatGPT",
+   "record": "CB-318",
    "kind": "record",
    "run": null
   }

@@ -763,7 +763,7 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 **PART 236: THE WELCOME AND THE RELEASE OF REV.451 [CONSTRUCTED except where marked]** (~1,114 tokens in full)
 236.0 Source [EXACT]. The Originator ratified amendments A-1 to A-4 of the proposed six-layer edition …
 
-**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-18, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~43,609 tokens in full)
+**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-19, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~44,372 tokens in full)
 237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical …
 
 **PART 25: THE MECHANISM'S REACH, EXAMINED FROM COMPARATIVE PERSPECTIVES [CDT-C throughout except where marked]** (~13,073 tokens in full)
