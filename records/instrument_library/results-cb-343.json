@@ -1,0 +1,96 @@
+{
+ "checks": 10768,
+ "A_cb341": {
+  "1": {
+   "period": 8,
+   "full_phases": 5,
+   "fraction": "5/8",
+   "bits_by_phase": [
+    0.0,
+    1.585,
+    3.1699,
+    3.1699,
+    3.1699,
+    3.1699,
+    3.1699,
+    1.585
+   ]
+  },
+  "2": {
+   "period": 24,
+   "full_phases": 15,
+   "fraction": "5/8",
+   "bits_by_phase": [
+    0.0,
+    3.1699,
+    6.3399,
+    6.3399,
+    6.3399,
+    6.3399,
+    6.3399,
+    4.7549,
+    3.1699,
+    "\u2026"
+   ]
+  },
+  "3": {
+   "period": 72,
+   "full_phases": 45,
+   "fraction": "5/8",
+   "bits_by_phase": [
+    0.0,
+    4.7549,
+    9.5098,
+    9.5098,
+    9.5098,
+    9.5098,
+    9.5098,
+    7.9248,
+    6.3399,
+    "\u2026"
+   ]
+  }
+ },
+ "B_unknown_phase": {
+  "phase_known_full_fraction": "15/24",
+  "phase_unknown_bits_about_x0": 1.8894,
+  "of": 6.3399
+ },
+ "C_coupling_census_fraction_counts": {
+  "0": 432,
+  "1/4": 192,
+  "3/8": 192,
+  "1/2": 816,
+  "7/12": 192,
+  "5/8": 1152,
+  "2/3": 48,
+  "3/4": 480,
+  "7/8": 384
+ },
+ "C_best_couplings": 384,
+ "C_joint_period_three_times_lcm": 432,
+ "C_joint_period_lcm": 3456,
+ "C_best_example": {
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "D": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "period": 8
+ }
+}

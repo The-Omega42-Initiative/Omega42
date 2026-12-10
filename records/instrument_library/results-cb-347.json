@@ -1,0 +1,96 @@
+{
+ "checks": 7,
+ "A_cb344": {
+  "good": [
+   {
+    "E": [
+     0,
+     1,
+     2,
+     0
+    ],
+    "similar_to_passive": true
+   },
+   {
+    "E": [
+     0,
+     2,
+     1,
+     2
+    ],
+    "similar_to_passive": true
+   },
+   {
+    "E": [
+     2,
+     0,
+     1,
+     2
+    ],
+    "similar_to_passive": false
+   },
+   {
+    "E": [
+     2,
+     1,
+     0,
+     0
+    ],
+    "similar_to_passive": false
+   },
+   {
+    "E": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "similar_to_passive": false
+   }
+  ],
+  "census": {
+   "4/12": 12,
+   "12/26": 6,
+   "6/13": 6,
+   "6/12": 3,
+   "26/40": 12,
+   "4/6": 7,
+   "12/18": 2,
+   "6/9": 2,
+   "2/3": 1,
+   "14/20": 6,
+   "18/24": 6,
+   "10/13": 6,
+   "20/26": 6,
+   "7/8": 6
+  }
+ },
+ "B_cb346_depth1": {
+  "3": 432,
+  "4": 162,
+  "never": 54
+ },
+ "B_cb346_depth2": {
+  "3": 314928,
+  "4": 118098,
+  "never": 91854
+ },
+ "C_one_coordinate_F3": {
+  "readings_needed": {
+   "2": 135,
+   "3": 270,
+   "4": 324
+  },
+  "observable_laws": 61,
+  "cases": 729
+ },
+ "C_one_coordinate_Z9": {
+  "readings_needed": {
+   "2": 15309,
+   "3": 128304,
+   "4": 387828
+  },
+  "observable_laws": 4813,
+  "cases": 531441
+ }
+}
