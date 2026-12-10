@@ -560,4 +560,99 @@ for L_, h, o in ((4, 1, 4), (4, 4, 2), (12, 1, 12), (12, 3, 4)):
     ck(ph == 4 and pl == o * ph, 'B-20 P_links = ord(h) P_holonomy')
 print('B-20 dihedral gauge group, group-universal closure and the flux recurrence law: ok')
 
+# ---------------------------------------------------------------- B-21 closed flux, depth and the creation gap
+import math as _m
+def torus_girth(n):
+    V = n**3
+    def sh(v, d, s):
+        p = n**d; x = (v // p) % n
+        return v + ((x + s) % n - x) * p
+    best = 99
+    for src in range(V):
+        dist, par, fr = {src: 0}, {src: -1}, [src]
+        while fr:
+            nx = []
+            for v in fr:
+                for w in (sh(v, d, s) for d in range(3) for s in (1, -1)):
+                    if w not in dist: dist[w] = dist[v] + 1; par[w] = v; nx.append(w)
+                    elif par[v] != w: best = min(best, dist[v] + dist[w] + 1)
+            fr = nx
+    return best
+ck([torus_girth(n) for n in (3, 4, 5)] == [3, 4, 4], 'B-21 dual girth: a closed flux needs four faces from n = 4')
+def mob(d):
+    r, q = 1, 2
+    while q * q <= d:
+        if d % q == 0:
+            d //= q
+            if d % q == 0: return 0
+            r = -r
+        q += 1
+    return -r if d > 1 else r
+for k in range(1, 6):
+    Lk = 4 * 3**(k - 1)
+    divs = [d for d in range(2, Lk + 1) if Lk % d == 0]
+    for d in divs:
+        ck(abs(sum(_m.cos(2 * _m.pi * j / d) for j in range(1, d + 1) if _m.gcd(j, d) == 1) - mob(d)) < 1e-9, 'B-21 Ramanujan sum')
+    least = min(Fraction(1) - Fraction(mob(d), sum(1 for j in range(1, d + 1) if _m.gcd(j, d) == 1)) for d in divs)
+    ck(least == (Fraction(1, 2) if k >= 2 else Fraction(1)), 'B-21 with rational charges a face costs at least 1/2 on Galois average')
+    L1 = 3 * Lk
+    for j in range(Lk):
+        ck(abs(sum(1 - _m.cos(2 * _m.pi * (j + i * Lk) / L1) for i in range(3)) / 3 - 1) < 1e-12, 'B-21 every projection fibre averages cost 1')
+print('B-21 minimum support, the rational bound and the projection fibres: ok')
+
+# ---------------------------------------------------------------- B-22 depth, cost and influence
+def tdig(k, a):
+    z, d = a % 3**(k - 1), [a % 4]
+    for _ in range(1, k):
+        t = z % 3; t = -1 if t == 2 else t; d.append(t); z = (z - t) // 3
+    return d
+for k in range(2, 7):
+    Lk = 4 * 3**(k - 1)
+    for a in range(1, Lk):
+        d = tdig(k, a)
+        cost = sum(3.0**-i for i, x in enumerate(d) if x)
+        for j in range(1, k + 1):
+            if any(d[:j]): ck(cost >= 3.0**-(j - 1) - 1e-15, 'B-22 cheap means hidden')
+# ring laws commute with reduction (the native network law, three cells, path graph)
+def netl(prev, cur, M):
+    adj = [[1], [0, 2], [1]]; out = []
+    for i in range(3):
+        Sa = sum(cur[j][0] for j in adj[i]); Sb = sum(cur[j][1] for j in adj[i])
+        fa, fb = 1 + Sa, Sb; a, b = cur[i]
+        out.append(((prev[i][0] + a * fa + b * fb) % M, (prev[i][1] + a * fb + b * fa + b * fb) % M))
+    return out
+rr = random.Random(22)
+for _ in range(2000):
+    p_ = [(rr.randrange(27), rr.randrange(27)) for _ in range(3)]; c_ = [(rr.randrange(27), rr.randrange(27)) for _ in range(3)]
+    red = lambda xs, m: [(x % m, y % m) for x, y in xs]
+    ck(red(netl(p_, c_, 27), 3) == netl(red(p_, 3), red(c_, 3), 3), 'B-22 the network law commutes with reduction')
+# the sign flip -1 = phi^(L/2) keeps the norm and is visible at depth 1
+for k in (1, 2, 3):
+    m = 3**k; Lk = 4 * 3**(k - 1); mu2, nm2, _, _ = gauge_ring(m)
+    x = (1, 0)
+    for _ in range(Lk // 2): x = mu2(x, mu2((0, 1), (0, 1)))
+    ck(x == (m - 1, 0), 'B-22 phi^(L/2) = -1')
+    units = [(a, b) for a in range(m) for b in range(m) if nm2((a, b)) % 3]
+    ck(all(nm2(((-a) % m, (-b) % m)) == nm2((a, b)) and ((-a) % 3, (-b) % 3) != (a % 3, b % 3) for a, b in units), 'B-22 the sign flip is free and visible')
+# CB-327 memory: one observation leaves exactly h(1/8) bits; exact prediction needs 2, 11, 44 observations
+def memory(n):
+    Ns = 2**(n + 1)
+    def F(s):
+        c, v = s & 1, (s >> 1) & 7
+        if (c == 0 and v == 7) or (c == 1 and v == 0): s ^= 15
+        d = s >> 1; d = ((d << 1) & ((1 << n) - 1)) | ((d >> (n - 1)) & 1)
+        return (s & 1) | (d << 1)
+    Fm = [F(s) for s in range(Ns)]
+    ck(sorted(Fm) == list(range(Ns)), 'B-22 the exchange map is reversible')
+    lab = [s & 1 for s in range(Ns)]; cur = Fm[:]; L = 1
+    while True:
+        groups = {}
+        for s in range(Ns): groups.setdefault(lab[s], set()).add(cur[s] & 1)
+        if all(len(g) == 1 for g in groups.values()): return L
+        key = {}
+        lab = [key.setdefault((lab[s], cur[s] & 1), len(key)) for s in range(Ns)]
+        cur = [Fm[x] for x in cur]; L += 1
+ck([memory(n) for n in (3, 6, 9)] == [2, 11, 44], 'B-22 observations needed for exact prediction')
+print('B-22 cheap means hidden, ring laws hide depth, the sign flip and the memory law: ok')
+
 print('BREAKTHROUGHS: PASS (%d checks)' % checks)

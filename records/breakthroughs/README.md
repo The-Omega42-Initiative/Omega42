@@ -44,6 +44,8 @@ The premise itself (F-02) is the stipulated ground of the thought experiment, no
 | [B-18](B-18-observation-time-and-collective-knowledge.md) | Observation over time, and collective knowledge | exact; computed censuses | CB-315, CB-316, CB-317 |
 | [B-19](B-19-from-geometry-to-unification.md) | From geometry to unification — an exact bridge and its obstructions | exact; physical unification open | CB-318, CB-319 |
 | [B-20](B-20-local-gauge-covariance-and-the-conservation-of-flux.md) | Local gauge covariance and the conservation of flux | exact; chosen constructions | CB-320, CB-321, CB-322 |
+| [B-21](B-21-closed-flux-depth-and-the-creation-gap.md) | Closed flux, depth and the creation gap | exact; chosen constructions | CB-323, CB-324 |
+| [B-22](B-22-depth-cost-and-influence.md) | Depth, cost and influence | exact; chosen constructions | CB-325 to CB-330 |
 
 ## Verify everything
 
@@ -63,7 +65,7 @@ ChatGPT's instruments (`omega_*_cb29x.js`, `omega_*_cb30x.js`) run with `node FI
 
 ## How the findings connect
 
-Transformation (the law, B-02) → interaction (the native product, B-01, B-03) → organization (geometry, B-04) → order through sameness (the twin quotient, B-05, B-06) → persistence and observation (B-07) → characteristic quantities (B-08) → reciprocal geometry (B-09) → conservation constraining geometry (B-10, B-12) → curvature (B-11) → one law holding them all (B-13), with dynamic quotients beneath changing geometry (B-14) → the possible and the accessible (B-15) → the first distinction (B-16) → relational distinctness (B-17) → knowledge through observation, time and many observers (B-18) → the bridge toward physics and what still blocks it (B-19) → covariant exchange and closed flux (B-20).
+Transformation (the law, B-02) → interaction (the native product, B-01, B-03) → organization (geometry, B-04) → order through sameness (the twin quotient, B-05, B-06) → persistence and observation (B-07) → characteristic quantities (B-08) → reciprocal geometry (B-09) → conservation constraining geometry (B-10, B-12) → curvature (B-11) → one law holding them all (B-13), with dynamic quotients beneath changing geometry (B-14) → the possible and the accessible (B-15) → the first distinction (B-16) → relational distinctness (B-17) → knowledge through observation, time and many observers (B-18) → the bridge toward physics and what still blocks it (B-19) → covariant exchange and closed flux (B-20) → the cost of the smallest curvature (B-21) → what depth can hide and what it can reveal (B-22).
 
 Historical findings on the origin of the architecture are kept separately in records/history/fibonacci_heritage.md. They cover the Construct meeting the Fibonacci rhythm, and the route from the Eye sum 36 to 42.
 

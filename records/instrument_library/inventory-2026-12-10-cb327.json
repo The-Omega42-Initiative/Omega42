@@ -1,0 +1,16 @@
+{
+  "checkpoint": "CB-327",
+  "baseline": "167b6754ed3a22333ec67563ee4d1ed3a769c34a",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_cross_depth_memory_cb327.js",
+      "command": "node records/instruments/preservation/omega_cross_depth_memory_cb327.js"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-327.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb327_cross_depth_memory.md",
+  "checks": 22404,
+  "status": "JS runtime passed; Node/CI and independent review pending",
+  "limitations": "binary occupancy model, chosen schedule, uniform ensemble, no full lattice gauge implementation"
+}

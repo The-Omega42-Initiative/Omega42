@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CB-323",
+  "baseline": "b3d565f378aa449870e9f5abaea8d74fb725d746",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_closed_flux_cb323.js",
+      "command": "node records/instruments/preservation/omega_closed_flux_cb323.js",
+      "purpose": "Three-dimensional local closed-flux motion and closure formula controls",
+      "runtime": "Node.js"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-323.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb323_closed_flux.md",
+  "checks": 2681,
+  "status": "standalone Node 22 reduced census passed; Claude/CI pending",
+  "limitations": "larger runs timed out; n5 local types and 12 samples; chosen gates, positive flux cost and hopping generator; no physical mediator"
+}
