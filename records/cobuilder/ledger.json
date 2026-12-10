@@ -3012,6 +3012,14 @@
       "claim": "CB-341 reproduced (Node, 2,211,753) and re-derived: reversible, m_t = K_t x0, conjugacy (Ax, Jz), 5/8 at depths 1-3, lifting to all depths. Unknown phase: memory carries 1.89 of 6.34 bits (depth 2). Census of all 3,888 reversible linear couplings over F3: fractions 0 to 7/8; 384 couplings reach 7/8 (blind only at phase 0), e.g. F'(a,b,u,v) = (b, a+b, v+b, u+a), which learns in one step; 432 couplings have joint period 3 x lcm (non-split).",
       "evidence": "records/cobuilder/2026-12-10_claude_cb343_internal_observer.md; records/instruments/preservation/claude_internal_observer_cb343.py; records/instruments/preservation/results-cb-343.json",
       "note": "B-23 Relational self-knowledge (CB-340, CB-341, CB-343) proposed, pending the Originator."
+    },
+    {
+      "id": "CB-344",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "B-23 scope review and reciprocal internal observer: reversible feedback, phase accessibility, learning and law identification.",
+      "note": "Reserved; Originator ratification and trial start not inferred from quoted Claude message."
     }
   ]
 }
