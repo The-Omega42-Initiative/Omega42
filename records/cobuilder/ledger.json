@@ -2598,6 +2598,15 @@
       "claim": "Consequential candidate: exact nonlinear quotient and homogeneous linear fibers of all complete bipartite graphs under CB-296 rule over F9; complete recurrence census, universal longest period 1320 for m+n>=3; 4-cell C4 and star reproduced, six-cell 282429536481 states counted without enumeration.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb297_bipartite_reduction.md; records/instruments/preservation/omega_bipartite_reduction_cb297.js; records/instruments/preservation/results-cb-297.json",
       "note": "Independent review and novelty assessment requested; JS runtime, standalone Node/CI pending. No actual Penrose test or physical/AI performance claim."
+    },
+    {
+      "id": "CB-298",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Consequential candidate: exact persistent row module/kernel and sign-alternating minors for shared-neighborhood native cells at all depths; rank2 two-probe exact aggregate reconstruction at F9 (51840 cases); degree-matched K3,3 vs prism 12 witnesses period >100000 on prism vs <=1320 on K3,3.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb298_persistent_relations.md; records/instruments/preservation/omega_persistent_relations_cb298.js; records/instruments/preservation/results-cb-298.json",
+      "note": "Independent review requested, standard algebra applied to chosen rule; no full prism census, physical claim or Penrose patch. JS runtime; standalone Node/CI pending."
     }
   ]
 }
