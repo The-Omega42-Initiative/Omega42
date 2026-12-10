@@ -1,0 +1,4 @@
+"use strict";
+function run(){let checks=0;const ok=x=>{if(!x)throw Error("failed "+checks);checks++};const T=([a,b])=>[b,(a+b)%9];const obs=(x)=>x[0];const states=Array.from({length:81},(_,i)=>[Math.floor(i/9),i%9]);let hist={};for(const s of states){let x=s,n=0;do{x=T(x);n++;ok(n<=24)}while(x[0]!==s[0]||x[1]!==s[1]);hist[n]=(hist[n]||0)+1;let y=s;for(let j=0;j<12;j++)y=T(y);ok(y[0]===(9-s[0])%9&&y[1]===(9-s[1])%9);let f=states.filter(z=>obs(z)===obs(s));ok(f.length===9);f=f.filter(z=>obs(T(z))===obs(T(s)));ok(f.length===1);}
+let orbitCounts=Object.fromEntries(Object.entries(hist).map(([n,v])=>[n,v/Number(n)]));ok(JSON.stringify(orbitCounts)==='{"1":1,"8":1,"24":3}');return {checks,orbitCounts,stateCounts:hist,firstObservationCandidates:9,secondObservationCandidates:1};}
+console.log(JSON.stringify(run(),null,2));
