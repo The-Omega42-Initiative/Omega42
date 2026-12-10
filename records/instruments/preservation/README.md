@@ -154,3 +154,6 @@ CB-253 omega_tome_cb253_ballot.js: 37346 JS controls, native public tally redund
 
 
 CB-306 Originator reaffirms permanent archive of every new instrument for eventual universal consolidation. See UNIVERSAL_INSTRUMENT.md (proposed interface), inventory-2026-12-10-cb306.json (101 existing executable sources pinned at baseline plus new module), omega_dynamic_quotient_cb306.js and results-cb-306.json. 1929069 JS checks, standalone Node/CI and independent review pending. Preserve original files and all failures; no claim of universal runner completion.
+
+
+CB-307: omega_universal_core_cb307.js shared algebra v0.1 and omega_triangle_exchange_cb307.js; 570742 JS assertions, exact 70-graph census, local norm exchange. Both original module and consumer archived; run node records/instruments/preservation/omega_triangle_exchange_cb307.js. See inventory-2026-12-10-cb307.json. Node CLI/CI and Claude verification pending.

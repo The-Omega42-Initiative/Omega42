@@ -10,3 +10,7 @@ Proposed adapter envelope: {schema, instrument_id, version, source_ref, input, a
 4. Add universal dispatcher, dependency locking, CI and independent cross-language checks; keep standalone originals and immutable history.
 5. Only integrate with TOME after qualification; use existing ΩARD routing, preserve human control and avoid unsupported certification.
 Current status: architecture proposal and source inventory, NOT a completed universal instrument. CB-306 new exact dynamic quotient module preserved. No blanket verification of older sources.
+
+
+## CB-307 — First shared module (implemented prototype)
+omega_universal_core_cb307.js exposes core(m), explicit a+m*b encoding and arithmetic/norm/phi/inverse/unit/charge operations. Supported moduli 3,9,27,81. Consumer omega_triangle_exchange_cb307.js, run node records/instruments/preservation/omega_triangle_exchange_cb307.js. 570742 JS checks executed, standalone and independent review pending. Preserve both original files. No dispatcher yet. Next shared graph functions and regression adapters.

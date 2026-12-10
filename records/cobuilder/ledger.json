@@ -2679,6 +2679,15 @@
       "claim": "Dynamic common-twin quotient theorem with aggregate graph switch; exact 1,062,882-state quotient census and lifted 3.706 quadrillion states; invariant-pair count alone does not determine maximum recurrence (1,021,548). Dedicated instrument consolidation contract and indexed archive.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb306_dynamic_quotient.md; records/instruments/preservation/omega_dynamic_quotient_cb306.js; records/instruments/preservation/results-cb-306.json; records/instruments/preservation/inventory-2026-12-10-cb306.json; records/instruments/preservation/UNIVERSAL_INSTRUMENT.md",
       "note": "Independent review requested; same population, degree/edge count not controlled across all splits; no open-loop control. JS runtime, Node/CI pending. Universal instrument not yet assembled."
+    },
+    {
+      "id": "CB-307",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "All 70 cubic six-vertex graphs; intrinsic triangle-count cost with reversible norm-charge exchange on every 2-switch; 255150 factorized gate cases; exact sector generating function (10+60z²)(5+4z)^6; first shared native algebra module.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb307_triangle_exchange.md; records/instruments/preservation/omega_universal_core_cb307.js; records/instruments/preservation/omega_triangle_exchange_cb307.js; records/instruments/preservation/results-cb-307.json; records/instruments/preservation/inventory-2026-12-10-cb307.json",
+      "note": "Independent review requested, chosen cost and donor schedule; no ergodicity or physical energy claim. JS runtime; standalone Node/CI pending."
     }
   ]
 }
