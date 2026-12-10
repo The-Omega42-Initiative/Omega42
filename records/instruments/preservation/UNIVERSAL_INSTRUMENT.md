@@ -42,3 +42,7 @@ omega_adaptive_observation_cb315.js computes candidate partitions, exact entropy
 
 ## CB-316 — Collective observation reference instrument
 omega_collective_observation_cb316.js compresses uniform hidden-lift ensemble by weak orders and exact multiplicities. Computes all subset entropies/classes, conditional information for teams, and target-specific aggregation controls. Preserve as reference for observation module; no dispatcher or communication code implemented. 17667 checks, independent review pending.
+
+
+## CB-318 — Unification reference instrument
+omega_unification_bridge_cb318.js: conservative gate and permutation-unitary certificate, local rotation/reflection controls, 3D torus dimension/gap and Singer symmetry test. 2206929 JS checks. Proposed ΩSL operations and synchronized release payload in records/cobuilder/2026-12-10_chatgpt_cb318_ecosystem_release_packet.md. Standalone independent review pending.
