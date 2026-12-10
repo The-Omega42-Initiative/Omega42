@@ -2913,6 +2913,14 @@
       "claim": "Valuation-triggered native sign flip conserves norm; eight active states in one invariant orbit, no native activation by recurrence. Chosen cyclic transport exact waiting/reset; conditional Hermitian generator, parity/dilution scaling and active-only cost distinction.",
       "note": "288953 JS checks; independent verification requested. Chosen selection/transport; no physical energy or interaction derivation. Node CLI and CI pending.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb332_native_trigger.md; records/instruments/preservation/omega_native_trigger_cb332.js; records/instruments/preservation/results-cb-332.json"
+    },
+    {
+      "id": "CB-333",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Discovery-first visitor experience extending CB-331: exact playable Fibonacci aperture challenge, proof and TOME pathways.",
+      "note": "Reserved; homepage decision remains with Originator."
     }
   ]
 }
