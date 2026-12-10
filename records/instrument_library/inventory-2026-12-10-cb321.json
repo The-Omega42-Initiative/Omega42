@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CB-321",
+  "baseline": "3c5459b010e3baa705c5e14ceb766de9dc8d6fed",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_conservative_propagation_cb321.js",
+      "command": "node records/instruments/preservation/omega_conservative_propagation_cb321.js",
+      "purpose": "Incidence-aware conserved gauge exchange, raw-link ladder propagation, cube Bianchi census",
+      "runtime": "Node.js"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-321.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb321_conservative_propagation.md",
+  "checks": 671722,
+  "status": "JS runtime passed; independent Node/CI pending",
+  "limitations": "depth1 O(N) ladder and four-path star, abelian cube, selected schedule and cost; no physical mediator"
+}

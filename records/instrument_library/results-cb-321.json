@@ -1,0 +1,97 @@
+{
+  "checks": 671722,
+  "ladderRows": [
+    {
+      "n": 4,
+      "tested": 3000,
+      "active": 622,
+      "fluxPeriod": 2,
+      "minNonzeroQuasienergy": 3.141592653589793,
+      "rawPeriod": 8,
+      "rawReturnCountAtFluxPeriod": 0,
+      "gaugeReturns": 4
+    },
+    {
+      "n": 8,
+      "tested": 3000,
+      "active": 613,
+      "fluxPeriod": 4,
+      "minNonzeroQuasienergy": 1.5707963267948966,
+      "rawPeriod": 16,
+      "rawReturnCountAtFluxPeriod": 0,
+      "gaugeReturns": 8
+    },
+    {
+      "n": 16,
+      "tested": 3000,
+      "active": 622,
+      "fluxPeriod": 8,
+      "minNonzeroQuasienergy": 0.7853981633974483,
+      "rawPeriod": 32,
+      "rawReturnCountAtFluxPeriod": 0,
+      "gaugeReturns": 16
+    },
+    {
+      "n": 32,
+      "tested": 3000,
+      "active": 655,
+      "fluxPeriod": 16,
+      "minNonzeroQuasienergy": 0.39269908169872414,
+      "rawPeriod": 64,
+      "rawReturnCountAtFluxPeriod": 0,
+      "gaugeReturns": 32
+    },
+    {
+      "n": 64,
+      "tested": 3000,
+      "active": 652,
+      "fluxPeriod": 32,
+      "minNonzeroQuasienergy": 0.19634954084936207,
+      "rawPeriod": 128,
+      "rawReturnCountAtFluxPeriod": 0,
+      "gaugeReturns": 64
+    }
+  ],
+  "cube": {
+    "tree": [
+      0,
+      1,
+      2,
+      5,
+      8,
+      9,
+      11
+    ],
+    "free": [
+      3,
+      4,
+      6,
+      7,
+      10
+    ],
+    "states": 1024,
+    "fluxCountHistogram": {
+      "0": 1,
+      "2": 45,
+      "3": 120,
+      "4": 315,
+      "5": 360,
+      "6": 183
+    }
+  },
+  "star": {
+    "accepted": 131072,
+    "deltaHist": {
+      "0": 55488,
+      "1": 29952,
+      "2": 7040,
+      "3": 768,
+      "4": 32,
+      "-2": 7040,
+      "-1": 29952,
+      "-4": 32,
+      "-3": 768
+    },
+    "donors": 8
+  }
+}

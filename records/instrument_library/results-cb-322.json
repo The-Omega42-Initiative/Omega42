@@ -1,0 +1,324 @@
+{
+ "checks": 1042330,
+ "A_group": {
+  "3": {
+   "rotations": 4,
+   "reflections": 4,
+   "order": 8,
+   "matrices_enumerated": 81
+  },
+  "9": {
+   "rotations": 12,
+   "reflections": 12,
+   "order": 24,
+   "matrices_enumerated": 6561
+  },
+  "27": {
+   "rotations": 36,
+   "reflections": 36,
+   "order": 72,
+   "matrices_enumerated": 531441
+  }
+ },
+ "B_cb320_gate": {
+  "states": 331776,
+  "holonomy_changes": 16384,
+  "covariance_checks": 708608,
+  "group_elements_per_vertex": "all 8 where the gate acts"
+ },
+ "C_ladder": [
+  {
+   "L": 4,
+   "n": 8,
+   "flux": "rotation 1",
+   "ord": 4,
+   "P_holonomy": 4,
+   "P_links": 16
+  },
+  {
+   "L": 4,
+   "n": 8,
+   "flux": "rotation 2",
+   "ord": 2,
+   "P_holonomy": 4,
+   "P_links": 8
+  },
+  {
+   "L": 4,
+   "n": 8,
+   "flux": "reflection 0",
+   "ord": 2,
+   "P_holonomy": 4,
+   "P_links": 8
+  },
+  {
+   "L": 4,
+   "n": 8,
+   "flux": "reflection 1",
+   "ord": 2,
+   "P_holonomy": 4,
+   "P_links": 8
+  },
+  {
+   "L": 4,
+   "n": 16,
+   "flux": "rotation 1",
+   "ord": 4,
+   "P_holonomy": 8,
+   "P_links": 32
+  },
+  {
+   "L": 4,
+   "n": 16,
+   "flux": "rotation 2",
+   "ord": 2,
+   "P_holonomy": 8,
+   "P_links": 16
+  },
+  {
+   "L": 4,
+   "n": 16,
+   "flux": "reflection 0",
+   "ord": 2,
+   "P_holonomy": 8,
+   "P_links": 16
+  },
+  {
+   "L": 4,
+   "n": 16,
+   "flux": "reflection 1",
+   "ord": 2,
+   "P_holonomy": 8,
+   "P_links": 16
+  },
+  {
+   "L": 4,
+   "n": 24,
+   "flux": "rotation 1",
+   "ord": 4,
+   "P_holonomy": 12,
+   "P_links": 48
+  },
+  {
+   "L": 4,
+   "n": 24,
+   "flux": "rotation 2",
+   "ord": 2,
+   "P_holonomy": 12,
+   "P_links": 24
+  },
+  {
+   "L": 4,
+   "n": 24,
+   "flux": "reflection 0",
+   "ord": 2,
+   "P_holonomy": 12,
+   "P_links": 24
+  },
+  {
+   "L": 4,
+   "n": 24,
+   "flux": "reflection 1",
+   "ord": 2,
+   "P_holonomy": 12,
+   "P_links": 24
+  },
+  {
+   "L": 12,
+   "n": 8,
+   "flux": "rotation 1",
+   "ord": 12,
+   "P_holonomy": 4,
+   "P_links": 48
+  },
+  {
+   "L": 12,
+   "n": 8,
+   "flux": "rotation 2",
+   "ord": 6,
+   "P_holonomy": 4,
+   "P_links": 24
+  },
+  {
+   "L": 12,
+   "n": 8,
+   "flux": "rotation 3",
+   "ord": 4,
+   "P_holonomy": 4,
+   "P_links": 16
+  },
+  {
+   "L": 12,
+   "n": 8,
+   "flux": "rotation 6",
+   "ord": 2,
+   "P_holonomy": 4,
+   "P_links": 8
+  },
+  {
+   "L": 12,
+   "n": 8,
+   "flux": "reflection 0",
+   "ord": 2,
+   "P_holonomy": 4,
+   "P_links": 8
+  },
+  {
+   "L": 12,
+   "n": 8,
+   "flux": "reflection 1",
+   "ord": 2,
+   "P_holonomy": 4,
+   "P_links": 8
+  },
+  {
+   "L": 12,
+   "n": 16,
+   "flux": "rotation 1",
+   "ord": 12,
+   "P_holonomy": 8,
+   "P_links": 96
+  },
+  {
+   "L": 12,
+   "n": 16,
+   "flux": "rotation 2",
+   "ord": 6,
+   "P_holonomy": 8,
+   "P_links": 48
+  },
+  {
+   "L": 12,
+   "n": 16,
+   "flux": "rotation 3",
+   "ord": 4,
+   "P_holonomy": 8,
+   "P_links": 32
+  },
+  {
+   "L": 12,
+   "n": 16,
+   "flux": "rotation 6",
+   "ord": 2,
+   "P_holonomy": 8,
+   "P_links": 16
+  },
+  {
+   "L": 12,
+   "n": 16,
+   "flux": "reflection 0",
+   "ord": 2,
+   "P_holonomy": 8,
+   "P_links": 16
+  },
+  {
+   "L": 12,
+   "n": 16,
+   "flux": "reflection 1",
+   "ord": 2,
+   "P_holonomy": 8,
+   "P_links": 16
+  },
+  {
+   "L": 12,
+   "n": 24,
+   "flux": "rotation 1",
+   "ord": 12,
+   "P_holonomy": 12,
+   "P_links": 144
+  },
+  {
+   "L": 12,
+   "n": 24,
+   "flux": "rotation 2",
+   "ord": 6,
+   "P_holonomy": 12,
+   "P_links": 72
+  },
+  {
+   "L": 12,
+   "n": 24,
+   "flux": "rotation 3",
+   "ord": 4,
+   "P_holonomy": 12,
+   "P_links": 48
+  },
+  {
+   "L": 12,
+   "n": 24,
+   "flux": "rotation 6",
+   "ord": 2,
+   "P_holonomy": 12,
+   "P_links": 24
+  },
+  {
+   "L": 12,
+   "n": 24,
+   "flux": "reflection 0",
+   "ord": 2,
+   "P_holonomy": 12,
+   "P_links": 24
+  },
+  {
+   "L": 12,
+   "n": 24,
+   "flux": "reflection 1",
+   "ord": 2,
+   "P_holonomy": 12,
+   "P_links": 24
+  }
+ ],
+ "D_cube": {
+  "4": {
+   "group_order": 8,
+   "gauge_fixed_configurations": 32768,
+   "nonflat_face_histogram": {
+    "0": 1,
+    "2": 105,
+    "3": 840,
+    "4": 4515,
+    "5": 12600,
+    "6": 14707
+   }
+  },
+  "12": {
+   "group_order": 24,
+   "gauge_fixed_configurations": 7962624,
+   "nonflat_face_histogram": {
+    "0": 1,
+    "2": 345,
+    "3": 10120,
+    "4": 174915,
+    "5": 1609080,
+    "6": 6168163
+   }
+  },
+  "abelian_Z4": {
+   "0": 1,
+   "1": 0,
+   "2": 45,
+   "3": 120,
+   "4": 315,
+   "5": 360,
+   "6": 183
+  },
+  "abelian_Z12": {
+   "0": 1,
+   "1": 0,
+   "2": 165,
+   "3": 2200,
+   "4": 18315,
+   "5": 80520,
+   "6": 147631
+  },
+  "abelian_Z36": {
+   "0": 1,
+   "1": 0,
+   "2": 525,
+   "3": 23800,
+   "4": 625275,
+   "5": 8753640,
+   "6": 51062935
+  }
+ }
+}

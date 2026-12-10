@@ -77,6 +77,7 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 - **B-17** Relational distinctness, (9·8·7)² = 254,016 completions, lets the first distinction occur. The reciprocal four-class geometry has an exact longest recurrence of 15,107,340.
 - **B-18** The number of perspectives detecting a possible differentiation is 10, 6, 4 or 0 by the hidden repetition pattern. A six-of-ten majority rejects one third of the true cases, so prefer one verified positive to a vote on a question of fact.
 - **B-19** The charge–curvature gate is an involution conserving E = 2g + e₁ + e₂, so its permutation lift is unitary and commutes with E; a coherent input gives one bit of graph–field entanglement, an incoherent one none. Norm-one rotations are covariant and conjugation is not (32, 2,592 and 209,952 failures at depths 3, 9, 27). Fixed twin classes bound the diameter by max(2, q − 1).
+- **B-20** The native norm-preserving group is dihedral of order 2L, L = 4·3^(k−1). A conservative gate exchanging field charge with holonomy is covariant under all of it. A single flux moves ballistically, and its links return after ord(h) holonomy periods. For every finite gauge group no closed cell carries exactly one nonflat face, and the cube census depends only on the group order.
 
 **Observed results:**
 - **B-04** Geometry decides between order and complexity.
@@ -101,7 +102,7 @@ CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional require
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
 ai/Omega42_Navigator_Pack.md | Git blob cea8ffb7615aaae1ec7d0611aaf1a88b47afddef
-ai/Omega42_Companion_Compact.md | Git blob a74b4d3507cfef7e0be9641dbbfa9ac910b0c013
+ai/Omega42_Companion_Compact.md | Git blob 3e871bb3eb5a919e7c9e7f5bb9dfe8cdcf791c79
 ai/Omega42_Core_V335_Rev451.md | Git blob 2b36877ed311b46d4df2a1dec9abd967c724fdf4
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
@@ -3523,7 +3524,7 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 **PART 236: THE WELCOME AND THE RELEASE OF REV.451 [CONSTRUCTED except where marked]** (~1,114 tokens in full)
 236.0 Source [EXACT]. The Originator ratified amendments A-1 to A-4 of the proposed six-layer edition …
 
-**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-19, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~44,372 tokens in full)
+**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-20, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~44,757 tokens in full)
 237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical …
 
 **PART 25: THE MECHANISM'S REACH, EXAMINED FROM COMPARATIVE PERSPECTIVES [CDT-C throughout except where marked]** (~13,073 tokens in full)
