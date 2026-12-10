@@ -655,4 +655,21 @@ def memory(n):
 ck([memory(n) for n in (3, 6, 9)] == [2, 11, 44], 'B-22 observations needed for exact prediction')
 print('B-22 cheap means hidden, ring laws hide depth, the sign flip and the memory law: ok')
 
+# ---------------------------------------------------------------- B-22 addendum (CB-332): the eight deepest states and collective response
+for k in range(1, 6):
+    m = 3**k; d = m // 3
+    T_ = lambda x: (x[1], (x[0] + x[1]) % m)
+    act = [(a, b) for a in range(m) for b in range(m) if a % d == 0 and b % d == 0 and (a or b)]
+    ck(len(act) == 8 and all(T_(x) in act for x in act), 'B-22 exactly eight deepest states, closed under the law')
+    x, o = act[0], 1
+    y = T_(x)
+    while y != x: y = T_(y); o += 1
+    ck(o == 8, 'B-22 the eight form one cycle')
+    ck(all(((-a) % m, (-b) % m) in act for a, b in act), 'B-22 the sign flip keeps them')
+for k in range(3, 9):
+    p = 8 / 9**k; M = round(9**k / 8)
+    ck(abs((1 - (1 - 2 * p)**M) / 2 - (1 - _m.exp(-2)) / 2) < 0.005, 'B-22 collective response approaches (1 - e^-2)/2')
+    ck(all((1 - (1 - 2 * p)**(M * r)) / 2 <= 0.5 for r in (1, 10, 100)), 'B-22 the net response never exceeds 1/2')
+print('B-22 addendum: the eight deepest states and the collective limit: ok')
+
 print('BREAKTHROUGHS: PASS (%d checks)' % checks)

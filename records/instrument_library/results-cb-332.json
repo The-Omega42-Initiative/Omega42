@@ -1,0 +1,86 @@
+{
+  "checks": 288953,
+  "rows": [
+    {
+      "k": 1,
+      "states": 9,
+      "active": 8,
+      "p": 0.8888888888888888,
+      "eps": 1,
+      "conditionalOrbit": 8,
+      "samplesForMeanOne": 2,
+      "oddResponseAtMeanOne": 0.19753086419753096,
+      "expectedActiveCost": 1.7777777777777777
+    },
+    {
+      "k": 2,
+      "states": 81,
+      "active": 8,
+      "p": 0.09876543209876543,
+      "eps": 0.3333333333333333,
+      "conditionalOrbit": 8,
+      "samplesForMeanOne": 11,
+      "oddResponseAtMeanOne": 0.455569446890617,
+      "expectedActiveCost": 0.3621399176954732
+    },
+    {
+      "k": 3,
+      "states": 729,
+      "active": 8,
+      "p": 0.010973936899862825,
+      "eps": 0.1111111111111111,
+      "conditionalOrbit": 8,
+      "samplesForMeanOne": 92,
+      "oddResponseAtMeanOne": 0.43509559910959317,
+      "expectedActiveCost": 0.1121780216430422
+    },
+    {
+      "k": 4,
+      "states": 6561,
+      "active": 8,
+      "p": 0.0012193263222069807,
+      "eps": 0.037037037037037035,
+      "conditionalOrbit": 8,
+      "samplesForMeanOne": 821,
+      "oddResponseAtMeanOne": 0.4326415036761322,
+      "expectedActiveCost": 0.037076552241923376
+    },
+    {
+      "k": 5,
+      "states": 59049,
+      "active": 8,
+      "p": 0.00013548070246744229,
+      "eps": 0.012345679012345678,
+      "conditionalOrbit": 8,
+      "samplesForMeanOne": 7382,
+      "oddResponseAtMeanOne": 0.432366733857606,
+      "expectedActiveCost": 0.012347142538452578
+    }
+  ],
+  "transport": [
+    {
+      "n": 3,
+      "meanWait": 2,
+      "fullEncounter": 3,
+      "fullReset": 6
+    },
+    {
+      "n": 9,
+      "meanWait": 5,
+      "fullEncounter": 9,
+      "fullReset": 18
+    },
+    {
+      "n": 27,
+      "meanWait": 14,
+      "fullEncounter": 27,
+      "fullReset": 54
+    },
+    {
+      "n": 81,
+      "meanWait": 41,
+      "fullEncounter": 81,
+      "fullReset": 162
+    }
+  ]
+}

@@ -1225,6 +1225,15 @@
    "run": "node omega_digital_roots_observation_cb299.js"
   },
   {
+   "file": "omega_discovery_doorway_cb333.js",
+   "sha256": "fa1a13edf88f1a3dcdd1a78387d6b2e8bde6e96e03cef69520310986c493cfe3",
+   "bytes": 825,
+   "author": "ChatGPT",
+   "record": "CB-333",
+   "kind": "instrument",
+   "run": "node omega_discovery_doorway_cb333.js"
+  },
+  {
    "file": "omega_dnp_audit.py",
    "sha256": "c1c77fc9d4d1662aad96d8d866708cfb2dcae8541ae24967f4094a378ffce638",
    "bytes": 4695,
@@ -1421,6 +1430,15 @@
    "record": null,
    "kind": "instrument",
    "run": "python3 omega_native_ray_holonomy.py"
+  },
+  {
+   "file": "omega_native_trigger_cb332.js",
+   "sha256": "69832cb8df7f417d6297312a41aecb37400a73f9be6582ed5423344fe7aded9a",
+   "bytes": 2118,
+   "author": "ChatGPT",
+   "record": "CB-332",
+   "kind": "instrument",
+   "run": "node omega_native_trigger_cb332.js"
   },
   {
    "file": "omega_obliquity_geometry_cb300.js",
@@ -2364,6 +2382,15 @@
    "bytes": 1262,
    "author": "ChatGPT",
    "record": "CB-330",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-332.json",
+   "sha256": "6b24b39ee43680c515f541fba5de4ef5e2a5c1d753ab4305241fc72b496c0b01",
+   "bytes": 1893,
+   "author": "ChatGPT",
+   "record": "CB-332",
    "kind": "record",
    "run": null
   }

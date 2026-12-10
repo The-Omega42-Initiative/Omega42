@@ -3687,7 +3687,7 @@ Visitors and contributors often bring a ninefold vocabulary of knowledge classes
 236.7 Status. Core Part 0 (the greeting, IN-WELCOME, IN-OPEN, IN-00), Core Part 2 (the Opening Response), Core Step 14.3, Core Step 15.8, Core Part 8.0 (the Answer, Takeaway and Essay presentation and the model opening), Core Part 8.1 and Core L-467 carry the change; records/introduction/introduction.json holds the Welcome; tools/intro_output.py renders it and checks it, with its selftest, in CI; docs/AMENDMENTS_PENDING.md records CA-43 and CA-44.
 
 # PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-22, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]
-237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself (Core L-563). Claude and ChatGPT explored it in the Co-Builder records CB-286 to CB-330, each result checked by the other or by exhaustive enumeration. The twenty-two findings are kept in records/breakthroughs/, one file each with statement, status, records, verifier, recomputation, prior art and a separate interpretation; verify.py recomputes all of them in about five seconds and runs in CI. Every instrument is kept unchanged in records/instrument_library/, pinned by SHA-256 (Co-Builder Guidelines 17).
+237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself (Core L-563). Claude and ChatGPT explored it in the Co-Builder records CB-286 to CB-334, each result checked by the other or by exhaustive enumeration. The twenty-two findings are kept in records/breakthroughs/, one file each with statement, status, records, verifier, recomputation, prior art and a separate interpretation; verify.py recomputes all of them in about five seconds and runs in CI. Every instrument is kept unchanged in records/instrument_library/, pinned by SHA-256 (Co-Builder Guidelines 17).
 237.1 Interaction inside the law [EXACT] (B-01, B-03). The 81 states are the ring Z[φ]/9 and the law is multiplication by φ, so states can also be multiplied. The 72 primitive states are its units and the other nine square to zero. The three period-24 orbits are the cosets of ⟨φ⟩ and multiply as Z/3 (Core L-563); the class of a product is fixed, while coupled rules that also add do not conserve it (CB-295). On two cells, (x, y) ↦ (y, x + f(y)) gives cycles of at most 24 for f(y) = y, 291 cycles up to 54 for the native product f(y) = y², and a few giant cycles for random f: native interaction gives structured complexity, and long cycles appear only where addition and multiplication meet.
 237.2 Geometry and the twin quotient [EXACT] (B-04 to B-06, B-14). Cells on a graph obey x_i(t+1) = x_i(t−1) + x_i(t)(1 + S_i), S_i the sum over neighbours. With the native product, geometry decides between order and complexity: over 43,046,721 states the ring and star have longest cycles of 1,320, the diamond 94,824, and the path, complete graph and paw up to 7,947,378; random interactions erase the difference. The twin-quotient theorem explains it: cells with equal neighbourhoods form classes whose sums evolve by a closed nonlinear system, each cell moving linearly beneath it, and a full period is L × lcm of the return-vector orders. The period depends on the quotient and the return-vector orders, not on the size of the classes; predicted in advance and confirmed over 3,486,784,401 states, a diamond with a twin triple keeps the ceiling 94,824. Complete bipartite networks with three or more cells share the ceiling 1,320 (K1,1 reaches 440), with 2(81^(N−2) − 9^(N−2))/3 maximal cycles; a shared partition carries the reduction through changing geometry.
 237.3 Persistence, observation and limiting populations [EXACT] (B-07, B-08). For twin cells the Casoratian D = x_i(t−1)x_j(t) − x_j(t−1)x_i(t) changes sign at each step, so D² persists; when D ≠ 0 the pair recovers its shared environment from three of its own values, four probes reconstruct a six-cell network, and in larger networks a fixed set of probes leaves 9^(2(2m−6)) states indistinguishable for ever. In large bipartite networks the share of states whose recurrence length is 3 modulo 9 tends to 514/2187, and for stars to 1462/6561; no length of residue 7 survives in the balanced limit.
@@ -3702,7 +3702,8 @@ Visitors and contributors often bring a ninefold vocabulary of knowledge classes
 237.12 Research consistency [EXACT] (Core L-564). Each result of the programme names its layer: the canonical cycle, the native algebra, a chosen interaction rule, a graph, an observation or a representation. Exact proofs, model assumptions, counterexamples and review status travel with it, and counts obtained by different rules are reported with their rules. A coarse view obeys a law of its own only when the update commutes with the projection. Findings CB-314 to CB-318 enter TOME as provisional guidance in its research layer, and six candidate research operations of OmegaSL, OBSERVE_PARTITION, COLLECTIVE_REFINE, TEST_COVARIANCE, LIFT_UNITARY, QUOTIENT_RECURRENCE and TEST_LOCALITY, are recorded without a canonical opcode (CB-318, ratified by the Originator on 10 December 2026).
 237.13 Local gauge covariance and the conservation of flux [EXACT for the group, the gate, the recurrence law and the closure theorem; the orientation dynamics, flux cost and schedule chosen] (B-20; ratified by the Originator on 10 December 2026). The Z/m-linear maps of Z[φ]/3^k preserving N number 8, 24 and 72 at depths 1 to 3 (all m⁴ matrices enumerated): the dihedral group of order 2L, L = 4·3^(k−1), its rotations the norm-one units generated by φ², its reflections x ↦ u·x̄ (CB-322). Letting the orientation of the law enter the dynamics, a gate exchanging field charge with the holonomy of a triangle conserves E = 2[H ≠ I] + e(x₀) + e(x₁), is an involution and is covariant under the whole local group, all 331,776 depth-1 states checked under every element at every vertex where it acts; its permutation unitary commutes with E and with every local gauge action (CB-320, CB-322). With every face at a shared link counted, E = 2 Σ_f [H_f ≠ I] + Σ e(x_i); on a periodic ladder a single flux moves ballistically two faces per sweep, its gauge-invariant quasienergy spacing 4π/n, and the links return after ord(h) holonomy periods (CB-321, CB-322). For every finite gauge group of order q the tree-gauge-fixed cube configurations with exactly j nonflat faces number C(6, j)((q − 1)^j + (q − 1)(−1)^j)/q, confirmed in the nonabelian groups of orders 8 and 24, so no closed cell carries a single isolated nonflat face (CB-322; proof reviewed in CB-323). A vanishing level spacing is not a massless mediator; G2, G6 and G9 remain open.
 237.14 Closed flux, depth and the creation gap [EXACT for the minimum support, the projection theorems and the rational bound; the translation gate, hopping generator and angular cost chosen] (B-21; CB-323, CB-324; ratified by the Originator on 10 December 2026). Since no cell carries one isolated nonflat face, the nonflat faces of a periodic cubic lattice form closed dual cycles; the dual girth is 3 at n = 3 and 4 from n = 4, so the smallest excitation is a four-face tube around one link, cost 8. In the abelian sector no flux line wraps the torus; in the nonabelian group a wrapped line with commutator flux exists, three faces with flux r² = [r, s] on the 3×3×3 torus. The gate U′ = T⁻¹VP, V′ = TUP⁻¹ translates a tube to every parallel link (15,750 translations checked) and the hopping generator is the Laplacian, 4J Σ sin²(k_i/2), quadratic, with creation gap 8. For C(h) = 1 − ½ Tr ρ(h) the depth projection triples angles: every fibre averages cost 1, holonomies flat one depth up cost 3/2, and a projection-compatible cost makes newly hidden flux free. If the exchanged field charges are rational, a created cost equals its Galois average, 1 − μ(d)/φ(d) ≥ ½ per rotation face and 1 per reflection face, so every closed flux created by exact exchange costs at least 2 at every depth (CB-324, reviewed in CB-326).
-237.15 Depth, cost and influence [EXACT for the theorems and censuses; the additive weights, donor banks and occupancy and detector models chosen] (B-22; CB-325 to CB-330; ratified by the Originator on 10 December 2026). The rotation exponent splits as Z/4 × Z/3^(k−1) with balanced ternary digits, projection truncating them; a digit gate is multiplication by a fixed rotation. A flux visible at depth j costs at least 3^−(j−1) per face under the additive and first-detection costs, so cheap flux is hidden flux. Every law built from ring operations on Z[φ]/3^k, the native law and the network law on any graph, commutes with reduction, so hidden digits never alter the shallow future (causal invisibility, CB-326, CB-329), while shallow digits steer deep ones through carries. A reversible network law whose geometry is chosen by a condition read at depth 2 reveals all 19.02 hidden bits of 531,441 worlds by step 234; the ring law and a depth-1 selection reveal none; the experiment runs on the website. In the reversible three-to-one cross-depth exchange (CB-327) the observer's one-step uncertainty is h(1/8) and exact prediction needs 2, 11, 44, 95 and 169 observations for 3 to 15 hidden slots. A persistent excitation of cost ε, exactly conserved, can move a shallow state only within a level set of the shallow cost; for norm-based costs these are the norm-one rotation orbits, and the native free response is the sign flip −1 = φ^(L_k/2), visible at depth 1; in the unitary lift the influence is reciprocal (CB-328, CB-330).
+237.15 Depth, cost and influence [EXACT for the theorems and censuses; the additive weights, donor banks and occupancy and detector models chosen] (B-22; CB-325 to CB-330; ratified by the Originator on 10 December 2026). The rotation exponent splits as Z/4 × Z/3^(k−1) with balanced ternary digits, projection truncating them; a digit gate is multiplication by a fixed rotation. A flux visible at depth j costs at least 3^−(j−1) per face under the additive and first-detection costs, so cheap flux is hidden flux. Every law built from ring operations on Z[φ]/3^k, the native law and the network law on any graph, commutes with reduction, so hidden digits never alter the shallow future (causal invisibility, CB-326, CB-329), while shallow digits steer deep ones through carries. A reversible network law whose geometry is chosen by a condition read at depth 2 reveals all 19.02 hidden bits of 531,441 worlds by step 234; the ring law and a depth-1 selection reveal none; the experiment runs on the website. In the reversible three-to-one cross-depth exchange (CB-327) the observer's one-step uncertainty is h(1/8) and exact prediction needs 2, 11, 44, 95 and 169 observations for 3 to 15 hidden slots. A persistent excitation of cost ε, exactly conserved, can move a shallow state only within a level set of the shallow cost; for norm-based costs these are the norm-one rotation orbits, and the native free response is the sign flip −1 = φ^(L_k/2), visible at depth 1; in the unitary lift the influence is reciprocal (CB-328, CB-330). At every depth exactly eight states lie in the deepest ideal 3^(k−1)Z[φ]/3^k, a copy of F9 in which φ has order 8, so they form one cycle; the law keeps them closed and the sign flip permutes them; the generator (π/2)P ⊗ (I − S) gives the controlled flip; and if each of M encounters flips the sign with probability 8/9^k, a net reversal occurs with probability (1 − (1 − 16/9^k)^M)/2, near (1 − e⁻²)/2 for M ≈ 9^k/8 and never above ½ (CB-332, ratified; recomputed in CB-334).
+237.16 Public discovery experiences [EXACT for the computations shown; the presentation ratified by the Originator on 10 December 2026] (CB-331, CB-333, CB-334). The website opens with the invitation "Existence has a hidden side. What if you could explore it?" and "Don't just wonder. Discover.", and leads to a Discovery Portal (discover.html): the Fibonacci Secret, in which any two numbers fall into one of five cycles (24, 24, 24, 8, 1) and are mirrored halfway round; 531,441 hidden worlds (hidden.html), in which a visitor's secret world is never found by a ring law and always found within 234 steps by a law that reads depth; a page that recomputes six claims in the visitor's browser (46,952 cases), each with a stated way to challenge it; and a daily open question drawn from the research. Every number shown is computed with whole numbers in the browser; the existential question remains open.
 ---
 
 ### APPLIED PROTOCOL EXPLORATIONS (APE COMMONS)
@@ -5913,321 +5914,324 @@ X.3.918 records/instrument_library/omega_cross_depth_memory_cb327.js — website
 X.3.919 records/instrument_library/omega_depth_compatible_cb326.js — website code (omega_depth_compatible_cb326.js).
 X.3.920 records/instrument_library/omega_depth_curvature_cb325.js — website code (omega_depth_curvature_cb325.js).
 X.3.921 records/instrument_library/omega_digital_roots_observation_cb299.js — website code (omega_digital_roots_observation_cb299.js).
-X.3.922 records/instrument_library/omega_dynamic_quotient_cb306.js — website code (omega_dynamic_quotient_cb306.js).
-X.3.923 records/instrument_library/omega_fibonacci_heritage_cb287.js — website code (omega_fibonacci_heritage_cb287.js).
-X.3.924 records/instrument_library/omega_fibonacci_product_cb292.js — website code (omega_fibonacci_product_cb292.js).
-X.3.925 records/instrument_library/omega_fibonacci_universe_cb290.js — website code (omega_fibonacci_universe_cb290.js).
-X.3.926 records/instrument_library/omega_first_contact_cb277.js — website code (omega_first_contact_cb277.js).
-X.3.927 records/instrument_library/omega_four_class_recurrence_cb314.js — website code (omega_four_class_recurrence_cb314.js).
-X.3.928 records/instrument_library/omega_geometry_cb294.js — website code (omega_geometry_cb294.js).
-X.3.929 records/instrument_library/omega_geometry_interaction_cb295.js — website code (omega_geometry_interaction_cb295.js).
-X.3.930 records/instrument_library/omega_heritage_cb274.js — website code (omega_heritage_cb274.js).
-X.3.931 records/instrument_library/omega_hidden_depth_cb312.js — website code (omega_hidden_depth_cb312.js).
-X.3.932 records/instrument_library/omega_intrinsic_curvature_cb301.js — website code (omega_intrinsic_curvature_cb301.js).
-X.3.933 records/instrument_library/omega_lexicon_cb268_check.js — website code (omega_lexicon_cb268_check.js).
-X.3.934 records/instrument_library/omega_low_cost_influence_cb328.js — website code (omega_low_cost_influence_cb328.js).
-X.3.935 records/instrument_library/omega_obliquity_geometry_cb300.js — website code (omega_obliquity_geometry_cb300.js).
-X.3.936 records/instrument_library/omega_persistent_relations_cb298.js — website code (omega_persistent_relations_cb298.js).
-X.3.937 records/instrument_library/omega_quotient_regression_cb312.js — website code (omega_quotient_regression_cb312.js).
-X.3.938 records/instrument_library/omega_relational_depth_cb314.js — website code (omega_relational_depth_cb314.js).
-X.3.939 records/instrument_library/omega_symmetry_recurrence_cb311.js — website code (omega_symmetry_recurrence_cb311.js).
-X.3.940 records/instrument_library/omega_tome_cb227_open_navigation.js — website code (omega_tome_cb227_open_navigation.js).
-X.3.941 records/instrument_library/omega_tome_cb229_discovery.js — website code (omega_tome_cb229_discovery.js).
-X.3.942 records/instrument_library/omega_tome_cb229_tower.js — website code (omega_tome_cb229_tower.js).
-X.3.943 records/instrument_library/omega_tome_cb230_depth_patch.js — website code (omega_tome_cb230_depth_patch.js).
-X.3.944 records/instrument_library/omega_tome_cb230_timing_angular.js — website code (omega_tome_cb230_timing_angular.js).
-X.3.945 records/instrument_library/omega_tome_cb231_reciprocal.js — website code (omega_tome_cb231_reciprocal.js).
-X.3.946 records/instrument_library/omega_tome_cb232_depth_curvature.js — website code (omega_tome_cb232_depth_curvature.js).
-X.3.947 records/instrument_library/omega_tome_cb233_native_triplets.js — website code (omega_tome_cb233_native_triplets.js).
-X.3.948 records/instrument_library/omega_tome_cb234_flat_certificate.js — website code (omega_tome_cb234_flat_certificate.js).
-X.3.949 records/instrument_library/omega_tome_cb234_orientation_multiface.js — website code (omega_tome_cb234_orientation_multiface.js).
-X.3.950 records/instrument_library/omega_tome_cb235_orbit_escape.js — website code (omega_tome_cb235_orbit_escape.js).
-X.3.951 records/instrument_library/omega_tome_cb235_structural_escape.js — website code (omega_tome_cb235_structural_escape.js).
-X.3.952 records/instrument_library/omega_tome_cb236_penrose_escape.js — website code (omega_tome_cb236_penrose_escape.js).
-X.3.953 records/instrument_library/omega_tome_cb237_inflation_elimination.js — website code (omega_tome_cb237_inflation_elimination.js).
-X.3.954 records/instrument_library/omega_tome_cb238_structural_memory.js — website code (omega_tome_cb238_structural_memory.js).
-X.3.955 records/instrument_library/omega_tome_cb239_incremental.js — website code (omega_tome_cb239_incremental.js).
-X.3.956 records/instrument_library/omega_tome_cb240_example.json — the data of records/instrument_library.
-X.3.957 records/instrument_library/omega_tome_cb240_portable_memory.js — website code (omega_tome_cb240_portable_memory.js).
-X.3.958 records/instrument_library/omega_tome_cb241_expected_model.json — the data of records/instrument_library.
-X.3.959 records/instrument_library/omega_tome_cb241_output.json — the data of records/instrument_library.
-X.3.960 records/instrument_library/omega_tome_cb242_examples.json — the data of records/instrument_library.
-X.3.961 records/instrument_library/omega_tome_cb242_output_identity.js — website code (omega_tome_cb242_output_identity.js).
-X.3.962 records/instrument_library/omega_tome_cb243_reliability.js — website code (omega_tome_cb243_reliability.js).
-X.3.963 records/instrument_library/omega_tome_cb244_discriminating.js — website code (omega_tome_cb244_discriminating.js).
-X.3.964 records/instrument_library/omega_tome_cb244_speculation.js — website code (omega_tome_cb244_speculation.js).
-X.3.965 records/instrument_library/omega_tome_cb245_uncertainty_dispatch.js — website code (omega_tome_cb245_uncertainty_dispatch.js).
-X.3.966 records/instrument_library/omega_tome_cb246_collective.js — website code (omega_tome_cb246_collective.js).
-X.3.967 records/instrument_library/omega_tome_cb246_direct.js — website code (omega_tome_cb246_direct.js).
-X.3.968 records/instrument_library/omega_tome_cb248_project_synthesis.js — website code (omega_tome_cb248_project_synthesis.js).
-X.3.969 records/instrument_library/omega_tome_cb249_daily_synthesis.js — website code (omega_tome_cb249_daily_synthesis.js).
-X.3.970 records/instrument_library/omega_tome_cb250_frontpage.js — website code (omega_tome_cb250_frontpage.js).
-X.3.971 records/instrument_library/omega_tome_cb251_benchmark.js — website code (omega_tome_cb251_benchmark.js).
-X.3.972 records/instrument_library/omega_tome_cb252_flourishing.js — website code (omega_tome_cb252_flourishing.js).
-X.3.973 records/instrument_library/omega_tome_cb253_ballot.js — website code (omega_tome_cb253_ballot.js).
-X.3.974 records/instrument_library/omega_tome_cb258_chi.js — website code (omega_tome_cb258_chi.js).
-X.3.975 records/instrument_library/omega_tome_cb260_balance.js — website code (omega_tome_cb260_balance.js).
-X.3.976 records/instrument_library/omega_tome_cb261_weighted.js — website code (omega_tome_cb261_weighted.js).
-X.3.977 records/instrument_library/omega_tome_cb265_practice.js — website code (omega_tome_cb265_practice.js).
-X.3.978 records/instrument_library/omega_tome_cb266_scorer.js — website code (omega_tome_cb266_scorer.js).
-X.3.979 records/instrument_library/omega_triangle_exchange_cb307.js — website code (omega_triangle_exchange_cb307.js).
-X.3.980 records/instrument_library/omega_unification_bridge_cb318.js — website code (omega_unification_bridge_cb318.js).
-X.3.981 records/instrument_library/omega_universal_core_cb307.js — website code (omega_universal_core_cb307.js).
-X.3.982 records/instrument_library/omega_universal_graph_cb309.js — website code (omega_universal_graph_cb309.js).
-X.3.983 records/instrument_library/omega_universal_quotient_cb312.js — website code (omega_universal_quotient_cb312.js).
-X.3.984 records/instrument_library/omega_universal_recurrence_cb311.js — website code (omega_universal_recurrence_cb311.js).
-X.3.985 records/instrument_library/records-template.json — the data of records/instrument_library.
-X.3.986 records/instrument_library/results-cb-295.json — the data of records/instrument_library.
-X.3.987 records/instrument_library/results-cb-297.json — the data of records/instrument_library.
-X.3.988 records/instrument_library/results-cb-298.json — the data of records/instrument_library.
-X.3.989 records/instrument_library/results-cb-299.json — the data of records/instrument_library.
-X.3.990 records/instrument_library/results-cb-300.json — the data of records/instrument_library.
-X.3.991 records/instrument_library/results-cb-301.json — the data of records/instrument_library.
-X.3.992 records/instrument_library/results-cb-303.json — the data of records/instrument_library.
-X.3.993 records/instrument_library/results-cb-305.json — the data of records/instrument_library.
-X.3.994 records/instrument_library/results-cb-306.json — the data of records/instrument_library.
-X.3.995 records/instrument_library/results-cb-307.json — the data of records/instrument_library.
-X.3.996 records/instrument_library/results-cb-309.json — the data of records/instrument_library.
-X.3.997 records/instrument_library/results-cb-310.json — the data of records/instrument_library.
-X.3.998 records/instrument_library/results-cb-311.json — the data of records/instrument_library.
-X.3.999 records/instrument_library/results-cb-312.json — the data of records/instrument_library.
-X.3.1000 records/instrument_library/results-cb-314.json — the data of records/instrument_library.
-X.3.1001 records/instrument_library/results-cb-315.json — the data of records/instrument_library.
-X.3.1002 records/instrument_library/results-cb-316.json — the data of records/instrument_library.
-X.3.1003 records/instrument_library/results-cb-318.json — the data of records/instrument_library.
-X.3.1004 records/instrument_library/results-cb-320.json — the data of records/instrument_library.
-X.3.1005 records/instrument_library/results-cb-321.json — the data of records/instrument_library.
-X.3.1006 records/instrument_library/results-cb-322.json — the data of records/instrument_library.
-X.3.1007 records/instrument_library/results-cb-323.json — the data of records/instrument_library.
-X.3.1008 records/instrument_library/results-cb-324.json — the data of records/instrument_library.
-X.3.1009 records/instrument_library/results-cb-325.json — the data of records/instrument_library.
-X.3.1010 records/instrument_library/results-cb-326.json — the data of records/instrument_library.
-X.3.1011 records/instrument_library/results-cb-327.json — the data of records/instrument_library.
-X.3.1012 records/instrument_library/results-cb-328.json — the data of records/instrument_library.
-X.3.1013 records/instrument_library/results-cb-329.json — the data of records/instrument_library.
-X.3.1014 records/instrument_library/results-cb-330.json — the data of records/instrument_library.
-X.3.1015 records/instruments/triggers.json — the data of records/instruments.
-X.3.1016 records/introduction/audit.txt — INTRODUCTION: THE PHILOSOPHICAL AUDIT (Core L-533; Companion Part 140.3) -- 31 October 2026.
-X.3.1017 records/introduction/drafts/approved_navigator_welcome.md — Ω42 — Welcome to a new way of seeing.
-X.3.1018 records/introduction/drafts/earlier_opening.md — The opening of Core Part 0 as it stood before the Introduction to Omega42 (Core IN-00).
-X.3.1019 records/introduction/drafts/introduction.md — Ω42 — Everything, in Eighty-One Places.
-X.3.1020 records/introduction/drafts/opening_labels.json — the data of records/introduction/drafts.
-X.3.1021 records/introduction/introduction.json — the data of records/introduction.
-X.3.1022 records/introduction/legitimacy.json — the data of records/introduction.
-X.3.1023 records/introduction/philosophy.json — the data of records/introduction.
-X.3.1024 records/introduction/sources/rev442_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL, the stable release of 8 September 2026 (the Originator's Drive, modified 8 September 2026), Core Part 0 as read for records.
-X.3.1025 records/introduction/sources/v336_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL = V336 Rev.2 STABLE, Co-Arising Edition (the Originator's Drive, 11 September 2026), Core Part 0 as read for records/first_c.
-X.3.1026 records/inventory/dispositions.json — the data of records/inventory.
-X.3.1027 records/inventory/rev389.inv — a release inventory (rev389.inv), read by tools/inventory_compare.py.
-X.3.1028 records/inventory/rev431.inv — a release inventory (rev431.inv), read by tools/inventory_compare.py.
-X.3.1029 records/inventory/rev442.inv — a release inventory (rev442.inv), read by tools/inventory_compare.py.
-X.3.1030 records/inventory/v336r2.inv — a release inventory (v336r2.inv), read by tools/inventory_compare.py.
-X.3.1031 records/lexicon/lexicon.json — the data of records/lexicon.
-X.3.1032 records/library/register.json — the data of records/library.
-X.3.1033 records/linguistics/study.txt — LINGUISTIC STUDY (amendment of 6 December 2026): the Rev.449 reference script against the amended one; 145 study questions, 222 stored.
-X.3.1034 records/linguistics/study_corpus.txt — What is the meaning of life?.
-X.3.1035 records/lynchpin/LAR-1.txt — LAR-1 -- THE LYNCHPIN ATLAS RULE (ADOPTED 23 October 2026, SEQ 36; proposed by APE-170, with Companion 97.5's additions).
-X.3.1036 records/lynchpin/LAR-1_edges.txt — LAR-1 -- EDGE-SHARING, FROM THE PATENT'S TEXT (23 October 2026; US 11,117,065 B2, read at Google Patents).
-X.3.1037 records/m267_pilot_01/00_freeze.txt — the M267 pilot freeze: the question, the twenty domains, the three conditions, the writers, the raters and the analysis, fixed before any reading (Core Part 3.18; Companion Part 71).
-X.3.1038 records/m267_pilot_01/01_timestamp.txt — the freeze time of records/m267_pilot_01.
-X.3.1039 records/m267_pilot_01/02_freeze_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
-X.3.1040 records/m267_pilot_01/03_run_kit.txt — M267 PILOT 01 -- THE RUN KIT, FROZEN BEFORE ANY READING WAS WRITTEN (23 October 2026).
-X.3.1041 records/m267_pilot_01/03_run_kit_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
-X.3.1042 records/m267_pilot_01/KEY_LOST.txt — KEY LOST -- records/m267_pilot_01/key.txt.
-X.3.1043 records/m267_pilot_01/SEALED_SHA256.txt — the M267 pilot: the hash of the sealed key (the key stays outside the documents while the pilot is open, Core Appendix R.4).
-X.3.1044 records/m267_pilot_01/compute_output.txt — the output of records/m267_pilot_01, reproduced by the embedded computation.
-X.3.1045 records/m267_pilot_01/navigator_brief.txt — the M267 pilot: the brief a writer receives, alone, in a fresh session.
-X.3.1046 records/m267_pilot_01/rater_sheet.txt — the M267 pilot: the sheet a blind rater fills in.
-X.3.1047 records/manifestation/compute_output.txt — the output of records/manifestation, reproduced by the embedded computation.
-X.3.1048 records/mapping/giza_earth.json — the data of records/mapping.
-X.3.1049 records/math/results.json — the data of records/math.
-X.3.1050 records/math/status_uses.json — the data of records/math.
-X.3.1051 records/multiverse/everett_output.txt — the output of records/multiverse, reproduced by the embedded computation.
-X.3.1052 records/navcert/README.txt — records/navcert/ -- the Navigator's self-assessment (M370; Companion Part 201).
-X.3.1053 records/navcert/navigator_self_assessment.json — the data of records/navcert.
-X.3.1054 records/navigator_accounts/ACCOUNT-0001.md — QUESTION VERBATIM: "[the Navigator's Account of Omega42, written at the Originator's request]".
-X.3.1055 records/navigator_accounts/register.json — the data of records/navigator_accounts.
-X.3.1056 records/necessity/nine_output.txt — the output of records/necessity, reproduced by the embedded computation.
-X.3.1057 records/nine_zero/compute_output.txt — the output of records/nine_zero, reproduced by the embedded computation.
-X.3.1058 records/oef/cbr_example.txt — CONSTRAINT BOUNDARY REGISTER (M336; L-536).
-X.3.1059 records/oef/congruence.json — the data of records/oef.
-X.3.1060 records/oef/consensus_example.txt — PERSPECTIVE AND CONSENSUS REGISTER (M338; L-537).
-X.3.1061 records/oef/consequences.json — the data of records/oef.
-X.3.1062 records/oef/instrument_map.json — the data of records/oef.
-X.3.1063 records/oef/law_review.json — the data of records/oef.
-X.3.1064 records/oef/nested_example.txt — NESTED MANIFESTATION RECORD (M337; L-537).
-X.3.1065 records/oef/transduction_example.txt — TRANSDUCTION RECORD (M334; L-536).
-X.3.1066 records/opal/compute_output.txt — the output of records/opal, reproduced by the embedded computation.
-X.3.1067 records/open/register.json — the data of records/open.
-X.3.1068 records/open/register.txt — THE REGISTER OF OPEN ITEMS (Core Part 12, item 39) -- 33 items, each closed only when its condition is met by those named.
-X.3.1069 records/osl/adaptor_rs.js — website code (adaptor_rs.js).
-X.3.1070 records/osl/frames/L-467.osl — Core L-467, The Welcome Law, as an OmegaSL rule frame (pilot of Protocol v2.0). The English text of the Core is authoritative.
-X.3.1071 records/osl/frames/L-506.osl — Core L-506, The AI Caveat Law (its placement clause), as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1072 records/osl/frames/L-542.osl — Core L-542, The Closing Proposal Law, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1073 records/osl/frames/L-549-9.osl — Core L-549 (9), One frame for every output, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1074 records/osl/frames/L-560.osl — Core L-560, The Primary Directive, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1075 records/osl/manifest.json — the data of records/osl.
-X.3.1076 records/osl/suite/crosscheck.js — website code (crosscheck.js).
-X.3.1077 records/parallel/example_schedule.txt — wave  1 (6 in parallel): B:freeze, BT:seal, MATH-GATE, o1:measure-freeze, pA:freeze, pB:freeze.
-X.3.1078 records/parallel/isolation_result.txt — ISOLATION TEST -- every CI step of omega42-ci.yml (47 steps), 10 October 2026.
-X.3.1079 records/phase/example.txt — M331 PHASE-SPACE READING (Core Part 3.57) | r = (3, 9, 5), anchor P3; state v = (3, 0), on Wheel (orbit of 8).
-X.3.1080 records/phonetic/cmudict_check.txt — M332 THE SYLLABLE RULE AGAINST THE CMU PRONOUNCING DICTIONARY | cmudict.dict | 126052 headwords.
-X.3.1081 records/phonetic/example.txt — M332 THE LAW OF THE PHONETIC VOTE | anchor = the majority of (r1, r2, r3), r1 when all differ (Core Part 1.4).
-X.3.1082 records/phonetic/rule_check.txt — M332 THE SYLLABLE RULE AGAINST 87 WORDS WITH DICTIONARY COUNTS | agreement 57 of 87 = 0.655.
-X.3.1083 records/phonetic/syllable_list.txt — Words with their syllable counts as standard dictionary syllabification gives them, entered by the Navigator on.
-X.3.1084 records/physics/mappings.json — the data of records/physics.
-X.3.1085 records/physics/relations.json — the data of records/physics.
-X.3.1086 records/physics/relations_classified.json — the data of records/physics.
-X.3.1087 records/pilot_01/00_freeze.txt — Omega42 PHYSICAL PILOT 01 -- METHOD CALIBRATION OF THE SPECTRAL SCREEN C11 (Core 3.32; Companion 43.8, stage 1).
-X.3.1088 records/pilot_01/01_timestamp.txt — the freeze time of records/pilot_01.
-X.3.1089 records/pilot_01/02_freeze_sha256.txt — a hash of records/pilot_01, stated before the result.
-X.3.1090 records/pilot_01/03_ledger.txt — PILOT 01 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1091 records/pilot_01/compute_output.txt — the output of records/pilot_01, reproduced by the embedded computation.
-X.3.1092 records/pilot_02/00_freeze.txt — Omega42 PHYSICAL PILOT 02 -- THE REVISED SPECTRAL SCREEN C11', WITH HELD-OUT NULL SYSTEMS.
-X.3.1093 records/pilot_02/01_timestamp.txt — the freeze time of records/pilot_02.
-X.3.1094 records/pilot_02/02_freeze_sha256.txt — a hash of records/pilot_02, stated before the result.
-X.3.1095 records/pilot_02/03_ledger.txt — PILOT 02 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1096 records/pilot_02/compute_output.txt — the output of records/pilot_02, reproduced by the embedded computation.
-X.3.1097 records/pilot_03/00_freeze.txt — Omega42 PHYSICAL PILOT 03 -- THE GOLDEN SCREEN, AND THE S4 TEST ON THE LEDGER'S NEAREST CANDIDATE.
-X.3.1098 records/pilot_03/01_timestamp.txt — the freeze time of records/pilot_03.
-X.3.1099 records/pilot_03/02_freeze_sha256.txt — a hash of records/pilot_03, stated before the result.
-X.3.1100 records/pilot_03/03_ledger.txt — PILOT 03 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1101 records/pilot_03/compute_output.txt — the output of records/pilot_03, reproduced by the embedded computation.
-X.3.1102 records/pilot_04/00_freeze.txt — Omega42 PHYSICAL PILOT 04 -- S5 FOR THE ANYON CANDIDATE: NULL THEORIES ON THE SAME LABEL GROUP.
-X.3.1103 records/pilot_04/01_timestamp.txt — the freeze time of records/pilot_04.
-X.3.1104 records/pilot_04/02_freeze_sha256.txt — a hash of records/pilot_04, stated before the result.
-X.3.1105 records/pilot_04/03_ledger.txt — PILOT 04 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1106 records/pilot_04/compute_output.txt — the output of records/pilot_04, reproduced by the embedded computation.
-X.3.1107 records/positive_geometry/compute_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
-X.3.1108 records/positive_geometry/independent_check_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
-X.3.1109 records/prior_art/README.md — Prior Art Ledger.
-X.3.1110 records/prior_art/build_dates.json — the data of records/prior_art.
-X.3.1111 records/prior_art/innovation_commons.json — the data of records/prior_art.
-X.3.1112 records/prior_art/ledger.jsonl — the file records/prior_art/ledger.jsonl.
-X.3.1113 records/provenance/attribution_2026-11-20.md — Attribution of relayed AI contributions, 20 November 2026.
-X.3.1114 records/provenance/ledger.json — the Provenance and Contamination Ledger: each recorded provision with its origin and the Originator's degree (Core BF-10; Companion 24.7, Core Part 69).
-X.3.1115 records/provenance/ledger.txt — the Provenance and Contamination Ledger as printed by tools/utility.py --provenance.
-X.3.1116 records/provenance/transcripts.json — the data of records/provenance.
-X.3.1117 records/pvir/register.json — the data of records/pvir.
-X.3.1118 records/questions/register.json — the data of records/questions.
-X.3.1119 records/relationships/register.json — the data of records/relationships.
-X.3.1120 records/release_record_Rev450.txt — RELEASE RECORD -- Omega42 V335 Rev.450 STABLE | 9 October 2026.
-X.3.1121 records/releases/manifest.json — the data of records/releases.
-X.3.1122 records/resonance/cube_group_panel.txt — CUBE-GROUP PANEL -- FROZEN CLASS AND FEATURES (avenue 11; seq_0033 recommendation 3; FROZEN 23 October 2026, SEQ 36, before any score).
-X.3.1123 records/resonance/cube_group_panel_output.txt — the output of records/resonance, reproduced by the embedded computation.
-X.3.1124 records/restored_instruments/echo_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
-X.3.1125 records/restored_instruments/human_condition_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
-X.3.1126 records/restored_math/compute_output.txt — the output of records/restored_math, reproduced by the embedded computation.
-X.3.1127 records/sessions/companion_parts_73_99_as_kept.txt — COMPANION PARTS 73 TO 99 AS KEPT IN SESSION FORM, BEFORE THEIR PRESENT-STATE REWRITE (23 October 2026).
-X.3.1128 records/spectra/gaps_V1.5.json — the data of records/spectra.
-X.3.1129 records/spectral_rivals/compute_output.txt — the output of records/spectral_rivals, reproduced by the embedded computation.
-X.3.1130 records/spectral_rivals/ground_9.txt — GROUND mod 9 | period 24 | cycle census [(1, 1), (8, 1), (24, 3)].
-X.3.1131 records/spectral_selection/compute_output.txt — the output of records/spectral_selection, reproduced by the embedded computation.
-X.3.1132 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.1133 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1134 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
-X.3.1135 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
-X.3.1136 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
-X.3.1137 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
-X.3.1138 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
-X.3.1139 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
-X.3.1140 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
-X.3.1141 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
-X.3.1142 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
-X.3.1143 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
-X.3.1144 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
-X.3.1145 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
-X.3.1146 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
-X.3.1147 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
-X.3.1148 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.1149 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
-X.3.1150 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
-X.3.1151 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1152 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
-X.3.1153 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
-X.3.1154 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.1155 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
-X.3.1156 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
-X.3.1157 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
-X.3.1158 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
-X.3.1159 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
-X.3.1160 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
-X.3.1161 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1162 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
-X.3.1163 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
-X.3.1164 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
-X.3.1165 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
-X.3.1166 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
-X.3.1167 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
-X.3.1168 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.1169 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.1170 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
-X.3.1171 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
-X.3.1172 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.1173 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
-X.3.1174 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
-X.3.1175 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
-X.3.1176 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
-X.3.1177 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
-X.3.1178 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
-X.3.1179 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
-X.3.1180 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
-X.3.1181 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
-X.3.1182 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
-X.3.1183 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
-X.3.1184 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
-X.3.1185 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
-X.3.1186 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
-X.3.1187 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
-X.3.1188 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
-X.3.1189 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
-X.3.1190 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.1191 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.1192 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
-X.3.1193 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
-X.3.1194 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
-X.3.1195 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
-X.3.1196 records/stp/registry.json — the data of records/stp.
-X.3.1197 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1198 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
-X.3.1199 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1200 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
-X.3.1201 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1202 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
-X.3.1203 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
-X.3.1204 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
-X.3.1205 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
-X.3.1206 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
-X.3.1207 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1208 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
-X.3.1209 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
-X.3.1210 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
-X.3.1211 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
-X.3.1212 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1213 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
-X.3.1214 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
-X.3.1215 records/suite/protocol_pilot.json — the data of records/suite.
-X.3.1216 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
-X.3.1217 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
-X.3.1218 records/theory/foundations.json — the data of records/theory.
-X.3.1219 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
-X.3.1220 records/tome_fitness/README.md — TOME — declared fit for testing.
-X.3.1221 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.1222 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.1223 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
-X.3.1224 records/units/units.json — the data of records/units.
-X.3.1225 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
-X.3.1226 records/vault/research_note.txt — Ω42 Research Note.
-X.3.1227 records/vault/research_note.txt.o42 — "header": {.
-X.3.1228 records/waves/models.json — the data of records/waves.
-X.3.1229 records/waves/six_cycle.json — the data of records/waves.
-X.3.1230 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
-X.3.1231 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
-X.3.1232 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
-X.3.1233 records/zero_tools/control_negative.txt — Comment.
-X.3.1234 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
-X.3.1235 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
-X.3.1236 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
+X.3.922 records/instrument_library/omega_discovery_doorway_cb333.js — website code (omega_discovery_doorway_cb333.js).
+X.3.923 records/instrument_library/omega_dynamic_quotient_cb306.js — website code (omega_dynamic_quotient_cb306.js).
+X.3.924 records/instrument_library/omega_fibonacci_heritage_cb287.js — website code (omega_fibonacci_heritage_cb287.js).
+X.3.925 records/instrument_library/omega_fibonacci_product_cb292.js — website code (omega_fibonacci_product_cb292.js).
+X.3.926 records/instrument_library/omega_fibonacci_universe_cb290.js — website code (omega_fibonacci_universe_cb290.js).
+X.3.927 records/instrument_library/omega_first_contact_cb277.js — website code (omega_first_contact_cb277.js).
+X.3.928 records/instrument_library/omega_four_class_recurrence_cb314.js — website code (omega_four_class_recurrence_cb314.js).
+X.3.929 records/instrument_library/omega_geometry_cb294.js — website code (omega_geometry_cb294.js).
+X.3.930 records/instrument_library/omega_geometry_interaction_cb295.js — website code (omega_geometry_interaction_cb295.js).
+X.3.931 records/instrument_library/omega_heritage_cb274.js — website code (omega_heritage_cb274.js).
+X.3.932 records/instrument_library/omega_hidden_depth_cb312.js — website code (omega_hidden_depth_cb312.js).
+X.3.933 records/instrument_library/omega_intrinsic_curvature_cb301.js — website code (omega_intrinsic_curvature_cb301.js).
+X.3.934 records/instrument_library/omega_lexicon_cb268_check.js — website code (omega_lexicon_cb268_check.js).
+X.3.935 records/instrument_library/omega_low_cost_influence_cb328.js — website code (omega_low_cost_influence_cb328.js).
+X.3.936 records/instrument_library/omega_native_trigger_cb332.js — website code (omega_native_trigger_cb332.js).
+X.3.937 records/instrument_library/omega_obliquity_geometry_cb300.js — website code (omega_obliquity_geometry_cb300.js).
+X.3.938 records/instrument_library/omega_persistent_relations_cb298.js — website code (omega_persistent_relations_cb298.js).
+X.3.939 records/instrument_library/omega_quotient_regression_cb312.js — website code (omega_quotient_regression_cb312.js).
+X.3.940 records/instrument_library/omega_relational_depth_cb314.js — website code (omega_relational_depth_cb314.js).
+X.3.941 records/instrument_library/omega_symmetry_recurrence_cb311.js — website code (omega_symmetry_recurrence_cb311.js).
+X.3.942 records/instrument_library/omega_tome_cb227_open_navigation.js — website code (omega_tome_cb227_open_navigation.js).
+X.3.943 records/instrument_library/omega_tome_cb229_discovery.js — website code (omega_tome_cb229_discovery.js).
+X.3.944 records/instrument_library/omega_tome_cb229_tower.js — website code (omega_tome_cb229_tower.js).
+X.3.945 records/instrument_library/omega_tome_cb230_depth_patch.js — website code (omega_tome_cb230_depth_patch.js).
+X.3.946 records/instrument_library/omega_tome_cb230_timing_angular.js — website code (omega_tome_cb230_timing_angular.js).
+X.3.947 records/instrument_library/omega_tome_cb231_reciprocal.js — website code (omega_tome_cb231_reciprocal.js).
+X.3.948 records/instrument_library/omega_tome_cb232_depth_curvature.js — website code (omega_tome_cb232_depth_curvature.js).
+X.3.949 records/instrument_library/omega_tome_cb233_native_triplets.js — website code (omega_tome_cb233_native_triplets.js).
+X.3.950 records/instrument_library/omega_tome_cb234_flat_certificate.js — website code (omega_tome_cb234_flat_certificate.js).
+X.3.951 records/instrument_library/omega_tome_cb234_orientation_multiface.js — website code (omega_tome_cb234_orientation_multiface.js).
+X.3.952 records/instrument_library/omega_tome_cb235_orbit_escape.js — website code (omega_tome_cb235_orbit_escape.js).
+X.3.953 records/instrument_library/omega_tome_cb235_structural_escape.js — website code (omega_tome_cb235_structural_escape.js).
+X.3.954 records/instrument_library/omega_tome_cb236_penrose_escape.js — website code (omega_tome_cb236_penrose_escape.js).
+X.3.955 records/instrument_library/omega_tome_cb237_inflation_elimination.js — website code (omega_tome_cb237_inflation_elimination.js).
+X.3.956 records/instrument_library/omega_tome_cb238_structural_memory.js — website code (omega_tome_cb238_structural_memory.js).
+X.3.957 records/instrument_library/omega_tome_cb239_incremental.js — website code (omega_tome_cb239_incremental.js).
+X.3.958 records/instrument_library/omega_tome_cb240_example.json — the data of records/instrument_library.
+X.3.959 records/instrument_library/omega_tome_cb240_portable_memory.js — website code (omega_tome_cb240_portable_memory.js).
+X.3.960 records/instrument_library/omega_tome_cb241_expected_model.json — the data of records/instrument_library.
+X.3.961 records/instrument_library/omega_tome_cb241_output.json — the data of records/instrument_library.
+X.3.962 records/instrument_library/omega_tome_cb242_examples.json — the data of records/instrument_library.
+X.3.963 records/instrument_library/omega_tome_cb242_output_identity.js — website code (omega_tome_cb242_output_identity.js).
+X.3.964 records/instrument_library/omega_tome_cb243_reliability.js — website code (omega_tome_cb243_reliability.js).
+X.3.965 records/instrument_library/omega_tome_cb244_discriminating.js — website code (omega_tome_cb244_discriminating.js).
+X.3.966 records/instrument_library/omega_tome_cb244_speculation.js — website code (omega_tome_cb244_speculation.js).
+X.3.967 records/instrument_library/omega_tome_cb245_uncertainty_dispatch.js — website code (omega_tome_cb245_uncertainty_dispatch.js).
+X.3.968 records/instrument_library/omega_tome_cb246_collective.js — website code (omega_tome_cb246_collective.js).
+X.3.969 records/instrument_library/omega_tome_cb246_direct.js — website code (omega_tome_cb246_direct.js).
+X.3.970 records/instrument_library/omega_tome_cb248_project_synthesis.js — website code (omega_tome_cb248_project_synthesis.js).
+X.3.971 records/instrument_library/omega_tome_cb249_daily_synthesis.js — website code (omega_tome_cb249_daily_synthesis.js).
+X.3.972 records/instrument_library/omega_tome_cb250_frontpage.js — website code (omega_tome_cb250_frontpage.js).
+X.3.973 records/instrument_library/omega_tome_cb251_benchmark.js — website code (omega_tome_cb251_benchmark.js).
+X.3.974 records/instrument_library/omega_tome_cb252_flourishing.js — website code (omega_tome_cb252_flourishing.js).
+X.3.975 records/instrument_library/omega_tome_cb253_ballot.js — website code (omega_tome_cb253_ballot.js).
+X.3.976 records/instrument_library/omega_tome_cb258_chi.js — website code (omega_tome_cb258_chi.js).
+X.3.977 records/instrument_library/omega_tome_cb260_balance.js — website code (omega_tome_cb260_balance.js).
+X.3.978 records/instrument_library/omega_tome_cb261_weighted.js — website code (omega_tome_cb261_weighted.js).
+X.3.979 records/instrument_library/omega_tome_cb265_practice.js — website code (omega_tome_cb265_practice.js).
+X.3.980 records/instrument_library/omega_tome_cb266_scorer.js — website code (omega_tome_cb266_scorer.js).
+X.3.981 records/instrument_library/omega_triangle_exchange_cb307.js — website code (omega_triangle_exchange_cb307.js).
+X.3.982 records/instrument_library/omega_unification_bridge_cb318.js — website code (omega_unification_bridge_cb318.js).
+X.3.983 records/instrument_library/omega_universal_core_cb307.js — website code (omega_universal_core_cb307.js).
+X.3.984 records/instrument_library/omega_universal_graph_cb309.js — website code (omega_universal_graph_cb309.js).
+X.3.985 records/instrument_library/omega_universal_quotient_cb312.js — website code (omega_universal_quotient_cb312.js).
+X.3.986 records/instrument_library/omega_universal_recurrence_cb311.js — website code (omega_universal_recurrence_cb311.js).
+X.3.987 records/instrument_library/records-template.json — the data of records/instrument_library.
+X.3.988 records/instrument_library/results-cb-295.json — the data of records/instrument_library.
+X.3.989 records/instrument_library/results-cb-297.json — the data of records/instrument_library.
+X.3.990 records/instrument_library/results-cb-298.json — the data of records/instrument_library.
+X.3.991 records/instrument_library/results-cb-299.json — the data of records/instrument_library.
+X.3.992 records/instrument_library/results-cb-300.json — the data of records/instrument_library.
+X.3.993 records/instrument_library/results-cb-301.json — the data of records/instrument_library.
+X.3.994 records/instrument_library/results-cb-303.json — the data of records/instrument_library.
+X.3.995 records/instrument_library/results-cb-305.json — the data of records/instrument_library.
+X.3.996 records/instrument_library/results-cb-306.json — the data of records/instrument_library.
+X.3.997 records/instrument_library/results-cb-307.json — the data of records/instrument_library.
+X.3.998 records/instrument_library/results-cb-309.json — the data of records/instrument_library.
+X.3.999 records/instrument_library/results-cb-310.json — the data of records/instrument_library.
+X.3.1000 records/instrument_library/results-cb-311.json — the data of records/instrument_library.
+X.3.1001 records/instrument_library/results-cb-312.json — the data of records/instrument_library.
+X.3.1002 records/instrument_library/results-cb-314.json — the data of records/instrument_library.
+X.3.1003 records/instrument_library/results-cb-315.json — the data of records/instrument_library.
+X.3.1004 records/instrument_library/results-cb-316.json — the data of records/instrument_library.
+X.3.1005 records/instrument_library/results-cb-318.json — the data of records/instrument_library.
+X.3.1006 records/instrument_library/results-cb-320.json — the data of records/instrument_library.
+X.3.1007 records/instrument_library/results-cb-321.json — the data of records/instrument_library.
+X.3.1008 records/instrument_library/results-cb-322.json — the data of records/instrument_library.
+X.3.1009 records/instrument_library/results-cb-323.json — the data of records/instrument_library.
+X.3.1010 records/instrument_library/results-cb-324.json — the data of records/instrument_library.
+X.3.1011 records/instrument_library/results-cb-325.json — the data of records/instrument_library.
+X.3.1012 records/instrument_library/results-cb-326.json — the data of records/instrument_library.
+X.3.1013 records/instrument_library/results-cb-327.json — the data of records/instrument_library.
+X.3.1014 records/instrument_library/results-cb-328.json — the data of records/instrument_library.
+X.3.1015 records/instrument_library/results-cb-329.json — the data of records/instrument_library.
+X.3.1016 records/instrument_library/results-cb-330.json — the data of records/instrument_library.
+X.3.1017 records/instrument_library/results-cb-332.json — the data of records/instrument_library.
+X.3.1018 records/instruments/triggers.json — the data of records/instruments.
+X.3.1019 records/introduction/audit.txt — INTRODUCTION: THE PHILOSOPHICAL AUDIT (Core L-533; Companion Part 140.3) -- 31 October 2026.
+X.3.1020 records/introduction/drafts/approved_navigator_welcome.md — Ω42 — Welcome to a new way of seeing.
+X.3.1021 records/introduction/drafts/earlier_opening.md — The opening of Core Part 0 as it stood before the Introduction to Omega42 (Core IN-00).
+X.3.1022 records/introduction/drafts/introduction.md — Ω42 — Everything, in Eighty-One Places.
+X.3.1023 records/introduction/drafts/opening_labels.json — the data of records/introduction/drafts.
+X.3.1024 records/introduction/introduction.json — the data of records/introduction.
+X.3.1025 records/introduction/legitimacy.json — the data of records/introduction.
+X.3.1026 records/introduction/philosophy.json — the data of records/introduction.
+X.3.1027 records/introduction/sources/rev442_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL, the stable release of 8 September 2026 (the Originator's Drive, modified 8 September 2026), Core Part 0 as read for records.
+X.3.1028 records/introduction/sources/v336_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL = V336 Rev.2 STABLE, Co-Arising Edition (the Originator's Drive, 11 September 2026), Core Part 0 as read for records/first_c.
+X.3.1029 records/inventory/dispositions.json — the data of records/inventory.
+X.3.1030 records/inventory/rev389.inv — a release inventory (rev389.inv), read by tools/inventory_compare.py.
+X.3.1031 records/inventory/rev431.inv — a release inventory (rev431.inv), read by tools/inventory_compare.py.
+X.3.1032 records/inventory/rev442.inv — a release inventory (rev442.inv), read by tools/inventory_compare.py.
+X.3.1033 records/inventory/v336r2.inv — a release inventory (v336r2.inv), read by tools/inventory_compare.py.
+X.3.1034 records/lexicon/lexicon.json — the data of records/lexicon.
+X.3.1035 records/library/register.json — the data of records/library.
+X.3.1036 records/linguistics/study.txt — LINGUISTIC STUDY (amendment of 6 December 2026): the Rev.449 reference script against the amended one; 145 study questions, 222 stored.
+X.3.1037 records/linguistics/study_corpus.txt — What is the meaning of life?.
+X.3.1038 records/lynchpin/LAR-1.txt — LAR-1 -- THE LYNCHPIN ATLAS RULE (ADOPTED 23 October 2026, SEQ 36; proposed by APE-170, with Companion 97.5's additions).
+X.3.1039 records/lynchpin/LAR-1_edges.txt — LAR-1 -- EDGE-SHARING, FROM THE PATENT'S TEXT (23 October 2026; US 11,117,065 B2, read at Google Patents).
+X.3.1040 records/m267_pilot_01/00_freeze.txt — the M267 pilot freeze: the question, the twenty domains, the three conditions, the writers, the raters and the analysis, fixed before any reading (Core Part 3.18; Companion Part 71).
+X.3.1041 records/m267_pilot_01/01_timestamp.txt — the freeze time of records/m267_pilot_01.
+X.3.1042 records/m267_pilot_01/02_freeze_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
+X.3.1043 records/m267_pilot_01/03_run_kit.txt — M267 PILOT 01 -- THE RUN KIT, FROZEN BEFORE ANY READING WAS WRITTEN (23 October 2026).
+X.3.1044 records/m267_pilot_01/03_run_kit_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
+X.3.1045 records/m267_pilot_01/KEY_LOST.txt — KEY LOST -- records/m267_pilot_01/key.txt.
+X.3.1046 records/m267_pilot_01/SEALED_SHA256.txt — the M267 pilot: the hash of the sealed key (the key stays outside the documents while the pilot is open, Core Appendix R.4).
+X.3.1047 records/m267_pilot_01/compute_output.txt — the output of records/m267_pilot_01, reproduced by the embedded computation.
+X.3.1048 records/m267_pilot_01/navigator_brief.txt — the M267 pilot: the brief a writer receives, alone, in a fresh session.
+X.3.1049 records/m267_pilot_01/rater_sheet.txt — the M267 pilot: the sheet a blind rater fills in.
+X.3.1050 records/manifestation/compute_output.txt — the output of records/manifestation, reproduced by the embedded computation.
+X.3.1051 records/mapping/giza_earth.json — the data of records/mapping.
+X.3.1052 records/math/results.json — the data of records/math.
+X.3.1053 records/math/status_uses.json — the data of records/math.
+X.3.1054 records/multiverse/everett_output.txt — the output of records/multiverse, reproduced by the embedded computation.
+X.3.1055 records/navcert/README.txt — records/navcert/ -- the Navigator's self-assessment (M370; Companion Part 201).
+X.3.1056 records/navcert/navigator_self_assessment.json — the data of records/navcert.
+X.3.1057 records/navigator_accounts/ACCOUNT-0001.md — QUESTION VERBATIM: "[the Navigator's Account of Omega42, written at the Originator's request]".
+X.3.1058 records/navigator_accounts/register.json — the data of records/navigator_accounts.
+X.3.1059 records/necessity/nine_output.txt — the output of records/necessity, reproduced by the embedded computation.
+X.3.1060 records/nine_zero/compute_output.txt — the output of records/nine_zero, reproduced by the embedded computation.
+X.3.1061 records/oef/cbr_example.txt — CONSTRAINT BOUNDARY REGISTER (M336; L-536).
+X.3.1062 records/oef/congruence.json — the data of records/oef.
+X.3.1063 records/oef/consensus_example.txt — PERSPECTIVE AND CONSENSUS REGISTER (M338; L-537).
+X.3.1064 records/oef/consequences.json — the data of records/oef.
+X.3.1065 records/oef/instrument_map.json — the data of records/oef.
+X.3.1066 records/oef/law_review.json — the data of records/oef.
+X.3.1067 records/oef/nested_example.txt — NESTED MANIFESTATION RECORD (M337; L-537).
+X.3.1068 records/oef/transduction_example.txt — TRANSDUCTION RECORD (M334; L-536).
+X.3.1069 records/opal/compute_output.txt — the output of records/opal, reproduced by the embedded computation.
+X.3.1070 records/open/register.json — the data of records/open.
+X.3.1071 records/open/register.txt — THE REGISTER OF OPEN ITEMS (Core Part 12, item 39) -- 33 items, each closed only when its condition is met by those named.
+X.3.1072 records/osl/adaptor_rs.js — website code (adaptor_rs.js).
+X.3.1073 records/osl/frames/L-467.osl — Core L-467, The Welcome Law, as an OmegaSL rule frame (pilot of Protocol v2.0). The English text of the Core is authoritative.
+X.3.1074 records/osl/frames/L-506.osl — Core L-506, The AI Caveat Law (its placement clause), as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1075 records/osl/frames/L-542.osl — Core L-542, The Closing Proposal Law, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1076 records/osl/frames/L-549-9.osl — Core L-549 (9), One frame for every output, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1077 records/osl/frames/L-560.osl — Core L-560, The Primary Directive, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1078 records/osl/manifest.json — the data of records/osl.
+X.3.1079 records/osl/suite/crosscheck.js — website code (crosscheck.js).
+X.3.1080 records/parallel/example_schedule.txt — wave  1 (6 in parallel): B:freeze, BT:seal, MATH-GATE, o1:measure-freeze, pA:freeze, pB:freeze.
+X.3.1081 records/parallel/isolation_result.txt — ISOLATION TEST -- every CI step of omega42-ci.yml (47 steps), 10 October 2026.
+X.3.1082 records/phase/example.txt — M331 PHASE-SPACE READING (Core Part 3.57) | r = (3, 9, 5), anchor P3; state v = (3, 0), on Wheel (orbit of 8).
+X.3.1083 records/phonetic/cmudict_check.txt — M332 THE SYLLABLE RULE AGAINST THE CMU PRONOUNCING DICTIONARY | cmudict.dict | 126052 headwords.
+X.3.1084 records/phonetic/example.txt — M332 THE LAW OF THE PHONETIC VOTE | anchor = the majority of (r1, r2, r3), r1 when all differ (Core Part 1.4).
+X.3.1085 records/phonetic/rule_check.txt — M332 THE SYLLABLE RULE AGAINST 87 WORDS WITH DICTIONARY COUNTS | agreement 57 of 87 = 0.655.
+X.3.1086 records/phonetic/syllable_list.txt — Words with their syllable counts as standard dictionary syllabification gives them, entered by the Navigator on.
+X.3.1087 records/physics/mappings.json — the data of records/physics.
+X.3.1088 records/physics/relations.json — the data of records/physics.
+X.3.1089 records/physics/relations_classified.json — the data of records/physics.
+X.3.1090 records/pilot_01/00_freeze.txt — Omega42 PHYSICAL PILOT 01 -- METHOD CALIBRATION OF THE SPECTRAL SCREEN C11 (Core 3.32; Companion 43.8, stage 1).
+X.3.1091 records/pilot_01/01_timestamp.txt — the freeze time of records/pilot_01.
+X.3.1092 records/pilot_01/02_freeze_sha256.txt — a hash of records/pilot_01, stated before the result.
+X.3.1093 records/pilot_01/03_ledger.txt — PILOT 01 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1094 records/pilot_01/compute_output.txt — the output of records/pilot_01, reproduced by the embedded computation.
+X.3.1095 records/pilot_02/00_freeze.txt — Omega42 PHYSICAL PILOT 02 -- THE REVISED SPECTRAL SCREEN C11', WITH HELD-OUT NULL SYSTEMS.
+X.3.1096 records/pilot_02/01_timestamp.txt — the freeze time of records/pilot_02.
+X.3.1097 records/pilot_02/02_freeze_sha256.txt — a hash of records/pilot_02, stated before the result.
+X.3.1098 records/pilot_02/03_ledger.txt — PILOT 02 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1099 records/pilot_02/compute_output.txt — the output of records/pilot_02, reproduced by the embedded computation.
+X.3.1100 records/pilot_03/00_freeze.txt — Omega42 PHYSICAL PILOT 03 -- THE GOLDEN SCREEN, AND THE S4 TEST ON THE LEDGER'S NEAREST CANDIDATE.
+X.3.1101 records/pilot_03/01_timestamp.txt — the freeze time of records/pilot_03.
+X.3.1102 records/pilot_03/02_freeze_sha256.txt — a hash of records/pilot_03, stated before the result.
+X.3.1103 records/pilot_03/03_ledger.txt — PILOT 03 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1104 records/pilot_03/compute_output.txt — the output of records/pilot_03, reproduced by the embedded computation.
+X.3.1105 records/pilot_04/00_freeze.txt — Omega42 PHYSICAL PILOT 04 -- S5 FOR THE ANYON CANDIDATE: NULL THEORIES ON THE SAME LABEL GROUP.
+X.3.1106 records/pilot_04/01_timestamp.txt — the freeze time of records/pilot_04.
+X.3.1107 records/pilot_04/02_freeze_sha256.txt — a hash of records/pilot_04, stated before the result.
+X.3.1108 records/pilot_04/03_ledger.txt — PILOT 04 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1109 records/pilot_04/compute_output.txt — the output of records/pilot_04, reproduced by the embedded computation.
+X.3.1110 records/positive_geometry/compute_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
+X.3.1111 records/positive_geometry/independent_check_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
+X.3.1112 records/prior_art/README.md — Prior Art Ledger.
+X.3.1113 records/prior_art/build_dates.json — the data of records/prior_art.
+X.3.1114 records/prior_art/innovation_commons.json — the data of records/prior_art.
+X.3.1115 records/prior_art/ledger.jsonl — the file records/prior_art/ledger.jsonl.
+X.3.1116 records/provenance/attribution_2026-11-20.md — Attribution of relayed AI contributions, 20 November 2026.
+X.3.1117 records/provenance/ledger.json — the Provenance and Contamination Ledger: each recorded provision with its origin and the Originator's degree (Core BF-10; Companion 24.7, Core Part 69).
+X.3.1118 records/provenance/ledger.txt — the Provenance and Contamination Ledger as printed by tools/utility.py --provenance.
+X.3.1119 records/provenance/transcripts.json — the data of records/provenance.
+X.3.1120 records/pvir/register.json — the data of records/pvir.
+X.3.1121 records/questions/register.json — the data of records/questions.
+X.3.1122 records/relationships/register.json — the data of records/relationships.
+X.3.1123 records/release_record_Rev450.txt — RELEASE RECORD -- Omega42 V335 Rev.450 STABLE | 9 October 2026.
+X.3.1124 records/releases/manifest.json — the data of records/releases.
+X.3.1125 records/resonance/cube_group_panel.txt — CUBE-GROUP PANEL -- FROZEN CLASS AND FEATURES (avenue 11; seq_0033 recommendation 3; FROZEN 23 October 2026, SEQ 36, before any score).
+X.3.1126 records/resonance/cube_group_panel_output.txt — the output of records/resonance, reproduced by the embedded computation.
+X.3.1127 records/restored_instruments/echo_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
+X.3.1128 records/restored_instruments/human_condition_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
+X.3.1129 records/restored_math/compute_output.txt — the output of records/restored_math, reproduced by the embedded computation.
+X.3.1130 records/sessions/companion_parts_73_99_as_kept.txt — COMPANION PARTS 73 TO 99 AS KEPT IN SESSION FORM, BEFORE THEIR PRESENT-STATE REWRITE (23 October 2026).
+X.3.1131 records/spectra/gaps_V1.5.json — the data of records/spectra.
+X.3.1132 records/spectral_rivals/compute_output.txt — the output of records/spectral_rivals, reproduced by the embedded computation.
+X.3.1133 records/spectral_rivals/ground_9.txt — GROUND mod 9 | period 24 | cycle census [(1, 1), (8, 1), (24, 3)].
+X.3.1134 records/spectral_selection/compute_output.txt — the output of records/spectral_selection, reproduced by the embedded computation.
+X.3.1135 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.1136 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1137 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
+X.3.1138 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
+X.3.1139 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
+X.3.1140 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
+X.3.1141 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
+X.3.1142 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
+X.3.1143 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
+X.3.1144 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
+X.3.1145 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
+X.3.1146 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
+X.3.1147 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
+X.3.1148 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
+X.3.1149 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
+X.3.1150 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
+X.3.1151 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.1152 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
+X.3.1153 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
+X.3.1154 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1155 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
+X.3.1156 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
+X.3.1157 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.1158 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
+X.3.1159 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
+X.3.1160 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
+X.3.1161 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
+X.3.1162 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
+X.3.1163 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
+X.3.1164 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1165 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
+X.3.1166 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
+X.3.1167 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
+X.3.1168 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
+X.3.1169 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
+X.3.1170 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
+X.3.1171 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.1172 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.1173 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
+X.3.1174 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
+X.3.1175 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.1176 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
+X.3.1177 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
+X.3.1178 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
+X.3.1179 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
+X.3.1180 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
+X.3.1181 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
+X.3.1182 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
+X.3.1183 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
+X.3.1184 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
+X.3.1185 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
+X.3.1186 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
+X.3.1187 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
+X.3.1188 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
+X.3.1189 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
+X.3.1190 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
+X.3.1191 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
+X.3.1192 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
+X.3.1193 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.1194 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.1195 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
+X.3.1196 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
+X.3.1197 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
+X.3.1198 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
+X.3.1199 records/stp/registry.json — the data of records/stp.
+X.3.1200 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1201 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
+X.3.1202 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1203 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
+X.3.1204 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1205 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
+X.3.1206 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
+X.3.1207 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
+X.3.1208 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
+X.3.1209 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
+X.3.1210 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1211 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
+X.3.1212 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
+X.3.1213 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
+X.3.1214 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
+X.3.1215 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1216 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
+X.3.1217 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
+X.3.1218 records/suite/protocol_pilot.json — the data of records/suite.
+X.3.1219 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
+X.3.1220 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
+X.3.1221 records/theory/foundations.json — the data of records/theory.
+X.3.1222 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
+X.3.1223 records/tome_fitness/README.md — TOME — declared fit for testing.
+X.3.1224 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.1225 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.1226 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
+X.3.1227 records/units/units.json — the data of records/units.
+X.3.1228 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
+X.3.1229 records/vault/research_note.txt — Ω42 Research Note.
+X.3.1230 records/vault/research_note.txt.o42 — "header": {.
+X.3.1231 records/waves/models.json — the data of records/waves.
+X.3.1232 records/waves/six_cycle.json — the data of records/waves.
+X.3.1233 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
+X.3.1234 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
+X.3.1235 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
+X.3.1236 records/zero_tools/control_negative.txt — Comment.
+X.3.1237 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
+X.3.1238 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
+X.3.1239 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
 X.4 The website: its configuration, layout, pages, styles, the in-browser Strike app and its tests.
 X.4.1 site/assets/Beyond-Prompt-Engineering.md — Omega42 — Beyond Prompt Engineering.
 X.4.2 site/assets/From-Fibonacci-to-Omega42.md — From Fibonacci to Omega42 — the seed is not the tree.
@@ -6240,156 +6244,158 @@ X.4.8 site/assets/Understanding-Omega42.md — Understanding Ω42 — a new arch
 X.4.9 site/assets/adaptor_rs.js — website code (adaptor_rs.js).
 X.4.10 site/assets/atlas-data.js — website code (atlas-data.js).
 X.4.11 site/assets/companion.js — website code (companion.js).
-X.4.12 site/assets/discovery-studio.js — website code (discovery-studio.js).
-X.4.13 site/assets/doorway.js — website code (doorway.js).
-X.4.14 site/assets/evaluation-demo.py — Independent arithmetic demonstration; no physical or AI performance claims.
-X.4.15 site/assets/first-experiment.js — website code (first-experiment.js).
-X.4.16 site/assets/hidden-worlds.js — website code (hidden-worlds.js).
-X.4.17 site/assets/human-condition.md — Existence Looking at Itself.
-X.4.18 site/assets/integrity.js — website code (integrity.js).
-X.4.19 site/assets/international.js — website code (international.js).
-X.4.20 site/assets/lexicon.js — website code (lexicon.js).
-X.4.21 site/assets/mathematical-atlas.js — website code (mathematical-atlas.js).
-X.4.22 site/assets/observatory.js — website code (observatory.js).
-X.4.23 site/assets/omega42-comparative-pilot.md — ΩIEP comparative pilot v0.1.
-X.4.24 site/assets/omega42-evaluation-dossier.md — Omega42 — Independent Evaluation Dossier.
-X.4.25 site/assets/omega42-exoskeleton-experimental-v0.2.md — ΩMEX-I — Experimental Navigator bootstrap v0.2.
-X.4.26 site/assets/omega42-exoskeleton-experimental-v0.3.md — TOME — Experimental Navigator bootstrap v0.3.
-X.4.27 site/assets/omega42-kernel.js — website code (omega42-kernel.js).
-X.4.28 site/assets/omega42-originality-register.md — Ω42 Originality Register — initial edition.
-X.4.29 site/assets/omega42-tome-first-light.md — Ω42 TOME First Light — Seed v0.8.
-X.4.30 site/assets/omega42-tome-navigator.md — Ω42 TOME Navigator v1.2 — Core-aligned public evaluation edition.
-X.4.31 site/assets/omega42-tome-v0.4.md — TOME — Extended Core-compatible Navigator v0.4.
-X.4.32 site/assets/osl-research-bindings.js — website code (osl-research-bindings.js).
-X.4.33 site/assets/osl-research-console.js — website code (osl-research-console.js).
-X.4.34 site/assets/philosophy-becoming.md — Existence, Consciousness and the Architecture of Becoming.
-X.4.35 site/assets/philosophy-understanding.md — Existence Looking at Itself.
-X.4.36 site/assets/playground.js — website code (playground.js).
-X.4.37 site/assets/public-search.js — website code (public-search.js).
-X.4.38 site/assets/research-integration.js — website code (research-integration.js).
-X.4.39 site/assets/research-suite-kernel.js — website code (research-suite-kernel.js).
-X.4.40 site/assets/research-suite-reference.js — website code (research-suite-reference.js).
-X.4.41 site/assets/research-suite.js — website code (research-suite.js).
-X.4.42 site/assets/sentinel.js — website code (sentinel.js).
-X.4.43 site/assets/site.js — website code (site.js).
-X.4.44 site/assets/strike.js — website code (strike.js).
-X.4.45 site/assets/style.css — website code (style.css).
-X.4.46 site/assets/symbols.js — website code (symbols.js).
-X.4.47 site/assets/units.js — website code (units.js).
-X.4.48 site/assets/website-integrity.js — website code (website-integrity.js).
-X.4.49 site/assets/website-obligations.json — the data of site/assets.
-X.4.50 site/config.json — the data of site.
-X.4.51 site/construct_x_lab.html — a page of the website (construct_x_lab.html).
-X.4.52 site/construct_x_lab.src.html — a page of the website (construct_x_lab.src.html).
-X.4.53 site/layout.html — a page of the website (layout.html).
-X.4.54 site/pages/404.html — a page of the website (404.html).
-X.4.55 site/pages/adaptor-lab.html — a page of the website (adaptor-lab.html).
-X.4.56 site/pages/ambition.html — a page of the website (ambition.html).
-X.4.57 site/pages/aperture.html — a page of the website (aperture.html).
-X.4.58 site/pages/apps.html — a page of the website (apps.html).
-X.4.59 site/pages/arcana.html — a page of the website (arcana.html).
-X.4.60 site/pages/archive-report.html — a page of the website (archive-report.html).
-X.4.61 site/pages/being-human.html — a page of the website (being-human.html).
-X.4.62 site/pages/beyond-knowledge.html — a page of the website (beyond-knowledge.html).
-X.4.63 site/pages/beyond-prompt-engineering.html — a page of the website (beyond-prompt-engineering.html).
-X.4.64 site/pages/bulletin.html — a page of the website (bulletin.html).
-X.4.65 site/pages/catalogue.html — a page of the website (catalogue.html).
-X.4.66 site/pages/cobuilder.html — a page of the website (cobuilder.html).
-X.4.67 site/pages/collection.html — a page of the website (collection.html).
-X.4.68 site/pages/community.html — a page of the website (community.html).
-X.4.69 site/pages/companion.html — a page of the website (companion.html).
-X.4.70 site/pages/concordia.html — a page of the website (concordia.html).
-X.4.71 site/pages/consciousness.html — a page of the website (consciousness.html).
-X.4.72 site/pages/construct-x.html — a page of the website (construct-x.html).
-X.4.73 site/pages/core-proposed.html — a page of the website (core-proposed.html).
-X.4.74 site/pages/creative.html — a page of the website (creative.html).
-X.4.75 site/pages/daily-navigator.html — a page of the website (daily-navigator.html).
-X.4.76 site/pages/derivations.html — a page of the website (derivations.html).
-X.4.77 site/pages/discovery-register.html — a page of the website (discovery-register.html).
-X.4.78 site/pages/discovery-studio.html — a page of the website (discovery-studio.html).
-X.4.79 site/pages/dispatch.html — a page of the website (dispatch.html).
-X.4.80 site/pages/elements.html — a page of the website (elements.html).
-X.4.81 site/pages/enroll.html — a page of the website (enroll.html).
-X.4.82 site/pages/evaluate.html — a page of the website (evaluate.html).
-X.4.83 site/pages/existence-as-inquiry.html — a page of the website (existence-as-inquiry.html).
-X.4.84 site/pages/expert-desk.html — a page of the website (expert-desk.html).
-X.4.85 site/pages/explore.html — a page of the website (explore.html).
-X.4.86 site/pages/faq.html — a page of the website (faq.html).
-X.4.87 site/pages/fibonacci-universe.html — a page of the website (fibonacci-universe.html).
-X.4.88 site/pages/fibonacci.html — a page of the website (fibonacci.html).
-X.4.89 site/pages/for-ai.html — a page of the website (for-ai.html).
-X.4.90 site/pages/forum.html — a page of the website (forum.html).
-X.4.91 site/pages/geometria.html — a page of the website (geometria.html).
-X.4.92 site/pages/governance.html — a page of the website (governance.html).
-X.4.93 site/pages/hidden.html — a page of the website (hidden.html).
-X.4.94 site/pages/history.html — a page of the website (history.html).
-X.4.95 site/pages/human-condition.html — a page of the website (human-condition.html).
-X.4.96 site/pages/hypotheses.html — a page of the website (hypotheses.html).
-X.4.97 site/pages/imagination.html — a page of the website (imagination.html).
-X.4.98 site/pages/index.html — a page of the website (index.html).
-X.4.99 site/pages/innovation.html — a page of the website (innovation.html).
-X.4.100 site/pages/integrity.html — a page of the website (integrity.html).
-X.4.101 site/pages/intelligence.html — a page of the website (intelligence.html).
-X.4.102 site/pages/international.html — a page of the website (international.html).
-X.4.103 site/pages/learn.html — a page of the website (learn.html).
-X.4.104 site/pages/lexicon.html — a page of the website (lexicon.html).
-X.4.105 site/pages/library.html — a page of the website (library.html).
-X.4.106 site/pages/living-theory.html — a page of the website (living-theory.html).
-X.4.107 site/pages/manual.html — a page of the website (manual.html).
-X.4.108 site/pages/mathematical-atlas.html — a page of the website (mathematical-atlas.html).
-X.4.109 site/pages/mathematics.html — a page of the website (mathematics.html).
-X.4.110 site/pages/observatory.html — a page of the website (observatory.html).
-X.4.111 site/pages/omegasl.html — a page of the website (omegasl.html).
-X.4.112 site/pages/open-mathematics.html — a page of the website (open-mathematics.html).
-X.4.113 site/pages/open-register.html — a page of the website (open-register.html).
-X.4.114 site/pages/osl-research.html — a page of the website (osl-research.html).
-X.4.115 site/pages/paper-register.html — a page of the website (paper-register.html).
-X.4.116 site/pages/paper.html — a page of the website (paper.html).
-X.4.117 site/pages/philosophy-becoming.html — a page of the website (philosophy-becoming.html).
-X.4.118 site/pages/philosophy-journey.html — a page of the website (philosophy-journey.html).
-X.4.119 site/pages/philosophy-understanding.html — a page of the website (philosophy-understanding.html).
-X.4.120 site/pages/philosophy.html — a page of the website (philosophy.html).
-X.4.121 site/pages/playground.html — a page of the website (playground.html).
-X.4.122 site/pages/prior-art.html — a page of the website (prior-art.html).
-X.4.123 site/pages/protocol.html — a page of the website (protocol.html).
-X.4.124 site/pages/questions.html — a page of the website (questions.html).
-X.4.125 site/pages/record.html — a page of the website (record.html).
-X.4.126 site/pages/research-center.html — a page of the website (research-center.html).
-X.4.127 site/pages/research-development.html — a page of the website (research-development.html).
-X.4.128 site/pages/research-integration.html — a page of the website (research-integration.html).
-X.4.129 site/pages/research-suite.html — a page of the website (research-suite.html).
-X.4.130 site/pages/research.html — a page of the website (research.html).
-X.4.131 site/pages/search.html — a page of the website (search.html).
-X.4.132 site/pages/sentinel.html — a page of the website (sentinel.html).
-X.4.133 site/pages/seven-veils.html — a page of the website (seven-veils.html).
-X.4.134 site/pages/sky.html — a page of the website (sky.html).
-X.4.135 site/pages/solve.html — a page of the website (solve.html).
-X.4.136 site/pages/speculate.html — a page of the website (speculate.html).
-X.4.137 site/pages/strike.html — a page of the website (strike.html).
-X.4.138 site/pages/submit.html — a page of the website (submit.html).
-X.4.139 site/pages/symbols.html — a page of the website (symbols.html).
-X.4.140 site/pages/tome.html — a page of the website (tome.html).
-X.4.141 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
-X.4.142 site/pages/understanding.html — a page of the website (understanding.html).
-X.4.143 site/pages/units.html — a page of the website (units.html).
-X.4.144 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
-X.4.145 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
-X.4.146 site/pages/vision.html — a page of the website (vision.html).
-X.4.147 site/pages/website-integrity.html — a page of the website (website-integrity.html).
-X.4.148 site/pages/workbench.html — a page of the website (workbench.html).
-X.4.149 site/pages/worlds.html — a page of the website (worlds.html).
-X.4.150 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
-X.4.151 site/test/domains.json — the data of site/test.
-X.4.152 site/test/doorway_check.mjs — website code (doorway_check.mjs).
-X.4.153 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.154 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.155 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.156 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.157 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.158 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.159 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.160 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.161 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.12 site/assets/discovery-portal.js — website code (discovery-portal.js).
+X.4.13 site/assets/discovery-studio.js — website code (discovery-studio.js).
+X.4.14 site/assets/doorway.js — website code (doorway.js).
+X.4.15 site/assets/evaluation-demo.py — Independent arithmetic demonstration; no physical or AI performance claims.
+X.4.16 site/assets/first-experiment.js — website code (first-experiment.js).
+X.4.17 site/assets/hidden-worlds.js — website code (hidden-worlds.js).
+X.4.18 site/assets/human-condition.md — Existence Looking at Itself.
+X.4.19 site/assets/integrity.js — website code (integrity.js).
+X.4.20 site/assets/international.js — website code (international.js).
+X.4.21 site/assets/lexicon.js — website code (lexicon.js).
+X.4.22 site/assets/mathematical-atlas.js — website code (mathematical-atlas.js).
+X.4.23 site/assets/observatory.js — website code (observatory.js).
+X.4.24 site/assets/omega42-comparative-pilot.md — ΩIEP comparative pilot v0.1.
+X.4.25 site/assets/omega42-evaluation-dossier.md — Omega42 — Independent Evaluation Dossier.
+X.4.26 site/assets/omega42-exoskeleton-experimental-v0.2.md — ΩMEX-I — Experimental Navigator bootstrap v0.2.
+X.4.27 site/assets/omega42-exoskeleton-experimental-v0.3.md — TOME — Experimental Navigator bootstrap v0.3.
+X.4.28 site/assets/omega42-kernel.js — website code (omega42-kernel.js).
+X.4.29 site/assets/omega42-originality-register.md — Ω42 Originality Register — initial edition.
+X.4.30 site/assets/omega42-tome-first-light.md — Ω42 TOME First Light — Seed v0.8.
+X.4.31 site/assets/omega42-tome-navigator.md — Ω42 TOME Navigator v1.2 — Core-aligned public evaluation edition.
+X.4.32 site/assets/omega42-tome-v0.4.md — TOME — Extended Core-compatible Navigator v0.4.
+X.4.33 site/assets/osl-research-bindings.js — website code (osl-research-bindings.js).
+X.4.34 site/assets/osl-research-console.js — website code (osl-research-console.js).
+X.4.35 site/assets/philosophy-becoming.md — Existence, Consciousness and the Architecture of Becoming.
+X.4.36 site/assets/philosophy-understanding.md — Existence Looking at Itself.
+X.4.37 site/assets/playground.js — website code (playground.js).
+X.4.38 site/assets/public-search.js — website code (public-search.js).
+X.4.39 site/assets/research-integration.js — website code (research-integration.js).
+X.4.40 site/assets/research-suite-kernel.js — website code (research-suite-kernel.js).
+X.4.41 site/assets/research-suite-reference.js — website code (research-suite-reference.js).
+X.4.42 site/assets/research-suite.js — website code (research-suite.js).
+X.4.43 site/assets/sentinel.js — website code (sentinel.js).
+X.4.44 site/assets/site.js — website code (site.js).
+X.4.45 site/assets/strike.js — website code (strike.js).
+X.4.46 site/assets/style.css — website code (style.css).
+X.4.47 site/assets/symbols.js — website code (symbols.js).
+X.4.48 site/assets/units.js — website code (units.js).
+X.4.49 site/assets/website-integrity.js — website code (website-integrity.js).
+X.4.50 site/assets/website-obligations.json — the data of site/assets.
+X.4.51 site/config.json — the data of site.
+X.4.52 site/construct_x_lab.html — a page of the website (construct_x_lab.html).
+X.4.53 site/construct_x_lab.src.html — a page of the website (construct_x_lab.src.html).
+X.4.54 site/layout.html — a page of the website (layout.html).
+X.4.55 site/pages/404.html — a page of the website (404.html).
+X.4.56 site/pages/adaptor-lab.html — a page of the website (adaptor-lab.html).
+X.4.57 site/pages/ambition.html — a page of the website (ambition.html).
+X.4.58 site/pages/aperture.html — a page of the website (aperture.html).
+X.4.59 site/pages/apps.html — a page of the website (apps.html).
+X.4.60 site/pages/arcana.html — a page of the website (arcana.html).
+X.4.61 site/pages/archive-report.html — a page of the website (archive-report.html).
+X.4.62 site/pages/being-human.html — a page of the website (being-human.html).
+X.4.63 site/pages/beyond-knowledge.html — a page of the website (beyond-knowledge.html).
+X.4.64 site/pages/beyond-prompt-engineering.html — a page of the website (beyond-prompt-engineering.html).
+X.4.65 site/pages/bulletin.html — a page of the website (bulletin.html).
+X.4.66 site/pages/catalogue.html — a page of the website (catalogue.html).
+X.4.67 site/pages/cobuilder.html — a page of the website (cobuilder.html).
+X.4.68 site/pages/collection.html — a page of the website (collection.html).
+X.4.69 site/pages/community.html — a page of the website (community.html).
+X.4.70 site/pages/companion.html — a page of the website (companion.html).
+X.4.71 site/pages/concordia.html — a page of the website (concordia.html).
+X.4.72 site/pages/consciousness.html — a page of the website (consciousness.html).
+X.4.73 site/pages/construct-x.html — a page of the website (construct-x.html).
+X.4.74 site/pages/core-proposed.html — a page of the website (core-proposed.html).
+X.4.75 site/pages/creative.html — a page of the website (creative.html).
+X.4.76 site/pages/daily-navigator.html — a page of the website (daily-navigator.html).
+X.4.77 site/pages/derivations.html — a page of the website (derivations.html).
+X.4.78 site/pages/discover.html — a page of the website (discover.html).
+X.4.79 site/pages/discovery-register.html — a page of the website (discovery-register.html).
+X.4.80 site/pages/discovery-studio.html — a page of the website (discovery-studio.html).
+X.4.81 site/pages/dispatch.html — a page of the website (dispatch.html).
+X.4.82 site/pages/elements.html — a page of the website (elements.html).
+X.4.83 site/pages/enroll.html — a page of the website (enroll.html).
+X.4.84 site/pages/evaluate.html — a page of the website (evaluate.html).
+X.4.85 site/pages/existence-as-inquiry.html — a page of the website (existence-as-inquiry.html).
+X.4.86 site/pages/expert-desk.html — a page of the website (expert-desk.html).
+X.4.87 site/pages/explore.html — a page of the website (explore.html).
+X.4.88 site/pages/faq.html — a page of the website (faq.html).
+X.4.89 site/pages/fibonacci-universe.html — a page of the website (fibonacci-universe.html).
+X.4.90 site/pages/fibonacci.html — a page of the website (fibonacci.html).
+X.4.91 site/pages/for-ai.html — a page of the website (for-ai.html).
+X.4.92 site/pages/forum.html — a page of the website (forum.html).
+X.4.93 site/pages/geometria.html — a page of the website (geometria.html).
+X.4.94 site/pages/governance.html — a page of the website (governance.html).
+X.4.95 site/pages/hidden.html — a page of the website (hidden.html).
+X.4.96 site/pages/history.html — a page of the website (history.html).
+X.4.97 site/pages/human-condition.html — a page of the website (human-condition.html).
+X.4.98 site/pages/hypotheses.html — a page of the website (hypotheses.html).
+X.4.99 site/pages/imagination.html — a page of the website (imagination.html).
+X.4.100 site/pages/index.html — a page of the website (index.html).
+X.4.101 site/pages/innovation.html — a page of the website (innovation.html).
+X.4.102 site/pages/integrity.html — a page of the website (integrity.html).
+X.4.103 site/pages/intelligence.html — a page of the website (intelligence.html).
+X.4.104 site/pages/international.html — a page of the website (international.html).
+X.4.105 site/pages/learn.html — a page of the website (learn.html).
+X.4.106 site/pages/lexicon.html — a page of the website (lexicon.html).
+X.4.107 site/pages/library.html — a page of the website (library.html).
+X.4.108 site/pages/living-theory.html — a page of the website (living-theory.html).
+X.4.109 site/pages/manual.html — a page of the website (manual.html).
+X.4.110 site/pages/mathematical-atlas.html — a page of the website (mathematical-atlas.html).
+X.4.111 site/pages/mathematics.html — a page of the website (mathematics.html).
+X.4.112 site/pages/observatory.html — a page of the website (observatory.html).
+X.4.113 site/pages/omegasl.html — a page of the website (omegasl.html).
+X.4.114 site/pages/open-mathematics.html — a page of the website (open-mathematics.html).
+X.4.115 site/pages/open-register.html — a page of the website (open-register.html).
+X.4.116 site/pages/osl-research.html — a page of the website (osl-research.html).
+X.4.117 site/pages/paper-register.html — a page of the website (paper-register.html).
+X.4.118 site/pages/paper.html — a page of the website (paper.html).
+X.4.119 site/pages/philosophy-becoming.html — a page of the website (philosophy-becoming.html).
+X.4.120 site/pages/philosophy-journey.html — a page of the website (philosophy-journey.html).
+X.4.121 site/pages/philosophy-understanding.html — a page of the website (philosophy-understanding.html).
+X.4.122 site/pages/philosophy.html — a page of the website (philosophy.html).
+X.4.123 site/pages/playground.html — a page of the website (playground.html).
+X.4.124 site/pages/prior-art.html — a page of the website (prior-art.html).
+X.4.125 site/pages/protocol.html — a page of the website (protocol.html).
+X.4.126 site/pages/questions.html — a page of the website (questions.html).
+X.4.127 site/pages/record.html — a page of the website (record.html).
+X.4.128 site/pages/research-center.html — a page of the website (research-center.html).
+X.4.129 site/pages/research-development.html — a page of the website (research-development.html).
+X.4.130 site/pages/research-integration.html — a page of the website (research-integration.html).
+X.4.131 site/pages/research-suite.html — a page of the website (research-suite.html).
+X.4.132 site/pages/research.html — a page of the website (research.html).
+X.4.133 site/pages/search.html — a page of the website (search.html).
+X.4.134 site/pages/sentinel.html — a page of the website (sentinel.html).
+X.4.135 site/pages/seven-veils.html — a page of the website (seven-veils.html).
+X.4.136 site/pages/sky.html — a page of the website (sky.html).
+X.4.137 site/pages/solve.html — a page of the website (solve.html).
+X.4.138 site/pages/speculate.html — a page of the website (speculate.html).
+X.4.139 site/pages/strike.html — a page of the website (strike.html).
+X.4.140 site/pages/submit.html — a page of the website (submit.html).
+X.4.141 site/pages/symbols.html — a page of the website (symbols.html).
+X.4.142 site/pages/tome.html — a page of the website (tome.html).
+X.4.143 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
+X.4.144 site/pages/understanding.html — a page of the website (understanding.html).
+X.4.145 site/pages/units.html — a page of the website (units.html).
+X.4.146 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
+X.4.147 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
+X.4.148 site/pages/vision.html — a page of the website (vision.html).
+X.4.149 site/pages/website-integrity.html — a page of the website (website-integrity.html).
+X.4.150 site/pages/workbench.html — a page of the website (workbench.html).
+X.4.151 site/pages/worlds.html — a page of the website (worlds.html).
+X.4.152 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
+X.4.153 site/test/domains.json — the data of site/test.
+X.4.154 site/test/doorway_check.mjs — website code (doorway_check.mjs).
+X.4.155 site/test/generated_registers_check.py — import json, pathlib, sys.
+X.4.156 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.157 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.158 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.159 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.160 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.161 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.162 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.163 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.
