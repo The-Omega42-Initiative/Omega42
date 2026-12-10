@@ -2522,10 +2522,10 @@
       "id": "CB-289",
       "by": "Claude",
       "kind": "finding",
-      "status": "PROPOSED",
+      "status": "DONE",
       "claim": "Heritage investigation 36 -> 42 closed: 42 predates the Fibonacci integration (Construct 42-node boundary; 2025 chapter 'tested' 42 as frame, 18+6); v48.1 Law 17 three readings (6+18+18; 24+24-6; Cosmic Eye [3,6,6,9,9,9]) with Gap 42-36 = 6; v66 miscopied the Cosmic list as [3,6,6,9,9,3] (sum 36). Derived: multiples of 3 every fourth step in every primitive 24-cycle (rank of apparition 4), so 18/6 is native; anti-seeds (7,4) = T^12(2,5), one orbit. Constructed: 42 and G as 42-36. Current Core MATH-13 and M351 already correct. Recorded corrections: v48.1 sum 106 (117); v66 table steps 19-23; v66 mirror theorem sign.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb289_eye36_to_42.md; records/history/fibonacci_heritage.md (release/heritage-36-42)",
-      "note": ""
+      "note": "Merged PR #38 (f2a7d9e), pages success, verified live 10 Dec 2026."
     },
     {
       "id": "CB-290",
