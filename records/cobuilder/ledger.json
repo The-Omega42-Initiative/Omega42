@@ -2796,6 +2796,15 @@
       "claim": "Reserved: CB-318 package (ratified by the Originator) applied to Core, Companion, TOME, website, OmegaSL research page, register and library; TOME examined for fitness for testing.",
       "evidence": "pending",
       "note": "Number reserved before work (collision remedy)."
+    },
+    {
+      "id": "CB-320",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: full norm-group local gauge covariance of conservative exchange via transported orientation and triangle holonomy; dynamical orientation and unitary control.",
+      "evidence": "pending",
+      "note": "Number reserved before work; Claude CB319 release work left undisturbed."
     }
   ]
 }
