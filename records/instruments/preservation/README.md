@@ -175,3 +175,6 @@ CB-314: omega_relational_depth_cb314.js and omega_four_class_recurrence_cb314.js
 
 
 CB-315: omega_adaptive_observation_cb315.js, exact ten-partition observational equivalence and adaptive query policy. 1587663 JS assertions; records/instruments/preservation/inventory-2026-12-10-cb315.json. Node/CI and independent review pending. Original instruments retained.
+
+
+CB-316: omega_collective_observation_cb316.js, exact weighted weak-order subset census, collective conditional information and aggregation control. 17667 checks; records/instruments/preservation/inventory-2026-12-10-cb316.json. Node/CI and Claude review pending. Earlier instruments retained.

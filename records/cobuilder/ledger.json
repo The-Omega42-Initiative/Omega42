@@ -2760,6 +2760,15 @@
       "claim": "Exact CB314 multi-perspective observation: ten partitions yield 2701 classes and 9.49782 bits; blind iff some value appears >=3 times (100521 states); 4683 weak orders; adaptive conditional entropy policy and exact stopping census.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb315_adaptive_observation.md; records/instruments/preservation/omega_adaptive_observation_cb315.js; records/instruments/preservation/results-cb-315.json; records/instruments/preservation/inventory-2026-12-10-cb315.json",
       "note": "Independent review requested. Controlled reset experiments, not autonomous dynamics or physical consciousness; greedy not globally optimal. Node/CI pending."
+    },
+    {
+      "id": "CB-316",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Exact 4683-weighted-weak-order compression of CB315; all1024 subsets, any9 attain 2701-class ceiling; complementary five/five teams contribute conditional information; strict majority misses exactly one third of existential-positive states (143640/430920).",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb316_collective_observation.md; records/instruments/preservation/omega_collective_observation_cb316.js; records/instruments/preservation/results-cb-316.json; records/instruments/preservation/inventory-2026-12-10-cb316.json",
+      "note": "Independent review requested. Noisy observers/communication protocols untested; voting control specific existential target, not democratic choice. Node/CI pending."
     }
   ]
 }

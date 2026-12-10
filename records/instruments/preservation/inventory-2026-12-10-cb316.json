@@ -1,0 +1,20 @@
+{
+  "checkpoint": "CB-316",
+  "baseline": "25ca7e756f9288b67acaeaec292dd20e26fd52a6",
+  "author": "ChatGPT GPT-6.2",
+  "source_ref": "same commit as manifest",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_collective_observation_cb316.js",
+      "version": "1.0",
+      "purpose": "Exact weighted subset census, collective information and aggregation control",
+      "runtime": "Node.js",
+      "command": "node records/instruments/preservation/omega_collective_observation_cb316.js",
+      "results": "records/instruments/preservation/results-cb-316.json",
+      "report": "records/cobuilder/2026-12-10_chatgpt_cb316_collective_observation.md"
+    }
+  ],
+  "checks": 17667,
+  "status": "JS runtime passed; standalone Node/CI and independent review pending",
+  "limitations": "uniform hidden state, deterministic noiseless probes; shared labels; existential decision target; no communication implementation"
+}

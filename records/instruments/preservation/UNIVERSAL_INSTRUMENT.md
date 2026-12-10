@@ -38,3 +38,7 @@ omega_four_class_recurrence_cb314.js handles the previously blocked reciprocal K
 
 ## CB-315 — Observational inference instrument
 omega_adaptive_observation_cb315.js computes candidate partitions, exact entropy and conditional greedy query policies under specified noiseless controls. Preserve as reference for future observation module; no universal dispatcher yet. 1587663 JS checks, independent review pending.
+
+
+## CB-316 — Collective observation reference instrument
+omega_collective_observation_cb316.js compresses uniform hidden-lift ensemble by weak orders and exact multiplicities. Computes all subset entropies/classes, conditional information for teams, and target-specific aggregation controls. Preserve as reference for observation module; no dispatcher or communication code implemented. 17667 checks, independent review pending.
