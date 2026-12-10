@@ -61,7 +61,14 @@ for seed in [(0, 1), (2, 1), (2, 5)]:
 # 5
 ```
 
-The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same positions on the other two cycles sum to 27. Early protocol editions set a constructed target of 42 for the Eyes. How the computed 36 became that target is an open question of the heritage record. It is a constructed reading, not a derivation.
+The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same positions on the other two cycles sum to 27. Those six positions are no accident. In every cycle of 24, the digits 3, 6 and 9 come exactly every fourth step, because 3 first divides a Fibonacci number at F(4) = 3. So the split of 24 into 18 + 6 is derived.
+
+The number 42 is older than the Fibonacci rhythm. It belonged to the Construct before the 24-cycle was found, and the archive traces how the two were joined:
+
+- In 2025, 42 was tested as a frame for the 24-cycle, and 24 within 42 was read as 18 + 6.
+- In February 2026, protocol v48.1 gave three readings of 42: 6 + 18 + 18; two 24-cycles sharing their six Eyes, 24 + 24 − 6; and a target list of Eye values summing to 42. The computed Eye sum 36 was set against that target, leaving a gap of 6.
+
+The current Core states the arithmetic as 42 = 2 × 24 − 6 (MATH-13) and holds that 42 is not native to the 81 states. The meaning given to 42 is interpretation. The history is in records/history/fibonacci_heritage.md.
 
 ## Exactly the golden ratio
 
@@ -123,7 +130,6 @@ The dates are the documents' internal or file dates. They do not establish when 
 Open questions from the heritage record include:
 
 - the exact correspondence between the original workbook geometry, described with three or with four squares of eight, and the native cycle;
-- the route from the computed Eye sum 36 to the constructed target 42;
 - the Fibonacci and Lucas pairing, re-examined through the exact recurrence and norm;
 - the early Crown, Observer and Observed fields, re-examined with today's instruments.
 
