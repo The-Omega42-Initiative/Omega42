@@ -2724,6 +2724,15 @@
       "claim": "Equivariant deterministic cubic graph update cannot change homogeneous K3,3 geometry (stabilizer obstruction); all 70 graphs and 720 relabelings checked. Shared exact recurrence module reproduces full CB297 and CB306 histograms and independent diamond census.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb311_symmetry_recurrence.md; records/instruments/preservation/omega_universal_recurrence_cb311.js; records/instruments/preservation/omega_symmetry_recurrence_cb311.js; records/instruments/preservation/results-cb-311.json; records/instruments/preservation/inventory-2026-12-10-cb311.json",
       "note": "Independent review requested; added-state scheduler specified not implemented; Node/CI pending. No physical claim."
+    },
+    {
+      "id": "CB-312",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Depth-sensitive relabeling-equivariant reversible charge/geometry gate: 531441 identical coarse lifts, 24192 change geometry, exact shallow closure obstruction. Automatic common-twin adapter tested all 32768 six-cell graphs.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb312_hidden_depth.md; records/instruments/preservation/omega_hidden_depth_cb312.js; records/instruments/preservation/omega_universal_quotient_cb312.js; records/instruments/preservation/omega_quotient_regression_cb312.js; records/instruments/preservation/results-cb-312.json; records/instruments/preservation/inventory-2026-12-10-cb312.json",
+      "note": "Independent review requested; chosen tag order and gate, no physical origin claim. Node end-to-end regression pending."
     }
   ]
 }

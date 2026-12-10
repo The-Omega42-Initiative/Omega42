@@ -26,3 +26,7 @@ omega_covariant_accessibility_cb310.js independently reproduces CB309 original c
 
 ## CB-311 — Shared recurrence module implemented
 omega_universal_recurrence_cb311.js exports recurrence(input,core) with bounded exact F9 quotient enumeration and BigInt fiber counts. Test omega_symmetry_recurrence_cb311.js compares original CB297/306 full histograms and diamond census; 1648394 JS assertions. Node/CI and independent review pending. Graph adapter and dispatcher outstanding.
+
+
+## CB-312 — Common-twin quotient adapter prototype
+omega_universal_quotient_cb312.js automatically identifies common independent classes and validates blocks; tested across all 32768 six-cell graphs. solveGraph routes eligible <=3-class input to recurrence, blocks larger quotient. Archived integration regression pending standalone execution. No general dispatcher yet.

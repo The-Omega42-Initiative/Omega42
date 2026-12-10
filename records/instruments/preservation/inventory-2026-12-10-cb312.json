@@ -1,0 +1,36 @@
+{
+  "checkpoint": "CB-312",
+  "baseline": "5aa9bd9e52c52a5225a86b31686c671f95a99f49",
+  "author": "ChatGPT GPT-6.2",
+  "source_ref": "same commit as manifest",
+  "checks": 2124094,
+  "status": "JS depth and quotient extraction passed; Node integration pending",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_hidden_depth_cb312.js",
+      "command": "node records/instruments/preservation/omega_hidden_depth_cb312.js",
+      "purpose": "Exhaustive hidden-depth involution and symmetry control"
+    },
+    {
+      "path": "records/instruments/preservation/omega_universal_quotient_cb312.js",
+      "purpose": "Automatic common-twin quotient adapter",
+      "dependencies": [
+        "records/instruments/preservation/omega_universal_core_cb307.js",
+        "records/instruments/preservation/omega_universal_recurrence_cb311.js"
+      ]
+    },
+    {
+      "path": "records/instruments/preservation/omega_quotient_regression_cb312.js",
+      "command": "node records/instruments/preservation/omega_quotient_regression_cb312.js",
+      "purpose": "Quotient extraction and end-to-end recurrence regression",
+      "dependencies": [
+        "records/instruments/preservation/omega_universal_quotient_cb312.js",
+        "records/instruments/preservation/omega_universal_core_cb307.js",
+        "records/instruments/preservation/omega_universal_recurrence_cb311.js"
+      ]
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-312.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb312_hidden_depth.md",
+  "limitations": "chosen tag order; breaks shallow deterministic closure; 3-class solver cap; no physical derivation"
+}

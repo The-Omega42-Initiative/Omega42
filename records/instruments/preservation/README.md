@@ -166,3 +166,6 @@ CB-310: omega_covariant_accessibility_cb310.js, exact S6-covariant donor-set cen
 
 
 CB-311: omega_universal_recurrence_cb311.js and omega_symmetry_recurrence_cb311.js; exact recurrence regression, homogeneous K33 symmetry obstruction. 1648394 JS checks, inventory records/instruments/preservation/inventory-2026-12-10-cb311.json. Standalone Node/CI pending.
+
+
+CB-312: omega_hidden_depth_cb312.js, omega_universal_quotient_cb312.js, omega_quotient_regression_cb312.js; 2124094 executed JS checks, full Node adapter regression pending. records/instruments/preservation/inventory-2026-12-10-cb312.json. Original sources preserved.
