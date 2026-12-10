@@ -30,3 +30,7 @@ omega_universal_recurrence_cb311.js exports recurrence(input,core) with bounded 
 
 ## CB-312 — Common-twin quotient adapter prototype
 omega_universal_quotient_cb312.js automatically identifies common independent classes and validates blocks; tested across all 32768 six-cell graphs. solveGraph routes eligible <=3-class input to recurrence, blocks larger quotient. Archived integration regression pending standalone execution. No general dispatcher yet.
+
+
+## CB-314 — Four-class recurrence specialization
+omega_four_class_recurrence_cb314.js handles the previously blocked reciprocal K33/K33prime; exact quotient 86093442 states, full max15107340. Optimized packed transition/matrix tables, aggregation by return matrices. Not yet generic adapter route; preserve as independent oracle. omega_relational_depth_cb314.js adds joint symmetry and reversible rank-gate test.

@@ -2742,6 +2742,15 @@
       "claim": "CB-309 to CB-312 verified (Node 845,800; 2,191,392; 1,648,394; 1,599,803; adapter regression runs end to end). Exact: under a symmetric score rule, a state symmetric modulo 3 differentiates exactly when its six depth-2 values are pairwise distinct (60,480 = 9P6 of 531,441, all 8 values, no exception), matching CB-312's 60,480. Uniqueness proof examined: unchanged; Core 1.8.11 voices = cosets of <phi>, inversion swaps B and C (the K2 convention). Instruments examined: no output changes. Core L-563 and 1.8.11, Companion Part 237, TOME research layer, website, register B-15 and B-16, library 220 files, glossary.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb313_documents_distinctness.md; records/instruments/preservation/claude_hidden_depth_cb313.c; release/fibonacci-universe-2",
       "note": ""
+    },
+    {
+      "id": "CB-314",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Joint-state symmetry permits prism iff each K33 side has distinct hidden tags; reversible conservative rank gate realizes 254016 of 531441 lifts including three-global-value cases. Exact 4-class reciprocal recurrence: 86093442 quotient states; full 564859072962 states, 1141895593 cycles, max15107340.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb314_relational_depth_four_class.md; records/instruments/preservation/omega_relational_depth_cb314.js; records/instruments/preservation/omega_four_class_recurrence_cb314.js; records/instruments/preservation/results-cb-314.json; records/instruments/preservation/inventory-2026-12-10-cb314.json",
+      "note": "Independent review requested. Rank gate chosen/nonlocal, observer uniform ensemble, specialized 4-class solver not integrated; no physical or canonical change."
     }
   ]
 }

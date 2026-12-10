@@ -169,3 +169,6 @@ CB-311: omega_universal_recurrence_cb311.js and omega_symmetry_recurrence_cb311.
 
 
 CB-312: omega_hidden_depth_cb312.js, omega_universal_quotient_cb312.js, omega_quotient_regression_cb312.js; 2124094 executed JS checks, full Node adapter regression pending. records/instruments/preservation/inventory-2026-12-10-cb312.json. Original sources preserved.
+
+
+CB-314: omega_relational_depth_cb314.js and omega_four_class_recurrence_cb314.js; exact rank gate/observation and four-class census. 88786614 JS checks. records/instruments/preservation/inventory-2026-12-10-cb314.json; Node/CI and independent review pending.

@@ -1,0 +1,24 @@
+{
+  "checkpoint": "CB-314",
+  "baseline": "e6abd8bdfcd1e1f7776104b440ae3a5d61766888",
+  "author": "ChatGPT GPT-6.2",
+  "source_ref": "same commit as manifest",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_relational_depth_cb314.js",
+      "command": "node records/instruments/preservation/omega_relational_depth_cb314.js",
+      "purpose": "Joint symmetry and reversible rank-gate census"
+    },
+    {
+      "path": "records/instruments/preservation/omega_four_class_recurrence_cb314.js",
+      "command": "node records/instruments/preservation/omega_four_class_recurrence_cb314.js",
+      "purpose": "Exact four-class reciprocal recurrence",
+      "memory": "86 MB seen array plus auxiliary data; specialized model"
+    }
+  ],
+  "results": "records/instruments/preservation/results-cb-314.json",
+  "report": "records/cobuilder/2026-12-10_chatgpt_cb314_relational_depth_four_class.md",
+  "checks": 88786614,
+  "status": "JS runtime passed; standalone Node/CI and independent review pending",
+  "limitations": "nonlocal rank gate, uniform lift ensemble, four-class solver specialized; no physical law"
+}
