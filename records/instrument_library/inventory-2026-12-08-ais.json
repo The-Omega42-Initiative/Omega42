@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "89f5289fd003bc18d1e1b74e52d420acab61e1a0",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_ais.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "f409e58a3afd2e412b429f96a3f6063eed4801d9",
+      "sha256": "591cbe2863bd5c392791f764bd8e58b7d68173c5536643769da3297bee02dccd",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "omega_pbc_penrose.py, omega_pbc_baseline.py, recovered omega_penrose_reuse.py",
+      "reproduce": "python3 -I records/instruments/preservation/omega_ais.py; repeat with -O"
+    }
+  ]
+}

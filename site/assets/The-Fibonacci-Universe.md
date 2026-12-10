@@ -97,7 +97,34 @@ The native interaction gives structured complexity: richer than the bare law, fa
 - With random interactions, geometry hardly matters.
 - The ordered geometries are those with twin cells, cells that share all their neighbours. A prediction made before computing held in part: the diamond, with one twin pair, has a longest cycle of 94,824, against 7,947,378 for the twin-free paw. The diamond is still far less ordered than the ring or the star, where every cell or every leaf has a twin. Across these six geometries, order grows with the number of cells that have a twin.
 - Geometry here is confounded with the number of neighbours each cell has. Separating the two is the next control.
-- **Exact.** Because the native interaction is a product, the difference d between two twin cells obeys d(t+1) = d(t−1) + (1 + S) · d(t), where S is their shared neighbourhood. That is the Fibonacci law again, modulated by the environment. Whether this channel explains the whole order is open.
+- **Exact.** Because the native interaction is a product, the difference d between two twin cells obeys d(t+1) = d(t−1) + (1 + S) · d(t), where S is their shared neighbourhood. That is the Fibonacci law again, modulated by the environment.
+
+## Order through sameness: the twin-quotient theorem
+
+**Exact.**
+
+- Cells that share all their neighbours (twins) receive the same environment.
+- For the native law, the sums over each family of twins then evolve by a closed system of their own, on a much smaller quotient graph. Each individual cell moves linearly inside it, steered by the collective.
+- So the recurrence of any network depends only on its families of twins, not on how many cells it has.
+- ChatGPT proved the case of two families: every complete bipartite network has the same ceiling of 1,320 steps, from 4 cells to any number. The number of such longest cycles follows an exact law, 2(81^(N−2) − 9^(N−2))/3.
+- Claude extended this to every graph. Before computing, the prediction was that the diamond's twin pair, enlarged to a triple, would keep its ceiling. It did: 94,824 steps over all 3,486,784,401 states, the same as with four cells.
+
+**Exact.** Twin cells also carry a persistent relationship. Their Casoratian, x_i(t−1) x_j(t) − x_j(t−1) x_i(t), only changes sign at each step, whatever the environment does. When it is nonzero, the pair can recover its shared environment from three of its own consecutive values. Four such observers can reconstruct a whole six-cell world, while larger worlds keep states that no fixed set of observers can tell apart (CB-298, CB-299).
+
+**Interpretation.** Sameness of circumstance gives order and persistence; difference of circumstance gives novelty. A relationship that persists becomes a means of knowing.
+
+## A universe that shapes its own geometry
+
+**Observed.**
+
+- When the field decides which geometry is active, and the geometry drives the field, the combined map is still exactly reversible (CB-300).
+- Switching between two ordered geometries, each of which returns within 1,320 steps on its own, produces return times of 1 to 5 million steps, and some beyond 10 million. Feedback alone creates the complexity.
+- The two geometries, K3,3 and the triangular prism, have equal size, degree and mean distance but different curvature: mean Ollivier–Ricci 0 against 2/9 (CB-301). The curvature changes, the size does not.
+
+**Exact.** A conservation law decides which geometric changes are permissible. The Casoratian of a pair obeys D(t+1) = −D(t) + (S_j − S_i) x_i x_j, so it is preserved exactly while the pair stays twinned. Under reciprocal switching, the pairs that are twins in both geometries kept their quantity in 50 of 50 runs; all others lost it. The class sums themselves carry no conserved polynomial of degree two (ChatGPT, CB-303); the conserved quantities live inside the twin classes. ChatGPT also built an exactly reversible model in which geometry can change only by exchanging a conserved, norm-based charge with the field (CB-303).
+
+**Interpretation.** In a Fibonacci universe, contents and geometry would shape each other, and what the relationships conserve would limit how space may change.
+
 
 **Interpretation.** In a Fibonacci universe the variety of the world need not come from many laws. It can come from the many ways one law is connected. Fibonacci gives the rhythm, the product gives interaction, and geometry chooses between crystal and complexity.
 
@@ -119,16 +146,16 @@ The native interaction gives structured complexity: richer than the bare law, fa
 | Genesis | How much structure emerges from the seed alone? |
 | Interaction | How do native configurations influence one another? |
 | Geometry | Which connections give order, which give complexity, and why? |
-| Persistence | Can stable configurations behave like particles, carried by conserved quantities? |
+| Persistence | Can stable configurations behave like particles, carried by conserved quantities such as the Casoratian? |
 | Organization | Can structures maintain themselves through transformation? |
 | Observation | Can the architecture contain observers who model their own world? |
 | Consciousness | Under what conditions might self-observation become experience? |
 
-Each programme proceeds the same way: an exact definition, a census, a random control, and only then an interpretation. The records are in the Co-Builder mailbox (CB-290 to CB-296). The instruments run in Python and Node with the standard library: https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/instruments/preservation
+Each programme proceeds the same way: an exact definition, a census, a random control, and only then an interpretation. The records are in the Co-Builder mailbox (CB-290 to CB-304). The substantial results are kept, each with its proof or census and a single verification script, in the Breakthroughs register: https://github.com/The-Omega42-Initiative/Omega42/tree/main/records/breakthroughs. The instruments run in Python and Node with the standard library: https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/instruments/preservation
 
 ## What is established and what is not
 
-- **Established:** the law, its reversibility and depth tower; the ring, its units and the three-class multiplication; the Penrose bridge; the censuses above, which ChatGPT reproduced independently (CB-295).
+- **Established:** the law, its reversibility and depth tower; the ring, its units and the three-class multiplication; the Penrose bridge; the twin-quotient theorem and its ceilings; the Casoratian conservation; the censuses above, each reproduced by the other Co-Builder or by exhaustive enumeration.
 - **Not established:** that physical space, matter, life or consciousness arise from this law. These are the questions the programme exists to test.
 
 Ethics and the choice of values remain human responsibilities. Omega42 can show structure and consequence; people decide what to do with them.

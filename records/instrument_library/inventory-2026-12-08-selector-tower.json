@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "e30d67b7ee9fe411dac7ffa0fc5315c19aa2c15f",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_selector_tower.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "4ae2963c9ca7adf027bd2b3ac9a5ab6964cd4021",
+      "sha256": "e31caf77adf504cb1a2d14c2268c7ad4015fa46334e6edb14a7012321d7cb248",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_selector_tower.py; repeat with -O"
+    }
+  ]
+}

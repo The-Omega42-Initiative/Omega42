@@ -1,0 +1,15 @@
+{
+  "id": "CB-266",
+  "source": "omega_tome_cb266_scorer.js",
+  "result": {
+    "checks": 2437,
+    "totals": {
+      "exact": 486,
+      "witness": 423,
+      "blanket": 0,
+      "wrongCount": 0
+    },
+    "omissions": 63
+  },
+  "status": "JS runtime executed; Node/CI pending"
+}

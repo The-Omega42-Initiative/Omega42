@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "files": [
+    {
+      "path": "omega_tome_qualification_cb222.py",
+      "commit": "a12263d50acc31f9488a27ccad72664cdaa36bb8",
+      "blob": "2a4d0b877f2d35eb7c07c11c554eb578f926b0c2",
+      "sha256": "eb0fe06c4f72c9f2e407c7d07cda2958aa27a2013596da912b3c070c2c6154cd",
+      "test": "-I and -I -O: CB222 KNOWN ANSWER PASS 90 networks; 30 clock roots; 120 corrupted witnesses",
+      "dependency": "pinned v0.4 and v0.5; stdlib"
+    },
+    {
+      "path": ".github/workflows/tome-qualification-cb222.yml",
+      "branch": "proposal/tome-qualification-cb222",
+      "commit": "e35829d723a46c76fd35af0205ad8ffc6e5018e7",
+      "blob": "0bfaf95115b32e0a7d39d2c8dcc1dc1ea1acafba",
+      "run": 48128379894,
+      "job": 147697528631,
+      "result": "success"
+    }
+  ],
+  "review": "requested",
+  "release": "not qualified"
+}

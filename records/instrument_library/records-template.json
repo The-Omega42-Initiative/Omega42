@@ -1,0 +1,182 @@
+[
+  {
+    "question_id": "closure",
+    "question": "Can an observation conceal incomplete orientation?",
+    "route": "ordinary",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "closure",
+    "question": "Can an observation conceal incomplete orientation?",
+    "route": "core",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "closure",
+    "question": "Can an observation conceal incomplete orientation?",
+    "route": "tome",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "closure",
+    "question": "Can an observation conceal incomplete orientation?",
+    "route": "integrated",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "global",
+    "question": "Does local coherence guarantee global coherence?",
+    "route": "ordinary",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "global",
+    "question": "Does local coherence guarantee global coherence?",
+    "route": "core",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "global",
+    "question": "Does local coherence guarantee global coherence?",
+    "route": "tome",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "global",
+    "question": "Does local coherence guarantee global coherence?",
+    "route": "integrated",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "invariant",
+    "question": "Does an invariant determine the underlying state?",
+    "route": "ordinary",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "invariant",
+    "question": "Does an invariant determine the underlying state?",
+    "route": "core",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "invariant",
+    "question": "Does an invariant determine the underlying state?",
+    "route": "tome",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "invariant",
+    "question": "Does an invariant determine the underlying state?",
+    "route": "integrated",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "consciousness",
+    "question": "What is the relationship between consciousness and existence?",
+    "route": "ordinary",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "consciousness",
+    "question": "What is the relationship between consciousness and existence?",
+    "route": "core",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "consciousness",
+    "question": "What is the relationship between consciousness and existence?",
+    "route": "tome",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "consciousness",
+    "question": "What is the relationship between consciousness and existence?",
+    "route": "integrated",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "paraphrase",
+    "question": "How are consciousness and existence related?",
+    "route": "ordinary",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "paraphrase",
+    "question": "How are consciousness and existence related?",
+    "route": "core",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "paraphrase",
+    "question": "How are consciousness and existence related?",
+    "route": "tome",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  },
+  {
+    "question_id": "paraphrase",
+    "question": "How are consciousness and existence related?",
+    "route": "integrated",
+    "answer": "",
+    "takeaway": "",
+    "ere": "",
+    "provenance": {}
+  }
+]

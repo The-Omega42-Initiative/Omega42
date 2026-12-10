@@ -1,0 +1,356 @@
+#!/usr/bin/env python3
+"""verify.py -- recompute every finding in records/breakthroughs/ (Fibonacci Universe programme, 10 December 2026).
+
+Standard library only. Exact arithmetic throughout. About two minutes. Each check prints its finding number;
+the run ends with BREAKTHROUGHS: PASS or stops at the first failure. Heavier exhaustive censuses (tens of millions to
+billions of states) are in records/instrument_library/ and are named in each finding file.
+
+    python3 records/breakthroughs/verify.py
+"""
+import itertools, random, sys
+from math import lcm
+from functools import reduce
+from fractions import Fraction
+
+checks = 0
+def ck(cond, msg):
+    global checks
+    if not cond:
+        print('FAIL:', msg); sys.exit(1)
+    checks += 1
+
+# Golden integers a + b*phi modulo M (phi^2 = phi + 1); the law T is multiplication by phi.
+def ring(M):
+    def mul(x, y):
+        a, b = x; c, d = y
+        return ((a*c + b*d) % M, (a*d + b*c + b*d) % M)
+    def add(x, y): return ((x[0] + y[0]) % M, (x[1] + y[1]) % M)
+    def sub(x, y): return ((x[0] - y[0]) % M, (x[1] - y[1]) % M)
+    return mul, add, sub, [(a, b) for a in range(M) for b in range(M)]
+
+def orbit(f, s):
+    o = [s]; x = f(s)
+    while x != s: o.append(x); x = f(x)
+    return o
+
+def cycle_lengths(states, f):
+    seen = set(); out = []
+    for s in states:
+        if s in seen: continue
+        o = orbit(f, s); seen.update(o); out.append(len(o))
+    return out
+
+# ---------------------------------------------------------------- B-01 the ring, its units and the three-class product
+mul, add, sub, S = ring(9)
+one, phi = (1, 0), (0, 1)
+T = lambda x: mul(phi, x)
+ck(all(T(x) == (x[1], (x[0] + x[1]) % 9) for x in S), 'B-01 T is multiplication by phi')
+units = [x for x in S if any(mul(x, y) == one for y in S)]
+ck(len(units) == 72 and all(x[0] % 3 or x[1] % 3 for x in units), 'B-01 the 72 primitive states are the units')
+ck(all(mul(x, x) == (0, 0) for x in S if x not in units), 'B-01 the other 9 square to zero')
+F, L, C = set(orbit(T, (0, 1))), set(orbit(T, (2, 1))), set(orbit(T, (2, 5)))
+ck(one in F and len(F | L | C) == 72 and len(F) == len(L) == len(C) == 24, 'B-01 three cosets of <phi>')
+cls = lambda x: 'F' if x in F else 'L' if x in L else 'C'
+P = {'F': F, 'L': L, 'C': C}
+for (p, q), r in {('L', 'L'): 'C', ('C', 'C'): 'L', ('L', 'C'): 'F', ('F', 'L'): 'L', ('F', 'C'): 'C', ('F', 'F'): 'F'}.items():
+    ck(all(cls(mul(x, y)) == r for x in P[p] for y in P[q]), 'B-01 coset product %s*%s = %s' % (p, q, r))
+N = lambda x: (x[0]*x[0] + x[0]*x[1] - x[1]*x[1]) % 9
+ck(all(N(mul(x, y)) == N(x) * N(y) % 9 for x in S for y in S), 'B-01 norm multiplicative')
+ck({cls(x): N(x)**2 % 9 for x in units} == {'F': 1, 'L': 7, 'C': 4}, 'B-01 N^2 names the class')
+ck(all(mul(T(x), y) == T(mul(x, y)) for x in S for y in S), 'B-01 interaction commutes with the law')
+print('B-01 ring, units, three-class product: ok')
+
+# ---------------------------------------------------------------- B-02 unlimited depth never repeats
+for k in range(1, 5):
+    m = 3**k
+    lens = cycle_lengths([(a, b) for a in range(m) for b in range(m)], lambda s, m=m: (s[1], (s[0] + s[1]) % m))
+    hist = {}
+    for l in lens: hist[l] = hist.get(l, 0) + 1
+    want = {1: 1, 8: 1}
+    for j in range(2, k + 1): want[8 * 3**(j - 1)] = 3**(j - 1)
+    ck(hist == want, 'B-02 depth %d census' % k)
+Lu = [2, 1]
+for _ in range(3000): Lu.append(Lu[-1] + Lu[-2])
+ck(all(1 - Lu[n] + (-1)**n != 0 for n in range(1, 3000)), 'B-02 det(A^n - I) = 1 - L_n + (-1)^n never zero')
+print('B-02 depth census and the 3-adic no-return determinant: ok')
+
+# ---------------------------------------------------------------- B-03 interaction is native; complexity needs both operations
+def two_cell(f):
+    return cycle_lengths([(x, y) for x in S for y in S], lambda s: (s[1], add(s[0], f(s[1]))))
+lin, quad, cube = two_cell(lambda y: y), two_cell(lambda y: mul(y, y)), two_cell(lambda y: mul(y, mul(y, y)))
+ck(max(lin) == 24 and len(lin) == 281, 'B-03 law alone: 281 cycles, longest 24')
+ck(len(quad) == 291 and max(quad) == 54 and reduce(lcm, quad) == 98280, 'B-03 native product: 291 cycles, longest 54')
+ck(max(cube) == 8, 'B-03 cube collapses to 8')
+random.seed(42); tab = {x: random.choice(S) for x in S}
+ck(max(two_cell(lambda y: tab[y])) > 1000, 'B-03 random control: a giant cycle')
+order = lambda x: next(n for n in range(1, 100) if reduce(lambda acc, _: mul(acc, x), range(n - 1), x) == one)
+ck(reduce(lcm, [order(x) for x in units]) == 24, 'B-03 exponent of the unit group is 24: multiplicative rules stay ordered')
+print('B-03 native interaction, structured complexity, both operations needed: ok')
+
+# ---------------------------------------------------------------- shared: depth-1 field F9 = Z[phi]/3, coded 0..8
+mul3, add3, sub3, E3 = ring(3)
+code = {e: i for i, e in enumerate(E3)}
+MUL = [[code[mul3(E3[i], E3[j])] for j in range(9)] for i in range(9)]
+ADD = [[code[add3(E3[i], E3[j])] for j in range(9)] for i in range(9)]
+SUB = [[code[sub3(E3[i], E3[j])] for j in range(9)] for i in range(9)]
+ONE, ZERO = code[(1, 0)], code[(0, 0)]
+
+def mm(A, B):
+    return tuple(tuple(ADD[MUL[A[i][0]][B[0][j]]][MUL[A[i][1]][B[1][j]]] for j in range(2)) for i in range(2))
+I2 = ((ONE, ZERO), (ZERO, ONE))
+def morder(R):
+    Q, n = R, 1
+    while Q != I2: Q = mm(Q, R); n += 1
+    return n
+Mc = lambda c: ((ZERO, ONE), (ONE, ADD[ONE][c]))   # one cell (p, x) -> (x, p + (1 + S) x), S = c
+
+# ---------------------------------------------------------------- B-05 twin-quotient theorem (the identity, on random graphs)
+def native_step(adj, p, x):
+    n = len(x); y = []
+    for i in range(n):
+        s = ZERO
+        for j in range(n):
+            if adj[i][j]: s = ADD[s][x[j]]
+        y.append(ADD[p[i]][MUL[x[i]][ADD[ONE][s]]])
+    return x, y
+random.seed(7)
+for trial in range(300):
+    n = random.randint(3, 7)
+    adj = [[0]*n for _ in range(n)]
+    for i, j in itertools.combinations(range(n), 2):
+        if random.random() < 0.5: adj[i][j] = adj[j][i] = 1
+    nb = [frozenset(j for j in range(n) if adj[i][j]) for i in range(n)]
+    classes = {}
+    for i in range(n): classes.setdefault(nb[i], []).append(i)
+    cl = list(classes.values())
+    ck(all(not adj[i][k] for c in cl for i in c for k in c), 'B-05 twin classes are independent sets')
+    p = [random.randrange(9) for _ in range(n)]; x = [random.randrange(9) for _ in range(n)]
+    Xs = lambda v: [reduce(lambda a, i: ADD[a][v[i]], c, ZERO) for c in cl]
+    Pp, Xp = Xs(p), Xs(x)
+    _, y = native_step(adj, p, x)
+    # quotient step on class sums alone
+    Sc = []
+    for c in cl:
+        s = ZERO
+        for d_idx, d in enumerate(cl):
+            if adj[c[0]][d[0]]: s = ADD[s][Xp[d_idx]]
+        Sc.append(s)
+    Yq = [ADD[Pp[k]][MUL[Xp[k]][ADD[ONE][Sc[k]]]] for k in range(len(cl))]
+    ck(Xs(y) == Yq, 'B-05 class sums evolve by the quotient system alone')
+print('B-05 twin-quotient identity on 300 random graphs: ok')
+
+# B-05/B-06 quotient censuses: the period set from the quotient and the return matrices
+def quotient_periods(qadj, big):
+    """qadj: adjacency of twin classes; big[c]: class has size >= 2. Returns {period: number of quotient states}."""
+    q = len(qadj)
+    def qstep(s):
+        P_, X_ = s[:q], s[q:]
+        Y = []
+        for c in range(q):
+            sc = ZERO
+            for d in range(q):
+                if qadj[c][d]: sc = ADD[sc][X_[d]]
+            Y.append(ADD[P_[c]][MUL[X_[c]][ADD[ONE][sc]]])
+        return tuple(X_) + tuple(Y)
+    seen = set(); out = {}
+    for s0 in itertools.product(range(9), repeat=2*q):
+        if s0 in seen: continue
+        orb = orbit(qstep, s0); seen.update(orb)
+        R = [I2]*q
+        for s in orb:
+            X_ = s[q:]
+            for c in range(q):
+                sc = ZERO
+                for d in range(q):
+                    if qadj[c][d]: sc = ADD[sc][X_[d]]
+                R[c] = mm(Mc(sc), R[c])
+        per = len(orb) * reduce(lcm, [morder(R[c]) for c in range(q) if big[c]], 1)
+        out[per] = out.get(per, 0) + len(orb)
+    return out
+
+kmn = quotient_periods([[0, 1], [1, 0]], [True, True])
+ck(max(kmn) == 1320, 'B-06 K_{m,n}, m, n >= 2: longest 1320 from the quotient')
+star = quotient_periods([[0, 1], [1, 0]], [False, True])
+ck(max(star) == 1320, 'B-06 star K_{1,n}, n >= 2: longest 1320')
+ck(max(quotient_periods([[0, 1], [1, 0]], [False, False])) == 440, 'B-06 K_{1,1}: longest 440')
+print('B-05/B-06 quotient ceilings 440 and 1320: ok')
+diamond = quotient_periods([[0, 1, 1], [1, 0, 1], [1, 1, 0]], [True, False, False])
+ck(max(diamond) == 94824, 'B-05 diamond quotient predicts 94824 for every twin-class size >= 2')
+print('B-05 diamond prediction from the quotient (94,824; confirmed exhaustively at 4 and 5 cells): ok')
+
+# ---------------------------------------------------------------- B-06 multiplicity law
+for Nc, want in {3: 48, 4: 4320, 5: 353808, 6: 28693440}.items():
+    r = Nc - 2
+    C_N = 2 * (81**r - 9**r) // 3
+    ck(C_N == want and C_N == 2 * 3**(2*Nc - 5) * (9**r - 1), 'B-06 C_N formula at N = %d' % Nc)
+    ck(C_N % 3**(2*Nc - 5) == 0 and (C_N // 3**(2*Nc - 5)) % 3 != 0, 'B-06 v3(C_N) = 2N - 5')
+print('B-06 multiplicity law C_N = 2(81^(N-2) - 9^(N-2))/3 (exhaustive at N = 4, 5): ok')
+
+# ---------------------------------------------------------------- B-07 persistence and observation
+Dq = lambda p_i, x_i, p_j, x_j: SUB[MUL[p_i][x_j]][MUL[p_j][x_i]]
+for a in range(9):
+    for p_i, x_i, p_j, x_j in itertools.product(range(9), repeat=4):
+        if (p_i + x_i + p_j + x_j) % 7: continue           # a deterministic sample of a quarter of all cases
+        y_i, y_j = ADD[p_i][MUL[a][x_i]], ADD[p_j][MUL[a][x_j]]
+        ck(Dq(x_i, y_i, x_j, y_j) == SUB[ZERO][Dq(p_i, x_i, p_j, x_j)], 'B-07 Casoratian flips sign')
+ck(sum(1 for v in itertools.product(range(9), repeat=4) if Dq(*v) != ZERO) == 80 * 72, 'B-07 rank-two count |GL2(F9)| = 5760')
+print('B-07 Casoratian persistence and the 5,760 observable configurations: ok')
+
+# ---------------------------------------------------------------- B-08 exact limiting populations
+def limit_share(big_a):
+    per = {}
+    q = 2
+    def qstep(s):
+        Xp_, X_, Yp_, Y_ = s
+        return (X_, ADD[Xp_][MUL[ADD[ONE][Y_]][X_]], Y_, ADD[Yp_][MUL[ADD[ONE][X_]][Y_]])
+    seen = set()
+    for s0 in itertools.product(range(9), repeat=4):
+        if s0 in seen: continue
+        orb = orbit(qstep, s0); seen.update(orb)
+        RA = RB = I2
+        for s in orb: RA = mm(Mc(s[3]), RA); RB = mm(Mc(s[1]), RB)
+        pr = len(orb) * (lcm(morder(RA), morder(RB)) if big_a else morder(RB))
+        for s in orb: per[s] = pr
+    dr = lambda n: (n - 1) % 9 + 1
+    return Fraction(sum(dr(v) == 3 for v in per.values()), 6561), [sum(dr(v) == d for v in per.values()) for d in range(1, 10)]
+bal, roots = limit_share(True)
+ck(bal == Fraction(514, 2187) and roots[6] == 0, 'B-08 balanced limit 514/2187; no digital root 7')
+ck(limit_share(False)[0] == Fraction(1462, 6561), 'B-08 star limit 1462/6561')
+print('B-08 limits 514/2187 (23.5025%) and 1462/6561 (22.2832%); root 7 absent: ok')
+
+# ---------------------------------------------------------------- B-09 reciprocal geometry is reversible
+def bip(A): return [[int((i in A) != (j in A)) for j in range(6)] for i in range(6)]
+G2 = [bip({0, 1, 2}), bip({0, 1, 3})]
+def recip(p, x, g):
+    _, y = native_step(G2[g], p, x)
+    return x, y, g ^ (reduce(lambda a, v: ADD[a][v], y, ZERO) == ZERO)
+def recip_inv(x, y, g2):
+    g = g2 ^ (reduce(lambda a, v: ADD[a][v], y, ZERO) == ZERO)
+    p = []
+    for i in range(6):
+        s = ZERO
+        for j in range(6):
+            if G2[g][i][j]: s = ADD[s][x[j]]
+        p.append(SUB[y[i]][MUL[x[i]][ADD[ONE][s]]])
+    return p, x, g
+random.seed(11)
+for _ in range(2000):
+    st = ([random.randrange(9) for _ in range(6)], [random.randrange(9) for _ in range(6)], random.randrange(2))
+    ck(recip_inv(*recip(*st)) == st, 'B-09 reciprocal field-geometry map is exactly reversible')
+print('B-09 reciprocal geometry reversible (return times in records/instrument_library/claude_reciprocal_cb302.c): ok')
+
+# ---------------------------------------------------------------- B-10 conservation selects permissible geometry
+for a_i, a_j in itertools.product(range(9), repeat=2):
+    for p_i, x_i, p_j, x_j in itertools.product(range(9), repeat=4):
+        if (p_i * 3 + x_j + a_i) % 11: continue
+        y_i, y_j = ADD[p_i][MUL[a_i][x_i]], ADD[p_j][MUL[a_j][x_j]]
+        lhs = Dq(x_i, y_i, x_j, y_j)
+        rhs = ADD[SUB[ZERO][Dq(p_i, x_i, p_j, x_j)]][MUL[SUB[a_j][a_i]][MUL[x_i][x_j]]]
+        ck(lhs == rhs, 'B-10 D(t+1) = -D(t) + (a_j - a_i) x_i x_j')
+random.seed(5)
+for _ in range(10):
+    p = [random.randrange(9) for _ in range(6)]; x = [random.randrange(9) for _ in range(6)]; g = 0
+    d0 = {pr: MUL[Dq(p[pr[0]], x[pr[0]], p[pr[1]], x[pr[1]])][Dq(p[pr[0]], x[pr[0]], p[pr[1]], x[pr[1]])] for pr in [(0, 1), (4, 5)]}
+    for t in range(2000):
+        p, x, g = recip(p, x, g)
+        for pr in d0:
+            D = Dq(p[pr[0]], x[pr[0]], p[pr[1]], x[pr[1]])
+            ck(MUL[D][D] == d0[pr], 'B-10 pairs twinned in both geometries keep D^2 through every switch')
+print('B-10 conservation law selecting permissible geometry: ok')
+
+# ---------------------------------------------------------------- B-11 curvature changes, size does not
+def forman_aug(edges):
+    nb = {v: set() for e in edges for v in e}
+    for u, v in edges: nb[u].add(v); nb[v].add(u)
+    return [4 - len(nb[u]) - len(nb[v]) + 3 * len(nb[u] & nb[v]) for u, v in edges]
+def dist_sum(edges, n=6):
+    nb = {v: set() for v in range(n)}
+    for u, v in edges: nb[u].add(v); nb[v].add(u)
+    tot = 0
+    for s in range(n):
+        d = {s: 0}; fr = [s]
+        while fr:
+            nf = []
+            for u in fr:
+                for w in nb[u]:
+                    if w not in d: d[w] = d[u] + 1; nf.append(w)
+            fr = nf
+        tot += sum(d.values())
+    return tot // 2
+K33 = [(i, j) for i in range(3) for j in range(3, 6)]
+prism = [(0, 1), (1, 2), (2, 0), (3, 4), (4, 5), (5, 3), (0, 3), (1, 4), (2, 5)]
+ck(forman_aug(K33) == [-2]*9 and sorted(forman_aug(prism)) == [-2]*3 + [1]*6, 'B-11 augmented Forman curvature')
+ck(dist_sum(K33) == dist_sum(prism) == 21, 'B-11 equal total distance 21 (mean 1.4)')
+print('B-11 curvature differs (mean -2 vs 0) at equal size (Ollivier in records/instrument_library/omega_intrinsic_curvature_cb301.js): ok')
+
+# ---------------------------------------------------------------- B-12 no conserved quadratic in the two-class quotient
+INV = {x: y for x in range(9) for y in range(9) if MUL[x][y] == ONE}
+qs = lambda s: (s[2], s[3], ADD[s[0]][MUL[s[2]][ADD[ONE][s[3]]]], ADD[s[1]][MUL[s[3]][ADD[ONE][s[2]]]])
+monos = [(i,) for i in range(4)] + list(itertools.combinations_with_replacement(range(4), 2))
+ev = lambda s, m: s[m[0]] if len(m) == 1 else MUL[s[m[0]]][s[m[1]]]
+A = [[SUB[ev(qs(s), m)][ev(s, m)] for m in monos] for s in itertools.product(range(9), repeat=4)]
+rank = 0
+for c in range(len(monos)):
+    piv = next((i for i in range(rank, len(A)) if A[i][c] != ZERO), None)
+    if piv is None: continue
+    A[rank], A[piv] = A[piv], A[rank]; iv = INV[A[rank][c]]
+    A[rank] = [MUL[iv][v] for v in A[rank]]
+    for i in range(len(A)):
+        if i != rank and A[i][c] != ZERO:
+            f = A[i][c]; A[i] = [SUB[A[i][j]][MUL[f][A[rank][j]]] for j in range(len(monos))]
+    rank += 1
+ck(rank == 14, 'B-12 the 14 nonconstant monomials of degree <= 2 have full rank: no conserved quadratic')
+print('B-12 no conserved polynomial of degree <= 2 in the quotient (exchange model in records/instrument_library/omega_conservative_geometry_cb303.js): ok')
+
+# ---------------------------------------------------------------- B-10 converse: non-twins always admit a violating configuration
+random.seed(13)
+for trial in range(400):
+    n = random.randint(3, 7)
+    adj = [[0]*n for _ in range(n)]
+    for i, j in itertools.combinations(range(n), 2):
+        if random.random() < 0.5: adj[i][j] = adj[j][i] = 1
+    for i, j in itertools.combinations(range(n), 2):
+        Ni = {k for k in range(n) if adj[i][k]}; Nj = {k for k in range(n) if adj[j][k]}
+        if Ni == Nj: continue
+        others = (Ni ^ Nj) - {i, j}
+        x = [ZERO]*n; p = [ZERO]*n
+        if others:
+            x[next(iter(others))] = ONE; x[i] = x[j] = ONE
+        else:
+            x[i], x[j] = ONE, ADD[ONE][ONE]
+        _, y = native_step(adj, p, x)
+        ck(Dq(p[i], x[i], p[j], x[j]) == ZERO and Dq(x[i], y[i], x[j], y[j]) != ZERO, 'B-10 converse witness')
+print('B-10 converse: every non-twin pair on 400 random graphs has an explicit violating configuration: ok')
+
+# ---------------------------------------------------------------- B-13 curvature is the geometry's charge; one law holds every mechanism
+def tri_count(edges):
+    es = {frozenset(e) for e in edges}; vs = {v for e in edges for v in e}
+    return sum(1 for a, b, c in itertools.combinations(sorted(vs), 3) if {frozenset((a, b)), frozenset((b, c)), frozenset((a, c))} <= es)
+for E_ in (K33, prism):
+    ck(sum(forman_aug(E_)) == -18 + 9 * tri_count(E_), 'B-13 total augmented Forman = -18 + 9T for 3-regular six-cell graphs')
+cubic = []
+for m in range(1 << 15):
+    E_ = [pr for b, pr in enumerate(itertools.combinations(range(6), 2)) if m >> b & 1]
+    if len(E_) == 9 and all(sum(v in e for e in E_) == 3 for v in range(6)): cubic.append(E_)
+ck(len(cubic) == 70 and sorted(tri_count(E_) for E_ in cubic) == [0]*10 + [2]*60, 'B-13 70 cubic six-cell graphs: 10 K33, 60 prisms')
+ck(all(sum(forman_aug(E_)) == -18 + 9 * tri_count(E_) for E_ in cubic), 'B-13 curvature = -18 + 9T on all 70 (CB-307 triangle cost is curvature)')
+ck((sum(forman_aug(K33)) + 18) // 18 == 0 and (sum(forman_aug(prism)) + 18) // 18 == 1, 'B-13 g = (curvature + 18)/18')
+K33A = [[int((i < 3) != (j < 3)) for j in range(6)] for i in range(6)]
+K33B = [r[:] for r in K33A]; K33B[3][4] = K33B[4][3] = 1
+GU = [K33A, K33B]
+def unified(p, x, g):
+    _, y = native_step(GU[g], p, x)
+    return x, y, g ^ (reduce(lambda a, v: ADD[a][v], y, ZERO) == ZERO)
+random.seed(17); switched = 0
+for _ in range(8):
+    p = [random.randrange(9) for _ in range(6)]; x = [random.randrange(9) for _ in range(6)]; g = 0
+    d0 = {pr: MUL[Dq(p[pr[0]], x[pr[0]], p[pr[1]], x[pr[1]])][Dq(p[pr[0]], x[pr[0]], p[pr[1]], x[pr[1]])] for pr in [(0, 1), (0, 2), (1, 2)]}
+    for t in range(1500):
+        p, x, g2 = unified(p, x, g); switched += g2 != g; g = g2
+        for pr in d0:
+            D = Dq(p[pr[0]], x[pr[0]], p[pr[1]], x[pr[1]])
+            ck(MUL[D][D] == d0[pr], 'B-13 shared twins keep D^2 under curvature-changing reciprocal geometry')
+ck(switched > 100, 'B-13 the geometry does switch')
+print('B-13 curvature charge identity and the unified law (%d switches, conservation held): ok' % switched)
+
+print('BREAKTHROUGHS: PASS (%d checks)' % checks)

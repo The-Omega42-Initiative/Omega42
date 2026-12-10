@@ -1,0 +1,19 @@
+{
+  "version": "original interrupted session",
+  "files": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb215_regression.py",
+      "blob": "c1342fe5caaf0de3ec2db960bd8fdbc31e42fe45",
+      "sha256": "4b585228fdb5ee49c5d391a88c06cb7543bd1177d4cad6b89fd89cdd9e1e0139",
+      "test": "full checkout NOT RUN"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_release_patch.py",
+      "blob": "5892c335ce6258d4ed5c8949ff1ff04a3ef483e1",
+      "sha256": "456581555236a23f6721e1900092295479551580259c3557a61e93f54a961d24",
+      "test": "synthetic --selftest pass both modes; archival only"
+    }
+  ],
+  "review": "requested",
+  "dependency": "stdlib; original regression needs pinned checkout"
+}

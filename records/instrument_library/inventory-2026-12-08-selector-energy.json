@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "301db823a4477fef6dfbbb5c3ca27c1a6d95ffc2",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_selector_energy.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "830b401538ebddda9e93606e2d77ca576d3d8245",
+      "sha256": "fe4c695606147eda6734da2cffe74c505a114969b5d0304bc4703a07235a16e8",
+      "status": "actual local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_selector_energy.py; repeat with -O"
+    }
+  ]
+}

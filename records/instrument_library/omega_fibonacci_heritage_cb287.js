@@ -1,0 +1,5 @@
+'use strict';
+const assert=require('node:assert/strict');
+const seen=new Set(),out=[];let checks=0;
+for(let a=0;a<9;a++)for(let b=0;b<9;b++){if(seen.has(9*a+b))continue;let x=a,y=b,o=[];while(!seen.has(9*x+y)){seen.add(9*x+y);o.push([x,y]);[x,y]=[y,(x+y)%9]}assert.deepEqual([x,y],[a,b]);checks++;let h=Array(9).fill(0);for(const [v] of o)h[(v||9)-1]++;out.push({seed:[a,b],length:o.length,h,sum:o.reduce((s,[v])=>s+(v||9),0),canonical:o.some(([a,b])=>a===2&&b===5)});}
+assert.equal(seen.size,81);checks++;assert.deepEqual(out.map(o=>o.length).sort((a,b)=>a-b),[1,8,24,24,24]);checks++;const p=out.filter(o=>o.length===24);assert.ok(p.every(o=>o.sum===117));checks++;assert.equal(p.filter(o=>o.h[4]===5).length,1);checks++;assert.ok(p.find(o=>o.h[4]===5).canonical);checks++;let a=2,b=5,v=[];for(let i=0;i<24;i++){v.push(a||9);[a,b]=[b,(a+b)%9]}const eyes=[3,7,11,15,19,23].map(i=>v[i]);assert.deepEqual(eyes,[3,9,6,6,9,3]);checks++;assert.equal(eyes.reduce((a,b)=>a+b),36);checks++;console.log(JSON.stringify({checks,out,eyes}));

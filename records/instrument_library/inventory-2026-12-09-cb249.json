@@ -1,0 +1,18 @@
+{
+  "id": "CB-249",
+  "date": "2026-12-09",
+  "proposal_commit": "fe87f14b5e47a0f768141ed76f0151f78b894ca5",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb249_daily_synthesis.js",
+      "git_blob": "aeefc16f61f087444a78fb023e416c8cabf7ea6f",
+      "command": "node records/instruments/preservation/omega_tome_cb249_daily_synthesis.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 15,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED",
+  "checkpoint": "records/output-registry/CB-249.json"
+}

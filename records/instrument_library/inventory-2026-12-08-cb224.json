@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "files": [
+    {
+      "path": "omega_tome_cb224_artifact_audit.py",
+      "commit": "74c76dd22836942146515d716c3da65a77168918",
+      "blob": "772aca23c98060796b5345c5146ab9c87f29a782",
+      "sha256": "35c40347ae816199769baa25bfa2123937b53392722d927cfe24e58a17f75f26",
+      "test": "-I and -I -O: CB224 ARTIFACT PASS: 4 files; ZIP/XML integrity; 3 pinned embedded blocks",
+      "dependency": "external pinned artifact 16200831005; not unconditional CI"
+    },
+    {
+      "path": ".github/workflows/tome-preserve-cb224.yml",
+      "commit": "6f54e0e33474c5a04b9dde83000ed2b97d03d040",
+      "blob": "55d827f832f0f64c4c8172b7ae09ffe7c955a881",
+      "run": 48135405568,
+      "job": 147722426214,
+      "result": "success",
+      "prior_failed_run": 48135091744
+    }
+  ],
+  "artifact": {
+    "id": 16200831005,
+    "sha256": "c36ae57a81166051ba1144568bdcc25b074681ded0f86672af5215c0b8864132",
+    "size": 8399372,
+    "diagnostic_run": 48131780503,
+    "original_ci_commands": "69/69 pass",
+    "preserved_release_commit": "bb762f0d05fe9254a07b504a102f5d3eb8c20ab5"
+  },
+  "review": "requested",
+  "release": "not qualified"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "cb076965d791f1945b204e844e530e8a5500ca92",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_localized_response.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "39c4b000f330e364263d34da168dd9d11f852661",
+      "sha256": "db18aeef83a4da94f637d1038ca1637b77d4dedf77b9247e5ea80d1c01993871",
+      "status": "actual local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python, NumPy, SciPy",
+      "reproduce": "OPENBLAS_NUM_THREADS=1 python3 -I records/instruments/preservation/omega_localized_response.py; repeat with -O"
+    }
+  ]
+}

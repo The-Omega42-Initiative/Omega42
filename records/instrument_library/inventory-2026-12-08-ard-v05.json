@@ -1,0 +1,28 @@
+{
+  "version": "0.5",
+  "files": [
+    {
+      "path": "omega_ard_v05.py",
+      "commit": "986765df7209da0a467ab91dd5b022059c85c884",
+      "blob": "2841244a027ec4916541c7db2f7a7c7b9caeafea",
+      "sha256": "b19895afcdf0332455c574680f91164b78c6da094f567fb87b37b7feccb78d5b"
+    },
+    {
+      "path": "ard_v05_grid.json",
+      "commit": "d1add81242c5349404c39a8c2611bd568ed309f7",
+      "blob": "46280c1845b9e8001cfe1235460f0247262e0998",
+      "sha256": "02349a8a85515df151bc4c7b6a68b288d234630f4864b9cb95f72a791126cdfa",
+      "request_pin": "1bd3f89f3be4ecd86c18073a4a71da35af9309c0db80dbef4033f80696e6d221"
+    },
+    {
+      "path": "ard_v05_clock.json",
+      "commit": "ef050fe5795e52c1eb60db2c33a23a0ebb6e1731",
+      "blob": "112cba8eeadf6ff0255f1753fabcd3de782a0850",
+      "sha256": "0b885a559d10a102ba92bfa455083f7f017c1494ba41c29f427a7e2e5148ab85",
+      "request_pin": "951217727cbf77f02e7cc58a5990e836ecf108c95793ff0ff85ab229e2de5537"
+    }
+  ],
+  "test": "27 controls both isolated modes; separate solver-free verification",
+  "review": "requested",
+  "osl": "RESEARCH.CERTIFY, RESEARCH.CHECK proposed"
+}

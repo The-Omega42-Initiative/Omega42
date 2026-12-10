@@ -1,0 +1,19 @@
+{
+  "id": "CB-245",
+  "date": "2026-12-09",
+  "proposal_commit": "8c8f30934adf59e871f97e096e837decf33c95f5",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb245_uncertainty_dispatch.js",
+      "git_blob": "321c1de85e5ef17cd39e1993cbddbe5d9fdb5670",
+      "command": "node records/instruments/preservation/omega_tome_cb245_uncertainty_dispatch.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime, two matching executions",
+  "checks": 19926,
+  "instances": 162,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED",
+  "checkpoint": "records/output-registry/CB-245.json"
+}

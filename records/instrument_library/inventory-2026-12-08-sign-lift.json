@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "7d1d4afff57a525b3ee5ff81ab013dab52ec5ed8",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_sign_lift.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "5249195bad3c88a44a6197a95a67f2504e096834",
+      "sha256": "dda82fcf8b76145a2736c0921828c1babb6d40222a124145566667052f56f367",
+      "status": "local -I and -I -O passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_sign_lift.py; repeat with -O"
+    }
+  ]
+}

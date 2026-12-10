@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "files": [
+    {
+      "path": "omega_tome_cb226_router.py",
+      "commit": "7800d9a0fedf84d6f153e5ed036f6a8ca8b3557b",
+      "blob": "981c036216ef67a1a18fbcfaf1cdb7cdf1562aaf",
+      "sha256": "3a191d48c4e5d359d718155837aa5e29760a98283b863ada82b03f4da1191db6",
+      "dependency": "omega_tome_cb215_adaptor.py SHA256 c218361cc8a76743ff3246f8ad95e6d2fa77fbffa5f560ff10e2c9620f5a3647; stdlib",
+      "test": "python3 -I and -I -O: CB226 ROUTER PASS 339 controls; bounded English only"
+    }
+  ],
+  "review": "requested",
+  "osl": "INQUIRY.ROUTE.BOUNDED proposed",
+  "qualification": "controlled grammar only; no comparative LLM performance",
+  "native_ci": {
+    "commit": "bb762f0d05fe9254a07b504a102f5d3eb8c20ab5",
+    "run": 48135707218,
+    "result": "success",
+    "site_run": 48135707196,
+    "site_result": "success"
+  }
+}

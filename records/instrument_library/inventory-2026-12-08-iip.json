@@ -1,0 +1,14 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "ec63c5c72ad0ab3b6d2017b707010ec21e359013",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_iip.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "d88d372267bf860fd229f6ed01b1ea9af375691d",
+      "sha256": "641fe9498395f5a2c24111df60baee2422af42359e3e6abac1f1c1c5d98ed953",
+      "status": "local isolated normal and -O 11 cases each; independent review pending",
+      "dependency": "records/cobuilder/omega_tome_qualification.py"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.3",
+  "files": [
+    {
+      "path": "records/instruments/preservation/omega_ard_v03.py",
+      "commit": "102193a9408ad2b89eabd6697d197276345195a2",
+      "blob": "ebf09f45fb0e53e508f9c079206de87e5907c5f1",
+      "sha256": "7110be4e801088c382312a808f7c3db36ae5679c4df3e9908ad00e1da534c69e",
+      "test": "Python -I and -I -O: 159 controls PASS",
+      "dependency": "stdlib",
+      "review": "requested",
+      "osl": "RESEARCH.SELECT, STATE.CLOSURE.LIFT, RESEARCH.REVOKE proposed"
+    }
+  ]
+}

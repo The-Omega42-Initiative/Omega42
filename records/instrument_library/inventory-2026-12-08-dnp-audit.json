@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "8fb2162c5cc97c7b0e9419155c8f4b38d3afd9da",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_dnp_audit.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "e274426ff9eb1f725063f2ebf5959bebf099f2da",
+      "sha256": "c1c77fc9d4d1662aad96d8d866708cfb2dcae8541ae24967f4094a378ffce638",
+      "status": "local -I/-I -O pass; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_dnp_audit.py; repeat with -O"
+    }
+  ]
+}

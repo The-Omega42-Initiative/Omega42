@@ -1,0 +1,20 @@
+{
+  "id": "CB-238",
+  "date": "2026-12-09",
+  "proposal_commit": "f628673ca1bb65905b3160384548761a4fb6b2bd",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb238_structural_memory.js",
+      "git_blob": "4cf4bc025c065d26066b6fcee04942cb2e8ddcfd",
+      "command": "node records/instruments/preservation/omega_tome_cb238_structural_memory.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 1158,
+  "configurations": 8,
+  "completed_exact_runs": 12,
+  "width_limited_runs": 4,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

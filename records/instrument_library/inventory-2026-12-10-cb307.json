@@ -1,0 +1,38 @@
+{
+  "checkpoint": "CB-307",
+  "baseline": "9d39e5d16d1118f8a31a5a7ce9267d921ed12e95",
+  "scope": "records/instruments/preservation",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_universal_core_cb307.js",
+      "version": "0.1",
+      "purpose": "Reusable native ring arithmetic",
+      "encoding": "a+m*b",
+      "supportedModuli": [
+        3,
+        9,
+        27,
+        81
+      ],
+      "runtime": "Node CommonJS",
+      "testCommand": "node records/instruments/preservation/omega_triangle_exchange_cb307.js",
+      "source_ref": "same commit as manifest"
+    },
+    {
+      "path": "records/instruments/preservation/omega_triangle_exchange_cb307.js",
+      "version": "1.0",
+      "purpose": "Exhaustive local triangle exchange and exact sector count",
+      "dependencies": [
+        "records/instruments/preservation/omega_universal_core_cb307.js"
+      ],
+      "command": "node records/instruments/preservation/omega_triangle_exchange_cb307.js",
+      "source_ref": "same commit as manifest",
+      "results": "records/instruments/preservation/results-cb-307.json",
+      "report": "records/cobuilder/2026-12-10_chatgpt_cb307_triangle_exchange.md"
+    }
+  ],
+  "checks": 570742,
+  "status": "computed in JS runtime, Node CLI and independent verification pending",
+  "limitations": "chosen cost, graph family, donors and sweep; no universal dispatcher or physical law",
+  "author": "ChatGPT GPT-6.2"
+}

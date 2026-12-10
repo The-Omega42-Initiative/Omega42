@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "files": [
+    {
+      "path": "records/instruments/preservation/omega_ard_v02.py",
+      "commit": "f553640cdbdbcc6de5605148347463af67423b36",
+      "blob": "9ff0b7f35491ac1b8f3fed75335373d2c1267849",
+      "sha256": "5c567ce0f0640348eae92cf9c2f32edbfe0b6c4d80a302fbab762f9635abdf95",
+      "test": "Python -I and -I -O: ARD V02 PASS 24 controls",
+      "dependency": "stdlib",
+      "review": "requested",
+      "osl": "RESEARCH.REPLAY, UNIT.IMPULSE, CLOCK.SHIFT, STATE.CLOSURE proposed only"
+    }
+  ]
+}

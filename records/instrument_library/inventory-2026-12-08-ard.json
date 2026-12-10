@@ -1,0 +1,15 @@
+{
+  "version": "0.1",
+  "files": [
+    {
+      "path": "records/instruments/preservation/omega_ard.py",
+      "commit": "dbb4bff7ea2b16014894c199b289c6a2a4c5f2b3",
+      "blob": "350d6c6ddf62f46c9d3d49e8531bf0ee8e247b97",
+      "sha256": "dd60347d5d023887ecc69348041835dce98049e4c1d20d06c494971a70a7b80e",
+      "test": "Python -I and -I -O: ARD PASS 11 dispatch controls; 4 invalid graph controls",
+      "dependency": "stdlib",
+      "review": "requested",
+      "osl": "RESEARCH.DISPATCH proposed, not canonical"
+    }
+  ]
+}

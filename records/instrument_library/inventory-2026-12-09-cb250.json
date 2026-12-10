@@ -1,0 +1,17 @@
+{
+  "id": "CB-250",
+  "date": "2026-12-09",
+  "proposal_commit": "e2106b36e1299f7408399dd65e48163b9bd7c125",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb250_frontpage.js",
+      "git_blob": "7e9e55532578d4723eae189f9c6f09980ac831f8",
+      "command": "node records/instruments/preservation/omega_tome_cb250_frontpage.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 12,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

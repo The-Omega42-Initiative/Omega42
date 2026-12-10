@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "files": [
+    {
+      "path": "omega_tome_cb225_trial_audit.py",
+      "commit": "9ef163eeae56a089fbd16764835481dbf4dfb6c0",
+      "blob": "a084f8cfef21d2310782ddf27e6eb1fcac9feee8",
+      "sha256": "72a868aa3e4954a5755fe839f308cff31ba98be0a77f2f79015dc23d13569966",
+      "test": "python3 -I and -I -O --selftest: CB225 TRIAL AUDIT PASS 16 controls; 144 synthetic records; no model trials",
+      "dependency": "stdlib"
+    }
+  ],
+  "review": "requested",
+  "osl": "QUALIFICATION.TRIAL.AUDIT proposed",
+  "qualification": "synthetic audit only; no actual LLM responses"
+}
