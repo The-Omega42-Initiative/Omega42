@@ -2607,6 +2607,15 @@
       "claim": "Consequential candidate: exact persistent row module/kernel and sign-alternating minors for shared-neighborhood native cells at all depths; rank2 two-probe exact aggregate reconstruction at F9 (51840 cases); degree-matched K3,3 vs prism 12 witnesses period >100000 on prism vs <=1320 on K3,3.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb298_persistent_relations.md; records/instruments/preservation/omega_persistent_relations_cb298.js; records/instruments/preservation/results-cb-298.json",
       "note": "Independent review requested, standard algebra applied to chosen rule; no full prism census, physical claim or Penrose patch. JS runtime; standalone Node/CI pending."
+    },
+    {
+      "id": "CB-299",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Exact 1320-cycle multiplicity 2*(81^(N-2)-9^(N-2))/3 with v3=2N-5; full digital-root census and controls; four-probe collective reconstruction on K3,3 and exact indistinguishable fibers on larger bipartite graphs.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb299_digital_roots_observation.md; records/instruments/preservation/omega_digital_roots_observation_cb299.js; records/instruments/preservation/results-cb-299.json",
+      "note": "Consequential project-relative candidate, independent review and prior-art assessment pending. JS runtime; standalone Node/CI pending. Physics comparisons not physical derivations."
     }
   ]
 }
