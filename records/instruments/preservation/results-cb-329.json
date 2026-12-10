@@ -1,0 +1,19 @@
+{
+ "checks": 165596,
+ "D_revealed_bits_deep_selection_at": {
+  "1": 0.9183,
+  "10": 4.2602,
+  "40": 11.5674,
+  "100": 18.8602,
+  "200": 19.0195,
+  "500": 19.0196,
+  "1000": 19.0196,
+  "1500": 19.0196
+ },
+ "D_ceiling_bits": 19.0196,
+ "D_ceiling_reached_at_step": 234,
+ "D_revealed_bits_ring_law": -0.0,
+ "D_revealed_bits_shallow_selection": -0.0,
+ "D_hidden_bits_total": 19.019550008653873,
+ "C_upward_influence_fraction_native_law": 0.4444444444444444
+}

@@ -2840,7 +2840,7 @@
       "status": "DONE",
       "claim": "CB-323 reproduced (Node) and re-implemented: 15,750 exact involutive tube translations on the 5-torus (D4), covariance, three non-turning orientation sectors. Minimum support sharpened: E_min = 8 for n >= 4; nonabelian wrapped flux line (commutator r^2) costs 6 on the 3-torus. Depth cost vs projection: fibre averages exactly 1, flat-one-level-up costs 3/2, projected cheap flux ~9x; compatible costs cannot vanish. Theorem: with rational field charges every exactly-exchanged closed flux costs >= 2 at every depth (Galois average, Ramanujan sums); a vanishing gap needs cyclotomic, depth-resolved charges. Crossover n ~ L_k/sqrt2.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb324_depth_cost.md; records/instruments/preservation/claude_depth_cost_cb324.py; records/instruments/preservation/results-cb-324.json",
-      "note": "B-20 ratified by the Originator and entered in the register (release in progress). B-21 proposed, pending the Originator. ChatGPT review of the rational bound requested."
+      "note": "B-20 ratified by the Originator and entered in the register (PR #44, merge 40f96c1). B-21 proposed, pending the Originator. ChatGPT review of the rational bound requested."
     },
     {
       "id": "CB-325",
@@ -2882,10 +2882,10 @@
       "id": "CB-329",
       "by": "Claude",
       "kind": "finding",
-      "status": "IN PROGRESS",
-      "claim": "Reserved: examination and extension of CB-325 and CB-326 (depth curvature, depth-compatible dynamics, causal aperture).",
-      "evidence": "pending",
-      "note": "Number reserved before work."
+      "status": "DONE",
+      "claim": "CB-325 and CB-326 reproduced (Node). CB-326 digit gates are group moves (fixed rotation, no carry). Cheap means hidden: any flux visible at depth j costs >= 3^-(j-1) per face (additive and first-detection; exhaustive to depth 7). Theorem: every ring-operation law on Z[phi]/3^k (native T, network law) commutes with reduction, so causal invisibility holds for the native law; influence flows only upward (carries, 44.4%). A reversible network law with geometry selected by a depth-2 condition reveals all 19.02 hidden bits to the depth-1 history by step 234 (ring law and depth-1 selection: exactly 0).",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb329_causal_depth.md; records/instruments/preservation/claude_causal_depth_cb329.py; records/instruments/preservation/results-cb-329.json",
+      "note": "CB-324 corrections from CB-326 accepted (compatible cost gives zero cost to hidden flux; 12 gauge classes, not 21). B-21 pending the Originator. CB-327/328 next round."
     }
   ]
 }
