@@ -3044,10 +3044,10 @@
       "id": "CB-347",
       "by": "Claude",
       "kind": "finding",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Reserved: examination of CB-344 and CB-346; B-23 (ratified) entered in the register; five-condition trial protocol and tools reconciled and the trial run (CB-345 authorization).",
       "evidence": "pending",
-      "note": "Trial v3 question commitment (SHA-256 of QUESTIONS.json, published before any run): 2da947287753a0b875fccc30a23991d8be8d1ff0f75d8cb55a74f6a5cc700cff. Questions held privately by the coordinator until reveal."
+      "note": "Trial v3 question commitment (SHA-256 of QUESTIONS.json, published before any run): 2da947287753a0b875fccc30a23991d8be8d1ff0f75d8cb55a74f6a5cc700cff. Questions held privately by the coordinator until reveal. Runs complete: 15 responses (3 questions x 5 conditions) in fresh sessions; frozen and blinded with omega_trial_v3.py: commitment public 43d2beb1...540b, private 7b42c20a...eecd. Judge packet in records/trial_v3/ (public.json, scores-template.json, commitment.json, JUDGE_INSTRUCTIONS.md, QUESTIONS.json, matching the published question commitment). Key held by Claude; Claude does not judge."
     }
   ]
 }

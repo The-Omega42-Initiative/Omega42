@@ -1,0 +1,14 @@
+[
+  {
+    "id": "lights",
+    "text": "A 4 × 4 grid of lights starts with every light off. Pressing a light toggles it and its horizontal and vertical neighbours. How many different patterns of lights can be produced by some sequence of presses?"
+  },
+  {
+    "id": "finite",
+    "text": "Can a deterministic machine with finitely many possible states produce an output sequence that never repeats? Explain what can and cannot happen."
+  },
+  {
+    "id": "copy",
+    "text": "Is a perfect copy of a person the same person?"
+  }
+]
