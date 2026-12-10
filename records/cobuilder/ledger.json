@@ -2706,6 +2706,15 @@
       "claim": "Exact CB307 free-generator accessibility: conserved zero support and relative Z4 phases; 51,030 reduced states, 5,337 reduced components, 709,791 full components, maximum size 1,480. Shared graph module implemented.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb309_accessible_geometry.md; records/instruments/preservation/omega_universal_graph_cb309.js; records/instruments/preservation/omega_accessible_geometry_cb309.js; records/instruments/preservation/results-cb-309.json; records/instruments/preservation/inventory-2026-12-10-cb309.json",
       "note": "Independent review requested. Exact envelope not fixed-sweep orbit census, no thermodynamic or physical claim. Node/CI pending."
+    },
+    {
+      "id": "CB-310",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "S6-covariant expanded donor gate set: exact accessible components fall from 709791 to 264071; complete fixed-support/energy reduced component classification, all 383 groups; relative phases remain invariant, independent phase generators give 2945 components.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb310_covariant_accessibility.md; records/instruments/preservation/omega_covariant_accessibility_cb310.js; records/instruments/preservation/results-cb-310.json; records/instruments/preservation/inventory-2026-12-10-cb310.json",
+      "note": "Independent review requested; selectable gate set not deterministic scheduler, no physical phase transition. Node/CI pending."
     }
   ]
 }

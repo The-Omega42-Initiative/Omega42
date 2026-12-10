@@ -18,3 +18,7 @@ omega_universal_core_cb307.js exposes core(m), explicit a+m*b encoding and arith
 
 ## CB-309 — Shared graph module prototype
 omega_universal_graph_cb309.js exports graphCore(n) n1..7 with adjacency, triangles, switch proposals, twin classes and augmented Forman curvature. Consumer omega_accessible_geometry_cb309.js uses n6 (other sizes not qualified). 845800 JS checks, Node/CI pending. No dispatcher yet; preserve originals and test adapters.
+
+
+## CB-310 — Covariant accessibility regression
+omega_covariant_accessibility_cb310.js independently reproduces CB309 original component counts and verifies expanded donor-set classification. 2191392 checks. Retain as standalone oracle for future shared graph and recurrence adapters. No dispatcher or shared recurrence solver yet.

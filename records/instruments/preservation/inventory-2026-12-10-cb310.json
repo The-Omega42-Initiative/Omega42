@@ -1,0 +1,21 @@
+{
+  "checkpoint": "CB-310",
+  "baseline": "1302b3263d253fc2f51f3da5f1ba7975fde78904",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_covariant_accessibility_cb310.js",
+      "version": "1.0",
+      "purpose": "Exact symmetric-donor reachability and classification",
+      "runtime": "Node.js",
+      "dependencies": [],
+      "command": "node records/instruments/preservation/omega_covariant_accessibility_cb310.js",
+      "results": "records/instruments/preservation/results-cb-310.json",
+      "report": "records/cobuilder/2026-12-10_chatgpt_cb310_covariant_accessibility.md"
+    }
+  ],
+  "source_ref": "same commit as manifest",
+  "checks": 2191392,
+  "status": "JS runtime passed; Node/CI and Claude review pending",
+  "limitations": "free selectable gate set; no fixed-sweep or stochastic mixing qualification; six-cell cubic graph family only"
+}

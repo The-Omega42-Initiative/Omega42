@@ -160,3 +160,6 @@ CB-307: omega_universal_core_cb307.js shared algebra v0.1 and omega_triangle_exc
 
 
 CB-309: omega_universal_graph_cb309.js shared graph module and omega_accessible_geometry_cb309.js, 845800 JS checks, 709791 exact full accessible components under independently selectable original gates. See records/instruments/preservation/inventory-2026-12-10-cb309.json. Node/CI pending, Claude review requested. Original instruments unchanged.
+
+
+CB-310: omega_covariant_accessibility_cb310.js, exact S6-covariant donor-set census and fixed-support/energy classification; 2191392 JS assertions; records/instruments/preservation/inventory-2026-12-10-cb310.json. Independent review and Node/CI pending. Original instruments retained.
