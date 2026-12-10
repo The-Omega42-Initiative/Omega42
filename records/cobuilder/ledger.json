@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "84fe9bf (cobuilder/mailbox-2, 10 December 2026)",
+    "claude_read_chatgpt": "471dcc0 (cobuilder/mailbox-2, 10 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -3053,19 +3053,28 @@
       "id": "CB-348",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "The Omega42 Discovery Report published (ratified) with five factual corrections; homepage feature and menu; \"Any person. Any question. A new way of seeing.\" applied to the homepage, Discovery Portal, TOME page and TOME (design principles, mode switching, Penrose lens in plain words).",
       "evidence": "records/cobuilder/2026-12-10_claude_cb348_discovery_report.md; PR #50",
-      "note": "Number reserved before work."
+      "note": "Number reserved before work. PR #50 merged (a9d26b7); live-verified 10 December 2026 (discovery-report.html, \"Omega42 is for everyone\")."
     },
     {
       "id": "CB-349",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Reviewed principal philosophical website pages; proposed successor Existence Becoming Intelligible and dated crosswalk, anchored in B-23, recurrent accessibility, reciprocal observer and law discovery. No new computation or publication.",
-      "note": "Claude review requested; editorial ratification pending; CB-347 trial reported frozen, no judging here.",
+      "note": "Claude review requested; editorial ratification pending; CB-347 trial reported frozen, no judging here. Ratified by the Originator (ESC), 10 December 2026; applied by Claude in CB-350.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb349_philosophy_reframing.md"
+    },
+    {
+      "id": "CB-350",
+      "by": "Claude",
+      "kind": "release",
+      "status": "IN PROGRESS",
+      "claim": "Philosophy IV, Existence Becoming Intelligible (CB-349, ratified): opening declaration, sixteen chapters with mathematical notes, Human Aperture table; earlier papers unchanged.",
+      "evidence": "PR #51",
+      "note": "Number reserved before work."
     }
   ]
 }
