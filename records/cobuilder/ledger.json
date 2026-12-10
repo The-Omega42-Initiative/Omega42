@@ -2999,10 +2999,10 @@
       "id": "CB-342",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Reserved: mathematical trace as a standing TOME requirement (CBG-31, Originator directly); Claude TOME pilot preserved verbatim; CB-340 review.",
-      "evidence": "pending",
-      "note": "Number reserved before work."
+      "evidence": "records/cobuilder/2026-12-10_claude_cb342_pilot_and_trace.md; PROTOCOL.md section 18; PR #48 (merge 3f166f8)",
+      "note": "CBG-31 live: TOME Navigator mandatory trace section and TOME page verified live 10 Dec 2026; CI, pages and site-check success."
     },
     {
       "id": "CB-343",
