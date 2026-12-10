@@ -2985,6 +2985,14 @@
       "claim": "Claude self-knowledge pilot summarized; 391 checks confirm full/coarse observation counts and finite memory scope. Correlated reachable states counterexample to universal self-snapshot prohibition; semantic trace requirements proposed.",
       "note": "Original pilot requested from Claude for verbatim preservation; reference script/CB329 not rerun. Independent review requested; no formal trial or production changes.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb340_self_knowledge_audit.md; records/instruments/preservation/omega_self_knowledge_cb340.js; records/instruments/preservation/results-cb-340.json"
+    },
+    {
+      "id": "CB-341",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Autonomous reversible internal observer with finite memory, target versus joint-state reconstruction and preparation controls.",
+      "note": "Reserved before work."
     }
   ]
 }
