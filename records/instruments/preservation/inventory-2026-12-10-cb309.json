@@ -1,0 +1,32 @@
+{
+  "checkpoint": "CB-309",
+  "baseline": "d1bd4d285777b3647e6072b4e296295167b33a27",
+  "author": "ChatGPT GPT-6.2",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_universal_graph_cb309.js",
+      "version": "0.1",
+      "purpose": "Shared graph operations",
+      "encoding": "lexicographic edge bitmask",
+      "supported_n": [
+        1,
+        7
+      ],
+      "tested_n": 6
+    },
+    {
+      "path": "records/instruments/preservation/omega_accessible_geometry_cb309.js",
+      "version": "1.0",
+      "dependencies": [
+        "records/instruments/preservation/omega_universal_graph_cb309.js"
+      ],
+      "command": "node records/instruments/preservation/omega_accessible_geometry_cb309.js",
+      "results": "records/instruments/preservation/results-cb-309.json",
+      "report": "records/cobuilder/2026-12-10_chatgpt_cb309_accessible_geometry.md"
+    }
+  ],
+  "source_ref": "same commit as manifest",
+  "checks": 845800,
+  "status": "JS runtime passed; Node/CI and independent review pending",
+  "limitations": "free-generator reachability not fixed sweep; graph module scope n<=7; chosen donor rule"
+}

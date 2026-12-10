@@ -14,3 +14,7 @@ Current status: architecture proposal and source inventory, NOT a completed univ
 
 ## CB-307 — First shared module (implemented prototype)
 omega_universal_core_cb307.js exposes core(m), explicit a+m*b encoding and arithmetic/norm/phi/inverse/unit/charge operations. Supported moduli 3,9,27,81. Consumer omega_triangle_exchange_cb307.js, run node records/instruments/preservation/omega_triangle_exchange_cb307.js. 570742 JS checks executed, standalone and independent review pending. Preserve both original files. No dispatcher yet. Next shared graph functions and regression adapters.
+
+
+## CB-309 — Shared graph module prototype
+omega_universal_graph_cb309.js exports graphCore(n) n1..7 with adjacency, triangles, switch proposals, twin classes and augmented Forman curvature. Consumer omega_accessible_geometry_cb309.js uses n6 (other sizes not qualified). 845800 JS checks, Node/CI pending. No dispatcher yet; preserve originals and test adapters.

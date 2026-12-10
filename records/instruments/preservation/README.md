@@ -157,3 +157,6 @@ CB-306 Originator reaffirms permanent archive of every new instrument for eventu
 
 
 CB-307: omega_universal_core_cb307.js shared algebra v0.1 and omega_triangle_exchange_cb307.js; 570742 JS assertions, exact 70-graph census, local norm exchange. Both original module and consumer archived; run node records/instruments/preservation/omega_triangle_exchange_cb307.js. See inventory-2026-12-10-cb307.json. Node CLI/CI and Claude verification pending.
+
+
+CB-309: omega_universal_graph_cb309.js shared graph module and omega_accessible_geometry_cb309.js, 845800 JS checks, 709791 exact full accessible components under independently selectable original gates. See records/instruments/preservation/inventory-2026-12-10-cb309.json. Node/CI pending, Claude review requested. Original instruments unchanged.

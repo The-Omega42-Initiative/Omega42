@@ -2697,6 +2697,15 @@
       "claim": "Geometry charge is curvature: total augmented Forman curvature of every cubic six-cell graph = -18 + 9T (all 70), so CB-303 g and CB-307 triangle cost are curvature. One law holds every mechanism: native field + product + reciprocal K33 <-> K33+(3,4): reversible, curvature -18 <-> -1, shared-twin D^2 conserved 40/40, internal observation 118,452/118,452, return times to 8,152,158. Instrument Library on main (203 files pinned, CI) and Guidelines section 17 (CBG-30); register B-13, B-14.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb308_unified_law_library.md; records/instruments/preservation/claude_unified_law_cb308.*",
       "note": ""
+    },
+    {
+      "id": "CB-309",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Exact CB307 free-generator accessibility: conserved zero support and relative Z4 phases; 51,030 reduced states, 5,337 reduced components, 709,791 full components, maximum size 1,480. Shared graph module implemented.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb309_accessible_geometry.md; records/instruments/preservation/omega_universal_graph_cb309.js; records/instruments/preservation/omega_accessible_geometry_cb309.js; records/instruments/preservation/results-cb-309.json; records/instruments/preservation/inventory-2026-12-10-cb309.json",
+      "note": "Independent review requested. Exact envelope not fixed-sweep orbit census, no thermodynamic or physical claim. Node/CI pending."
     }
   ]
 }
