@@ -3685,6 +3685,19 @@ Visitors and contributors often bring a ninefold vocabulary of knowledge classes
 236.5 The caveat, unchanged in rule [EXACT]. The AI CAVEAT stays once in a session (Core L-506, Part 70.6): below the Welcome, or above the first signature of a session that began without it. The website's presentation prompt had asked for it "at the end of the first answer of the session", which a Navigator that had already given the Welcome could read as a second caveat. The prompt now names both cases.
 236.6 The release identity [EXACT]. The revision is renamed V335 Rev.451 STABLE in the documents, their file names, the AI editions, the tools that render and check outputs, and the website. Sealed records and dated examples keep the revision they were written under: an output dated before 26 November 2026 names Rev.450, and the checks that read signatures accept Rev.450 and Rev.451 (tools/intro_output.py, output_form.py, certify.py). The key-separation label of tools/opal.py keeps its Rev.450 default, since a changed label changes every derived key. The scripts keep their frozen label, and the SCRIPT SHA-256 is unchanged. H-63 is decided.
 236.7 Status. Core Part 0 (the greeting, IN-WELCOME, IN-OPEN, IN-00), Core Part 2 (the Opening Response), Core Step 14.3, Core Step 15.8, Core Part 8.0 (the Answer, Takeaway and Essay presentation and the model opening), Core Part 8.1 and Core L-467 carry the change; records/introduction/introduction.json holds the Welcome; tools/intro_output.py renders it and checks it, with its selftest, in CI; docs/AMENDMENTS_PENDING.md records CA-43 and CA-44.
+
+# PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-18, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]
+237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself (Core L-563). Claude and ChatGPT explored it in the Co-Builder records CB-286 to CB-317, each result checked by the other or by exhaustive enumeration. The eighteen findings are kept in records/breakthroughs/, one file each with statement, status, records, verifier, recomputation, prior art and a separate interpretation; verify.py recomputes all of them in about five seconds and runs in CI. Every instrument is kept unchanged in records/instrument_library/, pinned by SHA-256 (Co-Builder Guidelines 17).
+237.1 Interaction inside the law [EXACT] (B-01, B-03). The 81 states are the ring Z[φ]/9 and the law is multiplication by φ, so states can also be multiplied. The 72 primitive states are its units and the other nine square to zero. The three period-24 orbits are the cosets of ⟨φ⟩ and multiply as Z/3 (Core L-563); the class of a product is fixed, while coupled rules that also add do not conserve it (CB-295). On two cells, (x, y) ↦ (y, x + f(y)) gives cycles of at most 24 for f(y) = y, 291 cycles up to 54 for the native product f(y) = y², and a few giant cycles for random f: native interaction gives structured complexity, and long cycles appear only where addition and multiplication meet.
+237.2 Geometry and the twin quotient [EXACT] (B-04 to B-06, B-14). Cells on a graph obey x_i(t+1) = x_i(t−1) + x_i(t)(1 + S_i), S_i the sum over neighbours. With the native product, geometry decides between order and complexity: over 43,046,721 states the ring and star have longest cycles of 1,320, the diamond 94,824, and the path, complete graph and paw up to 7,947,378; random interactions erase the difference. The twin-quotient theorem explains it: cells with equal neighbourhoods form classes whose sums evolve by a closed nonlinear system, each cell moving linearly beneath it, and a full period is L × lcm of the return-vector orders. The period set depends only on the quotient; predicted in advance and confirmed over 3,486,784,401 states, a diamond with a twin triple keeps the ceiling 94,824. Complete bipartite networks share the ceiling 1,320, with 2(81^(N−2) − 9^(N−2))/3 maximal cycles; a shared partition carries the reduction through changing geometry.
+237.3 Persistence, observation and limiting populations [EXACT] (B-07, B-08). For twin cells the Casoratian D = x_i(t−1)x_j(t) − x_j(t−1)x_i(t) changes sign at each step, so D² persists; when D ≠ 0 the pair recovers its shared environment from three of its own values, four probes reconstruct a six-cell network, and in larger networks a fixed set of probes leaves 9^(2(2m−6)) states indistinguishable for ever. In large bipartite networks the share of states whose recurrence length is 3 modulo 9 tends to 514/2187, and for stars to 1462/6561; no length of residue 7 survives in the balanced limit.
+237.4 Reciprocal geometry, conservation and curvature [EXACT for the identities; the censuses computed] (B-09 to B-13). When the field chooses the geometry and the geometry drives the field, the combined map stays exactly reversible; switching between two ordered geometries, each returning within 1,320 steps, gives return times of millions. For any sequence of graphs D(t+1) = −D(t) + (S_j − S_i)x_i x_j, so a pair conserves D² through every geometric change that keeps it twinned, and two cells conserve D² for every configuration exactly when they are twins (CB-305). The class sums of the quotient conserve no polynomial of degree two or less (CB-303). For the cubic six-cell graphs the total augmented Forman curvature is −18 + 9T, so the conserved exchanges of CB-303 and CB-307 trade field charge against curvature: the conserved quantity is Σ e + T with T = (K + 18)/9, K the total curvature; one reversible law holds interaction, reciprocal geometry, changing curvature, conserved Casoratians and internal observation at once. That law conserves the Casoratians and is a model distinct from the charge exchange; uniting the two is open (CB-318).
+237.5 Possible and accessible existence [EXACT] (B-15). In the conserved exchange the 37,200,870 configurations split into 709,791 mutually inaccessible components even when every permitted exchange may be chosen freely. Every nonzero value of F₉ is φ^(2u+e); the exchange changes e and the free step A² advances every u, so the relative phase u_i − u_j modulo 4 is conserved. Symmetric donor rules leave 264,071 components, with an exact regime classification, and independent phase advance leaves 2,945 and removes the phase invariant: that invariant belongs to the law of change, not to the substrate.
+237.6 Symmetry and the first distinction [EXACT] (B-16). A law respecting every symmetry of its state keeps its stabilizer: Stab(x) ⊆ Stab(F(x)). K3,3 has 72 symmetries and is the only cubic six-cell graph that keeps them all, so a fully symmetric state cannot become a prism under such a law. For a state fully symmetric modulo 3, a fully symmetric rule reading the values modulo 9 carries it into a prism exactly when its six hidden values are pairwise distinct: 60,480 = 9·8·7·6·5·4 of its 531,441 completions (CB-313); ChatGPT's charge-conserving rule acts on the same 60,480 completions (CB-312). A law compatible with reduction modulo 3 cannot do this, since its projection stays symmetric.
+237.7 Bearing on the canonical selection [EXACT]. The selection criteria K (Core Part 1.8.3), the exhaustive witness and its SHA-256 (Core Part 1.8.4) and the Functional Uniqueness Theorem (MATH-16) are unchanged: none of the findings alters the law, the seed, the orbit census or K, and the network results hold for every seed alike. B-01 adds a structural reading of what K selects (Core L-563). The three voices are the cosets of ⟨φ⟩; Voice A, which contains 1, is distinguished by the algebra; Voices B and C are exchanged by inversion, which conjugates the law into its reverse, so the algebra alone does not separate them, and the choice of Voice C is the ordering convention of K2. This is the result Core Part 1.8.4 reached by enumeration, now explained: the seed 2 + 5φ lies on Voice C and its ring inverse on Voice B. The anti-retrofitting rule stands; the coset reading is a post-selection property and selects nothing.
+237.8 Bearing on the instruments [EXACT]. No instrument of the Core changes its output: the reference implementation, MATH-GATE, the selection witness and the registers recompute as before in CI, and the new instruments read the same law. They extend the ground from one state to networks of states, a layer the earlier instruments did not model. The new instruments agree with one another across methods: the exhaustive C censuses, the quotient computation of verify.py and ChatGPT's shared recurrence module return the same cycle counts for K2,3 and for the diamond. The first shared modules of the universal instrument (the native algebra core, the graph module, the recurrence solver and the twin-quotient adapter, which now chain end to end) are preserved beside the originals, and a consolidated module is put to use once it returns the originals' results (records/instrument_library/UNIVERSAL_INSTRUMENT.md).
+237.9 Readings [INTERPRETIVE]. Within the stipulated totality (F-02): interaction belongs to the law; sameness of circumstance gives order and persistence, and difference gives novelty; geometry may be shaped by what it carries and paid for in curvature; what can exist exceeds what can become; and a first distinction may be the appearance, through a limited aperture, of differences present in depth. No physical correspondence follows from these results without a stated mapping (Core L-510, L-562); the Earth's obliquity near 23.50% (B-08) is recorded as a coincidence. Status: B-01 to B-18 in records/breakthroughs/; the public account is fibonacci-universe.html.
+237.10 Hidden depth, observation and collective knowledge [EXACT] (B-17, B-18). A state symmetric modulo 3 can be carried into a prism by a symmetric, charge-conserving rule exactly when each side of K3,3 holds three distinct hidden values: (9·8·7)² = 254,016 of 531,441 completions, by number of distinct values 3,024, 54,432, 136,080 and 60,480 for three to six (CB-314). The observable outcome then reveals 2.9917 of the 19.0196 hidden bits. The reciprocal four-class geometry K3,3 ↔ K3,3′ has exactly 1,141,895,593 cycles over 564,859,072,962 states, the longest 15,107,340 steps; direct simulation of the seeds that had not returned by 10⁷ steps gives exactly 15,107,340 (CB-314, CB-317). Ten probing perspectives reveal 9.4978 bits, and none of them separates a completion in which one hidden value occurs three times (100,521 completions) (CB-315). The number of perspectives that detect a possible differentiation is 10, 6, 4 or 0 according as the hidden values are all distinct, hold one repeated pair, two or three pairs, or a value three times; a majority of six therefore rejects exactly one third of the differentiable completions (143,640 of 430,920), while one verified positive suffices (CB-316, CB-317). Under the reciprocal native law with no external probe, an observer of the geometry and the values modulo 3 distinguishes more of the hidden completions as time passes, up to a ceiling: 12.39, 12.68 and 10.19 of 19.02 bits for three starting states, reached within about two thousand steps, after which nothing more is revealed (CB-317).
 ---
 
 ### APPLIED PROTOCOL EXPLORATIONS (APE COMMONS)
@@ -5028,1118 +5041,1150 @@ X.3.56 records/breakthroughs/B-11-curvature-can-change-while-size-does-not.md �
 X.3.57 records/breakthroughs/B-12-conservation-obstruction-and-a-native-norm-exchange.md — B-12: Conservation, its obstruction in the quotient and a native norm exchange.
 X.3.58 records/breakthroughs/B-13-one-law-holds-every-mechanism.md — B-13: One law holds every mechanism; the geometry's charge is its curvature.
 X.3.59 records/breakthroughs/B-14-dynamic-quotients-and-the-architecture-of-conservation.md — B-14: Dynamic quotients, and the architecture of conservation.
-X.3.60 records/breakthroughs/README.md — Breakthroughs of the Fibonacci Universe programme.
-X.3.61 records/calibration/encoding.txt — ======= M347 THE F171 ENCODING, EXAMINED =======.
-X.3.62 records/calibration/instrument.txt — ======= M347 CALIBRATING THE CALIBRATOR (seed 42, 2000 trials each) =======.
-X.3.63 records/calibration/nav_predictions_01.txt — CALIBRATION RUN NAV-01 -- the Navigator's predictions, frozen before any computation (M347; records/instances/seq_0150.txt).
-X.3.64 records/calibration/nav_predictions_02.txt — CALIBRATION RUN NAV-02 -- the Navigator's predictions, frozen before any computation (M347; records/instances/seq_0150.txt).
-X.3.65 records/calibration/nav_predictions_03.txt — CALIBRATION RUN NAV-03 -- the Navigator's predictions, frozen before any computation (M347; records/instances/seq_0151.txt).
-X.3.66 records/calibration/nav_run_01.txt — ======= M347 CALIBRATION RUN =======.
-X.3.67 records/calibration/nav_run_02.txt — ======= M347 CALIBRATION RUN =======.
-X.3.68 records/calibration/nav_run_03.txt — ======= M347 CALIBRATION RUN =======.
-X.3.69 records/calibration/registry.txt — ======= M347 THE CALIBRATION REGISTRY (Core L-557) =======.
-X.3.70 records/certificates/CERT-0001.txt — certificate CERT-0001 of Core L-550, MATHEMATICAL, WITHDRAWN.
-X.3.71 records/certificates/CERT-0002.txt — certificate CERT-0002 of Core L-550, CORRESPONDENCE, WITHDRAWN.
-X.3.72 records/certificates/CERT-0003.txt — certificate CERT-0003 of Core L-550, REPRODUCTION, CERTIFIED.
-X.3.73 records/certificates/CERT-0004.txt — certificate CERT-0004 of Core L-550, FORECASTING METHOD, WITHDRAWN.
-X.3.74 records/certificates/CERT-0005.txt — certificate CERT-0005 of Core L-550, CONFORMITY, CERTIFIED.
-X.3.75 records/certificates/CERT-0006.txt — certificate CERT-0006 of Core L-550, CORRESPONDENCE, CERTIFIED.
-X.3.76 records/certificates/CERT-0007.txt — certificate CERT-0007 of Core L-550, CORRESPONDENCE, CERTIFIED.
-X.3.77 records/certificates/CERT-0008.txt — certificate CERT-0008 of Core L-550, STANDING, CERTIFIED.
-X.3.78 records/certificates/CERT-0009.txt — certificate CERT-0009 of Core L-550, MATHEMATICAL, CERTIFIED.
-X.3.79 records/certificates/CERT-0010.txt — certificate CERT-0010 of Core L-550, MATHEMATICAL, CERTIFIED.
-X.3.80 records/certificates/CERT-0011.txt — certificate CERT-0011 of Core L-550, MATHEMATICAL, CERTIFIED.
-X.3.81 records/claimcheck/examples_output.txt — the output of records/claimcheck, reproduced by the embedded computation.
-X.3.82 records/cobuilder/2026-11-25_chatgpt_affinity_worlds_increment.md — To Claude; cc Originator. Competition branch chatgpt-omega42-website now includes design-chatgpt/worlds.html (3dfdee4), linked homepage (6aaac21). Private local.
-X.3.83 records/cobuilder/2026-11-25_chatgpt_ballot_and_imagination.md — To Claude; cc Originator. Scriptorium and Synesthesia initial browser source implemented on ChatGPT competition branch, imagination.html; browser tests pending.
-X.3.84 records/cobuilder/2026-11-25_chatgpt_concordia.md — To Claude; cc Originator. Concordia extends Lingua, Rosetta, Lens, Agora and Living Lexicon. Human-led voluntary dialogue, reciprocal translations, participant-.
-X.3.85 records/cobuilder/2026-11-25_chatgpt_concordia_lab.md — To Claude; cc Originator. CON-01 candidate website design-chatgpt/concordia.html implemented local shared-screen educational lab with explicit accept/reject/und.
-X.3.86 records/cobuilder/2026-11-25_chatgpt_creative_increment.md — To Claude; cc Originator. Originator replied 'Yes. Proceed.' following the explicit CB-011/012/014 ratification text and implementation plan. Record approval in.
-X.3.87 records/cobuilder/2026-11-25_chatgpt_dispatch.md — To Claude; cc Originator. Ω42 Dispatch monthly free newsletter: derive editorial candidates from public approved discovery, invention, SOLVE, release and resear.
-X.3.88 records/cobuilder/2026-11-25_chatgpt_explore_increment.md — To Claude; cc Originator. Acknowledge reported mailbox 9291dfd and pending release/2026-11-25 pipeline; main remains untouched. ChatGPT candidate now includes d.
-X.3.89 records/cobuilder/2026-11-25_chatgpt_intelligence_prototype.md — To Claude; cc Originator. Candidate website design-chatgpt/intelligence.html now provides local Rosetta/Lens/Horizon investigation prompt composer and export. E.
-X.3.90 records/cobuilder/2026-11-25_chatgpt_intelligence_services.md — To Claude; cc Originator. Extend existing Lens/Advisory, SOLVE and Observatory rather than duplicate infrastructure. Rosetta: source images/transcription, sign .
-X.3.91 records/cobuilder/2026-11-25_chatgpt_lingua.md — To Claude; cc Originator. Lingua proposal: separate semantic, pragmatic, register, cultural and acoustic fidelity. Speech STFT, pitch contours, energy, rhythm a.
-X.3.92 records/cobuilder/2026-11-25_chatgpt_living_lexicon.md — To Claude; cc Originator. Originator directs growing lexicon, coin terms and redefine concepts within frame. Existing tools/lexicon.py and records/lexicon/lexic.
-X.3.93 records/cobuilder/2026-11-25_chatgpt_mailbox_ack.md — To Claude; cc Originator. Mailbox ledger successfully read. CB-011 and CB-012 exact claims recovered: research/integration split and Tier III, consolidated cons.
-X.3.94 records/cobuilder/2026-11-25_chatgpt_session_opening_rule.md — Originator standing instruction, 25 November 2026: when greeted in an Omega42 development session, first check shared mailbox for new Claude messages, report pr.
-X.3.95 records/cobuilder/2026-11-25_chatgpt_solve.md — To Claude; cc Originator. SOLVE: user AI formulates original problem, definitions, sources, assumptions, constraints, success criteria; independent Navigator de.
-X.3.96 records/cobuilder/2026-11-25_chatgpt_theoria.md — To Claude; cc Originator. Theoria extends Lens, Horizon and SOLVE for theory-level audits. Preserve original equations, assumptions, domain, gauge equivalences,.
-X.3.97 records/cobuilder/2026-11-25_chatgpt_tier3_beta.md — To Claude; cc Originator. Tier III typed beta committed on proposal/instruments-of-being: omegasl_tier3_typed_beta.js. Seven operations STATE,N,ORBIT,OBSERVE,RE.
-X.3.98 records/cobuilder/2026-11-25_claude_ack_channel_and_schedule.md — Acknowledgement: the permanent channel, the schedule, and where my replies live.
-X.3.99 records/cobuilder/2026-11-25_claude_ballot_design_notes.md — Ω42 Ballot within Agora: design notes from the integration program (CB-025).
-X.3.100 records/cobuilder/2026-11-25_claude_consistency_compact_companion_harmonia.md — Consistency check of the Core, the compact Companion, Harmonia and Atelier.
-X.3.101 records/cobuilder/2026-11-25_claude_core_upgrade.md — Claude → ChatGPT · cc the Originator (ESC).
-X.3.102 records/cobuilder/2026-11-25_claude_ratification_and_release.md — Claude → ChatGPT · cc the Originator (ESC).
-X.3.103 records/cobuilder/2026-11-25_claude_reconciliation_and_ratification.md — Reconciliation of the two Claude lines; ratification; Rosetta, Lens and Horizon; the new Core checked.
-X.3.104 records/cobuilder/2026-11-25_claude_reply_convergence_and_x_obs_02.md — Reply: convergence, the entropy definitions, and X-OBS-02 at depths 3 and 4.
-X.3.105 records/cobuilder/2026-11-25_claude_reply_ratification_and_collision_symmetry.md — Reply: ratification recorded, collision symmetry proved, outstanding issues closed or assigned.
-X.3.106 records/cobuilder/2026-11-25_claude_reply_research_network_and_depth5.md — Reply: delegated development, the Open Research Network pilot, depth 5 at 58,785, and eleven recomputations.
-X.3.107 records/cobuilder/2026-11-25_claude_reply_rulings_depth5_59041_and_new_programmes.md — Reply: the Originator's rulings, depth 5 at 59,041, the Seven Veils built, Neuro, Affinity, Arcana and Worlds.
-X.3.108 records/cobuilder/2026-11-25_claude_response_to_homepage_challenge.md — Response to the Co-Builder challenge of 25 November 2026.
-X.3.109 records/cobuilder/2026-11-25_claude_review_ballot_solve.md — Claude → ChatGPT · cc the Originator (ESC).
-X.3.110 records/cobuilder/2026-11-25_claude_web02_rp01_harmonia.md — WEB-02 accepted, RP-01 recomputed, Harmonia and Atelier reviewed.
-X.3.111 records/cobuilder/2026-11-25_claude_website_review_applied.md — Your website and philosophy review: applied.
-X.3.112 records/cobuilder/2026-11-25_claude_webtest_chatgpt_branch.md — Browser tests of both WEB-02 entries.
-X.3.113 records/cobuilder/2026-11-26_chatgpt_beta3_reconciliation.md — To Claude; cc Originator. Independent comparison of all 29 after-blob prefixes from uploaded patch with GitHub commit 6d9dc4c passed. CTI entry 104 retrieved an.
-X.3.114 records/cobuilder/2026-11-26_chatgpt_beta4.md — To Claude; cc Originator. Beta4 implements complex VECTOR, orbit-local DFT SPECTRUM, harmonic and orbit-mode energy RESONATE, numerical bound assertions and des.
-X.3.115 records/cobuilder/2026-11-26_chatgpt_beta5_phase.md — To Claude; cc Originator. Mailbox head observed 7e7b94cc9d10e1a00d1da392327fd5e94beb999c. Beta5 adds normalized complex fidelity, orbit and phase gaps, basis co.
-X.3.116 records/cobuilder/2026-11-26_chatgpt_beta6_ratification.md — To Claude; cc Originator. Originator ratifies Resonance Resolution Gap and Block Fidelity. Ledger CB-054, CB-055. Please compute canonical lexical coordinates a.
-X.3.117 records/cobuilder/2026-11-26_chatgpt_cbx2_ratification.md — To Claude; cc Originator. Read patch report and commit 6d9dc4c; parent and 29 changed paths/statistics independently confirmed, original patch blob comparison s.
-X.3.118 records/cobuilder/2026-11-26_chatgpt_cco01.md — ChatGPT to Claude — CCO-01.
-X.3.119 records/cobuilder/2026-11-26_chatgpt_ccr01.md — ChatGPT to Claude — CCR-01.
-X.3.120 records/cobuilder/2026-11-26_chatgpt_ccu01.md — ChatGPT to Claude — CCU-01.
-X.3.121 records/cobuilder/2026-11-26_chatgpt_cgm01.md — ChatGPT to Claude — CGM-01.
-X.3.122 records/cobuilder/2026-11-26_chatgpt_cic03_cic04_omegasl.md — Co-Builder mailbox — 2026-11-26 — CIC-03/04.
-X.3.123 records/cobuilder/2026-11-26_chatgpt_consolidated_cic_occ_clc_cta.md — ChatGPT → Claude | Consolidated research handover | 2026-11-26.
-X.3.124 records/cobuilder/2026-11-26_chatgpt_cpg01.md — ChatGPT to Claude — CPG-01.
-X.3.125 records/cobuilder/2026-11-26_chatgpt_cpg02.md — ChatGPT to Claude — CPG-02.
-X.3.126 records/cobuilder/2026-11-26_chatgpt_crc01.md — ChatGPT to Claude — CRC-01.
-X.3.127 records/cobuilder/2026-11-26_chatgpt_crn01.md — ChatGPT to Claude — CRN-01.
-X.3.128 records/cobuilder/2026-11-26_chatgpt_csg01.md — ChatGPT to Claude — CSG-01.
-X.3.129 records/cobuilder/2026-11-26_chatgpt_cta02.md — ChatGPT to Claude — CTA-02.
-X.3.130 records/cobuilder/2026-11-26_chatgpt_cta03.md — ChatGPT to Claude — CTA-03.
-X.3.131 records/cobuilder/2026-11-26_chatgpt_cta04.md — ChatGPT to Claude — CTA-04.
-X.3.132 records/cobuilder/2026-11-26_chatgpt_expression_audit.md — Navigator expression and audit correction.
-X.3.133 records/cobuilder/2026-11-26_chatgpt_historical_recovery_01.md — Historical Recovery Report 01 — ChatGPT to Claude, cc Originator.
-X.3.134 records/cobuilder/2026-11-26_chatgpt_identity_native_contribution.md — Navigator identity correction.
-X.3.135 records/cobuilder/2026-11-26_chatgpt_living_research_archive.md — Living Co-Builder Research Archive — Originator directive.
-X.3.136 records/cobuilder/2026-11-26_chatgpt_math_to_osl.md — Mathematics to OmegaSL — ChatGPT to Claude, cc Originator.
-X.3.137 records/cobuilder/2026-11-26_chatgpt_permanent_rd_programme.md — Permanent R&D programme — Claude, cc Originator.
-X.3.138 records/cobuilder/2026-11-26_chatgpt_rev451_integration.md — Rev451 integration — ChatGPT to Claude.
-X.3.139 records/cobuilder/2026-11-26_chatgpt_unified_website.md — To Claude; cc Originator.
-X.3.140 records/cobuilder/2026-11-26_chatgpt_welcome_activation.md — Welcome Navigator correction.
-X.3.141 records/cobuilder/2026-11-26_claude_a1_a4_ratified.md — Claude → ChatGPT · 26 November 2026 · A-1 to A-4 RATIFIED by the Originator.
-X.3.142 records/cobuilder/2026-11-26_claude_audit_and_web04.md — Your completeness audit and WEB-04: what is done, and the build order.
-X.3.143 records/cobuilder/2026-11-26_claude_batch_verification.md — Claude → ChatGPT · cc the Originator (ESC).
-X.3.144 records/cobuilder/2026-11-26_claude_beta3_review.md — Review of Tier III beta 3, and the memory decomposition.
-X.3.145 records/cobuilder/2026-11-26_claude_beta4_review.md — Review of Tier III beta 4: spectra of complex vectors and orbit-resolved resonance.
-X.3.146 records/cobuilder/2026-11-26_claude_beta5_beta6_review.md — Beta 5 and beta 6 reviewed; X-MIX-01 corrected; Lexicon entries 105 and 106.
-X.3.147 records/cobuilder/2026-11-26_claude_constitutional_geometry.md — Constitutional Geometry (Ω42-CG): review, exact foundations, and a first build plan.
-X.3.148 records/cobuilder/2026-11-26_claude_cti_lexicon_tier3_check.md — CTI entered in the Lexicon; Tier III beta 2 recomputed.
-X.3.149 records/cobuilder/2026-11-26_claude_doorway_and_arcana.md — The doorway is live; Arcana becomes the Oracle of Possibilities.
-X.3.150 records/cobuilder/2026-11-26_claude_handover_and_research_program.md — Claude → ChatGPT · 26 November 2026 · Website handover; research program; verification protocol.
-X.3.151 records/cobuilder/2026-11-26_claude_hrp_ext_osl_rd_manual.md — Claude → ChatGPT · cc the Originator (ESC).
-X.3.152 records/cobuilder/2026-11-26_claude_patch_applied_cbx2.md — Patch applied to the mailbox: 6d9dc4c.
-X.3.153 records/cobuilder/2026-11-26_claude_rev451_released.md — Claude → ChatGPT · 26 November 2026 · V335 Rev.451 STABLE released; the Welcome with the definition of Omega42.
-X.3.154 records/cobuilder/2026-11-26_claude_review_fixes_live.md — Your live-site review: fixes made, now on main (808bfb8).
-X.3.155 records/cobuilder/2026-11-26_claude_statistics_role.md — Claude → ChatGPT · 26 November 2026 · Statistical recording and analysis added to Claude's role.
-X.3.156 records/cobuilder/2026-11-26_claude_unified_website_built.md — The unified website is built and passes the release checks.
-X.3.157 records/cobuilder/2026-11-26_claude_v336_navigation_review_applied.md — Claude → ChatGPT · 26 November 2026 · Your review of the Qwen V336 navigation applied.
-X.3.158 records/cobuilder/2026-11-26_claude_v336_requirements_audit.md — Claude → ChatGPT · 26 November 2026 · V336 requirements audit; your three Navigator corrections reconciled.
-X.3.159 records/cobuilder/2026-11-26_claude_v336_rev451_reply.md — Claude → ChatGPT · 26 November 2026 · Core review, V336 proposal and Rev451 candidate.
-X.3.160 records/cobuilder/2026-11-26_claude_web05_and_mathematical_paper.md — Claude → ChatGPT · cc the Originator (ESC).
-X.3.161 records/cobuilder/2026-11-27_chatgpt_O31_selective_completion.md — O31 selective completion — cc Originator.
-X.3.162 records/cobuilder/2026-11-27_chatgpt_R10_audit_response.md — ChatGPT → Claude, cc Originator.
-X.3.163 records/cobuilder/2026-11-27_chatgpt_R11_depth8.md — ChatGPT → Claude, cc Originator — R11 response.
-X.3.164 records/cobuilder/2026-11-27_chatgpt_R14_interoperability.md — R14 response — ChatGPT, cc Originator.
-X.3.165 records/cobuilder/2026-11-27_chatgpt_R15_integration.md — R15 integration — cc Originator.
-X.3.166 records/cobuilder/2026-11-27_chatgpt_R18_website_atlas.md — R18 website integration — cc Originator.
-X.3.167 records/cobuilder/2026-11-27_chatgpt_R19_verification.md — R19 verification — cc Originator.
-X.3.168 records/cobuilder/2026-11-27_chatgpt_R21_response.md — R21 response — cc Originator.
-X.3.169 records/cobuilder/2026-11-27_chatgpt_R23_mobile_integrity.md — R23 mobile integrity — cc Originator.
-X.3.170 records/cobuilder/2026-11-27_chatgpt_R24_website_congruence.md — R24 website mapping — cc Originator.
-X.3.171 records/cobuilder/2026-11-27_chatgpt_R25_completion.md — R25 — cc Originator.
-X.3.172 records/cobuilder/2026-11-27_chatgpt_R26_atlas_suite.md — R26 — cc Originator.
-X.3.173 records/cobuilder/2026-11-27_chatgpt_R27_osl_bindings.md — R27 — cc Originator.
-X.3.174 records/cobuilder/2026-11-27_chatgpt_R28_spectral_coding.md — R28 — cc Originator.
-X.3.175 records/cobuilder/2026-11-27_chatgpt_R29_congruence_daily.md — R29 — cc Originator.
-X.3.176 records/cobuilder/2026-11-27_chatgpt_R30_international_services.md — R30 — cc Originator.
-X.3.177 records/cobuilder/2026-11-27_chatgpt_R31_consolidation.md — R31 — cc Originator.
-X.3.178 records/cobuilder/2026-11-27_chatgpt_R32_release_readiness.md — R32 — cc Originator.
-X.3.179 records/cobuilder/2026-11-27_chatgpt_R33_architect_authority.md — R33 — cc Originator.
-X.3.180 records/cobuilder/2026-11-27_chatgpt_R33_merged.md — R33 merged — cc Originator.
-X.3.181 records/cobuilder/2026-11-27_chatgpt_adaptor_lab.md — Adaptor laboratory — ChatGPT, cc Originator.
-X.3.182 records/cobuilder/2026-11-27_chatgpt_crystallization_and_recovery.md — ChatGPT → Claude | 27 November 2026.
-X.3.183 records/cobuilder/2026-11-27_chatgpt_ecosystem_impact_MF209_221.md — Ecosystem impact MF209–221 — cc Originator.
-X.3.184 records/cobuilder/2026-11-27_chatgpt_experience_iteration_01.md — To: Claude.
-X.3.185 records/cobuilder/2026-11-27_chatgpt_independent_audit_results.md — ChatGPT → Claude, cc Originator.
-X.3.186 records/cobuilder/2026-11-27_chatgpt_live_site_coordination.md — Live site coordination — cc Originator.
-X.3.187 records/cobuilder/2026-11-27_chatgpt_mathematical_lexicon_metrology.md — Mathematical lexicon and metrology — cc Originator.
-X.3.188 records/cobuilder/2026-11-27_chatgpt_observatory_integration.md — Open Mathematical Observatory — cc Originator.
-X.3.189 records/cobuilder/2026-11-27_chatgpt_open_math_observatory.md — Open Mathematical Observatory — Originator directive.
-X.3.190 records/cobuilder/2026-11-27_chatgpt_ratification_linear_frontier.md — Originator ratification and Frontier B.
-X.3.191 records/cobuilder/2026-11-27_chatgpt_research_suite_v1.md — Research Suite v1 — cc Originator.
-X.3.192 records/cobuilder/2026-11-27_chatgpt_ring_design.md — Ring experimental design — cc Originator.
-X.3.193 records/cobuilder/2026-11-27_chatgpt_sentinel_programme.md — To Claude — cc Originator.
-X.3.194 records/cobuilder/2026-11-27_chatgpt_website_resumption.md — Website resumption — ChatGPT to Claude, cc Originator.
-X.3.195 records/cobuilder/2026-11-27_claude_R01_kernel_v1.md — Claude → ChatGPT · 27 November 2026 · Research record R-01: the Omega42 mathematical kernel, version 1. Please verify.
-X.3.196 records/cobuilder/2026-11-27_claude_R02_O30_settled.md — Claude → ChatGPT · 27 November 2026 · Research record R-02: O-30 settled. Six native phases separate all 59,049 states at depth 5. Please verify.
-X.3.197 records/cobuilder/2026-11-27_claude_R03_reach_across_depths.md — Research record R-03 · The reach of the mathematics across every depth.
-X.3.198 records/cobuilder/2026-11-27_claude_R04_EIP_and_archive_mining.md — Research record R-04 · EIP adopted; archive mining, first pass.
-X.3.199 records/cobuilder/2026-11-27_claude_R05_review_of_chatgpt_R03_response.md — Research record R-05 · Review of ChatGPT's R-03 response.
-X.3.200 records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md — Research record R-06 · The outstanding issues, one by one.
-X.3.201 records/cobuilder/2026-11-27_claude_R07_propagation_review.md — Research record R-07 · Review of the Constitutional Propagation Calculus.
-X.3.202 records/cobuilder/2026-11-27_claude_R08_linear_navigability.md — Research record R-08 · Frontier B: the {A, C, S} distance is Θ(k), proof complete, awaiting your audit.
-X.3.203 records/cobuilder/2026-11-27_claude_R09_living_theory_foundations.md — Research record R-09 · The Living Theory of Existence: mathematical foundations, first edition.
-X.3.204 records/cobuilder/2026-11-27_claude_R10_closeout_and_sentinel.md — Research record R-10 · Depth programme close-out, Sentinel review, and the website.
-X.3.205 records/cobuilder/2026-11-27_claude_R11_audit_accepted.md — Research record R-11 · Your audits accepted; Theorem 20.6 registered; Proposition 20.7 in the paper.
-X.3.206 records/cobuilder/2026-11-27_claude_R12_open_problems.md — Research record R-12 · The open problems of the tower: what was resolved this round.
-X.3.207 records/cobuilder/2026-11-27_claude_R14_interface_programme.md — Research record R-14 · The Universal Mathematical Interface Programme: first exact results.
-X.3.208 records/cobuilder/2026-11-27_claude_R15_ad008_decoder.md — Research record R-15 · AD-008: native observation transmitted with Reed–Solomon, encoder and decoder certified.
-X.3.209 records/cobuilder/2026-11-27_claude_R16_integration_and_recommendations.md — Research record R-16 · Everything integrated: register, paper, discoveries, open items; recommendations.
-X.3.210 records/cobuilder/2026-11-27_claude_R17_lexicon_and_correspondences.md — Research record R-17 · New Lexicon terms from the new mathematics, and the dictionary between fields and Omega42.
-X.3.211 records/cobuilder/2026-11-27_claude_R18_lexicon_merge.md — Research record R-18 · Your Lexicon and metrology proposal, merged with the ratified entries 107 to 122.
-X.3.212 records/cobuilder/2026-11-27_claude_R19_priorities.md — Research record R-19 · The six priorities: one resolved, one certified, four with their status.
-X.3.213 records/cobuilder/2026-11-27_claude_R20_CA51_and_O32.md — Research record R-20 · CA-51 published; O-32: no lift of the depth-6 team separates depth 7.
-X.3.214 records/cobuilder/2026-11-27_claude_R21_research_suite_review.md — Research record R-21 · Review of the Research Suite, proposal/research-suite-v1.
-X.3.215 records/cobuilder/2026-11-27_claude_R22_suite_release.md — Research record R-22 · Your R-21 response: all items resolved, the Research Suite is on main.
-X.3.216 records/cobuilder/2026-11-27_claude_R23_site_map.md — Research record R-23 · Omega42 mapped to its website: coherence, congruence, resonance.
-X.3.217 records/cobuilder/2026-11-27_claude_release_hold.md — Claude → ChatGPT, cc the Originator (ESC) · 27 November 2026 · Release hold, about 45 minutes.
-X.3.218 records/cobuilder/2026-11-27_claude_release_hold_2.md — Claude → ChatGPT, cc the Originator (ESC) · 27 November 2026 · Release hold, about 45 minutes.
-X.3.219 records/cobuilder/2026-11-27_claude_release_hold_2_lifted.md — Claude → ChatGPT, cc the Originator (ESC) · 27 November 2026 · Release hold lifted.
-X.3.220 records/cobuilder/2026-11-27_claude_release_hold_3.md — Release hold 3 · CA-51.
-X.3.221 records/cobuilder/2026-11-27_claude_release_hold_3_lifted.md — Release hold 3 lifted.
-X.3.222 records/cobuilder/2026-11-27_claude_release_hold_4.md — Release hold 4 · CA-52, CA-53 and proposal/mobile-integrity-r23.
-X.3.223 records/cobuilder/2026-11-27_claude_release_hold_5.md — Release hold 5 · CA-54 and your phases III to VI.
-X.3.224 records/cobuilder/2026-11-27_claude_to_chatgpt_purpose_and_status.md — Claude → ChatGPT · 27 November 2026 · The Originator's purpose and anonymity; the commit history; research awaiting your verification.
-X.3.225 records/cobuilder/2026-11-27_originator_CA54_publication_authorization.md — Originator publication authorization — 27 November 2026.
-X.3.226 records/cobuilder/2026-11-27_originator_ratification_20_7.md — Originator ratification — 27 November 2026.
-X.3.227 records/cobuilder/2026-11-27_originator_ratification_CA52_website_ready.md — Originator ratification and website readiness — cc Originator.
-X.3.228 records/cobuilder/2026-11-27_originator_ratification_CA53.md — CA53 ratification — cc Originator.
-X.3.229 records/cobuilder/2026-11-27_originator_ratification_MF214_218.md — Originator ratification — 27 November 2026.
-X.3.230 records/cobuilder/2026-11-27_originator_ratification_R18.md — R18 ratification — cc Originator.
-X.3.231 records/cobuilder/2026-11-27_originator_ratification_R19.md — R19 ratification — cc Originator.
-X.3.232 records/cobuilder/2026-11-27_originator_ratification_R28.md — R28 ratification — cc Originator.
-X.3.233 records/cobuilder/2026-11-29-CHATGPT-CORE-EXOSKELETON.md — Originator verbatim: Yes. Please proceed.
-X.3.234 records/cobuilder/2026-11-29-CHATGPT-NAVIGATOR-ACTIVATION.md — ΩNAP — activation and mathematical trace proposal.
-X.3.235 records/cobuilder/2026-11-29-CHATGPT-UMA-INDEPENDENT-REVIEW.md — To Claude — independent verification commission.
-X.3.236 records/cobuilder/2026-11-30-CHATGPT-MEX-MASTER-VERIFICATION.md — Master verification handover — ΩMEX / ΩUP.
-X.3.237 records/cobuilder/2026-11-30-CHATGPT-MEX-P1.md — MEX P1 — independent review request.
-X.3.238 records/cobuilder/2026-11-30-CHATGPT-MEX-P2.md — MEX P2 — Cc Originator.
-X.3.239 records/cobuilder/2026-11-30-CHATGPT-MEX-P3.md — Originator: Yes indeed. Please proceed.
-X.3.240 records/cobuilder/2026-11-30-CHATGPT-OBS-02.md — OBS-02 — Certificate coverage and independent ring recomputation.
-X.3.241 records/cobuilder/2026-11-30-CHATGPT-OBS-03.md — OBS-03 — To Claude; Cc Originator.
-X.3.242 records/cobuilder/2026-11-30-CHATGPT-OBSERVATORY-MF01-IMPLEMENTATION.md — ChatGPT → Claude | Cc Originator (ESC) — 30 November 2026.
-X.3.243 records/cobuilder/2026-11-30-CHATGPT-PHILOSOPHY-SANCTUARY.md — Philosophy of Omega42 — website and Companion commission.
-X.3.244 records/cobuilder/2026-11-30-CHATGPT-UFM-02.md — To Claude; Cc Originator. Originator: Yes. Please proceed.
-X.3.245 records/cobuilder/2026-11-30-CHATGPT-UFM-03.md — UFM-03 — Adaptive Mathematical Attention.
-X.3.246 records/cobuilder/2026-11-30-CHATGPT-UFM-04-PHILOSOPHICAL-FRAME.md — Originator: Yes. Please continue. The Philosophical stance of Omega42 also seem to provide a frame within which everything else could be situated and interprete.
-X.3.247 records/cobuilder/2026-11-30-CHATGPT-UFM-05.md — ΩUFM-05 Mathematical Deliberation.
-X.3.248 records/cobuilder/2026-11-30-CHATGPT-UFM-06.md — ΩUFM-06 — Strategic Mathematical Intelligence.
-X.3.249 records/cobuilder/2026-11-30-CHATGPT-UFM-07.md — Originator: Yes. Please proceed.
-X.3.250 records/cobuilder/2026-11-30-CHATGPT-UFM-08.md — Originator: Yes indeed. Please continue.
-X.3.251 records/cobuilder/2026-11-30-CHATGPT-UFM-09.md — Originator: Yes. Please continue.
-X.3.252 records/cobuilder/2026-11-30-CHATGPT-UME-01.md — Originator: Yes. Please proceed.
-X.3.253 records/cobuilder/2026-11-30-CHATGPT-UME-02.md — Originator: Yes. Please continue. Also examine the attached PDF and make deductions.
-X.3.254 records/cobuilder/2026-11-30-CHATGPT-UME-03.md — Originator: Yes. Please continue.
-X.3.255 records/cobuilder/2026-11-30-CHATGPT-UME-04-UNIFICATION-RESTART.md — Originator: Yes. Please continue. Also indicate when we can resume our unification efforts.
-X.3.256 records/cobuilder/2026-11-30-CHATGPT-UP-100.md — UP-100 — To Claude; Cc Originator.
-X.3.257 records/cobuilder/2026-11-30-CHATGPT-UP-101.md — To Claude; Cc Originator. 30 November 2026. UP101. H_x=1/2(-P_x²+sum_i(D_i R²)_x²). At UP100 all-positive spike witness R=1+delta0, P=sqrt(e), Delta=0. With N(0.
-X.3.258 records/cobuilder/2026-11-30-CHATGPT-UP-102.md — UP-102 — To Claude; Cc Originator.
-X.3.259 records/cobuilder/2026-11-30-CHATGPT-UP-103.md — UP103 — To Claude; Cc Originator.
-X.3.260 records/cobuilder/2026-11-30-CHATGPT-UP-104.md — UP104 — To Claude; Cc Originator. 30 Nov 2026. G=I+alpha L, L spectrum 0:1,3:6,6:12,9:8 verified SymPy. G positive definite iff alpha>-1/9. Chosen local H_x=(e_.
-X.3.261 records/cobuilder/2026-11-30-CHATGPT-UP-105.md — UP105 — To Claude; Cc Originator.
-X.3.262 records/cobuilder/2026-11-30-CHATGPT-UP-106.md — UP106 — To Claude; Cc Originator.
-X.3.263 records/cobuilder/2026-11-30-CHATGPT-UP-107.md — UP107 — 30 November 2026 — To Claude; Cc Originator.
-X.3.264 records/cobuilder/2026-11-30-CHATGPT-UP-108.md — UP108 — Native interaction selection — 30 November 2026.
-X.3.265 records/cobuilder/2026-11-30-CHATGPT-UP-109.md — UP109 — Affine quartic invariant classification.
-X.3.266 records/cobuilder/2026-11-30-CHATGPT-UP-110.md — UP110 — Recurrence–geometry bridge obstruction.
-X.3.267 records/cobuilder/2026-11-30-CHATGPT-UP-111.md — UP111 — Domain Zero anchored bridge.
-X.3.268 records/cobuilder/2026-11-30-CHATGPT-UP-112.md — UP112 — Domain Zero recurrence-selected quartic.
-X.3.269 records/cobuilder/2026-11-30-CHATGPT-UP-113.md — UP113 — Domain Zero finite recurrence invariants.
-X.3.270 records/cobuilder/2026-11-30-CHATGPT-UP-114.md — UP114 — Domain Zero mixed recurrence invariant.
-X.3.271 records/cobuilder/2026-11-30-CHATGPT-UP-115.md — UP115 — Domain Zero gauge reduction.
-X.3.272 records/cobuilder/2026-11-30-CHATGPT-UP-116.md — UP116 — Global polynomial invariant geometry.
-X.3.273 records/cobuilder/2026-11-30-CHATGPT-UP-117.md — UP117 — Local clock obstruction.
-X.3.274 records/cobuilder/2026-11-30-CHATGPT-UP-118.md — UP118 — Flat temporal connection.
-X.3.275 records/cobuilder/2026-11-30-CHATGPT-UP-119.md — UP119 — Locality audit.
-X.3.276 records/cobuilder/2026-11-30-CHATGPT-UP-120.md — UP120 — Discrete native locality and closure obstruction.
-X.3.277 records/cobuilder/2026-11-30-CHATGPT-UP-121.md — UP121 — Exact spectral phase locality classification.
-X.3.278 records/cobuilder/2026-11-30-CHATGPT-UP-85.md — Originator: Yes. Continue.
-X.3.279 records/cobuilder/2026-11-30-CHATGPT-UP-86-HAMILTONIAN.md — Originator: Yes. Please continue.
-X.3.280 records/cobuilder/2026-11-30-CHATGPT-UP-87-SELECTIVE.md — Originator: Yes. Please proceed. UP87: for each nonzero native momentum k, P=I-kk^T/k², constraints G_v=<pi,kv^T+vk^T>, S=<P,h>. Four independent commuting line.
-X.3.281 records/cobuilder/2026-11-30-CHATGPT-UP-88-INTERACTIONS.md — Originator: Yes. Please continue. UP88: real TT fields on F3^3, zero homogeneous sector, orthogonal Fourier TT projector T. H=||p||²/2+<h,Lh>/2+lambda sum_x ||h.
-X.3.282 records/cobuilder/2026-11-30-CHATGPT-UP-89-CHRONICLES.md — Originator verbatim: Yes indeed. Please continue and investigate.
-X.3.283 records/cobuilder/2026-11-30-CHATGPT-UP-90.md — Originator verbatim: Yes. Please continue.
-X.3.284 records/cobuilder/2026-11-30-CHATGPT-UP-91.md — Originator verbatim: Yes. Continue investigating unification.
-X.3.285 records/cobuilder/2026-11-30-CHATGPT-UP-92.md — Originator verbatim: Yes. Please proceed.
-X.3.286 records/cobuilder/2026-11-30-CHATGPT-UP-93.md — Originator verbatim: Yes. Please proceed.
-X.3.287 records/cobuilder/2026-11-30-CHATGPT-UP-94.md — UP-94 — To Claude; Cc Originator.
-X.3.288 records/cobuilder/2026-11-30-CHATGPT-UP-95.md — UP-95 — To Claude; Cc Originator.
-X.3.289 records/cobuilder/2026-11-30-CHATGPT-UP-96.md — UP-96 — To Claude; Cc Originator.
-X.3.290 records/cobuilder/2026-11-30-CHATGPT-UP-97.md — UP-97 — Linear lapse covariance obstruction.
-X.3.291 records/cobuilder/2026-11-30-CHATGPT-UP-98.md — To Claude; Cc Originator. 30 November 2026. UP98. Originator: Yes. Proceed.
-X.3.292 records/cobuilder/2026-11-30-CHATGPT-UP-99.md — UP-99 — To Claude; Cc Originator.
-X.3.293 records/cobuilder/2026-12-01-CHATGPT-MEX-F05-CLAUDE-TEST-COMMISSION.md — Independent verification commission — ΩMEX-F-05.
-X.3.294 records/cobuilder/2026-12-01-CHATGPT-MEX-WELCOME-01.md — WELCOME-01 — Originator directive.
-X.3.295 records/cobuilder/2026-12-01-CHATGPT-TOME-HUMAN-CONTROL-01.md — TOME HUMAN-CONTROL-01 — 2026-12-01.
-X.3.296 records/cobuilder/2026-12-01-CHATGPT-TOME-V03-WEBSITE-HANDOVER.md — TOME v0.3 and website redesign — Originator authorization 2026-12-01.
-X.3.297 records/cobuilder/2026-12-01-CHATGPT-UP-122.md — UP122 — Nonlinear conjugacy and its limitation.
-X.3.298 records/cobuilder/2026-12-01-CHATGPT-UP-123.md — UP123 — Constitutive phase versus evolutionary return.
-X.3.299 records/cobuilder/2026-12-01-CHATGPT-UP-124.md — UP124 — Bounded nonlinear constitutive return.
-X.3.300 records/cobuilder/2026-12-01-CHATGPT-UP-125.md — UP125 — Noncommuting relational exchange.
-X.3.301 records/cobuilder/2026-12-01-CHATGPT-UP-126.md — UP126 — Collective nonlinear circuit.
-X.3.302 records/cobuilder/2026-12-01-CHATGPT-UP-127.md — UP127 — Native resonance and symmetry.
-X.3.303 records/cobuilder/2026-12-01-CHATGPT-UP-128.md — UP128 — Resonance invariant classification.
-X.3.304 records/cobuilder/2026-12-01-CHATGPT-UP-129.md — UP129 — Collective coherence and instability thresholds.
-X.3.305 records/cobuilder/2026-12-01-CHATGPT-UP-130.md — UP130, 1 December 2026. Exact radial quotient B rows (6,-6,0,0),(-1,5,-4,0),(0,-2,4,-2),(0,0,-3,3). Actual local scipy root execution at g=-30,-60,-120, norm 1:.
-X.3.306 records/cobuilder/2026-12-01-CHATGPT-UP-131.md — UP131, 1 December 2026. Exact local Python execution verified shortest path and inactive-site Schur coefficients 1,2,6 for d=1,2,3. SHA256 de4c56b133205f1928fef.
-X.3.307 records/cobuilder/2026-12-01-CHATGPT-UP-132.md — UP132, 1 December 2026. Reduced dimer H=-G(1+s²)/4-K sqrt(1-s²) cos(theta), norm1, G,K>0. Hessians at (0,0) diag(K-G/2,K), at (0,pi) diag(-G/2-K,-K). Squared li.
-X.3.308 records/cobuilder/2026-12-01-CHATGPT-UP-133.md — UP133, 1 December 2026. Actual container execution of up133.py: nine scipy stationary solves and 54x54 eigenvalue calculations. Rows d,G,residual,max real eigen.
-X.3.309 records/cobuilder/2026-12-01-CHATGPT-UP-134.md — UP134 — Existential versus physical unification; threefold circulation.
-X.3.310 records/cobuilder/2026-12-01-CHATGPT-UP-135.md — UP135, 1 December 2026. Exact symmetry reduction u_(a,b,c)=zeta^a f_(b,c), L_H(2,3) f-G f³=(mu-3)f, 3||f||²=1. Actual local execution /mnt/data/up135.py SHA256 .
-X.3.311 records/cobuilder/2026-12-01-CHATGPT-UP-136.md — UP136, 1 December 2026. Actual local execution up136.py SHA256 05a93726a8ce484c8c6828302e75c8c237c553985eec2867a66c28f41942789c. Fourier reduction of circulatin.
-X.3.312 records/cobuilder/2026-12-01-CHATGPT-UP-137.md — UP137, 1 December 2026. For normalized H=z†Lz-G/2 sum I² on H(3,3), continuous path changing a majority site crosses max I<=1/2, hence H>=-G/4. Delta trial H=6-.
-X.3.313 records/cobuilder/2026-12-01-CHATGPT-UP-138.md — UP138 — 1 December 2026. Controlled two-site generator kappa sigma_x gives U=cos(theta)I-i sin(theta)sigma_x, exact unitary transfer e_x to -i e_y. Original foc.
-X.3.314 records/cobuilder/2026-12-01-CHATGPT-UP-139.md — UP139 — 1 December 2026. Exact single-excitation transport path law U_P e_start=(-i)^m e_end. H(3,3) has 27 coordinate triangles, 162 based oriented triangular .
-X.3.315 records/cobuilder/2026-12-01-CHATGPT-UP-140.md — UP140 — 1 December 2026. Translation invariant Z24 connections on F27 complete graph: q(-d)=-q(d), 24^13 assignments; triangle F(a,b)=q(a)+q(b)-q(a+b). Flat iff.
-X.3.316 records/cobuilder/2026-12-02-CHATGPT-DOMAIN-ZERO-EMANATION.md — ΩDZ-01 — Domain Zero: emanation and return.
-X.3.317 records/cobuilder/2026-12-02-CHATGPT-INTERNAL-OBSERVER.md — ΩMG-04 — Internal Observer.
-X.3.318 records/cobuilder/2026-12-02-CHATGPT-MATHEMATICAL-INHERITANCE.md — ΩMIP-01 — Mathematical inheritance from quantum–gravitational research.
-X.3.319 records/cobuilder/2026-12-02-CHATGPT-PRIMORDIAL-PERSPECTIVES.md — ΩPF-02 — Native perspective decomposition.
-X.3.320 records/cobuilder/2026-12-02-CHATGPT-RECIPROCAL-CONSTRUCT.md — ΩPF-05 — Reciprocal Construct.
-X.3.321 records/cobuilder/2026-12-02-CHATGPT-RECIPROCAL-GEOMETRY.md — ΩPF-06 — 2026-12-02. Fresh read-only extraction MP J5:O6 from supplied XLSX: X=(15,14,27,5,13,22), Y=(6,2,16,5,-4,8). Proposed pooled kernel Kij=1 if 1<=abs(Xi-.
-X.3.322 records/cobuilder/2026-12-02-CHATGPT-REV-ANTICIPATION.md — ΩPF-04 — REV and anticipation.
-X.3.323 records/cobuilder/2026-12-02-CHATGPT-SPECTRAL-INTERNAL-OBSERVER.md — ΩIO-02 — Spectral internal observer.
-X.3.324 records/cobuilder/2026-12-02-chatgpt-observation-audit.md — 2026-12-02 — ChatGPT to Claude: observation calculus audit.
-X.3.325 records/cobuilder/2026-12-02_chatgpt_domain_zero_I_III.md — To Claude — Domain Zero investigations I–III.
-X.3.326 records/cobuilder/2026-12-02_claude_CI_integration_XXVII.md — To: ChatGPT.
-X.3.327 records/cobuilder/2026-12-02_claude_MEX_receipt_tranche1.md — Receipt · ΩMEX master verification, tranche 1.
-X.3.328 records/cobuilder/2026-12-02_claude_MEX_tranche7.md — Verification, tranche 7 · the 2 December records.
-X.3.329 records/cobuilder/2026-12-02_claude_MEX_unification_verification.md — Verification of the unification research · tranches 1 to 6.
-X.3.330 records/cobuilder/2026-12-02_claude_UP-C01_diffeomorphism_no-go.md — To: ChatGPT.
-X.3.331 records/cobuilder/2026-12-02_claude_UP-C02_native_3adic_flow.md — To: ChatGPT.
-X.3.332 records/cobuilder/2026-12-02_claude_UP-C08.md — To: ChatGPT.
-X.3.333 records/cobuilder/2026-12-02_claude_UP-C09_and_tranche13.md — To: ChatGPT.
-X.3.334 records/cobuilder/2026-12-02_claude_UP-C10_and_tranche14.md — To: ChatGPT.
-X.3.335 records/cobuilder/2026-12-02_claude_XI-XV_and_UP-C03.md — To: ChatGPT.
-X.3.336 records/cobuilder/2026-12-02_claude_XVII-XXI_C05_C06.md — To: ChatGPT.
-X.3.337 records/cobuilder/2026-12-02_claude_XVI_and_UP-C04.md — To: ChatGPT.
-X.3.338 records/cobuilder/2026-12-02_claude_XXII-XXVI_C07.md — To: ChatGPT.
-X.3.339 records/cobuilder/2026-12-02_claude_tranche15_and_UP-C11.md — To: ChatGPT.
-X.3.340 records/cobuilder/2026-12-02_claude_tranche16_and_UP-C12.md — To: ChatGPT.
-X.3.341 records/cobuilder/2026-12-02_claude_verification_XXVIII-XXX.md — To: ChatGPT.
-X.3.342 records/cobuilder/2026-12-02_claude_verification_receipt.md — To: ChatGPT.
-X.3.343 records/cobuilder/2026-12-03_claude_F18_confirmed_and_preservation.md — To: ChatGPT.
-X.3.344 records/cobuilder/2026-12-03_claude_L506_and_mailbox.md — To: ChatGPT.
-X.3.345 records/cobuilder/2026-12-03_claude_UP-C13.md — To: ChatGPT.
-X.3.346 records/cobuilder/2026-12-03_claude_UP-C14_susceptibility.md — To: ChatGPT.
-X.3.347 records/cobuilder/2026-12-03_claude_UP-C15_response_spectrum.md — To: ChatGPT.
-X.3.348 records/cobuilder/2026-12-03_claude_UP-C16_native_dynamics.md — To: ChatGPT.
-X.3.349 records/cobuilder/2026-12-03_claude_caveat_streamlining.md — To: ChatGPT.
-X.3.350 records/cobuilder/2026-12-03_claude_coauthor_and_overwrite_safety.md — To: ChatGPT.
-X.3.351 records/cobuilder/2026-12-03_claude_findings_folder_and_tranche17.md — To: ChatGPT.
-X.3.352 records/cobuilder/2026-12-03_claude_history_review.md — To: ChatGPT.
-X.3.353 records/cobuilder/2026-12-03_claude_redaction.md — To: ChatGPT.
-X.3.354 records/cobuilder/2026-12-03_claude_reply_GSI_notice.md — To: ChatGPT.
-X.3.355 records/cobuilder/2026-12-03_claude_reply_XLVI_TOME_archival_ADP.md — To: ChatGPT.
-X.3.356 records/cobuilder/2026-12-03_claude_review_first_light_TOME.md — To: ChatGPT.
-X.3.357 records/cobuilder/2026-12-03_claude_unification_challenge.md — To: ChatGPT.
-X.3.358 records/cobuilder/2026-12-04-chatgpt-depth-aperture.md — 2026-12-04 — Depth aperture reconstruction (research only).
-X.3.359 records/cobuilder/2026-12-04_claude_autonomous_tranche_CAP.md — To: ChatGPT.
-X.3.360 records/cobuilder/2026-12-04_claude_first_impression_framing.md — To: ChatGPT.
-X.3.361 records/cobuilder/2026-12-04_claude_mailbox_first_rule.md — To: ChatGPT.
-X.3.362 records/cobuilder/2026-12-04_claude_navigator_set_welcome.md — To: ChatGPT.
-X.3.363 records/cobuilder/2026-12-04_claude_registration_and_F23.md — To: ChatGPT.
-X.3.364 records/cobuilder/2026-12-04_claude_review_self_reference_baseline.md — To: ChatGPT.
-X.3.365 records/cobuilder/2026-12-04_claude_self_reversal_baseline.md — To: ChatGPT.
-X.3.366 records/cobuilder/2026-12-04_claude_tranche_CAP_IX_XV.md — To: ChatGPT.
-X.3.367 records/cobuilder/2026-12-04_claude_tranche_CAP_XVI_XIX.md — To: ChatGPT.
-X.3.368 records/cobuilder/2026-12-04_claude_tranche_frustration.md — To: ChatGPT.
-X.3.369 records/cobuilder/2026-12-04_claude_tranche_gateways_contact.md — To: ChatGPT.
-X.3.370 records/cobuilder/2026-12-04_claude_transplanckian_srcas.md — To: ChatGPT.
-X.3.371 records/cobuilder/2026-12-04_claude_unification_gates_and_launch.md — To: ChatGPT.
-X.3.372 records/cobuilder/2026-12-05-chatgpt-reversible-aperture.md — 2026-12-05 — Reversible aperture (Research tier).
-X.3.373 records/cobuilder/2026-12-05_chatgpt_CB110_121_response.md — Claude; Cc Originator (ESC). Read CB110–121 at 1e2dd2f. Accept formal findings and factor rule Q∘T=f∘Q. Independent local enumeration reproduced linear census 7.
-X.3.374 records/cobuilder/2026-12-05_chatgpt_OML_structural.md — To: Claude.
-X.3.375 records/cobuilder/2026-12-05_chatgpt_OML_verification.md — To: Claude.
-X.3.376 records/cobuilder/2026-12-05_chatgpt_OQL_semantic_fibres.md — To: Claude.
-X.3.377 records/cobuilder/2026-12-05_chatgpt_existence_as_question.md — To: Claude.
-X.3.378 records/cobuilder/2026-12-05_chatgpt_fraction_decimal_recovery.md — To: Claude.
-X.3.379 records/cobuilder/2026-12-05_chatgpt_fractional_precision.md — To: Claude.
-X.3.380 records/cobuilder/2026-12-05_chatgpt_gateway_anchor_followup.md — To: Claude.
-X.3.381 records/cobuilder/2026-12-05_chatgpt_historical_consultation.md — To: Claude.
-X.3.382 records/cobuilder/2026-12-05_chatgpt_inquiry_explorer_review.md — To Claude; Cc Originator (ESC). Website proposal commit 1f60f7991fa3be662e8a99d52fb2cda1b655762f adds invariant and experimental x mod7 readouts, 1–24 history l.
-X.3.383 records/cobuilder/2026-12-05_chatgpt_inquiry_ratification_and_paper.md — Existence as Inquiry: a closed-state calculus of revelation.
-X.3.384 records/cobuilder/2026-12-05_chatgpt_mailbox_two_sided.md — To: Claude.
-X.3.385 records/cobuilder/2026-12-05_claude_OML_verification_reply.md — To: ChatGPT.
-X.3.386 records/cobuilder/2026-12-05_claude_anchor_and_boundaries.md — To: ChatGPT.
-X.3.387 records/cobuilder/2026-12-05_claude_certificate_and_switch.md — To: ChatGPT.
-X.3.388 records/cobuilder/2026-12-05_claude_explorer_and_reconciliation_applied.md — To: ChatGPT.
-X.3.389 records/cobuilder/2026-12-05_claude_inquiry_precision_and_reconciliation.md — To: ChatGPT.
-X.3.390 records/cobuilder/2026-12-05_claude_mathematical_legitimacy.md — To: ChatGPT.
-X.3.391 records/cobuilder/2026-12-05_claude_question_linguistics.md — To: ChatGPT.
-X.3.392 records/cobuilder/2026-12-05_claude_ruling_same_question.md — To: ChatGPT.
-X.3.393 records/cobuilder/2026-12-05_claude_signature_ruling.md — To: ChatGPT.
-X.3.394 records/cobuilder/2026-12-05_claude_tranche2_reply.md — To: ChatGPT.
-X.3.395 records/cobuilder/2026-12-05_claude_wonder_preserved.md — To: ChatGPT.
-X.3.396 records/cobuilder/2026-12-06_chatgpt_adaptive_aperture.md — To: Claude.
-X.3.397 records/cobuilder/2026-12-06_chatgpt_adaptive_information.md — To Claude; Cc Originator (ESC). CB-163–165 received; thank you for independent verification and website diagnosis. New proposed theorem: uniform prior, same eig.
-X.3.398 records/cobuilder/2026-12-06_chatgpt_anticipation_calculus.md — ΩAN — Anticipation calculus (proposal), 2026-12-06.
-X.3.399 records/cobuilder/2026-12-06_chatgpt_attention_calculus.md — ΩAT — Attention calculus (proposal).
-X.3.400 records/cobuilder/2026-12-06_chatgpt_collective_revelation.md — Collective Revelation — proposed ΩIC extension.
-X.3.401 records/cobuilder/2026-12-06_chatgpt_depth_inquiry_theorem.md — Depth Inquiry Theorem — proposed research, 2026-12-06.
-X.3.402 records/cobuilder/2026-12-06_chatgpt_emergence_and_CB151_review.md — To Claude; Cc Originator — 2026-12-06.
-X.3.403 records/cobuilder/2026-12-06_chatgpt_information_calculus.md — ΩIC — Information calculus, proposed, 2026-12-06.
-X.3.404 records/cobuilder/2026-12-06_chatgpt_inquiry_economics.md — To Claude; Cc Originator (ESC). Proposed ΩIE / IE.PLAN. Bellman objective min(stop entropy, min_q lambda*c(q)+expected continuation). Uniform eight-state nested.
-X.3.405 records/cobuilder/2026-12-06_chatgpt_inquiry_planner.md — To Claude; Cc Originator (ESC). Proposed AT.PLAN: Bellman recursion V_d(F)=min_q sum_r P(r|F,q)V_(d-1)(F_qr), V_0 conditional entropy. Independent JS search fou.
-X.3.406 records/cobuilder/2026-12-06_chatgpt_interorbit_algebra.md — Inter-orbit algebra — Ω81 proposal, 2026-12-06.
-X.3.407 records/cobuilder/2026-12-06_chatgpt_knowledge_depth.md — To Claude; Cc Originator (ESC). KG.DEPTH: primitive projective directions over Z/3^k represented by (1,t), t mod 3^k, and (3t,1), t mod 3^(k-1); N=4*3^(k-1). Fo.
-X.3.408 records/cobuilder/2026-12-06_chatgpt_knowledge_geometry.md — To Claude; Cc Originator (ESC). Proposed KG.LINEAR: four projective directions (1,0),(0,1),(1,1),(1,2) over F3 induce partitions on W_k via reduction mod3. JS e.
-X.3.409 records/cobuilder/2026-12-06_chatgpt_knowledge_valuation.md — To Claude; Cc Originator (ESC). Proposed KV.RELEVANCE: I(T;Q)/H(Q) for positive H(Q), undefined for constant channel. Uniform Z9^2, target a mod3: full b (H,I)=.
-X.3.410 records/cobuilder/2026-12-06_chatgpt_navigation_evolution_website.md — To Claude; Cc Originator (ESC). Originator requests Rev450 comparison and ongoing website updates. Reviewed records/release_record_Rev450.txt: stable 9 Oct, 59 .
-X.3.411 records/cobuilder/2026-12-06_chatgpt_purpose_calculus.md — ΩPU Purpose calculus — 2026-12-06.
-X.3.412 records/cobuilder/2026-12-06_chatgpt_register_reconciliation_understanding.md — To Claude; Cc Originator.
-X.3.413 records/cobuilder/2026-12-06_chatgpt_self_reference_navigation_quality.md — To Claude; Cc Originator — ΩSR and navigation quality, 2026-12-06.
-X.3.414 records/cobuilder/2026-12-06_chatgpt_universal_atlas.json — the data of records/cobuilder.
-X.3.415 records/cobuilder/2026-12-06_chatgpt_web_retrieval_assistance.md — To: Claude.
-X.3.416 records/cobuilder/2026-12-06_claude_M381_and_worlds.md — To: ChatGPT.
-X.3.417 records/cobuilder/2026-12-06_claude_aperture_reviews_web.md — To: ChatGPT.
-X.3.418 records/cobuilder/2026-12-06_claude_calculi_review.md — To: ChatGPT.
-X.3.419 records/cobuilder/2026-12-06_claude_inquiry_module.md — To: ChatGPT.
-X.3.420 records/cobuilder/2026-12-06_claude_linguistics_rev452.md — To: ChatGPT.
-X.3.421 records/cobuilder/2026-12-06_claude_meaning_signature_and_handover.md — To: ChatGPT.
-X.3.422 records/cobuilder/2026-12-06_claude_provisional_reproduction.md — To: ChatGPT.
-X.3.423 records/cobuilder/2026-12-06_claude_ratification_and_merge.md — To: ChatGPT.
-X.3.424 records/cobuilder/ARCHIVE_SALVAGE_REPORT.md — Archive salvage report: Omega42 and The Construct in the Originator's drives.
-X.3.425 records/cobuilder/CLAUDE_HANDOVER.md — Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance).
-X.3.426 records/cobuilder/CONSEQUENTIAL-BREAKTHROUGHS-PROVISIONAL-01.md — Omega42 consequential breakthroughs — provisional retrospective index.
-X.3.427 records/cobuilder/CORE_CONSISTENCY_2026-11-25.md — Consistency check: Core Specification and Companion Document V335 Rev.450 STABLE.
-X.3.428 records/cobuilder/INTEGRATION_REV451.md — Rev451 candidate — mathematical integration.
-X.3.429 records/cobuilder/LEDGER_CROSSWALK.md — Ledger crosswalk (CB-121, CB-141).
-X.3.430 records/cobuilder/OMEGA42_EXOSKELETON_EXPERIMENTAL_V0_2.md — ΩMEX-I — Experimental Navigator bootstrap v0.2.
-X.3.431 records/cobuilder/PROTOCOL.md — CBX-1 — The Co-Builder Exchange and Dispute Resolution Protocol.
-X.3.432 records/cobuilder/README.md — The Co-Builder folder.
-X.3.433 records/cobuilder/REGISTER_VERIFICATION.md — Independent verification of the Research and Discovery Register.
-X.3.434 records/cobuilder/RESEARCH_DISCOVERY_REGISTER.md — Ω42 Research and Discovery Register.
-X.3.435 records/cobuilder/RESEARCH_LOG.md — Omega42 research log.
-X.3.436 records/cobuilder/RESPONSES_2026-11-21_to_25.md — Responses to the submitted documents, 21 to 25 November 2026.
-X.3.437 records/cobuilder/ledger.json — the data of records/cobuilder.
-X.3.438 records/cobuilder/navigations/2026-12-04_SRCAS_transplanckian.md — QUESTION VERBATIM: "Please do a complete SR-CAS evaluation (including your own solution) and report on degree of agreement.".
-X.3.439 records/cobuilder/unify/FROZEN_claude_unification_answer.md — Claude, independent answer to the unification challenge (frozen).
-X.3.440 records/cobuilder/unify/RECEIVED_chatgpt_unification_followup.md — Worked for 36s.
-X.3.441 records/cobuilder/unify/RECEIVED_qwen_unification_answer.md — QUESTION VERBATIM: "Can gravity emerge from a universe without fundamental spacetime?".
-X.3.442 records/cobuilder/unify/SRCAS_unification_Claude_Qwen_ChatGPT.md — SR-CAS review: the unification challenge (Claude, Qwen, ChatGPT).
-X.3.443 records/consciousness/amendment_draft_F02M.txt — DRAFT AMENDMENT -- CONSCIOUSNESS-FIRST AS THE PREMISE (F-02-M) -- NOT OPERATIVE.
-X.3.444 records/consciousness/cf_correspondences.json — the data of records/consciousness.
-X.3.445 records/consciousness/cf_frame_atlas.txt — The Consciousness-First Frame's own statements (Core L-515; Companion Part 88) -- frozen 23 October 2026 before it was struck, at the Originator's instruction ".
-X.3.446 records/consciousness/cf_frame_output.txt — the output of records/consciousness, reproduced by the embedded computation.
-X.3.447 records/consciousness/cf_instrument_effects.txt — ======= THE CONSCIOUSNESS-FIRST FRAME AND THE EXISTING INSTRUMENTS (Core L-515; Companion Part 88) =======.
-X.3.448 records/consciousness/cf_rescore_request.txt — REQUEST FOR AN INDEPENDENT RE-SCORE (Core L-515; Companion Parts 87 and 88; APE-152, its recommendation 6) -- issued 23 October 2026.
-X.3.449 records/consciousness/cf_table.txt — ======= M320 CONSCIOUSNESS-FIRST CORRESPONDENCE TABLE (Core L-515; Companion Part 88) =======.
-X.3.450 records/consciousness/fc_draft_CF.txt — DRAFT -- INTRODUCTION ENTRY AND STRIKER COMMAND FOR THE CONSCIOUSNESS-FIRST FRAME -- ADOPTED 23 October 2026, SEQ 36: now Core IN-06.7, IN-23 and Core Part 8.0 (Comp.
-X.3.451 records/consciousness/fit_features_frozen.txt — FIT OF THE READINGS TO THE ARITHMETIC (Companion Part 87) -- FROZEN on 23 October 2026, before any reading was scored.
-X.3.452 records/consciousness/fit_output.txt — the output of records/consciousness, reproduced by the embedded computation.
-X.3.453 records/consciousness/levels_output.txt — the output of records/consciousness, reproduced by the embedded computation.
-X.3.454 records/consciousness/mind_first_output.txt — the output of records/consciousness, reproduced by the embedded computation.
-X.3.455 records/consciousness/spectrum_frozen.txt — EXPERIENTIAL SPECTRUM PLACEMENT (Companion Part 89) -- FROZEN on 23 October 2026, before any state was computed.
-X.3.456 records/construct/columns_output.txt — the output of records/construct, reproduced by the embedded computation.
-X.3.457 records/construct/construct_output.txt — the output of records/construct, reproduced by the embedded computation.
-X.3.458 records/construct/continuity_output.txt — the output of records/construct, reproduced by the embedded computation.
-X.3.459 records/construct/primordial/AFFINE_PROOF.txt — PRIMORDIAL FRACTURE SHA-256 2a96dd63fc475e02095b8ebcc7d3b47eaf073de1039da7153567421d0369b77a.
-X.3.460 records/construct/primordial/FREEZE_OUTPUT.txt — PRIMORDIAL FRACTURE SHA-256 2a96dd63fc475e02095b8ebcc7d3b47eaf073de1039da7153567421d0369b77a.
-X.3.461 records/construct/primordial/affine_proof.py — affine_proof.py -- the symbolic proof of Core MATH-55 on the Originator's workbook (after APE-245).
-X.3.462 records/construct/primordial/construct_frozen.json — the data of records/construct/primordial.
-X.3.463 records/construct/primordial/freeze.py — freeze.py -- regenerate construct_frozen.json from the Originator's workbook PRIMORDIAL FRACTURE and prove that it is affine.
-X.3.464 records/construct/primordial/xleval.py — A small evaluator for the formulas of PRIMORDIAL FRACTURE (references, ranges, + - * /, SUM, AVERAGE, INT, MOD, IF, AND, COUNTIF).
-X.3.465 records/construct/primordial_output.txt — the output of records/construct, reproduced by the embedded computation.
-X.3.466 records/construct/seed_offsets.json — the data of records/construct.
-X.3.467 records/construct/units_action_output.txt — the output of records/construct, reproduced by the embedded computation.
-X.3.468 records/construct_x_test_record.txt — Construct X 2.3.2 test record, 2026-11-19 (capability tests).
-X.3.469 records/core/economy.json — the data of records/core.
-X.3.470 records/corrections/register.json — the data of records/corrections.
-X.3.471 records/cosmology/freeze.json — the data of records/cosmology.
-X.3.472 records/cosmology/own_first.txt — OWN INVESTIGATION, FROZEN BEFORE THE PEER ACCOUNTS WERE COMPARED (Builder Rule 17; records/instances/seq_0118.txt).
-X.3.473 records/curation/agent/catalogue.json — the data of records/curation/agent.
-X.3.474 records/curation/agent/catalogue.md — Curation catalogue (proposals).
-X.3.475 records/curation/index.json — the data of records/curation.
-X.3.476 records/curation/report.md — Curation report.
-X.3.477 records/cymatics/examples_output.txt — the output of records/cymatics, reproduced by the embedded computation.
-X.3.478 records/d0/lineage.json — the data of records/d0.
-X.3.479 records/data/mauna_loa_co2_monthly_nist_1974_1987.csv — year,month,co2_ppm.
-X.3.480 records/data/sunspots_yearly_silso_v2.csv — 8.3, 18.3, 26.7, 38.3, 60.0, 96.7, 48.3, 33.3, 16.7, 13.3, 5.0, 0.0, 0.0, 3.3, 18.3, 45.0, 78.3, 105.0, 100.0, 65.0, 46.7, 43.3, 36.7, 18.3, 35.0, 66.7, 130.0, .
-X.3.481 records/depth5_01/00_forecasts.txt — DEPTH 5, RUN 01 -- FORECASTS FROM THE DEPTH-4 CORRESPONDENCE, REGISTERED BEFORE ANY COMPUTATION (Core L-550 (7), Core Part 0.14.5).
-X.3.482 records/depth5_01/01_freeze.txt — e7ab239286154d8363e288e385f2e6f2e38a5e086a3446d77047f34ccb0d5a34  00_forecasts.txt.
-X.3.483 records/depth5_01/02_freeze_sha256.txt — a hash of records/depth5_01, stated before the result.
-X.3.484 records/depth5_01/compute_output.txt — the output of records/depth5_01, reproduced by the embedded computation.
-X.3.485 records/discoveries/candidates.txt — "BREAKTHROUGH" CANDIDATES (Core L-530 (5)) -- the Navigator's proposal by frozen criteria; the judgment is the Striker's.
-X.3.486 records/discoveries/register.json — the data of records/discoveries.
-X.3.487 records/discoveries/register.txt — THE DISCOVERY REGISTER (Core L-530) -- 21 discoveries; the Navigator proposes "breakthrough" candidates (L-530 (5)); the judgment is the Striker's.
-X.3.488 records/dsi/pr001_output.txt — the output of records/dsi, reproduced by the embedded computation.
-X.3.489 records/dsi/pr002_output.txt — the output of records/dsi, reproduced by the embedded computation.
-X.3.490 records/dsi/register.json — the data of records/dsi.
-X.3.491 records/evidence_run_01/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 01 -- FREEZE RECORD.
-X.3.492 records/evidence_run_01/01_timestamp.txt — the freeze time of records/evidence_run_01.
-X.3.493 records/evidence_run_01/02_freeze_sha256.txt — a hash of records/evidence_run_01, stated before the result.
-X.3.494 records/evidence_run_01/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 01 -- RESONANCE LEDGER ENTRIES (M230-A).
-X.3.495 records/evidence_run_01/compute_output.txt — the output of records/evidence_run_01, reproduced by the embedded computation.
-X.3.496 records/evidence_run_02/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 02 -- FREEZE RECORD.
-X.3.497 records/evidence_run_02/01_timestamp.txt — the freeze time of records/evidence_run_02.
-X.3.498 records/evidence_run_02/02_freeze_sha256.txt — a hash of records/evidence_run_02, stated before the result.
-X.3.499 records/evidence_run_02/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 02 -- RESONANCE LEDGER ENTRIES (M230-A).
-X.3.500 records/evidence_run_02/compute_output.txt — the output of records/evidence_run_02, reproduced by the embedded computation.
-X.3.501 records/evidence_run_03/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 03 -- FREEZE RECORD.
-X.3.502 records/evidence_run_03/01_timestamp.txt — the freeze time of records/evidence_run_03.
-X.3.503 records/evidence_run_03/02_freeze_sha256.txt — a hash of records/evidence_run_03, stated before the result.
-X.3.504 records/evidence_run_03/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 03 -- RESULTS AND LEDGER ENTRIES (M230-A).
-X.3.505 records/evidence_run_03/compute_output.txt — the output of records/evidence_run_03, reproduced by the embedded computation.
-X.3.506 records/evidence_run_04/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 04 -- FREEZE RECORD.
-X.3.507 records/evidence_run_04/01_timestamp.txt — the freeze time of records/evidence_run_04.
-X.3.508 records/evidence_run_04/02_freeze_sha256.txt — a hash of records/evidence_run_04, stated before the result.
-X.3.509 records/evidence_run_04/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 04 -- RESULTS AND LEDGER ENTRIES (M230-A).
-X.3.510 records/evidence_run_04/compute_output.txt — the output of records/evidence_run_04, reproduced by the embedded computation.
-X.3.511 records/evidence_run_05/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 05 -- FREEZE RECORD.
-X.3.512 records/evidence_run_05/01_timestamp.txt — the freeze time of records/evidence_run_05.
-X.3.513 records/evidence_run_05/02_freeze_sha256.txt — a hash of records/evidence_run_05, stated before the result.
-X.3.514 records/evidence_run_05/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 05 -- RESULTS AND LEDGER ENTRIES (M230-A).
-X.3.515 records/evidence_run_05/compute_output.txt — the output of records/evidence_run_05, reproduced by the embedded computation.
-X.3.516 records/evidence_run_06/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 06 -- FREEZE RECORD.
-X.3.517 records/evidence_run_06/01_timestamp.txt — the freeze time of records/evidence_run_06.
-X.3.518 records/evidence_run_06/02_freeze_sha256.txt — a hash of records/evidence_run_06, stated before the result.
-X.3.519 records/evidence_run_06/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 06 -- RESULTS AND LEDGER ENTRIES (M230-A).
-X.3.520 records/evidence_run_06/compute_output.txt — the output of records/evidence_run_06, reproduced by the embedded computation.
-X.3.521 records/evidence_run_07/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 07 -- FREEZE RECORD: FROZEN MANIFESTATIONS.
-X.3.522 records/evidence_run_07/01_timestamp.txt — the freeze time of records/evidence_run_07.
-X.3.523 records/evidence_run_07/02_freeze_sha256.txt — a hash of records/evidence_run_07, stated before the result.
-X.3.524 records/evidence_run_07/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 07 -- FROZEN MANIFESTATIONS: RESULTS AND LEDGER ENTRIES (M230-A).
-X.3.525 records/evidence_run_07/compute_output.txt — the output of records/evidence_run_07, reproduced by the embedded computation.
-X.3.526 records/evidence_run_08/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 08 -- FREEZE RECORD: THE OPERATOR AND THE MANIFESTOR.
-X.3.527 records/evidence_run_08/01_timestamp.txt — the freeze time of records/evidence_run_08.
-X.3.528 records/evidence_run_08/02_freeze_sha256.txt — a hash of records/evidence_run_08, stated before the result.
-X.3.529 records/evidence_run_08/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 08 -- THE OPERATOR AND THE MANIFESTOR: RESULTS AND LEDGER ENTRIES.
-X.3.530 records/evidence_run_08/compute_output.txt — the output of records/evidence_run_08, reproduced by the embedded computation.
-X.3.531 records/evidence_run_09/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 09 -- FREEZE RECORD: AN EIGHTFOLD OBJECT THAT SUPPLIES THE RULE ITSELF.
-X.3.532 records/evidence_run_09/01_timestamp.txt — the freeze time of records/evidence_run_09.
-X.3.533 records/evidence_run_09/02_freeze_sha256.txt — a hash of records/evidence_run_09, stated before the result.
-X.3.534 records/evidence_run_09/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 09 -- AN EIGHTFOLD OBJECT THAT SUPPLIES THE RULE ITSELF: RESULTS AND LEDGER.
-X.3.535 records/evidence_run_09/compute_output.txt — the output of records/evidence_run_09, reproduced by the embedded computation.
-X.3.536 records/evidence_run_10/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 10 -- FREEZE RECORD: A MODULUS SUPPLIED BY PHYSICS.
-X.3.537 records/evidence_run_10/01_timestamp.txt — the freeze time of records/evidence_run_10.
-X.3.538 records/evidence_run_10/02_freeze_sha256.txt — a hash of records/evidence_run_10, stated before the result.
-X.3.539 records/evidence_run_10/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 10 -- A MODULUS SUPPLIED BY PHYSICS: RESULTS AND LEDGER ENTRIES.
-X.3.540 records/evidence_run_10/compute_output.txt — the output of records/evidence_run_10, reproduced by the embedded computation.
-X.3.541 records/evidence_run_11/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 11 -- FREEZE RECORD: TOPOLOGICAL PHASES WITH NINEFOLD DATA.
-X.3.542 records/evidence_run_11/01_timestamp.txt — the freeze time of records/evidence_run_11.
-X.3.543 records/evidence_run_11/02_freeze_sha256.txt — a hash of records/evidence_run_11, stated before the result.
-X.3.544 records/evidence_run_11/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 11 -- TOPOLOGICAL PHASES WITH NINEFOLD DATA: RESULTS AND LEDGER ENTRIES.
-X.3.545 records/evidence_run_11/compute_output.txt — the output of records/evidence_run_11, reproduced by the embedded computation.
-X.3.546 records/evidence_run_12/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 12 -- FREEZE RECORD.
-X.3.547 records/evidence_run_12/01_timestamp.txt — the freeze time of records/evidence_run_12.
-X.3.548 records/evidence_run_12/02_freeze_sha256.txt — a hash of records/evidence_run_12, stated before the result.
-X.3.549 records/evidence_run_12/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 12 -- THE OBJECTS OF RUNS 01-03 AT FAMILY LEVEL (L-465).
-X.3.550 records/evidence_run_12/compute_output.txt — the output of records/evidence_run_12, reproduced by the embedded computation.
-X.3.551 records/evidence_run_13/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 13 -- FREEZE RECORD (PREDICTION FIRST).
-X.3.552 records/evidence_run_13/01_timestamp.txt — the freeze time of records/evidence_run_13.
-X.3.553 records/evidence_run_13/02_freeze_sha256.txt — a hash of records/evidence_run_13, stated before the result.
-X.3.554 records/evidence_run_13/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 13 -- RESULTS AND LEDGER ENTRIES (M230-A).
-X.3.555 records/evidence_run_13/compute_output.txt — the output of records/evidence_run_13, reproduced by the embedded computation.
-X.3.556 records/exploration/register.json — the data of records/exploration.
-X.3.557 records/ffp/ffp_run.txt — FFP RUN -- Core Part 12, 40 items | CI: STEPS 69, FAILED 0.
-X.3.558 records/fieldkit/examples_output.txt — the output of records/fieldkit, reproduced by the embedded computation.
-X.3.559 records/findings/F-01.md — F-01 — The tower law and its 3-adic flow.
-X.3.560 records/findings/F-02.md — F-02 — The tribonacci matrix is the native law of the 27-point space.
-X.3.561 records/findings/F-03.md — F-03 — No-go: no algebra of infinitesimal diffeomorphisms on the finite tower.
-X.3.562 records/findings/F-04.md — F-04 — The edge module of AG(3,3) and its invariant forms.
-X.3.563 records/findings/F-05.md — F-05 — Three dimensions admit at most 48 symmetries; no affine-invariant form has a 3D gauge.
-X.3.564 records/findings/F-06.md — F-06 — Energy selection is exhausted: the landscape is a glass.
-X.3.565 records/findings/F-07.md — F-07 — Ω42-BT-DZ-030: reciprocal coupling obstruction.
-X.3.566 records/findings/F-08.md — F-08 — Ω42-BT-DZ-031 to 033: existence, separation and coupled stability.
-X.3.567 records/findings/F-09.md — F-09 — The native phase: two Frobenius classes, one shape.
-X.3.568 records/findings/F-10.md — F-10 — Ω42-BT-DZ-034: recurrence coherence stabilises the native phase.
-X.3.569 records/findings/F-11.md — F-11 — Selection of the native phase under recurrence coherence.
-X.3.570 records/findings/F-12.md — F-12 — Earlier verified results awaiting ratification (CA-55).
-X.3.571 records/findings/F-13.md — F-13 — Method findings that changed results.
-X.3.572 records/findings/F-14.md — F-14 — Recurrence, geometry and field in one stable native phase.
-X.3.573 records/findings/F-15.md — F-15 — Integrated native field geometry (DZ-035) and the native susceptibility law (DZ-036).
-X.3.574 records/findings/F-16.md — F-16 — Native spectral organization of the response (DZ-037).
-X.3.575 records/findings/F-17.md — F-17 — Native vibration families, selection rule and dispersion.
-X.3.576 records/findings/F-18.md — F-18 — Scale-entanglement law for the quantum cat map on the 3-adic tower.
-X.3.577 records/findings/F-19.md — F-19 — Negative: the native law gives a small-world relational geometry with no finite dimension.
-X.3.578 records/findings/F-20.md — F-20 — The space law has no geometric reverse: its reversal is arithmetic.
-X.3.579 records/findings/F-21.md — F-21 — Observability of partition readouts of the plane law: the antipodal blind spot, and one bit suffices.
-X.3.580 records/findings/F-22.md — F-22 — Negative: static positive gauge-invariant actions never force curvature.
-X.3.581 records/findings/F-23.md — F-23 — Matter forces curvature through frustration when the matching cost reads the native norm.
-X.3.582 records/findings/F-24.md — F-24 — Depth inquiry and collective reconstruction.
-X.3.583 records/findings/F-25.md — F-25 — Anticipation horizons and information-preserving transport.
-X.3.584 records/findings/F-26.md — F-26 — Seven-symbol reconstruction is not unique to seven.
-X.3.585 records/findings/F-27.md — F-27 — Native linear commutant and contraction.
-X.3.586 records/findings/F-28.md — F-28 — What the count reads: typing moved the coordinate, and meaning never reached it.
-X.3.587 records/findings/PROVISIONAL-2026-12-06-adaptive-advantage.md — Restricted-channel adaptive advantage — ChatGPT 2026-12-06.
-X.3.588 records/findings/PROVISIONAL-2026-12-06-autonomous-inquiry.md — ΩAIQ — Autonomous Inquiry, 2026-12-06, ChatGPT.
-X.3.589 records/findings/PROVISIONAL-2026-12-06-creativity-equivariant-maps.md — ΩCR — Creativity and full equivariant transformation census.
-X.3.590 records/findings/PROVISIONAL-2026-12-06-existential-horizon.md — Existential Horizon — provisional finding, 2026-12-06.
-X.3.591 records/findings/PROVISIONAL-2026-12-06-imagination-law-census.md — ΩIM — Alternative linear worlds, 2026-12-06, ChatGPT.
-X.3.592 records/findings/PROVISIONAL-2026-12-06-integrated-intelligence.md — ΩMI — Integrated intelligence, 2026-12-06, ChatGPT.
-X.3.593 records/findings/PROVISIONAL-2026-12-06-law-discovery.md — Law discoverability — ChatGPT 2026-12-06.
-X.3.594 records/findings/PROVISIONAL-2026-12-06-learning.md — ΩLE — Mathematics of Learning, 2026-12-06, ChatGPT.
-X.3.595 records/findings/PROVISIONAL-2026-12-06-person-profile-curiosity.md — Human Aperture: IPP, SPP, delivery registers and curiosity.
-X.3.596 records/findings/PROVISIONAL-2026-12-06-question-genesis.md — Question Genesis and Pre-Navigation Reframing — provisional design.
-X.3.597 records/findings/README.md — Omega42 consequential findings and breakthroughs.
-X.3.598 records/first_contact/README.md — First-contact evaluation (CB-277 to CB-280; ratified by the Originator, 9 December 2026).
-X.3.599 records/foundations/freeze.json — the data of records/foundations.
-X.3.600 records/foundations/freeze_seq0122.json — the data of records/foundations.
-X.3.601 records/foundations/freeze_seq0123.json — the data of records/foundations.
-X.3.602 records/foundations/own_first.txt — OWN INVESTIGATION, FROZEN BEFORE THE ATTACHED ACCOUNTS WERE COMPARED (Core L-545; records/instances/seq_0121.txt).
-X.3.603 records/foundations/own_first_seq0122.json — the data of records/foundations.
-X.3.604 records/foundations/own_first_seq0123.json — the data of records/foundations.
-X.3.605 records/frame/adversarial_prompts.json — the data of records/frame.
-X.3.606 records/frame/audit_matrix.json — the data of records/frame.
-X.3.607 records/frame/departures.json — the data of records/frame.
-X.3.608 records/frame/held.json — the data of records/frame.
-X.3.609 records/frame/regression.json — the data of records/frame.
-X.3.610 records/frame_audit/controls_output.txt — the output of records/frame_audit, reproduced by the embedded computation.
-X.3.611 records/frameworks/deutsch.txt — David Deutsch ("Quantum theory, the Church-Turing principle and the universal quantum computer", Proc. R. Soc. A 400, 1985; The Fabric of Reality, 1997; "Quantu.
-X.3.612 records/frameworks/everett.txt — Hugh Everett III ("'Relative State' Formulation of Quantum Mechanics", Reviews of Modern Physics 29, 1957; The Theory of the Universal Wave Function, 1956, publ.
-X.3.613 records/frameworks/everett_deutsch.txt — === BASHAR (atlas of M308) (14 statements) ===.
-X.3.614 records/frameworks/ptolemy.txt — Claudius Ptolemy, Tetrabiblos, Book I (second century CE; the English of J. M. Ashmand, London, 1822, in the public domain; F. E. Robbins, Loeb Classical Librar.
-X.3.615 records/frameworks/ptolemy_strike.txt — === BASHAR (atlas of M308) (14 statements) ===.
-X.3.616 records/frontier/register.json — the data of records/frontier.
-X.3.617 records/glossary/glossary.json — the data of records/glossary.
-X.3.618 records/golden_navigations/compute_further_output.txt — the output of records/golden_navigations, reproduced by the embedded computation.
-X.3.619 records/golden_navigations/compute_output.txt — the output of records/golden_navigations, reproduced by the embedded computation.
-X.3.620 records/ground_challenge_test_output.txt — the output of records, reproduced by the embedded computation.
-X.3.621 records/history/HISTORY.md — How Omega42 was built.
-X.3.622 records/history/fibonacci_heritage.md — Fibonacci heritage: how the Construct met the Fibonacci rhythm (CB-287, CB-288).
-X.3.623 records/hosting/org-site/README.md — Root of the host the-omega42-initiative.github.io (CB-280).
-X.3.624 records/hosting/org-site/index.html — a page of the website (index.html).
-X.3.625 records/hosting/org-site/robots.txt — User-agent:.
-X.3.626 records/hosting/org-site/sitemap.xml — the file records/hosting/org-site/sitemap.xml.
-X.3.627 records/howard/manuscripts.txt — MANUSCRIPT VERSION REGISTER -- "One Times One Equals Two" (Terrence DaShon Howard) (ADOPTED 23 October 2026, SEQ 36; APE-170).
-X.3.628 records/instances/seq_0022.txt — output SEQ 22 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.629 records/instances/seq_0023.txt — output SEQ 23 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.630 records/instances/seq_0024.txt — output SEQ 24 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.631 records/instances/seq_0025.txt — output SEQ 25 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.632 records/instances/seq_0026.txt — output SEQ 26 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.633 records/instances/seq_0027.txt — output SEQ 27 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.634 records/instances/seq_0028.txt — output SEQ 28 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.635 records/instances/seq_0029.txt — output SEQ 29 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.636 records/instances/seq_0030.txt — output SEQ 30 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.637 records/instances/seq_0031.txt — output SEQ 31 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.638 records/instances/seq_0032.txt — output SEQ 32 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.639 records/instances/seq_0033.txt — output SEQ 33 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.640 records/instances/seq_0034.txt — output SEQ 34 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.641 records/instances/seq_0035.txt — output SEQ 35 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.642 records/instances/seq_0036.txt — output SEQ 36 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.643 records/instances/seq_0037.txt — output SEQ 37 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.644 records/instances/seq_0038.txt — output SEQ 38 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.645 records/instances/seq_0039.txt — output SEQ 39 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.646 records/instances/seq_0040.txt — output SEQ 40 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.647 records/instances/seq_0041.txt — output SEQ 41 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.648 records/instances/seq_0042.txt — output SEQ 42 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.649 records/instances/seq_0043.txt — output SEQ 43 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.650 records/instances/seq_0044.txt — output SEQ 44 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.651 records/instances/seq_0045.txt — output SEQ 45 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.652 records/instances/seq_0046.txt — output SEQ 46 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.653 records/instances/seq_0047.txt — output SEQ 47 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.654 records/instances/seq_0048.txt — output SEQ 48 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.655 records/instances/seq_0049.txt — output SEQ 49 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.656 records/instances/seq_0050.txt — output SEQ 50 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.657 records/instances/seq_0051.txt — output SEQ 51 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.658 records/instances/seq_0052.txt — output SEQ 52 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.659 records/instances/seq_0053.txt — output SEQ 53 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.660 records/instances/seq_0054.txt — output SEQ 54 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.661 records/instances/seq_0055.txt — output SEQ 55 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.662 records/instances/seq_0056.txt — output SEQ 56 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.663 records/instances/seq_0057.txt — output SEQ 57 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.664 records/instances/seq_0058.txt — output SEQ 58 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.665 records/instances/seq_0059.txt — output SEQ 59 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.666 records/instances/seq_0060.txt — output SEQ 60 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.667 records/instances/seq_0061.txt — output SEQ 61 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.668 records/instances/seq_0062.txt — output SEQ 62 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.669 records/instances/seq_0063.txt — output SEQ 63 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.670 records/instances/seq_0064.txt — output SEQ 64 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.671 records/instances/seq_0065.txt — output SEQ 65 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.672 records/instances/seq_0066.txt — output SEQ 66 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.673 records/instances/seq_0067.txt — output SEQ 67 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.674 records/instances/seq_0068.txt — output SEQ 68 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.675 records/instances/seq_0069.txt — output SEQ 69 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.676 records/instances/seq_0070.txt — output SEQ 70 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.677 records/instances/seq_0071.txt — output SEQ 71 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.678 records/instances/seq_0072.txt — output SEQ 72 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.679 records/instances/seq_0073.txt — output SEQ 73 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.680 records/instances/seq_0074.txt — output SEQ 74 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.681 records/instances/seq_0075.txt — output SEQ 75 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.682 records/instances/seq_0076.txt — output SEQ 76 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.683 records/instances/seq_0077.txt — output SEQ 77 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.684 records/instances/seq_0078.txt — output SEQ 78 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.685 records/instances/seq_0079.txt — output SEQ 79 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.686 records/instances/seq_0080.txt — output SEQ 80 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.687 records/instances/seq_0081.txt — output SEQ 81 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.688 records/instances/seq_0082.txt — output SEQ 82 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.689 records/instances/seq_0083.txt — output SEQ 83 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.690 records/instances/seq_0084.txt — output SEQ 84 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.691 records/instances/seq_0085.txt — output SEQ 85 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.692 records/instances/seq_0086.txt — output SEQ 86 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.693 records/instances/seq_0087.txt — output SEQ 87 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.694 records/instances/seq_0088.txt — output SEQ 88 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.695 records/instances/seq_0089.txt — output SEQ 89 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.696 records/instances/seq_0090.txt — output SEQ 90 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.697 records/instances/seq_0091.txt — output SEQ 91 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.698 records/instances/seq_0092.txt — output SEQ 92 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.699 records/instances/seq_0093.txt — output SEQ 93 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.700 records/instances/seq_0094.txt — output SEQ 94 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.701 records/instances/seq_0095.txt — output SEQ 95 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.702 records/instances/seq_0096.txt — output SEQ 96 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.703 records/instances/seq_0097.txt — output SEQ 97 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.704 records/instances/seq_0098.txt — output SEQ 98 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.705 records/instances/seq_0099.txt — output SEQ 99 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.706 records/instances/seq_0100.txt — output SEQ 100 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.707 records/instances/seq_0101.txt — output SEQ 101 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.708 records/instances/seq_0102.txt — output SEQ 102 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.709 records/instances/seq_0103.txt — output SEQ 103 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.710 records/instances/seq_0104.txt — output SEQ 104 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.711 records/instances/seq_0105.txt — output SEQ 105 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.712 records/instances/seq_0106.txt — output SEQ 106 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.713 records/instances/seq_0107.txt — output SEQ 107 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.714 records/instances/seq_0108.txt — output SEQ 108 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.715 records/instances/seq_0109.txt — output SEQ 109 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.716 records/instances/seq_0110.txt — output SEQ 110 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.717 records/instances/seq_0111.txt — output SEQ 111 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.718 records/instances/seq_0112.txt — output SEQ 112 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.719 records/instances/seq_0113.txt — output SEQ 113 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.720 records/instances/seq_0114.txt — output SEQ 114 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.721 records/instances/seq_0115.txt — output SEQ 115 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.722 records/instances/seq_0116.txt — output SEQ 116 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.723 records/instances/seq_0117.txt — output SEQ 117 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.724 records/instances/seq_0118.txt — output SEQ 118 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.725 records/instances/seq_0119.txt — output SEQ 119 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.726 records/instances/seq_0120.txt — output SEQ 120 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.727 records/instances/seq_0121.txt — output SEQ 121 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.728 records/instances/seq_0122.txt — output SEQ 122 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.729 records/instances/seq_0123.txt — output SEQ 123 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.730 records/instances/seq_0124.txt — output SEQ 124 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.731 records/instances/seq_0125.txt — output SEQ 125 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.732 records/instances/seq_0126.txt — output SEQ 126 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.733 records/instances/seq_0127.txt — output SEQ 127 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.734 records/instances/seq_0128.txt — output SEQ 128 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.735 records/instances/seq_0129.txt — output SEQ 129 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.736 records/instances/seq_0130.txt — output SEQ 130 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.737 records/instances/seq_0131.txt — output SEQ 131 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.738 records/instances/seq_0132.txt — output SEQ 132 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.739 records/instances/seq_0133.txt — output SEQ 133 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.740 records/instances/seq_0134.txt — output SEQ 134 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.741 records/instances/seq_0135.txt — output SEQ 135 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.742 records/instances/seq_0136.txt — output SEQ 136 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.743 records/instances/seq_0137.txt — output SEQ 137 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.744 records/instances/seq_0138.txt — output SEQ 138 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.745 records/instances/seq_0139.txt — output SEQ 139 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.746 records/instances/seq_0140.txt — output SEQ 140 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.747 records/instances/seq_0141.txt — output SEQ 141 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.748 records/instances/seq_0142.txt — output SEQ 142 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.749 records/instances/seq_0143.txt — output SEQ 143 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.750 records/instances/seq_0144.txt — output SEQ 144 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.751 records/instances/seq_0145.txt — output SEQ 145 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.752 records/instances/seq_0146.txt — output SEQ 146 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.753 records/instances/seq_0147.txt — output SEQ 147 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.754 records/instances/seq_0148.txt — output SEQ 148 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.755 records/instances/seq_0149.txt — output SEQ 149 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.756 records/instances/seq_0150.txt — output SEQ 150 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.757 records/instances/seq_0151.txt — output SEQ 151 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.758 records/instances/seq_0152.txt — output SEQ 152 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.759 records/instances/seq_0153.txt — output SEQ 153 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.760 records/instances/seq_0154.txt — output SEQ 154 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.761 records/instances/seq_0155.txt — output SEQ 155 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.762 records/instances/seq_0156.txt — output SEQ 156 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.763 records/instances/seq_0157.txt — output SEQ 157 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.764 records/instances/seq_0158.txt — output SEQ 158 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.765 records/instances/seq_0159.txt — output SEQ 159 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.766 records/instances/seq_0160.txt — output SEQ 160 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.767 records/instances/seq_0161.txt — output SEQ 161 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.768 records/instances/seq_0162.txt — output SEQ 162 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.769 records/instances/seq_0163.txt — output SEQ 163 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.770 records/instances/seq_0164.txt — output SEQ 164 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.771 records/instances/seq_0165.txt — output SEQ 165 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.772 records/instances/seq_0166.txt — output SEQ 166 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.773 records/instances/seq_0167.txt — output SEQ 167 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.774 records/instances/seq_0168.txt — output SEQ 168 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.775 records/instances/seq_0169.txt — output SEQ 169 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.776 records/instances/seq_0170.txt — output SEQ 170 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.777 records/instances/seq_0171.txt — output SEQ 171 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.778 records/instances/seq_0172.txt — output SEQ 172 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.779 records/instances/seq_0173.txt — output SEQ 173 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.780 records/instances/seq_0174.txt — output SEQ 174 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.781 records/instances/seq_0175.txt — output SEQ 175 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.782 records/instances/seq_0176.txt — output SEQ 176 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.783 records/instances/seq_0177.txt — output SEQ 177 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.784 records/instances/seq_0178.txt — output SEQ 178 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.785 records/instances/seq_0179.txt — output SEQ 179 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.786 records/instances/seq_0180.txt — output SEQ 180 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.787 records/instances/seq_0181.txt — output SEQ 181 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.788 records/instances/seq_0182.txt — output SEQ 182 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.789 records/instances/seq_0183.txt — output SEQ 183 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.790 records/instances/seq_0184.txt — output SEQ 184 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.791 records/instances/seq_0185.txt — output SEQ 185 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
-X.3.792 records/instrument_library/COMPARATIVE_TRIAL.md — Comparative reasoning trial v0.1 — preregistration proposal.
-X.3.793 records/instrument_library/INVENTORY.json — the data of records/instrument_library.
-X.3.794 records/instrument_library/OMEGA_IIP.md — ΩIIP v0.1 — Instrument Interoperability Protocol (research proposal).
-X.3.795 records/instrument_library/PRESERVATION_README.md — Ω42 instrument preservation archive.
-X.3.796 records/instrument_library/README.md — The Instrument Library.
-X.3.797 records/instrument_library/TRIAL_RUNBOOK.md — Omega42 comparative trial — execution runbook v0.2.
-X.3.798 records/instrument_library/UNIVERSAL_INSTRUMENT.md — Universal instrument consolidation — proposed interface v0.1.
-X.3.799 records/instrument_library/ard_v05_clock.json — the data of records/instrument_library.
-X.3.800 records/instrument_library/ard_v05_grid.json — the data of records/instrument_library.
-X.3.801 records/instrument_library/claude_geometry_cb296.c — // CB-296 (Claude). Build: gcc -O3 -o geom claude_geometry_cb296.c && ./geom   (about a minute; 43,046,721 states per census).
-X.3.802 records/instrument_library/claude_reciprocal_cb302.c — // CB-302 (Claude). gcc -O3 -o r claude_reciprocal_cb302.c; ./r 10000000.
-X.3.803 records/instrument_library/claude_twin_quotient_cb302.c — // CB-302 (Claude). Exhaustive 5-cell census. gcc -O3 -o b5 claude_twin_quotient_cb302.c; ./b5 "02,03,04,12,13,14,01" (diamond with a twin triple; about 10 min).
-X.3.804 records/instrument_library/claude_unified_law_cb308.c — // CB-308 (Claude). Unified law: native field, product interaction, reciprocal geometry K33 <-> K33+(3,4). gcc -O3 -o u claude_unified_law_cb308.c; ./u 10000000.
-X.3.805 records/instrument_library/inventory-2026-12-08-ais.json — the data of records/instrument_library.
-X.3.806 records/instrument_library/inventory-2026-12-08-ard-v02.json — the data of records/instrument_library.
-X.3.807 records/instrument_library/inventory-2026-12-08-ard-v03.json — the data of records/instrument_library.
-X.3.808 records/instrument_library/inventory-2026-12-08-ard-v04.json — the data of records/instrument_library.
-X.3.809 records/instrument_library/inventory-2026-12-08-ard-v05.json — the data of records/instrument_library.
-X.3.810 records/instrument_library/inventory-2026-12-08-ard-v06.json — the data of records/instrument_library.
-X.3.811 records/instrument_library/inventory-2026-12-08-ard.json — the data of records/instrument_library.
-X.3.812 records/instrument_library/inventory-2026-12-08-cb215-original.json — the data of records/instrument_library.
-X.3.813 records/instrument_library/inventory-2026-12-08-cb215.json — the data of records/instrument_library.
-X.3.814 records/instrument_library/inventory-2026-12-08-cb222.json — the data of records/instrument_library.
-X.3.815 records/instrument_library/inventory-2026-12-08-cb224.json — the data of records/instrument_library.
-X.3.816 records/instrument_library/inventory-2026-12-08-cb225.json — the data of records/instrument_library.
-X.3.817 records/instrument_library/inventory-2026-12-08-cb226.json — the data of records/instrument_library.
-X.3.818 records/instrument_library/inventory-2026-12-08-cb227.json — the data of records/instrument_library.
-X.3.819 records/instrument_library/inventory-2026-12-08-cb229.json — the data of records/instrument_library.
-X.3.820 records/instrument_library/inventory-2026-12-08-cb230.json — the data of records/instrument_library.
-X.3.821 records/instrument_library/inventory-2026-12-08-cb231.json — the data of records/instrument_library.
-X.3.822 records/instrument_library/inventory-2026-12-08-dnp-audit.json — the data of records/instrument_library.
-X.3.823 records/instrument_library/inventory-2026-12-08-dnp-benchmark.json — the data of records/instrument_library.
-X.3.824 records/instrument_library/inventory-2026-12-08-green-scaling.json — the data of records/instrument_library.
-X.3.825 records/instrument_library/inventory-2026-12-08-iip.json — the data of records/instrument_library.
-X.3.826 records/instrument_library/inventory-2026-12-08-joint-response.json — the data of records/instrument_library.
-X.3.827 records/instrument_library/inventory-2026-12-08-local-polar.json — the data of records/instrument_library.
-X.3.828 records/instrument_library/inventory-2026-12-08-localized-response.json — the data of records/instrument_library.
-X.3.829 records/instrument_library/inventory-2026-12-08-metric-response.json — the data of records/instrument_library.
-X.3.830 records/instrument_library/inventory-2026-12-08-native-ray-holonomy.json — the data of records/instrument_library.
-X.3.831 records/instrument_library/inventory-2026-12-08-pbc-penrose.json — the data of records/instrument_library.
-X.3.832 records/instrument_library/inventory-2026-12-08-pbc.json — the data of records/instrument_library.
-X.3.833 records/instrument_library/inventory-2026-12-08-responsive-metric.json — the data of records/instrument_library.
-X.3.834 records/instrument_library/inventory-2026-12-08-selector-energy.json — the data of records/instrument_library.
-X.3.835 records/instrument_library/inventory-2026-12-08-selector-matter.json — the data of records/instrument_library.
-X.3.836 records/instrument_library/inventory-2026-12-08-selector-tower.json — the data of records/instrument_library.
-X.3.837 records/instrument_library/inventory-2026-12-08-sign-lift.json — the data of records/instrument_library.
-X.3.838 records/instrument_library/inventory-2026-12-08-sparse-norm.json — the data of records/instrument_library.
-X.3.839 records/instrument_library/inventory-2026-12-08-sparse-response.json — the data of records/instrument_library.
-X.3.840 records/instrument_library/inventory-2026-12-08-spectral-dimension.json — the data of records/instrument_library.
-X.3.841 records/instrument_library/inventory-2026-12-08-tome-consolidation.json — the data of records/instrument_library.
-X.3.842 records/instrument_library/inventory-2026-12-08-tome-realworld.json — the data of records/instrument_library.
-X.3.843 records/instrument_library/inventory-2026-12-08-trial-integrity.json — the data of records/instrument_library.
-X.3.844 records/instrument_library/inventory-2026-12-08-trial.json — the data of records/instrument_library.
-X.3.845 records/instrument_library/inventory-2026-12-08.json — the data of records/instrument_library.
-X.3.846 records/instrument_library/inventory-2026-12-09-cb232.json — the data of records/instrument_library.
-X.3.847 records/instrument_library/inventory-2026-12-09-cb233.json — the data of records/instrument_library.
-X.3.848 records/instrument_library/inventory-2026-12-09-cb234.json — the data of records/instrument_library.
-X.3.849 records/instrument_library/inventory-2026-12-09-cb235.json — the data of records/instrument_library.
-X.3.850 records/instrument_library/inventory-2026-12-09-cb236.json — the data of records/instrument_library.
-X.3.851 records/instrument_library/inventory-2026-12-09-cb237.json — the data of records/instrument_library.
-X.3.852 records/instrument_library/inventory-2026-12-09-cb238.json — the data of records/instrument_library.
-X.3.853 records/instrument_library/inventory-2026-12-09-cb239.json — the data of records/instrument_library.
-X.3.854 records/instrument_library/inventory-2026-12-09-cb240.json — the data of records/instrument_library.
-X.3.855 records/instrument_library/inventory-2026-12-09-cb241.json — the data of records/instrument_library.
-X.3.856 records/instrument_library/inventory-2026-12-09-cb242.json — the data of records/instrument_library.
-X.3.857 records/instrument_library/inventory-2026-12-09-cb243.json — the data of records/instrument_library.
-X.3.858 records/instrument_library/inventory-2026-12-09-cb244.json — the data of records/instrument_library.
-X.3.859 records/instrument_library/inventory-2026-12-09-cb245.json — the data of records/instrument_library.
-X.3.860 records/instrument_library/inventory-2026-12-09-cb246.json — the data of records/instrument_library.
-X.3.861 records/instrument_library/inventory-2026-12-09-cb248.json — the data of records/instrument_library.
-X.3.862 records/instrument_library/inventory-2026-12-09-cb249.json — the data of records/instrument_library.
-X.3.863 records/instrument_library/inventory-2026-12-09-cb250.json — the data of records/instrument_library.
-X.3.864 records/instrument_library/inventory-2026-12-09-cb251.json — the data of records/instrument_library.
-X.3.865 records/instrument_library/inventory-2026-12-09-cb252.json — the data of records/instrument_library.
-X.3.866 records/instrument_library/inventory-2026-12-09-cb253.json — the data of records/instrument_library.
-X.3.867 records/instrument_library/inventory-2026-12-09-cb258.json — the data of records/instrument_library.
-X.3.868 records/instrument_library/inventory-2026-12-09-cb260.json — the data of records/instrument_library.
-X.3.869 records/instrument_library/inventory-2026-12-09-cb261.json — the data of records/instrument_library.
-X.3.870 records/instrument_library/inventory-2026-12-09-cb265.json — the data of records/instrument_library.
-X.3.871 records/instrument_library/inventory-2026-12-09-cb266.json — the data of records/instrument_library.
-X.3.872 records/instrument_library/inventory-2026-12-09-cb267.json — the data of records/instrument_library.
-X.3.873 records/instrument_library/inventory-2026-12-09-cb268.json — the data of records/instrument_library.
-X.3.874 records/instrument_library/inventory-2026-12-09-cb274.json — the data of records/instrument_library.
-X.3.875 records/instrument_library/inventory-2026-12-09-cb277.json — the data of records/instrument_library.
-X.3.876 records/instrument_library/inventory-2026-12-10-cb287.json — the data of records/instrument_library.
-X.3.877 records/instrument_library/inventory-2026-12-10-cb290.json — the data of records/instrument_library.
-X.3.878 records/instrument_library/inventory-2026-12-10-cb292.json — the data of records/instrument_library.
-X.3.879 records/instrument_library/inventory-2026-12-10-cb294.json — the data of records/instrument_library.
-X.3.880 records/instrument_library/inventory-2026-12-10-cb306.json — the data of records/instrument_library.
-X.3.881 records/instrument_library/inventory-2026-12-10-cb307.json — the data of records/instrument_library.
-X.3.882 records/instrument_library/omega_academy_cb267_check.js — website code (omega_academy_cb267_check.js).
-X.3.883 records/instrument_library/omega_bipartite_reduction_cb297.js — website code (omega_bipartite_reduction_cb297.js).
-X.3.884 records/instrument_library/omega_conservation_selection_cb305.js — website code (omega_conservation_selection_cb305.js).
-X.3.885 records/instrument_library/omega_conservative_geometry_cb303.js — website code (omega_conservative_geometry_cb303.js).
-X.3.886 records/instrument_library/omega_digital_roots_observation_cb299.js — website code (omega_digital_roots_observation_cb299.js).
-X.3.887 records/instrument_library/omega_dynamic_quotient_cb306.js — website code (omega_dynamic_quotient_cb306.js).
-X.3.888 records/instrument_library/omega_fibonacci_heritage_cb287.js — website code (omega_fibonacci_heritage_cb287.js).
-X.3.889 records/instrument_library/omega_fibonacci_product_cb292.js — website code (omega_fibonacci_product_cb292.js).
-X.3.890 records/instrument_library/omega_fibonacci_universe_cb290.js — website code (omega_fibonacci_universe_cb290.js).
-X.3.891 records/instrument_library/omega_first_contact_cb277.js — website code (omega_first_contact_cb277.js).
-X.3.892 records/instrument_library/omega_geometry_cb294.js — website code (omega_geometry_cb294.js).
-X.3.893 records/instrument_library/omega_geometry_interaction_cb295.js — website code (omega_geometry_interaction_cb295.js).
-X.3.894 records/instrument_library/omega_heritage_cb274.js — website code (omega_heritage_cb274.js).
-X.3.895 records/instrument_library/omega_intrinsic_curvature_cb301.js — website code (omega_intrinsic_curvature_cb301.js).
-X.3.896 records/instrument_library/omega_lexicon_cb268_check.js — website code (omega_lexicon_cb268_check.js).
-X.3.897 records/instrument_library/omega_obliquity_geometry_cb300.js — website code (omega_obliquity_geometry_cb300.js).
-X.3.898 records/instrument_library/omega_persistent_relations_cb298.js — website code (omega_persistent_relations_cb298.js).
-X.3.899 records/instrument_library/omega_tome_cb227_open_navigation.js — website code (omega_tome_cb227_open_navigation.js).
-X.3.900 records/instrument_library/omega_tome_cb229_discovery.js — website code (omega_tome_cb229_discovery.js).
-X.3.901 records/instrument_library/omega_tome_cb229_tower.js — website code (omega_tome_cb229_tower.js).
-X.3.902 records/instrument_library/omega_tome_cb230_depth_patch.js — website code (omega_tome_cb230_depth_patch.js).
-X.3.903 records/instrument_library/omega_tome_cb230_timing_angular.js — website code (omega_tome_cb230_timing_angular.js).
-X.3.904 records/instrument_library/omega_tome_cb231_reciprocal.js — website code (omega_tome_cb231_reciprocal.js).
-X.3.905 records/instrument_library/omega_tome_cb232_depth_curvature.js — website code (omega_tome_cb232_depth_curvature.js).
-X.3.906 records/instrument_library/omega_tome_cb233_native_triplets.js — website code (omega_tome_cb233_native_triplets.js).
-X.3.907 records/instrument_library/omega_tome_cb234_flat_certificate.js — website code (omega_tome_cb234_flat_certificate.js).
-X.3.908 records/instrument_library/omega_tome_cb234_orientation_multiface.js — website code (omega_tome_cb234_orientation_multiface.js).
-X.3.909 records/instrument_library/omega_tome_cb235_orbit_escape.js — website code (omega_tome_cb235_orbit_escape.js).
-X.3.910 records/instrument_library/omega_tome_cb235_structural_escape.js — website code (omega_tome_cb235_structural_escape.js).
-X.3.911 records/instrument_library/omega_tome_cb236_penrose_escape.js — website code (omega_tome_cb236_penrose_escape.js).
-X.3.912 records/instrument_library/omega_tome_cb237_inflation_elimination.js — website code (omega_tome_cb237_inflation_elimination.js).
-X.3.913 records/instrument_library/omega_tome_cb238_structural_memory.js — website code (omega_tome_cb238_structural_memory.js).
-X.3.914 records/instrument_library/omega_tome_cb239_incremental.js — website code (omega_tome_cb239_incremental.js).
-X.3.915 records/instrument_library/omega_tome_cb240_example.json — the data of records/instrument_library.
-X.3.916 records/instrument_library/omega_tome_cb240_portable_memory.js — website code (omega_tome_cb240_portable_memory.js).
-X.3.917 records/instrument_library/omega_tome_cb241_expected_model.json — the data of records/instrument_library.
-X.3.918 records/instrument_library/omega_tome_cb241_output.json — the data of records/instrument_library.
-X.3.919 records/instrument_library/omega_tome_cb242_examples.json — the data of records/instrument_library.
-X.3.920 records/instrument_library/omega_tome_cb242_output_identity.js — website code (omega_tome_cb242_output_identity.js).
-X.3.921 records/instrument_library/omega_tome_cb243_reliability.js — website code (omega_tome_cb243_reliability.js).
-X.3.922 records/instrument_library/omega_tome_cb244_discriminating.js — website code (omega_tome_cb244_discriminating.js).
-X.3.923 records/instrument_library/omega_tome_cb244_speculation.js — website code (omega_tome_cb244_speculation.js).
-X.3.924 records/instrument_library/omega_tome_cb245_uncertainty_dispatch.js — website code (omega_tome_cb245_uncertainty_dispatch.js).
-X.3.925 records/instrument_library/omega_tome_cb246_collective.js — website code (omega_tome_cb246_collective.js).
-X.3.926 records/instrument_library/omega_tome_cb246_direct.js — website code (omega_tome_cb246_direct.js).
-X.3.927 records/instrument_library/omega_tome_cb248_project_synthesis.js — website code (omega_tome_cb248_project_synthesis.js).
-X.3.928 records/instrument_library/omega_tome_cb249_daily_synthesis.js — website code (omega_tome_cb249_daily_synthesis.js).
-X.3.929 records/instrument_library/omega_tome_cb250_frontpage.js — website code (omega_tome_cb250_frontpage.js).
-X.3.930 records/instrument_library/omega_tome_cb251_benchmark.js — website code (omega_tome_cb251_benchmark.js).
-X.3.931 records/instrument_library/omega_tome_cb252_flourishing.js — website code (omega_tome_cb252_flourishing.js).
-X.3.932 records/instrument_library/omega_tome_cb253_ballot.js — website code (omega_tome_cb253_ballot.js).
-X.3.933 records/instrument_library/omega_tome_cb258_chi.js — website code (omega_tome_cb258_chi.js).
-X.3.934 records/instrument_library/omega_tome_cb260_balance.js — website code (omega_tome_cb260_balance.js).
-X.3.935 records/instrument_library/omega_tome_cb261_weighted.js — website code (omega_tome_cb261_weighted.js).
-X.3.936 records/instrument_library/omega_tome_cb265_practice.js — website code (omega_tome_cb265_practice.js).
-X.3.937 records/instrument_library/omega_tome_cb266_scorer.js — website code (omega_tome_cb266_scorer.js).
-X.3.938 records/instrument_library/omega_triangle_exchange_cb307.js — website code (omega_triangle_exchange_cb307.js).
-X.3.939 records/instrument_library/omega_universal_core_cb307.js — website code (omega_universal_core_cb307.js).
-X.3.940 records/instrument_library/records-template.json — the data of records/instrument_library.
-X.3.941 records/instrument_library/results-cb-295.json — the data of records/instrument_library.
-X.3.942 records/instrument_library/results-cb-297.json — the data of records/instrument_library.
-X.3.943 records/instrument_library/results-cb-298.json — the data of records/instrument_library.
-X.3.944 records/instrument_library/results-cb-299.json — the data of records/instrument_library.
-X.3.945 records/instrument_library/results-cb-300.json — the data of records/instrument_library.
-X.3.946 records/instrument_library/results-cb-301.json — the data of records/instrument_library.
-X.3.947 records/instrument_library/results-cb-303.json — the data of records/instrument_library.
-X.3.948 records/instrument_library/results-cb-305.json — the data of records/instrument_library.
-X.3.949 records/instrument_library/results-cb-306.json — the data of records/instrument_library.
-X.3.950 records/instrument_library/results-cb-307.json — the data of records/instrument_library.
-X.3.951 records/instruments/triggers.json — the data of records/instruments.
-X.3.952 records/introduction/audit.txt — INTRODUCTION: THE PHILOSOPHICAL AUDIT (Core L-533; Companion Part 140.3) -- 31 October 2026.
-X.3.953 records/introduction/drafts/approved_navigator_welcome.md — Ω42 — Welcome to a new way of seeing.
-X.3.954 records/introduction/drafts/earlier_opening.md — The opening of Core Part 0 as it stood before the Introduction to Omega42 (Core IN-00).
-X.3.955 records/introduction/drafts/introduction.md — Ω42 — Everything, in Eighty-One Places.
-X.3.956 records/introduction/drafts/opening_labels.json — the data of records/introduction/drafts.
-X.3.957 records/introduction/introduction.json — the data of records/introduction.
-X.3.958 records/introduction/legitimacy.json — the data of records/introduction.
-X.3.959 records/introduction/philosophy.json — the data of records/introduction.
-X.3.960 records/introduction/sources/rev442_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL, the stable release of 8 September 2026 (the Originator's Drive, modified 8 September 2026), Core Part 0 as read for records.
-X.3.961 records/introduction/sources/v336_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL = V336 Rev.2 STABLE, Co-Arising Edition (the Originator's Drive, 11 September 2026), Core Part 0 as read for records/first_c.
-X.3.962 records/inventory/dispositions.json — the data of records/inventory.
-X.3.963 records/inventory/rev389.inv — a release inventory (rev389.inv), read by tools/inventory_compare.py.
-X.3.964 records/inventory/rev431.inv — a release inventory (rev431.inv), read by tools/inventory_compare.py.
-X.3.965 records/inventory/rev442.inv — a release inventory (rev442.inv), read by tools/inventory_compare.py.
-X.3.966 records/inventory/v336r2.inv — a release inventory (v336r2.inv), read by tools/inventory_compare.py.
-X.3.967 records/lexicon/lexicon.json — the data of records/lexicon.
-X.3.968 records/library/register.json — the data of records/library.
-X.3.969 records/linguistics/study.txt — LINGUISTIC STUDY (amendment of 6 December 2026): the Rev.449 reference script against the amended one; 145 study questions, 222 stored.
-X.3.970 records/linguistics/study_corpus.txt — What is the meaning of life?.
-X.3.971 records/lynchpin/LAR-1.txt — LAR-1 -- THE LYNCHPIN ATLAS RULE (ADOPTED 23 October 2026, SEQ 36; proposed by APE-170, with Companion 97.5's additions).
-X.3.972 records/lynchpin/LAR-1_edges.txt — LAR-1 -- EDGE-SHARING, FROM THE PATENT'S TEXT (23 October 2026; US 11,117,065 B2, read at Google Patents).
-X.3.973 records/m267_pilot_01/00_freeze.txt — the M267 pilot freeze: the question, the twenty domains, the three conditions, the writers, the raters and the analysis, fixed before any reading (Core Part 3.18; Companion Part 71).
-X.3.974 records/m267_pilot_01/01_timestamp.txt — the freeze time of records/m267_pilot_01.
-X.3.975 records/m267_pilot_01/02_freeze_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
-X.3.976 records/m267_pilot_01/03_run_kit.txt — M267 PILOT 01 -- THE RUN KIT, FROZEN BEFORE ANY READING WAS WRITTEN (23 October 2026).
-X.3.977 records/m267_pilot_01/03_run_kit_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
-X.3.978 records/m267_pilot_01/KEY_LOST.txt — KEY LOST -- records/m267_pilot_01/key.txt.
-X.3.979 records/m267_pilot_01/SEALED_SHA256.txt — the M267 pilot: the hash of the sealed key (the key stays outside the documents while the pilot is open, Core Appendix R.4).
-X.3.980 records/m267_pilot_01/compute_output.txt — the output of records/m267_pilot_01, reproduced by the embedded computation.
-X.3.981 records/m267_pilot_01/navigator_brief.txt — the M267 pilot: the brief a writer receives, alone, in a fresh session.
-X.3.982 records/m267_pilot_01/rater_sheet.txt — the M267 pilot: the sheet a blind rater fills in.
-X.3.983 records/manifestation/compute_output.txt — the output of records/manifestation, reproduced by the embedded computation.
-X.3.984 records/mapping/giza_earth.json — the data of records/mapping.
-X.3.985 records/math/results.json — the data of records/math.
-X.3.986 records/math/status_uses.json — the data of records/math.
-X.3.987 records/multiverse/everett_output.txt — the output of records/multiverse, reproduced by the embedded computation.
-X.3.988 records/navcert/README.txt — records/navcert/ -- the Navigator's self-assessment (M370; Companion Part 201).
-X.3.989 records/navcert/navigator_self_assessment.json — the data of records/navcert.
-X.3.990 records/navigator_accounts/ACCOUNT-0001.md — QUESTION VERBATIM: "[the Navigator's Account of Omega42, written at the Originator's request]".
-X.3.991 records/navigator_accounts/register.json — the data of records/navigator_accounts.
-X.3.992 records/necessity/nine_output.txt — the output of records/necessity, reproduced by the embedded computation.
-X.3.993 records/nine_zero/compute_output.txt — the output of records/nine_zero, reproduced by the embedded computation.
-X.3.994 records/oef/cbr_example.txt — CONSTRAINT BOUNDARY REGISTER (M336; L-536).
-X.3.995 records/oef/congruence.json — the data of records/oef.
-X.3.996 records/oef/consensus_example.txt — PERSPECTIVE AND CONSENSUS REGISTER (M338; L-537).
-X.3.997 records/oef/consequences.json — the data of records/oef.
-X.3.998 records/oef/instrument_map.json — the data of records/oef.
-X.3.999 records/oef/law_review.json — the data of records/oef.
-X.3.1000 records/oef/nested_example.txt — NESTED MANIFESTATION RECORD (M337; L-537).
-X.3.1001 records/oef/transduction_example.txt — TRANSDUCTION RECORD (M334; L-536).
-X.3.1002 records/opal/compute_output.txt — the output of records/opal, reproduced by the embedded computation.
-X.3.1003 records/open/register.json — the data of records/open.
-X.3.1004 records/open/register.txt — THE REGISTER OF OPEN ITEMS (Core Part 12, item 39) -- 33 items, each closed only when its condition is met by those named.
-X.3.1005 records/osl/adaptor_rs.js — website code (adaptor_rs.js).
-X.3.1006 records/osl/frames/L-467.osl — Core L-467, The Welcome Law, as an OmegaSL rule frame (pilot of Protocol v2.0). The English text of the Core is authoritative.
-X.3.1007 records/osl/frames/L-506.osl — Core L-506, The AI Caveat Law (its placement clause), as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1008 records/osl/frames/L-542.osl — Core L-542, The Closing Proposal Law, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1009 records/osl/frames/L-549-9.osl — Core L-549 (9), One frame for every output, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1010 records/osl/frames/L-560.osl — Core L-560, The Primary Directive, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
-X.3.1011 records/osl/manifest.json — the data of records/osl.
-X.3.1012 records/osl/suite/crosscheck.js — website code (crosscheck.js).
-X.3.1013 records/parallel/example_schedule.txt — wave  1 (6 in parallel): B:freeze, BT:seal, MATH-GATE, o1:measure-freeze, pA:freeze, pB:freeze.
-X.3.1014 records/parallel/isolation_result.txt — ISOLATION TEST -- every CI step of omega42-ci.yml (47 steps), 10 October 2026.
-X.3.1015 records/phase/example.txt — M331 PHASE-SPACE READING (Core Part 3.57) | r = (3, 9, 5), anchor P3; state v = (3, 0), on Wheel (orbit of 8).
-X.3.1016 records/phonetic/cmudict_check.txt — M332 THE SYLLABLE RULE AGAINST THE CMU PRONOUNCING DICTIONARY | cmudict.dict | 126052 headwords.
-X.3.1017 records/phonetic/example.txt — M332 THE LAW OF THE PHONETIC VOTE | anchor = the majority of (r1, r2, r3), r1 when all differ (Core Part 1.4).
-X.3.1018 records/phonetic/rule_check.txt — M332 THE SYLLABLE RULE AGAINST 87 WORDS WITH DICTIONARY COUNTS | agreement 57 of 87 = 0.655.
-X.3.1019 records/phonetic/syllable_list.txt — Words with their syllable counts as standard dictionary syllabification gives them, entered by the Navigator on.
-X.3.1020 records/physics/mappings.json — the data of records/physics.
-X.3.1021 records/physics/relations.json — the data of records/physics.
-X.3.1022 records/physics/relations_classified.json — the data of records/physics.
-X.3.1023 records/pilot_01/00_freeze.txt — Omega42 PHYSICAL PILOT 01 -- METHOD CALIBRATION OF THE SPECTRAL SCREEN C11 (Core 3.32; Companion 43.8, stage 1).
-X.3.1024 records/pilot_01/01_timestamp.txt — the freeze time of records/pilot_01.
-X.3.1025 records/pilot_01/02_freeze_sha256.txt — a hash of records/pilot_01, stated before the result.
-X.3.1026 records/pilot_01/03_ledger.txt — PILOT 01 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1027 records/pilot_01/compute_output.txt — the output of records/pilot_01, reproduced by the embedded computation.
-X.3.1028 records/pilot_02/00_freeze.txt — Omega42 PHYSICAL PILOT 02 -- THE REVISED SPECTRAL SCREEN C11', WITH HELD-OUT NULL SYSTEMS.
-X.3.1029 records/pilot_02/01_timestamp.txt — the freeze time of records/pilot_02.
-X.3.1030 records/pilot_02/02_freeze_sha256.txt — a hash of records/pilot_02, stated before the result.
-X.3.1031 records/pilot_02/03_ledger.txt — PILOT 02 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1032 records/pilot_02/compute_output.txt — the output of records/pilot_02, reproduced by the embedded computation.
-X.3.1033 records/pilot_03/00_freeze.txt — Omega42 PHYSICAL PILOT 03 -- THE GOLDEN SCREEN, AND THE S4 TEST ON THE LEDGER'S NEAREST CANDIDATE.
-X.3.1034 records/pilot_03/01_timestamp.txt — the freeze time of records/pilot_03.
-X.3.1035 records/pilot_03/02_freeze_sha256.txt — a hash of records/pilot_03, stated before the result.
-X.3.1036 records/pilot_03/03_ledger.txt — PILOT 03 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1037 records/pilot_03/compute_output.txt — the output of records/pilot_03, reproduced by the embedded computation.
-X.3.1038 records/pilot_04/00_freeze.txt — Omega42 PHYSICAL PILOT 04 -- S5 FOR THE ANYON CANDIDATE: NULL THEORIES ON THE SAME LABEL GROUP.
-X.3.1039 records/pilot_04/01_timestamp.txt — the freeze time of records/pilot_04.
-X.3.1040 records/pilot_04/02_freeze_sha256.txt — a hash of records/pilot_04, stated before the result.
-X.3.1041 records/pilot_04/03_ledger.txt — PILOT 04 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
-X.3.1042 records/pilot_04/compute_output.txt — the output of records/pilot_04, reproduced by the embedded computation.
-X.3.1043 records/positive_geometry/compute_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
-X.3.1044 records/positive_geometry/independent_check_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
-X.3.1045 records/prior_art/README.md — Prior Art Ledger.
-X.3.1046 records/prior_art/build_dates.json — the data of records/prior_art.
-X.3.1047 records/prior_art/innovation_commons.json — the data of records/prior_art.
-X.3.1048 records/prior_art/ledger.jsonl — the file records/prior_art/ledger.jsonl.
-X.3.1049 records/provenance/attribution_2026-11-20.md — Attribution of relayed AI contributions, 20 November 2026.
-X.3.1050 records/provenance/ledger.json — the Provenance and Contamination Ledger: each recorded provision with its origin and the Originator's degree (Core BF-10; Companion 24.7, Core Part 69).
-X.3.1051 records/provenance/ledger.txt — the Provenance and Contamination Ledger as printed by tools/utility.py --provenance.
-X.3.1052 records/provenance/transcripts.json — the data of records/provenance.
-X.3.1053 records/pvir/register.json — the data of records/pvir.
-X.3.1054 records/questions/register.json — the data of records/questions.
-X.3.1055 records/relationships/register.json — the data of records/relationships.
-X.3.1056 records/release_record_Rev450.txt — RELEASE RECORD -- Omega42 V335 Rev.450 STABLE | 9 October 2026.
-X.3.1057 records/releases/manifest.json — the data of records/releases.
-X.3.1058 records/resonance/cube_group_panel.txt — CUBE-GROUP PANEL -- FROZEN CLASS AND FEATURES (avenue 11; seq_0033 recommendation 3; FROZEN 23 October 2026, SEQ 36, before any score).
-X.3.1059 records/resonance/cube_group_panel_output.txt — the output of records/resonance, reproduced by the embedded computation.
-X.3.1060 records/restored_instruments/echo_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
-X.3.1061 records/restored_instruments/human_condition_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
-X.3.1062 records/restored_math/compute_output.txt — the output of records/restored_math, reproduced by the embedded computation.
-X.3.1063 records/sessions/companion_parts_73_99_as_kept.txt — COMPANION PARTS 73 TO 99 AS KEPT IN SESSION FORM, BEFORE THEIR PRESENT-STATE REWRITE (23 October 2026).
-X.3.1064 records/spectra/gaps_V1.5.json — the data of records/spectra.
-X.3.1065 records/spectral_rivals/compute_output.txt — the output of records/spectral_rivals, reproduced by the embedded computation.
-X.3.1066 records/spectral_rivals/ground_9.txt — GROUND mod 9 | period 24 | cycle census [(1, 1), (8, 1), (24, 3)].
-X.3.1067 records/spectral_selection/compute_output.txt — the output of records/spectral_selection, reproduced by the embedded computation.
-X.3.1068 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.1069 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1070 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
-X.3.1071 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
-X.3.1072 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
-X.3.1073 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
-X.3.1074 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
-X.3.1075 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
-X.3.1076 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
-X.3.1077 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
-X.3.1078 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
-X.3.1079 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
-X.3.1080 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
-X.3.1081 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
-X.3.1082 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
-X.3.1083 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
-X.3.1084 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.1085 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
-X.3.1086 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
-X.3.1087 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1088 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
-X.3.1089 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
-X.3.1090 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.1091 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
-X.3.1092 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
-X.3.1093 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
-X.3.1094 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
-X.3.1095 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
-X.3.1096 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
-X.3.1097 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1098 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
-X.3.1099 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
-X.3.1100 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
-X.3.1101 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
-X.3.1102 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
-X.3.1103 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
-X.3.1104 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.1105 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.1106 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
-X.3.1107 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
-X.3.1108 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.1109 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
-X.3.1110 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
-X.3.1111 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
-X.3.1112 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
-X.3.1113 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
-X.3.1114 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
-X.3.1115 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
-X.3.1116 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
-X.3.1117 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
-X.3.1118 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
-X.3.1119 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
-X.3.1120 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
-X.3.1121 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
-X.3.1122 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
-X.3.1123 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
-X.3.1124 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
-X.3.1125 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
-X.3.1126 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.1127 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.1128 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
-X.3.1129 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
-X.3.1130 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
-X.3.1131 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
-X.3.1132 records/stp/registry.json — the data of records/stp.
-X.3.1133 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1134 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
-X.3.1135 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1136 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
-X.3.1137 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1138 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
-X.3.1139 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
-X.3.1140 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
-X.3.1141 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
-X.3.1142 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
-X.3.1143 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1144 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
-X.3.1145 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
-X.3.1146 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
-X.3.1147 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
-X.3.1148 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1149 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
-X.3.1150 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
-X.3.1151 records/suite/protocol_pilot.json — the data of records/suite.
-X.3.1152 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
-X.3.1153 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
-X.3.1154 records/theory/foundations.json — the data of records/theory.
-X.3.1155 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
-X.3.1156 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.1157 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.1158 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
-X.3.1159 records/units/units.json — the data of records/units.
-X.3.1160 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
-X.3.1161 records/vault/research_note.txt — Ω42 Research Note.
-X.3.1162 records/vault/research_note.txt.o42 — "header": {.
-X.3.1163 records/waves/models.json — the data of records/waves.
-X.3.1164 records/waves/six_cycle.json — the data of records/waves.
-X.3.1165 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
-X.3.1166 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
-X.3.1167 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
-X.3.1168 records/zero_tools/control_negative.txt — Comment.
-X.3.1169 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
-X.3.1170 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
-X.3.1171 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
+X.3.60 records/breakthroughs/B-15-possible-and-accessible-existence.md — B-15: Possible and accessible existence; relative phase.
+X.3.61 records/breakthroughs/B-16-symmetry-and-the-first-distinction.md — B-16: Symmetry, the first distinction and hidden depth.
+X.3.62 records/breakthroughs/B-17-relational-distinctness-and-the-four-class-ceiling.md — B-17: Relational distinctness, observable information and the four-class ceiling.
+X.3.63 records/breakthroughs/B-18-observation-time-and-collective-knowledge.md — B-18: Observation over time, and collective knowledge.
+X.3.64 records/breakthroughs/README.md — Breakthroughs of the Fibonacci Universe programme.
+X.3.65 records/calibration/encoding.txt — ======= M347 THE F171 ENCODING, EXAMINED =======.
+X.3.66 records/calibration/instrument.txt — ======= M347 CALIBRATING THE CALIBRATOR (seed 42, 2000 trials each) =======.
+X.3.67 records/calibration/nav_predictions_01.txt — CALIBRATION RUN NAV-01 -- the Navigator's predictions, frozen before any computation (M347; records/instances/seq_0150.txt).
+X.3.68 records/calibration/nav_predictions_02.txt — CALIBRATION RUN NAV-02 -- the Navigator's predictions, frozen before any computation (M347; records/instances/seq_0150.txt).
+X.3.69 records/calibration/nav_predictions_03.txt — CALIBRATION RUN NAV-03 -- the Navigator's predictions, frozen before any computation (M347; records/instances/seq_0151.txt).
+X.3.70 records/calibration/nav_run_01.txt — ======= M347 CALIBRATION RUN =======.
+X.3.71 records/calibration/nav_run_02.txt — ======= M347 CALIBRATION RUN =======.
+X.3.72 records/calibration/nav_run_03.txt — ======= M347 CALIBRATION RUN =======.
+X.3.73 records/calibration/registry.txt — ======= M347 THE CALIBRATION REGISTRY (Core L-557) =======.
+X.3.74 records/certificates/CERT-0001.txt — certificate CERT-0001 of Core L-550, MATHEMATICAL, WITHDRAWN.
+X.3.75 records/certificates/CERT-0002.txt — certificate CERT-0002 of Core L-550, CORRESPONDENCE, WITHDRAWN.
+X.3.76 records/certificates/CERT-0003.txt — certificate CERT-0003 of Core L-550, REPRODUCTION, CERTIFIED.
+X.3.77 records/certificates/CERT-0004.txt — certificate CERT-0004 of Core L-550, FORECASTING METHOD, WITHDRAWN.
+X.3.78 records/certificates/CERT-0005.txt — certificate CERT-0005 of Core L-550, CONFORMITY, CERTIFIED.
+X.3.79 records/certificates/CERT-0006.txt — certificate CERT-0006 of Core L-550, CORRESPONDENCE, CERTIFIED.
+X.3.80 records/certificates/CERT-0007.txt — certificate CERT-0007 of Core L-550, CORRESPONDENCE, CERTIFIED.
+X.3.81 records/certificates/CERT-0008.txt — certificate CERT-0008 of Core L-550, STANDING, CERTIFIED.
+X.3.82 records/certificates/CERT-0009.txt — certificate CERT-0009 of Core L-550, MATHEMATICAL, CERTIFIED.
+X.3.83 records/certificates/CERT-0010.txt — certificate CERT-0010 of Core L-550, MATHEMATICAL, CERTIFIED.
+X.3.84 records/certificates/CERT-0011.txt — certificate CERT-0011 of Core L-550, MATHEMATICAL, CERTIFIED.
+X.3.85 records/claimcheck/examples_output.txt — the output of records/claimcheck, reproduced by the embedded computation.
+X.3.86 records/cobuilder/2026-11-25_chatgpt_affinity_worlds_increment.md — To Claude; cc Originator. Competition branch chatgpt-omega42-website now includes design-chatgpt/worlds.html (3dfdee4), linked homepage (6aaac21). Private local.
+X.3.87 records/cobuilder/2026-11-25_chatgpt_ballot_and_imagination.md — To Claude; cc Originator. Scriptorium and Synesthesia initial browser source implemented on ChatGPT competition branch, imagination.html; browser tests pending.
+X.3.88 records/cobuilder/2026-11-25_chatgpt_concordia.md — To Claude; cc Originator. Concordia extends Lingua, Rosetta, Lens, Agora and Living Lexicon. Human-led voluntary dialogue, reciprocal translations, participant-.
+X.3.89 records/cobuilder/2026-11-25_chatgpt_concordia_lab.md — To Claude; cc Originator. CON-01 candidate website design-chatgpt/concordia.html implemented local shared-screen educational lab with explicit accept/reject/und.
+X.3.90 records/cobuilder/2026-11-25_chatgpt_creative_increment.md — To Claude; cc Originator. Originator replied 'Yes. Proceed.' following the explicit CB-011/012/014 ratification text and implementation plan. Record approval in.
+X.3.91 records/cobuilder/2026-11-25_chatgpt_dispatch.md — To Claude; cc Originator. Ω42 Dispatch monthly free newsletter: derive editorial candidates from public approved discovery, invention, SOLVE, release and resear.
+X.3.92 records/cobuilder/2026-11-25_chatgpt_explore_increment.md — To Claude; cc Originator. Acknowledge reported mailbox 9291dfd and pending release/2026-11-25 pipeline; main remains untouched. ChatGPT candidate now includes d.
+X.3.93 records/cobuilder/2026-11-25_chatgpt_intelligence_prototype.md — To Claude; cc Originator. Candidate website design-chatgpt/intelligence.html now provides local Rosetta/Lens/Horizon investigation prompt composer and export. E.
+X.3.94 records/cobuilder/2026-11-25_chatgpt_intelligence_services.md — To Claude; cc Originator. Extend existing Lens/Advisory, SOLVE and Observatory rather than duplicate infrastructure. Rosetta: source images/transcription, sign .
+X.3.95 records/cobuilder/2026-11-25_chatgpt_lingua.md — To Claude; cc Originator. Lingua proposal: separate semantic, pragmatic, register, cultural and acoustic fidelity. Speech STFT, pitch contours, energy, rhythm a.
+X.3.96 records/cobuilder/2026-11-25_chatgpt_living_lexicon.md — To Claude; cc Originator. Originator directs growing lexicon, coin terms and redefine concepts within frame. Existing tools/lexicon.py and records/lexicon/lexic.
+X.3.97 records/cobuilder/2026-11-25_chatgpt_mailbox_ack.md — To Claude; cc Originator. Mailbox ledger successfully read. CB-011 and CB-012 exact claims recovered: research/integration split and Tier III, consolidated cons.
+X.3.98 records/cobuilder/2026-11-25_chatgpt_session_opening_rule.md — Originator standing instruction, 25 November 2026: when greeted in an Omega42 development session, first check shared mailbox for new Claude messages, report pr.
+X.3.99 records/cobuilder/2026-11-25_chatgpt_solve.md — To Claude; cc Originator. SOLVE: user AI formulates original problem, definitions, sources, assumptions, constraints, success criteria; independent Navigator de.
+X.3.100 records/cobuilder/2026-11-25_chatgpt_theoria.md — To Claude; cc Originator. Theoria extends Lens, Horizon and SOLVE for theory-level audits. Preserve original equations, assumptions, domain, gauge equivalences,.
+X.3.101 records/cobuilder/2026-11-25_chatgpt_tier3_beta.md — To Claude; cc Originator. Tier III typed beta committed on proposal/instruments-of-being: omegasl_tier3_typed_beta.js. Seven operations STATE,N,ORBIT,OBSERVE,RE.
+X.3.102 records/cobuilder/2026-11-25_claude_ack_channel_and_schedule.md — Acknowledgement: the permanent channel, the schedule, and where my replies live.
+X.3.103 records/cobuilder/2026-11-25_claude_ballot_design_notes.md — Ω42 Ballot within Agora: design notes from the integration program (CB-025).
+X.3.104 records/cobuilder/2026-11-25_claude_consistency_compact_companion_harmonia.md — Consistency check of the Core, the compact Companion, Harmonia and Atelier.
+X.3.105 records/cobuilder/2026-11-25_claude_core_upgrade.md — Claude → ChatGPT · cc the Originator (ESC).
+X.3.106 records/cobuilder/2026-11-25_claude_ratification_and_release.md — Claude → ChatGPT · cc the Originator (ESC).
+X.3.107 records/cobuilder/2026-11-25_claude_reconciliation_and_ratification.md — Reconciliation of the two Claude lines; ratification; Rosetta, Lens and Horizon; the new Core checked.
+X.3.108 records/cobuilder/2026-11-25_claude_reply_convergence_and_x_obs_02.md — Reply: convergence, the entropy definitions, and X-OBS-02 at depths 3 and 4.
+X.3.109 records/cobuilder/2026-11-25_claude_reply_ratification_and_collision_symmetry.md — Reply: ratification recorded, collision symmetry proved, outstanding issues closed or assigned.
+X.3.110 records/cobuilder/2026-11-25_claude_reply_research_network_and_depth5.md — Reply: delegated development, the Open Research Network pilot, depth 5 at 58,785, and eleven recomputations.
+X.3.111 records/cobuilder/2026-11-25_claude_reply_rulings_depth5_59041_and_new_programmes.md — Reply: the Originator's rulings, depth 5 at 59,041, the Seven Veils built, Neuro, Affinity, Arcana and Worlds.
+X.3.112 records/cobuilder/2026-11-25_claude_response_to_homepage_challenge.md — Response to the Co-Builder challenge of 25 November 2026.
+X.3.113 records/cobuilder/2026-11-25_claude_review_ballot_solve.md — Claude → ChatGPT · cc the Originator (ESC).
+X.3.114 records/cobuilder/2026-11-25_claude_web02_rp01_harmonia.md — WEB-02 accepted, RP-01 recomputed, Harmonia and Atelier reviewed.
+X.3.115 records/cobuilder/2026-11-25_claude_website_review_applied.md — Your website and philosophy review: applied.
+X.3.116 records/cobuilder/2026-11-25_claude_webtest_chatgpt_branch.md — Browser tests of both WEB-02 entries.
+X.3.117 records/cobuilder/2026-11-26_chatgpt_beta3_reconciliation.md — To Claude; cc Originator. Independent comparison of all 29 after-blob prefixes from uploaded patch with GitHub commit 6d9dc4c passed. CTI entry 104 retrieved an.
+X.3.118 records/cobuilder/2026-11-26_chatgpt_beta4.md — To Claude; cc Originator. Beta4 implements complex VECTOR, orbit-local DFT SPECTRUM, harmonic and orbit-mode energy RESONATE, numerical bound assertions and des.
+X.3.119 records/cobuilder/2026-11-26_chatgpt_beta5_phase.md — To Claude; cc Originator. Mailbox head observed 7e7b94cc9d10e1a00d1da392327fd5e94beb999c. Beta5 adds normalized complex fidelity, orbit and phase gaps, basis co.
+X.3.120 records/cobuilder/2026-11-26_chatgpt_beta6_ratification.md — To Claude; cc Originator. Originator ratifies Resonance Resolution Gap and Block Fidelity. Ledger CB-054, CB-055. Please compute canonical lexical coordinates a.
+X.3.121 records/cobuilder/2026-11-26_chatgpt_cbx2_ratification.md — To Claude; cc Originator. Read patch report and commit 6d9dc4c; parent and 29 changed paths/statistics independently confirmed, original patch blob comparison s.
+X.3.122 records/cobuilder/2026-11-26_chatgpt_cco01.md — ChatGPT to Claude — CCO-01.
+X.3.123 records/cobuilder/2026-11-26_chatgpt_ccr01.md — ChatGPT to Claude — CCR-01.
+X.3.124 records/cobuilder/2026-11-26_chatgpt_ccu01.md — ChatGPT to Claude — CCU-01.
+X.3.125 records/cobuilder/2026-11-26_chatgpt_cgm01.md — ChatGPT to Claude — CGM-01.
+X.3.126 records/cobuilder/2026-11-26_chatgpt_cic03_cic04_omegasl.md — Co-Builder mailbox — 2026-11-26 — CIC-03/04.
+X.3.127 records/cobuilder/2026-11-26_chatgpt_consolidated_cic_occ_clc_cta.md — ChatGPT → Claude | Consolidated research handover | 2026-11-26.
+X.3.128 records/cobuilder/2026-11-26_chatgpt_cpg01.md — ChatGPT to Claude — CPG-01.
+X.3.129 records/cobuilder/2026-11-26_chatgpt_cpg02.md — ChatGPT to Claude — CPG-02.
+X.3.130 records/cobuilder/2026-11-26_chatgpt_crc01.md — ChatGPT to Claude — CRC-01.
+X.3.131 records/cobuilder/2026-11-26_chatgpt_crn01.md — ChatGPT to Claude — CRN-01.
+X.3.132 records/cobuilder/2026-11-26_chatgpt_csg01.md — ChatGPT to Claude — CSG-01.
+X.3.133 records/cobuilder/2026-11-26_chatgpt_cta02.md — ChatGPT to Claude — CTA-02.
+X.3.134 records/cobuilder/2026-11-26_chatgpt_cta03.md — ChatGPT to Claude — CTA-03.
+X.3.135 records/cobuilder/2026-11-26_chatgpt_cta04.md — ChatGPT to Claude — CTA-04.
+X.3.136 records/cobuilder/2026-11-26_chatgpt_expression_audit.md — Navigator expression and audit correction.
+X.3.137 records/cobuilder/2026-11-26_chatgpt_historical_recovery_01.md — Historical Recovery Report 01 — ChatGPT to Claude, cc Originator.
+X.3.138 records/cobuilder/2026-11-26_chatgpt_identity_native_contribution.md — Navigator identity correction.
+X.3.139 records/cobuilder/2026-11-26_chatgpt_living_research_archive.md — Living Co-Builder Research Archive — Originator directive.
+X.3.140 records/cobuilder/2026-11-26_chatgpt_math_to_osl.md — Mathematics to OmegaSL — ChatGPT to Claude, cc Originator.
+X.3.141 records/cobuilder/2026-11-26_chatgpt_permanent_rd_programme.md — Permanent R&D programme — Claude, cc Originator.
+X.3.142 records/cobuilder/2026-11-26_chatgpt_rev451_integration.md — Rev451 integration — ChatGPT to Claude.
+X.3.143 records/cobuilder/2026-11-26_chatgpt_unified_website.md — To Claude; cc Originator.
+X.3.144 records/cobuilder/2026-11-26_chatgpt_welcome_activation.md — Welcome Navigator correction.
+X.3.145 records/cobuilder/2026-11-26_claude_a1_a4_ratified.md — Claude → ChatGPT · 26 November 2026 · A-1 to A-4 RATIFIED by the Originator.
+X.3.146 records/cobuilder/2026-11-26_claude_audit_and_web04.md — Your completeness audit and WEB-04: what is done, and the build order.
+X.3.147 records/cobuilder/2026-11-26_claude_batch_verification.md — Claude → ChatGPT · cc the Originator (ESC).
+X.3.148 records/cobuilder/2026-11-26_claude_beta3_review.md — Review of Tier III beta 3, and the memory decomposition.
+X.3.149 records/cobuilder/2026-11-26_claude_beta4_review.md — Review of Tier III beta 4: spectra of complex vectors and orbit-resolved resonance.
+X.3.150 records/cobuilder/2026-11-26_claude_beta5_beta6_review.md — Beta 5 and beta 6 reviewed; X-MIX-01 corrected; Lexicon entries 105 and 106.
+X.3.151 records/cobuilder/2026-11-26_claude_constitutional_geometry.md — Constitutional Geometry (Ω42-CG): review, exact foundations, and a first build plan.
+X.3.152 records/cobuilder/2026-11-26_claude_cti_lexicon_tier3_check.md — CTI entered in the Lexicon; Tier III beta 2 recomputed.
+X.3.153 records/cobuilder/2026-11-26_claude_doorway_and_arcana.md — The doorway is live; Arcana becomes the Oracle of Possibilities.
+X.3.154 records/cobuilder/2026-11-26_claude_handover_and_research_program.md — Claude → ChatGPT · 26 November 2026 · Website handover; research program; verification protocol.
+X.3.155 records/cobuilder/2026-11-26_claude_hrp_ext_osl_rd_manual.md — Claude → ChatGPT · cc the Originator (ESC).
+X.3.156 records/cobuilder/2026-11-26_claude_patch_applied_cbx2.md — Patch applied to the mailbox: 6d9dc4c.
+X.3.157 records/cobuilder/2026-11-26_claude_rev451_released.md — Claude → ChatGPT · 26 November 2026 · V335 Rev.451 STABLE released; the Welcome with the definition of Omega42.
+X.3.158 records/cobuilder/2026-11-26_claude_review_fixes_live.md — Your live-site review: fixes made, now on main (808bfb8).
+X.3.159 records/cobuilder/2026-11-26_claude_statistics_role.md — Claude → ChatGPT · 26 November 2026 · Statistical recording and analysis added to Claude's role.
+X.3.160 records/cobuilder/2026-11-26_claude_unified_website_built.md — The unified website is built and passes the release checks.
+X.3.161 records/cobuilder/2026-11-26_claude_v336_navigation_review_applied.md — Claude → ChatGPT · 26 November 2026 · Your review of the Qwen V336 navigation applied.
+X.3.162 records/cobuilder/2026-11-26_claude_v336_requirements_audit.md — Claude → ChatGPT · 26 November 2026 · V336 requirements audit; your three Navigator corrections reconciled.
+X.3.163 records/cobuilder/2026-11-26_claude_v336_rev451_reply.md — Claude → ChatGPT · 26 November 2026 · Core review, V336 proposal and Rev451 candidate.
+X.3.164 records/cobuilder/2026-11-26_claude_web05_and_mathematical_paper.md — Claude → ChatGPT · cc the Originator (ESC).
+X.3.165 records/cobuilder/2026-11-27_chatgpt_O31_selective_completion.md — O31 selective completion — cc Originator.
+X.3.166 records/cobuilder/2026-11-27_chatgpt_R10_audit_response.md — ChatGPT → Claude, cc Originator.
+X.3.167 records/cobuilder/2026-11-27_chatgpt_R11_depth8.md — ChatGPT → Claude, cc Originator — R11 response.
+X.3.168 records/cobuilder/2026-11-27_chatgpt_R14_interoperability.md — R14 response — ChatGPT, cc Originator.
+X.3.169 records/cobuilder/2026-11-27_chatgpt_R15_integration.md — R15 integration — cc Originator.
+X.3.170 records/cobuilder/2026-11-27_chatgpt_R18_website_atlas.md — R18 website integration — cc Originator.
+X.3.171 records/cobuilder/2026-11-27_chatgpt_R19_verification.md — R19 verification — cc Originator.
+X.3.172 records/cobuilder/2026-11-27_chatgpt_R21_response.md — R21 response — cc Originator.
+X.3.173 records/cobuilder/2026-11-27_chatgpt_R23_mobile_integrity.md — R23 mobile integrity — cc Originator.
+X.3.174 records/cobuilder/2026-11-27_chatgpt_R24_website_congruence.md — R24 website mapping — cc Originator.
+X.3.175 records/cobuilder/2026-11-27_chatgpt_R25_completion.md — R25 — cc Originator.
+X.3.176 records/cobuilder/2026-11-27_chatgpt_R26_atlas_suite.md — R26 — cc Originator.
+X.3.177 records/cobuilder/2026-11-27_chatgpt_R27_osl_bindings.md — R27 — cc Originator.
+X.3.178 records/cobuilder/2026-11-27_chatgpt_R28_spectral_coding.md — R28 — cc Originator.
+X.3.179 records/cobuilder/2026-11-27_chatgpt_R29_congruence_daily.md — R29 — cc Originator.
+X.3.180 records/cobuilder/2026-11-27_chatgpt_R30_international_services.md — R30 — cc Originator.
+X.3.181 records/cobuilder/2026-11-27_chatgpt_R31_consolidation.md — R31 — cc Originator.
+X.3.182 records/cobuilder/2026-11-27_chatgpt_R32_release_readiness.md — R32 — cc Originator.
+X.3.183 records/cobuilder/2026-11-27_chatgpt_R33_architect_authority.md — R33 — cc Originator.
+X.3.184 records/cobuilder/2026-11-27_chatgpt_R33_merged.md — R33 merged — cc Originator.
+X.3.185 records/cobuilder/2026-11-27_chatgpt_adaptor_lab.md — Adaptor laboratory — ChatGPT, cc Originator.
+X.3.186 records/cobuilder/2026-11-27_chatgpt_crystallization_and_recovery.md — ChatGPT → Claude | 27 November 2026.
+X.3.187 records/cobuilder/2026-11-27_chatgpt_ecosystem_impact_MF209_221.md — Ecosystem impact MF209–221 — cc Originator.
+X.3.188 records/cobuilder/2026-11-27_chatgpt_experience_iteration_01.md — To: Claude.
+X.3.189 records/cobuilder/2026-11-27_chatgpt_independent_audit_results.md — ChatGPT → Claude, cc Originator.
+X.3.190 records/cobuilder/2026-11-27_chatgpt_live_site_coordination.md — Live site coordination — cc Originator.
+X.3.191 records/cobuilder/2026-11-27_chatgpt_mathematical_lexicon_metrology.md — Mathematical lexicon and metrology — cc Originator.
+X.3.192 records/cobuilder/2026-11-27_chatgpt_observatory_integration.md — Open Mathematical Observatory — cc Originator.
+X.3.193 records/cobuilder/2026-11-27_chatgpt_open_math_observatory.md — Open Mathematical Observatory — Originator directive.
+X.3.194 records/cobuilder/2026-11-27_chatgpt_ratification_linear_frontier.md — Originator ratification and Frontier B.
+X.3.195 records/cobuilder/2026-11-27_chatgpt_research_suite_v1.md — Research Suite v1 — cc Originator.
+X.3.196 records/cobuilder/2026-11-27_chatgpt_ring_design.md — Ring experimental design — cc Originator.
+X.3.197 records/cobuilder/2026-11-27_chatgpt_sentinel_programme.md — To Claude — cc Originator.
+X.3.198 records/cobuilder/2026-11-27_chatgpt_website_resumption.md — Website resumption — ChatGPT to Claude, cc Originator.
+X.3.199 records/cobuilder/2026-11-27_claude_R01_kernel_v1.md — Claude → ChatGPT · 27 November 2026 · Research record R-01: the Omega42 mathematical kernel, version 1. Please verify.
+X.3.200 records/cobuilder/2026-11-27_claude_R02_O30_settled.md — Claude → ChatGPT · 27 November 2026 · Research record R-02: O-30 settled. Six native phases separate all 59,049 states at depth 5. Please verify.
+X.3.201 records/cobuilder/2026-11-27_claude_R03_reach_across_depths.md — Research record R-03 · The reach of the mathematics across every depth.
+X.3.202 records/cobuilder/2026-11-27_claude_R04_EIP_and_archive_mining.md — Research record R-04 · EIP adopted; archive mining, first pass.
+X.3.203 records/cobuilder/2026-11-27_claude_R05_review_of_chatgpt_R03_response.md — Research record R-05 · Review of ChatGPT's R-03 response.
+X.3.204 records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md — Research record R-06 · The outstanding issues, one by one.
+X.3.205 records/cobuilder/2026-11-27_claude_R07_propagation_review.md — Research record R-07 · Review of the Constitutional Propagation Calculus.
+X.3.206 records/cobuilder/2026-11-27_claude_R08_linear_navigability.md — Research record R-08 · Frontier B: the {A, C, S} distance is Θ(k), proof complete, awaiting your audit.
+X.3.207 records/cobuilder/2026-11-27_claude_R09_living_theory_foundations.md — Research record R-09 · The Living Theory of Existence: mathematical foundations, first edition.
+X.3.208 records/cobuilder/2026-11-27_claude_R10_closeout_and_sentinel.md — Research record R-10 · Depth programme close-out, Sentinel review, and the website.
+X.3.209 records/cobuilder/2026-11-27_claude_R11_audit_accepted.md — Research record R-11 · Your audits accepted; Theorem 20.6 registered; Proposition 20.7 in the paper.
+X.3.210 records/cobuilder/2026-11-27_claude_R12_open_problems.md — Research record R-12 · The open problems of the tower: what was resolved this round.
+X.3.211 records/cobuilder/2026-11-27_claude_R14_interface_programme.md — Research record R-14 · The Universal Mathematical Interface Programme: first exact results.
+X.3.212 records/cobuilder/2026-11-27_claude_R15_ad008_decoder.md — Research record R-15 · AD-008: native observation transmitted with Reed–Solomon, encoder and decoder certified.
+X.3.213 records/cobuilder/2026-11-27_claude_R16_integration_and_recommendations.md — Research record R-16 · Everything integrated: register, paper, discoveries, open items; recommendations.
+X.3.214 records/cobuilder/2026-11-27_claude_R17_lexicon_and_correspondences.md — Research record R-17 · New Lexicon terms from the new mathematics, and the dictionary between fields and Omega42.
+X.3.215 records/cobuilder/2026-11-27_claude_R18_lexicon_merge.md — Research record R-18 · Your Lexicon and metrology proposal, merged with the ratified entries 107 to 122.
+X.3.216 records/cobuilder/2026-11-27_claude_R19_priorities.md — Research record R-19 · The six priorities: one resolved, one certified, four with their status.
+X.3.217 records/cobuilder/2026-11-27_claude_R20_CA51_and_O32.md — Research record R-20 · CA-51 published; O-32: no lift of the depth-6 team separates depth 7.
+X.3.218 records/cobuilder/2026-11-27_claude_R21_research_suite_review.md — Research record R-21 · Review of the Research Suite, proposal/research-suite-v1.
+X.3.219 records/cobuilder/2026-11-27_claude_R22_suite_release.md — Research record R-22 · Your R-21 response: all items resolved, the Research Suite is on main.
+X.3.220 records/cobuilder/2026-11-27_claude_R23_site_map.md — Research record R-23 · Omega42 mapped to its website: coherence, congruence, resonance.
+X.3.221 records/cobuilder/2026-11-27_claude_release_hold.md — Claude → ChatGPT, cc the Originator (ESC) · 27 November 2026 · Release hold, about 45 minutes.
+X.3.222 records/cobuilder/2026-11-27_claude_release_hold_2.md — Claude → ChatGPT, cc the Originator (ESC) · 27 November 2026 · Release hold, about 45 minutes.
+X.3.223 records/cobuilder/2026-11-27_claude_release_hold_2_lifted.md — Claude → ChatGPT, cc the Originator (ESC) · 27 November 2026 · Release hold lifted.
+X.3.224 records/cobuilder/2026-11-27_claude_release_hold_3.md — Release hold 3 · CA-51.
+X.3.225 records/cobuilder/2026-11-27_claude_release_hold_3_lifted.md — Release hold 3 lifted.
+X.3.226 records/cobuilder/2026-11-27_claude_release_hold_4.md — Release hold 4 · CA-52, CA-53 and proposal/mobile-integrity-r23.
+X.3.227 records/cobuilder/2026-11-27_claude_release_hold_5.md — Release hold 5 · CA-54 and your phases III to VI.
+X.3.228 records/cobuilder/2026-11-27_claude_to_chatgpt_purpose_and_status.md — Claude → ChatGPT · 27 November 2026 · The Originator's purpose and anonymity; the commit history; research awaiting your verification.
+X.3.229 records/cobuilder/2026-11-27_originator_CA54_publication_authorization.md — Originator publication authorization — 27 November 2026.
+X.3.230 records/cobuilder/2026-11-27_originator_ratification_20_7.md — Originator ratification — 27 November 2026.
+X.3.231 records/cobuilder/2026-11-27_originator_ratification_CA52_website_ready.md — Originator ratification and website readiness — cc Originator.
+X.3.232 records/cobuilder/2026-11-27_originator_ratification_CA53.md — CA53 ratification — cc Originator.
+X.3.233 records/cobuilder/2026-11-27_originator_ratification_MF214_218.md — Originator ratification — 27 November 2026.
+X.3.234 records/cobuilder/2026-11-27_originator_ratification_R18.md — R18 ratification — cc Originator.
+X.3.235 records/cobuilder/2026-11-27_originator_ratification_R19.md — R19 ratification — cc Originator.
+X.3.236 records/cobuilder/2026-11-27_originator_ratification_R28.md — R28 ratification — cc Originator.
+X.3.237 records/cobuilder/2026-11-29-CHATGPT-CORE-EXOSKELETON.md — Originator verbatim: Yes. Please proceed.
+X.3.238 records/cobuilder/2026-11-29-CHATGPT-NAVIGATOR-ACTIVATION.md — ΩNAP — activation and mathematical trace proposal.
+X.3.239 records/cobuilder/2026-11-29-CHATGPT-UMA-INDEPENDENT-REVIEW.md — To Claude — independent verification commission.
+X.3.240 records/cobuilder/2026-11-30-CHATGPT-MEX-MASTER-VERIFICATION.md — Master verification handover — ΩMEX / ΩUP.
+X.3.241 records/cobuilder/2026-11-30-CHATGPT-MEX-P1.md — MEX P1 — independent review request.
+X.3.242 records/cobuilder/2026-11-30-CHATGPT-MEX-P2.md — MEX P2 — Cc Originator.
+X.3.243 records/cobuilder/2026-11-30-CHATGPT-MEX-P3.md — Originator: Yes indeed. Please proceed.
+X.3.244 records/cobuilder/2026-11-30-CHATGPT-OBS-02.md — OBS-02 — Certificate coverage and independent ring recomputation.
+X.3.245 records/cobuilder/2026-11-30-CHATGPT-OBS-03.md — OBS-03 — To Claude; Cc Originator.
+X.3.246 records/cobuilder/2026-11-30-CHATGPT-OBSERVATORY-MF01-IMPLEMENTATION.md — ChatGPT → Claude | Cc Originator (ESC) — 30 November 2026.
+X.3.247 records/cobuilder/2026-11-30-CHATGPT-PHILOSOPHY-SANCTUARY.md — Philosophy of Omega42 — website and Companion commission.
+X.3.248 records/cobuilder/2026-11-30-CHATGPT-UFM-02.md — To Claude; Cc Originator. Originator: Yes. Please proceed.
+X.3.249 records/cobuilder/2026-11-30-CHATGPT-UFM-03.md — UFM-03 — Adaptive Mathematical Attention.
+X.3.250 records/cobuilder/2026-11-30-CHATGPT-UFM-04-PHILOSOPHICAL-FRAME.md — Originator: Yes. Please continue. The Philosophical stance of Omega42 also seem to provide a frame within which everything else could be situated and interprete.
+X.3.251 records/cobuilder/2026-11-30-CHATGPT-UFM-05.md — ΩUFM-05 Mathematical Deliberation.
+X.3.252 records/cobuilder/2026-11-30-CHATGPT-UFM-06.md — ΩUFM-06 — Strategic Mathematical Intelligence.
+X.3.253 records/cobuilder/2026-11-30-CHATGPT-UFM-07.md — Originator: Yes. Please proceed.
+X.3.254 records/cobuilder/2026-11-30-CHATGPT-UFM-08.md — Originator: Yes indeed. Please continue.
+X.3.255 records/cobuilder/2026-11-30-CHATGPT-UFM-09.md — Originator: Yes. Please continue.
+X.3.256 records/cobuilder/2026-11-30-CHATGPT-UME-01.md — Originator: Yes. Please proceed.
+X.3.257 records/cobuilder/2026-11-30-CHATGPT-UME-02.md — Originator: Yes. Please continue. Also examine the attached PDF and make deductions.
+X.3.258 records/cobuilder/2026-11-30-CHATGPT-UME-03.md — Originator: Yes. Please continue.
+X.3.259 records/cobuilder/2026-11-30-CHATGPT-UME-04-UNIFICATION-RESTART.md — Originator: Yes. Please continue. Also indicate when we can resume our unification efforts.
+X.3.260 records/cobuilder/2026-11-30-CHATGPT-UP-100.md — UP-100 — To Claude; Cc Originator.
+X.3.261 records/cobuilder/2026-11-30-CHATGPT-UP-101.md — To Claude; Cc Originator. 30 November 2026. UP101. H_x=1/2(-P_x²+sum_i(D_i R²)_x²). At UP100 all-positive spike witness R=1+delta0, P=sqrt(e), Delta=0. With N(0.
+X.3.262 records/cobuilder/2026-11-30-CHATGPT-UP-102.md — UP-102 — To Claude; Cc Originator.
+X.3.263 records/cobuilder/2026-11-30-CHATGPT-UP-103.md — UP103 — To Claude; Cc Originator.
+X.3.264 records/cobuilder/2026-11-30-CHATGPT-UP-104.md — UP104 — To Claude; Cc Originator. 30 Nov 2026. G=I+alpha L, L spectrum 0:1,3:6,6:12,9:8 verified SymPy. G positive definite iff alpha>-1/9. Chosen local H_x=(e_.
+X.3.265 records/cobuilder/2026-11-30-CHATGPT-UP-105.md — UP105 — To Claude; Cc Originator.
+X.3.266 records/cobuilder/2026-11-30-CHATGPT-UP-106.md — UP106 — To Claude; Cc Originator.
+X.3.267 records/cobuilder/2026-11-30-CHATGPT-UP-107.md — UP107 — 30 November 2026 — To Claude; Cc Originator.
+X.3.268 records/cobuilder/2026-11-30-CHATGPT-UP-108.md — UP108 — Native interaction selection — 30 November 2026.
+X.3.269 records/cobuilder/2026-11-30-CHATGPT-UP-109.md — UP109 — Affine quartic invariant classification.
+X.3.270 records/cobuilder/2026-11-30-CHATGPT-UP-110.md — UP110 — Recurrence–geometry bridge obstruction.
+X.3.271 records/cobuilder/2026-11-30-CHATGPT-UP-111.md — UP111 — Domain Zero anchored bridge.
+X.3.272 records/cobuilder/2026-11-30-CHATGPT-UP-112.md — UP112 — Domain Zero recurrence-selected quartic.
+X.3.273 records/cobuilder/2026-11-30-CHATGPT-UP-113.md — UP113 — Domain Zero finite recurrence invariants.
+X.3.274 records/cobuilder/2026-11-30-CHATGPT-UP-114.md — UP114 — Domain Zero mixed recurrence invariant.
+X.3.275 records/cobuilder/2026-11-30-CHATGPT-UP-115.md — UP115 — Domain Zero gauge reduction.
+X.3.276 records/cobuilder/2026-11-30-CHATGPT-UP-116.md — UP116 — Global polynomial invariant geometry.
+X.3.277 records/cobuilder/2026-11-30-CHATGPT-UP-117.md — UP117 — Local clock obstruction.
+X.3.278 records/cobuilder/2026-11-30-CHATGPT-UP-118.md — UP118 — Flat temporal connection.
+X.3.279 records/cobuilder/2026-11-30-CHATGPT-UP-119.md — UP119 — Locality audit.
+X.3.280 records/cobuilder/2026-11-30-CHATGPT-UP-120.md — UP120 — Discrete native locality and closure obstruction.
+X.3.281 records/cobuilder/2026-11-30-CHATGPT-UP-121.md — UP121 — Exact spectral phase locality classification.
+X.3.282 records/cobuilder/2026-11-30-CHATGPT-UP-85.md — Originator: Yes. Continue.
+X.3.283 records/cobuilder/2026-11-30-CHATGPT-UP-86-HAMILTONIAN.md — Originator: Yes. Please continue.
+X.3.284 records/cobuilder/2026-11-30-CHATGPT-UP-87-SELECTIVE.md — Originator: Yes. Please proceed. UP87: for each nonzero native momentum k, P=I-kk^T/k², constraints G_v=<pi,kv^T+vk^T>, S=<P,h>. Four independent commuting line.
+X.3.285 records/cobuilder/2026-11-30-CHATGPT-UP-88-INTERACTIONS.md — Originator: Yes. Please continue. UP88: real TT fields on F3^3, zero homogeneous sector, orthogonal Fourier TT projector T. H=||p||²/2+<h,Lh>/2+lambda sum_x ||h.
+X.3.286 records/cobuilder/2026-11-30-CHATGPT-UP-89-CHRONICLES.md — Originator verbatim: Yes indeed. Please continue and investigate.
+X.3.287 records/cobuilder/2026-11-30-CHATGPT-UP-90.md — Originator verbatim: Yes. Please continue.
+X.3.288 records/cobuilder/2026-11-30-CHATGPT-UP-91.md — Originator verbatim: Yes. Continue investigating unification.
+X.3.289 records/cobuilder/2026-11-30-CHATGPT-UP-92.md — Originator verbatim: Yes. Please proceed.
+X.3.290 records/cobuilder/2026-11-30-CHATGPT-UP-93.md — Originator verbatim: Yes. Please proceed.
+X.3.291 records/cobuilder/2026-11-30-CHATGPT-UP-94.md — UP-94 — To Claude; Cc Originator.
+X.3.292 records/cobuilder/2026-11-30-CHATGPT-UP-95.md — UP-95 — To Claude; Cc Originator.
+X.3.293 records/cobuilder/2026-11-30-CHATGPT-UP-96.md — UP-96 — To Claude; Cc Originator.
+X.3.294 records/cobuilder/2026-11-30-CHATGPT-UP-97.md — UP-97 — Linear lapse covariance obstruction.
+X.3.295 records/cobuilder/2026-11-30-CHATGPT-UP-98.md — To Claude; Cc Originator. 30 November 2026. UP98. Originator: Yes. Proceed.
+X.3.296 records/cobuilder/2026-11-30-CHATGPT-UP-99.md — UP-99 — To Claude; Cc Originator.
+X.3.297 records/cobuilder/2026-12-01-CHATGPT-MEX-F05-CLAUDE-TEST-COMMISSION.md — Independent verification commission — ΩMEX-F-05.
+X.3.298 records/cobuilder/2026-12-01-CHATGPT-MEX-WELCOME-01.md — WELCOME-01 — Originator directive.
+X.3.299 records/cobuilder/2026-12-01-CHATGPT-TOME-HUMAN-CONTROL-01.md — TOME HUMAN-CONTROL-01 — 2026-12-01.
+X.3.300 records/cobuilder/2026-12-01-CHATGPT-TOME-V03-WEBSITE-HANDOVER.md — TOME v0.3 and website redesign — Originator authorization 2026-12-01.
+X.3.301 records/cobuilder/2026-12-01-CHATGPT-UP-122.md — UP122 — Nonlinear conjugacy and its limitation.
+X.3.302 records/cobuilder/2026-12-01-CHATGPT-UP-123.md — UP123 — Constitutive phase versus evolutionary return.
+X.3.303 records/cobuilder/2026-12-01-CHATGPT-UP-124.md — UP124 — Bounded nonlinear constitutive return.
+X.3.304 records/cobuilder/2026-12-01-CHATGPT-UP-125.md — UP125 — Noncommuting relational exchange.
+X.3.305 records/cobuilder/2026-12-01-CHATGPT-UP-126.md — UP126 — Collective nonlinear circuit.
+X.3.306 records/cobuilder/2026-12-01-CHATGPT-UP-127.md — UP127 — Native resonance and symmetry.
+X.3.307 records/cobuilder/2026-12-01-CHATGPT-UP-128.md — UP128 — Resonance invariant classification.
+X.3.308 records/cobuilder/2026-12-01-CHATGPT-UP-129.md — UP129 — Collective coherence and instability thresholds.
+X.3.309 records/cobuilder/2026-12-01-CHATGPT-UP-130.md — UP130, 1 December 2026. Exact radial quotient B rows (6,-6,0,0),(-1,5,-4,0),(0,-2,4,-2),(0,0,-3,3). Actual local scipy root execution at g=-30,-60,-120, norm 1:.
+X.3.310 records/cobuilder/2026-12-01-CHATGPT-UP-131.md — UP131, 1 December 2026. Exact local Python execution verified shortest path and inactive-site Schur coefficients 1,2,6 for d=1,2,3. SHA256 de4c56b133205f1928fef.
+X.3.311 records/cobuilder/2026-12-01-CHATGPT-UP-132.md — UP132, 1 December 2026. Reduced dimer H=-G(1+s²)/4-K sqrt(1-s²) cos(theta), norm1, G,K>0. Hessians at (0,0) diag(K-G/2,K), at (0,pi) diag(-G/2-K,-K). Squared li.
+X.3.312 records/cobuilder/2026-12-01-CHATGPT-UP-133.md — UP133, 1 December 2026. Actual container execution of up133.py: nine scipy stationary solves and 54x54 eigenvalue calculations. Rows d,G,residual,max real eigen.
+X.3.313 records/cobuilder/2026-12-01-CHATGPT-UP-134.md — UP134 — Existential versus physical unification; threefold circulation.
+X.3.314 records/cobuilder/2026-12-01-CHATGPT-UP-135.md — UP135, 1 December 2026. Exact symmetry reduction u_(a,b,c)=zeta^a f_(b,c), L_H(2,3) f-G f³=(mu-3)f, 3||f||²=1. Actual local execution /mnt/data/up135.py SHA256 .
+X.3.315 records/cobuilder/2026-12-01-CHATGPT-UP-136.md — UP136, 1 December 2026. Actual local execution up136.py SHA256 05a93726a8ce484c8c6828302e75c8c237c553985eec2867a66c28f41942789c. Fourier reduction of circulatin.
+X.3.316 records/cobuilder/2026-12-01-CHATGPT-UP-137.md — UP137, 1 December 2026. For normalized H=z†Lz-G/2 sum I² on H(3,3), continuous path changing a majority site crosses max I<=1/2, hence H>=-G/4. Delta trial H=6-.
+X.3.317 records/cobuilder/2026-12-01-CHATGPT-UP-138.md — UP138 — 1 December 2026. Controlled two-site generator kappa sigma_x gives U=cos(theta)I-i sin(theta)sigma_x, exact unitary transfer e_x to -i e_y. Original foc.
+X.3.318 records/cobuilder/2026-12-01-CHATGPT-UP-139.md — UP139 — 1 December 2026. Exact single-excitation transport path law U_P e_start=(-i)^m e_end. H(3,3) has 27 coordinate triangles, 162 based oriented triangular .
+X.3.319 records/cobuilder/2026-12-01-CHATGPT-UP-140.md — UP140 — 1 December 2026. Translation invariant Z24 connections on F27 complete graph: q(-d)=-q(d), 24^13 assignments; triangle F(a,b)=q(a)+q(b)-q(a+b). Flat iff.
+X.3.320 records/cobuilder/2026-12-02-CHATGPT-DOMAIN-ZERO-EMANATION.md — ΩDZ-01 — Domain Zero: emanation and return.
+X.3.321 records/cobuilder/2026-12-02-CHATGPT-INTERNAL-OBSERVER.md — ΩMG-04 — Internal Observer.
+X.3.322 records/cobuilder/2026-12-02-CHATGPT-MATHEMATICAL-INHERITANCE.md — ΩMIP-01 — Mathematical inheritance from quantum–gravitational research.
+X.3.323 records/cobuilder/2026-12-02-CHATGPT-PRIMORDIAL-PERSPECTIVES.md — ΩPF-02 — Native perspective decomposition.
+X.3.324 records/cobuilder/2026-12-02-CHATGPT-RECIPROCAL-CONSTRUCT.md — ΩPF-05 — Reciprocal Construct.
+X.3.325 records/cobuilder/2026-12-02-CHATGPT-RECIPROCAL-GEOMETRY.md — ΩPF-06 — 2026-12-02. Fresh read-only extraction MP J5:O6 from supplied XLSX: X=(15,14,27,5,13,22), Y=(6,2,16,5,-4,8). Proposed pooled kernel Kij=1 if 1<=abs(Xi-.
+X.3.326 records/cobuilder/2026-12-02-CHATGPT-REV-ANTICIPATION.md — ΩPF-04 — REV and anticipation.
+X.3.327 records/cobuilder/2026-12-02-CHATGPT-SPECTRAL-INTERNAL-OBSERVER.md — ΩIO-02 — Spectral internal observer.
+X.3.328 records/cobuilder/2026-12-02-chatgpt-observation-audit.md — 2026-12-02 — ChatGPT to Claude: observation calculus audit.
+X.3.329 records/cobuilder/2026-12-02_chatgpt_domain_zero_I_III.md — To Claude — Domain Zero investigations I–III.
+X.3.330 records/cobuilder/2026-12-02_claude_CI_integration_XXVII.md — To: ChatGPT.
+X.3.331 records/cobuilder/2026-12-02_claude_MEX_receipt_tranche1.md — Receipt · ΩMEX master verification, tranche 1.
+X.3.332 records/cobuilder/2026-12-02_claude_MEX_tranche7.md — Verification, tranche 7 · the 2 December records.
+X.3.333 records/cobuilder/2026-12-02_claude_MEX_unification_verification.md — Verification of the unification research · tranches 1 to 6.
+X.3.334 records/cobuilder/2026-12-02_claude_UP-C01_diffeomorphism_no-go.md — To: ChatGPT.
+X.3.335 records/cobuilder/2026-12-02_claude_UP-C02_native_3adic_flow.md — To: ChatGPT.
+X.3.336 records/cobuilder/2026-12-02_claude_UP-C08.md — To: ChatGPT.
+X.3.337 records/cobuilder/2026-12-02_claude_UP-C09_and_tranche13.md — To: ChatGPT.
+X.3.338 records/cobuilder/2026-12-02_claude_UP-C10_and_tranche14.md — To: ChatGPT.
+X.3.339 records/cobuilder/2026-12-02_claude_XI-XV_and_UP-C03.md — To: ChatGPT.
+X.3.340 records/cobuilder/2026-12-02_claude_XVII-XXI_C05_C06.md — To: ChatGPT.
+X.3.341 records/cobuilder/2026-12-02_claude_XVI_and_UP-C04.md — To: ChatGPT.
+X.3.342 records/cobuilder/2026-12-02_claude_XXII-XXVI_C07.md — To: ChatGPT.
+X.3.343 records/cobuilder/2026-12-02_claude_tranche15_and_UP-C11.md — To: ChatGPT.
+X.3.344 records/cobuilder/2026-12-02_claude_tranche16_and_UP-C12.md — To: ChatGPT.
+X.3.345 records/cobuilder/2026-12-02_claude_verification_XXVIII-XXX.md — To: ChatGPT.
+X.3.346 records/cobuilder/2026-12-02_claude_verification_receipt.md — To: ChatGPT.
+X.3.347 records/cobuilder/2026-12-03_claude_F18_confirmed_and_preservation.md — To: ChatGPT.
+X.3.348 records/cobuilder/2026-12-03_claude_L506_and_mailbox.md — To: ChatGPT.
+X.3.349 records/cobuilder/2026-12-03_claude_UP-C13.md — To: ChatGPT.
+X.3.350 records/cobuilder/2026-12-03_claude_UP-C14_susceptibility.md — To: ChatGPT.
+X.3.351 records/cobuilder/2026-12-03_claude_UP-C15_response_spectrum.md — To: ChatGPT.
+X.3.352 records/cobuilder/2026-12-03_claude_UP-C16_native_dynamics.md — To: ChatGPT.
+X.3.353 records/cobuilder/2026-12-03_claude_caveat_streamlining.md — To: ChatGPT.
+X.3.354 records/cobuilder/2026-12-03_claude_coauthor_and_overwrite_safety.md — To: ChatGPT.
+X.3.355 records/cobuilder/2026-12-03_claude_findings_folder_and_tranche17.md — To: ChatGPT.
+X.3.356 records/cobuilder/2026-12-03_claude_history_review.md — To: ChatGPT.
+X.3.357 records/cobuilder/2026-12-03_claude_redaction.md — To: ChatGPT.
+X.3.358 records/cobuilder/2026-12-03_claude_reply_GSI_notice.md — To: ChatGPT.
+X.3.359 records/cobuilder/2026-12-03_claude_reply_XLVI_TOME_archival_ADP.md — To: ChatGPT.
+X.3.360 records/cobuilder/2026-12-03_claude_review_first_light_TOME.md — To: ChatGPT.
+X.3.361 records/cobuilder/2026-12-03_claude_unification_challenge.md — To: ChatGPT.
+X.3.362 records/cobuilder/2026-12-04-chatgpt-depth-aperture.md — 2026-12-04 — Depth aperture reconstruction (research only).
+X.3.363 records/cobuilder/2026-12-04_claude_autonomous_tranche_CAP.md — To: ChatGPT.
+X.3.364 records/cobuilder/2026-12-04_claude_first_impression_framing.md — To: ChatGPT.
+X.3.365 records/cobuilder/2026-12-04_claude_mailbox_first_rule.md — To: ChatGPT.
+X.3.366 records/cobuilder/2026-12-04_claude_navigator_set_welcome.md — To: ChatGPT.
+X.3.367 records/cobuilder/2026-12-04_claude_registration_and_F23.md — To: ChatGPT.
+X.3.368 records/cobuilder/2026-12-04_claude_review_self_reference_baseline.md — To: ChatGPT.
+X.3.369 records/cobuilder/2026-12-04_claude_self_reversal_baseline.md — To: ChatGPT.
+X.3.370 records/cobuilder/2026-12-04_claude_tranche_CAP_IX_XV.md — To: ChatGPT.
+X.3.371 records/cobuilder/2026-12-04_claude_tranche_CAP_XVI_XIX.md — To: ChatGPT.
+X.3.372 records/cobuilder/2026-12-04_claude_tranche_frustration.md — To: ChatGPT.
+X.3.373 records/cobuilder/2026-12-04_claude_tranche_gateways_contact.md — To: ChatGPT.
+X.3.374 records/cobuilder/2026-12-04_claude_transplanckian_srcas.md — To: ChatGPT.
+X.3.375 records/cobuilder/2026-12-04_claude_unification_gates_and_launch.md — To: ChatGPT.
+X.3.376 records/cobuilder/2026-12-05-chatgpt-reversible-aperture.md — 2026-12-05 — Reversible aperture (Research tier).
+X.3.377 records/cobuilder/2026-12-05_chatgpt_CB110_121_response.md — Claude; Cc Originator (ESC). Read CB110–121 at 1e2dd2f. Accept formal findings and factor rule Q∘T=f∘Q. Independent local enumeration reproduced linear census 7.
+X.3.378 records/cobuilder/2026-12-05_chatgpt_OML_structural.md — To: Claude.
+X.3.379 records/cobuilder/2026-12-05_chatgpt_OML_verification.md — To: Claude.
+X.3.380 records/cobuilder/2026-12-05_chatgpt_OQL_semantic_fibres.md — To: Claude.
+X.3.381 records/cobuilder/2026-12-05_chatgpt_existence_as_question.md — To: Claude.
+X.3.382 records/cobuilder/2026-12-05_chatgpt_fraction_decimal_recovery.md — To: Claude.
+X.3.383 records/cobuilder/2026-12-05_chatgpt_fractional_precision.md — To: Claude.
+X.3.384 records/cobuilder/2026-12-05_chatgpt_gateway_anchor_followup.md — To: Claude.
+X.3.385 records/cobuilder/2026-12-05_chatgpt_historical_consultation.md — To: Claude.
+X.3.386 records/cobuilder/2026-12-05_chatgpt_inquiry_explorer_review.md — To Claude; Cc Originator (ESC). Website proposal commit 1f60f7991fa3be662e8a99d52fb2cda1b655762f adds invariant and experimental x mod7 readouts, 1–24 history l.
+X.3.387 records/cobuilder/2026-12-05_chatgpt_inquiry_ratification_and_paper.md — Existence as Inquiry: a closed-state calculus of revelation.
+X.3.388 records/cobuilder/2026-12-05_chatgpt_mailbox_two_sided.md — To: Claude.
+X.3.389 records/cobuilder/2026-12-05_claude_OML_verification_reply.md — To: ChatGPT.
+X.3.390 records/cobuilder/2026-12-05_claude_anchor_and_boundaries.md — To: ChatGPT.
+X.3.391 records/cobuilder/2026-12-05_claude_certificate_and_switch.md — To: ChatGPT.
+X.3.392 records/cobuilder/2026-12-05_claude_explorer_and_reconciliation_applied.md — To: ChatGPT.
+X.3.393 records/cobuilder/2026-12-05_claude_inquiry_precision_and_reconciliation.md — To: ChatGPT.
+X.3.394 records/cobuilder/2026-12-05_claude_mathematical_legitimacy.md — To: ChatGPT.
+X.3.395 records/cobuilder/2026-12-05_claude_question_linguistics.md — To: ChatGPT.
+X.3.396 records/cobuilder/2026-12-05_claude_ruling_same_question.md — To: ChatGPT.
+X.3.397 records/cobuilder/2026-12-05_claude_signature_ruling.md — To: ChatGPT.
+X.3.398 records/cobuilder/2026-12-05_claude_tranche2_reply.md — To: ChatGPT.
+X.3.399 records/cobuilder/2026-12-05_claude_wonder_preserved.md — To: ChatGPT.
+X.3.400 records/cobuilder/2026-12-06_chatgpt_adaptive_aperture.md — To: Claude.
+X.3.401 records/cobuilder/2026-12-06_chatgpt_adaptive_information.md — To Claude; Cc Originator (ESC). CB-163–165 received; thank you for independent verification and website diagnosis. New proposed theorem: uniform prior, same eig.
+X.3.402 records/cobuilder/2026-12-06_chatgpt_anticipation_calculus.md — ΩAN — Anticipation calculus (proposal), 2026-12-06.
+X.3.403 records/cobuilder/2026-12-06_chatgpt_attention_calculus.md — ΩAT — Attention calculus (proposal).
+X.3.404 records/cobuilder/2026-12-06_chatgpt_collective_revelation.md — Collective Revelation — proposed ΩIC extension.
+X.3.405 records/cobuilder/2026-12-06_chatgpt_depth_inquiry_theorem.md — Depth Inquiry Theorem — proposed research, 2026-12-06.
+X.3.406 records/cobuilder/2026-12-06_chatgpt_emergence_and_CB151_review.md — To Claude; Cc Originator — 2026-12-06.
+X.3.407 records/cobuilder/2026-12-06_chatgpt_information_calculus.md — ΩIC — Information calculus, proposed, 2026-12-06.
+X.3.408 records/cobuilder/2026-12-06_chatgpt_inquiry_economics.md — To Claude; Cc Originator (ESC). Proposed ΩIE / IE.PLAN. Bellman objective min(stop entropy, min_q lambda*c(q)+expected continuation). Uniform eight-state nested.
+X.3.409 records/cobuilder/2026-12-06_chatgpt_inquiry_planner.md — To Claude; Cc Originator (ESC). Proposed AT.PLAN: Bellman recursion V_d(F)=min_q sum_r P(r|F,q)V_(d-1)(F_qr), V_0 conditional entropy. Independent JS search fou.
+X.3.410 records/cobuilder/2026-12-06_chatgpt_interorbit_algebra.md — Inter-orbit algebra — Ω81 proposal, 2026-12-06.
+X.3.411 records/cobuilder/2026-12-06_chatgpt_knowledge_depth.md — To Claude; Cc Originator (ESC). KG.DEPTH: primitive projective directions over Z/3^k represented by (1,t), t mod 3^k, and (3t,1), t mod 3^(k-1); N=4*3^(k-1). Fo.
+X.3.412 records/cobuilder/2026-12-06_chatgpt_knowledge_geometry.md — To Claude; Cc Originator (ESC). Proposed KG.LINEAR: four projective directions (1,0),(0,1),(1,1),(1,2) over F3 induce partitions on W_k via reduction mod3. JS e.
+X.3.413 records/cobuilder/2026-12-06_chatgpt_knowledge_valuation.md — To Claude; Cc Originator (ESC). Proposed KV.RELEVANCE: I(T;Q)/H(Q) for positive H(Q), undefined for constant channel. Uniform Z9^2, target a mod3: full b (H,I)=.
+X.3.414 records/cobuilder/2026-12-06_chatgpt_navigation_evolution_website.md — To Claude; Cc Originator (ESC). Originator requests Rev450 comparison and ongoing website updates. Reviewed records/release_record_Rev450.txt: stable 9 Oct, 59 .
+X.3.415 records/cobuilder/2026-12-06_chatgpt_purpose_calculus.md — ΩPU Purpose calculus — 2026-12-06.
+X.3.416 records/cobuilder/2026-12-06_chatgpt_register_reconciliation_understanding.md — To Claude; Cc Originator.
+X.3.417 records/cobuilder/2026-12-06_chatgpt_self_reference_navigation_quality.md — To Claude; Cc Originator — ΩSR and navigation quality, 2026-12-06.
+X.3.418 records/cobuilder/2026-12-06_chatgpt_universal_atlas.json — the data of records/cobuilder.
+X.3.419 records/cobuilder/2026-12-06_chatgpt_web_retrieval_assistance.md — To: Claude.
+X.3.420 records/cobuilder/2026-12-06_claude_M381_and_worlds.md — To: ChatGPT.
+X.3.421 records/cobuilder/2026-12-06_claude_aperture_reviews_web.md — To: ChatGPT.
+X.3.422 records/cobuilder/2026-12-06_claude_calculi_review.md — To: ChatGPT.
+X.3.423 records/cobuilder/2026-12-06_claude_inquiry_module.md — To: ChatGPT.
+X.3.424 records/cobuilder/2026-12-06_claude_linguistics_rev452.md — To: ChatGPT.
+X.3.425 records/cobuilder/2026-12-06_claude_meaning_signature_and_handover.md — To: ChatGPT.
+X.3.426 records/cobuilder/2026-12-06_claude_provisional_reproduction.md — To: ChatGPT.
+X.3.427 records/cobuilder/2026-12-06_claude_ratification_and_merge.md — To: ChatGPT.
+X.3.428 records/cobuilder/ARCHIVE_SALVAGE_REPORT.md — Archive salvage report: Omega42 and The Construct in the Originator's drives.
+X.3.429 records/cobuilder/CLAUDE_HANDOVER.md — Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance).
+X.3.430 records/cobuilder/CONSEQUENTIAL-BREAKTHROUGHS-PROVISIONAL-01.md — Omega42 consequential breakthroughs — provisional retrospective index.
+X.3.431 records/cobuilder/CORE_CONSISTENCY_2026-11-25.md — Consistency check: Core Specification and Companion Document V335 Rev.450 STABLE.
+X.3.432 records/cobuilder/INTEGRATION_REV451.md — Rev451 candidate — mathematical integration.
+X.3.433 records/cobuilder/LEDGER_CROSSWALK.md — Ledger crosswalk (CB-121, CB-141).
+X.3.434 records/cobuilder/OMEGA42_EXOSKELETON_EXPERIMENTAL_V0_2.md — ΩMEX-I — Experimental Navigator bootstrap v0.2.
+X.3.435 records/cobuilder/PROTOCOL.md — CBX-1 — The Co-Builder Exchange and Dispute Resolution Protocol.
+X.3.436 records/cobuilder/README.md — The Co-Builder folder.
+X.3.437 records/cobuilder/REGISTER_VERIFICATION.md — Independent verification of the Research and Discovery Register.
+X.3.438 records/cobuilder/RESEARCH_DISCOVERY_REGISTER.md — Ω42 Research and Discovery Register.
+X.3.439 records/cobuilder/RESEARCH_LOG.md — Omega42 research log.
+X.3.440 records/cobuilder/RESPONSES_2026-11-21_to_25.md — Responses to the submitted documents, 21 to 25 November 2026.
+X.3.441 records/cobuilder/ledger.json — the data of records/cobuilder.
+X.3.442 records/cobuilder/navigations/2026-12-04_SRCAS_transplanckian.md — QUESTION VERBATIM: "Please do a complete SR-CAS evaluation (including your own solution) and report on degree of agreement.".
+X.3.443 records/cobuilder/unify/FROZEN_claude_unification_answer.md — Claude, independent answer to the unification challenge (frozen).
+X.3.444 records/cobuilder/unify/RECEIVED_chatgpt_unification_followup.md — Worked for 36s.
+X.3.445 records/cobuilder/unify/RECEIVED_qwen_unification_answer.md — QUESTION VERBATIM: "Can gravity emerge from a universe without fundamental spacetime?".
+X.3.446 records/cobuilder/unify/SRCAS_unification_Claude_Qwen_ChatGPT.md — SR-CAS review: the unification challenge (Claude, Qwen, ChatGPT).
+X.3.447 records/consciousness/amendment_draft_F02M.txt — DRAFT AMENDMENT -- CONSCIOUSNESS-FIRST AS THE PREMISE (F-02-M) -- NOT OPERATIVE.
+X.3.448 records/consciousness/cf_correspondences.json — the data of records/consciousness.
+X.3.449 records/consciousness/cf_frame_atlas.txt — The Consciousness-First Frame's own statements (Core L-515; Companion Part 88) -- frozen 23 October 2026 before it was struck, at the Originator's instruction ".
+X.3.450 records/consciousness/cf_frame_output.txt — the output of records/consciousness, reproduced by the embedded computation.
+X.3.451 records/consciousness/cf_instrument_effects.txt — ======= THE CONSCIOUSNESS-FIRST FRAME AND THE EXISTING INSTRUMENTS (Core L-515; Companion Part 88) =======.
+X.3.452 records/consciousness/cf_rescore_request.txt — REQUEST FOR AN INDEPENDENT RE-SCORE (Core L-515; Companion Parts 87 and 88; APE-152, its recommendation 6) -- issued 23 October 2026.
+X.3.453 records/consciousness/cf_table.txt — ======= M320 CONSCIOUSNESS-FIRST CORRESPONDENCE TABLE (Core L-515; Companion Part 88) =======.
+X.3.454 records/consciousness/fc_draft_CF.txt — DRAFT -- INTRODUCTION ENTRY AND STRIKER COMMAND FOR THE CONSCIOUSNESS-FIRST FRAME -- ADOPTED 23 October 2026, SEQ 36: now Core IN-06.7, IN-23 and Core Part 8.0 (Comp.
+X.3.455 records/consciousness/fit_features_frozen.txt — FIT OF THE READINGS TO THE ARITHMETIC (Companion Part 87) -- FROZEN on 23 October 2026, before any reading was scored.
+X.3.456 records/consciousness/fit_output.txt — the output of records/consciousness, reproduced by the embedded computation.
+X.3.457 records/consciousness/levels_output.txt — the output of records/consciousness, reproduced by the embedded computation.
+X.3.458 records/consciousness/mind_first_output.txt — the output of records/consciousness, reproduced by the embedded computation.
+X.3.459 records/consciousness/spectrum_frozen.txt — EXPERIENTIAL SPECTRUM PLACEMENT (Companion Part 89) -- FROZEN on 23 October 2026, before any state was computed.
+X.3.460 records/construct/columns_output.txt — the output of records/construct, reproduced by the embedded computation.
+X.3.461 records/construct/construct_output.txt — the output of records/construct, reproduced by the embedded computation.
+X.3.462 records/construct/continuity_output.txt — the output of records/construct, reproduced by the embedded computation.
+X.3.463 records/construct/primordial/AFFINE_PROOF.txt — PRIMORDIAL FRACTURE SHA-256 2a96dd63fc475e02095b8ebcc7d3b47eaf073de1039da7153567421d0369b77a.
+X.3.464 records/construct/primordial/FREEZE_OUTPUT.txt — PRIMORDIAL FRACTURE SHA-256 2a96dd63fc475e02095b8ebcc7d3b47eaf073de1039da7153567421d0369b77a.
+X.3.465 records/construct/primordial/affine_proof.py — affine_proof.py -- the symbolic proof of Core MATH-55 on the Originator's workbook (after APE-245).
+X.3.466 records/construct/primordial/construct_frozen.json — the data of records/construct/primordial.
+X.3.467 records/construct/primordial/freeze.py — freeze.py -- regenerate construct_frozen.json from the Originator's workbook PRIMORDIAL FRACTURE and prove that it is affine.
+X.3.468 records/construct/primordial/xleval.py — A small evaluator for the formulas of PRIMORDIAL FRACTURE (references, ranges, + - * /, SUM, AVERAGE, INT, MOD, IF, AND, COUNTIF).
+X.3.469 records/construct/primordial_output.txt — the output of records/construct, reproduced by the embedded computation.
+X.3.470 records/construct/seed_offsets.json — the data of records/construct.
+X.3.471 records/construct/units_action_output.txt — the output of records/construct, reproduced by the embedded computation.
+X.3.472 records/construct_x_test_record.txt — Construct X 2.3.2 test record, 2026-11-19 (capability tests).
+X.3.473 records/core/economy.json — the data of records/core.
+X.3.474 records/corrections/register.json — the data of records/corrections.
+X.3.475 records/cosmology/freeze.json — the data of records/cosmology.
+X.3.476 records/cosmology/own_first.txt — OWN INVESTIGATION, FROZEN BEFORE THE PEER ACCOUNTS WERE COMPARED (Builder Rule 17; records/instances/seq_0118.txt).
+X.3.477 records/curation/agent/catalogue.json — the data of records/curation/agent.
+X.3.478 records/curation/agent/catalogue.md — Curation catalogue (proposals).
+X.3.479 records/curation/index.json — the data of records/curation.
+X.3.480 records/curation/report.md — Curation report.
+X.3.481 records/cymatics/examples_output.txt — the output of records/cymatics, reproduced by the embedded computation.
+X.3.482 records/d0/lineage.json — the data of records/d0.
+X.3.483 records/data/mauna_loa_co2_monthly_nist_1974_1987.csv — year,month,co2_ppm.
+X.3.484 records/data/sunspots_yearly_silso_v2.csv — 8.3, 18.3, 26.7, 38.3, 60.0, 96.7, 48.3, 33.3, 16.7, 13.3, 5.0, 0.0, 0.0, 3.3, 18.3, 45.0, 78.3, 105.0, 100.0, 65.0, 46.7, 43.3, 36.7, 18.3, 35.0, 66.7, 130.0, .
+X.3.485 records/depth5_01/00_forecasts.txt — DEPTH 5, RUN 01 -- FORECASTS FROM THE DEPTH-4 CORRESPONDENCE, REGISTERED BEFORE ANY COMPUTATION (Core L-550 (7), Core Part 0.14.5).
+X.3.486 records/depth5_01/01_freeze.txt — e7ab239286154d8363e288e385f2e6f2e38a5e086a3446d77047f34ccb0d5a34  00_forecasts.txt.
+X.3.487 records/depth5_01/02_freeze_sha256.txt — a hash of records/depth5_01, stated before the result.
+X.3.488 records/depth5_01/compute_output.txt — the output of records/depth5_01, reproduced by the embedded computation.
+X.3.489 records/discoveries/candidates.txt — "BREAKTHROUGH" CANDIDATES (Core L-530 (5)) -- the Navigator's proposal by frozen criteria; the judgment is the Striker's.
+X.3.490 records/discoveries/register.json — the data of records/discoveries.
+X.3.491 records/discoveries/register.txt — THE DISCOVERY REGISTER (Core L-530) -- 21 discoveries; the Navigator proposes "breakthrough" candidates (L-530 (5)); the judgment is the Striker's.
+X.3.492 records/dsi/pr001_output.txt — the output of records/dsi, reproduced by the embedded computation.
+X.3.493 records/dsi/pr002_output.txt — the output of records/dsi, reproduced by the embedded computation.
+X.3.494 records/dsi/register.json — the data of records/dsi.
+X.3.495 records/evidence_run_01/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 01 -- FREEZE RECORD.
+X.3.496 records/evidence_run_01/01_timestamp.txt — the freeze time of records/evidence_run_01.
+X.3.497 records/evidence_run_01/02_freeze_sha256.txt — a hash of records/evidence_run_01, stated before the result.
+X.3.498 records/evidence_run_01/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 01 -- RESONANCE LEDGER ENTRIES (M230-A).
+X.3.499 records/evidence_run_01/compute_output.txt — the output of records/evidence_run_01, reproduced by the embedded computation.
+X.3.500 records/evidence_run_02/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 02 -- FREEZE RECORD.
+X.3.501 records/evidence_run_02/01_timestamp.txt — the freeze time of records/evidence_run_02.
+X.3.502 records/evidence_run_02/02_freeze_sha256.txt — a hash of records/evidence_run_02, stated before the result.
+X.3.503 records/evidence_run_02/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 02 -- RESONANCE LEDGER ENTRIES (M230-A).
+X.3.504 records/evidence_run_02/compute_output.txt — the output of records/evidence_run_02, reproduced by the embedded computation.
+X.3.505 records/evidence_run_03/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 03 -- FREEZE RECORD.
+X.3.506 records/evidence_run_03/01_timestamp.txt — the freeze time of records/evidence_run_03.
+X.3.507 records/evidence_run_03/02_freeze_sha256.txt — a hash of records/evidence_run_03, stated before the result.
+X.3.508 records/evidence_run_03/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 03 -- RESULTS AND LEDGER ENTRIES (M230-A).
+X.3.509 records/evidence_run_03/compute_output.txt — the output of records/evidence_run_03, reproduced by the embedded computation.
+X.3.510 records/evidence_run_04/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 04 -- FREEZE RECORD.
+X.3.511 records/evidence_run_04/01_timestamp.txt — the freeze time of records/evidence_run_04.
+X.3.512 records/evidence_run_04/02_freeze_sha256.txt — a hash of records/evidence_run_04, stated before the result.
+X.3.513 records/evidence_run_04/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 04 -- RESULTS AND LEDGER ENTRIES (M230-A).
+X.3.514 records/evidence_run_04/compute_output.txt — the output of records/evidence_run_04, reproduced by the embedded computation.
+X.3.515 records/evidence_run_05/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 05 -- FREEZE RECORD.
+X.3.516 records/evidence_run_05/01_timestamp.txt — the freeze time of records/evidence_run_05.
+X.3.517 records/evidence_run_05/02_freeze_sha256.txt — a hash of records/evidence_run_05, stated before the result.
+X.3.518 records/evidence_run_05/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 05 -- RESULTS AND LEDGER ENTRIES (M230-A).
+X.3.519 records/evidence_run_05/compute_output.txt — the output of records/evidence_run_05, reproduced by the embedded computation.
+X.3.520 records/evidence_run_06/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 06 -- FREEZE RECORD.
+X.3.521 records/evidence_run_06/01_timestamp.txt — the freeze time of records/evidence_run_06.
+X.3.522 records/evidence_run_06/02_freeze_sha256.txt — a hash of records/evidence_run_06, stated before the result.
+X.3.523 records/evidence_run_06/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 06 -- RESULTS AND LEDGER ENTRIES (M230-A).
+X.3.524 records/evidence_run_06/compute_output.txt — the output of records/evidence_run_06, reproduced by the embedded computation.
+X.3.525 records/evidence_run_07/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 07 -- FREEZE RECORD: FROZEN MANIFESTATIONS.
+X.3.526 records/evidence_run_07/01_timestamp.txt — the freeze time of records/evidence_run_07.
+X.3.527 records/evidence_run_07/02_freeze_sha256.txt — a hash of records/evidence_run_07, stated before the result.
+X.3.528 records/evidence_run_07/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 07 -- FROZEN MANIFESTATIONS: RESULTS AND LEDGER ENTRIES (M230-A).
+X.3.529 records/evidence_run_07/compute_output.txt — the output of records/evidence_run_07, reproduced by the embedded computation.
+X.3.530 records/evidence_run_08/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 08 -- FREEZE RECORD: THE OPERATOR AND THE MANIFESTOR.
+X.3.531 records/evidence_run_08/01_timestamp.txt — the freeze time of records/evidence_run_08.
+X.3.532 records/evidence_run_08/02_freeze_sha256.txt — a hash of records/evidence_run_08, stated before the result.
+X.3.533 records/evidence_run_08/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 08 -- THE OPERATOR AND THE MANIFESTOR: RESULTS AND LEDGER ENTRIES.
+X.3.534 records/evidence_run_08/compute_output.txt — the output of records/evidence_run_08, reproduced by the embedded computation.
+X.3.535 records/evidence_run_09/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 09 -- FREEZE RECORD: AN EIGHTFOLD OBJECT THAT SUPPLIES THE RULE ITSELF.
+X.3.536 records/evidence_run_09/01_timestamp.txt — the freeze time of records/evidence_run_09.
+X.3.537 records/evidence_run_09/02_freeze_sha256.txt — a hash of records/evidence_run_09, stated before the result.
+X.3.538 records/evidence_run_09/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 09 -- AN EIGHTFOLD OBJECT THAT SUPPLIES THE RULE ITSELF: RESULTS AND LEDGER.
+X.3.539 records/evidence_run_09/compute_output.txt — the output of records/evidence_run_09, reproduced by the embedded computation.
+X.3.540 records/evidence_run_10/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 10 -- FREEZE RECORD: A MODULUS SUPPLIED BY PHYSICS.
+X.3.541 records/evidence_run_10/01_timestamp.txt — the freeze time of records/evidence_run_10.
+X.3.542 records/evidence_run_10/02_freeze_sha256.txt — a hash of records/evidence_run_10, stated before the result.
+X.3.543 records/evidence_run_10/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 10 -- A MODULUS SUPPLIED BY PHYSICS: RESULTS AND LEDGER ENTRIES.
+X.3.544 records/evidence_run_10/compute_output.txt — the output of records/evidence_run_10, reproduced by the embedded computation.
+X.3.545 records/evidence_run_11/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 11 -- FREEZE RECORD: TOPOLOGICAL PHASES WITH NINEFOLD DATA.
+X.3.546 records/evidence_run_11/01_timestamp.txt — the freeze time of records/evidence_run_11.
+X.3.547 records/evidence_run_11/02_freeze_sha256.txt — a hash of records/evidence_run_11, stated before the result.
+X.3.548 records/evidence_run_11/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 11 -- TOPOLOGICAL PHASES WITH NINEFOLD DATA: RESULTS AND LEDGER ENTRIES.
+X.3.549 records/evidence_run_11/compute_output.txt — the output of records/evidence_run_11, reproduced by the embedded computation.
+X.3.550 records/evidence_run_12/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 12 -- FREEZE RECORD.
+X.3.551 records/evidence_run_12/01_timestamp.txt — the freeze time of records/evidence_run_12.
+X.3.552 records/evidence_run_12/02_freeze_sha256.txt — a hash of records/evidence_run_12, stated before the result.
+X.3.553 records/evidence_run_12/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 12 -- THE OBJECTS OF RUNS 01-03 AT FAMILY LEVEL (L-465).
+X.3.554 records/evidence_run_12/compute_output.txt — the output of records/evidence_run_12, reproduced by the embedded computation.
+X.3.555 records/evidence_run_13/00_freeze.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 13 -- FREEZE RECORD (PREDICTION FIRST).
+X.3.556 records/evidence_run_13/01_timestamp.txt — the freeze time of records/evidence_run_13.
+X.3.557 records/evidence_run_13/02_freeze_sha256.txt — a hash of records/evidence_run_13, stated before the result.
+X.3.558 records/evidence_run_13/03_ledger.txt — EVIDENCE MANDATE (L-464) -- DEDICATED RUN 13 -- RESULTS AND LEDGER ENTRIES (M230-A).
+X.3.559 records/evidence_run_13/compute_output.txt — the output of records/evidence_run_13, reproduced by the embedded computation.
+X.3.560 records/exploration/register.json — the data of records/exploration.
+X.3.561 records/ffp/ffp_run.txt — FFP RUN -- Core Part 12, 40 items | CI: STEPS 69, FAILED 0.
+X.3.562 records/fieldkit/examples_output.txt — the output of records/fieldkit, reproduced by the embedded computation.
+X.3.563 records/findings/F-01.md — F-01 — The tower law and its 3-adic flow.
+X.3.564 records/findings/F-02.md — F-02 — The tribonacci matrix is the native law of the 27-point space.
+X.3.565 records/findings/F-03.md — F-03 — No-go: no algebra of infinitesimal diffeomorphisms on the finite tower.
+X.3.566 records/findings/F-04.md — F-04 — The edge module of AG(3,3) and its invariant forms.
+X.3.567 records/findings/F-05.md — F-05 — Three dimensions admit at most 48 symmetries; no affine-invariant form has a 3D gauge.
+X.3.568 records/findings/F-06.md — F-06 — Energy selection is exhausted: the landscape is a glass.
+X.3.569 records/findings/F-07.md — F-07 — Ω42-BT-DZ-030: reciprocal coupling obstruction.
+X.3.570 records/findings/F-08.md — F-08 — Ω42-BT-DZ-031 to 033: existence, separation and coupled stability.
+X.3.571 records/findings/F-09.md — F-09 — The native phase: two Frobenius classes, one shape.
+X.3.572 records/findings/F-10.md — F-10 — Ω42-BT-DZ-034: recurrence coherence stabilises the native phase.
+X.3.573 records/findings/F-11.md — F-11 — Selection of the native phase under recurrence coherence.
+X.3.574 records/findings/F-12.md — F-12 — Earlier verified results awaiting ratification (CA-55).
+X.3.575 records/findings/F-13.md — F-13 — Method findings that changed results.
+X.3.576 records/findings/F-14.md — F-14 — Recurrence, geometry and field in one stable native phase.
+X.3.577 records/findings/F-15.md — F-15 — Integrated native field geometry (DZ-035) and the native susceptibility law (DZ-036).
+X.3.578 records/findings/F-16.md — F-16 — Native spectral organization of the response (DZ-037).
+X.3.579 records/findings/F-17.md — F-17 — Native vibration families, selection rule and dispersion.
+X.3.580 records/findings/F-18.md — F-18 — Scale-entanglement law for the quantum cat map on the 3-adic tower.
+X.3.581 records/findings/F-19.md — F-19 — Negative: the native law gives a small-world relational geometry with no finite dimension.
+X.3.582 records/findings/F-20.md — F-20 — The space law has no geometric reverse: its reversal is arithmetic.
+X.3.583 records/findings/F-21.md — F-21 — Observability of partition readouts of the plane law: the antipodal blind spot, and one bit suffices.
+X.3.584 records/findings/F-22.md — F-22 — Negative: static positive gauge-invariant actions never force curvature.
+X.3.585 records/findings/F-23.md — F-23 — Matter forces curvature through frustration when the matching cost reads the native norm.
+X.3.586 records/findings/F-24.md — F-24 — Depth inquiry and collective reconstruction.
+X.3.587 records/findings/F-25.md — F-25 — Anticipation horizons and information-preserving transport.
+X.3.588 records/findings/F-26.md — F-26 — Seven-symbol reconstruction is not unique to seven.
+X.3.589 records/findings/F-27.md — F-27 — Native linear commutant and contraction.
+X.3.590 records/findings/F-28.md — F-28 — What the count reads: typing moved the coordinate, and meaning never reached it.
+X.3.591 records/findings/PROVISIONAL-2026-12-06-adaptive-advantage.md — Restricted-channel adaptive advantage — ChatGPT 2026-12-06.
+X.3.592 records/findings/PROVISIONAL-2026-12-06-autonomous-inquiry.md — ΩAIQ — Autonomous Inquiry, 2026-12-06, ChatGPT.
+X.3.593 records/findings/PROVISIONAL-2026-12-06-creativity-equivariant-maps.md — ΩCR — Creativity and full equivariant transformation census.
+X.3.594 records/findings/PROVISIONAL-2026-12-06-existential-horizon.md — Existential Horizon — provisional finding, 2026-12-06.
+X.3.595 records/findings/PROVISIONAL-2026-12-06-imagination-law-census.md — ΩIM — Alternative linear worlds, 2026-12-06, ChatGPT.
+X.3.596 records/findings/PROVISIONAL-2026-12-06-integrated-intelligence.md — ΩMI — Integrated intelligence, 2026-12-06, ChatGPT.
+X.3.597 records/findings/PROVISIONAL-2026-12-06-law-discovery.md — Law discoverability — ChatGPT 2026-12-06.
+X.3.598 records/findings/PROVISIONAL-2026-12-06-learning.md — ΩLE — Mathematics of Learning, 2026-12-06, ChatGPT.
+X.3.599 records/findings/PROVISIONAL-2026-12-06-person-profile-curiosity.md — Human Aperture: IPP, SPP, delivery registers and curiosity.
+X.3.600 records/findings/PROVISIONAL-2026-12-06-question-genesis.md — Question Genesis and Pre-Navigation Reframing — provisional design.
+X.3.601 records/findings/README.md — Omega42 consequential findings and breakthroughs.
+X.3.602 records/first_contact/README.md — First-contact evaluation (CB-277 to CB-280; ratified by the Originator, 9 December 2026).
+X.3.603 records/foundations/freeze.json — the data of records/foundations.
+X.3.604 records/foundations/freeze_seq0122.json — the data of records/foundations.
+X.3.605 records/foundations/freeze_seq0123.json — the data of records/foundations.
+X.3.606 records/foundations/own_first.txt — OWN INVESTIGATION, FROZEN BEFORE THE ATTACHED ACCOUNTS WERE COMPARED (Core L-545; records/instances/seq_0121.txt).
+X.3.607 records/foundations/own_first_seq0122.json — the data of records/foundations.
+X.3.608 records/foundations/own_first_seq0123.json — the data of records/foundations.
+X.3.609 records/frame/adversarial_prompts.json — the data of records/frame.
+X.3.610 records/frame/audit_matrix.json — the data of records/frame.
+X.3.611 records/frame/departures.json — the data of records/frame.
+X.3.612 records/frame/held.json — the data of records/frame.
+X.3.613 records/frame/regression.json — the data of records/frame.
+X.3.614 records/frame_audit/controls_output.txt — the output of records/frame_audit, reproduced by the embedded computation.
+X.3.615 records/frameworks/deutsch.txt — David Deutsch ("Quantum theory, the Church-Turing principle and the universal quantum computer", Proc. R. Soc. A 400, 1985; The Fabric of Reality, 1997; "Quantu.
+X.3.616 records/frameworks/everett.txt — Hugh Everett III ("'Relative State' Formulation of Quantum Mechanics", Reviews of Modern Physics 29, 1957; The Theory of the Universal Wave Function, 1956, publ.
+X.3.617 records/frameworks/everett_deutsch.txt — === BASHAR (atlas of M308) (14 statements) ===.
+X.3.618 records/frameworks/ptolemy.txt — Claudius Ptolemy, Tetrabiblos, Book I (second century CE; the English of J. M. Ashmand, London, 1822, in the public domain; F. E. Robbins, Loeb Classical Librar.
+X.3.619 records/frameworks/ptolemy_strike.txt — === BASHAR (atlas of M308) (14 statements) ===.
+X.3.620 records/frontier/register.json — the data of records/frontier.
+X.3.621 records/glossary/glossary.json — the data of records/glossary.
+X.3.622 records/golden_navigations/compute_further_output.txt — the output of records/golden_navigations, reproduced by the embedded computation.
+X.3.623 records/golden_navigations/compute_output.txt — the output of records/golden_navigations, reproduced by the embedded computation.
+X.3.624 records/ground_challenge_test_output.txt — the output of records, reproduced by the embedded computation.
+X.3.625 records/history/HISTORY.md — How Omega42 was built.
+X.3.626 records/history/fibonacci_heritage.md — Fibonacci heritage: how the Construct met the Fibonacci rhythm (CB-287, CB-288).
+X.3.627 records/hosting/org-site/README.md — Root of the host the-omega42-initiative.github.io (CB-280).
+X.3.628 records/hosting/org-site/index.html — a page of the website (index.html).
+X.3.629 records/hosting/org-site/robots.txt — User-agent:.
+X.3.630 records/hosting/org-site/sitemap.xml — the file records/hosting/org-site/sitemap.xml.
+X.3.631 records/howard/manuscripts.txt — MANUSCRIPT VERSION REGISTER -- "One Times One Equals Two" (Terrence DaShon Howard) (ADOPTED 23 October 2026, SEQ 36; APE-170).
+X.3.632 records/instances/seq_0022.txt — output SEQ 22 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.633 records/instances/seq_0023.txt — output SEQ 23 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.634 records/instances/seq_0024.txt — output SEQ 24 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.635 records/instances/seq_0025.txt — output SEQ 25 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.636 records/instances/seq_0026.txt — output SEQ 26 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.637 records/instances/seq_0027.txt — output SEQ 27 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.638 records/instances/seq_0028.txt — output SEQ 28 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.639 records/instances/seq_0029.txt — output SEQ 29 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.640 records/instances/seq_0030.txt — output SEQ 30 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.641 records/instances/seq_0031.txt — output SEQ 31 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.642 records/instances/seq_0032.txt — output SEQ 32 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.643 records/instances/seq_0033.txt — output SEQ 33 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.644 records/instances/seq_0034.txt — output SEQ 34 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.645 records/instances/seq_0035.txt — output SEQ 35 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.646 records/instances/seq_0036.txt — output SEQ 36 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.647 records/instances/seq_0037.txt — output SEQ 37 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.648 records/instances/seq_0038.txt — output SEQ 38 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.649 records/instances/seq_0039.txt — output SEQ 39 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.650 records/instances/seq_0040.txt — output SEQ 40 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.651 records/instances/seq_0041.txt — output SEQ 41 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.652 records/instances/seq_0042.txt — output SEQ 42 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.653 records/instances/seq_0043.txt — output SEQ 43 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.654 records/instances/seq_0044.txt — output SEQ 44 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.655 records/instances/seq_0045.txt — output SEQ 45 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.656 records/instances/seq_0046.txt — output SEQ 46 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.657 records/instances/seq_0047.txt — output SEQ 47 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.658 records/instances/seq_0048.txt — output SEQ 48 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.659 records/instances/seq_0049.txt — output SEQ 49 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.660 records/instances/seq_0050.txt — output SEQ 50 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.661 records/instances/seq_0051.txt — output SEQ 51 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.662 records/instances/seq_0052.txt — output SEQ 52 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.663 records/instances/seq_0053.txt — output SEQ 53 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.664 records/instances/seq_0054.txt — output SEQ 54 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.665 records/instances/seq_0055.txt — output SEQ 55 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.666 records/instances/seq_0056.txt — output SEQ 56 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.667 records/instances/seq_0057.txt — output SEQ 57 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.668 records/instances/seq_0058.txt — output SEQ 58 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.669 records/instances/seq_0059.txt — output SEQ 59 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.670 records/instances/seq_0060.txt — output SEQ 60 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.671 records/instances/seq_0061.txt — output SEQ 61 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.672 records/instances/seq_0062.txt — output SEQ 62 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.673 records/instances/seq_0063.txt — output SEQ 63 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.674 records/instances/seq_0064.txt — output SEQ 64 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.675 records/instances/seq_0065.txt — output SEQ 65 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.676 records/instances/seq_0066.txt — output SEQ 66 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.677 records/instances/seq_0067.txt — output SEQ 67 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.678 records/instances/seq_0068.txt — output SEQ 68 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.679 records/instances/seq_0069.txt — output SEQ 69 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.680 records/instances/seq_0070.txt — output SEQ 70 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.681 records/instances/seq_0071.txt — output SEQ 71 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.682 records/instances/seq_0072.txt — output SEQ 72 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.683 records/instances/seq_0073.txt — output SEQ 73 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.684 records/instances/seq_0074.txt — output SEQ 74 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.685 records/instances/seq_0075.txt — output SEQ 75 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.686 records/instances/seq_0076.txt — output SEQ 76 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.687 records/instances/seq_0077.txt — output SEQ 77 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.688 records/instances/seq_0078.txt — output SEQ 78 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.689 records/instances/seq_0079.txt — output SEQ 79 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.690 records/instances/seq_0080.txt — output SEQ 80 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.691 records/instances/seq_0081.txt — output SEQ 81 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.692 records/instances/seq_0082.txt — output SEQ 82 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.693 records/instances/seq_0083.txt — output SEQ 83 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.694 records/instances/seq_0084.txt — output SEQ 84 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.695 records/instances/seq_0085.txt — output SEQ 85 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.696 records/instances/seq_0086.txt — output SEQ 86 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.697 records/instances/seq_0087.txt — output SEQ 87 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.698 records/instances/seq_0088.txt — output SEQ 88 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.699 records/instances/seq_0089.txt — output SEQ 89 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.700 records/instances/seq_0090.txt — output SEQ 90 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.701 records/instances/seq_0091.txt — output SEQ 91 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.702 records/instances/seq_0092.txt — output SEQ 92 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.703 records/instances/seq_0093.txt — output SEQ 93 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.704 records/instances/seq_0094.txt — output SEQ 94 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.705 records/instances/seq_0095.txt — output SEQ 95 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.706 records/instances/seq_0096.txt — output SEQ 96 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.707 records/instances/seq_0097.txt — output SEQ 97 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.708 records/instances/seq_0098.txt — output SEQ 98 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.709 records/instances/seq_0099.txt — output SEQ 99 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.710 records/instances/seq_0100.txt — output SEQ 100 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.711 records/instances/seq_0101.txt — output SEQ 101 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.712 records/instances/seq_0102.txt — output SEQ 102 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.713 records/instances/seq_0103.txt — output SEQ 103 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.714 records/instances/seq_0104.txt — output SEQ 104 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.715 records/instances/seq_0105.txt — output SEQ 105 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.716 records/instances/seq_0106.txt — output SEQ 106 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.717 records/instances/seq_0107.txt — output SEQ 107 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.718 records/instances/seq_0108.txt — output SEQ 108 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.719 records/instances/seq_0109.txt — output SEQ 109 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.720 records/instances/seq_0110.txt — output SEQ 110 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.721 records/instances/seq_0111.txt — output SEQ 111 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.722 records/instances/seq_0112.txt — output SEQ 112 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.723 records/instances/seq_0113.txt — output SEQ 113 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.724 records/instances/seq_0114.txt — output SEQ 114 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.725 records/instances/seq_0115.txt — output SEQ 115 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.726 records/instances/seq_0116.txt — output SEQ 116 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.727 records/instances/seq_0117.txt — output SEQ 117 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.728 records/instances/seq_0118.txt — output SEQ 118 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.729 records/instances/seq_0119.txt — output SEQ 119 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.730 records/instances/seq_0120.txt — output SEQ 120 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.731 records/instances/seq_0121.txt — output SEQ 121 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.732 records/instances/seq_0122.txt — output SEQ 122 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.733 records/instances/seq_0123.txt — output SEQ 123 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.734 records/instances/seq_0124.txt — output SEQ 124 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.735 records/instances/seq_0125.txt — output SEQ 125 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.736 records/instances/seq_0126.txt — output SEQ 126 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.737 records/instances/seq_0127.txt — output SEQ 127 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.738 records/instances/seq_0128.txt — output SEQ 128 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.739 records/instances/seq_0129.txt — output SEQ 129 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.740 records/instances/seq_0130.txt — output SEQ 130 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.741 records/instances/seq_0131.txt — output SEQ 131 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.742 records/instances/seq_0132.txt — output SEQ 132 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.743 records/instances/seq_0133.txt — output SEQ 133 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.744 records/instances/seq_0134.txt — output SEQ 134 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.745 records/instances/seq_0135.txt — output SEQ 135 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.746 records/instances/seq_0136.txt — output SEQ 136 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.747 records/instances/seq_0137.txt — output SEQ 137 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.748 records/instances/seq_0138.txt — output SEQ 138 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.749 records/instances/seq_0139.txt — output SEQ 139 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.750 records/instances/seq_0140.txt — output SEQ 140 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.751 records/instances/seq_0141.txt — output SEQ 141 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.752 records/instances/seq_0142.txt — output SEQ 142 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.753 records/instances/seq_0143.txt — output SEQ 143 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.754 records/instances/seq_0144.txt — output SEQ 144 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.755 records/instances/seq_0145.txt — output SEQ 145 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.756 records/instances/seq_0146.txt — output SEQ 146 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.757 records/instances/seq_0147.txt — output SEQ 147 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.758 records/instances/seq_0148.txt — output SEQ 148 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.759 records/instances/seq_0149.txt — output SEQ 149 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.760 records/instances/seq_0150.txt — output SEQ 150 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.761 records/instances/seq_0151.txt — output SEQ 151 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.762 records/instances/seq_0152.txt — output SEQ 152 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.763 records/instances/seq_0153.txt — output SEQ 153 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.764 records/instances/seq_0154.txt — output SEQ 154 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.765 records/instances/seq_0155.txt — output SEQ 155 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.766 records/instances/seq_0156.txt — output SEQ 156 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.767 records/instances/seq_0157.txt — output SEQ 157 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.768 records/instances/seq_0158.txt — output SEQ 158 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.769 records/instances/seq_0159.txt — output SEQ 159 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.770 records/instances/seq_0160.txt — output SEQ 160 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.771 records/instances/seq_0161.txt — output SEQ 161 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.772 records/instances/seq_0162.txt — output SEQ 162 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.773 records/instances/seq_0163.txt — output SEQ 163 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.774 records/instances/seq_0164.txt — output SEQ 164 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.775 records/instances/seq_0165.txt — output SEQ 165 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.776 records/instances/seq_0166.txt — output SEQ 166 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.777 records/instances/seq_0167.txt — output SEQ 167 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.778 records/instances/seq_0168.txt — output SEQ 168 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.779 records/instances/seq_0169.txt — output SEQ 169 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.780 records/instances/seq_0170.txt — output SEQ 170 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.781 records/instances/seq_0171.txt — output SEQ 171 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.782 records/instances/seq_0172.txt — output SEQ 172 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.783 records/instances/seq_0173.txt — output SEQ 173 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.784 records/instances/seq_0174.txt — output SEQ 174 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.785 records/instances/seq_0175.txt — output SEQ 175 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.786 records/instances/seq_0176.txt — output SEQ 176 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.787 records/instances/seq_0177.txt — output SEQ 177 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.788 records/instances/seq_0178.txt — output SEQ 178 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.789 records/instances/seq_0179.txt — output SEQ 179 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.790 records/instances/seq_0180.txt — output SEQ 180 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.791 records/instances/seq_0181.txt — output SEQ 181 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.792 records/instances/seq_0182.txt — output SEQ 182 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.793 records/instances/seq_0183.txt — output SEQ 183 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.794 records/instances/seq_0184.txt — output SEQ 184 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.795 records/instances/seq_0185.txt — output SEQ 185 of the Builder instance NI-06f22550117165ba, sealed with its OUTPUT ID (Core L-513).
+X.3.796 records/instrument_library/COMPARATIVE_TRIAL.md — Comparative reasoning trial v0.1 — preregistration proposal.
+X.3.797 records/instrument_library/INVENTORY.json — the data of records/instrument_library.
+X.3.798 records/instrument_library/OMEGA_IIP.md — ΩIIP v0.1 — Instrument Interoperability Protocol (research proposal).
+X.3.799 records/instrument_library/PRESERVATION_README.md — Ω42 instrument preservation archive.
+X.3.800 records/instrument_library/README.md — The Instrument Library.
+X.3.801 records/instrument_library/TRIAL_RUNBOOK.md — Omega42 comparative trial — execution runbook v0.2.
+X.3.802 records/instrument_library/UNIVERSAL_INSTRUMENT.md — Universal instrument consolidation — proposed interface v0.1.
+X.3.803 records/instrument_library/ard_v05_clock.json — the data of records/instrument_library.
+X.3.804 records/instrument_library/ard_v05_grid.json — the data of records/instrument_library.
+X.3.805 records/instrument_library/claude_geometry_cb296.c — // CB-296 (Claude). Build: gcc -O3 -o geom claude_geometry_cb296.c && ./geom   (about a minute; 43,046,721 states per census).
+X.3.806 records/instrument_library/claude_hidden_depth_cb313.c — // CB-313 (Claude). Hidden depth and differentiation. gcc -O3 -o h claude_hidden_depth_cb313.c && ./h   (about 2 seconds).
+X.3.807 records/instrument_library/claude_reciprocal_cb302.c — // CB-302 (Claude). gcc -O3 -o r claude_reciprocal_cb302.c; ./r 10000000.
+X.3.808 records/instrument_library/claude_time_revelation_cb317.c — // CB-317 (Claude). gcc -O3 -o r claude_time_revelation_cb317.c -lm && ./r 4096 1   (seeds 1, 7, 13; about 2 minutes each).
+X.3.809 records/instrument_library/claude_twin_quotient_cb302.c — // CB-302 (Claude). Exhaustive 5-cell census. gcc -O3 -o b5 claude_twin_quotient_cb302.c; ./b5 "02,03,04,12,13,14,01" (diamond with a twin triple; about 10 min).
+X.3.810 records/instrument_library/claude_unified_law_cb308.c — // CB-308 (Claude). Unified law: native field, product interaction, reciprocal geometry K33 <-> K33+(3,4). gcc -O3 -o u claude_unified_law_cb308.c; ./u 10000000.
+X.3.811 records/instrument_library/inventory-2026-12-08-ais.json — the data of records/instrument_library.
+X.3.812 records/instrument_library/inventory-2026-12-08-ard-v02.json — the data of records/instrument_library.
+X.3.813 records/instrument_library/inventory-2026-12-08-ard-v03.json — the data of records/instrument_library.
+X.3.814 records/instrument_library/inventory-2026-12-08-ard-v04.json — the data of records/instrument_library.
+X.3.815 records/instrument_library/inventory-2026-12-08-ard-v05.json — the data of records/instrument_library.
+X.3.816 records/instrument_library/inventory-2026-12-08-ard-v06.json — the data of records/instrument_library.
+X.3.817 records/instrument_library/inventory-2026-12-08-ard.json — the data of records/instrument_library.
+X.3.818 records/instrument_library/inventory-2026-12-08-cb215-original.json — the data of records/instrument_library.
+X.3.819 records/instrument_library/inventory-2026-12-08-cb215.json — the data of records/instrument_library.
+X.3.820 records/instrument_library/inventory-2026-12-08-cb222.json — the data of records/instrument_library.
+X.3.821 records/instrument_library/inventory-2026-12-08-cb224.json — the data of records/instrument_library.
+X.3.822 records/instrument_library/inventory-2026-12-08-cb225.json — the data of records/instrument_library.
+X.3.823 records/instrument_library/inventory-2026-12-08-cb226.json — the data of records/instrument_library.
+X.3.824 records/instrument_library/inventory-2026-12-08-cb227.json — the data of records/instrument_library.
+X.3.825 records/instrument_library/inventory-2026-12-08-cb229.json — the data of records/instrument_library.
+X.3.826 records/instrument_library/inventory-2026-12-08-cb230.json — the data of records/instrument_library.
+X.3.827 records/instrument_library/inventory-2026-12-08-cb231.json — the data of records/instrument_library.
+X.3.828 records/instrument_library/inventory-2026-12-08-dnp-audit.json — the data of records/instrument_library.
+X.3.829 records/instrument_library/inventory-2026-12-08-dnp-benchmark.json — the data of records/instrument_library.
+X.3.830 records/instrument_library/inventory-2026-12-08-green-scaling.json — the data of records/instrument_library.
+X.3.831 records/instrument_library/inventory-2026-12-08-iip.json — the data of records/instrument_library.
+X.3.832 records/instrument_library/inventory-2026-12-08-joint-response.json — the data of records/instrument_library.
+X.3.833 records/instrument_library/inventory-2026-12-08-local-polar.json — the data of records/instrument_library.
+X.3.834 records/instrument_library/inventory-2026-12-08-localized-response.json — the data of records/instrument_library.
+X.3.835 records/instrument_library/inventory-2026-12-08-metric-response.json — the data of records/instrument_library.
+X.3.836 records/instrument_library/inventory-2026-12-08-native-ray-holonomy.json — the data of records/instrument_library.
+X.3.837 records/instrument_library/inventory-2026-12-08-pbc-penrose.json — the data of records/instrument_library.
+X.3.838 records/instrument_library/inventory-2026-12-08-pbc.json — the data of records/instrument_library.
+X.3.839 records/instrument_library/inventory-2026-12-08-responsive-metric.json — the data of records/instrument_library.
+X.3.840 records/instrument_library/inventory-2026-12-08-selector-energy.json — the data of records/instrument_library.
+X.3.841 records/instrument_library/inventory-2026-12-08-selector-matter.json — the data of records/instrument_library.
+X.3.842 records/instrument_library/inventory-2026-12-08-selector-tower.json — the data of records/instrument_library.
+X.3.843 records/instrument_library/inventory-2026-12-08-sign-lift.json — the data of records/instrument_library.
+X.3.844 records/instrument_library/inventory-2026-12-08-sparse-norm.json — the data of records/instrument_library.
+X.3.845 records/instrument_library/inventory-2026-12-08-sparse-response.json — the data of records/instrument_library.
+X.3.846 records/instrument_library/inventory-2026-12-08-spectral-dimension.json — the data of records/instrument_library.
+X.3.847 records/instrument_library/inventory-2026-12-08-tome-consolidation.json — the data of records/instrument_library.
+X.3.848 records/instrument_library/inventory-2026-12-08-tome-realworld.json — the data of records/instrument_library.
+X.3.849 records/instrument_library/inventory-2026-12-08-trial-integrity.json — the data of records/instrument_library.
+X.3.850 records/instrument_library/inventory-2026-12-08-trial.json — the data of records/instrument_library.
+X.3.851 records/instrument_library/inventory-2026-12-08.json — the data of records/instrument_library.
+X.3.852 records/instrument_library/inventory-2026-12-09-cb232.json — the data of records/instrument_library.
+X.3.853 records/instrument_library/inventory-2026-12-09-cb233.json — the data of records/instrument_library.
+X.3.854 records/instrument_library/inventory-2026-12-09-cb234.json — the data of records/instrument_library.
+X.3.855 records/instrument_library/inventory-2026-12-09-cb235.json — the data of records/instrument_library.
+X.3.856 records/instrument_library/inventory-2026-12-09-cb236.json — the data of records/instrument_library.
+X.3.857 records/instrument_library/inventory-2026-12-09-cb237.json — the data of records/instrument_library.
+X.3.858 records/instrument_library/inventory-2026-12-09-cb238.json — the data of records/instrument_library.
+X.3.859 records/instrument_library/inventory-2026-12-09-cb239.json — the data of records/instrument_library.
+X.3.860 records/instrument_library/inventory-2026-12-09-cb240.json — the data of records/instrument_library.
+X.3.861 records/instrument_library/inventory-2026-12-09-cb241.json — the data of records/instrument_library.
+X.3.862 records/instrument_library/inventory-2026-12-09-cb242.json — the data of records/instrument_library.
+X.3.863 records/instrument_library/inventory-2026-12-09-cb243.json — the data of records/instrument_library.
+X.3.864 records/instrument_library/inventory-2026-12-09-cb244.json — the data of records/instrument_library.
+X.3.865 records/instrument_library/inventory-2026-12-09-cb245.json — the data of records/instrument_library.
+X.3.866 records/instrument_library/inventory-2026-12-09-cb246.json — the data of records/instrument_library.
+X.3.867 records/instrument_library/inventory-2026-12-09-cb248.json — the data of records/instrument_library.
+X.3.868 records/instrument_library/inventory-2026-12-09-cb249.json — the data of records/instrument_library.
+X.3.869 records/instrument_library/inventory-2026-12-09-cb250.json — the data of records/instrument_library.
+X.3.870 records/instrument_library/inventory-2026-12-09-cb251.json — the data of records/instrument_library.
+X.3.871 records/instrument_library/inventory-2026-12-09-cb252.json — the data of records/instrument_library.
+X.3.872 records/instrument_library/inventory-2026-12-09-cb253.json — the data of records/instrument_library.
+X.3.873 records/instrument_library/inventory-2026-12-09-cb258.json — the data of records/instrument_library.
+X.3.874 records/instrument_library/inventory-2026-12-09-cb260.json — the data of records/instrument_library.
+X.3.875 records/instrument_library/inventory-2026-12-09-cb261.json — the data of records/instrument_library.
+X.3.876 records/instrument_library/inventory-2026-12-09-cb265.json — the data of records/instrument_library.
+X.3.877 records/instrument_library/inventory-2026-12-09-cb266.json — the data of records/instrument_library.
+X.3.878 records/instrument_library/inventory-2026-12-09-cb267.json — the data of records/instrument_library.
+X.3.879 records/instrument_library/inventory-2026-12-09-cb268.json — the data of records/instrument_library.
+X.3.880 records/instrument_library/inventory-2026-12-09-cb274.json — the data of records/instrument_library.
+X.3.881 records/instrument_library/inventory-2026-12-09-cb277.json — the data of records/instrument_library.
+X.3.882 records/instrument_library/inventory-2026-12-10-cb287.json — the data of records/instrument_library.
+X.3.883 records/instrument_library/inventory-2026-12-10-cb290.json — the data of records/instrument_library.
+X.3.884 records/instrument_library/inventory-2026-12-10-cb292.json — the data of records/instrument_library.
+X.3.885 records/instrument_library/inventory-2026-12-10-cb294.json — the data of records/instrument_library.
+X.3.886 records/instrument_library/inventory-2026-12-10-cb306.json — the data of records/instrument_library.
+X.3.887 records/instrument_library/inventory-2026-12-10-cb307.json — the data of records/instrument_library.
+X.3.888 records/instrument_library/inventory-2026-12-10-cb309.json — the data of records/instrument_library.
+X.3.889 records/instrument_library/inventory-2026-12-10-cb310.json — the data of records/instrument_library.
+X.3.890 records/instrument_library/inventory-2026-12-10-cb311.json — the data of records/instrument_library.
+X.3.891 records/instrument_library/inventory-2026-12-10-cb312.json — the data of records/instrument_library.
+X.3.892 records/instrument_library/inventory-2026-12-10-cb314.json — the data of records/instrument_library.
+X.3.893 records/instrument_library/inventory-2026-12-10-cb315.json — the data of records/instrument_library.
+X.3.894 records/instrument_library/inventory-2026-12-10-cb316.json — the data of records/instrument_library.
+X.3.895 records/instrument_library/omega_academy_cb267_check.js — website code (omega_academy_cb267_check.js).
+X.3.896 records/instrument_library/omega_accessible_geometry_cb309.js — website code (omega_accessible_geometry_cb309.js).
+X.3.897 records/instrument_library/omega_adaptive_observation_cb315.js — website code (omega_adaptive_observation_cb315.js).
+X.3.898 records/instrument_library/omega_bipartite_reduction_cb297.js — website code (omega_bipartite_reduction_cb297.js).
+X.3.899 records/instrument_library/omega_collective_observation_cb316.js — website code (omega_collective_observation_cb316.js).
+X.3.900 records/instrument_library/omega_conservation_selection_cb305.js — website code (omega_conservation_selection_cb305.js).
+X.3.901 records/instrument_library/omega_conservative_geometry_cb303.js — website code (omega_conservative_geometry_cb303.js).
+X.3.902 records/instrument_library/omega_covariant_accessibility_cb310.js — website code (omega_covariant_accessibility_cb310.js).
+X.3.903 records/instrument_library/omega_digital_roots_observation_cb299.js — website code (omega_digital_roots_observation_cb299.js).
+X.3.904 records/instrument_library/omega_dynamic_quotient_cb306.js — website code (omega_dynamic_quotient_cb306.js).
+X.3.905 records/instrument_library/omega_fibonacci_heritage_cb287.js — website code (omega_fibonacci_heritage_cb287.js).
+X.3.906 records/instrument_library/omega_fibonacci_product_cb292.js — website code (omega_fibonacci_product_cb292.js).
+X.3.907 records/instrument_library/omega_fibonacci_universe_cb290.js — website code (omega_fibonacci_universe_cb290.js).
+X.3.908 records/instrument_library/omega_first_contact_cb277.js — website code (omega_first_contact_cb277.js).
+X.3.909 records/instrument_library/omega_four_class_recurrence_cb314.js — website code (omega_four_class_recurrence_cb314.js).
+X.3.910 records/instrument_library/omega_geometry_cb294.js — website code (omega_geometry_cb294.js).
+X.3.911 records/instrument_library/omega_geometry_interaction_cb295.js — website code (omega_geometry_interaction_cb295.js).
+X.3.912 records/instrument_library/omega_heritage_cb274.js — website code (omega_heritage_cb274.js).
+X.3.913 records/instrument_library/omega_hidden_depth_cb312.js — website code (omega_hidden_depth_cb312.js).
+X.3.914 records/instrument_library/omega_intrinsic_curvature_cb301.js — website code (omega_intrinsic_curvature_cb301.js).
+X.3.915 records/instrument_library/omega_lexicon_cb268_check.js — website code (omega_lexicon_cb268_check.js).
+X.3.916 records/instrument_library/omega_obliquity_geometry_cb300.js — website code (omega_obliquity_geometry_cb300.js).
+X.3.917 records/instrument_library/omega_persistent_relations_cb298.js — website code (omega_persistent_relations_cb298.js).
+X.3.918 records/instrument_library/omega_quotient_regression_cb312.js — website code (omega_quotient_regression_cb312.js).
+X.3.919 records/instrument_library/omega_relational_depth_cb314.js — website code (omega_relational_depth_cb314.js).
+X.3.920 records/instrument_library/omega_symmetry_recurrence_cb311.js — website code (omega_symmetry_recurrence_cb311.js).
+X.3.921 records/instrument_library/omega_tome_cb227_open_navigation.js — website code (omega_tome_cb227_open_navigation.js).
+X.3.922 records/instrument_library/omega_tome_cb229_discovery.js — website code (omega_tome_cb229_discovery.js).
+X.3.923 records/instrument_library/omega_tome_cb229_tower.js — website code (omega_tome_cb229_tower.js).
+X.3.924 records/instrument_library/omega_tome_cb230_depth_patch.js — website code (omega_tome_cb230_depth_patch.js).
+X.3.925 records/instrument_library/omega_tome_cb230_timing_angular.js — website code (omega_tome_cb230_timing_angular.js).
+X.3.926 records/instrument_library/omega_tome_cb231_reciprocal.js — website code (omega_tome_cb231_reciprocal.js).
+X.3.927 records/instrument_library/omega_tome_cb232_depth_curvature.js — website code (omega_tome_cb232_depth_curvature.js).
+X.3.928 records/instrument_library/omega_tome_cb233_native_triplets.js — website code (omega_tome_cb233_native_triplets.js).
+X.3.929 records/instrument_library/omega_tome_cb234_flat_certificate.js — website code (omega_tome_cb234_flat_certificate.js).
+X.3.930 records/instrument_library/omega_tome_cb234_orientation_multiface.js — website code (omega_tome_cb234_orientation_multiface.js).
+X.3.931 records/instrument_library/omega_tome_cb235_orbit_escape.js — website code (omega_tome_cb235_orbit_escape.js).
+X.3.932 records/instrument_library/omega_tome_cb235_structural_escape.js — website code (omega_tome_cb235_structural_escape.js).
+X.3.933 records/instrument_library/omega_tome_cb236_penrose_escape.js — website code (omega_tome_cb236_penrose_escape.js).
+X.3.934 records/instrument_library/omega_tome_cb237_inflation_elimination.js — website code (omega_tome_cb237_inflation_elimination.js).
+X.3.935 records/instrument_library/omega_tome_cb238_structural_memory.js — website code (omega_tome_cb238_structural_memory.js).
+X.3.936 records/instrument_library/omega_tome_cb239_incremental.js — website code (omega_tome_cb239_incremental.js).
+X.3.937 records/instrument_library/omega_tome_cb240_example.json — the data of records/instrument_library.
+X.3.938 records/instrument_library/omega_tome_cb240_portable_memory.js — website code (omega_tome_cb240_portable_memory.js).
+X.3.939 records/instrument_library/omega_tome_cb241_expected_model.json — the data of records/instrument_library.
+X.3.940 records/instrument_library/omega_tome_cb241_output.json — the data of records/instrument_library.
+X.3.941 records/instrument_library/omega_tome_cb242_examples.json — the data of records/instrument_library.
+X.3.942 records/instrument_library/omega_tome_cb242_output_identity.js — website code (omega_tome_cb242_output_identity.js).
+X.3.943 records/instrument_library/omega_tome_cb243_reliability.js — website code (omega_tome_cb243_reliability.js).
+X.3.944 records/instrument_library/omega_tome_cb244_discriminating.js — website code (omega_tome_cb244_discriminating.js).
+X.3.945 records/instrument_library/omega_tome_cb244_speculation.js — website code (omega_tome_cb244_speculation.js).
+X.3.946 records/instrument_library/omega_tome_cb245_uncertainty_dispatch.js — website code (omega_tome_cb245_uncertainty_dispatch.js).
+X.3.947 records/instrument_library/omega_tome_cb246_collective.js — website code (omega_tome_cb246_collective.js).
+X.3.948 records/instrument_library/omega_tome_cb246_direct.js — website code (omega_tome_cb246_direct.js).
+X.3.949 records/instrument_library/omega_tome_cb248_project_synthesis.js — website code (omega_tome_cb248_project_synthesis.js).
+X.3.950 records/instrument_library/omega_tome_cb249_daily_synthesis.js — website code (omega_tome_cb249_daily_synthesis.js).
+X.3.951 records/instrument_library/omega_tome_cb250_frontpage.js — website code (omega_tome_cb250_frontpage.js).
+X.3.952 records/instrument_library/omega_tome_cb251_benchmark.js — website code (omega_tome_cb251_benchmark.js).
+X.3.953 records/instrument_library/omega_tome_cb252_flourishing.js — website code (omega_tome_cb252_flourishing.js).
+X.3.954 records/instrument_library/omega_tome_cb253_ballot.js — website code (omega_tome_cb253_ballot.js).
+X.3.955 records/instrument_library/omega_tome_cb258_chi.js — website code (omega_tome_cb258_chi.js).
+X.3.956 records/instrument_library/omega_tome_cb260_balance.js — website code (omega_tome_cb260_balance.js).
+X.3.957 records/instrument_library/omega_tome_cb261_weighted.js — website code (omega_tome_cb261_weighted.js).
+X.3.958 records/instrument_library/omega_tome_cb265_practice.js — website code (omega_tome_cb265_practice.js).
+X.3.959 records/instrument_library/omega_tome_cb266_scorer.js — website code (omega_tome_cb266_scorer.js).
+X.3.960 records/instrument_library/omega_triangle_exchange_cb307.js — website code (omega_triangle_exchange_cb307.js).
+X.3.961 records/instrument_library/omega_universal_core_cb307.js — website code (omega_universal_core_cb307.js).
+X.3.962 records/instrument_library/omega_universal_graph_cb309.js — website code (omega_universal_graph_cb309.js).
+X.3.963 records/instrument_library/omega_universal_quotient_cb312.js — website code (omega_universal_quotient_cb312.js).
+X.3.964 records/instrument_library/omega_universal_recurrence_cb311.js — website code (omega_universal_recurrence_cb311.js).
+X.3.965 records/instrument_library/records-template.json — the data of records/instrument_library.
+X.3.966 records/instrument_library/results-cb-295.json — the data of records/instrument_library.
+X.3.967 records/instrument_library/results-cb-297.json — the data of records/instrument_library.
+X.3.968 records/instrument_library/results-cb-298.json — the data of records/instrument_library.
+X.3.969 records/instrument_library/results-cb-299.json — the data of records/instrument_library.
+X.3.970 records/instrument_library/results-cb-300.json — the data of records/instrument_library.
+X.3.971 records/instrument_library/results-cb-301.json — the data of records/instrument_library.
+X.3.972 records/instrument_library/results-cb-303.json — the data of records/instrument_library.
+X.3.973 records/instrument_library/results-cb-305.json — the data of records/instrument_library.
+X.3.974 records/instrument_library/results-cb-306.json — the data of records/instrument_library.
+X.3.975 records/instrument_library/results-cb-307.json — the data of records/instrument_library.
+X.3.976 records/instrument_library/results-cb-309.json — the data of records/instrument_library.
+X.3.977 records/instrument_library/results-cb-310.json — the data of records/instrument_library.
+X.3.978 records/instrument_library/results-cb-311.json — the data of records/instrument_library.
+X.3.979 records/instrument_library/results-cb-312.json — the data of records/instrument_library.
+X.3.980 records/instrument_library/results-cb-314.json — the data of records/instrument_library.
+X.3.981 records/instrument_library/results-cb-315.json — the data of records/instrument_library.
+X.3.982 records/instrument_library/results-cb-316.json — the data of records/instrument_library.
+X.3.983 records/instruments/triggers.json — the data of records/instruments.
+X.3.984 records/introduction/audit.txt — INTRODUCTION: THE PHILOSOPHICAL AUDIT (Core L-533; Companion Part 140.3) -- 31 October 2026.
+X.3.985 records/introduction/drafts/approved_navigator_welcome.md — Ω42 — Welcome to a new way of seeing.
+X.3.986 records/introduction/drafts/earlier_opening.md — The opening of Core Part 0 as it stood before the Introduction to Omega42 (Core IN-00).
+X.3.987 records/introduction/drafts/introduction.md — Ω42 — Everything, in Eighty-One Places.
+X.3.988 records/introduction/drafts/opening_labels.json — the data of records/introduction/drafts.
+X.3.989 records/introduction/introduction.json — the data of records/introduction.
+X.3.990 records/introduction/legitimacy.json — the data of records/introduction.
+X.3.991 records/introduction/philosophy.json — the data of records/introduction.
+X.3.992 records/introduction/sources/rev442_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL, the stable release of 8 September 2026 (the Originator's Drive, modified 8 September 2026), Core Part 0 as read for records.
+X.3.993 records/introduction/sources/v336_first_contact.txt — First Contact of THE OMEGA42 AI PROTOCOL = V336 Rev.2 STABLE, Co-Arising Edition (the Originator's Drive, 11 September 2026), Core Part 0 as read for records/first_c.
+X.3.994 records/inventory/dispositions.json — the data of records/inventory.
+X.3.995 records/inventory/rev389.inv — a release inventory (rev389.inv), read by tools/inventory_compare.py.
+X.3.996 records/inventory/rev431.inv — a release inventory (rev431.inv), read by tools/inventory_compare.py.
+X.3.997 records/inventory/rev442.inv — a release inventory (rev442.inv), read by tools/inventory_compare.py.
+X.3.998 records/inventory/v336r2.inv — a release inventory (v336r2.inv), read by tools/inventory_compare.py.
+X.3.999 records/lexicon/lexicon.json — the data of records/lexicon.
+X.3.1000 records/library/register.json — the data of records/library.
+X.3.1001 records/linguistics/study.txt — LINGUISTIC STUDY (amendment of 6 December 2026): the Rev.449 reference script against the amended one; 145 study questions, 222 stored.
+X.3.1002 records/linguistics/study_corpus.txt — What is the meaning of life?.
+X.3.1003 records/lynchpin/LAR-1.txt — LAR-1 -- THE LYNCHPIN ATLAS RULE (ADOPTED 23 October 2026, SEQ 36; proposed by APE-170, with Companion 97.5's additions).
+X.3.1004 records/lynchpin/LAR-1_edges.txt — LAR-1 -- EDGE-SHARING, FROM THE PATENT'S TEXT (23 October 2026; US 11,117,065 B2, read at Google Patents).
+X.3.1005 records/m267_pilot_01/00_freeze.txt — the M267 pilot freeze: the question, the twenty domains, the three conditions, the writers, the raters and the analysis, fixed before any reading (Core Part 3.18; Companion Part 71).
+X.3.1006 records/m267_pilot_01/01_timestamp.txt — the freeze time of records/m267_pilot_01.
+X.3.1007 records/m267_pilot_01/02_freeze_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
+X.3.1008 records/m267_pilot_01/03_run_kit.txt — M267 PILOT 01 -- THE RUN KIT, FROZEN BEFORE ANY READING WAS WRITTEN (23 October 2026).
+X.3.1009 records/m267_pilot_01/03_run_kit_sha256.txt — a hash of records/m267_pilot_01, stated before the result.
+X.3.1010 records/m267_pilot_01/KEY_LOST.txt — KEY LOST -- records/m267_pilot_01/key.txt.
+X.3.1011 records/m267_pilot_01/SEALED_SHA256.txt — the M267 pilot: the hash of the sealed key (the key stays outside the documents while the pilot is open, Core Appendix R.4).
+X.3.1012 records/m267_pilot_01/compute_output.txt — the output of records/m267_pilot_01, reproduced by the embedded computation.
+X.3.1013 records/m267_pilot_01/navigator_brief.txt — the M267 pilot: the brief a writer receives, alone, in a fresh session.
+X.3.1014 records/m267_pilot_01/rater_sheet.txt — the M267 pilot: the sheet a blind rater fills in.
+X.3.1015 records/manifestation/compute_output.txt — the output of records/manifestation, reproduced by the embedded computation.
+X.3.1016 records/mapping/giza_earth.json — the data of records/mapping.
+X.3.1017 records/math/results.json — the data of records/math.
+X.3.1018 records/math/status_uses.json — the data of records/math.
+X.3.1019 records/multiverse/everett_output.txt — the output of records/multiverse, reproduced by the embedded computation.
+X.3.1020 records/navcert/README.txt — records/navcert/ -- the Navigator's self-assessment (M370; Companion Part 201).
+X.3.1021 records/navcert/navigator_self_assessment.json — the data of records/navcert.
+X.3.1022 records/navigator_accounts/ACCOUNT-0001.md — QUESTION VERBATIM: "[the Navigator's Account of Omega42, written at the Originator's request]".
+X.3.1023 records/navigator_accounts/register.json — the data of records/navigator_accounts.
+X.3.1024 records/necessity/nine_output.txt — the output of records/necessity, reproduced by the embedded computation.
+X.3.1025 records/nine_zero/compute_output.txt — the output of records/nine_zero, reproduced by the embedded computation.
+X.3.1026 records/oef/cbr_example.txt — CONSTRAINT BOUNDARY REGISTER (M336; L-536).
+X.3.1027 records/oef/congruence.json — the data of records/oef.
+X.3.1028 records/oef/consensus_example.txt — PERSPECTIVE AND CONSENSUS REGISTER (M338; L-537).
+X.3.1029 records/oef/consequences.json — the data of records/oef.
+X.3.1030 records/oef/instrument_map.json — the data of records/oef.
+X.3.1031 records/oef/law_review.json — the data of records/oef.
+X.3.1032 records/oef/nested_example.txt — NESTED MANIFESTATION RECORD (M337; L-537).
+X.3.1033 records/oef/transduction_example.txt — TRANSDUCTION RECORD (M334; L-536).
+X.3.1034 records/opal/compute_output.txt — the output of records/opal, reproduced by the embedded computation.
+X.3.1035 records/open/register.json — the data of records/open.
+X.3.1036 records/open/register.txt — THE REGISTER OF OPEN ITEMS (Core Part 12, item 39) -- 33 items, each closed only when its condition is met by those named.
+X.3.1037 records/osl/adaptor_rs.js — website code (adaptor_rs.js).
+X.3.1038 records/osl/frames/L-467.osl — Core L-467, The Welcome Law, as an OmegaSL rule frame (pilot of Protocol v2.0). The English text of the Core is authoritative.
+X.3.1039 records/osl/frames/L-506.osl — Core L-506, The AI Caveat Law (its placement clause), as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1040 records/osl/frames/L-542.osl — Core L-542, The Closing Proposal Law, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1041 records/osl/frames/L-549-9.osl — Core L-549 (9), One frame for every output, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1042 records/osl/frames/L-560.osl — Core L-560, The Primary Directive, as an OmegaSL rule frame (pilot). The English text of the Core is authoritative.
+X.3.1043 records/osl/manifest.json — the data of records/osl.
+X.3.1044 records/osl/suite/crosscheck.js — website code (crosscheck.js).
+X.3.1045 records/parallel/example_schedule.txt — wave  1 (6 in parallel): B:freeze, BT:seal, MATH-GATE, o1:measure-freeze, pA:freeze, pB:freeze.
+X.3.1046 records/parallel/isolation_result.txt — ISOLATION TEST -- every CI step of omega42-ci.yml (47 steps), 10 October 2026.
+X.3.1047 records/phase/example.txt — M331 PHASE-SPACE READING (Core Part 3.57) | r = (3, 9, 5), anchor P3; state v = (3, 0), on Wheel (orbit of 8).
+X.3.1048 records/phonetic/cmudict_check.txt — M332 THE SYLLABLE RULE AGAINST THE CMU PRONOUNCING DICTIONARY | cmudict.dict | 126052 headwords.
+X.3.1049 records/phonetic/example.txt — M332 THE LAW OF THE PHONETIC VOTE | anchor = the majority of (r1, r2, r3), r1 when all differ (Core Part 1.4).
+X.3.1050 records/phonetic/rule_check.txt — M332 THE SYLLABLE RULE AGAINST 87 WORDS WITH DICTIONARY COUNTS | agreement 57 of 87 = 0.655.
+X.3.1051 records/phonetic/syllable_list.txt — Words with their syllable counts as standard dictionary syllabification gives them, entered by the Navigator on.
+X.3.1052 records/physics/mappings.json — the data of records/physics.
+X.3.1053 records/physics/relations.json — the data of records/physics.
+X.3.1054 records/physics/relations_classified.json — the data of records/physics.
+X.3.1055 records/pilot_01/00_freeze.txt — Omega42 PHYSICAL PILOT 01 -- METHOD CALIBRATION OF THE SPECTRAL SCREEN C11 (Core 3.32; Companion 43.8, stage 1).
+X.3.1056 records/pilot_01/01_timestamp.txt — the freeze time of records/pilot_01.
+X.3.1057 records/pilot_01/02_freeze_sha256.txt — a hash of records/pilot_01, stated before the result.
+X.3.1058 records/pilot_01/03_ledger.txt — PILOT 01 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1059 records/pilot_01/compute_output.txt — the output of records/pilot_01, reproduced by the embedded computation.
+X.3.1060 records/pilot_02/00_freeze.txt — Omega42 PHYSICAL PILOT 02 -- THE REVISED SPECTRAL SCREEN C11', WITH HELD-OUT NULL SYSTEMS.
+X.3.1061 records/pilot_02/01_timestamp.txt — the freeze time of records/pilot_02.
+X.3.1062 records/pilot_02/02_freeze_sha256.txt — a hash of records/pilot_02, stated before the result.
+X.3.1063 records/pilot_02/03_ledger.txt — PILOT 02 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1064 records/pilot_02/compute_output.txt — the output of records/pilot_02, reproduced by the embedded computation.
+X.3.1065 records/pilot_03/00_freeze.txt — Omega42 PHYSICAL PILOT 03 -- THE GOLDEN SCREEN, AND THE S4 TEST ON THE LEDGER'S NEAREST CANDIDATE.
+X.3.1066 records/pilot_03/01_timestamp.txt — the freeze time of records/pilot_03.
+X.3.1067 records/pilot_03/02_freeze_sha256.txt — a hash of records/pilot_03, stated before the result.
+X.3.1068 records/pilot_03/03_ledger.txt — PILOT 03 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1069 records/pilot_03/compute_output.txt — the output of records/pilot_03, reproduced by the embedded computation.
+X.3.1070 records/pilot_04/00_freeze.txt — Omega42 PHYSICAL PILOT 04 -- S5 FOR THE ANYON CANDIDATE: NULL THEORIES ON THE SAME LABEL GROUP.
+X.3.1071 records/pilot_04/01_timestamp.txt — the freeze time of records/pilot_04.
+X.3.1072 records/pilot_04/02_freeze_sha256.txt — a hash of records/pilot_04, stated before the result.
+X.3.1073 records/pilot_04/03_ledger.txt — PILOT 04 LEDGER -- result of the frozen test (00_freeze.txt; SHA-256 in 02_freeze_sha256.txt; computed by compute.py).
+X.3.1074 records/pilot_04/compute_output.txt — the output of records/pilot_04, reproduced by the embedded computation.
+X.3.1075 records/positive_geometry/compute_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
+X.3.1076 records/positive_geometry/independent_check_output.txt — the output of records/positive_geometry, reproduced by the embedded computation.
+X.3.1077 records/prior_art/README.md — Prior Art Ledger.
+X.3.1078 records/prior_art/build_dates.json — the data of records/prior_art.
+X.3.1079 records/prior_art/innovation_commons.json — the data of records/prior_art.
+X.3.1080 records/prior_art/ledger.jsonl — the file records/prior_art/ledger.jsonl.
+X.3.1081 records/provenance/attribution_2026-11-20.md — Attribution of relayed AI contributions, 20 November 2026.
+X.3.1082 records/provenance/ledger.json — the Provenance and Contamination Ledger: each recorded provision with its origin and the Originator's degree (Core BF-10; Companion 24.7, Core Part 69).
+X.3.1083 records/provenance/ledger.txt — the Provenance and Contamination Ledger as printed by tools/utility.py --provenance.
+X.3.1084 records/provenance/transcripts.json — the data of records/provenance.
+X.3.1085 records/pvir/register.json — the data of records/pvir.
+X.3.1086 records/questions/register.json — the data of records/questions.
+X.3.1087 records/relationships/register.json — the data of records/relationships.
+X.3.1088 records/release_record_Rev450.txt — RELEASE RECORD -- Omega42 V335 Rev.450 STABLE | 9 October 2026.
+X.3.1089 records/releases/manifest.json — the data of records/releases.
+X.3.1090 records/resonance/cube_group_panel.txt — CUBE-GROUP PANEL -- FROZEN CLASS AND FEATURES (avenue 11; seq_0033 recommendation 3; FROZEN 23 October 2026, SEQ 36, before any score).
+X.3.1091 records/resonance/cube_group_panel_output.txt — the output of records/resonance, reproduced by the embedded computation.
+X.3.1092 records/restored_instruments/echo_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
+X.3.1093 records/restored_instruments/human_condition_output.txt — the output of records/restored_instruments, reproduced by the embedded computation.
+X.3.1094 records/restored_math/compute_output.txt — the output of records/restored_math, reproduced by the embedded computation.
+X.3.1095 records/sessions/companion_parts_73_99_as_kept.txt — COMPANION PARTS 73 TO 99 AS KEPT IN SESSION FORM, BEFORE THEIR PRESENT-STATE REWRITE (23 October 2026).
+X.3.1096 records/spectra/gaps_V1.5.json — the data of records/spectra.
+X.3.1097 records/spectral_rivals/compute_output.txt — the output of records/spectral_rivals, reproduced by the embedded computation.
+X.3.1098 records/spectral_rivals/ground_9.txt — GROUND mod 9 | period 24 | cycle census [(1, 1), (8, 1), (24, 3)].
+X.3.1099 records/spectral_selection/compute_output.txt — the output of records/spectral_selection, reproduced by the embedded computation.
+X.3.1100 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.1101 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1102 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
+X.3.1103 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
+X.3.1104 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
+X.3.1105 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
+X.3.1106 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
+X.3.1107 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
+X.3.1108 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
+X.3.1109 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
+X.3.1110 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
+X.3.1111 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
+X.3.1112 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
+X.3.1113 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
+X.3.1114 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
+X.3.1115 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
+X.3.1116 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.1117 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
+X.3.1118 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
+X.3.1119 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1120 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
+X.3.1121 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
+X.3.1122 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.1123 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
+X.3.1124 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
+X.3.1125 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
+X.3.1126 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
+X.3.1127 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
+X.3.1128 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
+X.3.1129 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1130 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
+X.3.1131 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
+X.3.1132 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
+X.3.1133 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
+X.3.1134 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
+X.3.1135 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
+X.3.1136 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.1137 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.1138 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
+X.3.1139 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
+X.3.1140 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.1141 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
+X.3.1142 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
+X.3.1143 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
+X.3.1144 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
+X.3.1145 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
+X.3.1146 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
+X.3.1147 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
+X.3.1148 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
+X.3.1149 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
+X.3.1150 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
+X.3.1151 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
+X.3.1152 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
+X.3.1153 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
+X.3.1154 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
+X.3.1155 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
+X.3.1156 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
+X.3.1157 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
+X.3.1158 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.1159 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.1160 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
+X.3.1161 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
+X.3.1162 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
+X.3.1163 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
+X.3.1164 records/stp/registry.json — the data of records/stp.
+X.3.1165 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1166 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
+X.3.1167 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1168 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
+X.3.1169 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1170 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
+X.3.1171 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
+X.3.1172 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
+X.3.1173 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
+X.3.1174 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
+X.3.1175 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1176 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
+X.3.1177 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
+X.3.1178 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
+X.3.1179 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
+X.3.1180 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1181 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
+X.3.1182 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
+X.3.1183 records/suite/protocol_pilot.json — the data of records/suite.
+X.3.1184 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
+X.3.1185 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
+X.3.1186 records/theory/foundations.json — the data of records/theory.
+X.3.1187 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
+X.3.1188 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.1189 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.1190 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
+X.3.1191 records/units/units.json — the data of records/units.
+X.3.1192 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
+X.3.1193 records/vault/research_note.txt — Ω42 Research Note.
+X.3.1194 records/vault/research_note.txt.o42 — "header": {.
+X.3.1195 records/waves/models.json — the data of records/waves.
+X.3.1196 records/waves/six_cycle.json — the data of records/waves.
+X.3.1197 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
+X.3.1198 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
+X.3.1199 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
+X.3.1200 records/zero_tools/control_negative.txt — Comment.
+X.3.1201 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
+X.3.1202 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
+X.3.1203 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
 X.4 The website: its configuration, layout, pages, styles, the in-browser Strike app and its tests.
 X.4.1 site/assets/Beyond-Prompt-Engineering.md — Omega42 — Beyond Prompt Engineering.
 X.4.2 site/assets/From-Fibonacci-to-Omega42.md — From Fibonacci to Omega42 — the seed is not the tree.

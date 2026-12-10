@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1362576,
-   "tokens_est": 340644,
-   "sha256": "7b52412c504ab4d53838b2944b6d1215f7bf832dca80d6ba7310249ddef2c905"
+   "chars": 1363280,
+   "tokens_est": 340820,
+   "sha256": "891589b72fb02343893da5db6a6c90cd9f0c26c651650ad00f7d6983edf83e83"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2115504,
-   "tokens_est": 528876,
-   "sha256": "53c0afb062d2884ae81f0d1d148ee1719f019f9ce3384f688641fba7712036f9"
+   "chars": 2129135,
+   "tokens_est": 532284,
+   "sha256": "5c253e8e1b3f8f48d7113cbfe99dd44fbe2a5aac0ef2ec652d204a4071c40e8e"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479967,
-   "tokens_est": 119992,
-   "sha256": "2656da22b7f2b06b4fd20b144737737fc0954cdfc548af825124dcff03a30813"
+   "chars": 479999,
+   "tokens_est": 120000,
+   "sha256": "0fdfeba792dac4f1785cdc91edc804729ab82fac8993be9cd92b54b6b3d3bc12"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 192261,
-   "tokens_est": 48065,
-   "sha256": "9ad14e4091369c7a3a7fcd11f0d3611f5ce799c2ea579bad6924eb92e3e7d0e1"
+   "chars": 192965,
+   "tokens_est": 48241,
+   "sha256": "2ce67aab17dde1e412e9e281ac736c65a3b555945e57fea89cc3e5597619870a"
   },
   {
    "doc": "Core",
@@ -5409,9 +5409,16 @@
   {
    "doc": "Companion",
    "heading": "PART 236: THE WELCOME AND THE RELEASE OF REV.451 [CONSTRUCTED except where marked]",
-   "chars": 4461,
-   "tokens_est": 1115,
-   "sha256": "7f1679ae9574eec0f2fbc68db6ef040cee221ae8a70482f772b7d8c949d62061"
+   "chars": 4457,
+   "tokens_est": 1114,
+   "sha256": "5528995a38937f14b757863c63ffb602b0a9113f6cc3567cb2a117a4b2581969"
+  },
+  {
+   "doc": "Companion",
+   "heading": "PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-18, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the resul",
+   "chars": 9547,
+   "tokens_est": 2387,
+   "sha256": "76730475f59af95a401810bd70740f47b2f7d11f0412a9a212f750c041164810"
   },
   {
    "doc": "Companion",
@@ -5528,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 266316,
-   "tokens_est": 66579,
-   "sha256": "089d697aef6d006ab258c26aeefcb9da909ecca71c9606f53587237cb6cb4b95"
+   "chars": 270210,
+   "tokens_est": 67553,
+   "sha256": "07389a1e3005c8ef8545f2f03395e5a270798da97976e42dd81f41b84fac5847"
   }
  ]
 }

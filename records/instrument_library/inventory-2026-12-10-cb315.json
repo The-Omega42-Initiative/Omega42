@@ -1,0 +1,20 @@
+{
+  "checkpoint": "CB-315",
+  "baseline": "85f185bb7386dfd26c1fcef6d3d436c7c3877d75",
+  "author": "ChatGPT GPT-6.2",
+  "source_ref": "same commit as manifest",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_adaptive_observation_cb315.js",
+      "version": "1.0",
+      "purpose": "Exact observation partition and adaptive query policy census",
+      "runtime": "Node.js",
+      "command": "node records/instruments/preservation/omega_adaptive_observation_cb315.js",
+      "results": "records/instruments/preservation/results-cb-315.json",
+      "report": "records/cobuilder/2026-12-10_chatgpt_cb315_adaptive_observation.md"
+    }
+  ],
+  "checks": 1587663,
+  "status": "JS runtime passed; standalone Node/CI and Claude review pending",
+  "limitations": "uniform hidden ensemble, resettable noiseless rank probes; no physical or AI benchmark claim"
+}

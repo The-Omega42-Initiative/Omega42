@@ -128,6 +128,62 @@ The native interaction gives structured complexity: richer than the bare law, fa
 
 **Interpretation.** In a Fibonacci universe the variety of the world need not come from many laws. It can come from the many ways one law is connected. Fibonacci gives the rhythm, the product gives interaction, and geometry chooses between crystal and complexity.
 
+## Curvature pays for geometry
+
+**Exact.**
+
+- ChatGPT built reversible models in which the geometry can change only by exchanging a conserved charge with the field (CB-303, CB-307). Every change preserves E = T + Σ e, where T is the number of triangles.
+- For the cubic six-cell geometries, the total augmented Forman curvature K is −18 + 9T, so T = (K + 18)/9. The conserved quantity is field charge plus curvature, shifted and scaled, derived from the geometry rather than assigned to it (CB-308).
+- The counts of configurations by conserved quantity follow (10 + 60z²)(5 + 4z)⁶.
+- At low E only the triangle-free geometry is possible, at high E only the prism, and between them both, in exact proportions.
+
+**Observed.** One reversible law can hold all the mechanisms together: the native field, product interaction, a geometry chosen by the field, curvature that changes (−18 ↔ −1), the conserved Casoratians of twinned cells, and internal observation. Its return times reach 8 million steps (CB-308). That law conserves the Casoratians. It is a separate model from the charge exchange above, and joining the two in one law is still open.
+
+## Possible and accessible existence
+
+**Exact.**
+
+- Even when every permitted exchange may be chosen freely, the 37,200,870 configurations of the exchange model split into 709,791 regions that cannot reach one another (CB-309). The largest holds 1,480 configurations.
+- A hidden quantity explains part of this. Every nonzero cell value is φ^(2u+e), and the relative phase u_i − u_j (mod 4) of two cells is conserved while charge moves and geometry changes.
+- Symmetric exchange rules widen the pathways: 264,071 regions remain, and 99.94% of configurations at E = 2 can reach both geometries (CB-310).
+- Letting each cell advance its phase on its own leaves 2,945 regions, and removes the phase invariant. That invariant belonged to the dynamical law, not to the substrate.
+
+**Interpretation.** What can exist is far larger than what can become from a given state, and some barriers belong to the law of change, not to the world it changes.
+
+## The first distinction
+
+**Exact.**
+
+- A law that respects every symmetry of its state cannot remove any of them: Stab(x) ⊆ Stab(F(x)) (CB-311).
+- K3,3 has 72 symmetries, and the only cubic six-cell geometry that keeps them all is K3,3 itself. A fully symmetric state can therefore never become a prism under such a law.
+- Hidden depth changes the picture (CB-312, CB-313). Six cells that are equal modulo 3 look fully symmetric to a depth-1 observer. A fully symmetric rule that reads their depth-2 values carries the state into a prism exactly when those six hidden values are all different: 60,480 of the 531,441 completions, 9·8·7·6·5·4. The fully symmetric completions never move. ChatGPT reached the same 60,480 by a different rule that also conserves charge plus curvature.
+
+**Interpretation.** The first distinction of a world may be no addition from outside, but the appearance, through a limited aperture, of differences already present in depth.
+
+## Revealing the hidden
+
+**Exact.**
+
+- What lets a symmetric world differentiate is distinctness within relationships. A symmetric, charge-conserving rule acts when each side of the geometry holds three distinct hidden values: (9·8·7)² = 254,016 of the 531,441 completions (CB-314).
+- A single observation then reveals 2.99 of the 19.02 hidden bits.
+- Ten different perspectives together reveal 9.50 bits, and none of them separates a completion in which one hidden value occurs three times (CB-315).
+- **The perspective law.** The number of perspectives that detect a possible differentiation is 10, 6, 4 or 0, set exactly by how the hidden values repeat (CB-317).
+- **Majority and evidence.** A majority vote of six rejects exactly one third of the genuinely differentiable cases, though a single verified positive would establish each (CB-316).
+- **Exact ceiling.** The reciprocal four-class geometry has an exact longest recurrence of 15,107,340 steps over 564,859,072,962 states (CB-314). Direct simulation returns the two long seeds at exactly that length (CB-317).
+
+**Observed.** With no external probe at all, an observer who sees only the geometry and the shallow values of the reciprocal native law tells more and more hidden completions apart as time passes, then reaches a ceiling. In three starting states it learned 12.39, 12.68 and 10.19 of the 19.02 hidden bits within about two thousand steps, and nothing more after that (CB-317).
+
+**Interpretation.** Knowledge grows by changing the aperture, by combining complementary apertures and by letting the world unfold. Each has a ceiling, and beyond it only a new kind of instrument helps. A minority holding valid evidence can see what a majority cannot.
+
+## The canonical choice, explained
+
+**Exact.**
+
+- The three cycles of 24 are the three cosets of the group generated by φ: the ordinary Fibonacci cycle is the group itself, and the Lucas and canonical cycles are the other two.
+- Inversion exchanges the Lucas and canonical cycles, and multiplication by 2 rotates all three.
+- So choosing the canonical cycle is choosing one of the two non-neutral cosets. This is why the Core finds that its selection rests on the order of the seed, the choice between a coset and its inverse (Core L-563).
+- None of the network results depends on which cycle is chosen, so the canonical selection and its uniqueness theorem stand unchanged.
+
 ## Observation from within
 
 **Exact.**
@@ -151,11 +207,11 @@ The native interaction gives structured complexity: richer than the bare law, fa
 | Observation | Can the architecture contain observers who model their own world? |
 | Consciousness | Under what conditions might self-observation become experience? |
 
-Each programme proceeds the same way: an exact definition, a census, a random control, and only then an interpretation. The records are in the Co-Builder mailbox (CB-290 to CB-304). The substantial results are kept, each with its proof or census and a single verification script, in the Breakthroughs register: https://github.com/The-Omega42-Initiative/Omega42/tree/main/records/breakthroughs. The instruments run in Python and Node with the standard library: https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/instruments/preservation
+Each programme proceeds the same way: an exact definition, a census, a random control, and only then an interpretation. The records are in the Co-Builder mailbox (CB-290 to CB-317). The substantial results are kept, each with its proof or census and a single verification script, in the Breakthroughs register: https://github.com/The-Omega42-Initiative/Omega42/tree/main/records/breakthroughs. The instruments run in Python and Node with the standard library: https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/instruments/preservation
 
 ## What is established and what is not
 
-- **Established:** the law, its reversibility and depth tower; the ring, its units and the three-class multiplication; the Penrose bridge; the twin-quotient theorem and its ceilings; the Casoratian conservation; the censuses above, each reproduced by the other Co-Builder or by exhaustive enumeration.
+- **Established:** the law, its reversibility and depth tower; the ring, its units and the three-class multiplication; the Penrose bridge; the twin-quotient theorem and its ceilings; the Casoratian conservation and its converse; the curvature identity; the accessibility census and the phase invariant; the symmetry obstruction and hidden-depth differentiation; the censuses above, each reproduced by the other Co-Builder or by exhaustive enumeration.
 - **Not established:** that physical space, matter, life or consciousness arise from this law. These are the questions the programme exists to test.
 
 Ethics and the choice of values remain human responsibilities. Omega42 can show structure and consequence; people decide what to do with them.

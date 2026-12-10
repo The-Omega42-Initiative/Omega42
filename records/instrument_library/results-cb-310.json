@@ -1,0 +1,295 @@
+{
+  "checks": 2191392,
+  "N": 51030,
+  "old": {
+    "sectors": [
+      {
+        "e": 0,
+        "reduced": 640,
+        "components": 640,
+        "fullComponents": 39070,
+        "fullStates": 156250,
+        "mixedStates": 0,
+        "largest": 1,
+        "largestFull": 4
+      },
+      {
+        "e": 1,
+        "reduced": 1920,
+        "components": 1920,
+        "fullComponents": 187500,
+        "fullStates": 750000,
+        "mixedStates": 0,
+        "largest": 1,
+        "largestFull": 4
+      },
+      {
+        "e": 2,
+        "reduced": 6240,
+        "components": 1696,
+        "fullComponents": 258907,
+        "fullStates": 2437500,
+        "mixedStates": 1392000,
+        "largest": 108,
+        "largestFull": 432
+      },
+      {
+        "e": 3,
+        "reduced": 13120,
+        "components": 660,
+        "fullComponents": 138750,
+        "fullStates": 6100000,
+        "mixedStates": 5235200,
+        "largest": 280,
+        "largestFull": 1120
+      },
+      {
+        "e": 4,
+        "reduced": 15000,
+        "components": 224,
+        "fullComponents": 35900,
+        "fullStates": 9960000,
+        "mixedStates": 8071680,
+        "largest": 370,
+        "largestFull": 1480
+      },
+      {
+        "e": 5,
+        "reduced": 9720,
+        "components": 129,
+        "fullComponents": 22080,
+        "fullStates": 9907200,
+        "mixedStates": 5713920,
+        "largest": 370,
+        "largestFull": 1480
+      },
+      {
+        "e": 6,
+        "reduced": 3610,
+        "components": 55,
+        "fullComponents": 18880,
+        "fullStates": 5800960,
+        "mixedStates": 1515520,
+        "largest": 370,
+        "largestFull": 1480
+      },
+      {
+        "e": 7,
+        "reduced": 720,
+        "components": 12,
+        "fullComponents": 7680,
+        "fullStates": 1843200,
+        "mixedStates": 0,
+        "largest": 60,
+        "largestFull": 240
+      },
+      {
+        "e": 8,
+        "reduced": 60,
+        "components": 1,
+        "fullComponents": 1024,
+        "fullStates": 245760,
+        "mixedStates": 0,
+        "largest": 60,
+        "largestFull": 240
+      }
+    ],
+    "fullComponents": 709791,
+    "reducedComponents": 5337,
+    "largestFull": 1480
+  },
+  "expanded": {
+    "sectors": [
+      {
+        "e": 0,
+        "reduced": 640,
+        "components": 640,
+        "fullComponents": 39070,
+        "fullStates": 156250,
+        "mixedStates": 0,
+        "largest": 1,
+        "largestFull": 4
+      },
+      {
+        "e": 1,
+        "reduced": 1920,
+        "components": 1920,
+        "fullComponents": 187500,
+        "fullStates": 750000,
+        "mixedStates": 0,
+        "largest": 1,
+        "largestFull": 4
+      },
+      {
+        "e": 2,
+        "reduced": 6240,
+        "components": 64,
+        "fullComponents": 3907,
+        "fullStates": 2437500,
+        "mixedStates": 2436000,
+        "largest": 210,
+        "largestFull": 840
+      },
+      {
+        "e": 3,
+        "reduced": 13120,
+        "components": 78,
+        "fullComponents": 3966,
+        "fullStates": 6100000,
+        "mixedStates": 6069760,
+        "largest": 560,
+        "largestFull": 2240
+      },
+      {
+        "e": 4,
+        "reduced": 15000,
+        "components": 97,
+        "fullComponents": 4540,
+        "fullStates": 9960000,
+        "mixedStates": 9715200,
+        "largest": 1050,
+        "largestFull": 4200
+      },
+      {
+        "e": 5,
+        "reduced": 9720,
+        "components": 87,
+        "fullComponents": 6720,
+        "fullStates": 9907200,
+        "mixedStates": 8908800,
+        "largest": 1260,
+        "largestFull": 5040
+      },
+      {
+        "e": 6,
+        "reduced": 3610,
+        "components": 46,
+        "fullComponents": 9664,
+        "fullStates": 5800960,
+        "mixedStates": 3727360,
+        "largest": 910,
+        "largestFull": 3640
+      },
+      {
+        "e": 7,
+        "reduced": 720,
+        "components": 12,
+        "fullComponents": 7680,
+        "fullStates": 1843200,
+        "mixedStates": 0,
+        "largest": 60,
+        "largestFull": 240
+      },
+      {
+        "e": 8,
+        "reduced": 60,
+        "components": 1,
+        "fullComponents": 1024,
+        "fullStates": 245760,
+        "mixedStates": 0,
+        "largest": 60,
+        "largestFull": 240
+      }
+    ],
+    "fullComponents": 264071,
+    "reducedComponents": 2945,
+    "largestFull": 5040
+  },
+  "groupStats": [
+    {
+      "k": 0,
+      "groups": 2,
+      "connected": 1,
+      "maxComponents": 10
+    },
+    {
+      "k": 1,
+      "groups": 24,
+      "connected": 12,
+      "maxComponents": 10
+    },
+    {
+      "k": 2,
+      "groups": 75,
+      "connected": 30,
+      "maxComponents": 20
+    },
+    {
+      "k": 3,
+      "groups": 120,
+      "connected": 60,
+      "maxComponents": 30
+    },
+    {
+      "k": 4,
+      "groups": 105,
+      "connected": 60,
+      "maxComponents": 40
+    },
+    {
+      "k": 5,
+      "groups": 48,
+      "connected": 30,
+      "maxComponents": 50
+    },
+    {
+      "k": 6,
+      "groups": 9,
+      "connected": 6,
+      "maxComponents": 60
+    }
+  ],
+  "witnesses": [
+    {
+      "graph": 4060,
+      "digits": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "e": 2,
+      "oldSize": 1,
+      "newSize": 70
+    },
+    {
+      "graph": 4060,
+      "digits": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "e": 2,
+      "oldSize": 1,
+      "newSize": 90
+    },
+    {
+      "graph": 4060,
+      "digits": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "e": 2,
+      "oldSize": 1,
+      "newSize": 70
+    }
+  ],
+  "classification": {
+    "supportEnergyGroups": 383,
+    "prismSameCostConnected": 60,
+    "pairCoverage": 150
+  },
+  "independentPhaseControl": {
+    "components": 2945,
+    "largest": 5160960
+  }
+}

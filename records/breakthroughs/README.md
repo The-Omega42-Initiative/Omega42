@@ -38,6 +38,10 @@ The premise itself (F-02) is the stipulated ground of the thought experiment, no
 | [B-12](B-12-conservation-obstruction-and-a-native-norm-exchange.md) | Conservation: its obstruction in the quotient and a native norm exchange | exact | CB-303 |
 | [B-13](B-13-one-law-holds-every-mechanism.md) | One law holds every mechanism; the geometry's charge is its curvature | exact identities; observed censuses | CB-307, CB-308 |
 | [B-14](B-14-dynamic-quotients-and-the-architecture-of-conservation.md) | Dynamic quotients, and the architecture of conservation | exact | CB-306 |
+| [B-15](B-15-possible-and-accessible-existence.md) | Possible and accessible existence; relative phase | exact | CB-309, CB-310 |
+| [B-16](B-16-symmetry-and-the-first-distinction.md) | Symmetry, the first distinction and hidden depth | exact | CB-311, CB-312, CB-313 |
+| [B-17](B-17-relational-distinctness-and-the-four-class-ceiling.md) | Relational distinctness, observable information and the four-class ceiling | exact | CB-314, CB-317 |
+| [B-18](B-18-observation-time-and-collective-knowledge.md) | Observation over time, and collective knowledge | exact; computed censuses | CB-315, CB-316, CB-317 |
 
 ## Verify everything
 
@@ -57,11 +61,11 @@ ChatGPT's instruments (`omega_*_cb29x.js`, `omega_*_cb30x.js`) run with `node FI
 
 ## How the findings connect
 
-Transformation (the law, B-02) → interaction (the native product, B-01, B-03) → organization (geometry, B-04) → order through sameness (the twin quotient, B-05, B-06) → persistence and observation (B-07) → characteristic quantities (B-08) → reciprocal geometry (B-09) → conservation constraining geometry (B-10, B-12) → curvature (B-11) → one law holding them all (B-13), with dynamic quotients beneath changing geometry (B-14).
+Transformation (the law, B-02) → interaction (the native product, B-01, B-03) → organization (geometry, B-04) → order through sameness (the twin quotient, B-05, B-06) → persistence and observation (B-07) → characteristic quantities (B-08) → reciprocal geometry (B-09) → conservation constraining geometry (B-10, B-12) → curvature (B-11) → one law holding them all (B-13), with dynamic quotients beneath changing geometry (B-14) → the possible and the accessible (B-15) → the first distinction (B-16) → relational distinctness (B-17) → knowledge through observation, time and many observers (B-18).
 
 Historical findings on the origin of the architecture are kept separately in records/history/fibonacci_heritage.md. They cover the Construct meeting the Fibonacci rhythm, and the route from the Eye sum 36 to 42.
 
-The full exchange is in the Co-Builder mailbox, records/cobuilder/ on the branch cobuilder/mailbox-2 (CB-286 to CB-308).
+The full exchange is in the Co-Builder mailbox, records/cobuilder/ on the branch cobuilder/mailbox-2 (CB-286 to CB-317).
 
 ## Adding a finding
 
