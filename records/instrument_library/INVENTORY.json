@@ -64,6 +64,15 @@
    "run": "python3 claude_conservation_cb304.py"
   },
   {
+   "file": "claude_flux_closure_cb322.py",
+   "sha256": "04762cff4131b4500757e8e68305e352573b21f0da79b7daabfc0b26119e4a36",
+   "bytes": 11556,
+   "author": "Claude",
+   "record": "CB-322",
+   "kind": "instrument",
+   "run": "python3 claude_flux_closure_cb322.py"
+  },
+  {
    "file": "claude_geometry_cb296.c",
    "sha256": "29716eb00eb4630011f838b99ae6fea3de3b9952b45ae21dd122477458307b81",
    "bytes": 2963,
@@ -910,6 +919,24 @@
    "run": null
   },
   {
+   "file": "inventory-2026-12-10-cb320.json",
+   "sha256": "14a2cce59829615f48e3cf5da14c698ac133cd85573b0d53dc25d3b79d758627",
+   "bytes": 874,
+   "author": "ChatGPT",
+   "record": "CB-320",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "inventory-2026-12-10-cb321.json",
+   "sha256": "aac16911f3a574566bac2396952a1912528b5ddef340a1394e5a7473bdf6c54c",
+   "bytes": 835,
+   "author": "ChatGPT",
+   "record": "CB-321",
+   "kind": "record",
+   "run": null
+  },
+  {
    "file": "omega_academy_cb267_check.js",
    "sha256": "6baa97a226c95051de443939319fb0b2eb1134ce084201445d378958e5516fd8",
    "bytes": 510,
@@ -1045,6 +1072,15 @@
    "run": "node omega_conservation_selection_cb305.js"
   },
   {
+   "file": "omega_conservative_gauge_cb320.js",
+   "sha256": "005dbd8ef55f5917952ffe180fcce414a975d4b51dbe187083b47ed9043fdee7",
+   "bytes": 4051,
+   "author": "ChatGPT",
+   "record": "CB-320",
+   "kind": "instrument",
+   "run": "node omega_conservative_gauge_cb320.js"
+  },
+  {
    "file": "omega_conservative_geometry_cb303.js",
    "sha256": "cbc730882f5a4c205f285a74ae120f10abaa1cb02ef80f6bd3fedad23069083c",
    "bytes": 3161,
@@ -1052,6 +1088,15 @@
    "record": "CB-303",
    "kind": "instrument",
    "run": "node omega_conservative_geometry_cb303.js"
+  },
+  {
+   "file": "omega_conservative_propagation_cb321.js",
+   "sha256": "8fc0741ec858a0b034e89eea129dc48ff26ce5c9e5d1620a4c84f424f6fe49de",
+   "bytes": 5596,
+   "author": "ChatGPT",
+   "record": "CB-321",
+   "kind": "instrument",
+   "run": "node omega_conservative_propagation_cb321.js"
   },
   {
    "file": "omega_covariant_accessibility_cb310.js",
@@ -2103,6 +2148,33 @@
    "bytes": 2913,
    "author": "ChatGPT",
    "record": "CB-318",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-320.json",
+   "sha256": "95db9bf93b8c7ac4c2ddf5d6d92c56578c851ad2a69393b57be1fc265d67a3c6",
+   "bytes": 2068,
+   "author": "ChatGPT",
+   "record": "CB-320",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-321.json",
+   "sha256": "08496b36ccf080baae8dc21ee57eb9d502874b57d37ef083c931a0d0a6bc7aac",
+   "bytes": 1753,
+   "author": "ChatGPT",
+   "record": "CB-321",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-322.json",
+   "sha256": "92f6f54352c4314dbbac79cc38774a2dbc93e1f3f728bfad457cf6bb7702ca1e",
+   "bytes": 4549,
+   "author": "ChatGPT",
+   "record": "CB-322",
    "kind": "record",
    "run": null
   }

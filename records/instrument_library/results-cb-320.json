@@ -1,0 +1,114 @@
+{
+  "checks": 4699991,
+  "rows": [
+    {
+      "m": 3,
+      "L": 4,
+      "Q": 8,
+      "statesTested": 331776,
+      "exhaustive": true,
+      "changes": 16384,
+      "orientationChanges": 290304,
+      "covariance": 1990656,
+      "motionChecks": 1024,
+      "example": {
+        "s": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3
+        ],
+        "z": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          1
+        ],
+        "E": 2,
+        "H": [
+          0,
+          1
+        ]
+      },
+      "doubleFaceEnergyChange": 2
+    },
+    {
+      "m": 9,
+      "L": 12,
+      "Q": 24,
+      "statesTested": 24200,
+      "exhaustive": false,
+      "changes": 383,
+      "orientationChanges": 23167,
+      "covariance": 130200,
+      "motionChecks": 27648,
+      "example": {
+        "s": [
+          0,
+          0,
+          0,
+          0,
+          75,
+          41
+        ],
+        "z": [
+          0,
+          0,
+          1,
+          2,
+          32,
+          53
+        ],
+        "E": 2,
+        "H": [
+          0,
+          1
+        ]
+      },
+      "doubleFaceEnergyChange": 2
+    },
+    {
+      "m": 27,
+      "L": 36,
+      "Q": 72,
+      "statesTested": 62600,
+      "exhaustive": false,
+      "changes": 339,
+      "orientationChanges": 61736,
+      "covariance": 360600,
+      "motionChecks": 746496,
+      "example": {
+        "s": [
+          0,
+          0,
+          0,
+          0,
+          675,
+          374
+        ],
+        "z": [
+          0,
+          0,
+          1,
+          2,
+          25,
+          638
+        ],
+        "E": 2,
+        "H": [
+          0,
+          1
+        ]
+      },
+      "doubleFaceEnergyChange": 2
+    }
+  ],
+  "quantum": {
+    "representation": "permutation of full link, frame and field basis; commutes with E and all local gauge actions, hence preserves invariant subspace",
+    "caveat": "gauge constraints obstruct naive field/link tensor factorization on invariant physical space; Born rule and physical Hamiltonian not derived"
+  }
+}
