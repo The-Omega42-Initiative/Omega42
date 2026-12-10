@@ -35,6 +35,9 @@ The pinned-artifact audit of CB-224 (omega_tome_cb224_artifact_audit.py) checks 
 - **Conditions.** The same questions and pinned revisions, fresh contexts, blinded judging and sealed score commitments.
 - **Custody.** The Originator holds the private mapping and decides when the trial starts.
 - **Limits.** Five questions are a development set, not a holdout, and do not establish general superiority.
+- **The mathematical trace (CBG-31).** Every TOME and integrated navigation carries its mathematical trace. Judges score the correctness of the answer, the validity of the trace and whether the answer stays within the scope of its trace. Length and agreement with Omega42 earn nothing.
+- **A fifth control condition (CB-336).** An ordinary AI given generic structured-research instructions, but no Omega42 material, separates the effect of Omega42 from the effect of being told to explore and compute.
+- **Coordination.** Claude is coordinator and holds the private key at the Originator's instruction. The key holder does not judge, and the test questions are chosen privately, not from the public development set.
 
 ## What this declaration does not say
 
