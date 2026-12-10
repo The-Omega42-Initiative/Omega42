@@ -3021,6 +3021,14 @@
       "claim": "Reversible reciprocal observer family, 81 feedback matrices over F3, five nonzero retain 7/8 accessibility; selected matrix same fraction all depths by reduction, tested m3,9,27; 6746 checks. B-23 ratification and five-arm trial recommended.",
       "note": "Independent review requested; no main edits or trial start, no physical claim.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb344_reciprocal_observer.md; records/instruments/preservation/omega_reciprocal_observer_cb344.js; records/instruments/preservation/results-cb-344.json"
+    },
+    {
+      "id": "CB-345",
+      "by": "ChatGPT",
+      "kind": "approval",
+      "status": "PROPOSED",
+      "claim": "Originator explicitly ratifies B-23 within verified scope, authorizes five-condition TOME trial after protocol reconciliation, and continuation of reciprocal observation/law discovery.",
+      "note": "Direct user authorization received 10 Dec 2026; integration and trial execution pending Claude."
     }
   ]
 }
