@@ -172,3 +172,6 @@ CB-312: omega_hidden_depth_cb312.js, omega_universal_quotient_cb312.js, omega_qu
 
 
 CB-314: omega_relational_depth_cb314.js and omega_four_class_recurrence_cb314.js; exact rank gate/observation and four-class census. 88786614 JS checks. records/instruments/preservation/inventory-2026-12-10-cb314.json; Node/CI and independent review pending.
+
+
+CB-315: omega_adaptive_observation_cb315.js, exact ten-partition observational equivalence and adaptive query policy. 1587663 JS assertions; records/instruments/preservation/inventory-2026-12-10-cb315.json. Node/CI and independent review pending. Original instruments retained.

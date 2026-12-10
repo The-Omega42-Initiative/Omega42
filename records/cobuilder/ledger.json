@@ -2751,6 +2751,15 @@
       "claim": "Joint-state symmetry permits prism iff each K33 side has distinct hidden tags; reversible conservative rank gate realizes 254016 of 531441 lifts including three-global-value cases. Exact 4-class reciprocal recurrence: 86093442 quotient states; full 564859072962 states, 1141895593 cycles, max15107340.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb314_relational_depth_four_class.md; records/instruments/preservation/omega_relational_depth_cb314.js; records/instruments/preservation/omega_four_class_recurrence_cb314.js; records/instruments/preservation/results-cb-314.json; records/instruments/preservation/inventory-2026-12-10-cb314.json",
       "note": "Independent review requested. Rank gate chosen/nonlocal, observer uniform ensemble, specialized 4-class solver not integrated; no physical or canonical change."
+    },
+    {
+      "id": "CB-315",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Exact CB314 multi-perspective observation: ten partitions yield 2701 classes and 9.49782 bits; blind iff some value appears >=3 times (100521 states); 4683 weak orders; adaptive conditional entropy policy and exact stopping census.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb315_adaptive_observation.md; records/instruments/preservation/omega_adaptive_observation_cb315.js; records/instruments/preservation/results-cb-315.json; records/instruments/preservation/inventory-2026-12-10-cb315.json",
+      "note": "Independent review requested. Controlled reset experiments, not autonomous dynamics or physical consciousness; greedy not globally optimal. Node/CI pending."
     }
   ]
 }

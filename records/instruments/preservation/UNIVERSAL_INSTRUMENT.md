@@ -34,3 +34,7 @@ omega_universal_quotient_cb312.js automatically identifies common independent cl
 
 ## CB-314 — Four-class recurrence specialization
 omega_four_class_recurrence_cb314.js handles the previously blocked reciprocal K33/K33prime; exact quotient 86093442 states, full max15107340. Optimized packed transition/matrix tables, aggregation by return matrices. Not yet generic adapter route; preserve as independent oracle. omega_relational_depth_cb314.js adds joint symmetry and reversible rank-gate test.
+
+
+## CB-315 — Observational inference instrument
+omega_adaptive_observation_cb315.js computes candidate partitions, exact entropy and conditional greedy query policies under specified noiseless controls. Preserve as reference for future observation module; no universal dispatcher yet. 1587663 JS checks, independent review pending.
