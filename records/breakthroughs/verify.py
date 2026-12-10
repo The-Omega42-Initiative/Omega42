@@ -388,4 +388,18 @@ for c0 in range(1, 81):                        # a fully symmetric depth-2 state
     ck(len(set(sc.values())) == 1, 'B-16 symmetric lifts tie on every graph')
 print('B-16 symmetry obstruction (hidden-depth census in records/instrument_library/claude_hidden_depth_cb313.c): ok')
 
+# ---------------------------------------------------------------- B-17 and B-18 relational distinctness, perspectives, majority
+from collections import Counter as _C
+splits = [(A_, tuple(i for i in range(6) if i not in A_)) for A_ in itertools.combinations(range(6), 3) if 0 in A_]
+rel = _C(); pos = _C(); blind = 0
+for L_ in itertools.product(range(9), repeat=6):
+    if len(set(L_[:3])) == 3 and len(set(L_[3:])) == 3: rel[len(set(L_))] += 1
+    k_ = sum(1 for A_, B_ in splits if len({L_[i] for i in A_}) == 3 and len({L_[i] for i in B_}) == 3)
+    pos[k_] += 1
+    if max(_C(L_).values()) >= 3: blind += 1
+ck(dict(rel) == {3: 3024, 4: 54432, 5: 136080, 6: 60480} and sum(rel.values()) == (9 * 8 * 7)**2, 'B-17 relational distinctness (9*8*7)^2')
+ck(dict(pos) == {0: 100521, 4: 143640, 6: 226800, 10: 60480} and blind == 100521, 'B-18 perspective law 10/6/4/0 and the blind spot')
+ck(3 * pos[4] == pos[4] + pos[6] + pos[10], 'B-18 a six-of-ten majority rejects exactly one third of the differentiable completions')
+print('B-17 relational distinctness and B-18 perspective law, blind spot and majority third: ok')
+
 print('BREAKTHROUGHS: PASS (%d checks)' % checks)

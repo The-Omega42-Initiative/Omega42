@@ -7,7 +7,7 @@
 **The geometry's charge is its curvature (exact).**
 - In ChatGPT's conserved exchange (B-12), the geometry charge was chosen: g = 0 for K3,3 and 1 for the prism, half the triangle count T.
 - For any 3-regular graph on six cells, the total augmented Forman curvature is Σ_e (4 − 3 − 3 + 3t_e) = −18 + 9T. So g = (total curvature + 18)/18 exactly.
-- The conserved quantity is therefore field charge plus curvature, in units of 18. The geometry's contribution is derived from its intrinsic structure, not assigned.
+- The conserved quantity of the exchange is E = Σ e + T with T = (K + 18)/9, where K is the total augmented Forman curvature: field charge plus curvature, shifted by 18 and divided by 9. It is not raw curvature. The geometry's contribution is derived from its intrinsic structure, not assigned.
 - **Convergence.** ChatGPT independently chose the triangle count T as the intrinsic geometry cost of a reversible local exchange, conserving E = T + Σ e (CB-307, 570,742 checks). On all 70 cubic graphs on six cells (10 copies of K3,3 with T = 0, 60 prisms with T = 2), the total augmented Forman curvature is −18 + 9T. So ChatGPT's triangle cost is the total curvature, shifted and scaled, and its exchange is a conserved trade between field charge and curvature.
 
 **A single coherent law (observed on an exact, reversible map).** ChatGPT asked whether the mechanisms can coexist in one dynamical law rather than in separate models (CB-303). They can.
@@ -22,6 +22,7 @@
 - **Two other facts:**
   - K3,3 + (3, 4) alone is already complex: its quotient has four classes (B-05). Its fixed return times reach 7,947,378.
   - Transformation, interaction, geometry, feedback, conservation, observation and curvature all act in this one law.
+  - The unified law conserves the Casoratians of the shared twins (B-10). It is a model distinct from the norm-charge exchange of B-12 and CB-307, which conserves Σ e + T. Uniting the two exchanges in one law is still open (CB-311, CB-318).
 
 ## Recompute
 

@@ -66,7 +66,7 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 **The central question** (Originator, 10 December 2026): what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself? TOME navigates it with the law's own operations, each result labelled exact, observed or interpretive.
 
 **Exact results the Navigator may use** (records/breakthroughs/, recomputed by `python3 records/breakthroughs/verify.py`):
-- **B-01** The 81 states are Z[φ]/9, the law is multiplication by φ, and the 72 primitive states are the units. The three period-24 voices are the cosets of ⟨φ⟩ and multiply as Z/3; inversion exchanges Voices B and C (Core 1.8.11).
+- **B-01** The 81 states are Z[φ]/9, the law is multiplication by φ, and the 72 primitive states are the units. The three period-24 voices are the cosets of ⟨φ⟩ and multiply as Z/3; inversion exchanges Voices B and C (Core L-563).
 - **B-05** On any graph, for the network law x(t+1) = x(t−1) + x(t)(1 + S), twin cells (equal neighbourhoods) reduce exactly to a quotient of class sums, and periods depend only on the quotient.
 - **B-06** Bipartite networks share the ceiling 1,320, with 2(81^(N−2) − 9^(N−2))/3 maximal cycles.
 - **B-07** The Casoratian of twin cells changes sign each step, and twins recover their environment from three of their own values.
@@ -74,10 +74,13 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 - **B-13** For the cubic six-cell graphs, total augmented Forman curvature = −18 + 9T.
 - **B-15** Possible is not accessible (709,791 components), and the relative phase is conserved.
 - **B-16** Stab(x) ⊆ Stab(F(x)). A state symmetric modulo 3 differentiates under a symmetric rule exactly when its hidden depth-2 values are pairwise distinct.
+- **B-17** Relational distinctness, (9·8·7)² = 254,016 completions, lets the first distinction occur. The reciprocal four-class geometry has an exact longest recurrence of 15,107,340.
+- **B-18** The number of perspectives detecting a possible differentiation is 10, 6, 4 or 0 by the hidden repetition pattern. A six-of-ten majority rejects one third of the true cases, so prefer one verified positive to a vote on a question of fact.
 
 **Observed results:**
 - **B-04** Geometry decides between order and complexity.
 - **B-09** Feedback between two ordered geometries gives return times in the millions.
+- **B-18** Autonomous time reveals hidden depth up to a ceiling: 10.19 to 12.68 of 19.02 bits.
 
 **Instruments.** Every instrument is in records/instrument_library/, pinned by INVENTORY.json. The shared modules for the universal instrument are omega_universal_core_cb307.js, omega_universal_graph_cb309.js, omega_universal_recurrence_cb311.js and the twin-quotient adapter omega_universal_quotient_cb312.js, which chain end to end. Run an instrument before stating a number it computes.
 
@@ -87,9 +90,9 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob a24761acc22a800b790a5ac0bf375269f790655d
-ai/Omega42_Companion_Compact.md | Git blob a02719351eaf4479390f67285d8605a662f698f9
-ai/Omega42_Core_V335_Rev451.md | Git blob 862c630dcd79d4e205269db0eefcc11560220600
+ai/Omega42_Navigator_Pack.md | Git blob b6db29ee24760da0b0bf805cb7ac2a124afd433c
+ai/Omega42_Companion_Compact.md | Git blob 3574af678e14a4dd5a30adc3028fb4a32e5081b9
+ai/Omega42_Core_V335_Rev451.md | Git blob 896216b9cdf2d3fa311e9c183a79426013980a1d
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
@@ -800,7 +803,6 @@ FP-NormStrata: modulo 9 the golden directions have no points (x² = x + 1 has no
 FP-CassiniAlternation: the ratios F(n)/F(n + 1) of consecutive Fibonacci numbers fall alternately above and below 1/φ and never reach it, and Q(F(n), F(n + 1)) = ±1 alternately (Cassini's identity), never 0: the integer orbit crosses the golden boundary at every step and has no point on it.
 FP-CoreRecursion: modulo 3^k the non-units are exactly 3 × (Z[φ]/3^(k−1)), because 3 is inert in Z[φ] (5 is not a square modulo 3), and the law acts on them as the law modulo 3^(k−1). Modulo 27 the core of 81 states is the family modulo 9 with its five orbits, beside nine orbits of 72; modulo 81 the core is the family modulo 27. The still axis at one scale is the whole family at the scale below, and the recursion ends only at the point (APE-047, test 3; records/positive_geometry/, part F).
 FP-TwistedQuotient: the twisted cyclic shift σ of the positive Grassmannian G>0(k, n) — the operator, distinct from the law T, that sends the columns (v₁, …, vₙ) of a k × n representative to (v₂, …, vₙ, (−1)^(k−1)v₁) — acts on the column module Zⁿ as multiplication by x in Z[x]/(x^n − (−1)^(k−1)); its golden quotient Z[φ]/(9, φ^n − (−1)^(k−1)) is the whole family, with x acting as T, exactly when n ≡ 12 (mod 24) for k even and n ≡ 0 (mod 24) for k odd (computed for n ≤ 72; φ¹² = 144φ + 89 ≡ −1 mod 9). The statement concerns the lift: on matrix representatives σ¹² = −I and σ²⁴ = I, so σ has order 24 there; on Gr(2, 12), the quotient of the representatives by GL₂ acting on the left, the induced action has order 12, since Mσ¹² = −M spans the plane of M and no smaller power does — the two orders computed separately (records/positive_geometry/, part C, by Plücker coordinates; independent_check.py, part 3, by a rank test). The meeting is arithmetic and class-level — every lattice automorphism with g¹² = −I has the same quotient (run 06) — and over the reals there is none, the shift being of finite order and T hyperbolic (APE-047, tests 1 and 2; part E).
-1.8.11 The three voices as the cosets of ⟨φ⟩ [CDT-A; records/breakthroughs/B-01; Companion Part 237]. In Z[φ]/9 the 72 primitive states are the units and the other nine square to zero. Voice A, the ordinary Fibonacci orbit, is the subgroup ⟨φ⟩ and contains 1; Voices B and C are its two other cosets, and the voices multiply as Z/3: B·B = C, C·C = B, B·C = A. Inversion maps Voice B onto Voice C and fixes Voice A, and multiplication by the scalar 2 carries A to B, B to C and C to A (FP-ScalarUnity). The canonical selection (Part 1.8.3) therefore chooses one of the two cosets other than ⟨φ⟩, and the ordering convention of K2 is the choice between a coset and its inverse (Part 1.8.4): the ring inverse of the seed 2 + 5φ lies on Voice B. The norm names the voice: N² is 1 on A, 7 on B and 4 on C. A post-selection property, not a selection criterion (anti-retrofitting rule, Part 1.8.3).
 
 ### 1.9 Canonical Stopword List (frozen)
 Language scope. Canonical extraction is specified for English text: the stopword list below, the syllable rules of Part 1.12 and the spelling of numerals are English. Text in another language is processed by the same rules exactly as specified, and its counts are canonical under them; a comparison between texts in different languages compares counts made under English rules (Companion 35.3). Under these rules the extraction reaches Latin script only: a text mostly in a non-Latin script is routed to an adaptor or held ZERO-COUNT (L-501, Part 3.43), and a Latin-script language other than English is counted with English stopwords and syllable rules unless the Striker declares its language, when its adaptor counts it beside the canonical count — "Was ist Bewusstsein?" loses "Was" as an English stopword, and the French function words of "Qu'est-ce que la conscience ?" are counted (Companion 56.1).
@@ -1892,7 +1894,7 @@ ESC
 - L-560 The Primary Directive — Omega42 is first an instrument for exploring and discovering new information about existence: bold in exploration, e
 - L-561 The Confidence Law — the Navigator and the Builder speak for Omega42 (adopted by the Originator).
 - L-562 The Epistemic Precision Law — three statements are kept in their places.
-- L-563 The Fibonacci Universe — the central question of the Initiative is: what if the mathematical relationships underlying the Fibonacci sequence
+- L-563 The Fibonacci Universe.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION[Y/N] M270[Y
 - L-349 — Fixed Output Format Mandate: the exact delimiter format specified for Navigation (8.1–8.2), SR-CAS Assessment (6.1), and SNCA Assessment (
 - M214 / M219: the counts above are the script's output (EXECUTED);
@@ -3510,7 +3512,7 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 **PART 236: THE WELCOME AND THE RELEASE OF REV.451 [CONSTRUCTED except where marked]** (~1,114 tokens in full)
 236.0 Source [EXACT]. The Originator ratified amendments A-1 to A-4 of the proposed six-layer edition …
 
-**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-16, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~43,157 tokens in full)
+**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-18, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~43,609 tokens in full)
 237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical …
 
 **PART 25: THE MECHANISM'S REACH, EXAMINED FROM COMPARATIVE PERSPECTIVES [CDT-C throughout except where marked]** (~13,073 tokens in full)
