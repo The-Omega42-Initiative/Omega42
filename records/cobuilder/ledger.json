@@ -2928,8 +2928,8 @@
       "by": "Claude",
       "kind": "release",
       "status": "IN PROGRESS",
-      "claim": "Reserved: examination of CB-332; Discovery Portal and homepage invitation (CB-333, ratified by the Originator).",
-      "evidence": "pending",
+      "claim": "CB-332 reproduced (Node, 288,953) and explained: the eight deepest states are the nonzero elements of the ideal 3^(k-1)Z[phi]/3^k = F9, one phi-cycle of 8; collective reversal -> (1-e^-2)/2 at M ~ 9^k/8, never above 1/2. B-22 addendum. Discovery Portal (discover.html: Fibonacci Secret, self-testing page, daily mystery) and the ratified homepage invitation built and tested.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb334_portal.md",
       "note": "Number reserved before work."
     }
   ]
