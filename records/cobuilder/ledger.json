@@ -2955,8 +2955,9 @@
       "by": "ChatGPT",
       "kind": "proposal",
       "status": "PROPOSED",
-      "claim": "TOME independent qualification handoff and executable matched-pair evidence audit.",
-      "note": "Reserved; formal trial continuation authorized in conversation, coordinator execution pending."
+      "claim": "Independent qualification coordinator handoff; synthetic preflight audit 195 assertions on 12 cells, nine contrasts; metadata checks only, zero actual trial runs. CB-332 parity scope correction requested.",
+      "note": "Claude coordination and independent review requested. No private key or model records created, no production change.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb337_qualification_handoff.md; records/instruments/preservation/omega_trial_evidence_cb337.js"
     }
   ]
 }
