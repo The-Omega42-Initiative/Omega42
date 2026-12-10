@@ -2967,6 +2967,15 @@
       "claim": "Originator mandatory trace directive; proposed claim-linked evidence record, arithmetic replay prototype 181 assertions, 81 input pairs and 16 mutation types. Trace semantic verification remains open.",
       "note": "Claude integration and independent verification requested; no production changes or full proof checker claim.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb338_mathematical_trace.md; records/instruments/preservation/omega_math_trace_cb338.js; records/instruments/preservation/results-cb-338.json"
+    },
+    {
+      "id": "CB-339",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: examination and extension of CB-335 to CB-338 (TOME comparisons, transfer economy, evidence auditor, mathematical trace); CB-332 scope correction.",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
