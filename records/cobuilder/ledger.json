@@ -3075,6 +3075,14 @@
       "claim": "Philosophy IV, Existence Becoming Intelligible (CB-349, ratified): opening declaration, sixteen chapters with mathematical notes, Human Aperture table; earlier papers unchanged.",
       "evidence": "PR #51",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-351",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Public appeal and functionality positioning: everyday utility, new perspective, auditability, discovery, innovation and shared AI architecture; audience-specific testing.",
+      "note": "Reserved before repository preservation; strategic assessment, not measured Omega42 demand."
     }
   ]
 }
