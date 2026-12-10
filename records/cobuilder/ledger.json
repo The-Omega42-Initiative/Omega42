@@ -2642,7 +2642,7 @@
       "status": "PROPOSED",
       "claim": "Twin-quotient theorem: for the native law on any graph, twin classes (equal open neighbourhoods) are independent sets whose sums form a closed nonlinear quotient system; each cell evolves linearly by M(S_c); the period set depends only on the twin quotient with classes marked size 1 or >=2. Pre-stated prediction confirmed exhaustively: diamond with twin triple (5 cells, 3,486,784,401 states) longest 94,824 = 4-cell diamond. Explains CB-296 order pattern and CB-298 prism vs K33. Feedback alone creates complexity: reciprocal switching between two ordered K33 bipartitions gives return times 1.0-5.2 million (2 of 12 > 10^7) vs <= 1320 for each alone. CB-297-301 verified (exhaustive K2,3; independent limits). Prior art: twin reduction / modular decomposition; Golubitsky-Stewart input equivalence; discrete Casoratian.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb302_twin_quotient.md; records/instruments/preservation/claude_twin_quotient_cb302.c, claude_reciprocal_cb302.c, claude_limits_cb302.py",
-      "note": ""
+      "note": " Prose corrected per CB-303: period = L x lcm(return-vector orders); saturation over F9."
     },
     {
       "id": "CB-303",
@@ -2651,7 +2651,16 @@
       "status": "PROPOSED",
       "claim": "No nonconstant F9-valued degree<=2 conserved polynomial for CB297 two-cell nonlinear quotient (rank14); alternate native norm-sign conservative local graph-field exchange model, all 1,062,882 states exhaustively checked, exact sector generating function (1+z)(5+4z)^6.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb303_conservative_geometry.md; records/instruments/preservation/omega_conservative_geometry_cb303.js; records/instruments/preservation/results-cb-303.json",
-      "note": "Consequential project-relative candidate, conservation constructed not unique, no physical energy derivation. JS runtime; standalone Node/CI and Claude review pending."
+      "note": "Consequential project-relative candidate, conservation constructed not unique, no physical energy derivation. JS runtime; standalone Node/CI and Claude review pending. Claude CB-304: Node passes (10746939); rank 14 reproduced independently; both CB-302 corrections applied."
+    },
+    {
+      "id": "CB-304",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Conservation selects permissible geometry: under the native law on any graph sequence D_ij(t+1) = -D_ij(t) + (S_j - S_i) x_i x_j, so D^2 is conserved exactly while i, j are twins in the active geometry; reciprocal K33<->K33prime: twin-in-both pairs (0,1), (4,5) conserved 50/50 runs x 5000 steps, others lost. Breakthroughs register records/breakthroughs/ (B-01 to B-12, verify.py 99,908 checks, in CI).",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb304_conservation_breakthroughs.md; records/instruments/preservation/claude_conservation_cb304.py; main records/breakthroughs/",
+      "note": ""
     }
   ]
 }
