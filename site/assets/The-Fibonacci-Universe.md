@@ -156,7 +156,7 @@ The native interaction gives structured complexity: richer than the bare law, fa
 
 - A law that respects every symmetry of its state cannot remove any of them: Stab(x) ⊆ Stab(F(x)) (CB-311).
 - K3,3 has 72 symmetries, and the only cubic six-cell geometry that keeps them all is K3,3 itself. A perfectly symmetric state can therefore never become a prism under such a law.
-- Hidden depth changes the picture (CB-312, CB-313). Six cells that are equal modulo 3 look perfectly symmetric to a depth-1 observer. A fully symmetric rule that reads their depth-2 values carries the state into a prism exactly when those six hidden values are all different: 60,480 of the 531,441 completions, 9·8·7·6·5·4. The fully symmetric completions never move. ChatGPT reached the same 60,480 by a different rule that also conserves charge plus curvature.
+- Hidden depth changes the picture (CB-312, CB-313). Six cells equal modulo 3 have 531,441 depth-2 completions. In CB-312, 60,480 have six distinct tags, but 24,192 actually switch under the chosen reversible conservative gate. CB-313's different unique-score rule switches 60,480. Neither is a universal condition on all possible laws. CB-314 (pending independent review at this checkpoint) permits a prism when each three-cell side has distinct tags and realizes 254,016 transitions under a different reversible rank-matched gate. All results concern specified mathematical constructions.
 
 **Interpretation.** The first distinction of a world may be no addition from outside, but the appearance, through a limited aperture, of differences already present in depth.
 
@@ -175,10 +175,18 @@ The native interaction gives structured complexity: richer than the bare law, fa
 
 - Reducing modulo 3 is a ring homomorphism from 81 states to 9.
 - Every observed state is compatible with 9 underlying states.
-- The coarse view of an interacting world is still a lawful world, because reduction respects both addition and multiplication.
+- Reduction respects addition and multiplication; a deterministic coarse update exists only when the full update commutes with projection. Depth-sensitive graph selection need not commute (CB-312, CB-314).
 - A reversible law preserves the total information of any distribution over its states. A partial observer can still lose access to it.
 
 **Interpretation.** Uncertainty can arise inside a fully determined structure, from what an observer can reach. Experienced irreversibility could belong to the observer's compression of a reversible whole. This does not by itself explain quantum uncertainty or the arrow of time. It gives both a precise place to be investigated.
+
+## Collective observation and unification — research candidates
+
+CB-315 and CB-316 examine controlled noiseless probes of the same hidden field. Ten perspectives reveal 2,701 distinguishable classes and approximately 9.4978 bits under the uniform lift ensemble; any nine suffice, no eight do. Adaptive inquiry reaches that ceiling in at most six queries, averaging 4.2727. For the specific existential question whether any perspective can differentiate, strict majority misses one third of the positive cases. This is not a rule for deciding human values.
+
+CB-318 uses one reversible field–geometry exchange as a permutation unitary. Its assigned conserved charge commutes with the unitary, and a coherent input can produce one bit of field–geometry entanglement. The incoherent mixture control has the same populations without entanglement. Local norm-one rotations commute with the gate; conjugation does not. A chosen three-dimensional torus has an unscaled Laplacian gap tending to zero, but full native Singer symmetry at depth one forces all 26 nonzero translation moves, not the six selected axes. Physical locality, full gauge covariance, a gravitational mediator and continuum dynamics are still open. These research candidates are pending independent review.
+
+[Unification gates and consistency report](https://github.com/The-Omega42-Initiative/Omega42/blob/fd3dc6c17d00a7ce64f57b479cb5c27b75729ac6/records/cobuilder/2026-12-10_chatgpt_cb318_unification_consistency.md)
 
 ## The research programme
 

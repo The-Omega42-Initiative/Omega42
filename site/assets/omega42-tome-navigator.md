@@ -67,13 +67,13 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 
 **Exact results the Navigator may use** (records/breakthroughs/, recomputed by `python3 records/breakthroughs/verify.py`):
 - **B-01** The 81 states are Z[φ]/9, the law is multiplication by φ, and the 72 primitive states are the units. The three period-24 voices are the cosets of ⟨φ⟩ and multiply as Z/3; inversion exchanges Voices B and C (Core 1.8.11).
-- **B-05** On any graph, for the network law x(t+1) = x(t−1) + x(t)(1 + S), twin cells (equal neighbourhoods) reduce exactly to a quotient of class sums, and periods depend only on the quotient.
-- **B-06** Bipartite networks share the ceiling 1,320, with 2(81^(N−2) − 9^(N−2))/3 maximal cycles.
+- **B-05** On any graph, for the network law x(t+1) = x(t−1) + x(t)(1 + S), twin cells (equal neighbourhoods) reduce exactly to a quotient of class sums, and full periods equal the quotient period times the lcm of the internal return-vector periods.
+- **B-06** For the stated F9 complete bipartite model with N≥3, the ceiling is 1,320, with 2(81^(N−2) − 9^(N−2))/3 maximal cycles; K1,1 has maximum 440.
 - **B-07** The Casoratian of twin cells changes sign each step, and twins recover their environment from three of their own values.
 - **B-10** Two cells conserve D² for every configuration exactly when they are twins, through any change of geometry that keeps them twinned.
 - **B-13** For the cubic six-cell graphs, total augmented Forman curvature = −18 + 9T.
 - **B-15** Possible is not accessible (709,791 components), and the relative phase is conserved.
-- **B-16** Stab(x) ⊆ Stab(F(x)). A state symmetric modulo 3 differentiates under a symmetric rule exactly when its hidden depth-2 values are pairwise distinct.
+- **B-16** Stab(x) ⊆ Stab(F(x)). CB-312 has 60,480 all-distinct lifts, of which 24,192 switch under its gate; CB-313's different unique-score rule switches 60,480. This is not universal necessity.
 
 **Observed results:**
 - **B-04** Geometry decides between order and complexity.
@@ -82,6 +82,8 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 **Instruments.** Every instrument is in records/instrument_library/, pinned by INVENTORY.json. The shared modules for the universal instrument are omega_universal_core_cb307.js, omega_universal_graph_cb309.js, omega_universal_recurrence_cb311.js and the twin-quotient adapter omega_universal_quotient_cb312.js, which chain end to end. Run an instrument before stating a number it computes.
 
 **Status discipline.** Any physical reading needs a stated mapping (Core L-510, L-562). The near-coincidence of 23.50% with Earth's obliquity is recorded only as a coincidence.
+
+**Provisional research extensions (CB-314 to CB-318, independent review pending at checkpoint).** Relational distinctness within each side, not six globally distinct tags, suffices in CB-314's rank-matched gate. Projection closure must be checked, not assumed. CB-315/316: select complementary informative probes, preserve provenance, identify observational equivalence and construct new instruments when needed; mathematical verification is not a vote. CB-318: use the ten unification gates; test gauge covariance, coherent versus incoherent controls, locality and continuum scaling. The exact conserved permutation-unitary representation does not derive physical quantum amplitudes or gravity. Keep chosen geometric costs, interaction rules and physical hypotheses distinct from canonical mathematics. Use specialized four-class recurrence only for its tested model. See the pinned CB-318 consistency release packet; regenerate authoritative editions and qualify execution before publication.
 
 ## CT-01–CT-10 integration contract
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
