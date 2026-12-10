@@ -1,0 +1,677 @@
+{
+  "checks": 2211753,
+  "rows": [
+    {
+      "n": 3,
+      "period": 8,
+      "targetStates": 9,
+      "jointStates": 81,
+      "preparedStates": 9,
+      "unknownMemoryFiber": 9,
+      "obs": [
+        {
+          "t": 0,
+          "classes": 1,
+          "info": 0,
+          "maxFiber": 9
+        },
+        {
+          "t": 1,
+          "classes": 3,
+          "info": 1.584962500721156,
+          "maxFiber": 3
+        },
+        {
+          "t": 2,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 1
+        },
+        {
+          "t": 3,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 1
+        },
+        {
+          "t": 4,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 1
+        },
+        {
+          "t": 5,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 1
+        },
+        {
+          "t": 6,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 1
+        },
+        {
+          "t": 7,
+          "classes": 3,
+          "info": 1.584962500721156,
+          "maxFiber": 3
+        },
+        {
+          "t": 8,
+          "classes": 1,
+          "info": 0,
+          "maxFiber": 9
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "period": 24,
+      "targetStates": 81,
+      "jointStates": 6561,
+      "preparedStates": 81,
+      "unknownMemoryFiber": 81,
+      "obs": [
+        {
+          "t": 0,
+          "classes": 1,
+          "info": 0,
+          "maxFiber": 81
+        },
+        {
+          "t": 1,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 9
+        },
+        {
+          "t": 2,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 3,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 4,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 5,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 6,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 7,
+          "classes": 27,
+          "info": 4.754887502163468,
+          "maxFiber": 3
+        },
+        {
+          "t": 8,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 9
+        },
+        {
+          "t": 9,
+          "classes": 27,
+          "info": 4.754887502163468,
+          "maxFiber": 3
+        },
+        {
+          "t": 10,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 11,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 12,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 13,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 14,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 15,
+          "classes": 27,
+          "info": 4.754887502163468,
+          "maxFiber": 3
+        },
+        {
+          "t": 16,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 9
+        },
+        {
+          "t": 17,
+          "classes": 27,
+          "info": 4.754887502163468,
+          "maxFiber": 3
+        },
+        {
+          "t": 18,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 19,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 20,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 21,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 22,
+          "classes": 81,
+          "info": 6.339850002884624,
+          "maxFiber": 1
+        },
+        {
+          "t": 23,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 9
+        },
+        {
+          "t": 24,
+          "classes": 1,
+          "info": 0,
+          "maxFiber": 81
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "period": 72,
+      "targetStates": 729,
+      "jointStates": 531441,
+      "preparedStates": 729,
+      "unknownMemoryFiber": 729,
+      "obs": [
+        {
+          "t": 0,
+          "classes": 1,
+          "info": 0,
+          "maxFiber": 729
+        },
+        {
+          "t": 1,
+          "classes": 27,
+          "info": 4.754887502163466,
+          "maxFiber": 27
+        },
+        {
+          "t": 2,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 3,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 4,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 5,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 6,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 7,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 8,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 9,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 10,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 11,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 12,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 13,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 14,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 15,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 16,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 17,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 18,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 19,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 20,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 21,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 22,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 23,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 24,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 81
+        },
+        {
+          "t": 25,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 26,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 27,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 28,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 29,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 30,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 31,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 32,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 33,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 34,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 35,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 36,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 37,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 38,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 39,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 40,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 41,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 42,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 43,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 44,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 45,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 46,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 47,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 48,
+          "classes": 9,
+          "info": 3.169925001442312,
+          "maxFiber": 81
+        },
+        {
+          "t": 49,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 50,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 51,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 52,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 53,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 54,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 55,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 56,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 57,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 58,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 59,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 60,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 61,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 62,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 63,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 64,
+          "classes": 81,
+          "info": 6.33985000288463,
+          "maxFiber": 9
+        },
+        {
+          "t": 65,
+          "classes": 243,
+          "info": 7.924812503605789,
+          "maxFiber": 3
+        },
+        {
+          "t": 66,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 67,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 68,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 69,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 70,
+          "classes": 729,
+          "info": 9.509775004326936,
+          "maxFiber": 1
+        },
+        {
+          "t": 71,
+          "classes": 27,
+          "info": 4.754887502163466,
+          "maxFiber": 27
+        },
+        {
+          "t": 72,
+          "classes": 1,
+          "info": 0,
+          "maxFiber": 729
+        }
+      ]
+    }
+  ]
+}
