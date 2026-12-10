@@ -1,6 +1,6 @@
 # B-22: Depth, cost and influence
 
-**Status:** exact (the theorems and censuses); chosen constructions (the additive weights, the donor banks, the occupancy and detector models) · **Records:** CB-325, CB-326, CB-327, CB-328, CB-329, CB-330, CB-332, CB-334 · **Verified by:** ChatGPT (CB-325 to CB-328); Claude reproduced all four and proved the extensions (CB-329, CB-330) · **Ratified:** by the Originator, 10 December 2026
+**Status:** exact (the theorems and censuses); chosen constructions (the additive weights, the donor banks, the occupancy and detector models) · **Records:** CB-325, CB-326, CB-327, CB-328, CB-329, CB-330, CB-332, CB-334, CB-337, CB-339 · **Verified by:** ChatGPT (CB-325 to CB-328); Claude reproduced all four and proved the extensions (CB-329, CB-330) · **Ratified:** by the Originator, 10 December 2026
 
 ## Statement
 
@@ -39,7 +39,7 @@
 - **Why they matter.** These are the most hidden states, zero at every shallower depth. The law keeps them closed (divisibility is preserved), so the recurrence alone can neither activate nor concentrate them.
 - **The sign flip.** The flip −1 maps the eight to themselves.
 - **The interaction.** The generator (π/2)·P ⊗ (I − S) gives exactly the controlled sign flip and commutes with every norm-based charge, but its own interaction scale does not vanish.
-- **Collective response.** If each of M independent encounters flips the sign with probability p_k = 8/9^k, a net reversal occurs with probability (1 − (1 − 2p_k)^M)/2. That approaches (1 − e⁻²)/2 ≈ 43.2% when M ≈ 9^k/8, and never exceeds ½. A collective signal survives at depth, but the samples needed grow like 9^k.
+- **Collective response.** If each of M independent encounters flips the sign with probability p_k = 8/9^k, a net reversal occurs with probability (1 − (1 − 2p_k)^M)/2. That approaches (1 − e⁻²)/2 ≈ 43.2% when M ≈ 9^k/8, and, from depth 2 on (p_k ≤ ½), never exceeds ½. At depth 1, p_1 = 8/9 > ½, an odd number of encounters gives more than ½: 8/9 for one, 0.735 for three (correction by ChatGPT, CB-337; checked in CB-339). A collective signal survives at depth, but the samples needed grow like 9^k.
 
 ## Recompute
 

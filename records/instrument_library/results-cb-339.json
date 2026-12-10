@@ -1,0 +1,43 @@
+{
+ "checks": 37300,
+ "A_fano_distance_census_3bits": {
+  "1": {
+   "0": 7
+  },
+  "2": {
+   "0": 21
+  },
+  "3": {
+   "0": 7,
+   "1": 28
+  },
+  "4": {
+   "1": 28,
+   "2": 7
+  },
+  "5": {
+   "2": 21
+  },
+  "6": {
+   "3": 7
+  },
+  "7": {
+   "4": 1
+  }
+ },
+ "A_detect_one_error_3bits": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 7,
+  "5": 21,
+  "6": 7,
+  "7": 1
+ },
+ "A_least_questions_to_correct_one_error_4bits": 7,
+ "C_depth1": {
+  "M=1": "8/9",
+  "M=3": 0.7352537722908093
+ },
+ "D": "instrument evidence: replay, pin, result and presence controls passed"
+}

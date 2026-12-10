@@ -154,6 +154,15 @@
    "run": "gcc -O3 -o /tmp/i claude_time_revelation_cb317.c && /tmp/i"
   },
   {
+   "file": "claude_tome_qualification_cb339.py",
+   "sha256": "da4cee3cfb5efeeb22a7988652cfa5da073c5e55c8763a002c17eb5102d16458",
+   "bytes": 8550,
+   "author": "Claude",
+   "record": "CB-339",
+   "kind": "instrument",
+   "run": "python3 claude_tome_qualification_cb339.py"
+  },
+  {
    "file": "claude_twin_quotient_cb302.c",
    "sha256": "4842212c08776ddc7baefdbbd533b1efd8ae83fd518a0f6cc38be58f28917e66",
    "bytes": 1633,
@@ -1144,6 +1153,15 @@
    "run": "node omega_collective_observation_cb316.js"
   },
   {
+   "file": "omega_collective_observation_cb335.js",
+   "sha256": "8b783ea996a99631451b7abf0d1d04ad71e2d46585751b8c0343e936934ce73e",
+   "bytes": 975,
+   "author": "ChatGPT",
+   "record": "CB-335",
+   "kind": "instrument",
+   "run": "node omega_collective_observation_cb335.js"
+  },
+  {
    "file": "omega_conservation_selection_cb305.js",
    "sha256": "1889c2998d83bd4e07a19a13b4579726e5f5b3df8aa82b3b622ede9a781134ee",
    "bytes": 4294,
@@ -1412,6 +1430,15 @@
    "record": "CB-328",
    "kind": "instrument",
    "run": "node omega_low_cost_influence_cb328.js"
+  },
+  {
+   "file": "omega_math_trace_cb338.js",
+   "sha256": "9dd4ecbab20276b8d73a4ca87de75dcd3ca1307ccfd3b11aca3d147e3dd0a5cb",
+   "bytes": 4351,
+   "author": "ChatGPT",
+   "record": "CB-338",
+   "kind": "instrument",
+   "run": "node omega_math_trace_cb338.js"
   },
   {
    "file": "omega_metric_response.py",
@@ -2044,6 +2071,15 @@
    "run": "python3 omega_tome_release_patch.py"
   },
   {
+   "file": "omega_transfer_economy_cb336.js",
+   "sha256": "90300d2ebefa3c9292583fc1cb3f6f2ef4e9682e8036ac4603fcfa18577da19c",
+   "bytes": 1257,
+   "author": "ChatGPT",
+   "record": "CB-336",
+   "kind": "instrument",
+   "run": "node omega_transfer_economy_cb336.js"
+  },
+  {
    "file": "omega_trial.py",
    "sha256": "df7aa9df5f4bd8501953b72db8300d9b60cc8200a329c4d5ba2023df89ad19ef",
    "bytes": 4925,
@@ -2051,6 +2087,15 @@
    "record": null,
    "kind": "instrument",
    "run": "python3 omega_trial.py"
+  },
+  {
+   "file": "omega_trial_evidence_cb337.js",
+   "sha256": "a14a9763c60ffe6de81d6b4320966ea6c166818919c988c9abd9d08b1df9dc26",
+   "bytes": 2844,
+   "author": "ChatGPT",
+   "record": "CB-337",
+   "kind": "instrument",
+   "run": "node omega_trial_evidence_cb337.js"
   },
   {
    "file": "omega_trial_integrity.py",
@@ -2391,6 +2436,24 @@
    "bytes": 1893,
    "author": "ChatGPT",
    "record": "CB-332",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-338.json",
+   "sha256": "5d5326fd755a975b3b5b8b87d846f0aa2adf9f648f9351abdb6ae1d3f06a8736",
+   "bytes": 945,
+   "author": "ChatGPT",
+   "record": "CB-338",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-339.json",
+   "sha256": "bdf3f4fa4be5f09e400c4a39af749edd49911f568c6ce2fa745add8bb59301ae",
+   "bytes": 552,
+   "author": "ChatGPT",
+   "record": "CB-339",
    "kind": "record",
    "run": null
   }

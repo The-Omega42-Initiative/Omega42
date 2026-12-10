@@ -1,0 +1,52 @@
+{
+  "checks": 181,
+  "validExample": {
+    "question": "What is the next Fibonacci residue after 2,5?",
+    "edition": "development example",
+    "nodes": [
+      {
+        "id": "a",
+        "kind": "given",
+        "deps": [],
+        "value": 2,
+        "source": "question"
+      },
+      {
+        "id": "b",
+        "kind": "given",
+        "deps": [],
+        "value": 5,
+        "source": "question"
+      },
+      {
+        "id": "c",
+        "kind": "computed",
+        "deps": [
+          "a",
+          "b"
+        ],
+        "op": "addmod",
+        "mod": 9,
+        "value": 7,
+        "execution": "executed"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "kind": "exact",
+        "text": "Next residue is 7 modulo 9.",
+        "evidence": [
+          "c"
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "eligible": true,
+    "errors": [],
+    "replayed": 1
+  },
+  "mutationTypes": 16,
+  "arithmeticCases": 81
+}
