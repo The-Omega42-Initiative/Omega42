@@ -402,4 +402,94 @@ ck(dict(pos) == {0: 100521, 4: 143640, 6: 226800, 10: 60480} and blind == 100521
 ck(3 * pos[4] == pos[4] + pos[6] + pos[10], 'B-18 a six-of-ten majority rejects exactly one third of the differentiable completions')
 print('B-17 relational distinctness and B-18 perspective law, blind spot and majority third: ok')
 
+# ---------------------------------------------------------------- B-19 the unification bridge: unitary lift, gauge obstruction, locality
+from math import sqrt, log2
+def gauge_ring(m):
+    enc = lambda a, b: (a % m, b % m)
+    mu = lambda x, y: enc(x[0]*y[0] + x[1]*y[1], x[0]*y[1] + x[1]*y[0] + x[1]*y[1])
+    nm = lambda x: (x[0]*x[0] + x[0]*x[1] - x[1]*x[1]) % m
+    return mu, nm, (lambda x: enc(x[0] + x[1], -x[1])), [(a, b) for a in range(m) for b in range(m)]
+gauge = {}
+for m in (3, 9):
+    mu, nm, bar, St = gauge_ring(m)
+    ph, ip = (0, 1), (m - 1, 1)                      # phi and phi^-1 = phi - 1
+    ck(mu(ph, ip) == (1, 0), 'B-19 phi^-1')
+    e = lambda x: int(nm(x) % 3 == 2); unit = lambda x: nm(x) % 3 != 0
+    def gate(g, x, y):
+        q = 0 if g else 1
+        if not unit(x) or not unit(y) or e(x) != q or e(y) != q: return (g, x, y)
+        return (1 - g, mu(ph if g else ip, x), mu(ph if g else ip, y))
+    En = lambda g, x, y: 2*g + e(x) + e(y)
+    fails = 0
+    for g in (0, 1):
+        for x in St:
+            for y in St:
+                h, a, b = gate(g, x, y)
+                ck(gate(h, a, b) == (g, x, y) and En(g, x, y) == En(h, a, b), 'B-19 the gate is an involution conserving E = 2g + e1 + e2')
+                fails += gate(g, bar(x), y) != (h, bar(a), b)
+    U = [u for u in St if nm(u) == 1]
+    for u in U:
+        for x in St:
+            ck(mu(ph, mu(u, x)) == mu(u, mu(ph, x)) and e(mu(u, x)) == e(x) and unit(mu(u, x)) == unit(x), 'B-19 norm-one rotations commute with phi and keep the charge')
+    gauge[m] = (len(U), fails)
+ck(gauge == {3: (4, 32), 9: (12, 2592)}, 'B-19 rotation covariance holds and conjugation fails in 32 and 2,592 gate states (m = 3, 9)')
+# the coherent witness: K33 (g = 0) with the field (phi, phi, 1, 1, 1, 1) + (phi, 1, phi, 1, 1, 1), both E = 2
+mu, nm, bar, St = gauge_ring(3)
+e = lambda x: int(nm(x) % 3 == 2); unit = lambda x: nm(x) % 3 != 0
+def lift(g, f):
+    if g == 0 and unit(f[0]) and unit(f[1]) and e(f[0]) == e(f[1]) == 1:
+        return (1, tuple([mu((2, 1), f[0]), mu((2, 1), f[1])] + list(f[2:])))
+    if g == 1 and unit(f[0]) and unit(f[1]) and e(f[0]) == e(f[1]) == 0:
+        return (0, tuple([mu((0, 1), f[0]), mu((0, 1), f[1])] + list(f[2:])))
+    return (g, f)
+P1, I1 = (0, 1), (1, 0)
+psi = {lift(0, (P1, P1, I1, I1, I1, I1)): 1 / sqrt(2), lift(0, (P1, I1, P1, I1, I1, I1)): 1 / sqrt(2)}
+ck(len(psi) == 2 and {g for g, f in psi} == {0, 1} and len({f for g, f in psi}) == 2, 'B-19 output branches differ in graph and field')
+rho = {(g1, g2): sum(a * b for (h1, f1), a in psi.items() for (h2, f2), b in psi.items() if h1 == g1 and h2 == g2 and f1 == f2) for g1 in (0, 1) for g2 in (0, 1)}
+ev = [rho[0, 0], rho[1, 1]]
+ck(abs(rho[0, 1]) < 1e-12 and all(abs(v - 0.5) < 1e-12 for v in ev) and abs(-sum(v * log2(v) for v in ev) - 1) < 1e-12, 'B-19 one bit of graph-field entanglement, graph purity 1/2')
+# locality: twin-class blow-ups stay within diameter max(2, q - 1); the native cubic basis and its 3-torus control
+rng = random.Random(318)
+viol = 0
+for _ in range(300):
+    q = rng.randint(2, 6)
+    while True:
+        Q = {(i, j) for i in range(q) for j in range(i + 1, q) if rng.random() < 0.5}
+        adj = {i: {j for a, b in Q for i2, j in ((a, b), (b, a)) if i2 == i} for i in range(q)}
+        seen, st = {0}, [0]
+        while st:
+            for j in adj[st.pop()]:
+                if j not in seen: seen.add(j); st.append(j)
+        if len(seen) == q: break
+    mult = [rng.randint(1, 3) for _ in range(q)]; ind = [rng.random() < 0.5 for _ in range(q)]
+    V = [(i, k) for i in range(q) for k in range(mult[i])]
+    def nb(v):
+        i, k = v
+        return [w for w in V if (w[0] != i and (min(i, w[0]), max(i, w[0])) in Q) or (w[0] == i and w != v and not ind[i])]
+    diam = 0
+    for v in V:
+        d, fr = {v: 0}, [v]
+        while fr:
+            nx = []
+            for x in fr:
+                for w in nb(x):
+                    if w not in d: d[w] = d[x] + 1; nx.append(w)
+            fr = nx
+        ck(len(d) == len(V), 'B-19 blow-up connected')
+        diam = max(diam, max(d.values()))
+    viol += diam > max(2, q - 1)
+ck(viol == 0, 'B-19 fixed twin classes bound the diameter by max(2, q - 1)')
+v, orb = (1, 0, 0), []
+while True:
+    orb.append(v); v = ((-v[2]) % 3, (v[0] + v[2]) % 3, v[1])
+    if v == (1, 0, 0): break
+ck(len(orb) == 26 and len(set(orb)) == 26, 'B-19 g with g^3 = g - 1 cycles all 26 nonzero vectors of F27 (Singer)')
+for m in (3, 9, 27):
+    h = [0] * (3 * (m // 2) + 1)
+    for a in range(m):
+        for b in range(m):
+            for c in range(m): h[min(a, m - a) + min(b, m - b) + min(c, m - c)] += 1
+    ck(len(h) - 1 == 3 * (m // 2) and all(sum(h[:r + 1]) * 3 == 4*r**3 + 6*r*r + 8*r + 3 for r in range(m // 2 + 1)), 'B-19 3-torus balls and diameter')
+print('B-19 unitary lift, entanglement witness, gauge obstruction and locality bounds: ok')
+
 print('BREAKTHROUGHS: PASS (%d checks)' % checks)

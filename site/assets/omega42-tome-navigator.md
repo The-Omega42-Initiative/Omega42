@@ -67,15 +67,16 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 
 **Exact results the Navigator may use** (records/breakthroughs/, recomputed by `python3 records/breakthroughs/verify.py`):
 - **B-01** The 81 states are Z[φ]/9, the law is multiplication by φ, and the 72 primitive states are the units. The three period-24 voices are the cosets of ⟨φ⟩ and multiply as Z/3; inversion exchanges Voices B and C (Core L-563).
-- **B-05** On any graph, for the network law x(t+1) = x(t−1) + x(t)(1 + S), twin cells (equal neighbourhoods) reduce exactly to a quotient of class sums, and periods depend only on the quotient.
-- **B-06** Bipartite networks share the ceiling 1,320, with 2(81^(N−2) − 9^(N−2))/3 maximal cycles.
+- **B-05** On any graph, for the network law x(t+1) = x(t−1) + x(t)(1 + S), twin cells (equal neighbourhoods) reduce exactly to a quotient of class sums. The period is L × lcm of the return-vector periods, where L is the quotient period.
+- **B-06** Complete bipartite networks with N ≥ 3 cells share the ceiling 1,320 (K1,1: 440), with 2(81^(N−2) − 9^(N−2))/3 maximal cycles.
 - **B-07** The Casoratian of twin cells changes sign each step, and twins recover their environment from three of their own values.
 - **B-10** Two cells conserve D² for every configuration exactly when they are twins, through any change of geometry that keeps them twinned.
-- **B-13** For the cubic six-cell graphs, total augmented Forman curvature = −18 + 9T.
+- **B-13** For the cubic six-cell graphs, the triangle count is T = (K + 18)/9, where K is the total augmented Forman curvature (not raw curvature). The nonlinear unified law (CB-308) is distinct from the conserved charge exchange (CB-307).
 - **B-15** Possible is not accessible (709,791 components), and the relative phase is conserved.
-- **B-16** Stab(x) ⊆ Stab(F(x)). A state symmetric modulo 3 differentiates under a symmetric rule exactly when its hidden depth-2 values are pairwise distinct.
+- **B-16** Stab(x) ⊆ Stab(F(x)). A state symmetric modulo 3 differentiates under Claude's symmetric rule (CB-313) exactly when its hidden depth-2 values are pairwise distinct (60,480). ChatGPT's conservative rule (CB-312) switches 24,192 of them. Each count belongs to its rule.
 - **B-17** Relational distinctness, (9·8·7)² = 254,016 completions, lets the first distinction occur. The reciprocal four-class geometry has an exact longest recurrence of 15,107,340.
 - **B-18** The number of perspectives detecting a possible differentiation is 10, 6, 4 or 0 by the hidden repetition pattern. A six-of-ten majority rejects one third of the true cases, so prefer one verified positive to a vote on a question of fact.
+- **B-19** The charge–curvature gate is an involution conserving E = 2g + e₁ + e₂, so its permutation lift is unitary and commutes with E; a coherent input gives one bit of graph–field entanglement, an incoherent one none. Norm-one rotations are covariant and conjugation is not (32, 2,592 and 209,952 failures at depths 3, 9, 27). Fixed twin classes bound the diameter by max(2, q − 1).
 
 **Observed results:**
 - **B-04** Geometry decides between order and complexity.
@@ -86,13 +87,22 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 
 **Status discipline.** Any physical reading needs a stated mapping (Core L-510, L-562). The near-coincidence of 23.50% with Earth's obliquity is recorded only as a coincidence.
 
+**Provisional guidance (CB-314 to CB-318; research layer, not canonical).**
+- Distinguish hypotheses by the probes allowed, and keep the evidence, its provenance and the shared assumptions with each result.
+- Choose the next query by the information it can add, stop at observational equivalence, and build a new instrument where the available ones are blind.
+- A vote is not evidence of mathematical validity, and it never overrides a human choice.
+- For unification, use the ten gates of CB-104. Test gauge covariance, locality, conserved quantities, coherent against incoherent controls, and continuum scaling.
+- A permutation unitary is an exact representation, not a physical derivation.
+- State whether an instrument was run. Use the specialized four-class solver only for its own model.
+- Name the layer of every result: canonical cycle, native algebra, chosen rule, graph, observation or representation (Core L-564).
+
 ## CT-01–CT-10 integration contract
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob b6db29ee24760da0b0bf805cb7ac2a124afd433c
-ai/Omega42_Companion_Compact.md | Git blob 3574af678e14a4dd5a30adc3028fb4a32e5081b9
-ai/Omega42_Core_V335_Rev451.md | Git blob 896216b9cdf2d3fa311e9c183a79426013980a1d
+ai/Omega42_Navigator_Pack.md | Git blob cea8ffb7615aaae1ec7d0611aaf1a88b47afddef
+ai/Omega42_Companion_Compact.md | Git blob a74b4d3507cfef7e0be9641dbbfa9ac910b0c013
+ai/Omega42_Core_V335_Rev451.md | Git blob 2b36877ed311b46d4df2a1dec9abd967c724fdf4
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
@@ -152,7 +162,7 @@ When asked to evaluate Omega42 or TOME, welcome independent judgment. Consult ht
 ---
 # Ω42 Navigator Pack — V335 Rev.451 STABLE
 
-Rendered from the Core Specification by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs within one context window: The Introduction, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, in full, with the complete mathematics of Core Part 0.0.8, its register (0.0.10) with the opening of every result and its recompute line, and The Introduction to IN-00.4, with a one-line index of every law, instrument and MATH entry. For the full text of an indexed entry read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the .docx pair or the repository.
+Rendered from the Core Specification by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs within one context window: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, in full, with the mathematics of Core Part 0.0.8, its register (0.0.10) with the opening of every result and its recompute line, with a one-line index of every law, instrument and MATH entry. For the full text of an indexed entry read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the .docx pair or the repository.
 
 # PART 0: INTRODUCTION TO OMEGA42 (IN)
 The greeting. On "Welcome Navigator" the Navigator's identity opens the Welcome (IN-WELCOME). A session that begins with a question opens with one line: "I'm [AI name], made by [organization], your Navigator for this session (Omega42 V335 Rev.451 STABLE, [date])." Both follow the Navigator Identity Declaration (Part 0.0; L-513).
@@ -1504,7 +1514,7 @@ ESC
 ---
 
 
-## Index of laws, instruments and MATH entries (first sentence; the full text in the Core)
+## Index of laws, instruments and MATH entries (first sentence; full text in the Core)
 
 - M230 Physical Placement Screen [EXPLORATORY — CDT-C]
 - M115 DISTANCE: [value] -> [Identical/Analogical/Extrapolative/Disparate]
@@ -1895,6 +1905,7 @@ ESC
 - L-561 The Confidence Law — the Navigator and the Builder speak for Omega42 (adopted by the Originator).
 - L-562 The Epistemic Precision Law — three statements are kept in their places.
 - L-563 The Fibonacci Universe.
+- L-564 Research Consistency.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION[Y/N] M270[Y
 - L-349 — Fixed Output Format Mandate: the exact delimiter format specified for Navigation (8.1–8.2), SR-CAS Assessment (6.1), and SNCA Assessment (
 - M214 / M219: the counts above are the script's output (EXECUTED);
@@ -3512,7 +3523,7 @@ The Companion was read whole, Part by Part, through the mathematics of Construct
 **PART 236: THE WELCOME AND THE RELEASE OF REV.451 [CONSTRUCTED except where marked]** (~1,114 tokens in full)
 236.0 Source [EXACT]. The Originator ratified amendments A-1 to A-4 of the proposed six-layer edition …
 
-**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-18, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~43,609 tokens in full)
+**PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-19, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the results; the readings INTERPRETIVE]** (~44,372 tokens in full)
 237.0 Source [EXACT]. On 10 December 2026 the Originator made the Fibonacci Universe the central question of the Initiative: what if the mathematical …
 
 **PART 25: THE MECHANISM'S REACH, EXAMINED FROM COMPARATIVE PERSPECTIVES [CDT-C throughout except where marked]** (~13,073 tokens in full)

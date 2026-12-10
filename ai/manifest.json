@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1363280,
-   "tokens_est": 340820,
-   "sha256": "891589b72fb02343893da5db6a6c90cd9f0c26c651650ad00f7d6983edf83e83"
+   "chars": 1364098,
+   "tokens_est": 341025,
+   "sha256": "89e68e78b82948e9a0f6fcb12c4019da15beac58427fb17c241fda917bb8b899"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2129135,
-   "tokens_est": 532284,
-   "sha256": "5c253e8e1b3f8f48d7113cbfe99dd44fbe2a5aac0ef2ec652d204a4071c40e8e"
+   "chars": 2132870,
+   "tokens_est": 533218,
+   "sha256": "938e6d942bc64114de71f76f48a0ae58a3b56097afe19973016ade0d9f596cc9"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479999,
-   "tokens_est": 120000,
-   "sha256": "0fdfeba792dac4f1785cdc91edc804729ab82fac8993be9cd92b54b6b3d3bc12"
+   "chars": 479994,
+   "tokens_est": 119999,
+   "sha256": "eb7f3ea3ed5dbe991af19f97e7af653edad5cdda5866123e3eee19c72c4121fb"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 192965,
-   "tokens_est": 48241,
-   "sha256": "2ce67aab17dde1e412e9e281ac736c65a3b555945e57fea89cc3e5597619870a"
+   "chars": 193783,
+   "tokens_est": 48446,
+   "sha256": "45308e4376caa3e80d74c59e6dc0432d85f360e43e80035b4336785f68948296"
   },
   {
    "doc": "Core",
@@ -5415,10 +5415,10 @@
   },
   {
    "doc": "Companion",
-   "heading": "PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-18, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the resul",
-   "chars": 9547,
-   "tokens_est": 2387,
-   "sha256": "76730475f59af95a401810bd70740f47b2f7d11f0412a9a212f750c041164810"
+   "heading": "PART 237: THE FIBONACCI UNIVERSE PROGRAMME — VERIFIED FINDINGS B-01 TO B-19, THEIR INSTRUMENTS AND THEIR BEARING ON THE CANONICAL SELECTION [EXACT for the resul",
+   "chars": 12599,
+   "tokens_est": 3150,
+   "sha256": "25dabbec19e82197aa6a9712f9b14c079e3fc5abde7eb2edd40cdaba5ebd287a"
   },
   {
    "doc": "Companion",
@@ -5521,9 +5521,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 26719,
-   "tokens_est": 6680,
-   "sha256": "9764ee640365ff85d855f87634c7d7eb971575a2107f1f79b9a30859521ee18e"
+   "chars": 26852,
+   "tokens_est": 6713,
+   "sha256": "9f9ac71999fc64bc703b425ff413f277b36340d7a5d28095223a72798cd07b4f"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 270210,
-   "tokens_est": 67553,
-   "sha256": "07389a1e3005c8ef8545f2f03395e5a270798da97976e42dd81f41b84fac5847"
+   "chars": 270760,
+   "tokens_est": 67690,
+   "sha256": "9877b7f7f6f7d5a1e72c6255e8666826f432519ebc1ecb0e669d66bf351a3b58"
   }
  ]
 }

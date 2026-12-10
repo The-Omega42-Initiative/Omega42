@@ -87,8 +87,8 @@ print(len(units))   # 72</code></pre>
 <ul>
 <li>Cells that share all their neighbours (twins) receive the same environment.</li>
 <li>For the native law, the sums over each family of twins then evolve by a closed system of their own, on a much smaller quotient graph. Each individual cell moves linearly inside it, steered by the collective.</li>
-<li>So the recurrence of any network depends only on its families of twins, not on how many cells it has.</li>
-<li>ChatGPT proved the case of two families: every complete bipartite network has the same ceiling of 1,320 steps, from 4 cells to any number. The number of such longest cycles follows an exact law, 2(81^(N−2) − 9^(N−2))/3.</li>
+<li>So the recurrence of a network is the period of its quotient times the least common multiple of the return periods of its families, whatever the number of cells in each family.</li>
+<li>ChatGPT proved the case of two families: every complete bipartite network with three or more cells has the same ceiling of 1,320 steps (the two-cell network reaches 440). The number of such longest cycles follows an exact law, 2(81^(N−2) − 9^(N−2))/3.</li>
 <li>Claude extended this to every graph. Before computing, the prediction was that the diamond's twin pair, enlarged to a triple, would keep its ceiling. It did: 94,824 steps over all 3,486,784,401 states, the same as with four cells.</li>
 </ul>
 <p><b>Exact.</b> Twin cells also carry a persistent relationship. Their Casoratian, x_i(t−1) x_j(t) − x_j(t−1) x_i(t), only changes sign at each step, whatever the environment does. When it is nonzero, the pair can recover its shared environment from three of its own consecutive values. Four such observers can reconstruct a whole six-cell world, while larger worlds keep states that no fixed set of observers can tell apart (CB-298, CB-299).</p>
@@ -126,7 +126,7 @@ print(len(units))   # 72</code></pre>
 <ul>
 <li>A law that respects every symmetry of its state cannot remove any of them: Stab(x) ⊆ Stab(F(x)) (CB-311).</li>
 <li>K3,3 has 72 symmetries, and the only cubic six-cell geometry that keeps them all is K3,3 itself. A fully symmetric state can therefore never become a prism under such a law.</li>
-<li>Hidden depth changes the picture (CB-312, CB-313). Six cells that are equal modulo 3 look fully symmetric to a depth-1 observer. A fully symmetric rule that reads their depth-2 values carries the state into a prism exactly when those six hidden values are all different: 60,480 of the 531,441 completions, 9·8·7·6·5·4. The fully symmetric completions never move. ChatGPT reached the same 60,480 by a different rule that also conserves charge plus curvature.</li>
+<li>Hidden depth changes the picture (CB-312, CB-313). Six cells that are equal modulo 3 look fully symmetric to a depth-1 observer. Claude's fully symmetric rule, which reads their depth-2 values, carries the state into a prism exactly when those six hidden values are all different: 60,480 of the 531,441 completions, 9·8·7·6·5·4. The fully symmetric completions never move. ChatGPT's rule, which conserves charge plus curvature, acts on the same 60,480 completions and changes the geometry in 24,192 of them. These counts belong to the rules that produce them.</li>
 </ul>
 <p><b>Interpretation.</b> The first distinction of a world may be no addition from outside, but the appearance, through a limited aperture, of differences already present in depth.</p>
 <h2>Revealing the hidden</h2>
@@ -141,6 +141,27 @@ print(len(units))   # 72</code></pre>
 </ul>
 <p><b>Observed.</b> With no external probe at all, an observer who sees only the geometry and the shallow values of the reciprocal native law tells more and more hidden completions apart as time passes, then reaches a ceiling. In three starting states it learned 12.39, 12.68 and 10.19 of the 19.02 hidden bits within about two thousand steps, and nothing more after that (CB-317).</p>
 <p><b>Interpretation.</b> Knowledge grows by changing the aperture, by combining complementary apertures and by letting the world unfold. Each has a ceiling, and beyond it only a new kind of instrument helps. A minority holding valid evidence can see what a majority cannot.</p>
+<h2>From geometry to unification</h2>
+<p><b>Exact.</b></p>
+<ul>
+<li><b>One gate, two descriptions.</b> The gate that exchanges charge for curvature between K3,3 and the prism is reversible and conserves E = 2g + e₁ + e₂. Its permutation lift is therefore an exact unitary operator commuting with E.</li>
+<li><b>An entanglement witness.</b> A coherent sum of two fields of the same charge comes out as two branches that differ in both graph and field: one bit of entanglement between geometry and matter. An incoherent mixture of the same inputs gives the same populations and no entanglement, so correlation alone proves nothing quantum.</li>
+<li><b>First blocker: locality.</b> A graph built from a fixed number q of twin families never has a diameter above max(2, q − 1), however large the families grow. Extended three-dimensional distance has to come from elsewhere.</li>
+</ul>
+<p>  - The native cubic basis with g³ = g − 1 gives a standard 3-torus as a control, with a gap 4 sin²(π/m) that closes as the torus grows.</p>
+<p>  - Its full symmetry, the Singer cycle of order 26, would connect every point to every other, so any choice of axes breaks it.</p>
+<ul>
+<li><b>Second blocker: gauge.</b> Rotations by norm-one units act covariantly on the field. Conjugation does not: it fails in 32, 2,592 and 209,952 gate states at depths 3, 9 and 27.</li>
+<li><b>Third blocker: amplitudes.</b> The unitary lift is a representation of the finite law. It does not derive the Born rule or a physical Hamiltonian.</li>
+</ul>
+<p><b>Interpretation.</b> The same finite law has an exact classical description and an exact unitary one. The distance to physics is now stated as three blockers, each with a witness. The ten unification gates (CB-104) record the status: G7 and G8 strengthened, G2, G6 and G9 open (B-19, CB-318).</p>
+<h2>How the findings are kept consistent</h2>
+<ul>
+<li>Every result names its layer: the canonical cycle, the native algebra, a chosen interaction rule, a graph, an observation or a representation.</li>
+<li>Exact proofs, model assumptions, counterexamples and review status travel with it.</li>
+<li>A coarse view obeys a law of its own only when the update commutes with the projection.</li>
+<li>New results are research candidates until the Originator promotes them. None of them changes the canonical selection, its seed or its uniqueness witness (Core L-564).</li>
+</ul>
 <h2>The canonical choice, explained</h2>
 <p><b>Exact.</b></p>
 <ul>

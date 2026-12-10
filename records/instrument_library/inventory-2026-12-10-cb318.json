@@ -1,0 +1,21 @@
+{
+  "checkpoint": "CB-318",
+  "baseline": "86e5de9f3c2bfd551aa4e4a2eb1007fa14ee2a97",
+  "author": "ChatGPT GPT-6.2",
+  "source_ref": "same commit as manifest",
+  "modules": [
+    {
+      "path": "records/instruments/preservation/omega_unification_bridge_cb318.js",
+      "version": "1.0",
+      "purpose": "Exact conservative unitary-lift witness, gauge counterexamples and lattice locality controls",
+      "runtime": "Node.js",
+      "command": "node records/instruments/preservation/omega_unification_bridge_cb318.js",
+      "results": "records/instruments/preservation/results-cb-318.json",
+      "report": "records/cobuilder/2026-12-10_chatgpt_cb318_unification_consistency.md"
+    }
+  ],
+  "checks": 2206929,
+  "status": "JS runtime passed; standalone Node/CI and independent review pending",
+  "limitations": "chosen gate, finite Hilbert lift, chosen torus axes; physical correspondence open",
+  "releasePacket": "records/cobuilder/2026-12-10_chatgpt_cb318_ecosystem_release_packet.md"
+}
