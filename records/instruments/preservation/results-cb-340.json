@@ -1,0 +1,40 @@
+{
+  "checks": 391,
+  "counts": [
+    {
+      "n": 1,
+      "fine": 9,
+      "coarse": 3
+    },
+    {
+      "n": 2,
+      "fine": 81,
+      "coarse": 9
+    },
+    {
+      "n": 50,
+      "fine": 81,
+      "coarse": 9
+    }
+  ],
+  "fineBits": 6.339850002884624,
+  "coarseBits": 3.169925001442312,
+  "hiddenBits": 19.019550008653873,
+  "memoryCases": 144,
+  "restrictedCounterexample": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "identityCounterexample": [
+    0,
+    1,
+    2,
+    3
+  ]
+}
