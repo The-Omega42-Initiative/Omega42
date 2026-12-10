@@ -675,4 +675,67 @@ ck(Pf(Fraction(8, 9), 1) == Fraction(8, 9) and Pf(Fraction(8, 9), 3) > Fraction(
 ck(all(Pf(Fraction(8, 81), M) <= Fraction(1, 2) for M in range(1, 40)), 'B-22 from depth 2 the response stays at or below 1/2')
 print('B-22 addendum: the eight deepest states and the collective limit: ok')
 
+# ---------------------------------------------------------------- B-23 relational self-knowledge
+# a part M represents every reachable whole state exactly when the projection of the reachable set onto M is injective
+R1 = {(0, 0), (1, 1)}; R2 = {(m_, e_) for m_ in range(2) for e_ in range(2)}
+inj = lambda R: len({r[0] for r in R}) == len(R)
+ck(inj(R1) and not inj(R2), 'B-23 a part can represent the whole exactly when the rest is a function of the part (CB-340)')
+def m2(X, Y, m): return [[sum(X[i][k] * Y[k][j] for k in range(2)) % m for j in range(2)] for i in range(2)]
+def a2(X, Y, m): return [[(X[i][j] + Y[i][j]) % m for j in range(2)] for i in range(2)]
+Af, Jsw = [[0, 1], [1, 1]], [[0, 1], [1, 0]]
+def obs_fraction(Bm, Dm, m):
+    I_ = [[1, 0], [0, 1]]; K = [[0, 0], [0, 0]]; Ap = I_; Bp = I_; full = 0; t = 0
+    while True:
+        full += (K[0][0] * K[1][1] - K[0][1] * K[1][0]) % 3 != 0
+        K = a2(m2(Bm, K, m), m2(Dm, Ap, m), m); Ap = m2(Ap, Af, m); Bp = m2(Bp, Bm, m); t += 1
+        if Ap == I_ and Bp == I_ and K == [[0, 0], [0, 0]]: return Fraction(full, t)
+ck(obs_fraction(Jsw, [[0, 0], [1, 0]], 3) == obs_fraction(Jsw, [[0, 0], [1, 0]], 9) == Fraction(5, 8), 'B-23 the internal observer of CB-341 knows everything in 5/8 of phases')
+ck(obs_fraction(Jsw, Jsw, 3) == obs_fraction(Jsw, Jsw, 9) == Fraction(7, 8), "B-23 the coupling (b, a+b, v+b, u+a) knows everything in 7/8 (CB-343)")
+GL3 = [[[a, b], [c, d]] for a, b, c, d in itertools.product(range(3), repeat=4) if (a * d - b * c) % 3]
+cnt78 = sum(1 for Bm in GL3 for Dm in ([[a, b], [c, d]] for a, b, c, d in itertools.product(range(3), repeat=4)) if obs_fraction(Bm, Dm, 3) == Fraction(7, 8))
+ck(cnt78 == 384, 'B-23 384 of the 3,888 reversible linear couplings reach 7/8, the best')
+# the reciprocal observer (CB-344): m' = Jm + Dx, x' = Ax + E m'
+def recip_fraction(E, m):
+    s0 = [(1, 0, 0, 0), (0, 1, 0, 0)]; full = 0; t = 0
+    cur = [list(v) for v in s0]
+    while True:
+        K = [[cur[0][2], cur[1][2]], [cur[0][3], cur[1][3]]]
+        full += (K[0][0] * K[1][1] - K[0][1] * K[1][0]) % 3 != 0
+        nxt = []
+        for a, b, u, v in cur:
+            u2, v2 = (v + b) % m, (u + a) % m
+            nxt.append([(b + E[0][0] * u2 + E[0][1] * v2) % m, (a + b + E[1][0] * u2 + E[1][1] * v2) % m, u2, v2])
+        cur = nxt; t += 1
+        if cur == [list(v) for v in s0]: return Fraction(full, t)
+good = [e for e in itertools.product(range(3), repeat=4) if any(e) and recip_fraction([[e[0], e[1]], [e[2], e[3]]], 3) == Fraction(7, 8)]
+ck(len(good) == 5 and recip_fraction([[0, 1], [2, 0]], 9) == Fraction(7, 8), 'B-23 five reciprocal observers keep 7/8 (CB-344)')
+# law discovery (CB-346): the memory readings pin down an unknown feedback E at the third or fourth reading, or never
+first = {3: 0, 4: 0, None: 0}
+hist_by = {}
+for x0 in itertools.product(range(3), repeat=2):
+    if x0 == (0, 0): continue
+    H = {}
+    for e in itertools.product(range(3), repeat=4):
+        a, b, u, v = x0[0], x0[1], 0, 0; h = []
+        for t in range(6):
+            u, v = (v + b) % 3, (u + a) % 3
+            a, b = (b + e[0] * u + e[1] * v) % 3, (a + b + e[2] * u + e[3] * v) % 3
+            h.append((u, v))
+        H[e] = h
+    for e, h in H.items():
+        T = next((T for T in range(1, 7) if sum(1 for g in H.values() if g[:T] == h[:T]) == 1), None)
+        first[T] = first.get(T, 0) + 1
+ck(first == {3: 432, 4: 162, None: 54}, 'B-23 an unknown feedback law is found at reading 3 (432), 4 (162) or never (54) (CB-346)')
+# one coordinate (CB-347): four readings of a_t always predict every later reading of an unknown linear law over F3
+seqs = {}
+for L in itertools.product(range(3), repeat=4):
+    for x0 in itertools.product(range(3), repeat=2):
+        a, b = x0; s_ = []
+        for t in range(39): s_.append(a); a, b = (L[0] * a + L[1] * b) % 3, (L[2] * a + L[3] * b) % 3
+        seqs[(L, x0)] = tuple(s_)
+by4 = {}
+for s_ in seqs.values(): by4.setdefault(s_[:4], set()).add(s_)
+ck(all(len(v) == 1 for v in by4.values()), 'B-23 four readings of one coordinate predict an unknown law over F3 (CB-347)')
+print('B-23 relational self-knowledge, internal and reciprocal observers, law discovery: ok')
+
 print('BREAKTHROUGHS: PASS (%d checks)' % checks)

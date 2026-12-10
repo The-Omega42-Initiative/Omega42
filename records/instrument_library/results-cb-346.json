@@ -1,0 +1,27 @@
+{
+  "checks": 2102112,
+  "results": [
+    {
+      "m": 3,
+      "total": 648,
+      "firstUniqueAt": [
+        0,
+        0,
+        432,
+        162
+      ],
+      "uniqueBy4": 594
+    },
+    {
+      "m": 9,
+      "total": 524880,
+      "firstUniqueAt": [
+        0,
+        0,
+        314928,
+        118098
+      ],
+      "uniqueBy4": 433026
+    }
+  ]
+}

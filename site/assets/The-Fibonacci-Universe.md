@@ -203,6 +203,18 @@ The native interaction gives structured complexity: richer than the bare law, fa
 
 **Interpretation.** Under one exact law, what is hidden can stay hidden for ever or be revealed by time alone. The difference lies in whether the law ever lets its depth decide.
 
+## An observer inside the world
+
+**Exact (B-23).**
+
+- **A part can describe the whole only if the rest follows from it.** If the part and the rest vary independently, no part can record every state of the whole; if the world ties them together, it can.
+- **An internal observer.** A memory joined to the Fibonacci world, inside the same reversible law, comes to know its whole environment, keeps that knowledge for 5 of every 8 steps, loses it, and regains it, at every depth.
+- **The joining decides.** Change only how the memory is joined and the knowledge lasts 7 of every 8 steps, the best of all reversible linear joinings: blind only at the moment the memory is blank. The world itself is unchanged.
+- **Acting and knowing together.** The observer can act back on its world and keep its 7/8 knowledge.
+- **Discovering the law.** Watching a single number of an unknown law, four readings suffice to predict every reading to come. What is discovered is how the law acts, not the coordinates it is written in.
+
+**Interpretation.** How much a world can know of itself depends less on the world than on how the knower is joined to the known. This describes constructed observers, not a theory of consciousness.
+
 ## How the findings are kept consistent
 
 - Every result names its layer: the canonical cycle, the native algebra, a chosen interaction rule, a graph, an observation or a representation.

@@ -48,5 +48,6 @@ run('release patch: source mutations and malformed layers', [str(LIB / 'omega_to
 run('comparative trial: scoring tool', [str(LIB / 'omega_trial.py')], 'PASS')
 run('comparative trial: integrity (blinding, commitments)', [str(LIB / 'omega_trial_integrity.py'), 'selftest'], 'PASS')
 run('comparative trial: CB-225 audit', [str(LIB / 'omega_tome_cb225_trial_audit.py'), '--selftest'], 'PASS')
+run('five-condition trial v3: blinding, commitments, tamper controls', [str(ROOT / 'records' / 'tome_fitness' / 'omega_trial_v3.py'), 'selftest'], 'TRIAL V3 PASS')
 run('AI reading editions current and within budget', [str(ROOT / 'tools' / 'ai_edition.py'), '--check'], 'PASS')
 print('TOME FITNESS: PASS (fit for controlled testing; benefit not yet tested)')

@@ -27,6 +27,8 @@ The pinned-artifact audit of CB-224 (omega_tome_cb224_artifact_audit.py) checks 
 
 ## How it is to be tested
 
+**Current protocol:** TRIAL_PROTOCOL_v3.md, with five conditions and the tool omega_trial_v3.py, authorized by the Originator on 10 December 2026 (CB-345). The four-condition design below is kept for the record.
+
 - **The design.** The four-arm comparative trial in records/instrument_library/COMPARATIVE_TRIAL.md and TRIAL_RUNBOOK.md compares:
   - ordinary reasoning;
   - the Core;
