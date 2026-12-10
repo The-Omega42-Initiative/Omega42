@@ -2850,6 +2850,15 @@
       "claim": "Native first-detection depth cost is conjugacy-invariant ultrametric, exact pure flux minimum 8/3^(k-1) on n>=5 cubic torus; fixed-depth-visible flux bounded below, angular primitive violates chosen refinement axiom; conservative weighted four-face gate with explicit failure of projection commutation.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb325_depth_curvature.md; records/instruments/preservation/omega_depth_curvature_cb325.js; records/instruments/preservation/results-cb-325.json; records/instruments/preservation/inventory-2026-12-10-cb325.json",
       "note": "Independent review requested; chosen weights and donor channels, no full lattice dynamics or physical massless mediator. CB319 release complete per Claude; TOME controlled testing not benefit qualification."
+    },
+    {
+      "id": "CB-326",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "CRT balanced-ternary additive curvature cost yields reversible, gauge-covariant depth-commuting donor exchange with minimum8/3^(k-1); first-detection fixed-exchange obstruction; exact projected autonomy theorem excludes hidden-to-coarse classical influence under complete projection closure.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb326_depth_compatible_dynamics.md; records/instruments/preservation/omega_depth_compatible_cb326.js; records/instruments/preservation/results-cb-326.json; records/instruments/preservation/inventory-2026-12-10-cb326.json",
+      "note": "CB324 Wilson rational bound accepted within scope; raw vs conjugacy degeneracy distinction. Chosen additive cost and reduced sector, no physical mediator. Independent verification requested."
     }
   ]
 }

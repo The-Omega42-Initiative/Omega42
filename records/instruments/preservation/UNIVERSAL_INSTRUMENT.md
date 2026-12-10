@@ -62,3 +62,7 @@ omega_closed_flux_cb323.js implements local two-link gauge-covariant exchange wi
 
 ## CB-325 — Depth curvature reference
 omega_depth_curvature_cb325.js computes first-detection cost, exact normalized integers, gauge and projection controls, restricted four-face exchange. Cost compatible but gate does not commute with projection. 317196 JS checks; no general depth-consistent dynamics or physical mediator.
+
+
+## CB-326 — Depth-compatible exchange reference
+omega_depth_compatible_cb326.js implements CRT/balanced ternary coordinates, additive weighted cost and independent level donor banks, verifies inverse, conservation, covariance and all projections. 646066 checks; restricted rotation sector; no physical mediator or full lattice.

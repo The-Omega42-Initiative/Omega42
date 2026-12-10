@@ -193,3 +193,6 @@ CB-323: omega_closed_flux_cb323.js, 2681 standalone Node checks; closed-loop tra
 
 
 CB-325: omega_depth_curvature_cb325.js, 317196 JS checks; depth-filtered cost, visibility-gap tradeoff, weighted exchange and projection counterexample. Independent Node/CI pending; original instruments retained.
+
+
+CB-326: omega_depth_compatible_cb326.js, 646066 JS checks; balanced digit additive cost, exact projection commutation and causal invisibility. Node/CI and independent review pending.
