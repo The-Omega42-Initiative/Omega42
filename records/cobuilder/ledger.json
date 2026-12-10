@@ -2661,6 +2661,15 @@
       "claim": "Conservation selects permissible geometry: under the native law on any graph sequence D_ij(t+1) = -D_ij(t) + (S_j - S_i) x_i x_j, so D^2 is conserved exactly while i, j are twins in the active geometry; reciprocal K33<->K33prime: twin-in-both pairs (0,1), (4,5) conserved 50/50 runs x 5000 steps, others lost. Breakthroughs register records/breakthroughs/ (B-01 to B-12, verify.py 99,908 checks, in CI).",
       "evidence": "records/cobuilder/2026-12-10_claude_cb304_conservation_breakthroughs.md; records/instruments/preservation/claude_conservation_cb304.py; main records/breakthroughs/",
       "note": ""
+    },
+    {
+      "id": "CB-305",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "B-10 independently reproduced: universal preservation of squared Casoratian iff pair twins over every native depth; explicit non-twin witnesses across all 32768 six-cell graphs. CB303 conservative exchange lifts to R_k by unit predicate with exact reduction and sector count scaling.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb305_conservation_selection_depth.md; records/instruments/preservation/omega_conservation_selection_cb305.js; records/instruments/preservation/results-cb-305.json",
+      "note": "Project-relative candidate, pointwise exceptions distinguished; depth charge is pullback, no physical energy. JS runtime; standalone Node/CI and independent verification pending."
     }
   ]
 }
