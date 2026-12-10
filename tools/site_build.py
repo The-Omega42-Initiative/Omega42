@@ -15,7 +15,7 @@ import congruence as cg
 
 SITE = os.path.join(ROOT, 'site')
 # Six destinations, each a group with its own pages (the first page of a group is where its heading leads).
-NAV = [('Begin', [('understanding', 'Understanding Omega42'), ('fibonacci', 'From Fibonacci to Omega42'), ('explore', 'Discover Omega42'), ('learn', 'Learn Omega42: the Curriculum'), ('tome', 'TOME — extend your AI'), ('strike', 'Ask a question'), ('questions', 'World of Questions'), ('discovery-studio', 'Discovery Studio'), ('solve', 'Solve a problem'), ('search', 'Search knowledge'), ('faq', 'Frequently asked questions')]),
+NAV = [('Begin', [('fibonacci-universe', 'The Fibonacci Universe'), ('understanding', 'Understanding Omega42'), ('fibonacci', 'From Fibonacci to Omega42'), ('explore', 'Discover Omega42'), ('learn', 'Learn Omega42: the Curriculum'), ('tome', 'TOME — extend your AI'), ('strike', 'Ask a question'), ('questions', 'World of Questions'), ('discovery-studio', 'Discovery Studio'), ('solve', 'Solve a problem'), ('search', 'Search knowledge'), ('faq', 'Frequently asked questions')]),
        ('Philosophy', [('philosophy-becoming', 'Existence, Consciousness and Becoming'), ('philosophy', 'The Philosophy of Being'), ('philosophy-journey', 'A philosophical journey'), ('being-human', 'The Art of Being Human'), ('consciousness', 'Consciousness'), ('aperture', 'The Human Aperture'), ('vision', 'The founding vision')]),
        ('Observatory', [('observatory', 'Universal Observatory'), ('open-mathematics', 'Open Mathematical Observatory'), ('mathematical-atlas', 'Mathematical Atlas'), ('sky', 'Celestial Observatory'), ('elements', 'Elemental Observatory'), ('mathematics', 'Mathematical foundations'), ('paper', 'Mathematical paper'), ('derivations', 'Derivations'), ('symbols', 'Symbols and geometry'), ('playground', 'Mathematical playground')]),
        ('Laboratory', [('construct-x', 'Construct X'), ('research-suite', 'Research Suite'), ('research-integration', 'Research integration'), ('adaptor-lab', 'Adaptor Laboratory'), ('workbench', 'OmegaSL Workbench'), ('intelligence', 'Structural Intelligence Services'), ('beyond-knowledge', 'Beyond Knowledge: AI and Unification'), ('integrity', 'Information Integrity'), ('units', 'Measurement converter'), ('geometria', 'GEOMETRIA: the Golden Torus')]),
@@ -328,6 +328,7 @@ def build(out, repo):
     llms = [orient, '', '---', '', 'Version: %s' % version, '',
             '## Files, smallest first',
             '- [Understanding Omega42, this overview](%sassets/Understanding-Omega42.md)' % site_url,
+            '- [The Fibonacci Universe, the central question](%sassets/The-Fibonacci-Universe.md)' % site_url,
             '- [From Fibonacci to Omega42, the seed is not the tree](%sassets/From-Fibonacci-to-Omega42.md)' % site_url,
             '- [Beyond Prompt Engineering, what TOME is and how its value is measured](%sassets/Beyond-Prompt-Engineering.md)' % site_url,
             '- [The Omega42 Curriculum, 42 lessons with computed answers](%sassets/Omega42-Curriculum.md)' % site_url,

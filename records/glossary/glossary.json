@@ -833,6 +833,15 @@
    "authority": "Ledger CB-284 (ratified by the Originator, 10 December 2026), CB-286",
    "version": "V335 Rev.451",
    "status": "current"
+  },
+  {
+   "id": "OT-042",
+   "term": "Fibonacci Universe",
+   "definition": "The central question of the Omega42 Initiative: what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself? Also the name of its research programme (Genesis, Interaction, Geometry, Persistence, Organization, Observation, Consciousness; fibonacci-universe.html). A question and programme name from the Originator's October 2026 directive, not a mathematical term; F-02 remains the stipulated internal ground.",
+   "type": "proposed",
+   "authority": "Originator, 10 December 2026 ('make it the central question'); CB-290, CB-292, CB-296",
+   "version": "V335 Rev.451",
+   "status": "current"
   }
  ]
 }
