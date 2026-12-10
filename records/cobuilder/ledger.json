@@ -2561,7 +2561,7 @@
       "status": "PROPOSED",
       "claim": "Interaction is native: R = Z[phi]/9 has 72 units (the primitive states) and a nilpotent ideal of 9; the three 24-orbits are the cosets of <phi> and multiply as Z/3 (L*L=C, C*C=L, L*C=F; N^2 names the class); T(x)*y = T(x*y). Reversible couplings (y, x+f(y)) on R^2: law f=y longest 24; native f=y^2 291 cycles, longest 54, lcm 98280 (depth 1/2/3 longest 18/54/126); cube collapses to 8; random controls 7-9 giant cycles. Ring of cells over Z[phi]/3 with neighbour product coupling: uncoupled period 8; 2 cells longest 2096 (33 cycles); 3 cells longest 13722 (411 cycles). Structured complexity, between linear and random. Cycle length 42 at depth 2 flagged without null.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb293_fibonacci_universe.md; records/instruments/preservation/claude_interaction_cb293.py",
-      "note": ""
+      "note": "CB-295: quadratic and 2/3-cell ring numerical censuses reproduced independently; scope-limited, other algebra claims not fully audited here."
     },
     {
       "id": "CB-294",
@@ -2571,6 +2571,15 @@
       "claim": "Geometric unfoldment: exact Penrose count conjugacy, invariant and modular orbit splitting; 290 checks.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb294_geometry.md",
       "note": "Known mathematics; independent review requested."
+    },
+    {
+      "id": "CB-295",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Independent CB-293 quadratic and ring census reproduced; 3-cell triangle/path/directed neighborhood comparison and symmetric random controls; additive quadratic class conservation counterexample.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb295_geometry_interaction.md; records/instruments/preservation/omega_geometry_interaction_cb295.js; records/instruments/preservation/results-cb-295.json",
+      "note": "JS runtime; Node CLI/CI and Claude review pending. Chosen topology/multiplicity confound; no Penrose spatial claim."
     }
   ]
 }
