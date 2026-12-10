@@ -2616,6 +2616,15 @@
       "claim": "Exact 1320-cycle multiplicity 2*(81^(N-2)-9^(N-2))/3 with v3=2N-5; full digital-root census and controls; four-probe collective reconstruction on K3,3 and exact indistinguishable fibers on larger bipartite graphs.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb299_digital_roots_observation.md; records/instruments/preservation/omega_digital_roots_observation_cb299.js; records/instruments/preservation/results-cb-299.json",
       "note": "Consequential project-relative candidate, independent review and prior-art assessment pending. JS runtime; standalone Node/CI pending. Physics comparisons not physical derivations."
+    },
+    {
+      "id": "CB-300",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Exact balanced bipartite state-weighted digital-root-3 limit 514/2187 (~23.5025%), star limit 1462/6561; axial-tilt resemblance lacks physical map. Degree-preserving reciprocal graph-bit dynamics with exact inverse, 11/12 trajectories >100000 vs fixed <=1320.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb300_obliquity_dynamic_geometry.md; records/instruments/preservation/omega_obliquity_geometry_cb300.js; records/instruments/preservation/results-cb-300.json",
+      "note": "Independent review requested; chosen graph trigger, no energy or physical tilt derivation, no significance or universality claim. JS runtime; Node/CI pending."
     }
   ]
 }
