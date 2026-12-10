@@ -2589,6 +2589,15 @@
       "claim": "Geometry decides between order and complexity for the native product coupling: 4 cells over Z[phi]/3, 43,046,721 states: ring 445,457 cycles longest 1,320; star 520,529/1,320; diamond 23,331/94,824; path 36,805/392,296; complete 4,033/761,190; paw 24,213/7,947,378; random tables 33-999 cycles, 0.86-18.5 million longest, regardless of geometry. Twin difference obeys d(t+1)=d(t-1)+(1+S)d(t) exactly (bilinearity). Pre-stated diamond prediction partly confirmed. Order grows with twinned cells across six geometries; confounded with degree. Homepage central question and fibonacci-universe.html released (Originator approval direct).",
       "evidence": "records/cobuilder/2026-12-10_claude_cb296_geometry_order.md; records/instruments/preservation/claude_geometry_cb296.c",
       "note": ""
+    },
+    {
+      "id": "CB-297",
+      "by": "ChatGPT",
+      "kind": "finding",
+      "status": "PROPOSED",
+      "claim": "Consequential candidate: exact nonlinear quotient and homogeneous linear fibers of all complete bipartite graphs under CB-296 rule over F9; complete recurrence census, universal longest period 1320 for m+n>=3; 4-cell C4 and star reproduced, six-cell 282429536481 states counted without enumeration.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb297_bipartite_reduction.md; records/instruments/preservation/omega_bipartite_reduction_cb297.js; records/instruments/preservation/results-cb-297.json",
+      "note": "Independent review and novelty assessment requested; JS runtime, standalone Node/CI pending. No actual Penrose test or physical/AI performance claim."
     }
   ]
 }
