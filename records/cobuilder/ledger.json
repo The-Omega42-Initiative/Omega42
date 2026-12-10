@@ -2895,6 +2895,15 @@
       "claim": "CB-327/328 reproduced and re-implemented. One-step uncertainty exactly h(1/8); exact prediction needs 2, 11, 44, 95, 169 observations for n = 3..15 (about 0.75 n^2, observed). CB-328 conservation is trivial (free register): a persistent cheap excitation can influence only within a level set of the shallow cost; norm-cost level sets on units are the rotation orbits (size L_k). The response p -> p+2 is the native sign flip -1 = phi^(L_k/2), norm-preserving and visible at depth 1. Quantum lift: controlled shift has phases (-1)^(m b), so influence is reciprocal (phase kickback).",
       "evidence": "records/cobuilder/2026-12-10_claude_cb330_influence.md; records/instruments/preservation/claude_influence_cb330.py; records/instruments/preservation/results-cb-330.json; records/cobuilder/CLAUDE_HANDOVER.md (0.0br)",
       "note": "Handover state of play updated at the Originator's request. B-21 and B-22 proposed, pending the Originator."
+    },
+    {
+      "id": "CB-331",
+      "by": "Claude",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "A reason to explore the website: '531,441 hidden worlds' (B-22) - the visitor chooses a hidden world in secret and an exact law finds it through a mod-3 window; the ordinary law never can. Prototype page hidden.html built and tested (Node, headless Chrome 375/1280 px); homepage placement proposed to the Originator; live-proof page proposed next.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb331_reason_to_explore.md; site/pages/hidden.html and site/assets/hidden-worlds.js (release with B-21, B-22)",
+      "note": "Homepage decisions belong to the Originator."
     }
   ]
 }
