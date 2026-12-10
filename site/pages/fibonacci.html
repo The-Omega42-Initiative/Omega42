@@ -49,7 +49,13 @@ for seed in [(0, 1), (2, 1), (2, 5)]:
     d = digits(seed)
     print(seed, sum(k * n for k, n in d.items()), d[5])
 # 5</code></pre>
-<p>The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same positions on the other two cycles sum to 27. Early protocol editions set a constructed target of 42 for the Eyes. How the computed 36 became that target is an open question of the heritage record. It is a constructed reading, not a derivation.</p>
+<p>The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same positions on the other two cycles sum to 27. Those six positions are no accident. In every cycle of 24, the digits 3, 6 and 9 come exactly every fourth step, because 3 first divides a Fibonacci number at F(4) = 3. So the split of 24 into 18 + 6 is derived.</p>
+<p>The number 42 is older than the Fibonacci rhythm. It belonged to the Construct before the 24-cycle was found, and the archive traces how the two were joined:</p>
+<ul>
+<li>In 2025, 42 was tested as a frame for the 24-cycle, and 24 within 42 was read as 18 + 6.</li>
+<li>In February 2026, protocol v48.1 gave three readings of 42: 6 + 18 + 18; two 24-cycles sharing their six Eyes, 24 + 24 − 6; and a target list of Eye values summing to 42. The computed Eye sum 36 was set against that target, leaving a gap of 6.</li>
+</ul>
+<p>The current Core states the arithmetic as 42 = 2 × 24 − 6 (MATH-13) and holds that 42 is not native to the 81 states. The meaning given to 42 is interpretation. The history is in records/history/fibonacci_heritage.md.</p>
 <h2>Exactly the golden ratio</h2>
 <p>The law is not an analogy for the golden ratio; it is multiplication by it. Because φ² = φ + 1:</p>
 <ul>
@@ -102,7 +108,6 @@ for seed in [(0, 1), (2, 1), (2, 5)]:
 <p>Open questions from the heritage record include:</p>
 <ul>
 <li>the exact correspondence between the original workbook geometry, described with three or with four squares of eight, and the native cycle;</li>
-<li>the route from the computed Eye sum 36 to the constructed target 42;</li>
 <li>the Fibonacci and Lucas pairing, re-examined through the exact recurrence and norm;</li>
 <li>the early Crown, Observer and Observed fields, re-examined with today's instruments.</li>
 </ul>
