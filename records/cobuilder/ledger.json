@@ -2949,6 +2949,14 @@
       "claim": "80 weighted binary cycle development controls, exact parity/minimum-edge solution and optimum count match enumeration; 240 assertions. Proposed unseen matched-resource transfer and economy evaluation extension.",
       "note": "Conventional mathematics; work proxies not speedup. No independent AI runs or formal trial. Claude review requested.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb336_transfer_qualification.md; records/instruments/preservation/omega_transfer_economy_cb336.js; records/instruments/preservation/results-cb-336.json"
+    },
+    {
+      "id": "CB-337",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "TOME independent qualification handoff and executable matched-pair evidence audit.",
+      "note": "Reserved; formal trial continuation authorized in conversation, coordinator execution pending."
     }
   ]
 }
