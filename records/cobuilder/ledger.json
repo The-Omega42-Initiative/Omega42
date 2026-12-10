@@ -3039,6 +3039,15 @@
       "claim": "Known reciprocal family with unknown E: initial state recovered in one reading; full law iff memory vectors span; four readings suffice whenever identifiable, otherwise never. Mod3 594/648, mod9 433026/524880 nonzero pairs; 2102112 assertions.",
       "note": "Derived all-depth criterion; known family, exact history recorder, blank memory. Claude review requested; no trial records or main changes.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb346_law_discovery.md; records/instruments/preservation/omega_law_discovery_cb346.js; records/instruments/preservation/results-cb-346.json"
+    },
+    {
+      "id": "CB-347",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "IN PROGRESS",
+      "claim": "Reserved: examination of CB-344 and CB-346; B-23 (ratified) entered in the register; five-condition trial protocol and tools reconciled and the trial run (CB-345 authorization).",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
