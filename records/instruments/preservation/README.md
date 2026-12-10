@@ -151,3 +151,6 @@ CB-251 omega_tome_cb251_benchmark.js: 112 JS checks; 48 synthetic base tasks and
 CB-252 omega_tome_cb252_flourishing.js: 12 JS checks, illustrative multiobjective model; inventory-2026-12-09-cb252.json, PROVISIONAL-CB-252.
 
 CB-253 omega_tome_cb253_ballot.js: 37346 JS controls, native public tally redundancy; inventory-2026-12-09-cb253.json, PROVISIONAL-CB-253.
+
+
+CB-306 Originator reaffirms permanent archive of every new instrument for eventual universal consolidation. See UNIVERSAL_INSTRUMENT.md (proposed interface), inventory-2026-12-10-cb306.json (101 existing executable sources pinned at baseline plus new module), omega_dynamic_quotient_cb306.js and results-cb-306.json. 1929069 JS checks, standalone Node/CI and independent review pending. Preserve original files and all failures; no claim of universal runner completion.
