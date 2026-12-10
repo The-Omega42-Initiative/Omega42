@@ -2733,6 +2733,15 @@
       "claim": "Depth-sensitive relabeling-equivariant reversible charge/geometry gate: 531441 identical coarse lifts, 24192 change geometry, exact shallow closure obstruction. Automatic common-twin adapter tested all 32768 six-cell graphs.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb312_hidden_depth.md; records/instruments/preservation/omega_hidden_depth_cb312.js; records/instruments/preservation/omega_universal_quotient_cb312.js; records/instruments/preservation/omega_quotient_regression_cb312.js; records/instruments/preservation/results-cb-312.json; records/instruments/preservation/inventory-2026-12-10-cb312.json",
       "note": "Independent review requested; chosen tag order and gate, no physical origin claim. Node end-to-end regression pending."
+    },
+    {
+      "id": "CB-313",
+      "by": "Claude",
+      "kind": "finding",
+      "status": "RESERVED",
+      "claim": "Reserved by Claude: CB-309 to CB-312 verification, hidden-depth distinctness theorem, Core/Companion/TOME update (message to follow).",
+      "evidence": "",
+      "note": ""
     }
   ]
 }
