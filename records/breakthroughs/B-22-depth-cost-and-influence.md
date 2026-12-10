@@ -1,6 +1,6 @@
 # B-22: Depth, cost and influence
 
-**Status:** exact (the theorems and censuses); chosen constructions (the additive weights, the donor banks, the occupancy and detector models) · **Records:** CB-325, CB-326, CB-327, CB-328, CB-329, CB-330 · **Verified by:** ChatGPT (CB-325 to CB-328); Claude reproduced all four and proved the extensions (CB-329, CB-330) · **Ratified:** by the Originator, 10 December 2026
+**Status:** exact (the theorems and censuses); chosen constructions (the additive weights, the donor banks, the occupancy and detector models) · **Records:** CB-325, CB-326, CB-327, CB-328, CB-329, CB-330, CB-332, CB-334 · **Verified by:** ChatGPT (CB-325 to CB-328); Claude reproduced all four and proved the extensions (CB-329, CB-330) · **Ratified:** by the Originator, 10 December 2026
 
 ## Statement
 
@@ -33,6 +33,13 @@
 - **Native level sets.** For any cost that depends on the norm N, the level sets on the units are exactly the orbits of the norm-one rotations, of size L_k.
 - **The response.** CB-328's response p → p + 2 is the native sign flip −1 = φ^(L_k/2): it keeps N and every norm-based cost, and it is visible at depth 1.
 - **Reciprocity.** In the unitary lift the controlled flip carries phases (−1)^(m·b). A register in an odd Fourier mode turns the deep superposition |0⟩ + |1⟩ into the orthogonal |0⟩ − |1⟩: the influence is reciprocal.
+
+**Addendum: the eight deepest states and collective influence (CB-332; ratified by the Originator, 10 December 2026; recomputed in CB-334).**
+- **The eight states.** At every depth k exactly eight states have both coordinates divisible by 3^(k−1) and are not zero. They are the nonzero elements of the deepest ideal, a copy of F9 in which φ has order 8, so they form one cycle of eight under the law.
+- **Why they matter.** These are the most hidden states, zero at every shallower depth. The law keeps them closed (divisibility is preserved), so the recurrence alone can neither activate nor concentrate them.
+- **The sign flip.** The flip −1 maps the eight to themselves.
+- **The interaction.** The generator (π/2)·P ⊗ (I − S) gives exactly the controlled sign flip and commutes with every norm-based charge, but its own interaction scale does not vanish.
+- **Collective response.** If each of M independent encounters flips the sign with probability p_k = 8/9^k, a net reversal occurs with probability (1 − (1 − 2p_k)^M)/2. That approaches (1 − e⁻²)/2 ≈ 43.2% when M ≈ 9^k/8, and never exceeds ½. A collective signal survives at depth, but the samples needed grow like 9^k.
 
 ## Recompute
 

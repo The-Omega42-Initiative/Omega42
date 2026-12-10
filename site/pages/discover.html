@@ -1,0 +1,69 @@
+<!--{"title": "The Ω42 Discovery Portal · Don't just wonder. Discover.", "desc": "Choose two numbers and find the order hidden in the Fibonacci rule; choose a hidden world and watch a law find it; watch this website test its own claims. No registration, no download.", "nav": "discover", "scripts": ["discovery-portal.js"]}-->
+<style>
+.dp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
+.dp-card{border:1px solid var(--rule);border-radius:.8rem;padding:1rem;background:var(--surface)}
+.dp-card h3{margin:.2rem 0 .4rem}
+.dp-tag{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.dp-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.dp-row input{font-family:var(--mono);font-size:1.1rem;width:4.5rem;padding:.3rem .4rem}
+#fs-dial{display:flex;flex-wrap:wrap;gap:.35rem;margin:.8rem 0}
+#fs-dial span{width:2.2rem;height:2.2rem;border-radius:50%;border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
+#fs-dial span.lit{background:var(--gold);color:var(--night);font-weight:600}
+#fs-trail{font-family:var(--mono);overflow-wrap:anywhere;min-height:1.5em}
+.dp-big{font-family:var(--mono);font-size:clamp(1.4rem,5vw,2rem);font-weight:600}
+#lp-results li{margin:.5rem 0}
+</style>
+<div class="col stack">
+  <div class="eyebrow">Ω42 · The Discovery Portal</div>
+  <h1>Existence has a hidden side. <em>What if you could explore it?</em></h1>
+  <p class="lede">Two numbers. One mathematical law. A universe of possibilities. No registration, no download, no mathematics required: everything below runs in your browser, and everything it shows is exactly true.</p>
+  <p><strong>Don't just wonder. Discover.</strong></p>
+
+  <section class="stack" id="d001" aria-labelledby="d001h">
+    <div class="dp-tag">DISCOVERY 001 · THE FIBONACCI SECRET</div>
+    <h2 id="d001h">Choose any two numbers</h2>
+    <p>Add them to make the next number, and keep only the remainder after dividing by nine. Repeat: each new number is the sum of the two before it. That is the Fibonacci rule, kept to nine digits.</p>
+    <div class="dp-row">
+      <label for="fs-a">First number</label><input id="fs-a" type="number" value="2" inputmode="numeric">
+      <label for="fs-b">Second number</label><input id="fs-b" type="number" value="5" inputmode="numeric">
+      <button class="btn ghost" id="fs-go" type="button">Start</button>
+    </div>
+    <div class="dp-row"><span class="dp-big" id="fs-pair">(2, 5)</span><span id="fs-phase">step 0</span></div>
+    <div id="fs-dial" aria-hidden="true"><span data-d="0">0</span><span data-d="1">1</span><span data-d="2">2</span><span data-d="3">3</span><span data-d="4">4</span><span data-d="5">5</span><span data-d="6">6</span><span data-d="7">7</span><span data-d="8">8</span></div>
+    <p id="fs-trail" aria-live="polite"></p>
+    <div class="dp-row"><button class="btn" id="fs-next" type="button">Next number</button><button class="btn ghost" id="fs-reveal" type="button">Reveal the secret</button></div>
+    <div id="fs-secret" class="dp-card" hidden><p id="fs-secret-text"></p><p class="note"><strong>Reproduce it:</strong> keep pressing "Next number" until your pair returns. <strong>Understand it:</strong> <a href="fibonacci.html">From Fibonacci to Omega42</a>. <strong>Challenge it:</strong> try to find two numbers that never come back.</p></div>
+  </section>
+
+  <section class="stack" aria-labelledby="dp-more">
+    <h2 id="dp-more">Six ways in</h2>
+    <div class="dp-grid">
+      <div class="dp-card"><div class="dp-tag">001 · Curiosity</div><h3><a href="#d001">The Fibonacci Secret</a></h3><p>Choose two numbers and find the order hidden in an elementary rule.</p></div>
+      <div class="dp-card"><div class="dp-tag">002 · Mystery</div><h3><a href="hidden.html">531,441 Hidden Worlds</a></h3><p>Choose a hidden world in secret. One law can never find it; another always does.</p></div>
+      <div class="dp-card"><div class="dp-tag">003 · Credibility</div><h3><a href="#d003">The Website That Tests Itself</a></h3><p>Watch this page recompute its claims, and try to prove one wrong.</p></div>
+      <div class="dp-card"><div class="dp-tag">004 · A reason to return</div><h3><a href="#d004">Today's mystery</a></h3><p>A different open question from the research, every day.</p></div>
+      <div class="dp-card"><div class="dp-tag">005 · Your AI</div><h3><a href="tome.html">Give your AI a new way to think</a></h3><p>Ask your AI a question, then ask again with TOME attached, and compare the answers yourself.</p></div>
+      <div class="dp-card"><div class="dp-tag">006 · Purpose</div><h3><a href="open-register.html">The Frontier</a></h3><p>Questions nobody has answered yet. Contribute an insight, a proof or a correction (<a href="submit.html">submit</a>).</p></div>
+    </div>
+  </section>
+
+  <section class="stack" id="d003" aria-labelledby="d003h">
+    <div class="dp-tag">DISCOVERY 003 · THE WEBSITE THAT TESTS ITSELF</div>
+    <h2 id="d003h">Don't believe it. Watch your browser check it.</h2>
+    <p>Each claim below is recomputed now, on your device, case by case. If one ever failed, this page would say so. Each comes with a way to challenge it.</p>
+    <button class="btn" id="lp-run" type="button">Check every claim</button>
+    <p class="dp-big" id="lp-total" aria-live="polite"></p>
+    <ul id="lp-results"></ul>
+    <p class="note">The full set of findings (B-01 to B-22, about 167,000 checks) is recomputed on every change to the repository: <a href="https://github.com/{{REPO}}/tree/main/records/breakthroughs">records/breakthroughs/verify.py</a>.</p>
+  </section>
+
+  <section class="stack" id="d004" aria-labelledby="d004h">
+    <div class="dp-tag">DISCOVERY 004 · TODAY'S MYSTERY</div>
+    <h2 id="d004h">Today's mystery</h2>
+    <div class="dp-card"><p class="dp-big" id="dm-q" style="font-size:1.3rem"></p><p id="dm-body"></p><p class="note">These are open questions from the research, not puzzles with a known answer. <a href="fibonacci-universe.html">Read the findings</a> · <a href="submit.html">Contribute</a></p></div>
+  </section>
+
+  <p>You don't need to be a mathematician. You don't need to believe in Omega42. You only need to be curious.</p>
+  <p><strong>Exact.</strong> Every number on this page is computed with whole numbers in your browser. <strong>Interpretation.</strong> Whether these structures say anything about the world we live in is the open question of the <a href="fibonacci-universe.html">Fibonacci Universe</a>, not a claim of this page.</p>
+  <p class="note">One planet. Millions of minds. A shared exploration of existence. AI can make mistakes. Verify important information.</p>
+</div>

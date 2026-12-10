@@ -45,7 +45,7 @@ The premise itself (F-02) is the stipulated ground of the thought experiment, no
 | [B-19](B-19-from-geometry-to-unification.md) | From geometry to unification — an exact bridge and its obstructions | exact; physical unification open | CB-318, CB-319 |
 | [B-20](B-20-local-gauge-covariance-and-the-conservation-of-flux.md) | Local gauge covariance and the conservation of flux | exact; chosen constructions | CB-320, CB-321, CB-322 |
 | [B-21](B-21-closed-flux-depth-and-the-creation-gap.md) | Closed flux, depth and the creation gap | exact; chosen constructions | CB-323, CB-324 |
-| [B-22](B-22-depth-cost-and-influence.md) | Depth, cost and influence | exact; chosen constructions | CB-325 to CB-330 |
+| [B-22](B-22-depth-cost-and-influence.md) | Depth, cost and influence | exact; chosen constructions | CB-325 to CB-330, CB-332 |
 
 ## Verify everything
 
