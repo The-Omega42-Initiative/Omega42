@@ -135,6 +135,7 @@ def build(write=True):
     orient = open(os.path.join(REPO, 'site', 'assets', 'Understanding-Omega42.md'), encoding='utf-8').read().strip()
     llms = (orient + '\n\n---\n\n## Files, smallest first\n\n'
             '- [Understanding Omega42](site/assets/Understanding-Omega42.md): this overview\n'
+            '- [The Fibonacci Universe](site/assets/The-Fibonacci-Universe.md): the central question, what if Fibonacci lies at the heart of existence\n'
             '- [From Fibonacci to Omega42](site/assets/From-Fibonacci-to-Omega42.md): the seed is not the tree\n'
             '- [Beyond Prompt Engineering](site/assets/Beyond-Prompt-Engineering.md): what TOME is and how its value is measured\n'
             '- [The Omega42 Curriculum](site/assets/Omega42-Curriculum.md): 42 lessons with computed answers\n'

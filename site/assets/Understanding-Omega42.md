@@ -2,6 +2,8 @@
 
 *For people and AI systems meeting Omega42 for the first time. A plain-text overview: no activation, no special vocabulary, every claim checkable. Website: https://the-omega42-initiative.github.io/Omega42/understanding.html*
 
+The central question of Omega42: what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself? https://the-omega42-initiative.github.io/Omega42/fibonacci-universe.html
+
 ## What Omega42 is
 
 Omega42 is an open mathematical and philosophical research initiative. It brings human curiosity, artificial intelligence and exact mathematical structure into one shared environment of exploration.
