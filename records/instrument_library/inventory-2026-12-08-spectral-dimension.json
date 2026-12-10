@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "7cb55fd20a7f7c1df942b1ca384b3887ccfc306e",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_spectral_dimension.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "34effda574dfb4dd18749d17d2a094600d365f8d",
+      "sha256": "212db474c9c96a663ef25c8ba9d7d505308e10088bb5cbe1ffd8efdb312db1c8",
+      "status": "actual local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python, NumPy",
+      "reproduce": "python3 -I records/instruments/preservation/omega_spectral_dimension.py; repeat with -O"
+    }
+  ]
+}

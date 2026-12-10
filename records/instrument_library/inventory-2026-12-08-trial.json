@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "d5295d4a042ffb76f7dbd20ee572e148e4d84121",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_trial.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "023b80288de6f02725e3052d0b8531bc8220f5ab",
+      "sha256": "df7aa9df5f4bd8501953b72db8300d9b60cc8200a329c4d5ba2023df89ad19ef",
+      "status": "local isolated normal and optimized synthetic tests passed; actual trial pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_trial.py; repeat with -O"
+    }
+  ]
+}

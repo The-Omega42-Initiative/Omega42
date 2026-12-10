@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "76b1944245cb54a4be1610be23e4fa99cf0b7d00",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_native_ray_holonomy.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "608775837ac261dea34b9b9b642fd958fc04aae5",
+      "sha256": "d3239eaaa4972f76c392a6c15d2791abac93e7f565a042827ec1e47fbe335409",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_native_ray_holonomy.py; repeat with -O"
+    }
+  ]
+}

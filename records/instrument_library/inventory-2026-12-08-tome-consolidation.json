@@ -1,0 +1,24 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "ac74a88e804979379087e34749fbea1144499a10",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_dual_parity.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "4a7cfc50fef66d08498cca837003b6116e9cca92",
+      "sha256": "2aa2b1cca668c65b10c90a91fdbfbf48f8e2c4b843b5249c1ccc5ec32313b884",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "omega_sign_lift.py and records/cobuilder/omega_tome_qualification.py v2",
+      "reproduce": "python3 -I records/instruments/preservation/omega_dual_parity.py; repeat with -O"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ais_calibration.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "b393689cf4b724a889ca4d4c6ba42e2466c0db75",
+      "sha256": "529e39d107d3a7154acdebec3f4c1255af9c5602630bed768c4faa9658e27979",
+      "status": "local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python standard library",
+      "reproduce": "python3 -I records/instruments/preservation/omega_ais_calibration.py; repeat with -O"
+    }
+  ]
+}

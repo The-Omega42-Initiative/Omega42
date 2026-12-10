@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "d87bc8529a199398b02a6195c6ed7f395745ebff",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_joint_response.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "7d96ef4ded45931a5928140a3b5006cffdd43f98",
+      "sha256": "34d0898e34d3ef7f8970a67180b95be81f7d0a3ec72af88a97ec0ae8bedac719",
+      "status": "actual local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python, NumPy",
+      "reproduce": "OPENBLAS_NUM_THREADS=1 python3 -I records/instruments/preservation/omega_joint_response.py; repeat -O"
+    }
+  ]
+}

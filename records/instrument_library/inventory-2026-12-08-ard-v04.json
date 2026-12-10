@@ -1,0 +1,15 @@
+{
+  "version": "0.4",
+  "files": [
+    {
+      "path": "records/instruments/preservation/omega_ard_v04.py",
+      "commit": "f804440a679bbc4a892f678b10ba6fe4c14b1e27",
+      "blob": "a56118cbb1cfb1a14077d979fdb4fa35b1a81940",
+      "sha256": "557570b9882f6e6a84f725d35ee622e6d42911ff92209116900b53126405f986",
+      "test": "python -I and -I -O: ARD V04 PASS 21 controls",
+      "dependency": "stdlib",
+      "review": "requested",
+      "osl": "GRID.DC, CLOCK.SHIFT, RESEARCH.EXECUTE proposed"
+    }
+  ]
+}

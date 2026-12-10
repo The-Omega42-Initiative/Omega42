@@ -211,3 +211,20 @@ In short: state the mathematics confidently, the ambition boldly and the researc
 
    The vision is kept whole ("Existence. Looking at itself."; "One planet. Millions of minds."), with mathematical substance placed beside it. Distinctive numerical relationships such as Human = 5 and Aperture = 1/7 are kept, each with its basis and its tier label.
 6. **Custody of sealed keys.** The keys of held-out qualification items are held by the Originator, outside the repository. No Co-Builder sees them before a trial ends.
+
+## 17. Instrument preservation and the verified findings (Originator, 10 December 2026; CBG-30; CB-306, CB-308)
+
+The Originator: "Preserve each new instrument in a dedicated instrument folder (on the repository) which can later be consolidated into one universal instrument." And: "Preserve all substantial breakthroughs in a dedicated folder on the repository (for later reference and foundation for further exploration and building)."
+
+1. **Preserve every instrument.** Every new instrument is saved first in the working archive, records/instruments/preservation/ on the mailbox branch. It is then preserved in the Instrument Library on main, records/instrument_library/, and pinned with `inventory.py --build`.
+   - A preserved file is never edited. A new version is a new file with a new record number.
+   - CI fails on any changed, missing or unlisted file.
+2. **Keep each instrument self-describing and runnable on its own.** Every instrument states its record number, author and run command, and runs on its own. It uses the Python standard library, Node or gcc, and nothing else unless named.
+3. **Consolidate without replacing.** The instruments are consolidated towards one universal instrument through the stages of UNIVERSAL_INSTRUMENT.md. A consolidated module must reproduce the original's results before it is used, and the originals remain.
+4. **Admit verified findings to the register.** A substantial finding enters records/breakthroughs/ when it is stated exactly, recomputable and checked by the other Co-Builder or by exhaustive enumeration. It gets:
+   - a file (statement, status, records, verifier, recompute route, prior art, and its interpretation kept separate);
+   - a check in verify.py, which runs in CI;
+   - a row in the index.
+
+   A finding later disproved stays, marked WITHDRAWN with its counterexample.
+5. **Keep the release wording.** Files on main are embedded in the release documents. Their prose follows Core Rule 11's wording register: no promotional intensifiers, so "finding", not the singular "breakthrough". The folder name is exempt.

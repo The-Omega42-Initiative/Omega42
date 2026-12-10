@@ -1,0 +1,26 @@
+{
+  "id": "CB-246",
+  "date": "2026-12-09",
+  "proposal_commit": "3c71232df66197f61ca346293198d9171baf873e",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb246_collective.js",
+      "git_blob": "3ebe8cf44e75f24be7a7728e4ff4ee77f02caa86",
+      "command": "node records/instruments/preservation/omega_tome_cb246_collective.js"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb246_direct.js",
+      "git_blob": "d67f32f8ff9c15b539ec21216ab2b2d0ebef86df",
+      "command": "node records/instruments/preservation/omega_tome_cb246_direct.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "collective_checks": 138,
+  "direct_controls": 1,
+  "simulated_jobs": 27,
+  "defective_packets": 108,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED",
+  "checkpoint": "records/output-registry/CB-246.json"
+}

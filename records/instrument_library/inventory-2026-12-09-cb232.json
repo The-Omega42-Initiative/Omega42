@@ -1,0 +1,20 @@
+{
+  "id": "CB-232",
+  "date": "2026-12-09",
+  "proposal_commit": "b9b85aa2764967240e744696218ec61890835163",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb232_depth_curvature.js",
+      "git_blob": "90d0b96f102b6196bef792bcc795b5528648ceeb",
+      "command": "node records/instruments/preservation/omega_tome_cb232_depth_curvature.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": {
+    "tower": 1075,
+    "gauge": 3751
+  },
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

@@ -1,0 +1,732 @@
+{
+  "schema": "omega42.instrument-inventory.v1",
+  "checkpoint": "CB-306",
+  "baseline": "3d01772280aab05a1c37828401ed070a688c3fcf",
+  "scope": "records/instruments/preservation",
+  "existing_sources": [
+    {
+      "path": "records/instruments/preservation/claude_conservation_cb304.py",
+      "blob_sha": "724e4c68d0e10d0a5a74b4e7014156799fd131e9",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/claude_geometry_cb296.c",
+      "blob_sha": "c3b282a5bbc2b90577951fa074d4eb73f4df0a1d",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "c",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/claude_interaction_cb293.py",
+      "blob_sha": "167e97f68fb32b4adc97027089b4da827e701292",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/claude_limits_cb302.py",
+      "blob_sha": "f0d973155e245ad4f0b19acf8fe8394302d25467",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/claude_reciprocal_cb302.c",
+      "blob_sha": "987d4819586a004796ba71e0a44e097dc222c150",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "c",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/claude_twin_quotient_cb302.c",
+      "blob_sha": "2a7d92facff913c63796bb3b85b764134b3fa7bf",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "c",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_academy_cb267_check.js",
+      "blob_sha": "9dce75069dbf0a53449aa50556570afd21cf2c54",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ais.py",
+      "blob_sha": "f409e58a3afd2e412b429f96a3f6063eed4801d9",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ais_calibration.py",
+      "blob_sha": "b393689cf4b724a889ca4d4c6ba42e2466c0db75",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_applied_benchmarks.py",
+      "blob_sha": "16a60cded664b8e7cd639aa940a0292a3aa493ef",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ard.py",
+      "blob_sha": "350d6c6ddf62f46c9d3d49e8531bf0ee8e247b97",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ard_v02.py",
+      "blob_sha": "9ff0b7f35491ac1b8f3fed75335373d2c1267849",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ard_v03.py",
+      "blob_sha": "ebf09f45fb0e53e508f9c079206de87e5907c5f1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ard_v04.py",
+      "blob_sha": "a56118cbb1cfb1a14077d979fdb4fa35b1a81940",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ard_v05.py",
+      "blob_sha": "2841244a027ec4916541c7db2f7a7c7b9caeafea",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_ard_v06.py",
+      "blob_sha": "26d17d1430370de82f47cc3293a2d2b2d38b941b",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_bipartite_reduction_cb297.js",
+      "blob_sha": "55c5f14d126781e0f4d6f6e5f62c158579cbaab3",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_conservation_selection_cb305.js",
+      "blob_sha": "32c168d98d1bb3ee6a109aaaa4e64afeb6a7a780",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_conservative_geometry_cb303.js",
+      "blob_sha": "e1c0baf27ca32591107ce66ba04e2dfe8d951a0a",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_digital_roots_observation_cb299.js",
+      "blob_sha": "4d83c665818d3dc4b4caa3c432ca81cb731ad274",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_dnp_audit.py",
+      "blob_sha": "e274426ff9eb1f725063f2ebf5959bebf099f2da",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_dnp_benchmark.py",
+      "blob_sha": "90237789a2b4b4b335ea5693f2e91c82f9bfb85e",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_dual_parity.py",
+      "blob_sha": "4a7cfc50fef66d08498cca837003b6116e9cca92",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_fibonacci_heritage_cb287.js",
+      "blob_sha": "9bf3c9f5002a3badf3b75d37270a354500ae22fe",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_fibonacci_product_cb292.js",
+      "blob_sha": "8e4677466b3735bcdec6a660f56dfe4760a7dbee",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_fibonacci_universe_cb290.js",
+      "blob_sha": "6bc6b5fdbe3c5f33a6c2bd42e289374e1808b514",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_first_contact_cb277.js",
+      "blob_sha": "87cb5f03b85259c2f0823b64bd934c421c02f80c",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_geometry_cb294.js",
+      "blob_sha": "447aca8dfb52c49c5fd0f5815a9a308530bad178",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_geometry_interaction_cb295.js",
+      "blob_sha": "4ec6087c7fe9e897b9fb3ab40223870c603f4a52",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_green_scaling.py",
+      "blob_sha": "1ec2b768a7a866efea20fb62be2a0e6219e53957",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_heritage_cb274.js",
+      "blob_sha": "57ee496e7e722010f1d2774898096255d80d7c20",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_iip.py",
+      "blob_sha": "d88d372267bf860fd229f6ed01b1ea9af375691d",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_intrinsic_curvature_cb301.js",
+      "blob_sha": "a97cfcba87dea1c158869afbf08ad12f402f90db",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_joint_response.py",
+      "blob_sha": "7d96ef4ded45931a5928140a3b5006cffdd43f98",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_lexicon_cb268_check.js",
+      "blob_sha": "c5d2e1752fe3c7df2e4ed5f4a965b76fd25dd3c1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_local_polar.py",
+      "blob_sha": "8a477caa80f29917c4820cf2563d7d3bc9c5f7a2",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_localized_response.py",
+      "blob_sha": "39c4b000f330e364263d34da168dd9d11f852661",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_metric_response.py",
+      "blob_sha": "235a1c7ceff1212cbce465b833008418d7ead510",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_native_ray_holonomy.py",
+      "blob_sha": "608775837ac261dea34b9b9b642fd958fc04aae5",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_obliquity_geometry_cb300.js",
+      "blob_sha": "7452dbc1bb523d3f0d5d3050f16ab60ed9377cae",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_pbc.py",
+      "blob_sha": "da12b484a45d6d4eb6c5361c4e862c16d5833b89",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_pbc_baseline.py",
+      "blob_sha": "960c062b0f6073e43d82d63cd7eec81995f5abe6",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_pbc_penrose.py",
+      "blob_sha": "60760985f9966f1e44c1028b8eaa1960cefcadab",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_persistent_relations_cb298.js",
+      "blob_sha": "5fc9d64113df14af96f37b20c0659b0caff737af",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_realworld_pilot.py",
+      "blob_sha": "d49943fc513825477ab37edb3fe5465510fc44f2",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_recovery_algebra.py",
+      "blob_sha": "5ef2d3ceb8033d3d6fe4e3d0ff5793cce4fbdf68",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_responsive_metric.py",
+      "blob_sha": "62337ea935130cd18cef9be11968e662df9782af",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_selector_energy.py",
+      "blob_sha": "830b401538ebddda9e93606e2d77ca576d3d8245",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_selector_matter.py",
+      "blob_sha": "fd9c07e803851b48de3a0d56135fdac9b931efa1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_selector_tower.py",
+      "blob_sha": "4ae2963c9ca7adf027bd2b3ac9a5ab6964cd4021",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_sign_lift.py",
+      "blob_sha": "5249195bad3c88a44a6197a95a67f2504e096834",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_sparse_norm.py",
+      "blob_sha": "7d00e0ac5c2e37dbdcc1786d8e6e71dacc650da4",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_sparse_response.py",
+      "blob_sha": "b099e07d43308b0865a9124332e87b4bff229381",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_spectral_dimension.py",
+      "blob_sha": "34effda574dfb4dd18749d17d2a094600d365f8d",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb215_adaptor.py",
+      "blob_sha": "30d13dffdbbff679dde2e44206293a1948440cc1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb215_regression.py",
+      "blob_sha": "c1342fe5caaf0de3ec2db960bd8fdbc31e42fe45",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb224_artifact_audit.py",
+      "blob_sha": "772aca23c98060796b5345c5146ab9c87f29a782",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb225_trial_audit.py",
+      "blob_sha": "a084f8cfef21d2310782ddf27e6eb1fcac9feee8",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb226_router.py",
+      "blob_sha": "981c036216ef67a1a18fbcfaf1cdb7cdf1562aaf",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb227_open_navigation.js",
+      "blob_sha": "af8ec827ff5c52bbd3cf403d7fce4b023212dde1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb229_discovery.js",
+      "blob_sha": "09da470797b5c5a0590a32c67f2158865720c9c6",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb229_tower.js",
+      "blob_sha": "0c57cf687e546fa0f05dfde0fbf3c70c2d256ed1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb230_depth_patch.js",
+      "blob_sha": "b4d448fa4f9b8c76065d82672c56f37d6503f28c",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb230_timing_angular.js",
+      "blob_sha": "a57e76c1f1dbb4d01fa4ca524baae186b27955a0",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb231_reciprocal.js",
+      "blob_sha": "e64edbc1fa4dbfd7691552965062c7d7d196d9f4",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb232_depth_curvature.js",
+      "blob_sha": "90d0b96f102b6196bef792bcc795b5528648ceeb",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb233_native_triplets.js",
+      "blob_sha": "e97a86a30d8fb3abb13da7772627610049af26e2",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb234_flat_certificate.js",
+      "blob_sha": "47db064645aca421112ebf325483d556135a3fd5",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb234_orientation_multiface.js",
+      "blob_sha": "f6892a6462610e143366a123332f17ed36fed54e",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb235_orbit_escape.js",
+      "blob_sha": "02344daa4118a4584b0bbaca76919f1aec780663",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb235_structural_escape.js",
+      "blob_sha": "e9db69b18b3b95d3621075e39a858931cc0f7e4f",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb236_penrose_escape.js",
+      "blob_sha": "d80c5ac5086c062cb4f529fbdd24d3aa8b1b5d38",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb237_inflation_elimination.js",
+      "blob_sha": "37efcedcbc93772e99171dbd2a5d214d1057baea",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb238_structural_memory.js",
+      "blob_sha": "4cf4bc025c065d26066b6fcee04942cb2e8ddcfd",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb239_incremental.js",
+      "blob_sha": "fbe60f9db154387b7421cecfa87f7fc395392fcb",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb240_portable_memory.js",
+      "blob_sha": "ad79410da8ab786dd78297ce7e386fd92f2b6bf5",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb241_reader.py",
+      "blob_sha": "f71f9fc13da39e280e62ad3f45fe423fc612b492",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb242_output_identity.js",
+      "blob_sha": "850ff8779579ba694c141da1071579fe7af48f56",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb243_reliability.js",
+      "blob_sha": "40319a99020acceee700a1d7aa10207cc6e1e193",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb244_discriminating.js",
+      "blob_sha": "441159d472aa17d17df3b5fe1f6c75f73abc86bf",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb244_speculation.js",
+      "blob_sha": "ceeb258a44f120e2ce866a09f6e492f14cbfdb23",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb245_uncertainty_dispatch.js",
+      "blob_sha": "321c1de85e5ef17cd39e1993cbddbe5d9fdb5670",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb246_collective.js",
+      "blob_sha": "3ebe8cf44e75f24be7a7728e4ff4ee77f02caa86",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb246_direct.js",
+      "blob_sha": "d67f32f8ff9c15b539ec21216ab2b2d0ebef86df",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb248_project_synthesis.js",
+      "blob_sha": "76560f6575a4967262fd9a4a2ac6e566eda07caf",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb249_daily_synthesis.js",
+      "blob_sha": "aeefc16f61f087444a78fb023e416c8cabf7ea6f",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb250_frontpage.js",
+      "blob_sha": "7e9e55532578d4723eae189f9c6f09980ac831f8",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb251_benchmark.js",
+      "blob_sha": "fe3515659ef575fc1f95f042d41ac4ade3d2e674",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb252_flourishing.js",
+      "blob_sha": "0745ed9f1ef00beb910b83786ca8d366ab5b12eb",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb253_ballot.js",
+      "blob_sha": "ebc90f42a0bb1941697d807634669c95a017bed2",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb258_chi.js",
+      "blob_sha": "b9621b4905cb5cfd1adc093cb8216ba14e0bf7d1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb260_balance.js",
+      "blob_sha": "adcdb0bf2cd4e75fcbcd2fbfcd2c948d70deacb9",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb261_weighted.js",
+      "blob_sha": "6cf471f26a2c5c385ffb15b1be60e8c1ce952c6e",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb265_practice.js",
+      "blob_sha": "3bb68ce5ccf9644610406e84b76380d67a843394",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb266_scorer.js",
+      "blob_sha": "ce1b866895883dd1bced2d8a5ea2ba8e9bad8929",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "js",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_distribution_regression.py",
+      "blob_sha": "6cc29e817431c1c9028fd3cf3550b929dca8c4f0",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_qualification_cb222.py",
+      "blob_sha": "2a4d0b877f2d35eb7c07c11c554eb578f926b0c2",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_readiness.py",
+      "blob_sha": "5ab727f425a5df3726c0dab9c803c417aab925a3",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_release_patch.py",
+      "blob_sha": "5892c335ce6258d4ed5c8949ff1ff04a3ef483e1",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_trial.py",
+      "blob_sha": "023b80288de6f02725e3052d0b8531bc8220f5ab",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    },
+    {
+      "path": "records/instruments/preservation/omega_trial_integrity.py",
+      "blob_sha": "aaadb89b8bb4a752003dc970509bd8ef580663bd",
+      "ref": "3d01772280aab05a1c37828401ed070a688c3fcf",
+      "language": "py",
+      "status": "archived; consult original inventory and verification ledger; not individually requalified"
+    }
+  ],
+  "new_instrument": {
+    "path": "records/instruments/preservation/omega_dynamic_quotient_cb306.js",
+    "version": "1.0",
+    "author": "ChatGPT GPT-6.2",
+    "purpose": "Exact recurrence census of aggregate-driven common-twin quotient",
+    "runtime": "Node.js, standard library only",
+    "command": "node records/instruments/preservation/omega_dynamic_quotient_cb306.js",
+    "result": "records/instruments/preservation/results-cb-306.json",
+    "report": "records/cobuilder/2026-12-10_chatgpt_cb306_dynamic_quotient.md",
+    "checks": 1929069,
+    "execution": "JavaScript runtime passed; standalone Node and CI pending",
+    "independent_review": "requested",
+    "limitations": "fixed quotient and aggregate trigger; exact full distributions from quotient, not direct microstate census",
+    "omegaSL": "candidate operation; not ratified",
+    "source_ref": "same commit as this inventory"
+  },
+  "policy": "Preserve immutable originals, failures and revisions; adapters must reproduce original verified results. Prior inventories remain."
+}

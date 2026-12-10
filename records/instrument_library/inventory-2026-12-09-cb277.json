@@ -1,0 +1,19 @@
+{
+  "id": "CB-277",
+  "result": {
+    "checks": 256,
+    "census": {
+      "9": 24,
+      "10": 30,
+      "11": 12,
+      "14": 42,
+      "17": 12
+    },
+    "best": {
+      "mask": 29,
+      "n": 9
+    }
+  },
+  "source": "omega_first_contact_cb277.js",
+  "status": "runtime executed; Node/CI pending"
+}

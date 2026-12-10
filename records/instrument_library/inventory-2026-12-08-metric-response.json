@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "83f1c9e6970a5b37c9dadc167864c6c4b8f6468a",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_metric_response.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "235a1c7ceff1212cbce465b833008418d7ead510",
+      "sha256": "78ec32beb83f5318b2a3d9b86724b37ab442722d7045b289238b543b5b9d9240",
+      "status": "actual local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python, NumPy",
+      "reproduce": "OPENBLAS_NUM_THREADS=1 python3 -I records/instruments/preservation/omega_metric_response.py; repeat with -O"
+    }
+  ]
+}

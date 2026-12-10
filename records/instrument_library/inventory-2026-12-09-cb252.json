@@ -1,0 +1,17 @@
+{
+  "id": "CB-252",
+  "date": "2026-12-09",
+  "proposal_commit": "f60fdcfe01af9136b6de6a072dbab2c5442014c6",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb252_flourishing.js",
+      "git_blob": "0745ed9f1ef00beb910b83786ca8d366ab5b12eb",
+      "command": "node records/instruments/preservation/omega_tome_cb252_flourishing.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 12,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

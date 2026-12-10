@@ -1,0 +1,23 @@
+{
+  "id": "CB-242",
+  "date": "2026-12-09",
+  "proposal_commit": "3c4def41c599acafd4a3b948d4947f980ba4a752",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb242_output_identity.js",
+      "git_blob": "850ff8779579ba694c141da1071579fe7af48f56"
+    },
+    {
+      "path": "records/instruments/preservation/omega_tome_cb242_examples.json",
+      "git_blob": "6fc6bcd77a961ac7278daa3a3f9cd6ff7bd7168e"
+    }
+  ],
+  "actual_runtime": "JS tool runtime + Python hashlib two checks",
+  "checks": 42,
+  "python_checks": 2,
+  "checkpoint": "records/output-registry/CB-242.json",
+  "index": "records/output-registry/index.json",
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "CB-287",
+  "source": "omega_fibonacci_heritage_cb287.js",
+  "result": {
+    "checks": 12,
+    "out": [
+      {
+        "seed": [
+          0,
+          0
+        ],
+        "length": 1,
+        "h": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sum": 9,
+        "canonical": false
+      },
+      {
+        "seed": [
+          0,
+          1
+        ],
+        "length": 24,
+        "h": [
+          5,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          2
+        ],
+        "sum": 117,
+        "canonical": false
+      },
+      {
+        "seed": [
+          0,
+          2
+        ],
+        "length": 24,
+        "h": [
+          2,
+          5,
+          2,
+          2,
+          2,
+          2,
+          5,
+          2,
+          2
+        ],
+        "sum": 117,
+        "canonical": false
+      },
+      {
+        "seed": [
+          0,
+          3
+        ],
+        "length": 8,
+        "h": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          3,
+          0,
+          0,
+          2
+        ],
+        "sum": 45,
+        "canonical": false
+      },
+      {
+        "seed": [
+          0,
+          4
+        ],
+        "length": 24,
+        "h": [
+          2,
+          2,
+          2,
+          5,
+          5,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sum": 117,
+        "canonical": true
+      }
+    ],
+    "eyes": [
+      3,
+      9,
+      6,
+      6,
+      9,
+      3
+    ]
+  },
+  "status": "equivalent JS runtime executed; standalone pending"
+}

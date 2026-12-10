@@ -1,0 +1,15 @@
+{
+  "schema": "omega42-instrument-preservation-1",
+  "baseline": "44157bce6419c601ea3864b679b6323e464c72d9",
+  "entries": [
+    {
+      "path": "records/instruments/preservation/omega_green_scaling.py",
+      "commit": "same checkpoint commit",
+      "git_blob": "1ec2b768a7a866efea20fb62be2a0e6219e53957",
+      "sha256": "a6f8261b9dc5b47c0a222f30d74ed3df5b105eaf02c47521bf9b21b8ea7558d9",
+      "status": "actual local isolated normal and optimized passed; independent review pending",
+      "dependencies": "Python, NumPy",
+      "reproduce": "OPENBLAS_NUM_THREADS=1 python3 -I records/instruments/preservation/omega_green_scaling.py; repeat with -O"
+    }
+  ]
+}

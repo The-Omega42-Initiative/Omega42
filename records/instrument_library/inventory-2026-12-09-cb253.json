@@ -1,0 +1,17 @@
+{
+  "id": "CB-253",
+  "date": "2026-12-09",
+  "proposal_commit": "10d4b57ad2cb60a2b28519ee253cdd2ed12d58e8",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb253_ballot.js",
+      "git_blob": "ebc90f42a0bb1941697d807634669c95a017bed2",
+      "command": "node records/instruments/preservation/omega_tome_cb253_ballot.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 37346,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

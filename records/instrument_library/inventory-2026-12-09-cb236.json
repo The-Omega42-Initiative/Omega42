@@ -1,0 +1,19 @@
+{
+  "id": "CB-236",
+  "date": "2026-12-09",
+  "proposal_commit": "7800bdd2865160a6e6ee84eedf6c5ef7a585ebc3",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb236_penrose_escape.js",
+      "git_blob": "d80c5ac5086c062cb4f529fbdd24d3aa8b1b5d38",
+      "command": "node records/instruments/preservation/omega_tome_cb236_penrose_escape.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "checks": 50560,
+  "synthetic_configurations": 16,
+  "certified_exact_optima": 16,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "CB-239",
+  "date": "2026-12-09",
+  "proposal_commit": "06c7578810d9758b53404caaadeaf1bae9d45b0b",
+  "artifacts": [
+    {
+      "path": "records/instruments/preservation/omega_tome_cb239_incremental.js",
+      "git_blob": "fbe60f9db154387b7421cecfa87f7fc395392fcb",
+      "command": "node records/instruments/preservation/omega_tome_cb239_incremental.js"
+    }
+  ],
+  "actual_runtime": "JavaScript tool runtime",
+  "actualChecks": 1273,
+  "updates": 60,
+  "fresh_controls": 60,
+  "node_cli": "NOT RUN",
+  "research_ci": "NOT RUN",
+  "independent_verification": "REQUESTED"
+}
