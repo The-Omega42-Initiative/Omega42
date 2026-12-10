@@ -3071,9 +3071,9 @@
       "id": "CB-350",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Philosophy IV, Existence Becoming Intelligible (CB-349, ratified): opening declaration, sixteen chapters with mathematical notes, Human Aperture table; earlier papers unchanged.",
-      "evidence": "PR #51",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb350_cb352_philosophy_iv_and_public_appeal.md; PR #51 (17e09c5), live-verified",
       "note": "Number reserved before work."
     },
     {
@@ -3091,7 +3091,7 @@
       "kind": "release",
       "status": "IN PROGRESS",
       "claim": "Apply CB-351 (ratified): practical doorway and three entrances on the homepage, communication hierarchy, reasons by person, functionality with status labels, a choice explorer that collects no data; messaging evaluation recorded as a design, not deployed.",
-      "evidence": "pending",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb350_cb352_philosophy_iv_and_public_appeal.md; PR #52",
       "note": "Number reserved before work."
     }
   ]
