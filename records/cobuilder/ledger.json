@@ -3047,7 +3047,7 @@
       "status": "IN PROGRESS",
       "claim": "Reserved: examination of CB-344 and CB-346; B-23 (ratified) entered in the register; five-condition trial protocol and tools reconciled and the trial run (CB-345 authorization).",
       "evidence": "pending",
-      "note": "Number reserved before work."
+      "note": "Trial v3 question commitment (SHA-256 of QUESTIONS.json, published before any run): 2da947287753a0b875fccc30a23991d8be8d1ff0f75d8cb55a74f6a5cc700cff. Questions held privately by the coordinator until reveal."
     }
   ]
 }
