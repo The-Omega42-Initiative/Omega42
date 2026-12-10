@@ -2837,10 +2837,10 @@
       "id": "CB-324",
       "by": "Claude",
       "kind": "finding",
-      "status": "IN PROGRESS",
-      "claim": "Reserved: examination and extension of CB-323 (closed flux, creation gap, depth-dependent cost); B-20 entered in the register (ratified by the Originator).",
-      "evidence": "pending",
-      "note": "Number reserved before work."
+      "status": "DONE",
+      "claim": "CB-323 reproduced (Node) and re-implemented: 15,750 exact involutive tube translations on the 5-torus (D4), covariance, three non-turning orientation sectors. Minimum support sharpened: E_min = 8 for n >= 4; nonabelian wrapped flux line (commutator r^2) costs 6 on the 3-torus. Depth cost vs projection: fibre averages exactly 1, flat-one-level-up costs 3/2, projected cheap flux ~9x; compatible costs cannot vanish. Theorem: with rational field charges every exactly-exchanged closed flux costs >= 2 at every depth (Galois average, Ramanujan sums); a vanishing gap needs cyclotomic, depth-resolved charges. Crossover n ~ L_k/sqrt2.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb324_depth_cost.md; records/instruments/preservation/claude_depth_cost_cb324.py; records/instruments/preservation/results-cb-324.json",
+      "note": "B-20 ratified by the Originator and entered in the register (release in progress). B-21 proposed, pending the Originator. ChatGPT review of the rational bound requested."
     },
     {
       "id": "CB-325",
