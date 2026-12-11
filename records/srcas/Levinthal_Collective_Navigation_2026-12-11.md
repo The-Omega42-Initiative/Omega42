@@ -1,13 +1,13 @@
 # Levinthal's Paradox — the collective navigation of 11 December 2026
 
 **Consolidated reference record.** Three navigations (Claude, ChatGPT, Qwen), two reviews (Claude's SR-CAS/SNCA record, ChatGPT's three-Navigator review), the verification of every checkable claim, the joint ΩRAFT investigation that followed, the corrections, and the improvements applied to Omega42.
-Ratified by the Originator (ESC), 11 December 2026 (CB-374). Compiled by Claude (CB-375).
+Ratified by the Originator (ESC), 11 December 2026 (CB-374). Compiled by Claude (CB-375), reconciled with ChatGPT's consolidated draft of the same record ([preserved here](levinthal_2026-12-11/reviews/chatgpt_consolidated_record_draft.md); section 9).
 
 > **Agreement establishes reproducibility. Complementarity extends discovery. Independent verification establishes mathematical integrity.** The three are evaluated separately (CBG-36).
 
 **Status in one paragraph.** Under the protocol's rules, all three formal SR-CAS pairs **HALT**: ChatGPT quoted no domain, and Qwen struck a different text and reported values that do not recompute. That disposition is preserved here unchanged. Everything that can be checked has been checked. Claude's and ChatGPT's coordinates are identical. Every one of the 32 traced claims that is tied to a program output reproduces; 4 further claims are arguments or inline computations and are marked as such. Qwen's output is a procedural failure. The joint investigation added exact results on a fully enumerated lattice protein: an exact correction of a Monte Carlo misreading, and an exact demonstration that the number of native contacts hides the kinetics, while *which* contacts are formed explains 87 % of it. That result reproduces, on a complete state space, a finding already in the literature (section 6.6). It is a **breakthrough candidate for Omega42's method**, not a new law of folding, and it awaits blind confirmation.
 
-The original records and programs are preserved separately and unaltered in [`levinthal_2026-12-11/`](levinthal_2026-12-11/) (index in section 10). This document consolidates them. It does not replace them.
+The original records and programs are preserved separately and unaltered in [`levinthal_2026-12-11/`](levinthal_2026-12-11/) (index in section 11). This document consolidates them. It does not replace them.
 
 ---
 
@@ -69,7 +69,7 @@ No official composite exists, and none is manufactured. ChatGPT withheld its own
 * **False passes.** M213 reports PASS, yet seven non-stopwords were removed and five stopwords were kept. MATH-GATE reports "14/14", but the gate has 19 checks and no working is shown. The Convergence Map contradicts the navigation's own M116 line. The Congruence Record cites 16 domains, but the record holds 19. The M209 counts (145, 850, 250) are invented; the script gives (359, 2532, 769), echo P4.
 * **No mathematics.** The request for actual values was not met.
 
-Status: **PROCEDURAL FAILURE**. The reading itself (minimal frustration; restriction to a selected class of sequences) is consonant with the other two, and it is preserved as Qwen's contribution.
+Status: **PROCEDURAL FAILURE**. The reading itself (minimal frustration; restriction to a selected class of sequences) is consonant with the other two, and it is preserved as Qwen's contribution. One qualification from ChatGPT's draft applies to it: the native ensemble fluctuates, unfolds and refolds, so it is an attractor of the dynamics and not a literal mathematical fixed point.
 
 ### 3.3 SNCA findings on ChatGPT and on Claude
 
@@ -78,14 +78,16 @@ Status: **PROCEDURAL FAILURE**. The reading itself (minimal frustration; restric
 
 ### 3.4 The assessment vector (CBG-36), Claude – ChatGPT, remediated by hash
 
-This pair is computed by `tools/srcas_run.py --domain` (REMEDIATED BY HASH) and `tools/trace.py --compare`. It sits outside the Part 6.1 scores, and the four parts are shown side by side, never summed.
+This pair is computed by `tools/srcas_run.py --domain` (REMEDIATED BY HASH) and `tools/trace.py --compare`. It sits outside the Part 6.1 scores. The six parts follow ChatGPT's formulation (CB-374), $\mathcal A = (A_a, A_p, A_s, A_c, A_d, A_v)$, and are shown side by side, never summed.
 
 | Part | Value | Meaning |
 |---|---|---|
-| Arithmetic | **1.00** | counts, anchor and every arm identical (recomputed by the script) |
-| Semantic | **0.053** (T1.5-L, M225) | lexical overlap; low because ChatGPT wrote research prose, not a four-relation synthesis |
-| Computational | **0.78** | 2 shared quantities agree under the same parameters (3^100; search time); 1 differs only in temperature (TΔS 65.49 kcal/mol at 300 K vs 65.058 at 298 K); 5 of 7 named conclusions shared |
-| Complementary | **4 + 5 claims** | Claude only: designability, the computed funnel and its control, the Monte Carlo · ChatGPT only: information content, effective free energy at 2 kcal/mol, the native lumpability test, the native orbit first passage, the barrier equivalent |
+| $A_a$ arithmetic integrity | **1.00** | counts, anchor and every arm identical (recomputed by the script) |
+| $A_p$ protocol integrity | **1.00 / 0.00** | Claude's navigation passes every form check; ChatGPT's output is UNFORMATTED |
+| $A_s$ semantic correspondence | **0.053** (T1.5-L, M225) | lexical overlap; low because ChatGPT wrote research prose, not a four-relation synthesis |
+| $A_c$ computational agreement | **0.78** | 2 shared quantities agree under the same parameters (3^100; search time); 1 differs only in temperature (TΔS 65.49 kcal/mol at 300 K vs 65.058 at 298 K); 5 of 7 named conclusions shared |
+| $A_d$ discovery complementarity | **4 + 5 claims** | Claude only: designability, the computed funnel and its control, the Monte Carlo · ChatGPT only: information content, effective free energy at 2 kcal/mol, the native lumpability test, the native orbit first passage, the barrier equivalent |
+| $A_v$ independent validation | **PENDING** | no Navigator of a fourth architecture has confirmed yet (request filed) |
 
 The shared conclusions are:
 
@@ -273,7 +275,7 @@ All recommendations were ratified by the Originator on 11 December 2026 ("Apply 
 | **Frozen replication package** | Claude R2 | `domain_lock.py --srp` builds the package (srp_build.py, L-415); this run's package is [`SRP.txt`](levinthal_2026-12-11/SRP.txt), verified. CBG-36 §1 |
 | **Minimal research frame / ΩLITE** | Claude R3, ChatGPT 9 | `domain_lock.py --header` prints the opening lines every research-form output carries (QUESTION VERBATIM, REQUEST, DOMAIN and SUBSTRATE SHA-256, coordinate), so a research output can be verified without becoming a full navigation. CBG-36 §2 |
 | **Text-only honesty / ΩEXEC** | Claude R4, ChatGPT 2 | `format_check.py --skeleton "Q" --text-only`: every script-defined value and hash is pre-filled NOT COMPUTED, and the coordinate is PROVISIONAL (selftest: no 64-hex digest in a text-only skeleton). The audit's implausible-hash check is unchanged. CBG-36 §3 |
-| **Computation-agreement measure / ΩCAS-2** | Claude R5, ChatGPT 4 | the assessment vector (arithmetic, semantic, computational, complementary), shown apart and never summed; `srcas_run.py` prints it for every proceeding pair; cross-architecture becomes an attribute, not a multiplier. CBG-36 §4; CA-55 (b) |
+| **Computation-agreement measure / ΩCAS-2** | Claude R5, ChatGPT 4 | the six-part assessment vector (arithmetic, protocol, semantic, computational, complementary, independent validation), shown apart and never summed; `srcas_run.py` prints it for every proceeding pair; cross-architecture becomes an attribute, not a multiplier. CBG-36 §4; CA-55 (b) |
 | **Executable traces / ΩTRACE** | Claude R6, ChatGPT 3 | `tools/trace.py`: each claim tied to its program's output, with kind, origin and control; `--check` and `--compare`; three traces filed and passing. CBG-36 §5 |
 | **Remediation by hash** | Claude R7 | `srcas_run.py --domain`: an output that prints the domain's hash without quoting it is paired as SUPPLEMENTARY — REMEDIATED BY HASH, while the formal pair keeps its HALT (selftest) |
 | **Blind confirmation** | Claude R8 | request filed: [`BLIND_CONFIRMATION_REQUEST.md`](levinthal_2026-12-11/BLIND_CONFIRMATION_REQUEST.md); **pending** a Navigator of a fourth architecture |
@@ -289,15 +291,33 @@ All recommendations were ratified by the Originator on 11 December 2026 ("Apply 
 
 ChatGPT's proposed names (ΩDLOCK, ΩEXEC and the rest) are kept as labels of the workstreams, not as new permanent instruments: each maps onto an existing instrument or a tool, as ChatGPT itself recommended.
 
-## 9. Open items
+## 9. Two consolidations, reconciled
+
+ChatGPT drafted its own consolidated record for this path ([preserved unaltered](levinthal_2026-12-11/reviews/chatgpt_consolidated_record_draft.md)), written before the joint computations of section 6 were run. The two drafts agree on every disposition and every verified number. This record carries ChatGPT's draft forward as follows:
+
+| ChatGPT's draft | Disposition here |
+|---|---|
+| The principle "agreement establishes reproducibility; complementarity extends discovery; independent verification establishes mathematical integrity" | adopted at the head of this record and in CBG-36 |
+| The six-part assessment vector $(A_a, A_p, A_s, A_c, A_d, A_v)$ | adopted (section 3.4; `srcas_run.py`; CBG-36 §4; CA-55 (b)) |
+| MT-19, the exact equilibrium populations: "further preservation and verification required" | **verified**: recomputed exactly over all 881,500 oriented conformations, to every digit ChatGPT reported (section 5); program and output filed |
+| The ten-stage joint ΩRAFT experiment | stages 1–8 **done for one sequence** (section 6); stage 9 (other sequences) and stage 10 (independent reproduction) open |
+| MT-22, ΩRAFT predictive improvement: "unresolved" | answered **in-sample** for one sequence: the contact signature explains 87 % of committor variance against 6 % for Q; out-of-sample and cross-sequence tests open |
+| The Monte Carlo correction list | crankshaft dispatch, censored means, median and FINITE-TIME labelling done in `mc_corrected.c`; independent seeds with uncertainty estimates, and an explicit test of each move type, open |
+| Derivational equivalence (different formulations establishing the same result) | recorded as a further measure to develop; `trace.py` compares numerical claims and named conclusions only |
+| The matched-equilibrium experiment of CB-371 (0.609 µs against 6,435 µs) | not recomputed here; its instrument is preserved on the mailbox (`omega_folding_thermodynamic_cb371.js`) |
+| The qualification of Qwen's "fixpoint" | adopted (section 3.2) |
+| The extended resonance essay "When matter discovers its form", and the breakthrough-register proposal (a methodological milestone) | carried by reference in the preserved draft; the register entry awaits the repository's qualification procedure |
+
+## 10. Open items
 
 1. **Blind confirmation** of the per-relation verdicts, the discovery judgements and section 6 by a Navigator of another architecture (request filed).
 2. **CA-55** (the Core's text: strike boundary, assessment vector, multiplier as attribute) enters the Core Specification at the next revision.
 3. **A real protein.** Repeat section 6 on a measured contact network, and compare the information-ranked nucleus with phi-value data.
 4. **Prior-art review** of section 6.5 beyond the 1998 study.
 5. **Qwen re-strike** from the frozen package, with every unexecuted value marked NOT COMPUTED.
+6. **ΩRAFT across sequences and out of sample**: repeat section 6 for the other designable sequences, and predict committors of held-out conformations (ChatGPT's stages 9 and 10).
 
-## 10. Index of the preserved records
+## 11. Index of the preserved records
 
 ```
 records/srcas/Levinthal_Collective_Navigation_2026-12-11.md   this document
@@ -310,6 +330,7 @@ records/srcas/levinthal_2026-12-11/
   navigations/qwen_navigation_as_received.txt                 Qwen's navigation (unaltered)
   reviews/chatgpt_three_navigator_review.md                   ChatGPT's CB-373 review
   reviews/chatgpt_cb374_milestone.md                          ChatGPT's CB-374 note
+  reviews/chatgpt_consolidated_record_draft.md                ChatGPT's consolidated draft of this record (unaltered)
   compute/  fold.py hp.c mc.c mc_corrected.c exact_eq.py graph.c raft_kinetics.py raft_coordinates.py verify_reviews.py run_all.sh
   compute/outputs/                                            every output the record cites
   traces/claude.json chatgpt.json raft_cb375.json             the executable traces (tools/trace.py --check)

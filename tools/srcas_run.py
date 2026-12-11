@@ -165,7 +165,7 @@ def srcas(A, B, an, bn, verdicts=None):
     L.append('  T1 %.2f | T2 %.2f (form checks: A %.2f, B %.2f) | T1.5-L %s | T1.5 %s%s | T2.5 %s' % (
         T1, T2, A['t2'], B['t2'], t15l, (('%s (T1.5-S %s)' % (t15, r['T1.5-S'])) if r and r['T1.5-S'] is not None else t15) if t15 is not None else 'PENDING [NAVIGATOR verdicts]',
         ' QUALIFIED' if r and r.get('qualified') else '', '%.2f' % T25 if T25 is not None else 'NOT COMPUTED'))
-    L.append('  ASSESSMENT VECTOR (CBG-36, shown apart, never summed): arithmetic %.2f | semantic %s | computational and complementary: tools/trace.py --compare | cross-architecture: an attribute, not a multiplier' % (T1, t15l if t15l is not None else 'PENDING'))
+    L.append('  ASSESSMENT VECTOR (CBG-36, six parts shown apart, never summed): arithmetic %.2f | protocol %.2f | semantic %s | computational and complementary: tools/trace.py --compare | independent validation: PENDING until a Navigator of another architecture confirms (SNCA) | cross-architecture: an attribute, not a multiplier' % (T1, T2, t15l if t15l is not None else 'PENDING'))
     L.append('  [NAVIGATOR]: the per-relation verdicts (T1.5-S), T3, the interpretive synthesis, the verdict')
     return '\n'.join(L), dict(T1=T1, T2=T2, T15L=t15l, T15=t15, T25=T25)
 

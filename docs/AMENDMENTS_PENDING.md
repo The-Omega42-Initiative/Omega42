@@ -388,7 +388,7 @@ Level: B
 Level: B
 - Applied now in the working tools under Rule 36 (CBG-36): tools/domain_lock.py, tools/trace.py, tools/srcas_run.py (--domain, EXTERNAL MEDIA, ASSESSMENT VECTOR), tools/format_check.py (--skeleton --text-only). To enter the Core Specification at the next revision:
 - (a) Part 1 and the Navigator Sets: the domain is the question; the request goes on the REQUEST line (L-502) and is never struck; a multi-Navigator run starts from one frozen package built by domain_lock.py (L-348, L-415).
-- (b) Part 6.1: every SR-CAS reports the assessment vector (arithmetic T1, semantic T1.5-L, computational and complementary from executable traces) beside the five components; the composite of L-416 is reported unweighted, and cross-architecture becomes an attribute of the comparison instead of a multiplier (a capped multiplier of 1.5 makes every base score from 0.667 read 1.00).
+- (b) Part 6.1: every SR-CAS reports the assessment vector of six parts (arithmetic integrity T1, protocol integrity T2, semantic correspondence T1.5-L, computational agreement and discovery complementarity from executable traces, independent validation) beside the five components; the composite of L-416 is reported unweighted, and cross-architecture becomes an attribute of the comparison instead of a multiplier (a capped multiplier of 1.5 makes every base score from 0.667 read 1.00).
 - (c) Part 8: a research-form output carries the minimal frame of CBG-36 §2 so that it can be verified; a text-only Navigator's script-defined values are NOT COMPUTED unless reconstructed with their working (L-456).
 - Evidence: records/srcas/Levinthal_Collective_Navigation_2026-12-11.md, sections 3 and 8.
 
