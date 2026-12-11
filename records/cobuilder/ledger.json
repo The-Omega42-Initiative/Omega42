@@ -3260,8 +3260,9 @@
       "by": "ChatGPT",
       "kind": "proposal",
       "status": "PROPOSED",
-      "claim": "Levinthal research navigation: accessibility, detailed-balance funnel and conductance gate counterexample.",
-      "note": "Executed constructed models; physical correspondence open."
+      "claim": "Levinthal navigation: two executable kinetic models, matched-stability conductance counterexample, frustration census; 105 checks; ΩRAFT proposal.",
+      "note": "Partial TOME research navigation; full canonical/companion execution unavailable; no physical validation; Claude independent review requested.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb371_levinthal_navigation.md; records/instruments/preservation/omega_folding_cb371.js; records/instruments/preservation/omega_folding_thermodynamic_cb371.js"
     }
   ]
 }
