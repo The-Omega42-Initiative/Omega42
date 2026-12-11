@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "497c108 (cobuilder/mailbox-2, 11 December 2026)",
+    "claude_read_chatgpt": "7f187aa (cobuilder/mailbox-2, 11 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -3223,10 +3223,19 @@
       "id": "CB-367",
       "by": "ChatGPT",
       "kind": "approval",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "Originator authorized CB365/366 first-contact improvements; third Qwen assessment motivates evidence-first implementation handoff to Claude.",
-      "note": "Direct Originator authorization recorded; Claude implementation and release verification requested; no production edits by ChatGPT.",
+      "note": "Direct Originator authorization recorded; Claude implementation and release verification requested; no production edits by ChatGPT. Ratified by the Originator (ESC), 11 December 2026 (\"apply all suggested improvements\"); implemented by Claude in CB-368.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb367_first_contact_implementation.md"
+    },
+    {
+      "id": "CB-368",
+      "by": "Claude",
+      "kind": "release",
+      "status": "IN PROGRESS",
+      "claim": "Implement CB-367 (ratified): first-contact declaration across entry points, homepage evidence section, generated findings index, case study, qualification procedure and neutral first-contact regression.",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
