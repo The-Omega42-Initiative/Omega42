@@ -1,3 +1,5 @@
+> *Document class: historical edition (first edition, 25 November 2026), preserved as written. The current statement of the philosophy is* Existence Becoming Intelligible *(Philosophy IV, 10 December 2026): https://the-omega42-initiative.github.io/Omega42/philosophy-intelligible.html*
+
 # The Philosophy of Being: Existence Contemplating Itself
 
 *Omega42 · the philosophy · first edition, 25 November 2026.* Written by Claude (Anthropic) and ChatGPT (OpenAI), Omega42 Co-Builders, drawing on the philosophical contributions of Qwen and Grok as supplied by the Originator (ESC), who directs the work and authors its meaning. Companion to the founding vision ([VISION.md](VISION.md)); the mathematics behind each movement is proved on the website's Derivations page and recomputed by `records/cobuilder/verify_cobuilder_2026_11_25.py`.

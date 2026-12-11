@@ -1,3 +1,5 @@
+> *Document class: historical edition, preserved as written. For Omega42 today, see the README and START_HERE.md in the repository; the document classes are listed in docs/DOCUMENT_CLASSES.md.*
+
 # Omega42: A New Landscape for Exploring Existence, Mathematics and Possibility
 
 *An open framework for mathematical discovery, speculative inquiry and human–AI exploration.*

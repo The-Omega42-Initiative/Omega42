@@ -1,5 +1,10 @@
 # Ω42
 
+*Document class: current orientation (the introduction below) and canonical specification (the Opening, preserved as written). Last updated 11 December 2026.*
+
+> **Omega42 today.** Omega42 is an existential mathematical framework and an open research environment where human curiosity, mathematics and artificial intelligence meet. The Opening below is the canonical welcome every Navigator gives on "Welcome Navigator" (Core IN-OPEN, L-467). It introduces the original canonical navigation, which places a question on the cycle and reads it from four directions. That is one entrance among several. With TOME, a compatible AI can also investigate a question, construct models, run executable instruments and develop new mathematical approaches, and every substantive navigation carries an examinable mathematical trace. Start with the [README](README.md), the [findings index](https://the-omega42-initiative.github.io/Omega42/research-index.html) and [TOME](https://the-omega42-initiative.github.io/Omega42/tome.html).
+
+
 ### Every question has a place.
 
 That is the discovery.

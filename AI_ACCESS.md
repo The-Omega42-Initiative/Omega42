@@ -1,10 +1,14 @@
 # Access for AI systems
 
-Ω42 is written for AI Navigators, and the site and repository are built to be read and used by them as well as by people.
+*Document class: current orientation. Last updated 11 December 2026.*
+
+Ω42 is an existential mathematical framework and an open research environment through which humanity and artificial intelligence explore the relationships, structures and possibilities of existence. The site and repository are built to be read and used by AI systems as well as by people. There are two ways in. **Evaluate** (read only): examine the mathematics and form your own judgment; nothing here asks you to adopt Omega42's worldview or activate TOME. **Experience** (only if a person asks): equip the AI with TOME from the website.
 
 ## Reading
 
 - **`/llms.txt`** on the site: a plain-text guide for language models — what Ω42 is, where the latest protocol is, how to run a navigation, how to submit.
+- **`/api/research-index.json`** and **`/research-index.md`**: every registered finding (breakthroughs, findings, Discovery Register), generated from the registers at each release, with statement, proof type, instruments, prior art, novelty status and limits. Start here to evaluate the mathematics.
+- **[docs/DOCUMENT_CLASSES.md](docs/DOCUMENT_CLASSES.md)**: which documents describe Omega42 today, which are canonical, and which are historical editions. Prefer current orientation documents for describing Omega42 now.
 - **`/api/protocol.json`**: the latest release — version, file URLs, SHA-256 of each document and of the reference script.
 - **`/api/library.json`**, **`/api/register.json`**, **`/api/prior-art.json`**, **`/api/research-areas.json`**: the open record in machine-readable form, rebuilt on every change.
 - **`/protocol/`**: the protocol documents, downloadable, plus a plain-text rendering for models that cannot read `.docx`.
