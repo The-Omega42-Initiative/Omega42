@@ -1,0 +1,238 @@
+{
+ "trace": "Hubble tension navigation, Claude (sealed 2026-12-11T19:09:06Z)",
+ "navigation": "../navigations/claude_NI-17931f8f9bfc485e_seq2.txt",
+ "domain_sha256": "10ca1b73b3861bacb6f36b40dc1e60d902663f16e63e527466ab9082a8de2c52",
+ "claims": [
+  {
+   "id": "H1-sigma",
+   "statement": "The gap 5.6 km/s/Mpc is 5.009 standard deviations",
+   "value": 5.0088,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "tension/sigma"
+   },
+   "quantity": "hubble_tension_sigma"
+  },
+  {
+   "id": "H1-mag",
+   "statement": "The gap is 0.1733 magnitudes in supernova brightness",
+   "value": 0.17331,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "tension/magnitude_offset_mag"
+   },
+   "quantity": "hubble_gap_magnitudes",
+   "conclusion": "gap_is_one_number"
+  },
+  {
+   "id": "H1-ln",
+   "statement": "The logarithmic gap is 0.0798",
+   "value": 0.079814,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "tension/ln_ratio"
+   },
+   "conclusion": "gap_is_one_number"
+  },
+  {
+   "id": "H2-rstar",
+   "statement": "Sound horizon at recombination 144.26 Mpc (Planck parameters)",
+   "value": 144.256,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "lcdm/r_star_Mpc"
+   },
+   "quantity": "r_star_Mpc",
+   "params": {
+    "omega_b": 0.02237,
+    "omega_c": 0.12,
+    "h": 0.6736
+   }
+  },
+  {
+   "id": "H2-rdrag",
+   "statement": "Drag-epoch ruler 147.22 Mpc; ruler times h 99.17 Mpc",
+   "value": 99.169,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "lcdm/rd_h_Mpc"
+   },
+   "quantity": "rd_h_Mpc",
+   "params": {
+    "omega_b": 0.02237,
+    "omega_c": 0.12,
+    "h": 0.6736
+   }
+  },
+  {
+   "id": "H2-control",
+   "statement": "Control on the approximation: the EH98 drag redshift gives a 150.74 Mpc ruler, 2.4 % from the calibrated 147.22",
+   "value": 150.736,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "lcdm/r_drag_EH98_integral_Mpc"
+   },
+   "control": true
+  },
+  {
+   "id": "H3-theta",
+   "statement": "Angular closure: a 1.570 % shorter sound horizon gives h = 0.73 at fixed omega_m, with Omega_m 0.267",
+   "value": 1.5699,
+   "kind": "derived",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "theta_closure/rs_reduction_percent"
+   },
+   "conclusion": "early_fix_pays_in_matter_fraction"
+  },
+  {
+   "id": "H4-bao",
+   "statement": "Acoustic closure: h = 0.73 needs r_d = 135.85 Mpc (-7.73 %)",
+   "value": 135.847,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "bao_closure/rd_for_h073"
+   },
+   "conclusion": "ruler_must_shrink_about_7_percent",
+   "quantity": "ruler_target_for_73",
+   "params": {
+    "r_d_reference": 147.22
+   }
+  },
+  {
+   "id": "H5-matter",
+   "statement": "Matter closure: omega_m must rise 17.45 % to hold Omega_m at h = 0.73",
+   "value": 17.447,
+   "kind": "derived",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "matter_closure/omega_m_increase_percent"
+   },
+   "conclusion": "early_fix_pays_in_matter_fraction"
+  },
+  {
+   "id": "H6-S8",
+   "statement": "Clustering: with Omega_m held, S8 rises from 0.830 to 0.951 (A_s, n_s held; EH98 approximation)",
+   "value": 0.95106,
+   "kind": "illustrative",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "S8/h073_fixed_Omega_m/S8"
+   },
+   "conclusion": "early_fix_pays_in_clustering"
+  },
+  {
+   "id": "H7-EDE",
+   "statement": "Toy early dark energy f = 0.10, Omega_m held: H0 = 72.12 with omega_c 0.1408 (background only)",
+   "value": 72.117,
+   "kind": "illustrative",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "toy_EDE_zc3500_w0.5/0.1/Omega_m_held/H0"
+   }
+  },
+  {
+   "id": "H8-void",
+   "statement": "Control: the local underdensity needed, delta = -0.4715, is 7.17 sigma at 100 Mpc/h -- the observer's position is excluded",
+   "value": 7.1655,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "observer/significance_of_needed_delta/100"
+   },
+   "control": true,
+   "conclusion": "local_void_excluded"
+  },
+  {
+   "id": "H9-inverse",
+   "statement": "Inverse ladder: with r_d = 135 Mpc, H0 = 73.46",
+   "value": 73.458,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "inverse_ladder/H0_for_rd_135"
+   }
+  },
+  {
+   "id": "H10-mean",
+   "statement": "Illustrative inverse-variance mean of 67.4, 73.0, 70.4: 68.62",
+   "value": 68.6187,
+   "kind": "illustrative",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "three_way/weighted_mean"
+   }
+  },
+  {
+   "id": "P1-desi",
+   "statement": "After the seal: DESI DR2 h r_d = 101.54 Mpc with this ruler gives H0 = 68.97 (post-seal comparison)",
+   "value": "68.97",
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "text": "../compute/outputs/post_seal.txt",
+    "contains": "68.97"
+   }
+  },
+  {
+   "id": "H5-Om",
+   "statement": "Fixed omega_m: Omega_m falls to 0.2672 at h = 0.73",
+   "value": 0.26716,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "matter_closure/Omega_m_if_h073_fixed_omega_m"
+   },
+   "quantity": "Omega_m_at_h073_fixed_omega_m",
+   "params": {
+    "omega_m": 0.14237
+   },
+   "conclusion": "early_fix_pays_in_matter_fraction"
+  },
+  {
+   "id": "H5-S8",
+   "statement": "Fixed omega_m: S8 0.778 (EH98 sigma8)",
+   "value": 0.77754,
+   "kind": "illustrative",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "S8/h073_fixed_omega_m/S8"
+   },
+   "conclusion": "early_fix_changes_S8"
+  },
+  {
+   "id": "C-two",
+   "statement": "Two coordinated changes or a calibration offset are needed (argument)",
+   "value": true,
+   "kind": "derived",
+   "origin": "combined",
+   "source": {
+    "none": "argument"
+   },
+   "conclusion": "needs_coupled_change_or_calibration"
+  }
+ ]
+}

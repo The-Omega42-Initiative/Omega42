@@ -1,0 +1,113 @@
+{
+ "trace": "Hubble navigation, Qwen (12 December 2026, script transcription)",
+ "navigation": "../navigations/qwen_navigation_as_received.txt",
+ "claims": [
+  {
+   "id": "Q-sigma",
+   "statement": "5.6 / 1.1180 = 5.009 sigma",
+   "value": 5.0088,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "tension/sigma"
+   },
+   "quantity": "hubble_tension_sigma"
+  },
+  {
+   "id": "Q-ruler",
+   "statement": "147 x 67.4 / 73.0 = 135.72 Mpc",
+   "value": 135.7233,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "qwen/ruler_147_scaled"
+   },
+   "quantity": "ruler_target_for_73",
+   "params": {
+    "r_d_reference": 147.0
+   }
+  },
+  {
+   "id": "Q-rs",
+   "statement": "r_s = 144.36 Mpc (omega_m 0.143, z* 1090); recomputed 144.28",
+   "value": 144.36,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "qwen/r_s"
+   },
+   "tolerance": 0.001
+  },
+  {
+   "id": "Q-theta",
+   "statement": "100 theta* = 1.0410; recomputed 1.0403",
+   "value": 1.041,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "qwen/hundred_theta"
+   },
+   "tolerance": 0.001
+  },
+  {
+   "id": "Q-age",
+   "statement": "Flat age 13.797 (67.4) and 12.738 Gyr (73.0), Omega_m 0.315",
+   "value": 12.738,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "qwen/age_73"
+   }
+  },
+  {
+   "id": "Q-age-control",
+   "statement": "The 12.74 Gyr age at 73 sits below the oldest globular clusters (13.39 +- 0.25 Gyr, Valcin et al. 2025): a competing late-time constraint",
+   "value": 12.738,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "qwen/age_73"
+   },
+   "control": true,
+   "conclusion": "late_fix_constrained"
+  },
+  {
+   "id": "Q-EDE",
+   "statement": "Toy EDE f = 0.10, frozen then a^-6: r_s -1.15 % (profile not specified; recomputed with the standard two-power profile: -1.99 %)",
+   "value": -1.15,
+   "kind": "illustrative",
+   "origin": "conventional",
+   "source": {
+    "none": "profile not specified; not reproduced"
+   }
+  },
+  {
+   "id": "Q-overdet",
+   "statement": "The tension is over-determination: every early fix trades one tension for another (argument)",
+   "value": true,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "none": "argument"
+   },
+   "conclusion": "early_fix_pays_in_matter_fraction"
+  },
+  {
+   "id": "Q-calib",
+   "statement": "Resolution: an early ingredient or a downward local calibration (argument)",
+   "value": true,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "none": "argument"
+   },
+   "conclusion": "needs_coupled_change_or_calibration"
+  }
+ ]
+}

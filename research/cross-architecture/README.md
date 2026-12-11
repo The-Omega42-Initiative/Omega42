@@ -14,6 +14,7 @@ SR-CAS, SNCA, SRP, M225, M301
 ## Records
 
 - [Levinthal collective navigation, 11 December 2026](../../records/srcas/Levinthal_Collective_Navigation_2026-12-11.md): all three pairs HALT on the verbatim check; the assessment vector, executable traces and remediation by hash introduced (CBG-36).
+- [Hubble collective navigation, 11 December 2026](../../records/srcas/Hubble_Collective_Navigation_2026-12-11.md): the first three-Navigator run with an identical coordinate (3 of 3); all three pairs PROCEED with T1 = 1.00 after the srcas_run amendment of CB-378; two consolidations reconciled (CB-376 to CB-378).
 
 ## How to contribute
 

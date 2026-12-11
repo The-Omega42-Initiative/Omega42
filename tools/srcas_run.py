@@ -40,7 +40,9 @@ def clean(s):
 
 
 def domain_of(text):
-    for rx in (r'^\s*DOMAIN VERBATIM:\s*(.+)$', r'^\s*\**DOMAIN \(verbatim\):\**\s*(.+)$', r'^QUESTION VERBATIM:\s*(.+)$'):
+    for rx in (r'^\s*DOMAIN VERBATIM:\s*(.+)$', r'^\s*\**DOMAIN \(verbatim\):\**\s*(.+)$', r'^QUESTION VERBATIM:\s*(.+)$',
+               # CB-378: a Markdown label on its own line, the text on the next non-blank line
+               r'^\s*\**(?:QUESTION|DOMAIN) VERBATIM:?\**\s*\n(?:\s*\n)*\s*(?!\**[A-Z][A-Z ]+:)(.+)$'):
         m = re.search(rx, text, re.M)
         if m:
             return clean(m.group(1))
@@ -61,6 +63,12 @@ def reported(text):
     if 'n1' not in v:   # research prose (CBG-36 R7): "CPP(145,921,293)" or "(n_1,n_2,n_3)=(145,921,293)"
         m = re.search(r'(?:CPP|\(n_?\{?1\}?,\s*n_?\{?2\}?,\s*n_?\{?3\}?\)\s*=\s*)\((\d+),\s*(\d+),\s*(\d+)\)', t)
         if m: v.update(n1=int(m.group(1)), n2=int(m.group(2)), n3=int(m.group(3)))
+    if 'n1' not in v:   # CB-378: counts printed as a Markdown table (the first table in the text)
+        tab = {}
+        for k, rx in (('n1', r'content words'), ('n2', r'letters'), ('n3', r'vowel groups')):
+            m = re.search(r'^\|\s*[^|\n]*%s\s*\|\s*([\d,]+)\s*\|' % rx, t, re.M | re.I)
+            if m: tab[k] = int(m.group(1).replace(',', ''))
+        if len(tab) == 3: v.update(tab)
     if 'anchor' not in v:
         m = re.search(r'\bP(\d+)\b[^\n]{0,24}\n+\s*Canonical anchor', t, re.I)
         if m: v['anchor'] = int(m.group(1))
@@ -221,7 +229,10 @@ def selftest():
              ('two outputs that quote no domain are not paired', 'NOT PAIRED' in run('NONE', [c, c])[0]),
              ('CBG-36 R7: an output printing the domain hash without quoting it is paired as REMEDIATED BY HASH', 'REMEDIATED BY HASH' in run('NONE', [a, r], None, 'What is a Human Being?')[0] and 'HALT' in run('NONE', [a, r])[0]),
              ('CBG-36 R9: external images are counted', media_count('![x](https://images.openai.com/a.png) and https://example.org/b.jpg') == 2),
-             ('the script coordinate of the domain is P1 with arms P6, P19, P9, P13', script_values('What is a Human Being?')[0] == dict(n1=2, n2=9, n3=3, anchor=1, yang=6, yin=19, **{'4d': 9}, antipode=13))]
+             ('the script coordinate of the domain is P1 with arms P6, P19, P9, P13', script_values('What is a Human Being?')[0] == dict(n1=2, n2=9, n3=3, anchor=1, yang=6, yin=19, **{'4d': 9}, antipode=13)),
+             ('CB-378: a Markdown domain label on its own line is read', domain_of('**QUESTION VERBATIM:**\n\nWhat is a Human Being?\n\n**REQUEST:** x') == 'What is a Human Being?'),
+             ('CB-378: counts in a Markdown table are read', reported('| Content words | 1,127 | 2 |\n| Letters | 9 | 1 |\n| Canonical vowel groups | 3 | 0 |\n')
+              .get('n1') == 1127)]
     for name, good in cases:
         print('  %-62s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good
     print('SR-CAS RUN SELFTEST: %s' % ('PASS' if ok else 'FAIL'))
