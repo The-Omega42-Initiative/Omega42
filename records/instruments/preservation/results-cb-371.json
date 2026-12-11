@@ -1,0 +1,143 @@
+{
+  "checks": 3,
+  "omega": 5.153775207320113e+47,
+  "searchYears": 1.63313281343325e+27,
+  "RT": 0.59218686907472,
+  "entropy": 65.05837715533804,
+  "barrier": [
+    9.544924598987867,
+    13.635606569982668
+  ],
+  "blocks": [
+    {
+      "b": 1,
+      "states": 3,
+      "work": 300
+    },
+    {
+      "b": 2,
+      "states": 9,
+      "work": 450
+    },
+    {
+      "b": 4,
+      "states": 81,
+      "work": 2025
+    },
+    {
+      "b": 5,
+      "states": 243,
+      "work": 4860
+    },
+    {
+      "b": 10,
+      "states": 59049,
+      "work": 590490
+    },
+    {
+      "b": 20,
+      "states": 3486784401,
+      "work": 17433922005
+    },
+    {
+      "b": 25,
+      "states": 847288609443,
+      "work": 3389154437772
+    },
+    {
+      "b": 50,
+      "states": 7.178979876918526e+23,
+      "work": 1.4357959753837052e+24
+    },
+    {
+      "b": 100,
+      "states": 5.153775207320113e+47,
+      "work": 5.153775207320113e+47
+    }
+  ],
+  "rows": [
+    {
+      "p": 0.5,
+      "steps": 10100,
+      "seconds": 0.000010099999999999998,
+      "freeEnergyPerStep": 0
+    },
+    {
+      "p": 0.55,
+      "steps": 955.0000000867345,
+      "seconds": 9.550000000867342e-7,
+      "freeEnergyPerStep": -0.11883455086077806
+    },
+    {
+      "p": 0.6,
+      "steps": 490.0000000000002,
+      "seconds": 4.9e-7,
+      "freeEnergyPerStep": -0.24011111288961662
+    },
+    {
+      "p": 0.7,
+      "steps": 248.12500000000003,
+      "seconds": 2.4812500000000006e-7,
+      "freeEnergyPerStep": -0.5017586671164072
+    },
+    {
+      "p": 0.8,
+      "steps": 166.11111111111106,
+      "seconds": 1.6611111111111122e-7,
+      "freeEnergyPerStep": -0.8209453173275273
+    }
+  ],
+  "normal": 4.9e-7,
+  "slow": 0.005000484994772243,
+  "gateRatio": 10205.071417902538,
+  "gateBarrier": 8.1813639419896,
+  "targetProbability": [
+    0.9997847038601073,
+    0.9999999536276089,
+    0.999999999990014
+  ],
+  "gaps": [
+    70.05837715533804,
+    75.05837715533804,
+    80.05837715533804
+  ],
+  "depthExample": [
+    {
+      "k": 0,
+      "degeneracy": 4374
+    },
+    {
+      "k": 1,
+      "degeneracy": 1458
+    },
+    {
+      "k": 2,
+      "degeneracy": 486
+    },
+    {
+      "k": 3,
+      "degeneracy": 162
+    },
+    {
+      "k": 4,
+      "degeneracy": 54
+    },
+    {
+      "k": 5,
+      "degeneracy": 18
+    },
+    {
+      "k": 6,
+      "degeneracy": 6
+    },
+    {
+      "k": 7,
+      "degeneracy": 2
+    },
+    {
+      "k": 8,
+      "degeneracy": 1
+    }
+  ],
+  "scope": "Constructed reversible birth-death chain, reflecting 0 and absorbing target for first passage, edge rates both multiplied by same gate factor; not calibrated protein model."
+}
