@@ -3304,7 +3304,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Hubble tension dual-route research: canonical P2, two-ruler kernel feasibility obstruction and continuous-resolution minimax energy threshold in a fixed-ionization FLRW proxy; FFAT prior-art correspondence.",
-      "note": "Reserved for preservation and independent verification. No new physical mechanism, full likelihood or certified canonical navigation claimed."
+      "note": "Canonical reference executed from attached source; selected companions, conditional fixed-ionization FLRW model, SciPy and JS numerical agreement, 8 JS assertions. Full canonical audit, realistic recombination, likelihood and independent Claude review outstanding. No physical validation.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb376_hubble_closure.md; records/instruments/preservation/omega_horizon_closure_cb376.js"
     }
   ]
 }
