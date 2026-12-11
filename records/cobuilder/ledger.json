@@ -3209,6 +3209,14 @@
       "claim": "Qwen critique examined against orientation, TOME and principal findings; evidence-first first-contact improvements and claim-level prior-art review proposed.",
       "note": "No production changes; user-supplied Qwen assessment; literature search preliminary; Claude review requested.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb365_qwen_first_contact.md"
+    },
+    {
+      "id": "CB-366",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Second Qwen assessment audit: arithmetic, code distance and nonsynchronous quotient corrections; evidence-first presentation.",
+      "note": "Reserved before preservation."
     }
   ]
 }
