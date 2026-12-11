@@ -1,0 +1,40 @@
+{
+  "angular_fixed_omega_m": {
+    "s": 0.9843014839281927,
+    "ruler_reduction_percent": 1.5698516071807278,
+    "uniform_fraction": 0.0311505887367578,
+    "required_ratio": 1.9843014839281927,
+    "three_bin_max": 1.6479671018852475,
+    "three_bin_feasible": false,
+    "critical_peak_fraction": 0.06951343541463124,
+    "onset_z": 2471.539324029634,
+    "closure_ratio": 0.9999999999999999
+  },
+  "desi_inverse_ladder": {
+    "s": 0.9448054333484529,
+    "ruler_reduction_percent": 5.51945666515471,
+    "uniform_fraction": 0.10734269311524214,
+    "required_ratio": 1.9448054333484528,
+    "three_bin_max": 1.6479671018852475,
+    "three_bin_feasible": false,
+    "critical_peak_fraction": 0.22655017354810963,
+    "onset_z": 2555.4387892136206,
+    "closure_ratio": 0.9999999999999999
+  },
+  "fixed_geometry": {
+    "s": 0.9232876712328768,
+    "ruler_reduction_percent": 7.6712328767123195,
+    "uniform_fraction": 0.14753987614937114,
+    "required_ratio": 1.9232876712328768,
+    "three_bin_max": 1.6479671018852475,
+    "three_bin_feasible": false,
+    "critical_peak_fraction": 0.3022598096712109,
+    "onset_z": 2604.059352531848,
+    "closure_ratio": 1
+  },
+  "three_bin_threshold": {
+    "max3": 1.6479671018852475,
+    "s_max": 0.6479671018852475,
+    "min_reduction_percent": 35.203289811475244
+  }
+}

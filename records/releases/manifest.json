@@ -507,7 +507,7 @@
    "VERIFIED COMPUTATION": 43
   },
   "stp_entries": 82,
-  "snca_reports": 59
+  "snca_reports": 60
  },
  "dimensions": {
   "integrity": "SHA256SUMS at the release tag; the build verifies it (tools/build/pipe.sh, SUMS OK)",

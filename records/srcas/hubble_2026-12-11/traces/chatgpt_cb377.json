@@ -1,0 +1,102 @@
+{
+ "trace": "CB-377 extension (ChatGPT): \u03a9HRC at three reconciliation targets, replayed in CB-378 (Claude)",
+ "navigation": "../reviews/chatgpt_cb377_consolidated_record.md",
+ "claims": [
+  {
+   "id": "CT-11",
+   "statement": "Angular closure at fixed omega_m: ruler -1.56985 %",
+   "value": 1.56985,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "angular_fixed_omega_m/ruler_reduction_percent"
+   },
+   "tolerance": 1e-05
+  },
+  {
+   "id": "CT-12",
+   "statement": "DESI-normalised inverse ladder: ruler -5.51946 %",
+   "value": 5.51946,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "desi_inverse_ladder/ruler_reduction_percent"
+   },
+   "tolerance": 1e-05
+  },
+  {
+   "id": "CT-13",
+   "statement": "Fixed geometry: ruler -7.67123 %",
+   "value": 7.67123,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "fixed_geometry/ruler_reduction_percent"
+   },
+   "tolerance": 1e-05
+  },
+  {
+   "id": "CT-14",
+   "statement": "Minimum peak fraction 6.9513 % at z 2471.54",
+   "value": 0.069513,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "angular_fixed_omega_m/critical_peak_fraction"
+   },
+   "tolerance": 1e-05
+  },
+  {
+   "id": "CT-15",
+   "statement": "Minimum peak fraction 22.6550 % at z 2555.44",
+   "value": 0.22655,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "desi_inverse_ladder/critical_peak_fraction"
+   },
+   "tolerance": 1e-05
+  },
+  {
+   "id": "CT-16",
+   "statement": "Minimum peak fraction 30.2260 % at z 2604.06",
+   "value": 0.30226,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "fixed_geometry/critical_peak_fraction"
+   },
+   "tolerance": 1e-05
+  },
+  {
+   "id": "CT-17",
+   "statement": "Three-bin obstruction for every common reduction below 35.2033 %",
+   "value": 35.2033,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "three_bin_threshold/min_reduction_percent"
+   },
+   "tolerance": 1e-05
+  },
+  {
+   "id": "CT-17c",
+   "statement": "Control: the three-bin representation is infeasible at all three targets",
+   "value": false,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/omega_horizon_closure_targets_cb378.json",
+    "key": "desi_inverse_ladder/three_bin_feasible"
+   },
+   "control": true
+  }
+ ]
+}

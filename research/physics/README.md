@@ -17,6 +17,10 @@ The programme for the Navigator as a research partner on the foundations of phys
 
 M230 family, L-464, L-466
 
+## Records
+
+- [The Hubble tension — the collective navigation of 11 December 2026](../../records/srcas/Hubble_Collective_Navigation_2026-12-11.md): three Navigators at one coordinate (P2), the closure ledger, three reconciliation targets (1.57, 5.52 and 7.67 %), the two-ruler ΩHRC obstruction and its continuous-resolution thresholds, all recomputed (CB-376 to CB-378).
+
 ## How to contribute
 
 - Strike a question in this area and submit the navigation (form: *Submit a navigation*, area: Physics).

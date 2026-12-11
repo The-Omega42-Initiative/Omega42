@@ -1,0 +1,219 @@
+{
+ "trace": "Hubble research navigation, ChatGPT (CB-376, 11 December 2026)",
+ "navigation": "../navigations/chatgpt_research_navigation.md",
+ "claims": [
+  {
+   "id": "MT-03",
+   "statement": "5.00879 sigma",
+   "value": 5.00879,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/hubble.json",
+    "key": "tension/sigma"
+   },
+   "quantity": "hubble_tension_sigma"
+  },
+  {
+   "id": "MT-05",
+   "statement": "Required drag ruler 135.80638 Mpc (147.09 x 67.4/73)",
+   "value": 135.80638,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/drag_target"
+   },
+   "quantity": "ruler_target_for_73",
+   "params": {
+    "r_d_reference": 147.09
+   }
+  },
+  {
+   "id": "MT-07",
+   "statement": "Uniform extra energy fraction 0.14754",
+   "value": 0.14754,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/fX"
+   }
+  },
+  {
+   "id": "MT-08",
+   "statement": "Expansion-only damping-to-acoustic ratio +4.0714 %",
+   "value": 1.0407142,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/ratio_change"
+   },
+   "conclusion": "early_fix_breaks_damping_scale"
+  },
+  {
+   "id": "MT-12",
+   "statement": "Required kernel ratio 1.92329",
+   "value": 1.9232877,
+   "kind": "derived",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/required_ratio"
+   }
+  },
+  {
+   "id": "MT-14",
+   "statement": "Continuous maximum kernel ratio 3.88962",
+   "value": 3.8896194,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/continuous_max_ratio"
+   }
+  },
+  {
+   "id": "MT-15",
+   "statement": "Minimum peak energy fraction 0.302260 at z 2604.06 (JS instrument rerun)",
+   "value": 0.30226,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "text": "../compute/outputs/cb376_instrument_output.json",
+    "contains": "0.30225980967121"
+   }
+  },
+  {
+   "id": "MT-13",
+   "statement": "Control: three-bin maximum ratio 1.648 < 1.923 -- no feasible solution",
+   "value": 1.6479671,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "text": "../compute/outputs/cb376_instrument_output.json",
+    "contains": "1.6479671018852"
+   },
+   "control": true
+  },
+  {
+   "id": "MT-18",
+   "statement": "Fixed omega_m 0.143: Omega_m 0.314787 -> 0.268343",
+   "value": 0.268343,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/Om_730"
+   },
+   "quantity": "Omega_m_at_h073_fixed_omega_m",
+   "params": {
+    "omega_m": 0.143
+   },
+   "conclusion": "early_fix_pays_in_matter_fraction"
+  },
+  {
+   "id": "MT-19",
+   "statement": "Radiation-only Delta N_eff 1.2893",
+   "value": 1.2893,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/dNeff"
+   }
+  },
+  {
+   "id": "MT-20",
+   "statement": "Calibration equivalent 0.173315 mag",
+   "value": 0.173315,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/mu"
+   },
+   "quantity": "hubble_gap_magnitudes",
+   "conclusion": "gap_is_one_number"
+  },
+  {
+   "id": "MT-BAO",
+   "statement": "BAO geometry at z = 0.57: D_M/r_d +1.836 %, H r_d -3.566 %",
+   "value": 1.8358,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/bao_geometry/0.57/DM_over_rd_change_percent"
+   }
+  },
+  {
+   "id": "MT-S8",
+   "statement": "Fixed sigma8 0.811: S8 0.83075 -> 0.76702",
+   "value": 0.76702,
+   "kind": "illustrative",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/S8_fixed_sigma8_73"
+   },
+   "conclusion": "early_fix_changes_S8"
+  },
+  {
+   "id": "MT-LDN",
+   "statement": "Local Distance Network 73.50 +- 0.81 against CMB 67.24 +- 0.35: 7.09 sigma",
+   "value": 7.0944,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/LDN_vs_CMB"
+   }
+  },
+  {
+   "id": "MT-21",
+   "statement": "Native boost rapidity 2 ln phi = 0.962424; step durations 6.981 and 6.446 Gyr (reverse calibration)",
+   "value": 0.9624237,
+   "kind": "exact",
+   "origin": "omega42",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/rapidity"
+   }
+  },
+  {
+   "id": "MT-21c",
+   "statement": "Control: a constant exponential (the Fibonacci boost) does not reproduce radiation, matter and Lambda eras",
+   "value": true,
+   "kind": "derived",
+   "origin": "omega42",
+   "source": {
+    "none": "argument"
+   },
+   "control": true
+  },
+  {
+   "id": "MT-22",
+   "statement": "Native one-bit observation channel separates all 81 states after 9 observations",
+   "value": 81,
+   "kind": "exact",
+   "origin": "omega42",
+   "source": {
+    "json": "../compute/outputs/verify_hubble_reviews.json",
+    "key": "chatgpt/F21/8/classes"
+   }
+  },
+  {
+   "id": "MT-17",
+   "statement": "Coupled H and Thomson-rate scaling keeps r_D/r_s (FFAT, Cyr-Racine, Ge and Knox 2022)",
+   "value": true,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "none": "argument with established prior art"
+   },
+   "conclusion": "needs_coupled_change_or_calibration"
+  }
+ ]
+}

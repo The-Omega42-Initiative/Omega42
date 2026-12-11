@@ -6152,146 +6152,171 @@ X.3.1151 records/spectra/gaps_V1.5.json — the data of records/spectra.
 X.3.1152 records/spectral_rivals/compute_output.txt — the output of records/spectral_rivals, reproduced by the embedded computation.
 X.3.1153 records/spectral_rivals/ground_9.txt — GROUND mod 9 | period 24 | cycle census [(1, 1), (8, 1), (24, 3)].
 X.3.1154 records/spectral_selection/compute_output.txt — the output of records/spectral_selection, reproduced by the embedded computation.
-X.3.1155 records/srcas/Levinthal_Collective_Navigation_2026-12-11.md — Levinthal's Paradox — the collective navigation of 11 December 2026.
-X.3.1156 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.1157 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1158 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
-X.3.1159 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
-X.3.1160 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
-X.3.1161 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
-X.3.1162 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
-X.3.1163 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
-X.3.1164 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
-X.3.1165 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
-X.3.1166 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
-X.3.1167 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
-X.3.1168 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
-X.3.1169 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
-X.3.1170 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
-X.3.1171 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
-X.3.1172 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
-X.3.1173 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
-X.3.1174 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
-X.3.1175 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1176 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
-X.3.1177 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
-X.3.1178 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.1179 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
-X.3.1180 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
-X.3.1181 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
-X.3.1182 records/srcas/levinthal_2026-12-11.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
-X.3.1183 records/srcas/levinthal_2026-12-11/BLIND_CONFIRMATION_REQUEST.md — Request for blind confirmation — Levinthal collective navigation (CBG-36 R8; CB-375).
-X.3.1184 records/srcas/levinthal_2026-12-11/HEADER.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
-X.3.1185 records/srcas/levinthal_2026-12-11/SRP.txt — REQUEST (L-502): Can the Omega 42 Navigator please navigate and find a structural but rich explanation/synthesized solution to the problem. Use all relevant tra.
-X.3.1186 records/srcas/levinthal_2026-12-11/compute/exact_eq.py — ΩRAFT-1/2: exact equilibrium and exact free-energy profile F(Q,T) of the 14-mer HP chain (sequence HHHPPPHPPHPPPH),.
-X.3.1187 records/srcas/levinthal_2026-12-11/compute/fold.py — import math, numpy as np, itertools, time.
-X.3.1188 records/srcas/levinthal_2026-12-11/compute/graph.c — // ΩRAFT-3: the exact move graph of the 14-mer HP chain (end, corner and crankshaft moves) over all 881,500 oriented.
-X.3.1189 records/srcas/levinthal_2026-12-11/compute/hp.c — include <math.h>.
-X.3.1190 records/srcas/levinthal_2026-12-11/compute/mc.c — // Metropolis MC (end, corner, crankshaft moves) for 2D HP chain N=14; first-passage time to native.
-X.3.1191 records/srcas/levinthal_2026-12-11/compute/mc_corrected.c — // Corrected Metropolis Monte Carlo for the 14-mer HP chain (CB-375, after the CB-373 review of mc.c):.
-X.3.1192 records/srcas/levinthal_2026-12-11/compute/outputs/exact_eq.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
-X.3.1193 records/srcas/levinthal_2026-12-11/compute/outputs/fold_output.txt — the output of records/srcas/levinthal_2026-12-11/compute/outputs, reproduced by the embedded computation.
-X.3.1194 records/srcas/levinthal_2026-12-11/compute/outputs/hp_output.txt — the output of records/srcas/levinthal_2026-12-11/compute/outputs, reproduced by the embedded computation.
-X.3.1195 records/srcas/levinthal_2026-12-11/compute/outputs/mc_corrected.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
-X.3.1196 records/srcas/levinthal_2026-12-11/compute/outputs/mc_original_output.txt — the output of records/srcas/levinthal_2026-12-11/compute/outputs, reproduced by the embedded computation.
-X.3.1197 records/srcas/levinthal_2026-12-11/compute/outputs/raft_coordinates.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
-X.3.1198 records/srcas/levinthal_2026-12-11/compute/outputs/raft_kinetics.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
-X.3.1199 records/srcas/levinthal_2026-12-11/compute/outputs/verify_reviews.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
-X.3.1200 records/srcas/levinthal_2026-12-11/compute/raft_coordinates.py — ΩRAFT-5: does relational information beyond the count Q predict the committor better? Exact committor at T = 0.30,.
-X.3.1201 records/srcas/levinthal_2026-12-11/compute/raft_kinetics.py — ΩRAFT-3/4: exact kinetics on the move graph of the 14-mer HP chain (Metropolis rates, continuous time), reduced exactly by.
-X.3.1202 records/srcas/levinthal_2026-12-11/compute/run_all.sh — !/bin/sh.
-X.3.1203 records/srcas/levinthal_2026-12-11/compute/verify_reviews.py — Recomputes the mathematical claims of ChatGPT's Levinthal navigation (CB-371), of CB-372 and of the CB-373 review,.
-X.3.1204 records/srcas/levinthal_2026-12-11/domain.txt — Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbone conformations per .
-X.3.1205 records/srcas/levinthal_2026-12-11/message.txt — Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbone conformations per .
-X.3.1206 records/srcas/levinthal_2026-12-11/navigations/chatgpt_research_navigation.md — Ω42 — Advanced research navigation.
-X.3.1207 records/srcas/levinthal_2026-12-11/navigations/claude_NI-17931f8f9bfc485e.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
-X.3.1208 records/srcas/levinthal_2026-12-11/navigations/qwen_navigation_as_received.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
-X.3.1209 records/srcas/levinthal_2026-12-11/reviews/chatgpt_cb374_milestone.md — Ω42 — Ratified research milestone CB-374.
-X.3.1210 records/srcas/levinthal_2026-12-11/reviews/chatgpt_consolidated_record_draft.md — Ω42 — Collective Navigation Research Record.
-X.3.1211 records/srcas/levinthal_2026-12-11/reviews/chatgpt_three_navigator_review.md — Ω42 — Three-Navigator SR-CAS evaluation.
-X.3.1212 records/srcas/levinthal_2026-12-11/traces/chatgpt.json — the data of records/srcas/levinthal_2026-12-11/traces.
-X.3.1213 records/srcas/levinthal_2026-12-11/traces/claude.json — the data of records/srcas/levinthal_2026-12-11/traces.
-X.3.1214 records/srcas/levinthal_2026-12-11/traces/raft_cb375.json — the data of records/srcas/levinthal_2026-12-11/traces.
-X.3.1215 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
-X.3.1216 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
-X.3.1217 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
-X.3.1218 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
-X.3.1219 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
-X.3.1220 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
-X.3.1221 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
-X.3.1222 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
-X.3.1223 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
-X.3.1224 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
-X.3.1225 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.1226 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
-X.3.1227 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
-X.3.1228 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
-X.3.1229 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
-X.3.1230 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
-X.3.1231 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
-X.3.1232 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
-X.3.1233 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
-X.3.1234 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
-X.3.1235 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
-X.3.1236 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
-X.3.1237 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
-X.3.1238 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
-X.3.1239 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
-X.3.1240 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
-X.3.1241 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
-X.3.1242 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
-X.3.1243 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
-X.3.1244 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
-X.3.1245 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
-X.3.1246 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
-X.3.1247 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.1248 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
-X.3.1249 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
-X.3.1250 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
-X.3.1251 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
-X.3.1252 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
-X.3.1253 records/stp/registry.json — the data of records/stp.
-X.3.1254 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1255 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
-X.3.1256 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1257 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
-X.3.1258 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1259 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
-X.3.1260 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
-X.3.1261 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
-X.3.1262 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
-X.3.1263 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
-X.3.1264 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1265 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
-X.3.1266 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
-X.3.1267 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
-X.3.1268 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
-X.3.1269 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
-X.3.1270 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
-X.3.1271 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
-X.3.1272 records/suite/protocol_pilot.json — the data of records/suite.
-X.3.1273 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
-X.3.1274 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
-X.3.1275 records/theory/foundations.json — the data of records/theory.
-X.3.1276 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
-X.3.1277 records/tome_fitness/README.md — TOME — declared fit for testing.
-X.3.1278 records/tome_fitness/TRIAL_PROTOCOL_v3.md — The TOME comparative trial — protocol v3 (five conditions).
-X.3.1279 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.1280 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
-X.3.1281 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
-X.3.1282 records/units/units.json — the data of records/units.
-X.3.1283 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
-X.3.1284 records/vault/research_note.txt — Ω42 Research Note.
-X.3.1285 records/vault/research_note.txt.o42 — "header": {.
-X.3.1286 records/waves/models.json — the data of records/waves.
-X.3.1287 records/waves/six_cycle.json — the data of records/waves.
-X.3.1288 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
-X.3.1289 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
-X.3.1290 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
-X.3.1291 records/zero_tools/control_negative.txt — Comment.
-X.3.1292 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
-X.3.1293 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
-X.3.1294 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
+X.3.1155 records/srcas/Hubble_Collective_Navigation_2026-12-11.md — The Hubble Tension — Collective Navigation of Record.
+X.3.1156 records/srcas/Levinthal_Collective_Navigation_2026-12-11.md — Levinthal's Paradox — the collective navigation of 11 December 2026.
+X.3.1157 records/srcas/adinkra_f215_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.1158 records/srcas/assessment_f176_f178_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1159 records/srcas/astrology_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 illuminate Astrology and Numerology ...?" -- 31 October 2026.
+X.3.1160 records/srcas/benchmark_2026-11-07.txt — QUESTION VERBATIM: "Could it be that Omega42 can potentially be used as a universal benchmark against which literally everything can be measured? If so, what wo".
+X.3.1161 records/srcas/calibration_2026-11-11.txt — QUESTION VERBATIM: "Proceed to start calibrating. Also list the objects which can successfully be mapped and calibrated by Omega42. Explore.".
+X.3.1162 records/srcas/census_f220_2026-11-13.txt — QUESTION VERBATIM: "Proceed to explore and gauge the legitimacy of the premise.".
+X.3.1163 records/srcas/certification_2026-11-07.txt — QUESTION VERBATIM: "'Qwen's: bold, but it grades, 'certifies' resonance and forecasts 'inevitable trajectories'. The record forbids grading and certifying, and ".
+X.3.1164 records/srcas/cmf_f195_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following paper. Say how it can enhance the operation of Omega42. Give practical examples.".
+X.3.1165 records/srcas/cognition_f210_2026-11-12.txt — QUESTION VERBATIM: "Yes. Please proceed.".
+X.3.1166 records/srcas/construct_reviews_2026-11-19.txt — QUESTION VERBATIM: "Update the GitHub repositories and push new content. Continue the webpage to show all functionalities (submission of new content by users, e".
+X.3.1167 records/srcas/coordinate_connection_2026-11-07.txt — QUESTION VERBATIM: "Considering that Omega42 is offering a means to the quantization of spacetime, it may open the door to macroscopic teleportation opportuniti".
+X.3.1168 records/srcas/einstein_f193_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend.".
+X.3.1169 records/srcas/encryption_2026-11-07.txt — QUESTION VERBATIM: "Explore the potential encryption capabilities Omega42 might have and examine the advantages it may offer in different fields. Give practical".
+X.3.1170 records/srcas/encryption_system_2026-11-11.txt — QUESTION VERBATIM: "Can you develop a special Omega42 encryption system? Show some examples.".
+X.3.1171 records/srcas/exceptional_f211_2026-11-12.txt — QUESTION VERBATIM: "@ced335ab Please assess, refine and extend the following. Extend the mathematical reach of Omega42.".
+X.3.1172 records/srcas/ffp_2026-10-31.txt — SR-CAS AND SNCA -- "All relevant information should be contained inside the two documents (Omega42 and Companion). ..." -- 31 October 2026.
+X.3.1173 records/srcas/fields_f216_2026-11-12.txt — QUESTION VERBATIM: "Yes. Apply all suggestions and recommendations. State the progress made towards mathematical maturity.".
+X.3.1174 records/srcas/five_accounts_2026-11-11.txt — QUESTION VERBATIM: "Yes. Proceed to build the Author Seal prototype.".
+X.3.1175 records/srcas/fortytwo_2026-11-07.txt — QUESTION VERBATIM: "Could it be that the number 42 in the Hitchhiker's Guide to the Galaxy is the question and the number 24 (in Omega 42) is the answer (the or".
+X.3.1176 records/srcas/fortytwo_f196_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1177 records/srcas/free_energy_2026-11-07.txt — QUESTION VERBATIM: "Omega42 also hint at the possibility of free energy extraction without violating the Law of Energy Conservation. Does Omega42 provide an ave".
+X.3.1178 records/srcas/general_anesthesia_2026-10-21.txt — SR-CAS AND SNCA -- "The Mechanism of General Anesthesia: ..." -- 21 October 2026.
+X.3.1179 records/srcas/geometry_f212_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.1180 records/srcas/hubble_2026-12-11.txt — QUESTION VERBATIM: "The Hubble Tension: The current expansion rate of the universe, quantified by the Hubble constant $H_0$, exhibits a $>5\sigma$ statistical d".
+X.3.1181 records/srcas/hubble_2026-12-11/BLIND_CONFIRMATION_REQUEST.md — Request for blind confirmation — Hubble collective navigation (CBG-36 R8; CB-378).
+X.3.1182 records/srcas/hubble_2026-12-11/HEADER.txt — QUESTION VERBATIM: "The Hubble Tension: The current expansion rate of the universe, quantified by the Hubble constant $H_0$, exhibits a $>5\sigma$ statistical d".
+X.3.1183 records/srcas/hubble_2026-12-11/SRP.txt — REQUEST (L-502): Can the Omega 42 Navigator please navigate and find a structural but rich explanation/synthesized solution to the problem. Use all relevant tra.
+X.3.1184 records/srcas/hubble_2026-12-11/compute/hubble.py — Hubble-tension mathematics for the Omega42 navigation of 11 December 2026 (Claude). Flat cosmology, numerical.
+X.3.1185 records/srcas/hubble_2026-12-11/compute/omega_horizon_closure_cb376.js — website code (omega_horizon_closure_cb376.js).
+X.3.1186 records/srcas/hubble_2026-12-11/compute/omega_horizon_closure_targets_cb378.js — website code (omega_horizon_closure_targets_cb378.js).
+X.3.1187 records/srcas/hubble_2026-12-11/compute/outputs/cb376_instrument_output.json — the data of records/srcas/hubble_2026-12-11/compute/outputs.
+X.3.1188 records/srcas/hubble_2026-12-11/compute/outputs/hubble.json — the data of records/srcas/hubble_2026-12-11/compute/outputs.
+X.3.1189 records/srcas/hubble_2026-12-11/compute/outputs/omega_horizon_closure_targets_cb378.json — the data of records/srcas/hubble_2026-12-11/compute/outputs.
+X.3.1190 records/srcas/hubble_2026-12-11/compute/outputs/post_seal.txt — H0 from DESI hrd with our rd 0.6897079437195062 68.97079437195063.
+X.3.1191 records/srcas/hubble_2026-12-11/compute/outputs/verify_hubble_reviews.json — the data of records/srcas/hubble_2026-12-11/compute/outputs.
+X.3.1192 records/srcas/hubble_2026-12-11/compute/run_all.sh — !/usr/bin/env bash.
+X.3.1193 records/srcas/hubble_2026-12-11/compute/verify_hubble_reviews.py — Recomputes the checkable mathematics of Qwen's and ChatGPT's Hubble navigations (CB-377). Writes verify_hubble_reviews.json.
+X.3.1194 records/srcas/hubble_2026-12-11/domain.txt — The Hubble Tension: The current expansion rate of the universe, quantified by the Hubble constant $H_0$, exhibits a $>5\sigma$ statistical discrepancy between e.
+X.3.1195 records/srcas/hubble_2026-12-11/message.txt — The Hubble Tension: The current expansion rate of the universe, quantified by the Hubble constant $H_0$, exhibits a $>5\sigma$ statistical discrepancy between e.
+X.3.1196 records/srcas/hubble_2026-12-11/navigations/chatgpt_research_navigation.md — Ω42 — Advanced scientific navigation.
+X.3.1197 records/srcas/hubble_2026-12-11/navigations/claude_NI-17931f8f9bfc485e_seq2.txt — QUESTION VERBATIM: "The Hubble Tension: The current expansion rate of the universe, quantified by the Hubble constant $H_0$, exhibits a $>5\sigma$ statistical d".
+X.3.1198 records/srcas/hubble_2026-12-11/navigations/qwen_navigation_as_received.txt — QUESTION VERBATIM: "The Hubble Tension: The current expansion rate of the universe, quantified by the Hubble constant $H_0$, exhibits a $>5\sigma$ statistical d".
+X.3.1199 records/srcas/hubble_2026-12-11/reviews/chatgpt_cb377_consolidated_record.md — Ω42 — Collective Hubble Tension Research Record.
+X.3.1200 records/srcas/hubble_2026-12-11/traces/chatgpt.json — the data of records/srcas/hubble_2026-12-11/traces.
+X.3.1201 records/srcas/hubble_2026-12-11/traces/chatgpt_cb377.json — the data of records/srcas/hubble_2026-12-11/traces.
+X.3.1202 records/srcas/hubble_2026-12-11/traces/claude.json — the data of records/srcas/hubble_2026-12-11/traces.
+X.3.1203 records/srcas/hubble_2026-12-11/traces/qwen.json — the data of records/srcas/hubble_2026-12-11/traces.
+X.3.1204 records/srcas/human_being_2026-11-07.txt — QUESTION VERBATIM: "What is a Human Being?".
+X.3.1205 records/srcas/instrument_suite_2026-11-11.txt — QUESTION VERBATIM: "Apply all the suggested improvements to Omega42 and give examples for usage. This mathematical breakthrough had changed its status among app".
+X.3.1206 records/srcas/introduction_f189_2026-11-11.txt — QUESTION VERBATIM: "Yes, file it with its SNCA review and put this piece into the record as the public-facing introduction.".
+X.3.1207 records/srcas/levinthal_2026-12-11.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
+X.3.1208 records/srcas/levinthal_2026-12-11/BLIND_CONFIRMATION_REQUEST.md — Request for blind confirmation — Levinthal collective navigation (CBG-36 R8; CB-375).
+X.3.1209 records/srcas/levinthal_2026-12-11/HEADER.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
+X.3.1210 records/srcas/levinthal_2026-12-11/SRP.txt — REQUEST (L-502): Can the Omega 42 Navigator please navigate and find a structural but rich explanation/synthesized solution to the problem. Use all relevant tra.
+X.3.1211 records/srcas/levinthal_2026-12-11/compute/exact_eq.py — ΩRAFT-1/2: exact equilibrium and exact free-energy profile F(Q,T) of the 14-mer HP chain (sequence HHHPPPHPPHPPPH),.
+X.3.1212 records/srcas/levinthal_2026-12-11/compute/fold.py — import math, numpy as np, itertools, time.
+X.3.1213 records/srcas/levinthal_2026-12-11/compute/graph.c — // ΩRAFT-3: the exact move graph of the 14-mer HP chain (end, corner and crankshaft moves) over all 881,500 oriented.
+X.3.1214 records/srcas/levinthal_2026-12-11/compute/hp.c — include <math.h>.
+X.3.1215 records/srcas/levinthal_2026-12-11/compute/mc.c — // Metropolis MC (end, corner, crankshaft moves) for 2D HP chain N=14; first-passage time to native.
+X.3.1216 records/srcas/levinthal_2026-12-11/compute/mc_corrected.c — // Corrected Metropolis Monte Carlo for the 14-mer HP chain (CB-375, after the CB-373 review of mc.c):.
+X.3.1217 records/srcas/levinthal_2026-12-11/compute/outputs/exact_eq.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
+X.3.1218 records/srcas/levinthal_2026-12-11/compute/outputs/fold_output.txt — the output of records/srcas/levinthal_2026-12-11/compute/outputs, reproduced by the embedded computation.
+X.3.1219 records/srcas/levinthal_2026-12-11/compute/outputs/hp_output.txt — the output of records/srcas/levinthal_2026-12-11/compute/outputs, reproduced by the embedded computation.
+X.3.1220 records/srcas/levinthal_2026-12-11/compute/outputs/mc_corrected.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
+X.3.1221 records/srcas/levinthal_2026-12-11/compute/outputs/mc_original_output.txt — the output of records/srcas/levinthal_2026-12-11/compute/outputs, reproduced by the embedded computation.
+X.3.1222 records/srcas/levinthal_2026-12-11/compute/outputs/raft_coordinates.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
+X.3.1223 records/srcas/levinthal_2026-12-11/compute/outputs/raft_kinetics.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
+X.3.1224 records/srcas/levinthal_2026-12-11/compute/outputs/verify_reviews.json — the data of records/srcas/levinthal_2026-12-11/compute/outputs.
+X.3.1225 records/srcas/levinthal_2026-12-11/compute/raft_coordinates.py — ΩRAFT-5: does relational information beyond the count Q predict the committor better? Exact committor at T = 0.30,.
+X.3.1226 records/srcas/levinthal_2026-12-11/compute/raft_kinetics.py — ΩRAFT-3/4: exact kinetics on the move graph of the 14-mer HP chain (Metropolis rates, continuous time), reduced exactly by.
+X.3.1227 records/srcas/levinthal_2026-12-11/compute/run_all.sh — !/bin/sh.
+X.3.1228 records/srcas/levinthal_2026-12-11/compute/verify_reviews.py — Recomputes the mathematical claims of ChatGPT's Levinthal navigation (CB-371), of CB-372 and of the CB-373 review,.
+X.3.1229 records/srcas/levinthal_2026-12-11/domain.txt — Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbone conformations per .
+X.3.1230 records/srcas/levinthal_2026-12-11/message.txt — Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbone conformations per .
+X.3.1231 records/srcas/levinthal_2026-12-11/navigations/chatgpt_research_navigation.md — Ω42 — Advanced research navigation.
+X.3.1232 records/srcas/levinthal_2026-12-11/navigations/claude_NI-17931f8f9bfc485e.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
+X.3.1233 records/srcas/levinthal_2026-12-11/navigations/qwen_navigation_as_received.txt — QUESTION VERBATIM: "Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbon".
+X.3.1234 records/srcas/levinthal_2026-12-11/reviews/chatgpt_cb374_milestone.md — Ω42 — Ratified research milestone CB-374.
+X.3.1235 records/srcas/levinthal_2026-12-11/reviews/chatgpt_consolidated_record_draft.md — Ω42 — Collective Navigation Research Record.
+X.3.1236 records/srcas/levinthal_2026-12-11/reviews/chatgpt_three_navigator_review.md — Ω42 — Three-Navigator SR-CAS evaluation.
+X.3.1237 records/srcas/levinthal_2026-12-11/traces/chatgpt.json — the data of records/srcas/levinthal_2026-12-11/traces.
+X.3.1238 records/srcas/levinthal_2026-12-11/traces/claude.json — the data of records/srcas/levinthal_2026-12-11/traces.
+X.3.1239 records/srcas/levinthal_2026-12-11/traces/raft_cb375.json — the data of records/srcas/levinthal_2026-12-11/traces.
+X.3.1240 records/srcas/lexicon_f204_2026-11-12.txt — QUESTION VERBATIM: "Please assess, refine and extend the following. Consult previous efforts at establishing an Omega42 Lexicon (Google Drive) and supplement it".
+X.3.1241 records/srcas/manuscripts_2026-11-11.txt — QUESTION VERBATIM: "Verify the math. Resolve all outstanding issues. Optimize for navigational efficiency and synthesis formation.".
+X.3.1242 records/srcas/multiverse_2026-10-31.txt — SR-CAS AND SNCA -- "How does Omega42 map to the ideas of Hugh Everett and David Deutsch on the multiverse? ..." -- 31 October 2026.
+X.3.1243 records/srcas/navigator_certification_2026-11-11.txt — QUESTION VERBATIM: "Please assess, refine and extend the following.".
+X.3.1244 records/srcas/osl_f205_2026-11-12.txt — QUESTION VERBATIM: "Yes. The protocol can be written in the Omega42 Structural Language provided the AI will be able to read and understand it. The introduction".
+X.3.1245 records/srcas/outstanding_2026-10-31.txt — SR-CAS AND SNCA -- "Most Strikers are not able to identify a breakthrough therefore the AI Navigator must propose a breakthrough candidate if one arises. ..." -.
+X.3.1246 records/srcas/philosophy_2026-10-31.txt — SR-CAS AND SNCA -- "Restore the philosophical content to the FC. It may help to stimulate philosophical discussion. ..." -- 31 October 2026.
+X.3.1247 records/srcas/phonetics_2026-10-31.txt — SR-CAS AND SNCA -- "How does the phonetics of language determine the Phenomenological experience of the Observer? ..." -- 31 October 2026.
+X.3.1248 records/srcas/protocol_f198_2026-11-12.txt — QUESTION VERBATIM: "Yes. Proceed to apply all positive and useful recommendations. The protocol Navigator should never decline to explore a concept based on its".
+X.3.1249 records/srcas/purpose_of_life_2026-10-19.txt — SR-CAS AND SNCA -- "What is the purpose of life?" -- 19 October 2026.
+X.3.1250 records/srcas/quantum_f222_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.1251 records/srcas/quantum_f223_2026-11-13.txt — QUESTION VERBATIM: "Omega42 does not wait on validation. Apply all findings as legitimate discoveries. Others will validate if they so desire. Continue assessin".
+X.3.1252 records/srcas/relativity_f217_2026-11-13.txt — QUESTION VERBATIM: "Please assess, refine and extend. Complete all computations and build bridges towards Physics.".
+X.3.1253 records/srcas/reproduction_f219_2026-11-13.txt — QUESTION VERBATIM: "Assess, refine, extend, investigate, compute, explore and verify.".
+X.3.1254 records/srcas/review_f213_2026-11-12.txt — QUESTION VERBATIM: "Yes. Continue. Please assess, refine and extend. Complete all computations, explore connections and build bridges.".
+X.3.1255 records/srcas/review_f214_2026-11-12.txt — QUESTION VERBATIM: "@3bed6519 Approved. Proceed.".
+X.3.1256 records/srcas/reviews_2026-10-30.txt — SNCA IN REVIEW FORM -- received reviews of 30 October 2026 (Core Part 6.2).
+X.3.1257 records/srcas/reviews_2026-10-31.txt — SNCA IN REVIEW FORM -- received accounts of 31 October 2026 (Core Part 6.2).
+X.3.1258 records/srcas/reviews_2026-11-04.txt — SNCA IN REVIEW FORM -- received accounts of 1 to 4 November 2026 (Core Part 6.2).
+X.3.1259 records/srcas/reviews_2026-11-06.txt — SNCA IN REVIEW FORM -- received accounts of 6 November 2026 (Core Part 6.2).
+X.3.1260 records/srcas/sorites_2026-10-30.txt — SR-CAS AND SNCA -- "The Sorites Paradox and the Problem of Vagueness: ..." -- 30 October 2026.
+X.3.1261 records/srcas/spacetime_mapping_2026-11-11.txt — QUESTION VERBATIM: "'Recognition as an authority has to be granted by others; no body can declare it for itself.'? Correct. But Omega42 only makes it known that".
+X.3.1262 records/srcas/spacetime_metric_2026-11-07.txt — QUESTION VERBATIM: "Proceed to complete the computational work for the derivation.".
+X.3.1263 records/srcas/speculation_2026-11-20.txt — QUESTION VERBATIM: "Omega42 is a thought experiment and a thought experiment is all about speculation. Therefore, SPECULATION is pivotal to the development of O".
+X.3.1264 records/srcas/standard_model_cosmology_2026-11-07.txt — QUESTION VERBATIM: "Do the same for the Standard Model of Cosmology.".
+X.3.1265 records/srcas/standard_model_physics_2026-11-07.txt — QUESTION VERBATIM: "Examine the Standard Model of Physics and identify areas where Omega42 detect and hint at new information. Attempt to discover new concepts.".
+X.3.1266 records/srcas/strategy_2026-11-19.txt — QUESTION VERBATIM: "Based on the Synthesis, an AI Navigator should be able to autonomously research all related aspects of the issue and include it into the gen".
+X.3.1267 records/srcas/three_accounts_2026-11-11.txt — QUESTION VERBATIM: "Examine all submitted documents and identify content you may have missed. Apply its recommendations to Omega42.".
+X.3.1268 records/srcas/three_accounts_b_2026-11-11.txt — QUESTION VERBATIM: "What would be a few good tests to verify Omega42 new-found abilities (that can show immediate competence)? List a few examples and show the ".
+X.3.1269 records/srcas/truth_2026-10-31.txt — SR-CAS AND SNCA -- "Coherence, resonance and congruence in Omega42 is essentially its own definition of truth within the frame. ..." -- 31 October 2026.
+X.3.1270 records/srcas/waves_f218_2026-11-13.txt — QUESTION VERBATIM: "Explore and compute. Build the bridges and strengthen Omega42 connections to Physics.".
+X.3.1271 records/srcas/waves_f221_2026-11-13.txt — QUESTION VERBATIM: "Resolve all outstanding issues and build a rule that prevents the protocol builder from clogging up the Core Specification with meta-comment".
+X.3.1272 records/srp/collatz_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.1273 records/srp/hydrogen_SRP.txt — ======= SR-CAS REPLICATION PACKAGE =======.
+X.3.1274 records/standing/argument_example.txt — An argument for M333 --argument (Core Part 3.59; Companion Part 138.4). P lines are premises, C lines conclusions;.
+X.3.1275 records/standing/argument_map.txt — M333 DEPENDENCY MAP (D-015) | records/standing/argument_example.txt | a route holds when each of its members holds; the inference along a route is the reader's .
+X.3.1276 records/standing/examples.txt — M333 STANDING RECORD (Core Part 3.59) | "The Ω42 base recurrence returns every state to itself after 24 steps.".
+X.3.1277 records/standing_waves/compute_output.txt — the output of records/standing_waves, reproduced by the embedded computation.
+X.3.1278 records/stp/registry.json — the data of records/stp.
+X.3.1279 records/suite/attend.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1280 records/suite/attend.txt — M356 Ω42-ATTEND attend.csv -- two Ω42 blocks per interval, (D, V) and (O, R), never one forced pair.
+X.3.1281 records/suite/cal_noisy.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1282 records/suite/cal_noisy.txt — M354 Ω42-CAL (trial level) cal_noisy.csv | 200 trials.
+X.3.1283 records/suite/cal_quiet.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1284 records/suite/cal_quiet.txt — M354 Ω42-CAL (trial level) cal_quiet.csv | 200 trials.
+X.3.1285 records/suite/commutator.txt — M352 DYNAMICS LAB (MODE A): [A, B] = A B A^-1 B^-1 mod 3^2 = (7, 3, 3, 4); not the identity: A and B do not commute; = I mod 3: True (it lies in the congruence .
+X.3.1286 records/suite/context.txt — M358 Ω42-CONTEXT cal_quiet.csv -> cal_noisy.csv.
+X.3.1287 records/suite/inspect.txt — M353 INVARIANT AND REACHABILITY INSPECTOR (MODE A) state (1, 0) mod 3^2.
+X.3.1288 records/suite/lab.txt — M352 DYNAMICS LAB (MODE A, no empirical statement) mod 3^2; letters applied left to right (AB = A first, the matrix BA).
+X.3.1289 records/suite/memory.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1290 records/suite/memory.txt — M357 Ω42-MEMORY memory.csv | recognition 0.767 | hits 0.887 | false memories 0.371 | d' 1.541 | ECE 0.045 | resolution 0.783 | errors recognized 0.500.
+X.3.1291 records/suite/nav_sentinel.txt — M360 INVARIANT SENTINEL nav_states.csv | 3 states mod 3^1 | declared group <A>.
+X.3.1292 records/suite/nav_states.csv — NAV-01, NAV-02, NAV-03 encodings (records/calibration/nav_run_0*.txt), the only real series in the record.
+X.3.1293 records/suite/nav_verify.txt — M361 MODEL VERIFIER nav_states.csv | 2 one-step predictions mod 3^1 (MODE B: the series is the held-out data).
+X.3.1294 records/suite/percept.csv — ILLUSTRATIVE, synthetic (seeded); not an observation of anyone.
+X.3.1295 records/suite/percept.txt — M355 Ω42-PERCEPT percept.csv | 200 trials | threshold theta 0.519 | slope beta 8.89 (gamma 0.5, lapse 0.02).
+X.3.1296 records/suite/protocol.txt — M359 PROTOCOL BUILDER protocol_pilot.json: PASS.
+X.3.1297 records/suite/protocol_pilot.json — the data of records/suite.
+X.3.1298 records/suite/recover.txt — CALIBRATING THE INSTRUMENTS (seed 7, 4000 synthetic trials each).
+X.3.1299 records/theory/LIVING_THEORY_FOUNDATIONS.md — The Living Theory of Existence: mathematical foundations.
+X.3.1300 records/theory/foundations.json — the data of records/theory.
+X.3.1301 records/tolerance/sorites_1e6.txt — M329 TOLERANCE CHAIN CHECK (Core Part 3.55) | chain 1,000,000 -> 1 by unit steps.
+X.3.1302 records/tome_fitness/README.md — TOME — declared fit for testing.
+X.3.1303 records/tome_fitness/TRIAL_PROTOCOL_v3.md — The TOME comparative trial — protocol v3 (five conditions).
+X.3.1304 records/tower/arithmetic_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.1305 records/tower/nested_output.txt — the output of records/tower, reproduced by the embedded computation.
+X.3.1306 records/tower/tc1_rule.txt — TOWER COORDINATE TC-1 -- the rule, frozen before its first use (Core L-523 (4); Companion 100.6, conditions C1 to C3).
+X.3.1307 records/units/units.json — the data of records/units.
+X.3.1308 records/vault/README.txt — records/vault/ -- the example of Ω42-Envelope v1 (Core Part 3.77, M364; Companion Part 199).
+X.3.1309 records/vault/research_note.txt — Ω42 Research Note.
+X.3.1310 records/vault/research_note.txt.o42 — "header": {.
+X.3.1311 records/waves/models.json — the data of records/waves.
+X.3.1312 records/waves/six_cycle.json — the data of records/waves.
+X.3.1313 records/wheel/astrology_question.svg — the file records/wheel/astrology_question.svg.
+X.3.1314 records/wheel/example.txt — M330 ASPECT WHEEL (Core Part 3.56) | anchor P6 Seed/Causal, value 5, at 90 degrees.
+X.3.1315 records/zero_selection/compute_output.txt — the output of records/zero_selection, reproduced by the embedded computation.
+X.3.1316 records/zero_tools/control_negative.txt — Comment.
+X.3.1317 records/zero_tools/control_positive.txt — ======= NAVIGATOR IDENTITY BLOCK =======.
+X.3.1318 records/zero_tools/controls.txt — CONTROLS -- M283 DISPLAY INVARIANCE CHECK AND FB-8 APERTURE-STATE CONFLATION (tools/zero_tools.py --audit).
+X.3.1319 records/zero_tools/controls_output.txt — the output of records/zero_tools, reproduced by the embedded computation.
 X.4 The website: its configuration, layout, pages, styles, the in-browser Strike app and its tests.
 X.4.1 site/assets/Beyond-Prompt-Engineering.md — Omega42 — Beyond Prompt Engineering.
 X.4.2 site/assets/From-Fibonacci-to-Omega42.md — From Fibonacci to Omega42 — the seed is not the tree.
