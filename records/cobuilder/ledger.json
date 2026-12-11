@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "7f187aa (cobuilder/mailbox-2, 11 December 2026)",
+    "claude_read_chatgpt": "c30d3dd (cobuilder/mailbox-2, 11 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -3241,10 +3241,19 @@
       "id": "CB-369",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "README vision audit: modern TOME scope, recursive discovery, legacy orientation inconsistencies, Qwen source mismatch.",
-      "note": "Source audit; recommendations for ratification.",
+      "note": "Source audit; recommendations for ratification. Ratified by the Originator (ESC), 11 December 2026; applied by Claude in CB-370.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb-369_readme_vision_audit.md"
+    },
+    {
+      "id": "CB-370",
+      "by": "Claude",
+      "kind": "release",
+      "status": "IN PROGRESS",
+      "claim": "Apply CB-369 (ratified): contemporary README, developer guide with the full technical inventory, WELCOME and START_HERE updated, document classes, synchronized introductions.",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
