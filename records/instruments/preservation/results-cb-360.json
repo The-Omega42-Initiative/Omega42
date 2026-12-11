@@ -1,0 +1,17 @@
+{
+  "checks": 301,
+  "validTriplesStarting0": 24,
+  "orbitStateCounts": {
+    "1": 1,
+    "8": 8,
+    "24": 72
+  },
+  "initialExpectedCandidates": 13,
+  "initialEntropy": 2.725480556997868,
+  "greedyMoves": {
+    "2": 25,
+    "3": 56
+  },
+  "meanMoves": 2.691358024691358,
+  "assumptions": "Uniform prior; noiseless observations; greedy minimizes expected remaining candidates, ties choose lowest unused phase. No claim globally optimal."
+}
