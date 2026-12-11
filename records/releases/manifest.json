@@ -449,6 +449,14 @@
    "level": "B",
    "level_source": "declared",
    "date": "2026-11-27"
+  },
+  {
+   "id": "CA-55",
+   "title": "CA-55: collective navigation — the strike boundary, the assessment vector and the multiplier as an attribute (11 December 2026; RATIFIED by ESC, 11 December 2026, \"Apply all recommendations for Omega42 improvement\"; CB-374, CB-375)",
+   "status": "RATIFIED",
+   "level": "B",
+   "level_source": "declared",
+   "date": null
   }
  ],
  "approval": {
@@ -483,7 +491,8 @@
    "CA-51",
    "CA-52",
    "CA-53",
-   "CA-54"
+   "CA-54",
+   "CA-55"
   ],
   "pending_esc": []
  },
@@ -498,7 +507,7 @@
    "VERIFIED COMPUTATION": 43
   },
   "stp_entries": 82,
-  "snca_reports": 58
+  "snca_reports": 59
  },
  "dimensions": {
   "integrity": "SHA256SUMS at the release tag; the build verifies it (tools/build/pipe.sh, SUMS OK)",

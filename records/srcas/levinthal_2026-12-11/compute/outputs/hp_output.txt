@@ -1,0 +1,11 @@
+conformations=110188 pairs=36
+N=14 conformations(sym-reduced)=110188 sequences=16384 designable(unique GS)=386 (2.36%)
+structures that are unique GS of >=1 sequence: 130 (0.12% of conformations)
+max designability Ns=17 at conformation 62828; moves:RURDDLDLULUUR
+designability histogram Ns:count -> 1:34 2:44 3:16 4:16 5:8 6:6 9:1 10:2 13:1 17:2 
+mean gap: highly designable structure 1.000 vs all designable 1.000
+best sequence for it: HHHPPPHPPHPPPH E_native=-5 gap=1
+designed seq HHHPPPHPPHPPPH GS E=-5 unique=yes corr(E,Q)=-0.727
+  Q:count:<E>:minE  0/7:80688:-0.04:-2  1/7:25177:-0.63:-3  2/7:3794:-1.27:-3  3/7:461:-2.00:-4  4/7:48:-2.62:-4  5/7:19:-3.32:-4  7/7:1:-5.00:-5  
+random(non-designing) seq PHPHHHPPPPHHPP GS E=-3 unique=no corr(E,Q)=-0.569
+  Q:count:<E>:minE  0/7:80688:-0.03:-2  1/7:25177:-0.50:-3  2/7:3794:-0.82:-3  3/7:461:-0.88:-3  4/7:48:-0.94:-3  5/7:19:-0.84:-1  7/7:1:-1.00:-1  

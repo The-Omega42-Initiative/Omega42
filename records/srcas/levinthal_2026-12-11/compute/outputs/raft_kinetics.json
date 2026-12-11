@@ -1,0 +1,98 @@
+{
+ "oriented_states": 881500,
+ "symmetry_classes": 110188,
+ "directed_edges": 7568824,
+ "neighbour_relation_symmetric": true,
+ "connected_components": 1,
+ "committor_T0.30_by_Q": {
+  "0": {
+   "classes": 80688,
+   "q_weighted_mean": 0.0,
+   "q_min": 0.0,
+   "q_max": 0.0,
+   "q_weighted_sd": 0.0
+  },
+  "1": {
+   "classes": 25177,
+   "q_weighted_mean": 0.0476,
+   "q_min": 0.0,
+   "q_max": 0.8909,
+   "q_weighted_sd": 0.0711
+  },
+  "2": {
+   "classes": 3794,
+   "q_weighted_mean": 0.088,
+   "q_min": 0.0,
+   "q_max": 0.987,
+   "q_weighted_sd": 0.1284
+  },
+  "3": {
+   "classes": 461,
+   "q_weighted_mean": 0.1087,
+   "q_min": 0.0004,
+   "q_max": 0.9869,
+   "q_weighted_sd": 0.1482
+  },
+  "4": {
+   "classes": 48,
+   "q_weighted_mean": 0.2185,
+   "q_min": 0.0058,
+   "q_max": 0.9986,
+   "q_weighted_sd": 0.3256
+  },
+  "5": {
+   "classes": 19,
+   "q_weighted_mean": 0.1999,
+   "q_min": 0.0132,
+   "q_max": 0.9996,
+   "q_weighted_sd": 0.3162
+  },
+  "7": {
+   "classes": 1,
+   "q_weighted_mean": 1.0,
+   "q_min": 1.0,
+   "q_max": 1.0,
+   "q_weighted_sd": 0.0
+  }
+ },
+ "Q_partition_strong_lumpability_T0.30": {
+  "0": {
+   "exactly_lumpable": false,
+   "max_spread_of_exit_rate": 6.0
+  },
+  "1": {
+   "exactly_lumpable": false,
+   "max_spread_of_exit_rate": 5.0
+  },
+  "2": {
+   "exactly_lumpable": false,
+   "max_spread_of_exit_rate": 4.0
+  },
+  "3": {
+   "exactly_lumpable": false,
+   "max_spread_of_exit_rate": 3.0713
+  },
+  "4": {
+   "exactly_lumpable": false,
+   "max_spread_of_exit_rate": 2.107
+  },
+  "5": {
+   "exactly_lumpable": false,
+   "max_spread_of_exit_rate": 1.0713
+  },
+  "7": {
+   "exactly_lumpable": true,
+   "max_spread_of_exit_rate": 0.0
+  }
+ },
+ "mfpt_from_unfolded_equilibrium_Q0": {
+  "0.15": 10562000.0,
+  "0.2": 190870.0,
+  "0.25": 19817.0,
+  "0.3": 5504.0,
+  "0.35": 2950.1,
+  "0.45": 2333.3,
+  "0.6": 3315.0,
+  "0.8": 5356.2
+ }
+}

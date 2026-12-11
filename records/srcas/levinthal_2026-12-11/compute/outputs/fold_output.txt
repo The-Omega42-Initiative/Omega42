@@ -1,0 +1,23 @@
+== L1 Levinthal arithmetic ==
+3^100 = 5.1538e+47
+Omega*tau0 = 5.154e+34 s = 1.633e+27 yr
+ratio T_search/tau_fold: 5.15e+40 5.15e+37
+kT(300K)= 0.5962 kcal/mol; dG/kT: -8.39 -25.16
+Boltzmann native population at dG=-5: 0.9997722445244134
+S_conf = N ln3 = 109.861 k_B -> 65.49 kcal/mol T*S at 300K
+states searched per residue in 1 ms at 1e13/s: 1.0e+10 => log3(1e10)= 20.96 residues' worth of blind search
+
+== L1b Zwanzig-Szabo-Bagchi biased search (exact birth-death MFPT) ==
+U=0 kcal/mol (0.00 kT): MFPT = 2.590e+32 s = 8.21e+24 yr
+U=0.5 kcal/mol (0.84 kT): MFPT = 1.335e+12 s = 4.23e+04 yr
+U=1 kcal/mol (1.68 kT): MFPT = 1.696e-01 s
+U=1.5 kcal/mol (2.52 kT): MFPT = 2.118e-08 s
+U=2 kcal/mol (3.35 kT): MFPT = 1.522e-11 s
+U=3 kcal/mol (5.03 kT): MFPT = 6.578e-13 s
+bias needed for 1 ms: 1.127 kcal/mol = 1.89 kT per residue; total bias 112.7 kcal/mol
+bias needed for 1 us: 1.342 kcal/mol = 2.25 kT
+
+== L2 Random Energy Model: glass vs folding ==
+roughness dE=10 kcal/mol: Tg = 339.5 K
+roughness dE=15 kcal/mol: Tg = 509.2 K
+roughness dE=20 kcal/mol: Tg = 679.0 K

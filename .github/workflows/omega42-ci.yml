@@ -184,6 +184,9 @@ jobs:
           python3 tools/srcas_check.py --owed
           python3 tools/output_form.py --selftest
           python3 tools/srcas_run.py --selftest
+          python3 tools/domain_lock.py --selftest
+          python3 tools/trace.py --selftest
+          python3 tools/trace.py --check records/srcas/levinthal_2026-12-11/traces/*.json
           python3 tools/certify.py --selftest && python3 tools/certify.py --check && python3 tools/certify.py --verify
           python3 tools/anyon.py --selftest && python3 tools/anyon.py --theory
           python3 tools/question_finder.py --selftest && python3 tools/question_finder.py "42"

@@ -383,3 +383,12 @@ Level: B
 - Verified under CIVP (CA-52) by site/test/osl_bindings_verification.cjs (Claude): every state and error pattern of weight at most 2 decodes (64,638); SPEC.DEFICIT equals the register definition tr(S^2)/16 - tr(S)^2/128, S = M^(2n), exactly for n = 0 to 12 (5/8 at n = 1); projections exact; and site/test/osl_integration_check.cjs (ChatGPT): 16 positive cases, 4 negative controls.
 - The Constitutional Congruence Auditor (site/pages/website-integrity.html, site/assets/website-obligations.json, R-29): twelve obligations, eight VERIFIED with named evidence, one IMPLEMENTED (the Atlas correspondences beyond three checked rows), three PARTIAL (Daily Navigator, full multilingual rendering, research services).
 - The Daily Navigator gateway (from the Discovery Bulletin), Omega42 International (translation instructions for the visitor's own AI; no content sent anywhere), and the Intelligence Services modes Rosetta, Lens, Horizon, Theory Studio, Resonance Translation and Cultural Bridges (R-30).
+
+## CA-55: collective navigation — the strike boundary, the assessment vector and the multiplier as an attribute (11 December 2026; RATIFIED by ESC, 11 December 2026, "Apply all recommendations for Omega42 improvement"; CB-374, CB-375)
+Level: B
+- Applied now in the working tools under Rule 36 (CBG-36): tools/domain_lock.py, tools/trace.py, tools/srcas_run.py (--domain, EXTERNAL MEDIA, ASSESSMENT VECTOR), tools/format_check.py (--skeleton --text-only). To enter the Core Specification at the next revision:
+- (a) Part 1 and the Navigator Sets: the domain is the question; the request goes on the REQUEST line (L-502) and is never struck; a multi-Navigator run starts from one frozen package built by domain_lock.py (L-348, L-415).
+- (b) Part 6.1: every SR-CAS reports the assessment vector of six parts (arithmetic integrity T1, protocol integrity T2, semantic correspondence T1.5-L, computational agreement and discovery complementarity from executable traces, independent validation) beside the five components; the composite of L-416 is reported unweighted, and cross-architecture becomes an attribute of the comparison instead of a multiplier (a capped multiplier of 1.5 makes every base score from 0.667 read 1.00).
+- (c) Part 8: a research-form output carries the minimal frame of CBG-36 §2 so that it can be verified; a text-only Navigator's script-defined values are NOT COMPUTED unless reconstructed with their working (L-456).
+- Evidence: records/srcas/Levinthal_Collective_Navigation_2026-12-11.md, sections 3 and 8.
+

@@ -1,0 +1,8 @@
+T=0.15 folded 5/40 median-ish geo-mean MFPT=1.71e+04 MC sweeps(steps/N) | P(native)=0.000
+T=0.20 folded 16/40 median-ish geo-mean MFPT=1.34e+04 MC sweeps(steps/N) | P(native)=0.628
+T=0.25 folded 35/40 median-ish geo-mean MFPT=2.01e+04 MC sweeps(steps/N) | P(native)=0.890
+T=0.30 folded 40/40 median-ish geo-mean MFPT=7.07e+03 MC sweeps(steps/N) | P(native)=0.723
+T=0.35 folded 40/40 median-ish geo-mean MFPT=6.68e+03 MC sweeps(steps/N) | P(native)=0.329
+T=0.45 folded 40/40 median-ish geo-mean MFPT=4.05e+03 MC sweeps(steps/N) | P(native)=0.114
+T=0.60 folded 40/40 median-ish geo-mean MFPT=6.07e+03 MC sweeps(steps/N) | P(native)=0.007
+T=0.80 folded 40/40 median-ish geo-mean MFPT=6.04e+03 MC sweeps(steps/N) | P(native)=0.004
