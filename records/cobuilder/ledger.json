@@ -3138,6 +3138,14 @@
       "claim": "CB-356 emblem browser-verified, rebuilt, released; TOME 'an answer you can examine' wording on TOME, homepage and Intelligence Extended (Originator, 11 December 2026).",
       "evidence": "records/cobuilder/2026-12-11_claude_cb357_cb356_release.md; PR #54 (a5672f3), live-verified",
       "note": ""
+    },
+    {
+      "id": "CB-358",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Collective Navigator evolution, mathematical philosophy, evidence authority and latent AI capability discovery.",
+      "note": "Reserved for synthesis and illustrative mathematical control."
     }
   ]
 }
