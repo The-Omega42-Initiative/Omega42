@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "6507196 (cobuilder/mailbox-2, 10 December 2026)",
+    "claude_read_chatgpt": "6bd33be (cobuilder/mailbox-2, 11 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -3098,10 +3098,19 @@
       "id": "CB-353",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "100 authored HTML templates screened at PR52 snapshot; on-principle hierarchy survives but public wording inconsistent; prioritized positive reframing and Scientific Appendix gateway proposed.",
-      "note": "Live web fetch failed; source text audit, generated content/visuals not fully inspected. Claude review requested; no production edits.",
+      "note": "Live web fetch failed; source text audit, generated content/visuals not fully inspected. Claude review requested; no production edits. Ratified by the Originator (ESC), 11 December 2026, with the instruction to apply it verbatim and keep one AI notice only, in small print at the foot of the front page; applied by Claude in CB-354.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb353_tone_and_principle_audit.md"
+    },
+    {
+      "id": "CB-354",
+      "by": "Claude",
+      "kind": "release",
+      "status": "IN PROGRESS",
+      "claim": "Apply CB-353 (ratified): CBG-32, homepage identity and journey, Scientific Appendix gateway, page reframing per the crosswalk, one AI notice.",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
