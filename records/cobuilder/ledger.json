@@ -3126,8 +3126,9 @@
       "by": "ChatGPT",
       "kind": "release",
       "status": "IN PROGRESS",
-      "claim": "Originator requested sequential emblem line illumination, stronger pulse and full-screen display.",
-      "note": "Reserved before implementation."
+      "claim": "Sequential coloured drawing beam, stronger smooth pulse and fullscreen/fallback implemented in PR54, three source files.",
+      "note": "Source committed; browser/CI/build and deployment pending; Claude review requested. Initial PR mergeable false.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb356_emblem.md; PR #54"
     }
   ]
 }
