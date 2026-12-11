@@ -421,6 +421,18 @@ TUTOR = ('Teach me the Omega42 curriculum step by step, using the attached Omega
          'the curriculum has no exercises for it yet. Let me ask questions, repeat lessons or explore related ideas. When I stop, give '
          'me a short progress record I can paste into a new conversation to continue. If you cannot run code, say so and work by hand.')
 
+# The Academy crosswalk (CB-367, CB-368): where each lesson connects to an established field, and what a learner can do afterwards.
+CROSSWALK = [
+    ('Number theory', 'B02, B03, B05, I02, I03, I04', 'compute residues, Pisano periods and the golden norm, and explain why depth works over the 3-adic integers'),
+    ('Algebra', 'I01, I02, A01', 'work with 2×2 matrices over a residue ring, decide invertibility, and recognise when ℤ/9 is not a field'),
+    ('Graphs and networks', 'B07, I05, A06', 'read a state graph, find its orbits and connected structure, and carry a structure to a new domain'),
+    ('Information', 'I06, I09, A07', 'decide whether a set of observations determines a state, and count the states a reading leaves open'),
+    ('Coding theory', 'A07', 'compute a code\'s weight distribution and minimum distance and say how many errors it corrects'),
+    ('Dynamical systems', 'B05, B07, I07, A03', 'find periods, invariants and conserved quantities of a reversible map'),
+    ('Geometry', 'I05, A02', 'work in the 27-point affine space and compute a holonomy'),
+    ('Algorithms and verification', 'I11, I13, A10, A13', 'write and run an exhaustive check, and tell a proof from a census and a census from an example'),
+]
+
 def build_md(a):
     L = ['# Ω42 Academy — the Omega42 Curriculum', '',
          VERSION + '. Rendered by tools/curriculum.py. Exercises combine computed mathematical answers and explanatory checks; the tutor distinguishes the two.', '',
@@ -436,6 +448,8 @@ def build_md(a):
          'recompute, and if the difference remains, say so plainly. Explanations change with the learner; the mathematics does not. '
          'The learner\'s judgment of meaning and worth is theirs (the Aperture). Completing the curriculum gives the learner their own '
          'record of study. AI can make mistakes. Verify important information.', '']
+    L += ['## The Academy crosswalk', '', 'Where the lessons connect to established mathematics, and what you can do afterwards. These are learning outcomes, not claims of a better method.', '']
+    L += ['- **%s** (%s): %s.' % c for c in CROSSWALK] + ['']
     ls = lessons(a)
     for key, name, pre, desc in LEVELS:
         L += ['---', '', '## %s level' % name, '', desc, '']
@@ -477,6 +491,7 @@ def build_page(a):
             out.append('<article class="panel stack" id="%s"><h3>%s. %s</h3><p class="note">%s%s</p>%s<label style="display:flex;align-items:center;gap:.5rem"><input type="checkbox" class="learn-done" data-lesson="%s" style="width:auto;margin:0"> Completed</label></article>' % (
                 lid.lower(), lid, e(title), e(st), (' · %d exercise%s' % (len(ex), '' if len(ex) == 1 else 's')) if ex else '', body, lid))
         out.append('</div></section>')
+    out.append('<section class="stack" id="crosswalk"><h2>The Academy crosswalk</h2><p>Where the lessons connect to established mathematics, and what you can do afterwards. These are learning outcomes, not claims of a better method.</p><div style="overflow-x:auto"><table><tr><th>Field</th><th>Lessons</th><th>Afterwards you can</th></tr>%s</table></div></section>' % ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % (e(f), e(l), e(o)) for f, l, o in CROSSWALK))
     out += ['<section class="stack"><h2>Keeping it current</h2><p>The Academy and the <a href="lexicon.html">Lexicon and Glossary</a> are living documents. When new terminology arises, or a canonical or verified change alters what a lesson teaches, the Co-Builders update them in the same step (Co-Builder Guidelines, Living Lexicon directive). Each lesson states its status: canonical, verified research, proposed, or in preparation. Completing the Academy gives you your own record of study.</p></section>',
             "<script>(function(){var K='omega42-academy-progress',boxes=[].slice.call(document.querySelectorAll('.learn-done')),p=document.getElementById('learn-progress'),s=document.getElementById('learn-status');"
             "function load(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return []}}function save(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}"

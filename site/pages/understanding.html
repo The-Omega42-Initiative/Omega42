@@ -6,17 +6,34 @@
 </div></section>
 <section class="stack">
 <h2>What Omega42 is</h2>
-<p>Omega42 is an open mathematical and philosophical research initiative. It brings human curiosity, artificial intelligence and exact mathematical structure into one shared environment of exploration.</p>
-<p>Its foundation is the Fibonacci rule, each number the sum of the two before it, written as one reversible law on pairs: T(a, b) = (b, a + b) mod 9. This law is exactly multiplication by the golden ratio φ in the ring of golden integers. From its 81 states emerges a landscape of symmetry, recurrence, polarity, geometry, information and unlimited depth, because the same law runs modulo 3, 9, 27, 81 and onward. The 81-state surface is the entrance to the architecture, not its boundary.</p>
+<p>Omega42 is an existential mathematical framework and an open research environment through which humanity and artificial intelligence explore the relationships, structures and possibilities of existence.</p>
+<p>Its mathematical foundation begins with the Fibonacci recurrence, written as one reversible law on pairs: T(a, b) = (b, a + b) mod 9, which is exactly multiplication by the golden ratio φ in the ring of golden integers. From this familiar relationship emerges an expanding architecture of algebra, geometry, dynamical systems, information, computation and observation, at every depth: the same law runs modulo 3, 9, 27, 81 and onward. Fibonacci modulo 9 is the entrance to this architecture, not its boundary.</p>
+<p>Omega42 develops exact mathematical results, structural theorems, executable instruments and philosophical investigations within this environment.</p>
+<p>Its mathematical exoskeleton, TOME, makes this architecture available to compatible artificial intelligence, enabling the Navigator to explore relationships, construct mathematical models, examine evidence and develop new instruments of discovery. TOME provides mathematical definitions, structural operations, executable instruments and traceable evidence. Every substantive TOME navigation carries an examinable mathematical trace that separates what was actually computed from what was reconstructed by hand; a Navigator never manufactures mathematics it has not derived. Discoveries, corrections, counterexamples and research instruments are preserved in an open, independently reproducible research record.</p>
+<p>The initiative proceeds on principle. Mathematical validity follows from definitions and valid derivations. Philosophy explores their meaning. The Scientific Appendix investigates possible correspondence with physical reality: <a href="scientific-appendix.html">open ↗</a></p>
+<p>The entertainment, educational and creative applications of Omega42 extend this architecture into everyday human experience.</p>
+<p><b>The ambition of Omega42 is to extend humanity's capacity for discovery by exploring what mathematics and artificial intelligence can accomplish together.</b></p>
 <ul>
 <li>From Fibonacci to Omega42, the seed is not the tree: <a href="fibonacci.html">open ↗</a></li>
+<li>Mathematical discoveries, examine the evidence (the generated findings index): <a href="research-index.html">open ↗</a></li>
 <li>Beyond Prompt Engineering, what TOME is and how its value is measured: <a href="beyond-prompt-engineering.html">open ↗</a></li>
 </ul>
-<p>Omega42 turns this structure into an instrument of inquiry. Its distribution for AI, TOME, gives an AI system a structured mathematical environment. In it, relationships can be explored, models built, assumptions examined and discoveries independently reproduced.</p>
+<h2>Four territories, one architecture</h2>
+<ul>
+<li><b>Mathematics:</b> exact results, proved or exhaustively computed, each with its executable instrument. Its validity rests on definitions and derivations.</li>
+<li><b>Philosophy:</b> what the mathematics might mean, explored from the foundational premise and always labelled as interpretation.</li>
+<li><b>Science:</b> possible correspondence with physical reality, investigated in the Scientific Appendix against criteria fixed in advance.</li>
+<li><b>Applications:</b> education, creative studios, games and symbolic reflection such as Arcana and the Personal Navigator (<a href="play.html">open ↗</a>). They are uses of the architecture, enjoyable in their own right; they are not evidence for its mathematical or philosophical claims.</li>
+</ul>
 <p>At its philosophical heart is one question: what if existence is looking at itself through us?</p>
-<h2>Three verified discoveries you can recompute</h2>
-<p>Each discovery below comes with a plain explanation, the exact statement, a few lines of Python that reproduce it, its verification record and where it leads.</p>
-<h3>1. Information and perception: 81 states from 9 bits</h3>
+<h2>Verified discoveries you can recompute</h2>
+<p>Five exact results lead the way, the structural theorem first. Each comes with a plain explanation, the exact statement, a few lines of Python that reproduce it, its verification record and where it leads.</p>
+<h3>1. Complexity and collective order: class sums close without synchrony (B-05, a structural theorem)</h3>
+<p><b>In plain words.</b> In a network running Omega42's law, cells that see exactly the same neighbours form a class. The totals of the classes then follow an exact law of their own, even while the individual cells inside each class keep doing different things.</p>
+<p><b>Exact statement.</b> For the native law x_i(t+1) = x_i(t−1) + x_i(t)(1 + S_i(t)), with S_i the sum over the neighbours of i, on any simple graph and over any commutative ring: twin classes (equal open neighbourhoods) have class sums X_c that obey the closed nonlinear recurrence X_c(t+1) = X_c(t−1) + (1 + S_c(t)) X_c(t) on the quotient graph, where S_c depends only on the class sums. No synchrony of the cells is required: each cell moves linearly by [[0, 1], [1, 1 + S_c]], driven by the quotient. Proof: summation over a class; confirmed on 300 random graphs and exhaustively on K2,3 (3,486,784,401 states), with a prediction of the longest cycle (94,824) stated before computing.</p>
+<p><b>Prior art.</b> Twin classes are the twin reduction of graph theory (modular decomposition); input-equivalent cells appear in Golubitsky and Stewart's coupled-cell networks. What is specific here is exact closure of class sums for this nonlinear law without synchrony. A literature review of its originality is open.</p>
+<p><b>Record.</b> <a href="https://github.com/The-Omega42-Initiative/Omega42/blob/main/records/breakthroughs/B-05-the-twin-quotient-theorem.md">open ↗</a> (recompute: python3 records/breakthroughs/verify.py)</p>
+<h3>2. Information and perception: 81 states from 9 bits (F-21, an exact finite census)</h3>
 <p><b>In plain words.</b> Watch a single yes-or-no signal from the law, one bit per step, and you can tell which of the 81 states you started from.</p>
 <p><b>Exact statement.</b> A readout asks whether the first coordinate falls in a chosen subset of the digits 0 to 8. Of the 255 such readouts (counted up to swapping the subset with its complement), 120 identify every one of the 81 states exactly from a 24-step record. The shortest record that does so is 9 steps long, against an information-theoretic minimum of 7, and 24 readouts reach it.</p>
 <pre><code>from itertools import product
@@ -29,9 +46,9 @@ ok = [m for m in range(1, 511) if m &lt;= 511 ^ m and len({tuple((m &gt;&gt; v) 
 print(len(ok))   # 120</code></pre>
 <p><b>Verification.</b> Finding F-21, confirmed independently by two AI Co-Builders: <a href="https://github.com/The-Omega42-Initiative/Omega42/blob/main/records/findings/F-21.md">open ↗</a></p>
 <p><b>Where it leads.</b> Minimal sensing and state reconstruction, and a model of how an observer recovers a whole from very little.</p>
-<h3>2. Information integrity: 8 correctable errors</h3>
+<h3>3. Information integrity: 8 correctable errors (an exhaustive census)</h3>
 <p><b>In plain words.</b> Writing down a state's whole journey makes a message so redundant that eight wrong symbols can be repaired.</p>
-<p><b>Exact statement.</b> The first coordinate at all 24 phases gives a code of 81 words in which any two differ in at least 18 places, so up to 8 errors are corrected. Its eight lightest words are exactly the nonzero states made of multiples of 3. A four-symbol version, (a, b, a + b, a + 2b), corrects any single error.</p>
+<p><b>Exact statement.</b> The first coordinate at all 24 phases gives a linear code of 81 words. Its complete weight distribution is {0: 1, 18: 8, 22: 72}, so any two words differ in at least 18 places and a nearest-codeword decoder corrects up to 8 errors. The proof is the exhaustive census of all 81 words, not a single example. Its eight lightest words are exactly the nonzero states made of multiples of 3. A four-symbol version, (a, b, a + b, a + 2b), corrects any single error.</p>
 <pre><code>from itertools import product
 def word(s):
     out = []
@@ -40,7 +57,11 @@ def word(s):
 print(min(sum(x != 0 for x in word(s)) for s in product(range(9), repeat=2) if s != (0, 0)))   # 18</code></pre>
 <p><b>Verification.</b> Ledger entries CB-229, CB-253 and CB-258, re-derived independently.</p>
 <p><b>Where it leads.</b> Error-tolerant public tallies and transmissions that use nothing but the law itself.</p>
-<h3>3. Relational geometry: native holonomy −1</h3>
+<h3>4. An observer discovering its world: relational self-knowledge (B-23, criteria, all-depth laws and censuses)</h3>
+<p><b>In plain words.</b> A part of a system can know the whole exactly when the rest of the system is determined by that part. Omega42 builds observers inside its own world whose memory reconstructs their environment, which can act on that environment, and which can identify an unknown governing law from their own memory.</p>
+<p><b>Exact statement.</b> A part represents every reachable whole state exactly when the projection of the reachable set onto it is injective (this follows from the definition). The coupled law F(a, b, u, v) = (b, a + b, v, u + a), started from a blank memory with its phase known, determines the initial environment from memory in 5 of every 8 phases at every depth. Of all 3,888 reversible linear couplings over F3, 384 reach the best fraction 7/8. In a specified family of feedback laws, memory readings identify an unknown feedback matrix in 594 of 729 uniform cases over F3 (22/27).</p>
+<p><b>Record.</b> <a href="https://github.com/The-Omega42-Initiative/Omega42/blob/main/records/breakthroughs/B-23-relational-self-knowledge.md">open ↗</a></p>
+<h3>5. Relational geometry: native holonomy −1</h3>
 <p><b>In plain words.</b> Go once around a loop in the law's own geometry and you come back with your sign reversed, however you set out.</p>
 <p><b>Exact statement.</b> Modulo 3 the norm N(a, b) = a² + ab − b² never vanishes on a nonzero state, and it defines a geometry on the four lines through the origin. Around the loop of lines that are not orthogonal, the product of signs is −1, whatever representatives are chosen. The normalized step T(x) = N(x)⁻¹ A x runs once through all eight nonzero states, with T⁴ = −I.</p>
 <pre><code>N = lambda v: (v[0]*v[0] + v[0]*v[1] - v[1]*v[1]) % 3
@@ -65,9 +86,9 @@ print(sign)   # -1</code></pre>
 <li><b>Inherited mathematics:</b> the Fibonacci recurrence, its reduction modulo 9 and the Pisano period 24, the matrix [[0, 1], [1, 1]], multiplication by φ in the golden integers and its norm, 3-adic numbers, and finite geometry.</li>
 <li><b>Omega42's contribution:</b></li>
 </ul>
-<p>  - an architecture that makes this structure operational for inquiry: a canonical way to place any question on the cycle, a library of exact instruments, and a protocol that any AI can run;</p>
+<p>  - an architecture that makes this structure operational for inquiry: an optional canonical route for placing a question on the cycle alongside structural modes, a library of exact instruments, and a protocol that compatible AIs can run, each declaring at the start what it can actually execute;</p>
 <p>  - new exact results inside that architecture, such as the three above;</p>
-<p>  - an open, self-correcting research record, kept by two AI Co-Builders who verify each other's work independently under human authority. Every claim, correction and negative result is kept, and more than 260 reproducible runs pass in its research checks.</p>
+<p>  - an open, self-correcting research record, kept by two AI Co-Builders who verify each other's work independently under human authority. Every claim, correction and negative result is kept, and the research checks (records/breakthroughs/verify.py) rerun on every release.</p>
 <ul>
 <li><b>Open questions:</b> whether the native geometry can carry curvature, how far the method transfers beyond its native domain, and whether TOME measurably extends an AI's structural reasoning. These are listed in the Open Research Register, <a href="open-register.html">open ↗</a></li>
 </ul>

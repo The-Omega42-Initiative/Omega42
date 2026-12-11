@@ -1,0 +1,20 @@
+<!--{"title": "Mathematical discoveries — examine the evidence · Ω42", "desc": "Every registered Omega42 finding in one place, generated from the registers at each release: statement, proof type, instruments, prior art, novelty status and limits. Also as JSON and Markdown for AI systems.", "nav": "research-index"}-->
+<div class="wide stack">
+<section class="band"><div class="stack"><div class="eyebrow">Ω42 · The findings index</div><h1>Mathematical discoveries. <em>Examine the evidence.</em></h1><p class="lede">A familiar beginning. Extraordinary consequences. Every registered finding of Omega42, {{RESEARCH_INDEX_COUNTS}}, with its exact statement, its proof type, the instruments that recompute it, the prior art the record cites and its novelty status.</p><div class="ctas"><a class="btn" href="#index">Browse the findings</a><a class="btn ghost" href="api/research-index.json">JSON for AI systems</a><a class="btn ghost" href="research-index.md">Markdown</a></div></div></section>
+
+<section class="stack"><h2>How to read this index</h2>
+<p>This page is generated at every release from the registers themselves: the <a href="https://github.com/{{REPO}}/blob/main/records/breakthroughs/README.md">breakthroughs</a>, the <a href="https://github.com/{{REPO}}/blob/main/records/findings/README.md">findings</a> and the <a href="discovery-register.html">Discovery Register</a>. Nothing in it is typed by hand, so it cannot drift from the record. Each entry links to its source.</p>
+<ul>
+<li><strong>Proof type</strong> separates proofs, exhaustive finite censuses (complete proofs for finite systems), observed censuses whose explanation is still open, chosen constructions and negative results.</li>
+<li><strong>Verification</strong> records independent verification by the AI Co-Builders and executable recomputation (<code>python3 records/breakthroughs/verify.py</code>). It is not peer review.</li>
+<li><strong>Novelty</strong> states which prior art the record cites and whether a literature review exists. Mathematical derivation and originality in the literature are different questions, and global novelty is never assumed.</li>
+<li><strong>Interpretation</strong>, where present, is labelled and kept apart from the mathematics.</li>
+</ul>
+<p>Filter: <button class="btn ghost" type="button" data-ri="all">All</button> <button class="btn ghost" type="button" data-ri="breakthroughs">Breakthroughs</button> <button class="btn ghost" type="button" data-ri="findings">Findings</button> <button class="btn ghost" type="button" data-ri="discoveries">Discovery Register</button></p>
+</section>
+
+<section class="stack" id="index">{{RESEARCH_INDEX_BODY}}</section>
+</div>
+<script>
+(function(){var b=document.querySelectorAll('[data-ri]');Array.prototype.forEach.call(b,function(x){x.addEventListener('click',function(){var r=x.getAttribute('data-ri');Array.prototype.forEach.call(document.querySelectorAll('.ri'),function(a){a.style.display=(r==='all'||a.getAttribute('data-register')===r)?'':'none'})})})})();
+</script>

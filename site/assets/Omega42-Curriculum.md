@@ -13,6 +13,19 @@
 
 **For the AI tutor.** Teach in six moves: introduce, demonstrate, explore, assess, adapt, progress. Teach from this file and from the sources each lesson names; do not invent sources or results. Recompute every answer before confirming it. Keep the status of each lesson as stated; research lessons stand beside the canonical Core. Where your answer and the listed answer differ, recompute, and if the difference remains, say so plainly. Explanations change with the learner; the mathematics does not. The learner's judgment of meaning and worth is theirs (the Aperture). Completing the curriculum gives the learner their own record of study. AI can make mistakes. Verify important information.
 
+## The Academy crosswalk
+
+Where the lessons connect to established mathematics, and what you can do afterwards. These are learning outcomes, not claims of a better method.
+
+- **Number theory** (B02, B03, B05, I02, I03, I04): compute residues, Pisano periods and the golden norm, and explain why depth works over the 3-adic integers.
+- **Algebra** (I01, I02, A01): work with 2×2 matrices over a residue ring, decide invertibility, and recognise when ℤ/9 is not a field.
+- **Graphs and networks** (B07, I05, A06): read a state graph, find its orbits and connected structure, and carry a structure to a new domain.
+- **Information** (I06, I09, A07): decide whether a set of observations determines a state, and count the states a reading leaves open.
+- **Coding theory** (A07): compute a code's weight distribution and minimum distance and say how many errors it corrects.
+- **Dynamical systems** (B05, B07, I07, A03): find periods, invariants and conserved quantities of a reversible map.
+- **Geometry** (I05, A02): work in the 27-point affine space and compute a holonomy.
+- **Algorithms and verification** (I11, I13, A10, A13): write and run an exhaustive check, and tell a proof from a census and a census from an example.
+
 ---
 
 ## Beginner level

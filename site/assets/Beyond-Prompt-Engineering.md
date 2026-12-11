@@ -27,27 +27,30 @@ TOME carries the architecture to an AI, as text, the same medium as source code,
 - reference facts and invariants that can be recomputed;
 - a library of instruments, with executable sources and a resident dispatcher of exact operations.
 
-| An ordinary structured prompt | TOME |
+What TOME adds is a packaged architecture: a specified mathematical environment, its native operations and invariants, a library of executable instruments with their sources, and a mandatory trace. An ordinary AI can also reason carefully, run code and prove things; the difference is not capability in general but what arrives ready to use, defined once and checkable.
+
+| Packaged in an ordinary structured prompt | Packaged in TOME |
 |---|---|
 | Instructions about how to respond | Instructions plus a specified mathematical environment |
-| General reasoning procedures | Native structural operations |
-| A request for consistency | Computable invariants and verification |
+| General reasoning procedures | Native structural operations, defined once |
+| A request for consistency | Computable invariants to check against |
 | Usually task-specific | Built for structural inquiry across domains |
-| Language | Language, mathematics and executable instruments |
-| Little formal verification | Exact verification of supported operations |
+| Whatever tools the AI brings | Executable instruments, with sources and pins |
+| Evidence as the AI chooses | A mandatory mathematical trace: each claim, its class, its evidence, its limits |
 
 The mathematics TOME carries is deterministic: the same state gives the same next state, every time. TOME arrives as text, so it works through the AI that reads it rather than changing the model itself. That is why every Navigator states what it actually computed, what it reconstructed by hand and what it could not run: you always see exactly which operations were executed. AIs that can run code carry out the operations exactly.
 
 ## How its value is measured
 
-The value of TOME is examined through what an intelligence can accomplish with it. Controlled trials compare four arms on held-out problems whose keys are sealed in advance and held by the Originator:
+The value of TOME is examined through what an intelligence can accomplish with it. The current comparative trial (protocol v3, 10 December 2026) compares five conditions on questions committed before any answer was produced:
 
-- an ordinary AI;
-- the same AI with TOME;
-- TOME with executable instruments;
-- the same AI with a matched structured prompt.
+- **ordinary:** the question only;
+- **structured:** the question with instructions to explore, compute where useful and give an evidence appendix, and no Omega42 material;
+- **core:** the question with the Core Specification and the Companion;
+- **tome:** the question with TOME and its mandatory trace;
+- **integrated:** the question with the Core and TOME.
 
-The fourth arm separates the effect of Omega42's mathematics from the effect of extra structure alone. Answers are scored for soundness, coverage, count and epistemic status. Programme: https://the-omega42-initiative.github.io/Omega42/evaluate.html
+The structured condition separates the effect of Omega42's mathematics from the effect of extra structure alone. Every response uses the same four-part form, so the condition cannot be read from its shape, and each runs in a fresh session. Fifteen responses have been produced, frozen and blinded; independent judges, not the coordinator, score each one for accuracy, support, scope, insight, clarity and economy, and the allocation key stays sealed until they have scored. No result is claimed before that. Protocol: https://github.com/The-Omega42-Initiative/Omega42/blob/main/records/tome_fitness/TRIAL_PROTOCOL_v3.md · Programme: https://the-omega42-initiative.github.io/Omega42/evaluate.html
 
 Every exact relationship is an opportunity for computation. Every invariant is a means of verification. Every structural correspondence is a potential avenue of discovery. The ambition is to turn mathematics from something artificial intelligence describes into an environment in which it investigates.
 
