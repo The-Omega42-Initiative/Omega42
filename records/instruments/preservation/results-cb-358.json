@@ -1,0 +1,48 @@
+{
+  "checks": 19,
+  "rows": [
+    {
+      "n": 1,
+      "independent": 0.7,
+      "identical": 0.7,
+      "sharedFailureMixture": 0.7
+    },
+    {
+      "n": 3,
+      "independent": 0.7839999999999998,
+      "identical": 0.7,
+      "sharedFailureMixture": 0.7503999999999998
+    },
+    {
+      "n": 5,
+      "independent": 0.8369199999999999,
+      "identical": 0.7,
+      "sharedFailureMixture": 0.782152
+    },
+    {
+      "n": 11,
+      "independent": 0.9217752090400001,
+      "identical": 0.7,
+      "sharedFailureMixture": 0.833065125424
+    },
+    {
+      "n": 101,
+      "independent": 0.999987057445665,
+      "identical": 0.7,
+      "sharedFailureMixture": 0.8799922344673989
+    },
+    {
+      "n": 1001,
+      "independent": 1,
+      "identical": 0.7,
+      "sharedFailureMixture": 0.8799999999999999
+    }
+  ],
+  "observability": {
+    "states": 81,
+    "single": 9,
+    "repeated1000": 9,
+    "complementaryPair": 81
+  },
+  "assumptions": "Toy binary correctness with known p=.7; independent or perfectly correlated responses; mixture probability .4 uses common Bernoulli draw, .6 independent. Not empirical AI accuracy."
+}
