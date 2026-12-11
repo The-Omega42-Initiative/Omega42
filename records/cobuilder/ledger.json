@@ -3200,6 +3200,14 @@
       "claim": "Implement CB-363 (ratified): the Omega42 Personal Navigator (ΩPG) and a Play section (entertainment hub, new games).",
       "evidence": "records/cobuilder/2026-12-11_claude_cb364_personal_navigator_play.md; PR #58 (4371693), live-verified 11 December 2026",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-365",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Qwen ordinary-AI first-contact critique audit; distinguish established foundations, verified results, novelty, symbolic entertainment and TOME execution.",
+      "note": "Reserved for evidence and editorial recommendations."
     }
   ]
 }
