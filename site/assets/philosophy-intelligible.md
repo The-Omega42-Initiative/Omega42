@@ -44,7 +44,7 @@ The paper is written for anyone. Each chapter ends with a short **mathematical n
 - **Constructed:** an exact property of a model chosen for the purpose.
 - **Interpretive:** a philosophical reading, offered as a possibility.
 
-The mathematics shows what is possible inside precise worlds. It does not show that our world is one of them. That remains the open question of the Fibonacci Universe.
+The mathematics shows what is possible inside precise worlds. Whether our world is one of them is the central question of the Fibonacci Universe, and physical correspondence is explored in the Scientific Appendix.
 
 ## 1. The extraordinary fact of existence
 
@@ -126,14 +126,14 @@ Memory is not only a store of the past. It is the means by which successive part
 
 Knowledge in these worlds can come, go and return, while what is known never changes.
 
-An observer whose memory is part of the world itself, governed by the same reversible law, comes to know its whole environment, keeps that knowledge for five of every eight steps, loses it, and regains it. This holds at every depth.
+An observer whose memory is part of the world itself, governed by the same reversible law, and which knows where it is in the cycle, can reconstruct its whole environment from its memory in five of every eight steps, loses that ability, and regains it. This holds at every depth.
 
 Nothing is destroyed when the knowledge fades. The information has moved: from the memory into the relationship between memory and world. When the cycle turns, it returns.
 
 An observer that does not know where it is in time knows far less. At the second depth, its memory alone holds about 1.9 of the 6.3 bits it would otherwise hold. Knowing when one is turns out to be a large part of knowing what is.
 
 *Mathematical note.*
-- The internal observer F(a,b,u,v) = (b, a+b, v, u+a) has full knowledge in 5/8 of phases at every depth (CB-341, CB-343; B-23). Exact (constructed coupling).
+- The internal observer F(a,b,u,v) = (b, a+b, v, u+a) determines its environment from its memory in 5/8 of phases, with the phase known, at every depth (CB-341, CB-343; B-23). Exact (constructed coupling).
 - Without the phase, 1.89 of 6.34 bits (CB-343). Exact.
 
 ## 8. When a part can reconstruct the whole
@@ -166,7 +166,7 @@ Inquiry is an event within existence. Asking changes the situation in which the 
 
 The furthest step so far is from knowing a state to knowing a law.
 
-An observer that does not know the feedback law joining it to its world can discover that law from its own memory. When the law can be discovered at all, three or four readings suffice. When it cannot, no amount of waiting helps, because every candidate law produces exactly the same history. Over the whole uniform ensemble, 22 of every 27 combinations of starting world and unknown law can be discovered.
+An observer that does not know the feedback law joining it to its world can discover that law from its own memory. When the law can be discovered at all, three or four readings suffice. When it cannot, no amount of waiting helps, because two or more distinct candidate laws produce exactly the same history. Over the whole uniform ensemble, 22 of every 27 combinations of starting world and unknown law can be discovered.
 
 An observer that sees only a single number of an unknown linear law can predict every later reading after at most four readings. What it discovers is the law's action. The coordinates the law is written in are not observable, and no observation can recover them.
 
@@ -201,11 +201,11 @@ Omega42 can now build mathematical observers with several functional ingredients
 - action on the observed;
 - discovery of an unknown law.
 
-It has not built experience, and nothing in these models shows how experience could arise. A system that represents itself is not thereby a system that experiences itself.
+Experience is a further step, and naming that step precisely is the new question Omega42 brings: a system that represents itself and a system that experiences itself may be two different things.
 
 That is the question this paper leaves sharper than it found it: **what distinguishes a mathematical system capable of representing itself from a system capable of experiencing itself?**
 
-Omega42 does not claim to know. It offers a precise territory in which the functional side of the question can be studied, and a clear line where mathematics ends and the mystery of experience begins.
+Omega42 offers a precise territory in which the functional side of the question can be studied, and a clear line where mathematics ends and the mystery of experience begins.
 
 *Mathematical note.* The models of chapters 5 to 10 are exact for the functions named. Nothing in them is a model of subjective experience. Open.
 
@@ -234,7 +234,7 @@ It earns trust the way any instrument does, by being examinable. Every substanti
 - its evidence;
 - its limits.
 
-The answer may not conclude more than its trace supports. Whether the Navigator actually helps is being tested, not assumed. A five-condition comparative trial, with fresh sessions and blind independent judges, has been run and awaits its judgement.
+The answer may not conclude more than its trace supports. How much the Navigator helps is now being measured: a five-condition comparative trial, with fresh sessions and blind independent judges, has been run, and its judges will score it.
 
 The AI does not replace the person's judgment. It widens the person's aperture, and lets them check how.
 
@@ -259,12 +259,10 @@ The mathematics has shown, in precise worlds, that an observer within can:
 - act and still know;
 - discover some of its own laws, and know which it can never discover by waiting alone.
 
-Whether our world is such a world is not something mathematics alone can say. But the questions are now precise enough to be asked well, by anyone, with any question.
+Whether our world is such a world is the great question that mathematics, philosophy and science can now pursue together. The questions are precise enough to be asked well, by anyone, with any question.
 
 **What becomes possible when existence discovers the mathematical relationships through which it can understand itself?**
 
 We are not outside existence looking in. We are existence looking at itself — and learning how to see.
 
 **Existence. Looking at itself.**
-
-AI can make mistakes. Verify important information.

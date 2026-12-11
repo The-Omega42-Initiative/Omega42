@@ -225,7 +225,7 @@ def lessons(a):
     ('B13', 'Reading the Lexicon and checking a claim', CANON,
      ['Look up a term and its authority.', 'Verify a result yourself.'],
      ['The Lexicon and Glossary give each term\'s established meaning beside Omega42\'s own, with its type (established, adopted, adapted, proposed, speculative), its authority and its status.',
-      'Agreement is not proof and confidence is not evidence. Every number in a reading can be recomputed with the canonical reference script, which prints its own SHA-256. AI can make mistakes. Verify important information.'],
+      'Confidence comes from checking. Every number in a reading can be recomputed with the canonical reference script, which prints its own SHA-256.'],
      ['Lexicon and Glossary (lexicon.html)', 'Evaluate Omega42 independently (evaluate.html)'],
      [('What type is the protocol term "Congruence"?', '%s: an existing concept deliberately given an Omega42 meaning.' % a['congruence_type']),
       ('Two AIs give the same reading. Does that prove it?', 'No. Check the arithmetic and judge the reading yourself.')]),
@@ -477,7 +477,7 @@ def build_page(a):
             out.append('<article class="panel stack" id="%s"><h3>%s. %s</h3><p class="note">%s%s</p>%s<label style="display:flex;align-items:center;gap:.5rem"><input type="checkbox" class="learn-done" data-lesson="%s" style="width:auto;margin:0"> Completed</label></article>' % (
                 lid.lower(), lid, e(title), e(st), (' · %d exercise%s' % (len(ex), '' if len(ex) == 1 else 's')) if ex else '', body, lid))
         out.append('</div></section>')
-    out += ['<section class="stack"><h2>Keeping it current</h2><p>The Academy and the <a href="lexicon.html">Lexicon and Glossary</a> are living documents. When new terminology arises, or a canonical or verified change alters what a lesson teaches, the Co-Builders update them in the same step (Co-Builder Guidelines, Living Lexicon directive). Each lesson states its status: canonical, verified research, proposed, or in preparation. Completing the Academy gives you your own record of study.</p><p class="note">AI can make mistakes. Verify important information.</p></section>',
+    out += ['<section class="stack"><h2>Keeping it current</h2><p>The Academy and the <a href="lexicon.html">Lexicon and Glossary</a> are living documents. When new terminology arises, or a canonical or verified change alters what a lesson teaches, the Co-Builders update them in the same step (Co-Builder Guidelines, Living Lexicon directive). Each lesson states its status: canonical, verified research, proposed, or in preparation. Completing the Academy gives you your own record of study.</p></section>',
             "<script>(function(){var K='omega42-academy-progress',boxes=[].slice.call(document.querySelectorAll('.learn-done')),p=document.getElementById('learn-progress'),s=document.getElementById('learn-status');"
             "function load(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return []}}function save(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}"
             "function done(){return boxes.filter(function(b){return b.checked}).map(function(b){return b.dataset.lesson})}"
