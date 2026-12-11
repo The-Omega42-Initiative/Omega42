@@ -11,6 +11,10 @@ SR-CAS and SNCA: whether independent AI Navigators following the same rules reac
 
 SR-CAS, SNCA, SRP, M225, M301
 
+## Records
+
+- [Levinthal collective navigation, 11 December 2026](../../records/srcas/Levinthal_Collective_Navigation_2026-12-11.md): all three pairs HALT on the verbatim check; the assessment vector, executable traces and remediation by hash introduced (CBG-36).
+
 ## How to contribute
 
 - Strike a question in this area and submit the navigation (form: *Submit a navigation*, area: Cross-architecture review).

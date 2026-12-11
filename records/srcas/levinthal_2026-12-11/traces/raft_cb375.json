@@ -1,0 +1,135 @@
+{
+ "trace": "Joint ΩRAFT lattice investigation (CB-375, after CB-372 and CB-373)",
+ "navigation": "../../Levinthal_Collective_Navigation_2026-12-11.md",
+ "claims": [
+  {
+   "id": "R1-Peq",
+   "statement": "Exact equilibrium native population of the 14-mer at T = 0.15 is 0.988376 (not 0.000 as the finite-time MC showed)",
+   "value": 0.988376,
+   "kind": "equilibrium",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/exact_eq.json",
+    "key": "P_native/0.15"
+   },
+   "quantity": "hp14_exact_native_population_T015"
+  },
+  {
+   "id": "R2-Tf",
+   "statement": "Exact folding temperature (P_N = 1/2) of the 14-mer: 0.3193",
+   "value": 0.31926,
+   "kind": "equilibrium",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/exact_eq.json",
+    "key": "T_f_exact"
+   }
+  },
+  {
+   "id": "R3-barrier",
+   "statement": "Exact F(Q, T=0.30) has a barrier at Q = 4: 0.9455 above Q = 3 (0.6365) and Q = 5 (0.5970)",
+   "value": 0.9455,
+   "kind": "equilibrium",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/exact_eq.json",
+    "key": "F_Q/0.3/4"
+   }
+  },
+  {
+   "id": "R4-mfpt",
+   "statement": "Exact mean first-passage time from the unfolded ensemble is U-shaped: 2,333 at T = 0.45, 10,562,000 at T = 0.15",
+   "value": 10562000.0,
+   "kind": "kinetic",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/raft_kinetics.json",
+    "key": "mfpt_from_unfolded_equilibrium_Q0/0.15"
+   },
+   "quantity": "hp14_exact_mfpt_T015"
+  },
+  {
+   "id": "R5-lump",
+   "statement": "Q is not strongly lumpable in any class 0-5 at T = 0.30 (exit-rate spread up to 6.0)",
+   "value": false,
+   "kind": "exact",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/raft_kinetics.json",
+    "key": "Q_partition_strong_lumpability_T0.30/4/exactly_lumpable"
+   },
+   "conclusion": "coarse_coordinate_hides_kinetics"
+  },
+  {
+   "id": "R6-committor",
+   "statement": "Within Q = 4 the exact committor runs from 0.0058 to 0.9986",
+   "value": 0.9986,
+   "kind": "kinetic",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/raft_kinetics.json",
+    "key": "committor_T0.30_by_Q/4/q_max"
+   },
+   "conclusion": "coarse_coordinate_hides_kinetics"
+  },
+  {
+   "id": "R7-R2Q",
+   "statement": "Q explains 5.7 % of committor variance in the transition region; which native contacts are formed explains 87.1 %",
+   "value": 0.8707,
+   "kind": "kinetic",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/raft_coordinates.json",
+    "key": "R2_native_contact_signature/0"
+   }
+  },
+  {
+   "id": "R8-control",
+   "statement": "Control: energy alone explains 1.9 % of committor variance",
+   "value": 0.0192,
+   "kind": "kinetic",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/raft_coordinates.json",
+    "key": "R2_energy/0"
+   },
+   "control": true
+  },
+  {
+   "id": "R9-mc-corrected",
+   "statement": "Corrected MC (crankshaft reachable, 2e7 equilibration): finite-time occupancy at T = 0.45 is 0.0894 against the exact 0.0924",
+   "value": 0.0894,
+   "kind": "finite-time",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/mc_corrected.json",
+    "key": "0.45/finite_time_native_occupancy"
+   }
+  },
+  {
+   "id": "CB-372",
+   "statement": "Three-state networks with equal equilibrium and equal mean exit rate: MFPT 1 against 101 at w = 0.01",
+   "value": 101.0,
+   "kind": "kinetic",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "cb372/0.01/(0,2)"
+   },
+   "control": true
+  },
+  {
+   "id": "CB-373-eq",
+   "statement": "Exact equilibrium native population of the 14-mer at T = 0.15: 98.838 %",
+   "value": 0.98838,
+   "kind": "equilibrium",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/exact_eq.json",
+    "key": "P_native/0.15"
+   },
+   "quantity": "hp14_exact_native_population_T015",
+   "tolerance": 0.0001
+  }
+ ]
+}

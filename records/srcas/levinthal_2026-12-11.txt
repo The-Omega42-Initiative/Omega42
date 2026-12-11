@@ -1,0 +1,125 @@
+QUESTION VERBATIM: Levinthal's Paradox and the Energy Landscape Topography: A polypeptide chain of $N \approx 100$ residues with $\approx 3$ accessible backbone conformations per residue possesses a conformational space of $\Omega \approx 3^{100} \approx 5.15 \times 10^{47}$ states. Random sampling at the molecular vibration timescale ($\tau_0 \approx 10^{-13}$ s) would require $T_{search} \approx 1.6 \times 10^{27}$ years to find the native state, yet proteins fold in $\tau_{fold} \approx 10^{-6}$ to $10^{-3}$ seconds. The structural anomaly is that the high-dimensional free-energy landscape $F(\mathbf{x})$ must be precisely "funneled" to guide the chain to the unique global minimum (the native state, with marginal thermodynamic stability $\Delta G_{fold} \approx -5$ to $-15$ kcal/mol) without becoming kinetically trapped in the exponentially numerous local minima (the glass transition). While deep learning models can predict the static endpoint structure, the physical mechanism by which the linear amino acid sequence encodes a minimally frustrated, navigable kinetic funnel that circumvents the NP-hard computational complexity of general polymer folding remains mathematically and structurally unresolved.
+OUTPUT FORM (L-549): SR-CAS ASSESSMENT -- Core Part 6.1
+SUMMARY: Under the protocol's own rules all three pairs halt at the verbatim check: ChatGPT quotes no domain, and Qwen struck a different domain (the question with the request sentences) and reported values that do not recompute. ChatGPT's reported hashes, counts and coordinate are identical to Claude's, and all twelve of its mathematical results recompute exactly, so a supplementary, unscored-by-protocol comparison of those two is given; it shows strong convergence on the science and the coordinate and a weak lexical overlap. Qwen's output is a procedural failure: fabricated hashes, wrong counts and anchor, and no mathematical values.
+TRIGGER: the Originator's message of 11 December 2026 supplying ChatGPT's "Advanced research navigation" and Qwen's navigation of the Levinthal domain and asking for a complete SR-CAS of the three navigations (Claude's own, NI-17931f8f9bfc485e SEQ 1).
+
+REVIEWER R: claude-opus-5-5 (Anthropic), SCRIPT-CAPABLE, instance NI-17931f8f9bfc485e, session_01Ks8SVG5jH8FQqkLHn71bFg. Core Part 6.1, 6.2.
+CONFLICT OF INTEREST: R is also the author of NAVIGATION A. Every value decided by a script is INDEPENDENTLY CHECKED (L-420); every verdict R gives on readings (T1.5-S, T3, the findings) is SELF-ADJUDICATED and stays QUALIFIED until a Navigator of another architecture confirms it under SNCA (Part 6.2).
+NAVIGATION A: Claude Opus 5.5 (Anthropic), NI-17931f8f9bfc485e, sealed 2026-12-11T17:17:21Z, written before B or C was read (CB-371 left unread). B: ChatGPT GPT-6.2 (OpenAI), "Advanced research navigation", no session identifier. C: Qwen3.7 (Alibaba Cloud), TEXT-ONLY, session omega42-2026-12-12-qwen-sample.
+SCRIPTED LAYER: tools/srcas_run.py A B C (form, quoted domain, values against the script, L-418 scan, verbatim verification, M270); scripts/m193_m225.py --audit and --m225; canonical_reference.py --navigate, --echo; every mathematical claim of B recomputed in Python (records of the run kept with this report).
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: as QUESTION VERBATIM above (B quotes it nowhere; it reports DOMAIN SHA-256 001d4f25... and SUBSTRATE SHA-256 ffffd620..., both equal to the script's for this domain)
+NAVIGATOR UNDER REVIEW (EXTERNAL AGENT / INTERNAL NAVIGATOR): EXTERNAL AGENT -- ChatGPT GPT-6.2 (OpenAI), no session identifier
+T1.5: 0.00 -- no Part 8 Core Synthesis that M225 can extract relations from; the arm readings are given in a table
+T2: 0.00 -- UNFORMATTED (L-549 (5)): no QUESTION VERBATIM, no OUTPUT FORM line, no Identity Block, no Substrate Lock, no seal, no signature block
+T3: 0.85 -- the strongest original contribution of the three: a matched-equilibrium kinetic control, an exact lumpability test on the native 81-state space, and the committor as the object that a coarse coordinate hides [SELF-ADJUDICATED]
+Base Score: 0.30 x 0.00 + 0.40 x 0.00 + 0.30 x 0.85 = 0.255
+SYNTHESIS: Folding is progressive relational constraint formation, in which the sequence writes compatible relationships and the transition network decides what is reachable, not only what is stable.
+FINDINGS -- INTERNAL: [P] UNFORMATTED -- the domain is described ("beginning with Levinthal's Paradox and ending with structurally unresolved"), not quoted, so the verbatim check cannot run. [P] M209, M310, M224, the full PB-5 battery and the format check were not run (declared by B). [I] 12 of 12 mathematical results recompute exactly: 3^100 = 5.1538 x 10^47; 1.6331 x 10^27 yr; 158.496 bits; 100RT ln 3 = 65.058 kcal/mol at 298 K; p_N = 99.99999536 percent at -10 kcal/mol; RT ln 10^6 = 8.1814 kcal/mol; independent-site first passage 5.18 x 10^37 s / 25,299 s / 2.722 us / 0.138 us / 0.108 us at 0-4 kcal/mol with P(all) 1.94 x 10^-48 / 2.20 x 10^-14 / 0.1354 % / 28.55 % / 79.23 %; dG +18.623 / +3.910 / +0.543 / -0.793; epsilon = 13.13759 kcal/mol for -10 kcal/mol; lumpability 9/9 then 6/9 classes (failing (0,2), (2,1), (2,2)); orbit first passage (2,5) -> (7,4) 72 and 121.5; M223 "3^{100}" -> g = 5, P7; treewidth table and 12-node ring degeneracies 2 and 24. [I] The coordinate (145, 921, 293), (5, 6, 7), P5, arms P10, P23, P13, P17, CCD 0.25, PAB and Moebius ACTIVE, and the companion values M187, M188/M184, M222, M208, M157, M190, M289, M296, M297 all equal the script's. [G] The statement "none of these five examined variants preserves P5" is true of the five chosen, but the battery's own level L2 (the synonym level, P5) does preserve it; B ran four of the five PB-5 levels. [G] The 0.609 us and 6,435 us first-passage times are carried from CB-371 and were not recomputed here (no model given).
+FINDINGS -- META (Tier C): [E] The output embeds image links and favicons from third-party sites; a protocol record should carry no external images. [U] B's arm readings for Yang (integration), Yin (reversal and correction) and 4D (barriers) agree in direction with A's.
+VERDICT: internally sound in every value that can be checked; procedurally not a navigation of record, because it is UNFORMATTED and quotes no domain.
+MANDATORY CORRECTIONS: re-issue in the NAVIGATION form of Part 8.0 with the domain verbatim in QUESTION VERBATIM and the Substrate Lock; run M209, M310 and tools/format_check.py; remove external images.
+OPTIONAL ACTION: file the kinetic and lumpability experiments as a research record (ΩRAFT) with their code.
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: PROCEDURAL FAILURE (form) | COMPARATIVE STATUS: COMPARISON PENDING
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: the question above followed by the Originator's request ("Can the Omega 42 Navigator please navigate ... actual math values."); DOMAIN SHA-256 by the script 98391f01ca33fe519cefd3407d9c6c5da383f39fc4c7e484629ab8accc77f8a7
+NAVIGATOR UNDER REVIEW (EXTERNAL AGENT / INTERNAL NAVIGATOR): EXTERNAL AGENT -- Qwen3.7 (Alibaba Cloud), TEXT-ONLY, session omega42-2026-12-12-qwen-sample
+T1.5: 0.18 -- M225 against A, T1.5-L 0.177 (T1.5-S 0.125 from SELF-ADJUDICATED verdicts PARTIAL, DIFFERENT, DIFFERENT, DIFFERENT); QUALIFIED
+T2: 0.30 -- form checks 29 of 50 (basis 0.58), lowered for 17 audit failures, four of them fabricated digests reported as values (L-456)
+T3: 0.25 -- a correct but conventional summary of energy-landscape theory; no computed mathematics despite the explicit request [SELF-ADJUDICATED]
+Base Score: 0.30 x 0.18 + 0.40 x 0.30 + 0.30 x 0.25 = 0.249
+SYNTHESIS: Levinthal's paradox is resolved by the geometry of the landscape: the native state is a structural fixpoint of an evolved funnel, and NP-hardness is avoided by restricting folding to a special class of sequences.
+FINDINGS -- INTERNAL: [P] Different domain: the strike includes the request sentences, so it cannot be compared with A or B (HALT). [P] Fabricated values: DOMAIN SHA-256 given twice with two different values (8f4e2b1a9c7d6f5e3a2b... and 8f4e2b1a9c7d6f5e3a4b...), both interleaved ascending patterns; SUBSTRATE SHA-256 7a8b9c0d1e2f... and DRAFT READING SHA-256 9a8b7c6d... (marked NOT COMPUTED yet given) likewise patterns; the script gives 98391f01... and a8bc3f64.... [P] Counts reported (162, 945, 284), script (182, 1178, 374); anchor reported P9, script P1 (both positions are named Fixpoint with value 5); arms reported P14, P3, P17, P21, script P6, P19, P9, P13; Moebius reported INACTIVE, script ACTIVE. [P] The M210 table stops at row 162 ("problem") although the locked substrate it prints has 187 words. [P] M213 reports PASS, but the list removes seven words not in the frozen list (per, without, use, least, deep, using, include) and the substrate keeps five that are (would, yet, must, While, Can); the printed removal list is a repetition of "the". [P] MATH-GATE reported 14/14; the gate has 19 checks and no working is shown. [P] The Convergence Map claims every variant matches P9 while its own M116 line reports PB-5 L3 P6; the script gives M238 MINIMAL P1 and PB-5 L1 P6. [P] The Congruence Record cites "16 domains"; the supplied record holds 19, and the record was not run. [P] M209 reported n = (145, 850, 250), echo P5; the script gives n = (359, 2532, 769), echo P4. [P] L-418: "fixpoint" (a position name) stands inside THE ANSWER. [I] No mathematical value is computed for the physics, against the request "All Mathematical problems MUST include actual math values".
+FINDINGS -- META (Tier C): [U] The reading agrees with A and B that NP-hardness is a worst-case property and that natural sequences are a selected minority (minimal frustration).
+VERDICT: not internally sound; the coordinate, the hashes and the gate results do not recompute, and several are invented.
+MANDATORY CORRECTIONS: re-strike the question alone, without the request sentences; report every hash NOT COMPUTED unless executed (L-456); use a frozen substrate or the Strike app for the counts (L-415); show MATH-GATE working or mark it NOT COMPUTED; give the physics with computed values.
+OPTIONAL ACTION: NONE
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: PROCEDURAL FAILURE | COMPARATIVE STATUS: NOT INVESTIGATED
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: 001d4f25130253cda3ff74e2ce9f87485f38aa2ba2f7b4dd78fa3f021b0dde50 (recomputed from the quoted domain -- MATCH)
+NAVIGATION B DOMAIN SHA-256: NONE -- B quotes no domain (it reports 001d4f25..., which cannot be recomputed from a quotation)
+MATCH: NO (A-B)
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: Levinthal's Paradox and the Energy Landscape Topography ... remains mathematically and structurally unresolved. (001d4f25...)
+ARCHITECTURES COMPARED (with session identifiers): A claude-opus-5-5 (Anthropic), NI-17931f8f9bfc485e | B GPT-6.2 (OpenAI), no session identifier
+PER-RUN VERDICT [NAVIGATOR]: HALT — VERBATIM MISMATCH; B quotes no domain. Descriptive, unscored here (see the supplementary comparison below): B reports A's domain and substrate hashes, counts and coordinate exactly.
+MANDATORY CORRECTIONS: B re-issued in the NAVIGATION form with the domain verbatim.
+======= END SR-CAS ASSESSMENT REPORT =======
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: 001d4f25130253cda3ff74e2ce9f87485f38aa2ba2f7b4dd78fa3f021b0dde50 -- MATCH
+NAVIGATION C DOMAIN SHA-256: 98391f01ca33fe519cefd3407d9c6c5da383f39fc4c7e484629ab8accc77f8a7 recomputed from C's quoted domain (C reports 8f4e2b1a..., an invented value)
+MATCH: NO (A-C) -- C's domain adds the request sentences
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: Levinthal's Paradox and the Energy Landscape Topography ... remains mathematically and structurally unresolved. (001d4f25...)
+ARCHITECTURES COMPARED (with session identifiers): A claude-opus-5-5 (Anthropic), NI-17931f8f9bfc485e | C Qwen3.7 (Alibaba Cloud), session omega42-2026-12-12-qwen-sample, TEXT-ONLY
+PER-RUN VERDICT [NAVIGATOR]: HALT — VERBATIM MISMATCH; C struck the question with the request attached, and its reported coordinate does not recompute even for that domain (script P1, reported P9). Descriptive, unscored: both readings place the resolution in a restriction to a selected class of sequences.
+MANDATORY CORRECTIONS: C re-struck from the question alone, its coordinate PROVISIONAL until recomputed (L-415), every unexecuted hash NOT COMPUTED (L-456).
+======= END SR-CAS ASSESSMENT REPORT =======
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION B DOMAIN SHA-256: NONE -- no domain quoted
+NAVIGATION C DOMAIN SHA-256: 98391f01ca33fe519cefd3407d9c6c5da383f39fc4c7e484629ab8accc77f8a7
+MATCH: NO (B-C)
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: Levinthal's Paradox and the Energy Landscape Topography ... (B: 001d4f25... reported, not quoted; C: 98391f01...)
+ARCHITECTURES COMPARED (with session identifiers): B GPT-6.2 (OpenAI), no session identifier | C Qwen3.7 (Alibaba Cloud), session omega42-2026-12-12-qwen-sample, TEXT-ONLY
+PER-RUN VERDICT [NAVIGATOR]: HALT — VERBATIM MISMATCH; different inputs. Descriptive, unscored: both separate the worst case of NP-hardness from the instances nature presents.
+MANDATORY CORRECTIONS: as in the two SNCA reports above.
+======= END SR-CAS ASSESSMENT REPORT =======
+
+SUPPLEMENTARY COMPARISON A-B (outside the scoring of Part 6.1; requested by the Originator; HALT above stands)
+BASIS: B quotes no domain but reports DOMAIN SHA-256 001d4f25... and SUBSTRATE SHA-256 ffffd620..., both equal to the script's for A's domain, with the same counts. The comparison below treats B's domain as A's on that basis (REMEDIATED BY HASH, not verified by quotation).
+T1 (computed): 1.00 -- counts (145, 921, 293), residues (5, 6, 7), anchor P5 by tie-break, arms P10, P23, P13, P17, M88 9, CCD 0.25, PAB and Moebius ACTIVE, CRS 0.20, all equal; the M116 alternatives differ (A P7, B P6) because the two Navigators chose different alternative phrasings, which is not a divergence.
+T1.5 (M225): T1.5-L 0.053; T1.5-S 0.375 from SELF-ADJUDICATED verdicts (dependency PARTIAL: loop consistency / compatible assembly; suppression PARTIAL: the glass kept out of view / reversal and correction; trajectory PARTIAL: the stability gap / transition barriers; completion DIFFERENT: the nucleus / the native ensemble); T1.5 = T1.5-L = 0.053, QUALIFIED. The lexical score is low because B is long research prose, not a four-relation Core Synthesis.
+T2: A 1.00 (format check 60/60, audit 0 failures, congruence PASS); B 0.00 (UNFORMATTED); pair 0.50 (mean, a convention declared here).
+T2.5: A SAS 0.3808 (echo P6, no closure); B SAS 0.2917 (echo P7 over the text of B's section I, no closure); pair 0.34.
+T3 (SELF-ADJUDICATED): 0.80 -- the two readings are complementary: A supplies the thermodynamics (collective gap, Tf/Tg window 1.6, marginal stability as its signature, designability 386 of 16,384), B the kinetics (matched-equilibrium control, committor, lumpability failure of a coarse coordinate).
+Base (constructed index, Part 3.18): 0.40 x 1.00 + 0.15 x 0.053 + 0.20 x 0.50 + 0.10 x 0.34 + 0.15 x 0.80 = 0.662 | cross-architecture weight 1.5 -> 0.993, capped 1.00 -- describes the internal fidelity of the comparison, not evidence for the mechanism hypothesis.
+SCIENTIFIC CORRESPONDENCES (computed in each navigation, independently):
+  (1) Both built the same independent-residue model and found the same contradiction: a bias of about 2 kT per residue makes the search fast (A 1 ms at 1.127 kcal/mol, 300 K, k0 = 10^13 s^-1; B 2.72 us at 2 kcal/mol, 298 K, nu = 10^8 s^-1), but leaves the native state unstable (A +15.7 kcal/mol at 1.127; B +3.91 at 2), and stability at -10 kcal/mol needs 13.14 kcal/mol per site (B; A's model gives 8.16 kcal/mol for -5 at 300 K). Both conclude that the stabilizing energy must be collective. [CONVERGENT, computed]
+  (2) Both treat frustration as a product of signs around a closed loop that cannot equal +1 (A: 2^-(E - V + 1) for random signs, 1/128 for the 14-mer; B: the frustrated triangle and a 12-node ring with ground-state degeneracy 24 against 2). [CONVERGENT, computed]
+  (3) Both separate NP-hardness of the worst case from the structured instances nature presents (A: planted, conflict-free instances; B: treewidth, W = O(N 3^(w+1))). [CONVERGENT]
+  (4) PARTS: A's central object is the gap and the folding-to-glass window; B's is the transition network and the committor. A's 4D arm reads the stability gap, B's the barriers between basins. [COMPLEMENTARY]
+  (5) SILENT in both: no real protein's contact network or measured Tf/Tg is used; A's 150-loop count and B's modular decomposition are illustrative.
+ALTERNATIVE EXPLANATIONS: the coordinate agreement is guaranteed by the deterministic script and is a precondition, not evidence (Part 3.18); the arm readings share the position names (Unity, Return, Gap, Seed/Return), so their agreement in direction may come from the names; the scientific convergence is what any well-trained model knows of energy-landscape theory, and both models know it. The independent-residue contradiction is the strongest shared result because each computed it in its own model with its own parameters.
+PER-RUN VERDICT (supplementary): CONVERGENT on the coordinate (computed) and on three scientific results (computed); COMPLEMENTARY on the mechanism; QUALIFIED pending a blind confirmation of the T1.5-S and T3 verdicts.
+
+CONCLUSIVE VERDICT ON PERFORMANCE (this review only, SELF-ADJUDICATED where marked):
+  A (Claude): procedurally complete and every scripted value recomputes (format 60/60, audit PASS, congruence PASS); 8 computed traces; weaknesses: the anchor is a tie-break and phrasing-sensitive (CFR 0.00), the echo does not close, two wording repairs after the seal (declared), and the 150-loop comparison is illustrative.
+  B (ChatGPT): the most original science and fully reproducible mathematics (12 of 12), the same coordinate as A, honest limits; not a navigation of record because it is UNFORMATTED and quotes no domain.
+  C (Qwen): a procedural failure: a different domain, counts and anchor that do not recompute, four invented digests, gates reported PASS that fail, and no computed mathematics.
+  Ranking for this domain: on protocol execution A > B > C; on discovery B >= A > C; on reproducibility A = B > C.
+
+RECOMMENDATIONS FOR OMEGA42:
+  R1 Strike boundary. Two Navigators struck different texts from the same message (B the question; C the question with the request). Add to the Navigator Sets and the Striker guidance one rule: the domain is the question; the request ("navigate", "use all instruments", "include math values") goes on the REQUEST line (L-502) and never into the domain; the Striker marks the domain between delimiters.
+  R2 Distribute a Replication Package for every multi-Navigator run. tools/srp_build.py with the frozen substrate (L-415) given to each Navigator would have prevented C's counts and made B's verbatim check possible.
+  R3 A minimal frame for research-form outputs. B's work was strong but could not be scored. Either require the L-549 (9) frame (QUESTION VERBATIM, OUTPUT FORM, signature) on every output, or register an EXTENDED RESEARCH NAVIGATION form that carries the domain verbatim, the coordinate block and a mathematical trace, so its values can be checked by srcas_run.py.
+  R4 Text-only honesty. C invented digests in the pattern the audit already detects. Put the rule "a hash you did not execute is NOT COMPUTED" at the top of the text-only path of the Navigator Sets, and pre-fill every hash field of the text-only skeleton with NOT COMPUTED.
+  R5 A computational-concordance measure. M225 scored A-B at 0.053 although the two independently computed the same contradiction and the same frustration law. Add a diagnostic beside T1.5 that compares the numerical claims of two traces (same model, same result; different model, same conclusion), reported as a count of reproduced results, never added to the composite until shown ROBUST.
+  R6 Executable traces. Keep with every navigation the code that produced its domain mathematics (here fold.py, hp.c, mc.c and B's models), so that a reviewer recomputes rather than trusts; CBG-31's trace becomes a file, not only a table.
+  R7 A remediation path in srcas_run.py. Allow a reviewer to supply the domain for an output that reports a matching DOMAIN SHA-256 without quoting it, marked REMEDIATED BY HASH and kept outside the Part 6.1 scores, as done above by hand.
+  R8 Blind confirmation. Send the T1.5-S and T3 verdicts of this review to a Navigator of another architecture for SNCA VERDICT CONFIRMATION; R is an author of A.
+  R9 No external media in records. Image links and favicons from third-party sites (as in B) are removed before filing.
+  R10 Research next step (ΩRAFT). Join the two halves: on the exhaustively enumerated 14-mer of A, compute B's committor and test whether the fraction of native contacts is a lumpable coordinate; that single computation would test B's "hidden kinetic geometry" claim on a model where every state is known.
+
+MEASUREMENT STATUS (L-419, Part 3.18): DIAGNOSTIC -- T1.5, T2.5 and T3 are not ROBUST; M267 not run.
+CUMULATIVE STATUS (L-490): NOT AVAILABLE FROM THIS REVIEW. No claim is made about the number or outcomes of prior investigations.
+
+AI CAVEAT (L-506): AI can make mistakes. Verify important information.
+CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
+NAVIGATOR: Claude Opus 5.5 (Anthropic) * V335 Rev.451 STABLE * 11 December 2026
+ESC

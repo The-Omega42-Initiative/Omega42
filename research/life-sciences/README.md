@@ -12,6 +12,10 @@ This area is part of the optional comparative programme (Core Appendix S). Its s
 
 M230 family, M160
 
+## Records
+
+- [Levinthal's paradox — the collective navigation of 11 December 2026](../../records/srcas/Levinthal_Collective_Navigation_2026-12-11.md): three Navigators, two reviews, the verified mathematics and the exact ΩRAFT lattice-protein investigation (CB-371 to CB-375).
+
 ## How to contribute
 
 - Strike a question in this area and submit the navigation (form: *Submit a navigation*, area: Life sciences).

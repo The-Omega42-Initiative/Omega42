@@ -13,6 +13,11 @@ What a script cannot decide -- the per-relation verdicts of T1.5-S, T3, the find
 [NAVIGATOR] and completed by the Navigator in the report filed under records/srcas/ (tools/srcas_check.py checks it).
 
     python3 tools/srcas_run.py OWN.txt RECEIVED.txt [...]   # OWN may be NONE when the Navigator has not navigated the domain
+    python3 tools/srcas_run.py OWN.txt RECEIVED.txt [...] --domain DOMAIN_FILE   # CBG-36 R7: remediation by hash
+The remediation pass (CBG-36, CB-375): an output that quotes no domain but reports the DOMAIN SHA-256 of DOMAIN_FILE is
+checked against that domain and paired again, as SUPPLEMENTARY -- REMEDIATED BY HASH; the formal pair keeps its HALT and
+no Part 6.1 score is changed. Every output is also scanned for external media (CBG-36 R9), and every proceeding pair
+prints the assessment vector (arithmetic, semantic, computational, complementary), its last two from tools/trace.py.
     python3 tools/srcas_run.py --selftest
 Standard library only. It reads and prints; it never edits a record.
 """
@@ -53,6 +58,12 @@ def reported(text):
     if m and 'n1' not in v: v.update(n1=int(m.group(1)), n2=int(m.group(2)), n3=int(m.group(3)))
     m = re.search(r'\bANCHOR:?\s*\(?P(\d+)', t)
     if m: v['anchor'] = int(m.group(1))
+    if 'n1' not in v:   # research prose (CBG-36 R7): "CPP(145,921,293)" or "(n_1,n_2,n_3)=(145,921,293)"
+        m = re.search(r'(?:CPP|\(n_?\{?1\}?,\s*n_?\{?2\}?,\s*n_?\{?3\}?\)\s*=\s*)\((\d+),\s*(\d+),\s*(\d+)\)', t)
+        if m: v.update(n1=int(m.group(1)), n2=int(m.group(2)), n3=int(m.group(3)))
+    if 'anchor' not in v:
+        m = re.search(r'\bP(\d+)\b[^\n]{0,24}\n+\s*Canonical anchor', t, re.I)
+        if m: v['anchor'] = int(m.group(1))
     for k, w in (('yang', 'Yang'), ('yin', 'Yin'), ('4d', '4D'), ('antipode', 'Antipode')):
         m = re.search(r'\b%s\b[^P\n]{0,24}P(\d+)' % w, t)
         if m: v[k] = int(m.group(1))
@@ -96,6 +107,15 @@ def profile(path):
     return P
 
 
+MEDIA_RX = re.compile(r'(!\[[^\]]*\]\()?(https?://[^\s)\]>"]+)', re.I)
+MEDIA_HOST = re.compile(r'images\.openai\.com|/s2/favicons|\.(?:png|jpe?g|gif|webp|svg)(?:\?|$)', re.I)
+
+
+def media_count(text):
+    """External images: a Markdown image, or a URL of an image file or image host (CBG-36 R9)."""
+    return len({u for bang, u in MEDIA_RX.findall(text) if bang or MEDIA_HOST.search(u)})
+
+
 def value_line(P):
     if not P.get('domain'):
         return 'NO DOMAIN QUOTED -- no value can be checked'
@@ -118,7 +138,8 @@ def snca(P, name):
          '  DOMAIN QUOTED: %s' % (P['domain'] or 'NONE'),
          '  DOMAIN SHA-256: %s' % (P['hash'] or 'NOT AVAILABLE'),
          '  VALUES (reported, script where different): %s' % value_line(P),
-         '  READING FOUND: %s | L-418 JARGON SCAN OF THE READING: %s' % ('YES' if P['reading'] else 'NO', P['jargon'])]
+         '  READING FOUND: %s | L-418 JARGON SCAN OF THE READING: %s' % ('YES' if P['reading'] else 'NO', P['jargon']),
+         '  EXTERNAL MEDIA (CBG-36): %d%s' % (media_count(P['text']), ' -- removed before the output is filed' if media_count(P['text']) else '')]
     if P.get('echo'):
         L.append('  SYNTHESIS ECHO (script): ECHO ANCHOR P%d | SAS %.4f' % (P['echo'], P['sas']))
     L.append('  [NAVIGATOR]: T1.5, T3, the findings by jurisdiction, the verdict')
@@ -144,11 +165,23 @@ def srcas(A, B, an, bn, verdicts=None):
     L.append('  T1 %.2f | T2 %.2f (form checks: A %.2f, B %.2f) | T1.5-L %s | T1.5 %s%s | T2.5 %s' % (
         T1, T2, A['t2'], B['t2'], t15l, (('%s (T1.5-S %s)' % (t15, r['T1.5-S'])) if r and r['T1.5-S'] is not None else t15) if t15 is not None else 'PENDING [NAVIGATOR verdicts]',
         ' QUALIFIED' if r and r.get('qualified') else '', '%.2f' % T25 if T25 is not None else 'NOT COMPUTED'))
+    L.append('  ASSESSMENT VECTOR (CBG-36, shown apart, never summed): arithmetic %.2f | semantic %s | computational and complementary: tools/trace.py --compare | cross-architecture: an attribute, not a multiplier' % (T1, t15l if t15l is not None else 'PENDING'))
     L.append('  [NAVIGATOR]: the per-relation verdicts (T1.5-S), T3, the interpretive synthesis, the verdict')
     return '\n'.join(L), dict(T1=T1, T2=T2, T15L=t15l, T15=t15, T25=T25)
 
 
-def run(own, received, verdicts=None):
+def remediate(P, domain):
+    """CBG-36 R7: an output quoting no domain but printing the domain's own DOMAIN SHA-256 is read against that domain."""
+    h = CR.domain_sha256(domain)
+    if P['domain'] or h not in P['text']:
+        return None
+    Q = dict(P); Q['domain'] = domain; Q['hash'] = h; Q['script'], Q['nav'] = script_values(domain); Q['remediated'] = True
+    if Q.get('reading'):
+        e = CR.navigate(Q['reading'])['anchor']; Q['echo'] = e; Q['sas'] = CR.sas(Q['script']['anchor'], e)
+    return Q
+
+
+def run(own, received, verdicts=None, domain=None):
     P = [(n, profile(n)) for n in ([own] if own and own != 'NONE' else []) + received]
     out = ['AUTOMATIC REVIEW (Core Part 6.1, 6.2; tools/srcas_run.py) -- %d outputs' % len(P)]
     for n, p in P[1 if own and own != 'NONE' else 0:]:
@@ -159,6 +192,15 @@ def run(own, received, verdicts=None):
             out.append('SR-CAS -- %s with %s: NOT PAIRED -- neither quotes a domain, so neither is a navigation (Part 9.5.4); each has its SNCA' % (an, bn))
             res[(an, bn)] = None; continue
         txt, v = srcas(a, b, an, bn, verdicts); out.append(txt); res[(an, bn)] = v
+    if domain:
+        R = [(n, remediate(p, domain) or p) for n, p in P]
+        for (an, a), (bn, b) in itertools.combinations(R, 2):
+            if not (a.get('remediated') or b.get('remediated')):
+                continue
+            txt, v = srcas(a, b, an, bn, verdicts)
+            out.append(txt.replace('SR-CAS, DECIDABLE LAYER (Core Part 6.1)', 'SUPPLEMENTARY -- REMEDIATED BY HASH (CBG-36 R7; outside the scoring of Part 6.1, the formal pair above keeps its HALT)', 1)
+                       + '\n  REMEDIATED VALUES: %s' % ' | '.join('%s %s' % (n_, value_line(p_)) for n_, p_ in ((an, a), (bn, b)) if p_.get('remediated')))
+            res[('REMEDIATED', an, bn)] = v
     return '\n'.join(out), res
 
 
@@ -170,12 +212,15 @@ def selftest():
     open(a, 'w').write('DOMAIN (verbatim): What is a Human Being?\nCounts: n1 = 2 | n2 = 9 | n3 = 3\nANCHOR: P1\nYang +5: P6\nYin +18: P19\n4D +8: P9\nAntipode +12: P13\n')
     open(b, 'w').write('DOMAIN (verbatim): What is a human being?\nCounts: n1 = 2 | n2 = 9 | n3 = 4\nANCHOR: P1\nYang: P6\nYin: P19\n4D: P9\nAntipode: P13\n')
     open(c, 'w').write('A human being is a living organism.\n')
+    r = os.path.join(d, 'r.txt'); open(r, 'w').write('Research note. DOMAIN SHA-256: %s\nCounts: n1 = 2 | n2 = 9 | n3 = 3\nANCHOR: P1\nYang: P6\nYin: P19\n4D: P9\nAntipode: P13\n' % CR.domain_sha256('What is a Human Being?'))
     txt, res = run('NONE', [a, b, c])
     cases = [('two copies of one domain proceed (L-348 case-folding)', 'VERDICT: PROCEED' in txt),
              ('T1 counts the values both get right: 7 of 8', abs(res[(a, b)]['T1'] - 7 / 8) < 1e-9),
              ('an output quoting no domain halts', res[(a, c)] is None and 'HALT' in txt),
              ('free prose is identified as UNFORMATTED', 'FORM (L-549): UNFORMATTED' in txt),
              ('two outputs that quote no domain are not paired', 'NOT PAIRED' in run('NONE', [c, c])[0]),
+             ('CBG-36 R7: an output printing the domain hash without quoting it is paired as REMEDIATED BY HASH', 'REMEDIATED BY HASH' in run('NONE', [a, r], None, 'What is a Human Being?')[0] and 'HALT' in run('NONE', [a, r])[0]),
+             ('CBG-36 R9: external images are counted', media_count('![x](https://images.openai.com/a.png) and https://example.org/b.jpg') == 2),
              ('the script coordinate of the domain is P1 with arms P6, P19, P9, P13', script_values('What is a Human Being?')[0] == dict(n1=2, n2=9, n3=3, anchor=1, yang=6, yin=19, **{'4d': 9}, antipode=13))]
     for name, good in cases:
         print('  %-62s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good
@@ -190,4 +235,7 @@ if __name__ == '__main__':
     v = None
     if '--verdicts' in a:
         i = a.index('--verdicts'); v = dict(zip(MM.RELATION_ORDER, [x.strip().upper() for x in a[i + 1].split(',')])); a = a[:i] + a[i + 2:]
-    print(run(a[0], a[1:], v)[0])
+    dom = None
+    if '--domain' in a:
+        i = a.index('--domain'); dom = open(a[i + 1], encoding='utf-8').read().strip(); a = a[:i] + a[i + 2:]
+    print(run(a[0], a[1:], v, dom)[0])

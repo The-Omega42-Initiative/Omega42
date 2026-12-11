@@ -1,0 +1,167 @@
+{
+ "trace": "Levinthal research navigation, ChatGPT (CB-371)",
+ "navigation": "../navigations/chatgpt_research_navigation.md",
+ "domain_sha256": "001d4f25130253cda3ff74e2ce9f87485f38aa2ba2f7b4dd78fa3f021b0dde50",
+ "claims": [
+  {
+   "id": "MT-3",
+   "statement": "3^100 = 5.15377520732e47",
+   "value": 5.15377520732e+47,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/three_pow_100"
+   },
+   "quantity": "three_pow_100",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "MT-4",
+   "statement": "Random search time 1.6331328e27 years",
+   "value": 1.6331328e+27,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/years"
+   },
+   "quantity": "levinthal_search_years",
+   "tolerance": 0.001
+  },
+  {
+   "id": "MT-5",
+   "statement": "Idealized entropy cost 65.058377 kcal/mol at 298 K",
+   "value": 65.058377,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/TdS_298"
+   },
+   "quantity": "TdS_conformational_kcal",
+   "params": {
+    "T_K": 298
+   }
+  },
+  {
+   "id": "MT-bits",
+   "statement": "158.49625 bits of conformational uncertainty",
+   "value": 158.49625,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/bits"
+   }
+  },
+  {
+   "id": "MT-6",
+   "statement": "Independent-site first passage at 2 kcal/mol, nu = 1e8/s, 298 K: 2.721678 us",
+   "value": 2.721678e-06,
+   "kind": "kinetic",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "independent_site_cb371/2/mfpt_s"
+   },
+   "conclusion": "modest_local_bias_removes_levinthal_time"
+  },
+  {
+   "id": "MT-11",
+   "statement": "Independent-site model needs 13.137594 kcal/mol per site for -10 kcal/mol: fast is not stable",
+   "value": 13.137594,
+   "kind": "equilibrium",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "epsilon_for_minus10"
+   },
+   "control": true,
+   "conclusion": "independent_sites_fast_but_unstable"
+  },
+  {
+   "id": "MT-dG2",
+   "statement": "At 2 kcal/mol the effective folding free energy is +3.910 kcal/mol",
+   "value": 3.91,
+   "kind": "equilibrium",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "independent_site_cb371/2/dG_effective"
+   }
+  },
+  {
+   "id": "MT-ring",
+   "statement": "12-node ring: compatible ground-state degeneracy 2, frustrated 24",
+   "value": [
+    1,
+    24
+   ],
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "ring12/frustrated"
+   },
+   "conclusion": "frustration_is_a_loop_sign_product"
+  },
+  {
+   "id": "MT-7",
+   "statement": "Ten independent blocks reduce enumeration to 590,490 configurations (conditional)",
+   "value": 590490,
+   "kind": "illustrative",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/blocks_work"
+   },
+   "conclusion": "worst_case_differs_from_selected_instances"
+  },
+  {
+   "id": "MT-8",
+   "statement": "Native 81-state quotient mod 3: 9/9 classes exactly lumpable; 6/9 after restricting the seed's edges",
+   "value": 6,
+   "kind": "exact",
+   "origin": "omega42",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "lumpability_mod3/seed_restricted"
+   },
+   "conclusion": "coarse_coordinate_hides_kinetics"
+  },
+  {
+   "id": "MT-9",
+   "statement": "Native orbit first passage (2,5) -> (7,4): 72 and 121.5 time units",
+   "value": 121.5,
+   "kind": "kinetic",
+   "origin": "omega42",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "orbit_first_passage/restricted"
+   }
+  },
+  {
+   "id": "MT-barrier",
+   "statement": "RT ln 1e6 = 8.18136 kcal/mol at 298 K",
+   "value": 8.18136,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/dF_barrier_1e6"
+   }
+  },
+  {
+   "id": "MT-collective",
+   "statement": "Collective organization is a central requirement, not a refinement",
+   "value": true,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "none": "argument"
+   },
+   "conclusion": "collective_stability_required"
+  }
+ ]
+}

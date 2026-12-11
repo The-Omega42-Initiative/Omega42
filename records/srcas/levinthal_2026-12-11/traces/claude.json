@@ -1,0 +1,152 @@
+{
+ "trace": "Levinthal navigation, Claude (sealed 2026-12-11T17:17:21Z)",
+ "navigation": "../navigations/claude_NI-17931f8f9bfc485e.txt",
+ "domain_sha256": "001d4f25130253cda3ff74e2ce9f87485f38aa2ba2f7b4dd78fa3f021b0dde50",
+ "claims": [
+  {
+   "id": "T1-years",
+   "statement": "Blind search of 3^100 states at 1e-13 s each takes 1.633e27 years",
+   "value": 1.633e+27,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/years"
+   },
+   "quantity": "levinthal_search_years",
+   "tolerance": 0.001
+  },
+  {
+   "id": "T1-count",
+   "statement": "3^100 = 5.1538e47",
+   "value": 5.1538e+47,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "levinthal/three_pow_100"
+   },
+   "quantity": "three_pow_100",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "T2-TS",
+   "statement": "Conformational entropy 100 ln 3 k_B is worth T S = 65.49 kcal/mol at 300 K",
+   "value": 65.49,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "text": "../compute/outputs/fold_output.txt",
+    "contains": "65.49 kcal/mol"
+   },
+   "quantity": "TdS_conformational_kcal",
+   "params": {
+    "T_K": 300
+   }
+  },
+  {
+   "id": "T3-bias-1ms",
+   "statement": "Exact birth-death first passage, N=100, k0=1e13/s, 300 K: a bias of 1.127 kcal/mol (1.89 kT) per residue folds in 1 ms",
+   "value": 1.127,
+   "kind": "kinetic",
+   "origin": "conventional",
+   "source": {
+    "text": "../compute/outputs/fold_output.txt",
+    "contains": "bias needed for 1 ms: 1.127"
+   },
+   "conclusion": "modest_local_bias_removes_levinthal_time"
+  },
+  {
+   "id": "T4-unstable",
+   "statement": "In the same independent-residue model, the 1-ms bias leaves the native state populated at 3.5e-12 (dG = +15.7 kcal/mol): fast is not stable",
+   "value": true,
+   "kind": "equilibrium",
+   "origin": "conventional",
+   "source": {
+    "none": "computed inline in the navigation session; formula (1+2e^-U/kT)^-100 recomputed in the consolidated record"
+   },
+   "control": true,
+   "conclusion": "independent_sites_fast_but_unstable"
+  },
+  {
+   "id": "T5-window",
+   "statement": "Random-energy model, Tf = 330 K, Tf/Tg = 1.6: gap 100.2 kcal/mol = 16.5 roughness widths, dG(300 K) = -3.74 kcal/mol; Tf/Tg = 1.0 gives +0.65 (no fold)",
+   "value": -3.74,
+   "kind": "equilibrium",
+   "origin": "conventional",
+   "source": {
+    "none": "computed inline in the navigation session (formula in the consolidated record, section 4.2)"
+   },
+   "conclusion": "collective_stability_required"
+  },
+  {
+   "id": "T6-designable",
+   "statement": "Exhaustive 14-mer HP model: 386 of 16,384 sequences (2.36 %) have a unique ground state; 130 structures; max designability 17",
+   "value": 386,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "text": "../compute/outputs/hp_output.txt",
+    "contains": "designable(unique GS)=386"
+   },
+   "conclusion": "designability_is_selective"
+  },
+  {
+   "id": "T6-funnel",
+   "statement": "Energy and nativeness correlate at -0.727 over all 110,188 shapes (designed sequence)",
+   "value": -0.727,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "text": "../compute/outputs/hp_output.txt",
+    "contains": "corr(E,Q)=-0.727"
+   }
+  },
+  {
+   "id": "T6-control",
+   "statement": "Non-designing control of the same composition has a degenerate ground state (E = -3)",
+   "value": -3,
+   "kind": "exact",
+   "origin": "conventional",
+   "source": {
+    "text": "../compute/outputs/hp_output.txt",
+    "contains": "unique=no"
+   },
+   "control": true
+  },
+  {
+   "id": "T7-mc",
+   "statement": "Monte Carlo (mc.c): 5/40 runs fold within 2e6 steps at T = 0.15; occupancy figures are FINITE-TIME (corrected in CB-375)",
+   "value": "5/40",
+   "kind": "finite-time",
+   "origin": "conventional",
+   "source": {
+    "text": "../compute/outputs/mc_original_output.txt",
+    "contains": "T=0.15 folded 5/40"
+   }
+  },
+  {
+   "id": "T8-loops",
+   "statement": "Conflict-free chance of 7 independent contact loops is 2^-7; 150 loops (illustrative) give 7.0e-46, 361 times Levinthal's 1/3^100",
+   "value": 7.0065e-46,
+   "kind": "illustrative",
+   "origin": "combined",
+   "source": {
+    "json": "../compute/outputs/verify_reviews.json",
+    "key": "loops150_vs_levinthal/two_pow_minus150"
+   },
+   "conclusion": "frustration_is_a_loop_sign_product"
+  },
+  {
+   "id": "C1-worstcase",
+   "statement": "NP-hardness is a statement about the worst sequence; nature presents planted, conflict-free instances",
+   "value": true,
+   "kind": "derived",
+   "origin": "conventional",
+   "source": {
+    "none": "argument"
+   },
+   "conclusion": "worst_case_differs_from_selected_instances"
+  }
+ ]
+}

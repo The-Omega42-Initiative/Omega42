@@ -1,0 +1,10 @@
+{
+ "0.15": {"folded": 2, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 1.367e+05, "median_sweeps": 1.429e+05, "censored": 38, "finite_time_native_occupancy": 0.0000},
+ "0.20": {"folded": 18, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 9.422e+04, "median_sweeps": 1.429e+05, "censored": 22, "finite_time_native_occupancy": 0.7396},
+ "0.25": {"folded": 37, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 3.8e+04, "median_sweeps": 2.412e+04, "censored": 3, "finite_time_native_occupancy": 0.9344},
+ "0.30": {"folded": 40, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 1.175e+04, "median_sweeps": 7512, "censored": 0, "finite_time_native_occupancy": 0.5259},
+ "0.35": {"folded": 40, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 7434, "median_sweeps": 6441, "censored": 0, "finite_time_native_occupancy": 0.3978},
+ "0.45": {"folded": 40, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 4794, "median_sweeps": 3871, "censored": 0, "finite_time_native_occupancy": 0.0894},
+ "0.60": {"folded": 40, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 5550, "median_sweeps": 4348, "censored": 0, "finite_time_native_occupancy": 0.0142},
+ "0.80": {"folded": 40, "runs": 40, "mean_first_passage_sweeps_censored_at_cap": 1.135e+04, "median_sweeps": 8978, "censored": 0, "finite_time_native_occupancy": 0.0025}
+}

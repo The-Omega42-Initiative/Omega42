@@ -12,6 +12,7 @@ Usage:
   python3 tools/format_check.py NAVIGATION.txt [...]       (failures, then the PRIORITY line: P1 first)
   python3 tools/format_check.py --skeleton [navigation] ["QUESTION"] [--alt "PHRASING"] [--session N] [--request KIND]
   python3 tools/format_check.py --skeleton findings ["QUESTION"]   (the presentation of findings that are not a navigation)
+  python3 tools/format_check.py --skeleton "QUESTION" --text-only   (CBG-36: every script-defined value and hash pre-filled NOT COMPUTED)
   python3 tools/format_check.py --findings REPORT.txt [...]          (checks a findings presentation)
   python3 tools/format_check.py --gates                              (the gate priority list, P1 to P4)
   python3 tools/format_check.py --selftest
@@ -828,7 +829,10 @@ def _frame_and_roe():
             '======= END M272 FRAME LOCK =======']
 
 
-def skeleton(q=None, alt=None, session=1, date=None, declared=None):
+NC_TEXT_ONLY = 'NOT COMPUTED (TEXT-ONLY: a value the script defines and this Navigator did not execute is never written, L-456; CBG-36)'
+
+
+def skeleton(q=None, alt=None, session=1, date=None, declared=None, text_only=False):
     date = date or datetime.date.today()
     dstr = '%d %s %d' % (date.day, list(MONTHS)[date.month - 1].capitalize(), date.year)
     # L-512 (line form): a domain received on several lines is carried on one line in every single-line field, each
@@ -846,7 +850,7 @@ def skeleton(q=None, alt=None, session=1, date=None, declared=None):
          '======= NAVIGATOR IDENTITY BLOCK =======',
          'NAVIGATOR: %s (%s) PROTOCOL: Omega42 V335 Rev.451 STABLE' % (_f('model identifier'), _f('organization')),
          'MODEL: %s | KNOWLEDGE CUTOFF: %s (M273)' % (_f('model identifier and version'), _f('as declared, or UNDECLARED')),
-         'EXECUTION: %s (L-456) | CONTEXT EXPOSURE: %s (M207)' % ('SCRIPT-CAPABLE' if q else _f('SCRIPT-CAPABLE / TEXT-ONLY'), _f('what has been read in this session, every prior reading of this domain by source, or NONE')),
+         'EXECUTION: %s (L-456) | CONTEXT EXPOSURE: %s (M207)' % ('TEXT-ONLY' if text_only else 'SCRIPT-CAPABLE' if q else _f('SCRIPT-CAPABLE / TEXT-ONLY'), _f('what has been read in this session, every prior reading of this domain by source, or NONE')),
          'MEMORY: %s | REASONING MODE: %s' % (_f('ON / OFF / UNKNOWN'), _f('as declared, or UNDECLARED')),
          'SESSION: %s DATE: %s' % (_f('session id'), dstr),
          'INSTANCE (L-513): %s' % _f('NI-xxxxxxxxxxxxxxxx | ISSUER: SCRIPT / STRIKER / SELF | ISSUED: time | SEQ: n | PREV: the OUTPUT ID of this instance\'s previous output, or NONE (tools/instance_id.py --new)'), AI_CAVEAT,
@@ -856,7 +860,9 @@ def skeleton(q=None, alt=None, session=1, date=None, declared=None):
     mapping = '    MAPPING DECLARATION (Step 14.4): ' + _f('APPLICABLE -- DIRECTION: PLACEMENT or CORRESPONDENCE (L-510) | object, kind, counting feature / NOT APPLICABLE -- reason')
     notation = '    NOTATION FORM (Step 1): ' + _f('SOURCE MARKUP / RENDERED / NONE -- the form the domain was received in')
     cstat = '    COORDINATE STATUS (L-415): ' + _f('EXECUTED / FROZEN SUBSTRATE SUPPLIED -- its SHA-256 / PROVISIONAL (TEXT-ONLY, over 30 words, until the script, a frozen substrate or the Strike app recomputes it)')
-    if q:
+    if text_only:
+        cstat = '    COORDINATE STATUS (L-415): PROVISIONAL (TEXT-ONLY) until the script, a frozen substrate (tools/domain_lock.py, tools/srp_build.py) or the Strike app recomputes it'
+    if q and not text_only:
         blk = _script_blocks(q, alt, session)
         skip = list(rest)
         for l in blk:
@@ -868,10 +874,10 @@ def skeleton(q=None, alt=None, session=1, date=None, declared=None):
             if l.strip().startswith('DOMAIN VERBATIM:'): L += lb + [req, voice, mapping, notation, cstat]
         L.append('    ' + _f('M269 and M139-M142 if the domain carries mathematical notation; M127 if it is over 30 words; the instruments the Striker selects (Part 3.7)'))
     else:
-        L += ['[1] MATH-GATE: ' + _f('PASS (FULL, 19/19 checks) -- canonical_reference.py, or RECONSTRUCTED with its working'),
+        L += ['[1] MATH-GATE: ' + ((NC_TEXT_ONLY + ' -- or RECONSTRUCTED with the fourteen steps of its working shown') if text_only else _f('PASS (FULL, 19/19 checks) -- canonical_reference.py, or RECONSTRUCTED with its working')),
               '[2] M211 CALIBRATION: ' + _f('PASS | expected P3 | actual P3')] + _frame_and_roe() + [
               '[4] SUBSTRATE LOCK', '    DOMAIN VERBATIM: ' + qv, req, voice, mapping, notation, cstat,
-              '    DOMAIN SHA-256: ' + _f('EXECUTED or NOT COMPUTED'),
+              '    DOMAIN SHA-256: ' + (NC_TEXT_ONLY if text_only else _f('EXECUTED or NOT COMPUTED')),
               '[5] M210 EXTRACTION TABLE', '    # | Word | Letters | Syllables', '    ' + _f('one row per content word'),
               '    TOTALS: n1=%s words, n2=%s letters, n3=%s syllables' % (_f('n1'), _f('n2'), _f('n3')),
               '    M268 ROWS: %s | n1: %s | MATCH: %s' % (_f('rows'), _f('n1'), _f('YES')),
@@ -882,11 +888,11 @@ def skeleton(q=None, alt=None, session=1, date=None, declared=None):
               '[9] M116 ALTERNATIVE PHRASING: ' + _f('the alternative and its anchor; the M238 variants'), '    STABILITY: ' + _f('unanimous / majority / tie-break; phrasing-stable or phrasing-sensitive')]
     L += ['======= M213 STOPWORD COMPLIANCE CHECK =======', 'FUNCTION WORDS REMOVED BY THE FROZEN LIST (Part 1.9): ' + _f('the words, each found in the list'), '======= END M213 STOPWORD COMPLIANCE CHECK =======',
           'M210b REVERSE RECONSTRUCTION: ' + _f('the substrate read back against the domain: MATCH'),
-          'M214 / M219: ' + _f('EXECUTED by canonical_reference.py; the counts and residues consistent'),
+          'M214 / M219: ' + ('NOT RUN (TEXT-ONLY) -- the counts are RECONSTRUCTED from the table above' if text_only else _f('EXECUTED by canonical_reference.py; the counts and residues consistent')),
           'M232 ARM DERIVATION CROSS-CHECK: ' + _f('PASS -- the arms recomputed from the anchor by the frozen offsets; M215 antipode verified'),
           'M207 NAVIGATOR INTERFERENCE: ' + _f('LEVEL 0-3, and every pressure by name -- CAUTION TRAP PRESSURE, DIMINUTION PRESSURE -- or NONE'),
           '======= FIRST-DRAFT SEAL =======', 'FIRST-DRAFT CENTRAL READING: ' + _f('the central reading of the first draft, in one sentence'),
-          'DRAFT READING SHA-256: ' + _f('EXECUTED (canonical_reference.py --hash) or NOT COMPUTED'), 'SYNTHESIS_FROZEN: ' + _f('time') + ' -- THE ANSWER below is written from the coordinate alone and is not altered after this line (L-424, L-425)', '======= END FIRST-DRAFT SEAL =======',
+          'DRAFT READING SHA-256: ' + (NC_TEXT_ONLY if text_only else _f('EXECUTED (canonical_reference.py --hash) or NOT COMPUTED')), 'SYNTHESIS_FROZEN: ' + _f('time') + ' -- THE ANSWER below is written from the coordinate alone and is not altered after this line (L-424, L-425)', '======= END FIRST-DRAFT SEAL =======',
           'MSRR (L-496): THE ANSWER and its Congruence Record (M310) are one report.',
           'QUESTION VERBATIM: ' + qv,
           '┌─ THE ANSWER ─┐',
@@ -926,7 +932,7 @@ def skeleton(q=None, alt=None, session=1, date=None, declared=None):
           '======= M318 REFRAMING ARRAY (L-511) =======',
           'QUESTION VERBATIM: ' + qv,
           'PRIMARY: ' + _f('the verbatim strike, its counts, anchor, state and arms -- the domain of record, sealed above'),
-          'FRAMINGS FROZEN: ' + _f('3 to 5') + ' | FRAMINGS SHA-256: ' + _f('tools/reframing_array.py --freeze, before any coordinate, or NOT COMPUTED'),
+          'FRAMINGS FROZEN: ' + _f('3 to 5') + ' | FRAMINGS SHA-256: ' + (NC_TEXT_ONLY if text_only else _f('tools/reframing_array.py --freeze, before any coordinate, or NOT COMPUTED')),
           'F1 ' + _f('AXIS') + ': ' + _f('the framing, its counts, anchor, state, arms and M115 distance D from the primary (tools/reframing_array.py --array)'),
           '  ALTERNATIVE FRAMING -- SELF-ESTIMATED -- CONTAMINATED -- NON-BLIND (L-442): ' + _f('four sentences: rests on, out of view, heading, completion'),
           'F2 ' + _f('AXIS') + ': ' + _f('as F1'),
@@ -1068,6 +1074,7 @@ def skeleton_selftest():
              ('filled skeleton without its REQUEST line fails', any(r[0] == 'FAIL' for r in check(_fill_for_test(raw).replace('    REQUEST (L-502)', '    REQ')))),
              ('every required block of Part 8.0 is in the blank skeleton', all(re.search(p, skeleton(None, date=d), re.M) for l, p, r in SKELETON if r and l not in ('ANCHOR',))),
              ('every check item has a gate', all(gate_of(r[1], r[2]) for r in res)),
+             ('CBG-36: the text-only skeleton carries no 64-hex digest and declares TEXT-ONLY', not re.search(r'\b[0-9a-f]{64}\b', skeleton(q, date=d, text_only=True)) and 'EXECUTION: TEXT-ONLY' in skeleton(q, date=d, text_only=True)),
              ('the unfilled field is gate G24 (P4)', gate_of('No unfilled skeleton field (M301 --skeleton)') == ('P4', 'G24')),
              ('a missing First-Draft Seal is P1', gate_of('Block present', 'FIRST-DRAFT SEAL missing') == ('P1', 'G05')),
              ('a missing CURRENT KNOWLEDGE layer is P3', gate_of('CURRENT KNOWLEDGE layer or its status (L-503)')[0] == 'P3'),
@@ -1101,7 +1108,7 @@ if __name__ == '__main__':
         if kind == 'findings':
             print(findings_skeleton(q, declared=opt('--request')))
         else:
-            print(skeleton(q, alt=opt('--alt'), session=int(opt('--session') or 1), declared=opt('--request')))
+            print(skeleton(q, alt=opt('--alt'), session=int(opt('--session') or 1), declared=opt('--request'), text_only='--text-only' in rest))
         sys.exit(0)
     if a[0] == '--findings':
         ok = True
