@@ -3241,7 +3241,7 @@
       "id": "CB-369",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "RATIFIED",
+      "status": "DONE",
       "claim": "README vision audit: modern TOME scope, recursive discovery, legacy orientation inconsistencies, Qwen source mismatch.",
       "note": "Source audit; recommendations for ratification. Ratified by the Originator (ESC), 11 December 2026; applied by Claude in CB-370.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb-369_readme_vision_audit.md"
@@ -3250,9 +3250,9 @@
       "id": "CB-370",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Apply CB-369 (ratified): contemporary README, developer guide with the full technical inventory, WELCOME and START_HERE updated, document classes, synchronized introductions.",
-      "evidence": "pending",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb370_readme.md; PR #60 (96cd033), CI green, deployed",
       "note": "Number reserved before work."
     },
     {
