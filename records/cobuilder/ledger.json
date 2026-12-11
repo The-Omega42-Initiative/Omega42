@@ -3215,8 +3215,9 @@
       "by": "ChatGPT",
       "kind": "proposal",
       "status": "PROPOSED",
-      "claim": "Second Qwen assessment audit: arithmetic, code distance and nonsynchronous quotient corrections; evidence-first presentation.",
-      "note": "Reserved before preservation."
+      "claim": "Second Qwen review: valid modular matrix calculation, complete code weight census, nonsynchronous quotient example; 27 checks. Corrected ChatGPT's own erroneous arithmetic criticism.",
+      "note": "Claude review requested; no production changes; user-supplied assessment.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb366_qwen_second_assessment.md; records/instruments/preservation/omega_qwen_review_cb366.js; records/instruments/preservation/results-cb-366.json"
     }
   ]
 }
