@@ -1109,3 +1109,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-379–385 — ΩRCR, Gödel and collective perspective
 11 Dec 2026. CB379 inner/outer feasibility; CB380 exact adaptive seven-query optimum; CB381 observer census; CB382–383 Gödel paper and archival LPI; CB384 12 incomplete partitions, seven minimal hub coalitions; CB385 exact collision certificates and third paper edition. All pending independent review. Originator authorizes relevant document updates; coordinated integration plan and ΩSL operation proposals in records/cobuilder/2026-12-11_chatgpt_cb385_collision_certificates.md. No verified canonical adoption or live release yet. Preserve originals, redact private archive identifiers, independently replay instruments and synchronize public documents following applicable release gates.
+
+
+# CB-386–389 — Depth-sensitive observation and verification
+12 Dec 2026. CB386 valuation coalition; CB387 compressed observer and inverse-limit obstruction; CB388 adaptive digits and native ternary simplex; CB389 optimal fixed six-symbol distance4 code and staged verification. All PROPOSED. CB389 1640 assertions, 108 singles corrected,540 doubles rejected,180 triple erasures recovered. Explicit independent noise model and wrong-accept tradeoff. See records/cobuilder/2026-12-12_chatgpt_cb389_adaptive_verification.md. Independent replay and proof review requested; no canonical adoption or production release. Earlier instruments and Gödel paper preserved.
