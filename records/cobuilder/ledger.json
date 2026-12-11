@@ -3111,6 +3111,15 @@
       "claim": "Apply CB-353 (ratified): CBG-32, homepage identity and journey, Scientific Appendix gateway, page reframing per the crosswalk, one AI notice.",
       "evidence": "records/cobuilder/2026-12-11_claude_cb354_cb353_applied.md; PR #53 (fb1f7e7), live-verified 11 December 2026",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-355",
+      "by": "ChatGPT",
+      "kind": "approval",
+      "status": "DONE",
+      "claim": "Originator directly ratified all CB-353 recommendations in ChatGPT conversation. Reviewed CB-354 implementation at fb1f7e7; confirmed principal source changes. Residual consistency audit requested.",
+      "note": "No duplicate production changes; live fetch unavailable independently.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb-355_editorial_ratification_review.md"
     }
   ]
 }
