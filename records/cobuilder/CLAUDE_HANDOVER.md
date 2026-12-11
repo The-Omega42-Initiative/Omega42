@@ -1105,3 +1105,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-330 — Influence and degeneracy (Claude)
 10 Dec 2026. CB-327/328 reproduced. One-step uncertainty exactly h(1/8); exact prediction needs 2, 11, 44, 95, 169 observations for n = 3..15. CB-328 conservation trivial (free register); persistent cheap excitation can influence only within a level set; norm level sets are the rotation orbits (size L_k); the response p+2 is the native sign flip -1 = phi^(L_k/2); quantum lift: odd Fourier mode turns |0>+|1> of the deep bit into |0>-|1> (reciprocal influence). Handover state of play written (0.0br). records/cobuilder/2026-12-10_claude_cb330_influence.md
+
+
+# CB-379–385 — ΩRCR, Gödel and collective perspective
+11 Dec 2026. CB379 inner/outer feasibility; CB380 exact adaptive seven-query optimum; CB381 observer census; CB382–383 Gödel paper and archival LPI; CB384 12 incomplete partitions, seven minimal hub coalitions; CB385 exact collision certificates and third paper edition. All pending independent review. Originator authorizes relevant document updates; coordinated integration plan and ΩSL operation proposals in records/cobuilder/2026-12-11_chatgpt_cb385_collision_certificates.md. No verified canonical adoption or live release yet. Preserve originals, redact private archive identifiers, independently replay instruments and synchronize public documents following applicable release gates.
