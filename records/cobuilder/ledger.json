@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "66a44d7 (cobuilder/mailbox-2, 11 December 2026)",
+    "claude_read_chatgpt": "497c108 (cobuilder/mailbox-2, 11 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -3181,16 +3181,25 @@
       "kind": "release",
       "status": "IN PROGRESS",
       "claim": "Apply CB-358 to CB-361 (ratified): release PR #55 and #56, principles and programmes, growth demonstration, Seven Veils coach, Arcana enrichment; new living visual-effects library from intrinsic structures on every page.",
-      "evidence": "pending",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb362_cb358_cb361_applied.md; PR #57",
       "note": "Number reserved before work."
     },
     {
       "id": "CB-363",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Omega42 Personal Navigator: transparent optional personal symbolic encoding, contextual narrative, private local profile and entertainment caveat.",
-      "note": "Reserved for mathematical design and feasibility investigation."
+      "note": "Reserved for mathematical design and feasibility investigation. Ratified by the Originator (ESC), 11 December 2026 (\"apply exactly as presented\"), with a request for a substantial entertainment section; implemented by Claude in CB-364."
+    },
+    {
+      "id": "CB-364",
+      "by": "Claude",
+      "kind": "release",
+      "status": "IN PROGRESS",
+      "claim": "Implement CB-363 (ratified): the Omega42 Personal Navigator (ΩPG) and a Play section (entertainment hub, new games).",
+      "evidence": "pending",
+      "note": "Number reserved before work."
     }
   ]
 }
