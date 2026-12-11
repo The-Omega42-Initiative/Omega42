@@ -3358,6 +3358,14 @@
       "claim": "Formal public paper Omega42, Gödel and the Limits of Knowing: discovery versus invention, finite decidability, Aperture functional theorem and observational limits.",
       "note": "Originator requested document and publication recommendation; finite arithmetic replayed, Qwen selection counts attributed; public deployment and independent review pending.",
       "evidence": "records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing.md; records/cobuilder/2026-12-11_chatgpt_cb-382_godel_publication.md"
+    },
+    {
+      "id": "CB-383",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Historical Gödel paper revision and exact perspectival incompleteness experiment; Originator approves expansion.",
+      "note": "Preserve CB-382 original; independent review before deployment."
     }
   ]
 }
