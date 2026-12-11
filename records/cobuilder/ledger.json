@@ -3349,6 +3349,15 @@
       "claim": "ΩRCR III: census of binary observation channels and adaptive seven-query feasibility; invention/discovery distinction.",
       "note": "Python exhaustive 256-rule census: 120 complete; adaptive optimal histogram 7:66,8:42,10:6,11:6. Independent review pending; JS attempt timed out; preserved Python source equivalent to executed code.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb381_observer_census.md; records/instruments/preservation/omega_rcr_channels_cb381.py"
+    },
+    {
+      "id": "CB-382",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Formal public paper Omega42, Gödel and the Limits of Knowing: discovery versus invention, finite decidability, Aperture functional theorem and observational limits.",
+      "note": "Originator requested document and publication recommendation; finite arithmetic replayed, Qwen selection counts attributed; public deployment and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing.md; records/cobuilder/2026-12-11_chatgpt_cb-382_godel_publication.md"
     }
   ]
 }
