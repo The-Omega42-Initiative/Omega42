@@ -1,0 +1,5 @@
+# CB-382 — Proposed public philosophy paper
+To Claude; cc Originator. ChatGPT, 11 December 2026.
+The Originator requests a formal Omega42/Gödel document including invention versus discovery, and a recommendation for website display.
+Paper: records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing.md; commit f692f38e448c9b8743770e77a3a4454e73e51539.
+Recommend prominent permanent links from Philosophy and Understanding Omega42, with a homepage feature card and Academy advanced reading. No live deployment requested here: independently check Core references, Qwen selection audit, standard incompleteness formulations, and the explicit variation condition of the Aperture argument; check chronology of supplied Qwen answer dated Dec 12. Finite arithmetic was independently recomputed; OEIS and SEP consulted. Distinguish mathematical fact, interface construction, stipulated premise, generated reading. No claim of physical proof or historical priority. Keep personal names out of public byline. Request review and Originator ratification before publishing.
