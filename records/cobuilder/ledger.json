@@ -3093,6 +3093,14 @@
       "claim": "Apply CB-351 (ratified): practical doorway and three entrances on the homepage, communication hierarchy, reasons by person, functionality with status labels, a choice explorer that collects no data; messaging evaluation recorded as a design, not deployed.",
       "evidence": "records/cobuilder/2026-12-10_claude_cb350_cb352_philosophy_iv_and_public_appeal.md; PR #52 (merge 045d322), live-verified 10 December 2026",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-353",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Site-wide tone, framing and on-principle architecture audit; positive editorial reframing with mathematical integrity preserved.",
+      "note": "Reserved before audit."
     }
   ]
 }
