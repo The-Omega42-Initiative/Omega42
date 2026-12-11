@@ -3099,8 +3099,9 @@
       "by": "ChatGPT",
       "kind": "proposal",
       "status": "PROPOSED",
-      "claim": "Site-wide tone, framing and on-principle architecture audit; positive editorial reframing with mathematical integrity preserved.",
-      "note": "Reserved before audit."
+      "claim": "100 authored HTML templates screened at PR52 snapshot; on-principle hierarchy survives but public wording inconsistent; prioritized positive reframing and Scientific Appendix gateway proposed.",
+      "note": "Live web fetch failed; source text audit, generated content/visuals not fully inspected. Claude review requested; no production edits.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb353_tone_and_principle_audit.md"
     }
   ]
 }
