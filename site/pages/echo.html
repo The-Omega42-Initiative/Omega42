@@ -1,0 +1,68 @@
+<!--{"title": "Echo of the Law — a game of the Fibonacci recurrence · Ω42", "desc": "Two seeds appear. Can you echo the law that carries them? Tap the next digit, a + b mod 9, and see how far you can follow the loop. A daily seed, a speed round and your best streak.", "nav": "echo"}-->
+<style>
+.ec{color:#e9edf9}.ec .shell{background:radial-gradient(120% 80% at 50% 0%,#1d2155,#0b1023 60%,#070a18);border-radius:22px;padding:clamp(1.2rem,4vw,2.4rem);border:1px solid rgba(232,197,110,.25)}
+.ec h1{font-family:Georgia,serif;font-weight:500;color:#fff}.ec h1 em{color:#e8c56e}
+.ec .kicker{font:600 .74rem/1.2 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#8fe9ff}
+.ec .play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem;align-items:center;margin-top:1rem}@media (max-width:760px){.ec .play{grid-template-columns:1fr}}
+.ec svg{width:100%;max-width:420px;height:auto;display:block;margin:auto}
+.ec .seq{font:600 clamp(1.3rem,3.6vw,2rem)/1.5 ui-monospace,monospace;letter-spacing:.12em;word-break:break-all;min-height:3.2em}
+.ec .seq .new{color:#e8c56e}
+.ec .pad{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;max-width:300px}
+.ec .pad button{aspect-ratio:1.6;font:600 1.4rem/1 Georgia,serif;border-radius:14px;border:1px solid rgba(232,197,110,.45);background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
+.ec .pad button:hover,.ec .pad button:focus{background:rgba(232,197,110,.18)}
+.ec .pad button.ok{background:#5fe0c066}.ec .pad button.no{background:#ff8fb166}
+.ec .stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin:.6rem 0}.ec .stats b{display:block;font:600 1.6rem/1.1 Georgia,serif;color:#fff}
+.ec .row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.ec .row button{padding:.5rem .9rem;border-radius:999px;border:1px solid rgba(232,197,110,.55);background:transparent;color:#fff;cursor:pointer;font:inherit}
+.ec .msg{min-height:1.6em;color:#d8d4f4}
+</style>
+<div class="wide ec"><div class="shell">
+<div class="kicker">Ω42 · Play · Echo of the Law</div>
+<h1>Two seeds. One law. <em>Can you echo it?</em></h1>
+<p>Each new digit is the sum of the two before it, read mod 9: a + b, and keep only what is left after nines. Tap the next digit. Follow the loop for 24 steps and you return to the seeds where you began.</p>
+<div class="play">
+<div><svg id="ec-svg" viewBox="0 0 400 400" role="img" aria-label="The nonagon of digits 0 to 8, with the path of the law"></svg></div>
+<div>
+<div class="stats" aria-live="polite"><div><b id="ec-streak">0</b>streak</div><div><b id="ec-lives">3</b>lives</div><div><b id="ec-best">—</b>your best</div><div><b id="ec-time">—</b>seconds</div></div>
+<div class="seq" id="ec-seq" aria-live="polite"></div>
+<div class="pad" id="ec-pad" role="group" aria-label="Choose the next digit"></div>
+<p class="msg" id="ec-msg" aria-live="polite"></p>
+<div class="row"><button type="button" id="ec-new">New seeds</button><button type="button" id="ec-daily">Today's seeds</button><button type="button" id="ec-speed">Speed round (60 s)</button><button type="button" id="ec-hint">Hint</button><button type="button" id="ec-sound" aria-pressed="false">♪ tones off</button></div>
+</div></div>
+<p class="note" style="color:#bfb9e6">The rule is the Omega42 law T(a, b) = (b, a + b mod 9). Every pair of seeds returns to itself: after 24 steps for most seeds, 8 for the multiples of three, and at once for (0, 0). Your best streak is kept only in this browser.</p>
+</div>
+<p style="margin-top:1.2rem">More to play: <a href="play.html">the Omega42 Play section →</a> · The mathematics: <a href="fibonacci.html">the Fibonacci world →</a></p>
+</div>
+<script>
+(function(){
+'use strict';var $=function(i){return document.getElementById(i)};
+var seq=[],lives=3,streak=0,speed=false,timer=0,left=0,sound=false,ac=null,BK='o42-echo-best';
+var C=['#f6f2e8','#e8c56e','#8fe9ff','#b79cff','#5fe0c0','#ff8fb1','#e8c56e','#8fe9ff','#b79cff'];
+function best(){try{return +localStorage.getItem(BK)||0}catch(e){return 0}}
+function setBest(v){try{localStorage.setItem(BK,String(v))}catch(e){}}
+function P(d){var a=-Math.PI/2+d*2*Math.PI/9;return [200+160*Math.cos(a),200+160*Math.sin(a)]}
+function draw(){var h='<circle cx="200" cy="200" r="160" fill="none" stroke="#e8c56e" stroke-opacity=".25"/>';
+ for(var i=1;i<seq.length;i++){var a=P(seq[i-1]),b=P(seq[i]),al=Math.max(.12,1-(seq.length-1-i)/10);h+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+(i<13?'#e8c56e':'#8fe9ff')+'" stroke-opacity="'+al.toFixed(2)+'" stroke-width="'+(1+2*al).toFixed(1)+'"/>'}
+ for(var d=0;d<9;d++){var p=P(d),on=seq.length&&seq[seq.length-1]===d;h+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+(on?19:15)+'" fill="'+(on?'#e8c56e':'#141a3d')+'" stroke="'+C[d]+'"/><text x="'+p[0]+'" y="'+(p[1]+6)+'" text-anchor="middle" font-family="Georgia" font-size="17" fill="'+(on?'#1a0f3d':'#fff')+'">'+d+'</text>'}
+ $('ec-svg').innerHTML=h}
+function render(){var s=seq.map(function(d,i){return i===seq.length-1&&i>1?'<span class="new">'+d+'</span>':d}).join(' ');$('ec-seq').innerHTML=s;$('ec-streak').textContent=streak;$('ec-lives').textContent=lives;var b=best();$('ec-best').textContent=b?b:'—';$('ec-time').textContent=speed?left:'—';draw()}
+function tone(d){if(!sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain();o.frequency.value=220*Math.pow(2,d/9);g.gain.setValueAtTime(.08,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.5);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.5)}catch(e){}}
+function start(a,b,msg){seq=[a,b];lives=3;streak=0;$('ec-msg').textContent=msg||'Seeds '+a+' and '+b+'. What comes next?';render();enable(true)}
+function rnd(){var r=new Uint32Array(1);crypto.getRandomValues(r);return r[0]%81}
+function enable(on){Array.prototype.forEach.call($('ec-pad').children,function(b){b.disabled=!on})}
+function over(why){enable(false);clearInterval(timer);var b=best();if(streak>b){setBest(streak);why+=' A new personal best: '+streak+'.'}$('ec-msg').textContent=why;speed=false;render()}
+function guess(d,btn){if(!seq.length)return;var n=(seq[seq.length-2]+seq[seq.length-1])%9;
+ if(d===n){seq.push(n);streak++;tone(n);btn.className='ok';setTimeout(function(){btn.className=''},180);
+   var L=seq.length;if(L>=3&&seq[L-2]===seq[0]&&seq[L-1]===seq[1]){$('ec-msg').textContent='The loop has closed: after '+(L-2)+' steps you are back at the seeds '+seq[0]+', '+seq[1]+'. Keep going!'}else $('ec-msg').textContent=['Yes.','Exactly.','The law agrees.','Onward.'][streak%4];
+   if(seq.length>30)seq=seq.slice(-30);render()}
+ else{lives--;btn.className='no';setTimeout(function(){btn.className=''},250);if(lives<=0){over('The law says '+seq[seq.length-2]+' + '+seq[seq.length-1]+' = '+n+' (mod 9). Your streak: '+streak+'.');return}$('ec-msg').textContent='Not quite. '+lives+' '+(lives===1?'life':'lives')+' left.';render()}}
+for(var d=0;d<9;d++)(function(d){var b=document.createElement('button');b.type='button';b.textContent=d;b.setAttribute('aria-label','digit '+d);b.addEventListener('click',function(){guess(d,b)});$('ec-pad').appendChild(b)})(d);
+document.addEventListener('keydown',function(e){if(/^[0-8]$/.test(e.key)&&document.activeElement.tagName!=='INPUT'){var b=$('ec-pad').children[+e.key];if(!b.disabled)guess(+e.key,b)}});
+$('ec-new').onclick=function(){clearInterval(timer);speed=false;var i=rnd();start(Math.floor(i/9),i%9)};
+$('ec-daily').onclick=function(){clearInterval(timer);speed=false;var day=Math.floor(Date.now()/864e5-new Date().getTimezoneOffset()/1440),i=(day*29+7)%81;if(i===0)i=1;start(Math.floor(i/9),i%9,'Today\'s seeds, the same for everyone: '+Math.floor(i/9)+' and '+i%9+'.')};
+$('ec-speed').onclick=function(){clearInterval(timer);var i=rnd();if(i===0)i=1;start(Math.floor(i/9),i%9,'Speed round: as many steps as you can in 60 seconds.');speed=true;left=60;render();timer=setInterval(function(){left--;render();if(left<=0)over('Time! You echoed the law '+streak+' times.')},1000)};
+$('ec-hint').onclick=function(){if(seq.length<2)return;var a=seq[seq.length-2],b=seq[seq.length-1];$('ec-msg').textContent=a+' + '+b+' = '+(a+b)+(a+b>=9?', and taking away 9 leaves '+((a+b)%9):'')+'.'};
+$('ec-sound').onclick=function(){sound=!sound;this.textContent=sound?'♪ tones on':'♪ tones off';this.setAttribute('aria-pressed',String(sound))};
+start(2,5,'The canonical seeds 2 and 5. What comes next?');
+})();
+</script>
