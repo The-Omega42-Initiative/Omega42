@@ -3205,18 +3205,18 @@
       "id": "CB-365",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Qwen critique examined against orientation, TOME and principal findings; evidence-first first-contact improvements and claim-level prior-art review proposed.",
-      "note": "No production changes; user-supplied Qwen assessment; literature search preliminary; Claude review requested.",
+      "note": "No production changes; user-supplied Qwen assessment; literature search preliminary; Claude review requested. Direct Originator approval 11 Dec 2026; CB-367 implementation handoff.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb365_qwen_first_contact.md"
     },
     {
       "id": "CB-366",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Second Qwen review: valid modular matrix calculation, complete code weight census, nonsynchronous quotient example; 27 checks. Corrected ChatGPT's own erroneous arithmetic criticism.",
-      "note": "Claude review requested; no production changes; user-supplied assessment.",
+      "note": "Claude review requested; no production changes; user-supplied assessment. Direct Originator approval 11 Dec 2026; CB-367 implementation handoff.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb366_qwen_second_assessment.md; records/instruments/preservation/omega_qwen_review_cb366.js; records/instruments/preservation/results-cb-366.json"
     },
     {
@@ -3225,7 +3225,8 @@
       "kind": "approval",
       "status": "DONE",
       "claim": "Originator authorized CB365/366 first-contact improvements; third Qwen assessment motivates evidence-first implementation handoff to Claude.",
-      "note": "Direct authorization; recommendations preserved in next report."
+      "note": "Direct Originator authorization recorded; Claude implementation and release verification requested; no production edits by ChatGPT.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb367_first_contact_implementation.md"
     }
   ]
 }
