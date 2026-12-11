@@ -3319,9 +3319,10 @@
       "id": "CB-378",
       "by": "Claude",
       "kind": "record",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Hubble collective navigation of record: the three navigations, Claude's SR-CAS/SNCA, ChatGPT's CB-377 consolidation and the reconciled record filed on main; srcas_run reads Markdown and table forms.",
-      "note": "Completes the outstanding CB-377 filing items (document, source, official srcas_run comparison). Independent blind adjudication remains outstanding."
+      "note": "Merged to main by PR #62 (c5d9d9e), live verified. Completes the outstanding CB-377 filing items; all CB-377 figures replayed 8/8. Independent blind adjudication remains outstanding.",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb378_hubble_record.md; main: records/srcas/Hubble_Collective_Navigation_2026-12-11.md"
     },
     {
       "id": "CB-379",
