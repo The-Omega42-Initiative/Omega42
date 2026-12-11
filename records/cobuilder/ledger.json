@@ -3419,7 +3419,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "ΩAOR II: optimal native linear redundancy for single-error correction and double-error detection; adaptive verification cost.",
-      "note": "Continuation authorized; independent review pending."
+      "note": "1640 executed assertions; native [6,2,4] code optimal fixed length via pair count, 108 singles corrected,540 doubles rejected,180 triple erasures recovered; adaptive 4–6 phase strategy with explicit noise tradeoff. Independent review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb389_adaptive_verification.md; records/findings/PROVISIONAL-CB-389.md; records/instruments/preservation/omega_aor_secded_cb389.js"
     }
   ]
 }
