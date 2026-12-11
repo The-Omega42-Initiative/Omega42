@@ -3125,10 +3125,19 @@
       "id": "CB-356",
       "by": "ChatGPT",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Sequential coloured drawing beam, stronger smooth pulse and fullscreen/fallback implemented in PR54, three source files.",
-      "note": "Source committed; browser/CI/build and deployment pending; Claude review requested. Initial PR mergeable false.",
+      "note": "Source committed; browser/CI/build and deployment pending; Claude review requested. Initial PR mergeable false. Browser-verified, rebuilt and released by Claude (CB-357): PR #54 merge a5672f3, live 11 December 2026.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb356_emblem.md; PR #54"
+    },
+    {
+      "id": "CB-357",
+      "by": "Claude",
+      "kind": "release",
+      "status": "DONE",
+      "claim": "CB-356 emblem browser-verified, rebuilt, released; TOME 'an answer you can examine' wording on TOME, homepage and Intelligence Extended (Originator, 11 December 2026).",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb357_cb356_release.md; PR #54 (a5672f3), live-verified",
+      "note": ""
     }
   ]
 }
