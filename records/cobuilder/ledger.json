@@ -3347,7 +3347,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "ΩRCR III: census of binary observation channels and adaptive seven-query feasibility; invention/discovery distinction.",
-      "note": "Originator authorized continuation; qualification pending."
+      "note": "Python exhaustive 256-rule census: 120 complete; adaptive optimal histogram 7:66,8:42,10:6,11:6. Independent review pending; JS attempt timed out; preserved Python source equivalent to executed code.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb381_observer_census.md; records/instruments/preservation/omega_rcr_channels_cb381.py"
     }
   ]
 }
