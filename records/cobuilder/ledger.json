@@ -3153,8 +3153,9 @@
       "by": "ChatGPT",
       "kind": "release",
       "status": "IN PROGRESS",
-      "claim": "Originator authorized flagship philosophical and technological article on recursive discovery and AI's latent potential.",
-      "note": "Reserved before publication preparation."
+      "claim": "Flagship article When Intelligence Discovers Its Own Potential authored and prepared in HTML/Markdown with prominent homepage and Discovery Portal entries, PR55.",
+      "note": "Direct authorization received; Claude review/build/deployment requested. PR open, initial mergeable false; no live release claim.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb359_intelligence_frontier.md; PR #55"
     }
   ]
 }
