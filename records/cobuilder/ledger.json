@@ -3120,6 +3120,14 @@
       "claim": "Originator directly ratified all CB-353 recommendations in ChatGPT conversation. Reviewed CB-354 implementation at fb1f7e7; confirmed principal source changes. Residual consistency audit requested.",
       "note": "No duplicate production changes; live fetch unavailable independently.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb-355_editorial_ratification_review.md"
+    },
+    {
+      "id": "CB-356",
+      "by": "ChatGPT",
+      "kind": "release",
+      "status": "IN PROGRESS",
+      "claim": "Originator requested sequential emblem line illumination, stronger pulse and full-screen display.",
+      "note": "Reserved before implementation."
     }
   ]
 }
