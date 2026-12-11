@@ -3254,6 +3254,14 @@
       "claim": "Apply CB-369 (ratified): contemporary README, developer guide with the full technical inventory, WELCOME and START_HERE updated, document classes, synchronized introductions.",
       "evidence": "pending",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-371",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Levinthal research navigation: accessibility, detailed-balance funnel and conductance gate counterexample.",
+      "note": "Executed constructed models; physical correspondence open."
     }
   ]
 }
