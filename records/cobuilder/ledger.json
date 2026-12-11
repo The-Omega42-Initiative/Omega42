@@ -3280,6 +3280,14 @@
       "status": "PROPOSED",
       "claim": "Three-Navigator Levinthal review: canonical extraction agreement between Claude and ChatGPT; Qwen domain mismatch, hash and row-total errors; independent reproduction of HP enumeration and MC; exact equilibrium correction.",
       "note": "Originator ratified preceding navigation and requested assessment. Formal Qwen pairs halt; ChatGPT-Claude composite withheld pending complete frozen output/M225. Independent verification requested; no canonical or empirical claim."
+    },
+    {
+      "id": "CB-374",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "RATIFIED",
+      "claim": "Originator approves consolidated Levinthal research record and all review recommendations; implementation subject to verification.",
+      "note": "Reserved before work; approval is governance, not proof. Preserve official HALT for all three original pairs."
     }
   ]
 }
