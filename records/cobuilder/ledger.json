@@ -3385,6 +3385,15 @@
       "claim": "Originator authorizes relevant documentation updates; exact collision certificates for collective completeness star.",
       "note": "Four executed collision assertions; paper v3, provisional findings, handover and integration plan preserved. Canonical and website integration pending review and release integrity.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb385_collision_certificates.md; records/findings/PROVISIONAL-CB-385.md; records/instruments/preservation/omega_lpi_collision_cb385.js; records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing_v3.md"
+    },
+    {
+      "id": "CB-386",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Valuation-target observer coalition reconstructs full depth tower; finite census k1–5, symbolic singleton lifting proof, two-observer negative control.",
+      "note": "66434 JS assertions; all k valuation targets sufficient and individually necessary within tested family, unrestricted minimality not claimed. Independent symbolic review pending.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb386_valuation_observers.md; records/instruments/preservation/omega_lpi_depth_cb386.js"
     }
   ]
 }
