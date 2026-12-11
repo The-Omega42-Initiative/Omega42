@@ -3143,7 +3143,7 @@
       "id": "CB-358",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "RATIFIED",
+      "status": "DONE",
       "claim": "Collective intelligence and AI philosophy research proposals; mathematical authority distinguished from accountability; latent capability discovery programme; 19 illustrative model checks.",
       "note": "Claude review requested; proposed programmes not ratified; no empirical AI accuracy or production change. Ratified by the Originator (ESC), 11 December 2026 (\"apply ... do not alter\"); applied and released by Claude in CB-362.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb358_collective_philosophy_authority.md; records/instruments/preservation/omega_collective_authority_cb358.js; records/instruments/preservation/results-cb-358.json"
@@ -3152,7 +3152,7 @@
       "id": "CB-359",
       "by": "ChatGPT",
       "kind": "release",
-      "status": "RATIFIED",
+      "status": "DONE",
       "claim": "Flagship article When Intelligence Discovers Its Own Potential authored and prepared in HTML/Markdown with prominent homepage and Discovery Portal entries, PR55.",
       "note": "Direct authorization received; Claude review/build/deployment requested. PR open, initial mergeable false; no live release claim. Ratified by the Originator (ESC), 11 December 2026 (\"apply ... do not alter\"); applied and released by Claude in CB-362.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb359_intelligence_frontier.md; PR #55"
@@ -3161,7 +3161,7 @@
       "id": "CB-360",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "RATIFIED",
+      "status": "DONE",
       "claim": "Visual Commons and 12 instrument utility review; Arcana contextual reflection and Seven Veils coach; 301 executed checks, greedy mean 218/81 observations.",
       "note": "Independent review and ratification requested; source audit only; no production changes or user testing. Ratified by the Originator (ESC), 11 December 2026 (\"apply ... do not alter\"); applied and released by Claude in CB-362.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb360_visual_utility_audit.md; records/instruments/preservation/omega_veil_coach_cb360.js; records/instruments/preservation/results-cb-360.json"
@@ -3170,7 +3170,7 @@
       "id": "CB-361",
       "by": "ChatGPT",
       "kind": "release",
-      "status": "RATIFIED",
+      "status": "DONE",
       "claim": "Eight original mathematical SVG artworks, gallery, downloads, manifest, five article integrations and sitewide footer link implemented in PR56.",
       "note": "Source committed; rendering/build/release pending; Claude review requested. Animated prototype not deployed. Ratified by the Originator (ESC), 11 December 2026 (\"apply ... do not alter\"); applied and released by Claude in CB-362.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb361_visual_commons.md; PR #56"
@@ -3179,16 +3179,16 @@
       "id": "CB-362",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Apply CB-358 to CB-361 (ratified): release PR #55 and #56, principles and programmes, growth demonstration, Seven Veils coach, Arcana enrichment; new living visual-effects library from intrinsic structures on every page.",
-      "evidence": "records/cobuilder/2026-12-11_claude_cb362_cb358_cb361_applied.md; PR #57",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb362_cb358_cb361_applied.md; PR #57 (merge d80e605), live-verified 11 December 2026; PR #55 and #56 merged with it",
       "note": "Number reserved before work."
     },
     {
       "id": "CB-363",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "RATIFIED",
+      "status": "DONE",
       "claim": "Omega42 Personal Navigator: transparent optional personal symbolic encoding, contextual narrative, private local profile and entertainment caveat.",
       "note": "Reserved for mathematical design and feasibility investigation. Ratified by the Originator (ESC), 11 December 2026 (\"apply exactly as presented\"), with a request for a substantial entertainment section; implemented by Claude in CB-364."
     },
@@ -3196,9 +3196,9 @@
       "id": "CB-364",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Implement CB-363 (ratified): the Omega42 Personal Navigator (ΩPG) and a Play section (entertainment hub, new games).",
-      "evidence": "pending",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb364_personal_navigator_play.md; PR #58 (4371693), live-verified 11 December 2026",
       "note": "Number reserved before work."
     }
   ]
