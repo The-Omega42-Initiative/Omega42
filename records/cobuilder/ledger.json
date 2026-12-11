@@ -3331,6 +3331,14 @@
       "claim": "Originator approves proceeding with ΩRCR research; exact nested feasibility and observation-fiber certificates, executable prototype and negative controls.",
       "note": "17 executed JS assertions; exact finite witness and impossibility controls; native seed reconstruction; inner/outer distinction. Independent review and function-level overlap audit pending.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb379_relational_closure.md; records/instruments/preservation/omega_relational_closure_cb379.js"
+    },
+    {
+      "id": "CB-380",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "ΩRCR II: exact minimum observation schedules and adaptive worst-case reconstruction on the 81-state native family.",
+      "note": "Originator authorized continuation; independent review pending."
     }
   ]
 }
