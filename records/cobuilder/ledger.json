@@ -3410,7 +3410,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "ΩAOR adaptive ternary lifts and redundant projective observation; exact query costs and one-symbol correction.",
-      "note": "Continuation authorized; independent review pending."
+      "note": "1038372 executed assertions; selectable precision query costs 4k worst,10k/3 mean; classical ternary simplex native phase lift corrects one symbol, all double corruptions miscorrect. Independent qualification pending.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb388_adaptive_resolution.md; records/findings/PROVISIONAL-CB-388.md; records/instruments/preservation/omega_aor_ternary_cb388.js"
     }
   ]
 }
