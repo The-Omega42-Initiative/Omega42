@@ -1,0 +1,226 @@
+<!--{"title": "The Personal Navigator — your mathematical constellation · Ω42", "desc": "ΩPG, the Omega42 Personal Guide: discover your personal constellation in Omega42's mathematical universe, a portrait to keep, a daily reflection and a private journal. Calculated in your browser; nothing is sent.", "nav": "personal-navigator"}-->
+<style>
+.pn{--g:#e8c56e;--c:#8fe9ff;--v:#b79cff;--r:#ff8fb1;--t:#5fe0c0;color:#e9edf9}
+.pn .shell{background:radial-gradient(120% 80% at 50% 0%,#1b1f4a 0%,#0b1023 55%,#070a18 100%);border-radius:22px;padding:clamp(1.2rem,4vw,2.6rem);border:1px solid rgba(232,197,110,.25)}
+.pn h1,.pn h2,.pn h3{font-family:Georgia,serif;color:#fff;font-weight:500}
+.pn h1 em,.pn h2 em{color:var(--g);font-style:italic}
+.pn .kicker{font:600 .74rem/1.2 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--c)}
+.pn label{display:block;margin:.8rem 0 .3rem;font-size:.95rem}
+.pn input[type=text],.pn input[type=date],.pn textarea,.pn select{width:100%;padding:.6rem .75rem;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;font:inherit}
+.pn .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:0 1rem}
+.pn .chips{display:flex;flex-wrap:wrap;gap:.45rem;border:0;padding:0;margin:.4rem 0}
+.pn .chips label{display:inline-flex;gap:.35rem;align-items:center;margin:0;padding:.4rem .75rem;border-radius:999px;border:1px solid rgba(255,255,255,.22);cursor:pointer;font-size:.9rem}
+.pn .chips input{accent-color:var(--g)}
+.pn .go{margin-top:1rem;padding:.75rem 1.3rem;border:0;border-radius:999px;font:600 1rem/1 Georgia,serif;background:linear-gradient(120deg,#f3c45f,#ff8a3d);color:#1a0f3d;cursor:pointer}
+.pn button.sec{padding:.5rem .9rem;border-radius:999px;border:1px solid rgba(232,197,110,.55);background:transparent;color:#fff;cursor:pointer;font:inherit;font-size:.92rem}
+.pn .row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}
+.pn .caveat{margin:1.2rem 0 0;padding:.8rem 1rem;border-radius:12px;background:rgba(255,255,255,.05);font-size:.9rem;color:#d7d3f2}
+.pn .constellation{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1.6rem;align-items:start;margin-top:1.8rem}
+@media (max-width:820px){.pn .constellation{grid-template-columns:1fr}}
+.pn .portrait svg{width:100%;height:auto;border-radius:18px;display:block}
+.pn .comps{display:grid;gap:.7rem}
+.pn .comp{display:grid;grid-template-columns:3rem 1fr;gap:.2rem .8rem;padding:.8rem 1rem;border-radius:14px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.14);animation:pn-in .6s ease both}
+.pn .comp .sym{grid-row:span 4;font-size:2rem;text-align:center;color:var(--g);text-shadow:0 0 14px rgba(232,197,110,.6)}
+.pn .comp .role{font:600 .7rem/1.2 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.pn .comp b{font-family:Georgia,serif;font-weight:500;font-size:1.15rem}
+.pn .comp p{margin:0;color:#d8d4f4;font-size:.94rem}
+.pn .comp .q{color:#fff;font-style:italic}
+@keyframes pn-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pn .comp{animation:none}}
+.pn .why{margin-top:1rem;padding:1rem 1.2rem;border-radius:14px;background:rgba(0,0,0,.28);font-size:.9rem;color:#cfcaf2}
+.pn .why code{font-family:ui-monospace,monospace;color:var(--g)}
+.pn details{margin-top:1.4rem;padding:.9rem 1.1rem;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03)}
+.pn summary{cursor:pointer;font-family:Georgia,serif;font-size:1.15rem;color:#fff}
+.pn table{width:100%;border-collapse:collapse;font-size:.92rem}.pn td,.pn th{padding:.45rem .5rem;border-bottom:1px solid rgba(255,255,255,.12);text-align:left;vertical-align:top}
+.pn .daily{margin-top:1.4rem;padding:1.1rem 1.2rem;border-radius:16px;background:linear-gradient(120deg,rgba(143,233,255,.12),rgba(183,156,255,.08));border:1px solid rgba(143,233,255,.35)}
+.pn ul.jl{list-style:none;padding:0;display:grid;gap:.6rem}.pn ul.jl li{padding:.6rem .8rem;border-radius:10px;background:rgba(255,255,255,.05)}
+.pn .big{font:500 clamp(1.6rem,4vw,2.4rem)/1.2 Georgia,serif;color:#fff;margin:.2rem 0}
+</style>
+<div class="wide pn">
+<div class="shell">
+<div class="kicker">Ω42 · ΩPG · The Omega42 Personal Navigator</div>
+<h1>Discover your <em>symbolic world</em></h1>
+<p class="big">Your life. Your questions. Your possibilities.</p>
+<p>Discover your mathematical constellation. Explore your symbolic world. Let your Personal Navigator help you see your life from new perspectives.</p>
+
+<form id="pn-form" autocomplete="off">
+<div class="two">
+<div><label for="pn-first">First name or chosen name</label><input type="text" id="pn-first" maxlength="60" required placeholder="Any name, real or chosen"></div>
+<div><label for="pn-last">Surname (optional)</label><input type="text" id="pn-last" maxlength="60"></div>
+<div><label for="pn-dob">Date of birth (optional)</label><input type="date" id="pn-dob"></div>
+<div><label for="pn-depth">Depth of your constellation</label><select id="pn-depth"><option value="9" selected>Modulo 9 · 81 states</option><option value="27">Modulo 27 · 729 states</option><option value="81">Modulo 81 · 6,561 states</option><option value="243">Modulo 243 · 59,049 states</option><option value="729">Modulo 729 · 531,441 states</option></select></div>
+</div>
+<fieldset class="chips"><legend style="margin-bottom:.4rem">Which aspect of your life interests you?</legend>
+<label><input type="radio" name="pn-aspect" value="Personal growth" checked> Personal growth</label>
+<label><input type="radio" name="pn-aspect" value="Love and relationships"> Love and relationships</label>
+<label><input type="radio" name="pn-aspect" value="Career and purpose"> Career and purpose</label>
+<label><input type="radio" name="pn-aspect" value="Creativity and invention"> Creativity and invention</label>
+<label><input type="radio" name="pn-aspect" value="Life direction"> Life direction</label>
+<label><input type="radio" name="pn-aspect" value="Future possibilities"> Future possibilities</label>
+</fieldset>
+<label for="pn-ctx">Your interests, aspirations and current circumstances (optional)</label>
+<textarea id="pn-ctx" maxlength="800" style="min-height:4rem" placeholder="Used only in the prompt you may take to your own AI."></textarea>
+<label for="pn-q">A question about your life or future possibilities (optional)</label>
+<input type="text" id="pn-q" maxlength="300">
+<p class="caveat">The Omega42 Personal Navigator is a mathematical and imaginative experience designed for entertainment, personal reflection and the exploration of possibilities. Its symbolic readings are not factual personality assessments or predictions. The meaning and every decision remain yours.</p>
+<button class="go" type="submit">Reveal my personal constellation</button>
+<p class="note" style="color:#bfb9e6">Calculated in your browser. Nothing you type is sent or stored unless you save it yourself. Fictional or chosen names work just as well.</p>
+</form>
+
+<div id="pn-out" aria-live="polite"></div>
+</div>
+
+<details>
+<summary>How your constellation is made</summary>
+<p>The mathematics generates a reproducible symbolic profile. The Navigator, your own AI if you wish, creates a narrative from that profile and from what you choose to share. The name-to-number and date-to-number mappings are chosen conventions; everything after them is intrinsic Omega42 mathematics: the law T(a, b) = (b, a + b), its orbits, its antipodes and its recurring phases.</p>
+<ul>
+<li><strong>Letters.</strong> A = 1 to Z = 26; a letter of another script counts its code point mod 26, plus 1 (the Arcana convention).</li>
+<li><strong>Identity</strong> I = (first-name total, surname total), each mod the chosen modulus. Without a surname, the second number is the letter count of your first name.</li>
+<li><strong>Origin</strong> O = (day + month, year), each mod the modulus. Without a date of birth, your origin is your identity.</li>
+<li><strong>Your state</strong> P = I + O. Its <strong>Becoming</strong> is T(P); its <strong>Mirror</strong> is −P, which the law itself reaches (at modulus 9 within 12 steps at most, since T<sup>12</sup> = −I); its <strong>Harmony</strong> is the relation between your identity and your origin; its <strong>Aperture</strong> is how many looks through the seven-symbol veil of the Seven Veils single out your state; its <strong>Renewal</strong> is the length of its orbit.</li>
+<li>Each component's archetype is the first coordinate read mod 9 (with 9 for 0), one of the nine Arcana archetypes.</li>
+</ul>
+<table><tr><th>Mathematical depth</th><th>Possible encoded states</th></tr><tr><td>Modulo 9</td><td>81</td></tr><tr><td>Modulo 27</td><td>729</td></tr><tr><td>Modulo 81</td><td>6,561</td></tr><tr><td>Modulo 243</td><td>59,049</td></tr><tr><td>Modulo 729</td><td>531,441</td></tr></table>
+<p>Using deeper encodings could create more varied personal constellations and artistic portraits. However, greater mathematical resolution does not establish greater predictive accuracy. Nor does it make a profile a unique identification of a person.</p>
+</details>
+
+<details>
+<summary>The personal mathematical constellation and astrology</summary>
+<table><tr><th>Traditional astrology</th><th>Omega42 Personal Navigator</th></tr>
+<tr><td>Birth chart</td><td>Personal mathematical constellation</td></tr><tr><td>Zodiac signs</td><td>Nine mathematical archetypes</td></tr><tr><td>Planetary relationships</td><td>Relationships between mathematical states</td></tr><tr><td>Astrological houses</td><td>Symbolic territories of personal exploration</td></tr><tr><td>Transits</td><td>Recurring mathematical phases</td></tr><tr><td>Astrologer's interpretation</td><td>Contextual AI Navigator interpretation</td></tr><tr><td>Horoscope</td><td>Personal narrative of possibilities</td></tr></table>
+<p>The distinctive feature is that the mathematical derivation is entirely reproducible and accessible to you.</p>
+</details>
+
+<details id="pn-pair">
+<summary>Relationship exploration: two constellations together</summary>
+<p>Two consenting participants can combine their symbolic profiles as the starting point for a conversation about their actual values, differences and shared aspirations.</p>
+<div class="two"><div><label for="pn-p2">The other person's first name or chosen name</label><input type="text" id="pn-p2" maxlength="60"></div><div><label for="pn-p2l">Surname (optional)</label><input type="text" id="pn-p2l" maxlength="60"></div><div><label for="pn-p2d">Date of birth (optional)</label><input type="date" id="pn-p2d"></div></div>
+<label style="display:flex;gap:.5rem;align-items:center"><input type="checkbox" id="pn-consent"> We both agree to explore our constellations together.</label>
+<div class="row"><button type="button" class="sec" id="pn-pairgo">Explore our constellations</button></div>
+<div id="pn-pairout" aria-live="polite"></div>
+</details>
+
+<details id="pn-journey">
+<summary>Your journey of becoming: a private journal</summary>
+<p>Record your discoveries, intentions and reflections, and revisit how your thinking has changed. Saved only in this browser on this device. You can also keep everything in a profile file of your own and load it again later, on any device.</p>
+<label for="pn-note">Your reflection</label><textarea id="pn-note" maxlength="2000" style="min-height:4.5rem"></textarea>
+<div class="row"><button type="button" class="sec" id="pn-jsave">Save to my journal</button><button type="button" class="sec" id="pn-jshow">Open my journal</button><button type="button" class="sec" id="pn-export">Download my profile file</button><label class="sec" style="display:inline-block;margin:0;padding:.5rem .9rem;border-radius:999px;border:1px solid rgba(232,197,110,.55);cursor:pointer">Load a profile file <input type="file" id="pn-import" accept="application/json,.json" hidden></label><button type="button" class="sec" id="pn-jclear">Delete my journal</button></div>
+<div id="pn-jlist" aria-live="polite"></div>
+</details>
+
+<p style="margin-top:1.6rem"><strong>Omega42 explores existence. The Personal Navigator invites the individual to explore their own place within it.</strong> More to play: <a href="play.html">the Omega42 Play section →</a></p>
+</div>
+
+<script>
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i)};
+var A=[null,
+ {n:'The Origin',s:'✧',w:'Beginnings and initiative',r:'Something wants to begin. What would starting, today, look like?'},
+ {n:'The Seed',s:'◇',w:'Potential and generation',r:'A small thing holds a large future. Which seed deserves your care?'},
+ {n:'The Mirror',s:'△',w:'Reflection and perspective',r:'You are seen as you see. What would change if you looked from the other side?'},
+ {n:'The Architect',s:'□',w:'Structure and stability',r:'Freedom grows on a frame. What structure would hold your next step?'},
+ {n:'The Human',s:'✦',w:'Choice and understanding',r:'The choice is yours, and so is its meaning. What do you already know?'},
+ {n:'The Harmony',s:'⬡',w:'Balance and relationship',r:'Two forces, one measure. Where is the balance asking to be found?'},
+ {n:'The Aperture',s:'◉',w:'Discovery and perception',r:'Every view is partial. What have you not yet looked at?'},
+ {n:'The Transformation',s:'∞',w:'Change and continuity',r:'What changes, and what survives the change? Both are true.'},
+ {n:'The Whole',s:'Ω',w:'Completion and renewal',r:'An ending is a return. What is complete, and what begins again?'}];
+/* CB-363 §6: mathematical properties as personal explorations (verbatim). */
+var ASK={invariance:'What do you wish to preserve as your life changes?',recurrence:'Which patterns keep returning in your life?',antipodes:'What alternative perspective deserves consideration?',depth:'What possibilities have you not yet examined?',complement:'Who or what could contribute a missing perspective?',reversible:'Which new possibilities could you explore without making an irreversible commitment?'};
+var COMP=[['Origin','Beginnings and personal history','invariance'],['Identity','Self-expression','invariance'],['Becoming','Growth and transformation','reversible'],['Mirror','Alternative perspectives','antipodes'],['Harmony','Cooperation and balance','complement'],['Aperture','Discovery and understanding','depth'],['Renewal','Reflection and new possibilities','recurrence']];
+var ASPECT_Q={'Personal growth':'In your personal growth, ','Love and relationships':'In your relationships, ','Career and purpose':'In your work and purpose, ','Creativity and invention':'In what you create and invent, ','Life direction':'In the direction of your life, ','Future possibilities':'Among your future possibilities, '};
+
+function letters(s){var t=0,n=0;var m=(s||'').match(/\p{L}/gu)||[];m.forEach(function(ch){var u=ch.toUpperCase(),c=u.charCodeAt(0);t+=(c>=65&&c<=90)?c-64:(ch.codePointAt(0)%26)+1;n++});return {sum:t,len:n}}
+function D(x){x=((x%9)+9)%9;return x===0?9:x}
+function T(s,m){return [s[1],(s[0]+s[1])%m]}
+function eq(p,q){return p[0]===q[0]&&p[1]===q[1]}
+function orbit(s,m){var o=[s.slice()],x=T(s,m),g=0;while(!eq(x,s)&&g<5000){o.push(x);x=T(x,m);g++}return o}
+function family(s,m,L){if(L===1)return 'the Still Point, the one state that never moves';if(m===9&&L===8)return 'the Octave, the eight-step loop of the threes';return 'a loop of '+L+' steps'+(m===9?', one of the three 24-step worlds':'')}
+function fib(n,m){var a=0,b=1;for(var i=0;i<n;i++){var c=(a+b)%m;a=b;b=c}return a}
+/* Aperture: how many greedy looks through the seven-symbol veil h = (first coordinate of T^t) mod 7 single out P (CB-360's coach). */
+function aperture(P,m){
+  var N=m*m;if(N>60000)return null;
+  var F=[];for(var t=0;t<24;t++)F.push([fib(t-1<0?0:t-1,m),fib(t,m)]);F[0]=[1,0];
+  function look(a,b,t){return ((F[t][0]*a+F[t][1]*b)%m)%7}
+  var cand=[];for(var a=0;a<m;a++)for(var b=0;b<m;b++)cand.push([a,b]);
+  var used=[],k=0;
+  while(cand.length>1&&k<8){var best=null;
+    for(var t=0;t<24;t++){if(used.indexOf(t)>=0)continue;var n=[0,0,0,0,0,0,0];for(var i=0;i<cand.length;i++)n[look(cand[i][0],cand[i][1],t)]++;var e=0;for(var j=0;j<7;j++)e+=n[j]*n[j];if(!best||e<best.e)best={t:t,e:e}}
+    used.push(best.t);var s=look(P[0],P[1],best.t);cand=cand.filter(function(x){return look(x[0],x[1],best.t)===s});k++}
+  return {looks:k,left:cand.length,phases:used};
+}
+function profile(first,last,dob,m){
+  var f=letters(first),l=letters(last),I=[f.sum%m,(last&&l.len?l.sum:f.len)%m],O=I.slice(),has=false;
+  if(dob&&/^\d{4}-\d{2}-\d{2}$/.test(dob)){var y=+dob.slice(0,4),mo=+dob.slice(5,7),d=+dob.slice(8,10);O=[(d+mo)%m,y%m];has=true}
+  var P=[(I[0]+O[0])%m,(I[1]+O[1])%m],orb=orbit(P,m),L=orb.length,B=T(P,m),M=[(m-P[0])%m,(m-P[1])%m],mk=-1;
+  for(var i=0;i<L;i++)if(eq(orb[i],M)){mk=i;break}
+  var oI=orbit(I,m),hk=-1;for(var j=0;j<oI.length;j++)if(eq(oI[j],O)){hk=j;break}
+  var day=Math.floor(Date.now()/864e5-new Date().getTimezoneOffset()/1440),R=orb[day%L];
+  return {m:m,I:I,O:O,hasO:has,P:P,orb:orb,L:L,B:B,M:M,mk:mk,hk:hk,R:R,day:day,ap:aperture(P,m)};
+}
+var cur=null;
+function st(s){return '('+s[0]+', '+s[1]+')'}
+function compCard(i,dg,text,q){var a=A[dg],c=COMP[i];return '<div class="comp" style="animation-delay:'+(i*.08)+'s"><div class="sym" aria-hidden="true">'+a.s+'</div><div class="role">'+(i+1)+' · '+c[0]+' · '+c[1]+'</div><b>'+a.n+' <span style="font-size:.8rem;color:#bfb9e6">'+dg+'</span></b><p>'+a.w+'. '+text+'</p><p class="q">'+q+'</p></div>'}
+function portrait(p,title){
+  var m=p.m,W=600,cx=300,cy=300,pts=p.orb.map(function(s){var ang=-Math.PI/2+2*Math.PI*s[0]/m,r=95+175*s[1]/(m-1||1);return [cx+r*Math.cos(ang),cy+r*Math.sin(ang)]});
+  var col=['#e8c56e','#8fe9ff','#b79cff','#5fe0c0','#ff8fb1'],path='',stride=Math.max(1,Math.floor(p.L/240));
+  for(var i=0;i<p.L;i+=stride){var a=pts[i],b=pts[(i+stride)%p.L];path+='<line x1="'+a[0].toFixed(1)+'" y1="'+a[1].toFixed(1)+'" x2="'+b[0].toFixed(1)+'" y2="'+b[1].toFixed(1)+'" stroke="'+col[Math.floor(i/Math.max(1,p.L/5))%5]+'" stroke-opacity=".55" stroke-width="1.2"/>'}
+  var nod='';for(var d=0;d<9;d++){var an=-Math.PI/2+2*Math.PI*d/9;nod+='<circle cx="'+(cx+282*Math.cos(an)).toFixed(1)+'" cy="'+(cy+282*Math.sin(an)).toFixed(1)+'" r="2.2" fill="#f6f2e8" fill-opacity=".5"/>'}
+  function star(s,lab,c){var ang=-Math.PI/2+2*Math.PI*s[0]/m,r=95+175*s[1]/(m-1||1),x=cx+r*Math.cos(ang),y=cy+r*Math.sin(ang);return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="14" fill="url(#gl)" fill-opacity=".9"/><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4.2" fill="'+c+'"/><text x="'+(x+9).toFixed(1)+'" y="'+(y-9).toFixed(1)+'" font-size="12" fill="#f6f2e8" font-family="Georgia">'+lab+'</text>'}
+  var stars=star(p.O,'Origin','#e8c56e')+star(p.I,'Identity','#8fe9ff')+star(p.P,'You','#ffffff')+star(p.B,'Becoming','#5fe0c0')+star(p.M,'Mirror','#ff8fb1')+star(p.R,'Today','#b79cff');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-label="Personal constellation portrait"><defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d2155"/><stop offset=".6" stop-color="#0b1023"/><stop offset="1" stop-color="#05070f"/></radialGradient><radialGradient id="gl"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="600" height="640" fill="url(#bg)"/><circle cx="300" cy="300" r="282" fill="none" stroke="#e8c56e" stroke-opacity=".25"/><circle cx="300" cy="300" r="95" fill="none" stroke="#8fe9ff" stroke-opacity=".15"/>'+nod+path+stars+'<text x="300" y="604" text-anchor="middle" font-family="Georgia" font-size="19" fill="#ffffff">'+title.replace(/[&<>]/g,'')+'</text><text x="300" y="626" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8c56e" fill-opacity=".85">OMEGA42 · STATE '+st(p.P)+' MOD '+m+' · LOOP OF '+p.L+'</text></svg>';
+}
+function reveal(e){
+  if(e)e.preventDefault();
+  var first=$('pn-first').value.trim();if(!first){$('pn-first').focus();return}
+  var last=$('pn-last').value.trim(),dob=$('pn-dob').value,m=+$('pn-depth').value,aspect=(document.querySelector('input[name="pn-aspect"]:checked')||{}).value||'Personal growth';
+  var p=profile(first,last,dob,m);cur={p:p,first:first,last:last,dob:dob,aspect:aspect,ctx:$('pn-ctx').value.trim(),q:$('pn-q').value.trim()};
+  var pre=ASPECT_Q[aspect]||'',dg=function(s){return D(s[0])};
+  var ap=p.ap?(p.ap.left===1?'Through the seven-symbol veil your state reveals itself in '+p.ap.looks+' look'+(p.ap.looks>1?'s':'')+', at phases '+p.ap.phases.join(', ')+'.':'After '+p.ap.looks+' looks through the veil, '+p.ap.left+' states still share your view: some of you stays hidden.'):'At this depth your state hides among 531,441: the veil alone cannot single it out.';
+  var cards=[
+   compCard(0,dg(p.O),p.hasO?'Your origin, drawn from your date of birth, is the state '+st(p.O)+'.':'Without a date of birth, your origin is your name itself: '+st(p.O)+'.',ASK.invariance),
+   compCard(1,dg(p.I),'Your name gives the state '+st(p.I)+'.',A[dg(p.I)].r),
+   compCard(2,dg(p.B),'One step of the law carries you to '+st(p.B)+'. '+pre+'what is becoming?',ASK.reversible),
+   compCard(3,dg(p.M),'Your mirror is '+st(p.M)+(p.mk>=0?', which the law itself reaches after '+p.mk+' steps':'')+'. What would your present circumstances look like if you approached them from the opposite perspective? What might become visible that you currently overlook?',ASK.antipodes),
+   compCard(4,D(p.P[1]),p.hk>=0?'Your identity and your origin share one loop: '+p.hk+' steps of the law lead from one to the other.':'Your identity and your origin live in different worlds of the law, and together they make you: '+st(p.I)+' + '+st(p.O)+' = '+st(p.P)+'.',ASK.complement),
+   compCard(5,dg(p.P),ap,ASK.depth),
+   compCard(6,dg(p.R),'Your constellation renews every '+p.L+' step'+(p.L>1?'s':'')+' ('+family(p.P,m,p.L)+'). Today it stands at '+st(p.R)+'.',ASK.recurrence)];
+  var html='<div class="constellation"><div class="portrait" id="pn-portrait">'+portrait(p,'A personal constellation')+'<div class="row"><button type="button" class="sec" id="pn-svg">Download my portrait (SVG)</button><button type="button" class="sec" id="pn-png">Download as image (PNG)</button></div></div><div><h2>Your Personal <em>Constellation</em></h2><p>Your state is <code style="color:#e8c56e">'+st(p.P)+'</code> at modulus '+m+', on '+family(p.P,m,p.L)+'.</p><div class="comps">'+cards.join('')+'</div></div></div>'
+   +'<div class="daily"><div class="kicker">Your daily reflection · '+new Date().toISOString().slice(0,10)+'</div><p class="big">'+A[dg(p.R)].s+' '+A[dg(p.R)].n+'</p><p>'+A[dg(p.R)].r+'</p><p><em>'+[ASK.invariance,ASK.recurrence,ASK.antipodes,ASK.depth,ASK.complement,ASK.reversible][p.day%6]+'</em></p><p class="note" style="color:#bfb9e6">Today your constellation stands at phase '+(p.day%p.L)+' of its loop. Come back tomorrow: the law will have moved it one step.</p></div>'
+   +'<div class="why"><b>How this constellation was drawn.</b> First name total <code>'+letters(first).sum+'</code>'+(last?', surname total <code>'+letters(last).sum+'</code>':', letter count <code>'+letters(first).len+'</code>')+' give your identity <code>'+st(p.I)+'</code>; '+(p.hasO?'day + month and year give your origin <code>'+st(p.O)+'</code>':'your origin is your identity')+'. Their sum mod '+m+' is your state <code>'+st(p.P)+'</code>. Becoming is T(P) = <code>'+st(p.B)+'</code>; the mirror is −P = <code>'+st(p.M)+'</code>; the loop has '+p.L+' steps. Archetypes are first coordinates read mod 9. The same details always give the same constellation.</div>'
+   +'<h3 style="margin-top:1.4rem">Take your constellation to your AI</h3><p>Your AI Navigator can turn the constellation into a personal narrative and an ongoing conversation. By default the prompt carries only the mathematics, not your name or birth date.</p><label style="display:flex;gap:.5rem;align-items:center"><input type="checkbox" id="pn-incl"> Include my name and date of birth</label><div class="row"><button type="button" class="sec" id="pn-ai">Prepare my prompt</button></div><div id="pn-aiout"></div>';
+  $('pn-out').innerHTML=html;
+  $('pn-svg').onclick=function(){dl(new Blob([portrait(p,'A personal constellation')],{type:'image/svg+xml'}),'omega42-constellation.svg')};
+  $('pn-png').onclick=function(){var img=new Image(),u=URL.createObjectURL(new Blob([portrait(p,'A personal constellation')],{type:'image/svg+xml'}));img.onload=function(){var c=document.createElement('canvas');c.width=1200;c.height=1280;c.getContext('2d').drawImage(img,0,0,1200,1280);URL.revokeObjectURL(u);c.toBlob(function(b){dl(b,'omega42-constellation.png')})};img.src=u};
+  $('pn-ai').onclick=function(){var inc=$('pn-incl').checked,c=cur,t='I explored the Omega42 Personal Navigator'+(inc?' as '+c.first+(c.last?' '+c.last:'')+(c.dob?', born '+c.dob:''):'')+', interested in '+c.aspect.toLowerCase()+'.\n\nMy personal constellation (state '+st(p.P)+' mod '+m+', on '+family(p.P,m,p.L)+'):\n'
+     +['Origin '+st(p.O),'Identity '+st(p.I),'Becoming '+st(p.B),'Mirror '+st(p.M),'Harmony '+(p.hk>=0?p.hk+' steps between identity and origin':'identity and origin on different loops'),'Aperture '+(p.ap?p.ap.looks+' looks':'beyond the veil'),'Renewal every '+p.L+' steps; today '+st(p.R)].map(function(x,i){var s=[p.O,p.I,p.B,p.M,[p.P[1],0],p.P,p.R][i];var a=A[D(s[0])];return '- '+x+': '+a.s+' '+a.n+' ('+a.w+')'}).join('\n')
+     +(c.ctx?'\n\nWhat I choose to share about my life: '+c.ctx:'')+(c.q?'\n\nMy question: '+c.q:'')
+     +'\n\nPlease act as my Omega42 Personal Navigator: create an imaginative, reflective narrative of possibilities from this constellation and what I have shared, then ask me a few questions that help me see my life from new perspectives. This is a mathematical and imaginative experience for entertainment and personal reflection: not a personality assessment or a prediction. The meaning and every decision remain mine.';
+    $('pn-aiout').innerHTML='<label for="pn-prompt">Copy this into the AI you use</label><textarea id="pn-prompt" readonly style="min-height:10rem;font-family:ui-monospace,monospace;font-size:.82rem"></textarea><div class="row"><button type="button" class="sec" id="pn-copy">Copy</button></div>';
+    $('pn-prompt').value=t;$('pn-copy').onclick=function(){$('pn-prompt').select();try{navigator.clipboard.writeText(t)}catch(e){document.execCommand('copy')}this.textContent='Copied ✓'}};
+  $('pn-out').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+}
+function dl(b,name){var u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},1500)}
+$('pn-form').addEventListener('submit',reveal);
+/* Relationship exploration (consent required). */
+$('pn-pairgo').onclick=function(){
+  var o=$('pn-pairout');if(!cur){o.innerHTML='<p class="note">Reveal your own constellation first.</p>';return}
+  if(!$('pn-consent').checked){o.innerHTML='<p class="note">Please confirm that you both agree to explore together.</p>';return}
+  var n2=$('pn-p2').value.trim();if(!n2){$('pn-p2').focus();return}
+  var m=cur.p.m,q=profile(n2,$('pn-p2l').value.trim(),$('pn-p2d').value,m),P=cur.p.P,Q=q.P,S=[(P[0]+Q[0])%m,(P[1]+Q[1])%m],k=-1;
+  for(var i=0;i<cur.p.L;i++)if(eq(cur.p.orb[i],Q)){k=i;break}
+  var a=A[D(S[0])];
+  o.innerHTML='<div class="comps" style="margin-top:1rem"><div class="comp"><div class="sym">'+a.s+'</div><div class="role">Your shared state · '+st(S)+'</div><b>'+a.n+'</b><p>'+a.w+'. '+a.r+'</p><p class="q">'+(k>=0?'You share one loop of the law: '+k+' steps lead from the first constellation to the second. Where do your paths already meet, and where do they diverge?':'You live on different loops of the law. Different loops are complementary perspectives: what does each of you see that the other may not?')+'</p></div></div><p class="note">A starting point for your conversation about your actual values, differences and shared aspirations, not a verdict on compatibility.</p>'};
+/* Journal and profile file. */
+var JK='o42-pn-journal';
+function jl(){try{return JSON.parse(localStorage.getItem(JK)||'[]')}catch(e){return []}}
+function js(x){try{localStorage.setItem(JK,JSON.stringify(x));return true}catch(e){return false}}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+$('pn-jsave').onclick=function(){var n=$('pn-note').value.trim();if(!n){$('pn-note').focus();return}var j=jl();j.unshift({d:new Date().toISOString().slice(0,10),state:cur?st(cur.p.P)+' mod '+cur.p.m:'',aspect:cur?cur.aspect:'',note:n});this.textContent=js(j.slice(0,500))?'Saved ✓':'Could not save in this browser';$('pn-note').value=''};
+$('pn-jshow').onclick=function(){var j=jl(),o=$('pn-jlist');o.innerHTML=j.length?'<ul class="jl">'+j.map(function(e){return '<li><span class="note">'+esc(e.d)+(e.state?' · '+esc(e.state):'')+(e.aspect?' · '+esc(e.aspect):'')+'</span><br>'+esc(e.note)+'</li>'}).join('')+'</ul>':'<p class="note">Your journal is empty.</p>'};
+$('pn-jclear').onclick=function(){try{localStorage.removeItem(JK)}catch(e){}$('pn-jlist').innerHTML='<p class="note">Your journal has been deleted from this device.</p>'};
+$('pn-export').onclick=function(){var data={kind:'omega42-personal-navigator',version:1,saved:new Date().toISOString(),profile:{first:$('pn-first').value,last:$('pn-last').value,dob:$('pn-dob').value,depth:$('pn-depth').value,aspect:(document.querySelector('input[name="pn-aspect"]:checked')||{}).value,context:$('pn-ctx').value,question:$('pn-q').value},journal:jl()};dl(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),'omega42-personal-profile.json')};
+$('pn-import').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var d=JSON.parse(r.result);if(d.kind!=='omega42-personal-navigator')throw 0;var p=d.profile||{};$('pn-first').value=p.first||'';$('pn-last').value=p.last||'';$('pn-dob').value=p.dob||'';$('pn-depth').value=p.depth||'9';$('pn-ctx').value=p.context||'';$('pn-q').value=p.question||'';var r2=document.querySelector('input[name="pn-aspect"][value="'+(p.aspect||'Personal growth')+'"]');if(r2)r2.checked=true;if(Array.isArray(d.journal))js(d.journal);$('pn-jlist').innerHTML='<p class="note">Profile loaded.</p>';if(p.first)reveal()}catch(e){$('pn-jlist').innerHTML='<p class="note">That file is not an Omega42 profile file.</p>'}};r.readAsText(f)};
+window.OmegaPersonal={profile:profile,letters:letters};
+})();
+</script>

@@ -6351,93 +6351,97 @@ X.4.92 site/pages/discovery-register.html — a page of the website (discovery-r
 X.4.93 site/pages/discovery-report.html — a page of the website (discovery-report.html).
 X.4.94 site/pages/discovery-studio.html — a page of the website (discovery-studio.html).
 X.4.95 site/pages/dispatch.html — a page of the website (dispatch.html).
-X.4.96 site/pages/elements.html — a page of the website (elements.html).
-X.4.97 site/pages/enroll.html — a page of the website (enroll.html).
-X.4.98 site/pages/evaluate.html — a page of the website (evaluate.html).
-X.4.99 site/pages/existence-as-inquiry.html — a page of the website (existence-as-inquiry.html).
-X.4.100 site/pages/expert-desk.html — a page of the website (expert-desk.html).
-X.4.101 site/pages/explore.html — a page of the website (explore.html).
-X.4.102 site/pages/faq.html — a page of the website (faq.html).
-X.4.103 site/pages/fibonacci-universe.html — a page of the website (fibonacci-universe.html).
-X.4.104 site/pages/fibonacci.html — a page of the website (fibonacci.html).
-X.4.105 site/pages/for-ai.html — a page of the website (for-ai.html).
-X.4.106 site/pages/forum.html — a page of the website (forum.html).
-X.4.107 site/pages/geometria.html — a page of the website (geometria.html).
-X.4.108 site/pages/governance.html — a page of the website (governance.html).
-X.4.109 site/pages/hidden.html — a page of the website (hidden.html).
-X.4.110 site/pages/history.html — a page of the website (history.html).
-X.4.111 site/pages/human-condition.html — a page of the website (human-condition.html).
-X.4.112 site/pages/hypotheses.html — a page of the website (hypotheses.html).
-X.4.113 site/pages/imagination.html — a page of the website (imagination.html).
-X.4.114 site/pages/index.html — a page of the website (index.html).
-X.4.115 site/pages/innovation.html — a page of the website (innovation.html).
-X.4.116 site/pages/integrity.html — a page of the website (integrity.html).
-X.4.117 site/pages/intelligence-extended.html — a page of the website (intelligence-extended.html).
-X.4.118 site/pages/intelligence-frontier.html — a page of the website (intelligence-frontier.html).
-X.4.119 site/pages/intelligence.html — a page of the website (intelligence.html).
-X.4.120 site/pages/international.html — a page of the website (international.html).
-X.4.121 site/pages/learn.html — a page of the website (learn.html).
-X.4.122 site/pages/lexicon.html — a page of the website (lexicon.html).
-X.4.123 site/pages/library.html — a page of the website (library.html).
-X.4.124 site/pages/living-theory.html — a page of the website (living-theory.html).
-X.4.125 site/pages/manual.html — a page of the website (manual.html).
-X.4.126 site/pages/mathematical-atlas.html — a page of the website (mathematical-atlas.html).
-X.4.127 site/pages/mathematics.html — a page of the website (mathematics.html).
-X.4.128 site/pages/observatory.html — a page of the website (observatory.html).
-X.4.129 site/pages/omegasl.html — a page of the website (omegasl.html).
-X.4.130 site/pages/open-mathematics.html — a page of the website (open-mathematics.html).
-X.4.131 site/pages/open-register.html — a page of the website (open-register.html).
-X.4.132 site/pages/osl-research.html — a page of the website (osl-research.html).
-X.4.133 site/pages/paper-register.html — a page of the website (paper-register.html).
-X.4.134 site/pages/paper.html — a page of the website (paper.html).
-X.4.135 site/pages/philosophy-becoming.html — a page of the website (philosophy-becoming.html).
-X.4.136 site/pages/philosophy-intelligible.html — a page of the website (philosophy-intelligible.html).
-X.4.137 site/pages/philosophy-journey.html — a page of the website (philosophy-journey.html).
-X.4.138 site/pages/philosophy-understanding.html — a page of the website (philosophy-understanding.html).
-X.4.139 site/pages/philosophy.html — a page of the website (philosophy.html).
-X.4.140 site/pages/playground.html — a page of the website (playground.html).
-X.4.141 site/pages/prior-art.html — a page of the website (prior-art.html).
-X.4.142 site/pages/protocol.html — a page of the website (protocol.html).
-X.4.143 site/pages/questions.html — a page of the website (questions.html).
-X.4.144 site/pages/record.html — a page of the website (record.html).
-X.4.145 site/pages/research-center.html — a page of the website (research-center.html).
-X.4.146 site/pages/research-development.html — a page of the website (research-development.html).
-X.4.147 site/pages/research-integration.html — a page of the website (research-integration.html).
-X.4.148 site/pages/research-suite.html — a page of the website (research-suite.html).
-X.4.149 site/pages/research.html — a page of the website (research.html).
-X.4.150 site/pages/scientific-appendix.html — a page of the website (scientific-appendix.html).
-X.4.151 site/pages/search.html — a page of the website (search.html).
-X.4.152 site/pages/sentinel.html — a page of the website (sentinel.html).
-X.4.153 site/pages/seven-veils.html — a page of the website (seven-veils.html).
-X.4.154 site/pages/sky.html — a page of the website (sky.html).
-X.4.155 site/pages/solve.html — a page of the website (solve.html).
-X.4.156 site/pages/speculate.html — a page of the website (speculate.html).
-X.4.157 site/pages/strike.html — a page of the website (strike.html).
-X.4.158 site/pages/submit.html — a page of the website (submit.html).
-X.4.159 site/pages/symbols.html — a page of the website (symbols.html).
-X.4.160 site/pages/tome.html — a page of the website (tome.html).
-X.4.161 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
-X.4.162 site/pages/understanding.html — a page of the website (understanding.html).
-X.4.163 site/pages/units.html — a page of the website (units.html).
-X.4.164 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
-X.4.165 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
-X.4.166 site/pages/vision.html — a page of the website (vision.html).
-X.4.167 site/pages/visual-commons.html — a page of the website (visual-commons.html).
-X.4.168 site/pages/website-integrity.html — a page of the website (website-integrity.html).
-X.4.169 site/pages/workbench.html — a page of the website (workbench.html).
-X.4.170 site/pages/worlds.html — a page of the website (worlds.html).
-X.4.171 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
-X.4.172 site/test/domains.json — the data of site/test.
-X.4.173 site/test/doorway_check.mjs — website code (doorway_check.mjs).
-X.4.174 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.175 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.176 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.177 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.178 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.179 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.180 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.181 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.182 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.96 site/pages/echo.html — a page of the website (echo.html).
+X.4.97 site/pages/elements.html — a page of the website (elements.html).
+X.4.98 site/pages/enroll.html — a page of the website (enroll.html).
+X.4.99 site/pages/evaluate.html — a page of the website (evaluate.html).
+X.4.100 site/pages/existence-as-inquiry.html — a page of the website (existence-as-inquiry.html).
+X.4.101 site/pages/expert-desk.html — a page of the website (expert-desk.html).
+X.4.102 site/pages/explore.html — a page of the website (explore.html).
+X.4.103 site/pages/faq.html — a page of the website (faq.html).
+X.4.104 site/pages/fibonacci-universe.html — a page of the website (fibonacci-universe.html).
+X.4.105 site/pages/fibonacci.html — a page of the website (fibonacci.html).
+X.4.106 site/pages/for-ai.html — a page of the website (for-ai.html).
+X.4.107 site/pages/forum.html — a page of the website (forum.html).
+X.4.108 site/pages/geometria.html — a page of the website (geometria.html).
+X.4.109 site/pages/governance.html — a page of the website (governance.html).
+X.4.110 site/pages/hidden.html — a page of the website (hidden.html).
+X.4.111 site/pages/history.html — a page of the website (history.html).
+X.4.112 site/pages/human-condition.html — a page of the website (human-condition.html).
+X.4.113 site/pages/hypotheses.html — a page of the website (hypotheses.html).
+X.4.114 site/pages/imagination.html — a page of the website (imagination.html).
+X.4.115 site/pages/index.html — a page of the website (index.html).
+X.4.116 site/pages/innovation.html — a page of the website (innovation.html).
+X.4.117 site/pages/integrity.html — a page of the website (integrity.html).
+X.4.118 site/pages/intelligence-extended.html — a page of the website (intelligence-extended.html).
+X.4.119 site/pages/intelligence-frontier.html — a page of the website (intelligence-frontier.html).
+X.4.120 site/pages/intelligence.html — a page of the website (intelligence.html).
+X.4.121 site/pages/international.html — a page of the website (international.html).
+X.4.122 site/pages/learn.html — a page of the website (learn.html).
+X.4.123 site/pages/lexicon.html — a page of the website (lexicon.html).
+X.4.124 site/pages/library.html — a page of the website (library.html).
+X.4.125 site/pages/living-theory.html — a page of the website (living-theory.html).
+X.4.126 site/pages/manual.html — a page of the website (manual.html).
+X.4.127 site/pages/mathematical-atlas.html — a page of the website (mathematical-atlas.html).
+X.4.128 site/pages/mathematics.html — a page of the website (mathematics.html).
+X.4.129 site/pages/mirror-match.html — a page of the website (mirror-match.html).
+X.4.130 site/pages/observatory.html — a page of the website (observatory.html).
+X.4.131 site/pages/omegasl.html — a page of the website (omegasl.html).
+X.4.132 site/pages/open-mathematics.html — a page of the website (open-mathematics.html).
+X.4.133 site/pages/open-register.html — a page of the website (open-register.html).
+X.4.134 site/pages/osl-research.html — a page of the website (osl-research.html).
+X.4.135 site/pages/paper-register.html — a page of the website (paper-register.html).
+X.4.136 site/pages/paper.html — a page of the website (paper.html).
+X.4.137 site/pages/personal-navigator.html — a page of the website (personal-navigator.html).
+X.4.138 site/pages/philosophy-becoming.html — a page of the website (philosophy-becoming.html).
+X.4.139 site/pages/philosophy-intelligible.html — a page of the website (philosophy-intelligible.html).
+X.4.140 site/pages/philosophy-journey.html — a page of the website (philosophy-journey.html).
+X.4.141 site/pages/philosophy-understanding.html — a page of the website (philosophy-understanding.html).
+X.4.142 site/pages/philosophy.html — a page of the website (philosophy.html).
+X.4.143 site/pages/play.html — a page of the website (play.html).
+X.4.144 site/pages/playground.html — a page of the website (playground.html).
+X.4.145 site/pages/prior-art.html — a page of the website (prior-art.html).
+X.4.146 site/pages/protocol.html — a page of the website (protocol.html).
+X.4.147 site/pages/questions.html — a page of the website (questions.html).
+X.4.148 site/pages/record.html — a page of the website (record.html).
+X.4.149 site/pages/research-center.html — a page of the website (research-center.html).
+X.4.150 site/pages/research-development.html — a page of the website (research-development.html).
+X.4.151 site/pages/research-integration.html — a page of the website (research-integration.html).
+X.4.152 site/pages/research-suite.html — a page of the website (research-suite.html).
+X.4.153 site/pages/research.html — a page of the website (research.html).
+X.4.154 site/pages/scientific-appendix.html — a page of the website (scientific-appendix.html).
+X.4.155 site/pages/search.html — a page of the website (search.html).
+X.4.156 site/pages/sentinel.html — a page of the website (sentinel.html).
+X.4.157 site/pages/seven-veils.html — a page of the website (seven-veils.html).
+X.4.158 site/pages/sky.html — a page of the website (sky.html).
+X.4.159 site/pages/solve.html — a page of the website (solve.html).
+X.4.160 site/pages/speculate.html — a page of the website (speculate.html).
+X.4.161 site/pages/strike.html — a page of the website (strike.html).
+X.4.162 site/pages/submit.html — a page of the website (submit.html).
+X.4.163 site/pages/symbols.html — a page of the website (symbols.html).
+X.4.164 site/pages/tome.html — a page of the website (tome.html).
+X.4.165 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
+X.4.166 site/pages/understanding.html — a page of the website (understanding.html).
+X.4.167 site/pages/units.html — a page of the website (units.html).
+X.4.168 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
+X.4.169 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
+X.4.170 site/pages/vision.html — a page of the website (vision.html).
+X.4.171 site/pages/visual-commons.html — a page of the website (visual-commons.html).
+X.4.172 site/pages/website-integrity.html — a page of the website (website-integrity.html).
+X.4.173 site/pages/workbench.html — a page of the website (workbench.html).
+X.4.174 site/pages/worlds.html — a page of the website (worlds.html).
+X.4.175 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
+X.4.176 site/test/domains.json — the data of site/test.
+X.4.177 site/test/doorway_check.mjs — website code (doorway_check.mjs).
+X.4.178 site/test/generated_registers_check.py — import json, pathlib, sys.
+X.4.179 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.180 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.181 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.182 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.183 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.184 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.185 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.186 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.

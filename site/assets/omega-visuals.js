@@ -256,6 +256,9 @@
   function autoEffect() {
     var p = (location.pathname.split('/').pop() || 'index.html').replace('.html', '');
     var rules = [
+      [/^(personal-navigator)/, 'golden-field'],
+      [/^(echo)/, 'genesis'],
+      [/^(mirror-match)/, 'antipodes'],
       [/^(philosophy|aperture|being-human|vision|ambition|meaning|existence)/, 'golden-field'],
       [/^(consciousness|hidden|beyond-knowledge|mind|self)/, 'hidden-light'],
       [/^(tome|intelligence|protocol|for-ai|navigator|discovery-studio|evaluate|daily-navigator|beyond-prompt)/, 'network'],
@@ -358,7 +361,7 @@
   function init() {
     var g = document.getElementById('ov-gallery'); if (g) gallery(g);
     var b = document.querySelector('.ov-banner');
-    if (b && (document.querySelector('.doorway') || document.body.hasAttribute('data-ov-none'))) b.parentNode.removeChild(b);
+    if (b && (document.querySelector('.doorway, [data-ov-hero]') || document.body.hasAttribute('data-ov-none'))) b.parentNode.removeChild(b);
     Array.prototype.forEach.call(document.querySelectorAll('[data-ov]'), mount);
   }
   window.OmegaVisuals = { effects: FX, order: ORDER, mount: mount, auto: autoEffect, orbits: ORBITS };

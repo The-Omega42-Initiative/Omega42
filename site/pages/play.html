@@ -1,0 +1,79 @@
+<!--{"title": "Play — games, oracles and discoveries in the Omega42 universe", "desc": "The Omega42 Play section: the Personal Navigator, Arcana, the Seven Veils, Echo of the Law, Mirror Match, the observatories, relationship explorations and creative studios. Every game runs on the same exact mathematics.", "nav": "play"}-->
+<style>
+.pl{color:inherit}
+.pl .hero{position:relative;border-radius:24px;overflow:hidden;min-height:340px;display:grid;align-items:end;border:1px solid rgba(232,197,110,.3)}
+.pl .hero .ov{position:absolute;inset:0;border-radius:0}
+.pl .hero .copy{position:relative;z-index:2;padding:clamp(1.2rem,4vw,2.6rem);background:linear-gradient(0deg,rgba(6,9,22,.92),rgba(6,9,22,.35) 70%,transparent);color:#fff}
+.pl .hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.2rem,6vw,3.8rem);margin:.2rem 0;color:#fff}.pl .hero h1 em{color:#e8c56e}
+.pl .kicker{font:600 .74rem/1.2 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#8fe9ff}
+.pl .feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.4rem;align-items:center;margin:2rem 0;padding:clamp(1.2rem,3vw,2rem);border-radius:22px;background:radial-gradient(120% 90% at 0% 0%,#2a1d55,#0b1023 70%);color:#e9edf9;border:1px solid rgba(232,197,110,.35)}
+@media (max-width:760px){.pl .feat{grid-template-columns:1fr}}
+.pl .feat h2{font-family:Georgia,serif;font-weight:500;color:#fff;margin:.2rem 0}.pl .feat h2 em{color:#e8c56e}
+.pl .feat .ov{height:260px}
+.pl .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem}
+.pl .tile{display:flex;flex-direction:column;gap:.35rem;padding:1.1rem 1.1rem 1rem;border-radius:18px;border:1px solid var(--line,rgba(128,128,128,.3));text-decoration:none;color:inherit;transition:transform .18s ease,box-shadow .18s ease}
+.pl .tile:hover,.pl .tile:focus{transform:translateY(-3px);box-shadow:0 10px 26px rgba(20,20,60,.18)}
+.pl .tile .sym{font-size:1.9rem;line-height:1}
+.pl .tile b{font:600 1.12rem/1.25 Georgia,serif}
+.pl .tile span{font-size:.93rem;opacity:.85}
+.pl .tile .tag{font:600 .66rem/1 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.pl h2.sec{font-family:Georgia,serif;font-weight:500;margin:2.4rem 0 .4rem}
+.pl .daily{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.8rem}
+.pl .daily a{padding:.9rem 1rem;border-radius:14px;background:linear-gradient(120deg,rgba(143,233,255,.14),rgba(183,156,255,.1));border:1px solid rgba(143,233,255,.35);text-decoration:none;color:inherit}
+@media (prefers-reduced-motion:reduce){.pl .tile{transition:none}}
+</style>
+<div class="wide pl">
+<section class="hero"><div class="ov" data-ov="five-worlds" data-ov-hero aria-hidden="true"></div><div class="copy"><div class="kicker">Ω42 · Play</div><h1>Play with the <em>universe.</em></h1><p style="max-width:44rem">Oracles, games, observatories and studios, all running on the same exact mathematics as the research. Come for a minute of fun; stay for what it shows you about yourself, about chance and choice, and about the hidden order of one simple law.</p></div></section>
+
+<section class="feat"><div><div class="kicker" style="color:#8fe9ff">New · ΩPG</div><h2>The Personal <em>Navigator</em></h2><p><strong>Your life. Your questions. Your possibilities.</strong> Discover your mathematical constellation: seven symbolic components, a portrait to keep, a daily reflection, a relationship exploration and a private journal. Calculated in your browser.</p><p><a class="btn" href="personal-navigator.html">Discover your constellation</a></p></div><div class="ov" data-ov="antipodes" aria-hidden="true"></div></section>
+
+<h2 class="sec">Today</h2>
+<div class="daily">
+<a href="personal-navigator.html"><b>Your daily reflection</b><br><span class="note">Your constellation moves one step of the law each day.</span></a>
+<a href="arcana.html"><b>The daily Arcana</b><br><span class="note">One reading of the canonical cycle for everyone today.</span></a>
+<a href="seven-veils.html"><b>The daily veil</b><br><span class="note">One hidden state for everyone today. Three looks and one pick?</span></a>
+<a href="echo.html"><b>Today's seeds</b><br><span class="note">Echo the law from today's two seeds.</span></a>
+<a href="mirror-match.html"><b>Today's round</b><br><span class="note">The same sixty seconds of mirrors for everyone.</span></a>
+</div>
+
+<h2 class="sec">Games</h2>
+<div class="grid">
+<a class="tile" href="seven-veils.html"><span class="sym">◉</span><span class="tag">Strategy · solo or two players</span><b>The Seven Veils</b><span>Find the hidden state among 81 by choosing what to look at. Now with a mathematical coach.</span></a>
+<a class="tile" href="echo.html"><span class="sym">✧</span><span class="tag">Rhythm · new</span><b>Echo of the Law</b><span>Two seeds appear: tap the next digit of the law and follow the loop round.</span></a>
+<a class="tile" href="mirror-match.html"><span class="sym">△</span><span class="tag">Speed · new</span><b>Mirror Match</b><span>Sixty seconds of mirrors, twelve-step journeys and worlds.</span></a>
+<a class="tile" href="hidden.html"><span class="sym">⬡</span><span class="tag">Exploration</span><b>531,441 hidden worlds</b><span>Watch an observer uncover what depth hides.</span></a>
+<a class="tile" href="index.html#first-experiment"><span class="sym">∞</span><span class="tag">Experiment</span><b>Your first experiment</b><span>Run the law yourself and see the loop close.</span></a>
+<a class="tile" href="playground.html"><span class="sym">□</span><span class="tag">Sandbox</span><b>The mathematical playground</b><span>Touch the arithmetic of the antipodes and the 81 states.</span></a>
+</div>
+
+<h2 class="sec">Oracles and reflection</h2>
+<div class="grid">
+<a class="tile" href="personal-navigator.html"><span class="sym">✦</span><span class="tag">New</span><b>The Personal Navigator</b><span>Your personal constellation in Omega42's universe.</span></a>
+<a class="tile" href="arcana.html"><span class="sym">Ω</span><span class="tag">Oracle</span><b>Arcana</b><span>The Oracle of Possibilities: a reading, follow-up questions and your journal.</span></a>
+<a class="tile" href="strike.html"><span class="sym">⚡</span><span class="tag">Question</span><b>Strike a question</b><span>Ask anything; the law strikes a reading.</span></a>
+<a class="tile" href="being-human.html"><span class="sym">◇</span><span class="tag">Compass</span><b>The Art of Being Human</b><span>The Compass: examine paths, constraints and possibilities.</span></a>
+</div>
+
+<h2 class="sec">Observatories</h2>
+<div class="grid">
+<a class="tile" href="sky.html"><span class="sym">☉</span><span class="tag">Celestial</span><b>The Celestial Observatory</b><span>A wheel of the sky, turned by one law.</span></a>
+<a class="tile" href="elements.html"><span class="sym">⚛</span><span class="tag">Elemental</span><b>The Elemental Observatory</b><span>The elements, read on one loop.</span></a>
+<a class="tile" href="observatory.html"><span class="sym">✺</span><span class="tag">Discovery</span><b>The Observatory</b><span>Do not just read the discovery. Enter it.</span></a>
+</div>
+
+<h2 class="sec">Together</h2>
+<div class="grid">
+<a class="tile" href="worlds.html"><span class="sym">♡</span><span class="tag">Two people</span><b>Worlds and Affinity</b><span>Compare priorities and find where your worlds meet.</span></a>
+<a class="tile" href="concordia.html"><span class="sym">⚖</span><span class="tag">Common ground</span><b>Concordia</b><span>Find the common ground between positions.</span></a>
+<a class="tile" href="personal-navigator.html#pn-pair"><span class="sym">⬡</span><span class="tag">With consent</span><b>Two constellations</b><span>Combine two Personal Navigator profiles as a starting point for a conversation.</span></a>
+</div>
+
+<h2 class="sec">Create</h2>
+<div class="grid">
+<a class="tile" href="creative.html"><span class="sym">♪</span><span class="tag">Sound and art</span><b>Harmonia and Atelier</b><span>Hear the cycle and turn any seed into artwork.</span></a>
+<a class="tile" href="visual-commons.html"><span class="sym">✧</span><span class="tag">Gallery</span><b>The Visual Commons</b><span>Living effects and artworks born from the mathematics. Full-screen displays.</span></a>
+<a class="tile" href="imagination.html"><span class="sym">✎</span><span class="tag">Writing</span><b>The Scriptorium</b><span>Prepare a creative writing journey with your AI.</span></a>
+</div>
+
+<p class="note" style="margin-top:2rem">Every game runs in your browser. Scores, journals and profiles are kept only on your device, and only if you save them. The oracles and the Personal Navigator are mathematical and imaginative experiences for entertainment and reflection.</p>
+</div>
