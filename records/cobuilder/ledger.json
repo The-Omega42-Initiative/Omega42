@@ -3296,6 +3296,14 @@
       "status": "IN PROGRESS",
       "claim": "Implement CB-374 (ratified): one consolidated Levinthal reference document (three navigations, both SR-CAS/SNCA reviews, verification of CB-371 to CB-373) filed on main, and the improvement recommendations of both reviews applied.",
       "note": "Reserved before work. Supersedes a duplicate CB-374 line written and withdrawn in 649cbcb (formatting of the ledger restored in this commit)."
+    },
+    {
+      "id": "CB-376",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Hubble tension dual-route research: canonical P2, two-ruler kernel feasibility obstruction and continuous-resolution minimax energy threshold in a fixed-ionization FLRW proxy; FFAT prior-art correspondence.",
+      "note": "Reserved for preservation and independent verification. No new physical mechanism, full likelihood or certified canonical navigation claimed."
     }
   ]
 }
