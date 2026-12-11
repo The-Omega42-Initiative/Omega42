@@ -3367,6 +3367,14 @@
       "claim": "Historical Gödel paper revision and exact perspectival incompleteness experiment; Originator approves expansion.",
       "note": "10 executed assertions; full identification vs permanent mod-3 ambiguity; historical edition preserved separately. Independent review and publication approval pending.",
       "evidence": "records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing_v2.md; records/instruments/preservation/omega_perspectival_incompleteness_cb383.js; records/cobuilder/2026-12-11_chatgpt_cb383_perspectival_incompleteness.md"
+    },
+    {
+      "id": "CB-384",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "ΩLPI / ΩRCR collective observability: exhaustive coalitions of individually incomplete native binary observers, information complementarity and symmetry obstructions.",
+      "note": "Originator authorized continuation; independent qualification pending."
     }
   ]
 }
