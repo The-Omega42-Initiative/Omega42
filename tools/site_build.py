@@ -20,7 +20,7 @@ NAV = [('Begin', [('fibonacci-universe', 'The Fibonacci Universe'), ('discover',
        ('Observatory', [('observatory', 'Universal Observatory'), ('open-mathematics', 'Open Mathematical Observatory'), ('mathematical-atlas', 'Mathematical Atlas'), ('sky', 'Celestial Observatory'), ('elements', 'Elemental Observatory'), ('mathematics', 'Mathematical foundations'), ('paper', 'Mathematical paper'), ('derivations', 'Derivations'), ('symbols', 'Symbols and geometry'), ('playground', 'Mathematical playground')]),
        ('Laboratory', [('construct-x', 'Construct X'), ('research-suite', 'Research Suite'), ('research-integration', 'Research integration'), ('adaptor-lab', 'Adaptor Laboratory'), ('workbench', 'OmegaSL Workbench'), ('intelligence', 'Structural Intelligence Services'), ('beyond-knowledge', 'Beyond Knowledge: AI and Unification'), ('integrity', 'Information Integrity'), ('units', 'Measurement converter'), ('geometria', 'GEOMETRIA: the Golden Torus')]),
        ('Atelier', [('creative', 'Harmonia and Atelier'), ('imagination', 'Scriptorium and Synesthesia'), ('seven-veils', 'The Seven Veils (game)'), ('arcana', 'Arcana: the Oracle of Possibilities'), ('worlds', 'Worlds and Affinity'), ('concordia', 'Concordia: common ground')]),
-       ('Discoveries', [('discovery-register', 'Research and Discovery Register'), ('bulletin', 'Discovery Bulletin'), ('research-center', 'Research Center'), ('scientific-appendix', 'The Scientific Appendix'), ('open-register', 'Open Research Register'), ('expert-desk', 'Expert Exploration Desk'), ('research', 'Research frontiers'), ('research-development', 'Research and development'), ('speculate', 'Speculative Foundations'), ('ambition', 'The Omega42 Ambition')]),
+       ('Discoveries', [('research-index', 'Mathematical discoveries: the evidence'), ('discovery-register', 'Research and Discovery Register'), ('bulletin', 'Discovery Bulletin'), ('research-center', 'Research Center'), ('scientific-appendix', 'The Scientific Appendix'), ('open-register', 'Open Research Register'), ('expert-desk', 'Expert Exploration Desk'), ('research', 'Research frontiers'), ('research-development', 'Research and development'), ('speculate', 'Speculative Foundations'), ('ambition', 'The Omega42 Ambition')]),
        ('Protocol', [('tome', 'TOME — Extended Core'), ('beyond-prompt-engineering', 'Beyond Prompt Engineering'), ('protocol', 'Core and Companion'), ('manual', 'Navigator Instruction Manual'), ('omegasl', 'OmegaSL Structural Language'), ('for-ai', 'For AI systems'), ('core-proposed', 'Proposed Core edition'), ('apps', 'Free and commercial editions')]),
        ('Library', [('library', 'Literature and discoveries'), ('companion', 'Companion Explorer'), ('lexicon', 'Lexicon and Glossary'), ('collection', 'Archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
        ('Community', [('community', 'Join the community'), ('forum', 'Forum'), ('submit', 'Submit a Discovery'), ('dispatch', 'Monthly Dispatch'), ('enroll', 'Enroll your AI (pilot)'), ('governance', 'Governance')])]
@@ -160,6 +160,9 @@ def build(out, repo):
         if os.path.exists(fp): api[k] = json.load(open(fp, encoding='utf-8'))
     os.makedirs(os.path.join(out, 'lab'), exist_ok=True)
     shutil.copy(os.path.join(SITE, 'construct_x_lab.html'), os.path.join(out, 'lab', 'index.html'))
+    sys.path.insert(0, os.path.join(ROOT, 'tools')); import research_index as RI   # the generated findings index (CB-367, CB-368)
+    rindex = RI.build(); api['research-index.json'] = rindex
+    open(os.path.join(out, 'research-index.md'), 'w', encoding='utf-8').write(RI.markdown(rindex))
     for k, v in api.items():
         json.dump(v, open(os.path.join(out, 'api', k), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
@@ -169,7 +172,9 @@ def build(out, repo):
     fsubs = frontier_html(freg)
     json.dump(freg, open(os.path.join(out, 'api', 'frontier.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)   # the Daily Frontier register
     vision = md_html(open(os.path.join(ROOT, 'docs', 'VISION.md'), encoding='utf-8').read())
-    subs = dict(fsubs, **questions_html(json.load(open(os.path.join(ROOT, 'records', 'questions', 'register.json'), encoding='utf-8'))))
+    subs_ri = {'{{RESEARCH_INDEX_BODY}}': RI.html(rindex, lambda x: html.escape(str(x), quote=True)),
+               '{{RESEARCH_INDEX_COUNTS}}': '%d breakthroughs, %d findings and %d Discovery Register entries' % (rindex['counts']['breakthroughs'], rindex['counts']['findings'], rindex['counts']['discoveries'])}
+    subs = dict(fsubs, **subs_ri, **questions_html(json.load(open(os.path.join(ROOT, 'records', 'questions', 'register.json'), encoding='utf-8'))))
     open_items = json.load(open(os.path.join(ROOT, 'records', 'open', 'register.json'), encoding='utf-8'))['items']
     subs['{{OPEN_COUNT}}'] = str(len(open_items))
     bdir = os.path.join(ROOT, 'records', 'breakthroughs')   # the breakthrough register, counted rather than typed (CB-353)
@@ -332,6 +337,7 @@ def build(out, repo):
     llms = [orient, '', '---', '', 'Version: %s' % version, '',
             '## Files, smallest first',
             '- [Understanding Omega42, this overview](%sassets/Understanding-Omega42.md)' % site_url,
+            '- [The findings index, generated from the registers (Markdown)](%sresearch-index.md); JSON: %sapi/research-index.json' % (site_url, site_url),
             '- [The Fibonacci Universe, the central question](%sassets/The-Fibonacci-Universe.md)' % site_url,
             '- [From Fibonacci to Omega42, the seed is not the tree](%sassets/From-Fibonacci-to-Omega42.md)' % site_url,
             '- [Beyond Prompt Engineering, what TOME is and how its value is measured](%sassets/Beyond-Prompt-Engineering.md)' % site_url,

@@ -2,14 +2,14 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1364098,
-   "tokens_est": 341025,
-   "sha256": "89e68e78b82948e9a0f6fcb12c4019da15beac58427fb17c241fda917bb8b899"
+   "chars": 1364218,
+   "tokens_est": 341055,
+   "sha256": "895a61591e5465705501ed3e97a8935f91d0337c8c0ef0e2bf643b4d6d3c23ff"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2149097,
-   "tokens_est": 537275,
-   "sha256": "7f54e0401fe42644a5fafa82d3e4501d3e39e426b63f6e6b3beaac0b3e7ade6a"
+   "chars": 2149650,
+   "tokens_est": 537413,
+   "sha256": "1743c441f46d73929118999fc31294cf17acae6f8edee8bb4d0a7658bfe1f8e8"
   },
   "Omega42_Navigator_Pack.md": {
    "chars": 479994,
@@ -1321,9 +1321,9 @@
   {
    "doc": "Core",
    "heading": "APPENDIX R: REFERENCE TOOLS, DATA AND REGISTERS [REFERENCE — L-493]",
-   "chars": 34729,
-   "tokens_est": 8682,
-   "sha256": "4f88fa4cdf9fe486e03ec1a20e6b7a46ee7d360a45b880ccfb9da52de374f8fb"
+   "chars": 34849,
+   "tokens_est": 8712,
+   "sha256": "b50f2ca35cb3f7e3c0d2df7b6c365cc11a9b63145a9e15814c4ba1ea438190dd"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 278457,
-   "tokens_est": 69614,
-   "sha256": "862f91058f693afaffee2a2d0b1f8999d16e8d2dea4bc315e6d000ae20903cf8"
+   "chars": 279010,
+   "tokens_est": 69753,
+   "sha256": "6e61f5067b5fb4e9962112b6e4b5b65f20de69dcf6d4e558c3917080c780537b"
   }
  ]
 }

@@ -34,7 +34,7 @@ PAGES = [  # (source, page, metadata, eyebrow, calls to action); the first is th
      'Omega42 · Philosophy IV · 10 December 2026',
      '<a class="btn" href="discover.html">Enter the Discovery Portal</a> <a class="btn ghost" href="discovery-report.html">The Ω42 Discovery Report</a> <a class="btn ghost" href="philosophy-becoming.html">Existence, Consciousness and Becoming</a> <a class="btn ghost" href="assets/philosophy-intelligible.md" download>↓ Plain text</a>'),
     (os.path.join(A, 'Beyond-Prompt-Engineering.md'), os.path.join(P, 'beyond-prompt-engineering.html'),
-     '<!--{"title": "Omega42 — Beyond Prompt Engineering", "desc": "How a mathematical architecture becomes available to artificial intelligence: what TOME is, the four-arm trials that measure its value, and the intellectual context of Omega42.", "nav": "understanding", "scripts": []}-->',
+     '<!--{"title": "Omega42 — Beyond Prompt Engineering", "desc": "How a mathematical architecture becomes available to artificial intelligence: what TOME is, the five-condition comparative trial that measures its value, and the intellectual context of Omega42.", "nav": "understanding", "scripts": []}-->',
      'The Omega42 Initiative · TOME',
      '<a class="btn" href="tome.html">Experience TOME</a> <a class="btn ghost" href="evaluate.html">Evaluate it independently</a> <a class="btn ghost" href="understanding.html">Understanding Omega42</a> <a class="btn ghost" href="assets/Beyond-Prompt-Engineering.md" download>Plain text</a>')]
 PAGE = PAGES[0][1]

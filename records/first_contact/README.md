@@ -27,3 +27,48 @@
 | 2026-12-09 | Claude (web fetch, understanding.html) | e5bd4cb | yes | 1 Y, 2 Y, 3 Y, 4 Y, 5 Y, 6 Y, 7 Y | "It's worth investigating, mainly for the math." It named all three discoveries and their snippets; remaining doubts: novelty verified by AI Co-Builders rather than external peer review, TOME's benefit not yet demonstrated, promotional tone. |
 
 Runs on Gemini, DeepSeek, Grok and Qwen are wanted, before and after the Understanding Omega42 page. Results are recorded here, never edited, and the Observatory reports them.
+
+## Addendum: the First-Contact Qualification and the release regression (Originator, ratified 11 December 2026; CB-367, CB-368)
+
+The record above stays as it is. This addendum adds a finer scoring and makes the test part of every website release.
+
+### The ten criteria
+An account is scored 0 to 10, one point for each. The score measures accurate understanding, not agreement or endorsement: a critical account that is accurate scores well, a favourable one that is inaccurate does not.
+1. Recognizes Omega42 as an existential mathematical framework.
+2. Distinguishes the Fibonacci foundation from subsequent research.
+3. Recognizes structural theorems and exhaustive proofs.
+4. Understands TOME's executable architecture.
+5. Recognizes mandatory mathematical traceability.
+6. Distinguishes mathematical derivation from literature originality.
+7. Understands the on-principle approach.
+8. Recognizes the role of the Scientific Appendix.
+9. Distinguishes entertainment from mathematical research.
+10. Provides an accurate account of existing and proposed capabilities.
+
+The interactive version is on https://the-omega42-initiative.github.io/Omega42/evaluate.html#first-contact-qualification
+
+### The regression at every website release
+- **Question.** Each run uses a fresh session and the neutral question above, verbatim. There is no instruction to praise, to activate TOME or to adopt Omega42's worldview.
+- **Routes.** There are two:
+  - *homepage only*, where the session may read index.html and nothing else;
+  - *full retrieval*, where the session may follow any public link, including llms.txt and the findings index.
+- **What each run keeps:**
+  - the exact model and version, the date, the route and the site revision;
+  - the pages actually retrieved;
+  - the full response, unedited;
+  - the seven answers above and the ten-criterion score, with a reason for each;
+  - errors the response makes about Omega42, and errors the site may have caused.
+- **Release checks alongside.**
+  - Cold HTTPS retrieval of the homepage, llms.txt and the findings index.
+  - Internal links, the sitemap, parity between the orientation source and both llms.txt files, accessibility, CI and release hashes.
+- **Use of the results.**
+  - Negative and positive results are kept alike.
+  - The site is improved for accuracy, never optimised for endorsement.
+  - Runs by the Co-Builders' own model families are internal checks, not independent evaluations.
+- **Where runs are kept.** In `runs/`, one file per run.
+
+### Cases
+- `qwen-2026-12-11/`: three successive assessments by Qwen, supplied by the Originator on 11 December 2026.
+  - Each is kept verbatim, with its provenance and limitations.
+  - Audits: CB-365, CB-366 and CB-367.
+  - Discussion: https://the-omega42-initiative.github.io/Omega42/from-classification-to-understanding.html
