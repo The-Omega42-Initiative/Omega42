@@ -3236,6 +3236,15 @@
       "claim": "Implement CB-367 (ratified): first-contact declaration across entry points, homepage evidence section, generated findings index, case study, qualification procedure and neutral first-contact regression.",
       "evidence": "records/cobuilder/2026-12-11_claude_cb368_first_contact.md; PR #59 (7c2f744), CI green, deployed",
       "note": "Neutral first-contact regression pending: web retrieval needs Originator approval in this environment."
+    },
+    {
+      "id": "CB-369",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "README vision audit: modern TOME scope, recursive discovery, legacy orientation inconsistencies, Qwen source mismatch.",
+      "note": "Source audit; recommendations for ratification.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb-369_readme_vision_audit.md"
     }
   ]
 }
