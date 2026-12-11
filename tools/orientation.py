@@ -40,6 +40,11 @@ PAGES = [  # (source, page, metadata, eyebrow, calls to action); the first is th
 PAGE = PAGES[0][1]
 SITE = 'https://the-omega42-initiative.github.io/Omega42/'
 
+FIGURES = {
+    'philosophy-intelligible': '<figure style="margin:1.1rem 0;max-width:900px"><img src="assets/visuals/golden-field.svg" alt="Golden-angle artistic placement, coloured by the canonical recurrence." width="900" height="500" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption class="note">Golden Field · <a href="visual-commons.html">Omega42 Visual Commons</a></figcaption></figure>',
+    'discovery-report': '<figure style="margin:1.1rem 0;max-width:900px"><img src="assets/visuals/state-atlas.svg" alt="All 81 states and recurrence connections, coloured by orbit." width="900" height="500" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption class="note">State Atlas · <a href="visual-commons.html">Omega42 Visual Commons</a></figcaption></figure>',
+}
+
 def inline(t):
     t = html.escape(t, quote=False)
     def link(m):
@@ -86,7 +91,8 @@ def render(md, meta, eyebrow, ctas):
             close(); out.append('<p>%s</p>' % inline(l))
     close()
     body = '\n'.join(out)
-    body = body.replace('</h1>', '</h1>', 1)
+    nav = re.search(r'"nav": *"([^"]+)"', meta)
+    body = body.replace('</h1>', '</h1>' + FIGURES.get(nav.group(1) if nav else '', ''), 1)   # Visual Commons illustrations (CB-361)
     i = body.index('<h2>')
     body = body[:i] + '</div></section>\n<section class="stack">\n' + body[i:] + '\n<p class="ctas">' + ctas + '</p></section>'
     return meta + '\n<div class="wide">\n' + body + '\n</div>\n'
