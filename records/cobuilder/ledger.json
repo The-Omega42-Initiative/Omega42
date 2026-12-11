@@ -3329,7 +3329,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Originator approves proceeding with ΩRCR research; exact nested feasibility and observation-fiber certificates, executable prototype and negative controls.",
-      "note": "Development authorized by Originator; mathematical qualification and independent review pending. Coordinate with CB-378."
+      "note": "17 executed JS assertions; exact finite witness and impossibility controls; native seed reconstruction; inner/outer distinction. Independent review and function-level overlap audit pending.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb379_relational_closure.md; records/instruments/preservation/omega_relational_closure_cb379.js"
     }
   ]
 }
