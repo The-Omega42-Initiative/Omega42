@@ -257,3 +257,27 @@ Omega42 shall communicate its mathematical architecture and existential philosop
 6. **Human experience.** The visitor should encounter a landscape of possibilities rather than a catalogue of limitations. Omega42 should awaken curiosity, encourage exploration and invite the individual to participate in discovery.
 7. **The editorial test.** Before publication, every public-facing document shall be examined for whether it leaves the reader with a sense of understanding, possibility, curiosity, awe and wonder.
 8. **Notices.** The general AI notice ("AI can make mistakes. Verify important information.") appears once on the website, in small print at the foot of the front page (Originator, 11 December 2026). Professional-advice, privacy, consent and licensing notices stay where they apply. The AI caveat that Navigators give in a session (L-506) is unchanged.
+
+## 20. The Omega42 Principle of Mathematical Authority (Originator, ratified 11 December 2026; CBG-33; CB-358, CB-362)
+
+> Mathematics provides the authority of valid derivation. The Navigator provides the interpretation and its justification. The human provides intention, meaning and judgment.
+
+A navigation has four levels: the mathematical foundation (which definitions and premises are used), the derivation (what follows necessarily from them), the interpretation (what meaning is assigned to the result) and the application (whether that interpretation legitimately applies to the situation). Mathematics can establish the validity of the derivation. The Navigator remains accountable for selecting appropriate premises, using the correct mathematical operations, interpreting the results faithfully and justifying their relevance. Human participants remain responsible for the purposes and decisions to which the findings are applied. Mathematics should empower independent judgment, not replace it.
+
+## 21. The Omega42 Utility Standard (Originator, ratified 11 December 2026; CBG-34; CB-360, CB-362)
+
+Every public-facing instrument should answer seven questions:
+
+1. What human need does it address?
+2. What meaningful experience does it offer?
+3. What does its mathematics contribute?
+4. What can the user learn, create or accomplish?
+5. What can the user take away or preserve?
+6. What opportunity does it offer for further exploration?
+7. Why would the user voluntarily return?
+
+If an instrument cannot answer these questions satisfactorily, its development is not yet complete.
+
+## 22. Visual creation (Originator, ratified 11 December 2026; CBG-35; CB-360, CB-361, CB-362)
+
+Every consequential mathematical discovery should be considered for transformation into an original visual experience. Every major discovery should ideally produce three complementary artifacts: a mathematical record, an executable instrument and a visual explanation. Where visuals come from external sources, usage rights must be established before republishing them. Original visuals record their mathematical origin, with artistic choices distinguished from exact structural relationships.

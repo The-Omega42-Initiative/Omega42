@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "author": "ChatGPT, Omega42 Research Co-Builder",
+  "license": "CC BY 4.0",
+  "assets": [
+    {
+      "id": "genesis",
+      "title": "Genesis",
+      "description": "The canonical 24-phase recurrence from (2,5).",
+      "path": "genesis.svg"
+    },
+    {
+      "id": "five-worlds",
+      "title": "Five Worlds",
+      "description": "The five orbits of the 81-state universe.",
+      "path": "five-worlds.svg"
+    },
+    {
+      "id": "antipodes",
+      "title": "Antipodes",
+      "description": "Pairs of phases separated by twelve steps.",
+      "path": "antipodes.svg"
+    },
+    {
+      "id": "depth",
+      "title": "Infinite Depth",
+      "description": "Periods 8, 24, 72, 216 and 648; phase positions sampled at higher resolution.",
+      "path": "depth.svg"
+    },
+    {
+      "id": "golden-field",
+      "title": "Golden Field",
+      "description": "Golden-angle artistic placement, coloured by the canonical recurrence.",
+      "path": "golden-field.svg"
+    },
+    {
+      "id": "state-atlas",
+      "title": "State Atlas",
+      "description": "All 81 states and recurrence connections, coloured by orbit.",
+      "path": "state-atlas.svg"
+    },
+    {
+      "id": "domain-lattice",
+      "title": "Domain Lattice",
+      "description": "Projected 27-point affine space; selected coordinate edges.",
+      "path": "domain-lattice.svg"
+    },
+    {
+      "id": "resonance",
+      "title": "Resonance",
+      "description": "The canonical phases encoded as radial geometry.",
+      "path": "resonance.svg"
+    }
+  ]
+}

@@ -32,6 +32,7 @@
 .arc .deck span{display:block;font-size:1.6rem;color:#ffd36b}
 .arc h2{font-family:var(--display);font-weight:500;color:#fff;margin:2.2rem 0 .4rem}
 .arc details{margin-top:1.6rem}
+.arc .arc-topics{border:0;padding:0;margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.45rem}.arc .arc-topics legend{width:100%;margin-bottom:.5rem;color:#fff;font-family:var(--display);font-size:1.15rem}.arc .arc-topics label{display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .75rem;border-radius:999px;border:1px solid rgba(255,255,255,.22);font-size:.9rem;cursor:pointer}.arc .arc-topics input{accent-color:#ffd36b}.arc .arc-follow ol{margin:.5rem 0 0;padding-left:1.2rem}.arc .arc-jl{list-style:none;padding:0;margin:.8rem 0;display:grid;gap:.7rem}.arc .arc-jl li{padding:.7rem .9rem;border-radius:12px;background:rgba(255,255,255,.05)}
 .arc summary{cursor:pointer;color:#9eeeff;font-family:var(--mono);font-size:.85rem}
 .arc #cycles label{display:inline-flex;gap:.35em;align-items:center;margin:6px 14px 6px 0;text-transform:none;letter-spacing:0;font-size:.95rem;color:#eef1ff}
 .arc output{display:block;margin:.8rem 0;color:#9eeeff}
@@ -39,12 +40,22 @@
 @media (prefers-reduced-motion:reduce){.arc .card{animation:none}}
 </style>
 <div class="arc">
-<p class="cg-credit">Designed by ChatGPT (ARC-02) · built by Claude · runs in your browser · stores nothing</p>
+<p class="cg-credit">Designed by ChatGPT (ARC-02) · built by Claude · runs in your browser · your journal stays on your device</p>
 <h1>Arcana <em>the Oracle of Possibilities</em></h1>
 <p class="sub">Every question opens a doorway. Ask anything. The Omega42 law draws your reading from its canonical cycle, the same way every time for the same question.</p>
 <form id="arc-form">
+  <fieldset class="arc-topics"><legend>What would you like to explore?</legend>
+  <label><input type="radio" name="arc-topic" value="Life direction" checked> Life direction</label>
+  <label><input type="radio" name="arc-topic" value="Love and relationships"> Love and relationships</label>
+  <label><input type="radio" name="arc-topic" value="Career and purpose"> Career and purpose</label>
+  <label><input type="radio" name="arc-topic" value="Personal growth"> Personal growth</label>
+  <label><input type="radio" name="arc-topic" value="Creative possibilities"> Creative possibilities</label>
+  <label><input type="radio" name="arc-topic" value="A difficult decision"> A difficult decision</label>
+  </fieldset>
   <label for="arc-q">Your question</label>
   <textarea id="arc-q" maxlength="400" placeholder="What new possibility should I explore?"></textarea>
+  <label for="arc-ctx">What matters to you about this situation? <span class="note">(optional)</span></label>
+  <textarea id="arc-ctx" maxlength="600" placeholder="The people involved, what you hope for, what holds you back…" style="min-height:4.5rem"></textarea>
   <div class="row"><button class="go" type="submit">Reveal my Arcana</button><button type="button" id="arc-daily">The daily Arcana</button></div>
   <p class="note">A symbolic reading for reflection: the meaning is yours to make.</p>
 </form>
@@ -85,19 +96,43 @@ function Q(st){return ((st[0]*st[0]+st[0]*st[1]-st[1]*st[1])%9+9)%9}
 var FAM={1:'the Path of Light',4:'the Path of Depth',7:'the Path of Return'};
 function family(st,o){if(o.length===1)return 'the Still Point, the one state that never moves';if(o.length===8)return 'the Octave, the eight-step loop of the threes';var q=Q(st)*Q(st)%9;return FAM[q]+', one of the three 24-step loops'+(q===4?' (the canonical loop of the seeds 2 and 5)':'')}
 function card(role,dg,cls){var a=A[dg];return '<div class="card'+(cls?' '+cls:'')+'"><div class="role">'+role+'</div><div class="sym" aria-hidden="true">'+a.s+'</div><div class="num">'+dg+'</div><b>'+a.n+'</b><p>'+a.w+'. '+a.r+'</p></div>'}
+var FOLLOW={
+ 'Life direction':['What would {p} look like in the next month of your life?','Where is {b} already beginning, even quietly?','What could you do before {t} arrives, so that you meet it ready?'],
+ 'Love and relationships':['How does {p} show up between you and the people who matter to you?','What would {b} ask of you in a relationship you care about?','What conversation could {t} be pointing towards?'],
+ 'Career and purpose':['Where does {p} appear in your work today?','What skill or opportunity carries {b} for you?','What decision at work might {t} invite?'],
+ 'Personal growth':['What does {p} teach you about where you are now?','What habit would help {b} grow?','What would you like to have learned by the time {t} comes?'],
+ 'Creative possibilities':['What could you make that expresses {p}?','Which unfinished idea carries {b}?','What would a bold first draft of {t} look like?'],
+ 'A difficult decision':['Which option honours {p} most fully?','What do you know, and what are you assuming, about {b}?','Which choice could you still change later, and which could you not? What does {t} suggest?']
+};
+function followups(topic,a,b,turn){var f=FOLLOW[topic]||FOLLOW['Life direction'];function fill(x){return x.replace('{p}',A[a].n.replace('The ','the ')).replace('{b}',A[b].n.replace('The ','the ')).replace('{t}',A[turn].n.replace('The ','the '))}
+ return '<div class="why arc-follow"><b>Questions to carry with you.</b><ol><li>'+fill(f[0])+'</li><li>'+fill(f[1])+'</li><li>'+fill(f[2])+'</li></ol></div>'}
+var JKEY='o42-arcana-journal';
+function jload(){try{return JSON.parse(localStorage.getItem(JKEY)||'[]')}catch(e){return []}}
+function jsave(x){try{localStorage.setItem(JKEY,JSON.stringify(x));return true}catch(e){return false}}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function journalBox(){return '<div class="why arc-journal"><b>Your private journal.</b> Write what this reading brings to mind, and keep it to revisit later. It is saved only in this browser, on this device: nothing is sent anywhere.<label for="arc-note" style="display:block;margin-top:.6rem">Your reflection</label><textarea id="arc-note" maxlength="2000" style="min-height:5rem"></textarea><div class="row" style="margin-top:.6rem"><button type="button" id="arc-jsave">Save to my journal</button><button type="button" id="arc-jshow">Open my journal</button></div><div id="arc-jlist" aria-live="polite"></div></div>'}
+function journalWire(){
+ var sv=$('arc-jsave'),sh=$('arc-jshow');if(!sv)return;
+ sv.onclick=function(){var j=jload();j.unshift({d:new Date().toISOString().slice(0,10),topic:last.topic,q:last.q,ctx:last.ctx,cards:[last.a,last.b,last.turn],note:($('arc-note').value||'').trim()});sv.textContent=jsave(j.slice(0,200))?'Saved ✓':'Could not save in this browser';};
+ sh.onclick=function(){var j=jload(),el=$('arc-jlist');if(!j.length){el.innerHTML='<p class="note">Your journal is empty.</p>';return}
+  el.innerHTML='<ul class="arc-jl">'+j.map(function(e){return '<li><span class="note">'+esc(e.d)+' · '+esc(e.topic||'')+'</span><br><b>'+esc(e.q)+'</b><br>'+e.cards.map(function(c){return A[c].s+' '+esc(A[c].n)}).join(' · ')+(e.note?'<br><em>'+esc(e.note)+'</em>':'')+'</li>'}).join('')+'</ul><div class="row"><button type="button" id="arc-jdl">Download my journal</button><button type="button" id="arc-jclear">Delete my journal</button></div>';
+  $('arc-jdl').onclick=function(){var txt=j.map(function(e){return e.d+' · '+(e.topic||'')+'\n'+e.q+(e.ctx?'\nWhat mattered: '+e.ctx:'')+'\n'+e.cards.map(function(c){return c+' '+A[c].n}).join(' · ')+(e.note?'\n'+e.note:'')}).join('\n\n');var u=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));var l=document.createElement('a');l.href=u;l.download='arcana-journal.txt';document.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(u)},1000)};
+  $('arc-jclear').onclick=function(){try{localStorage.removeItem(JKEY)}catch(e){}el.innerHTML='<p class="note">Your journal has been deleted from this device.</p>'}};
+}
 var last=null;
 function reading(q,label,info){
   var st=info.st,orb=orbitOf(st),L=orb.length,a=D(st[0]),b=D(st[1]),k=1;while(k<L&&D(orb[k%L][0])%3!==0)k++;
   var turn=D(orb[k%L][0]),p=0,mi=[(9-st[0])%9,(9-st[1])%9];
-  last={q:q,p:p,a:a,b:b};
+  var topic=(document.querySelector('input[name="arc-topic"]:checked')||{}).value||'Life direction',ctx=($('arc-ctx').value||'').trim();
+  last={q:q,p:p,a:a,b:b,topic:topic,ctx:ctx,turn:turn,st:st};
   var html='<div class="cards">'+card('What is present',a)+card('What is becoming',b)+card('The turning point · in '+k+' step'+(k>1?'s':''),turn)+'</div>'
    +'<div class="row" style="margin-top:1rem"><button type="button" id="arc-mirror">Reveal the Mirror</button><button type="button" id="arc-ai">Take this reading to your AI</button></div>'
-   +'<div id="arc-more"></div>'
+   +'<div id="arc-more"></div>'+followups(topic,a,b,turn)+journalBox()
    +'<p class="reflect">'+A[a].r+'</p>'
    +'<div class="why"><b>How this reading was drawn.</b> '+label+' '+(info.src||'Your question has <code>'+info.len+'</code> letters (in any language), and their values add up to <code>'+info.sum+'</code> (A = 1 to Z = 26; a letter of another script counts its code point mod 26, plus 1).')+' That gives the state <code>('+st[0]+', '+st[1]+')</code>: the sum mod 9, then the count mod 9. Its first digit is what is present and its second is what is becoming. The law then carries the state around its own loop, '+family(st,orb)+', of '+L+' step'+(L>1?'s':'')+'; the turning point is its next arrival on the triangle 3, 6, 9. Each of the 81 states is a different reading, and the same question always gives the same one. The cards are drawn by arithmetic, not by reading your meaning: for an interpretation of your words, take the reading to your AI.</div>';
-  $('arc-out').innerHTML=html;
+  $('arc-out').innerHTML=html;journalWire();
   $('arc-mirror').onclick=function(){var m=mi,ma=D(m[0]),mb=D(m[1]);$('arc-more').innerHTML='<div class="cards">'+card('The Mirror · what is present',ma,'mirror')+card('The Mirror · what is becoming',mb,'mirror')+'</div><p class="note">Twelve steps on, the law carries every state to its negative (A¹² = −I): '+a+' becomes '+ma+' and '+b+' becomes '+mb+', each pair adding to 9; a 9, which stands for zero, is its own mirror. The other side of the same question.</p>'};
-  $('arc-ai').onclick=function(){var m=mi;var t='I asked Arcana, the Omega42 Oracle of Possibilities: "'+q+'"\n\nMy reading (drawn by the Omega42 law from the state ('+st[0]+', '+st[1]+'), on '+family(st,orb)+'):\n- What is present: '+a+' · '+A[a].n+' ('+A[a].w+')\n- What is becoming: '+b+' · '+A[b].n+' ('+A[b].w+')\n- The turning point, in '+k+' steps: '+turn+' · '+A[turn].n+'\n- The Mirror: '+D(m[0])+' · '+A[D(m[0])].n+' and '+D(m[1])+' · '+A[D(m[1])].n+'\n\nPlease offer an imaginative, reflective interpretation of this reading in relation to my question. This is for entertainment and personal reflection only: do not predict events or give medical, legal or financial advice, and leave the meaning to me.';
+  $('arc-ai').onclick=function(){var m=mi;var t='I asked Arcana, the Omega42 Oracle of Possibilities, about '+topic.toLowerCase()+': "'+q+'"'+(ctx?'\n\nWhat matters to me about this situation: '+ctx:'')+'\n\nMy reading (drawn by the Omega42 law from the state ('+st[0]+', '+st[1]+'), on '+family(st,orb)+'):\n- What is present: '+a+' · '+A[a].n+' ('+A[a].w+')\n- What is becoming: '+b+' · '+A[b].n+' ('+A[b].w+')\n- The turning point, in '+k+' steps: '+turn+' · '+A[turn].n+'\n- The Mirror: '+D(m[0])+' · '+A[D(m[0])].n+' and '+D(m[1])+' · '+A[D(m[1])].n+'\n\nPlease offer an imaginative, reflective interpretation of this reading in relation to my question and what matters to me, then ask me two questions that could help me see my situation more clearly and suggest one small, concrete step I could take. This is for entertainment and personal reflection only: do not predict events or give medical, legal or financial advice, and leave the meaning to me.';
     $('arc-more').innerHTML='<label for="arc-prompt" style="display:block;margin-top:1rem">Copy this into the AI you use</label><textarea id="arc-prompt" readonly></textarea><div class="row" style="margin-top:.5rem"><button type="button" id="arc-copy">Copy</button></div>';
     $('arc-prompt').value=t;$('arc-copy').onclick=function(){var btn=this;$('arc-prompt').select();var ok=function(){btn.textContent='Copied'},no=function(){btn.textContent='Select the text and copy it'};
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){try{document.execCommand('copy')?ok():no()}catch(e){no()}})}else{try{document.execCommand('copy')?ok():no()}catch(e){no()}}}};
