@@ -6393,37 +6393,38 @@ X.4.134 site/pages/research-development.html — a page of the website (research
 X.4.135 site/pages/research-integration.html — a page of the website (research-integration.html).
 X.4.136 site/pages/research-suite.html — a page of the website (research-suite.html).
 X.4.137 site/pages/research.html — a page of the website (research.html).
-X.4.138 site/pages/search.html — a page of the website (search.html).
-X.4.139 site/pages/sentinel.html — a page of the website (sentinel.html).
-X.4.140 site/pages/seven-veils.html — a page of the website (seven-veils.html).
-X.4.141 site/pages/sky.html — a page of the website (sky.html).
-X.4.142 site/pages/solve.html — a page of the website (solve.html).
-X.4.143 site/pages/speculate.html — a page of the website (speculate.html).
-X.4.144 site/pages/strike.html — a page of the website (strike.html).
-X.4.145 site/pages/submit.html — a page of the website (submit.html).
-X.4.146 site/pages/symbols.html — a page of the website (symbols.html).
-X.4.147 site/pages/tome.html — a page of the website (tome.html).
-X.4.148 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
-X.4.149 site/pages/understanding.html — a page of the website (understanding.html).
-X.4.150 site/pages/units.html — a page of the website (units.html).
-X.4.151 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
-X.4.152 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
-X.4.153 site/pages/vision.html — a page of the website (vision.html).
-X.4.154 site/pages/website-integrity.html — a page of the website (website-integrity.html).
-X.4.155 site/pages/workbench.html — a page of the website (workbench.html).
-X.4.156 site/pages/worlds.html — a page of the website (worlds.html).
-X.4.157 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
-X.4.158 site/test/domains.json — the data of site/test.
-X.4.159 site/test/doorway_check.mjs — website code (doorway_check.mjs).
-X.4.160 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.161 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.162 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.163 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.164 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.165 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.166 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.167 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.168 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.138 site/pages/scientific-appendix.html — a page of the website (scientific-appendix.html).
+X.4.139 site/pages/search.html — a page of the website (search.html).
+X.4.140 site/pages/sentinel.html — a page of the website (sentinel.html).
+X.4.141 site/pages/seven-veils.html — a page of the website (seven-veils.html).
+X.4.142 site/pages/sky.html — a page of the website (sky.html).
+X.4.143 site/pages/solve.html — a page of the website (solve.html).
+X.4.144 site/pages/speculate.html — a page of the website (speculate.html).
+X.4.145 site/pages/strike.html — a page of the website (strike.html).
+X.4.146 site/pages/submit.html — a page of the website (submit.html).
+X.4.147 site/pages/symbols.html — a page of the website (symbols.html).
+X.4.148 site/pages/tome.html — a page of the website (tome.html).
+X.4.149 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
+X.4.150 site/pages/understanding.html — a page of the website (understanding.html).
+X.4.151 site/pages/units.html — a page of the website (units.html).
+X.4.152 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
+X.4.153 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
+X.4.154 site/pages/vision.html — a page of the website (vision.html).
+X.4.155 site/pages/website-integrity.html — a page of the website (website-integrity.html).
+X.4.156 site/pages/workbench.html — a page of the website (workbench.html).
+X.4.157 site/pages/worlds.html — a page of the website (worlds.html).
+X.4.158 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
+X.4.159 site/test/domains.json — the data of site/test.
+X.4.160 site/test/doorway_check.mjs — website code (doorway_check.mjs).
+X.4.161 site/test/generated_registers_check.py — import json, pathlib, sys.
+X.4.162 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.163 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.164 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.165 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.166 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.167 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.168 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.169 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.

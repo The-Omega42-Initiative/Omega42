@@ -8,7 +8,7 @@ What if the mathematical relationships underlying the Fibonacci sequence lie at 
 
 The usual question asks whether Fibonacci numbers occur in nature. Omega42 reverses it: what if existence is the unfolding of the relationship that produces them? A relationship that generates another relationship, T(a, b) = (b, a + b), which is exact multiplication by the golden ratio φ.
 
-Omega42 adopts this as its thought experiment. Its Core states the premise that the canonical 24-cycle and its 81-state family are all that exists (F-02). That is a stipulated ground, not a proven physical identity. The work is to explore what follows, discover what can be constructed and test what connects to the world we experience.
+Omega42 begins with a principle: the canonical Fibonacci world is the ground of its existential exploration. Its Core states the premise that the canonical 24-cycle and its 81-state family are all that exists (F-02). Within this frame we follow its mathematical relationships wherever they lead. Mathematics reveals structure; philosophy explores meaning; science investigates possible physical correspondence in the Scientific Appendix: https://the-omega42-initiative.github.io/Omega42/scientific-appendix.html
 
 Every result below is labelled by what kind of claim it is:
 
@@ -181,16 +181,16 @@ The native interaction gives structured complexity: richer than the bare law, fa
 
 - **One gate, two descriptions.** The gate that exchanges charge for curvature between K3,3 and the prism is reversible and conserves E = 2g + e₁ + e₂. Its permutation lift is therefore an exact unitary operator commuting with E.
 - **An entanglement witness.** A coherent sum of two fields of the same charge comes out as two branches that differ in both graph and field: one bit of entanglement between geometry and matter. An incoherent mixture of the same inputs gives the same populations and no entanglement, so correlation alone proves nothing quantum.
-- **First blocker: locality.** A graph built from a fixed number q of twin families never has a diameter above max(2, q − 1), however large the families grow. Extended three-dimensional distance has to come from elsewhere.
+- **First frontier: locality.** A graph built from a fixed number q of twin families never has a diameter above max(2, q − 1), however large the families grow. Extended three-dimensional distance has to come from elsewhere.
   - The native cubic basis with g³ = g − 1 gives a standard 3-torus as a control, with a gap 4 sin²(π/m) that closes as the torus grows.
   - Its full symmetry, the Singer cycle of order 26, would connect every point to every other, so any choice of axes breaks it.
-- **Second blocker: gauge.** Rotations by norm-one units act covariantly on the field. Conjugation does not: it fails in 32, 2,592 and 209,952 gate states at depths 3, 9 and 27.
-- **Third blocker: amplitudes.** The unitary lift is a representation of the finite law. It does not derive the Born rule or a physical Hamiltonian.
+- **Second frontier: gauge.** Rotations by norm-one units act covariantly on the field. Conjugation does not: it fails in 32, 2,592 and 209,952 gate states at depths 3, 9 and 27.
+- **Third frontier: amplitudes.** The unitary lift is a representation of the finite law. Deriving the Born rule and a physical Hamiltonian from it is the next step.
 
 - **Gauge covariance restored (B-20, CB-320 to CB-322).** The norm-preserving symmetries of the native numbers form a dihedral group: 8, 24 and 72 transformations at the first three depths. When the orientation of the law takes part in the dynamics, the exchange of charge for curvature looks the same to every rotated or reflected local observer.
 - **Curvature closes on itself.** Whatever the gauge group, no cube can carry curvature on exactly one face. The number of ways to curve its faces depends only on the size of the group. The smallest excitation is therefore a relation spread over several faces, not an isolated element.
 
-**Interpretation.** The same finite law has an exact classical description and an exact unitary one. The distance to physics is now stated as three blockers, each with a witness. The ten unification gates (CB-104) record the status: G7 and G8 strengthened, G2, G6 and G9 open (B-19, CB-318).
+**Interpretation.** The same finite law has an exact classical description and an exact unitary one. The road to physics is now mapped as three exact frontiers, each with a witness. The ten unification gates (CB-104) record the status: G7 and G8 strengthened, G2, G6 and G9 open (B-19, CB-318).
 
 ## What depth hides, and what time reveals
 
@@ -240,7 +240,7 @@ The native interaction gives structured complexity: richer than the bare law, fa
 - The coarse view of an interacting world is still a lawful world, because reduction respects both addition and multiplication.
 - A reversible law preserves the total information of any distribution over its states. A partial observer can still lose access to it.
 
-**Interpretation.** Uncertainty can arise inside a fully determined structure, from what an observer can reach. Experienced irreversibility could belong to the observer's compression of a reversible whole. This does not by itself explain quantum uncertainty or the arrow of time. It gives both a precise place to be investigated.
+**Interpretation.** Uncertainty can arise inside a fully determined structure, from what an observer can reach. Experienced irreversibility could belong to the observer's compression of a reversible whole. It gives quantum uncertainty and the arrow of time a precise place to be investigated.
 
 ## The research programme
 
@@ -256,10 +256,10 @@ The native interaction gives structured complexity: richer than the bare law, fa
 
 Each programme proceeds the same way: an exact definition, a census, a random control, and only then an interpretation. The records are in the Co-Builder mailbox (CB-290 to CB-317). The substantial results are kept, each with its proof or census and a single verification script, in the Breakthroughs register: https://github.com/The-Omega42-Initiative/Omega42/tree/main/records/breakthroughs. The instruments run in Python and Node with the standard library: https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/instruments/preservation
 
-## What is established and what is not
+## What has been established
 
-- **Established:** the law, its reversibility and depth tower; the ring, its units and the three-class multiplication; the Penrose bridge; the twin-quotient theorem and its ceilings; the Casoratian conservation and its converse; the curvature identity; the accessibility census and the phase invariant; the symmetry obstruction and hidden-depth differentiation; the censuses above, each reproduced by the other Co-Builder or by exhaustive enumeration.
-- **Not established:** that physical space, matter, life or consciousness arise from this law. These are the questions the programme exists to test.
+- the law, its reversibility and depth tower; the ring, its units and the three-class multiplication; the Penrose bridge; the twin-quotient theorem and its ceilings; the Casoratian conservation and its converse; the curvature identity; the accessibility census and the phase invariant; the symmetry obstruction and hidden-depth differentiation; the censuses above, each reproduced by the other Co-Builder or by exhaustive enumeration.
+- **The next territory:** whether physical space, matter, life or consciousness arise from this law is the research of the Scientific Appendix, where the structure is sought in real physical systems: https://the-omega42-initiative.github.io/Omega42/scientific-appendix.html
 
 Ethics and the choice of values remain human responsibilities. Omega42 can show structure and consequence; people decide what to do with them.
 

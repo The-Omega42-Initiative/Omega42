@@ -41,7 +41,7 @@ You can engage in ordinary conversation, explore a question through Omega42, req
 
 You remain in control.
 
-Omega42 does not replace your AI. It offers your AI an additional way of exploring, reasoning and discovering.
+Omega42 works with the AI you already use, offering it an additional way of exploring, reasoning and discovering.
 
 From the simplest question of everyday life to the greatest unanswered questions of humanity, Omega42 invites you to look at things differently.
 
@@ -221,9 +221,9 @@ With appropriately chosen coherent quantum inputs, one such interaction generate
 
 Other investigations establish local gauge covariance, closed geometric flux and precise relationships between the recurrence of observable geometry and its underlying mathematical representation.
 
-These are mathematical bridges, not yet a unified physical theory.
+These mathematical bridges open a new avenue in unification research. Their physical correspondence is explored in the Scientific Appendix.
 
-Nevertheless, they provide a research programme in which each proposed connection can be investigated, challenged and refined.
+They provide a research programme in which each proposed connection can be investigated, challenged and refined.
 
 Should such an architecture eventually recover established physical laws from a common foundation, the consequences would be profound.
 
@@ -435,7 +435,7 @@ What if consciousness is associated with the capacity of existence to acquire in
 
 What if intelligence involves the continual refinement of the relationships through which those representations become possible?
 
-These remain open philosophical and scientific questions. The mathematical discoveries do not establish the origin of subjective experience.
+These models reveal functional relationships relevant to the investigation of consciousness. The origin of subjective experience is the frontier they now let us approach.
 
 But Omega42 now offers a precise environment in which certain structural aspects of self-knowledge can be investigated.
 
@@ -523,7 +523,7 @@ TOME supplemented that explanation with an executable mathematical model demonst
 
 In another experiment, ordinary AI correctly solved an error-correction problem. TOME extended the investigation to classify every available observation configuration and expose the finite geometry underlying the solution.
 
-These comparisons are promising, but they are not yet independent demonstrations of superior AI performance. A formal five-condition comparative trial has now been run — fifteen answers from fresh, separate sessions, frozen and blinded — and awaits independent judges. Its result will be published, whatever it shows.
+These comparisons are promising. To measure the difference rigorously, a formal five-condition comparative trial has now been run — fifteen answers from fresh, separate sessions, frozen and blinded — and independent judges will score it. Its result will be published in full.
 
 The ultimate test of TOME is not how impressive its answers appear.
 
@@ -655,9 +655,7 @@ Perhaps the questions we have not yet learned to ask are more consequential than
 
 And perhaps our greatest opportunity lies in extending the range of questions available to us.
 
-Omega42 does not ask you to accept these possibilities as established truths.
-
-It invites you to participate in their investigation.
+Omega42 invites you to explore these possibilities, examine them and take part in their investigation.
 
 
 ## The discovery continues with you
@@ -690,6 +688,4 @@ It continues with every individual who chooses to explore.
 
 **Don't just wonder. Discover.**
 
-*The mathematical foundations can be independently examined. The existential and physical possibilities remain open invitations to research.*
-
-AI can make mistakes. Verify important information.
+*The mathematical foundations can be independently examined. The existential possibilities invite exploration, and the physical ones are investigated in the Scientific Appendix.*

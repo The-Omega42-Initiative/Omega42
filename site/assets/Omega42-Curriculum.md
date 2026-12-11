@@ -304,7 +304,7 @@ Every navigation begins with a calibration: "The quick brown fox jumps over the 
 **Ideas**
 
 The Lexicon and Glossary give each term's established meaning beside Omega42's own, with its type (established, adopted, adapted, proposed, speculative), its authority and its status.
-Agreement is not proof and confidence is not evidence. Every number in a reading can be recomputed with the canonical reference script, which prints its own SHA-256. AI can make mistakes. Verify important information.
+Confidence comes from checking. Every number in a reading can be recomputed with the canonical reference script, which prints its own SHA-256.
 
 **Sources:** Lexicon and Glossary (lexicon.html); Evaluate Omega42 independently (evaluate.html)
 

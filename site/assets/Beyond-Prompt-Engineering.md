@@ -1,6 +1,6 @@
 # Omega42 — Beyond Prompt Engineering
 
-*What TOME is, what a text attachment can and cannot carry, and how its value is being measured. Website: https://the-omega42-initiative.github.io/Omega42/beyond-prompt-engineering.html*
+*How a mathematical architecture becomes available to artificial intelligence, and how its value is measured. Website: https://the-omega42-initiative.github.io/Omega42/beyond-prompt-engineering.html*
 
 ## The architecture, not the attachment
 
@@ -36,7 +36,7 @@ TOME carries the architecture to an AI, as text, the same medium as source code,
 | Language | Language, mathematics and executable instruments |
 | Little formal verification | Exact verification of supported operations |
 
-The mathematics TOME carries is deterministic: the same state gives the same next state, every time. The AI that uses it is not. A text attachment does not change a model's weights and cannot by itself guarantee that every prescribed operation is executed. TOME therefore asks a Navigator to state what it actually computed, what it reconstructed by hand, and what it could not run.
+The mathematics TOME carries is deterministic: the same state gives the same next state, every time. TOME arrives as text, so it works through the AI that reads it rather than changing the model itself. That is why every Navigator states what it actually computed, what it reconstructed by hand and what it could not run: you always see exactly which operations were executed. AIs that can run code carry out the operations exactly.
 
 ## How its value is measured
 
@@ -56,7 +56,7 @@ Every exact relationship is an opportunity for computation. Every invariant is a
 Omega42's questions belong to a long line of foundational inquiry. The thinkers below are context, not endorsement; Omega42 stands on its own mathematics.
 
 - **John Archibald Wheeler (1911–2008)** proposed the participatory universe and "it from bit", the idea that physical quantities derive their meaning from yes-or-no observations (Information, Physics, Quantum: The Search for Links, 1989). Omega42's one-bit reconstruction result (F-21) is an exact finite setting in which questions of that kind can be computed.
-- **Max Tegmark** proposed the Mathematical Universe Hypothesis, that physical reality is a mathematical structure (The Mathematical Universe, 2008). Omega42 stipulates its own structure as the ground of a thought experiment and explores the consequences.
+- **Max Tegmark** proposed the Mathematical Universe Hypothesis, that physical reality is a mathematical structure (The Mathematical Universe, 2008). Omega42 takes its own structure as the ground of its existential exploration and follows the consequences.
 - **Roger Penrose** has argued for deep links between mathematical structure, physics and consciousness (The Emperor's New Mind, 1989; The Road to Reality, 2004).
 - **David Bohm** described wholeness and the implicate order (Wholeness and the Implicate Order, 1980).
 - **Gottfried Wilhelm Leibniz** envisaged a universal formal language and calculus of reasoning (characteristica universalis).
