@@ -15,6 +15,15 @@
   var nodes = {}; svg.querySelectorAll('.dw-nodes g').forEach(function (g) { nodes[g.getAttribute('data-d')] = g; });
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var lastCycle = -1;
+  var beam = document.createElementNS(NS, 'line');
+  beam.setAttribute('class', 'dw-beam a'); beam.style.opacity = 0;
+  trail.parentNode.insertBefore(beam, trail.nextSibling);
+  function illuminate(from, to, half, opacity) {
+    beam.setAttribute('x1', from[0]); beam.setAttribute('y1', from[1]);
+    beam.setAttribute('x2', to[0]); beam.setAttribute('y2', to[1]);
+    beam.setAttribute('class', 'dw-beam ' + (half ? 'b' : 'a'));
+    beam.style.opacity = opacity;
+  }
   var paused = false, t0 = performance.now(), held = 0, lastPhase = -1, ctx = null, sound = false;
   function stage(name) { if (root.getAttribute('data-stage') !== name) { root.setAttribute('data-stage', name); actEl.textContent = name; } }
   function tone(st) {
@@ -41,7 +50,7 @@
   // 0.45 s and the number lights at the moment of arrival. After phase 23 the light closes the loop back to phase 0.
   var MOVE = .45, raf = 0;
   function reset() {
-    clearTrail(); lastPhase = -1; root.classList.remove('antipode'); walker.style.opacity = 0;
+    clearTrail(); beam.style.opacity = 0; lastPhase = -1; root.classList.remove('antipode'); walker.style.opacity = 0;
     Object.keys(nodes).forEach(function (n) { nodes[n].classList.remove('lit'); });
     phaseEl.textContent = 'phase 0'; stateEl.textContent = 'state (2, 5)';
   }
@@ -59,12 +68,14 @@
       var to = pt(digit(seq[k])), from = k ? pt(digit(seq[k - 1])) : to;
       if (k === 23 && x - k > .5) {          // closing the loop: 23 -> 0, drawn before the renewal
         var g = Math.min(1, (x - k - .5) / MOVE), z = pt(digit(seq[0]));
-        place([to[0] + (z[0] - to[0]) * ease(g), to[1] + (z[1] - to[1]) * ease(g)]);
+        var end = [to[0] + (z[0] - to[0]) * ease(g), to[1] + (z[1] - to[1]) * ease(g)];
+        place(end); illuminate(to, end, true, g < 1 ? 1 : Math.max(0, 1 - (x-k-.95)*12));
         if(lastPhase<23){for(var j=lastPhase+1;j<=23;j++)arrive(j);lastPhase=23;}
         if (g >= 1 && lastPhase === 23) { seg(to, z, true); Object.keys(nodes).forEach(function (n) { nodes[n].classList.remove('lit'); });
           nodes[digit(seq[0])].classList.add('lit'); phaseEl.textContent = 'phase 24 = 0'; stateEl.textContent = 'state (2, 5) · the cycle closes'; lastPhase = 24; }
       } else {
-        var e = ease(f); place([from[0] + (to[0] - from[0]) * e, from[1] + (to[1] - from[1]) * e]);
+        var e = ease(f), end = [from[0] + (to[0] - from[0]) * e, from[1] + (to[1] - from[1]) * e];
+        place(end); illuminate(from, end, k > 12, k === 0 ? 0 : f < 1 ? 1 : Math.max(0, 1 - (x-k-MOVE)/.48));
         if (lastPhase < 24) {
           var upto = f >= 1 ? k : k - 1;     // a phase counts as reached only when the light has arrived
           if (upto < lastPhase) { clearTrail(); lastPhase = -1; }
@@ -74,6 +85,22 @@
       }
     }
     raf = requestAnimationFrame(frame);
+  }
+  // Fullscreen uses the original live instrument, not a second animation.
+  var panel = root.querySelector('.gen-instrument'), fullB = root.querySelector('.dw-fullscreen');
+  if (panel && fullB) {
+    var fallback = false, previousOverflow = '';
+    function syncFull() { var active = fallback || document.fullscreenElement === panel; fullB.textContent = active ? 'Exit full screen' : '⛶ Full screen'; fullB.setAttribute('aria-pressed', String(active)); }
+    function closeFallback() { fallback = false; panel.classList.remove('dw-expanded'); document.body.style.overflow = previousOverflow; syncFull(); fullB.focus(); }
+    function openFallback() { if (fallback) return; previousOverflow = document.body.style.overflow; fallback = true; panel.classList.add('dw-expanded'); document.body.style.overflow = 'hidden'; syncFull(); }
+    fullB.addEventListener('click', function () {
+      if (fallback) { closeFallback(); return; }
+      if (document.fullscreenElement === panel) { document.exitFullscreen().catch(function () {}); return; }
+      if (panel.requestFullscreen) { try { Promise.resolve(panel.requestFullscreen()).catch(openFallback); } catch(e) { openFallback(); } } else openFallback();
+    });
+    document.addEventListener('fullscreenchange', syncFull);
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && fallback) closeFallback(); });
+    syncFull();
   }
   var pausedAt = 0;
   pauseB.addEventListener('click', function () {
