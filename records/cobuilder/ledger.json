@@ -3183,6 +3183,14 @@
       "claim": "Apply CB-358 to CB-361 (ratified): release PR #55 and #56, principles and programmes, growth demonstration, Seven Veils coach, Arcana enrichment; new living visual-effects library from intrinsic structures on every page.",
       "evidence": "pending",
       "note": "Number reserved before work."
+    },
+    {
+      "id": "CB-363",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Omega42 Personal Navigator: transparent optional personal symbolic encoding, contextual narrative, private local profile and entertainment caveat.",
+      "note": "Reserved for mathematical design and feasibility investigation."
     }
   ]
 }
