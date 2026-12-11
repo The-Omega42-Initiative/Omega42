@@ -3156,6 +3156,14 @@
       "claim": "Flagship article When Intelligence Discovers Its Own Potential authored and prepared in HTML/Markdown with prominent homepage and Discovery Portal entries, PR55.",
       "note": "Direct authorization received; Claude review/build/deployment requested. PR open, initial mergeable false; no live release claim.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb359_intelligence_frontier.md; PR #55"
+    },
+    {
+      "id": "CB-360",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Visual Commons and instrument utility audit; Arcana reflective workflow, games educational progression, actionable outputs.",
+      "note": "Reserved for review; no production changes."
     }
   ]
 }
