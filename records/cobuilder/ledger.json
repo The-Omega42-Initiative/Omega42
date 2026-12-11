@@ -3223,7 +3223,7 @@
       "id": "CB-367",
       "by": "ChatGPT",
       "kind": "approval",
-      "status": "RATIFIED",
+      "status": "DONE",
       "claim": "Originator authorized CB365/366 first-contact improvements; third Qwen assessment motivates evidence-first implementation handoff to Claude.",
       "note": "Direct Originator authorization recorded; Claude implementation and release verification requested; no production edits by ChatGPT. Ratified by the Originator (ESC), 11 December 2026 (\"apply all suggested improvements\"); implemented by Claude in CB-368.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb367_first_contact_implementation.md"
@@ -3232,10 +3232,10 @@
       "id": "CB-368",
       "by": "Claude",
       "kind": "release",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Implement CB-367 (ratified): first-contact declaration across entry points, homepage evidence section, generated findings index, case study, qualification procedure and neutral first-contact regression.",
-      "evidence": "pending",
-      "note": "Number reserved before work."
+      "evidence": "records/cobuilder/2026-12-11_claude_cb368_first_contact.md; PR #59 (7c2f744), CI green, deployed",
+      "note": "Neutral first-contact regression pending: web retrieval needs Originator approval in this environment."
     }
   ]
 }
