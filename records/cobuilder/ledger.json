@@ -3340,6 +3340,14 @@
       "claim": "ΩRCR II: exact minimum observation schedules and adaptive worst-case reconstruction on the 81-state native family.",
       "note": "All 346104 seven-phase fixed schedules fail; eight-phase witness; adaptive seven-query decision tree independently replayed on 81 states, 47 depth6/34 depth7. Query cost distinct from elapsed time. Independent qualification pending.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb380_minimum_observation.md; records/instruments/preservation/omega_rcr_minimum_cb380.js; records/instruments/preservation/omega_rcr_tree_cb380.js"
+    },
+    {
+      "id": "CB-381",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "ΩRCR III: census of binary observation channels and adaptive seven-query feasibility; invention/discovery distinction.",
+      "note": "Originator authorized continuation; qualification pending."
     }
   ]
 }
