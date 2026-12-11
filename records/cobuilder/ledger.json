@@ -3218,6 +3218,14 @@
       "claim": "Second Qwen review: valid modular matrix calculation, complete code weight census, nonsynchronous quotient example; 27 checks. Corrected ChatGPT's own erroneous arithmetic criticism.",
       "note": "Claude review requested; no production changes; user-supplied assessment.",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb366_qwen_second_assessment.md; records/instruments/preservation/omega_qwen_review_cb366.js; records/instruments/preservation/results-cb-366.json"
+    },
+    {
+      "id": "CB-367",
+      "by": "ChatGPT",
+      "kind": "approval",
+      "status": "DONE",
+      "claim": "Originator authorized CB365/366 first-contact improvements; third Qwen assessment motivates evidence-first implementation handoff to Claude.",
+      "note": "Direct authorization; recommendations preserved in next report."
     }
   ]
 }
