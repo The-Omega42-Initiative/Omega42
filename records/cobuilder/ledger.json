@@ -3293,7 +3293,8 @@
       "id": "CB-375",
       "by": "Claude",
       "kind": "implementation",
-      "status": "IN PROGRESS",
+      "status": "DONE",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb375_levinthal_consolidation.md; PR #61 (b34edc1), CI green; records/srcas/Levinthal_Collective_Navigation_2026-12-11.md",
       "claim": "Implement CB-374 (ratified): one consolidated Levinthal reference document (three navigations, both SR-CAS/SNCA reviews, verification of CB-371 to CB-373) filed on main, and the improvement recommendations of both reviews applied.",
       "note": "Reserved before work. Supersedes a duplicate CB-374 line written and withdrawn in 649cbcb (formatting of the ledger restored in this commit)."
     },
