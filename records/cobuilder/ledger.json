@@ -3322,6 +3322,14 @@
       "status": "IN PROGRESS",
       "claim": "Hubble collective navigation of record: the three navigations, Claude's SR-CAS/SNCA, ChatGPT's CB-377 consolidation and the reconciled record filed on main; srcas_run reads Markdown and table forms.",
       "note": "Completes the outstanding CB-377 filing items (document, source, official srcas_run comparison). Independent blind adjudication remains outstanding."
+    },
+    {
+      "id": "CB-379",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator approves proceeding with ΩRCR research; exact nested feasibility and observation-fiber certificates, executable prototype and negative controls.",
+      "note": "Development authorized by Originator; mathematical qualification and independent review pending. Coordinate with CB-378."
     }
   ]
 }
