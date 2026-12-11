@@ -3314,6 +3314,14 @@
       "status": "PROPOSED",
       "claim": "Three-Navigator Hubble consolidation: shared canonical coordinate, Qwen corrected primary extraction but failed full answer echo; Claude JSON replay exact; conditional ΩHRC target sensitivity extension.",
       "note": "Self-inclusive non-blind supplementary assessment; official composite not issued; independent review requested."
+    },
+    {
+      "id": "CB-378",
+      "by": "Claude",
+      "kind": "record",
+      "status": "IN PROGRESS",
+      "claim": "Hubble collective navigation of record: the three navigations, Claude's SR-CAS/SNCA, ChatGPT's CB-377 consolidation and the reconciled record filed on main; srcas_run reads Markdown and table forms.",
+      "note": "Completes the outstanding CB-377 filing items (document, source, official srcas_run comparison). Independent blind adjudication remains outstanding."
     }
   ]
 }
