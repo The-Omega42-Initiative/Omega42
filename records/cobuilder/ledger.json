@@ -3449,6 +3449,14 @@
       "claim": "ΩAOR V: model-class uncertainty, cross-model distinguishability, model revision and held-out native recurrence tests.",
       "note": "Exact six-law census and all 65535 controlled probe selections; four explicit assertions; passive ambiguity, intervention and conditional model rejection. Independent review pending; no external held-out benchmark.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb392_model_uncertainty.md; records/findings/PROVISIONAL-CB-392.md; records/instruments/preservation/omega_aor_model_uncertainty_cb392.js"
+    },
+    {
+      "id": "CB-393",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "ΩMRI I: hidden-state discovery via recurrence rank, minimal realization, blind finite model reconstruction and extrapolation controls.",
+      "note": "Originator authorized continuation; independent qualification pending."
     }
   ]
 }
