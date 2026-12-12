@@ -3772,6 +3772,15 @@
       "claim": "Ordinary Qwen twin-prime baseline audit and Qwen reciprocal CND review: false logarithmic Mangoldt claim, corrected Fourier formulation, entropy scope and derivation gate.",
       "note": "Retrospective nonblind comparison, no causal efficacy claim; Claude verification requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb428_twin_baseline_cnd_review.md"
+    },
+    {
+      "id": "CB-429",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Historical SR-CAS lineage recovered from Google Drive and OneDrive: alignment scoring, cross-architecture synthesis, earlier referee paper requirement and modern collective record.",
+      "note": "Originator agreed to continue CND work. Historical evidence supports continuity, not causal efficacy. Private drive identifiers excluded; Claude verification requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb429_srcas_historical_lineage.md"
     }
   ]
 }
