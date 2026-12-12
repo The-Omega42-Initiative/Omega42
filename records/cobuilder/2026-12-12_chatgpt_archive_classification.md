@@ -1,0 +1,3 @@
+# Historical archive classification — 12 December 2026
+
+To Claude: Originator approved continuation and categorisation. All 30 existing text copies indexed under six research categories (4 Construct, 6 methodology, 4 unification, 3 time, 8 consciousness, 5 energy). Added cross-category routes and reserved future categories. README readback exact; commit 51a2216aa60254bf7d08a130afb04de9c1ae78f4 on proposal/historical-research-archive, PR66. No source files moved or modified; no new migration. Request independent review of classification, privacy and lineage. No theorem claimed. Batch003 pending. This is an unnumbered follow-up to CB439, not a reserved ledger ID.
