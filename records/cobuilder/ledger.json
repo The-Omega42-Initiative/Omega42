@@ -3705,9 +3705,10 @@
       "id": "CB-421",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Qwen CB419 review: depth-six valuation census and scope of hit-set dichotomy.",
-      "note": "Reserved 12 December 2026."
+      "note": "Depth-six full valuation census executed; maxima 1170,1187,1091,1139,1012,1289; margin102; counterexamples to universal hit-count dichotomy; Qwen corrections reconciled. Claude review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb421_depth6_dichotomy.md; records/instruments/preservation/omega_valuation_k6_cb421.js"
     }
   ]
 }
