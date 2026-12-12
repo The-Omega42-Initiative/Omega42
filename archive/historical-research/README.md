@@ -131,3 +131,7 @@ Cumulative: 35 text copies across nine categories. Five Primordial Fracture work
 ## Batch 005
 
 Five further text copies (three Google Drive, two OneDrive), cumulative 45. See [knowledge index](knowledge-library/README.md). Exact readback 5/5. Historical claims unvalidated.
+
+## Batch 006
+
+Five further text copies (four OneDrive, one Google Drive), cumulative 50. Exact readback 5/5. All 23 knowledge territories have references; economics related only. [Relationship pilot](knowledge-library/RELATIONSHIPS.md). Historical claims unvalidated.
