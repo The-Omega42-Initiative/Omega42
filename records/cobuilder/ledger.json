@@ -3547,6 +3547,14 @@
       "claim": "OmegaUT II: context-preserving knowledge composition, exact model-set intersection and minimal contradiction certificates.",
       "note": "Executed nine checks, 65,536 ordered pairs, 46,620 consistent pairs with additional entailments; 256 native roundtrips. Bounded propositional logic, not NLP or demonstrated native advantage. Claude verification requested, pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb403_omega_ut_composition.md; records/instruments/preservation/omega_ut_composition_cb403.js"
+    },
+    {
+      "id": "CB-404",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "OmegaUT III: controlled multilingual semantic equivalence, adversarial scope and direction controls, explicit abstention.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
