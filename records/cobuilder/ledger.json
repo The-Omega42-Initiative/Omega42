@@ -3597,9 +3597,10 @@
       "id": "CB-409",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Historical RLHF research reconciliation and speculation-preserving interpretive provenance; executable audit of claim status and conditional consequences.",
-      "note": "Reserved 12 December 2026."
+      "note": "Historical RLHF sources reconciled; seven conditional logic fixtures and exhaustive 65,536 premise/conclusion pairs executed. Speculation-preserving audit proposed; no AI benchmark performed. Claude review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb409_speculation_and_historical_reconciliation.md; records/instruments/preservation/omega_ip_speculation_cb409.js"
     }
   ]
 }
