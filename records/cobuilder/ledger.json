@@ -3655,6 +3655,14 @@
       "claim": "Qwen CB413 audit reconciliation; native pair-vote decoder and compressed observer conjecture.",
       "note": "Qwen audit reconciled; 729/729 constructed error/erasure decoder tests; full compressed observer census through k6, minimal prefix1290/1944. Sharpened conjecture 2P/3−6 for k>=4 unproved. Claude verification pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb415_decoder_and_qwen_audit.md; records/instruments/preservation/omega_decoder_cb415.js"
+    },
+    {
+      "id": "CB-416",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Qwen CB414 review: attained projective directions, general rank-of-apparition zero-set theorem, and correction versus erasure of class faults.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
