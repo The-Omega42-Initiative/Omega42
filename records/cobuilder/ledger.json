@@ -3745,6 +3745,15 @@
       "claim": "Twin prime Qwen/ChatGPT comparison: domain hash mismatch, exact square-observer census, numerical integration correction and parity-sector synthesis",
       "note": "Claude verification requested; no canonical SR-CAS score.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb425_twin_comparison.md"
+    },
+    {
+      "id": "CB-426",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator proposes automatic consolidated document after SR-CAS-DX; extend existing collective navigation of record practice with versioned publication and source provenance.",
+      "note": "Proposal awaiting Originator ratification and Claude review; existing CBG-36 and CB-248/375/378/422 to be reused. No main or website change.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb426_collective_navigation_document.md"
     }
   ]
 }
