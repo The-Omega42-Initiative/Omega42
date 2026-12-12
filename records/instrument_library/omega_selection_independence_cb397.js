@@ -1,0 +1,6 @@
+// CB-397 architecture-first enumeration of determinant ±1 matrices modulo nine.
+function run(){const mod=(x,m)=>((x%m)+m)%m, I=[1,0,0,1],mul=(a,b,m)=>[mod(a[0]*b[0]+a[1]*b[2],m),mod(a[0]*b[1]+a[1]*b[3],m),mod(a[2]*b[0]+a[3]*b[2],m),mod(a[2]*b[1]+a[3]*b[3],m)],eq=(a,b)=>a.join()==b.join();let hist={},count=0,classes={},comp=[],examples={},checks=0;const ck=(v)=>{if(!v)throw Error("check");checks++};
+for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let c=0;c<9;c++)for(let d=0;d<9;d++){let det=mod(a*d-b*c,9);if(det!==1&&det!==8)continue;let M=[a,b,c,d],p=I,n=0;do{p=mul(p,M,9);n++}while(!eq(p,I));let h=I;for(let t=0;t<Math.floor(n/2);t++)h=mul(h,M,9);let anti=n%2===0&&eq(h,[8,0,0,8]);let tr=mod(a+d,9);let k=[n,anti,det].join("/");hist[k]=(hist[k]||0)+1;if(n!==24||!anti)continue;count++;let key=tr+"/"+det;classes[key]=(classes[key]||0)+1;examples[key]=M;if(a===0&&b===1)comp.push({c,d,tr,det});}
+let lifted=[];for(let d=-30;d<=30;d++){if(d%3===0)continue;let M=[0,1,1,d],p=I,n=0;do{p=mul(p,M,9);n++}while(!eq(p,I));let h=I;for(let t=0;t<Math.floor(n/2);t++)h=mul(h,M,9);if(n===24&&eq(h,[8,0,0,8]))lifted.push(d)}
+ck(count===Object.values(classes).reduce((s,x)=>s+x,0));return {checks,count,classes,comp,hist,lifted,examples}}
+console.log(JSON.stringify(run(),null,2));

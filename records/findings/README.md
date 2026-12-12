@@ -46,6 +46,12 @@ This folder preserves the consequential mathematical results of the Omega42 rese
 | [F-26](F-26.md) | Seven-symbol reconstruction is not unique to seven | Inquiry and native algebra | Decisive negative for tested connection — independently computed by Claude; ratified 6 December 2026 |
 | [F-27](F-27.md) | Native linear commutant and contraction | Inquiry and native algebra | Finding — independently reproduced; ratified 6 December 2026 |
 | [F-28](F-28.md) | What the count reads: typing moved the coordinate, and meaning never reached it | Substrate extraction; linguistics of the question | Finding (decisive negative and correction); ratified 6 December 2026 |
+| [F-29](F-29.md) | Relational closure and minimum sufficient observation of the native state | Observation and inquiry | Finding — independently reproduced; ratified 12 December 2026 |
+| [F-30](F-30.md) | Perspectival incompleteness, collective completeness and collision certificates | Observation and the Aperture | Finding — independently reproduced; ratified 12 December 2026 |
+| [F-31](F-31.md) | Valuation and compressed observers reconstruct the whole 3-adic tower | Observation on the 3-adic tower | Finding with proof — independently reproduced; ratified 12 December 2026 |
+| [F-32](F-32.md) | Native codes for resolution, verification and evidence under faults | Verification and evidence | Finding — independently reproduced; ratified 12 December 2026 |
+| [F-33](F-33.md) | Model uncertainty and minimal realization: what a history can and cannot tell | Identification and representation | Finding — independently reproduced; ratified 12 December 2026 |
+| [F-34](F-34.md) | Economy, uniqueness and selection: what the native law's choice rests on | Selection of the native law | Finding with proof — independently reproduced; MF49 clarified; ratified 12 December 2026 |
 
 ## Standing directive: preservation (the Originator (ESC), 3 December 2026)
 "You must preserve all significant mathematical discoveries and breakthroughs. This should be a standing rule recorded in the repository." It binds every Co-Builder, every Navigator doing project research, and every successor. The full text is on proposal/living-theory-website, `STANDING-DIRECTIVE-MATHEMATICAL-PRESERVATION.md` (a87b03e).

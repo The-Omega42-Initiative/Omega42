@@ -1,0 +1,26 @@
+{
+  "checks": 102,
+  "RT": 0.59218686907472,
+  "base": 6.08608101681424e-7,
+  "slow": 0.0064353657276462455,
+  "ratio": 10573.907428880791,
+  "nativeProbability": 0.9999999536276087,
+  "macroDeltaG": -10,
+  "gateBarrier": 8.1813639419896,
+  "frustrationHistogram": {
+    "even_0": 2,
+    "odd_1": 24,
+    "even_2": 132,
+    "odd_3": 440,
+    "even_4": 990,
+    "odd_5": 1584,
+    "even_6": 1848,
+    "odd_7": 1584,
+    "even_8": 990,
+    "odd_9": 440,
+    "even_10": 132,
+    "odd_11": 24,
+    "even_12": 2
+  },
+  "scope": "100-level illustrative coarse chain with 100 nonnative macrostates, one native macrostate, target equilibrium basin ratio exp(10/RT), Metropolis rates attempt 1e9/s; gate symmetric reduction; binary 12-cycle frustration control."
+}

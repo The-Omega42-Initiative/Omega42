@@ -8,7 +8,7 @@
    - A changed instrument is a new file with a new record number. A preserved file is never edited.
 2. **Pinned.** INVENTORY.json records each file's SHA-256, author, record, kind and run command. In CI, `python3 records/instrument_library/inventory.py --check` fails if a file changed or disappeared, or if a new file has no entry. Add new files with `--build`, which never rewrites an existing entry.
 3. **Independently executable.** Every instrument runs on its own:
-   - `.py` with Python (the standard library, except eight earlier instruments that import numpy, as their imports state);
+   - `.py` with Python (the standard library, except nine instruments that import numpy (eight earlier ones and claude_verify_cb398_b.py), as their imports state);
    - `.js` with Node;
    - `.c` with gcc.
 4. **Results kept beside the instruments.** `results-cb-NNN.json` and `inventory-*.json` are the outputs and inventories filed with them.

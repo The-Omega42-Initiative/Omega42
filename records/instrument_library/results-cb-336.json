@@ -1,0 +1,810 @@
+{
+  "checks": 240,
+  "cases": [
+    {
+      "n": 3,
+      "r": 0,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 3,
+      "r": 1,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 3,
+      "r": 2,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 3,
+      "r": 3,
+      "parity": 1,
+      "min": 4,
+      "best": 4,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 3,
+      "r": 4,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 3,
+      "r": 5,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 3,
+      "r": 6,
+      "parity": 1,
+      "min": 2,
+      "best": 2,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 3,
+      "r": 7,
+      "parity": 0,
+      "min": 5,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 8,
+      "structuralEdgeVisits": 9
+    },
+    {
+      "n": 4,
+      "r": 0,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 4,
+      "r": 1,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 4,
+      "r": 3,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 4,
+      "r": 4,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 4,
+      "r": 5,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 4,
+      "r": 6,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 4,
+      "r": 7,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 16,
+      "structuralEdgeVisits": 12
+    },
+    {
+      "n": 5,
+      "r": 0,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 5,
+      "r": 1,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 5,
+      "r": 3,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 5,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 5,
+      "r": 5,
+      "parity": 1,
+      "min": 2,
+      "best": 2,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 5,
+      "r": 6,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 5,
+      "r": 7,
+      "parity": 1,
+      "min": 2,
+      "best": 2,
+      "count": 2,
+      "enumerationAssignments": 32,
+      "structuralEdgeVisits": 15
+    },
+    {
+      "n": 6,
+      "r": 0,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 6,
+      "r": 1,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 6,
+      "r": 2,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 6,
+      "r": 3,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 6,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 6,
+      "r": 5,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 6,
+      "r": 6,
+      "parity": 1,
+      "min": 2,
+      "best": 2,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 6,
+      "r": 7,
+      "parity": 1,
+      "min": 2,
+      "best": 2,
+      "count": 2,
+      "enumerationAssignments": 64,
+      "structuralEdgeVisits": 18
+    },
+    {
+      "n": 7,
+      "r": 0,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 7,
+      "r": 1,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 7,
+      "r": 2,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 7,
+      "r": 3,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 7,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 7,
+      "r": 5,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 7,
+      "r": 6,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 7,
+      "r": 7,
+      "parity": 0,
+      "min": 2,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 128,
+      "structuralEdgeVisits": 21
+    },
+    {
+      "n": 8,
+      "r": 0,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 8,
+      "r": 1,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 8,
+      "r": 2,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 8,
+      "r": 3,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 8,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 8,
+      "r": 5,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 8,
+      "r": 6,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 8,
+      "r": 7,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 256,
+      "structuralEdgeVisits": 24
+    },
+    {
+      "n": 9,
+      "r": 0,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 9,
+      "r": 1,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 9,
+      "r": 2,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 9,
+      "r": 3,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 9,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 9,
+      "r": 5,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 9,
+      "r": 6,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 9,
+      "r": 7,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 512,
+      "structuralEdgeVisits": 27
+    },
+    {
+      "n": 10,
+      "r": 0,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 4,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 10,
+      "r": 1,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 10,
+      "r": 2,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 10,
+      "r": 3,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 10,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 10,
+      "r": 5,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 10,
+      "r": 6,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 10,
+      "r": 7,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 1024,
+      "structuralEdgeVisits": 30
+    },
+    {
+      "n": 11,
+      "r": 0,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 11,
+      "r": 1,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 4,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 11,
+      "r": 2,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 11,
+      "r": 3,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 11,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 11,
+      "r": 5,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 11,
+      "r": 6,
+      "parity": 1,
+      "min": 1,
+      "best": 1,
+      "count": 2,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 11,
+      "r": 7,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 2048,
+      "structuralEdgeVisits": 33
+    },
+    {
+      "n": 12,
+      "r": 0,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    },
+    {
+      "n": 12,
+      "r": 1,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    },
+    {
+      "n": 12,
+      "r": 2,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    },
+    {
+      "n": 12,
+      "r": 3,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    },
+    {
+      "n": 12,
+      "r": 4,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    },
+    {
+      "n": 12,
+      "r": 5,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    },
+    {
+      "n": 12,
+      "r": 6,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    },
+    {
+      "n": 12,
+      "r": 7,
+      "parity": 0,
+      "min": 1,
+      "best": 0,
+      "count": 2,
+      "enumerationAssignments": 4096,
+      "structuralEdgeVisits": 36
+    }
+  ],
+  "totals": {
+    "cases": 80,
+    "enumerationAssignments": 65472,
+    "structuralEdgeVisits": 1800
+  }
+}

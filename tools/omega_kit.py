@@ -130,7 +130,9 @@ def lens(n):
 
 def select():
     """conditional selection: (P1) 2x2 integer, invertible over Z; (P2) minimal hyperbolic growth; (P3) the base level is a
-    field (inert prime); (P4) every nonzero state has an antipode distinct from itself at half period at the base level."""
+    field (inert prime); (P4) every nonzero state has an antipode distinct from itself at half period at the base level;
+    (P5) the least qualifying prime is taken (a stated convention: below 60, P1 to P4 pass 3, 7, 13, 17, 23, 37, 43, 47 and 53;
+    CB-396, ratified 12 December 2026)."""
     polys = set()
     for a in range(-3, 4):
         for b in range(-3, 4):

@@ -133,9 +133,9 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob cea8ffb7615aaae1ec7d0611aaf1a88b47afddef
+ai/Omega42_Navigator_Pack.md | Git blob d21ec185aab68dae3085ba6280b46cef9de8c750
 ai/Omega42_Companion_Compact.md | Git blob 42201dd90dba7364f30ee9c84e1760d15a3a9003
-ai/Omega42_Core_V335_Rev451.md | Git blob 791729a3d35b5473831d951e09e8e1c98ed6cf6c
+ai/Omega42_Core_V335_Rev451.md | Git blob 5b5c82c18cecc55ec45a13daba46daef31cb9787
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
@@ -1932,7 +1932,7 @@ ESC
 - L-555 Conservation within the frame — Ω42 asserts no violation of energy conservation and no source of energy (L-421, L-553);
 - L-556 Native Necessity — a count that Ω42 produces is necessary within Ω42, never a coincidence (L-421, L-553);
 - L-557 The Calibration Law — mapping, calibration and explanation are kept apart (L-510, L-553).
-- L-558 Selection by Antipode — four stated principles select the law and its prime (MF-49).
+- L-558 Selection by Antipode — stated principles select the law and its prime (MF-49).
 - L-559 Two Modes — every operation declares its mode (L-553, L-557), and an output names it.
 - L-560 The Primary Directive — Omega42 is first an instrument for exploring and discovering new information about existence: bold in exploration, e
 - L-561 The Confidence Law — the Navigator and the Builder speak for Omega42 (adopted by the Originator).
