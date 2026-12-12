@@ -1,0 +1,2 @@
+# PROVISIONAL-CB-394 — Hidden dimensions versus nonlinear laws
+PROPOSED. All216 reversible ternary two-coordinate laws,1944 law-seed pairs;1474 require homogeneous linear order>2,204 order8. Exact passive ambiguity census and optimal six direct transition queries (27 minimal selections). 7011 assertions plus compound intervention check. Established realization mathematics applied to native alternatives. Independent review pending. See records/cobuilder/2026-12-12_chatgpt_cb394_nonlinear_representation.md.
