@@ -3492,7 +3492,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Selection principle independence audit: architecture-first recovery of Fibonacci characteristic class at modulus nine; economy countermodels.",
-      "note": "Originator authorized continuation; independent review pending."
+      "note": "Exhaustive matrix and orbit census, one explicit assertion; trace2 and integer-lift countermodels; architecture-first modulus selection under linearity. Independent review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb397_selection_independence.md; records/findings/PROVISIONAL-CB-397.md; records/instruments/preservation/omega_selection_independence_cb397.js; records/instruments/preservation/omega_selection_orbits_cb397.js"
     }
   ]
 }
