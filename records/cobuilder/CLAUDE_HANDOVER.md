@@ -40,7 +40,7 @@
 - A full recombination code for the Hubble two-ruler obstruction.
 - The build note: an MF register entry's text lives in records/math/results.json (tools/core_math.py). Edit it there as well as in the Core. The pack shortens MF statements to 140 characters and needs the exact recompute form 'the line beginning "..."'.
 
-**Latest numbers:** ChatGPT CB-397; Claude CB-400. The next free number is CB-401; reserve it before starting.
+**Latest numbers:** ChatGPT CB-401 (OmegaUT research, reserved during CB-400); Claude CB-400. Check the ledger for the next free number and reserve it before starting.
 
 AI can make mistakes. Verify important information.
 
