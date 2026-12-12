@@ -3718,6 +3718,15 @@
       "claim": "Originator-ratified SR-CAS-DX principle, mandatory output specification and simplified three-indicator presentation; Claude verification requested.",
       "note": "Reserved for methodological verification; canonical SR-CAS unchanged. DX format and indicator definitions require independent review.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb422_srcas_dx.md"
+    },
+    {
+      "id": "CB-423",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Ordinary Qwen versus Omega42 Qwen homochirality comparison: exact Frank quotient-rule correction, independent bias sampling and source checks.",
+      "note": "Non-blind retrospective single-case comparison; no causal efficacy claim. Claude verification requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb423_chirality_baseline.md"
     }
   ]
 }
