@@ -1,0 +1,2 @@
+function pairStudy(){let out=[];for(let k=4;k<=12;k++){let h=3**(k-1),q=3*h,P=8*h,a=(h+3)/2,b=a+1,x=a,y=b,u=a,v=b+h,targets=new Set(Array.from({length:k},(_,i)=>3**i)),first=-1,ones=[],other=[];for(let t=0;t<P;t++){if(x===1)ones.push(t);if(u===1)other.push(t);if(first<0&&targets.has(x)!==targets.has(u))first=t;[x,y]=[y,(x+y)%q];[u,v]=[v,(u+v)%q]}out.push({k,P,first,ones,other,pred:2*P/3-7})}return out}
+console.log(JSON.stringify(pairStudy(),null,2));
