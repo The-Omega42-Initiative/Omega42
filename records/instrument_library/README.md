@@ -23,7 +23,7 @@ The proposed interface and five-stage migration are in UNIVERSAL_INSTRUMENT.md (
 | I | permanent preservation | this folder |
 | II | inventory and provenance | INVENTORY.json, pinned |
 | III | a shared execution interface | specified |
-| IV | shared modules and a dispatcher | open |
+| IV | shared modules and a dispatcher | in progress: CB-307 to CB-312 (ring, graph, recurrence, quotient); CB-400 observe, inquire, code, realize and an allowlisted dispatcher, with a CI regression against archived originals |
 | V | TOME integration after qualification | open |
 
 - **Shared modules come first.** The first candidates for shared modules are already visible across the instruments:
