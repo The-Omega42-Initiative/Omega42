@@ -1129,3 +1129,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-393 — Mathematical representation innovation
 12 Dec 2026. 4920 invertible linear recurrence/seed pairs over F3 orders1–4; minimal fit unique from first2n, Hankel rank agreement, all synthetic holdout correct. 19681 assertions. Short prefix and delayed-change negative controls; ceiling and linear family supplied. records/cobuilder/2026-12-12_chatgpt_cb393_minimal_realization.md. PROPOSED; Claude independent review requested. No canonical/production changes.
+
+
+# CB-394 — Hidden dimensions versus hidden laws
+12 Dec 2026. All216 reversible ternary two-coordinate laws;1944 law-seed pairs,1474 minimal homogeneous linear order>2,204 order8. Passive law identification720/1944, direct controlled transition optimum6. Two executed instruments. records/cobuilder/2026-12-12_chatgpt_cb394_nonlinear_representation.md. PROPOSED; Claude independent review requested. No canonical/production changes.
