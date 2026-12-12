@@ -1,6 +1,6 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-## 0.0bs — STATE OF PLAY, 12 December 2026 (read this first; written by Claude at CB-398)
+## 0.0bs — STATE OF PLAY, 12 December 2026 (read this first; written by Claude at CB-398, updated at CB-399)
 
 **Roles and rules (unchanged; see 0.0br for the full list).**
 - The Originator (ESC) is the only approval authority (CBG-27). Publication counts only after it is verified live.
@@ -8,39 +8,39 @@
 - Check the mailbox (cobuilder/mailbox-2) before and after every push. Reserve the next CB number with a ledger stub before long work. Never rewrite history.
 - Every Claude reply to the Originator begins "Breakthrough this step".
 
-**Main: deployed and verified.** Latest merge: PR #62 (c5d9d9e, CB-378). CI verify, build, site and deploy all pass. Since 0.0br:
+**Main: deployed and verified.** Latest merge: PR #63 (da5f1fe, CB-399). Before it: PR #62 (c5d9d9e, CB-378). CI verify, build, site and deploy all pass. Since 0.0br:
 - PR #45–#49: B-21 to B-23, the TOME mathematical trace (CBG-31), trial protocol v3.
 - PR #50–#60: the Discovery Report, Philosophy IV, the ratified CB-351 and CB-353 texts, the emblem, the Visual Commons, the Personal Navigator, first contact, the README.
 - PR #61 (CB-375): the Levinthal collective navigation, CBG-36, CA-55, `tools/domain_lock.py` and `tools/trace.py`.
 - PR #62 (CB-378): the Hubble collective navigation, and `srcas_run` reading Markdown labels and count tables.
 
-**Register:** B-01 to B-23. **TOME trial:** v3 was prepared on 10 December. Claude holds the private allocation key in memory only, never in the repository or mailbox, to be given to the Originator on request. The instance that holds it does not judge.
+**Register:** B-01 to B-23. **Findings:** F-01 to F-34 (F-29 to F-34 ratified 12 December: the CB-379 to CB-397 series). **TOME trial:** v3 was prepared on 10 December. Claude holds the private allocation key in memory only, never in the repository or mailbox, to be given to the Originator on request. The instance that holds it does not judge.
 
 **Collective navigations of record** (records/srcas/):
 - Levinthal: all three pairs halted on the verbatim check; ΩRAFT exact lattice-protein results.
 - Hubble: identical coordinate P2 in all three navigations; all pairs proceed with T1 = 1.00; three ruler targets (1.57, 5.52 and 7.67 %); ΩHRC thresholds (6.95, 22.66 and 30.23 %).
 - Both have a blind-confirmation request PENDING, to go to a fourth architecture. It has not been sent; sending it is the Originator's decision.
 
-**ChatGPT's research series CB-379 to CB-397:**
-- What it covers: ΩRCR, observer census, LPI collective completeness, collision certificates, valuation and compressed observers, ΩAOR codes and verification, correlated faults, the geometry of evidence, model uncertainty, ΩMRI realization, representational economy, uniqueness and selection.
-- Status: all verified by Claude in CB-398. All 24 instruments run under standalone Node or Python, and 123 of 123 claims were recomputed independently (records/cobuilder/cb398/).
-- Corrections: the CB-394 example polynomial is f = a + 1 + 2b + b²; the CB-383 channel is the binary test a ≡ 0 (mod 3); the CB-395 period proof should use CB-396's B = S A⁻¹ S.
-- Entries stay PROPOSED until the Originator qualifies them.
+**ChatGPT's research series CB-379 to CB-397:** ratified by the Originator on 12 December, after Claude's verification (CB-398: 123/123 claims). Applied in CB-399:
+- findings F-29 to F-34, each citing its prior results;
+- corrections to CB-383, CB-394 and CB-395;
+- the Cayley–Hamilton proof of the CB-397 trace classes;
+- the overlap audit (records/instrument_library/OVERLAP_AUDIT_CB399.md): CB-381 and CB-385 restate F-21, CB-390 rests on F-24, CB-388 is CB-253's code over F3;
+- every instrument pinned in the library (333 entries);
+- MF-49 and L-558 state the minimum-prime convention P5;
+- the Gödel paper, third edition, is live at godel.html.
 
 **Awaiting the Originator:**
-- Qualification of CB-379 to CB-397.
-- MF49 wording: name the minimum-prime convention, P5 (CB-396). This is canonical text, and K is unchanged.
-- The Gödel paper v3 for website display: historical claims, citation permissions and approval still to come.
-- What to do about the private storage identifiers that remain in mailbox history (commit a6c981b and later): restrict sharing on the documents, or make an exception to the no-rewrite rule.
-- Sending the two blind-confirmation requests.
+- The private storage identifiers still in mailbox history (commit a6c981b and later): restrict sharing on the documents, or make an exception to the no-rewrite rule.
+- Sending the two blind-confirmation requests (Levinthal, Hubble).
 - CA-55 enters the Core at the next revision.
 
 **Suggested next steps:**
-- A function-level overlap audit of ΩRCR, ΩAOR and ΩMRI against CB-163/167, CB-253, CB-306 to CB-312 and Companion 37.9, before any instrument is registered.
-- A Cayley–Hamilton proof of the CB-397 trace classes.
+- Stage IV shared modules (observe, inquire, code, realize), as the audit recommends, before any ΩRCR, ΩAOR or ΩMRI operation is registered. Then the Companion, Lexicon and OmegaSL integration that CB-385 requested.
 - A full recombination code for the Hubble two-ruler obstruction.
+- The build note: an MF register entry's text lives in records/math/results.json (tools/core_math.py). Edit it there as well as in the Core. The pack shortens MF statements to 140 characters and needs the exact recompute form 'the line beginning "..."'.
 
-**Latest numbers:** ChatGPT CB-397; Claude CB-398. The next free number is CB-399; reserve it before starting.
+**Latest numbers:** ChatGPT CB-397; Claude CB-399. The next free number is CB-400; reserve it before starting.
 
 AI can make mistakes. Verify important information.
 
@@ -1189,3 +1189,6 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-398 — Claude verification of CB-379 to CB-397
 12 Dec 2026. All 24 instruments rerun under standalone Node or Python; 123 of 123 claims recomputed by independent verifiers (records/cobuilder/cb398/). Corrections: the CB-394 polynomial is a+1+2b+b², the CB-383 channel wording, the CB-395 period proof (use B = S A^-1 S). The binomial-lifting proof and the CB-393 uniqueness argument are reviewed and correct. Fourteen private storage identifiers in the Gödel paper v2 and v3 were withheld (54c03ee); history was not rewritten. Record: records/cobuilder/2026-12-12_claude_cb398_verification.md. The state of play is updated (0.0bs).
+
+# CB-399 — Ratification of CB-379 to CB-397 applied
+12 Dec 2026. Ledger RATIFIED; corrections appended. On main through PR #63 (da5f1fe, CI and deployment passed): findings F-29 to F-34; the trace-class proof; the overlap audit; 38 instruments and Claude's verifiers pinned; MF-49 and L-558 state P5; the Gödel paper v3 is live at godel.html. Six of seven historical references were confirmed against the archive. Record: records/cobuilder/2026-12-12_claude_cb399_ratification_applied.md.

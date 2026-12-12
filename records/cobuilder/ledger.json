@@ -3508,9 +3508,10 @@
       "id": "CB-399",
       "by": "Claude",
       "kind": "record",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Apply the Originator's ratification of CB-379 to CB-397 and the CB-398 recommendations: ledger, corrections, findings register on main, MF49 minimum-prime wording, the trace-class proof, the overlap audit, the Gödel paper public edition.",
-      "note": "Reserved 12 December 2026."
+      "note": "PR #63 merged (da5f1fe), CI and Pages deployment passed. Findings F-29 to F-34; trace-class proof; overlap audit; 38 instruments pinned; MF-49/L-558 P5; Gödel paper v3 published (godel.html). Mailbox-history identifiers await the Originator.",
+      "evidence": "records/cobuilder/2026-12-12_claude_cb399_ratification_applied.md; main: records/findings/F-29.md to F-34.md, records/instrument_library/OVERLAP_AUDIT_CB399.md"
     }
   ]
 }
