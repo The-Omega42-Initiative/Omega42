@@ -3664,6 +3664,14 @@
       "claim": "Qwen CB414 review: attained projective directions, general rank-of-apparition zero-set theorem, and correction versus erasure of class faults.",
       "note": "Qwen CB414 corroboration reconciled; 20 exhaustive prime-power zero-set censuses, corrected distinct-rank formula, counterexample mod8, class erasure/error distinction and ambiguity witness. Claude verification requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb416_rank_and_class_faults.md; records/instruments/preservation/omega_rank_fault_cb416.js"
+    },
+    {
+      "id": "CB-417",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Qwen compressed-observer extremal-pair review; depth-seven exact census and congruence lifting proof.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
