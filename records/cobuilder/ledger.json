@@ -3429,7 +3429,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "ΩAOR III: common-source coherent error, source-group redundancy, independent anchors and exact correlated-noise controls.",
-      "note": "Continuation authorized; independent review pending."
+      "note": "6874 executed assertions; all72 coherent common-state shifts evade membership, rank2 anchors detect all; 3 invertible native blocks correct one group error; exact adaptive cost/noise model. Independent review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb390_correlated_error.md; records/findings/PROVISIONAL-CB-390.md; records/instruments/preservation/omega_aor_correlated_cb390.js"
     }
   ]
 }
