@@ -3608,7 +3608,7 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Originator ratification of Principle of Exploratory Freedom; Geometric AI prototype with deterministic claim validation and independent exploratory channel.",
-      "note": "Exploratory Freedom policy ratified by Originator; prototype 157,464 exhaustive tests, zero classification errors; three fixed prose frames and four controls. Computational verification pending; Claude asked to integrate ratified guideline in coordinated release. Originator ratified Geometric AI research direction and proposed operational principle on 12 December 2026; see CB-411. Mathematical verification remains pending.",
+      "note": "Exploratory Freedom policy ratified by Originator; prototype 157,464 exhaustive tests, zero classification errors; three fixed prose frames and four controls. Computational verification pending; Claude asked to integrate ratified guideline in coordinated release. Originator ratified Geometric AI research direction and proposed operational principle on 12 December 2026; see CB-411. Mathematical verification remains pending. Qwen reports independent arithmetic reproduction; coverage and framing corrections in CB-412. Source audit and Claude review pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb410_geometric_ai.md; records/instruments/preservation/omega_geometric_ai_cb410.js"
     },
     {
@@ -3624,9 +3624,10 @@
       "id": "CB-412",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Qwen CB-410 review reconciliation; delivered-text extraction and echo validation, coverage correction, existing instrument integration.",
-      "note": "Reserved 12 December 2026."
+      "note": "Qwen's CB-410 arithmetic corroboration and corrections recorded; independent 1793-pair coverage and M362 checks executed; canonical delivery gate candidate preserved, selftest not executed (local reference retrieval blocked). Claude verification and integration requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb412_qwen_review_and_delivery_gate.md; records/instruments/preservation/omega_delivery_gate_cb412.py; records/instruments/preservation/omega_cb412_coverage_selector.js"
     }
   ]
 }
