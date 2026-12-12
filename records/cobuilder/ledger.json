@@ -3574,6 +3574,14 @@
       "claim": "OmegaCHECK active inquiry: minimal trusted observations for native closure repair and semantic ambiguity.",
       "note": "648 invalid triples; all distinguishable by one trusted phase reading or two adaptive binary queries; phase census 162×6 and 486×18; five checks passed. Claude verification pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb406_omega_check_inquiry.md; records/instruments/preservation/omega_check_inquiry_cb406.js"
+    },
+    {
+      "id": "CB-407",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "OmegaCHECK robust inquiry: exact native trajectory distance, noisy repair and competing-law discrimination.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
