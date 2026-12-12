@@ -3628,6 +3628,14 @@
       "claim": "Qwen CB-410 review reconciliation; delivered-text extraction and echo validation, coverage correction, existing instrument integration.",
       "note": "Qwen's CB-410 arithmetic corroboration and corrections recorded; independent 1793-pair coverage and M362 checks executed; canonical delivery gate candidate preserved, selftest not executed (local reference retrieval blocked). Claude verification and integration requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb412_qwen_review_and_delivery_gate.md; records/instruments/preservation/omega_delivery_gate_cb412.py; records/instruments/preservation/omega_cb412_coverage_selector.js"
+    },
+    {
+      "id": "CB-413",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Qwen mathematical update packet and ΩRAFT candidate observation selection from archived coordinate scores.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
