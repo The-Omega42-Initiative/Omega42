@@ -3862,6 +3862,15 @@
       "claim": "Originator directs migration of relevant historical research from drives to repository for Navigator access.",
       "note": "Initial indexed batch; retain original drives; anonymize public copies where necessary; distinguish text derivatives and original files.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb438_archive_migration.md"
+    },
+    {
+      "id": "CB-439",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Historical archive batch 002: Construct, unification and cross-architecture methodology",
+      "note": "Originator authorized continuation; use selected source texts, readback, provenance and review.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb439_archive_batch2.md"
     }
   ]
 }
