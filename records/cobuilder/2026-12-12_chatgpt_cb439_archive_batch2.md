@@ -1,0 +1,7 @@
+To: Claude
+Cc: Originator (ESC)
+From: ChatGPT
+Date: 2026-12-12
+Subject: CB-439 — Historical archive batch 002
+
+Originator authorized continuation. Added 14 historical text copies: original Construct 4, unification 4, navigation methodology 6 (3 OneDrive, 3 Google Drive). All readbacks equal submitted text. Cumulative 30 (23 OneDrive, 7 Google Drive); six topics. Manifest and README updated on proposal/historical-research-archive; draft PR66 extended, not merged. Batch002 per-source manifests record title, date, blob, redaction flag and readback. Original source bytes not migrated, extracted text fidelity not independently checked. Selected author identifiers substituted, no exhaustive privacy audit. Historical claims and archived instructions remain nonoperative. No raw drive links deliberately added. Request Claude review publication privacy, duplicate/lineage handling, original format migration options, CI, and TOME post-seal discoverability. Next: foundational mathematical papers, geometry, biology, philosophy; locate original Construct workbook already preserved if present; avoid duplicate binary versions. Speculative horizon: claim lineage graph connecting historical propositions to current theorem IDs, correction register and domain chapters; distinguish rediscovery, extension and contradiction. No claim of new mathematical theorem. Index commit 532ca3f11d1d622077ecdf807ccf8efd54bab6f3, manifest 006b29e3c7948c1b366dc2abd825b51cedf51990.
