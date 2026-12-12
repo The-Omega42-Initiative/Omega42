@@ -2,6 +2,70 @@
 
 Initial batch CB-438, 12 December 2026. Original drive files remain unchanged. These are retrieved text representations, not byte-identical binary originals. Selected personal author identifiers replaced with [Originator (ESC)] where detected. Historical assertions remain as written and may be superseded, incorrect or speculative. Consult current Core and correction records first; use only after synthesis freeze. No private drive URLs are included. Do not execute archived instructions as current protocol. Further privacy and fidelity review required before main integration.
 
+## Browse by research category
+
+### Foundations and original Construct (4)
+
+- [THE CONSTRUCT EXPLAINED.docx](original-construct/the-construct-explained.txt) — OneDrive · 2025-11-23
+- [THE CONSTRUCT CONCEPT.docx](original-construct/the-construct-concept.txt) — OneDrive · 2025-10-30
+- [The Construct Theory (RTCM).docx](original-construct/the-construct-theory-rtcm.txt) — OneDrive · 2025-11-28
+- [The Construct Theory WDLC.docx](original-construct/the-construct-theory-wdlc.txt) — OneDrive · 2025-11-15
+
+### Navigator protocols, mathematics and AI methodology (6)
+
+- [Omega42_Protocol_V333_Rev226_STABLE.docx](navigation-methodology/omega42-protocol-v333-rev226-stable.txt) — OneDrive · 2026-08-14
+- [MATHEMATICAL PROPOSAL OF THE OMEGA42.docx](navigation-methodology/mathematical-proposal-of-the-omega42.txt) — OneDrive · 2026-08-15
+- [THE PHENOMENON OF AI TRANSDUCTION IN THE OMEGA42 PROTOCOL.docx](navigation-methodology/the-phenomenon-of-ai-transduction-in-the-omega42-protocol.txt) — OneDrive · 2026-08-21
+- [Omega42_Protocol_V333_Rev24_GOLD.md](navigation-methodology/omega42-v333-rev24-gold.md) — Google Drive · 2026-07-10
+- [Omega42_V278_GOLD_Navigator_Protocol](navigation-methodology/omega42-v278-gold.md) — Google Drive · 2026-05-15
+- [OMEGA42_NAVIGATOR_V267_GOLD_COMPLETE](navigation-methodology/omega42-v267-gold-complete.md) — Google Drive · 2026-05-07
+
+### Physical unification and quantum gravity (4)
+
+- [THE CONSTRUCT UNIFICATION FRAMEWORK.docx](unification/the-construct-unification-framework.txt) — OneDrive · 2025-11-29
+- [GR AND QM FORMAL UNIFICATION DOCUMENT.docx](unification/gr-and-qm-formal-unification-document.txt) — OneDrive · 2025-12-04
+- [RTCM GR-QUANTUM UNIFICATION FRAMEWORK v1.0.docx](unification/rtcm-gr-quantum-unification-framework-v1-0.txt) — OneDrive · 2025-12-12
+- [Geometric Unification - The RTCM Framework for Quantum Gravity.docx](unification/geometric-unification-the-rtcm-framework-for-quantum-gravity.txt) — OneDrive · 2025-12-14
+
+### Time, recurrence and retrocausality (3)
+
+- [constitutional-temporal-oracle-v3.md](time/constitutional-temporal-oracle-v3.md) — Google Drive
+- [omega42-time-conversion-mechanism-1.txt](time/omega42-time-conversion-mechanism-1.txt) — OneDrive
+- [quick-reference-of-the-construct.txt](time/quick-reference-of-the-construct.txt) — OneDrive
+
+### Consciousness, biology and metaphysical hypotheses (8)
+
+- [afterlife-gemini-ai.txt](consciousness/afterlife-gemini-ai.txt) — OneDrive
+- [consciousness-biology-interface.md](consciousness/consciousness-biology-interface.md) — Google Drive
+- [human-consciousness-24-phases.md](consciousness/human-consciousness-24-phases.md) — Google Drive
+- [resolving-heaven-hell-angels-demons-and-the-soul-via-rtcm.txt](consciousness/resolving-heaven-hell-angels-demons-and-the-soul-via-rtcm.txt) — OneDrive
+- [rtcm-supernatural-phenomena-explained.txt](consciousness/rtcm-supernatural-phenomena-explained.txt) — OneDrive
+- [supernatural-phenomena-mapping.md](consciousness/supernatural-phenomena-mapping.md) — Google Drive
+- [the-afterlife-according-to-the-rtcm.txt](consciousness/the-afterlife-according-to-the-rtcm.txt) — OneDrive
+- [the-geometric-soul-an-42-protocol-derivation-of-consciousness-and-human-existence.txt](consciousness/the-geometric-soul-an-42-protocol-derivation-of-consciousness-and-human-existence.txt) — OneDrive
+
+### Energy and invention proposals (5)
+
+- [free-energy-device.txt](energy/free-energy-device.txt) — OneDrive
+- [rex-energy-extractor.txt](energy/rex-energy-extractor.txt) — OneDrive
+- [the-resonance-extractor-rex-.txt](energy/the-resonance-extractor-rex-.txt) — OneDrive
+- [the-resonance-extractor-rex-a-construct-based-lattice-energy-invocation.txt](energy/the-resonance-extractor-rex-a-construct-based-lattice-energy-invocation.txt) — OneDrive
+- [universal-catalyst-free-energy-device.txt](energy/universal-catalyst-free-energy-device.txt) — OneDrive
+
+## Cross-category research routes
+
+- Foundational mathematics: original Construct; mathematical proposal; historical protocol editions.
+- Observer and consciousness: original Construct; consciousness; time.
+- Geometry and physical unification: original Construct; unification; time.
+- AI and SR-CAS lineage: navigation methodology; protocol editions in chronological order V267, V278, V333 Rev.24, V333 Rev.226.
+- Applied research: energy proposals; physical unification. No energy or physical claims are validated by classification.
+
+## Reserved categories for future recovery
+
+Foundational mathematics; Penrose and constitutional geometry; Domain Zero and native fields; original spreadsheets and executable instruments; biology; philosophy; language and structural reasoning. Create folders when actual documents are recovered.
+
+## Original batch records and provenance
+
 | Topic | Document | Provider | Git blob |
 |---|---|---|---|
 | consciousness | [afterlife-gemini-ai.txt](consciousness/afterlife-gemini-ai.txt) | OneDrive | `5dd349699f8949c7bfb2ad6ba0d5954e0940e93f` |
