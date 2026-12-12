@@ -3520,6 +3520,14 @@
       "status": "IN PROGRESS",
       "claim": "Stage IV shared modules recommended by the CB-399 overlap audit: observe, inquire, code and realize, with an allowlisted dispatcher and a regression that reproduces the archived results of the instruments they consolidate.",
       "note": "Reserved 12 December 2026; approved by the Originator."
+    },
+    {
+      "id": "CB-401",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "OmegaUT universal structural translation programme approved and ratified by Originator; bounded semantic fidelity and native encoding experiment, independent Claude verification requested.",
+      "note": "Reserved 12 December 2026; programme approval does not establish universal translation capability."
     }
   ]
 }
