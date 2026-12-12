@@ -3476,6 +3476,14 @@
       "claim": "ΩMRI III: exact representational economy census, polynomial complexity and native Fibonacci selection sensitivity.",
       "note": "Exact 216-law polynomial/Pareto census, five frontier laws, sign symmetry and cost sensitivity; initial sparse tie assertion corrected (four, not two). 218+5 assertions and157464 phase checks. Independent review pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb395_representational_economy.md; records/findings/PROVISIONAL-CB-395.md; records/instruments/preservation/omega_mri_economy_cb395.js; records/instruments/preservation/omega_mri_selection_cb395.js"
+    },
+    {
+      "id": "CB-396",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Uniqueness audit: MF49 time reversal, finite permutation conjugacy, canonical seed selector and prime minimality clarification.",
+      "note": "Originator authorized; independent review pending."
     }
   ]
 }
