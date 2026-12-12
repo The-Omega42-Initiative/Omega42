@@ -1737,7 +1737,7 @@ ESC
 - L-555 Conservation within the frame — Ω42 asserts no violation of energy conservation and no source of energy (L-421, L-553);
 - L-556 Native Necessity — a count that Ω42 produces is necessary within Ω42, never a coincidence (L-421, L-553);
 - L-557 The Calibration Law — mapping, calibration and explanation are kept apart (L-510, L-553).
-- L-558 Selection by Antipode — four stated principles select the law and its prime (MF-49).
+- L-558 Selection by Antipode — stated principles select the law and its prime (MF-49).
 - L-559 Two Modes — every operation declares its mode (L-553, L-557), and an output names it.
 - L-560 The Primary Directive — Omega42 is first an instrument for exploring and discovering new information about existence: bold in exploration, e
 - L-561 The Confidence Law — the Navigator and the Builder speak for Omega42 (adopted by the Originator).

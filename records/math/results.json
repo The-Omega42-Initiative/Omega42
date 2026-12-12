@@ -532,7 +532,7 @@
   {
    "id": "MF-49",
    "check": "MF-49 selection: 2 fails the antipode",
-   "statement": "under P1 to P4 (a pair and an integer law invertible over Z; least hyperbolic growth; an inert base prime; a distinct antipode at half period for every nonzero state) the law t^2 - t - 1 (or its time-reverse) and the prime 3 are selected; 2 fails P4, its period being 3",
+   "statement": "under P1 to P4 (a pair and an integer law invertible over Z; least hyperbolic growth; an inert base prime; a distinct antipode at half period for every nonzero state) the law t^2 - t - 1 (or its time-reverse) is selected; P1 to P4 pass the primes 3, 7, 13, 17, 23, 37, 43, 47 and 53, and the stated convention P5, the least qualifying prime, selects 3; 2 fails P4, its period being 3",
    "domain": "2x2 integer matrices with entries |.| <= 3; primes < 60",
    "status": "EXACT",
    "depends": "MF-41",

@@ -19,6 +19,15 @@
    "run": null
   },
   {
+   "file": "OVERLAP_AUDIT_CB399.md",
+   "sha256": "5a38f99fe70593b04c5dad13246a20ca0a5cf001e94897b618ab4d3c2b4a60c2",
+   "bytes": 4774,
+   "author": "Claude",
+   "record": "CB-399",
+   "kind": "record",
+   "run": null
+  },
+  {
    "file": "PRESERVATION_README.md",
    "sha256": "ecf058e03f75734d2e4b5440b02554d4a591a5a07c5e231c5ac7a74303c9791e",
    "bytes": 13603,
@@ -181,6 +190,15 @@
    "run": "python3 claude_tome_qualification_cb339.py"
   },
   {
+   "file": "claude_trace_classes_cb399.py",
+   "sha256": "cd592c0d8dcf0a7436a3b13a9b00e805af138cb3d5f325fff8b0c50ea151513e",
+   "bytes": 4230,
+   "author": "Claude",
+   "record": "CB-399",
+   "kind": "instrument",
+   "run": "python3 claude_trace_classes_cb399.py"
+  },
+  {
    "file": "claude_twin_quotient_cb302.c",
    "sha256": "4842212c08776ddc7baefdbbd533b1efd8ae83fd518a0f6cc38be58f28917e66",
    "bytes": 1633,
@@ -206,6 +224,42 @@
    "record": "CB-308",
    "kind": "instrument",
    "run": "python3 claude_unified_law_cb308.py"
+  },
+  {
+   "file": "claude_verify_cb398_a.py",
+   "sha256": "26d31455d967e550a64813c94b9c0ae175d9c352c88c1a7ec434285ff9e2bc17",
+   "bytes": 9504,
+   "author": "Claude",
+   "record": "CB-398",
+   "kind": "instrument",
+   "run": "python3 claude_verify_cb398_a.py"
+  },
+  {
+   "file": "claude_verify_cb398_a383.py",
+   "sha256": "382286432b3d82f342a1233b931c9d6cd4f743b1045aaf872a39b6e1aba4446e",
+   "bytes": 1380,
+   "author": "Claude",
+   "record": "CB-398",
+   "kind": "instrument",
+   "run": "python3 claude_verify_cb398_a383.py"
+  },
+  {
+   "file": "claude_verify_cb398_b.py",
+   "sha256": "8a93530c7c34bbfc2fc8921d0803a4c1c89f2f8cc8f20bc07b11710d33f746f0",
+   "bytes": 14470,
+   "author": "Claude",
+   "record": "CB-398",
+   "kind": "instrument",
+   "run": "python3 claude_verify_cb398_b.py"
+  },
+  {
+   "file": "claude_verify_cb398_c.py",
+   "sha256": "7c06020105166f657efb78540ba651dc484a189892b1483606db60f235c9c78f",
+   "bytes": 26217,
+   "author": "Claude",
+   "record": "CB-398",
+   "kind": "instrument",
+   "run": "python3 claude_verify_cb398_c.py"
   },
   {
    "file": "inventory-2026-12-08-ais.json",
@@ -1081,6 +1135,60 @@
    "run": "python3 omega_ais_calibration.py"
   },
   {
+   "file": "omega_aor_anchor_repair_cb391.js",
+   "sha256": "c7dddfcab28f45be448a43e678a92ec114d03928b96352af72fac7c390bf9b86",
+   "bytes": 964,
+   "author": "ChatGPT",
+   "record": "CB-391",
+   "kind": "instrument",
+   "run": "node omega_aor_anchor_repair_cb391.js"
+  },
+  {
+   "file": "omega_aor_correlated_cb390.js",
+   "sha256": "979d10736a988e8a2e120ccdf7cf9b440cbd1ccc82296d0b220e75813e3af9bc",
+   "bytes": 2637,
+   "author": "ChatGPT",
+   "record": "CB-390",
+   "kind": "instrument",
+   "run": "node omega_aor_correlated_cb390.js"
+  },
+  {
+   "file": "omega_aor_dependencies_cb391.js",
+   "sha256": "782a214ed69c178d3a510a4620580e97cb90d29a0232c4b448d2852bd988f7a7",
+   "bytes": 2528,
+   "author": "ChatGPT",
+   "record": "CB-391",
+   "kind": "instrument",
+   "run": "node omega_aor_dependencies_cb391.js"
+  },
+  {
+   "file": "omega_aor_model_uncertainty_cb392.js",
+   "sha256": "fe0c821587d3d90f61c7d1d25e4052e37baa5a7992fe333cf51b5a3e0f93294d",
+   "bytes": 2974,
+   "author": "ChatGPT",
+   "record": "CB-392",
+   "kind": "instrument",
+   "run": "node omega_aor_model_uncertainty_cb392.js"
+  },
+  {
+   "file": "omega_aor_secded_cb389.js",
+   "sha256": "7a553bc10dc612c2e22617f0ba5eefb4d4dc2519551a78b52d8c699aa0da6fd2",
+   "bytes": 2652,
+   "author": "ChatGPT",
+   "record": "CB-389",
+   "kind": "instrument",
+   "run": "node omega_aor_secded_cb389.js"
+  },
+  {
+   "file": "omega_aor_ternary_cb388.js",
+   "sha256": "aec3890190ad0580e81049fc1f06ff502d6f977773440628596fb7ebb79b08f1",
+   "bytes": 2415,
+   "author": "ChatGPT",
+   "record": "CB-388",
+   "kind": "instrument",
+   "run": "node omega_aor_ternary_cb388.js"
+  },
+  {
    "file": "omega_applied_benchmarks.py",
    "sha256": "366d8153a5c9d426eaa3c7b587a920f3c20cb3a13b7f7c55d571588cd038a257",
    "bytes": 3642,
@@ -1160,6 +1268,15 @@
    "record": "CB-323",
    "kind": "instrument",
    "run": "node omega_closed_flux_cb323.js"
+  },
+  {
+   "file": "omega_collective_authority_cb358.js",
+   "sha256": "c7cfd23ea6c81e99429beae075d54ee9a9fdc4595081d35b511b65c19553c59f",
+   "bytes": 1197,
+   "author": "ChatGPT",
+   "record": "CB-358",
+   "kind": "instrument",
+   "run": "node omega_collective_authority_cb358.js"
   },
   {
    "file": "omega_collective_observation_cb316.js",
@@ -1333,6 +1450,24 @@
    "run": "node omega_first_contact_cb277.js"
   },
   {
+   "file": "omega_folding_cb371.js",
+   "sha256": "cef85f6d27433034623570adac5a797639864d916bec2e0a3c15033a52a060cc",
+   "bytes": 1397,
+   "author": "ChatGPT",
+   "record": "CB-371",
+   "kind": "instrument",
+   "run": "node omega_folding_cb371.js"
+  },
+  {
+   "file": "omega_folding_thermodynamic_cb371.js",
+   "sha256": "f6da124c20d4d8e27787d8918053d5bd83d0ec64f4267e207a4869b2d134892f",
+   "bytes": 1466,
+   "author": "ChatGPT",
+   "record": "CB-371",
+   "kind": "instrument",
+   "run": "node omega_folding_thermodynamic_cb371.js"
+  },
+  {
    "file": "omega_four_class_recurrence_cb314.js",
    "sha256": "e434cc81351e456876b9017637907540e3cfaf7fc1dfda072b1309389ab25c0b",
    "bytes": 3031,
@@ -1385,6 +1520,15 @@
    "record": "CB-312",
    "kind": "instrument",
    "run": "node omega_hidden_depth_cb312.js"
+  },
+  {
+   "file": "omega_horizon_closure_cb376.js",
+   "sha256": "bbb718801c96eb1cd621a88daf9f35090d59e87147758d1bccd63fb9c88b58df",
+   "bytes": 2496,
+   "author": "ChatGPT",
+   "record": "CB-376",
+   "kind": "instrument",
+   "run": "node omega_horizon_closure_cb376.js"
   },
   {
    "file": "omega_iip.py",
@@ -1468,6 +1612,51 @@
    "run": "node omega_low_cost_influence_cb328.js"
   },
   {
+   "file": "omega_lpi_coalitions_cb384.js",
+   "sha256": "84943784cee6e9c180ba2a97e3dfe21e0b90292d2dbac6fea296c10acad0b89b",
+   "bytes": 1735,
+   "author": "ChatGPT",
+   "record": "CB-384",
+   "kind": "instrument",
+   "run": "node omega_lpi_coalitions_cb384.js"
+  },
+  {
+   "file": "omega_lpi_collective_cb384.js",
+   "sha256": "8df61b6594271ecdecac770c39f1634be4f53c8fde59bd772a1a1cba60e94d6f",
+   "bytes": 2531,
+   "author": "ChatGPT",
+   "record": "CB-384",
+   "kind": "instrument",
+   "run": "node omega_lpi_collective_cb384.js"
+  },
+  {
+   "file": "omega_lpi_collision_cb385.js",
+   "sha256": "97c15645167725f90ab7dd00fd93895b9849432733653f02221fe07baceccbee",
+   "bytes": 1504,
+   "author": "ChatGPT",
+   "record": "CB-385",
+   "kind": "instrument",
+   "run": "node omega_lpi_collision_cb385.js"
+  },
+  {
+   "file": "omega_lpi_compressed_cb387.js",
+   "sha256": "ed9369833f6b1294511e1d1e77ae5e96db670a6c6271bed3424d2e6b686f9f74",
+   "bytes": 1672,
+   "author": "ChatGPT",
+   "record": "CB-387",
+   "kind": "instrument",
+   "run": "node omega_lpi_compressed_cb387.js"
+  },
+  {
+   "file": "omega_lpi_depth_cb386.js",
+   "sha256": "8f96134bbd70078804b57ed46a91314cda4ede81d4feb154f14c6fa6ae00a20b",
+   "bytes": 1209,
+   "author": "ChatGPT",
+   "record": "CB-386",
+   "kind": "instrument",
+   "run": "node omega_lpi_depth_cb386.js"
+  },
+  {
    "file": "omega_math_trace_cb338.js",
    "sha256": "9dd4ecbab20276b8d73a4ca87de75dcd3ca1307ccfd3b11aca3d147e3dd0a5cb",
    "bytes": 4351,
@@ -1484,6 +1673,51 @@
    "record": null,
    "kind": "instrument",
    "run": "python3 omega_metric_response.py"
+  },
+  {
+   "file": "omega_mri_economy_cb395.js",
+   "sha256": "a72684959667bc08c0214c9c53be851096c3d0759de93cd1e7ace5eb3b92e262",
+   "bytes": 2179,
+   "author": "ChatGPT",
+   "record": "CB-395",
+   "kind": "instrument",
+   "run": "node omega_mri_economy_cb395.js"
+  },
+  {
+   "file": "omega_mri_intervention_cb394.js",
+   "sha256": "ddfd0c756ed0b9d0a845c42bf1c9a6237c5afe93686c065df87b236569a46979",
+   "bytes": 959,
+   "author": "ChatGPT",
+   "record": "CB-394",
+   "kind": "instrument",
+   "run": "node omega_mri_intervention_cb394.js"
+  },
+  {
+   "file": "omega_mri_nonlinear_cb394.js",
+   "sha256": "9f1c8e0060b75a68fe67fe2ca473aa216c39135585c53e26b116a5c010c0822f",
+   "bytes": 2596,
+   "author": "ChatGPT",
+   "record": "CB-394",
+   "kind": "instrument",
+   "run": "node omega_mri_nonlinear_cb394.js"
+  },
+  {
+   "file": "omega_mri_realization_cb393.js",
+   "sha256": "351bae21b69cbde5a0400737e18861855caf8f6ddb9203ec314bc765abfee689",
+   "bytes": 2323,
+   "author": "ChatGPT",
+   "record": "CB-393",
+   "kind": "instrument",
+   "run": "node omega_mri_realization_cb393.js"
+  },
+  {
+   "file": "omega_mri_selection_cb395.js",
+   "sha256": "e00eaf080f6ba3cf386d68221802262fc2950283dbeb477b1963b112cf034933",
+   "bytes": 1801,
+   "author": "ChatGPT",
+   "record": "CB-395",
+   "kind": "instrument",
+   "run": "node omega_mri_selection_cb395.js"
   },
   {
    "file": "omega_native_ray_holonomy.py",
@@ -1549,6 +1783,15 @@
    "run": "node omega_persistent_relations_cb298.js"
   },
   {
+   "file": "omega_perspectival_incompleteness_cb383.js",
+   "sha256": "f2e4aa0eb7fb6b713f6568ef285528d6800e8d392dd09960a6709767da715c21",
+   "bytes": 1810,
+   "author": "ChatGPT",
+   "record": "CB-383",
+   "kind": "instrument",
+   "run": "node omega_perspectival_incompleteness_cb383.js"
+  },
+  {
    "file": "omega_quotient_regression_cb312.js",
    "sha256": "8806a64061eb5345ad0becd942a0912c0b4cba1e6db6870ee2aae9eb02b393e5",
    "bytes": 1963,
@@ -1556,6 +1799,51 @@
    "record": "CB-312",
    "kind": "instrument",
    "run": "node omega_quotient_regression_cb312.js"
+  },
+  {
+   "file": "omega_qwen_review_cb366.js",
+   "sha256": "7cea2c4a33b22f5966e473763a482b0372746777fb272856e7b98c049750a4b1",
+   "bytes": 1272,
+   "author": "ChatGPT",
+   "record": "CB-366",
+   "kind": "instrument",
+   "run": "node omega_qwen_review_cb366.js"
+  },
+  {
+   "file": "omega_raft_cb372.js",
+   "sha256": "7b3a9851ba17589eec498b5c62ec44a6a835bae1bda150ab9202b8aa007c1989",
+   "bytes": 694,
+   "author": "ChatGPT",
+   "record": "CB-372",
+   "kind": "instrument",
+   "run": "node omega_raft_cb372.js"
+  },
+  {
+   "file": "omega_rcr_channels_cb381.py",
+   "sha256": "ce71eae0a93fff62e6b119ed0a8875d69c402b64ac205242239211ff5424cbef",
+   "bytes": 2501,
+   "author": "ChatGPT",
+   "record": "CB-381",
+   "kind": "instrument",
+   "run": "python3 omega_rcr_channels_cb381.py"
+  },
+  {
+   "file": "omega_rcr_minimum_cb380.js",
+   "sha256": "4a43577b7c7974f69201af55fcaab104750dcecd7ee43a54f714c3d75fd8b1da",
+   "bytes": 2600,
+   "author": "ChatGPT",
+   "record": "CB-380",
+   "kind": "instrument",
+   "run": "node omega_rcr_minimum_cb380.js"
+  },
+  {
+   "file": "omega_rcr_tree_cb380.js",
+   "sha256": "bfe10ddebb1958affafc81b49c69c40d14ace994e96bad35db519f5a7cca9657",
+   "bytes": 1675,
+   "author": "ChatGPT",
+   "record": "CB-380",
+   "kind": "instrument",
+   "run": "node omega_rcr_tree_cb380.js"
   },
   {
    "file": "omega_realworld_pilot.py",
@@ -1585,6 +1873,15 @@
    "run": "python3 omega_recovery_algebra.py"
   },
   {
+   "file": "omega_relational_closure_cb379.js",
+   "sha256": "3b5b1683f4fdaf2098e29de46952a8ca48f5a8fb013b4a9ad651eba4d774fbb3",
+   "bytes": 1750,
+   "author": "ChatGPT",
+   "record": "CB-379",
+   "kind": "instrument",
+   "run": "node omega_relational_closure_cb379.js"
+  },
+  {
    "file": "omega_relational_depth_cb314.js",
    "sha256": "b1431e28433bd9eb716d9751ef62dd04aff6dc5cc826eb16cd5e8a723d2769ad",
    "bytes": 4011,
@@ -1601,6 +1898,24 @@
    "record": null,
    "kind": "instrument",
    "run": "python3 omega_responsive_metric.py"
+  },
+  {
+   "file": "omega_selection_independence_cb397.js",
+   "sha256": "8c344d7718f5463269a5c7002325aa76c63958a3ff1030449db45353a1f45664",
+   "bytes": 1273,
+   "author": "ChatGPT",
+   "record": "CB-397",
+   "kind": "instrument",
+   "run": "node omega_selection_independence_cb397.js"
+  },
+  {
+   "file": "omega_selection_orbits_cb397.js",
+   "sha256": "08774e677ed200b4402c19ef6469de6818abf98e357d92c1649efbe326dae753",
+   "bytes": 465,
+   "author": "ChatGPT",
+   "record": "CB-397",
+   "kind": "instrument",
+   "run": "node omega_selection_orbits_cb397.js"
   },
   {
    "file": "omega_selector_energy.py",
@@ -2179,6 +2494,15 @@
    "run": "node omega_unification_bridge_cb318.js"
   },
   {
+   "file": "omega_uniqueness_cb396.js",
+   "sha256": "7f041e2503281835dfbdf5d6b30a22bc3bd845d67729671a1868b2c94029bbd9",
+   "bytes": 1981,
+   "author": "ChatGPT",
+   "record": "CB-396",
+   "kind": "instrument",
+   "run": "node omega_uniqueness_cb396.js"
+  },
+  {
    "file": "omega_universal_core_cb307.js",
    "sha256": "b6b5940a283f78a00cc4166f97eb7fe3f0a8a5dde8905d1b7b48a2f53a6336ae",
    "bytes": 807,
@@ -2213,6 +2537,15 @@
    "record": "CB-311",
    "kind": "instrument",
    "run": "node omega_universal_recurrence_cb311.js"
+  },
+  {
+   "file": "omega_veil_coach_cb360.js",
+   "sha256": "75143ae24c160b6dde4ef56f763162d3f9f0e0def220ad9877fbd731cb88ee97",
+   "bytes": 1913,
+   "author": "ChatGPT",
+   "record": "CB-360",
+   "kind": "instrument",
+   "run": "node omega_veil_coach_cb360.js"
   },
   {
    "file": "records-template.json",
@@ -2494,6 +2827,24 @@
    "run": null
   },
   {
+   "file": "results-cb-335.json",
+   "sha256": "7e769a08b30459aaf3647f399fb1f9b4f74d99998e2b06566c18354f1b9564b1",
+   "bytes": 1600,
+   "author": "ChatGPT",
+   "record": "CB-335",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-336.json",
+   "sha256": "a42f49a18f955e6809e2c90767fe8bdeac07b8eb4bc4f7f98138d55b1fdb4f37",
+   "bytes": 14623,
+   "author": "ChatGPT",
+   "record": "CB-336",
+   "kind": "record",
+   "run": null
+  },
+  {
    "file": "results-cb-338.json",
    "sha256": "5d5326fd755a975b3b5b8b87d846f0aa2adf9f648f9351abdb6ae1d3f06a8736",
    "bytes": 945,
@@ -2562,6 +2913,87 @@
    "bytes": 1147,
    "author": "ChatGPT",
    "record": "CB-347",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-358.json",
+   "sha256": "00ea8cf735425acf17a0302eb60b49c6a406e0f13e6058160e8f199027bb39ea",
+   "bytes": 1138,
+   "author": "ChatGPT",
+   "record": "CB-358",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-360.json",
+   "sha256": "3dfff843c1ea776ac30765b7e6f9f31bc1233091bcc3bd4de7d4c56225049573",
+   "bytes": 441,
+   "author": "ChatGPT",
+   "record": "CB-360",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-366.json",
+   "sha256": "9890e2d2ecf90dea411586509fe424d549a0442b2ed9b5316885a0bd3b6ca075",
+   "bytes": 441,
+   "author": "ChatGPT",
+   "record": "CB-366",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-371-thermodynamic.json",
+   "sha256": "69c709ef8d658ff57d123e76eefc7947a400a37777048fe201e4d08b38a54e7c",
+   "bytes": 756,
+   "author": "ChatGPT",
+   "record": "CB-371",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-371.json",
+   "sha256": "3f547872e47b600cdb0f2bced0ef8b8fcac41ac8e662e8baaafb9a367f6a9a95",
+   "bytes": 2639,
+   "author": "ChatGPT",
+   "record": "CB-371",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-398-a.json",
+   "sha256": "5548f1748fce92f47e0feaf3c785c3f7e1b45e99a7fdaae8096c32744d6d6e9e",
+   "bytes": 4317,
+   "author": "ChatGPT",
+   "record": "CB-398",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-398-b.json",
+   "sha256": "2db63eeba51dc51a46ad45269f2085cbc27c4c55a6e32f5b0d52995b8524340e",
+   "bytes": 4588,
+   "author": "ChatGPT",
+   "record": "CB-398",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-398-c.json",
+   "sha256": "c03e4fa7cad155210ac8face929729f367b497df8e8f30a45a2820867bbbc0c1",
+   "bytes": 8570,
+   "author": "ChatGPT",
+   "record": "CB-398",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-399-trace-classes.json",
+   "sha256": "4ffd8b369b4d79fdc61e9a4374e2e0b0dc748a295de42a67a1849240f9f298b7",
+   "bytes": 874,
+   "author": "ChatGPT",
+   "record": "CB-399",
    "kind": "record",
    "run": null
   }

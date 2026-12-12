@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1364478,
-   "tokens_est": 341120,
-   "sha256": "a8fe937a43f7004b9191f7d8e567f5c42f6b1e9c72bbe8636325b0db20b0babc"
+   "chars": 1364786,
+   "tokens_est": 341197,
+   "sha256": "d0b32c8d4bf5ae02f6945ff8377dadf91d8ab8de5b6083c7bd8325f25140b5a3"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2159561,
-   "tokens_est": 539891,
-   "sha256": "ff54894eafe2c978b852f53d21f2a466a6daae20123da75381e6df0608351554"
+   "chars": 2165947,
+   "tokens_est": 541487,
+   "sha256": "f4b1c269e4505bef9bacf2562b3df61ec4de29b2231fa25709930091526235db"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479994,
-   "tokens_est": 119999,
-   "sha256": "eb7f3ea3ed5dbe991af19f97e7af653edad5cdda5866123e3eee19c72c4121fb"
+   "chars": 479989,
+   "tokens_est": 119998,
+   "sha256": "4f812e3ab3105f83d9bc25cfc5a9f33ea6df7315212d44f53236c88a511f832b"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -110,9 +110,9 @@
   {
    "doc": "Core",
    "heading": "0.0.10 THE COMPLETE MATHEMATICAL REGISTER",
-   "chars": 113097,
-   "tokens_est": 28274,
-   "sha256": "6ca711634a291138b7464c37aa6220105f278b2f87ab9ca7e1a0885200c3e56d"
+   "chars": 113211,
+   "tokens_est": 28303,
+   "sha256": "c3f196f8b14f7d59050fc0d8a08e117eda50349a4ac3fa95d32046981a9a7348"
   },
   {
    "doc": "Core",
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 193783,
-   "tokens_est": 48446,
-   "sha256": "45308e4376caa3e80d74c59e6dc0432d85f360e43e80035b4336785f68948296"
+   "chars": 193977,
+   "tokens_est": 48494,
+   "sha256": "1b17a508dcc9fd4b9ad17408e832350538f392142448e8e85d45687581077a8e"
   },
   {
    "doc": "Core",
@@ -5521,9 +5521,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 28143,
-   "tokens_est": 7036,
-   "sha256": "a4ec1e09bbe3f32cca51fc09eeed93d6b90e436750b68e27beec43f46f8b4232"
+   "chars": 28994,
+   "tokens_est": 7249,
+   "sha256": "ec3dd56efd635b90595ee3549e357fa5c623dab8ae55aa108224d9abd2f47270"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 288921,
-   "tokens_est": 72230,
-   "sha256": "c866930f225fba5bb152460bc905ecfabafedb3e0e5fe5f73e67f398de342735"
+   "chars": 294456,
+   "tokens_est": 73614,
+   "sha256": "2bb0ed76101b29b58fc5b4d7a983bc17d21debf9c3a9a7af727361d29647c024"
   }
  ]
 }

@@ -1,0 +1,168 @@
+{
+ "results": {
+  "385 collision counts 36,72,96,184,4,40,96,324,72,76,96,648": true,
+  "385 intersection of all but the hub = four antipodal pairs of 3W minus 0": true,
+  "385 hub collisions disjoint from the seven leaves": true,
+  "385 hub collisions contained in the four non-leaves": true,
+  "385 hub rules 4,32,77,105,150,178,223,251": true,
+  "385 hub collisions = the 72 pairs inside primitive {1,4,7}-scalar triples": true,
+  "386 highest-target counts 9,33,105,321,969 = 4m-3": true,
+  "386 unit-target counts 9,73,649,5833,52489": true,
+  "386 unit+highest counts 9,81,681,5937,52809": true,
+  "386 all valuation targets identify every state, k=1..5": true,
+  "386 k5 omission counts [24057,55161,58617,59001,59041]": true,
+  "387 compressed channel injective k=1..5 (9,81,729,6561,59049)": true,
+  "387 minimal consecutive prefixes 5,17,46,138,426": true,
+  "387 control a mod 3 = 1 gives exactly 9 classes": true,
+  "387 A^8 = I + 3B with B = [[4,7],[7,11]]": true,
+  "387 A^(8*3^s) = I + 3^(s+1) B mod 3^(s+2), s=0..6": true,
+  "387 the 16 rotations of {0,1,2,5} and {0,1,2,3,5} are distinct; {0,2,3} has 8": true,
+  "387 primitive histories have minimal period L_j (j=1..4)": true,
+  "388 rows of A^t (t=0..3) first coordinate (1,0),(0,1),(1,1),(1,2)": true,
+  "388 code (d,e,d+e,d+2e) has minimum distance 3": true,
+  "388 perfect: 9*(1+4*2) = 81 covers the space": true,
+  "388 all 216 weight-two corruptions miscorrect under radius-1 decoding": true,
+  "388 clean query cost: zero pair 4, nonzero 7, mean 20/3": true,
+  "388 two-trit digit query: worst 4k, mean 10k/3, distribution C(2k,t)2^t": true,
+  "388 information bound ceil(5 log2 9) = 16; 20 vs 426 is 95.305 % fewer": true,
+  "388 lift-and-decode recovers every state with one symbol error per layer (k=1..4)": true,
+  "389 rows of A^t (t=0..7) mod 3 as listed": true,
+  "389 six-phase code minimum distance 4, weights 4 or 5": true,
+  "389 all 28 six-subsets of the 8 phases have distance 4": true,
+  "389 Plotkin count: 36 pairs need 144; length 5 gives at most 5*27 = 135": true,
+  "389 108 single corruptions corrected, 540 doubles rejected": true,
+  "389 all 180 known three-erasure patterns reconstruct": true,
+  "389 p=.01 fixed correct/reject/wrong as reported": true,
+  "389 p=.01 adaptive correct/reject/wrong and 4.078806 symbols": true,
+  "389 p=.05 and p=.10 wrong-accept and mean symbols": true,
+  "389 closed forms: fixed (1-p)^6+6p(1-p)^5; early (1-p)^4+p^3(1-p); mean 6-2P(early)": true,
+  "389 saving 32.02 % symbols; wrong-accept up 25.19 %": true
+ },
+ "values": {
+  "385_counts": [
+   36,
+   72,
+   96,
+   184,
+   4,
+   40,
+   96,
+   324,
+   72,
+   76,
+   96,
+   648
+  ],
+  "385_hub_rules": [
+   4,
+   32,
+   77,
+   105,
+   150,
+   178,
+   223,
+   251
+  ],
+  "386": {
+   "1": {
+    "highest": 9,
+    "unit": 9,
+    "unit_highest": 9,
+    "all": 9,
+    "omit": null
+   },
+   "2": {
+    "highest": 33,
+    "unit": 73,
+    "unit_highest": 81,
+    "all": 81,
+    "omit": null
+   },
+   "3": {
+    "highest": 105,
+    "unit": 649,
+    "unit_highest": 681,
+    "all": 729,
+    "omit": null
+   },
+   "4": {
+    "highest": 321,
+    "unit": 5833,
+    "unit_highest": 5937,
+    "all": 6561,
+    "omit": null
+   },
+   "5": {
+    "highest": 969,
+    "unit": 52489,
+    "unit_highest": 52809,
+    "all": 59049,
+    "omit": [
+     24057,
+     55161,
+     58617,
+     59001,
+     59041
+    ]
+   }
+  },
+  "387": {
+   "classes": {
+    "1": 9,
+    "2": 81,
+    "3": 729,
+    "4": 6561,
+    "5": 59049
+   },
+   "min_prefix": {
+    "1": 5,
+    "2": 17,
+    "3": 46,
+    "4": 138,
+    "5": 426
+   },
+   "control_mod3_eq1_k3": 9
+  },
+  "389": {
+   "0.01": {
+    "fixed": {
+     "correct": 0.9985395523950029,
+     "reject": 0.001458482380625047,
+     "wrong": 1.9652243749999634e-06
+    },
+    "adaptive": {
+     "correct": 0.9986356119960036,
+     "reject": 0.0013619277920000356,
+     "wrong": 2.460211999999939e-06
+    },
+    "mean_symbols": 4.07880599999968
+   },
+   "0.05": {
+    "fixed": {
+     "correct": 0.9672261718750019,
+     "reject": 0.032545009765625646,
+     "wrong": 0.0002288183593749977
+    },
+    "adaptive": {
+     "correct": 0.9692624375000021,
+     "reject": 0.030449406250000078,
+     "wrong": 0.00028815625000000087
+    },
+    "mean_symbols": 4.37075000000012
+   },
+   "0.1": {
+    "fixed": {
+     "correct": 0.8857350000000018,
+     "reject": 0.11259312499999843,
+     "wrong": 0.0016718749999999971
+    },
+    "adaptive": {
+     "correct": 0.8922960000000025,
+     "reject": 0.10558324999999864,
+     "wrong": 0.0021207500000000024
+    },
+    "mean_symbols": 4.68600000000013
+   }
+  }
+ }
+}

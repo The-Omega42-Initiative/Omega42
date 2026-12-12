@@ -1,0 +1,32 @@
+{
+  "checks": 27,
+  "powers": {
+    "6": [
+      [
+        5,
+        8
+      ],
+      [
+        8,
+        13
+      ]
+    ],
+    "12": [
+      [
+        89,
+        144
+      ],
+      [
+        144,
+        233
+      ]
+    ]
+  },
+  "weightHistogram": {
+    "0": 1,
+    "18": 8,
+    "22": 72
+  },
+  "twinDistinctSteps": 24,
+  "scope": "K2,1 over Z/9, illustrative non-synchronous trajectory; exact general quotient identity by summation."
+}
