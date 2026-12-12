@@ -18,7 +18,7 @@
 
 ## K04 — Chemistry and materials
 
-Awaiting recovery.
+- A — [periodic-table-from-construct.txt](K04/periodic-table-from-construct.txt) · historical claims unvalidated
 
 ## K05 — Biology and life
 
@@ -62,7 +62,8 @@ Awaiting recovery.
 
 ## K15 — Economics and finance
 
-Awaiting recovery.
+- B — [Human knowledge systems, section IV](K22/human-knowledge-systems-from-construct.txt): speculative market dynamics.
+- B — [Global problems](K22/global-problems-solutions.md): inequality proposals.
 
 ## K16 — Governance law and ethics
 
@@ -82,7 +83,8 @@ Awaiting recovery.
 
 ## K20 — Earth and environment
 
-Awaiting recovery.
+- A — [crop-failure-cascades-and-global-food-security.txt](K20/crop-failure-cascades-and-global-food-security.txt) · historical claims unvalidated
+- A — [urban-ecosystem-resilience-and-collapse.txt](K20/urban-ecosystem-resilience-and-collapse.txt) · historical claims unvalidated
 
 ## K21 — Time information and complexity
 
@@ -91,6 +93,8 @@ Awaiting recovery.
 
 ## K22 — Interdisciplinary unification
 
+- A — [global-problems-solutions.md](K22/global-problems-solutions.md) · historical claims unvalidated
+- A — [human-knowledge-systems-from-construct.txt](K22/human-knowledge-systems-from-construct.txt) · historical claims unvalidated
 - B — [unification](../unification) (collection; individual review pending)
 - B — [original-construct](../original-construct) (collection; individual review pending)
 
@@ -104,3 +108,5 @@ Awaiting recovery.
 Partition analysis (K01); Domain 0 operational mechanics (K21); human body systems (K06); ancient wisdom (K18/K09); phi scaling (K01). Candidate metadata only, not transferred.
 
 Batch 005: five new text copies, exact repository readback 5/5. Medical and ancient-wisdom mappings are speculative historical research, not clinical advice or established historical evidence. Remaining empty territories K04, K15, K20.
+
+Batch 006: five new text copies; all 23 territories have references, K15 related only. [Relationship index](RELATIONSHIPS.md).
