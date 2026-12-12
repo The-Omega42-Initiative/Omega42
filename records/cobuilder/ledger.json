@@ -3561,9 +3561,10 @@
       "id": "CB-405",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "OmegaUT IV: ambiguity, contextual consistency and native closure diagnostics; formalizing 'the math does not add up'.",
-      "note": "Reserved 12 December 2026."
+      "note": "Nine checks; 16 relation worlds, 729 closure triples, 1,944 detected substitutions each with three candidate repairs. Elementary code/model checking; Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb405_omega_ut_coherence.md; records/instruments/preservation/omega_ut_coherence_cb405.js"
     }
   ]
 }
