@@ -3691,6 +3691,14 @@
       "claim": "Qwen extremal valuation review; exact cyclic-gap reduction by orbit and valuation.",
       "note": "Qwen review reconciled; exact late collision maxima by valuation k3–5; both-nonprimitive pairs excluded analytically; cyclic-gap reduction recorded. Universal upper bound open. Claude verification requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb419_valuation_gap.md; records/instruments/preservation/omega_valuation_gap_cb419.js"
+    },
+    {
+      "id": "CB-420",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Qwen CB418 review: exact overlapping dependency support criterion, native reduction and mixed decoder.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
