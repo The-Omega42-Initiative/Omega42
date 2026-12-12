@@ -1,0 +1,2 @@
+# PROVISIONAL-CB-395 — Native representational economy frontier
+PROPOSED. All216 reversible two-coordinate ternary laws compared by reduced polynomial sparsity, degree, maximum orbit. Five Pareto laws: 2a, a±b, 2a+2ab²±1. Fixed zero and maximum period8 give12 candidates; four minimum-term, two linear. Alternating sign equivalence persists across depth tower. Exact score sensitivity; initial two-term tie expectation corrected. Independent review pending. See records/cobuilder/2026-12-12_chatgpt_cb395_representational_economy.md.
