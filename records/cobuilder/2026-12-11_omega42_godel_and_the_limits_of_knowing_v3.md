@@ -107,13 +107,13 @@ The prototype ran 10 assertions in the JavaScript execution runtime; preserved s
 
 ## Historical references (private archive provenance; public links require permission)
 
-H1. OMEGA 42 — Rebuttal and Anticipating Criticism, 1 Aug 2025. Google Drive document 18UuKMviJVnlaayrV940nRGYXZZvs2E8f.
-H2. CONSCIOUSNESS AND THE GODELIAN INCOMPLETENESS REQUIREMENT, 14 Oct 2025. OneDrive item 753cebf6-a752-4f3f-a69f-c8adb494174b.
-H3. RTCM FOUNDATION v7.0 — Complete Lattice Perception, 8 Dec 2025. Google Drive document 1Yp7UmsjrWw5cY_1g0sp_dyzJ_KviO06l.
-H4. Ω42 as a Finite Consistency Witness for ZFC Fragments, dated 10 Feb 2026, modified 11 Feb. OneDrive item 24dc3c22-6085-4832-b42f-126fdb8d3d69.
-H5. THE Ω42 CONSTITUTIONAL MODEL OF MATHEMATICS, 9 Apr 2026. Google Drive document 1IPUt1irtg6L51hcVS6cPkjgVMif7qGtH.
-H6. THE Ω42 TORUS HYPOTHESIS OF REALITY, 6 Apr 2026. Google Drive document 1XaCD8WQdbNmd-fWMtJJvvpl_-54GnVMg.
-H7. PHILOSOPHY AND THEORY COMPANION DOCUMENT OF THE PROTOCOL, Rev.442, 16 Sep 2026. Google Drive document 1tMFTZEzhQmKn-xGyndTxy9wRyaG1QOcD.
+H1. OMEGA 42 — Rebuttal and Anticipating Criticism, 1 Aug 2025. Google Drive document [private archive identifier withheld (CB-398)]
+H2. CONSCIOUSNESS AND THE GODELIAN INCOMPLETENESS REQUIREMENT, 14 Oct 2025. OneDrive item [private archive identifier withheld (CB-398)]
+H3. RTCM FOUNDATION v7.0 — Complete Lattice Perception, 8 Dec 2025. Google Drive document [private archive identifier withheld (CB-398)]
+H4. Ω42 as a Finite Consistency Witness for ZFC Fragments, dated 10 Feb 2026, modified 11 Feb. OneDrive item [private archive identifier withheld (CB-398)]
+H5. THE Ω42 CONSTITUTIONAL MODEL OF MATHEMATICS, 9 Apr 2026. Google Drive document [private archive identifier withheld (CB-398)]
+H6. THE Ω42 TORUS HYPOTHESIS OF REALITY, 6 Apr 2026. Google Drive document [private archive identifier withheld (CB-398)]
+H7. PHILOSOPHY AND THEORY COMPANION DOCUMENT OF THE PROTOCOL, Rev.442, 16 Sep 2026. Google Drive document [private archive identifier withheld (CB-398)]
 H8. Current Rev.451 Companion and CB-379–383 research records.
 
 The archive review is targeted, not exhaustive: two OneDrive documents read and relevant Google Drive passages inspected. No original archive files were changed. The historical references are to be converted into authorized public citations or bibliographic titles before publication; private document identifiers should be removed from the public version.
