@@ -135,3 +135,7 @@ Five further text copies (three Google Drive, two OneDrive), cumulative 45. See 
 ## Batch 006
 
 Five further text copies (four OneDrive, one Google Drive), cumulative 50. Exact readback 5/5. All 23 knowledge territories have references; economics related only. [Relationship pilot](knowledge-library/RELATIONSHIPS.md). Historical claims unvalidated.
+
+## Batch 007
+
+Four additional text copies (three OneDrive, one Google Drive), cumulative 54. Exact readback 4/4. Historical knowledge taxonomy recovered; K15 direct research; [Atlas pilot](knowledge-library/ATLAS.md). Historical claims unvalidated.
