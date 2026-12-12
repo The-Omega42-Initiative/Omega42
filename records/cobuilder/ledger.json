@@ -3651,9 +3651,10 @@
       "id": "CB-415",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Qwen CB413 audit reconciliation; native pair-vote decoder and compressed observer conjecture.",
-      "note": "Reserved 12 December 2026."
+      "note": "Qwen audit reconciled; 729/729 constructed error/erasure decoder tests; full compressed observer census through k6, minimal prefix1290/1944. Sharpened conjecture 2P/3−6 for k>=4 unproved. Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb415_decoder_and_qwen_audit.md; records/instruments/preservation/omega_decoder_cb415.js"
     }
   ]
 }
