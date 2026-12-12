@@ -122,3 +122,8 @@ Five OneDrive text copies, exact repository readback verified. Selected author i
 | domain-zero | [construct-node-zero](domain-zero/construct-node-zero.txt) | 2025-11-22 | 1adcf4e0ae9b6c4e5b1935b230f1c15975c220ac |
 
 Cumulative: 35 text copies across nine categories. Five Primordial Fracture workbook candidates located, not transferred. Google Drive candidates include partition analysis, phi scaling, mathematical uniqueness and Domain 0 operational mechanics; not yet transferred.
+
+
+## Universal Knowledge Library — Batch 004
+
+[Browse 23 knowledge territories and relevance index](knowledge-library/README.md). Five additional OneDrive text copies in K05, K08, K12, K16 and K17. Cumulative 40 text copies. Existing archive paths retained; collection cross-references are provisional. Full privacy, fidelity and manifest review pending.
