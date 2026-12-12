@@ -3754,6 +3754,15 @@
       "claim": "Originator proposes automatic consolidated document after SR-CAS-DX; extend existing collective navigation of record practice with versioned publication and source provenance.",
       "note": "Proposal awaiting Originator ratification and Claude review; existing CBG-36 and CB-248/375/378/422 to be reused. No main or website change.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb426_collective_navigation_document.md"
+    },
+    {
+      "id": "CB-427",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Reconcile Qwen critique of ΩCND: lossless source bundle plus separately labelled non-blind collective synthesis; consent/withdrawal controls and twin-prime reciprocal review.",
+      "note": "M334 and L-495 verified in Core; proposal pending ratification and Claude review. No public or canonical change.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb427_cnd_qwen_reconciliation.md"
     }
   ]
 }
