@@ -1,0 +1,221 @@
+{
+  "adapters": [
+    {
+      "instrument": "CB-379 omega_relational_closure_cb379.js",
+      "archived": "results-cb-379.json",
+      "fieldsCompared": 7,
+      "fieldsExempt": [
+        "tests"
+      ],
+      "reproduced": true,
+      "differing": [],
+      "ms": 1
+    },
+    {
+      "instrument": "CB-380 omega_rcr_minimum_cb380.js",
+      "archived": "results-cb-380-minimum.json",
+      "fieldsCompared": 8,
+      "fieldsExempt": [
+        "checks",
+        "memoStates"
+      ],
+      "reproduced": true,
+      "differing": [],
+      "ms": 1917
+    },
+    {
+      "instrument": "CB-383 omega_perspectival_incompleteness_cb383.js",
+      "archived": "results-cb-383.json",
+      "fieldsCompared": 3,
+      "fieldsExempt": [
+        "checks"
+      ],
+      "reproduced": true,
+      "differing": [],
+      "ms": 2
+    },
+    {
+      "instrument": "CB-385 omega_lpi_collision_cb385.js",
+      "archived": "results-cb-385.json",
+      "fieldsCompared": 5,
+      "fieldsExempt": [],
+      "reproduced": true,
+      "differing": [],
+      "ms": 52
+    },
+    {
+      "instrument": "CB-396 omega_uniqueness_cb396.js",
+      "archived": "results-cb-396.json",
+      "fieldsCompared": 7,
+      "fieldsExempt": [
+        "checks"
+      ],
+      "reproduced": true,
+      "differing": [],
+      "ms": 5
+    },
+    {
+      "instrument": "CB-397 omega_selection_independence_cb397.js",
+      "archived": "results-cb-397.json",
+      "fieldsCompared": 6,
+      "fieldsExempt": [
+        "checks"
+      ],
+      "reproduced": true,
+      "differing": [],
+      "ms": 8
+    }
+  ],
+  "claims": [
+    {
+      "id": "F-21 / CB-381",
+      "text": "120 of 255 one-bit rules observe all 81 states; windows {9:24,10:30,11:12,14:42,17:12}",
+      "pass": true
+    },
+    {
+      "id": "CB-381",
+      "text": "adaptive worst cases {7:66,8:42,10:6,11:6}",
+      "pass": true
+    },
+    {
+      "id": "CB-380",
+      "text": "optimal total leaf depth 520 (mean 520/81)",
+      "pass": true
+    },
+    {
+      "id": "CB-384",
+      "text": "135 incomplete rules; 960 of 9,045 pairs complete",
+      "pass": true
+    },
+    {
+      "id": "CB-384 / CB-385",
+      "text": "the hub (mask 4) completes every leaf; two leaves alone do not",
+      "pass": true
+    },
+    {
+      "id": "CB-384",
+      "text": "residual bits 1.4088555562 (mask 4) and 1.5373990742 (mask 24)",
+      "pass": true
+    },
+    {
+      "id": "CB-386",
+      "text": "valuation targets identify every state; highest target 4m-3 classes (k=1..4)",
+      "pass": true
+    },
+    {
+      "id": "CB-387",
+      "text": "one compressed bit is injective, minimal prefixes 5, 17, 46, 138 (k=1..4)",
+      "pass": true
+    },
+    {
+      "id": "CB-387",
+      "text": "A^8 = I + 3B, B = [[4,7],[7,11]]; A^(8*3^s) = I + 3^(s+1)B mod 3^(s+2), s = 0..5",
+      "pass": true
+    },
+    {
+      "id": "CB-253",
+      "text": "mod 9 code: distance 3, 2,592 single repairs, 31,104 doubles all detected",
+      "pass": true
+    },
+    {
+      "id": "CB-388",
+      "text": "[4,2,3] simplex over F3: distance 3, perfect, all 216 double errors miscorrect",
+      "pass": true
+    },
+    {
+      "id": "CB-389",
+      "text": "six-phase code: distance 4 on all 28 six-subsets; 108 corrected, 540 rejected",
+      "pass": true
+    },
+    {
+      "id": "CB-389",
+      "text": "Plotkin: 36 pairs x 4 = 144 > 5 x 27",
+      "pass": true
+    },
+    {
+      "id": "CB-389",
+      "text": "p = .01: fixed wrong 1.965224375e-6, adaptive wrong 2.460212e-6, adaptive mean 4.078806 symbols",
+      "pass": true
+    },
+    {
+      "id": "CB-390",
+      "text": "one faulty group always corrected (216); two: 216 wrong, 1,512 rejected",
+      "pass": true
+    },
+    {
+      "id": "CB-391",
+      "text": "correction minima (size, count, total): single 4/16/109, pairs 4/4/53, shared4 6/6/11, shared6 none",
+      "pass": true
+    },
+    {
+      "id": "CB-391",
+      "text": "shared-six scenario: candidate histogram {1:6489, 2:72}",
+      "pass": true
+    },
+    {
+      "id": "CB-392",
+      "text": "two-probe selections for distance 1..4: sizes 2,4,7,10 with 6,6,16,1 minimal sets",
+      "pass": true
+    },
+    {
+      "id": "CB-393",
+      "text": "minimal-order histograms for n = 1..4 as reported",
+      "pass": true
+    },
+    {
+      "id": "CB-393",
+      "text": "unique minimal fit = Hankel rank = Berlekamp-Massey complexity; every withheld symbol predicted",
+      "pass": true
+    },
+    {
+      "id": "CB-394",
+      "text": "216 reversible laws; Hankel-rank histogram [72,192,206,390,156,160,232,332,204]",
+      "pass": true
+    },
+    {
+      "id": "CB-394",
+      "text": "example law: f = a + 1 + 2b + b^2 (corrected), history 0,0,1,1,2,1,0,2, rank 8",
+      "pass": true
+    },
+    {
+      "id": "CB-394",
+      "text": "exactly 27 minimal identifying transition sets, all of six cells",
+      "pass": true
+    },
+    {
+      "id": "CB-395",
+      "text": "Pareto frontier: five laws, triples (1,1,4), (2,1,8), (3,3,9)",
+      "pass": true
+    },
+    {
+      "id": "CB-396",
+      "text": "B = S A^-1 S over the integers",
+      "pass": true
+    },
+    {
+      "id": "CB-397 / F-34",
+      "text": "216 order-24 half-turn matrices mod 9, all det -1, traces 1,2,7,8 x 54",
+      "pass": true
+    },
+    {
+      "id": "F-34 proof",
+      "text": "Cayley-Hamilton: the trace alone decides; traces {1,2,7,8}, 54 matrices each",
+      "pass": true
+    },
+    {
+      "id": "dispatcher",
+      "text": "allowlisted operation computes (worst 7, total 520); unknown operation and bad input refused",
+      "pass": true
+    }
+  ],
+  "exempt": [
+    "tests",
+    "checks",
+    "memoStates"
+  ],
+  "summary": {
+    "adapters": "6/6",
+    "claims": "28/28",
+    "result": "PASS"
+  }
+}

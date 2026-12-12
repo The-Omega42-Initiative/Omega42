@@ -1,0 +1,44 @@
+{
+  "tests": 17,
+  "seedFiberSizes": [
+    81,
+    36,
+    20,
+    12,
+    5,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "innerModelSizes": [
+    5,
+    25,
+    125
+  ],
+  "innerFeasibleCounts": [
+    0,
+    0,
+    2
+  ],
+  "witnesses": [
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      1,
+      0,
+      3
+    ]
+  ],
+  "impossibleTarget": 13,
+  "outerCounts": [
+    125,
+    15,
+    2
+  ],
+  "scope": "Finite exact enumeration; no physical claims"
+}

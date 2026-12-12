@@ -1,0 +1,97 @@
+{
+  "checks": 10,
+  "table": [
+    {
+      "depth": 0,
+      "classes": 1,
+      "conditionalEntropy": 6.339850002884624,
+      "identified": 0,
+      "maxFiber": 81
+    },
+    {
+      "depth": 1,
+      "classes": 2,
+      "conditionalEntropy": 5.348773943046402,
+      "identified": 0,
+      "maxFiber": 45
+    },
+    {
+      "depth": 2,
+      "classes": 4,
+      "conditionalEntropy": 4.35769788320818,
+      "identified": 0,
+      "maxFiber": 25
+    },
+    {
+      "depth": 3,
+      "classes": 8,
+      "conditionalEntropy": 3.3723995847135284,
+      "identified": 0,
+      "maxFiber": 13
+    },
+    {
+      "depth": 4,
+      "classes": 16,
+      "conditionalEntropy": 2.400033903106807,
+      "identified": 0,
+      "maxFiber": 7
+    },
+    {
+      "depth": 5,
+      "classes": 31,
+      "conditionalEntropy": 1.5051037407189498,
+      "identified": 5,
+      "maxFiber": 5
+    },
+    {
+      "depth": 6,
+      "classes": 54,
+      "conditionalEntropy": 0.703945061835233,
+      "identified": 31,
+      "maxFiber": 3
+    },
+    {
+      "depth": 7,
+      "classes": 70,
+      "conditionalEntropy": 0.2716049382716049,
+      "identified": 59,
+      "maxFiber": 2
+    },
+    {
+      "depth": 8,
+      "classes": 79,
+      "conditionalEntropy": 0.04938271604938271,
+      "identified": 77,
+      "maxFiber": 2
+    },
+    {
+      "depth": 9,
+      "classes": 81,
+      "conditionalEntropy": 0,
+      "identified": 81,
+      "maxFiber": 1
+    }
+  ],
+  "restricted": {
+    "classes": 5,
+    "fiberSizes": [
+      9,
+      18,
+      18,
+      18,
+      18
+    ],
+    "conditionalEntropy": 4.058813890331201
+  },
+  "gains": [
+    0.991076059838222,
+    0.991076059838222,
+    0.9852982984946519,
+    0.9723656816067212,
+    0.8949301623878574,
+    0.8011586788837168,
+    0.43234012356362805,
+    0.2222222222222222,
+    0.04938271604938271
+  ]
+}

@@ -1270,6 +1270,15 @@
    "run": "node omega_closed_flux_cb323.js"
   },
   {
+   "file": "omega_code_cb400.js",
+   "sha256": "afb60bb294885bf38d7261c6c457a53d7cdd583259c8bb99688cc6348098c04d",
+   "bytes": 7425,
+   "author": "Claude",
+   "record": "CB-400",
+   "kind": "instrument",
+   "run": "node omega_code_cb400.js"
+  },
+  {
    "file": "omega_collective_authority_cb358.js",
    "sha256": "c7cfd23ea6c81e99429beae075d54ee9a9fdc4595081d35b511b65c19553c59f",
    "bytes": 1197,
@@ -1385,6 +1394,15 @@
    "record": "CB-333",
    "kind": "instrument",
    "run": "node omega_discovery_doorway_cb333.js"
+  },
+  {
+   "file": "omega_dispatch_cb400.js",
+   "sha256": "81939c1cb33228f81a262d8a78c3c661419bdbc944268466f39136baf015cf91",
+   "bytes": 5468,
+   "author": "Claude",
+   "record": "CB-400",
+   "kind": "instrument",
+   "run": "node omega_dispatch_cb400.js"
   },
   {
    "file": "omega_dnp_audit.py",
@@ -1538,6 +1556,15 @@
    "record": null,
    "kind": "instrument",
    "run": "python3 omega_iip.py"
+  },
+  {
+   "file": "omega_inquire_cb400.js",
+   "sha256": "22ab694038969ce6afe9706e337d9ec84dce6747a56bb16b26431eca77e20d4f",
+   "bytes": 4800,
+   "author": "Claude",
+   "record": "CB-400",
+   "kind": "instrument",
+   "run": "node omega_inquire_cb400.js"
   },
   {
    "file": "omega_internal_observer_cb341.js",
@@ -1747,6 +1774,15 @@
    "run": "node omega_obliquity_geometry_cb300.js"
   },
   {
+   "file": "omega_observe_cb400.js",
+   "sha256": "a1e39505a21c295d020ee6edcab34b81aad7a9c4e57f1f169b0e381d711d4576",
+   "bytes": 5240,
+   "author": "Claude",
+   "record": "CB-400",
+   "kind": "instrument",
+   "run": "node omega_observe_cb400.js"
+  },
+  {
    "file": "omega_pbc.py",
    "sha256": "27598763d66b55a2ab01ac11ef7e554fd7cd092be1f529deabe9b1ef1897e91f",
    "bytes": 5268,
@@ -1844,6 +1880,15 @@
    "record": "CB-380",
    "kind": "instrument",
    "run": "node omega_rcr_tree_cb380.js"
+  },
+  {
+   "file": "omega_realize_cb400.js",
+   "sha256": "288745d8942c140fd7eeb265cf0869a76e8563cced8d839a2fd11f8dfbfad229",
+   "bytes": 7541,
+   "author": "Claude",
+   "record": "CB-400",
+   "kind": "instrument",
+   "run": "node omega_realize_cb400.js"
   },
   {
    "file": "omega_realworld_pilot.py",
@@ -1952,6 +1997,15 @@
    "record": "CB-340",
    "kind": "instrument",
    "run": "node omega_self_knowledge_cb340.js"
+  },
+  {
+   "file": "omega_shared_regression_cb400.js",
+   "sha256": "7e537ce7cffc4b6ff7d907daabb9ec0bb771e453688799c1f6a7fac6448f9cf4",
+   "bytes": 20314,
+   "author": "Claude",
+   "record": "CB-400",
+   "kind": "instrument",
+   "run": "node omega_shared_regression_cb400.js"
   },
   {
    "file": "omega_sign_lift.py",
@@ -2962,6 +3016,60 @@
    "run": null
   },
   {
+   "file": "results-cb-379.json",
+   "sha256": "faf967e1a3a209eb81f2332555aad13247de13fa54a432432b804d8531478102",
+   "bytes": 452,
+   "author": "ChatGPT",
+   "record": "CB-379",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-380-minimum.json",
+   "sha256": "5c81c25db427c1b39442003bc856f236f39091f0ee5bc5f1b521ca5ae6115718",
+   "bytes": 542,
+   "author": "ChatGPT",
+   "record": "CB-380",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-383.json",
+   "sha256": "e9fec89bded61fa14e14be9dc34c5cdfea3970d4d890eaabffddbe59aa8252d3",
+   "bytes": 1841,
+   "author": "ChatGPT",
+   "record": "CB-383",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-385.json",
+   "sha256": "772f4cabcf23ba02f5be2acfcddbe229a706257e74e4290b8125c02de805a210",
+   "bytes": 8200,
+   "author": "ChatGPT",
+   "record": "CB-385",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-396.json",
+   "sha256": "876cd67b76eb01f2296a39f13054ed263fe35fde63dbd8ff51717d4dc63c8ec6",
+   "bytes": 1737,
+   "author": "ChatGPT",
+   "record": "CB-396",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-397.json",
+   "sha256": "f909a1c9c597c417795b56f06a4252baa753cd40d91606fa209926dee78ed04f",
+   "bytes": 1170,
+   "author": "ChatGPT",
+   "record": "CB-397",
+   "kind": "record",
+   "run": null
+  },
+  {
    "file": "results-cb-398-a.json",
    "sha256": "5548f1748fce92f47e0feaf3c785c3f7e1b45e99a7fdaae8096c32744d6d6e9e",
    "bytes": 4317,
@@ -2994,6 +3102,15 @@
    "bytes": 874,
    "author": "ChatGPT",
    "record": "CB-399",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-400-regression.json",
+   "sha256": "45c8fc95aebf5bb21884e3145da078b5cbf6694b65305161d4feffb38f976d24",
+   "bytes": 5719,
+   "author": "Claude",
+   "record": "CB-400",
    "kind": "record",
    "run": null
   }

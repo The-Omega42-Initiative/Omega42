@@ -328,6 +328,8 @@ jobs:
         run: python3 records/tome_fitness/check.py
       - name: Instrument Library pinned and complete (records/instrument_library/inventory.py)
         run: python3 records/instrument_library/inventory.py --check
+      - name: Shared modules reproduce the archived originals (CB-400; records/instrument_library/omega_shared_regression_cb400.js)
+        run: node records/instrument_library/omega_shared_regression_cb400.js > /dev/null
       - name: Comparative annex (optional, L-491) -- Frequency, standing waves and the norm form (Core 1.8.9, Companion Part 43; records/standing_waves/)
         run: |
           cd records/standing_waves && python3 compute.py | diff - compute_output.txt
