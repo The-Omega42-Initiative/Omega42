@@ -3552,9 +3552,10 @@
       "id": "CB-404",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "OmegaUT III: controlled multilingual semantic equivalence, adversarial scope and direction controls, explicit abstention.",
-      "note": "Reserved 12 December 2026."
+      "note": "Controlled grammar: 20/20 fixtures, 190/190 pair decisions, 6/6 unsupported abstentions. In-sample only; Claude independent review requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb404_omega_ut_semantics.md; records/instruments/preservation/omega_ut_semantics_cb404.js"
     }
   ]
 }
