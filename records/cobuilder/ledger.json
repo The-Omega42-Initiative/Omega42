@@ -3853,6 +3853,15 @@
       "claim": "Standing post-seal Historical Resonance procedure for archival juxtaposition and cumulative domain theories",
       "note": "Originator proposed standing rule; Core/TOME adoption and independent review requested, not yet ratified as operative amendment.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb437_historical_resonance.md"
+    },
+    {
+      "id": "CB-438",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator directs migration of relevant historical research from drives to repository for Navigator access.",
+      "note": "Initial indexed batch; retain original drives; anonymize public copies where necessary; distinguish text derivatives and original files.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb438_archive_migration.md"
     }
   ]
 }
