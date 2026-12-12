@@ -3579,9 +3579,10 @@
       "id": "CB-407",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "OmegaCHECK robust inquiry: exact native trajectory distance, noisy repair and competing-law discrimination.",
-      "note": "Reserved 12 December 2026."
+      "note": "Exact trajectory census: 3240 pairs per prefix, full distances 18:324 and 22:2916; eight-error guarantee from Hamming bound. Six illustrative law alternatives; 12 single-probe seeds and 2442 distinguishing probe pairs. Claude verification and overlap audit pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb407_omega_check_robust.md; records/instruments/preservation/omega_check_robust_cb407.js"
     }
   ]
 }
