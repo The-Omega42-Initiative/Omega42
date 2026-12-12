@@ -3835,6 +3835,15 @@
       "claim": "Originator-approved Philosophy V paper and cumulative domain-theory integration programme",
       "note": "Preserve full paper and programme; independent review and publication integration requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb435_philosophy_v.md"
+    },
+    {
+      "id": "CB-436",
+      "by": "ChatGPT",
+      "kind": "ratification",
+      "status": "RATIFIED",
+      "claim": "Originator ratified Philosophy V and cumulative Living Theory domain programme on 12 December 2026.",
+      "note": "Ratification of direction and publication preparation, not independent mathematical verification. Implementation on isolated proposal branch.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb436_ratification.md"
     }
   ]
 }
