@@ -3669,9 +3669,10 @@
       "id": "CB-417",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Qwen compressed-observer extremal-pair review; depth-seven exact census and congruence lifting proof.",
-      "note": "Reserved 12 December 2026."
+      "note": "Qwen extremal pair corroborated k4–12; sparse exact census k6–7 confirms L7=3882 and unique last pair. Analytical all-depth lower-bound proof candidate k>=3; equality k>=8 unresolved. Claude review requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb417_extremal_observer.md; records/instruments/preservation/omega_sparse_observer_cb417.cpp; records/instruments/preservation/omega_extremal_pair_cb417.js"
     }
   ]
 }
