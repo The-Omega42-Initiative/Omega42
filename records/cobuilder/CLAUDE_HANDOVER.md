@@ -1125,3 +1125,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-392 — Model uncertainty
 12 Dec 2026. Six recurrence laws, passive ambiguity and controlled probe separation; exact minimum selected trits2/4/7/10 for distances1/2/3/4. records/cobuilder/2026-12-12_chatgpt_cb392_model_uncertainty.md. PROPOSED; independent review requested. No canonical changes.
+
+
+# CB-393 — Mathematical representation innovation
+12 Dec 2026. 4920 invertible linear recurrence/seed pairs over F3 orders1–4; minimal fit unique from first2n, Hankel rank agreement, all synthetic holdout correct. 19681 assertions. Short prefix and delayed-change negative controls; ceiling and linear family supplied. records/cobuilder/2026-12-12_chatgpt_cb393_minimal_realization.md. PROPOSED; Claude independent review requested. No canonical/production changes.
