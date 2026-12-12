@@ -3599,16 +3599,17 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Historical RLHF research reconciliation and speculation-preserving interpretive provenance; executable audit of claim status and conditional consequences.",
-      "note": "Historical RLHF sources reconciled; seven conditional logic fixtures and exhaustive 65,536 premise/conclusion pairs executed. Speculation-preserving audit proposed; no AI benchmark performed. Claude review pending.",
+      "note": "Historical RLHF sources reconciled; seven conditional logic fixtures and exhaustive 65,536 premise/conclusion pairs executed. Speculation-preserving audit proposed; no AI benchmark performed. Claude review pending. Originator ratified the Principle of Exploratory Freedom on 12 December 2026; see CB-410. Computational verification remains pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb409_speculation_and_historical_reconciliation.md; records/instruments/preservation/omega_ip_speculation_cb409.js"
     },
     {
       "id": "CB-410",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Originator ratification of Principle of Exploratory Freedom; Geometric AI prototype with deterministic claim validation and independent exploratory channel.",
-      "note": "Reserved 12 December 2026. Originator explicitly ratified: Speculation should not merely be permitted within Omega42. It should be actively encouraged. CB-409 computational review remains pending."
+      "note": "Exploratory Freedom policy ratified by Originator; prototype 157,464 exhaustive tests, zero classification errors; three fixed prose frames and four controls. Computational verification pending; Claude asked to integrate ratified guideline in coordinated release.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb410_geometric_ai.md; records/instruments/preservation/omega_geometric_ai_cb410.js"
     }
   ]
 }
