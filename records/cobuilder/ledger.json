@@ -3671,7 +3671,7 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Qwen compressed-observer extremal-pair review; depth-seven exact census and congruence lifting proof.",
-      "note": "Qwen extremal pair corroborated k4–12; sparse exact census k6–7 confirms L7=3882 and unique last pair. Analytical all-depth lower-bound proof candidate k>=3; equality k>=8 unresolved. Claude review requested.",
+      "note": "Qwen extremal pair corroborated k4–12; sparse exact census k6–7 confirms L7=3882 and unique last pair. Analytical all-depth lower-bound proof candidate k>=3; equality k>=8 unresolved. Claude review requested. Qwen reports independent witness lifting and deepest-valuation finite checks; CB-419 reconciles scope and valuation census.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb417_extremal_observer.md; records/instruments/preservation/omega_sparse_observer_cb417.cpp; records/instruments/preservation/omega_extremal_pair_cb417.js"
     },
     {
@@ -3687,9 +3687,10 @@
       "id": "CB-419",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Qwen extremal valuation review; exact cyclic-gap reduction by orbit and valuation.",
-      "note": "Reserved 12 December 2026."
+      "note": "Qwen review reconciled; exact late collision maxima by valuation k3–5; both-nonprimitive pairs excluded analytically; cyclic-gap reduction recorded. Universal upper bound open. Claude verification requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb419_valuation_gap.md; records/instruments/preservation/omega_valuation_gap_cb419.js"
     }
   ]
 }
