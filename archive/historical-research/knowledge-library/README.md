@@ -4,6 +4,7 @@
 
 ## K01 — Mathematics and logic
 
+- A — [phi-scaling-analysis.md](K01/phi-scaling-analysis.md) · Google Drive · historical claims unvalidated
 - A — [Partition analysis](K01/partition-analysis.md) · Google Drive · blob e9aca2a75036802a19334913139d6fdeb1031a54 · historical, claims unvalidated
 - B — [foundational-mathematics](../foundational-mathematics) (collection; individual review pending)
 - B — [geometry](../geometry) (collection; individual review pending)
@@ -62,6 +63,7 @@
 
 ## K15 — Economics and finance
 
+- A — [financial-system-cascade-failures.txt](K15/financial-system-cascade-failures.txt) · OneDrive · historical claims unvalidated
 - B — [Human knowledge systems, section IV](K22/human-knowledge-systems-from-construct.txt): speculative market dynamics.
 - B — [Global problems](K22/global-problems-solutions.md): inequality proposals.
 
@@ -93,6 +95,7 @@
 
 ## K22 — Interdisciplinary unification
 
+- A — [meta-analysis-rtcm-applications.txt](K22/meta-analysis-rtcm-applications.txt) · OneDrive · historical claims unvalidated
 - A — [global-problems-solutions.md](K22/global-problems-solutions.md) · historical claims unvalidated
 - A — [human-knowledge-systems-from-construct.txt](K22/human-knowledge-systems-from-construct.txt) · historical claims unvalidated
 - B — [unification](../unification) (collection; individual review pending)
@@ -100,6 +103,7 @@
 
 ## K23 — Research methodology
 
+- A — [rtcm-human-knowledge-classification-system.txt](K23/rtcm-human-knowledge-classification-system.txt) · OneDrive · historical claims unvalidated
 - B — [navigation-methodology](../navigation-methodology) (collection; individual review pending)
 - B — [original-construct](../original-construct) (collection; individual review pending)
 
@@ -110,3 +114,5 @@ Partition analysis (K01); Domain 0 operational mechanics (K21); human body syste
 Batch 005: five new text copies, exact repository readback 5/5. Medical and ancient-wisdom mappings are speculative historical research, not clinical advice or established historical evidence. Remaining empty territories K04, K15, K20.
 
 Batch 006: five new text copies; all 23 territories have references, K15 related only. [Relationship index](RELATIONSHIPS.md).
+
+Batch 007: four additional text copies; cumulative 54. K15 now has direct research. [Atlas pilot](ATLAS.md).
