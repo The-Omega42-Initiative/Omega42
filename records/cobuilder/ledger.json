@@ -3646,6 +3646,14 @@
       "claim": "Qwen CB-411 corroboration, tower zero-set census, cost-optimal observation design and coding-theory prior art.",
       "note": "Qwen CB-411 corroboration recorded; independent zero-set census 4,16,52,160; five synthetic cost minima verified against recursive search; prior-art search identifies established ring-code framework. Claude verification pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb414_cost_optimal_observation.md; records/instruments/preservation/omega_genesis_cost_cb414.js"
+    },
+    {
+      "id": "CB-415",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Qwen CB413 audit reconciliation; native pair-vote decoder and compressed observer conjecture.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
