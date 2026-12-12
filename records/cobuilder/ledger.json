@@ -3736,6 +3736,15 @@
       "claim": "Twin prime navigation: finite native residue obstruction, parity Fourier projection and executed census to one million.",
       "note": "Research navigation, partial constitutional conformance; exact native obstruction and conditional identities, no twin prime proof or novelty claim. Claude verification requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb424_twin_prime_navigation.md; records/instruments/preservation/omega_tpc_cb424.py"
+    },
+    {
+      "id": "CB-425",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Twin prime Qwen/ChatGPT comparison: domain hash mismatch, exact square-observer census, numerical integration correction and parity-sector synthesis",
+      "note": "Claude verification requested; no canonical SR-CAS score.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb425_twin_comparison.md"
     }
   ]
 }
