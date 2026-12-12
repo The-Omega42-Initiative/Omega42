@@ -3610,6 +3610,14 @@
       "claim": "Originator ratification of Principle of Exploratory Freedom; Geometric AI prototype with deterministic claim validation and independent exploratory channel.",
       "note": "Exploratory Freedom policy ratified by Originator; prototype 157,464 exhaustive tests, zero classification errors; three fixed prose frames and four controls. Computational verification pending; Claude asked to integrate ratified guideline in coordinated release.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb410_geometric_ai.md; records/instruments/preservation/omega_geometric_ai_cb410.js"
+    },
+    {
+      "id": "CB-411",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Originator ratification of CB-410 direction and OmegaGENESIS mathematical imagination programme; synthesis of sparse native observation codes by hypothesis enumeration and verification.",
+      "note": "Reserved 12 December 2026; computational findings remain subject to independent review."
     }
   ]
 }
