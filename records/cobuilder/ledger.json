@@ -3808,6 +3808,15 @@
       "claim": "Originator approves energy exploration and mandates speculative closing section; historical review and phase-aware controller benchmark.",
       "note": "Research in progress; preserve evidence and submit for Claude review.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb432_energy_control_speculation.md"
+    },
+    {
+      "id": "CB-433",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Historical soul/afterlife/supernatural/retrocausal research recovered from both drives; distinguish invariant identity, information recovery, physical retrocausality and survival.",
+      "note": "Historical metaphysical models not empirical evidence; proposed research extensions and corrections, Claude verification requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb433_historical_soul_retrocausality.md"
     }
   ]
 }
