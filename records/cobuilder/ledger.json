@@ -3530,6 +3530,14 @@
       "claim": "OmegaUT universal structural translation programme approved and ratified by Originator; bounded semantic fidelity and native encoding experiment, independent Claude verification requested.",
       "note": "Programme ratified by Originator; executed nine checks and 65,536 roundtrips; manually annotated finite semantics; Claude verification requested, pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb401_omega_ut.md; records/instruments/preservation/omega_ut_cb401.js"
+    },
+    {
+      "id": "CB-402",
+      "by": "Claude",
+      "kind": "record",
+      "status": "IN PROGRESS",
+      "claim": "Apply the Originator's ratification of 12 December 2026: Open Peer Verification methodology (website article, homepage, FAQ, Lexicon, Scientific Appendix record format, Academy pathway, verification-protocol distinctions); Investigating the Unsolved (ΩRAFT and ΩHRC scientific pages); Companion section on the mathematics of knowing; adapters for the remaining CB-379 to CB-397 originals; independent verification of CB-401 (ΩUT).",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
