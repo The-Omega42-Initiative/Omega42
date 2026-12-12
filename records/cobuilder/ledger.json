@@ -3483,7 +3483,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Uniqueness audit: MF49 time reversal, finite permutation conjugacy, canonical seed selector and prime minimality clarification.",
-      "note": "Originator authorized; independent review pending."
+      "note": "Canonical Core and select() reopened. Exact time reversal, 15 assertions, nine passing primes; clarify explicit smallest-prime rule; K unaffected within fixed universe. Independent review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb396_uniqueness_audit.md; records/findings/PROVISIONAL-CB-396.md; records/instruments/preservation/omega_uniqueness_cb396.js"
     }
   ]
 }
