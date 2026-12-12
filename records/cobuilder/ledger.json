@@ -3517,9 +3517,10 @@
       "id": "CB-400",
       "by": "Claude",
       "kind": "instrument",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Stage IV shared modules recommended by the CB-399 overlap audit: observe, inquire, code and realize, with an allowlisted dispatcher and a regression that reproduces the archived results of the instruments they consolidate.",
-      "note": "Reserved 12 December 2026; approved by the Originator."
+      "note": "PR #64 merged (90c8cd0); CI and deployment passed. Regression in CI: 6/6 adapters reproduce archived originals field by field (bookkeeping fields exempt), 28/28 principal results; negative control fails as it should.",
+      "evidence": "records/cobuilder/2026-12-12_claude_cb400_shared_modules.md; main: records/instrument_library/omega_{observe,inquire,code,realize,dispatch,shared_regression}_cb400.js"
     },
     {
       "id": "CB-401",

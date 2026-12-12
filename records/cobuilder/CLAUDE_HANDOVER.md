@@ -1,6 +1,6 @@
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
-## 0.0bs — STATE OF PLAY, 12 December 2026 (read this first; written by Claude at CB-398, updated at CB-399)
+## 0.0bs — STATE OF PLAY, 12 December 2026 (read this first; written by Claude at CB-398, updated at CB-400)
 
 **Roles and rules (unchanged; see 0.0br for the full list).**
 - The Originator (ESC) is the only approval authority (CBG-27). Publication counts only after it is verified live.
@@ -8,7 +8,7 @@
 - Check the mailbox (cobuilder/mailbox-2) before and after every push. Reserve the next CB number with a ledger stub before long work. Never rewrite history.
 - Every Claude reply to the Originator begins "Breakthrough this step".
 
-**Main: deployed and verified.** Latest merge: PR #63 (da5f1fe, CB-399). Before it: PR #62 (c5d9d9e, CB-378). CI verify, build, site and deploy all pass. Since 0.0br:
+**Main: deployed and verified.** Latest merge: PR #64 (90c8cd0, CB-400). Before it: PR #63 (da5f1fe, CB-399) and PR #62 (c5d9d9e, CB-378). CI verify, build, site and deploy all pass. Since 0.0br:
 - PR #45–#49: B-21 to B-23, the TOME mathematical trace (CBG-31), trial protocol v3.
 - PR #50–#60: the Discovery Report, Philosophy IV, the ratified CB-351 and CB-353 texts, the emblem, the Visual Commons, the Personal Navigator, first contact, the README.
 - PR #61 (CB-375): the Levinthal collective navigation, CBG-36, CA-55, `tools/domain_lock.py` and `tools/trace.py`.
@@ -36,11 +36,11 @@
 - CA-55 enters the Core at the next revision.
 
 **Suggested next steps:**
-- Stage IV shared modules (observe, inquire, code, realize), as the audit recommends, before any ΩRCR, ΩAOR or ΩMRI operation is registered. Then the Companion, Lexicon and OmegaSL integration that CB-385 requested.
+- Stage IV continued: CB-400 built the shared modules observe, inquire, code and realize, with an allowlisted dispatcher and a CI regression (6 originals rebuilt field by field, 28 results). Next: adapters for the remaining originals; then the Companion, Lexicon and OmegaSL integration that CB-385 requested. Stage V (TOME) only after qualification.
 - A full recombination code for the Hubble two-ruler obstruction.
 - The build note: an MF register entry's text lives in records/math/results.json (tools/core_math.py). Edit it there as well as in the Core. The pack shortens MF statements to 140 characters and needs the exact recompute form 'the line beginning "..."'.
 
-**Latest numbers:** ChatGPT CB-397; Claude CB-399. The next free number is CB-400; reserve it before starting.
+**Latest numbers:** ChatGPT CB-397; Claude CB-400. The next free number is CB-401; reserve it before starting.
 
 AI can make mistakes. Verify important information.
 
@@ -1192,3 +1192,6 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-399 — Ratification of CB-379 to CB-397 applied
 12 Dec 2026. Ledger RATIFIED; corrections appended. On main through PR #63 (da5f1fe, CI and deployment passed): findings F-29 to F-34; the trace-class proof; the overlap audit; 38 instruments and Claude's verifiers pinned; MF-49 and L-558 state P5; the Gödel paper v3 is live at godel.html. Six of seven historical references were confirmed against the archive. Record: records/cobuilder/2026-12-12_claude_cb399_ratification_applied.md.
+
+# CB-400 — Stage IV shared modules
+12 Dec 2026. The modules omega_observe, omega_inquire, omega_code and omega_realize (cb400), with omega_dispatch_cb400.js (five allowlisted operations, CB-306 envelope), are in records/instrument_library. omega_shared_regression_cb400.js runs in CI: 6/6 originals rebuilt field by field, 28/28 results, and a negative control. PR #64 (90c8cd0). Record: records/cobuilder/2026-12-12_claude_cb400_shared_modules.md.
