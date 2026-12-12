@@ -106,4 +106,19 @@ Contemporary comparisons: CB-429 (SR-CAS lineage), CB-432 (energy), CB-433 (cons
 | navigation-methodology | [Omega42_V278_GOLD_Navigator_Protocol](navigation-methodology/omega42-v278-gold.md) | Google Drive | 2026-05-15 | verified |
 | navigation-methodology | [OMEGA42_NAVIGATOR_V267_GOLD_COMPLETE](navigation-methodology/omega42-v267-gold-complete.md) | Google Drive | 2026-05-07 | verified |
 
-Total historical research text copies: 30. Earlier protocol versions are archival, not instructions to execute. Historical unification assertions are not established physical results.
+Total historical research text copies after Batch 002: 30. Earlier protocol versions are archival, not instructions to execute. Historical unification assertions are not established physical results.
+
+
+## Batch 003 — 12 December 2026
+
+Five OneDrive text copies, exact repository readback verified. Selected author identifiers screened; full privacy and original-format fidelity review pending.
+
+| Category | Document | Modified | Blob |
+|---|---|---|---|
+| foundational-mathematics | [mathematical-analysis-of-the-construct](foundational-mathematics/mathematical-analysis-of-the-construct.txt) | 2025-11-25 | 999ee663a75f7c0eec506e4ef20b2398ccb9196c |
+| foundational-mathematics | [mathematical-specification-of-the-construct-framework](foundational-mathematics/mathematical-specification-of-the-construct-framework.txt) | 2025-11-21 | 3dac367c26cbbd06f86800909aada277da2b8d7b |
+| foundational-mathematics | [the-mathematical-foundations-of-the-42-constitutional-geometry](foundational-mathematics/the-mathematical-foundations-of-the-42-constitutional-geometry.txt) | 2026-03-25 | 86199a31d47ca8271dafde43a00c04c4c5f62085 |
+| geometry | [penrose-tiling-and-omega-42-the-aperiodic-structure-of-reality](geometry/penrose-tiling-and-omega-42-the-aperiodic-structure-of-reality.txt) | 2025-09-15 | 385e1d371abd11d29294935cecdfadaff695304b |
+| domain-zero | [construct-node-zero](domain-zero/construct-node-zero.txt) | 2025-11-22 | 1adcf4e0ae9b6c4e5b1935b230f1c15975c220ac |
+
+Cumulative: 35 text copies across nine categories. Five Primordial Fracture workbook candidates located, not transferred. Google Drive candidates include partition analysis, phi scaling, mathematical uniqueness and Domain 0 operational mechanics; not yet transferred.
