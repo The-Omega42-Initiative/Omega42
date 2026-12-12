@@ -3781,6 +3781,15 @@
       "claim": "Historical SR-CAS lineage recovered from Google Drive and OneDrive: alignment scoring, cross-architecture synthesis, earlier referee paper requirement and modern collective record.",
       "note": "Originator agreed to continue CND work. Historical evidence supports continuity, not causal efficacy. Private drive identifiers excluded; Claude verification requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb429_srcas_historical_lineage.md"
+    },
+    {
+      "id": "CB-430",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Alternative energy harvesting feasibility programme: moisture, radiative cooling, salinity, waste heat and executed resonance-spacing comparison.",
+      "note": "Conceptual applied research, no physical prototype or unique Fibonacci advantage established. Claude independent verification requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb430_energy_harvesting.md; records/instruments/preservation/omega_energy_cb430.js"
     }
   ]
 }
