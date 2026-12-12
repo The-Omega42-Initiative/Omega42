@@ -1,0 +1,2 @@
+# PROVISIONAL-CB-393 — Minimal observable realization
+PROPOSED. Exhaustive 4920 invertible linear recurrence/seed pairs over F3, orders1–4; first2n trits uniquely synthesize minimal recurrence, Hankel rank agrees and all synthetic holdout predictions correct. One-short prefix and delayed-change controls. 19681 executed assertions. Established realization mathematics; native application, independent review pending. See records/cobuilder/2026-12-12_chatgpt_cb393_minimal_realization.md.
