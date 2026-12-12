@@ -1,0 +1,7 @@
+function study(){
+const census=[];for(const [p,e] of [[2,3],[2,5],[2,7],[3,4],[3,5],[5,3],[7,2],[11,2],[13,2],[17,2]]){let q=p**e,rows=[],a=1,b=0;do{rows.push([a,b]);[a,b]=[b,(a+b)%q]}while(a!==1||b!==0);let ranks=Array.from({length:e},(_,i)=>{let m=p**(i+1);let t=rows.findIndex(([a,b],j)=>j>0&&b%m===0);return t<0?rows.length:t});let E=0;for(let x=0;x<q;x++)for(let y=0;y<q;y++){if(!x&&!y)continue;if(!rows.some(([a,b])=>(a*x+b*y)%q===0))E++}let predicted=ranks.reduce((s,r,i)=>s+(p**(2*i+2)-p**(2*i))-(p-1)*p**i*r,0);if(E!==predicted)throw Error("E");census.push({p,e,q,ranks,E})}
+let hist={},words=[];for(let a=0;a<9;a++)for(let b=0;b<9;b++){if(!a&&!b)continue;let x=a,y=b,w=0,c=[0,0,0,0];for(let t=0;t<24;t++){if(x){w|=1<<t;c[t%4]++}[x,y]=[y,(x+y)%9]}words.push(w);let k=c.join(",");hist[k]=(hist[k]||0)+1}
+let tests=0;for(let S=0;S<4096;S++){let counts=[0,0,0,0];for(let i=0;i<12;i++)if(S>>i&1)counts[i%4]++;let sorted=counts.filter(x=>x).sort((a,b)=>a-b);for(let B=0;B<=4;B++){let actual=Infinity;for(let mask=0;mask<16;mask++){if(mask.toString(2).replace(/0/g,"").length>B)continue;let keep=0;for(let t=0;t<12;t++)if(!(mask>>(t%4)&1))keep|=1<<t;for(let w of words){let z=w&S&keep,n=0;while(z){z&=z-1;n++}actual=Math.min(actual,n)}}let pred=sorted.slice(0,Math.max(0,sorted.length-B-1)).reduce((s,x)=>s+x,0);if(actual!==pred)throw Error("mixed");tests++}}
+return {census,hist,tests}
+}
+console.log(JSON.stringify(study(),null,2));
