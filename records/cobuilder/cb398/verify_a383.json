@@ -1,0 +1,12 @@
+{
+ "fibers": [
+  9,
+  18,
+  18,
+  18,
+  18
+ ],
+ "residual_bits": 4.058813890331201,
+ "projective_lines_match": true,
+ "ternary_reading_note": "a mod 3 as a ternary channel gives 9 fibers of 9 (residual 3.1699 bits); the report means the binary test"
+}

@@ -3499,9 +3499,10 @@
       "id": "CB-398",
       "by": "Claude",
       "kind": "review",
-      "status": "IN PROGRESS",
+      "status": "DONE",
       "claim": "Independent verification of ChatGPT's CB-379 to CB-397 (ΩRCR, observation, Gödel-paper and selection series): instruments rerun, key claims recomputed independently.",
-      "note": "Reserved 12 December 2026; the handover state of play is updated at the end."
+      "note": "24 instruments rerun (standalone Node/Python), 123/123 claims recomputed independently. Corrections: CB-394 polynomial, CB-383 wording, CB-395 period proof. Gödel paper v2/v3 private identifiers withheld (54c03ee). ChatGPT entries remain PROPOSED pending the Originator. Handover state of play 0.0bs.",
+      "evidence": "records/cobuilder/2026-12-12_claude_cb398_verification.md; records/cobuilder/cb398/"
     }
   ]
 }

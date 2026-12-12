@@ -1,0 +1,418 @@
+{
+ "results": {
+  "390 a common shift gives 72 wrong but valid codewords": true,
+  "390 one trusted anchor detects 54/72 (6/8 per state); two independent anchors 72/72": true,
+  "390 15 pairings of six phases, 10 with all blocks full rank": true,
+  "390 groups [0,1],[2,3],[4,5] are each invertible": true,
+  "390 census: 9 clean and 216 one-fault correct; two faults 216 wrong, 1512 reject, 0 correct": true,
+  "390 p=0.01: correct 1-3p^2+2p^3, wrong 3p^2/8-p^3/32, mean 2+2p-9p^2/8 (exact)": true,
+  "390 p=0.05: correct 1-3p^2+2p^3, wrong 3p^2/8-p^3/32, mean 2+2p-9p^2/8 (exact)": true,
+  "390 p=.01 values .999702, .00003746875, .00026053125, 2.0198875": true,
+  "390 p=.05 values .99275, .00093359375, .00631640625, 2.0971875": true,
+  "391 rank criterion agrees with explicit pair-difference criterion (all 255 selections, 5 scenarios)": true,
+  "391 detection / correction minima and counts, five scenarios": true,
+  "391 costs: correction 6,7,10,-,-; detection 4,4,4,8,-": true,
+  "391 candidate histograms over 6561 received words": true,
+  "391 witness y=(0,1,1,2,0,2,0,0) fits x=(0,0) (first six faulty) and z=(0,1) (last two faulty)": true,
+  "391 repair: two independent anchors in a separate domain suffice; one row or two proportional rows fail": true,
+  "392 native vs alternatives: min distances (1,0):4 (1,2):2 (2,0):4 (2,1):3 (2,2):3": true,
+  "392 every clean nonzero alternative is rejected by the native radius-1 decoder": true,
+  "392 passive prefixes 2,3,4..8: classes 8,22,44; unique 0,0,40": true,
+  "392 reset probes: phase 2 of (1,0) reads c, of (0,1) reads d": true,
+  "392 two-probe minimum selections for distance 1..4: sizes 2,4,7,10, counts 6,6,16,1": true,
+  "392 witnesses: distance-3 and distance-4 selections as reported": true,
+  "392 full two-probe prefixes 3..8: minimum distances 1,2,2,2,3,4": true,
+  "393 law-seed counts 6,54,486,4374 = 2*3^(2n-1)": true,
+  "393 minimal-order histograms as reported": true,
+  "393 every minimal fit unique, Hankel rank = order, all withheld symbols correct": true,
+  "393 with 2n-1 symbols, multiple minimal fits in 4,40,364,3280 cases": true,
+  "393 with 2n-1 symbols, first lexicographic fit fails 4,32,256,2224 (order-dependent)": true,
+  "393 example (1,1,1) seed (1,0,0): training, unique order 3, Hankel det, held-out": true,
+  "394 216 reversible laws: 6 linear, 12 affine, 198 nonlinear": true,
+  "394 Hankel-rank histogram [72,192,206,390,156,160,232,332,204]": true,
+  "394 1474/1944 above order 2; nonlinear 1384/1782; 208 laws; max rank 8": true,
+  "394 period histogram [216,144,264,216,240,192,168,288,216]": true,
+  "394 example columns: seed (0,0) history [0,0,1,1,2,1,0,2], period 8, rank 8, misses only the fixed (2,2)": true,
+  "394 FINDING: the stated polynomial a+1+b+2b^2 does NOT give the example columns (a+1+2b+b^2 does)": true,
+  "394 963 distinct 18-symbol histories; 720 unique; multiplicities as reported": true,
+  "394 compatible-law count equals the product of (3-k_b)!": true,
+  "394 exactly 27 minimal identifying transition sets, all of six cells": true,
+  "395 s/d histogram as reported": true,
+  "395 Pareto frontier: five laws, triples (1,1,4),(2,1,8),(3,3,9)": true,
+  "395 frontier cycle censuses [1,4,4], [1,8], [9]": true,
+  "395 24 nine-cycle laws; 72 fix zero; 12 fix zero with an 8-cycle; 4 with two terms; 2 preserve negation": true,
+  "395 selection sensitivity: 0 -> 24 nine-cycle tie; (0,1/3) cubic pair; 1/3 tie; (1/3,4) a+-b; 4 tie with 2a; >4 2a": true,
+  "395 seed (1,0) periods 8,24,72,216,648 under a-b (k=1..5)": true,
+  "395 A_- = -J A_+ J": true,
+  "395 y_t = (-1)^t x_t first coordinates, all 6561 states mod 81, full period": true,
+  "395 periods of a+b and a-b agree for every state mod 3^k, k=1..4": true,
+  "396 B = S A^-1 S over the integers; traces +1 and -1": true,
+  "396 cycle types of A and B agree mod 3..243": true,
+  "396 seed (2,5) mod 9 histories of A and B as reported (digit 9 for 0)": true,
+  "396 P1-P4 passing primes < 60: 3,7,13,17,23,37,43,47,53 with periods 8,16,28,36,48,76,88,32,108": true,
+  "396 36 laws of cycle type [1,8] mod 3; 12 fix zero; 2 commute with negation; 2 homogeneous linear": true,
+  "396 det -1: min hyperbolic spectral radius phi at tr +-1; det +1: needs |tr| >= 3, min (3+sqrt5)/2": true,
+  "397 216 matrices mod 9 of order 24 with M^12 = -I; all det -1; traces 1,2,7,8 x 54": true,
+  "397 companions d=1,2,7,8: orbits [1,8,24,24,24]; each 24-cycle covers all 9 residues with frequencies [2^7,5^2]": true,
+  "397 d=2: spectral radius 1+sqrt2 > phi; discriminant 8 nonsquare mod 3; order 8 mod 3 with A2^4 = -I mod 3": true,
+  "397 d=10 and d=1 coincide mod 9; d=10 spectral radius 5+sqrt26": true,
+  "397 GL2(F3) has no element of order 24 (element orders 1,2,3,4,6,8)": true
+ },
+ "values": {
+  "390_0.01": {
+   "correct": 0.999702,
+   "wrong": 3.746875e-05,
+   "reject": 0.00026053125,
+   "mean_groups": 2.0198875
+  },
+  "390_0.05": {
+   "correct": 0.99275,
+   "wrong": 0.00093359375,
+   "reject": 0.00631640625,
+   "mean_groups": 2.0971875
+  },
+  "391": {
+   "single": {
+    "detect": [
+     3,
+     32
+    ],
+    "correct": [
+     4,
+     16
+    ],
+    "n_correct": 109,
+    "cost_correct": 6,
+    "cost_detect": 4,
+    "hist": {
+     "0": 6408,
+     "1": 153
+    }
+   },
+   "pairs": {
+    "detect": [
+     3,
+     16
+    ],
+    "correct": [
+     4,
+     4
+    ],
+    "n_correct": 53,
+    "cost_correct": 7,
+    "cost_detect": 4,
+    "hist": {
+     "0": 6264,
+     "1": 297
+    }
+   },
+   "shared4": {
+    "detect": [
+     3,
+     8
+    ],
+    "correct": [
+     6,
+     6
+    ],
+    "n_correct": 11,
+    "cost_correct": 10,
+    "cost_detect": 4,
+    "hist": {
+     "0": 5688,
+     "1": 873
+    }
+   },
+   "shared6": {
+    "detect": [
+     4,
+     13
+    ],
+    "correct": null,
+    "n_correct": 0,
+    "cost_correct": null,
+    "cost_detect": 8,
+    "hist": {
+     "1": 6489,
+     "2": 72
+    }
+   },
+   "global": {
+    "detect": null,
+    "correct": null,
+    "n_correct": 0,
+    "cost_correct": null,
+    "cost_detect": null,
+    "hist": {
+     "9": 6561
+    }
+   }
+  },
+  "392_mindist": {
+   "(1, 0)": 4,
+   "(1, 2)": 2,
+   "(2, 0)": 4,
+   "(2, 1)": 3,
+   "(2, 2)": 3
+  },
+  "392_passive": {
+   "2": [
+    8,
+    0
+   ],
+   "3": [
+    22,
+    0
+   ],
+   "4": [
+    44,
+    40
+   ],
+   "5": [
+    44,
+    40
+   ],
+   "6": [
+    44,
+    40
+   ],
+   "7": [
+    44,
+    40
+   ],
+   "8": [
+    44,
+    40
+   ]
+  },
+  "392_controlled": {
+   "1": [
+    2,
+    6
+   ],
+   "2": [
+    4,
+    6
+   ],
+   "3": [
+    7,
+    16
+   ],
+   "4": [
+    10,
+    1
+   ]
+  },
+  "393": {
+   "hist": {
+    "1": {
+     "0": 2,
+     "1": 4
+    },
+    "2": {
+     "0": 6,
+     "1": 8,
+     "2": 40
+    },
+    "3": {
+     "0": 18,
+     "1": 24,
+     "2": 80,
+     "3": 364
+    },
+    "4": {
+     "0": 54,
+     "1": 72,
+     "2": 240,
+     "3": 728,
+     "4": 3280
+    }
+   },
+   "fail_short_lexicographic": {
+    "1": 4,
+    "2": 32,
+    "3": 256,
+    "4": 2224
+   },
+   "multi_short": {
+    "1": 4,
+    "2": 40,
+    "3": 364,
+    "4": 3280
+   }
+  },
+  "394": {
+   "kinds": {
+    "linear": 6,
+    "nonlinear": 198,
+    "affine": 12
+   },
+   "ranks": [
+    72,
+    192,
+    206,
+    390,
+    156,
+    160,
+    232,
+    332,
+    204
+   ],
+   "periods": [
+    216,
+    144,
+    264,
+    216,
+    240,
+    192,
+    168,
+    288,
+    216
+   ],
+   "nonlinear_gt2": 1384,
+   "laws_with_rank_gt2": 208
+  },
+  "394_passive": {
+   "distinct": 963,
+   "multiplicities": {
+    "1": 720,
+    "2": 264,
+    "4": 264,
+    "6": 72,
+    "8": 48,
+    "12": 216,
+    "24": 144,
+    "72": 216
+   }
+  },
+  "395_winners": {
+   "0": [
+    [
+     [
+      3,
+      3,
+      9
+     ],
+     [
+      4,
+      3,
+      9
+     ],
+     [
+      5,
+      3,
+      9
+     ],
+     [
+      6,
+      3,
+      9
+     ]
+    ],
+    24
+   ],
+   "1/6": [
+    [
+     [
+      3,
+      3,
+      9
+     ]
+    ],
+    2
+   ],
+   "1/3": [
+    [
+     [
+      2,
+      1,
+      8
+     ],
+     [
+      3,
+      3,
+      9
+     ]
+    ],
+    4
+   ],
+   "1": [
+    [
+     [
+      2,
+      1,
+      8
+     ]
+    ],
+    2
+   ],
+   "4": [
+    [
+     [
+      1,
+      1,
+      4
+     ],
+     [
+      2,
+      1,
+      8
+     ]
+    ],
+    3
+   ],
+   "5": [
+    [
+     [
+      1,
+      1,
+      4
+     ]
+    ],
+    1
+   ]
+  },
+  "397_orbits": {
+   "1": [
+    [
+     1,
+     8,
+     24,
+     24,
+     24
+    ],
+    true
+   ],
+   "2": [
+    [
+     1,
+     8,
+     24,
+     24,
+     24
+    ],
+    true
+   ],
+   "7": [
+    [
+     1,
+     8,
+     24,
+     24,
+     24
+    ],
+    true
+   ],
+   "8": [
+    [
+     1,
+     8,
+     24,
+     24,
+     24
+    ],
+    true
+   ]
+  }
+ }
+}
