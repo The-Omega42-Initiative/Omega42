@@ -139,3 +139,7 @@ Five further text copies (four OneDrive, one Google Drive), cumulative 50. Exact
 ## Batch 007
 
 Four additional text copies (three OneDrive, one Google Drive), cumulative 54. Exact readback 4/4. Historical knowledge taxonomy recovered; K15 direct research; [Atlas pilot](knowledge-library/ATLAS.md). Historical claims unvalidated.
+
+## Batch 008
+
+Two OneDrive text copies, cumulative 56. Atlas expanded to 23 territories. Concept address negative-control baseline preserved; local equivalent assertions pass, resonance and financial bank collide. No semantic validation. [Atlas](knowledge-library/ATLAS.md).
