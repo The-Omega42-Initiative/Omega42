@@ -3438,7 +3438,8 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "ΩAOR IV: dependency-aware evidence selection, fault-set identifiability certificates, exact native phase census.",
-      "note": "Continuation authorized; independent review pending."
+      "note": "2571 executed assertions; exact structured fault rank criterion, five native scenarios and minimum-cost selections, explicit ambiguity witness and rank2 anchor repair. Independent qualification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb391_geometry_of_evidence.md; records/findings/PROVISIONAL-CB-391.md; records/instruments/preservation/omega_aor_dependencies_cb391.js; records/instruments/preservation/omega_aor_anchor_repair_cb391.js"
     }
   ]
 }
