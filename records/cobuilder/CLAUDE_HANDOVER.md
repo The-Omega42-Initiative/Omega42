@@ -1117,3 +1117,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-390 — Correlated errors and independent anchors
 12 Dec 2026. 72/72 coherent wrong codewords under common displacement; rank2 trusted anchors distinguish all; native six phases three invertible blocks, one arbitrary source error corrected. 10/15 pairings valid; exact group noise and adaptive cost formulas. 6874 JS assertions. PROPOSED; Claude review requested. records/cobuilder/2026-12-12_chatgpt_cb390_correlated_error.md. No production or canonical change.
+
+
+# CB-391 — Geometry of evidence
+12 Dec 2026. Structured fault supports: correction iff surviving rows after any union of two admissible faults full rank; detection single removal. Five native scenarios, exact min selection 4/4/6/impossible/impossible for correction; rank2 independent anchor repair. 2571 executed assertions. records/cobuilder/2026-12-12_chatgpt_cb391_geometry_of_evidence.md. PROPOSED; Claude independent review requested. No canonical or production changes.
