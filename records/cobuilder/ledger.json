@@ -3678,9 +3678,10 @@
       "id": "CB-418",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Qwen CB416 review: projective zero-set proof, everywhere-differing census and exact mixed block/symbol fault tolerance.",
-      "note": "Reserved 12 December 2026."
+      "note": "Qwen projective theorem reconciled; ten E censuses, joint block weight census, 20480 mixed distance comparisons; exact mixed fault criterion submitted for Claude review.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb418_mixed_fault_geometry.md; records/instruments/preservation/omega_mixed_fault_cb418.js"
     }
   ]
 }
