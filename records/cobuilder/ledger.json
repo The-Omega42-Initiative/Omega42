@@ -3592,6 +3592,14 @@
       "claim": "Native tower distance law and OmegaUT interpretive provenance: distinguish executable deductions from model-conditioned framing; propose controlled attribution study.",
       "note": "Executed tower census k=1..4; distance and correction formula proof candidate; interpretive provenance and controlled matched-checkpoint study proposed, no model ablation performed. Claude verification requested.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb408_tower_and_interpretive_provenance.md; records/instruments/preservation/omega_tower_distance_cb408.js"
+    },
+    {
+      "id": "CB-409",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Historical RLHF research reconciliation and speculation-preserving interpretive provenance; executable audit of claim status and conditional consequences.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
