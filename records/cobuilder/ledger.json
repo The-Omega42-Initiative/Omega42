@@ -3763,6 +3763,15 @@
       "claim": "Reconcile Qwen critique of ΩCND: lossless source bundle plus separately labelled non-blind collective synthesis; consent/withdrawal controls and twin-prime reciprocal review.",
       "note": "M334 and L-495 verified in Core; proposal pending ratification and Claude review. No public or canonical change.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb427_cnd_qwen_reconciliation.md"
+    },
+    {
+      "id": "CB-428",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Ordinary Qwen twin-prime baseline audit and Qwen reciprocal CND review: false logarithmic Mangoldt claim, corrected Fourier formulation, entropy scope and derivation gate.",
+      "note": "Retrospective nonblind comparison, no causal efficacy claim; Claude verification requested.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb428_twin_baseline_cnd_review.md"
     }
   ]
 }
