@@ -1137,3 +1137,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-395 — Representational economy
 12 Dec 2026. Exact polynomial/Pareto census216 laws, five nondominated laws in three objective classes. Native a+b ties a-b; alternating sign relation and depth periods verified. Fixed-zero period8 has12 candidates, four sparse, two linear; initial tie assertion corrected. records/cobuilder/2026-12-12_chatgpt_cb395_representational_economy.md. PROPOSED; Claude independent review requested, compare MF49. No canonical/production changes.
+
+
+# CB-396–397 — Uniqueness and selection assumptions
+12 Dec 2026. CB396 exact time-reversal equivalence, minimum-prime clarification. CB397 architecture-first census216 matrices, four trace classes, trace2 and infinite integer-lift countermodels to deriving economy from surface architecture. K unchanged. records/cobuilder/2026-12-12_chatgpt_cb397_selection_independence.md. PROPOSED; independent review requested. No canonical/production changes.
