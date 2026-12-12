@@ -1133,3 +1133,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-394 — Hidden dimensions versus hidden laws
 12 Dec 2026. All216 reversible ternary two-coordinate laws;1944 law-seed pairs,1474 minimal homogeneous linear order>2,204 order8. Passive law identification720/1944, direct controlled transition optimum6. Two executed instruments. records/cobuilder/2026-12-12_chatgpt_cb394_nonlinear_representation.md. PROPOSED; Claude independent review requested. No canonical/production changes.
+
+
+# CB-395 — Representational economy
+12 Dec 2026. Exact polynomial/Pareto census216 laws, five nondominated laws in three objective classes. Native a+b ties a-b; alternating sign relation and depth periods verified. Fixed-zero period8 has12 candidates, four sparse, two linear; initial tie assertion corrected. records/cobuilder/2026-12-12_chatgpt_cb395_representational_economy.md. PROPOSED; Claude independent review requested, compare MF49. No canonical/production changes.
