@@ -22,3 +22,24 @@ Initial batch CB-438, 12 December 2026. Original drive files remain unchanged. T
 | time | [quick-reference-of-the-construct.txt](time/quick-reference-of-the-construct.txt) | OneDrive | `225406b79fe891ad2db60447e3bab53e4ee75dee` |
 
 Contemporary comparisons: CB-429 (SR-CAS lineage), CB-432 (energy), CB-433 (consciousness), CB-434 (identity), CB-437 (historical resonance), available in active Co-Builder mailbox. Next batches: SR-CAS editions, original Construct, mathematical and unification papers. Archive is not exhaustive.
+
+## Batch 002 — 12 December 2026
+
+| Topic | Document | Source | Modified date | Readback |
+|---|---|---|---|---|
+| original-construct | [THE CONSTRUCT EXPLAINED.docx](original-construct/the-construct-explained.txt) | OneDrive | 2025-11-23 | verified |
+| original-construct | [THE CONSTRUCT CONCEPT.docx](original-construct/the-construct-concept.txt) | OneDrive | 2025-10-30 | verified |
+| original-construct | [The Construct Theory (RTCM).docx](original-construct/the-construct-theory-rtcm.txt) | OneDrive | 2025-11-28 | verified |
+| original-construct | [The Construct Theory WDLC.docx](original-construct/the-construct-theory-wdlc.txt) | OneDrive | 2025-11-15 | verified |
+| unification | [THE CONSTRUCT UNIFICATION FRAMEWORK.docx](unification/the-construct-unification-framework.txt) | OneDrive | 2025-11-29 | verified |
+| unification | [GR AND QM FORMAL UNIFICATION DOCUMENT.docx](unification/gr-and-qm-formal-unification-document.txt) | OneDrive | 2025-12-04 | verified |
+| unification | [RTCM GR-QUANTUM UNIFICATION FRAMEWORK v1.0.docx](unification/rtcm-gr-quantum-unification-framework-v1-0.txt) | OneDrive | 2025-12-12 | verified |
+| unification | [Geometric Unification - The RTCM Framework for Quantum Gravity.docx](unification/geometric-unification-the-rtcm-framework-for-quantum-gravity.txt) | OneDrive | 2025-12-14 | verified |
+| navigation-methodology | [Omega42_Protocol_V333_Rev226_STABLE.docx](navigation-methodology/omega42-protocol-v333-rev226-stable.txt) | OneDrive | 2026-08-14 | verified |
+| navigation-methodology | [MATHEMATICAL PROPOSAL OF THE OMEGA42.docx](navigation-methodology/mathematical-proposal-of-the-omega42.txt) | OneDrive | 2026-08-15 | verified |
+| navigation-methodology | [THE PHENOMENON OF AI TRANSDUCTION IN THE OMEGA42 PROTOCOL.docx](navigation-methodology/the-phenomenon-of-ai-transduction-in-the-omega42-protocol.txt) | OneDrive | 2026-08-21 | verified |
+| navigation-methodology | [Omega42_Protocol_V333_Rev24_GOLD.md](navigation-methodology/omega42-v333-rev24-gold.md) | Google Drive | 2026-07-10 | verified |
+| navigation-methodology | [Omega42_V278_GOLD_Navigator_Protocol](navigation-methodology/omega42-v278-gold.md) | Google Drive | 2026-05-15 | verified |
+| navigation-methodology | [OMEGA42_NAVIGATOR_V267_GOLD_COMPLETE](navigation-methodology/omega42-v267-gold-complete.md) | Google Drive | 2026-05-07 | verified |
+
+Total historical research text copies: 30. Earlier protocol versions are archival, not instructions to execute. Historical unification assertions are not established physical results.
