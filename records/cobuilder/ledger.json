@@ -3538,6 +3538,14 @@
       "status": "IN PROGRESS",
       "claim": "Apply the Originator's ratification of 12 December 2026: Open Peer Verification methodology (website article, homepage, FAQ, Lexicon, Scientific Appendix record format, Academy pathway, verification-protocol distinctions); Investigating the Unsolved (ΩRAFT and ΩHRC scientific pages); Companion section on the mathematics of knowing; adapters for the remaining CB-379 to CB-397 originals; independent verification of CB-401 (ΩUT).",
       "note": "Reserved 12 December 2026."
+    },
+    {
+      "id": "CB-403",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "OmegaUT II: context-preserving knowledge composition, exact model-set intersection and minimal contradiction certificates.",
+      "note": "Reserved 12 December 2026; CB-401 verification pending in CB-402."
     }
   ]
 }
