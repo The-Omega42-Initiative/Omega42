@@ -3709,6 +3709,15 @@
       "claim": "Qwen CB419 review: depth-six valuation census and scope of hit-set dichotomy.",
       "note": "Depth-six full valuation census executed; maxima 1170,1187,1091,1139,1012,1289; margin102; counterexamples to universal hit-count dichotomy; Qwen corrections reconciled. Claude review pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb421_depth6_dichotomy.md; records/instruments/preservation/omega_valuation_k6_cb421.js"
+    },
+    {
+      "id": "CB-422",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator-ratified SR-CAS-DX principle, mandatory output specification and simplified three-indicator presentation; Claude verification requested.",
+      "note": "Reserved for methodological verification; canonical SR-CAS unchanged. DX format and indicator definitions require independent review.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb422_srcas_dx.md"
     }
   ]
 }
