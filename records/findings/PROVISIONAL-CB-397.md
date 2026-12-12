@@ -1,0 +1,2 @@
+# PROVISIONAL-CB-397 — Architecture does not force economy
+PROPOSED. Exactly216 determinant±1 matrices mod9 have order24 and half-power−I, trace residues1,2,7,8 (54 each). Four companion laws share orbit and spectrum census. Trace2 countermodel and infinite integer lifts show surface architecture does not imply minimum growth. Additive linear group of order9 with order24 must be cyclic. Independent review pending. See records/cobuilder/2026-12-12_chatgpt_cb397_selection_independence.md.
