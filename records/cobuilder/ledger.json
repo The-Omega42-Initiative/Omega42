@@ -3696,9 +3696,10 @@
       "id": "CB-420",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "IN PROGRESS",
+      "status": "PROPOSED",
       "claim": "Qwen CB418 review: exact overlapping dependency support criterion, native reduction and mixed decoder.",
-      "note": "Reserved 12 December 2026."
+      "note": "Qwen mixed-fault review reconciled; arbitrary overlapping support reduction to four coverage problems, four synthetic family checks and 324/324 constructed mixed decoder cases. Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb420_overlapping_dependencies.md; records/instruments/preservation/omega_dependency_cb420.js"
     }
   ]
 }
