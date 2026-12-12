@@ -4,6 +4,7 @@
 
 ## K01 — Mathematics and logic
 
+- A — [Partition analysis](K01/partition-analysis.md) · Google Drive · blob e9aca2a75036802a19334913139d6fdeb1031a54 · historical, claims unvalidated
 - B — [foundational-mathematics](../foundational-mathematics) (collection; individual review pending)
 - B — [geometry](../geometry) (collection; individual review pending)
 
@@ -13,7 +14,7 @@
 
 ## K03 — Cosmology and astronomy
 
-Awaiting recovery.
+- A — [Cosmology of the Omega42 paradigm](K03/cosmology-of-the-omega42-paradigm.txt) · OneDrive · blob f747721a97949f687bb072f8fd4bc113da82c81f · historical, claims unvalidated
 
 ## K04 — Chemistry and materials
 
@@ -25,7 +26,7 @@ Awaiting recovery.
 
 ## K06 — Medicine and health
 
-Awaiting recovery.
+- A — [Human body systems complete mapping](K06/human-body-systems-complete-mapping.md) · Google Drive · blob 550794c765e0d416d59ae92c98bc1fe692840b6c · historical, claims unvalidated
 
 ## K07 — Consciousness and cognition
 
@@ -53,7 +54,7 @@ Awaiting recovery.
 
 ## K13 — Psychology and human behaviour
 
-Awaiting recovery.
+- A — [Human psychology paper v4](K13/omega42-human-psychology-paper-v4.txt) · OneDrive · blob 7d53379398ae38ac40900baca608e3a2c0a8070c · historical, claims unvalidated
 
 ## K14 — Society and culture
 
@@ -73,7 +74,7 @@ Awaiting recovery.
 
 ## K18 — History and civilisation
 
-Awaiting recovery.
+- A — [Ancient wisdom unified](K18/ancient-wisdom-unified.md) · Google Drive · blob 9537101a83d2244c7a3572d88802f38351408ee3 · historical, claims unvalidated
 
 ## K19 — Arts and aesthetics
 
@@ -101,3 +102,5 @@ Awaiting recovery.
 ## Google Drive recovery queue
 
 Partition analysis (K01); Domain 0 operational mechanics (K21); human body systems (K06); ancient wisdom (K18/K09); phi scaling (K01). Candidate metadata only, not transferred.
+
+Batch 005: five new text copies, exact repository readback 5/5. Medical and ancient-wisdom mappings are speculative historical research, not clinical advice or established historical evidence. Remaining empty territories K04, K15, K20.
