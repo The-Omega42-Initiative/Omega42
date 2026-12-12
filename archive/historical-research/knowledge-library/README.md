@@ -1,6 +1,6 @@
 # Universal Knowledge Library
 
-23 editorial territories. A = direct relevance; B = related subject collection or cross-reference; C = contextual. Relevance is not evidence of truth. Historical claims unvalidated. Original paths preserved. Empty categories await recovery.
+23 editorial territories. A = direct relevance; B = related subject collection or cross-reference; C = contextual. Relevance is not evidence of truth. Historical claims unvalidated. Original paths preserved. All territories have references.
 
 ## K01 — Mathematics and logic
 
@@ -95,6 +95,7 @@
 
 ## K22 — Interdisciplinary unification
 
+- A — [omega42-knowledge-synthesis.txt](K22/omega42-knowledge-synthesis.txt) · OneDrive · historical claims unvalidated
 - A — [meta-analysis-rtcm-applications.txt](K22/meta-analysis-rtcm-applications.txt) · OneDrive · historical claims unvalidated
 - A — [global-problems-solutions.md](K22/global-problems-solutions.md) · historical claims unvalidated
 - A — [human-knowledge-systems-from-construct.txt](K22/human-knowledge-systems-from-construct.txt) · historical claims unvalidated
@@ -103,16 +104,19 @@
 
 ## K23 — Research methodology
 
+- A — [all-human-knowledge-systems.txt](K23/all-human-knowledge-systems.txt) · OneDrive · historical claims unvalidated
 - A — [rtcm-human-knowledge-classification-system.txt](K23/rtcm-human-knowledge-classification-system.txt) · OneDrive · historical claims unvalidated
 - B — [navigation-methodology](../navigation-methodology) (collection; individual review pending)
 - B — [original-construct](../original-construct) (collection; individual review pending)
 
 ## Google Drive recovery queue
 
-Partition analysis (K01); Domain 0 operational mechanics (K21); human body systems (K06); ancient wisdom (K18/K09); phi scaling (K01). Candidate metadata only, not transferred.
+Domain 0 operational mechanics (K21) pending. Partition analysis, human body systems, ancient wisdom and phi scaling recovered.
 
 Batch 005: five new text copies, exact repository readback 5/5. Medical and ancient-wisdom mappings are speculative historical research, not clinical advice or established historical evidence. Remaining empty territories K04, K15, K20.
 
 Batch 006: five new text copies; all 23 territories have references, K15 related only. [Relationship index](RELATIONSHIPS.md).
 
 Batch 007: four additional text copies; cumulative 54. K15 now has direct research. [Atlas pilot](ATLAS.md).
+
+Batch 008: two new text copies; cumulative 56. Atlas expanded to 23 territories. [Concept address baseline](concept_address_baseline.py).
