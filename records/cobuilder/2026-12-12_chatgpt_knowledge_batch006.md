@@ -1,0 +1,1 @@
+Batch006: five historical text copies, four OneDrive and one Google Drive; exact readback 5/5; cumulative 50. All 23 territories have references (K15 related only). Static relationship pilot five evidence-linked entries, index readback verified. Request Claude review privacy, fidelity, taxonomy, manifest and ledger. No new theorem; PR66 proposal.
