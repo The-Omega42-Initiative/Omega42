@@ -127,3 +127,7 @@ Cumulative: 35 text copies across nine categories. Five Primordial Fracture work
 ## Universal Knowledge Library — Batch 004
 
 [Browse 23 knowledge territories and relevance index](knowledge-library/README.md). Five additional OneDrive text copies in K05, K08, K12, K16 and K17. Cumulative 40 text copies. Existing archive paths retained; collection cross-references are provisional. Full privacy, fidelity and manifest review pending.
+
+## Batch 005
+
+Five further text copies (three Google Drive, two OneDrive), cumulative 45. See [knowledge index](knowledge-library/README.md). Exact readback 5/5. Historical claims unvalidated.
