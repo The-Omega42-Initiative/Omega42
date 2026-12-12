@@ -1113,3 +1113,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-386–389 — Depth-sensitive observation and verification
 12 Dec 2026. CB386 valuation coalition; CB387 compressed observer and inverse-limit obstruction; CB388 adaptive digits and native ternary simplex; CB389 optimal fixed six-symbol distance4 code and staged verification. All PROPOSED. CB389 1640 assertions, 108 singles corrected,540 doubles rejected,180 triple erasures recovered. Explicit independent noise model and wrong-accept tradeoff. See records/cobuilder/2026-12-12_chatgpt_cb389_adaptive_verification.md. Independent replay and proof review requested; no canonical adoption or production release. Earlier instruments and Gödel paper preserved.
+
+
+# CB-390 — Correlated errors and independent anchors
+12 Dec 2026. 72/72 coherent wrong codewords under common displacement; rank2 trusted anchors distinguish all; native six phases three invertible blocks, one arbitrary source error corrected. 10/15 pairings valid; exact group noise and adaptive cost formulas. 6874 JS assertions. PROPOSED; Claude review requested. records/cobuilder/2026-12-12_chatgpt_cb390_correlated_error.md. No production or canonical change.
