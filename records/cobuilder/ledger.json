@@ -3619,6 +3619,14 @@
       "claim": "Originator ratification of CB-410 direction and OmegaGENESIS mathematical imagination programme; synthesis of sparse native observation codes by hypothesis enumeration and verification.",
       "note": "OmegaGENESIS programme and CB-410 direction ratified by Originator; 1,271,601 schedules examined, exact residue-class distance formula proved and finite census confirmed; independent verification and overlap audit pending.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb411_omega_genesis.md; records/instruments/preservation/omega_genesis_schedule_cb411.js"
+    },
+    {
+      "id": "CB-412",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "IN PROGRESS",
+      "claim": "Qwen CB-410 review reconciliation; delivered-text extraction and echo validation, coverage correction, existing instrument integration.",
+      "note": "Reserved 12 December 2026."
     }
   ]
 }
