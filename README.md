@@ -2,7 +2,7 @@
 
 # Ω42 — Existence Looking at Itself
 
-### One mathematical foundation. Any question. Unlimited possibilities to explore.
+### Explore what existence can possibly be.
 
 [Enter Omega42](https://the-omega42-initiative.github.io/Omega42/index.html) · [Equip your AI with TOME](https://the-omega42-initiative.github.io/Omega42/tome.html) · [Examine the mathematics](https://the-omega42-initiative.github.io/Omega42/research-index.html) · [Developer guide](docs/DEVELOPER_GUIDE.md) · [Contribute](CONTRIBUTING.md)
 
@@ -10,7 +10,15 @@
 
 **What if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself?**
 
-Omega42 is an existential mathematical framework and an open research environment where human curiosity, mathematics and artificial intelligence meet.
+**Omega42 is an open exploratory and speculative lens on what existence can possibly be.**
+
+Beginning with the Fibonacci architecture, it invites humanity and artificial intelligence to explore a mathematically defined world, discover its relationships and investigate their possible significance. Its purpose does not depend upon whether this world corresponds to physical reality. Whether the lens is meaningful, illuminating or useful is for you to judge.
+
+Mathematics provides the territory; AI assists in exploration and Mathematical–Semantic Transduction; human consciousness supplies curiosity, intention, interpretation and meaning. Mathematical claims stand on valid derivation, not the authority of the Navigator.
+
+**The mathematics is real. The adventure is open. The conclusions are yours.**
+
+[Vision and Mission](docs/VISION_AND_MISSION.md) · [Foundational philosophy: From Mathematical Seed to the Human Condition](site/assets/from-mathematical-seed.md) · [Constitution](docs/CONSTITUTION.md) · [Governance](GOVERNANCE.md)
 
 Its ambition is not merely to organize what humanity already knows, but to discover new knowledge, new instruments of inquiry and new ways of understanding existence.
 
@@ -181,6 +189,6 @@ Existence. Looking at itself.
 
 **Explore fearlessly. Discover freely.**
 
-*Document class: current orientation. Last updated 11 December 2026.*
+*Document class: current orientation. Last updated 13 December 2026 (CB-448).*
 
 *AI can make mistakes. Verify important information.*
