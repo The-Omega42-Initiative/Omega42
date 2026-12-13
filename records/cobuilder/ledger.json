@@ -4240,6 +4240,15 @@
       "claim": "Minimal cubic falsification aperture via residual 3-torsion rank",
       "note": "59787 residual classes executed; independent verification pending; functional qualification regression, not blind trial.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb480_cubic_holdout.md"
+    },
+    {
+      "id": "CB-481",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "First-hand TOME candidate navigation: optimal seven fixed observations for one-error cubic residual identification modulo nine",
+      "note": "41553 clean/corrupted transcripts executed; independent replay, proof and integration review pending; no comparative efficacy claim.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb481_robust_cubic_discovery.md"
     }
   ]
 }
