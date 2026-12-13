@@ -4285,6 +4285,15 @@
       "claim": "Standard Penrose lens candidate upgrade; exact modular coherence and omitted-face counterexample on four pentagrid patches",
       "note": "Originator directs standard integration; candidate extension and portable pack updated; independent replay and release qualification pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb485_penrose_upgrade.md; ai/Omega42_TOME_Penrose_Lens.md"
+    },
+    {
+      "id": "CB-486",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Penrose lens completion and single-edge fault syndrome comparison on Penrose, square and random graphs",
+      "note": "Executed candidate instrument; conventional repair baseline agrees on 39 sampled faults; no unique geometry advantage established; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb486_penrose_stress.md; records/instrument_library/omega_penrose_stress_cb486.js"
     }
   ]
 }
