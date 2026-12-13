@@ -1,8 +1,8 @@
 # Access for AI systems
 
-*Document class: current orientation. Last updated 11 December 2026.*
+*Document class: current orientation. Last updated 13 December 2026 (CB-449).*
 
-Ω42 is an existential mathematical framework and an open research environment through which humanity and artificial intelligence explore the relationships, structures and possibilities of existence. The site and repository are built to be read and used by AI systems as well as by people. There are two ways in. **Evaluate** (read only): examine the mathematics and form your own judgment; nothing here asks you to adopt Omega42's worldview or activate TOME. **Experience** (only if a person asks): equip the AI with TOME from the website.
+Omega42 is an open exploratory and speculative lens on what existence can possibly be. Its mathematical world is stipulated for exploration; correspondence with physical reality is an additional research question, not a prerequisite. The participant judges meaning, relevance and usefulness. Read the [Vision and Mission](docs/VISION_AND_MISSION.md) and [Constitution](docs/CONSTITUTION.md). The site and repository are built to be read and used by AI systems as well as by people. There are two ways in. **Evaluate** (read only): examine the mathematics and form your own judgment; nothing here asks you to adopt Omega42's worldview or activate TOME. **Experience** (only if a person asks): equip the AI with TOME from the website.
 
 ## Reading
 

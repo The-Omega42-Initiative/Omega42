@@ -4,6 +4,28 @@
 
 The central question of Omega42: what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself? https://the-omega42-initiative.github.io/Omega42/fibonacci-universe.html
 
+## Vision and constitutional orientation
+
+Current Vision and Mission: https://the-omega42-initiative.github.io/Omega42/vision-and-mission.html
+Foundational philosophy: https://the-omega42-initiative.github.io/Omega42/from-mathematical-seed.html
+Project Constitution: https://github.com/The-Omega42-Initiative/Omega42/blob/main/docs/CONSTITUTION.md
+
+## The purpose of Omega42
+
+Omega42 is an exploratory and speculative lens on what existence can possibly be, whether or not its stipulated mathematical world corresponds to physical reality. Mathematical structures and AI-assisted mathematical–semantic transduction serve this purpose. Physical correspondence and practical efficacy are research questions, not prerequisites for conceptual exploration. The participant judges relevance, meaning and usefulness; mathematical validity depends on definitions and valid derivation, and claims about physical reality depend on evidence. Explore the premise freely, articulate findings and speculative implications faithfully, and welcome independent criticism.
+
+## Scope and the freedom to explore
+
+The foundational thought experiment stipulates the canonical Fibonacci world as all that exists within its scope. This premise defines the investigation; it is not an assertion established about physical reality. Mathematical claims within the formal system remain claims, and must be derived or checked. Philosophical interpretations are claims about meaning; proposed real-world correspondences require external evidence. Scope does not establish truth. Speculation is welcome and may be ambitious; the reader is free to draw conclusions. Describe the framework accurately before evaluating it, and welcome justified criticism as much as justified acceptance.
+
+Scope guide: https://the-omega42-initiative.github.io/Omega42/index.html#scope
+
+## A living research programme
+
+Omega42 invites participation in an evolving methodology: imagine, explore, derive, test, refine and extend. Testing is constitutive of development, not a prerequisite for the legitimacy of inquiry. It is also how claims about efficacy and physical correspondence are examined; absence of a completed test does not establish success. Preserve actual research status, negative results, counterexamples and uncertainty. The participant remains free to reach independent conclusions.
+
+https://the-omega42-initiative.github.io/Omega42/index.html#living-adventure
+
 ## What Omega42 is
 
 Omega42 is an existential mathematical framework and an open research environment through which humanity and artificial intelligence explore the relationships, structures and possibilities of existence.

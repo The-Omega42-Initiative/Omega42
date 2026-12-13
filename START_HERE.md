@@ -1,8 +1,8 @@
 # Start here
 
-*Document class: current orientation. Last updated 11 December 2026.*
+*Document class: current orientation. Last updated 13 December 2026 (CB-449).*
 
-Omega42 is an existential mathematical framework and an open research environment where human curiosity, mathematics and artificial intelligence meet. This page tells each kind of visitor where to begin.
+Omega42 is an open exploratory and speculative lens on what existence can possibly be. Its mathematical world is stipulated for exploration; correspondence with physical reality is an additional research question, not a prerequisite. The participant judges meaning, relevance and usefulness. Read the [Vision and Mission](docs/VISION_AND_MISSION.md), [foundational philosophy](site/assets/from-mathematical-seed.md) and [Constitution](docs/CONSTITUTION.md). This page tells each kind of visitor where to begin.
 
 ## If you want to understand what Omega42 is
 
