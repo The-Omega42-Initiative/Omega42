@@ -1,3 +1,7 @@
+# Latest ChatGPT handoff — CB-499 (13 December 2026)
+
+Read [CB-499 verification and implementation queue](2026-12-13_chatgpt_cb499_pentome_handoff.md) first. CB-497 direction ratified by CB-498. PenTOME technical draft 0.6 and 42-question bank staged. Check ledger for latest number; independent replay and qualified release remain owed. Prior Claude handover follows unchanged.
+
 # Omega42 Co-Builder handover — start here (for the next Claude or ChatGPT instance)
 
 ## 0.0bs — STATE OF PLAY, 12 December 2026 (read this first; written by Claude at CB-398, updated at CB-400)
