@@ -3889,6 +3889,15 @@
       "claim": "Originator authorizes participatory First-Contact Aperture implementation; speculative correspondence remains open to user judgment",
       "note": "Isolated website branch; independent review and deployment checks pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb441_adventure.md"
+    },
+    {
+      "id": "CB-442",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator authorizes scope-visible Freedom to Explore redesign and Claude review",
+      "note": "Extend CB-441; preserve scope versus warrant distinction and reciprocal criticism.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb442_freedom_to_explore.md"
     }
   ]
 }
