@@ -3907,6 +3907,15 @@
       "claim": "Originator approves developmental testing as part of participatory discovery; preserve DeepSeek exchange synthesis and extend website PR67",
       "note": "Testing is constitutive of development, not evidence of efficacy by itself. Preserve exact research status, negative results and user judgment.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb443_living_adventure.md"
+    },
+    {
+      "id": "CB-444",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator requests recognition of continuing active research direction; propose Originator and Founding Research Director as public descriptive title",
+      "note": "Review existing Originator and Overseer constitutional role; no governance amendment or title ratification inferred. Also record explicit Originator ratification of MST research direction.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb444_originator_role.md"
     }
   ]
 }
