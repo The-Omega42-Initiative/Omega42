@@ -1,0 +1,7 @@
+"use strict";
+// CB-454 reciprocal observer census; standalone regression for review.
+const mod=(x,m)=>((x%m)+m)%m;
+function step([a,b,r,q],[l,h,e,f],m){let s=mod(r+a+l*q,m),t=mod(q+b+h*s,m);return [b,mod(a+b+e*s+f*t,m),s,t]}
+function inv([c,d,s,t],[l,h,e,f],m){let b=c,a=mod(d-c-e*s-f*t,m),q=mod(t-b-h*s,m),r=mod(s-a-l*q,m);return [a,b,r,q]}
+function census(m,E){let N=m**4, maps=Array.from({length:4},()=>Array.from({length:3},()=>new Set()));let checks=0;for(let i=0;i<N;i++){let x=Array.from({length:4},(_,j)=>Math.floor(i/m**(3-j))%m),s=x,ha=[],hb=[];for(let t=0;t<4;t++){let y=step(s,E,m);if(inv(y,E,m).join()!=s.join())throw Error("inverse");checks++;s=y;ha.push(s[2]);hb.push(s[3]);maps[t][0].add(ha.join());maps[t][1].add(hb.join());maps[t][2].add([...ha,...hb].join());if(t===1){let [l,h,e,f]=E,b=mod(ha[1]-ha[0]-l*hb[0],m),a=mod(hb[1]-hb[0]-h*ha[1]-b-e*ha[0]-f*hb[0],m),q=mod(hb[0]-b-h*ha[0],m),r=mod(ha[0]-a-l*q,m);if([a,b,r,q].join()!=x.join())throw Error("joint reconstruction");}}}return {E,checks,steps:maps.map(ms=>ms.map(p=>p.size))}}
+let hist={},checks=0;for(let i=0;i<81;i++){let E=Array.from({length:4},(_,j)=>Math.floor(i/3**(3-j))%3),r=census(3,E),k=r.steps[3].join();hist[k]=(hist[k]||0)+1;checks+=r.checks;if(r.steps[1][2]!==81)throw Error("joint");}if(hist["27,27,81"]!==4||hist["81,27,81"]!==14||hist["27,81,81"]!==14||hist["81,81,81"]!==49)throw Error("census");console.log({hist,checks});for(let E of [[0,0,0,0],[0,0,1,1]])console.log(census(9,E));
