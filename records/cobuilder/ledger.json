@@ -4402,6 +4402,15 @@
       "claim": "Originator ratifies CB-497 coordinated PenTOME architecture upgrade and requests navigation/SR-CAS/SNCA workflows",
       "note": "Operational workflow draft preserved; exact Core amendments, checker changes, source reconciliation and release qualification pending. Claude requested to review Part 2/6/8 compatibility and SR-CAS-DX integration. Ratification applies to CB-497 direction, not automatic approval of every new draft clause.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb498_navigation_srcas_snca.md"
+    },
+    {
+      "id": "CB-499",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "PenTOME consolidation, Claude verification handoff, public research question bank and progress stocktake",
+      "note": "Reserved before filing; Originator authorizes copies to main where feasible, not bypassing release qualification.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb499_pentome_handoff.md"
     }
   ]
 }
