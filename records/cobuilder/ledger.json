@@ -4042,6 +4042,15 @@
       "claim": "Unknown reciprocal coupling: six shared readings determine complete observational equivalence at every modulus; modulo-three census reveals persistent state ambiguity",
       "note": "Proof and finite census; independent review pending. Verify CB-457 determinant signs in pre/post observation convention.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb458_unknown_reciprocal_laws.md"
+    },
+    {
+      "id": "CB-459",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Controlled register perturbations resolve unknown reciprocal law and state; two independent pulse directions suffice under repeatable initial conditions",
+      "note": "Originator approved continuation. Distinguish passive equivalence from active experiment, state reset assumption and model scope.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb459_active_observer.md"
     }
   ]
 }
