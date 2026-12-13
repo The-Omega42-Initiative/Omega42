@@ -4222,6 +4222,15 @@
       "claim": "TOME discovery integration candidate and release qualification gate",
       "note": "Audit confirmed explicit integration gap; extension, 13-source research pack and staged builder candidate preserved. Main reconciliation, independent replay, build, deployment and qualification outstanding; comparative trial held pending qualification.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb478_tome_integration.md"
+    },
+    {
+      "id": "CB-479",
+      "by": "ChatGPT",
+      "kind": "ratification",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies TOME expansion: Transformative Omega Mathematical Exoskeleton; directs comprehensive verification coverage and continued research during Claude's absence",
+      "note": "Name ratified; research and implementation remain separately reviewable. Coverage inventory preserved; verification protocol in preparation.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb479_verification_coverage.md"
     }
   ]
 }
