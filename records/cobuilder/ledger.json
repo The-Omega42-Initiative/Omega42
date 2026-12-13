@@ -4213,6 +4213,15 @@
       "claim": "Architecture of Discovery first research edition and exact modular doubling comparison",
       "note": "Originator authorized preparation; manuscript ratification, independent verification and prior-art review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb477_architecture_of_discovery.md"
+    },
+    {
+      "id": "CB-478",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "TOME discovery integration candidate and release qualification gate",
+      "note": "Originator requested integration before comparative trials; work in progress.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb478_tome_integration.md"
     }
   ]
 }
