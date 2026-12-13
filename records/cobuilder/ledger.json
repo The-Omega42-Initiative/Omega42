@@ -4229,8 +4229,17 @@
       "kind": "ratification",
       "status": "RATIFIED",
       "claim": "Originator ratifies TOME expansion: Transformative Omega Mathematical Exoskeleton; directs comprehensive verification coverage and continued research during Claude's absence",
-      "note": "Name ratified; research and implementation remain separately reviewable. Coverage inventory preserved; verification protocol in preparation.",
+      "note": "Ratified name implemented in candidate pack; 13-source fidelity verified; document coverage baseline and protocol preserved; independent review and release pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb479_verification_coverage.md"
+    },
+    {
+      "id": "CB-480",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Minimal cubic falsification aperture via residual 3-torsion rank",
+      "note": "59787 residual classes executed; independent verification pending; functional qualification regression, not blind trial.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb480_cubic_holdout.md"
     }
   ]
 }
