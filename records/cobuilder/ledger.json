@@ -4267,6 +4267,15 @@
       "claim": "Functional self-analysis: exact model-family audit and optimal adaptive one-error reconstruction with explicit self-certification counterexample",
       "note": "19683 model-family cases and 767637 repeat-observation scenarios executed; operational candidate preserved; independent review and integration pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb483_self_analysis.md; ai/Omega42_TOME_Self_Analysis_Candidate.md"
+    },
+    {
+      "id": "CB-484",
+      "by": "ChatGPT",
+      "kind": "ratification",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies functional self-analysis direction; real-world Earth energy budget navigation submitted",
+      "note": "CB484 scientific analysis remains proposed; arithmetic executed, independent review and raw-data validation outstanding.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb484_earth_energy_navigation.md"
     }
   ]
 }
