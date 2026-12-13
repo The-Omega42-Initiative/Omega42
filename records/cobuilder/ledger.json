@@ -4339,6 +4339,24 @@
       "claim": "Exact bidirectional Fibonacci–Penrose point location with boundary address sets and deep round trips",
       "note": "506 reference comparisons and nine deep round trips executed; independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb491_bidirectional_navigation.md; records/instrument_library/omega_penrose_locator_cb491.js"
+    },
+    {
+      "id": "CB-492",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact uncertainty-aware PenTOME navigation and regression replay",
+      "note": "Prior local instrument replayed; 60 reference and 510 alternative predicate checks, 6 deep tests, 8 refinement stages; independent review pending.",
+      "evidence": "research/papers/tome-technical/chapter-pentome.md"
+    },
+    {
+      "id": "CB-493",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "PenTOME adversarial active inquiry and technical chapter",
+      "note": "233 centroid cases per strategy; single-error and boundary tests executed; technical chapter and instrument pending filing.",
+      "evidence": "research/papers/tome-technical/chapter-pentome.md"
     }
   ]
 }
