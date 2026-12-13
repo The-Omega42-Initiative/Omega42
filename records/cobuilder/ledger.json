@@ -4069,6 +4069,15 @@
       "claim": "Originator ratifies CB-460 reciprocal observation paper and Active Mathematical Discovery capability for TOME",
       "note": "DeepSeek review supports single-trajectory identification and complementarity research. Exact implementation and independent verification remain separate.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb461_amd_ratification.md"
+    },
+    {
+      "id": "CB-462",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Adaptive single-trajectory reciprocal identification by candidate discrimination without reset",
+      "note": "Originator approved AMD challenge; exact finite algorithm, independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb462_single_trajectory.md"
     }
   ]
 }
