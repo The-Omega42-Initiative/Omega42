@@ -3997,6 +3997,15 @@
       "claim": "Unknown coupling identification in participatory observer model; exact indistinguishability classes and finite observation ceiling",
       "note": "Extension of CB-452; verify novelty and overlap, not canonical or empirical claim.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb453_unknown_observer_law.md"
+    },
+    {
+      "id": "CB-454",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Reciprocal Observer observability census, depth lift and comparison with independent shared-law observers; paper readiness assessment",
+      "note": "Originator approved continuation; preserve prior unarchived collective derivation and new tests. Independent review and novelty audit pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb454_reciprocal_observers.md"
     }
   ]
 }
