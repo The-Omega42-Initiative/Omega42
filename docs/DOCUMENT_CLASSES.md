@@ -13,6 +13,7 @@ Omega42 has grown quickly, and its repository holds documents from every stage. 
 | **Proposed development** | Describes future capabilities and research objectives. Not yet in place. |
 
 ## Current orientation
+- [Vision and Mission](VISION_AND_MISSION.md): the current overarching purpose, grounded in the ratified [From Mathematical Seed to the Human Condition](../site/assets/from-mathematical-seed.md) (CB-446/448).
 - [README.md](../README.md): the public introduction.
 - [START_HERE.md](../START_HERE.md): where each kind of visitor begins.
 - [AI_ACCESS.md](../AI_ACCESS.md): access for AI systems (Evaluate or Experience).
