@@ -3988,6 +3988,15 @@
       "claim": "Participatory Observer: calibrated versus uncalibrated internal records, information and disturbance in reversible coupled Fibonacci model",
       "note": "Originator approved exploration; compare B-07/B-18 and CB-344/400; candidate model-specific results, independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb452_participatory_observer.md"
+    },
+    {
+      "id": "CB-453",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Unknown coupling identification in participatory observer model; exact indistinguishability classes and finite observation ceiling",
+      "note": "Extension of CB-452; verify novelty and overlap, not canonical or empirical claim.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb453_unknown_observer_law.md"
     }
   ]
 }
