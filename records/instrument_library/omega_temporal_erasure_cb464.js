@@ -1,0 +1,3 @@
+"use strict";
+function run(){const out=[];for(const m of [3,9,27,81]){let all=new Set(),h={};for(let a=0;a<m;a++)for(let b=0;b<m;b++){let c=[a,b,(a+b)%m,(a+2*b)%m];all.add(c.join());for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){let k=i+","+j;h[k]??=new Set();h[k].add(c[i]+","+c[j])}}let pairs=Object.fromEntries(Object.entries(h).map(([k,s])=>[k,s.size]));if(all.size!==m*m||Object.values(pairs).some(n=>n!==m*m))throw Error("pair");out.push({m,states:all.size,pairs})}return out}
+console.log(JSON.stringify(run(),null,2));
