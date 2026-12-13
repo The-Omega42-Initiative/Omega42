@@ -4321,6 +4321,15 @@
       "claim": "Exact cyclotomic Robinson subdivision and living TOME technical paper plan",
       "note": "BigInt geometry checks through depth8 executed; technical paper plan v0.1 preserved; full paper and independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb489_exact_inflation_and_technical_paper.md; research/papers/tome-technical-paper-plan.md; records/instrument_library/omega_exact_inflation_cb489.js"
+    },
+    {
+      "id": "CB-490",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact Fibonacci–Penrose indexed structural access and technical paper foundational chapters",
+      "note": "6765 exact comparisons and nine deep retrievals executed; foundational draft T01–T04 preserved; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb490_structural_access.md; research/papers/tome-technical/chapter-foundations.md; records/instrument_library/omega_penrose_random_access_cb490.js"
     }
   ]
 }
