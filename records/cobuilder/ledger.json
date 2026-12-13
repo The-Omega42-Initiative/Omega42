@@ -4373,8 +4373,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Unknown subdivision parameter reconstruction and digital-root diagnostic",
-      "note": "Reserved before executable tests; independent review pending.",
-      "evidence": "records/instrument_library/pentome_parameter_cb495.py"
+      "note": "Local replay: 29/29 reconstruction and holdout; 1624 global change controls, 4060 local controls including 56 unordered-area aliases, addressed probe detects all; 1200 depth checks and mod9 error census. Acute count index corrected. Claude requested to replay and verify derivation, local alias, signature and correction; CI/release/inventory pending.",
+      "evidence": "records/instrument_library/pentome_parameter_cb495.py; research/papers/tome-technical/chapter-pentome.md; research/papers/tome-technical-paper-plan.md"
     }
   ]
 }
