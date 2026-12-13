@@ -4220,7 +4220,7 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "TOME discovery integration candidate and release qualification gate",
-      "note": "Originator requested integration before comparative trials; work in progress.",
+      "note": "Audit confirmed explicit integration gap; extension, 13-source research pack and staged builder candidate preserved. Main reconciliation, independent replay, build, deployment and qualification outstanding; comparative trial held pending qualification.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb478_tome_integration.md"
     }
   ]
