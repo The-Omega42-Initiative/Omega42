@@ -3916,6 +3916,15 @@
       "claim": "Originator requests recognition of continuing active research direction; propose Originator and Founding Research Director as public descriptive title",
       "note": "Review existing Originator and Overseer constitutional role; no governance amendment or title ratification inferred. Also record explicit Originator ratification of MST research direction.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb444_originator_role.md"
+    },
+    {
+      "id": "CB-445",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator directs primacy of exploratory and speculative lens on possible existence, independent of physical correspondence; user judges usefulness and significance.",
+      "note": "Public positioning and research direction, not an amendment to mathematical truth criteria or constitutional authority. Extend PR67 and request Claude review.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb445_primacy_of_exploration.md"
     }
   ]
 }
