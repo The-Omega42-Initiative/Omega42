@@ -10,6 +10,12 @@ The foundational thought experiment stipulates the canonical Fibonacci world as 
 
 Scope guide: https://the-omega42-initiative.github.io/Omega42/index.html#scope
 
+## A living research programme
+
+Omega42 invites participation in an evolving methodology: imagine, explore, derive, test, refine and extend. Testing is constitutive of development, not a prerequisite for the legitimacy of inquiry. It is also how claims about efficacy and physical correspondence are examined; absence of a completed test does not establish success. Preserve actual research status, negative results, counterexamples and uncertainty. The participant remains free to reach independent conclusions.
+
+https://the-omega42-initiative.github.io/Omega42/index.html#living-adventure
+
 ## What Omega42 is
 
 Omega42 is an existential mathematical framework and an open research environment through which humanity and artificial intelligence explore the relationships, structures and possibilities of existence.
