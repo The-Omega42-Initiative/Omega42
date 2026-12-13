@@ -3898,6 +3898,15 @@
       "claim": "Originator authorizes scope-visible Freedom to Explore redesign and Claude review",
       "note": "Extend CB-441; preserve scope versus warrant distinction and reciprocal criticism.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb442_freedom_to_explore.md"
+    },
+    {
+      "id": "CB-443",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Originator approves developmental testing as part of participatory discovery; preserve DeepSeek exchange synthesis and extend website PR67",
+      "note": "Testing is constitutive of development, not evidence of efficacy by itself. Preserve exact research status, negative results and user judgment.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb443_living_adventure.md"
     }
   ]
 }
