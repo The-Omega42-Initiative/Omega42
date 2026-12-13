@@ -1,0 +1,19 @@
+# CB-499 — PenTOME consolidation and verification handoff
+13 December 2026. The Originator (ESC) requests all relevant information available to Claude, copies on main where feasible, website and general improvement recommendations, and copy-ready public research questions.
+## Read first
+- CB497 system audit: records/cobuilder/2026-12-13_chatgpt_cb497_pentome_system_audit.md
+- CB498 ratified direction and draft navigation/SNCA/SR-CAS workflow: records/cobuilder/2026-12-13_chatgpt_cb498_navigation_srcas_snca.md
+- research/papers/tome-technical-paper-plan.md and research/papers/tome-technical/ (foundations, PenTOME draft 0.6, capability register, question bank).
+- ai/Omega42_TOME_Discovery_Extension.md, ai/Omega42_TOME_Discovery_Research_Pack.md, ai/Omega42_TOME_Self_Analysis_Candidate.md, ai/Omega42_TOME_Penrose_Lens.md.
+- Ledger CB401–498: reconcile all unreplayed claims, prioritize CB478–498 and exact dependencies. CB497 direction ratified by CB498; draft workflow still needs placement and executable qualification.
+## Verification queue
+1. Replay CB485–491 JS exact geometry/graph/cyclotomic/locator instruments. Check topology, index conventions, finite contracts and actual counts.
+2. Replay CB492–496 Python instruments, independently recompute all claimed histograms, optimality bounds, stationary ratio identifiability, local alias counts and depth100 query costs. Check repository source against local reported results. Explicitly inspect CB495 area formula and digital-root sequences, CB492 degeneracies, CB494 query menus, CB496 oracle assumptions. Record failures as corrections, not confirmations. 
+3. Pin all instruments and exact blobs in coverage register; review negative controls and conventional comparators, distinguish standard math from original contribution. Do not mark a script verified by presence alone.
+4. Implement scoped ratified direction: Core/Companion authored build kit, preserve F-02, canonical Steps 0–16, exact welcome, freeze, L-493, L-549 and Part6 report delimiters/scores; extend typed trace, PenTOME dispatch and collective synthesis; fix dependency/context budget; test checkers and actual downloads. No blanket merge of mailbox history.
+5. Website: follow CB497 phased page register; homepage central question preserved; TOME capability/status manifest, PenTOME demo page, Academy elective, Lexicon, Scientific Appendix, research registers, Discovery Studio, evaluation and website integrity checks. Use existing build infrastructure. The staged questions.html adds 42 copyable prompts; verify copy behavior, unique IDs, mobile/accessibility and built output. Original question catalogue remains.
+6. Public promotion: emphasize exact results and reproducible research, not unproven AI improvement or universal physical claims. Main release remains controlled-testing; independent trial and empirical bridge pending. 
+## Stocktake
+Claude handover CB400 reports B01–23, F01–34, 333 pinned instrument-library entries at CB399, 123/123 verification claims in CB398 scope, and PR64 shared-module dispatch (28 regression results). These are historical reported figures, not a new full replay or count. Recent PenTOME research through CB496 adds exact hierarchical geometry, inverse location, uncertainty, one-lie inquiry, finite model selection, parameter reconstruction and sparse residual detection; independent verification is owed. The worthwhile contribution is reproducible investigative architecture plus mathematical results and negative controls; no demonstrated general AI superiority yet.
+## Publication boundary
+Copy selected research files by exact blob into a main-based review branch, with candidate labels and no replacement of current Core, Companion, generated releases or ledger. Main promotion must pass build/CI and independent review; deployment must be checked live. Do not copy entire mailbox or its history. No private storage links or personal details in new records. 
