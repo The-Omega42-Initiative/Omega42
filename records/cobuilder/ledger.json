@@ -4186,6 +4186,15 @@
       "claim": "Two-parameter reversible recurrence authentication with optimal selective unit intervention",
       "note": "Originator approved continuation; 29056536 cases executed; independent proof review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb474_two_parameter_authentication.md"
+    },
+    {
+      "id": "CB-475",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Six-query polynomial model reconstruction, exact 702 directed-pair correspondence and cubic alias controls",
+      "note": "Originator approved continuation; executed 532170 model reconstructions; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb475_model_discovery.md"
     }
   ]
 }
