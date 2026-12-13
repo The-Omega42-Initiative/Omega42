@@ -4357,6 +4357,15 @@
       "claim": "PenTOME adversarial active inquiry and technical chapter",
       "note": "233 centroid cases each strategy; 3915/3927 single-flip/late-control scenarios; 78 boundary tests; chapter and instruments filed. Claude requested to independently replay, verify proof, run matched-menu baseline and review numerical cancellation; integration pending.",
       "evidence": "research/papers/tome-technical/chapter-pentome.md; records/instrument_library/pentome_stress.py"
+    },
+    {
+      "id": "CB-494",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact PenTOME model-family falsification and optimal one-lie active inquiry on 102 and 233 hypotheses",
+      "note": "Executed 16014 fixed-bank scenarios and 1224/3029 adaptive cases; filing in progress; independent verification pending.",
+      "evidence": "records/instrument_library/pentome_model_audit.py; records/instrument_library/pentome_233_weighted.py; research/papers/tome-technical/chapter-pentome.md"
     }
   ]
 }
