@@ -3961,6 +3961,15 @@
       "claim": "Vision and Mission alignment review across website, AI entry points and technical architecture",
       "note": "Editorial alignment where safe; canonical amendments and generated TOME changes for review. Preserve approved introduction and mathematical law.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb449_alignment_review.md"
+    },
+    {
+      "id": "CB-450",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Qwen Aeschylus case: improve existing Core instruments and distinguish formal addressing, semantic preservation, factual provenance and interpretive value",
+      "note": "Review existing M381/M382, L-428, L-420, L-456, L-425; preserve frozen encoding. No canonical amendment before review.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb450_aeschylus_core_review.md"
     }
   ]
 }
