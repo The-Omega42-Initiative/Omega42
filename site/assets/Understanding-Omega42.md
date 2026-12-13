@@ -6,7 +6,10 @@ The central question of Omega42: what if the mathematical relationships underlyi
 
 ## What Omega42 is
 
-Omega42 is an existential mathematical framework and an open research environment through which humanity and artificial intelligence explore the relationships, structures and possibilities of existence.
+Omega42 is an open exploratory and speculative lens on what existence can possibly be. Its mathematical world is stipulated for exploration; correspondence with physical reality is an additional research question, not a prerequisite. The participant judges meaning, relevance and usefulness.
+
+Vision and Mission: https://the-omega42-initiative.github.io/Omega42/vision-and-mission.html
+Foundational philosophy: https://the-omega42-initiative.github.io/Omega42/from-mathematical-seed.html
 
 Its mathematical foundation begins with the Fibonacci recurrence, written as one reversible law on pairs: T(a, b) = (b, a + b) mod 9, which is exactly multiplication by the golden ratio φ in the ring of golden integers. From this familiar relationship emerges an expanding architecture of algebra, geometry, dynamical systems, information, computation and observation, at every depth: the same law runs modulo 3, 9, 27, 81 and onward. Fibonacci modulo 9 is the entrance to this architecture, not its boundary.
 
