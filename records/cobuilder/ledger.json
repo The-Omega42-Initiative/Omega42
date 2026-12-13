@@ -4114,6 +4114,15 @@
       "claim": "Geometry of Questions: target-specific synergy census and exact binary equality minimax bound",
       "note": "Originator approved exploration; independent verification pending; compare CB380 and prior art.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb466_geometry_questions.md"
+    },
+    {
+      "id": "CB-467",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Generated primitive target coverage and recursive balanced binary question construction",
+      "note": "Originator approved continuation; finite census and achieved strategy bounds; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb467_recursive_questions.md"
     }
   ]
 }
