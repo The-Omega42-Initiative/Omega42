@@ -4123,6 +4123,15 @@
       "claim": "Generated primitive target coverage and recursive balanced binary question construction",
       "note": "Originator approved continuation; finite census and achieved strategy bounds; independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb467_recursive_questions.md"
+    },
+    {
+      "id": "CB-468",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Quadratic hypothesis elimination and exact nonprimitive observation obstruction",
+      "note": "Originator approved continuation; executed regression; independent review and overlap assessment pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb468_hypothesis_discovery.md"
     }
   ]
 }
