@@ -4312,6 +4312,15 @@
       "claim": "Cyclotomic Fibonacci–Penrose depth tower and active verification-critical edge restoration",
       "note": "Exact order and orbit tests and 4080-fault restoration census executed; independent review and integration pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb488_cyclotomic_bridge.md; records/instrument_library/omega_cyclotomic_depth_cb488.js; records/instrument_library/omega_verification_restoration_cb488.js"
+    },
+    {
+      "id": "CB-489",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact cyclotomic Robinson subdivision and living TOME technical paper plan",
+      "note": "BigInt geometry checks through depth8 executed; technical paper plan v0.1 preserved; full paper and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb489_exact_inflation_and_technical_paper.md; research/papers/tome-technical-paper-plan.md; records/instrument_library/omega_exact_inflation_cb489.js"
     }
   ]
 }
