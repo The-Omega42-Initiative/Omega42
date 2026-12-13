@@ -4366,6 +4366,15 @@
       "claim": "Exact PenTOME model-family falsification and optimal one-lie active inquiry on 102 and 233 hypotheses",
       "note": "Local 16014 fixed-bank and 1224/3029 adaptive scenarios executed; consolidated source and draft 0.4 filed. Claude requested to independently replay both optima, verify proof, test omitted models and matched-menu baseline; inventory, CI and integration pending. Ledger registered after execution, before source filing.",
       "evidence": "records/instrument_library/pentome_model_audit.py; research/papers/tome-technical/chapter-pentome.md; research/papers/tome-technical-paper-plan.md"
+    },
+    {
+      "id": "CB-495",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Unknown subdivision parameter reconstruction and digital-root diagnostic",
+      "note": "Reserved before executable tests; independent review pending.",
+      "evidence": "records/instrument_library/pentome_parameter_cb495.py"
     }
   ]
 }
