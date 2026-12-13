@@ -4249,6 +4249,15 @@
       "claim": "First-hand TOME candidate navigation: optimal seven fixed observations for one-error cubic residual identification modulo nine",
       "note": "41553 clean/corrupted transcripts executed; independent replay, proof and integration review pending; no comparative efficacy claim.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb481_robust_cubic_discovery.md"
+    },
+    {
+      "id": "CB-482",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Adversarial two-error failure census and optimal eight-point correction-plus-detection repair",
+      "note": "42 false accepts per law outside one-error contract; eight-point repair executed; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb482_uncertainty_stress.md"
     }
   ]
 }
