@@ -4204,6 +4204,15 @@
       "claim": "Affine model geometry and depth-dependent polynomial function equivalence",
       "note": "Originator approved continuation; executed geometry and factorial checks; independent review and canonical operation comparison pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb476_model_equivalence.md"
+    },
+    {
+      "id": "CB-477",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Architecture of Discovery first research edition and exact modular doubling comparison",
+      "note": "Originator authorized preparation; manuscript ratification, independent verification and prior-art review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb477_architecture_of_discovery.md"
     }
   ]
 }
