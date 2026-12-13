@@ -3979,6 +3979,15 @@
       "claim": "Originator ratifies CB-450 Core improvement direction; develop reproducible semantic-preservation regression",
       "note": "Preserve frozen encoding and lexical signature; proposed contextual annotation and exact canonical wording subject to independent review and release.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb451_semantic_regression.md"
+    },
+    {
+      "id": "CB-452",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Participatory Observer: calibrated versus uncalibrated internal records, information and disturbance in reversible coupled Fibonacci model",
+      "note": "Originator approved exploration; compare B-07/B-18 and CB-344/400; candidate model-specific results, independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb452_participatory_observer.md"
     }
   ]
 }
