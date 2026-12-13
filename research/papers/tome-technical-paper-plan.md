@@ -70,3 +70,6 @@ Other chapter sources identified by repository tree, prior research continuity a
 
 ### Draft 0.3 update — CB-492/493
 The [PenTOME technical chapter](tome-technical/chapter-pentome.md) extends T08, T10–T14, T19 and T21 with exact uncertainty navigation, compressed address intervals, active inquiry, single-error correction, boundary ambiguity and numerical cancellation controls. Executable sources: `records/instrument_library/pentome_uncertainty.py` and `records/instrument_library/pentome_stress.py`. Independent verification and release integration remain pending; this is not a completed technical manuscript.
+
+### Draft 0.4 update — CB-494
+The PenTOME chapter now records finite model-family falsification, observational aliases, and optimal one-lie adaptive inquiry at 102 and 233 hypotheses, with mathematical lower bounds and executable replay. See `records/instrument_library/pentome_model_audit.py`. Independent verification, coverage and release integration pending.
