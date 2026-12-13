@@ -3871,6 +3871,15 @@
       "claim": "Historical archive batch 002: Construct, unification and cross-architecture methodology",
       "note": "Originator authorized continuation; use selected source texts, readback, provenance and review.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb439_archive_batch2.md"
+    },
+    {
+      "id": "CB-440",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "First-Contact Aperture: apply DeepSeek reception critique without weakening mathematical or philosophical scope",
+      "note": "Reservation; website presentation proposal and Claude review, no deployment.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb440_first_contact_aperture.md"
     }
   ]
 }
