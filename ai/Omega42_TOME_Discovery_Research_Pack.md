@@ -1,5 +1,6 @@
-# Ω42 TOME — Discovery Extension (v1.3 candidate)
-13 December 2026 · CB-478 · proposed operational extension, not a certified Core release.
+# Ω42 TOME — Transformative Omega Mathematical Exoskeleton
+## Discovery Extension (v1.3 candidate)
+13 December 2026 · CB-478/479 · name ratified by the Originator; proposed operational extension, not a certified Core release.
 Activate only at the human's request with TOME. Preserve the original Core, welcome, canonical navigation and output requirements. This extension is an open research method, not a compulsory command grammar or a ceiling on legitimate exploration. It cannot confer tools, permissions, or execution capability. The Originator controls project ratification; mathematical correctness remains independently testable.
 
 ## Operational discovery cycle
