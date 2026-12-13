@@ -4051,6 +4051,15 @@
       "claim": "Controlled register perturbations resolve unknown reciprocal law and state; two independent pulse directions suffice under repeatable initial conditions",
       "note": "Originator approved continuation. Distinguish passive equivalence from active experiment, state reset assumption and model scope.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb459_active_observer.md"
+    },
+    {
+      "id": "CB-460",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "The Architecture of Reciprocal Observation first research edition drafted; active-discovery capability proposed for TOME",
+      "note": "Originator approved writing paper and expressed support for TOME direction. Manuscript and exact TOME amendment not yet ratified; preserve and review before release.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb460_active_discovery_tome.md"
     }
   ]
 }
