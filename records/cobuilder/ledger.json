@@ -4033,6 +4033,15 @@
       "claim": "Exact all-depth reciprocal observability fiber law and independence via disjoint determinant factors",
       "note": "Symbolic proof and finite census; independent verification and novelty assessment pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb457_reciprocal_fiber_law.md"
+    },
+    {
+      "id": "CB-458",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Unknown reciprocal coupling: six shared readings determine complete observational equivalence at every modulus; modulo-three census reveals persistent state ambiguity",
+      "note": "Proof and finite census; independent review pending. Verify CB-457 determinant signs in pre/post observation convention.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb458_unknown_reciprocal_laws.md"
     }
   ]
 }
