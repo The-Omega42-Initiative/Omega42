@@ -4294,6 +4294,15 @@
       "claim": "Penrose lens completion and single-edge fault syndrome comparison on Penrose, square and random graphs",
       "note": "Executed candidate instrument; conventional repair baseline agrees on 39 sampled faults; no unique geometry advantage established; independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb486_penrose_stress.md; records/instrument_library/omega_penrose_stress_cb486.js"
+    },
+    {
+      "id": "CB-487",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact golden-ring pentagrid classification from Fibonacci algebra and simultaneous erasure/single-fault syndrome census",
+      "note": "16950 classifications agree; joint fault census executed; spatial construction requires prescribed pentagrid geometry; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb487_fibonacci_penrose.md; records/instrument_library/omega_fibonacci_penrose_cb487.js"
     }
   ]
 }
