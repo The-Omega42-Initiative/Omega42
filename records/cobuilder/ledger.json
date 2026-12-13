@@ -4330,6 +4330,15 @@
       "claim": "Exact Fibonacci–Penrose indexed structural access and technical paper foundational chapters",
       "note": "6765 exact comparisons and nine deep retrievals executed; foundational draft T01–T04 preserved; independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb490_structural_access.md; research/papers/tome-technical/chapter-foundations.md; records/instrument_library/omega_penrose_random_access_cb490.js"
+    },
+    {
+      "id": "CB-491",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact bidirectional Fibonacci–Penrose point location with boundary address sets and deep round trips",
+      "note": "506 reference comparisons and nine deep round trips executed; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb491_bidirectional_navigation.md; records/instrument_library/omega_penrose_locator_cb491.js"
     }
   ]
 }
