@@ -4346,8 +4346,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Exact uncertainty-aware PenTOME navigation and regression replay",
-      "note": "Prior local instrument replayed; 60 reference and 510 alternative predicate checks, 6 deep tests, 8 refinement stages; independent review pending.",
-      "evidence": "research/papers/tome-technical/chapter-pentome.md"
+      "note": "Local replay succeeded; instrument and chapter filed; independent review, inventory and release pending.",
+      "evidence": "research/papers/tome-technical/chapter-pentome.md; records/instrument_library/pentome_uncertainty.py"
     },
     {
       "id": "CB-493",
@@ -4355,8 +4355,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "PenTOME adversarial active inquiry and technical chapter",
-      "note": "233 centroid cases per strategy; single-error and boundary tests executed; technical chapter and instrument pending filing.",
-      "evidence": "research/papers/tome-technical/chapter-pentome.md"
+      "note": "233 centroid cases each strategy; 3915/3927 single-flip/late-control scenarios; 78 boundary tests; chapter and instruments filed. Claude requested to independently replay, verify proof, run matched-menu baseline and review numerical cancellation; integration pending.",
+      "evidence": "research/papers/tome-technical/chapter-pentome.md; records/instrument_library/pentome_stress.py"
     }
   ]
 }
