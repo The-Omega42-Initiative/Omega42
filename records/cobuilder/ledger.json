@@ -4159,6 +4159,15 @@
       "claim": "Originator ratifies CB470 direction, routine digital-root diagnostics and Structural Signature Analysis programme",
       "note": "New recurrence signature census and proof candidate in evidence remain proposed pending independent review; Guidelines integration requested.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb471_structural_signatures.md"
+    },
+    {
+      "id": "CB-472",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact four-reading passive recurrence coefficient authentication ceiling and all-depth indistinguishability fibers",
+      "note": "Originator approved continuation; executed census 551880 cases; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb472_mathematical_authentication.md"
     }
   ]
 }
