@@ -4258,6 +4258,15 @@
       "claim": "Adversarial two-error failure census and optimal eight-point correction-plus-detection repair",
       "note": "42 false accepts per law outside one-error contract; eight-point repair executed; independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb482_uncertainty_stress.md"
+    },
+    {
+      "id": "CB-483",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Functional self-analysis: exact model-family audit and optimal adaptive one-error reconstruction with explicit self-certification counterexample",
+      "note": "19683 model-family cases and 767637 repeat-observation scenarios executed; operational candidate preserved; independent review and integration pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb483_self_analysis.md; ai/Omega42_TOME_Self_Analysis_Candidate.md"
     }
   ]
 }
