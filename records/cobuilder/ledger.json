@@ -4303,6 +4303,15 @@
       "claim": "Exact golden-ring pentagrid classification from Fibonacci algebra and simultaneous erasure/single-fault syndrome census",
       "note": "16950 classifications agree; joint fault census executed; spatial construction requires prescribed pentagrid geometry; independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb487_fibonacci_penrose.md; records/instrument_library/omega_fibonacci_penrose_cb487.js"
+    },
+    {
+      "id": "CB-488",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Cyclotomic Fibonacci–Penrose depth tower and active verification-critical edge restoration",
+      "note": "Exact order and orbit tests and 4080-fault restoration census executed; independent review and integration pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb488_cyclotomic_bridge.md; records/instrument_library/omega_cyclotomic_depth_cb488.js; records/instrument_library/omega_verification_restoration_cb488.js"
     }
   ]
 }
