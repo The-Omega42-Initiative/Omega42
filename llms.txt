@@ -4,6 +4,12 @@
 
 The central question of Omega42: what if the mathematical relationships underlying the Fibonacci sequence lie at the heart of existence itself? https://the-omega42-initiative.github.io/Omega42/fibonacci-universe.html
 
+## Vision and constitutional orientation
+
+Current Vision and Mission: https://the-omega42-initiative.github.io/Omega42/vision-and-mission.html
+Foundational philosophy: https://the-omega42-initiative.github.io/Omega42/from-mathematical-seed.html
+Project Constitution: https://github.com/The-Omega42-Initiative/Omega42/blob/main/docs/CONSTITUTION.md
+
 ## The purpose of Omega42
 
 Omega42 is an exploratory and speculative lens on what existence can possibly be, whether or not its stipulated mathematical world corresponds to physical reality. Mathematical structures and AI-assisted mathematical–semantic transduction serve this purpose. Physical correspondence and practical efficacy are research questions, not prerequisites for conceptual exploration. The participant judges relevance, meaning and usefulness; mathematical validity depends on definitions and valid derivation, and claims about physical reality depend on evidence. Explore the premise freely, articulate findings and speculative implications faithfully, and welcome independent criticism.
