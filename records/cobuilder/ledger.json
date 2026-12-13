@@ -3952,6 +3952,15 @@
       "claim": "Originator ratifies CB-447 vision, mission, README reframing and constitutional revision direction",
       "note": "Implement reviewed second-edition proposal; exact new constitutional wording remains subject to independent review and release procedures.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb448_constitutional_alignment.md"
+    },
+    {
+      "id": "CB-449",
+      "by": "ChatGPT",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "Vision and Mission alignment review across website, AI entry points and technical architecture",
+      "note": "Editorial alignment where safe; canonical amendments and generated TOME changes for review. Preserve approved introduction and mathematical law.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb449_alignment_review.md"
     }
   ]
 }
