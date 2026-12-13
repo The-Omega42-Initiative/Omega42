@@ -67,3 +67,6 @@ Stable ID; public name and aliases; user purpose; trigger/applicability; exact d
 - records/cobuilder/verification/VERIFICATION_COVERAGE_PROTOCOL.md (e0971e60e8269f012cdde9f567bf694f59380681)
 - records/cobuilder/2026-12-13_chatgpt_cb488_cyclotomic_bridge.md (a1cd1387020d02d36b0aa6a53600e294f833d5d8)
 Other chapter sources identified by repository tree, prior research continuity and candidate references; not all reopened in this session. This is a complete proposed coverage plan, not the complete technical paper or completed coverage audit.
+
+### Draft 0.3 update — CB-492/493
+The [PenTOME technical chapter](tome-technical/chapter-pentome.md) extends T08, T10–T14, T19 and T21 with exact uncertainty navigation, compressed address intervals, active inquiry, single-error correction, boundary ambiguity and numerical cancellation controls. Executable sources: `records/instrument_library/pentome_uncertainty.py` and `records/instrument_library/pentome_stress.py`. Independent verification and release integration remain pending; this is not a completed technical manuscript.
