@@ -4105,6 +4105,15 @@
       "claim": "Architecture of Representation first research edition preserved; all-depth determinant census and projective coding correspondence",
       "note": "Originator authorized preparation; standalone regression passed; independent proof review, novelty comparison and manuscript ratification pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb465_representation_paper.md"
+    },
+    {
+      "id": "CB-466",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Geometry of Questions: target-specific synergy census and exact binary equality minimax bound",
+      "note": "Originator approved exploration; independent verification pending; compare CB380 and prior art.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb466_geometry_questions.md"
     }
   ]
 }
