@@ -4364,8 +4364,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Exact PenTOME model-family falsification and optimal one-lie active inquiry on 102 and 233 hypotheses",
-      "note": "Executed 16014 fixed-bank scenarios and 1224/3029 adaptive cases; filing in progress; independent verification pending.",
-      "evidence": "records/instrument_library/pentome_model_audit.py; records/instrument_library/pentome_233_weighted.py; research/papers/tome-technical/chapter-pentome.md"
+      "note": "Local 16014 fixed-bank and 1224/3029 adaptive scenarios executed; consolidated source and draft 0.4 filed. Claude requested to independently replay both optima, verify proof, test omitted models and matched-menu baseline; inventory, CI and integration pending. Ledger registered after execution, before source filing.",
+      "evidence": "records/instrument_library/pentome_model_audit.py; research/papers/tome-technical/chapter-pentome.md; research/papers/tome-technical-paper-plan.md"
     }
   ]
 }
