@@ -4177,6 +4177,15 @@
       "claim": "Minimal selective unit intervention guarantees concealed recurrence coefficient authentication at all depths",
       "note": "Originator approved continuation; executed 551880 cases; independent verification pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb473_minimal_intervention.md"
+    },
+    {
+      "id": "CB-474",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Two-parameter reversible recurrence authentication with optimal selective unit intervention",
+      "note": "Originator approved continuation; 29056536 cases executed; independent proof review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb474_two_parameter_authentication.md"
     }
   ]
 }
