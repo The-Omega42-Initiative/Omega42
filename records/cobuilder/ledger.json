@@ -3943,6 +3943,15 @@
       "claim": "Examine ratified Human Condition paper as philosophical foundation for current Vision and Mission, README framing and revision of existing Constitution",
       "note": "Existing docs/CONSTITUTION.md already canonical; preserve historical docs/VISION.md, governance reserve and amendment procedures. No canonical changes authorized yet.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb447_vision_mission_constitution.md"
+    },
+    {
+      "id": "CB-448",
+      "by": "ChatGPT",
+      "kind": "ratification",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies CB-447 vision, mission, README reframing and constitutional revision direction",
+      "note": "Implement reviewed second-edition proposal; exact new constitutional wording remains subject to independent review and release procedures.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb448_constitutional_alignment.md"
     }
   ]
 }
