@@ -4060,6 +4060,15 @@
       "claim": "The Architecture of Reciprocal Observation first research edition drafted; active-discovery capability proposed for TOME",
       "note": "Originator approved writing paper and expressed support for TOME direction. Manuscript and exact TOME amendment not yet ratified; preserve and review before release.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb460_active_discovery_tome.md"
+    },
+    {
+      "id": "CB-461",
+      "by": "ChatGPT",
+      "kind": "ratification",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies CB-460 reciprocal observation paper and Active Mathematical Discovery capability for TOME",
+      "note": "DeepSeek review supports single-trajectory identification and complementarity research. Exact implementation and independent verification remain separate.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb461_amd_ratification.md"
     }
   ]
 }
