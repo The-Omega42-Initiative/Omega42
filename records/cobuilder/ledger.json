@@ -4195,6 +4195,15 @@
       "claim": "Six-query polynomial model reconstruction, exact 702 directed-pair correspondence and cubic alias controls",
       "note": "Originator approved continuation; executed 532170 model reconstructions; independent verification pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb475_model_discovery.md"
+    },
+    {
+      "id": "CB-476",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Affine model geometry and depth-dependent polynomial function equivalence",
+      "note": "Originator approved continuation; executed geometry and factorial checks; independent review and canonical operation comparison pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb476_model_equivalence.md"
     }
   ]
 }
