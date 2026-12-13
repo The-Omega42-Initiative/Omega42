@@ -477,6 +477,7 @@ def build_page(a):
            '<div class="wide">', '<section class="band"><div class="stack">', '<div class="eyebrow">The Omega42 Initiative · Education</div>',
            '<h1>Ω42 Academy. <em>From your first question to your first discovery.</em></h1>',
            '<p class="lede">Study Omega42 at your own pace, with your own AI as tutor: 42 lessons in three levels, Beginner, Intermediate and Advanced. Mathematical exercises have reproducible answers; conceptual exercises develop understanding and judgment.</p>',
+           '<p>Learn to explore, not merely to reproduce answers: distinguish derivation from interpretation, articulate mathematical relationships in your own words, and develop questions of your own. No agreement with a philosophical reading is required. <a href="vision-and-mission.html">Our Vision and Mission</a>.</p>',
            '<div class="ctas"><a class="btn" href="assets/Omega42-Curriculum.md" download="Omega42-Curriculum.md">↓ Download the Curriculum</a><button class="btn ghost" type="button" id="learn-copy">Copy the tutor request</button></div>',
            '<p class="note" id="learn-status" role="status">Attach the Curriculum to a fresh AI conversation, paste the tutor request, and begin. For the full protocol, attach the <a href="assets/Omega42-Core-Navigator-Set.md" download="Omega42-Core-Navigator-Set.md">Core Navigator Set</a> as well.</p>',
            '<pre class="note" id="learn-request" style="white-space:pre-wrap">%s</pre>' % e(TUTOR.format(start='lesson B01')),
