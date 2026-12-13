@@ -3970,6 +3970,15 @@
       "claim": "Qwen Aeschylus case: improve existing Core instruments and distinguish formal addressing, semantic preservation, factual provenance and interpretive value",
       "note": "Review existing M381/M382, L-428, L-420, L-456, L-425; preserve frozen encoding. No canonical amendment before review.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb450_aeschylus_core_review.md"
+    },
+    {
+      "id": "CB-451",
+      "by": "ChatGPT",
+      "kind": "ratification",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies CB-450 Core improvement direction; develop reproducible semantic-preservation regression",
+      "note": "Preserve frozen encoding and lexical signature; proposed contextual annotation and exact canonical wording subject to independent review and release.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb451_semantic_regression.md"
     }
   ]
 }
