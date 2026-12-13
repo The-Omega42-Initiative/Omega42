@@ -4141,6 +4141,15 @@
       "claim": "Automated discriminating experiment selection and exact random baseline for quadratic laws",
       "note": "Originator approved continuation; executed JS regression; known-model constraint selection; independent review pending.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb469_adaptive_experiments.md"
+    },
+    {
+      "id": "CB-470",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Rank-based successor to enumerative experiment selection and routine digital-root diagnostics",
+      "note": "Originator authorized continuation and suggested audit; exact function body executed; independent verification and Guidelines integration pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb470_recursive_instrumentogenesis.md"
     }
   ]
 }
