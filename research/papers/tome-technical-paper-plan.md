@@ -76,3 +76,6 @@ The PenTOME chapter now records finite model-family falsification, observational
 
 ### Draft 0.5 update — CB-495
 The PenTOME chapter extends T08/T12/T14/T15 with unknown stationary ratio identification, global and local law-deviation controls, exact area-observation aliases, addressed discrimination, and two contrasting digital-root population signatures. Acute Fibonacci count index corrected to F_(2n+1); numeric results unchanged. Independent review and broader documentation reconciliation pending.
+
+### Draft 0.6 update — CB-496
+Added sparse local law localization, cancellation counterexample, nonnegative residual repair and matched binary comparator to the PenTOME chapter. See [capability and expansion register](tome-technical/pentome-capability-register.md). Independent qualification pending.
