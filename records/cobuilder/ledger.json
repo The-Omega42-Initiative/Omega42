@@ -4382,8 +4382,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Local law localization via hierarchical signed residual queries and capability register",
-      "note": "Reserved before execution.",
-      "evidence": "records/instrument_library/pentome_local_law_cb496.py"
+      "note": "Executed local Python: 932 single deviations, 27028 opposing pairs (signed fails all, squared repairs all), 80 seeded depth100 configurations with 860 anomaly instances; matched binary comparator wins worst-case query counts. Capability register and manuscript draft 0.6 filed. Claude requested to independently replay, review oracle contract, check bounds and propose noisy unknown-baseline qualification. Inventory, CI and release pending.",
+      "evidence": "records/instrument_library/pentome_local_law_cb496.py; research/papers/tome-technical/chapter-pentome.md; research/papers/tome-technical/pentome-capability-register.md; research/papers/tome-technical-paper-plan.md"
     }
   ]
 }
