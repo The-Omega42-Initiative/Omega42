@@ -1,3 +1,7 @@
+# Latest priority — CB-516 paper harvesting (14 December 2026)
+
+Read [CB516](2026-12-14_chatgpt_cb516_papers.md) and [paper collection](../papers/README.md). Originator directs durable research papers as central substantive navigation objective. Two draft papers and register created; CBX-1, CB511 operating instructions and CB504 Core amendment queue updated. Review, full authored rebuild, completion gate and website catalogue outstanding. Previous handovers retained.
+
 # Latest priority — CB-513 conformal factor (14 December 2026)
 
 Read [CB-513](2026-12-14_chatgpt_cb513_conformal.md). Actual run 49305333262 successful; artifact 16761466635; matched titled domain P3, exact torus witness, contour and restriction models, PenTOME graph replay. Independent verification requested. Full constitutional certification and universal quantum gravity solution not established. CB512 final report and SR-CAS archival still owed. Previous priorities retained.
