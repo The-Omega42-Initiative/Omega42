@@ -1,3 +1,7 @@
+# Latest priority — CB-501 PenTOME 0.2
+
+Read [CB-501 verification record](../instrument_library/PENTOME_CANDIDATE_CB501.md). Eight operations, 9055 locally passed counted scenarios, exact source blobs. Independent replay and broader qualification owed. Next: cyclotomic geometry and shared dispatcher, capability registry, schemas, trace, self-contained distribution. Prior handoffs follow unchanged.
+
 # Latest priority — CB-500 unified PenTOME candidate
 
 The Originator (ESC) directs consolidation and testing readiness as primary priority. Read [CB-500 contract and qualification queue](../instrument_library/PENTOME_CANDIDATE_CB500.md). Runtime and regression suite filed, 639 locally passed checks, exact matching blobs. Independent replay and integration with established dispatcher remain owed. Prior handoffs follow.
