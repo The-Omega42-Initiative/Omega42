@@ -4591,6 +4591,15 @@
       "claim": "Hoffman interface comparison, task utility and temporal observation",
       "note": "Local enumeration k=1..4, analytic witnesses, paper P0004 and Claude review request preserved; no canonical novelty or independent review.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb519_hoffman.md"
+    },
+    {
+      "id": "CB-520",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Kastrup comparative paper: affine individuation, invariant appearance and restricted reversible coupling",
+      "note": "Local census k=1..4; all 81 affine interventions; 6561 bijective coupled outputs; nine transcript fibers of nine; exact affine conjugacy proof. P0005 preserved; independent verification requested. No canonical novelty, formal SR-CAS or consciousness proof.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb520_kastrup.md"
     }
   ]
 }
