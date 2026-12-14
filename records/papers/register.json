@@ -48,6 +48,19 @@
       ],
       "ratification": null,
       "public_release": false
+    },
+    {
+      "id": "OMEGA42-P0005",
+      "title": "The One and the Many",
+      "subtitle": "Bernardo Kastrup's Analytic Idealism and the Mathematical Architecture of Individuation within Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0005.md",
+      "sources": [
+        "CB-520"
+      ],
+      "ratification": null,
+      "public_release": false
     }
   ]
 }
