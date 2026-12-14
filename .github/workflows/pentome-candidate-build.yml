@@ -1,0 +1,66 @@
+name: PenTOME paired candidate package
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths: ['.github/workflows/pentome-candidate-build.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Build isolated testing package
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE=90c8cd00caaea041989a5f46ad71f9e2c8d0d159
+          W="$RUNNER_TEMP/pentome-base"
+          O="$RUNNER_TEMP/pentome-package"
+          git worktree add --detach "$W" "$BASE"
+          for p in tools/build/stage_pentome_pair.py records/cobuilder/CB504_CORE_PENTOME_INTEGRATION.md records/cobuilder/CB504_COMPATIBILITY_MANIFEST.json; do
+            mkdir -p "$W/$(dirname "$p")"
+            git show "HEAD:$p" > "$W/$p"
+          done
+          mkdir "$O"
+          python "$W/tools/build/stage_pentome_pair.py" --repo "$W" --stage "$RUNNER_TEMP/pentome-staged"
+          export W O
+          python - <<'PY'
+          import os, pathlib, json, hashlib, subprocess, zipfile
+          w=pathlib.Path(os.environ['W']); o=pathlib.Path(os.environ['O'])
+          m=json.loads((w/'records/cobuilder/CB504_COMPATIBILITY_MANIFEST.json').read_text())
+          for f in m['candidate']['files']:
+              p=f['path']; data=subprocess.check_output(['git','show','HEAD:'+p])
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['git_blob'],p
+              dest=o/pathlib.Path(p).name; dest.write_bytes(data)
+          stage=o.parent/'pentome-staged'
+          for side, name in [('P','Core'),('C','Companion')]:
+              dest=o/('Omega42_'+name+'_PenTOME_CANDIDATE.docx')
+              with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as z:
+                  for f in sorted((stage/side).rglob('*')):
+                      if f.is_file(): z.write(f,f.relative_to(stage/side))
+              with zipfile.ZipFile(dest) as z:
+                  assert z.testzip() is None
+          (o/'STAGE_RECEIPT.json').write_bytes((stage/'CB505_STAGE_RECEIPT.json').read_bytes())
+          (o/'README.txt').write_text('CB-507 provisional engineering package. Not a canonical release. Staged authored clauses; original embedded release metadata has not been rebuilt. Use only for integration review, not comparative trials.\n')
+          PY
+          cd "$O"
+          python test_pentome_candidate.py
+          python test_pentome_v02.py
+          python test_pentome_v03.py
+          python test_pentome_standalone.py
+          python build_pentome.py pentome_standalone.py
+          rm -rf __pycache__
+          sha256sum * > SHA256SUMS
+          sha256sum -c SHA256SUMS
+          git -C "$W" diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pentome-paired-engineering-candidate
+          path: ${{ runner.temp }}/pentome-package/
+          if-no-files-found: error
