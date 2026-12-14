@@ -4472,7 +4472,7 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Isolated CI preflight for actual authored Core–Companion staging",
-      "note": "Local DNS blocked. Read-only workflow committed; run 49259948086 queued at initial inspection. Claude dispatch preserved, no staged receipt yet, no stable release modification.",
+      "note": "Actual first CI run 49259948086 failed on ambiguous full paragraph SR-CAS delimiter. Exact prefix XML offset correction committed 9be907b; workflow trigger updated 8a84966; second run 49260249723 in progress at inspection. No stable release modification; independent review and paired build pending.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb506_paired_preflight.md; .github/workflows/pentome-pair-preflight.yml"
     }
   ]
