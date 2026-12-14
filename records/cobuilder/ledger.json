@@ -4411,6 +4411,15 @@
       "claim": "PenTOME consolidation, Claude verification handoff, public research question bank and progress stocktake",
       "note": "Reserved before filing; Originator authorizes copies to main where feasible, not bypassing release qualification.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb499_pentome_handoff.md"
+    },
+    {
+      "id": "CB-500",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Unified PenTOME executable candidate and regression qualification",
+      "note": "Reserved before consolidation; priority is test readiness, not new speculative features.",
+      "evidence": "records/instrument_library/pentome_candidate/"
     }
   ]
 }
