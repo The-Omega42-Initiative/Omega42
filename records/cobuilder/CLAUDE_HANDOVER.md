@@ -1,3 +1,7 @@
+# Latest priority — CB-511 operational qualification (14 December 2026)
+
+Read [CB-511](2026-12-14_chatgpt_cb511_performance.md) and [Navigator protocol](../instrument_library/PENTOME_NAVIGATOR_CB511.md). Six executed/replayed traces, enhanced CI run 49290065702 successful, artifact 16752136733. Deep sparse recovery 542 vs 552 reads; exact cross-representation agreement and unique/ambiguous graph repair controls. Open engineering challenge only, not formal comparative trial. CB510 pack budget failure remains; adaptive context, full rebuild and independent review next. Earlier handovers retained.
+
 # Latest priority — CB-510 constitutional trace and rendering (14 December 2026)
 
 Read [CB-510](2026-12-14_chatgpt_cb510_constitutional_integration.md). Four-mode candidate trace annex adapter and isolated authored-source rendering workflow committed. First run failed on canonical checker directory dependencies; corrected run [49269450611](https://github.com/The-Omega42-Initiative/Omega42/actions/runs/49269450611). Reconcile actual result before proceeding. Full release, independent verification, final runtime embedding and context qualification remain owed. CB509 and earlier handovers follow.
