@@ -1,3 +1,7 @@
+# Latest priority — CB-513 conformal factor (14 December 2026)
+
+Read [CB-513](2026-12-14_chatgpt_cb513_conformal.md). Actual run 49305333262 successful; artifact 16761466635; matched titled domain P3, exact torus witness, contour and restriction models, PenTOME graph replay. Independent verification requested. Full constitutional certification and universal quantum gravity solution not established. CB512 final report and SR-CAS archival still owed. Previous priorities retained.
+
 # Latest priority — CB-511 operational qualification (14 December 2026)
 
 Read [CB-511](2026-12-14_chatgpt_cb511_performance.md) and [Navigator protocol](../instrument_library/PENTOME_NAVIGATOR_CB511.md). Six executed/replayed traces, enhanced CI run 49290065702 successful, artifact 16752136733. Deep sparse recovery 542 vs 552 reads; exact cross-representation agreement and unique/ambiguous graph repair controls. Open engineering challenge only, not formal comparative trial. CB510 pack budget failure remains; adaptive context, full rebuild and independent review next. Earlier handovers retained.
