@@ -1,0 +1,65 @@
+name: PenTOME constitutional and AI edition preflight
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - '.github/workflows/pentome-constitutional-preflight.yml'
+      - 'records/instrument_library/pentome_format_cb510.py'
+      - 'records/instrument_library/test_pentome_format_cb510.py'
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Constitutional adapter test and authored-source AI rendering
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE=90c8cd00caaea041989a5f46ad71f9e2c8d0d159
+          D="$RUNNER_TEMP/adapter"
+          W="$RUNNER_TEMP/render-base"
+          mkdir "$D"
+          for n in omega_dispatch omega_observe omega_inquire omega_code omega_realize; do
+            git show "$BASE:records/instrument_library/${n}_cb400.js" > "$D/${n}_cb400.js"
+          done
+          for n in format_check output_id; do git show "$BASE:tools/$n.py" > "$D/$n.py"; done
+          for n in pentome_candidate pentome_candidate_v02 pentome_candidate_v03 pentome_cyclotomic pentome_unified_cb508 pentome_trace_cb509 pentome_format_cb510 test_pentome_format_cb510; do
+            cp "records/instrument_library/$n.py" "$D/"
+          done
+          (cd "$D"; python test_pentome_format_cb510.py)
+          git worktree add --detach "$W" "$BASE"
+          for p in tools/build/stage_pentome_pair.py records/cobuilder/CB504_CORE_PENTOME_INTEGRATION.md records/cobuilder/CB504_COMPATIBILITY_MANIFEST.json; do
+            mkdir -p "$W/$(dirname "$p")"
+            git show "HEAD:$p" > "$W/$p"
+          done
+          python "$W/tools/build/stage_pentome_pair.py" --repo "$W" --stage "$RUNNER_TEMP/staged"
+          export W
+          python - <<'PY'
+          import os,pathlib,zipfile
+          w=pathlib.Path(os.environ['W'])
+          for side,stem in [('P','Core_Specification'),('C','Companion_Document')]:
+              source=w.parent/'staged'/side
+              dest=w/'docs'/('Omega42_'+stem+'_V335_Rev451_STABLE.docx')
+              with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as z:
+                  for p in sorted(source.rglob('*')):
+                      if p.is_file(): z.write(p,p.relative_to(source))
+          PY
+          cd "$W"
+          python tools/ai_edition.py --build
+          python tools/companion_compact.py --build
+          python tools/ai_edition.py --positions
+          python tools/ai_edition.py --check
+          python tools/companion_compact.py --check
+          python tools/build/navigator_downloads.py
+          python tools/build/navigator_downloads.py --check
+          python - <<'PY'
+          from pathlib import Path
+          for p in [Path('ai/Omega42_Navigator_Pack.md'),Path('site/assets/omega42-tome-navigator.md'),Path('site/assets/Omega42-TOME-Navigator-Set.md')]:
+              print('ESTIMATED_TOKENS',p,(len(p.read_text())+3)//4)
+          PY
