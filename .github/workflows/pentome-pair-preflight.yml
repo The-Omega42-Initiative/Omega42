@@ -4,6 +4,7 @@ on:
     branches: [cobuilder/mailbox-2]
     paths:
       - '.github/workflows/pentome-pair-preflight.yml'
+      - 'tools/build/stage_pentome_pair.py'
   workflow_dispatch:
 permissions:
   contents: read
