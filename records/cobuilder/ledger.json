@@ -4456,6 +4456,15 @@
       "claim": "Coordinated Core–Companion–PenTOME constitutional integration candidate",
       "note": "Authored six Core insertion provisions and Companion preamble additions, pinned 26 base/candidate blobs in release manifest. Selected main Core, Companion, Constitution, CB400 dispatcher and official build kit inspected. Draft only: no DOCX amendment, build, checker changes, full clause audit or release qualification. Claude requested actual authored-source application and independent verification.",
       "evidence": "records/cobuilder/CB504_CORE_PENTOME_INTEGRATION.md; records/cobuilder/CB504_COMPATIBILITY_MANIFEST.json"
+    },
+    {
+      "id": "CB-505",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Executable authored-document amendment and paired release preflight",
+      "note": "Reserved before work.",
+      "evidence": "records/cobuilder/CB505_PAIRED_BUILD.md"
     }
   ]
 }
