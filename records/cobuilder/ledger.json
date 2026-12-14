@@ -4600,6 +4600,15 @@
       "claim": "Kastrup comparative paper: affine individuation, invariant appearance and restricted reversible coupling",
       "note": "Local census k=1..4; all 81 affine interventions; 6561 bijective coupled outputs; nine transcript fibers of nine; exact affine conjugacy proof. P0005 preserved; independent verification requested. No canonical novelty, formal SR-CAS or consciousness proof.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb520_kastrup.md"
+    },
+    {
+      "id": "CB-521",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Pribram comparative spectral representation and dynamic Fourier accessibility",
+      "note": "Local NumPy and modular census executed; candidate P0006; prior CB518 overlap noted. Independent review requested, paper not yet drafted.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb521_pribram.md"
     }
   ]
 }
