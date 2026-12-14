@@ -4492,6 +4492,15 @@
       "claim": "Unified engineering package verified and common runtime interface qualification",
       "note": "Engineering package run 49261028633 successful. Begin shared CB400/PenTOME routing and receipt validation; independent review and canonical rebuild pending. Interface 8198029 and preflight dae7a8f committed; run 49261781359: [{\"status\":\"completed\",\"conclusion\":\"success\"}]. Living handover updated a4f9b587; not a canonical release.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb508_unified_interface.md"
+    },
+    {
+      "id": "CB-509",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Replayable mathematical trace and integrity verification",
+      "note": "Reserved; implementation and tests pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb509_trace.md"
     }
   ]
 }
