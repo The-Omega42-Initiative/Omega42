@@ -4436,8 +4436,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Cyclotomic kernel and self-describing PenTOME interface",
-      "note": "Reserved before work; qualification pending",
-      "evidence": "records/instrument_library/pentome_cyclotomic.py"
+      "note": "Ten mathematical operations plus registry; 2726 new and 11781 cumulative locally passed counted cases. Exact blob match for new and inherited runtime/test files. Claude requested independent replay, full coverage audit, strict schemas, trace and dispatcher integration. Not trial-qualified.",
+      "evidence": "records/instrument_library/pentome_cyclotomic.py; records/instrument_library/pentome_candidate_v03.py; records/instrument_library/test_pentome_v03.py; records/instrument_library/PENTOME_CANDIDATE_CB502.md"
     }
   ]
 }
