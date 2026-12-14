@@ -1,0 +1,29 @@
+{
+  "schema": "omega42.papers/0.1",
+  "papers": [
+    {
+      "id": "OMEGA42-P0001",
+      "title": "Landau damping and observation accessibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0001.md",
+      "sources": [
+        "CB-512"
+      ],
+      "ratification": null,
+      "public_release": false
+    },
+    {
+      "id": "OMEGA42-P0002",
+      "title": "Conformal instability and admissible contours",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0002.md",
+      "sources": [
+        "CB-513"
+      ],
+      "ratification": null,
+      "public_release": false
+    }
+  ]
+}
