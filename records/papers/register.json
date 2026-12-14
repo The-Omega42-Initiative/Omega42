@@ -36,6 +36,18 @@
       ],
       "ratification": null,
       "public_release": false
+    },
+    {
+      "id": "OMEGA42-P0004",
+      "title": "Beyond the Interface",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0004.md",
+      "sources": [
+        "CB-519"
+      ],
+      "ratification": null,
+      "public_release": false
     }
   ]
 }
