@@ -1,3 +1,7 @@
+# Latest priority — CB-505 authored pair staging
+
+Read [CB-505 binary preflight and execution instructions](CB505_PAIRED_BUILD.md). All eight anchors verified in actual pinned DOCX XML; [staging script](../../tools/build/stage_pentome_pair.py) passes four synthetic controls. Execute in clean pinned main build worktree with CB504 record/manifest and script; inspect staged P/C, reconcile identifiers, dispatcher, trace and checkers, rebuild and qualify matched release. Actual DOCX amendment/full build not executed here due local binary transfer constraint. Prior handoffs follow unchanged.
+
 # Latest priority — CB-504 coordinated Core–Companion–PenTOME release
 
 The Originator (ESC) directs one matched release before formal testing. Read [authored candidate clauses](CB504_CORE_PENTOME_INTEGRATION.md) and [compatibility manifest](CB504_COMPATIBILITY_MANIFEST.json). Apply approved wording to authored DOCX sources through the existing build kit, reconcile current law IDs and dispatcher, preserve approved introductions and canonical Steps 0–16, freeze and review forms. Rebuild both documents, AI editions and downloads; enforce 120000-token pack budget and dependency closure. Independently verify and first-contact test before comparative trial. Draft only; no canonical source amended or release built yet. Prior handoffs follow.
