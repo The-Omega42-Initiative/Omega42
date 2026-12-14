@@ -1,3 +1,7 @@
+# Latest priority — CB-508 unified PenTOME engineering edition (14 December 2026)
+
+Read [CB-508](2026-12-14_chatgpt_cb508_unified_interface.md) first. CB506 actual staging passed; CB507 corrected engineering package run [49261028633](https://github.com/The-Omega42-Initiative/Omega42/actions/runs/49261028633) succeeded, artifact 16737353626. Core and Companion staged with 12081 original parsed paragraphs preserved, ten added; 19 package checksums passed. Package is provisional, not canonical or formal-trial ready. Common interface CB508 committed, CI status in record. Next: reconcile receipt and independent review, integrate trace and full authored build, embeddings, AI editions, context budget and first-contact qualification. Historical handovers below retained, superseded on current status.
+
 # Latest priority — CB-505 authored pair staging
 
 Read [CB-505 binary preflight and execution instructions](CB505_PAIRED_BUILD.md). All eight anchors verified in actual pinned DOCX XML; [staging script](../../tools/build/stage_pentome_pair.py) passes four synthetic controls. Execute in clean pinned main build worktree with CB504 record/manifest and script; inspect staged P/C, reconcile identifiers, dispatcher, trace and checkers, rebuild and qualify matched release. Actual DOCX amendment/full build not executed here due local binary transfer constraint. Prior handoffs follow unchanged.
