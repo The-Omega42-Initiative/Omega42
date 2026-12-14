@@ -1,0 +1,37 @@
+name: PenTOME paired source preflight
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - '.github/workflows/pentome-pair-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Stage pinned authored sources without modifying stable release
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE=90c8cd00caaea041989a5f46ad71f9e2c8d0d159
+          git worktree add --detach "$RUNNER_TEMP/pentome-base" "$BASE"
+          for p in tools/build/stage_pentome_pair.py records/cobuilder/CB504_CORE_PENTOME_INTEGRATION.md records/cobuilder/CB504_COMPATIBILITY_MANIFEST.json; do
+            mkdir -p "$RUNNER_TEMP/pentome-base/$(dirname "$p")"
+            git show "HEAD:$p" > "$RUNNER_TEMP/pentome-base/$p"
+          done
+          cd "$RUNNER_TEMP/pentome-base"
+          python tools/build/stage_pentome_pair.py --repo . --stage "$RUNNER_TEMP/pentome-staged"
+          cat "$RUNNER_TEMP/pentome-staged/CB505_STAGE_RECEIPT.json"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pentome-pair-stage-receipt
+          path: ${{ runner.temp }}/pentome-staged/CB505_STAGE_RECEIPT.json
+          if-no-files-found: error
