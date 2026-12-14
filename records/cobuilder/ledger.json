@@ -4427,8 +4427,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "PenTOME weighted inquiry and graph coherence consolidation",
-      "note": "Reserved before development; independent qualification pending",
-      "evidence": "records/instrument_library/pentome_candidate_v02.py"
+      "note": "Eight-operation candidate, 9055 locally passed counted cases: 639 inherited, 4253 weighted, 4160 graph, 3 malformed. Exact runtime and test blob matches. Claude requested replay and expanded validation; not trial-qualified.",
+      "evidence": "records/instrument_library/pentome_candidate_v02.py; records/instrument_library/test_pentome_v02.py; records/instrument_library/PENTOME_CANDIDATE_CB501.md"
     }
   ]
 }
