@@ -4528,6 +4528,15 @@
       "claim": "PenTOME Landau damping structural investigation and observation-resolution diagnostic",
       "note": "Actual CI 49296046149 succeeded; record and canonical substrate witness pending.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb512_landau.md"
+    },
+    {
+      "id": "CB-513",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Conformal instability, constrained integration and contour witness",
+      "note": "Reserved; actual execution pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb513_conformal.md"
     }
   ]
 }
