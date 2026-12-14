@@ -1,3 +1,7 @@
+# Latest priority — CB-520 comparative consciousness research (14 December 2026)
+
+Read [CB520](2026-12-14_chatgpt_cb520_kastrup.md), [P0005](../papers/drafts/OMEGA42-P0005.md) and its executable census. Kastrup comparative model, orbit counts, complete affine boundary census, affine conjugacy, reversible coupling and invariant appearance preserved. Independent verification and overlap audit requested. P0003/P0004/P0005 are research drafts, not official website papers; proposed unified mathematical Aperture programme awaits separate examination. Prior website and PenTOME engineering priorities retained.
+
 # Latest priority — CB-517 public-first website (14 December 2026)
 
 Originator ratified the multidisciplinary research partner homepage, complete question-to-paper journey, public library and professional research entrance; CB516 paper harvesting direction also ratified. Read [CB517 implementation brief](2026-12-14_chatgpt_cb517_public_first_website.md). Existing Research Center and Expert Desk can be expanded; preserve all technical evidence, legacy links and approved Welcome. Implement editorial direction with release checks and live verification; do not claim new PenTOME qualification. Prior engineering priorities retained.
