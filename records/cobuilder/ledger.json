@@ -4501,6 +4501,15 @@
       "claim": "Replayable mathematical trace and integrity verification",
       "note": "Actual isolated CI run 49264444242 passed 15 trace scenarios. Instrument and adversarial tests preserved; same-engine replay separate from proof, origin and interpretation. Claude review requested; canonical checker and release pending.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb509_trace.md"
+    },
+    {
+      "id": "CB-510",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Constitutional trace adapter and coordinated AI edition build preflight",
+      "note": "Reserved; implementation and testing pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb510_constitutional_integration.md"
     }
   ]
 }
