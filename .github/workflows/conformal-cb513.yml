@@ -1,0 +1,44 @@
+name: PenTOME conformal CB513
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - '.github/workflows/conformal-cb513.yml'
+      - 'records/instrument_library/conformal_cb513.py'
+permissions:
+  contents: read
+jobs:
+  witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Compute canonical and auxiliary witnesses
+        shell: bash
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/conformal"
+          mkdir "$D"
+          BASE=90c8cd00caaea041989a5f46ad71f9e2c8d0d159
+          for n in omega_dispatch omega_observe omega_inquire omega_code omega_realize; do
+            git show "$BASE:records/instrument_library/${n}_cb400.js" > "$D/${n}_cb400.js"
+          done
+          for n in pentome_candidate pentome_candidate_v02 pentome_candidate_v03 pentome_cyclotomic pentome_unified_cb508 pentome_trace_cb509 conformal_cb513; do
+            cp "records/instrument_library/$n.py" "$D/"
+          done
+          git worktree add --detach "$RUNNER_TEMP/canonical" "$BASE"
+          cd "$D"
+          python conformal_cb513.py | tee CB513_WITNESS.txt
+          python "$RUNNER_TEMP/canonical/scripts/canonical_reference.py" --navigate "$(cat "$GITHUB_WORKSPACE/records/cobuilder/CB513_CONFORMAL_QUESTION.txt")" --alt "Why does unrestricted Euclidean gravitational integration amplify conformal fluctuations?" > CB513_CANONICAL.txt
+          grep -E 'MATH-GATE|M211|TOTALS:|DOMAIN SHA|ANCHOR|n = |Yang|Yin|Antipode|CCD|M116|STABILITY|M88|SCRIPT SHA' CB513_CANONICAL.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cb513-mathematical-record
+          path: |
+            ${{ runner.temp }}/conformal/CB513_CANONICAL.txt
+            ${{ runner.temp }}/conformal/CB513_WITNESS.txt
+            ${{ runner.temp }}/conformal/CB513_TRACE.json
+          if-no-files-found: error
