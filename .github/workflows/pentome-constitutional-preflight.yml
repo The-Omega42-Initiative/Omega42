@@ -22,9 +22,10 @@ jobs:
         run: |
           set -euo pipefail
           BASE=90c8cd00caaea041989a5f46ad71f9e2c8d0d159
-          D="$RUNNER_TEMP/adapter"
+          D="$RUNNER_TEMP/adapter/tools"
           W="$RUNNER_TEMP/render-base"
-          mkdir "$D"
+          mkdir -p "$D" "$RUNNER_TEMP/adapter/scripts"
+          for n in canonical_reference m193_m225; do git show "$BASE:scripts/$n.py" > "$RUNNER_TEMP/adapter/scripts/$n.py"; done
           for n in omega_dispatch omega_observe omega_inquire omega_code omega_realize; do
             git show "$BASE:records/instrument_library/${n}_cb400.js" > "$D/${n}_cb400.js"
           done
