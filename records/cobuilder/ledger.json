@@ -4510,6 +4510,15 @@
       "claim": "Constitutional trace adapter and coordinated AI edition build preflight",
       "note": "Corrected run 49269450611 passed 20 constitutional adapter assertions and actual staged DOCX rendering, retained every essential section, compact Companion ~23265 tokens. Overall run failed hard pack budget: 120469 >120000 estimated tokens; download rebuild not reached. Stable unchanged. Next: budget/dependency redesign without deleting mandatory content, review and full build.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb510_constitutional_integration.md"
+    },
+    {
+      "id": "CB-511",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Consolidated operating and SR-CAS protocol plus challenging executed PenTOME investigation",
+      "note": "Reserved before implementation; tests pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb511_performance.md"
     }
   ]
 }
