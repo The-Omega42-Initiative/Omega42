@@ -1,3 +1,7 @@
+# Latest priority — CB-504 coordinated Core–Companion–PenTOME release
+
+The Originator (ESC) directs one matched release before formal testing. Read [authored candidate clauses](CB504_CORE_PENTOME_INTEGRATION.md) and [compatibility manifest](CB504_COMPATIBILITY_MANIFEST.json). Apply approved wording to authored DOCX sources through the existing build kit, reconcile current law IDs and dispatcher, preserve approved introductions and canonical Steps 0–16, freeze and review forms. Rebuild both documents, AI editions and downloads; enforce 120000-token pack budget and dependency closure. Independently verify and first-contact test before comparative trial. Draft only; no canonical source amended or release built yet. Prior handoffs follow.
+
 # Latest priority — CB-503 portable PenTOME
 
 Read [CB-503 qualification record](../instrument_library/PENTOME_CANDIDATE_CB503.md) and [universal operating contract](../instrument_library/PENTOME_UNIVERSAL_CB503.md). Reproducible standalone builder and isolated test filed. 11796 locally passed counted checks. Independent replay, full TOME coverage, dispatcher and cross-host qualification owed. Prior handoffs follow unchanged.
