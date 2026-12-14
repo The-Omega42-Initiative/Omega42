@@ -4555,6 +4555,15 @@
       "claim": "Shared two-document output contract and strict completion preflight",
       "note": "Reserved; candidate implementation pending.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb515_completion.md"
+    },
+    {
+      "id": "CB-516",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator-directed paper harvesting as central objective of TOME/PenTOME, research collection and publication lifecycle",
+      "note": "Direction authorized 14 December; implementation candidate, individual papers require separate review and official designation.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb516_papers.md"
     }
   ]
 }
