@@ -1,0 +1,55 @@
+name: PenTOME common interface preflight
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - '.github/workflows/pentome-interface-preflight.yml'
+      - 'records/instrument_library/pentome_unified_cb508.py'
+permissions:
+  contents: read
+jobs:
+  interface:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test isolated common interface
+        shell: bash
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/interface"
+          mkdir "$D"
+          for n in omega_dispatch omega_observe omega_inquire omega_code omega_realize; do
+            git show "90c8cd00caaea041989a5f46ad71f9e2c8d0d159:records/instrument_library/${n}_cb400.js" > "$D/${n}_cb400.js"
+          done
+          for n in pentome_candidate pentome_candidate_v02 pentome_candidate_v03 pentome_cyclotomic pentome_unified_cb508; do
+            cp "records/instrument_library/$n.py" "$D/"
+          done
+          cd "$D"
+          python - <<'PY'
+          import pentome_unified_cb508 as U
+          cases=[
+            ('pentome.population',{'depth':3}),
+            ('pentome.retrieve',{'depth':100,'index':0}),
+            ('pentome.cyclotomic_orders',{'depth':10}),
+            ('observe.channelCensus',{'m':9,'set':[0,2,3,4]}),
+            ('inquire.oneBitOptimum',{'set':[0,2,3,4]}),
+            ('code.analyse',{'q':3,'rows':[[1,0],[0,1],[1,1]]}),
+            ('realize.recurrence',{'p':3,'sequence':[1,1,2,0,2,2,1,0],'maxOrder':3}),
+            ('realize.traceClasses',{'m':9,'n':24}),
+          ]
+          reg=U.execute({'operation':'registry','input':{}})
+          assert len(reg['result'])==15
+          for op,p in cases:
+              q={'operation':op,'input':p}; r=U.execute(q)
+              assert r['execution']=='EXECUTED',(op,r)
+              t=r.pop('receipt')
+              assert t['request_sha256']==U.digest(q) and t['response_sha256']==U.digest(r)
+              print('PASS',op)
+          for q in [None,{}, {'operation':'unknown','input':{}}, {'operation':'realize.recurrence','input':{'p':4}}, {'operation':'pentome.population','input':{'depth':101}}]:
+              assert U.execute(q)['execution']=='NOT COMPUTED',q
+          print('14 interface checks passed (1 registry, 8 routes, 5 rejections)')
+          PY
