@@ -1,0 +1,33 @@
+name: PenTOME trace preflight
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - '.github/workflows/pentome-trace-preflight.yml'
+      - 'records/instrument_library/pentome_trace_cb509.py'
+      - 'records/instrument_library/test_pentome_trace_cb509.py'
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Replay and challenge trace records
+        shell: bash
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/trace"
+          mkdir "$D"
+          for n in omega_dispatch omega_observe omega_inquire omega_code omega_realize; do
+            git show "90c8cd00caaea041989a5f46ad71f9e2c8d0d159:records/instrument_library/${n}_cb400.js" > "$D/${n}_cb400.js"
+          done
+          for n in pentome_candidate pentome_candidate_v02 pentome_candidate_v03 pentome_cyclotomic pentome_unified_cb508 pentome_trace_cb509 test_pentome_trace_cb509; do
+            cp "records/instrument_library/$n.py" "$D/"
+          done
+          cd "$D"
+          python test_pentome_trace_cb509.py
