@@ -1,3 +1,7 @@
+# Latest priority — CB-503 portable PenTOME
+
+Read [CB-503 qualification record](../instrument_library/PENTOME_CANDIDATE_CB503.md) and [universal operating contract](../instrument_library/PENTOME_UNIVERSAL_CB503.md). Reproducible standalone builder and isolated test filed. 11796 locally passed counted checks. Independent replay, full TOME coverage, dispatcher and cross-host qualification owed. Prior handoffs follow unchanged.
+
 # Latest priority — CB-502 PenTOME 0.3
 
 Read [CB-502 verification record](../instrument_library/PENTOME_CANDIDATE_CB502.md). Ten mathematical operations plus registry; 11781 cumulative locally passed counted cases; exact source blobs. Independent replay, earlier instrument coverage audit, strict schema/trace, shared dispatcher and self-contained release remain owed. Prior handoffs follow.
