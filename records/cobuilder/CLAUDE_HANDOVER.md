@@ -1,3 +1,7 @@
+# Latest priority — CB-517 public-first website (14 December 2026)
+
+Originator ratified the multidisciplinary research partner homepage, complete question-to-paper journey, public library and professional research entrance; CB516 paper harvesting direction also ratified. Read [CB517 implementation brief](2026-12-14_chatgpt_cb517_public_first_website.md). Existing Research Center and Expert Desk can be expanded; preserve all technical evidence, legacy links and approved Welcome. Implement editorial direction with release checks and live verification; do not claim new PenTOME qualification. Prior engineering priorities retained.
+
 # Latest priority — CB-516 paper harvesting (14 December 2026)
 
 Read [CB516](2026-12-14_chatgpt_cb516_papers.md) and [paper collection](../papers/README.md). Originator directs durable research papers as central substantive navigation objective. Two draft papers and register created; CBX-1, CB511 operating instructions and CB504 Core amendment queue updated. Review, full authored rebuild, completion gate and website catalogue outstanding. Previous handovers retained.
