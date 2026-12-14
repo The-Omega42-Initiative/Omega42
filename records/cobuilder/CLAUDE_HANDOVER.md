@@ -1,3 +1,7 @@
+# Latest priority — CB-502 PenTOME 0.3
+
+Read [CB-502 verification record](../instrument_library/PENTOME_CANDIDATE_CB502.md). Ten mathematical operations plus registry; 11781 cumulative locally passed counted cases; exact source blobs. Independent replay, earlier instrument coverage audit, strict schema/trace, shared dispatcher and self-contained release remain owed. Prior handoffs follow.
+
 # Latest priority — CB-501 PenTOME 0.2
 
 Read [CB-501 verification record](../instrument_library/PENTOME_CANDIDATE_CB501.md). Eight operations, 9055 locally passed counted scenarios, exact source blobs. Independent replay and broader qualification owed. Next: cyclotomic geometry and shared dispatcher, capability registry, schemas, trace, self-contained distribution. Prior handoffs follow unchanged.
