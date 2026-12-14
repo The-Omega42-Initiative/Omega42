@@ -4420,6 +4420,15 @@
       "claim": "Unified PenTOME executable candidate and regression qualification",
       "note": "Six-operation candidate executed locally: 639/639 regression checks, depth100, exact repository blob match for runtime and suite. Claude requested independent replay, schema/resource hardening, weighted inquiry, earlier JS graph/cyclotomic and canonical dispatcher integration. Not fully consolidated or trial-qualified.",
       "evidence": "records/instrument_library/pentome_candidate.py; records/instrument_library/test_pentome_candidate.py; records/instrument_library/PENTOME_CANDIDATE_CB500.md"
+    },
+    {
+      "id": "CB-501",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "PenTOME weighted inquiry and graph coherence consolidation",
+      "note": "Reserved before development; independent qualification pending",
+      "evidence": "records/instrument_library/pentome_candidate_v02.py"
     }
   ]
 }
