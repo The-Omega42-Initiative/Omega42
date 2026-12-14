@@ -3,7 +3,7 @@ This creates unzipped P and C candidates outside the repository, never replaces 
 Usage: python tools/build/stage_pentome_pair.py --repo . --stage /absolute/new/directory
 Without --stage, perform the same in-memory amendment and validation in a temporary directory.
 """
-import argparse, hashlib, json, re, sys, tempfile, zipfile
+import argparse, hashlib, html, json, re, sys, tempfile, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from dx import Doc
@@ -67,13 +67,20 @@ def amend(root,target):
         for key,anchor in selected:
             hits=[t for a,b,t in D.all() if t.startswith(anchor)]
             require(len(hits)==1,"anchor must be unique: "+anchor)
-            require(sum(hits[0] in t for a,b,t in D.all())==1,"ambiguous full paragraph: "+anchor)
             require(all(not any(t==line for a,b,t in D.all()) for line in changes[key]),"duplicate insertion: "+key)
         # Use ordinary body style, not heading/report delimiter style.
         style=next(t for a,b,t in D.all() if t.startswith(selected[0][1]))
-        rep,after=tools(D)
+        # Exact prefix offsets avoid substring matches inside embedded source.
+        sa,sb,_=next((a,b,t) for a,b,t in D.all() if t==style)
+        src=D.x[sa:sb]
+        ppr=re.search(r"<w:pPr>.*?</w:pPr>",src,re.S)
+        rpr=re.search(r"<w:rPr>.*?</w:rPr>",src[ppr.end() if ppr else 0:],re.S)
         for key,anchor in selected:
-            after(anchor,changes[key],like=style)
+            matches=[(a,b) for a,b,t in D.all() if t.startswith(anchor)]
+            require(len(matches)==1,"anchor changed or ambiguous: "+anchor)
+            _,b=matches[0]
+            out="".join("<w:p>"+(ppr.group(0) if ppr else "")+"<w:r>"+(rpr.group(0) if rpr else "")+'<w:t xml:space="preserve">'+html.escape(t,quote=False)+"</w:t></w:r></w:p>" for t in changes[key])
+            D.x=D.x[:b]+out+D.x[b:]
             report["placements"].append({"document":label,"placement":key,"anchor":anchor,"inserted_paragraphs":len(changes[key])})
         # Every original paragraph must survive byte-for-byte, in sequence.
         amended=paragraphs(D);j=0;extra=[]
