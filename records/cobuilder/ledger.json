@@ -4537,6 +4537,15 @@
       "claim": "Conformal instability, constrained integration and contour witness",
       "note": "Actual run 49305333262 success, artifact 16761466635. Domain locked excluding instruction; canonical 19/19, P3; torus, Gaussian, constrained Hessian, UV correction, 81-state invariant and PenTOME graph replay. Proposed, not canonical certification or full quantum gravity resolution.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb513_conformal.md"
+    },
+    {
+      "id": "CB-514",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Historical constitutional preservation and mandatory two-document output contract",
+      "note": "Reserved; historical audit and release engineering in progress.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb514_constitutional_recovery.md"
     }
   ]
 }
