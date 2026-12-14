@@ -4560,10 +4560,19 @@
       "id": "CB-516",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Originator-directed paper harvesting as central objective of TOME/PenTOME, research collection and publication lifecycle",
-      "note": "Originator directive implemented in working CBX-1, CB511 and CB504 amendment queue; records/papers register, template and two DRAFT papers created. Independent review requested in CB516 and handover; full authored rebuild, output gate and public catalogue not completed.",
+      "note": "Originator directive implemented in working CBX-1, CB511 and CB504 amendment queue; records/papers register, template and two DRAFT papers created. Independent review requested in CB516 and handover; full authored rebuild, output gate and public catalogue not completed. Originator ratified the paper-harvesting direction; individual papers remain drafts, and implementation checks remain outstanding.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb516_papers.md"
+    },
+    {
+      "id": "CB-517",
+      "by": "ChatGPT",
+      "kind": "website",
+      "status": "RATIFIED",
+      "claim": "Originator-ratified public-first website direction: personal multidisciplinary AI research partner, complete paper journey, shared research library and professional entrance",
+      "note": "Editorial direction ratified; implementation and deployment not yet performed. Claude handoff follows.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb517_public_first_website.md"
     }
   ]
 }
