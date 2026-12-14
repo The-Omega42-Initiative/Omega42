@@ -4445,8 +4445,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Portable PenTOME bundle and qualification",
-      "note": "Reserved before development.",
-      "evidence": "records/instrument_library/PENTOME_CANDIDATE_CB503.md"
+      "note": "Standalone builder, portable contract and test preserved; all three inherited suites replayed (11781), isolated standalone 15/15, cumulative 11796. User ZIP manifest verified. Full TOME integration and independent cross-host qualification pending.",
+      "evidence": "records/instrument_library/build_pentome.py; records/instrument_library/test_pentome_standalone.py; records/instrument_library/PENTOME_UNIVERSAL_CB503.md; records/instrument_library/PENTOME_CANDIDATE_CB503.md"
     }
   ]
 }
