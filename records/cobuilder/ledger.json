@@ -4582,6 +4582,15 @@
       "claim": "Quantum Fibonacci restricted tomography: exact 41-dimensional accessible span and 40-dimensional kernel",
       "note": "Local numerical and exact modular enumeration executed; independent verification pending.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb518_quantum_accessibility.md"
+    },
+    {
+      "id": "CB-519",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Hoffman interface comparison, task utility and temporal observation",
+      "note": "Local enumeration k=1..4, analytic witnesses, paper P0004 and Claude review request preserved; no canonical novelty or independent review.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb519_hoffman.md"
     }
   ]
 }
