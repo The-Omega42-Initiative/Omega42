@@ -4465,6 +4465,15 @@
       "claim": "Executable authored-document amendment and paired release preflight",
       "note": "Actual pinned binary DOCX XML inspected: eight unique anchors. Authored staging script preserved, four synthetic fixture controls passed; local script blob matches repository. Local network/connector byte-transfer limitation prevents actual Python staging and full build. Claude requested execution in build environment. Stable release unchanged.",
       "evidence": "tools/build/stage_pentome_pair.py; records/cobuilder/CB505_PAIRED_BUILD.md"
+    },
+    {
+      "id": "CB-506",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Isolated CI preflight for actual authored Core–Companion staging",
+      "note": "Local DNS blocked. Read-only workflow committed; run 49259948086 queued at initial inspection. Claude dispatch preserved, no staged receipt yet, no stable release modification.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb506_paired_preflight.md; .github/workflows/pentome-pair-preflight.yml"
     }
   ]
 }
