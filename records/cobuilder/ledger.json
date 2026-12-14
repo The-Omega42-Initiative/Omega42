@@ -4472,8 +4472,17 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Isolated CI preflight for actual authored Core–Companion staging",
-      "note": "Actual first CI run 49259948086 failed on ambiguous full paragraph SR-CAS delimiter. Exact prefix XML offset correction committed 9be907b; workflow trigger updated 8a84966; second run 49260249723 in progress at inspection. No stable release modification; independent review and paired build pending.",
+      "note": "Actual first CI run 49259948086 failed on ambiguous full paragraph SR-CAS delimiter. Exact prefix XML offset correction committed 9be907b; workflow trigger updated 8a84966; second run 49260249723 in progress at inspection. No stable release modification; independent review and paired build pending. Corrected run 49260249723 succeeded; receipt 16736978839; 12081 original parsed paragraphs retained and ten added.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb506_paired_preflight.md; .github/workflows/pentome-pair-preflight.yml"
+    },
+    {
+      "id": "CB-507",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Actual paired staging success and isolated PenTOME engineering package",
+      "note": "Corrected preflight successful. Package workflow committed; observed runs: [{\"id\":49260825260,\"name\":\"omega42-ci\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49260825146,\"name\":\"site-check\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49260825312,\"name\":\"PenTOME paired candidate package\",\"status\":\"completed\",\"conclusion\":\"failure\"}]. Not qualified release; independent review and full rebuild pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb507_paired_package.md; .github/workflows/pentome-candidate-build.yml"
     }
   ]
 }
