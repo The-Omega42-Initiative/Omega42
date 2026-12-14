@@ -4499,7 +4499,7 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Replayable mathematical trace and integrity verification",
-      "note": "Reserved; implementation and tests pending.",
+      "note": "Actual isolated CI run 49264444242 passed 15 trace scenarios. Instrument and adversarial tests preserved; same-engine replay separate from proof, origin and interpretation. Claude review requested; canonical checker and release pending.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb509_trace.md"
     }
   ]
