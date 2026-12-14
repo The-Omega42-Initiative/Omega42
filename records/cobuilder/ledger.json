@@ -4508,7 +4508,7 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Constitutional trace adapter and coordinated AI edition build preflight",
-      "note": "Candidate adapter and render workflow committed. Initial run 49269331378 failed on canonical checker dependencies; corrected layout dba7953; run 49269450611 in progress at inspection. Stable release unchanged; review and full build pending.",
+      "note": "Corrected run 49269450611 passed 20 constitutional adapter assertions and actual staged DOCX rendering, retained every essential section, compact Companion ~23265 tokens. Overall run failed hard pack budget: 120469 >120000 estimated tokens; download rebuild not reached. Stable unchanged. Next: budget/dependency redesign without deleting mandatory content, review and full build.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb510_constitutional_integration.md"
     }
   ]
