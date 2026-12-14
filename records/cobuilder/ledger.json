@@ -4517,7 +4517,7 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Consolidated operating and SR-CAS protocol plus challenging executed PenTOME investigation",
-      "note": "Reserved before implementation; tests pending.",
+      "note": "Consolidated candidate execution/output/SR-CAS protocol preserved. Enhanced run 49290065702 succeeded: six executed/replayed traces, depth100 recovery 542 vs 552 reads, 16 exact geometry coefficients, unique/ambiguous graph repair independently enumerated. Artifact 16752136733. Open engineering test only; no formal AI efficacy or canonical release. CB510 budget remains.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb511_performance.md"
     }
   ]
