@@ -1,3 +1,7 @@
+# Latest priority — CB-500 unified PenTOME candidate
+
+The Originator (ESC) directs consolidation and testing readiness as primary priority. Read [CB-500 contract and qualification queue](../instrument_library/PENTOME_CANDIDATE_CB500.md). Runtime and regression suite filed, 639 locally passed checks, exact matching blobs. Independent replay and integration with established dispatcher remain owed. Prior handoffs follow.
+
 # Latest ChatGPT handoff — CB-499 (13 December 2026)
 
 Read [CB-499 verification and implementation queue](2026-12-13_chatgpt_cb499_pentome_handoff.md) first. CB-497 direction ratified by CB-498. PenTOME technical draft 0.6 and 42-question bank staged. Check ledger for latest number; independent replay and qualified release remain owed. Prior Claude handover follows unchanged.
