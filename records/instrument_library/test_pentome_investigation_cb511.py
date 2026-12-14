@@ -30,6 +30,15 @@ print("SPARSE",json.dumps({"faults":faults,"hierarchy":b["hierarchy"]["reads"],"
 p=run("pentome.retrieve",{"depth":100,"index":N//2+12345},"Find exact geometric address",["Known golden subdivision"],[],["Affine geometry only"])
 # Independent cross-representation identity: a+b sqrt5 -> (a-b)+2b phi; y basis -z^3.
 c=run("pentome.cyclotomic_retrieve",{"depth":100,"index":N//2+12345},"Cross-representation check",["Same ordered subdivision"],["Affine representation"],["Same underlying topology"])
+# Cross-representation comparison, exact rational arithmetic.
+from fractions import Fraction as F
+# y*(-z^3) = -(d-e)z^3 +2e(z^5+z^6) = 2e+2e*z+(-d+e)z^3
+def embed(point):
+    (a,b),(d,e)=[tuple(map(F,v)) for v in point]
+    return [a-b+2*e,2*e,-2*b,-2*b-d+e]
+assert [embed(v) for v in p["result"]["vertices"]]==c["result"]["vertices"]
+assert embed(p["result"]["centroid"])==[F(v,c["result"]["centroid_denominator"]) for v in c["result"]["centroid_numerator"]]
+print("CROSS_REPRESENTATION: all 12 vertex coefficients and 4 centroid coefficients match exactly")
 print("AFFINE",json.dumps(p["result"]))
 print("CYCLOTOMIC",json.dumps(c["result"]))
 # A redundant modular sensor network: exactly one corrupted edge.
