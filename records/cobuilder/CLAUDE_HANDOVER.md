@@ -1,3 +1,7 @@
+# Latest priority — CB-510 constitutional trace and rendering (14 December 2026)
+
+Read [CB-510](2026-12-14_chatgpt_cb510_constitutional_integration.md). Four-mode candidate trace annex adapter and isolated authored-source rendering workflow committed. First run failed on canonical checker directory dependencies; corrected run [49269450611](https://github.com/The-Omega42-Initiative/Omega42/actions/runs/49269450611). Reconcile actual result before proceeding. Full release, independent verification, final runtime embedding and context qualification remain owed. CB509 and earlier handovers follow.
+
 # Latest priority — CB-509 mathematical trace (14 December 2026)
 
 Read [CB-509](2026-12-14_chatgpt_cb509_trace.md). Actual isolated CI run 49264444242 passed all 15 trace scenarios; integrity, source match, deterministic replay and independent validation separated. Trace implementation remains candidate, not canonical format integration. Next: independent review, trace-format adapter and full authored release rebuild, matched AI editions and context qualification. CB508 and earlier handovers follow.
