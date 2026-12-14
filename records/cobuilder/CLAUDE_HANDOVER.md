@@ -1,3 +1,7 @@
+# Latest priority — CB-509 mathematical trace (14 December 2026)
+
+Read [CB-509](2026-12-14_chatgpt_cb509_trace.md). Actual isolated CI run 49264444242 passed all 15 trace scenarios; integrity, source match, deterministic replay and independent validation separated. Trace implementation remains candidate, not canonical format integration. Next: independent review, trace-format adapter and full authored release rebuild, matched AI editions and context qualification. CB508 and earlier handovers follow.
+
 # Latest priority — CB-508 unified PenTOME engineering edition (14 December 2026)
 
 Read [CB-508](2026-12-14_chatgpt_cb508_unified_interface.md) first. CB506 actual staging passed; CB507 corrected engineering package run [49261028633](https://github.com/The-Omega42-Initiative/Omega42/actions/runs/49261028633) succeeded, artifact 16737353626. Core and Companion staged with 12081 original parsed paragraphs preserved, ten added; 19 package checksums passed. Package is provisional, not canonical or formal-trial ready. Common interface CB508 committed, CI status in record. Next: reconcile receipt and independent review, integrate trace and full authored build, embeddings, AI editions, context budget and first-contact qualification. Historical handovers below retained, superseded on current status.
