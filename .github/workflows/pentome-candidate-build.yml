@@ -38,6 +38,12 @@ jobs:
               p=f['path']; data=subprocess.check_output(['git','show','HEAD:'+p])
               assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['git_blob'],p
               dest=o/pathlib.Path(p).name; dest.write_bytes(data)
+          # Reference implementations required by the regression suite, separately pinned.
+          refs={'pentome_uncertainty.py':'f99cb2c68079a580606cecf2e921c6af3ccfbb35','pentome_parameter_cb495.py':'902b05b77ac32e0a25ac7cf2771bfafa231873fa','pentome_local_law_cb496.py':'2e523b75ebc02b2fae0662533f09d2da9888d396'}
+          for p,h in refs.items():
+              data=subprocess.check_output(['git','show','HEAD:records/instrument_library/'+p])
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==h,p
+              (o/p).write_bytes(data)
           stage=o.parent/'pentome-staged'
           for side, name in [('P','Core'),('C','Companion')]:
               dest=o/('Omega42_'+name+'_PenTOME_CANDIDATE.docx')
