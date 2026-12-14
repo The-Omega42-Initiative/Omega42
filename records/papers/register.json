@@ -24,6 +24,18 @@
       ],
       "ratification": null,
       "public_release": false
+    },
+    {
+      "id": "OMEGA42-P0003",
+      "title": "The Privacy of Being: Consciousness, quantum information and the mathematical Aperture of Ω42",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0003.md",
+      "sources": [
+        "CB-518"
+      ],
+      "ratification": null,
+      "public_release": false
     }
   ]
 }
