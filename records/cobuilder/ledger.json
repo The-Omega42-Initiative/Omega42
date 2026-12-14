@@ -4544,8 +4544,17 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Historical constitutional preservation and mandatory two-document output contract",
-      "note": "Reserved; historical audit and release engineering in progress.",
+      "note": "Rev450/451 full AI text identifier comparison, four historical inventories, selected Rev389/431/442 source passages inspected; historic reconciliation incomplete. Originator approved shared output contract direction. See CB515.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb514_constitutional_recovery.md"
+    },
+    {
+      "id": "CB-515",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Shared two-document output contract and strict completion preflight",
+      "note": "Reserved; candidate implementation pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb515_completion.md"
     }
   ]
 }
