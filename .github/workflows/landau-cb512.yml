@@ -30,8 +30,22 @@ jobs:
           done
           cd "$D"
           python landau_phase_mixing_cb512.py
+          cd "$GITHUB_WORKSPACE"
+          git worktree add --detach "$RUNNER_TEMP/canonical" 90c8cd00caaea041989a5f46ad71f9e2c8d0d159
+          python - <<'PY'
+          import os, pathlib, subprocess, sys
+          root=pathlib.Path(os.environ["GITHUB_WORKSPACE"])
+          temp=pathlib.Path(os.environ["RUNNER_TEMP"])
+          q=(root/"records/cobuilder/CB512_LANDAU_QUESTION.txt").read_text()
+          result=subprocess.run([sys.executable,str(temp/"canonical/scripts/canonical_reference.py"),"--navigate",q],capture_output=True,text=True,check=True)
+          (temp/"landau/CB512_CANONICAL.txt").write_text(result.stdout)
+          for line in result.stdout.splitlines():
+              if any(k in line for k in ["TOTALS:","ANCHOR","M116","CCD","MATH-GATE","SCRIPT SHA-256","n = (","r = (","PAB","MOBIUS"]): print(line)
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: landau-observation-trace
-          path: ${{ runner.temp }}/landau/CB512_TRACE.json
+          path: |
+            ${{ runner.temp }}/landau/CB512_TRACE.json
+            ${{ runner.temp }}/landau/CB512_CANONICAL.txt
           if-no-files-found: error
