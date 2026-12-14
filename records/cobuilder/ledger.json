@@ -4508,7 +4508,7 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Constitutional trace adapter and coordinated AI edition build preflight",
-      "note": "Reserved; implementation and testing pending.",
+      "note": "Candidate adapter and render workflow committed. Initial run 49269331378 failed on canonical checker dependencies; corrected layout dba7953; run 49269450611 in progress at inspection. Stable release unchanged; review and full build pending.",
       "evidence": "records/cobuilder/2026-12-14_chatgpt_cb510_constitutional_integration.md"
     }
   ]
