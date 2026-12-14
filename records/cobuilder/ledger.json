@@ -4463,8 +4463,8 @@
       "kind": "research",
       "status": "PROPOSED",
       "claim": "Executable authored-document amendment and paired release preflight",
-      "note": "Reserved before work.",
-      "evidence": "records/cobuilder/CB505_PAIRED_BUILD.md"
+      "note": "Actual pinned binary DOCX XML inspected: eight unique anchors. Authored staging script preserved, four synthetic fixture controls passed; local script blob matches repository. Local network/connector byte-transfer limitation prevents actual Python staging and full build. Claude requested execution in build environment. Stable release unchanged.",
+      "evidence": "tools/build/stage_pentome_pair.py; records/cobuilder/CB505_PAIRED_BUILD.md"
     }
   ]
 }
