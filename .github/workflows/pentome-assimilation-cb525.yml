@@ -4,6 +4,7 @@ on:
     branches: [cobuilder/mailbox-2]
     paths:
       - '.github/workflows/pentome-assimilation-cb525.yml'
+      - 'records/instrument_library/*cb400.js'
       - 'records/instrument_library/*cb524.py'
       - 'records/instrument_library/*cb525.py'
 jobs:
