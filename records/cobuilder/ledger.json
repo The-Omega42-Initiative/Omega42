@@ -4780,6 +4780,15 @@
       "claim": "Automated public paper catalogue and authenticated downloads",
       "note": "Generator integrated; build verification pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb540_catalogue.md"
+    },
+    {
+      "id": "CB-541",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "P0006 Pribram paper consolidated and registered",
+      "note": "Public release authorized; recorded computations not rerun; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb541_pribram_paper.md"
     }
   ]
 }
