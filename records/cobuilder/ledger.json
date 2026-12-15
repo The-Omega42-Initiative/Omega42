@@ -4987,6 +4987,15 @@
       "claim": "Hebrew letter classes, 231 gates and 42-letter Name comparative structural audit",
       "note": "Fresh exact pair census and prayer residue tests; no native encoding established; independent review pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb563_kabbalah_letters.md"
+    },
+    {
+      "id": "CB-564",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Illustrative sefirot graph exhaustive fragmentation and coherence census",
+      "note": "4194304 subsets; 54349 spanning trees; min cut3; religious analogy only; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb564_sefirot_coherence.md"
     }
   ]
 }
