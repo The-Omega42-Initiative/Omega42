@@ -93,6 +93,12 @@ Omega42 welcomes professional researchers, academics, students, independent thin
 
 A discovery creates new questions. A result opens new possibilities. A thought experiment exposes an assumption that was invisible. A disagreement reveals a different way into a problem. The construct gives a common starting point, the instruments support investigation, the Navigator helps develop ideas, the library keeps the growing record, and the community is where exploration continues.
 
+## 11. Vision and mission — architectural assimilation
+
+**Vision.** A world in which every human being has the opportunity to participate meaningfully in the discovery of knowledge, supported by artificial intelligence operating through a common, mathematically grounded and independently examinable research architecture, towards the collective flourishing of humanity and planet Earth.
+
+**Mission.** Investigate the mathematical architecture of existence and transform authenticated discoveries into accessible research instruments. Through PenTOME, coordinate complementary AI research perspectives to explore, construct, challenge, correct and authenticate knowledge. Preserve discoveries in the open research commons and use them to improve the architecture itself. Humanity provides intention and judgment; mathematics establishes mathematical validity.
+
 ## Begin your exploration
 
 You do not need to be a mathematician to ask a question, a scientist to imagine a possibility, or in agreement with an interpretation to investigate it. Bring your curiosity, your expertise, and the question that has stayed with you.
