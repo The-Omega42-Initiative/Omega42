@@ -5014,6 +5014,15 @@
       "claim": "P0013 The Tree of Existence and topology-specific symmetry obstruction",
       "note": "Originator ratified CB565 and continuation; new paper not independently verified. Fresh automorphism census C2 vs projective order4.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb566_tree_of_existence.md"
+    },
+    {
+      "id": "CB-567",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Comparative Mathematical Metaphysics research category and correspondence audit",
+      "note": "Originator approved category; register classified and candidate Penrose lens updated; canonical distribution and website integration pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb567_comparative_metaphysics.md"
     }
   ]
 }
