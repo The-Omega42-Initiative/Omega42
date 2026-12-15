@@ -95,6 +95,19 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization"
+    },
+    {
+      "id": "OMEGA42-P0008",
+      "title": "Towards a Mathematical Architecture of Consciousness",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0008.md",
+      "sources": [
+        "CB-543"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization"
     }
   ]
 }
