@@ -1,3 +1,7 @@
+# CB568 — Grinberg shared state and conditional influence
+
+[CB568](2026-12-15_chatgpt_cb568_grinberg_shared_state.md): verify source scope, triple census, common-cause and masked conditional influence proofs; no empirical nonlocality claim. Prior priorities retained.
+
 # CB567 — Comparative Mathematical Metaphysics
 
 [Category](../papers/COMPARATIVE_MATHEMATICAL_METAPHYSICS.md), [checkpoint](2026-12-15_chatgpt_cb567_comparative_metaphysics.md). Originator approved category; 13 papers classified; candidate Penrose lens extended with C0–C3 audit and separately scoped percentage signatures. Review full documents, register compatibility, canonical authored integration and site catalogue. Grinberg next comparative target; all prior priorities retained. No new performance claim or deployment.
