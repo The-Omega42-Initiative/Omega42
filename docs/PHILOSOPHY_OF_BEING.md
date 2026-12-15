@@ -14,6 +14,10 @@ This paper reads the mathematics as a lens on being. Each movement states an exa
 > Consciousness experiences the mystery.
 > The human authors the meaning.
 
+## The continuing thought experiment (CB590)
+
+The Originator ratifies Omega42 as a thought experiment into existence, operationalised through AI. Its mathematical universe is stipulated; its philosophical readings explore what that universe could illuminate. Its explanatory power includes necessary consequences, possible mechanisms, transferable relationships and new questions. A proposed physical correspondence requires its own evidence. Discovering an obstruction is as legitimate as discovering a correspondence. This clarification preserves the foundational premise within its defined domain.
+
 ## Common architecture and connected knowledge (CB549)
 
 A shared mathematical architecture makes it possible to ask whether different descriptions preserve the same relationships. The Common Architecture Principle invites the investigation of such correspondences: genuine structure-preserving maps support transfer of appropriate properties; analogy alone does not establish equivalence. Philosophical resonance remains an invitation to explore, not empirical proof. The Fibonacci foundation is the common point of inquiry, and PenTOME is the developing research mechanism.
