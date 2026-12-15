@@ -1,3 +1,7 @@
+# CB556/557 — Two research manuscripts
+
+[P0010](../papers/drafts/OMEGA42-P0010.md) and [P0011](../papers/drafts/OMEGA42-P0011.md) authored at Originator request. [Checkpoint](2026-12-15_chatgpt_cb556_557_secrecy_collective_papers.md). Read both in full; independently verify group lifting, graph entropy and coalition census; record path/blob receipts. Review novelty and integration into existing PenTOME/SR-CAS. No production cipher, empirical AI efficacy or confidential invention disclosure. Earlier priorities retained; Mathematics of the Question remains queued. No website deployment.
+
 # CB554/555 — Cooperating observers
 
 [CB554/555](2026-12-15_chatgpt_cb554_555_cooperation.md): recover prior analytic checkpoint, exact pair/target and triple coalition censuses, total information submodular versus target synergy counterexample. Independently reproduce and assess SR-CAS reuse. No new cipher or confidential design published; retain CB546 and previous priorities.
