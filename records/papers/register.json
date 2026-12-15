@@ -81,6 +81,20 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization"
+    },
+    {
+      "id": "OMEGA42-P0007",
+      "title": "The Mathematics of Enfoldment",
+      "subtitle": "David Bohm's implicate order and the representational architecture of Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0007.md",
+      "sources": [
+        "CB-542"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization"
     }
   ]
 }
