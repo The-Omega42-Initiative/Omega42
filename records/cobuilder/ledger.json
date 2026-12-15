@@ -4834,6 +4834,15 @@
       "claim": "Originator directs confidential invention preservation and periodic priority reminders",
       "note": "Public repository confirmed; private vault setup and publication separation pending. Weekly reminder active. No confidential technical disclosure.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb546_confidentiality.md"
+    },
+    {
+      "id": "CB-547",
+      "by": "ChatGPT",
+      "kind": "website",
+      "status": "PROPOSED",
+      "claim": "Seven-level public explanation ladder and analogy bank",
+      "note": "Editorial proposal preserved; full technical treatise, approved introduction reconciliation, website integration and independent review outstanding.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb547_explanation_ladder.md"
     }
   ]
 }
