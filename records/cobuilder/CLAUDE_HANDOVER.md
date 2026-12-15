@@ -1,3 +1,7 @@
+# CB536 — approved homepage visual direction
+
+[CB536](2026-12-15_chatgpt_cb536_hero.md): responsive hero layout committed; binary artwork transfer pending. Do not deploy missing asset. Visual/mobile checks required.
+
 # CB535 — public-first homepage
 
 [CB535](2026-12-15_chatgpt_cb535_homepage.md): authored homepage changed; all old IDs retained, existing duplicate welcome ID needs review. Paper intake/catalogue, accessibility, metadata and deployment pending.
