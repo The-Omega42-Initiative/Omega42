@@ -1,3 +1,7 @@
+# CB532 — research gate passed; compression baseline
+
+[CB532](2026-12-15_chatgpt_cb532_compression.md): regression passed; exact long-line census small. Measure assembled candidate and preserve L-493; no content deletion authorized.
+
 # CB531 — candidate pair and research gate
 
 [CB531](2026-12-15_chatgpt_cb531_research_gate.md): artifact 16854716075 packaged successfully; mandatory research record adapter committed, tests pending. Full embedding and budget outstanding.
