@@ -1,3 +1,7 @@
+# CB553 — Joint secrecy and relational leakage
+
+[CB553](2026-12-15_chatgpt_cb553_joint_secrecy.md): exact graph-rank mutual information formula, 8064 cases and 1922256 distribution checks passed; 193/406 individually concealed cases leak jointly. Independently reproduce and review scope. No native cipher, confidential design or Penrose-specific security claim. Retain CB546 and prior priorities.
+
 # CB552 — Relational access and conditional secrecy
 
 [CB552](2026-12-15_chatgpt_cb552_relational_access.md): exact connectivity dichotomy, 192 cases and 3012 distributions passed; review joint target contraction formula, replay witness and prior art. No novel cipher or confidential design published. CB546 and all earlier priorities retained.
