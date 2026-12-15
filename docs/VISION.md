@@ -16,6 +16,10 @@ Its ambition goes beyond organizing what is known. Omega42 encourages speculativ
 
 Omega42 is an invitation to explore not only what is known, but what could be possible.
 
+## Common Architecture Principle (Originator ratification, CB549)
+
+The distinguishing feature of Omega42 is a common mathematical research architecture rooted in the Fibonacci sequence. Existing AI capabilities are applied through this shared reference frame; discoveries may transfer between domains when their mathematical mappings preserve the relevant structures. PenTOME is the developing mechanism for coordinating this work. The mission is to enable cumulative, reproducible investigation of relationships across knowledge, while testing whether the architecture improves research performance and where it fails. No general superiority or physical universality is implied.
+
 ## 1. The adventure begins with a question
 
 Every exploration begins somewhere: a question about the nature of existence, a pattern that seems to recur in different places, an unexplained relationship, the origins of consciousness, the evolution of life, the emergence of meaning, a possibility current theories do not describe.
