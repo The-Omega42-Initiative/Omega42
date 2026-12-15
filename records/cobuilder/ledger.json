@@ -4654,6 +4654,15 @@
       "claim": "Originator ratified architectural assimilation; working foundational documents amended",
       "note": "Ratified direction and working edits; CB525 run 49446020437 failed missing CB400 runtime; technical qualification and main deployment pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb526_ratification.md"
+    },
+    {
+      "id": "CB-527",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact CB400 runtime restoration",
+      "note": "Five blob hashes match original merged source; regression retriggered, qualification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb527_runtime_restoration.md"
     }
   ]
 }
