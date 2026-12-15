@@ -1,3 +1,7 @@
+# CB541 — Pribram paper
+
+[CB541](2026-12-15_chatgpt_cb541_pribram_paper.md): P0006 registered and authorized. Review proof, overlap and CB521 witnesses. Catalogue build pending; Bohm next.
+
 # CB540 — automated paper catalogue
 
 [CB540](2026-12-15_chatgpt_cb540_catalogue.md): generator integrated with site build, byte-exact downloads and SHA256 API. Verify site build and negative controls; no deployment yet.
