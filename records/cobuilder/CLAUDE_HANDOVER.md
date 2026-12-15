@@ -1,3 +1,7 @@
+# CB590 — Ratified operationalised thought experiment
+
+[Checkpoint](2026-12-15_chatgpt_cb590_thought_experiment_integration.md) and [P0017](../papers/drafts/OMEGA42-P0017.md). Originator explicitly ratified CB589 formulation. Vision, Philosophy, homepage and Discovery Extension updated additively. P0017 public-authorized draft registered; independent manuscript review, prior-art audit and release checks pending. No new runtime, canonical pair or live deployment. Preserve CB587 prior-work requirement, CB588 recovery and P0016 review. Next CB591 recover CB532/534 compression, CB545 coverage and CB399/400 shared modules; reconcile release refs, qualify distribution and plan matched comparative trial.
+
 # CB589 — The operationalised thought experiment
 
 [Methodological investigation](2026-12-15_chatgpt_cb589_operational_thought_experiment.md). Originator proposes Ω42 as a continuing Fibonacci-based thought experiment operationalised by AI, not a single established scientific theory. Review proposed formulation against Vision, Philosophy, Common Architecture Principle, F02 and Explanation Ladder; check mathematical transfer obstruction, explanatory scope and prior-art context. Proposed editorial and PenTOME assimilation pending ratification. Continue CB588/CB545 recovery, release reconciliation and P0016 review; no deployment or new empirical evidence.
