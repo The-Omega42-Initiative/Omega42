@@ -4690,6 +4690,15 @@
       "claim": "Authored pair staging and constitutional adapter regression passed",
       "note": "13 inserted paragraphs; 12081 original paragraphs preserved; seven tests and 20 assertions passed; candidate artifact workflow pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb530_staged_pair.md"
+    },
+    {
+      "id": "CB-531",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Candidate authored pair packaged; research development gate implemented",
+      "note": "Artifact 16854716075 verified from log; CB531 gate tests pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb531_research_gate.md"
     }
   ]
 }
