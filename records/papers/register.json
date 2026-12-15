@@ -159,6 +159,24 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained"
+    },
+    {
+      "id": "OMEGA42-P0012",
+      "title": "The Geometry of the Ancients",
+      "subtitle": "Re-examining the Giza Pyramid Complex and Great Sphinx through mathematical information accessibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0012.md",
+      "sources": [
+        "CB-558",
+        "CB-559",
+        "CB-560",
+        "CB-561",
+        "CB-562"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization"
     }
   ]
 }
