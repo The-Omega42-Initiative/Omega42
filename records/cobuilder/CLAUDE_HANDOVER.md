@@ -1,3 +1,7 @@
+# CB528 — regression passed; authored pair staging
+
+Read [CB528](2026-12-15_chatgpt_cb528_pair_staging.md). Seven assimilation tests passed. New pinned staging wrapper and workflow await execution; reconcile Companion and checker, budget and website before release.
+
 # CB527 — runtime restored
 
 [CB527](2026-12-15_chatgpt_cb527_runtime_restoration.md): five exact CB400 blobs restored. Check regression run 49446731950 and reconcile authored Rev451 documents before release.
