@@ -1,3 +1,7 @@
+# CB571/572 — Immediate assimilation and process diagnostics
+
+[Checkpoint](2026-12-15_chatgpt_cb571_572_pentome_whitehead.md). Originator directs same-checkpoint application of new principles to PenTOME. Both development sources updated with CB571 and CB572 diagnostics; P0014 v0.2 corrected and register updated. Independently review source diffs, exact history census/proof, canonical authored integration and build qualification. Whitehead functional analogy only; no ontology or empirical claim. Preserve earlier priorities.
+
 # CB569/570 — Native interaction and Grinberg paper
 
 [P0014](../papers/drafts/OMEGA42-P0014.md), [checkpoint](2026-12-15_chatgpt_cb569_570_native_interaction.md). Read complete paper, reproduce impulse census and check pair-independence/entropy proofs and signatures, verify source scope. No EEG evidence or physical mechanism claimed. Retain earlier priorities.
