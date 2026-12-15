@@ -4789,6 +4789,15 @@
       "claim": "P0006 Pribram paper consolidated and registered",
       "note": "Public release authorized; recorded computations not rerun; independent review pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb541_pribram_paper.md"
+    },
+    {
+      "id": "CB-542",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "P0007 Bohm comparative paper and covariance witness",
+      "note": "Authorized draft; witness execution and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb542_bohm_paper.md"
     }
   ]
 }
