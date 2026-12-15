@@ -1,3 +1,7 @@
+# CB558 — ΩGIZA solar accessibility
+
+[CB558](2026-12-15_chatgpt_cb558_giza_solar_accessibility.md): review primary archaeological sources, solar azimuth sensitivity and symmetric-horizon inverse relation; independent survey ingestion and controls outstanding. No ancient Ω42 claim. Retain prior priorities.
+
 # CB556/557 — Two research manuscripts
 
 [P0010](../papers/drafts/OMEGA42-P0010.md) and [P0011](../papers/drafts/OMEGA42-P0011.md) authored at Originator request. [Checkpoint](2026-12-15_chatgpt_cb556_557_secrecy_collective_papers.md). Read both in full; independently verify group lifting, graph entropy and coalition census; record path/blob receipts. Review novelty and integration into existing PenTOME/SR-CAS. No production cipher, empirical AI efficacy or confidential invention disclosure. Earlier priorities retained; Mathematics of the Question remains queued. No website deployment.
