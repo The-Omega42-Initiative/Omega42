@@ -4708,6 +4708,15 @@
       "claim": "Research gate regression passed; exact redundancy baseline",
       "note": "Read-only census of three working AI editions; no deletion; final candidate tokenizer budget pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb532_compression.md"
+    },
+    {
+      "id": "CB-533",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Actual staged distribution budget diagnostic",
+      "note": "Workflow committed; results pending; no compression or full runtime embedding claimed.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb533_budget_audit.md"
     }
   ]
 }
