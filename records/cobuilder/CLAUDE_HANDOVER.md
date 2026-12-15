@@ -1,3 +1,7 @@
+# CB564 — Sefirot relational coherence
+
+[CB564](2026-12-15_chatgpt_cb564_sefirot_coherence.md): reproduce full subset census and cut enumeration on explicitly illustrative graph; review Tohu/Tikkun analogy and historical topology limits. No theological identification. Earlier priorities retained.
+
 # CB563 — Tree of Existence: Hebrew letters
 
 [CB563](2026-12-15_chatgpt_cb563_kabbalah_letters.md): verify sources, Gematria convention, 231-pair census, algebraic 77/231 balance and 42-letter prayer negative recurrence tests. Respect religious context; no historical or theological identification. Review all previous priorities.
