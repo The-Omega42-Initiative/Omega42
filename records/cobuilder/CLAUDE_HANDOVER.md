@@ -1,3 +1,7 @@
+# CB589 — The operationalised thought experiment
+
+[Methodological investigation](2026-12-15_chatgpt_cb589_operational_thought_experiment.md). Originator proposes Ω42 as a continuing Fibonacci-based thought experiment operationalised by AI, not a single established scientific theory. Review proposed formulation against Vision, Philosophy, Common Architecture Principle, F02 and Explanation Ladder; check mathematical transfer obstruction, explanatory scope and prior-art context. Proposed editorial and PenTOME assimilation pending ratification. Continue CB588/CB545 recovery, release reconciliation and P0016 review; no deployment or new empirical evidence.
+
 # CB588 — Consolidated mailbox review and ΩRECOVER
 
 [Report](2026-12-15_chatgpt_cb588_mailbox_recovery.md) and [targeted source index/ledger queue](verification/recovery-index-cb588.json). CB398 verified 123 claims and 24 instruments; CB399 applied F29–34, P5 and trace-class proof, confirmed at release commits da5f1fe/90c8cd0. CB585 reproduces CB396; do not repeat CB397/399. CB400 shared modules and CB545 receipt tooling already exist. Reconcile current refs against recorded release snapshots, prioritize actual PenTOME candidate qualification and individual receipts, retain all historical obligations. No complete reading certification. Next CB589 branch and receipt reconciliation. P0016 review remains outstanding. Preserve confidentiality.
