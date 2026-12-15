@@ -4699,6 +4699,15 @@
       "claim": "Candidate authored pair packaged; research development gate implemented",
       "note": "Artifact 16854716075 verified from log; CB531 gate tests pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb531_research_gate.md"
+    },
+    {
+      "id": "CB-532",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Research gate regression passed; exact redundancy baseline",
+      "note": "Read-only census of three working AI editions; no deletion; final candidate tokenizer budget pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb532_compression.md"
     }
   ]
 }
