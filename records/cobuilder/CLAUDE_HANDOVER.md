@@ -1,3 +1,7 @@
+# CB548 — Common mathematical architecture differentiation
+
+[CB548](2026-12-15_chatgpt_cb548_common_architecture.md): Originator confirms Fibonacci-based common architecture as central public differentiator. Review benefits, why Fibonacci, transfer theorem and alternative-generator control; revise explanation ladder and reconcile public/canonical documents. No superiority or deployment claim. Retain CB545–547 obligations.
+
 # CB547 — Public explanation ladder
 
 [CB547](2026-12-15_chatgpt_cb547_explanation_ladder.md): seven levels from casual one-liner to technical overview, analogy bank, website placement proposal. Review against approved Welcome/Introduction, Core and current PenTOME status; prepare full technical treatise and integrate without replacing approved content or implying demonstrated efficacy. Earlier CB545/546 priorities and confidentiality retained.
