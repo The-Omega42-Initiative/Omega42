@@ -4933,6 +4933,15 @@
       "claim": "P0011 The Mathematics of Collective Intelligence authored",
       "note": "Manuscript committed; prior computations consolidated, independent review and novelty audit pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb556_557_secrecy_collective_papers.md"
+    },
+    {
+      "id": "CB-558",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Giza solar alignment sensitivity and inverse identifiability analysis",
+      "note": "Primary Lehner pages inspected; fresh simplified solar calculations; no full survey ingestion or historical Fibonacci claim.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb558_giza_solar_accessibility.md"
     }
   ]
 }
