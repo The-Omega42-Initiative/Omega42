@@ -1,3 +1,7 @@
+# Latest priority — CB-522 architectural assimilation (15 December 2026)
+
+Originator directs system-wide assimilation before comparative trials. Read [CB522](2026-12-15_chatgpt_cb522_assimilation.md). Review additive Constitution/Core/PenTOME/Philosophy/Vision/Mission/website proposals, reconcile existing operations and CB516/517, recover P0010/P0011 evidence, address CB510 budget without loss. No canonical adoption or deployment yet. Earlier priorities retained.
+
 # Latest priority — CB-520 comparative consciousness research (14 December 2026)
 
 Read [CB520](2026-12-14_chatgpt_cb520_kastrup.md), [P0005](../papers/drafts/OMEGA42-P0005.md) and its executable census. Kastrup comparative model, orbit counts, complete affine boundary census, affine conjugacy, reversible coupling and invariant appearance preserved. Independent verification and overlap audit requested. P0003/P0004/P0005 are research drafts, not official website papers; proposed unified mathematical Aperture programme awaits separate examination. Prior website and PenTOME engineering priorities retained.
