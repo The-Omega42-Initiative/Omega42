@@ -1,3 +1,7 @@
+# CB547 — Public explanation ladder
+
+[CB547](2026-12-15_chatgpt_cb547_explanation_ladder.md): seven levels from casual one-liner to technical overview, analogy bank, website placement proposal. Review against approved Welcome/Introduction, Core and current PenTOME status; prepare full technical treatise and integrate without replacing approved content or implying demonstrated efficacy. Earlier CB545/546 priorities and confidentiality retained.
+
 # CB546 — Originator ratification: invention confidentiality
 
 [CB546](2026-12-15_chatgpt_cb546_confidentiality.md): inventions must be withheld from public view; do not commit confidential specifications to public branches. Private vault setup required; CB538 research-paper release policy remains for nonconfidential research. Audit catalogue and publication separation. Weekly priority reminders active; daily coverage retained. Continue CB545 priorities.
