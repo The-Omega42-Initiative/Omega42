@@ -1,3 +1,7 @@
+# CB545 — Coverage instrument and extended research directives
+
+[CB545](2026-12-15_chatgpt_cb545_extended_research.md): run [ΩCOVER](../instrument_library/omega_cover_cb545.py), reconcile CB479 baseline and current ledger against individual path/blob receipts, preserve gaps. Nine local audit controls passed; actual mailbox snapshot reconciliation pending. Review four-arm efficacy study, anonymous attribution limits, collaborative SR-CAS papers, proactive Grinberg/metaphysics queue and invention capture. Verify CB544 execution receipt before reliance. Earlier engineering priorities retained.
+
 # CB544 — Comprehension and model identification
 
 [CB544](2026-12-15_chatgpt_cb544_comprehension.md): P0009 registered, exact four-observation theorem and 9^v ambiguity law; Python census 538083 combinations passed, CB543 rival passed. Review proof, zero-seed exception, overlap and novelty. Next intervention design and predictive transfer. Earlier engineering priorities retained; no deployment or qualified release claimed.
