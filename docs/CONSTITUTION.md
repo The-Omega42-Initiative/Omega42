@@ -131,6 +131,8 @@ They inform one another, but they are not interchangeable. A limited view can be
    - Anyone may build on Omega42, and may sell what they build.
    - What Omega42 generates is published openly as prior art, and no one encloses it with patents.
 
+5. **Open research publication (Originator directive, 15 December 2026).** All Omega42 research papers, including drafts, conjectures and unresolved findings, are automatically authorized for public release. Publication is independent of mathematical validity, verification and ratification. Preserve versions, evidence, limitations and corrections; Article X.3 and third-party permissions remain binding.
+
 ## Article XI — Commands of the Striker
 
 | Command | Effect |
