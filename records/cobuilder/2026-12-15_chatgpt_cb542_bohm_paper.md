@@ -1,0 +1,2 @@
+# CB542 — Bohm paper
+P0007 consolidated from prior discussion, registered DRAFT and authorized under CB538. Exact covariance derivation, reversible vs lossy representation, four-weight family. Witness omega_bohm_cb542.py preserved but not executed in this checkpoint. Bibliographic sources not freshly checked. Independent review and overlap audit requested. No physical equivalence or AI improvement claim.
