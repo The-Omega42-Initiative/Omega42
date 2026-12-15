@@ -1,3 +1,7 @@
+# CB539 — constitutional open publication assimilation
+
+[CB539](2026-12-15_chatgpt_cb539_publication_assimilation.md): Article X.5, Placement J, Navigator and lifecycle updated. CB528 manifest now stale; reconcile parser and pins before authored staging. Catalogue automation pending.
+
 # CB538 — ratified open publication
 
 [CB538](2026-12-15_chatgpt_cb538_open_publication.md): all papers automatically authorized for public release; five existing drafts listed in candidate Research Centre. Status and verification remain distinct. Automate catalogue, reconcile publication lifecycle and stable links; privacy retained.
