@@ -27,3 +27,6 @@ Use authored DOCX build kit (tools/build/README.md, docedit.py, dx.py). Insert a
 
 ## Placement I — CB522/524/525 assimilation candidate
 Within existing placements C–E, use explicit finite history partitions, minimax experiment selection (retain ties), bounded Hamming compatibility and shortest finite paths where contracts apply. UNIQUE means unique within supplied hypotheses; INCONSISTENT means none supplied, not universal falsity; UNREACHABLE requires a complete supplied transition model; NOT COMPUTED is not a negative mathematical result. Trace schema 0.2 pins candidate dispatcher and assimilation sources; preserve integrity/replay/proof distinctions. ASSESS ASSIMILATION: NEW / EXTEND / DEFER / NONE in existing technical record, with evidence, affected components and regression needs. Preserve CB516 paper harvest, canonical steps, freeze, signature and Welcome. Candidate only; regression and independent review pending.
+
+## Placement J — Open research publication (CB538 ratified)
+All Omega42 research papers are automatically authorized for public release, including drafts. PAPER HARVEST retains evidence, scope, status and limitations; publication does not certify correctness or ratification. Preserve privacy and third-party permissions. Public criticism may initiate further navigation and correction. Authored integration and regression pending.
