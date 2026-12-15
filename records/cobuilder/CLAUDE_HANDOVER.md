@@ -1,3 +1,7 @@
+# CB540 — automated paper catalogue
+
+[CB540](2026-12-15_chatgpt_cb540_catalogue.md): generator integrated with site build, byte-exact downloads and SHA256 API. Verify site build and negative controls; no deployment yet.
+
 # CB539 — constitutional open publication assimilation
 
 [CB539](2026-12-15_chatgpt_cb539_publication_assimilation.md): Article X.5, Placement J, Navigator and lifecycle updated. CB528 manifest now stale; reconcile parser and pins before authored staging. Catalogue automation pending.
