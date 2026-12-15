@@ -4807,6 +4807,15 @@
       "claim": "Comparative consciousness synthesis and known-law versus law-identification distinction",
       "note": "Ten depth/aperture configurations and CB542 translated witness passed; P0004 antecedent credited; P0008 registered, Python source replay and independent review pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb543_consciousness.md"
+    },
+    {
+      "id": "CB-544",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Comprehension: exact recurrence-law identification and valuation ambiguity",
+      "note": "538083 seed/coefficient combinations checked in Python; CB543 rival passed; independent review and overlap audit pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb544_comprehension.md"
     }
   ]
 }
