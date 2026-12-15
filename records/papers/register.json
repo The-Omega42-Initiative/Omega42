@@ -277,6 +277,30 @@
         "mathematical-foundations",
         "comparative-mathematical-metaphysics"
       ]
+    },
+    {
+      "id": "OMEGA42-P0017",
+      "title": "The Operationalised Thought Experiment",
+      "subtitle": "A mathematical investigation of existence through human imagination and artificial intelligence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0017.md",
+      "sources": [
+        "CB-547",
+        "CB-549",
+        "CB-587",
+        "CB-588",
+        "CB-589",
+        "CB-590"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator approved and ratified CB589 framing and authorized paper 2026-12-15",
+      "category": "methodology",
+      "cross_categories": [
+        "mathematical-foundations",
+        "philosophy"
+      ]
     }
   ]
 }
