@@ -1,3 +1,7 @@
+# CB552 — Relational access and conditional secrecy
+
+[CB552](2026-12-15_chatgpt_cb552_relational_access.md): exact connectivity dichotomy, 192 cases and 3012 distributions passed; review joint target contraction formula, replay witness and prior art. No novel cipher or confidential design published. CB546 and all earlier priorities retained.
+
 # CB551 — Spatial observation entropy audit
 
 [CB551](2026-12-15_chatgpt_cb551_spatial_entropy.md): 1800 sampled partial-edge graph trials; exact conditional entropy c log2(9) by CB485/486 component theorem. Review replay, graph-control limitations and anchor argument. No confidential invention design published; no native cipher security claim. Retain earlier priorities.
