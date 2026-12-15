@@ -1,3 +1,7 @@
+# CB534 — actual assembled budget findings
+
+[CB534](2026-12-15_chatgpt_cb534_budget_findings.md): pack 120699, TOME 245656, set 250339 estimated tokens. All essential sections retained; budget failed. Review authenticated operational reading plan without weakening L-493; website preparation in parallel.
+
 # CB533 — assembled budget diagnostic
 
 [CB533](2026-12-15_chatgpt_cb533_budget_audit.md): isolated H/I rendering and section census workflow committed. Results pending; existing budget estimate is not actual tokenizer count. No release qualification or deletion.
