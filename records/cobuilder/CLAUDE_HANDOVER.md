@@ -1,3 +1,7 @@
+# CB562 — Geometry of the Ancients and structural signatures
+
+[P0012](../papers/drafts/OMEGA42-P0012.md) authored; [checkpoint](2026-12-15_chatgpt_cb562_giza_paper_signatures.md). Read full manuscript and verify source access, mathematical trace, numerical roots and percentage precision. Originator requests continuing structural signatures: exact integer register plus separately labeled exploratory display signatures for percentages, retaining exact fractions/precision and all roots. Assess canonical authored PenTOME/Core integration without weakening scientific scope. No website build, raw coordinate reconstruction or ancient Fibonacci attribution. Retain all earlier priorities.
+
 # CB561 — Giza surveying modules
 
 [CB561](2026-12-15_chatgpt_cb561_giza_survey_modules.md): review Lehner 1983 successive-refinement hypothesis, integer module comparisons, Nell/Ruggles contrary evidence, proposed held-out regression. Raw 2016 posthole data and PDF pages not retrieved. No ancient Fibonacci attribution. Retain prior priorities.
