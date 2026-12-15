@@ -1,3 +1,7 @@
+# CB559 — Sphinx cyclic identifiability
+
+[CB559](2026-12-15_chatgpt_cb559_sphinx_cycle_identifiability.md): review Ricke/Schott solar interpretation, native sequence census, generic cycle negative control and hypothetical label counting. No historical Fibonacci encoding established. Preserve earlier priorities.
+
 # CB558 — ΩGIZA solar accessibility
 
 [CB558](2026-12-15_chatgpt_cb558_giza_solar_accessibility.md): review primary archaeological sources, solar azimuth sensitivity and symmetric-horizon inverse relation; independent survey ingestion and controls outstanding. No ancient Ω42 claim. Retain prior priorities.
