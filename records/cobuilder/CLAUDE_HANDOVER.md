@@ -1,3 +1,7 @@
+# CB565 — Projective decad
+
+[CB565](2026-12-15_chatgpt_cb565_projective_decad.md): verify F9 slope census, distinction from Z/9 projective line and tenfold hierarchical relative encoding. No canonical sefirah assignment or theological identification. Retain prior priorities.
+
 # CB564 — Sefirot relational coherence
 
 [CB564](2026-12-15_chatgpt_cb564_sefirot_coherence.md): reproduce full subset census and cut enumeration on explicitly illustrative graph; review Tohu/Tikkun analogy and historical topology limits. No theological identification. Earlier priorities retained.
