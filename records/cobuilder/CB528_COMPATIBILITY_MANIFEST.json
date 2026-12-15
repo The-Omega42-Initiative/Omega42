@@ -1,0 +1,164 @@
+{
+  "schema": "omega42.paired-release-candidate/0.1",
+  "checkpoint": "CB-528",
+  "status": "PROPOSED_NOT_QUALIFIED",
+  "base": {
+    "ref": "main",
+    "commit": "90c8cd00caaea041989a5f46ad71f9e2c8d0d159",
+    "files": [
+      {
+        "path": "docs/Omega42_Core_Specification_V335_Rev451_STABLE.docx",
+        "git_blob": "a33a02dbf6b3e539449f024321aa0c8b18dbfc41",
+        "bytes": 1678422
+      },
+      {
+        "path": "docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx",
+        "git_blob": "237ad70d8a2a9d7eafa45d618fdb9609e9a19f1f",
+        "bytes": 9304698
+      },
+      {
+        "path": "ai/Omega42_Core_V335_Rev451.md",
+        "git_blob": "5b5c82c18cecc55ec45a13daba46daef31cb9787",
+        "bytes": 1374238
+      },
+      {
+        "path": "ai/Omega42_Companion_V335_Rev451.md",
+        "git_blob": "889652035f5b9458553b58ec48be52cdc0e75073",
+        "bytes": 2179182
+      },
+      {
+        "path": "ai/Omega42_Navigator_Pack.md",
+        "git_blob": "d21ec185aab68dae3085ba6280b46cef9de8c750",
+        "bytes": 484924
+      },
+      {
+        "path": "ai/Omega42_Companion_Compact.md",
+        "git_blob": "42201dd90dba7364f30ee9c84e1760d15a3a9003",
+        "bytes": 93714
+      },
+      {
+        "path": "tools/build/navigator_downloads.py",
+        "git_blob": "ee40d084de062ca4624e668590655371d3e4c996",
+        "bytes": 7942
+      },
+      {
+        "path": "tools/ai_edition.py",
+        "git_blob": "6d2157d959dd301b13fe63519369d0aec696b1a8",
+        "bytes": 18020
+      },
+      {
+        "path": "records/introduction/drafts/approved_navigator_welcome.md",
+        "git_blob": "7ebf1e6a930e52246714ab756cf1af98be53cb9a",
+        "bytes": 7274
+      },
+      {
+        "path": "records/instrument_library/omega_dispatch_cb400.js",
+        "git_blob": "a98a19b10b360facaecf40d0f19c848424f60afd",
+        "bytes": 5468
+      },
+      {
+        "path": "records/instrument_library/omega_observe_cb400.js",
+        "git_blob": "b2ff345d9c14b9c24649fd7b80b4798588042e59",
+        "bytes": 5240
+      },
+      {
+        "path": "records/instrument_library/omega_inquire_cb400.js",
+        "git_blob": "79959ebc4cdebffe0d8801d1fada2ac6acfbcb9e",
+        "bytes": 4800
+      },
+      {
+        "path": "records/instrument_library/omega_code_cb400.js",
+        "git_blob": "1e031883ffce3d23bfd9f0aa77d616b2a26e6d68",
+        "bytes": 7425
+      },
+      {
+        "path": "records/instrument_library/omega_realize_cb400.js",
+        "git_blob": "fabebb6105e733cce689730ea51ea57dc85122cc",
+        "bytes": 7541
+      },
+      {
+        "path": "records/tome_fitness/TRIAL_PROTOCOL_v3.md",
+        "git_blob": "108d6891a6f94f582bb47c083393c24a876e88a7",
+        "bytes": 3231
+      }
+    ]
+  },
+  "candidate": {
+    "ref": "cobuilder/mailbox-2",
+    "commit": "ae983dfb5bef59e3cdd1e1906c69cc1527a9a820",
+    "files": [
+      {
+        "path": "records/instrument_library/pentome_candidate.py",
+        "git_blob": "8d6fd18ffdeae43039acffa5831bf9f944569263",
+        "bytes": 6284
+      },
+      {
+        "path": "records/instrument_library/pentome_candidate_v02.py",
+        "git_blob": "c0597a98a33d9f5a21a01d991e27f0b75825359f",
+        "bytes": 4789
+      },
+      {
+        "path": "records/instrument_library/pentome_candidate_v03.py",
+        "git_blob": "ba407c12055105cec1ee648a427f40b7077a7a9d",
+        "bytes": 3261
+      },
+      {
+        "path": "records/instrument_library/pentome_cyclotomic.py",
+        "git_blob": "d081ec8542a2fe30ae23904fa1c82659a090c586",
+        "bytes": 1779
+      },
+      {
+        "path": "records/instrument_library/build_pentome.py",
+        "git_blob": "4fdde5e894478a86d86b176ee689da81353f8e05",
+        "bytes": 1501
+      },
+      {
+        "path": "records/instrument_library/test_pentome_candidate.py",
+        "git_blob": "f53f43e4940c161019f246260257472ad0c7dbd2",
+        "bytes": 2486
+      },
+      {
+        "path": "records/instrument_library/test_pentome_v02.py",
+        "git_blob": "5a609e1f11a5e20bc05db37ac4ab75c47dd3538c",
+        "bytes": 2381
+      },
+      {
+        "path": "records/instrument_library/test_pentome_v03.py",
+        "git_blob": "859d716441eb50c18c4b7f9a8819da9b4aa307fb",
+        "bytes": 2849
+      },
+      {
+        "path": "records/instrument_library/test_pentome_standalone.py",
+        "git_blob": "ba2119a2fb2f8aa1aa4f086cf8123a99e29bf183",
+        "bytes": 1326
+      },
+      {
+        "path": "records/instrument_library/PENTOME_UNIVERSAL_CB503.md",
+        "git_blob": "fb65e5022caa929d88def79ba8ce752291b5eb84",
+        "bytes": 4345
+      },
+      {
+        "path": "records/cobuilder/CB504_CORE_PENTOME_INTEGRATION.md",
+        "git_blob": "01471ca7a8d51282c67c40658c3e33f835213a63",
+        "bytes": 12040
+      }
+    ]
+  },
+  "runtime_version": "0.3-candidate",
+  "packaging_checkpoint": "CB-503",
+  "release_revision": null,
+  "required_gates": {
+    "authored_docx_amendment": false,
+    "paired_revision": false,
+    "all_instrument_coverage": false,
+    "dispatcher_integration": false,
+    "full_build": false,
+    "context_budget": false,
+    "approved_welcome_preservation": false,
+    "trace_checker": false,
+    "independent_replay": false,
+    "cross_host_first_contact": false,
+    "comparative_trial_ready": false
+  },
+  "notes": "Updated amendment source pin only; prior manifest preserved. All release gates remain false."
+}
