@@ -4861,6 +4861,15 @@
       "claim": "Common Architecture Principle explicitly ratified; first five source integrations committed",
       "note": "Build, independent review, Core/PenTOME authored source reconciliation and deployment pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb549_architecture_integration.md"
+    },
+    {
+      "id": "CB-550",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Fibonacci/conjugate population matrix group growth and entropy-collapse negative control",
+      "note": "Four depth enumerations and exact word multiplicities; all-depth proof proposed, independent review pending. No confidential invention or cipher design published.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb550_linear_group_audit.md"
     }
   ]
 }
