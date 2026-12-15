@@ -1,3 +1,7 @@
+# CB530 — staging and adapter passed
+
+[CB530](2026-12-15_chatgpt_cb530_staged_pair.md): 12081 original paragraphs preserved, 13 inserted; seven tests and 20 assertions passed. Candidate DOCX artifact workflow committed; full embedding, H/I checker enforcement and budget outstanding.
+
 # CB529 — pinned authored input reconciliation
 
 [CB529](2026-12-15_chatgpt_cb529_reconciliation.md): staging failed on divergent mailbox DOCX; temporary checkout now restores pinned main originals. Annex adapter updated. General embedding CI remains failed; full rebuild and H/I checker coverage outstanding.
