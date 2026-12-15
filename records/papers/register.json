@@ -11,7 +11,8 @@
         "CB-512"
       ],
       "ratification": null,
-      "public_release": false
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
     },
     {
       "id": "OMEGA42-P0002",
@@ -23,7 +24,8 @@
         "CB-513"
       ],
       "ratification": null,
-      "public_release": false
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
     },
     {
       "id": "OMEGA42-P0003",
@@ -35,7 +37,8 @@
         "CB-518"
       ],
       "ratification": null,
-      "public_release": false
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
     },
     {
       "id": "OMEGA42-P0004",
@@ -47,7 +50,8 @@
         "CB-519"
       ],
       "ratification": null,
-      "public_release": false
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
     },
     {
       "id": "OMEGA42-P0005",
@@ -60,7 +64,8 @@
         "CB-520"
       ],
       "ratification": null,
-      "public_release": false
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
     }
   ]
 }
