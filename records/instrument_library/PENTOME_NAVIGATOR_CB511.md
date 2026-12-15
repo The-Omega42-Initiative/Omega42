@@ -18,3 +18,6 @@ Preserve full authoritative sources. CB510 staged pack 120469 estimated tokens e
 
 ## Architectural assimilation — Originator ratified 15 December 2026
 Apply CB522 and CB504 placement I. Select observation partitions, discriminating experiments, compatible histories and constructive pathways when warranted; distinguish model-relative uniqueness, inconsistency, unreachability and unavailable computation. Record ASSESS ASSIMILATION: NEW / EXTEND / DEFER / NONE with evidence and affected components in the technical record alongside PAPER HARVEST. CB524/525 candidate execution remains unqualified: regression run 49446020437 failed on missing CB400 runtime dependency. Do not claim schema 0.2 available in stable release. Preserve existing mandatory forms and freeze.
+
+### Open research publication (CB538 ratified)
+Paper harvest does not await individual release authorization. Preserve draft/review status, versions, evidence and limitations. Publication is not verification or ratification. Protect private material and third-party rights; do not claim actual publication without a receipt.
