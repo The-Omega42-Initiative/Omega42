@@ -4618,6 +4618,15 @@
       "claim": "Originator-directed architectural assimilation across PenTOME, Core, Constitution, Philosophy, Vision and website",
       "note": "Audit of working Constitution, Vision, Philosophy, CB504, CB511 and handover completed; candidate amendments and Claude review brief committed 70ab2f88. Canonical changes, evidence recovery, full source audit and deployment pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb522_assimilation.md"
+    },
+    {
+      "id": "CB-523",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Recovered P0010/P0011 instruments and generic finite-state assimilation candidate",
+      "note": "Seven local instruments rerun; generic partition, minimax experiment, BFS and compatibility primitives tested in 6569 assertions. Candidate only; shared dispatcher integration and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb523_math_assimilation.md"
     }
   ]
 }
