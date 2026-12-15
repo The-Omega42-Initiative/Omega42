@@ -1,3 +1,7 @@
+# CB583 — ΩQUERY optimal question pathways
+
+[Checkpoint](2026-12-15_chatgpt_cb583_optimal_questions.md) and [executed instrument](../instrument_library/omega_query_cb583.js). Verify exact decision-tree counterexample, Bellman recurrence, expected versus worst-case cost, antecedent attribution and both candidate source updates. No representative AI comparison or canonical qualification; retain prior priorities.
+
 # CB582 — Inverse spectral discovery
 
 [Checkpoint](2026-12-15_chatgpt_cb582_inverse_spectral.md) and [executed instrument](../instrument_library/pentome_spectral_cb582.js). Reproduce spectral identity and induced-neighbor subset census, check equal-prior accuracy and statistic-dependent aperture; verify source attribution and both candidate assimilations. No blinded AI comparison or canonical qualification. Retain prior priorities.
