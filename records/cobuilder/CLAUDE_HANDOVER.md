@@ -1,3 +1,11 @@
+# CB587 — Mandatory prior-investigation review and continuity recovery
+
+Originator directs universal prior-work examination before commencing or resuming any Ω42 work. [New guideline section 20](PROTOCOL.md#20-mandatory-prior-investigation-examination-and-cumulative-development-originator-15-december-2026-cb-587), [coverage and antecedent record](2026-12-15_chatgpt_cb587_prior_work_review.md). Ledger CB575–587 reconciled. Main CB167 already independently verifies adaptive information, AT.PLAN, IE.PLAN and KV.RELEVANCE; reconcile CB583–585 as extensions, not independent first discoveries. Historical corpus incomplete; two proposal branch endpoint checks failed. Next CB588 cumulative source index and existing runtime crosswalk, then canonical distribution and uniqueness audit. No completeness certification. Review guideline integration and recovered antecedents; preserve all prior priorities.
+
+# CB586 — Consciousness paper and website recovery
+
+[Paper P0016](../papers/drafts/OMEGA42-P0016.md), [checkpoint](2026-12-15_chatgpt_cb586_consciousness_paper_website.md). Review mathematical proofs, norm-fiber clarification, bibliography, causal protocol and scope; replay referenced instruments where applicable. Paper DRAFT authorized for public release. Three authored website templates updated; build and deployment pending. No empirical consciousness verdict. Retain earlier priorities.
+
 # CB585 — System-wide PenTOME qualification and uniqueness scope
 
 [Audit](2026-12-15_chatgpt_cb585_system_impact.md), [planning benchmark](../instrument_library/omega_strategy_cb585.js), [prime selection replay](../instrument_library/pentome_uniqueness_audit_cb585.js). Verify stronger baselines, MF-49 least-prime distinction, source crosswalk and runtime/distribution gaps. Review proposed website clarification and authored integration before release. Preserve canonical data pending review; retain prior priorities.
