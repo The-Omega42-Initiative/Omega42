@@ -1,0 +1,2 @@
+# CB538 — Open research publication
+Originator explicitly authorized all papers for public release, including work needing improvement. Updated five registered entries public_release=true, unchanged DRAFT status and ratification null. README policy amended; candidate Research Centre lists five drafts with direct working-branch links and explicit status. Privacy and third-party permissions retained. Catalogue currently static, generated from register at edit time; automated build integration and stable links pending. No live deployment. Claude review requested.
