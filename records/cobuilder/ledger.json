@@ -5005,6 +5005,15 @@
       "claim": "Native F9 projective ten-point structure and nested tenfold relative-information model",
       "note": "Exact projective orbit census 2 fixed + two 4-cycles; hierarchical analytical encoding; no historical identification.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb565_projective_decad.md"
+    },
+    {
+      "id": "CB-566",
+      "by": "ChatGPT",
+      "kind": "paper",
+      "status": "PROPOSED",
+      "claim": "P0013 The Tree of Existence and topology-specific symmetry obstruction",
+      "note": "Originator ratified CB565 and continuation; new paper not independently verified. Fresh automorphism census C2 vs projective order4.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb566_tree_of_existence.md"
     }
   ]
 }
