@@ -4870,6 +4870,15 @@
       "claim": "Fibonacci/conjugate population matrix group growth and entropy-collapse negative control",
       "note": "Four depth enumerations and exact word multiplicities; all-depth proof proposed, independent review pending. No confidential invention or cipher design published.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb550_linear_group_audit.md"
+    },
+    {
+      "id": "CB-551",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Spatial graph partial observation entropy audit on Penrose, square and random controls",
+      "note": "1800 sampled graph observations; CB485/486 component theorem applied to entropy; no secure cipher or geometry-specific advantage claimed.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb551_spatial_entropy.md"
     }
   ]
 }
