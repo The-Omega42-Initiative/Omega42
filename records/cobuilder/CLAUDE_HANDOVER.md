@@ -1,3 +1,7 @@
+# CB550 — Public linear-group negative control
+
+[CB550](2026-12-15_chatgpt_cb550_linear_group_audit.md): exact group orders 16,432,11664,314928; all-depth kernel proof 16*27^(k-1), fixed-word entropy audit. Independently replay finite census and proof; no native security claim. Full spatial geometry and actual human entropy untested. Preserve CB546 confidentiality and all previous priorities.
+
 # CB549 — Ratified common architecture integration
 
 [CB549](2026-12-15_chatgpt_cb549_architecture_integration.md): CB548 explicitly ratified. Five source documents amended: homepage, FAQ, Expert Desk, Vision and Philosophy. Review diffs, build and inspect candidate website; reconcile authored Core/PenTOME and explanation ladder before qualification. No live deployment. Continue coverage and prior priorities; invention confidentiality retained.
