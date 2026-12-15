@@ -4897,6 +4897,24 @@
       "claim": "Joint secrecy rank formula and exhaustive collective leakage census",
       "note": "8064 configurations, 1922256 exact distribution checks passed; 193/406 individually concealed cases leak jointly per depth. Independent review pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb553_joint_secrecy.md"
+    },
+    {
+      "id": "CB-554",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Cooperating-observer target accessibility and net synergy",
+      "note": "Prior analytic checkpoint consolidated; no separate execution claimed.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb554_555_cooperation.md"
+    },
+    {
+      "id": "CB-555",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact cooperation census and distinction between total information and target-specific synergy",
+      "note": "258048 pair/target cases, 262144 triples, 4096 rank checks; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb554_555_cooperation.md"
     }
   ]
 }
