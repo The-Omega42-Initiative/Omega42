@@ -5203,6 +5203,15 @@
       "claim": "Originator mandatory prior-investigation examination",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb587_prior_work_review.md",
       "note": "Standing rule implemented in active PROTOCOL.md; main release pending."
+    },
+    {
+      "id": "CB-588",
+      "by": "ChatGPT",
+      "kind": "recovery",
+      "status": "PROPOSED",
+      "claim": "Consolidated mailbox review and cumulative historical-source index",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb588_mailbox_recovery.md; records/cobuilder/verification/recovery-index-cb588.json",
+      "note": "CB398/399/400 and immutable release artifacts recovered; receipt and branch reconciliation outstanding. No new theorem or independent verification."
     }
   ]
 }
