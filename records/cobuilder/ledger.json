@@ -4888,6 +4888,15 @@
       "claim": "Exact relational access dichotomy and joint target entropy in additive graph model",
       "note": "192 cases and 3012 conditional distributions checked in JS; joint extension analytical only. No confidential design or secure cipher claim.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb552_relational_access.md"
+    },
+    {
+      "id": "CB-553",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Joint secrecy rank formula and exhaustive collective leakage census",
+      "note": "8064 configurations, 1922256 exact distribution checks passed; 193/406 individually concealed cases leak jointly per depth. Independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb553_joint_secrecy.md"
     }
   ]
 }
