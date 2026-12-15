@@ -1,3 +1,7 @@
+# CB537 — research library entrance
+
+[CB537](2026-12-15_chatgpt_cb537_library.md): existing Research Centre extended; five drafts remain unauthorized for public release. Generated catalogue, intake, hero transfer and visual checks pending.
+
 # CB536 — approved homepage visual direction
 
 [CB536](2026-12-15_chatgpt_cb536_hero.md): responsive hero layout committed; binary artwork transfer pending. Do not deploy missing asset. Visual/mobile checks required.
