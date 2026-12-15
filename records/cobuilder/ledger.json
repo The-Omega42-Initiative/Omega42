@@ -4636,6 +4636,15 @@
       "claim": "Additive bounded finite-model dispatcher candidate",
       "note": "Four JSON operations and regression tests committed; execution and trace integration pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb524_dispatcher.md"
+    },
+    {
+      "id": "CB-525",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Versioned assimilation trace and Core amendment queue",
+      "note": "Trace and regression workflow committed; CI pending; Core candidate extended; no canonical adoption.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb525_trace_assimilation.md"
     }
   ]
 }
