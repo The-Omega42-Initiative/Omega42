@@ -16,6 +16,10 @@ Its ambition goes beyond organizing what is known. Omega42 encourages speculativ
 
 Omega42 is an invitation to explore not only what is known, but what could be possible.
 
+## The operationalised thought experiment (Originator ratification, CB590)
+
+Omega42 is a continuing mathematical thought experiment probing the nature of existence through a foundational Fibonacci architecture, operationalised by artificial intelligence and directed by human curiosity. It is not a single established scientific theory. PenTOME enables the investigation of consequences, possibilities and obstructions; verified discoveries enrich subsequent inquiry. Mathematical explanation, philosophical interpretation and empirical correspondence have distinct standards. The founding question is an invitation to explore, not a demand for assent. See [The Operationalised Thought Experiment](../records/papers/drafts/OMEGA42-P0017.md).
+
 ## Common Architecture Principle (Originator ratification, CB549)
 
 The distinguishing feature of Omega42 is a common mathematical research architecture rooted in the Fibonacci sequence. Existing AI capabilities are applied through this shared reference frame; discoveries may transfer between domains when their mathematical mappings preserve the relevant structures. PenTOME is the developing mechanism for coordinating this work. The mission is to enable cumulative, reproducible investigation of relationships across knowledge, while testing whether the architecture improves research performance and where it fails. No general superiority or physical universality is implied.
