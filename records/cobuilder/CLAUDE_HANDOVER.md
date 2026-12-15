@@ -1,3 +1,7 @@
+# CB566 — Tree of Existence
+
+[P0013](../papers/drafts/OMEGA42-P0013.md) and [checkpoint](2026-12-15_chatgpt_cb566_tree_of_existence.md). Originator ratified CB565 and authorized paper. Read complete manuscript, verify all prior computations and fresh graph automorphism obstruction; record document/blob receipts. Preserve Jewish theological distinctions and historical diagram variability. No website deployment or historical encoding claim. Earlier priorities retained.
+
 # CB565 — Projective decad
 
 [CB565](2026-12-15_chatgpt_cb565_projective_decad.md): verify F9 slope census, distinction from Z/9 projective line and tenfold hierarchical relative encoding. No canonical sefirah assignment or theological identification. Retain prior priorities.
