@@ -4978,6 +4978,15 @@
       "claim": "P0012 Geometry of the Ancients authored; structural signature reporting restored in manuscript and checkpoint",
       "note": "Exact integer and precision-dependent percentage roots distinguished; canonical PenTOME integration proposed; source and mathematical review pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb562_giza_paper_signatures.md"
+    },
+    {
+      "id": "CB-563",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Hebrew letter classes, 231 gates and 42-letter Name comparative structural audit",
+      "note": "Fresh exact pair census and prayer residue tests; no native encoding established; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb563_kabbalah_letters.md"
     }
   ]
 }
