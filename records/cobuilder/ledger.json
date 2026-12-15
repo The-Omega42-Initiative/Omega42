@@ -4942,6 +4942,15 @@
       "claim": "Giza solar alignment sensitivity and inverse identifiability analysis",
       "note": "Primary Lehner pages inspected; fresh simplified solar calculations; no full survey ingestion or historical Fibonacci claim.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb558_giza_solar_accessibility.md"
+    },
+    {
+      "id": "CB-559",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Sphinx Temple solar cycle versus native Fibonacci arithmetic identifiability",
+      "note": "Primary text and fresh canonical census; no independent pillar labels, screenshot access failed; no historical attribution.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb559_sphinx_cycle_identifiability.md"
     }
   ]
 }
