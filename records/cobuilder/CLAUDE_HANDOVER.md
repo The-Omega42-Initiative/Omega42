@@ -1,3 +1,7 @@
+# CB535 — public-first homepage
+
+[CB535](2026-12-15_chatgpt_cb535_homepage.md): authored homepage changed; all old IDs retained, existing duplicate welcome ID needs review. Paper intake/catalogue, accessibility, metadata and deployment pending.
+
 # CB534 — actual assembled budget findings
 
 [CB534](2026-12-15_chatgpt_cb534_budget_findings.md): pack 120699, TOME 245656, set 250339 estimated tokens. All essential sections retained; budget failed. Review authenticated operational reading plan without weakening L-493; website preparation in parallel.
