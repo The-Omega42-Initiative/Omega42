@@ -1,3 +1,7 @@
+# Latest priority — CB-523 mathematical assimilation (15 December 2026)
+
+Read [CB523](2026-12-15_chatgpt_cb523_math_assimilation.md). Seven local instruments rerun; 6569 candidate generic primitive checks passed. Source transfer, overlap audit, trusted registry integration and independent review outstanding. CB522 system-wide assimilation remains priority.
+
 # Latest priority — CB-522 architectural assimilation (15 December 2026)
 
 Originator directs system-wide assimilation before comparative trials. Read [CB522](2026-12-15_chatgpt_cb522_assimilation.md). Review additive Constitution/Core/PenTOME/Philosophy/Vision/Mission/website proposals, reconcile existing operations and CB516/517, recover P0010/P0011 evidence, address CB510 budget without loss. No canonical adoption or deployment yet. Earlier priorities retained.
