@@ -5023,6 +5023,15 @@
       "claim": "Comparative Mathematical Metaphysics research category and correspondence audit",
       "note": "Originator approved category; register classified and candidate Penrose lens updated; canonical distribution and website integration pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb567_comparative_metaphysics.md"
+    },
+    {
+      "id": "CB-568",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Grinberg shared-state versus conditional influence information model",
+      "note": "20439 exact assignment counts; entropy numeric; no EEG analysis or physical coupling established.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb568_grinberg_shared_state.md"
     }
   ]
 }
