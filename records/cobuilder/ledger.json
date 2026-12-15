@@ -4798,6 +4798,15 @@
       "claim": "P0007 Bohm comparative paper and covariance witness",
       "note": "Authorized draft; witness execution and independent review pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb542_bohm_paper.md"
+    },
+    {
+      "id": "CB-543",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Comparative consciousness synthesis and known-law versus law-identification distinction",
+      "note": "Ten depth/aperture configurations and CB542 translated witness passed; P0004 antecedent credited; P0008 registered, Python source replay and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb543_consciousness.md"
     }
   ]
 }
