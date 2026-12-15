@@ -1,3 +1,7 @@
+# CB584 — ΩSTRATEGY and consciousness paper readiness
+
+[Checkpoint](2026-12-15_chatgpt_cb584_research_strategy.md) and [executed benchmark](../instrument_library/omega_strategy_cb584.js). Reproduce fixed generator census, acquisition-cost comparison, target-aware baseline limitation and planning break-even; review both candidate updates. First ΩSELF paper ready for drafting, subject to proof/source audit; no empirical consciousness verdict. Retain prior priorities.
+
 # CB583 — ΩQUERY optimal question pathways
 
 [Checkpoint](2026-12-15_chatgpt_cb583_optimal_questions.md) and [executed instrument](../instrument_library/omega_query_cb583.js). Verify exact decision-tree counterexample, Bellman recurrence, expected versus worst-case cost, antecedent attribution and both candidate source updates. No representative AI comparison or canonical qualification; retain prior priorities.
