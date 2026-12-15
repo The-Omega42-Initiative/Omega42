@@ -1,3 +1,7 @@
+# CB533 — assembled budget diagnostic
+
+[CB533](2026-12-15_chatgpt_cb533_budget_audit.md): isolated H/I rendering and section census workflow committed. Results pending; existing budget estimate is not actual tokenizer count. No release qualification or deletion.
+
 # CB532 — research gate passed; compression baseline
 
 [CB532](2026-12-15_chatgpt_cb532_compression.md): regression passed; exact long-line census small. Measure assembled candidate and preserve L-493; no content deletion authorized.
