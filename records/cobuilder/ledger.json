@@ -4825,6 +4825,15 @@
       "claim": "Executable coverage audit and extended comparative/collaborative discovery, research scouting and invention capture",
       "note": "Nine local coverage controls passed; exact repository blob matched. Live receipt reconciliation and comparative/attribution testing pending; Grinberg and metaphysics research queue preserved.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb545_extended_research.md"
+    },
+    {
+      "id": "CB-546",
+      "by": "ChatGPT",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Originator directs confidential invention preservation and periodic priority reminders",
+      "note": "Public repository confirmed; private vault setup and publication separation pending. Weekly reminder active. No confidential technical disclosure.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb546_confidentiality.md"
     }
   ]
 }
