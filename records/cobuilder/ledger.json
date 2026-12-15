@@ -4771,6 +4771,15 @@
       "claim": "Open publication assimilated into Constitution and Navigator instructions",
       "note": "Authored pair rebuild and updated manifest pending; publication separate from research status.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb539_publication_assimilation.md"
+    },
+    {
+      "id": "CB-540",
+      "by": "ChatGPT",
+      "kind": "website",
+      "status": "PROPOSED",
+      "claim": "Automated public paper catalogue and authenticated downloads",
+      "note": "Generator integrated; build verification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb540_catalogue.md"
     }
   ]
 }
