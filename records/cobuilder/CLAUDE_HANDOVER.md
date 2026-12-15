@@ -1,3 +1,7 @@
+# CB581 — Ratified ΩRECOVER and inverse stress
+
+[Checkpoint](2026-12-15_chatgpt_cb581_inverse_stress.md) and [executed instrument](../instrument_library/pentome_inverse_stress_cb581.js). Originator ratifies CB580 recovery programme. Review symmetry proof, quotient grouping, two surviving candidates, odd-phase intervention and synthetic holdout. Check both candidate source updates; no blinded comparative AI or runtime claim. Retain prior priorities and authored distribution qualification.
+
 # CB580 — Retrospective paper principle recovery
 
 [Crosswalk and checkpoint](2026-12-15_chatgpt_cb580_paper_principle_recovery.md), [executed regression](../instrument_library/pentome_paper_recovery_cb580.js). Review all eight recovered principles against P0001–P0015 and both Architecture papers; verify nonduplication, regressions, antecedent attribution and both candidate source assimilations. Prioritize authored distribution reconciliation; retain previous priorities. Agency deferred. No canonical qualification or actual AI efficacy claim.
