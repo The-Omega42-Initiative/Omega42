@@ -4951,6 +4951,15 @@
       "claim": "Sphinx Temple solar cycle versus native Fibonacci arithmetic identifiability",
       "note": "Primary text and fresh canonical census; no independent pillar labels, screenshot access failed; no historical attribution.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb559_sphinx_cycle_identifiability.md"
+    },
+    {
+      "id": "CB-560",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Sphinx temple construction phases, shared courtyard module and fourfold native cycle comparison",
+      "note": "Schott and Lehner source text recovered; fresh cubit and phase calculations; measured pillar coordinate fit outstanding.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb560_sphinx_architectural_grammar.md"
     }
   ]
 }
