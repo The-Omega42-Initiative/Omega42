@@ -4879,6 +4879,15 @@
       "claim": "Spatial graph partial observation entropy audit on Penrose, square and random controls",
       "note": "1800 sampled graph observations; CB485/486 component theorem applied to entropy; no secure cipher or geometry-specific advantage claimed.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb551_spatial_entropy.md"
+    },
+    {
+      "id": "CB-552",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact relational access dichotomy and joint target entropy in additive graph model",
+      "note": "192 cases and 3012 conditional distributions checked in JS; joint extension analytical only. No confidential design or secure cipher claim.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb552_relational_access.md"
     }
   ]
 }
