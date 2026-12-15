@@ -1,0 +1,14 @@
+name: CB528 authored pair staging
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - '.github/workflows/pentome-pair-cb528.yml'
+      - 'tools/build/stage_pentome_pair_cb528.py'
+      - 'records/cobuilder/CB528_COMPATIBILITY_MANIFEST.json'
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/build/stage_pentome_pair_cb528.py --repo .
