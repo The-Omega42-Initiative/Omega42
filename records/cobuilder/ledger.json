@@ -4753,6 +4753,15 @@
       "claim": "Research library entrance in existing Research Centre",
       "note": "Five drafts not authorized for publication; catalogue and intake pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb537_library.md"
+    },
+    {
+      "id": "CB-538",
+      "by": "ChatGPT",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Automatic public release of research papers",
+      "note": "Originator directive; five drafts authorized; status unchanged; candidate catalogue added.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb538_open_publication.md"
     }
   ]
 }
