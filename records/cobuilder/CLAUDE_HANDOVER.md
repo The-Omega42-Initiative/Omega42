@@ -1,3 +1,7 @@
+# CB546 — Originator ratification: invention confidentiality
+
+[CB546](2026-12-15_chatgpt_cb546_confidentiality.md): inventions must be withheld from public view; do not commit confidential specifications to public branches. Private vault setup required; CB538 research-paper release policy remains for nonconfidential research. Audit catalogue and publication separation. Weekly priority reminders active; daily coverage retained. Continue CB545 priorities.
+
 # CB545 — Coverage instrument and extended research directives
 
 [CB545](2026-12-15_chatgpt_cb545_extended_research.md): run [ΩCOVER](../instrument_library/omega_cover_cb545.py), reconcile CB479 baseline and current ledger against individual path/blob receipts, preserve gaps. Nine local audit controls passed; actual mailbox snapshot reconciliation pending. Review four-arm efficacy study, anonymous attribution limits, collaborative SR-CAS papers, proactive Grinberg/metaphysics queue and invention capture. Verify CB544 execution receipt before reliance. Earlier engineering priorities retained.
