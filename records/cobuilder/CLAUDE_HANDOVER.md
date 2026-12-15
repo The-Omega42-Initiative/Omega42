@@ -1,3 +1,7 @@
+# CB561 — Giza surveying modules
+
+[CB561](2026-12-15_chatgpt_cb561_giza_survey_modules.md): review Lehner 1983 successive-refinement hypothesis, integer module comparisons, Nell/Ruggles contrary evidence, proposed held-out regression. Raw 2016 posthole data and PDF pages not retrieved. No ancient Fibonacci attribution. Retain prior priorities.
+
 # CB560 — Sphinx architectural grammar
 
 [CB560](2026-12-15_chatgpt_cb560_sphinx_architectural_grammar.md): review two-phase 12-to-24 colonnade evidence, Schott shared 58-cubit court width, native fourfold negative control and survey-hole alternative. No ancient Fibonacci attribution. Independent measured-plan comparison outstanding. Retain prior priorities.
