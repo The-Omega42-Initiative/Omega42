@@ -1,0 +1,17 @@
+name: CB525 assimilation regression
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - '.github/workflows/pentome-assimilation-cb525.yml'
+      - 'records/instrument_library/*cb524.py'
+      - 'records/instrument_library/*cb525.py'
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test operations and trace
+        working-directory: records/instrument_library
+        run: |
+          python -m unittest test_pentome_assimilation_cb524 test_pentome_trace_cb525
