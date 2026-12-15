@@ -4663,6 +4663,15 @@
       "claim": "Exact CB400 runtime restoration",
       "note": "Five blob hashes match original merged source; regression retriggered, qualification pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb527_runtime_restoration.md"
+    },
+    {
+      "id": "CB-528",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Assimilation regression passed; authored pair staging updated",
+      "note": "Seven tests OK in run 49446731950; new staging gate pending; full release not qualified.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb528_pair_staging.md"
     }
   ]
 }
