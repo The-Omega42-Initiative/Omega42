@@ -1,0 +1,2 @@
+# CB536 — Approved visual direction
+Originator approved cosmic human–AI homepage mockup. Standalone artwork generated in chat (no embedded text). Responsive authored homepage layout now references assets/omega42-hero.webp with gradient fallback. Binary artwork transfer is pending: connector text-file writes cannot upload local image directly; do not deploy missing asset. Preserve actual HTML controls, existing emblem and anchors. Check contrast, mobile layout, asset path, build and visual review before release. No claim of deployment or complete integration.
