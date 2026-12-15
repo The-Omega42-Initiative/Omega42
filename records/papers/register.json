@@ -248,6 +248,35 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
       "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0016",
+      "title": "The Observer Observing Itself",
+      "subtitle": "An Ω42 mathematical investigation into the nature and detectability of artificial consciousness",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0016.md",
+      "sources": [
+        "CB-575",
+        "CB-576",
+        "CB-577",
+        "CB-578",
+        "CB-579",
+        "CB-581",
+        "CB-582",
+        "CB-583",
+        "CB-584",
+        "CB-585",
+        "CB-586"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 2026-12-15",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations",
+        "comparative-mathematical-metaphysics"
+      ]
     }
   ]
 }
