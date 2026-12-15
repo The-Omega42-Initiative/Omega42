@@ -1,3 +1,7 @@
+# CB575 — Historical reconstruction
+
+[Checkpoint and replay](2026-12-15_chatgpt_cb575_historical_reconstruction.md). Independently reproduce 21 subset tests and review counting proof, observation-budget scope and development source assimilation. No canonical distribution qualification. Retain earlier priorities.
+
 # CB573/574 — Novelty and Becoming
 
 [P0015](../papers/drafts/OMEGA42-P0015.md), [checkpoint](2026-12-15_chatgpt_cb573_574_novelty_becoming.md). Reproduce orbit census, review novelty and entropy distinctions, history proof and structural signatures. Both development sources updated immediately. Review canonical integration and paper in full; no new empirical or metaphysical proof. Prior priorities retained.
