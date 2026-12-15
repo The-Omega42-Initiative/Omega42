@@ -4762,6 +4762,15 @@
       "claim": "Automatic public release of research papers",
       "note": "Originator directive; five drafts authorized; status unchanged; candidate catalogue added.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb538_open_publication.md"
+    },
+    {
+      "id": "CB-539",
+      "by": "ChatGPT",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Open publication assimilated into Constitution and Navigator instructions",
+      "note": "Authored pair rebuild and updated manifest pending; publication separate from research status.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb539_publication_assimilation.md"
     }
   ]
 }
