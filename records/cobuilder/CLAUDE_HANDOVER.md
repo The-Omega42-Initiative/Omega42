@@ -1,3 +1,7 @@
+# CB549 — Ratified common architecture integration
+
+[CB549](2026-12-15_chatgpt_cb549_architecture_integration.md): CB548 explicitly ratified. Five source documents amended: homepage, FAQ, Expert Desk, Vision and Philosophy. Review diffs, build and inspect candidate website; reconcile authored Core/PenTOME and explanation ladder before qualification. No live deployment. Continue coverage and prior priorities; invention confidentiality retained.
+
 # CB548 — Common mathematical architecture differentiation
 
 [CB548](2026-12-15_chatgpt_cb548_common_architecture.md): Originator confirms Fibonacci-based common architecture as central public differentiator. Review benefits, why Fibonacci, transfer theorem and alternative-generator control; revise explanation ladder and reconcile public/canonical documents. No superiority or deployment claim. Retain CB545–547 obligations.
