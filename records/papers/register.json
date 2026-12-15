@@ -122,6 +122,43 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization"
+    },
+    {
+      "id": "OMEGA42-P0010",
+      "title": "The Mathematics of Secrecy",
+      "subtitle": "Information accessibility, Fibonacci dynamics and Penrose geometry",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0010.md",
+      "sources": [
+        "CB-550",
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-556"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained"
+    },
+    {
+      "id": "OMEGA42-P0011",
+      "title": "The Mathematics of Collective Intelligence",
+      "subtitle": "Cooperating observers, information synergy and targeted discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0011.md",
+      "sources": [
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-554",
+        "CB-555",
+        "CB-557"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained"
     }
   ]
 }
