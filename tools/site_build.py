@@ -170,6 +170,8 @@ def build(out, repo):
     json.dump(freg, open(os.path.join(out, 'api', 'frontier.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)   # the Daily Frontier register
     vision = md_html(open(os.path.join(ROOT, 'docs', 'VISION.md'), encoding='utf-8').read())
     subs = dict(fsubs, **questions_html(json.load(open(os.path.join(ROOT, 'records', 'questions', 'register.json'), encoding='utf-8'))))
+    import paper_catalogue
+    subs['{{RESEARCH_PAPERS}}'] = paper_catalogue.build(ROOT, out)
     open_items = json.load(open(os.path.join(ROOT, 'records', 'open', 'register.json'), encoding='utf-8'))['items']
     subs['{{OPEN_COUNT}}'] = str(len(open_items))
     subs['{{OPEN_BODY}}'] = ''.join('<article class="panel" id="%s"><h2>%s</h2><p>%s</p><dl>%s</dl></article>' % (html.escape(x['id'].lower(), quote=True), html.escape(x['id']), html.escape(x['item']), ''.join('<dt>%s</dt><dd>%s</dd>' % (html.escape(k.title()), html.escape(str(x.get(k, '')))) for k in ('needs','decider','closure','avenue','since'))) for x in open_items)
