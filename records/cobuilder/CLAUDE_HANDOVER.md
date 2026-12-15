@@ -1,3 +1,7 @@
+# CB579 — Authentic introspection and causal-source authentication
+
+[Checkpoint](2026-12-15_chatgpt_cb579_authentic_introspection.md) and [instrument](../instrument_library/omega_reflex_cb579.js). Reproduce 2738178 cases across 14 settings; review aperture bound, leakage control, forced-controller versus natural-report distinction, and both development source assimilations. No AI internals tested or canonical qualification. Retain prior priorities.
+
 # CB578 — Recursive representation and temporal aperture
 
 [Checkpoint](2026-12-15_chatgpt_cb578_recursive_observation.md) and [instrument](../instrument_library/omega_reflex_cb578.js). Reproduce 1471680 fiber checks, recursive controls, all-depth valuation argument and distinction between periodicity and informational closure; review both source assimilations. No actual AI internal access or canonical qualification. Retain previous priorities.
