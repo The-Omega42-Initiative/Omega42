@@ -1,3 +1,7 @@
+# CB554/555 — Cooperating observers
+
+[CB554/555](2026-12-15_chatgpt_cb554_555_cooperation.md): recover prior analytic checkpoint, exact pair/target and triple coalition censuses, total information submodular versus target synergy counterexample. Independently reproduce and assess SR-CAS reuse. No new cipher or confidential design published; retain CB546 and previous priorities.
+
 # CB553 — Joint secrecy and relational leakage
 
 [CB553](2026-12-15_chatgpt_cb553_joint_secrecy.md): exact graph-rank mutual information formula, 8064 cases and 1922256 distribution checks passed; 193/406 individually concealed cases leak jointly. Independently reproduce and review scope. No native cipher, confidential design or Penrose-specific security claim. Retain CB546 and prior priorities.
