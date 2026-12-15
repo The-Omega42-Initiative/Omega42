@@ -4726,6 +4726,15 @@
       "claim": "Measured assembled distribution bottleneck",
       "note": "CB533 diagnostic passed; pack 120699, TOME 245656, set 250339 estimated tokens; release budget failed; no deletion.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb534_budget_findings.md"
+    },
+    {
+      "id": "CB-535",
+      "by": "ChatGPT",
+      "kind": "website",
+      "status": "PROPOSED",
+      "claim": "Ratified public-first homepage implemented in authored source",
+      "note": "Existing anchors retained; pre-existing duplicate welcome ID; tests and deployment pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb535_homepage.md"
     }
   ]
 }
