@@ -1,3 +1,7 @@
+# CB560 — Sphinx architectural grammar
+
+[CB560](2026-12-15_chatgpt_cb560_sphinx_architectural_grammar.md): review two-phase 12-to-24 colonnade evidence, Schott shared 58-cubit court width, native fourfold negative control and survey-hole alternative. No ancient Fibonacci attribution. Independent measured-plan comparison outstanding. Retain prior priorities.
+
 # CB559 — Sphinx cyclic identifiability
 
 [CB559](2026-12-15_chatgpt_cb559_sphinx_cycle_identifiability.md): review Ricke/Schott solar interpretation, native sequence census, generic cycle negative control and hypothetical label counting. No historical Fibonacci encoding established. Preserve earlier priorities.
