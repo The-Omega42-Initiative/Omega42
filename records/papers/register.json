@@ -12,7 +12,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "mathematical-physics"
     },
     {
       "id": "OMEGA42-P0002",
@@ -25,7 +26,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "mathematical-physics"
     },
     {
       "id": "OMEGA42-P0003",
@@ -38,7 +40,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics"
     },
     {
       "id": "OMEGA42-P0004",
@@ -51,7 +54,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics"
     },
     {
       "id": "OMEGA42-P0005",
@@ -65,7 +69,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics"
     },
     {
       "id": "OMEGA42-P0006",
@@ -80,7 +85,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization"
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics"
     },
     {
       "id": "OMEGA42-P0007",
@@ -94,7 +100,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization"
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics"
     },
     {
       "id": "OMEGA42-P0008",
@@ -107,7 +114,11 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization"
+      "public_release_basis": "CB538 standing authorization",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "comparative-mathematical-metaphysics"
+      ]
     },
     {
       "id": "OMEGA42-P0009",
@@ -121,7 +132,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization"
+      "public_release_basis": "CB538 standing authorization",
+      "category": "mathematical-foundations"
     },
     {
       "id": "OMEGA42-P0010",
@@ -139,7 +151,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained"
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
+      "category": "mathematical-foundations"
     },
     {
       "id": "OMEGA42-P0011",
@@ -158,7 +171,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained"
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
+      "category": "mathematical-foundations"
     },
     {
       "id": "OMEGA42-P0012",
@@ -176,7 +190,11 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization"
+      "public_release_basis": "CB538 standing authorization",
+      "category": "historical-architecture",
+      "cross_categories": [
+        "comparative-mathematical-metaphysics"
+      ]
     },
     {
       "id": "OMEGA42-P0013",
@@ -193,7 +211,8 @@
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "CB538 standing authorization; Originator approved authoring 2026-12-15"
+      "public_release_basis": "CB538 standing authorization; Originator approved authoring 2026-12-15",
+      "category": "comparative-mathematical-metaphysics"
     }
   ]
 }
