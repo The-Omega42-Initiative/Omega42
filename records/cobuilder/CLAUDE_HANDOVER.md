@@ -1,3 +1,7 @@
+# CB-524 — dispatcher candidate (15 December)
+
+Review [CB524](2026-12-15_chatgpt_cb524_dispatcher.md); execute regression and reconcile trace before adoption. CB522 remains priority.
+
 # Latest priority — CB-523 mathematical assimilation (15 December 2026)
 
 Read [CB523](2026-12-15_chatgpt_cb523_math_assimilation.md). Seven local instruments rerun; 6569 candidate generic primitive checks passed. Source transfer, overlap audit, trusted registry integration and independent review outstanding. CB522 system-wide assimilation remains priority.
