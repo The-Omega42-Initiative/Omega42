@@ -15,4 +15,25 @@ jobs:
         run: |
           git fetch --depth=1 origin 90c8cd00caaea041989a5f46ad71f9e2c8d0d159
           git checkout FETCH_HEAD -- docs/Omega42_Core_Specification_V335_Rev451_STABLE.docx docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx
-      - run: python tools/build/stage_pentome_pair_cb528.py --repo .
+      - run: python tools/build/stage_pentome_pair_cb528.py --repo . --stage "$RUNNER_TEMP/cb530-pair"
+      - name: Package staged authored candidates
+        run: |
+          python - <<'PY'
+          import os, pathlib, zipfile, hashlib
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"cb530-pair"
+          for label in ("P","C"):
+              dest=root/("CB530-"+label+"-CANDIDATE.docx")
+              with zipfile.ZipFile(dest,"w",zipfile.ZIP_DEFLATED) as z:
+                  for p in sorted((root/label).rglob("*")):
+                      if p.is_file(): z.write(p,p.relative_to(root/label))
+              with zipfile.ZipFile(dest) as z:
+                  assert z.testzip() is None
+              print(dest.name,hashlib.sha256(dest.read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CB530-staged-authored-pair
+          path: |
+            ${{ runner.temp }}/cb530-pair/CB530-*-CANDIDATE.docx
+            ${{ runner.temp }}/cb530-pair/CB505_STAGE_RECEIPT.json
+          if-no-files-found: error
