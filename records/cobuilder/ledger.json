@@ -4816,6 +4816,15 @@
       "claim": "Comprehension: exact recurrence-law identification and valuation ambiguity",
       "note": "538083 seed/coefficient combinations checked in Python; CB543 rival passed; independent review and overlap audit pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb544_comprehension.md"
+    },
+    {
+      "id": "CB-545",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Executable coverage audit and extended comparative/collaborative discovery, research scouting and invention capture",
+      "note": "Nine local coverage controls passed; exact repository blob matched. Live receipt reconciliation and comparative/attribution testing pending; Grinberg and metaphysics research queue preserved.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb545_extended_research.md"
     }
   ]
 }
