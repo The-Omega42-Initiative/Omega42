@@ -5050,6 +5050,24 @@
       "claim": "P0014 Mathematics of Experienced Reality authored",
       "note": "2186298 checks passed; independent verification pending; no empirical claim.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb569_570_native_interaction.md"
+    },
+    {
+      "id": "CB-571",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Immediate PenTOME assimilation directive and P0014 correction",
+      "note": "Development sources updated; independent verification and canonical build pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb571_572_pentome_whitehead.md"
+    },
+    {
+      "id": "CB-572",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Whitehead process analogy and exact history-endpoint multiplicity",
+      "note": "Development sources updated; independent verification and canonical build pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb571_572_pentome_whitehead.md"
     }
   ]
 }
