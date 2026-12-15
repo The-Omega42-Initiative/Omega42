@@ -1,3 +1,7 @@
+# CB577 — Reflexive observation and causal bypass
+
+[Checkpoint](2026-12-15_chatgpt_cb577_reflexive_observation.md) and [instrument](../instrument_library/omega_reflex_cb577.js). Reproduce exhaustive census, review scalar restoration, blind guess bound, bypass equivalence and intervention scope. No actual AI internals tested; retain prior priorities.
+
 # CB576 — Identity and reflexive observation
 
 [Checkpoint](2026-12-15_chatgpt_cb576_identity_self_observation.md). Review full primitive orbit classification proof, valuation refinement, census and conditional identifiability of consciousness. Reproduce independently. No actual AI consciousness experiment or canonical distribution qualification; retain earlier priorities.
