@@ -1,3 +1,7 @@
+# CB582 — Inverse spectral discovery
+
+[Checkpoint](2026-12-15_chatgpt_cb582_inverse_spectral.md) and [executed instrument](../instrument_library/pentome_spectral_cb582.js). Reproduce spectral identity and induced-neighbor subset census, check equal-prior accuracy and statistic-dependent aperture; verify source attribution and both candidate assimilations. No blinded AI comparison or canonical qualification. Retain prior priorities.
+
 # CB581 — Ratified ΩRECOVER and inverse stress
 
 [Checkpoint](2026-12-15_chatgpt_cb581_inverse_stress.md) and [executed instrument](../instrument_library/pentome_inverse_stress_cb581.js). Originator ratifies CB580 recovery programme. Review symmetry proof, quotient grouping, two surviving candidates, odd-phase intervention and synthetic holdout. Check both candidate source updates; no blinded comparative AI or runtime claim. Retain prior priorities and authored distribution qualification.
