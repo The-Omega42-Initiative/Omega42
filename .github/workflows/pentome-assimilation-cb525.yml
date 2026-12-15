@@ -8,6 +8,7 @@ on:
       - 'records/instrument_library/*cb524.py'
       - 'records/instrument_library/*cb525.py'
       - 'records/instrument_library/*cb529.py'
+      - 'records/instrument_library/*cb531.py'
       - 'tools/format_check.py'
       - 'tools/output_id.py'
 jobs:
@@ -21,3 +22,5 @@ jobs:
           python -m unittest test_pentome_assimilation_cb524 test_pentome_trace_cb525
 
           PYTHONPATH=../../tools python test_pentome_format_cb529.py
+
+          PYTHONPATH=../../tools python test_pentome_format_cb531.py
