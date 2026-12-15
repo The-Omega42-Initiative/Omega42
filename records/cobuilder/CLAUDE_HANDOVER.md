@@ -1,3 +1,7 @@
+# CB563 — Tree of Existence: Hebrew letters
+
+[CB563](2026-12-15_chatgpt_cb563_kabbalah_letters.md): verify sources, Gematria convention, 231-pair census, algebraic 77/231 balance and 42-letter prayer negative recurrence tests. Respect religious context; no historical or theological identification. Review all previous priorities.
+
 # CB562 — Geometry of the Ancients and structural signatures
 
 [P0012](../papers/drafts/OMEGA42-P0012.md) authored; [checkpoint](2026-12-15_chatgpt_cb562_giza_paper_signatures.md). Read full manuscript and verify source access, mathematical trace, numerical roots and percentage precision. Originator requests continuing structural signatures: exact integer register plus separately labeled exploratory display signatures for percentages, retaining exact fractions/precision and all roots. Assess canonical authored PenTOME/Core integration without weakening scientific scope. No website build, raw coordinate reconstruction or ancient Fibonacci attribution. Retain all earlier priorities.
