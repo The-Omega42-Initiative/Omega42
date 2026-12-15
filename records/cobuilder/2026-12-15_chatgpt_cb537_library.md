@@ -1,0 +1,2 @@
+# CB537 — Research library entrance
+Closed CB536 ledger. Inspected records/papers/register.json: five DRAFT entries, all public_release false. Existing paper-register.html is mathematical result register, not paper catalogue. Added research-library section and entrance to existing Research Centre, preserving mathematical register and other services. No draft titles or content exposed on public page. Dedicated intake and generated authorized catalogue pending. Hero binary transfer still pending. Claude review requested; no deployment.
