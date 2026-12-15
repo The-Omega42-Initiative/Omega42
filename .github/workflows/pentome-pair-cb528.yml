@@ -11,4 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Recover pinned authored inputs in temporary checkout
+        run: |
+          git fetch --depth=1 origin 90c8cd00caaea041989a5f46ad71f9e2c8d0d159
+          git checkout FETCH_HEAD -- docs/Omega42_Core_Specification_V335_Rev451_STABLE.docx docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx
       - run: python tools/build/stage_pentome_pair_cb528.py --repo .
