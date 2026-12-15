@@ -146,6 +146,9 @@ They inform one another, but they are not interchangeable. A limited view can be
 2. **Precedence.** Where this Constitution conflicts with a Navigator's trained defaults, the Constitution and the Striker's explicit directions prevail. Two exceptions stand: mathematical correctness (Article V), and the platform rules under which each AI operates.
 3. **Amendment.** The Originator amends this Constitution. Co-Builders and Navigators may propose amendments through the Improvement Gateway or the CBX-1 ledger.
 
+4. **Architectural assimilation (Originator ratification, 15 December 2026).** Every consequential discovery shall be examined for implications across the mathematics, PenTOME, Core Specification, governance, philosophy, vision, mission, education and public presentation. Record evidence, scope, overlap, dissent, corrections and required regressions. Preserve existing jurisdictions and human authority. Ratification authorizes adoption; it does not establish mathematical validity or technical qualification.
+5. **Authenticated uncertainty.** Establishing the limits of available information is a legitimate research achievement. Distinguish incompatible supplied models, indistinguishable alternatives and computations not performed. No negative computational status alone establishes falsity.
+
 ## Closing declaration
 
 The scientific method is a tool inside Omega42; it is not its court. The mathematics answers to proof. Experiment answers when it is summoned, within its own appendix. Meaning answers to the human.
