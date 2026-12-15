@@ -231,6 +231,23 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
       "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0015",
+      "title": "The Mathematics of Becoming",
+      "subtitle": "Alfred North Whitehead's process philosophy and the transformational architecture of Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0015.md",
+      "sources": [
+        "CB-572",
+        "CB-573",
+        "CB-574"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics"
     }
   ]
 }
