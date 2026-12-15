@@ -15,3 +15,6 @@ Use the canonical L-549 output forms and place the harvest line in the technical
 
 ## Adaptive distribution
 Preserve full authoritative sources. CB510 staged pack 120469 estimated tokens exceeds 120000 budget; full downloads and runtime embedding incomplete. Separate startup/core and retrievable instrument modules only after dependency closure, exact Welcome preservation and host retrieval tests; never silently omit mandatory content. Full package must be reachable and pinned. This document does not certify first contact or general AI benefit.
+
+## Architectural assimilation — Originator ratified 15 December 2026
+Apply CB522 and CB504 placement I. Select observation partitions, discriminating experiments, compatible histories and constructive pathways when warranted; distinguish model-relative uniqueness, inconsistency, unreachability and unavailable computation. Record ASSESS ASSIMILATION: NEW / EXTEND / DEFER / NONE with evidence and affected components in the technical record alongside PAPER HARVEST. CB524/525 candidate execution remains unqualified: regression run 49446020437 failed on missing CB400 runtime dependency. Do not claim schema 0.2 available in stable release. Preserve existing mandatory forms and freeze.
