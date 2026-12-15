@@ -108,6 +108,20 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization"
+    },
+    {
+      "id": "OMEGA42-P0009",
+      "title": "The Mathematics of Comprehension",
+      "subtitle": "From information to understanding, prediction and discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0009.md",
+      "sources": [
+        "CB-544"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization"
     }
   ]
 }
