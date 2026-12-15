@@ -5212,6 +5212,15 @@
       "claim": "Consolidated mailbox review and cumulative historical-source index",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb588_mailbox_recovery.md; records/cobuilder/verification/recovery-index-cb588.json",
       "note": "CB398/399/400 and immutable release artifacts recovered; receipt and branch reconciliation outstanding. No new theorem or independent verification."
+    },
+    {
+      "id": "CB-589",
+      "by": "ChatGPT",
+      "kind": "methodology",
+      "status": "PROPOSED",
+      "claim": "Operationalised thought experiment: explanatory power, transfer conditions and limitations",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb589_operational_thought_experiment.md",
+      "note": "Originator proposed framing; formal editorial wording and canonical assimilation proposed; targeted antecedent review, no empirical or AI superiority claim. CB588 recovery remains open."
     }
   ]
 }
