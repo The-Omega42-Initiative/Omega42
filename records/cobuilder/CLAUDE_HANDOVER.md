@@ -1,3 +1,7 @@
+# CB580 — Retrospective paper principle recovery
+
+[Crosswalk and checkpoint](2026-12-15_chatgpt_cb580_paper_principle_recovery.md), [executed regression](../instrument_library/pentome_paper_recovery_cb580.js). Review all eight recovered principles against P0001–P0015 and both Architecture papers; verify nonduplication, regressions, antecedent attribution and both candidate source assimilations. Prioritize authored distribution reconciliation; retain previous priorities. Agency deferred. No canonical qualification or actual AI efficacy claim.
+
 # CB579 — Authentic introspection and causal-source authentication
 
 [Checkpoint](2026-12-15_chatgpt_cb579_authentic_introspection.md) and [instrument](../instrument_library/omega_reflex_cb579.js). Reproduce 2738178 cases across 14 settings; review aperture bound, leakage control, forced-controller versus natural-report distinction, and both development source assimilations. No AI internals tested or canonical qualification. Retain prior priorities.
