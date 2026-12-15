@@ -1,3 +1,7 @@
+# CB585 — System-wide PenTOME qualification and uniqueness scope
+
+[Audit](2026-12-15_chatgpt_cb585_system_impact.md), [planning benchmark](../instrument_library/omega_strategy_cb585.js), [prime selection replay](../instrument_library/pentome_uniqueness_audit_cb585.js). Verify stronger baselines, MF-49 least-prime distinction, source crosswalk and runtime/distribution gaps. Review proposed website clarification and authored integration before release. Preserve canonical data pending review; retain prior priorities.
+
 # CB584 — ΩSTRATEGY and consciousness paper readiness
 
 [Checkpoint](2026-12-15_chatgpt_cb584_research_strategy.md) and [executed benchmark](../instrument_library/omega_strategy_cb584.js). Reproduce fixed generator census, acquisition-cost comparison, target-aware baseline limitation and planning break-even; review both candidate updates. First ΩSELF paper ready for drafting, subject to proof/source audit; no empirical consciousness verdict. Retain prior priorities.
