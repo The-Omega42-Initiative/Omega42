@@ -66,6 +66,21 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged"
+    },
+    {
+      "id": "OMEGA42-P0006",
+      "title": "The Whole Within the Part",
+      "subtitle": "Karl Pribram's holonomic theory and spectral accessibility in Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0006.md",
+      "sources": [
+        "CB-521",
+        "CB-541"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization"
     }
   ]
 }
