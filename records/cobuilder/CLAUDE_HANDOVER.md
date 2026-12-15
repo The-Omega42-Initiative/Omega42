@@ -1,3 +1,7 @@
+# CB538 — ratified open publication
+
+[CB538](2026-12-15_chatgpt_cb538_open_publication.md): all papers automatically authorized for public release; five existing drafts listed in candidate Research Centre. Status and verification remain distinct. Automate catalogue, reconcile publication lifecycle and stable links; privacy retained.
+
 # CB537 — research library entrance
 
 [CB537](2026-12-15_chatgpt_cb537_library.md): existing Research Centre extended; five drafts remain unauthorized for public release. Generated catalogue, intake, hero transfer and visual checks pending.
