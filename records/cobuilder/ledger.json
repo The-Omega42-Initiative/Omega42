@@ -4681,6 +4681,15 @@
       "claim": "Pinned authored input reconciliation and trace annex adapter",
       "note": "Staging and general CI failures diagnosed; pinned checkout and annex regression committed; new results pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb529_reconciliation.md"
+    },
+    {
+      "id": "CB-530",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Authored pair staging and constitutional adapter regression passed",
+      "note": "13 inserted paragraphs; 12081 original paragraphs preserved; seven tests and 20 assertions passed; candidate artifact workflow pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb530_staged_pair.md"
     }
   ]
 }
