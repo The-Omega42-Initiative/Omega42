@@ -4969,6 +4969,15 @@
       "claim": "Ancient survey module comparison and successive-refinement identifiability",
       "note": "Indexed archaeological evidence and fresh arithmetic; raw coordinates and PDF page access failed; no fitted construction law.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb561_giza_survey_modules.md"
+    },
+    {
+      "id": "CB-562",
+      "by": "ChatGPT",
+      "kind": "paper",
+      "status": "PROPOSED",
+      "claim": "P0012 Geometry of the Ancients authored; structural signature reporting restored in manuscript and checkpoint",
+      "note": "Exact integer and precision-dependent percentage roots distinguished; canonical PenTOME integration proposed; source and mathematical review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb562_giza_paper_signatures.md"
     }
   ]
 }
