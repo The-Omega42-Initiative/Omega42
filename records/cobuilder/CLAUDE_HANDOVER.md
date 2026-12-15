@@ -1,3 +1,7 @@
+# CB551 — Spatial observation entropy audit
+
+[CB551](2026-12-15_chatgpt_cb551_spatial_entropy.md): 1800 sampled partial-edge graph trials; exact conditional entropy c log2(9) by CB485/486 component theorem. Review replay, graph-control limitations and anchor argument. No confidential invention design published; no native cipher security claim. Retain earlier priorities.
+
 # CB550 — Public linear-group negative control
 
 [CB550](2026-12-15_chatgpt_cb550_linear_group_audit.md): exact group orders 16,432,11664,314928; all-depth kernel proof 16*27^(k-1), fixed-word entropy audit. Independently replay finite census and proof; no native security claim. Full spatial geometry and actual human entropy untested. Preserve CB546 confidentiality and all previous priorities.
