@@ -4915,6 +4915,24 @@
       "claim": "Exact cooperation census and distinction between total information and target-specific synergy",
       "note": "258048 pair/target cases, 262144 triples, 4096 rank checks; independent verification pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb554_555_cooperation.md"
+    },
+    {
+      "id": "CB-556",
+      "by": "ChatGPT",
+      "kind": "paper",
+      "status": "PROPOSED",
+      "claim": "P0010 The Mathematics of Secrecy authored",
+      "note": "Manuscript committed; prior computations consolidated, independent review and novelty audit pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb556_557_secrecy_collective_papers.md"
+    },
+    {
+      "id": "CB-557",
+      "by": "ChatGPT",
+      "kind": "paper",
+      "status": "PROPOSED",
+      "claim": "P0011 The Mathematics of Collective Intelligence authored",
+      "note": "Manuscript committed; prior computations consolidated, independent review and novelty audit pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb556_557_secrecy_collective_papers.md"
     }
   ]
 }
