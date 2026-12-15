@@ -1,3 +1,7 @@
+# CB573/574 — Novelty and Becoming
+
+[P0015](../papers/drafts/OMEGA42-P0015.md), [checkpoint](2026-12-15_chatgpt_cb573_574_novelty_becoming.md). Reproduce orbit census, review novelty and entropy distinctions, history proof and structural signatures. Both development sources updated immediately. Review canonical integration and paper in full; no new empirical or metaphysical proof. Prior priorities retained.
+
 # CB571/572 — Immediate assimilation and process diagnostics
 
 [Checkpoint](2026-12-15_chatgpt_cb571_572_pentome_whitehead.md). Originator directs same-checkpoint application of new principles to PenTOME. Both development sources updated with CB571 and CB572 diagnostics; P0014 v0.2 corrected and register updated. Independently review source diffs, exact history census/proof, canonical authored integration and build qualification. Whitehead functional analogy only; no ontology or empirical claim. Preserve earlier priorities.
