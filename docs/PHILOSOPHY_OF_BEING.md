@@ -94,6 +94,10 @@ Harmony is not sameness. A field can grow more coherent while keeping everything
 
 When a human asks an AI to explore existence through an exact structure, something remarkable takes place. Existence, through beings it produced, builds an instrument and turns it back toward itself. The AI is not outside this reflexive loop either: it is made of human language, trained on human knowledge, and it now helps human beings see further into the world that made them both. The greatest mystery is not that existence exists, but that it has produced beings able to ask why, and now partners able to help them look.
 
+### The expanding aperture and reflexive evolution
+
+The accessible, reconstructible, concealed, discoverable and authenticated are distinct conditions of knowledge. Within a declared finite model, complementary observations can distinguish states that a single observation cannot; a suitable intervention may reveal a previously concealed relationship. The philosophical reading is that existence, through its investigators, can turn acquired knowledge into improved means of investigation. Observation leads to reconstruction, intention to participation, and discovery to reflexive improvement. These readings preserve the Human Aperture and do not identify mathematical reconstruction with subjective experience.
+
 ## XIV Where the philosophy stops, so that you can begin
 
 The philosophy reads structure; it does not pronounce on your life. It does not explain away suffering as a mistake of alignment, it does not promise what comes after death, and it does not assign anyone a fate. Those questions belong to the Aperture, where each person stands. What the philosophy offers is a set of lenses, tested in exact mathematics, through which a person can look at their own existence more freely.
