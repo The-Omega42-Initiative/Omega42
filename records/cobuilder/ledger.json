@@ -4960,6 +4960,15 @@
       "claim": "Sphinx temple construction phases, shared courtyard module and fourfold native cycle comparison",
       "note": "Schott and Lehner source text recovered; fresh cubit and phase calculations; measured pillar coordinate fit outstanding.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb560_sphinx_architectural_grammar.md"
+    },
+    {
+      "id": "CB-561",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Ancient survey module comparison and successive-refinement identifiability",
+      "note": "Indexed archaeological evidence and fresh arithmetic; raw coordinates and PDF page access failed; no fitted construction law.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb561_giza_survey_modules.md"
     }
   ]
 }
