@@ -1,3 +1,7 @@
+# CB527 — runtime restored
+
+[CB527](2026-12-15_chatgpt_cb527_runtime_restoration.md): five exact CB400 blobs restored. Check regression run 49446731950 and reconcile authored Rev451 documents before release.
+
 # CB526 — Originator ratification and authored amendments
 
 Read [CB526](2026-12-15_chatgpt_cb526_ratification.md). Constitution, Philosophy, Vision/Mission and CB511 working protocol amended. CB525 regression failed missing CB400 runtime; restore pinned staging dependencies and rerun. Reconcile authored Core/Companion and website before release.
