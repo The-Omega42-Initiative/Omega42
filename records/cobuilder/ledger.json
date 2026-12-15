@@ -4717,6 +4717,15 @@
       "claim": "Actual staged distribution budget diagnostic",
       "note": "Workflow committed; results pending; no compression or full runtime embedding claimed.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb533_budget_audit.md"
+    },
+    {
+      "id": "CB-534",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Measured assembled distribution bottleneck",
+      "note": "CB533 diagnostic passed; pack 120699, TOME 245656, set 250339 estimated tokens; release budget failed; no deletion.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb534_budget_findings.md"
     }
   ]
 }
