@@ -1,3 +1,7 @@
+# CB567 — Comparative Mathematical Metaphysics
+
+[Category](../papers/COMPARATIVE_MATHEMATICAL_METAPHYSICS.md), [checkpoint](2026-12-15_chatgpt_cb567_comparative_metaphysics.md). Originator approved category; 13 papers classified; candidate Penrose lens extended with C0–C3 audit and separately scoped percentage signatures. Review full documents, register compatibility, canonical authored integration and site catalogue. Grinberg next comparative target; all prior priorities retained. No new performance claim or deployment.
+
 # CB566 — Tree of Existence
 
 [P0013](../papers/drafts/OMEGA42-P0013.md) and [checkpoint](2026-12-15_chatgpt_cb566_tree_of_existence.md). Originator ratified CB565 and authorized paper. Read complete manuscript, verify all prior computations and fresh graph automorphism obstruction; record document/blob receipts. Preserve Jewish theological distinctions and historical diagram variability. No website deployment or historical encoding claim. Earlier priorities retained.
