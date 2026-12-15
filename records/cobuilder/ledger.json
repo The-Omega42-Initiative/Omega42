@@ -4627,6 +4627,15 @@
       "claim": "Recovered P0010/P0011 instruments and generic finite-state assimilation candidate",
       "note": "Seven local instruments rerun; generic partition, minimax experiment, BFS and compatibility primitives tested in 6569 assertions. Candidate only; shared dispatcher integration and independent review pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb523_math_assimilation.md"
+    },
+    {
+      "id": "CB-524",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Additive bounded finite-model dispatcher candidate",
+      "note": "Four JSON operations and regression tests committed; execution and trace integration pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb524_dispatcher.md"
     }
   ]
 }
