@@ -1,3 +1,7 @@
+# CB542 — Bohm paper
+
+[CB542](2026-12-15_chatgpt_cb542_bohm_paper.md): P0007 registered, witness preserved; execute and review covariance proof and overlap. Public release authorized.
+
 # CB541 — Pribram paper
 
 [CB541](2026-12-15_chatgpt_cb541_pribram_paper.md): P0006 registered and authorized. Review proof, overlap and CB521 witnesses. Catalogue build pending; Bohm next.
