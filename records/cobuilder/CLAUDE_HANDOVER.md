@@ -1,3 +1,7 @@
+# CB529 — pinned authored input reconciliation
+
+[CB529](2026-12-15_chatgpt_cb529_reconciliation.md): staging failed on divergent mailbox DOCX; temporary checkout now restores pinned main originals. Annex adapter updated. General embedding CI remains failed; full rebuild and H/I checker coverage outstanding.
+
 # CB528 — regression passed; authored pair staging
 
 Read [CB528](2026-12-15_chatgpt_cb528_pair_staging.md). Seven assimilation tests passed. New pinned staging wrapper and workflow await execution; reconcile Companion and checker, budget and website before release.
