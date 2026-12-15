@@ -14,6 +14,10 @@ This paper reads the mathematics as a lens on being. Each movement states an exa
 > Consciousness experiences the mystery.
 > The human authors the meaning.
 
+## Common architecture and connected knowledge (CB549)
+
+A shared mathematical architecture makes it possible to ask whether different descriptions preserve the same relationships. The Common Architecture Principle invites the investigation of such correspondences: genuine structure-preserving maps support transfer of appropriate properties; analogy alone does not establish equivalence. Philosophical resonance remains an invitation to explore, not empirical proof. The Fibonacci foundation is the common point of inquiry, and PenTOME is the developing research mechanism.
+
 ## I Existence as common ground
 
 > The anchor · the world S = (ℤ/9)² holds every state there is in the thought experiment, and one law, N(a, b) = (b, a + b), moves all of them at once.
