@@ -1,3 +1,7 @@
+# CB526 — Originator ratification and authored amendments
+
+Read [CB526](2026-12-15_chatgpt_cb526_ratification.md). Constitution, Philosophy, Vision/Mission and CB511 working protocol amended. CB525 regression failed missing CB400 runtime; restore pinned staging dependencies and rerun. Reconcile authored Core/Companion and website before release.
+
 # CB525 — trace assimilation
 
 Review [CB525](2026-12-15_chatgpt_cb525_trace_assimilation.md) and CB504 placement I. Regression execution and canonical reconciliation outstanding. CB522 remains priority.
