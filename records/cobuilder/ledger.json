@@ -4744,6 +4744,15 @@
       "claim": "Responsive approved hero layout",
       "note": "Artwork binary transfer and visual tests pending; no deployment.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb536_hero.md"
+    },
+    {
+      "id": "CB-537",
+      "by": "ChatGPT",
+      "kind": "website",
+      "status": "PROPOSED",
+      "claim": "Research library entrance in existing Research Centre",
+      "note": "Five drafts not authorized for publication; catalogue and intake pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb537_library.md"
     }
   ]
 }
