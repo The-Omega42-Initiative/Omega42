@@ -1,3 +1,7 @@
+# CB544 — Comprehension and model identification
+
+[CB544](2026-12-15_chatgpt_cb544_comprehension.md): P0009 registered, exact four-observation theorem and 9^v ambiguity law; Python census 538083 combinations passed, CB543 rival passed. Review proof, zero-seed exception, overlap and novelty. Next intervention design and predictive transfer. Earlier engineering priorities retained; no deployment or qualified release claimed.
+
 # CB543 — Consciousness synthesis and comprehension
 
 [CB543](2026-12-15_chatgpt_cb543_consciousness.md): P0008 consolidates P0003–P0007; all ten depth/aperture configurations passed in JavaScript; CB542 translated witness passed. Review reversible rival-law construction, rerun both preserved Python instruments, audit overlap and citations. Public release authorized, no deployment. Next: model identification and generative compression. Earlier engineering priorities retained.
