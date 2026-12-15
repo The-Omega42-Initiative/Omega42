@@ -5217,10 +5217,19 @@
       "id": "CB-589",
       "by": "ChatGPT",
       "kind": "methodology",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Operationalised thought experiment: explanatory power, transfer conditions and limitations",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb589_operational_thought_experiment.md",
-      "note": "Originator proposed framing; formal editorial wording and canonical assimilation proposed; targeted antecedent review, no empirical or AI superiority claim. CB588 recovery remains open."
+      "note": "Originator proposed framing; formal editorial wording and canonical assimilation proposed; targeted antecedent review, no empirical or AI superiority claim. CB588 recovery remains open. Originator explicitly approved and ratified the framing; CB590 implements source changes and P0017 draft, not independent mathematical verification."
+    },
+    {
+      "id": "CB-590",
+      "by": "ChatGPT",
+      "kind": "integration",
+      "status": "PROPOSED",
+      "claim": "Ratified thought experiment framing assimilated in Vision, Philosophy, homepage and PenTOME candidate; P0017 authored",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb590_thought_experiment_integration.md; records/papers/drafts/OMEGA42-P0017.md",
+      "note": "Editorial direction ratified; manuscript draft and source integration independently reviewable; build and deployment pending."
     }
   ]
 }
