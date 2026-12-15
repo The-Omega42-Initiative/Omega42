@@ -177,6 +177,23 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization"
+    },
+    {
+      "id": "OMEGA42-P0013",
+      "title": "The Tree of Existence",
+      "subtitle": "Jewish Kabbalah and the mathematical architecture of Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0013.md",
+      "sources": [
+        "CB-563",
+        "CB-564",
+        "CB-565",
+        "CB-566"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator approved authoring 2026-12-15"
     }
   ]
 }
