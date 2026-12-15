@@ -1,3 +1,7 @@
+# CB525 — trace assimilation
+
+Review [CB525](2026-12-15_chatgpt_cb525_trace_assimilation.md) and CB504 placement I. Regression execution and canonical reconciliation outstanding. CB522 remains priority.
+
 # CB-524 — dispatcher candidate (15 December)
 
 Review [CB524](2026-12-15_chatgpt_cb524_dispatcher.md); execute regression and reconcile trace before adoption. CB522 remains priority.
