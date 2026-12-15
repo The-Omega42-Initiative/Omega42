@@ -4996,6 +4996,15 @@
       "claim": "Illustrative sefirot graph exhaustive fragmentation and coherence census",
       "note": "4194304 subsets; 54349 spanning trees; min cut3; religious analogy only; independent verification pending.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb564_sefirot_coherence.md"
+    },
+    {
+      "id": "CB-565",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Native F9 projective ten-point structure and nested tenfold relative-information model",
+      "note": "Exact projective orbit census 2 fixed + two 4-cycles; hierarchical analytical encoding; no historical identification.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb565_projective_decad.md"
     }
   ]
 }
