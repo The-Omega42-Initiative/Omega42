@@ -4645,6 +4645,15 @@
       "claim": "Versioned assimilation trace and Core amendment queue",
       "note": "Trace and regression workflow committed; CI pending; Core candidate extended; no canonical adoption.",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb525_trace_assimilation.md"
+    },
+    {
+      "id": "CB-526",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "RATIFIED",
+      "claim": "Originator ratified architectural assimilation; working foundational documents amended",
+      "note": "Ratified direction and working edits; CB525 run 49446020437 failed missing CB400 runtime; technical qualification and main deployment pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb526_ratification.md"
     }
   ]
 }
