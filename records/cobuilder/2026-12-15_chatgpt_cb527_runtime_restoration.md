@@ -1,0 +1,2 @@
+# CB527 — Runtime restoration
+Opening ledger CB526. Restored five CB400 JS modules from merged commit 90c8cd0; all five Git blob hashes independently compared across refs and match exactly. Workflow now watches CB400 JS changes, commit 0c10ed3e7dd2636d737fba794722e16a2f0abc55. Dedicated run 49446731950 initially queued; no pass claimed. Prior failure 49446020437 retained. Claude: verify new run, all legacy routes and full distribution closure; reconcile authored Rev451 DOCX Core/Companion with CB504 and CB526. No stable deployment.
