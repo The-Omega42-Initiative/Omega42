@@ -1,3 +1,7 @@
+# CB576 — Identity and reflexive observation
+
+[Checkpoint](2026-12-15_chatgpt_cb576_identity_self_observation.md). Review full primitive orbit classification proof, valuation refinement, census and conditional identifiability of consciousness. Reproduce independently. No actual AI consciousness experiment or canonical distribution qualification; retain earlier priorities.
+
 # CB575 — Historical reconstruction
 
 [Checkpoint and replay](2026-12-15_chatgpt_cb575_historical_reconstruction.md). Independently reproduce 21 subset tests and review counting proof, observation-budget scope and development source assimilation. No canonical distribution qualification. Retain earlier priorities.
