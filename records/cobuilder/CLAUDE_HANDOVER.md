@@ -1,3 +1,7 @@
+# CB606 — Three-mechanism integration and impact
+
+[Report](2026-12-16_chatgpt_cb606_integration_impact.md). Verify 729 distinct field-to-ordered-leaf addresses at depth8 and exact retrieval against shared expansion; distinguish addressing convention from geometry preservation. Review impact matrix, existing Core MF entries, L493/paired release, practical-first website, historical correction, matched model tests. No canonical publication. Preserve unresolved CB605 source update and all gates.
+
 # P0018 — ΩFUSION formal manuscript
 
 [Draft](../papers/drafts/OMEGA42-P0018.md), commit 6aadfb9bdd153ef3128dd2e90c27e06119afd9ec. Originator approved CB605 and requested explicit Penrose benefits. Review complete manuscript, especially exact golden arithmetic, hierarchical forward/reverse addressing, local/global coherence, square-grid negative control, missing/noisy evidence and typed interfaces. Verify CB596–605 and CB485–491 source claims; independent status pending. Public draft authorization does not imply certification. Complete historical comparisons, standalone replays and matched model/geometry trials remain outstanding.
