@@ -5230,6 +5230,15 @@
       "claim": "Ratified thought experiment framing assimilated in Vision, Philosophy, homepage and PenTOME candidate; P0017 authored",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb590_thought_experiment_integration.md; records/papers/drafts/OMEGA42-P0017.md",
       "note": "Editorial direction ratified; manuscript draft and source integration independently reviewable; build and deployment pending."
+    },
+    {
+      "id": "CB-591",
+      "by": "ChatGPT",
+      "kind": "methodology",
+      "status": "PROPOSED",
+      "claim": "Recursive experimental enrichment: amortized reuse and dependency-aware knowledge assimilation",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb591_recursive_enrichment.md",
+      "note": "Consolidates CB238–240, CB400, CB470, CB532/534 and CB545. Historical costs modelled, not new execution; candidate sources only."
     }
   ]
 }
