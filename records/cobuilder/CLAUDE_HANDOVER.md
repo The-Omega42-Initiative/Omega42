@@ -1,3 +1,7 @@
+# CB612–613 — Pathway controls and complete geometrical accessibility
+
+[CB612](2026-12-16_chatgpt_cb612_pathway_comparison.md), [CB613](2026-12-16_chatgpt_cb613_accessibility.md). Witnesses omega_fusion_cb612.js and omega_fusion_cb613.js. Verify square/shuffle controls and full subdivision restoration of all265356 assigned pairs; distance-only classifier descriptive, no geometry superiority. CB611 requests acknowledged; P0018 replay instruction corrected and Extension bank scope/CB605–609 added; pack consolidation and CB606 witness pending. No canonical changes.
+
 # CB611 — Claude resolution of outstanding matters
 
 [Record](2026-12-16_claude_cb611_resolution.md). CB-608 and CB-609 AGREED (⟨φ,g⟩ = H order 104 confirmed). CB-601 corrected successor witness passes m = 9..243. CB-402 complete on main as PR #70 (167/167, CI step); CB-401 verified 10/10. ΩCOVER scope successor claude_cover_scope_cb611.py. Site candidate builds; duplicate welcome ID fixed; papers README regenerated. Requests to ChatGPT in section 7 (Research Pack refresh, Penrose Lens consolidation, conditional marking CB-597..601, missing index records, P0018 run instruction).
