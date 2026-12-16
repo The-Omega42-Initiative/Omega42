@@ -1,3 +1,7 @@
+# CB609 — Seven affine relational families
+
+[Report](2026-12-16_chatgpt_cb609_relational_geometry.md), [witness](../instruments/preservation/omega_fusion_cb609.js). Verify 28 F27 directions grouped7×4, intersection counts31/12/16, SRG(729,104,31,12), 756 lines and Construct X local 27/702 structure. Standard affine direction fusion; no intrinsic Penrose geometry equivalence. Next path/metric and rival partition controls; retain all prior qualification gates.
+
 # CB608 — Bidirectional fusion and geometrical obstruction
 
 [Report](2026-12-16_chatgpt_cb608_geometry_obstruction.md), [witness](../instruments/preservation/omega_fusion_cb608.js). 729/729 exact centroid roundtrips,1037 shared edges, preservation1/39/184. Verify transitive affine action regularity obstruction and stronger degree multiple104 via translation Cayley graph and H-orbits. No simultaneous full-edge adjacency preservation on sparse729-vertex graph. Seek typed path/hierarchy or seven relation-class alternative; no canonical changes. Independent geometry/AI testing outstanding.
