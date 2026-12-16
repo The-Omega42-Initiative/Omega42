@@ -215,7 +215,7 @@ def main():
                         conflict('COUNT', doc, i, 'states %s canonical_reference.py checks; the test runs %d' % (m.group(1), rtest))
     # PERSUASION and TYPOGRAPHY (the Introduction is public-facing and exempt, Rule 11)
     PERS = re.compile(r"\b(very|truly|deeply|deepest|remarkabl[ey]|powerful(?:ly)?|beautiful(?:ly)?|extraordinar(?:y|ily)|crucial(?:ly)?|absolutely|perfectly|brilliant|revolutionary|unprecedented|groundbreaking|breakthrough|transformative|fascinating|exciting|stunning|amazing|incredibl[ey]|obviously|interestingly|surprisingly|magnificent|dramatic(?:ally)?)\b", re.I)
-    PERS_EXEMPT = ('strong/powerful', 'not, very, just', 'strikingly apt')
+    PERS_EXEMPT = ('strong/powerful', 'not, very, just', 'strikingly apt', 'Transformative Omega Mathematical')   # the last: TOME's ratified full name, a defined name
     for doc, ps in D.items():
         in_fc = False
         for i, t, code in ps:
