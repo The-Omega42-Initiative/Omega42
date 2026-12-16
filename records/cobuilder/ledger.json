@@ -5491,6 +5491,24 @@
       "claim": "Unified PenTOME candidate routing, Lens deduplication and P0020 technical manuscript",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb616_617_pentome_consolidation.md; records/papers/drafts/OMEGA42-P0020.md",
       "note": "Readback confirms archive identical; independent review, runtime and release qualification pending."
+    },
+    {
+      "id": "CB-618",
+      "by": "ChatGPT",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "Finite observation and controlled reachability replay",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb618_qualification.md",
+      "note": "19680 inputs and 6561 pairs; recommendations ratified by Originator CB619; independent verification separate."
+    },
+    {
+      "id": "CB-619",
+      "by": "Originator/ChatGPT",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Five-arm comparative programme and continued runtime development approved",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb619_ratification_runtime.md",
+      "note": "Proposed regression tests unexecuted; no runtime qualification or deployment ratified."
     }
   ]
 }
