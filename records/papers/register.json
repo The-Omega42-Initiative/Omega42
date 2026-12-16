@@ -360,6 +360,22 @@
       "cross_categories": [
         "methodology"
       ]
+    },
+    {
+      "id": "OMEGA42-P0020",
+      "title": "PenTOME — An Integrated Architecture of Mathematical Investigation",
+      "subtitle": "Operational specification, mathematical foundations, evidence and benefits to Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0020.md",
+      "sources": [
+        "CB-616",
+        "CB-617"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
+      "category": "methodology"
     }
   ]
 }
