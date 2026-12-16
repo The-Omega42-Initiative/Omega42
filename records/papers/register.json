@@ -376,6 +376,25 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
       "category": "methodology"
+    },
+    {
+      "id": "OMEGA42-P0021",
+      "title": "Omega42 as a Common Platform for Artificial Intelligence",
+      "subtitle": "Mathematical interoperability, collective discovery and human-directed intelligence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0021.md",
+      "sources": [
+        "CB-241",
+        "CB-503",
+        "CB-618",
+        "CB-619",
+        "CB-620"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
+      "category": "methodology"
     }
   ]
 }
