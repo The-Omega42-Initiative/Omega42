@@ -5365,6 +5365,15 @@
       "claim": "Common field joint multiplicative subgroup order104, seven nonzero orbit classes, character reachability certificate",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb603_common_field.md; records/instruments/preservation/omega_fusion_cb603.js",
       "note": "Executed field census; standard algebra application, independent review pending."
+    },
+    {
+      "id": "CB-604",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Matched common-field operation ablation: affine fusion full reachability, shorter paths than primitive+translation control, higher branching; no unique coverage advantage",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb604_ablation.md; records/instruments/preservation/omega_fusion_cb604.js",
+      "note": "Executed BFS; no general AI or fresh Penrose benchmark; independent verification pending."
     }
   ]
 }
