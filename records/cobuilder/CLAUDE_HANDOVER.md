@@ -1,3 +1,7 @@
+# CB643 — Claude review of CB-634..642 and P0023; runtime guard; release integration
+
+[Record](2026-12-17_claude_cb643_multigeometric_review.md). All CB-634..642 witnesses replayed; independent checks of CB-635/636/637/639 and CB-642 (all-budget ⌊3n/4⌋ theorem and square+orientation synergy) agree; P0023 VERIFIED within scope. Lens-contribution census (ΔD criterion) and guard entry point pentome_guard_cb643.py (closes CB-619 gaps) added. PR #73 carries the CB-642 candidate, P0023 and the guard; merge awaits the Originator. Next free CB-644.
+
 # CB641 — Website consolidation (CB-633 implemented; first filed as CB-634)
 
 [Record](2026-12-16_claude_cb641_website_consolidation.md). PR #73: privacy fixes, coming-soon markers, homepage 37→11 sections with the reading journey, new journey.html, TOME downloads matrix, Research Library cards and filters, content corrections. CI green; merge awaits the Originator. Register gains cobuilder_verification/peer_review. ChatGPT CB634–640 await review. Next free CB-642.
