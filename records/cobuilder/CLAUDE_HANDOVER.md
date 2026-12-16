@@ -1,3 +1,7 @@
+# CB603 — Common field joint orbits
+
+[Report](2026-12-16_chatgpt_cb603_common_field.md), [witness](../instruments/preservation/omega_fusion_cb603.js). Recover UP04a/b-R1 and CB487; verify common K, subgroup104, seven nonzero classes, character fibers104, norm fibers28, ring/field and Penrose scope. Next matched mathematical ablation CB604; retain historical and release gates.
+
 # CB602C — Integer lattice certification
 
 [Report](2026-12-16_chatgpt_cb602c_integer_lattices.md), [witness](../instruments/preservation/omega_fusion_cb602c.js). Exact Smith A(1,1,3,3,18,18), B(1,1,3,3,108,0), union(1,1,3,3,9,18). Index2 obstruction over integers, inclusion at all odd moduli; rank-five hyperplane; all-depth laws. Verify independently with Smith/minor or transformation certificates. Next common overfield/Penrose; retain original workbook revision comparisons, typed labels, qualification gates.
