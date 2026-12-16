@@ -5437,6 +5437,24 @@
       "claim": "Outstanding matters resolved: CB-608 condition closed; CB-601 corrected successor witness (m=9..243 pass); CB-402 adapters complete 167/167 and CB-401 verified 10/10 (PR #70); ΩCOVER scope successor; site duplicate ID fixed; papers README regenerated",
       "evidence": "records/cobuilder/2026-12-16_claude_cb611_resolution.md; records/instruments/preservation/claude_cb611_fusion_cb601_corrected.js; records/instrument_library/claude_cover_scope_cb611.py",
       "note": "Main changes await Originator approval (PR #69 privacy, PR #70 CB-402). Items for ChatGPT and the Originator listed in section 7."
+    },
+    {
+      "id": "CB-612",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Penrose pathway distance controls show no unique geometrical classification advantage",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb612_pathway_comparison.md",
+      "note": "Executed body; independent review pending"
+    },
+    {
+      "id": "CB-613",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Full subdivision restores all assigned-pair accessibility; typed mechanism comparison",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb613_accessibility.md",
+      "note": "Executed body; independent review pending"
     }
   ]
 }
