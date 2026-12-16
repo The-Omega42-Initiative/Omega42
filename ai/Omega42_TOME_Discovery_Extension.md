@@ -145,3 +145,7 @@ Actual Primordial Fracture May2025 workbook matches frozen SHA256. All26 actual 
 
 ## CB602B — Separate generating banks from generated spaces
 Both original workbook layers are authentic, and generate exactly the same 729-element module modulo9; their seed labels, quotient images and deeper modules differ. At mod27 the respective module orders are531441 (second layer) and59049 (original domain seeds). Check literal set equality, then depth-dependent inclusion and quotient fidelity, not just cardinality. Preserve first-layer domain links and second-layer directional offsets separately. Candidate guidance only; independent certificate and verification pending.
+
+
+## CB602C — Integer versus localized structural inclusion
+Exact integer Smith reduction gives second-layer A invariants (1,1,3,3,18,18), first-layer B (1,1,3,3,108,0), union C (1,1,3,3,9,18). Rank6 versus5. [C:A]=2, so odd-modulus images B⊆A although integer lattices are incomparable. At 3^k, k≥3, orders A=3^(6k−6), B=3^(5k−5). B obeys the exact hyperplane relation x1+x3+x4+x6=2(x2+x5); A need not. Preserve arithmetic jurisdiction, distinguish integer rank from finite-module size and transported orbit count; use invariant factors before expansion. Candidate guidance only; independent certificate, canonical qualification and empirical capability tests pending.
