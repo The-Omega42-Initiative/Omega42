@@ -5248,6 +5248,15 @@
       "claim": "Practical-first homepage and progressive intellectual accessibility",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb592_practical_utility.md; site/pages/index.html",
       "note": "Originator directed practical utility first. Source order and ID preservation checked; browser, build and deployment pending. Intellectual growth synthesis uses existing mathematics."
+    },
+    {
+      "id": "CB-593",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Actual paper-reference census and knowledge accessibility closure",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb593_knowledge_accessibility.md; records/cobuilder/verification/paper-reference-census-cb593.json",
+      "note": "17 manuscripts mechanically indexed; not complete semantic or proof dependency review. Candidate integration only."
     }
   ]
 }
