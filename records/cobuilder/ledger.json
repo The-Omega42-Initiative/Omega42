@@ -5284,6 +5284,15 @@
       "claim": "Fibonacci–Construct fusion audit: exact common arithmetic, commuting scalar actions, QAM quotient and joint-carrier candidates",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb596_fusion_audit.md; records/instrument_library/omega_fusion_audit_cb596.js",
       "note": "Targeted original descriptions and STP antecedents examined. Executed JS; independent verification pending. No canonical change."
+    },
+    {
+      "id": "CB-597",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Joint Fibonacci–Construct scalar group and transported six-vector offset closure",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb597_joint_action.md; records/instrument_library/omega_fusion_cb597.js",
+      "note": "M328 antecedent. Executed 72 group elements, joint orbits 1/8/72, chosen offset closure153. Independent verification and canonical integration pending."
     }
   ]
 }
