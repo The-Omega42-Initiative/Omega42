@@ -153,3 +153,7 @@ Exact integer Smith reduction gives second-layer A invariants (1,1,3,3,18,18), f
 
 ## CB603 — Common-field reachability certificate
 Reuse UP04b-R1 common overfield, UP04a obstruction, CB487 golden-ring Penrose construction. In K=F27[phi]=F729, H=<phi,g> of order104 gives seven nonzero orbits, invariant x^104 exactly distinguishes them. Before searching under these declared multipliers, compare characters; mismatch proves unreachable within H, not absolute impossibility. A multiplier outside H generates the order-seven quotient, but needs explicit authorization as a mathematical operation. Keep characteristic-three field, characteristic-nine native ring, signed integer lattices and real Penrose geometry typed separately; no direct finite fivefold tiling or faithful replacement of native states. Candidate guidance, independent verification and matched ablation pending.
+
+
+## CB604 — Matched operation ablation and affine exploration
+In common field K, forward multipliers phi,g reach104 from1; add translation +1 and all729 reachable. Primitive h=g+phi alone reaches728, h,+1 reaches729 too; no unique coverage advantage. Native three-operation affine fusion mean shortest distance7.384/max11 vs h,+1 mean8.750/max12, but BFS edge evaluations2187 vs1458. Select operation set for task, distinguish shortest path from search cost; compare on matched targets. Character x^104 is not invariant under translation. Optional candidate exploration, no canonical changes or AI performance claim. Penrose remains complementary, no fresh joint ablation.
