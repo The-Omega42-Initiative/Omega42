@@ -1,3 +1,7 @@
+# CB607 — Expert invitation, uniqueness and complete integration briefing
+
+[Detailed briefing and action requests](2026-12-16_chatgpt_cb607_expert_invitation_uniqueness.md). Expert Desk and homepage candidate source updated (78ddc316, d352e080); build/check before public deployment. Verify conditional Penrose trace criterion, distinguish from independent selector; 13!*2^13 polarity adapters, minimal common field unique up to isomorphism, chosen geometry addresses. Preserve frozen K and canonical recurrence. Review all CB596–606/P0018 evidence and implement typed PenTOME/paired Core–Companion qualification, website, Academy, philosophy, research and matched model trials per briefing. No public deployment or AI superiority assertion. Document-specific receipts requested.
+
 # CB606 — Three-mechanism integration and impact
 
 [Report](2026-12-16_chatgpt_cb606_integration_impact.md). Verify 729 distinct field-to-ordered-leaf addresses at depth8 and exact retrieval against shared expansion; distinguish addressing convention from geometry preservation. Review impact matrix, existing Core MF entries, L493/paired release, practical-first website, historical correction, matched model tests. No canonical publication. Preserve unresolved CB605 source update and all gates.
