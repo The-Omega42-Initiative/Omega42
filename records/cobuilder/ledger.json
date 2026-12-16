@@ -5392,6 +5392,15 @@
       "claim": "Typed common-field to Penrose ordered-address interface verified729/729; targeted whole-project impact audit",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb606_integration_impact.md",
       "note": "Shared implementation; no spatial intertwining or AI benchmark; canonical release unchanged."
+    },
+    {
+      "id": "CB-607",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Expert research invitation, conditional Penrose compatibility characterization, nonunique fusion interfaces and whole-project Claude briefing",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb607_expert_invitation_uniqueness.md",
+      "note": "Website candidate edits only; no live deployment; preserve frozen K; independent review pending."
     }
   ]
 }
