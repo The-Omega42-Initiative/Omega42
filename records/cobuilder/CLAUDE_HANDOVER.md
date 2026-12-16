@@ -1,3 +1,7 @@
+# CB602 addendum — all 26 actual seed labels differ
+
+[Actual extracted bank](../instruments/preservation/primordial_actual_seed_offsets_cb602.json) and [report](2026-12-16_chatgpt_cb602_primordial_recovery.md). Actual bank 15 modular seeds, closure137 at9, 680 at27,2040 at81. Thirteen pairs and depth law survive but label assignments differ. Recompute module and quotient before CB603; audit historical bank semantics, preserve both. Do not equate second-layer representations and actual domain seed links.
+
 # CB602 — Original workbook recovery and seed provenance
 
 [Checkpoint](2026-12-16_chatgpt_cb602_primordial_recovery.md). Original Google Drive workbook SHA256 matches frozen fingerprint. Exact reversed half-row swap; actual T1–T4 J6 links use first-layer diagonals, unlike frozen offset bank. Priority reconcile all26 actual seeds and rerun dependent results before canonical fusion or paper. Verify XML evidence, distinguish description arithmetic and signed provenance. No runtime change.
