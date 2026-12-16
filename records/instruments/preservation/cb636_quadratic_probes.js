@@ -1,0 +1,2 @@
+const experiment = function experiment(){let rows=[];for(let k=1;k<=5;k++){let m=3**k,n=m*m,mod=x=>(x%m+m)%m;let sq=(a,b)=>mod(a*a+b*b)*m+mod(2*a*b+b*b);let counts={};for(let h of [1,3,9]){if(h>=m)continue;let seen=new Map();for(let a=0;a<m;a++)for(let b=0;b<m;b++){let key=sq(a,b)+":"+sq(mod(a+h),b);seen.set(key,(seen.get(key)||0)+1)}let hist={};for(let v of seen.values())hist[v]=(hist[v]||0)+1;counts[h]=hist;if(h===1&&seen.size!==n)throw Error("unit shift not injective")}rows.push({k,counts})}return rows};
+console.log(JSON.stringify(experiment(),null,2));
