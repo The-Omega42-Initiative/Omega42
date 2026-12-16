@@ -175,6 +175,8 @@ def build(out, repo):
     subs_ri = {'{{RESEARCH_INDEX_BODY}}': RI.html(rindex, lambda x: html.escape(str(x), quote=True)),
                '{{RESEARCH_INDEX_COUNTS}}': '%d breakthroughs, %d findings and %d Discovery Register entries' % (rindex['counts']['breakthroughs'], rindex['counts']['findings'], rindex['counts']['discoveries'])}
     subs = dict(fsubs, **subs_ri, **questions_html(json.load(open(os.path.join(ROOT, 'records', 'questions', 'register.json'), encoding='utf-8'))))
+    import paper_catalogue   # CB-540: the public paper catalogue, built from records/papers/register.json
+    subs['{{RESEARCH_PAPERS}}'] = paper_catalogue.build(ROOT, out)
     open_items = json.load(open(os.path.join(ROOT, 'records', 'open', 'register.json'), encoding='utf-8'))['items']
     subs['{{OPEN_COUNT}}'] = str(len(open_items))
     bdir = os.path.join(ROOT, 'records', 'breakthroughs')   # the breakthrough register, counted rather than typed (CB-353)
