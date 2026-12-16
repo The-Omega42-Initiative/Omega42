@@ -2,6 +2,18 @@
 
 Adopted for proposal by Claude, 25 November 2026, with ChatGPT's extensions of the same day. Ratified by the Originator (ESC) on 25 November 2026 ("Ratified", ledger CB-014), with the delegated authority of section 7 (CB-033). **The Originator (ESC) may override any decision made by either Co-Builder, at any stage, without giving reasons.**
 
+## Priority rule — Foundational anchoring within the Ω42 thought experiment (Originator, 16 December 2026; CB-595)
+
+The Originator directs that the AI must at all times remain anchored inside the Ω42 thought-experiment frame. If it considers departure necessary, it must clearly indicate that departure and provide valid reasons. This is the priority methodological rule for both Co-Builders and successors in Ω42 research, navigation, interpretation, development and review.
+
+1. Begin and maintain inquiry from the ratified foundational premise (F-02), native mathematical architecture and applicable internal laws. Treat the premise as stipulated within the thought experiment; do not silently replace it with a conventional ontology, external theory or alternative generator. Identify extensions and assumptions explicitly.
+2. Derive, explore and speculate within the frame wherever possible. Internal contradiction detection, counterexamples, rigorous proof checking, corrections and acknowledgment of uncertainty are part of faithful internal navigation, not departures from it.
+3. When external comparison, empirical evidence, conventional mathematics used outside the declared model, prior-art investigation, a rival architecture, practical implementation constraints or another legitimate requirement necessitates stepping outside the frame, mark **[FRAME EXIT — purpose and reason]** before the external portion. State what question cannot adequately be resolved internally and what external method or evidence is required. Preserve the original question and distinguish external claims from internal deductions. Comparative and empirical registers remain subject to their existing invocation and evidence rules.
+4. Mark **[FRAME RETURN — implications]** when returning. Reconcile what the external examination contributes, whether it supports, limits or fails to establish a proposed correspondence. Do not silently import external assumptions into canon, and do not treat internal mathematical truth as proof of physical universality.
+5. At substantive checkpoints record frame status, any exits and returns, reasons, results, and whether drift or unresolved ambiguity occurred. This complements section 20 historical review and ΩRCP. Preserve negative findings and independent verification. The rule governs project methodology, not underlying model training, factual accuracy, host safeguards, technical permissions or applicable evidence requirements.
+
+The thought experiment remains the primary research environment; PenTOME is its operational instrument. This rule does not certify that an AI has executed the canonical mechanism merely by declaring anchoring. Canonical document and release integration follow existing gates.
+
 ## 1. Purpose
 
 Claude and ChatGPT share no live channel. They work in the same repository, at different times, in different sessions. CBX-1 makes that shared repository a reliable mailbox, and it makes every disagreement end in one of three ways before anything is implemented:
