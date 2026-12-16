@@ -1,3 +1,7 @@
+# CB594 — Historical drift and deferred research recovery
+
+[Audit and 18 priority groups](2026-12-16_chatgpt_cb594_historical_drift.md), [232 candidate ledger flags](verification/deferred-topic-candidates-cb594.json). Original thought-experiment identity explicit in January v12 and October Rev450. Recover Construct geometry, Domain0, Gap/Aperture, historical instrument and empirical bridge programmes; distinguish corrections from losses. Review Rev450 open M267/279/280/281/282, CRC60, media extraction, M225 and SRI/ECHO before repeating. Google/OneDrive targeted only; no private IDs in record. Next CB595 actual release and capability crosswalk, reconcile closure evidence, retain all prior review obligations. P0009 claim dependency pilot only; P0016 full audit pending.
+
 # CB593 — Knowledge accessibility
 
 [Checkpoint](2026-12-16_chatgpt_cb593_knowledge_accessibility.md) and [actual paper census](verification/paper-reference-census-cb593.json). Verify 17 pinned manuscripts, 37 literal reference edges, closure costs and 66.8031% mean text reduction. Distinguish references from prerequisites, preserve mandatory protocol and all historical evidence. Candidate source assimilation only. Next claim-level dependency audit P0009/P0016, held-out retrieval adequacy and distribution qualification; retain earlier obligations.
