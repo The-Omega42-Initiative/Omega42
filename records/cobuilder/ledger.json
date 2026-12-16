@@ -5473,6 +5473,24 @@
       "claim": "Philosophical enrichment through evolution, relationship, organisation, complementarity and operation-relative possibility",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb615_philosophy_fusion.md",
       "note": "Interpretive synthesis; no ontology or canonical change; proposed fourth philosophical movement."
+    },
+    {
+      "id": "CB-616",
+      "by": "Originator",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Philosophical orientation of Navigator",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb616_617_pentome_consolidation.md",
+      "note": "Ratified orientation; candidate integration separate."
+    },
+    {
+      "id": "CB-617",
+      "by": "ChatGPT",
+      "kind": "integration",
+      "status": "PROPOSED",
+      "claim": "Unified PenTOME candidate routing, Lens deduplication and P0020 technical manuscript",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb616_617_pentome_consolidation.md; records/papers/drafts/OMEGA42-P0020.md",
+      "note": "Readback confirms archive identical; independent review, runtime and release qualification pending."
     }
   ]
 }
