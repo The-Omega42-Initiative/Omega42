@@ -186,6 +186,10 @@ When comparing traditions or mathematical systems, record source/version, origin
 On the chosen 729 assigned Robinson leaves, complete-edge paths connect189063 of265356 unordered pairs; allowing all1597 subdivision leaves as transit connects all265356. Distance-only relation recognition remains weak and the square-grid control does not establish a Penrose advantage. Keep field character classification separate from spatial access; compare matched populations, connectivity and costs. Candidate evidence pending independent review.
 
 
+## CB627 — Robust target accessibility (candidate assimilation)
+Reuse relational consistency and Geometry of Questions. For a graph of measured differences over Z/q, identify the target endpoints, known erasures, declared upper bound on corruptions, and local edge connectivity lambda. If lambda=0, target is unidentifiable; otherwise 2e+s<lambda guarantees unique target recovery for every allowed fault pattern. Construct lambda edge-disjoint paths, discard erased paths, and take strict majority of remaining path sums. If no strict majority, abstain; without a justified error budget a majority is not a correctness certificate. Preserve correlated-source provenance. For full spatial coverage across Fibonacci scalar phases S, d=|S|−max_j count(t mod4=j); combined distance is lambda*d for a single target (when the same graph is observed at every selected phase). Global graph distance uses minimum edge connectivity. CB625 independently reviewed CB622–624; combined decoder remains unexecuted. Rival optimal temporal laws and Penrose addressing artefact retained. No new command; candidate route only. Apply retrospective impact review per PROTOCOL §22.
+
+
 ## Executable research instrument archive
 
 ### Source: records/instrument_library/omega_rank_discovery_cb470.js
