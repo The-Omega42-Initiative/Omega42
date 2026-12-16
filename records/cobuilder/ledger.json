@@ -5356,6 +5356,15 @@
       "claim": "Exact integer Smith invariants, rank and parity obstruction, all-depth module cardinality and odd-modulus inclusion",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb602c_integer_lattices.md; records/instruments/preservation/omega_fusion_cb602c.js",
       "note": "BigInt reduction executed; independent certificate pending."
+    },
+    {
+      "id": "CB-603",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Common field joint multiplicative subgroup order104, seven nonzero orbit classes, character reachability certificate",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb603_common_field.md; records/instruments/preservation/omega_fusion_cb603.js",
+      "note": "Executed field census; standard algebra application, independent review pending."
     }
   ]
 }
