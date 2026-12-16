@@ -1,3 +1,7 @@
+# CB601 — Directional lifts
+
+[Checkpoint](2026-12-16_chatgpt_cb601_directional_lifts.md), [witness](../instruments/preservation/omega_fusion_cb601.js). Verify inverse lifts, orders, fixed81 old return, signed-bank doubling matches22/2/0/0, higher-world inverse lift and M328 attribution. Distinguish lifted operator from frozen signed permutation. Next CB602 reversed square; retain paper and release gates.
+
 # CB600 — Signed relational transport
 
 [Checkpoint](2026-12-16_chatgpt_cb600_signed_transport.md), [witness](../instruments/preservation/omega_fusion_cb600.js). Verify 153/680/2040 closure, 13 exact negative pair orbits, depth law 680*3^(k−3), projection fibers and phase ambiguity, period theorem and antecedents. Next CB601 signed directional operations; preserve prior gates and formal paper plan. No canonical adoption.
