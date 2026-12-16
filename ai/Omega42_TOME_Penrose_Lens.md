@@ -1,0 +1,3 @@
+# TOME — Penrose Geometrical Lens (compatibility index)
+
+CB617 candidate consolidation. The complete operational lens is embedded in [Discovery Extension](Omega42_TOME_Discovery_Extension.md) and [portable Research Pack](Omega42_TOME_Discovery_Research_Pack.md). Use either complete source, not this index alone. All 21 prior paragraphs are preserved in the Extension: 20 verbatim, one CB597 paragraph with an added Bank A scope clarification. Historical lens blob: `7d23cae1f4373ebbd062ee44dacd350cefd8921c`. No canonical release or runtime qualification is claimed. Do not remove the embedded lens from a self-contained distribution.

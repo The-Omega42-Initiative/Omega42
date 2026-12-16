@@ -2620,6 +2620,69 @@
    "run": "node omega_veil_coach_cb360.js"
   },
   {
+   "file": "pentome_assimilation_cb524.py",
+   "sha256": "fad94f5060acc1ba370a1a1237e635388922cff6928a93aa34fb255c8211b313",
+   "bytes": 3397,
+   "author": "ChatGPT",
+   "record": "CB-524",
+   "kind": "instrument",
+   "run": "python3 pentome_assimilation_cb524.py"
+  },
+  {
+   "file": "pentome_candidate.py",
+   "sha256": "ae48c021d63acaf1bb72ce875ac404816a6a10bfb8f859876523d458c55377c0",
+   "bytes": 6284,
+   "author": "ChatGPT",
+   "record": null,
+   "kind": "instrument",
+   "run": "python3 pentome_candidate.py"
+  },
+  {
+   "file": "pentome_candidate_v02.py",
+   "sha256": "3c47749a649e920acfdcc75636787d3eaa7a60b669c6c3f9466e7adbda1049d8",
+   "bytes": 4789,
+   "author": "ChatGPT",
+   "record": null,
+   "kind": "instrument",
+   "run": "python3 pentome_candidate_v02.py"
+  },
+  {
+   "file": "pentome_candidate_v03.py",
+   "sha256": "273e3b558e42f4fe70551cd288eaa883ad4111a669a9411adea95c299665e361",
+   "bytes": 3261,
+   "author": "ChatGPT",
+   "record": null,
+   "kind": "instrument",
+   "run": "python3 pentome_candidate_v03.py"
+  },
+  {
+   "file": "pentome_cyclotomic.py",
+   "sha256": "e4a108ecfb27fa51cc2950ea6e21bc221b2c9d55e56d8c0426d210de0ecae6d8",
+   "bytes": 1779,
+   "author": "ChatGPT",
+   "record": null,
+   "kind": "instrument",
+   "run": "python3 pentome_cyclotomic.py"
+  },
+  {
+   "file": "pentome_trace_cb525.py",
+   "sha256": "79b14e42e5b7fdb1c03c43d1ee9f5ddecea27d051673b5b72a0400842fd3cad6",
+   "bytes": 4472,
+   "author": "ChatGPT",
+   "record": "CB-525",
+   "kind": "instrument",
+   "run": "python3 pentome_trace_cb525.py"
+  },
+  {
+   "file": "pentome_unified_cb524.py",
+   "sha256": "afd0609903893f94ce0895c33f57bad81b33b43511f6f304937b6d4709ead7a8",
+   "bytes": 3954,
+   "author": "ChatGPT",
+   "record": "CB-524",
+   "kind": "instrument",
+   "run": "python3 pentome_unified_cb524.py"
+  },
+  {
    "file": "records-template.json",
    "sha256": "8a2d040e564adf50d0409c6508923a989c5fd239e8099b2a78f8ed8d4dc1a143",
    "bytes": 4181,
@@ -3311,6 +3374,42 @@
    "record": "CB-402",
    "kind": "record",
    "run": null
+  },
+  {
+   "file": "test_pentome_assimilation_cb524.py",
+   "sha256": "a07f4fc3f25b720911213c574c7601e40511a89d404551d4b8553cc35fededb5",
+   "bytes": 1027,
+   "author": "ChatGPT",
+   "record": "CB-524",
+   "kind": "instrument",
+   "run": "python3 test_pentome_assimilation_cb524.py"
+  },
+  {
+   "file": "test_pentome_runtime_cb619.py",
+   "sha256": "359e6cb44567aacc29dc5d482a2c1091f6efe74e9dccdb3d81e386906a169305",
+   "bytes": 2173,
+   "author": "ChatGPT",
+   "record": "CB-619",
+   "kind": "instrument",
+   "run": "python3 test_pentome_runtime_cb619.py"
+  },
+  {
+   "file": "test_pentome_trace_cb525.py",
+   "sha256": "d04609566fa4d626fca297ace4f3b79aeca4c42dce0f5e26009175c82be4753a",
+   "bytes": 1114,
+   "author": "ChatGPT",
+   "record": "CB-525",
+   "kind": "instrument",
+   "run": "python3 test_pentome_trace_cb525.py"
+  },
+  {
+   "file": "test_pentome_v03.py",
+   "sha256": "691ab0dc7eaa0ba06cc5f887152d4cab199f2f583e3f2ac8d79927e200976f12",
+   "bytes": 2849,
+   "author": "ChatGPT",
+   "record": null,
+   "kind": "instrument",
+   "run": "python3 test_pentome_v03.py"
   }
  ],
  "note": "Pinned inventory of the Instrument Library. Entries are never rewritten; a changed instrument is preserved as a new file. Instruments and their result records come from the Co-Builder mailbox (records/instruments/preservation/ on the branch cobuilder/mailbox-2)."

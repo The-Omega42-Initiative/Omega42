@@ -332,6 +332,10 @@ jobs:
         run: node records/instrument_library/omega_shared_regression_cb400.js > /dev/null
       - name: Shared modules reproduce the remaining eighteen originals (CB-402; records/instrument_library/omega_shared_regression_cb402.js)
         run: node records/instrument_library/omega_shared_regression_cb402.js > /dev/null
+      - name: PenTOME candidate downloads current and runtime tests pass (records/instrument_library/pentome_*; tools/build/pentome_download.py)
+        run: |
+          python3 tools/build/pentome_download.py --check
+          cd records/instrument_library && python3 test_pentome_v03.py > /dev/null && python3 test_pentome_assimilation_cb524.py && python3 test_pentome_trace_cb525.py && python3 test_pentome_runtime_cb619.py
       - name: Comparative annex (optional, L-491) -- Frequency, standing waves and the norm form (Core 1.8.9, Companion Part 43; records/standing_waves/)
         run: |
           cd records/standing_waves && python3 compute.py | diff - compute_output.txt
