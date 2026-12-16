@@ -1,3 +1,7 @@
+# CB602B — Bank authentication
+
+[Report](2026-12-16_chatgpt_cb602b_bank_authentication.md). Original XML rechecked; A second-layer offsets, B first-layer seeds. Same exact module729 mod9; B quotient census7:16/9:24; deeper modules differ, B contained in A at tested depths. Verify modular elimination and integer Smith certificates, reconcile typed Construct X addresses before CB603. Later workbook versions pending.
+
 # CB602 addendum — all 26 actual seed labels differ
 
 [Actual extracted bank](../instruments/preservation/primordial_actual_seed_offsets_cb602.json) and [report](2026-12-16_chatgpt_cb602_primordial_recovery.md). Actual bank 15 modular seeds, closure137 at9, 680 at27,2040 at81. Thirteen pairs and depth law survive but label assignments differ. Recompute module and quotient before CB603; audit historical bank semantics, preserve both. Do not equate second-layer representations and actual domain seed links.
