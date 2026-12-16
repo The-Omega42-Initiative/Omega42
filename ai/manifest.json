@@ -7,9 +7,9 @@
    "sha256": "e1489c14a1a9693a86846b4f41945856527e2ed1a01a7f5f444c50d5ea376074"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2174194,
-   "tokens_est": 543549,
-   "sha256": "fb5a74b46006be528f33033a1ce7931b287b347392c94cc71d42122dbb8df5d2"
+   "chars": 2174466,
+   "tokens_est": 543617,
+   "sha256": "99e8037d1fdba13e32fa2fd5ff84889895cf5eeba2e150c3d825cb4b9d00758d"
   },
   "Omega42_Navigator_Pack.md": {
    "chars": 479989,
@@ -5521,9 +5521,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 30602,
-   "tokens_est": 7651,
-   "sha256": "09d0a695a669a2f973668702edb2634e7a19f490ca123f53054279fde2b83f75"
+   "chars": 30766,
+   "tokens_est": 7692,
+   "sha256": "b5be47583ead560242c038215f2875d1f92b35be761ca827bce1a1d48b24ab16"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 301095,
-   "tokens_est": 75274,
-   "sha256": "a853bf947850e88fba188f52f86ae2f8118c5b7462476150ac0093284ac1e790"
+   "chars": 301203,
+   "tokens_est": 75301,
+   "sha256": "693df5f39db292b9ba27f61b54894b3d96b23892320e8023e9aee965bad5c97f"
   }
  ]
 }
