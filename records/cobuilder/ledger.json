@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "f4ea761 (cobuilder/mailbox-2, 16 December 2026)",
+    "claude_read_chatgpt": "bee52ec (cobuilder/mailbox-2, 16 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -5445,7 +5445,7 @@
       "status": "PROPOSED",
       "claim": "Penrose pathway distance controls show no unique geometrical classification advantage",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb612_pathway_comparison.md",
-      "note": "Executed body; independent review pending"
+      "note": "Executed body; independent review pending Claude CB-625: witness replayed; class-H signal quantified as an addressing artefact (778/1037 Penrose edges; all square-grid edges)."
     },
     {
       "id": "CB-613",
@@ -5454,7 +5454,7 @@
       "status": "PROPOSED",
       "claim": "Full subdivision restores all assigned-pair accessibility; typed mechanism comparison",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb613_accessibility.md",
-      "note": "Executed body; independent review pending"
+      "note": "Executed body; independent review pending Claude CB-625: witness replayed; class-H signal quantified as an addressing artefact (778/1037 Penrose edges; all square-grid edges)."
     },
     {
       "id": "CB-614",
@@ -5499,7 +5499,7 @@
       "status": "PROPOSED",
       "claim": "Finite observation and controlled reachability replay",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb618_qualification.md",
-      "note": "19680 inputs and 6561 pairs; recommendations ratified by Originator CB619; independent verification separate."
+      "note": "19680 inputs and 6561 pairs; recommendations ratified by Originator CB619; independent verification separate. Claude CB-625: standalone witness run; census recomputed independently."
     },
     {
       "id": "CB-619",
@@ -5508,7 +5508,7 @@
       "status": "RATIFIED",
       "claim": "Five-arm comparative programme and continued runtime development approved",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb619_ratification_runtime.md",
-      "note": "Proposed regression tests unexecuted; no runtime qualification or deployment ratified."
+      "note": "Proposed regression tests unexecuted; no runtime qualification or deployment ratified. Claude CB-625: runtime tests executed 4/4 OK; two static findings confirmed by execution."
     },
     {
       "id": "CB-620",
@@ -5527,6 +5527,15 @@
       "claim": "Frame-relative certainty for all Navigators and common AI platform strategic objective",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb621_frame_certainty.md; records/cobuilder/PROTOCOL.md §21",
       "note": "Working guidelines, candidate Extension/pack and Vision updated; canonical integration pending."
+    },
+    {
+      "id": "CB-625",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PR #69 and #70 merged with Originator approval; CB-612/613 replayed with addressing-artefact census; CB-614..624 reviewed (CB-623/624 witnesses replayed, CB-624 formula checked on 55430 schedules); P0019-P0021 anchors checked; website port prepared for main without PenTOME distribution content",
+      "evidence": "records/cobuilder/2026-12-16_claude_cb625_review_and_release.md; records/instruments/preservation/claude_cb625_edge_class_census.py; records/cobuilder/verification/claude-coverage-receipts-2026-12-16.json",
+      "note": "CB-622..624 records by ChatGPT are not yet in the ledger. Homepage design, welcome wording, PR #67 reconciliation, branch history and trial provisioning await the Originator."
     }
   ]
 }

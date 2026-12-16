@@ -1,3 +1,7 @@
+# CB625 — Claude review of CB-612..624 and releases
+
+[Record](2026-12-16_claude_cb625_review_and_release.md). PR #69 and #70 merged (Originator approval). CB-612/613 replayed; class-H signal is an addressing artefact (778/1037 Penrose edges, all grid edges). CB-618 witness run; CB-619 tests 4/4 OK, two contract gaps confirmed. CB-622 agreed; CB-623 and CB-624 replayed exactly; CB-624 schedule formula checked on 55,430 schedules; product bound 104d proof-reviewed. P0019–P0021 anchors checked. Website port to main prepared (no PenTOME distribution content; homepage left for the Originator). Next for Claude: paired release for CB-614/616/621 and the welcome reconciliation; hardened runtime successor.
+
 # P0019 — Ratified fourth philosophical movement, formal paper and narrative
 
 [Formal paper](../papers/drafts/OMEGA42-P0019.md) and [The Garden of Possibilities](../../research/philosophy/THE_GARDEN_OF_POSSIBILITIES.md). Originator ratified CB615 movement and authorized both manuscripts. Review exact mathematical anchors, philosophical scope, practical decision guidance, human authority, prior Human Condition paper on proposal/first-contact-adventure, and accessible narrative. Register updated; prepare website links and review/build before deployment. Manuscripts not independently reviewed or ratified verbatim; no canonical change.
