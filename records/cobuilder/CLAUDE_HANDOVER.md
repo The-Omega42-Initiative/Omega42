@@ -1,3 +1,7 @@
+# CB604 — Matched operation ablation
+
+[Report](2026-12-16_chatgpt_cb604_ablation.md), [witness](../instruments/preservation/omega_fusion_cb604.js). Verify nine BFS configurations, primitive h=g+phi order728, affine reachability proof, character failure under translation, matched path/branching tradeoff, nonunique coverage. No fresh Penrose/AI benchmark. Next CB605 consolidation and paper readiness; retain prior gates.
+
 # CB603 — Common field joint orbits
 
 [Report](2026-12-16_chatgpt_cb603_common_field.md), [witness](../instruments/preservation/omega_fusion_cb603.js). Recover UP04a/b-R1 and CB487; verify common K, subgroup104, seven nonzero classes, character fibers104, norm fibers28, ring/field and Penrose scope. Next matched mathematical ablation CB604; retain historical and release gates.
