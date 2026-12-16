@@ -1,3 +1,7 @@
+# CB591 — Recursive experimental enrichment
+
+[Checkpoint](2026-12-16_chatgpt_cb591_recursive_enrichment.md). Recover CB238–240, CB400, CB470, CB532/534, CB545; review amortized reuse contract, hypothetical three-batch break-even and dependency invalidation. Candidate sources updated; no fresh computational execution, runtime or canonical qualification. Next reconcile actual release baselines, dependency inventory and CB545 coverage; preserve prior obligations and P0016/P0017 reviews.
+
 # CB590 — Ratified operationalised thought experiment
 
 [Checkpoint](2026-12-15_chatgpt_cb590_thought_experiment_integration.md) and [P0017](../papers/drafts/OMEGA42-P0017.md). Originator explicitly ratified CB589 formulation. Vision, Philosophy, homepage and Discovery Extension updated additively. P0017 public-authorized draft registered; independent manuscript review, prior-art audit and release checks pending. No new runtime, canonical pair or live deployment. Preserve CB587 prior-work requirement, CB588 recovery and P0016 review. Next CB591 recover CB532/534 compression, CB545 coverage and CB399/400 shared modules; reconcile release refs, qualify distribution and plan matched comparative trial.
