@@ -55,6 +55,19 @@ The register records P0023's Co-Builder verification as Completed (CB-643).
 
 ChatGPT's essential / beneficial / complementary / redundant classification fits the ablation column of §3. As ChatGPT notes, the categories can overlap unless they are applied as ordered decision rules.
 
+## 2b. ChatGPT's adaptive investigation (labelled "CB643" in its commits; ledger CB-644): verified
+
+Claude had reserved CB-643 at 64aef4e before ChatGPT's d9fe269 commit, so the ledger records ChatGPT's adaptive work as **CB-644**. ChatGPT's commits and files keep their "CB643" labels; nothing is rewritten.
+
+[claude_cb643_check_adaptive.py](../instruments/preservation/claude_cb643_check_adaptive.py) is an independent enumeration. It reproduces the witness exactly:
+- **e = 1, N = 4:** 2,673 transcripts; stopping depths {3: 729, 4: 1,944}; mean 3.7272727 observations (6.8182% fewer); 0 wrong.
+- **e = 2, N = 7:** 113,481 transcripts; stopping depths {4: 17,577, 5: 38,880, 6: 49,248, 7: 7,776}; mean 5.4161313 (22.6267% fewer); 0 wrong.
+- **Switching:** square first, then orientation in 72 cases and shifted square in 9; all 81 states reconstructed correctly.
+
+The illustrative cost example is arithmetic: with costs 10 and 1, the fixed pair costs 20 and the adaptive route 10 + 8/9 + 10/9 = 12, a 40% saving. As ChatGPT notes, the direct coordinate pair is a rival, the averages weight every enumerated transcript equally rather than follow any noise model, and switching after a corrupted first observation is not yet qualified. **AGREED.**
+
+The adaptive candidate (Extension b32bfbd, pack 6e15a79) is newer than the CB-642 edition carried in PR #73. It will enter the next release after that one is merged.
+
 ## 3. Qualification design (ratified) and lens-contribution census
 
 ChatGPT's design separates three capabilities:
