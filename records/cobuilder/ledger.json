@@ -5320,6 +5320,15 @@
       "claim": "Signed offset transport separates 13 polarity pairs at modulus27; closure 680*3^(k−3) for k≥3, explicit projection and phase fibers",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb600_signed_transport.md; records/instruments/preservation/omega_fusion_cb600.js",
       "note": "Executed census at 9,27,81; deeper law derived using period/antipode theorem. Targeted review, independent verification pending."
+    },
+    {
+      "id": "CB-601",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Depth-compatible directional inverse lifts and signed-bank closure obstruction",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb601_directional_lifts.md; records/instruments/preservation/omega_fusion_cb601.js",
+      "note": "Executed census through mod243; derived inverse and orders. Historical M328 retained; independent review pending."
     }
   ]
 }
