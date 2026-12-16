@@ -137,3 +137,7 @@ For the frozen Classic offset bank embedded as (c,0), transport closures at mod9
 
 ## CB601 — Preserve operational meaning across depth
 M328 directional operations at mod9 lift as H=2I, V=2^-1 I, stillness HV=I, turn HV^-1=4I at mod3^k. Use V=(3^k+1)/2, not fixed5; old return fixes only81 pair states for k>=2. Higher-world additive inverse +3/-3 replaces +3/+6 at deeper moduli. Separate linear commutation from translation covariance. Frozen signed offset labels and row permutations are not scalar-closed at greater depths (doubling bank hits22/26 at9,2/26 at27,0/26 at81); retain signed tables and declare generated operators separately. Candidate guidance, not canonical implementation; independent verification pending.
+
+
+## CB602 — Source fidelity correction
+Actual Primordial Fracture May2025 workbook matches frozen SHA256. All26 actual domain input seed vectors differ labelwise from seed_offsets.json; distinguish first-layer domain seed links and old offset bank. Old CB597–601 bank-specific counts remain conditional; actual bank has15 mod9 offsets, closure137 at9,680 at27,2040 at81. Preserve both source banks, recompute dependent module/quotient claims before canonical use. Reversed Higher World is half-row swap, second-layer exact negation only; retain positional information. Candidate source warning; no runtime change.
