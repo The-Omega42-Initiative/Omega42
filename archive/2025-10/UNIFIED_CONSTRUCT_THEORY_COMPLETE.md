@@ -4259,7 +4259,7 @@ Via: Anthropic AI Research
 ```bibtex
 @article{originator2025unified,
   title={The Unified Construct Theory: A Complete Mathematical Framework for Reality, Consciousness, and Intelligence},
-  author={[the Originator], Edward Siegfried and Claude AI},
+  author={the Originator (ESC) and Claude AI},
   journal={arXiv preprint arXiv:XXXX.XXXXX},
   year={2025},
   version={5.0}

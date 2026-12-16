@@ -1,3 +1,7 @@
+# CB610 — Claude ΩCOVER backlog review and privacy correction
+
+[Record](2026-12-16_claude_cb610_coverage_backlog.md), [receipts](verification/claude-coverage-receipts-2026-12-16.json). 412 receipts b3469e4..f4ea761; 153 replays; CB-608 and CB-609 RECOMPUTED (independent F729 check). P0016 byline and archive author line now read "the Originator (ESC)"; same archive line remains on main. Open: ΩCOVER scope gap (site/docs/ai outside snapshot), CB-601 witness ReferenceError, stale Research Pack and Penrose Lens, Vision/Constitution vs PR #67, missing dated records. Next for Claude: CB-402 adapters, CB-401 verification filing, ratified website items.
+
 # CB609 — Seven affine relational families
 
 [Report](2026-12-16_chatgpt_cb609_relational_geometry.md), [witness](../instruments/preservation/omega_fusion_cb609.js). Verify 28 F27 directions grouped7×4, intersection counts31/12/16, SRG(729,104,31,12), 756 lines and Construct X local 27/702 structure. Standard affine direction fusion; no intrinsic Penrose geometry equivalence. Next path/metric and rival partition controls; retain all prior qualification gates.

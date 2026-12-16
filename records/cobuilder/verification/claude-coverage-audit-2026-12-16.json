@@ -1,0 +1,14 @@
+{
+  "reviewer": "Claude Opus 5.5 (session_01Ks8SVG5jH8FQqkLHn71bFg)",
+  "total": 1514,
+  "full_receipts": 372,
+  "reading_gate": false,
+  "verification_gate": "NOT_ASSESSED",
+  "row_status": {
+    "READ_FULL_RECEIPT": 372,
+    "UNREVIEWED": 1139,
+    "INCOMPLETE_RECEIPT": 3
+  },
+  "unresolved_count": 163,
+  "inventory": "snapshot of cobuilder/mailbox-2 at 4c923b8 against coverage-baseline-2026-12-13.json"
+}
