@@ -1,3 +1,7 @@
+# CB600 — Signed relational transport
+
+[Checkpoint](2026-12-16_chatgpt_cb600_signed_transport.md), [witness](../instruments/preservation/omega_fusion_cb600.js). Verify 153/680/2040 closure, 13 exact negative pair orbits, depth law 680*3^(k−3), projection fibers and phase ambiguity, period theorem and antecedents. Next CB601 signed directional operations; preserve prior gates and formal paper plan. No canonical adoption.
+
 # CB599 — Domain quotient obstruction and typed fusion
 
 [Checkpoint](2026-12-16_chatgpt_cb599_quotient_obstruction.md), [witness](../instruments/preservation/omega_fusion_cb599.js). Verify 40 kernels, offset image histogram 7:4/9:16/11:20, exponent obstruction, signed lift mod27, antecedents UP04a/b and Construct X. Typed fusion recommendation; preserve native T and Classic signed labels, no canonical adoption. Next signed transport/affine incidence and common overfield comparison; formal paper after investigation, retain previous gates.
