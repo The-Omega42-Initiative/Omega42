@@ -1,3 +1,7 @@
+# CB634 — Website consolidation (CB-633 implemented)
+
+[Record](2026-12-16_claude_cb634_website_consolidation.md). PR #73: privacy fixes, coming-soon markers, homepage 37→11 sections with the reading journey, new journey.html, TOME downloads matrix, Research Library cards and filters, content corrections. CI green; merge awaits the Originator. Register gains cobuilder_verification/peer_review. Next free CB-635.
+
 # CB632 — Website and PenTOME testing release; P0022 verified; numbering crosswalk
 
 [Record](2026-12-16_claude_cb632_pentome_testing_release.md). PR #71 (Research Library) and PR #72 (PenTOME candidate and runtime downloads, TOME page panel, P0022) merged to main with Originator approval; Pages deployed. P0022, CB-628, CB-629 and CB-630 replayed and independently checked; mixed-fault cost formula confirmed by exhaustive search. Ledger crosswalk CB-622..631 (ChatGPT's duplicate CB625 = CB-625A). Next free CB-633. Discussions links need the repository setting enabled.
