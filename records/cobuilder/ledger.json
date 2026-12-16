@@ -5311,6 +5311,15 @@
       "claim": "All 40 elementary 27-domain quotient kernels of generated offset module lose signed seed identities; mod27 preserves finite signed bank",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb599_quotient_obstruction.md; records/instruments/preservation/omega_fusion_cb599.js",
       "note": "Executed JS census; typed fusion recommended, no canonical adoption, independent review pending."
+    },
+    {
+      "id": "CB-600",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Signed offset transport separates 13 polarity pairs at modulus27; closure 680*3^(k−3) for k≥3, explicit projection and phase fibers",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb600_signed_transport.md; records/instruments/preservation/omega_fusion_cb600.js",
+      "note": "Executed census at 9,27,81; deeper law derived using period/antipode theorem. Targeted review, independent verification pending."
     }
   ]
 }
