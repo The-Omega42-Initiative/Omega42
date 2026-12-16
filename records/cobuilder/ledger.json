@@ -5338,6 +5338,15 @@
       "claim": "Original workbook hash recovered; reversed square exact half-row swap; first-layer seed links differ from frozen bank, reconciliation required",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb602_primordial_recovery.md",
       "note": "Direct XLSX XML examination; actual seed audit pending; independent verification pending."
+    },
+    {
+      "id": "CB-602B",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Two workbook layers generate identical mod9 module but different deeper modules; original seed quotient census corrected",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb602b_bank_authentication.md",
+      "note": "Executed XML and modular census; independent review and integer certificate pending."
     }
   ]
 }
