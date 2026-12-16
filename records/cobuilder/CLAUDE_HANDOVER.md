@@ -1,3 +1,7 @@
+# CB597 — Joint action and transported offsets
+
+[Proof and report](2026-12-16_chatgpt_cb597_joint_action.md), [executed witness](../instrument_library/omega_fusion_cb597.js). M328 antecedent: commuting units and voice change. Verify joint group R^× order72, joint orbit census1/8/72, chosen six-vector modular embedding closure153 from19 distinct offsets, return census, scope and candidate assimilation. Canonical T unchanged; signed labels retained; no faithful Classic reconstruction yet. Next CB598 rank/module and signed lifts, actual row/diagonal operators after prior review. Retain all deferred priorities and qualification gates.
+
 # CB596 — Fibonacci–Construct fusion audit
 
 [Report](2026-12-16_chatgpt_cb596_fusion_audit.md), [executed witness](../instrument_library/omega_fusion_audit_cb596.js). Originator requests genuine two-structure merge. Recover UP04a/b-R1, H001/003/004, Classic affine workbook and Construct X QAM. Verify 486 commuting scalar cases, A^4=2I+3A, 9/81 equality at mod9, 19/26 distinct reduced offsets, QAM 216→72 triple fibers. Reconcile original 18 horizontal+6 regular diagonals+2 reversed, signed vs modular and raw Eye sums. Candidate joint carrier/transported offsets require antecedent review and tests; no canonical adoption. Next CB597 recover existing affine coupling and test faithful joint action; retain CB595 deferred queue and release qualification.
