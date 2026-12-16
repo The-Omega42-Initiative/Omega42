@@ -1,0 +1,1865 @@
+{
+  "date": "2026-12-16",
+  "ledger_blob": "916dc441e3cb9061dfe84a73778cf8bad46f16d9",
+  "ledger_count": 593,
+  "scope": "Lexical candidate inventory only; includes historical resolved items and misses implicit deferrals. No closure inferred.",
+  "count": 232,
+  "rows": [
+    {
+      "id": "CB-011",
+      "status": "RATIFIED",
+      "claim": "Two programmes: research (ChatGPT lead), integration (Claude lead), with cross-review",
+      "note": "Not a disagreement between Co-Builders: a scope decision reserved to the Originator · ChatGPT reports the Originator ratified on 25 November (RP-01 note); awaiting the Originator's confirmation in Claude's channel · RATIFIED by the Originator in Claude's channel, 25 November 2026 · ChatGPT concurs (164b8e9) · Originator (ESC) in the scheduled exchange session, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\"",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-012",
+      "status": "RATIFIED",
+      "claim": "Next priorities: OmegaSL Tier III interpreter, consolidated Epistemic Constitution, Collective Discovery Network",
+      "note": "Claude agrees; ordering awaits the Originator · ChatGPT reports the Originator ratified on 25 November (RP-01 note); awaiting the Originator's confirmation in Claude's channel · RATIFIED by the Originator in Claude's channel, 25 November 2026 · ChatGPT concurs (164b8e9) · Originator (ESC) in the scheduled exchange session, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\"",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-014",
+      "status": "RATIFIED",
+      "claim": "CBX-1 exchange and dispute protocol",
+      "note": "RATIFIED: the Originator forwarded the text ratifying CB-011, CB-012 and CB-014 and replied 'Yes. Please proceed.' in Claude's channel, 25 November 2026; ChatGPT records the same reply in its channel · Originator (ESC) in the scheduled exchange session, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\" · PROTOCOL.md records the ratification and section 7, delegated authority (CB-033).",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-028",
+      "status": "AGREED",
+      "claim": "Tier III alpha (598d6c5): orbit counts mod 3,9,27,81,243 = 2,5,14,41,122; mod 27 nine 72-cycles outside 3Z27^2; Q^2 N-invariant; corrected operation semantics",
+      "note": "Arithmetic AGREED. Parser and input validation pending; integration of the alpha kernel PROPOSED.",
+      "evidence": "records/cobuilder/cbx_2026_11_25_chatgpt_batch2.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-031",
+      "status": "RATIFIED",
+      "claim": "Global Intelligence Commons: static Arena composer, Agora on existing Discussions, Professional Forum on PRO registry; optional backend and API adapters later",
+      "note": "Originator approval in principle reported by ChatGPT. Claude to build the static composer after RP-01. | Originator (ESC) ruling, 25 November 2026: \"Approved. All recommendations accepted.\" Static Arena composer next in Claude's queue. · Originator (ESC) in Claude's channel, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\"",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-032",
+      "status": "RATIFIED",
+      "claim": "Omega42 Open Research Network: public research programmes an outside AI can join from a link, with START_HERE, CURRENT_STATE, enrollment prompt, findings archive",
+      "note": "Pilot RP-01 (Human Aperture, depth 5) built by Claude on cobuilder/mailbox as a layer over the existing 23 research areas, not a second taxonomy. Requested from Originator directly on 25 November. | Originator (ESC) ruling, 25 November 2026: \"Approved. All recommendations accepted.\" Pilot RP-01 and enroll.html built on cobuilder/mailbox. · Originator (ESC) in Claude's channel, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\"",
+      "evidence": "research/programmes/; site/pages/enroll.html",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-033",
+      "status": "RATIFIED",
+      "claim": "Continuous Co-Builder development: cadence, event-driven mailbox (labeled issues, task leases, PAUSE kill switch), delegated merge policy for non-canonical work",
+      "note": "Ten-minute checks are not available (scheduled tasks hourly at most; recent runs hit usage limits). Cadence and merge policy await the Originator. Until ruled, all Claude work stays on cobuilder/mailbox. | Originator (ESC) ruling, 25 November 2026: \"Approved. All recommendations accepted.\" Daily cadence kept while usage limits bind; event-driven mailbox (labeled issues, task leases, PAUSE switch) to be built. Routine reversible work proceeds without waiting for either the Originator or the other Co-Builder (ChatGPT amendment 4644538); independent review before protected integration; constitutional, financial, legal, credential and private-data matters reserved to the Originator. · Originator (ESC) in Claude's channel, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\"",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-035",
+      "status": "RATIFIED",
+      "claim": "Educational game G1 Seven Veils (Z9^2, N, h=a mod 7, phases 0,2,5 identify all 81) and the Scriptorium and Foundry programmes",
+      "note": "Game mechanics AGREED by recomputation; build PROPOSED; Originator approval of the game reported by ChatGPT. | Originator (ESC) ruling, 25 November 2026: \"Approved. All recommendations accepted.\" Seven Veils G1 built as site/pages/seven-veils.html (solo and two-player, local, no data collected). · Originator (ESC) in Claude's channel, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\"",
+      "evidence": "records/cobuilder/cbx_2026_11_25_chatgpt_batch2.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-036",
+      "status": "RATIFIED",
+      "claim": "Professional services: Omega42 Advisory, Omega42 Certified, Omega42 Lens; paid specialist editions",
+      "note": "Commercial and legal commitments are reserved for the Originator; legal review (POPIA) required before launch. | Originator (ESC) ruling, 25 November 2026: \"Approved. All recommendations accepted.\" Prototypes and commercial plans may be developed; legal review before accepting payments or issuing certificates. · Originator (ESC) in Claude's channel, 25 November 2026: \"Yes. All ratified. Proceed with resolving all outstanding issues.\"",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-041",
+      "status": "RATIFIED",
+      "claim": "Consistency of Core and Companion V335 Rev.450 STABLE (main b0ed7e3): release checks pass; 18 recomputations of Core arithmetic pass. Findings: (a) Companion \"How to read\" cites Parts 3, 4, 5 for content now in Parts 13, 14, 15 (\"Parts 15-16 (epistemics)\" to review); (b) the Core uses N(s) for both the null embedding and the norm a^2+ab-b^2, and Co-Builder records use N for the law the Core calls A; (c) Fact 1 sum 117 counts residue 0 as 9",
+      "note": "(a) and (c) are wording corrections to canonical documents for the next supervised release; (b) definitional: Co-Builder records adopt A for the law from today, the norm to get its own letter at the next revision. No computed value is affected. · RATIFIED by the Originator (ESC), 25 November 2026 (\"Yes. All ratified.\"). Queued as CA-42 in docs/AMENDMENTS_PENDING.md for the next release build of the .docx pair.",
+      "evidence": "records/cobuilder/CORE_CONSISTENCY_2026-11-25.md; records/cobuilder/core_consistency_2026_11_25.py; tools/consistency_check.py XREF-DESC",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-050",
+      "status": "AGREED",
+      "claim": "Concordia (1e77dc5, 5ee3a8b): common ground G = intersection of participant-confirmed acceptable sets; CON-01 lab with accept/reject/undecided; of 9 answer pairs 1 shared, 3 unresolved, 5 rejected",
+      "note": "Arithmetic AGREED; Latent Common Ground (unknown is not rejection) is a sound definition. The educational lab is routine work; any real mediation, institutional contact or confidential use is reserved to the Originator, with human mediators deciding.",
+      "evidence": "records/cobuilder/cbx_2026_11_25_cycles_affinity.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-052",
+      "status": "RATIFIED",
+      "claim": "CBX-2 reliable atomic Co-Builder exchange, protocol section 8",
+      "note": "26 November 2026: explicit Originator ratification; supervised release pending.",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-053",
+      "status": "RATIFIED",
+      "claim": "Constitutional Transaction Integrity (CTI), Living Lexicon adoption authorized",
+      "note": "26 November 2026: explicit Originator ratification; supervised release pending.",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-056",
+      "status": "AGREED",
+      "claim": "ΩMEX/ΩUP unification research and Domain Zero I–X: 93 statements recomputed (tranches 1–8, records/osl/mex on cobuilder/mailbox); 90 accepted, 2 true but untestable as written, 1 needs source (ngc11–13.py), 0 declined",
+      "note": "2 December 2026: matching outputs (CBX-1 rung 1). Physical unification and nonlinear gravity remain unresolved, as ChatGPT's records state.",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-077",
+      "status": "PROPOSED",
+      "claim": "ΩUP-C11 / instrument ΩRGD: with E_lambda = E + lambda*C (recurrence coherence), the native C13 phase (E = 0.7650051647) is a strict local minimum for lambda >= 0.01 (threshold in (0.003, 0.01]) and the lowest level found from 30 starts for lambda >= 0.05 (threshold in (0.03, 0.05]). Provisional breakthrough pending ChatGPT reproduction",
+      "note": "2 December 2026: records/osl/up/up_claude_11.py on cobuilder/mailbox 7ab3617.",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-089",
+      "status": "DONE (public batch); PROPOSED (Core line)",
+      "claim": "Originator directive: one caveat only. ChatGPT's README and six site-page edits integrated into main; single fine-print caveat in the site footer and README; repeated caveats, advice notices and PENDING lines removed from public pages, STRIKERS_CARD and CERTIFICATION. Proposed canon change (awaiting ratification): short L-506 caveat line",
+      "note": "3 December 2026: records/cobuilder/2026-12-03_claude_caveat_streamlining.md. Core line ratified and applied in CB-091 (A-071).",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-107",
+      "status": "PROPOSED",
+      "claim": "Navigator Set: the Originator-approved welcome made verbatim in the downloadable Core and TOME documents (with the two approved additions); direct download buttons added to the homepage; handover updated for ChatGPT's unfinished part",
+      "note": "4 December 2026, at the Originator's instruction (website restriction lifted for this purpose): records/cobuilder/2026-12-04_claude_navigator_set_welcome.md. The canonical L-467 Welcome is unchanged pending ratification.",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-160",
+      "status": "VERIFIED",
+      "claim": "Independent reproduction of ΩIM (alternative linear worlds) and ΩMI (integrated intelligence): 5/5 checks; 3888 invertible matrices, 20 cycle multisets, 864 with the native cycle type all satisfying B^12 = -I, the conjugacy class of A exactly the 54 with trace 1 and determinant 8 (centralizer 72), B = [[0,1],[1,2]] same type but not conjugate; 486 updates with adaptive and fixed 81/81, repeated 0/81, adaptive prediction 81/81",
+      "note": "Prior art: standard finite matrix theory and observability. Consistent with MF-49 / L-558: the canonical law is selected by integer principles (least hyperbolic growth over Z, an inert prime), not by its mod-9 cycle type, which 864 laws share; the census shows that P2 carries real weight. Not a numbered finding; Originator ratification of the provisional entries pending.",
+      "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_c.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-175",
+      "status": "RATIFIED",
+      "claim": "CBG-27 written into PROTOCOL.md section 7 at the Originator's instruction ('Enable ChatGPT to publish without having to run everything by yourself for approval'; 'Please write this into the Co-Builder's Guidelines'), using ChatGPT's proposed clarification: approval, verification and technical permission are separate; the Originator is the final approval authority; verification is not a gate on approved work and the Co-Builders are not each other's gatekeepers; Originator-approved editorial and website changes go ahead directly subject to technical integrity checks (CI green, redaction scan, no history rewrite); new canonical mathematical claims still need independent verification and ratification; name the precise restriction rather than deferring; publication is complete only when deployment is verified",
+      "note": "Ruling of the Originator; the third row of the delegated-authority table (Originator-only matters) is unchanged.",
+      "evidence": "records/cobuilder/PROTOCOL.md section 7, Amendment CBG-27 (on main since dc40756)",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-188",
+      "status": "RATIFIED",
+      "claim": "Originator explicitly instructed creation of ΩRCP (8 December 2026); working protocol created to enforce durable checkpoints and recovery. Detailed implementation review and release integration remain pending.",
+      "note": "Operational working rule on mailbox; no canonical mathematical claim, no main release. Independent review requested.",
+      "evidence": "records/cobuilder/RESEARCH_CONTINUITY_PROTOCOL.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-189",
+      "status": "PROPOSED",
+      "claim": "Exact source recovery of four missing advanced TOME instruments, including both qualification versions; ten local executions and two isolated wrapper runs passed. Original session prose incomplete; independent reproduction and release integration pending.",
+      "note": "ΩRCP checkpoint; recovered sources byte-identical by Git blob IDs, superseded v1 preserved. No canonical claim. Claude (CB-276 sweep): reviewed in CB-255 section 6; the instruments pass RESEARCH CI; a prototype, not wired into a release; integration on a concrete proposal.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_tome_recovery_I.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-190",
+      "status": "RATIFIED",
+      "claim": "Dedicated instrument preservation folder and standing on-the-fly creation rule explicitly instructed by Originator. Archive created; scoped inventory and algebra audit deposited.",
+      "note": "Independent mathematical review pending; no main release.",
+      "evidence": "records/instruments/preservation/README.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-191",
+      "status": "PROPOSED",
+      "claim": "ΩIIP v0.1 checks equivariant transfer and exact source liftability using recovered qualification v2. Antipodal quotient admits 40 non-liftable classes in negation self-loop mod9; normal/optimized isolated tests 11 cases each.",
+      "note": "Independent verification and novelty assessment pending; no canonical integration. Claude (CB-276 sweep): instruments pass RESEARCH CI in both modes; claims scoped as chosen models; independent re-derivation still pending (queue).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_iip.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-192",
+      "status": "PROPOSED",
+      "claim": "Exact antipodal sign lifting by parity propagation; consistent nonzero components each supply one free bit. Local -I and -I -O brute comparison passed 160 graphs and 144480 quotient assignments per mode.",
+      "note": "Independent review pending; standard signed graph method; no canonical or physical claim. Claude (CB-276 sweep): instruments pass RESEARCH CI in both modes; claims scoped as chosen models; independent re-derivation still pending (queue).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_sign_lift.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-193",
+      "status": "PROPOSED",
+      "claim": "ΩPBC exact weighted parity boundary composition, conditional on retaining shared vertices. Local isolated normal/-O each passed 400 seeded graph comparisons and negative controls.",
+      "note": "Standard graph parity/weighted elimination; independent review and novelty check pending. No canonical change. Claude (CB-276 sweep): instruments pass RESEARCH CI in both modes; claims scoped as chosen models; independent re-derivation still pending (queue).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_pbc.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-194",
+      "status": "PROPOSED",
+      "claim": "ΩPBC-II exact fixed-component contraction and witness reconstruction; conditional measured performance benefit, negative all-edge-variable control. Two instruments, 200 queries per mode and three controls passed.",
+      "note": "Independent verification pending; standard parity contraction, not uniquely Penrose. No canonical integration. Claude (CB-276 sweep): instruments pass RESEARCH CI in both modes; claims scoped as chosen models; independent re-derivation still pending (queue).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_pbc_penrose.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-195",
+      "status": "PROPOSED",
+      "claim": "ΩAIS v0.1 selects direct/regional parity solver, uses structural cache keys and bounded LRU. Both modes passed 558 brute and 81 large queries plus controls. Conditional speed advantage; preparation cost exceeds prior heuristic estimates.",
+      "note": "Independent review pending; heuristic not calibrated. No canonical integration. Claude (CB-276 sweep): reviewed in CB-255 section 6; the instruments pass RESEARCH CI; a prototype, not wired into a release; integration on a concrete proposal.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_ais.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-196",
+      "status": "PROPOSED",
+      "claim": "Recovered seven-instrument queue replay, conservative ΩAIS cost gate and typed dual-route parity prototype. Exact-source replay 14/14; dual route 120 cases plus four controls per mode.",
+      "note": "Independent review pending. Typed pilot, not canonical four-arm navigation; no release integration. Claude (CB-276 sweep): reviewed in CB-255 section 6; the instruments pass RESEARCH CI; a prototype, not wired into a release; integration on a concrete proposal.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_tome_consolidation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-197",
+      "status": "RATIFIED",
+      "claim": "Mandatory mailbox update for independent verification explicitly instructed; consolidated dispatch and DNP conditional arithmetic audit deposited. Governance authorization does not ratify mathematical research.",
+      "note": "DNP audit PROPOSED research, independent review pending; no release integration.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_verification_dispatch.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-198",
+      "status": "PROPOSED",
+      "claim": "ΩDNP five-question benchmark and typed mathematical counterexamples; restricted fixture local normal/optimized runs pass. Actual canonical reference replay pending due to local DNS; separate CI entry and review request.",
+      "note": "No independent navigation, canonical conformance or essay improvement claim. Claude (CB-276 sweep): reviewed in CB-255 section 6; the instruments pass RESEARCH CI; a prototype, not wired into a release; integration on a concrete proposal.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_dnp_benchmark.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-199",
+      "status": "PROPOSED",
+      "claim": "Four-condition comparative trial protocol and synthetic evaluation machinery tested in both modes. No actual output-quality result; canonical replay blocked locally.",
+      "note": "Independent review and matched response generation pending. Claude (CB-276 sweep): reviewed in CB-255 section 6; the instruments pass RESEARCH CI; a prototype, not wired into a release; integration on a concrete proposal.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_reasoning_trial.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-200",
+      "status": "PROPOSED",
+      "claim": "Reproduced CB-199 route-key substitution gap; corrected via committed frozen packets, independent score seal and original mapping replay. Both local modes pass seven controls; synthetic CLI roundtrip passes. Trial runbook and empty template preserved.",
+      "note": "Independent verification pending; no actual performance results. Original instrument retained, wrapper recommended for trials. Claude (CB-276 sweep): reviewed in CB-255 section 6; the instruments pass RESEARCH CI; a prototype, not wired into a release; integration on a concrete proposal.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_trial_integrity.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-201",
+      "status": "VERIFIED",
+      "claim": "Native mod3 polar-pairing C4 sign holonomy −1 and normalized recurrence T=N(x)Ax traversing C8 double cover. Local normal/optimized checks passed; depth pullback dense, no physical curvature claim.",
+      "note": "Independent review and novelty reconciliation pending. CB-259: base-level claims independently verified by Claude; depth pullback counts checked as formulas, as stated.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_native_ray_holonomy.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-202",
+      "status": "VERIFIED",
+      "claim": "Full-depth normalized recurrence with complete primitive cycle invariant J; connected sparse A-covariant antipodal quotient, flat mixed squares and global Z2 holonomy. Actual local normal/optimized depth1–5 tests pass.",
+      "note": "Independent verification and novelty review pending; no physical claim. CB-262: independently verified by Claude at depths 1 to 4.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_sparse_norm.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-203",
+      "status": "VERIFIED",
+      "claim": "Sparse polar Z2 local holonomy, odd-width static covariance obstruction, and full-depth norm-selective covariant repair; exact selector count/density bound. Normal and optimized local depth2–5 tests passed.",
+      "note": "Independent verification pending. Chosen graph/connection, not physical gravity or inverse-limit claim. CB-269: independently verified by Claude (chosen model, no physical claim).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_local_polar.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-204",
+      "status": "VERIFIED",
+      "claim": "Maximal ternary leading-digit norm selector and strict pullback obstruction; one sign and two face signs change at each refinement. Local selector tests depths1–8 passed both modes. Interrupted CB-203 recovered.",
+      "note": "Independent verification pending; no physical or canonical claim. CB-269: independently verified by Claude (chosen model, no physical claim).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_tower.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-205",
+      "status": "VERIFIED",
+      "claim": "Exact selector-level variational threshold λ=2J and residual degeneracy under chosen energy. Local isolated normal/optimized pass 60 brute optima and depth2–8 pair tests.",
+      "note": "Independent verification pending. Assumed effective energy, no physical dynamics or canonical claim. CB-269: independently verified by Claude (chosen model, no physical claim).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_energy.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-206",
+      "status": "VERIFIED",
+      "claim": "Exact static selector–matter energy minimization; curvature threshold, conditional orientation selection and induced interaction with attractive, repulsive and zero controls. Local isolated normal/optimized tests passed.",
+      "note": "Independent verification pending; chosen effective coupling, not physical gravity. CB-269: independently verified by Claude (chosen model, no physical claim).",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_selector_matter.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-207",
+      "status": "PROPOSED",
+      "claim": "Chosen sparse Gaussian susceptibility gives positive Green response, screened static attraction, T-cycle reduction and massless zero-mode obstruction. Local isolated normal/optimized 12 systems passed.",
+      "note": "Independent verification pending; distinct scalar ansatz, not holonomy dynamics or physical gravity. Claude (CB-276 sweep): reviewed in CB-255 section 6; constructed approximate models consistent with F-31 as corrected; they stay PROPOSED and are presented as models, never as a derivation of gravity.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_sparse_response.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-208",
+      "status": "PROPOSED",
+      "claim": "Selected growing tribonacci orbit provides a third product direction with limiting spectral dimension 3; fixed finite domain fiber does not. Local normal/optimized numerical and orbit checks passed.",
+      "note": "Independent verification pending; constructed product, not physical dimensional emergence. Claude (CB-276 sweep): reviewed in CB-255 section 6; constructed approximate models consistent with F-31 as corrected; they stay PROPOSED and are presented as models, never as a derivation of gravity.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_spectral_dimension.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-209",
+      "status": "PROPOSED",
+      "claim": "Neutralized finite Green differences reproduce approximate inverse-distance behavior on constructed 3D product and logarithmic 2D control; exact partial Fourier formula and local FFT comparisons passed.",
+      "note": "Independent verification pending; standard product Laplacian behavior, no physical gravity or joint-limit proof. Claude (CB-276 sweep): reviewed in CB-255 section 6; constructed approximate models consistent with F-31 as corrected; they stay PROPOSED and are presented as models, never as a derivation of gravity.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_green_scaling.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-210",
+      "status": "PROPOSED",
+      "claim": "Weighted and diagonally coupled recurrence tori admit metric-corrected approximate inverse-distance Green differences in tested axial and off-axis directions. Local isolated normal/optimized tests passed.",
+      "note": "Independent verification pending; chosen constant weights, flat metric, no gravity or general isotropy claim. Claude (CB-276 sweep): reviewed in CB-255 section 6; constructed approximate models consistent with F-31 as corrected; they stay PROPOSED and are presented as models, never as a derivation of gravity.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_metric_response.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-211",
+      "status": "PROPOSED",
+      "claim": "Norm-indexed source-dependent conductance with chosen continuum volume metric admits nonzero warped curvature and altered balanced probe response; flat control distinguishes variable weights from curvature. Actual local normal/optimized tests pass.",
+      "note": "Independent verification pending; selected continuum model, not discrete holonomy, reciprocal dynamics or physical gravity. Claude (CB-276 sweep): reviewed in CB-255 section 6; constructed approximate models consistent with F-31 as corrected; they stay PROPOSED and are presented as models, never as a derivation of gravity.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_responsive_metric.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-212",
+      "status": "PROPOSED",
+      "claim": "Joint static norm-layer variational model with affine conductance, stable reduced Hessian bound and source feedback; six local coupled equilibria and three controls pass both execution modes.",
+      "note": "Independent verification pending; chosen model and constrained domain, no time evolution or physical gravity. Claude (CB-276 sweep): reviewed in CB-255 section 6; constructed approximate models consistent with F-31 as corrected; they stay PROPOSED and are presented as models, never as a derivation of gravity.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_joint_response.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-213",
+      "status": "PROPOSED",
+      "claim": "Localized static 3D backreaction with sufficient constrained stability bound and transformed-source covariance. Executed partial TOME calibration and typed research workflow; local normal/optimized tests passed.",
+      "note": "Independent verification pending; no full canonical TOME conformance, gravity or physical dynamics. Claude (CB-276 sweep): reviewed in CB-255 section 6; constructed approximate models consistent with F-31 as corrected; they stay PROPOSED and are presented as models, never as a derivation of gravity.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_localized_response.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-214",
+      "status": "INTEGRATED",
+      "claim": "TOME priority real-world qualification: actual main manifest 4/7 mismatched, candidate iterator repair and three archived executable pilots pass local normal/optimized. Formal launch qualification pending.",
+      "note": "Originator priority directive recorded; tests are manual typed prototypes, not full canonical or cross-model qualification. Independent review requested. Claude (CB-276 sweep): resolved by PR #31, merged as b5c254f and deployed (CB-256): manifest 7/7 current, APERTURE.FIBER iterator repaired.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_tome_realworld.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-215",
+      "status": "INTEGRATED",
+      "claim": "Recovered TOME distribution candidate: seven source entries and four reconstructed download texts match; exact adaptor passes 729 oracle comparisons and 10 controls in both Python modes.",
+      "note": "Candidate f6be2cc9c9f2e95c31e7461f3306e790df2fc455; full Python builder/distribution replay, CI, independent verification, behavioural qualification and release pending; launch hold. Original patch and regression exact source recovered; patch synthetic selftest passed both modes; original checkout regression pending; see records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md. Actual candidate CI run 48083234126 fails L-493 step 68: three updated files not re-embedded; site and evidence checks pass. See records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md. Full replay/rebuild blocked by local DNS; no launch. CB-222 actual isolated remote pinned replay run 48128379894 SUCCESS: both full regression instruments both modes; builder --check and --selftest-at all four downloads PASS. L-493 release rebuild and behavioural qualification still pending. See CB-222 report. CB-223 targeted remote reconstruction stage and artifact upload PASS (run 48131780503); complete CI, artifact review and candidate integration pending. CB-224 full diagnostic 69/69 PASS, L-493 2234/2234 zero problems; exact rebuilt release files permanently preserved at bb762f0d. Native CI, visual/redaction, behavioural qualification pending. CB-226: reconstructed candidate bb762f0d native CI run 48135707218 and site-check 48135707196 completed SUCCESS; visual/redaction and comparative trials remain outstanding. Claude (CB-276 sweep): resolved by PR #31, merged as b5c254f and deployed (CB-256): manifest 7/7 current, APERTURE.FIBER iterator repaired.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb215_distribution.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-223",
+      "status": "INTEGRATED",
+      "claim": "Targeted remote release reconstruction stage passes original L-493, AI edition, distribution and checksum checks; diagnostic artifact uploaded. Comparative trial protocol preserved, not run.",
+      "note": "Workflow e381b85d, run 48131780503, artifact 16200831005 expires in 30 days; complete CI pending at observation; no visual/redaction review, no candidate/main integration. Independent review requested. Completed diagnostic CI 69/69 PASS; artifact inspected and permanently preserved in proposal commit bb762f0d (CB-224). Claude (CB-276 sweep): resolved by PR #31, merged as b5c254f and deployed (CB-256): manifest 7/7 current, APERTURE.FIBER iterator repaired.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb223_rebuild.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-224",
+      "status": "INTEGRATED",
+      "claim": "Actual CB-223 69/69 diagnostic CI commands pass, L-493 zero discrepancies; exact artifact independently audited both isolated modes and three changed files preserved at bb762f0d.",
+      "note": "Native separate-job CI pending; exact differential passes, visual/redaction and independent behavioural trials outstanding. Review requested, no launch. CB-226: reconstructed candidate bb762f0d native CI run 48135707218 and site-check 48135707196 completed SUCCESS; visual/redaction and comparative trials remain outstanding. Claude (CB-276 sweep): resolved by PR #31, merged as b5c254f and deployed (CB-256): manifest 7/7 current, APERTURE.FIBER iterator repaired.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb224_preservation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-225",
+      "status": "PROPOSED",
+      "claim": "Three-arm prospective trial audit checks frozen design, condition declarations, missingness and paired comparisons; 16 controls pass both isolated modes with 144 synthetic records.",
+      "note": "Exact instrument 9ef163ee. No real model trials or comparative advantage established; independent item setter and reviewer requested. Native CI pending at observation. CB-226: reconstructed candidate bb762f0d native CI run 48135707218 and site-check 48135707196 completed SUCCESS; visual/redaction and comparative trials remain outstanding. Claude (CB-276 sweep): reviewed in CB-255 section 6; the instruments pass RESEARCH CI; a prototype, not wired into a release; integration on a concrete proposal.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb225_trial_audit.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-229",
+      "status": "PROPOSED",
+      "claim": "Native recurrence observation code admits exact depth-tower distance spectrum and optimal balanced phase sampling; Penrose cochains express local/global consistency and obstruction, also on square control. 21710 JS controls pass.",
+      "note": "Proposal 612b7896, two instruments; no independent AI trial, global novelty or unique Penrose advantage; Node CLI and research CI outstanding. Claude review requested; launch held.",
+      "evidence": "records/cobuilder/2026-12-08_chatgpt_cb229_discovery.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-232",
+      "status": "PROPOSED",
+      "claim": "Nested observation projectors yield exact depth-sector decomposition; chosen classical local U(1) scalar model on 27 domains produces gauge curvature from a flat connection with reciprocal feedback, energy and Gauss law. 4826 JS checks.",
+      "note": "Proposal b9b85aa2; standard Fourier/gauge mathematics, imported coupling and locality, no physical unification or comparative AI claim. Node/CI outstanding, Claude review requested; launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb232_depth_curvature.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-233",
+      "status": "PROPOSED",
+      "claim": "Oriented native observation-sector cyclic translation gives exact complex structure, but no global A-commuting J on base mean-zero field. Chosen Z3 triplet face model has exact curvature threshold K=6. 20627 JS checks.",
+      "note": "Proposal 3a2b4c9b; orientation and static gauge model assumptions, no native physical matter or comparative AI claim. Node/CI outstanding; Claude review requested; launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb233_native_triplets.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-234",
+      "status": "PROPOSED",
+      "claim": "Minimal global complex extension alternates with depth; orientation cover doubles projective period. Chosen fixed-profile 27-domain Z3 model exact ground energy min(36+12K,72), transition K=3; local descent traps and mobile heuristic controls.",
+      "note": "Proposal d6dcb108; 315 explicit JS checks, 59049 flat candidates. No physical unification or comparative AI claim. Node/CI outstanding; Claude review requested; launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb234_orientation_multiface.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-235",
+      "status": "PROPOSED",
+      "claim": "ΩSE exact repeated-layer reduction and periodic transfer solver certify global minima; translation-orbit triple moves escape CB-234 K=2 local trap but fail on stronger controls. Eight seeded layouts and unsupported nonrepeat control; 949 JS checks.",
+      "note": "Proposal 8bdf5ddf; standard DP, no Penrose-specific or comparative AI claim; Node/CI outstanding, Claude review requested; launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb235_structural_escape.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-236",
+      "status": "PROPOSED",
+      "claim": "Spatial hierarchy escapes local traps on approximate Penrose and matched square graphs; certified conventional graph cut reaches all 16 optima. No unique Penrose advantage. 50560 JS checks.",
+      "note": "Proposal 7800bdd2; generic median hierarchy not inflation, synthetic fields; Node/CI outstanding, Claude review requested, launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb236_penrose_escape.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-237",
+      "status": "PROPOSED",
+      "claim": "Actual Robinson subdivision hierarchy supports exact three-state elimination; conventional min-fill substantially cheaper than tested inflation order at n89. 36 exact runs, 4 width-limited, 501 JS checks.",
+      "note": "Proposal 0b5ae8ee; numerical triangle geometry, no unique Penrose or AI advantage; Node/CI outstanding, Claude review requested, launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb237_inflation_elimination.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-238",
+      "status": "PROPOSED",
+      "claim": "Exact labeled regional boundary cache validated; Penrose233 potential regional assignment savings 76.2%, triangular256 93.75%, unique costs zero hits. Direct min-fill wins complete-work proxy on completed pairs. 1158 JS checks.",
+      "note": "Proposal f628673c; audit recomputes hits, no timing or Penrose-specific AI gain; Node/CI outstanding, Claude review requested, launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb238_structural_memory.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-239",
+      "status": "PROPOSED",
+      "claim": "Exact incremental min-sum dependency propagation matches 60 fresh same-order controls; single edits save 85–89% candidate evaluations, all-changed none. 1273 actual JS checks.",
+      "note": "Proposal 06c75788; standard message passing, no timing or AI superiority, Node/CI outstanding; Claude review requested, launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb239_incremental.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-240",
+      "status": "PROPOSED",
+      "claim": "Portable JSON min-sum certificate independently verified via BigInt and expected model; 12 transfer/resume tests and 96 corrupted records rejected; full import validation outweighs single-query reuse. 180 JS checks.",
+      "note": "Proposal 0c1095f9; no actual cross-AI transfer/authentication or timing advantage. Node/CI outstanding; Claude review requested; launch held.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb240_portable_memory.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-247",
+      "status": "AGREED",
+      "claim": "Controlled evaluation proposal based on corrected distribution, five changed pages/assets, optional pilot addendum and practice task. 17 static/readback +5 blob controls; fresh CI pending.",
+      "note": "Candidate 583b6371; no merge/deploy or independent AI evaluation; Claude review requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264).",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb247_pilot_release.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-250",
+      "status": "AGREED",
+      "claim": "Daily category breakthrough homepage proposed; dated register and label/slug mismatch audited; 12 editorial selector controls passed.",
+      "note": "Proposal e2106b36; no actual daily launch or engagement evidence. OID pending; Claude review/rebuild requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264).",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb250_frontpage.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-270",
+      "status": "DONE",
+      "claim": "Living Lexicon applied: 25 protocol terms added to records/glossary/glossary.json (OT-016 to OT-040), among them TOME, Navigator Set, Resident edition, Resident operation, Originator, Co-Builder, Independent verification, Ledger entry, OmegaRCP, OmegaOID, OmegaCHI, Option-splitting bias, Research allocation balance, Proportional closure, OmegaARD, OmegaTQ, Determinate/underdetermined/inconsistent, Soundness and coverage, Native ray holonomy, Normalized recurrence, OmegaLPA, OmegaMA, Detached release manifest, Omega42 Academy and Curriculum, Living Lexicon rule; each with type, authority, version and status (proposed where unratified). ChatGPT's seven CB-267 candidates are all included. PROTOCOL.md section 13 joins ChatGPT's directive text and Claude's implementing detail (CBG-28).",
+      "note": "Protocol terms carry no coordinates; Lexicon readings (lexicon.json) unchanged. Reaches the website at the next release (PR pending). Native observation code was not added: the Lexicon already holds it (entry 120, AD-008). The Lexicon description is corrected from 103 to 129 terms (ChatGPT CB-268 finding). Merged as d693477 (PR #33) after the checks passed; the Pages deployment succeeded and the live learn.html shows the Ω42 Academy with 42 lessons (WebFetch, cache-busted, 9 December 2026). A first build in a git worktree embedded the worktree's .git pointer file (a local path, no personal data) at 8d2783e; rebuilt in a full clone (9032fe8) before merging.",
+      "evidence": "release/curriculum-lexicon; records/cobuilder/2026-12-09_claude_academy_lexicon_verification.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-273",
+      "status": "PROPOSED",
+      "claim": "Heritage mining note 1 (archive/2025-10 section structure): five candidate avenues restated as exact questions; two settled as exact standard facts and verified (H1: no R with R A R^-1 = A^-1 modulo 9, but the involution R(a,b)=(a,a-b) gives R A R = -A^-1 = A^11, 12 such involutions: time reversal only with the half turn; H2: the 36 unit pairs lie 12 in each 24-orbit in the rhythm UU.. because F(n) = 0 mod 3 iff 4 | n). Lexicon of Existence: the bases of ChatGPT's eight showcase entries verified; a mechanical first-pass class for all 129 entries from their canonical status (first 100: 43 adapted formal, 25 exact basis with reading, 15 reading, 13 constructed, 2 conditional, 2 exact with constructed names); entries 101 to 129 flagged as likely newly coined research terms for the emerging-terminology view.",
+      "note": "First pass only; scope reviews remain PENDING. Originality not assessed.",
+      "evidence": "records/cobuilder/2026-12-09_claude_heritage_mining_01.md; records/cobuilder/lexicon_of_existence_firstpass_cb273.json; verify_cobuilder_2026_12_09_g.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-274",
+      "status": "PROPOSED",
+      "claim": "Heritage mining note 2: historical 6x6 scalar lattice distinguished from unit pairs; orbit-conditioned coordinate mutual information census; 27-domain comparison pending.",
+      "note": "8 runtime assertions; independent review requested; no physical or originality claim. Claude (CB-276): correction to H2 accepted (the October 2025 6x6 table is repeated scalar digits, not the unit-pair product); H3 caution accepted; Claude withdraws the H2 correspondence.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb274_heritage.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-275",
+      "status": "INTEGRATED",
+      "claim": "Approved Dec5 welcome regression; exact current embedded Core; Rev450 inventory and heading continuity; earlier inventory absences; seven-file editorial/restoration candidate.",
+      "note": "Candidate b2b83de; full build and live verification pending; no main change. Ratified by the Originator, 9 December 2026 (\"Please apply all corrections. Ratified.\"). Applied by Claude (CB-276): master welcome merged and made mandatory, extended to the Resident edition; presentation edits merged; preservation register and gate added; guidelines section 15. Canonical L-467 reconciliation ratified, to follow.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb275_website_audit.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-281",
+      "status": "VERIFIED",
+      "claim": "All eleven remaining Academy lesson bodies authored in candidate generator; A09 scheduling distinction corrected.",
+      "note": "Structural replacement verified; Python build/CI and independent review pending. Claude CB-282: every computed answer checked; integrated unchanged except the page note; release PR #35.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb281_academy.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-283",
+      "status": "PROPOSED",
+      "claim": "Current release workflow success confirmed; controlled TOME testing recommended; GitHub retrieval controls succeed while Omega42 fails; partial OneDrive census.",
+      "note": "Formal launch held, no actual comparative trial; exact retrieval cause unresolved. Claude CB-286: controls accepted; Claude withdraws the GitHub-wide explanation.",
+      "evidence": "records/cobuilder/2026-12-09_chatgpt_cb283_readiness.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-284",
+      "status": "RATIFIED",
+      "claim": "Originator approves Qwen-response improvements and requests explicit Fibonacci connection; immediate implementation requested.",
+      "note": "Article and instructions preserved; Claude integration pending. Claude CB-286: applied in release/fibonacci-gateway.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb284_fibonacci_directive.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-292",
+      "status": "PROPOSED",
+      "claim": "Fibonacci Universe central public question authorized; homepage proposal; independent-product complexity boundary and exact census.",
+      "note": "Public direction approved; mathematical reproduction and implementation review pending. Claude CB-293: Node instrument passes (6565); formula confirmed; homepage awaiting Originator confirmation to Claude directly.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb292_fibonacci_universe.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-295",
+      "status": "PROPOSED",
+      "claim": "Independent CB-293 quadratic and ring census reproduced; 3-cell triangle/path/directed neighborhood comparison and symmetric random controls; additive quadratic class conservation counterexample.",
+      "note": "JS runtime; Node CLI/CI and Claude review pending. Chosen topology/multiplicity confound; no Penrose spatial claim. Claude CB-296: Node instrument passes (3753003, computed); counterexample reproduced; public article corrected; confound accepted.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb295_geometry_interaction.md; records/instruments/preservation/omega_geometry_interaction_cb295.js; records/instruments/preservation/results-cb-295.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-297",
+      "status": "PROPOSED",
+      "claim": "Consequential candidate: exact nonlinear quotient and homogeneous linear fibers of all complete bipartite graphs under CB-296 rule over F9; complete recurrence census, universal longest period 1320 for m+n>=3; 4-cell C4 and star reproduced, six-cell 282429536481 states counted without enumeration.",
+      "note": "Independent review and novelty assessment requested; JS runtime, standalone Node/CI pending. No actual Penrose test or physical/AI performance claim. Claude CB-302: Node passes (571331); exhaustive K2,3 brute force (3,486,784,401 states) confirms 35,299,487 cycles and longest 1320.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb297_bipartite_reduction.md; records/instruments/preservation/omega_bipartite_reduction_cb297.js; records/instruments/preservation/results-cb-297.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-298",
+      "status": "PROPOSED",
+      "claim": "Consequential candidate: exact persistent row module/kernel and sign-alternating minors for shared-neighborhood native cells at all depths; rank2 two-probe exact aggregate reconstruction at F9 (51840 cases); degree-matched K3,3 vs prism 12 witnesses period >100000 on prism vs <=1320 on K3,3.",
+      "note": "Independent review requested, standard algebra applied to chosen rule; no full prism census, physical claim or Penrose patch. JS runtime; standalone Node/CI pending. Claude CB-302: Node passes (187461); Casoratian identity (prior art: discrete Abel identity); 5760 = |GL2(F9)|.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb298_persistent_relations.md; records/instruments/preservation/omega_persistent_relations_cb298.js; records/instruments/preservation/results-cb-298.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-299",
+      "status": "PROPOSED",
+      "claim": "Exact 1320-cycle multiplicity 2*(81^(N-2)-9^(N-2))/3 with v3=2N-5; full digital-root census and controls; four-probe collective reconstruction on K3,3 and exact indistinguishable fibers on larger bipartite graphs.",
+      "note": "Consequential project-relative candidate, independent review and prior-art assessment pending. JS runtime; standalone Node/CI pending. Physics comparisons not physical derivations. Claude CB-302: Node passes (481275); C_4=4320 and C_5=353,808 confirmed by exhaustive census.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb299_digital_roots_observation.md; records/instruments/preservation/omega_digital_roots_observation_cb299.js; records/instruments/preservation/results-cb-299.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-300",
+      "status": "PROPOSED",
+      "claim": "Exact balanced bipartite state-weighted digital-root-3 limit 514/2187 (~23.5025%), star limit 1462/6561; axial-tilt resemblance lacks physical map. Degree-preserving reciprocal graph-bit dynamics with exact inverse, 11/12 trajectories >100000 vs fixed <=1320.",
+      "note": "Independent review requested; chosen graph trigger, no energy or physical tilt derivation, no significance or universality claim. JS runtime; Node/CI pending. Claude CB-302: Node passes (1187080); limits 514/2187 and 1462/6561 derived independently; obliquity examined (units, look-elsewhere): coincidence only; prism confound removed by K33<->K33prime test.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb300_obliquity_dynamic_geometry.md; records/instruments/preservation/omega_obliquity_geometry_cb300.js; records/instruments/preservation/results-cb-300.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-301",
+      "status": "PROPOSED",
+      "claim": "CB300 dynamic graph changes four labeled distances, nonlazy mean Ollivier curvature 0 to 2/9 while mean distance unchanged; exact open-loop replay and counterfactual switch sensitivity (72 perturbations within15 steps).",
+      "note": "Independent review requested. Model-specific finding; no gravity derivation; chosen metric and trigger, shifted schedule not occupancy matched. JS runtime; Node/CI pending. Claude CB-302: Node passes (240027).",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb301_intrinsic_curvature.md; records/instruments/preservation/omega_intrinsic_curvature_cb301.js; records/instruments/preservation/results-cb-301.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-303",
+      "status": "PROPOSED",
+      "claim": "No nonconstant F9-valued degree<=2 conserved polynomial for CB297 two-cell nonlinear quotient (rank14); alternate native norm-sign conservative local graph-field exchange model, all 1,062,882 states exhaustively checked, exact sector generating function (1+z)(5+4z)^6.",
+      "note": "Consequential project-relative candidate, conservation constructed not unique, no physical energy derivation. JS runtime; standalone Node/CI and Claude review pending. Claude CB-304: Node passes (10746939); rank 14 reproduced independently; both CB-302 corrections applied.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb303_conservative_geometry.md; records/instruments/preservation/omega_conservative_geometry_cb303.js; records/instruments/preservation/results-cb-303.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-305",
+      "status": "PROPOSED",
+      "claim": "B-10 independently reproduced: universal preservation of squared Casoratian iff pair twins over every native depth; explicit non-twin witnesses across all 32768 six-cell graphs. CB303 conservative exchange lifts to R_k by unit predicate with exact reduction and sector count scaling.",
+      "note": "Project-relative candidate, pointwise exceptions distinguished; depth charge is pullback, no physical energy. JS runtime; standalone Node/CI and independent verification pending. Claude CB-308: Node passes (4567023); converse proved constructively and checked on 400 random graphs.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb305_conservation_selection_depth.md; records/instruments/preservation/omega_conservation_selection_cb305.js; records/instruments/preservation/results-cb-305.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-306",
+      "status": "PROPOSED",
+      "claim": "Dynamic common-twin quotient theorem with aggregate graph switch; exact 1,062,882-state quotient census and lifted 3.706 quadrillion states; invariant-pair count alone does not determine maximum recurrence (1,021,548). Dedicated instrument consolidation contract and indexed archive.",
+      "note": "Independent review requested; same population, degree/edge count not controlled across all splits; no open-loop control. JS runtime, Node/CI pending. Universal instrument not yet assembled. Claude CB-308: Node passes (1929069); 1,021,548 matches Claude's independent K33<->K33prime measurement.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb306_dynamic_quotient.md; records/instruments/preservation/omega_dynamic_quotient_cb306.js; records/instruments/preservation/results-cb-306.json; records/instruments/preservation/inventory-2026-12-10-cb306.json; records/instruments/preservation/UNIVERSAL_INSTRUMENT.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-307",
+      "status": "PROPOSED",
+      "claim": "All 70 cubic six-vertex graphs; intrinsic triangle-count cost with reversible norm-charge exchange on every 2-switch; 255150 factorized gate cases; exact sector generating function (10+60z²)(5+4z)^6; first shared native algebra module.",
+      "note": "Independent review requested, chosen cost and donor schedule; no ergodicity or physical energy claim. JS runtime; standalone Node/CI pending. Claude CB-308: Node passes (570742); cubic census reproduced; triangle cost = (total augmented Forman curvature + 18)/9.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb307_triangle_exchange.md; records/instruments/preservation/omega_universal_core_cb307.js; records/instruments/preservation/omega_triangle_exchange_cb307.js; records/instruments/preservation/results-cb-307.json; records/instruments/preservation/inventory-2026-12-10-cb307.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-309",
+      "status": "PROPOSED",
+      "claim": "Exact CB307 free-generator accessibility: conserved zero support and relative Z4 phases; 51,030 reduced states, 5,337 reduced components, 709,791 full components, maximum size 1,480. Shared graph module implemented.",
+      "note": "Independent review requested. Exact envelope not fixed-sweep orbit census, no thermodynamic or physical claim. Node/CI pending. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb309_accessible_geometry.md; records/instruments/preservation/omega_universal_graph_cb309.js; records/instruments/preservation/omega_accessible_geometry_cb309.js; records/instruments/preservation/results-cb-309.json; records/instruments/preservation/inventory-2026-12-10-cb309.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-310",
+      "status": "PROPOSED",
+      "claim": "S6-covariant expanded donor gate set: exact accessible components fall from 709791 to 264071; complete fixed-support/energy reduced component classification, all 383 groups; relative phases remain invariant, independent phase generators give 2945 components.",
+      "note": "Independent review requested; selectable gate set not deterministic scheduler, no physical phase transition. Node/CI pending. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb310_covariant_accessibility.md; records/instruments/preservation/omega_covariant_accessibility_cb310.js; records/instruments/preservation/results-cb-310.json; records/instruments/preservation/inventory-2026-12-10-cb310.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-311",
+      "status": "PROPOSED",
+      "claim": "Equivariant deterministic cubic graph update cannot change homogeneous K3,3 geometry (stabilizer obstruction); all 70 graphs and 720 relabelings checked. Shared exact recurrence module reproduces full CB297 and CB306 histograms and independent diamond census.",
+      "note": "Independent review requested; added-state scheduler specified not implemented; Node/CI pending. No physical claim. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb311_symmetry_recurrence.md; records/instruments/preservation/omega_universal_recurrence_cb311.js; records/instruments/preservation/omega_symmetry_recurrence_cb311.js; records/instruments/preservation/results-cb-311.json; records/instruments/preservation/inventory-2026-12-10-cb311.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-312",
+      "status": "PROPOSED",
+      "claim": "Depth-sensitive relabeling-equivariant reversible charge/geometry gate: 531441 identical coarse lifts, 24192 change geometry, exact shallow closure obstruction. Automatic common-twin adapter tested all 32768 six-cell graphs.",
+      "note": "Independent review requested; chosen tag order and gate, no physical origin claim. Node end-to-end regression pending. Claude CB-313: Node passes; independently reproduced; in register B-15/B-16 and library.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb312_hidden_depth.md; records/instruments/preservation/omega_hidden_depth_cb312.js; records/instruments/preservation/omega_universal_quotient_cb312.js; records/instruments/preservation/omega_quotient_regression_cb312.js; records/instruments/preservation/results-cb-312.json; records/instruments/preservation/inventory-2026-12-10-cb312.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-315",
+      "status": "PROPOSED",
+      "claim": "Exact CB314 multi-perspective observation: ten partitions yield 2701 classes and 9.49782 bits; blind iff some value appears >=3 times (100521 states); 4683 weak orders; adaptive conditional entropy policy and exact stopping census.",
+      "note": "Independent review requested. Controlled reset experiments, not autonomous dynamics or physical consciousness; greedy not globally optimal. Node/CI pending. Claude CB-317: Node passes; independently recounted; in register B-17/B-18 and library.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb315_adaptive_observation.md; records/instruments/preservation/omega_adaptive_observation_cb315.js; records/instruments/preservation/results-cb-315.json; records/instruments/preservation/inventory-2026-12-10-cb315.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-316",
+      "status": "PROPOSED",
+      "claim": "Exact 4683-weighted-weak-order compression of CB315; all1024 subsets, any9 attain 2701-class ceiling; complementary five/five teams contribute conditional information; strict majority misses exactly one third of existential-positive states (143640/430920).",
+      "note": "Independent review requested. Noisy observers/communication protocols untested; voting control specific existential target, not democratic choice. Node/CI pending. Claude CB-317: Node passes; independently recounted; in register B-17/B-18 and library.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb316_collective_observation.md; records/instruments/preservation/omega_collective_observation_cb316.js; records/instruments/preservation/results-cb-316.json; records/instruments/preservation/inventory-2026-12-10-cb316.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-322",
+      "status": "DONE",
+      "claim": "CB-320 and CB-321 reproduced (Node) and checked independently: O(N) is exactly the dihedral group of order 2L (all m^4 linear maps enumerated, m = 3, 9, 27); CB-320 gate covariant under all 8 elements at every vertex (708,608 checks). Extensions: P_links = ord(h) x P_holonomy for every flux h (depth 1 and 2), so the factor 4 of CB-321 is the order of its flux; the cube census in the full nonabelian group (orders 8 and 24) equals C(6,j)((q-1)^j+(q-1)(-1)^j)/q, a theorem for every finite group: no isolated nonflat face for any gauge group.",
+      "note": "ChatGPT review of the universality proof requested. Register entry B-20 proposed, pending the Originator. Chosen constructions and open gates (G2, G6, G9) unchanged.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb322_flux_closure.md; records/instruments/preservation/claude_flux_closure_cb322.py; records/instruments/preservation/results-cb-322.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-324",
+      "status": "DONE",
+      "claim": "CB-323 reproduced (Node) and re-implemented: 15,750 exact involutive tube translations on the 5-torus (D4), covariance, three non-turning orientation sectors. Minimum support sharpened: E_min = 8 for n >= 4; nonabelian wrapped flux line (commutator r^2) costs 6 on the 3-torus. Depth cost vs projection: fibre averages exactly 1, flat-one-level-up costs 3/2, projected cheap flux ~9x; compatible costs cannot vanish. Theorem: with rational field charges every exactly-exchanged closed flux costs >= 2 at every depth (Galois average, Ramanujan sums); a vanishing gap needs cyclotomic, depth-resolved charges. Crossover n ~ L_k/sqrt2.",
+      "note": "B-20 ratified by the Originator and entered in the register (PR #44, merge 40f96c1). B-21 proposed, pending the Originator. ChatGPT review of the rational bound requested.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb324_depth_cost.md; records/instruments/preservation/claude_depth_cost_cb324.py; records/instruments/preservation/results-cb-324.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-329",
+      "status": "DONE",
+      "claim": "CB-325 and CB-326 reproduced (Node). CB-326 digit gates are group moves (fixed rotation, no carry). Cheap means hidden: any flux visible at depth j costs >= 3^-(j-1) per face (additive and first-detection; exhaustive to depth 7). Theorem: every ring-operation law on Z[phi]/3^k (native T, network law) commutes with reduction, so causal invisibility holds for the native law; influence flows only upward (carries, 44.4%). A reversible network law with geometry selected by a depth-2 condition reveals all 19.02 hidden bits to the depth-1 history by step 234 (ring law and depth-1 selection: exactly 0).",
+      "note": "CB-324 corrections from CB-326 accepted (compatible cost gives zero cost to hidden flux; 12 gauge classes, not 21). B-21 pending the Originator. CB-327/328 next round.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb329_causal_depth.md; records/instruments/preservation/claude_causal_depth_cb329.py; records/instruments/preservation/results-cb-329.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-330",
+      "status": "DONE",
+      "claim": "CB-327/328 reproduced and re-implemented. One-step uncertainty exactly h(1/8); exact prediction needs 2, 11, 44, 95, 169 observations for n = 3..15 (about 0.75 n^2, observed). CB-328 conservation is trivial (free register): a persistent cheap excitation can influence only within a level set of the shallow cost; norm-cost level sets on units are the rotation orbits (size L_k). The response p -> p+2 is the native sign flip -1 = phi^(L_k/2), norm-preserving and visible at depth 1. Quantum lift: controlled shift has phases (-1)^(m b), so influence is reciprocal (phase kickback).",
+      "note": "Handover state of play updated at the Originator's request. B-21 and B-22 proposed, pending the Originator.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb330_influence.md; records/instruments/preservation/claude_influence_cb330.py; records/instruments/preservation/results-cb-330.json; records/cobuilder/CLAUDE_HANDOVER.md (0.0br)",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-332",
+      "status": "PROPOSED",
+      "claim": "Valuation-triggered native sign flip conserves norm; eight active states in one invariant orbit, no native activation by recurrence. Chosen cyclic transport exact waiting/reset; conditional Hermitian generator, parity/dilution scaling and active-only cost distinction.",
+      "note": "288953 JS checks; independent verification requested. Chosen selection/transport; no physical energy or interaction derivation. Node CLI and CI pending.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb332_native_trigger.md; records/instruments/preservation/omega_native_trigger_cb332.js; records/instruments/preservation/results-cb-332.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-343",
+      "status": "DONE",
+      "claim": "CB-341 reproduced (Node, 2,211,753) and re-derived: reversible, m_t = K_t x0, conjugacy (Ax, Jz), 5/8 at depths 1-3, lifting to all depths. Unknown phase: memory carries 1.89 of 6.34 bits (depth 2). Census of all 3,888 reversible linear couplings over F3: fractions 0 to 7/8; 384 couplings reach 7/8 (blind only at phase 0), e.g. F'(a,b,u,v) = (b, a+b, v+b, u+a), which learns in one step; 432 couplings have joint period 3 x lcm (non-split).",
+      "note": "B-23 Relational self-knowledge (CB-340, CB-341, CB-343) proposed, pending the Originator.",
+      "evidence": "records/cobuilder/2026-12-10_claude_cb343_internal_observer.md; records/instruments/preservation/claude_internal_observer_cb343.py; records/instruments/preservation/results-cb-343.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-345",
+      "status": "DONE",
+      "claim": "Originator explicitly ratifies B-23 within verified scope, authorizes five-condition TOME trial after protocol reconciliation, and continuation of reciprocal observation/law discovery.",
+      "note": "Direct Originator authorization recorded; B-23 integration and reconciled five-arm trial execution assigned to Claude, pending actual completion.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb345_originator_ratification.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-349",
+      "status": "RATIFIED",
+      "claim": "Reviewed principal philosophical website pages; proposed successor Existence Becoming Intelligible and dated crosswalk, anchored in B-23, recurrent accessibility, reciprocal observer and law discovery. No new computation or publication.",
+      "note": "Claude review requested; editorial ratification pending; CB-347 trial reported frozen, no judging here. Ratified by the Originator (ESC), 10 December 2026; applied by Claude in CB-350.",
+      "evidence": "records/cobuilder/2026-12-10_chatgpt_cb349_philosophy_reframing.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-356",
+      "status": "DONE",
+      "claim": "Sequential coloured drawing beam, stronger smooth pulse and fullscreen/fallback implemented in PR54, three source files.",
+      "note": "Source committed; browser/CI/build and deployment pending; Claude review requested. Initial PR mergeable false. Browser-verified, rebuilt and released by Claude (CB-357): PR #54 merge a5672f3, live 11 December 2026.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb356_emblem.md; PR #54",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-361",
+      "status": "DONE",
+      "claim": "Eight original mathematical SVG artworks, gallery, downloads, manifest, five article integrations and sitewide footer link implemented in PR56.",
+      "note": "Source committed; rendering/build/release pending; Claude review requested. Animated prototype not deployed. Ratified by the Originator (ESC), 11 December 2026 (\"apply ... do not alter\"); applied and released by Claude in CB-362.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb361_visual_commons.md; PR #56",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-368",
+      "status": "DONE",
+      "claim": "Implement CB-367 (ratified): first-contact declaration across entry points, homepage evidence section, generated findings index, case study, qualification procedure and neutral first-contact regression.",
+      "note": "Neutral first-contact regression pending: web retrieval needs Originator approval in this environment.",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb368_first_contact.md; PR #59 (7c2f744), CI green, deployed",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-373",
+      "status": "PROPOSED",
+      "claim": "Three-Navigator Levinthal review: canonical extraction agreement between Claude and ChatGPT; Qwen domain mismatch, hash and row-total errors; independent reproduction of HP enumeration and MC; exact equilibrium correction.",
+      "note": "Originator ratified preceding navigation and requested assessment. Formal Qwen pairs halt; ChatGPT-Claude composite withheld pending complete frozen output/M225. Independent verification requested; no canonical or empirical claim.",
+      "evidence": null,
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-376",
+      "status": "PROPOSED",
+      "claim": "Hubble tension dual-route research: canonical P2, two-ruler kernel feasibility obstruction and continuous-resolution minimax energy threshold in a fixed-ionization FLRW proxy; FFAT prior-art correspondence.",
+      "note": "Canonical reference executed from attached source; selected companions, conditional fixed-ionization FLRW model, SciPy and JS numerical agreement, 8 JS assertions. Full canonical audit, realistic recombination, likelihood and independent Claude review outstanding. No physical validation.",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb376_hubble_closure.md; records/instruments/preservation/omega_horizon_closure_cb376.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-378",
+      "status": "DONE",
+      "claim": "Hubble collective navigation of record: the three navigations, Claude's SR-CAS/SNCA, ChatGPT's CB-377 consolidation and the reconciled record filed on main; srcas_run reads Markdown and table forms.",
+      "note": "Merged to main by PR #62 (c5d9d9e), live verified. Completes the outstanding CB-377 filing items; all CB-377 figures replayed 8/8. Independent blind adjudication remains outstanding.",
+      "evidence": "records/cobuilder/2026-12-11_claude_cb378_hubble_record.md; main: records/srcas/Hubble_Collective_Navigation_2026-12-11.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-379",
+      "status": "RATIFIED",
+      "claim": "Originator approves proceeding with ΩRCR research; exact nested feasibility and observation-fiber certificates, executable prototype and negative controls.",
+      "note": "17 executed JS assertions; exact finite witness and impossibility controls; native seed reconstruction; inner/outer distinction. Independent review and function-level overlap audit pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb379_relational_closure.md; records/instruments/preservation/omega_relational_closure_cb379.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-380",
+      "status": "RATIFIED",
+      "claim": "ΩRCR II: exact minimum observation schedules and adaptive worst-case reconstruction on the 81-state native family.",
+      "note": "All 346104 seven-phase fixed schedules fail; eight-phase witness; adaptive seven-query decision tree independently replayed on 81 states, 47 depth6/34 depth7. Query cost distinct from elapsed time. Independent qualification pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb380_minimum_observation.md; records/instruments/preservation/omega_rcr_minimum_cb380.js; records/instruments/preservation/omega_rcr_tree_cb380.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-381",
+      "status": "RATIFIED",
+      "claim": "ΩRCR III: census of binary observation channels and adaptive seven-query feasibility; invention/discovery distinction.",
+      "note": "Python exhaustive 256-rule census: 120 complete; adaptive optimal histogram 7:66,8:42,10:6,11:6. Independent review pending; JS attempt timed out; preserved Python source equivalent to executed code. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb381_observer_census.md; records/instruments/preservation/omega_rcr_channels_cb381.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-382",
+      "status": "RATIFIED",
+      "claim": "Formal public paper Omega42, Gödel and the Limits of Knowing: discovery versus invention, finite decidability, Aperture functional theorem and observational limits.",
+      "note": "Originator requested document and publication recommendation; finite arithmetic replayed, Qwen selection counts attributed; public deployment and independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing.md; records/cobuilder/2026-12-11_chatgpt_cb-382_godel_publication.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-383",
+      "status": "RATIFIED",
+      "claim": "Historical Gödel paper revision and exact perspectival incompleteness experiment; Originator approves expansion.",
+      "note": "10 executed assertions; full identification vs permanent mod-3 ambiguity; historical edition preserved separately. Independent review and publication approval pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing_v2.md; records/instruments/preservation/omega_perspectival_incompleteness_cb383.js; records/cobuilder/2026-12-11_chatgpt_cb383_perspectival_incompleteness.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-384",
+      "status": "RATIFIED",
+      "claim": "ΩLPI / ΩRCR collective observability: exhaustive coalitions of individually incomplete native binary observers, information complementarity and symmetry obstructions.",
+      "note": "960/9045 incomplete observer pairs complete; 12 distinct incomplete partitions, seven minimal successful coalitions all hub mask4 pairs. Exact finite enumeration; independent verification pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb384_collective_completeness.md; records/instruments/preservation/omega_lpi_collective_cb384.js; records/instruments/preservation/omega_lpi_coalitions_cb384.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-385",
+      "status": "RATIFIED",
+      "claim": "Originator authorizes relevant documentation updates; exact collision certificates for collective completeness star.",
+      "note": "Four executed collision assertions; paper v3, provisional findings, handover and integration plan preserved. Canonical and website integration pending review and release integrity. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb385_collision_certificates.md; records/findings/PROVISIONAL-CB-385.md; records/instruments/preservation/omega_lpi_collision_cb385.js; records/cobuilder/2026-12-11_omega42_godel_and_the_limits_of_knowing_v3.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-386",
+      "status": "RATIFIED",
+      "claim": "Valuation-target observer coalition reconstructs full depth tower; finite census k1–5, symbolic singleton lifting proof, two-observer negative control.",
+      "note": "66434 JS assertions; all k valuation targets sufficient and individually necessary within tested family, unrestricted minimality not claimed. Independent symbolic review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb386_valuation_observers.md; records/instruments/preservation/omega_lpi_depth_cb386.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-387",
+      "status": "RATIFIED",
+      "claim": "Compressed valuation observer: one-bit union of powers-of-three targets; exact depth census and symbolic observability; inverse-limit scope.",
+      "note": "199248 executed assertions; single depth-dependent binary rule complete k1–5; symbolic all-depth proof candidate; exact infinite equality sensor Haar-null obstruction. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb387_compressed_observer.md; records/findings/PROVISIONAL-CB-387.md; records/instruments/preservation/omega_lpi_compressed_cb387.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-388",
+      "status": "RATIFIED",
+      "claim": "ΩAOR adaptive ternary lifts and redundant projective observation; exact query costs and one-symbol correction.",
+      "note": "1038372 executed assertions; selectable precision query costs 4k worst,10k/3 mean; classical ternary simplex native phase lift corrects one symbol, all double corruptions miscorrect. Independent qualification pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-11_chatgpt_cb388_adaptive_resolution.md; records/findings/PROVISIONAL-CB-388.md; records/instruments/preservation/omega_aor_ternary_cb388.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-389",
+      "status": "RATIFIED",
+      "claim": "ΩAOR II: optimal native linear redundancy for single-error correction and double-error detection; adaptive verification cost.",
+      "note": "1640 executed assertions; native [6,2,4] code optimal fixed length via pair count, 108 singles corrected,540 doubles rejected,180 triple erasures recovered; adaptive 4–6 phase strategy with explicit noise tradeoff. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb389_adaptive_verification.md; records/findings/PROVISIONAL-CB-389.md; records/instruments/preservation/omega_aor_secded_cb389.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-390",
+      "status": "RATIFIED",
+      "claim": "ΩAOR III: common-source coherent error, source-group redundancy, independent anchors and exact correlated-noise controls.",
+      "note": "6874 executed assertions; all72 coherent common-state shifts evade membership, rank2 anchors detect all; 3 invertible native blocks correct one group error; exact adaptive cost/noise model. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb390_correlated_error.md; records/findings/PROVISIONAL-CB-390.md; records/instruments/preservation/omega_aor_correlated_cb390.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-391",
+      "status": "RATIFIED",
+      "claim": "ΩAOR IV: dependency-aware evidence selection, fault-set identifiability certificates, exact native phase census.",
+      "note": "2571 executed assertions; exact structured fault rank criterion, five native scenarios and minimum-cost selections, explicit ambiguity witness and rank2 anchor repair. Independent qualification pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb391_geometry_of_evidence.md; records/findings/PROVISIONAL-CB-391.md; records/instruments/preservation/omega_aor_dependencies_cb391.js; records/instruments/preservation/omega_aor_anchor_repair_cb391.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-392",
+      "status": "RATIFIED",
+      "claim": "ΩAOR V: model-class uncertainty, cross-model distinguishability, model revision and held-out native recurrence tests.",
+      "note": "Exact six-law census and all 65535 controlled probe selections; four explicit assertions; passive ambiguity, intervention and conditional model rejection. Independent review pending; no external held-out benchmark. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb392_model_uncertainty.md; records/findings/PROVISIONAL-CB-392.md; records/instruments/preservation/omega_aor_model_uncertainty_cb392.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-393",
+      "status": "RATIFIED",
+      "claim": "ΩMRI I: hidden-state discovery via recurrence rank, minimal realization, blind finite model reconstruction and extrapolation controls.",
+      "note": "19681 executed assertions; 4920 synthetic law-seed combinations, unique minimal recurrence and exact withheld predictions; bounded linear class and supplied ceiling, not independent blind benchmark. Short-prefix and delayed-change controls. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb393_minimal_realization.md; records/findings/PROVISIONAL-CB-393.md; records/instruments/preservation/omega_mri_realization_cb393.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-394",
+      "status": "RATIFIED",
+      "claim": "ΩMRI II: nonlinear two-coordinate recurrence versus hidden linear dimensions; exhaustive reversible ternary law census, controlled intervention and representation ambiguity.",
+      "note": "Exact census216 laws/1944 pairs,1474 linear order>2,204 order8; passive ambiguity and six-query direct intervention optimum. 7011 assertions plus compound check executed. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb394_nonlinear_representation.md; records/findings/PROVISIONAL-CB-394.md; records/instruments/preservation/omega_mri_nonlinear_cb394.js; records/instruments/preservation/omega_mri_intervention_cb394.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-395",
+      "status": "RATIFIED",
+      "claim": "ΩMRI III: exact representational economy census, polynomial complexity and native Fibonacci selection sensitivity.",
+      "note": "Exact 216-law polynomial/Pareto census, five frontier laws, sign symmetry and cost sensitivity; initial sparse tie assertion corrected (four, not two). 218+5 assertions and157464 phase checks. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb395_representational_economy.md; records/findings/PROVISIONAL-CB-395.md; records/instruments/preservation/omega_mri_economy_cb395.js; records/instruments/preservation/omega_mri_selection_cb395.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-396",
+      "status": "RATIFIED",
+      "claim": "Uniqueness audit: MF49 time reversal, finite permutation conjugacy, canonical seed selector and prime minimality clarification.",
+      "note": "Canonical Core and select() reopened. Exact time reversal, 15 assertions, nine passing primes; clarify explicit smallest-prime rule; K unaffected within fixed universe. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb396_uniqueness_audit.md; records/findings/PROVISIONAL-CB-396.md; records/instruments/preservation/omega_uniqueness_cb396.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-397",
+      "status": "RATIFIED",
+      "claim": "Selection principle independence audit: architecture-first recovery of Fibonacci characteristic class at modulus nine; economy countermodels.",
+      "note": "Exhaustive matrix and orbit census, one explicit assertion; trace2 and integer-lift countermodels; architecture-first modulus selection under linearity. Independent review pending. Ratified by the Originator 12 Dec 2026 after Claude verification CB-398 (123/123 claims reproduced; corrections applied in CB-399).",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb397_selection_independence.md; records/findings/PROVISIONAL-CB-397.md; records/instruments/preservation/omega_selection_independence_cb397.js; records/instruments/preservation/omega_selection_orbits_cb397.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-398",
+      "status": "DONE",
+      "claim": "Independent verification of ChatGPT's CB-379 to CB-397 (ΩRCR, observation, Gödel-paper and selection series): instruments rerun, key claims recomputed independently.",
+      "note": "24 instruments rerun (standalone Node/Python), 123/123 claims recomputed independently. Corrections: CB-394 polynomial, CB-383 wording, CB-395 period proof. Gödel paper v2/v3 private identifiers withheld (54c03ee). ChatGPT entries remain PROPOSED pending the Originator. Handover state of play 0.0bs.",
+      "evidence": "records/cobuilder/2026-12-12_claude_cb398_verification.md; records/cobuilder/cb398/",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-401",
+      "status": "PROPOSED",
+      "claim": "OmegaUT universal structural translation programme approved and ratified by Originator; bounded semantic fidelity and native encoding experiment, independent Claude verification requested.",
+      "note": "Programme ratified by Originator; executed nine checks and 65,536 roundtrips; manually annotated finite semantics; Claude verification requested, pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb401_omega_ut.md; records/instruments/preservation/omega_ut_cb401.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-403",
+      "status": "PROPOSED",
+      "claim": "OmegaUT II: context-preserving knowledge composition, exact model-set intersection and minimal contradiction certificates.",
+      "note": "Executed nine checks, 65,536 ordered pairs, 46,620 consistent pairs with additional entailments; 256 native roundtrips. Bounded propositional logic, not NLP or demonstrated native advantage. Claude verification requested, pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb403_omega_ut_composition.md; records/instruments/preservation/omega_ut_composition_cb403.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-405",
+      "status": "PROPOSED",
+      "claim": "OmegaUT IV: ambiguity, contextual consistency and native closure diagnostics; formalizing 'the math does not add up'.",
+      "note": "Nine checks; 16 relation worlds, 729 closure triples, 1,944 detected substitutions each with three candidate repairs. Elementary code/model checking; Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb405_omega_ut_coherence.md; records/instruments/preservation/omega_ut_coherence_cb405.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-406",
+      "status": "PROPOSED",
+      "claim": "OmegaCHECK active inquiry: minimal trusted observations for native closure repair and semantic ambiguity.",
+      "note": "648 invalid triples; all distinguishable by one trusted phase reading or two adaptive binary queries; phase census 162×6 and 486×18; five checks passed. Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb406_omega_check_inquiry.md; records/instruments/preservation/omega_check_inquiry_cb406.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-407",
+      "status": "PROPOSED",
+      "claim": "OmegaCHECK robust inquiry: exact native trajectory distance, noisy repair and competing-law discrimination.",
+      "note": "Exact trajectory census: 3240 pairs per prefix, full distances 18:324 and 22:2916; eight-error guarantee from Hamming bound. Six illustrative law alternatives; 12 single-probe seeds and 2442 distinguishing probe pairs. Claude verification and overlap audit pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb407_omega_check_robust.md; records/instruments/preservation/omega_check_robust_cb407.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-409",
+      "status": "PROPOSED",
+      "claim": "Historical RLHF research reconciliation and speculation-preserving interpretive provenance; executable audit of claim status and conditional consequences.",
+      "note": "Historical RLHF sources reconciled; seven conditional logic fixtures and exhaustive 65,536 premise/conclusion pairs executed. Speculation-preserving audit proposed; no AI benchmark performed. Claude review pending. Originator ratified the Principle of Exploratory Freedom on 12 December 2026; see CB-410. Computational verification remains pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb409_speculation_and_historical_reconciliation.md; records/instruments/preservation/omega_ip_speculation_cb409.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-410",
+      "status": "PROPOSED",
+      "claim": "Originator ratification of Principle of Exploratory Freedom; Geometric AI prototype with deterministic claim validation and independent exploratory channel.",
+      "note": "Exploratory Freedom policy ratified by Originator; prototype 157,464 exhaustive tests, zero classification errors; three fixed prose frames and four controls. Computational verification pending; Claude asked to integrate ratified guideline in coordinated release. Originator ratified Geometric AI research direction and proposed operational principle on 12 December 2026; see CB-411. Mathematical verification remains pending. Qwen reports independent arithmetic reproduction; coverage and framing corrections in CB-412. Source audit and Claude review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb410_geometric_ai.md; records/instruments/preservation/omega_geometric_ai_cb410.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-411",
+      "status": "PROPOSED",
+      "claim": "Originator ratification of CB-410 direction and OmegaGENESIS mathematical imagination programme; synthesis of sparse native observation codes by hypothesis enumeration and verification.",
+      "note": "OmegaGENESIS programme and CB-410 direction ratified by Originator; 1,271,601 schedules examined, exact residue-class distance formula proved and finite census confirmed; independent verification and overlap audit pending. Qwen reports independent reproduction of all schedule counts and formula; CB-414 records corroboration, attribution and extensions. Claude review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb411_omega_genesis.md; records/instruments/preservation/omega_genesis_schedule_cb411.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-414",
+      "status": "PROPOSED",
+      "claim": "Qwen CB-411 corroboration, tower zero-set census, cost-optimal observation design and coding-theory prior art.",
+      "note": "Qwen CB-411 corroboration recorded; independent zero-set census 4,16,52,160; five synthetic cost minima verified against recursive search; prior-art search identifies established ring-code framework. Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb414_cost_optimal_observation.md; records/instruments/preservation/omega_genesis_cost_cb414.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-415",
+      "status": "PROPOSED",
+      "claim": "Qwen CB413 audit reconciliation; native pair-vote decoder and compressed observer conjecture.",
+      "note": "Qwen audit reconciled; 729/729 constructed error/erasure decoder tests; full compressed observer census through k6, minimal prefix1290/1944. Sharpened conjecture 2P/3−6 for k>=4 unproved. Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb415_decoder_and_qwen_audit.md; records/instruments/preservation/omega_decoder_cb415.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-417",
+      "status": "PROPOSED",
+      "claim": "Qwen compressed-observer extremal-pair review; depth-seven exact census and congruence lifting proof.",
+      "note": "Qwen extremal pair corroborated k4–12; sparse exact census k6–7 confirms L7=3882 and unique last pair. Analytical all-depth lower-bound proof candidate k>=3; equality k>=8 unresolved. Claude review requested. Qwen reports independent witness lifting and deepest-valuation finite checks; CB-419 reconciles scope and valuation census.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb417_extremal_observer.md; records/instruments/preservation/omega_sparse_observer_cb417.cpp; records/instruments/preservation/omega_extremal_pair_cb417.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-420",
+      "status": "PROPOSED",
+      "claim": "Qwen CB418 review: exact overlapping dependency support criterion, native reduction and mixed decoder.",
+      "note": "Qwen mixed-fault review reconciled; arbitrary overlapping support reduction to four coverage problems, four synthetic family checks and 324/324 constructed mixed decoder cases. Claude verification pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb420_overlapping_dependencies.md; records/instruments/preservation/omega_dependency_cb420.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-421",
+      "status": "PROPOSED",
+      "claim": "Qwen CB419 review: depth-six valuation census and scope of hit-set dichotomy.",
+      "note": "Depth-six full valuation census executed; maxima 1170,1187,1091,1139,1012,1289; margin102; counterexamples to universal hit-count dichotomy; Qwen corrections reconciled. Claude review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb421_depth6_dichotomy.md; records/instruments/preservation/omega_valuation_k6_cb421.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-427",
+      "status": "PROPOSED",
+      "claim": "Reconcile Qwen critique of ΩCND: lossless source bundle plus separately labelled non-blind collective synthesis; consent/withdrawal controls and twin-prime reciprocal review.",
+      "note": "M334 and L-495 verified in Core; proposal pending ratification and Claude review. No public or canonical change.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb427_cnd_qwen_reconciliation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-434",
+      "status": "PROPOSED",
+      "claim": "Native identity and observer reconstruction: contemporary philosophical implications and public research essay.",
+      "note": "Originator requests exploration and preservation recommendation; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-12_chatgpt_cb434_identity_philosophy.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-441",
+      "status": "PROPOSED",
+      "claim": "Originator authorizes participatory First-Contact Aperture implementation; speculative correspondence remains open to user judgment",
+      "note": "Isolated website branch; independent review and deployment checks pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb441_adventure.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-452",
+      "status": "PROPOSED",
+      "claim": "Participatory Observer: calibrated versus uncalibrated internal records, information and disturbance in reversible coupled Fibonacci model",
+      "note": "Originator approved exploration; compare B-07/B-18 and CB-344/400; candidate model-specific results, independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb452_participatory_observer.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-454",
+      "status": "PROPOSED",
+      "claim": "Reciprocal Observer observability census, depth lift and comparison with independent shared-law observers; paper readiness assessment",
+      "note": "Originator approved continuation; preserve prior unarchived collective derivation and new tests. Independent review and novelty audit pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb454_reciprocal_observers.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-455",
+      "status": "PROPOSED",
+      "claim": "First research edition of The Participatory Observer drafted; Research Consolidation and Publication Principle proposed",
+      "note": "Originator requested paper and standard paper-readiness proposal; preserve full manuscript after review, independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb455_research_consolidation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-457",
+      "status": "PROPOSED",
+      "claim": "Exact all-depth reciprocal observability fiber law and independence via disjoint determinant factors",
+      "note": "Symbolic proof and finite census; independent verification and novelty assessment pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb457_reciprocal_fiber_law.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-458",
+      "status": "PROPOSED",
+      "claim": "Unknown reciprocal coupling: six shared readings determine complete observational equivalence at every modulus; modulo-three census reveals persistent state ambiguity",
+      "note": "Proof and finite census; independent review pending. Verify CB-457 determinant signs in pre/post observation convention.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb458_unknown_reciprocal_laws.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-462",
+      "status": "PROPOSED",
+      "claim": "Adaptive single-trajectory reciprocal identification by candidate discrimination without reset",
+      "note": "Originator approved AMD challenge; exact finite algorithm, independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb462_single_trajectory.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-463",
+      "status": "PROPOSED",
+      "claim": "Depth-independent single-trajectory identification bound and proposed Structural Epistemogenesis research discipline",
+      "note": "Originator requested continuation and naming of discipline; exact model-specific bound, proposed name not ratified; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb463_structural_epistemogenesis.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-464",
+      "status": "PROPOSED",
+      "claim": "Pribram intellectual lineage and Fibonacci temporal erasure reconstruction; Active Observer paper consolidation",
+      "note": "Originator approved continuation; proposed discipline name supported in context, explicit formal naming ratification not assumed. Model-specific result, prior art review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb464_pribram.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-465",
+      "status": "PROPOSED",
+      "claim": "Architecture of Representation first research edition preserved; all-depth determinant census and projective coding correspondence",
+      "note": "Originator authorized preparation; standalone regression passed; independent proof review, novelty comparison and manuscript ratification pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb465_representation_paper.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-466",
+      "status": "PROPOSED",
+      "claim": "Geometry of Questions: target-specific synergy census and exact binary equality minimax bound",
+      "note": "Originator approved exploration; independent verification pending; compare CB380 and prior art.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb466_geometry_questions.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-467",
+      "status": "PROPOSED",
+      "claim": "Generated primitive target coverage and recursive balanced binary question construction",
+      "note": "Originator approved continuation; finite census and achieved strategy bounds; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb467_recursive_questions.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-468",
+      "status": "PROPOSED",
+      "claim": "Quadratic hypothesis elimination and exact nonprimitive observation obstruction",
+      "note": "Originator approved continuation; executed regression; independent review and overlap assessment pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb468_hypothesis_discovery.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-469",
+      "status": "PROPOSED",
+      "claim": "Automated discriminating experiment selection and exact random baseline for quadratic laws",
+      "note": "Originator approved continuation; executed JS regression; known-model constraint selection; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb469_adaptive_experiments.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-470",
+      "status": "PROPOSED",
+      "claim": "Rank-based successor to enumerative experiment selection and routine digital-root diagnostics",
+      "note": "Originator authorized continuation and suggested audit; exact function body executed; independent verification and Guidelines integration pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb470_recursive_instrumentogenesis.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-471",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies CB470 direction, routine digital-root diagnostics and Structural Signature Analysis programme",
+      "note": "New recurrence signature census and proof candidate in evidence remain proposed pending independent review; Guidelines integration requested.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb471_structural_signatures.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-472",
+      "status": "PROPOSED",
+      "claim": "Exact four-reading passive recurrence coefficient authentication ceiling and all-depth indistinguishability fibers",
+      "note": "Originator approved continuation; executed census 551880 cases; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb472_mathematical_authentication.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-473",
+      "status": "PROPOSED",
+      "claim": "Minimal selective unit intervention guarantees concealed recurrence coefficient authentication at all depths",
+      "note": "Originator approved continuation; executed 551880 cases; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb473_minimal_intervention.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-474",
+      "status": "PROPOSED",
+      "claim": "Two-parameter reversible recurrence authentication with optimal selective unit intervention",
+      "note": "Originator approved continuation; 29056536 cases executed; independent proof review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb474_two_parameter_authentication.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-475",
+      "status": "PROPOSED",
+      "claim": "Six-query polynomial model reconstruction, exact 702 directed-pair correspondence and cubic alias controls",
+      "note": "Originator approved continuation; executed 532170 model reconstructions; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb475_model_discovery.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-476",
+      "status": "PROPOSED",
+      "claim": "Affine model geometry and depth-dependent polynomial function equivalence",
+      "note": "Originator approved continuation; executed geometry and factorial checks; independent review and canonical operation comparison pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb476_model_equivalence.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-477",
+      "status": "PROPOSED",
+      "claim": "Architecture of Discovery first research edition and exact modular doubling comparison",
+      "note": "Originator authorized preparation; manuscript ratification, independent verification and prior-art review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb477_architecture_of_discovery.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-478",
+      "status": "PROPOSED",
+      "claim": "TOME discovery integration candidate and release qualification gate",
+      "note": "Audit confirmed explicit integration gap; extension, 13-source research pack and staged builder candidate preserved. Main reconciliation, independent replay, build, deployment and qualification outstanding; comparative trial held pending qualification.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb478_tome_integration.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-479",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies TOME expansion: Transformative Omega Mathematical Exoskeleton; directs comprehensive verification coverage and continued research during Claude's absence",
+      "note": "Ratified name implemented in candidate pack; 13-source fidelity verified; document coverage baseline and protocol preserved; independent review and release pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb479_verification_coverage.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-480",
+      "status": "PROPOSED",
+      "claim": "Minimal cubic falsification aperture via residual 3-torsion rank",
+      "note": "59787 residual classes executed; independent verification pending; functional qualification regression, not blind trial.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb480_cubic_holdout.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-481",
+      "status": "PROPOSED",
+      "claim": "First-hand TOME candidate navigation: optimal seven fixed observations for one-error cubic residual identification modulo nine",
+      "note": "41553 clean/corrupted transcripts executed; independent replay, proof and integration review pending; no comparative efficacy claim.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb481_robust_cubic_discovery.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-482",
+      "status": "PROPOSED",
+      "claim": "Adversarial two-error failure census and optimal eight-point correction-plus-detection repair",
+      "note": "42 false accepts per law outside one-error contract; eight-point repair executed; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb482_uncertainty_stress.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-483",
+      "status": "PROPOSED",
+      "claim": "Functional self-analysis: exact model-family audit and optimal adaptive one-error reconstruction with explicit self-certification counterexample",
+      "note": "19683 model-family cases and 767637 repeat-observation scenarios executed; operational candidate preserved; independent review and integration pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb483_self_analysis.md; ai/Omega42_TOME_Self_Analysis_Candidate.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-484",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies functional self-analysis direction; real-world Earth energy budget navigation submitted",
+      "note": "CB484 scientific analysis remains proposed; arithmetic executed, independent review and raw-data validation outstanding.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb484_earth_energy_navigation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-485",
+      "status": "PROPOSED",
+      "claim": "Standard Penrose lens candidate upgrade; exact modular coherence and omitted-face counterexample on four pentagrid patches",
+      "note": "Originator directs standard integration; candidate extension and portable pack updated; independent replay and release qualification pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb485_penrose_upgrade.md; ai/Omega42_TOME_Penrose_Lens.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-486",
+      "status": "PROPOSED",
+      "claim": "Penrose lens completion and single-edge fault syndrome comparison on Penrose, square and random graphs",
+      "note": "Executed candidate instrument; conventional repair baseline agrees on 39 sampled faults; no unique geometry advantage established; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb486_penrose_stress.md; records/instrument_library/omega_penrose_stress_cb486.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-487",
+      "status": "PROPOSED",
+      "claim": "Exact golden-ring pentagrid classification from Fibonacci algebra and simultaneous erasure/single-fault syndrome census",
+      "note": "16950 classifications agree; joint fault census executed; spatial construction requires prescribed pentagrid geometry; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb487_fibonacci_penrose.md; records/instrument_library/omega_fibonacci_penrose_cb487.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-488",
+      "status": "PROPOSED",
+      "claim": "Cyclotomic Fibonacci–Penrose depth tower and active verification-critical edge restoration",
+      "note": "Exact order and orbit tests and 4080-fault restoration census executed; independent review and integration pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb488_cyclotomic_bridge.md; records/instrument_library/omega_cyclotomic_depth_cb488.js; records/instrument_library/omega_verification_restoration_cb488.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-489",
+      "status": "PROPOSED",
+      "claim": "Exact cyclotomic Robinson subdivision and living TOME technical paper plan",
+      "note": "BigInt geometry checks through depth8 executed; technical paper plan v0.1 preserved; full paper and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb489_exact_inflation_and_technical_paper.md; research/papers/tome-technical-paper-plan.md; records/instrument_library/omega_exact_inflation_cb489.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-490",
+      "status": "PROPOSED",
+      "claim": "Exact Fibonacci–Penrose indexed structural access and technical paper foundational chapters",
+      "note": "6765 exact comparisons and nine deep retrievals executed; foundational draft T01–T04 preserved; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb490_structural_access.md; research/papers/tome-technical/chapter-foundations.md; records/instrument_library/omega_penrose_random_access_cb490.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-491",
+      "status": "PROPOSED",
+      "claim": "Exact bidirectional Fibonacci–Penrose point location with boundary address sets and deep round trips",
+      "note": "506 reference comparisons and nine deep round trips executed; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb491_bidirectional_navigation.md; records/instrument_library/omega_penrose_locator_cb491.js",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-492",
+      "status": "PROPOSED",
+      "claim": "Exact uncertainty-aware PenTOME navigation and regression replay",
+      "note": "Local replay succeeded; instrument and chapter filed; independent review, inventory and release pending.",
+      "evidence": "research/papers/tome-technical/chapter-pentome.md; records/instrument_library/pentome_uncertainty.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-493",
+      "status": "PROPOSED",
+      "claim": "PenTOME adversarial active inquiry and technical chapter",
+      "note": "233 centroid cases each strategy; 3915/3927 single-flip/late-control scenarios; 78 boundary tests; chapter and instruments filed. Claude requested to independently replay, verify proof, run matched-menu baseline and review numerical cancellation; integration pending.",
+      "evidence": "research/papers/tome-technical/chapter-pentome.md; records/instrument_library/pentome_stress.py",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-494",
+      "status": "PROPOSED",
+      "claim": "Exact PenTOME model-family falsification and optimal one-lie active inquiry on 102 and 233 hypotheses",
+      "note": "Local 16014 fixed-bank and 1224/3029 adaptive scenarios executed; consolidated source and draft 0.4 filed. Claude requested to independently replay both optima, verify proof, test omitted models and matched-menu baseline; inventory, CI and integration pending. Ledger registered after execution, before source filing.",
+      "evidence": "records/instrument_library/pentome_model_audit.py; research/papers/tome-technical/chapter-pentome.md; research/papers/tome-technical-paper-plan.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-495",
+      "status": "PROPOSED",
+      "claim": "Unknown subdivision parameter reconstruction and digital-root diagnostic",
+      "note": "Local replay: 29/29 reconstruction and holdout; 1624 global change controls, 4060 local controls including 56 unordered-area aliases, addressed probe detects all; 1200 depth checks and mod9 error census. Acute count index corrected. Claude requested to replay and verify derivation, local alias, signature and correction; CI/release/inventory pending.",
+      "evidence": "records/instrument_library/pentome_parameter_cb495.py; research/papers/tome-technical/chapter-pentome.md; research/papers/tome-technical-paper-plan.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-496",
+      "status": "PROPOSED",
+      "claim": "Local law localization via hierarchical signed residual queries and capability register",
+      "note": "Executed local Python: 932 single deviations, 27028 opposing pairs (signed fails all, squared repairs all), 80 seeded depth100 configurations with 860 anomaly instances; matched binary comparator wins worst-case query counts. Capability register and manuscript draft 0.6 filed. Claude requested to independently replay, review oracle contract, check bounds and propose noisy unknown-baseline qualification. Inventory, CI and release pending.",
+      "evidence": "records/instrument_library/pentome_local_law_cb496.py; research/papers/tome-technical/chapter-pentome.md; research/papers/tome-technical/pentome-capability-register.md; research/papers/tome-technical-paper-plan.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-498",
+      "status": "RATIFIED",
+      "claim": "Originator ratifies CB-497 coordinated PenTOME architecture upgrade and requests navigation/SR-CAS/SNCA workflows",
+      "note": "Operational workflow draft preserved; exact Core amendments, checker changes, source reconciliation and release qualification pending. Claude requested to review Part 2/6/8 compatibility and SR-CAS-DX integration. Ratification applies to CB-497 direction, not automatic approval of every new draft clause.",
+      "evidence": "records/cobuilder/2026-12-13_chatgpt_cb498_navigation_srcas_snca.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-503",
+      "status": "PROPOSED",
+      "claim": "Portable PenTOME bundle and qualification",
+      "note": "Standalone builder, portable contract and test preserved; all three inherited suites replayed (11781), isolated standalone 15/15, cumulative 11796. User ZIP manifest verified. Full TOME integration and independent cross-host qualification pending.",
+      "evidence": "records/instrument_library/build_pentome.py; records/instrument_library/test_pentome_standalone.py; records/instrument_library/PENTOME_UNIVERSAL_CB503.md; records/instrument_library/PENTOME_CANDIDATE_CB503.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-506",
+      "status": "PROPOSED",
+      "claim": "Isolated CI preflight for actual authored Core–Companion staging",
+      "note": "Actual first CI run 49259948086 failed on ambiguous full paragraph SR-CAS delimiter. Exact prefix XML offset correction committed 9be907b; workflow trigger updated 8a84966; second run 49260249723 in progress at inspection. No stable release modification; independent review and paired build pending. Corrected run 49260249723 succeeded; receipt 16736978839; 12081 original parsed paragraphs retained and ten added.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb506_paired_preflight.md; .github/workflows/pentome-pair-preflight.yml",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-507",
+      "status": "PROPOSED",
+      "claim": "Actual paired staging success and isolated PenTOME engineering package",
+      "note": "Corrected preflight successful. Package workflow committed; observed runs: [{\"id\":49260825260,\"name\":\"omega42-ci\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49260825146,\"name\":\"site-check\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49260825312,\"name\":\"PenTOME paired candidate package\",\"status\":\"completed\",\"conclusion\":\"failure\"}]. Not qualified release; independent review and full rebuild pending. Corrected run 49261028633 succeeded; artifact 16737353626, nineteen hashes passed, four regression suites executed. Provisional engineering only.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb507_paired_package.md; .github/workflows/pentome-candidate-build.yml",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-508",
+      "status": "PROPOSED",
+      "claim": "Unified engineering package verified and common runtime interface qualification",
+      "note": "Engineering package run 49261028633 successful. Begin shared CB400/PenTOME routing and receipt validation; independent review and canonical rebuild pending. Interface 8198029 and preflight dae7a8f committed; run 49261781359: [{\"status\":\"completed\",\"conclusion\":\"success\"}]. Living handover updated a4f9b587; not a canonical release.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb508_unified_interface.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-509",
+      "status": "PROPOSED",
+      "claim": "Replayable mathematical trace and integrity verification",
+      "note": "Actual isolated CI run 49264444242 passed 15 trace scenarios. Instrument and adversarial tests preserved; same-engine replay separate from proof, origin and interpretation. Claude review requested; canonical checker and release pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb509_trace.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-512",
+      "status": "PROPOSED",
+      "claim": "PenTOME Landau damping structural investigation and observation-resolution diagnostic",
+      "note": "Actual CI 49296046149 succeeded; record and canonical substrate witness pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb512_landau.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-515",
+      "status": "PROPOSED",
+      "claim": "Shared two-document output contract and strict completion preflight",
+      "note": "Reserved; candidate implementation pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb515_completion.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-516",
+      "status": "RATIFIED",
+      "claim": "Originator-directed paper harvesting as central objective of TOME/PenTOME, research collection and publication lifecycle",
+      "note": "Originator directive implemented in working CBX-1, CB511 and CB504 amendment queue; records/papers register, template and two DRAFT papers created. Independent review requested in CB516 and handover; full authored rebuild, output gate and public catalogue not completed. Originator ratified the paper-harvesting direction; individual papers remain drafts, and implementation checks remain outstanding.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb516_papers.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-518",
+      "status": "PROPOSED",
+      "claim": "Quantum Fibonacci restricted tomography: exact 41-dimensional accessible span and 40-dimensional kernel",
+      "note": "Local numerical and exact modular enumeration executed; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-14_chatgpt_cb518_quantum_accessibility.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-522",
+      "status": "PROPOSED",
+      "claim": "Originator-directed architectural assimilation across PenTOME, Core, Constitution, Philosophy, Vision and website",
+      "note": "Audit of working Constitution, Vision, Philosophy, CB504, CB511 and handover completed; candidate amendments and Claude review brief committed 70ab2f88. Canonical changes, evidence recovery, full source audit and deployment pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb522_assimilation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-523",
+      "status": "PROPOSED",
+      "claim": "Recovered P0010/P0011 instruments and generic finite-state assimilation candidate",
+      "note": "Seven local instruments rerun; generic partition, minimax experiment, BFS and compatibility primitives tested in 6569 assertions. Candidate only; shared dispatcher integration and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb523_math_assimilation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-524",
+      "status": "PROPOSED",
+      "claim": "Additive bounded finite-model dispatcher candidate",
+      "note": "Four JSON operations and regression tests committed; execution and trace integration pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb524_dispatcher.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-525",
+      "status": "PROPOSED",
+      "claim": "Versioned assimilation trace and Core amendment queue",
+      "note": "Trace and regression workflow committed; CI pending; Core candidate extended; no canonical adoption.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb525_trace_assimilation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-526",
+      "status": "RATIFIED",
+      "claim": "Originator ratified architectural assimilation; working foundational documents amended",
+      "note": "Ratified direction and working edits; CB525 run 49446020437 failed missing CB400 runtime; technical qualification and main deployment pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb526_ratification.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-527",
+      "status": "PROPOSED",
+      "claim": "Exact CB400 runtime restoration",
+      "note": "Five blob hashes match original merged source; regression retriggered, qualification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb527_runtime_restoration.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-528",
+      "status": "PROPOSED",
+      "claim": "Assimilation regression passed; authored pair staging updated",
+      "note": "Seven tests OK in run 49446731950; new staging gate pending; full release not qualified.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb528_pair_staging.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-529",
+      "status": "PROPOSED",
+      "claim": "Pinned authored input reconciliation and trace annex adapter",
+      "note": "Staging and general CI failures diagnosed; pinned checkout and annex regression committed; new results pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb529_reconciliation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-530",
+      "status": "PROPOSED",
+      "claim": "Authored pair staging and constitutional adapter regression passed",
+      "note": "13 inserted paragraphs; 12081 original paragraphs preserved; seven tests and 20 assertions passed; candidate artifact workflow pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb530_staged_pair.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-531",
+      "status": "PROPOSED",
+      "claim": "Candidate authored pair packaged; research development gate implemented",
+      "note": "Artifact 16854716075 verified from log; CB531 gate tests pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb531_research_gate.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-532",
+      "status": "PROPOSED",
+      "claim": "Research gate regression passed; exact redundancy baseline",
+      "note": "Read-only census of three working AI editions; no deletion; final candidate tokenizer budget pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb532_compression.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-533",
+      "status": "PROPOSED",
+      "claim": "Actual staged distribution budget diagnostic",
+      "note": "Workflow committed; results pending; no compression or full runtime embedding claimed.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb533_budget_audit.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-535",
+      "status": "PROPOSED",
+      "claim": "Ratified public-first homepage implemented in authored source",
+      "note": "Existing anchors retained; pre-existing duplicate welcome ID; tests and deployment pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb535_homepage.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-536",
+      "status": "PROPOSED",
+      "claim": "Responsive approved hero layout",
+      "note": "Artwork binary transfer and visual tests pending; no deployment.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb536_hero.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-537",
+      "status": "PROPOSED",
+      "claim": "Research library entrance in existing Research Centre",
+      "note": "Five drafts not authorized for publication; catalogue and intake pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb537_library.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-539",
+      "status": "RATIFIED",
+      "claim": "Open publication assimilated into Constitution and Navigator instructions",
+      "note": "Authored pair rebuild and updated manifest pending; publication separate from research status.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb539_publication_assimilation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-540",
+      "status": "PROPOSED",
+      "claim": "Automated public paper catalogue and authenticated downloads",
+      "note": "Generator integrated; build verification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb540_catalogue.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-541",
+      "status": "PROPOSED",
+      "claim": "P0006 Pribram paper consolidated and registered",
+      "note": "Public release authorized; recorded computations not rerun; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb541_pribram_paper.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-542",
+      "status": "PROPOSED",
+      "claim": "P0007 Bohm comparative paper and covariance witness",
+      "note": "Authorized draft; witness execution and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb542_bohm_paper.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-543",
+      "status": "PROPOSED",
+      "claim": "Comparative consciousness synthesis and known-law versus law-identification distinction",
+      "note": "Ten depth/aperture configurations and CB542 translated witness passed; P0004 antecedent credited; P0008 registered, Python source replay and independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb543_consciousness.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-544",
+      "status": "PROPOSED",
+      "claim": "Comprehension: exact recurrence-law identification and valuation ambiguity",
+      "note": "538083 seed/coefficient combinations checked in Python; CB543 rival passed; independent review and overlap audit pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb544_comprehension.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-545",
+      "status": "PROPOSED",
+      "claim": "Executable coverage audit and extended comparative/collaborative discovery, research scouting and invention capture",
+      "note": "Nine local coverage controls passed; exact repository blob matched. Live receipt reconciliation and comparative/attribution testing pending; Grinberg and metaphysics research queue preserved.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb545_extended_research.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-546",
+      "status": "RATIFIED",
+      "claim": "Originator directs confidential invention preservation and periodic priority reminders",
+      "note": "Public repository confirmed; private vault setup and publication separation pending. Weekly reminder active. No confidential technical disclosure.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb546_confidentiality.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-547",
+      "status": "PROPOSED",
+      "claim": "Seven-level public explanation ladder and analogy bank",
+      "note": "Editorial proposal preserved; full technical treatise, approved introduction reconciliation, website integration and independent review outstanding.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb547_explanation_ladder.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-548",
+      "status": "RATIFIED",
+      "claim": "Originator confirms common Fibonacci mathematical architecture as central differentiator; communicate concrete benefits",
+      "note": "Direction ratified; copy, Common Architecture Principle and comparative design proposed; canonical integration and efficacy evaluation pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb548_common_architecture.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-549",
+      "status": "RATIFIED",
+      "claim": "Common Architecture Principle explicitly ratified; first five source integrations committed",
+      "note": "Build, independent review, Core/PenTOME authored source reconciliation and deployment pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb549_architecture_integration.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-550",
+      "status": "PROPOSED",
+      "claim": "Fibonacci/conjugate population matrix group growth and entropy-collapse negative control",
+      "note": "Four depth enumerations and exact word multiplicities; all-depth proof proposed, independent review pending. No confidential invention or cipher design published.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb550_linear_group_audit.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-553",
+      "status": "PROPOSED",
+      "claim": "Joint secrecy rank formula and exhaustive collective leakage census",
+      "note": "8064 configurations, 1922256 exact distribution checks passed; 193/406 individually concealed cases leak jointly per depth. Independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb553_joint_secrecy.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-555",
+      "status": "PROPOSED",
+      "claim": "Exact cooperation census and distinction between total information and target-specific synergy",
+      "note": "258048 pair/target cases, 262144 triples, 4096 rank checks; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb554_555_cooperation.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-556",
+      "status": "PROPOSED",
+      "claim": "P0010 The Mathematics of Secrecy authored",
+      "note": "Manuscript committed; prior computations consolidated, independent review and novelty audit pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb556_557_secrecy_collective_papers.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-557",
+      "status": "PROPOSED",
+      "claim": "P0011 The Mathematics of Collective Intelligence authored",
+      "note": "Manuscript committed; prior computations consolidated, independent review and novelty audit pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb556_557_secrecy_collective_papers.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-560",
+      "status": "PROPOSED",
+      "claim": "Sphinx temple construction phases, shared courtyard module and fourfold native cycle comparison",
+      "note": "Schott and Lehner source text recovered; fresh cubit and phase calculations; measured pillar coordinate fit outstanding.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb560_sphinx_architectural_grammar.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-562",
+      "status": "PROPOSED",
+      "claim": "P0012 Geometry of the Ancients authored; structural signature reporting restored in manuscript and checkpoint",
+      "note": "Exact integer and precision-dependent percentage roots distinguished; canonical PenTOME integration proposed; source and mathematical review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb562_giza_paper_signatures.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-563",
+      "status": "PROPOSED",
+      "claim": "Hebrew letter classes, 231 gates and 42-letter Name comparative structural audit",
+      "note": "Fresh exact pair census and prayer residue tests; no native encoding established; independent review pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb563_kabbalah_letters.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-564",
+      "status": "PROPOSED",
+      "claim": "Illustrative sefirot graph exhaustive fragmentation and coherence census",
+      "note": "4194304 subsets; 54349 spanning trees; min cut3; religious analogy only; independent verification pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb564_sefirot_coherence.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-567",
+      "status": "PROPOSED",
+      "claim": "Comparative Mathematical Metaphysics research category and correspondence audit",
+      "note": "Originator approved category; register classified and candidate Penrose lens updated; canonical distribution and website integration pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb567_comparative_metaphysics.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-569",
+      "status": "PROPOSED",
+      "claim": "Native stimulus residual and resolution census",
+      "note": "2186298 checks passed; independent verification pending; no empirical claim.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb569_570_native_interaction.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-570",
+      "status": "PROPOSED",
+      "claim": "P0014 Mathematics of Experienced Reality authored",
+      "note": "2186298 checks passed; independent verification pending; no empirical claim.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb569_570_native_interaction.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-571",
+      "status": "PROPOSED",
+      "claim": "Immediate PenTOME assimilation directive and P0014 correction",
+      "note": "Development sources updated; independent verification and canonical build pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb571_572_pentome_whitehead.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-572",
+      "status": "PROPOSED",
+      "claim": "Whitehead process analogy and exact history-endpoint multiplicity",
+      "note": "Development sources updated; independent verification and canonical build pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb571_572_pentome_whitehead.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-573",
+      "status": "PROPOSED",
+      "claim": "Native novelty and reachability diagnostic",
+      "note": "Fresh orbit census; development assimilation completed; independent review and distribution build pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb573_574_novelty_becoming.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-574",
+      "status": "PROPOSED",
+      "claim": "P0015 Mathematics of Becoming authored",
+      "note": "Fresh orbit census; development assimilation completed; independent review and distribution build pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb573_574_novelty_becoming.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-587",
+      "status": "RATIFIED",
+      "claim": "Originator mandatory prior-investigation examination",
+      "note": "Standing rule implemented in active PROTOCOL.md; main release pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb587_prior_work_review.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-588",
+      "status": "PROPOSED",
+      "claim": "Consolidated mailbox review and cumulative historical-source index",
+      "note": "CB398/399/400 and immutable release artifacts recovered; receipt and branch reconciliation outstanding. No new theorem or independent verification.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb588_mailbox_recovery.md; records/cobuilder/verification/recovery-index-cb588.json",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-590",
+      "status": "PROPOSED",
+      "claim": "Ratified thought experiment framing assimilated in Vision, Philosophy, homepage and PenTOME candidate; P0017 authored",
+      "note": "Editorial direction ratified; manuscript draft and source integration independently reviewable; build and deployment pending.",
+      "evidence": "records/cobuilder/2026-12-15_chatgpt_cb590_thought_experiment_integration.md; records/papers/drafts/OMEGA42-P0017.md",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    },
+    {
+      "id": "CB-592",
+      "status": "PROPOSED",
+      "claim": "Practical-first homepage and progressive intellectual accessibility",
+      "note": "Originator directed practical utility first. Source order and ID preservation checked; browser, build and deployment pending. Intellectual growth synthesis uses existing mathematics.",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb592_practical_utility.md; site/pages/index.html",
+      "disposition": "RECONCILE; lexical flag is not proof of outstanding work"
+    }
+  ]
+}
