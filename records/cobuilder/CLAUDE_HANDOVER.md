@@ -1,3 +1,7 @@
+# CB605 — Consolidated fusion candidate
+
+[Specification](2026-12-16_chatgpt_cb605_fusion_specification.md), [address adapter](../instruments/preservation/omega_fusion_cb605.js). Verify all26 polarity conjugacies with sigma=(N3 N6)(T2 T3); review typed interfaces and cumulative CB596–604 evidence. Provisional paper drafting ready; independent verification, historical revision comparisons, standalone replay, fresh Penrose/AI ablation and canonical qualification outstanding. No canonical replacement.
+
 # CB604 — Matched operation ablation
 
 [Report](2026-12-16_chatgpt_cb604_ablation.md), [witness](../instruments/preservation/omega_fusion_cb604.js). Verify nine BFS configurations, primitive h=g+phi order728, affine reachability proof, character failure under translation, matched path/branching tradeoff, nonunique coverage. No fresh Penrose/AI benchmark. Next CB605 consolidation and paper readiness; retain prior gates.
