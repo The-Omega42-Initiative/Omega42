@@ -424,6 +424,37 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
       "category": "methodology"
+    },
+    {
+      "id": "OMEGA42-P0022",
+      "title": "The Architecture of Recoverable Knowledge",
+      "subtitle": "Observation, Reconstruction, Comprehension and the Mathematical Limits of Understanding",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0022.md",
+      "sources": [
+        "CB-581",
+        "CB-584",
+        "CB-585",
+        "CB-609",
+        "CB-610",
+        "CB-622",
+        "CB-623",
+        "CB-624",
+        "CB-626",
+        "CB-627",
+        "CB-628",
+        "CB-629"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization and Originator approval of synthesis paper direction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "consciousness-and-mind"
+      ],
+      "revision_note": "Includes dated optimal-inquiry record; independent manuscript review pending."
     }
   ]
 }
