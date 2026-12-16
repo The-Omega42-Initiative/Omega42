@@ -5401,6 +5401,15 @@
       "claim": "Expert research invitation, conditional Penrose compatibility characterization, nonunique fusion interfaces and whole-project Claude briefing",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb607_expert_invitation_uniqueness.md",
       "note": "Website candidate edits only; no live deployment; preserve frozen K; independent review pending."
+    },
+    {
+      "id": "CB-608",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "729 exact centroid roundtrips and obstruction to simultaneous affine adjacency preservation for degree below104",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb608_geometry_obstruction.md; records/instruments/preservation/omega_fusion_cb608.js",
+      "note": "Executed shared-edge census; group proof derived; independent replay pending."
     }
   ]
 }
