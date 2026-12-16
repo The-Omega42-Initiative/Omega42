@@ -5383,6 +5383,15 @@
       "claim": "Typed fusion candidate specification and exact polarity adapter between original banks",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb605_fusion_specification.md; records/instruments/preservation/omega_fusion_cb605.js",
       "note": "Consolidation, paper drafting ready with qualifications; independent review and runtime qualification pending."
+    },
+    {
+      "id": "CB-606",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Typed common-field to Penrose ordered-address interface verified729/729; targeted whole-project impact audit",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb606_integration_impact.md",
+      "note": "Shared implementation; no spatial intertwining or AI benchmark; canonical release unchanged."
     }
   ]
 }
