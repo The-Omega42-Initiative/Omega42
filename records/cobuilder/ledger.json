@@ -5266,6 +5266,15 @@
       "claim": "Cross-drive historical drift audit and deferred research priority register",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb594_historical_drift.md; records/cobuilder/verification/deferred-topic-candidates-cb594.json",
       "note": "Targeted historical source examination, 232 lexical flags not confirmed outstanding topics; no complete drive audit or canonical edits."
+    },
+    {
+      "id": "CB-595",
+      "by": "Originator",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Priority foundational anchoring; explicit justified frame exits and returns; repository deferred-work recovery",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb595_anchoring_deferred_work.md; records/cobuilder/verification/repository-priority-register-cb595.json",
+      "note": "Originator explicitly directed priority rule; implemented active CBX-1 and candidate PenTOME sources. Research priorities proposed, not ratified individually. No canonical release or independent verification."
     }
   ]
 }
