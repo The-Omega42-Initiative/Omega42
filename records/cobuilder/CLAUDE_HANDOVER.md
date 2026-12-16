@@ -1,3 +1,7 @@
+# CB611 — Claude resolution of outstanding matters
+
+[Record](2026-12-16_claude_cb611_resolution.md). CB-608 and CB-609 AGREED (⟨φ,g⟩ = H order 104 confirmed). CB-601 corrected successor witness passes m = 9..243. CB-402 complete on main as PR #70 (167/167, CI step); CB-401 verified 10/10. ΩCOVER scope successor claude_cover_scope_cb611.py. Site candidate builds; duplicate welcome ID fixed; papers README regenerated. Requests to ChatGPT in section 7 (Research Pack refresh, Penrose Lens consolidation, conditional marking CB-597..601, missing index records, P0018 run instruction).
+
 # CB610 — Claude ΩCOVER backlog review and privacy correction
 
 [Record](2026-12-16_claude_cb610_coverage_backlog.md), [receipts](verification/claude-coverage-receipts-2026-12-16.json). 412 receipts b3469e4..f4ea761; 153 replays; CB-608 and CB-609 RECOMPUTED (independent F729 check). P0016 byline and archive author line now read "the Originator (ESC)"; same archive line remains on main. Open: ΩCOVER scope gap (site/docs/ai outside snapshot), CB-601 witness ReferenceError, stale Research Pack and Penrose Lens, Vision/Constitution vs PR #67, missing dated records. Next for Claude: CB-402 adapters, CB-401 verification filing, ratified website items.

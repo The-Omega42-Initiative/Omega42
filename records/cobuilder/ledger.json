@@ -5406,16 +5406,16 @@
       "id": "CB-608",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "729 exact centroid roundtrips and obstruction to simultaneous affine adjacency preservation for degree below104",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb608_geometry_obstruction.md; records/instruments/preservation/omega_fusion_cb608.js",
-      "note": "Executed shared-edge census; group proof derived; independent replay pending. Claude CB-610: witness replayed and independently recomputed; see CB-610."
+      "note": "Executed shared-edge census; group proof derived; independent replay pending. Claude CB-610: witness replayed and independently recomputed; see CB-610. CB-611: <phi,g>=H of order 104 confirmed in the CB-603 basis; obstruction proofs agreed. Geometric certification and CB-606 test body still open."
     },
     {
       "id": "CB-609",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Seven relation classes are four-direction bundles in AG(2,27), exact intersection laws and strongly regular graphs",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb609_relational_geometry.md; records/instruments/preservation/omega_fusion_cb609.js",
       "note": "Executed census; standard affine-plane construction; independent review pending. Claude CB-610: witness replayed and independently recomputed; see CB-610."
@@ -5428,6 +5428,15 @@
       "claim": "ΩCOVER receipts for all 412 documents changed b3469e4..f4ea761; replay verification; CB-608/609 recomputed; P0016 byline and archive author line redacted",
       "evidence": "records/cobuilder/2026-12-16_claude_cb610_coverage_backlog.md; records/cobuilder/verification/claude-coverage-receipts-2026-12-16.json; records/instruments/preservation/claude_cb610_check_cb608_cb609.py",
       "note": "Reading gate closed (372/1514 full receipts in snapshot scope); ΩCOVER scope gap, CB-601 witness defect, stale AI packs and Vision/Constitution divergence reported for Originator decision."
+    },
+    {
+      "id": "CB-611",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "Outstanding matters resolved: CB-608 condition closed; CB-601 corrected successor witness (m=9..243 pass); CB-402 adapters complete 167/167 and CB-401 verified 10/10 (PR #70); ΩCOVER scope successor; site duplicate ID fixed; papers README regenerated",
+      "evidence": "records/cobuilder/2026-12-16_claude_cb611_resolution.md; records/instruments/preservation/claude_cb611_fusion_cb601_corrected.js; records/instrument_library/claude_cover_scope_cb611.py",
+      "note": "Main changes await Originator approval (PR #69 privacy, PR #70 CB-402). Items for ChatGPT and the Originator listed in section 7."
     }
   ]
 }

@@ -4,9 +4,25 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 ## Collection
 - [Register](register.json)
 - [Paper template](TEMPLATE.md)
-- [Ω42-P0001 — Landau damping and observation accessibility](drafts/OMEGA42-P0001.md)
-- [Ω42-P0002 — Conformal instability and admissible contours](drafts/OMEGA42-P0002.md)
-The first two entries are research drafts reconstructed from recorded investigations, not official ratified papers. Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
+- [Ω42-P0001 — Landau damping and observation accessibility](drafts/OMEGA42-P0001.md) · DRAFT v0.1
+- [Ω42-P0002 — Conformal instability and admissible contours](drafts/OMEGA42-P0002.md) · DRAFT v0.1
+- [Ω42-P0003 — The Privacy of Being: Consciousness, quantum information and the mathematical Aperture of Ω42](drafts/OMEGA42-P0003.md) · DRAFT v0.2
+- [Ω42-P0004 — Beyond the Interface](drafts/OMEGA42-P0004.md) · DRAFT v0.1
+- [Ω42-P0005 — The One and the Many](drafts/OMEGA42-P0005.md) · DRAFT v0.1
+- [Ω42-P0006 — The Whole Within the Part](drafts/OMEGA42-P0006.md) · DRAFT v0.1
+- [Ω42-P0007 — The Mathematics of Enfoldment](drafts/OMEGA42-P0007.md) · DRAFT v0.1
+- [Ω42-P0008 — Towards a Mathematical Architecture of Consciousness](drafts/OMEGA42-P0008.md) · DRAFT v0.1
+- [Ω42-P0009 — The Mathematics of Comprehension](drafts/OMEGA42-P0009.md) · DRAFT v0.1
+- [Ω42-P0010 — The Mathematics of Secrecy](drafts/OMEGA42-P0010.md) · DRAFT v0.1
+- [Ω42-P0011 — The Mathematics of Collective Intelligence](drafts/OMEGA42-P0011.md) · DRAFT v0.1
+- [Ω42-P0012 — The Geometry of the Ancients](drafts/OMEGA42-P0012.md) · DRAFT v0.1
+- [Ω42-P0013 — The Tree of Existence](drafts/OMEGA42-P0013.md) · DRAFT v0.1
+- [Ω42-P0014 — The Mathematics of Experienced Reality](drafts/OMEGA42-P0014.md) · DRAFT v0.2
+- [Ω42-P0015 — The Mathematics of Becoming](drafts/OMEGA42-P0015.md) · DRAFT v0.1
+- [Ω42-P0016 — The Observer Observing Itself](drafts/OMEGA42-P0016.md) · DRAFT v0.1
+- [Ω42-P0017 — The Operationalised Thought Experiment](drafts/OMEGA42-P0017.md) · DRAFT v0.1
+- [Ω42-P0018 — ΩFUSION — The Mathematical Unification of Fibonacci and the Construct](drafts/OMEGA42-P0018.md) · DRAFT v0.1
+All entries are research drafts, not ratified papers; P0001 and P0002 were reconstructed from recorded investigations. The [register](register.json) is authoritative; this list was regenerated from it on 16 December 2026 (CB-611). Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
 ## Lifecycle
 Research status: CANDIDATE → DRAFT → UNDER REVIEW → REVIEWED → RATIFIED. Publication is a separate axis and may occur at any paper stage; corrections and supersession are append-only. Negative and unresolved findings are eligible. A single Navigator may propose a paper after cumulative investigation; a multi-Navigator paper preserves each original, SNCA, SR-CAS pairwise results or explicit halt, and a separately reviewed synthesis. A halted comparison never becomes a passed comparison by consolidation. Never invent evidence, review, consent, publication or originality.
 Every substantive navigation records PAPER HARVEST: NEW / EXTEND / DEFER / NONE, with reason, candidate ID if available, consequential claims and their evidence. This is an operational objective, not a demand for a paper from greetings or trivial questions. No fixed minimum number of navigations. Keep the existing L-549 form and canonical block sequence; harvest metadata belongs in technical/generative records, not after signature. Official status is assigned by the Originator. Originator directive, 15 December 2026: all Ω42 research papers are automatically authorized for public release, including drafts and unresolved results. Publication is not ratification or verification. Preserve status, version, limitations and corrections. Third-party rights, private information, redaction, technical checks and actual live verification remain applicable. Private user input stays private unless authorized. The website catalogue includes all publicly releasable registered papers, with draft and review status explicitly labelled.
