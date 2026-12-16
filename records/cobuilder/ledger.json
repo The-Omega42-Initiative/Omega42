@@ -5293,6 +5293,15 @@
       "claim": "Joint Fibonacci–Construct scalar group and transported six-vector offset closure",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb597_joint_action.md; records/instrument_library/omega_fusion_cb597.js",
       "note": "M328 antecedent. Executed 72 group elements, joint orbits 1/8/72, chosen offset closure153. Independent verification and canonical integration pending."
+    },
+    {
+      "id": "CB-598",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Generated offset module order 729, joint translations 531441 and candidate ambient affine group order 38263752; signed offset collision obstruction",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb598_generated_module.md; records/instruments/preservation/omega_fusion_cb598.js",
+      "note": "Executed enumeration in JS; derived group order; targeted antecedent review only; independent verification and canonical assimilation pending."
     }
   ]
 }
