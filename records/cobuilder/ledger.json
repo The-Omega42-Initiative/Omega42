@@ -5302,6 +5302,15 @@
       "claim": "Generated offset module order 729, joint translations 531441 and candidate ambient affine group order 38263752; signed offset collision obstruction",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb598_generated_module.md; records/instruments/preservation/omega_fusion_cb598.js",
       "note": "Executed enumeration in JS; derived group order; targeted antecedent review only; independent verification and canonical assimilation pending."
+    },
+    {
+      "id": "CB-599",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "All 40 elementary 27-domain quotient kernels of generated offset module lose signed seed identities; mod27 preserves finite signed bank",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb599_quotient_obstruction.md; records/instruments/preservation/omega_fusion_cb599.js",
+      "note": "Executed JS census; typed fusion recommended, no canonical adoption, independent review pending."
     }
   ]
 }
