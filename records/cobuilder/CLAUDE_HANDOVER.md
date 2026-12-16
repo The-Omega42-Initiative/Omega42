@@ -1,3 +1,7 @@
+# CB592 — Practical utility first and intellectual accessibility
+
+[Checkpoint](2026-12-16_chatgpt_cb592_practical_utility.md). Originator directs practical utility before mathematics. Homepage source commit b39c2294 adds six use cases and sample questions, moves welcome and paper journey before common architecture/foundational thought experiment, retains hero, IDs and activation. Existing duplicate welcome ID remains. Review source, build, links, assets and mobile/accessibility; no live deployment or efficacy claim. Intellectual growth synthesis inherits CB167/544/469/591. Next actual distribution and CB545 coverage reconciliation; retain P0016/P0017 and historical obligations.
+
 # CB591 — Recursive experimental enrichment
 
 [Checkpoint](2026-12-16_chatgpt_cb591_recursive_enrichment.md). Recover CB238–240, CB400, CB470, CB532/534, CB545; review amortized reuse contract, hypothetical three-batch break-even and dependency invalidation. Candidate sources updated; no fresh computational execution, runtime or canonical qualification. Next reconcile actual release baselines, dependency inventory and CB545 coverage; preserve prior obligations and P0016/P0017 reviews.
