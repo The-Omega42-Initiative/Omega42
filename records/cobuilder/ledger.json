@@ -5509,6 +5509,15 @@
       "claim": "Five-arm comparative programme and continued runtime development approved",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb619_ratification_runtime.md",
       "note": "Proposed regression tests unexecuted; no runtime qualification or deployment ratified."
+    },
+    {
+      "id": "CB-620",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Common AI platform synthesis and federated evidence interoperability",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb620_common_platform.md; records/papers/drafts/OMEGA42-P0021.md",
+      "note": "Conceptual paper; no cross-model qualification; independent review requested."
     }
   ]
 }
