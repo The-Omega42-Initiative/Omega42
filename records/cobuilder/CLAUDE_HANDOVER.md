@@ -1,3 +1,7 @@
+# CB602C — Integer lattice certification
+
+[Report](2026-12-16_chatgpt_cb602c_integer_lattices.md), [witness](../instruments/preservation/omega_fusion_cb602c.js). Exact Smith A(1,1,3,3,18,18), B(1,1,3,3,108,0), union(1,1,3,3,9,18). Index2 obstruction over integers, inclusion at all odd moduli; rank-five hyperplane; all-depth laws. Verify independently with Smith/minor or transformation certificates. Next common overfield/Penrose; retain original workbook revision comparisons, typed labels, qualification gates.
+
 # CB602B — Bank authentication
 
 [Report](2026-12-16_chatgpt_cb602b_bank_authentication.md). Original XML rechecked; A second-layer offsets, B first-layer seeds. Same exact module729 mod9; B quotient census7:16/9:24; deeper modules differ, B contained in A at tested depths. Verify modular elimination and integer Smith certificates, reconcile typed Construct X addresses before CB603. Later workbook versions pending.
