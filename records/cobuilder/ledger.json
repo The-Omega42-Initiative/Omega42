@@ -5347,6 +5347,15 @@
       "claim": "Two workbook layers generate identical mod9 module but different deeper modules; original seed quotient census corrected",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb602b_bank_authentication.md",
       "note": "Executed XML and modular census; independent review and integer certificate pending."
+    },
+    {
+      "id": "CB-602C",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact integer Smith invariants, rank and parity obstruction, all-depth module cardinality and odd-modulus inclusion",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb602c_integer_lattices.md; records/instruments/preservation/omega_fusion_cb602c.js",
+      "note": "BigInt reduction executed; independent certificate pending."
     }
   ]
 }
