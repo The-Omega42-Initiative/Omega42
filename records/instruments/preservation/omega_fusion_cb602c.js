@@ -1,0 +1,10 @@
+// CB602C — exact BigInt Smith reduction, from repository root.
+const fs=require('fs');
+const A=JSON.parse(fs.readFileSync('records/construct/seed_offsets.json'));
+const B=JSON.parse(fs.readFileSync('records/instruments/preservation/primordial_actual_seed_offsets_cb602.json'));
+function smith(vs){let a=Array.from({length:6},(_,i)=>vs.map(v=>BigInt(v[i]))),n=vs.length,D=[];for(let k=0;k<6;k++){let p;for(let i=k;i<6&&!p;i++)for(let j=k;j<n;j++)if(a[i][j]){p=[i,j];break}if(!p)break;let [i,j]=p;[a[k],a[i]]=[a[i],a[k]];for(let row of a)[row[k],row[j]]=[row[j],row[k]];while(true){let restart=false;for(let i=k+1;i<6;i++)if(a[i][k]){let q=a[i][k]/a[k][k];for(let j=k;j<n;j++)a[i][j]-=q*a[k][j];if(a[i][k]){[a[k],a[i]]=[a[i],a[k]];restart=true;break}}if(restart)continue;for(let j=k+1;j<n;j++)if(a[k][j]){let q=a[k][j]/a[k][k];for(let i=k;i<6;i++)a[i][j]-=q*a[i][k];if(a[k][j]){for(let row of a)[row[k],row[j]]=[row[j],row[k]];restart=true;break}}if(restart)continue;let bad=-1;for(let i=k+1;i<6&&bad<0;i++)for(let j=k+1;j<n;j++)if(a[i][j]%a[k][k]){bad=i;break}if(bad>=0){for(let j=k;j<n;j++)a[k][j]+=a[bad][j];continue}break}D.push(a[k][k]<0n?-a[k][k]:a[k][k])}if(a.some((row,i)=>row.some((x,j)=>i!==j&&x!==0n)))throw Error('off diagonal');if(D.some((x,i)=>i&&x%D[i-1]))throw Error('divisibility');return D.map(String)}
+const a=Object.values(A),b=Object.values(B);const results=[smith(a),smith(b),smith([...a,...b])];console.log(results);if(JSON.stringify(results)!==JSON.stringify([['1','1','3','3','18','18'],['1','1','3','3','108'],['1','1','3','3','9','18']]))throw Error('Smith regression');
+const dot=(u,v)=>u.reduce((s,x,i)=>s+x*v[i],0),w=[-1,2,-1,-1,2,-1],h=[1,1,0,1,1,0];
+if(!b.every(v=>dot(w,v)===0)||!a.every(v=>dot(h,v)%2===0)||dot(h,B.T1)%2===0)throw Error('constraint regression');
+console.log('A violations',Object.entries(A).filter(([l,v])=>dot(w,v)!==0).map(([l,v])=>[l,dot(w,v)]));
+for(let k=1;k<=12;k++){let m=3n**BigInt(k);let gcd=(x,y)=>y?gcd(y,x%y):x;let sizes=results.map(ds=>ds.reduce((p,d)=>p*m/gcd(m,BigInt(d)),1n));console.log(k,sizes.map(String))}
