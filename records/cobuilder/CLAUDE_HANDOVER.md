@@ -1,3 +1,7 @@
+# CB599 — Domain quotient obstruction and typed fusion
+
+[Checkpoint](2026-12-16_chatgpt_cb599_quotient_obstruction.md), [witness](../instruments/preservation/omega_fusion_cb599.js). Verify 40 kernels, offset image histogram 7:4/9:16/11:20, exponent obstruction, signed lift mod27, antecedents UP04a/b and Construct X. Typed fusion recommendation; preserve native T and Classic signed labels, no canonical adoption. Next signed transport/affine incidence and common overfield comparison; formal paper after investigation, retain previous gates.
+
 # CB598 — Generated offset module and affine fusion
 
 [Checkpoint](2026-12-16_chatgpt_cb598_generated_module.md), [witness](../instruments/preservation/omega_fusion_cb598.js). Verify enumeration |M|=729, |3M|=9, module type, L order531441 and ambient affine group order38263752, seven signed-label collisions. Executed JS enumeration; saved Node file not separately run. Canonical 81 states unchanged; no complete Classic reconstruction or independent review. Next exact domain addresses, signed row/diagonal and reversed-square relations, compare prior Construct X/affine coupling. PenTOME operation proposed only; retain deferred queue and distribution gates.
