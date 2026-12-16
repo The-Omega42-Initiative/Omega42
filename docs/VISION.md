@@ -24,6 +24,9 @@ Omega42 is a continuing mathematical thought experiment probing the nature of ex
 
 The distinguishing feature of Omega42 is a common mathematical research architecture rooted in the Fibonacci sequence. Existing AI capabilities are applied through this shared reference frame; discoveries may transfer between domains when their mathematical mappings preserve the relevant structures. PenTOME is the developing mechanism for coordinating this work. The mission is to enable cumulative, reproducible investigation of relationships across knowledge, while testing whether the architecture improves research performance and where it fails. No general superiority or physical universality is implied.
 
+## Common platform for artificial intelligence (Originator approval, CB621)
+A long-term strategic objective is to develop Omega42 as a voluntary, interoperable research environment for diverse AI systems, alongside the investigation of existence and PenTOME development. The mission includes transferable evidence, independent verification, complementary investigation and cumulative knowledge under human direction. Preserve model diversity, open criticism and federated participation; qualify benefits against simpler alternatives. See [P0021](../records/papers/drafts/OMEGA42-P0021.md). This is an adopted objective, not a claim of achieved universal adoption.
+
 ## 1. The adventure begins with a question
 
 Every exploration begins somewhere: a question about the nature of existence, a pattern that seems to recur in different places, an unexplained relationship, the origins of consciousness, the evolution of life, the emergence of meaning, a possibility current theories do not describe.
