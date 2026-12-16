@@ -133,3 +133,7 @@ Retain native Fibonacci recurrence, Classic signed offset provenance, Construct 
 
 ## CB600 — Signed transport and depth selection
 For the frozen Classic offset bank embedded as (c,0), transport closures at mod9,27,81 are153,680,2040. At mod27 the thirteen exact negative pairs occupy disjoint Fibonacci orbits of periods8 (one),24 (four),72 (eight). At depth k≥3 closure size is680·3^(k−3), conditional on the established period and half-period theorem. Pair identity is recovered at mod27, but unknown phase and signed origin remain confounded by antipodal symmetry. Preserve initial phase or provenance when required. Choose minimum depth by the distinctions the task needs; do not confuse larger state count with more independent relations. Candidate guidance; independent review and runtime qualification pending.
+
+
+## CB601 — Preserve operational meaning across depth
+M328 directional operations at mod9 lift as H=2I, V=2^-1 I, stillness HV=I, turn HV^-1=4I at mod3^k. Use V=(3^k+1)/2, not fixed5; old return fixes only81 pair states for k>=2. Higher-world additive inverse +3/-3 replaces +3/+6 at deeper moduli. Separate linear commutation from translation covariance. Frozen signed offset labels and row permutations are not scalar-closed at greater depths (doubling bank hits22/26 at9,2/26 at27,0/26 at81); retain signed tables and declare generated operators separately. Candidate guidance, not canonical implementation; independent verification pending.
