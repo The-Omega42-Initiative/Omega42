@@ -141,3 +141,7 @@ M328 directional operations at mod9 lift as H=2I, V=2^-1 I, stillness HV=I, turn
 
 ## CB602 — Source fidelity correction
 Actual Primordial Fracture May2025 workbook matches frozen SHA256. All26 actual domain input seed vectors differ labelwise from seed_offsets.json; distinguish first-layer domain seed links and old offset bank. Old CB597–601 bank-specific counts remain conditional; actual bank has15 mod9 offsets, closure137 at9,680 at27,2040 at81. Preserve both source banks, recompute dependent module/quotient claims before canonical use. Reversed Higher World is half-row swap, second-layer exact negation only; retain positional information. Candidate source warning; no runtime change.
+
+
+## CB602B — Separate generating banks from generated spaces
+Both original workbook layers are authentic, and generate exactly the same 729-element module modulo9; their seed labels, quotient images and deeper modules differ. At mod27 the respective module orders are531441 (second layer) and59049 (original domain seeds). Check literal set equality, then depth-dependent inclusion and quotient fidelity, not just cardinality. Preserve first-layer domain links and second-layer directional offsets separately. Candidate guidance only; independent certificate and verification pending.
