@@ -301,6 +301,40 @@
         "mathematical-foundations",
         "philosophy"
       ]
+    },
+    {
+      "id": "OMEGA42-P0018",
+      "title": "ΩFUSION — The Mathematical Unification of Fibonacci and the Construct",
+      "subtitle": "From complementary mathematical structures to an operationalised architecture of discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0018.md",
+      "sources": [
+        "CB-485",
+        "CB-486",
+        "CB-487",
+        "CB-490",
+        "CB-491",
+        "CB-596",
+        "CB-597",
+        "CB-598",
+        "CB-599",
+        "CB-600",
+        "CB-601",
+        "CB-602",
+        "CB-602B",
+        "CB-602C",
+        "CB-603",
+        "CB-604",
+        "CB-605"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Standing CB538 authorization; Originator approved authoring 16 December 2026",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology"
+      ]
     }
   ]
 }
