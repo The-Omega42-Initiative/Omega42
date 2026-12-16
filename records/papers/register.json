@@ -110,7 +110,8 @@
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0008.md",
       "sources": [
-        "CB-543"
+        "CB-543",
+        "CB-628"
       ],
       "ratification": null,
       "public_release": true,
@@ -118,7 +119,8 @@
       "category": "mathematical-foundations",
       "cross_categories": [
         "comparative-mathematical-metaphysics"
-      ]
+      ],
+      "revision_note": "CB628 dated addendum; independent replay pending."
     },
     {
       "id": "OMEGA42-P0009",
@@ -128,12 +130,14 @@
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0009.md",
       "sources": [
-        "CB-544"
+        "CB-544",
+        "CB-628"
       ],
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
-      "category": "mathematical-foundations"
+      "category": "mathematical-foundations",
+      "revision_note": "CB628 dated addendum; independent replay pending."
     },
     {
       "id": "OMEGA42-P0010",
@@ -275,7 +279,8 @@
         "CB-583",
         "CB-584",
         "CB-585",
-        "CB-586"
+        "CB-586",
+        "CB-628"
       ],
       "ratification": null,
       "public_release": true,
@@ -284,7 +289,8 @@
       "cross_categories": [
         "mathematical-foundations",
         "comparative-mathematical-metaphysics"
-      ]
+      ],
+      "revision_note": "CB628 dated addendum; independent replay pending."
     },
     {
       "id": "OMEGA42-P0017",
@@ -389,13 +395,14 @@
         "CB-617",
         "CB-625",
         "CB-626",
-        "CB-627"
+        "CB-627",
+        "CB-628"
       ],
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
       "category": "methodology",
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending."
     },
     {
       "id": "OMEGA42-P0021",
