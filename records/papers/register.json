@@ -147,12 +147,16 @@
         "CB-551",
         "CB-552",
         "CB-553",
-        "CB-556"
+        "CB-556",
+        "CB-625",
+        "CB-626",
+        "CB-627"
       ],
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
-      "category": "mathematical-foundations"
+      "category": "mathematical-foundations",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
     },
     {
       "id": "OMEGA42-P0011",
@@ -167,12 +171,16 @@
         "CB-553",
         "CB-554",
         "CB-555",
-        "CB-557"
+        "CB-557",
+        "CB-625",
+        "CB-626",
+        "CB-627"
       ],
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
-      "category": "mathematical-foundations"
+      "category": "mathematical-foundations",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
     },
     {
       "id": "OMEGA42-P0012",
@@ -326,7 +334,10 @@
         "CB-602C",
         "CB-603",
         "CB-604",
-        "CB-605"
+        "CB-605",
+        "CB-625",
+        "CB-626",
+        "CB-627"
       ],
       "ratification": null,
       "public_release": true,
@@ -334,7 +345,8 @@
       "category": "mathematical-foundations",
       "cross_categories": [
         "methodology"
-      ]
+      ],
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
     },
     {
       "id": "OMEGA42-P0019",
@@ -351,7 +363,10 @@
         "CB-612",
         "CB-613",
         "CB-614",
-        "CB-615"
+        "CB-615",
+        "CB-625",
+        "CB-626",
+        "CB-627"
       ],
       "ratification": "Originator ratified P0019 and companion narrative, 2026-12-16, CB616; independent review and release qualification distinct",
       "public_release": true,
@@ -359,7 +374,8 @@
       "category": "philosophy",
       "cross_categories": [
         "methodology"
-      ]
+      ],
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
     },
     {
       "id": "OMEGA42-P0020",
@@ -370,12 +386,16 @@
       "path": "drafts/OMEGA42-P0020.md",
       "sources": [
         "CB-616",
-        "CB-617"
+        "CB-617",
+        "CB-625",
+        "CB-626",
+        "CB-627"
       ],
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
-      "category": "methodology"
+      "category": "methodology",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
     },
     {
       "id": "OMEGA42-P0021",
