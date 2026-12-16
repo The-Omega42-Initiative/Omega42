@@ -1,0 +1,237 @@
+{
+  "checks": 1640,
+  "rows": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "C": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      2,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      2,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      1,
+      2,
+      0,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      0,
+      2,
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      1,
+      0,
+      1,
+      1
+    ]
+  ],
+  "dmin": 4,
+  "sixPhaseSubsets": 28,
+  "all": {
+    "one": 108,
+    "two": 540,
+    "erasures": 180
+  },
+  "costs": [
+    6,
+    10,
+    10,
+    10,
+    11,
+    11,
+    10,
+    11,
+    11
+  ],
+  "meanCost": 10,
+  "counts": [
+    {
+      "correct": 1,
+      "reject": 0,
+      "wrong": 0,
+      "adaptiveCorrect": 1,
+      "adaptiveReject": 0,
+      "adaptiveWrong": 0,
+      "early": 1
+    },
+    {
+      "correct": 12,
+      "reject": 0,
+      "wrong": 0,
+      "adaptiveCorrect": 12,
+      "adaptiveReject": 0,
+      "adaptiveWrong": 0,
+      "early": 4
+    },
+    {
+      "correct": 0,
+      "reject": 60,
+      "wrong": 0,
+      "adaptiveCorrect": 4,
+      "adaptiveReject": 56,
+      "adaptiveWrong": 0,
+      "early": 4
+    },
+    {
+      "correct": 0,
+      "reject": 144,
+      "wrong": 16,
+      "adaptiveCorrect": 0,
+      "adaptiveReject": 140,
+      "adaptiveWrong": 20,
+      "early": 8
+    },
+    {
+      "correct": 0,
+      "reject": 200,
+      "wrong": 40,
+      "adaptiveCorrect": 0,
+      "adaptiveReject": 184,
+      "adaptiveWrong": 56,
+      "early": 32
+    },
+    {
+      "correct": 0,
+      "reject": 152,
+      "wrong": 40,
+      "adaptiveCorrect": 0,
+      "adaptiveReject": 140,
+      "adaptiveWrong": 52,
+      "early": 32
+    },
+    {
+      "correct": 0,
+      "reject": 56,
+      "wrong": 8,
+      "adaptiveCorrect": 0,
+      "adaptiveReject": 56,
+      "adaptiveWrong": 8,
+      "early": 0
+    }
+  ],
+  "probs": [
+    {
+      "p": 0.001,
+      "correct": 0.999985039955024,
+      "reject": 0.000014958048473755625,
+      "wrong": 1.996502249375e-9,
+      "adaptiveCorrect": 0.99998603596102,
+      "adaptiveReject": 0.0000139615429778795,
+      "adaptiveWrong": 2.4960021245000003e-9,
+      "expectedSymbols": 4.007988006000001
+    },
+    {
+      "p": 0.01,
+      "correct": 0.9985395523949999,
+      "reject": 0.0014584823806249997,
+      "wrong": 0.0000019652243750000007,
+      "adaptiveCorrect": 0.9986356119959999,
+      "adaptiveReject": 0.0013619277919999998,
+      "adaptiveWrong": 0.0000024602120000000005,
+      "expectedSymbols": 4.078806000000001
+    },
+    {
+      "p": 0.05,
+      "correct": 0.9672261718749997,
+      "reject": 0.032545009765625,
+      "wrong": 0.00022881835937500002,
+      "adaptiveCorrect": 0.9692624374999997,
+      "adaptiveReject": 0.030449406249999998,
+      "adaptiveWrong": 0.00028815625000000006,
+      "expectedSymbols": 4.37075
+    },
+    {
+      "p": 0.1,
+      "correct": 0.8857350000000002,
+      "reject": 0.11259312500000004,
+      "wrong": 0.0016718750000000004,
+      "adaptiveCorrect": 0.8922960000000002,
+      "adaptiveReject": 0.10558325000000003,
+      "adaptiveWrong": 0.0021207500000000007,
+      "expectedSymbols": 4.686
+    }
+  ]
+}
