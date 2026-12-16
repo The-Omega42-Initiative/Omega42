@@ -1,3 +1,7 @@
+# CB598 — Generated offset module and affine fusion
+
+[Checkpoint](2026-12-16_chatgpt_cb598_generated_module.md), [witness](../instruments/preservation/omega_fusion_cb598.js). Verify enumeration |M|=729, |3M|=9, module type, L order531441 and ambient affine group order38263752, seven signed-label collisions. Executed JS enumeration; saved Node file not separately run. Canonical 81 states unchanged; no complete Classic reconstruction or independent review. Next exact domain addresses, signed row/diagonal and reversed-square relations, compare prior Construct X/affine coupling. PenTOME operation proposed only; retain deferred queue and distribution gates.
+
 # CB597 — Joint action and transported offsets
 
 [Proof and report](2026-12-16_chatgpt_cb597_joint_action.md), [executed witness](../instrument_library/omega_fusion_cb597.js). M328 antecedent: commuting units and voice change. Verify joint group R^× order72, joint orbit census1/8/72, chosen six-vector modular embedding closure153 from19 distinct offsets, return census, scope and candidate assimilation. Canonical T unchanged; signed labels retained; no faithful Classic reconstruction yet. Next CB598 rank/module and signed lifts, actual row/diagonal operators after prior review. Retain all deferred priorities and qualification gates.
