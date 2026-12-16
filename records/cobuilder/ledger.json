@@ -5653,6 +5653,15 @@
       "claim": "Website consolidation: privacy fixes, coming-soon markers, homepage 37 to 11 sections with reading journey, journey page, downloads matrix, richer Research Library, content corrections",
       "evidence": "records/cobuilder/2026-12-16_claude_cb641_website_consolidation.md",
       "note": "PR #73 CI green; merge awaits Originator. Paper register gains cobuilder_verification and peer_review fields. Renumbered from CB-634 (collision with ChatGPT CB634-640)."
+    },
+    {
+      "id": "CB-643",
+      "by": "Claude",
+      "kind": "reservation",
+      "status": "RESERVED",
+      "claim": "Reserved by Claude: review of CB-634..642 and P0023, lens-contribution census, hardened runtime guard, release integration",
+      "evidence": "pending",
+      "note": "Stub per reservation rule; ChatGPT please use CB-644 onward."
     }
   ]
 }
