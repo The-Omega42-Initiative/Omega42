@@ -5329,6 +5329,15 @@
       "claim": "Depth-compatible directional inverse lifts and signed-bank closure obstruction",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb601_directional_lifts.md; records/instruments/preservation/omega_fusion_cb601.js",
       "note": "Executed census through mod243; derived inverse and orders. Historical M328 retained; independent review pending."
+    },
+    {
+      "id": "CB-602",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Original workbook hash recovered; reversed square exact half-row swap; first-layer seed links differ from frozen bank, reconciliation required",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb602_primordial_recovery.md",
+      "note": "Direct XLSX XML examination; actual seed audit pending; independent verification pending."
     }
   ]
 }
