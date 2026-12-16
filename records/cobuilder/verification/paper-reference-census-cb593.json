@@ -1,0 +1,500 @@
+{
+  "schema": "omega42.paper-reference-census/1",
+  "date": "2026-12-16",
+  "scope": "Literal numbered-paper references only, not proof dependencies or retrieval completeness. JS string length, not token count. All paper blobs fetched; extraction not full semantic review.",
+  "total": 149535,
+  "rows": [
+    {
+      "id": "P0001",
+      "path": "records/papers/drafts/OMEGA42-P0001.md",
+      "blob": "7eba0df41d392fa5c08550ac41937dc7143c318a",
+      "chars": 2144,
+      "sources": [
+        "CB-512"
+      ],
+      "refs": []
+    },
+    {
+      "id": "P0002",
+      "path": "records/papers/drafts/OMEGA42-P0002.md",
+      "blob": "c67282b3d201ecd5b0db2a75a191604826b96104",
+      "chars": 2307,
+      "sources": [
+        "CB-513"
+      ],
+      "refs": []
+    },
+    {
+      "id": "P0003",
+      "path": "records/papers/drafts/OMEGA42-P0003.md",
+      "blob": "37d1612a2e4e44651b2e917529fcc61a9b0774ff",
+      "chars": 12075,
+      "sources": [
+        "CB-518"
+      ],
+      "refs": []
+    },
+    {
+      "id": "P0004",
+      "path": "records/papers/drafts/OMEGA42-P0004.md",
+      "blob": "692109a91a4aac6cb5c30c7aeb0fefbdccf3d8e6",
+      "chars": 6618,
+      "sources": [
+        "CB-519"
+      ],
+      "refs": [
+        "P0003"
+      ]
+    },
+    {
+      "id": "P0005",
+      "path": "records/papers/drafts/OMEGA42-P0005.md",
+      "blob": "b67d63597c52b83c4a08f7a0214a21ac5e98b4ce",
+      "chars": 12887,
+      "sources": [
+        "CB-520"
+      ],
+      "refs": [
+        "P0003",
+        "P0004"
+      ]
+    },
+    {
+      "id": "P0006",
+      "path": "records/papers/drafts/OMEGA42-P0006.md",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "chars": 5021,
+      "sources": [
+        "CB-521",
+        "CB-541"
+      ],
+      "refs": []
+    },
+    {
+      "id": "P0007",
+      "path": "records/papers/drafts/OMEGA42-P0007.md",
+      "blob": "68c0cc6e45707af7bee82f7738edece93a8139e6",
+      "chars": 4223,
+      "sources": [
+        "CB-542"
+      ],
+      "refs": [
+        "P0006"
+      ]
+    },
+    {
+      "id": "P0008",
+      "path": "records/papers/drafts/OMEGA42-P0008.md",
+      "blob": "b51d827ff583d53222f7753e0d9e3897717ea506",
+      "chars": 5267,
+      "sources": [
+        "CB-543"
+      ],
+      "refs": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007"
+      ]
+    },
+    {
+      "id": "P0009",
+      "path": "records/papers/drafts/OMEGA42-P0009.md",
+      "blob": "c5b39a637aa527cfe2d2e66997f5d1414062a377",
+      "chars": 4423,
+      "sources": [
+        "CB-544"
+      ],
+      "refs": [
+        "P0004",
+        "P0005",
+        "P0008"
+      ]
+    },
+    {
+      "id": "P0010",
+      "path": "records/papers/drafts/OMEGA42-P0010.md",
+      "blob": "0d22c623a4e0a8fde889ed5329473d0858e47a18",
+      "chars": 11733,
+      "sources": [
+        "CB-550",
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-556"
+      ],
+      "refs": [
+        "P0009",
+        "P0011"
+      ]
+    },
+    {
+      "id": "P0011",
+      "path": "records/papers/drafts/OMEGA42-P0011.md",
+      "blob": "a385aa6b91a0995da04a8aaabba94311da41ee82",
+      "chars": 9986,
+      "sources": [
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-554",
+        "CB-555",
+        "CB-557"
+      ],
+      "refs": [
+        "P0010",
+        "P0008",
+        "P0009"
+      ]
+    },
+    {
+      "id": "P0012",
+      "path": "records/papers/drafts/OMEGA42-P0012.md",
+      "blob": "7ce9643dd7b5c906d8f69db683d91dd665295f3c",
+      "chars": 11321,
+      "sources": [
+        "CB-558",
+        "CB-559",
+        "CB-560",
+        "CB-561",
+        "CB-562"
+      ],
+      "refs": [
+        "P0009",
+        "P0010",
+        "P0011"
+      ]
+    },
+    {
+      "id": "P0013",
+      "path": "records/papers/drafts/OMEGA42-P0013.md",
+      "blob": "178dcf17593405ad3d6facdd1b4515eef15b9b4d",
+      "chars": 12060,
+      "sources": [
+        "CB-563",
+        "CB-564",
+        "CB-565",
+        "CB-566"
+      ],
+      "refs": [
+        "P0009"
+      ]
+    },
+    {
+      "id": "P0014",
+      "path": "records/papers/drafts/OMEGA42-P0014.md",
+      "blob": "4d6f59a65166fe3edea2e4bbcfeda6d31d59e313",
+      "chars": 7756,
+      "sources": [
+        "CB-568",
+        "CB-569",
+        "CB-570",
+        "CB-571"
+      ],
+      "refs": [
+        "P0004",
+        "P0009"
+      ]
+    },
+    {
+      "id": "P0015",
+      "path": "records/papers/drafts/OMEGA42-P0015.md",
+      "blob": "9a8df7d3342877ee252f9a7b2684a50b2fa8362f",
+      "chars": 7194,
+      "sources": [
+        "CB-572",
+        "CB-573",
+        "CB-574"
+      ],
+      "refs": [
+        "P0004",
+        "P0009",
+        "P0011",
+        "P0014"
+      ]
+    },
+    {
+      "id": "P0016",
+      "path": "records/papers/drafts/OMEGA42-P0016.md",
+      "blob": "76e8231a7d20cc7f4ba6392eb84a081e156970cd",
+      "chars": 21294,
+      "sources": [
+        "CB-575",
+        "CB-576",
+        "CB-577",
+        "CB-578",
+        "CB-579",
+        "CB-581",
+        "CB-582",
+        "CB-583",
+        "CB-584",
+        "CB-585",
+        "CB-586"
+      ],
+      "refs": [
+        "P0008",
+        "P0009",
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0014",
+        "P0015"
+      ]
+    },
+    {
+      "id": "P0017",
+      "path": "records/papers/drafts/OMEGA42-P0017.md",
+      "blob": "917ab689aca735ab42ddfb9d9f3ed4fa041d563b",
+      "chars": 13226,
+      "sources": [
+        "CB-547",
+        "CB-549",
+        "CB-587",
+        "CB-588",
+        "CB-589",
+        "CB-590"
+      ],
+      "refs": [
+        "P0016"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "P0001",
+      "ids": [
+        "P0001"
+      ],
+      "chars": 2144,
+      "saving": 147391
+    },
+    {
+      "id": "P0002",
+      "ids": [
+        "P0002"
+      ],
+      "chars": 2307,
+      "saving": 147228
+    },
+    {
+      "id": "P0003",
+      "ids": [
+        "P0003"
+      ],
+      "chars": 12075,
+      "saving": 137460
+    },
+    {
+      "id": "P0004",
+      "ids": [
+        "P0003",
+        "P0004"
+      ],
+      "chars": 18693,
+      "saving": 130842
+    },
+    {
+      "id": "P0005",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005"
+      ],
+      "chars": 31580,
+      "saving": 117955
+    },
+    {
+      "id": "P0006",
+      "ids": [
+        "P0006"
+      ],
+      "chars": 5021,
+      "saving": 144514
+    },
+    {
+      "id": "P0007",
+      "ids": [
+        "P0006",
+        "P0007"
+      ],
+      "chars": 9244,
+      "saving": 140291
+    },
+    {
+      "id": "P0008",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008"
+      ],
+      "chars": 46091,
+      "saving": 103444
+    },
+    {
+      "id": "P0009",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009"
+      ],
+      "chars": 50514,
+      "saving": 99021
+    },
+    {
+      "id": "P0010",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0010",
+        "P0011"
+      ],
+      "chars": 72233,
+      "saving": 77302
+    },
+    {
+      "id": "P0011",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0010",
+        "P0011"
+      ],
+      "chars": 72233,
+      "saving": 77302
+    },
+    {
+      "id": "P0012",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0010",
+        "P0011",
+        "P0012"
+      ],
+      "chars": 83554,
+      "saving": 65981
+    },
+    {
+      "id": "P0013",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0013"
+      ],
+      "chars": 62574,
+      "saving": 86961
+    },
+    {
+      "id": "P0014",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0014"
+      ],
+      "chars": 58270,
+      "saving": 91265
+    },
+    {
+      "id": "P0015",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0010",
+        "P0011",
+        "P0014",
+        "P0015"
+      ],
+      "chars": 87183,
+      "saving": 62352
+    },
+    {
+      "id": "P0016",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0010",
+        "P0011",
+        "P0014",
+        "P0015",
+        "P0016"
+      ],
+      "chars": 108477,
+      "saving": 41058
+    },
+    {
+      "id": "P0017",
+      "ids": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0010",
+        "P0011",
+        "P0014",
+        "P0015",
+        "P0016",
+        "P0017"
+      ],
+      "chars": 121703,
+      "saving": 27832
+    }
+  ],
+  "cycles": [
+    [
+      "P0010",
+      "P0011"
+    ],
+    [
+      "P0011",
+      "P0010"
+    ]
+  ]
+}
