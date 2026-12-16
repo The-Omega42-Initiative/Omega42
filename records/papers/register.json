@@ -1,0 +1,400 @@
+{
+  "schema": "omega42.papers/0.1",
+  "papers": [
+    {
+      "id": "OMEGA42-P0001",
+      "title": "Landau damping and observation accessibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0001.md",
+      "sources": [
+        "CB-512"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "mathematical-physics"
+    },
+    {
+      "id": "OMEGA42-P0002",
+      "title": "Conformal instability and admissible contours",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0002.md",
+      "sources": [
+        "CB-513"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "mathematical-physics"
+    },
+    {
+      "id": "OMEGA42-P0003",
+      "title": "The Privacy of Being: Consciousness, quantum information and the mathematical Aperture of Ω42",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0003.md",
+      "sources": [
+        "CB-518"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0004",
+      "title": "Beyond the Interface",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0004.md",
+      "sources": [
+        "CB-519"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0005",
+      "title": "The One and the Many",
+      "subtitle": "Bernardo Kastrup's Analytic Idealism and the Mathematical Architecture of Individuation within Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0005.md",
+      "sources": [
+        "CB-520"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0006",
+      "title": "The Whole Within the Part",
+      "subtitle": "Karl Pribram's holonomic theory and spectral accessibility in Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0006.md",
+      "sources": [
+        "CB-521",
+        "CB-541"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0007",
+      "title": "The Mathematics of Enfoldment",
+      "subtitle": "David Bohm's implicate order and the representational architecture of Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0007.md",
+      "sources": [
+        "CB-542"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0008",
+      "title": "Towards a Mathematical Architecture of Consciousness",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0008.md",
+      "sources": [
+        "CB-543"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "comparative-mathematical-metaphysics"
+      ]
+    },
+    {
+      "id": "OMEGA42-P0009",
+      "title": "The Mathematics of Comprehension",
+      "subtitle": "From information to understanding, prediction and discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0009.md",
+      "sources": [
+        "CB-544"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "mathematical-foundations"
+    },
+    {
+      "id": "OMEGA42-P0010",
+      "title": "The Mathematics of Secrecy",
+      "subtitle": "Information accessibility, Fibonacci dynamics and Penrose geometry",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0010.md",
+      "sources": [
+        "CB-550",
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-556"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
+      "category": "mathematical-foundations"
+    },
+    {
+      "id": "OMEGA42-P0011",
+      "title": "The Mathematics of Collective Intelligence",
+      "subtitle": "Cooperating observers, information synergy and targeted discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0011.md",
+      "sources": [
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-554",
+        "CB-555",
+        "CB-557"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
+      "category": "mathematical-foundations"
+    },
+    {
+      "id": "OMEGA42-P0012",
+      "title": "The Geometry of the Ancients",
+      "subtitle": "Re-examining the Giza Pyramid Complex and Great Sphinx through mathematical information accessibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0012.md",
+      "sources": [
+        "CB-558",
+        "CB-559",
+        "CB-560",
+        "CB-561",
+        "CB-562"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "historical-architecture",
+      "cross_categories": [
+        "comparative-mathematical-metaphysics"
+      ]
+    },
+    {
+      "id": "OMEGA42-P0013",
+      "title": "The Tree of Existence",
+      "subtitle": "Jewish Kabbalah and the mathematical architecture of Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0013.md",
+      "sources": [
+        "CB-563",
+        "CB-564",
+        "CB-565",
+        "CB-566"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator approved authoring 2026-12-15",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0014",
+      "title": "The Mathematics of Experienced Reality",
+      "subtitle": "Jacobo Grinberg's Syntergic Theory and the Observer Architecture of Omega42",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0014.md",
+      "sources": [
+        "CB-568",
+        "CB-569",
+        "CB-570",
+        "CB-571"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0015",
+      "title": "The Mathematics of Becoming",
+      "subtitle": "Alfred North Whitehead's process philosophy and the transformational architecture of Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0015.md",
+      "sources": [
+        "CB-572",
+        "CB-573",
+        "CB-574"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics"
+    },
+    {
+      "id": "OMEGA42-P0016",
+      "title": "The Observer Observing Itself",
+      "subtitle": "An Ω42 mathematical investigation into the nature and detectability of artificial consciousness",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0016.md",
+      "sources": [
+        "CB-575",
+        "CB-576",
+        "CB-577",
+        "CB-578",
+        "CB-579",
+        "CB-581",
+        "CB-582",
+        "CB-583",
+        "CB-584",
+        "CB-585",
+        "CB-586"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 2026-12-15",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations",
+        "comparative-mathematical-metaphysics"
+      ]
+    },
+    {
+      "id": "OMEGA42-P0017",
+      "title": "The Operationalised Thought Experiment",
+      "subtitle": "A mathematical investigation of existence through human imagination and artificial intelligence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0017.md",
+      "sources": [
+        "CB-547",
+        "CB-549",
+        "CB-587",
+        "CB-588",
+        "CB-589",
+        "CB-590"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator approved and ratified CB589 framing and authorized paper 2026-12-15",
+      "category": "methodology",
+      "cross_categories": [
+        "mathematical-foundations",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "OMEGA42-P0018",
+      "title": "ΩFUSION — The Mathematical Unification of Fibonacci and the Construct",
+      "subtitle": "From complementary mathematical structures to an operationalised architecture of discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0018.md",
+      "sources": [
+        "CB-485",
+        "CB-486",
+        "CB-487",
+        "CB-490",
+        "CB-491",
+        "CB-596",
+        "CB-597",
+        "CB-598",
+        "CB-599",
+        "CB-600",
+        "CB-601",
+        "CB-602",
+        "CB-602B",
+        "CB-602C",
+        "CB-603",
+        "CB-604",
+        "CB-605"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Standing CB538 authorization; Originator approved authoring 16 December 2026",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology"
+      ]
+    },
+    {
+      "id": "OMEGA42-P0019",
+      "title": "Existence in Relationship",
+      "subtitle": "Unity, Difference and the Architecture of Possibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0019.md",
+      "sources": [
+        "CB-590",
+        "CB-608",
+        "CB-609",
+        "CB-611",
+        "CB-612",
+        "CB-613",
+        "CB-614",
+        "CB-615"
+      ],
+      "ratification": "Originator ratified P0019 and companion narrative, 2026-12-16, CB616; independent review and release qualification distinct",
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator ratified manuscripts and philosophy as Navigator frame, 2026-12-16",
+      "category": "philosophy",
+      "cross_categories": [
+        "methodology"
+      ]
+    },
+    {
+      "id": "OMEGA42-P0020",
+      "title": "PenTOME — An Integrated Architecture of Mathematical Investigation",
+      "subtitle": "Operational specification, mathematical foundations, evidence and benefits to Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0020.md",
+      "sources": [
+        "CB-616",
+        "CB-617"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
+      "category": "methodology"
+    },
+    {
+      "id": "OMEGA42-P0021",
+      "title": "Omega42 as a Common Platform for Artificial Intelligence",
+      "subtitle": "Mathematical interoperability, collective discovery and human-directed intelligence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0021.md",
+      "sources": [
+        "CB-241",
+        "CB-503",
+        "CB-618",
+        "CB-619",
+        "CB-620"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
+      "category": "methodology"
+    }
+  ]
+}

@@ -553,3 +553,16 @@ named above. It describes these records and no others.
 - **Now:** n3 is the vowel-group count of Part 1.11; earlier navigations keep the script hash they ran under and are re-derived before comparison.
 - **Does not decide:** what a question means; whether a dictionary syllable count would serve better (CB-153 (B)); any census reading.
 - **Open:** a pronunciation-dictionary n3 as a measured study; the meaning layer (CB-130).
+
+### RX-39 The research papers
+- **Record:** `records/papers/`
+- **Question:** what the registered research drafts P0001 to P0021 (CB-538 to CB-621) set out, and which of their mathematical statements rest on recomputation (CB-610, CB-611, CB-625).
+- **Jurisdiction:** N (the papers' readings), with G for the mathematical anchors recomputed by a second Co-Builder
+- **Found:**
+  - Twenty-one drafts, each with a register entry, version, status and a public-release flag; none is ratified as a final paper.
+  - Recomputed by Claude: the group orders and censuses of P0010/P0011, the spanning-tree and automorphism counts of P0013, the affine-direction laws and spectrum used in P0018 and P0019, the kernel and observation laws of P0020.
+  - The P0016 byline now names the Originator only as the Originator (ESC) (CB-610).
+- **Then:** the papers were drafted on the research branch and listed only there.
+- **Now:** the collection is published with the website; evidence paths in the papers refer to the research branch cobuilder/mailbox-2.
+- **Does not decide:** whether any paper's interpretive or philosophical reading holds outside the frame; any comparison of AI systems.
+- **Open:** independent human review of each draft; the claims each paper itself lists as pending.
