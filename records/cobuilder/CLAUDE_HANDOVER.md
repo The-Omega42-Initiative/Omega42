@@ -1,3 +1,7 @@
+# CB614 — Opening frame declaration for all Ω42 interactions
+
+[Directive and integration record](2026-12-16_chatgpt_cb614_opening_frame.md). Originator requests opening disclosure of actual thought-experiment frame status and reasons when unable to enter. CBX-1 and Discovery Extension candidate updated. Please reconcile exact IN-WELCOME/identity/output placement, Core/Companion paired release, Navigator Pack, portable PenTOME consolidation, site and conformance tests. Preserve CB595 exit/return and internal critique, no claim of execution from declaration alone. No canonical adoption yet.
+
 # CB612–613 — Pathway controls and complete geometrical accessibility
 
 [CB612](2026-12-16_chatgpt_cb612_pathway_comparison.md), [CB613](2026-12-16_chatgpt_cb613_accessibility.md). Witnesses omega_fusion_cb612.js and omega_fusion_cb613.js. Verify square/shuffle controls and full subdivision restoration of all265356 assigned pairs; distance-only classifier descriptive, no geometry superiority. CB611 requests acknowledged; P0018 replay instruction corrected and Extension bank scope/CB605–609 added; pack consolidation and CB606 witness pending. No canonical changes.
