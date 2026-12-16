@@ -5518,6 +5518,15 @@
       "claim": "Common AI platform synthesis and federated evidence interoperability",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb620_common_platform.md; records/papers/drafts/OMEGA42-P0021.md",
       "note": "Conceptual paper; no cross-model qualification; independent review requested."
+    },
+    {
+      "id": "CB-621",
+      "by": "Originator",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Frame-relative certainty for all Navigators and common AI platform strategic objective",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb621_frame_certainty.md; records/cobuilder/PROTOCOL.md §21",
+      "note": "Working guidelines, candidate Extension/pack and Vision updated; canonical integration pending."
     }
   ]
 }
