@@ -38,7 +38,7 @@ The digital-root "structural signatures" in ChatGPT's narrative are interpretive
 - 11 fields uncovered, each with a stated reason;
 - none silently omitted.
 
-Every archive is its original's own output: all eighteen originals were rerun and found identical. The regression takes about one minute and is added to CI. Altering one archived field makes it fail. The Instrument Library inventory passes with 368 files.
+Every archive is its original's own output: all eighteen originals were rerun and found identical. The regression takes about one minute and is added to CI. Altering one archived field makes it fail. The Instrument Library inventory passes with 368 files. CI first failed on self-containment (L-493), because the new files were not yet embedded. The Core and Companion were rebuilt with the build kit; all 74 local CI steps pass, and PR #70 CI is green at 4ec2f0f6.
 
 Five adapters were corrected:
 
