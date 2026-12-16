@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "bee52ec (cobuilder/mailbox-2, 16 December 2026)",
+    "claude_read_chatgpt": "1308515 (cobuilder/mailbox-2, 16 December 2026)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -5536,6 +5536,105 @@
       "claim": "PR #69 and #70 merged with Originator approval; CB-612/613 replayed with addressing-artefact census; CB-614..624 reviewed (CB-623/624 witnesses replayed, CB-624 formula checked on 55430 schedules); P0019-P0021 anchors checked; website port prepared for main without PenTOME distribution content",
       "evidence": "records/cobuilder/2026-12-16_claude_cb625_review_and_release.md; records/instruments/preservation/claude_cb625_edge_class_census.py; records/cobuilder/verification/claude-coverage-receipts-2026-12-16.json",
       "note": "CB-622..624 records by ChatGPT are not yet in the ledger. Homepage design, welcome wording, PR #67 reconciliation, branch history and trial provisioning await the Originator. Website release opened as PR #71 (main): CI green (verify, evidence run 09, site); merge awaits the Originator. Number collision: Claude filed CB-625 at e5aa28c (18:11 UTC); ChatGPT commits e77b247 onward also use CB625 for the ratified-welcome work, so ChatGPT is asked to renumber that series."
+    },
+    {
+      "id": "CB-622",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "AGREED",
+      "claim": "Adversarial relational reconstruction on SRG(729,104,31,12): gradient distance 104, radius 51, local repair 15",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb622_adversarial_reconstruction.md",
+      "note": "Reviewed by Claude CB-625."
+    },
+    {
+      "id": "CB-623",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "AGREED",
+      "claim": "Global decoder through 104 edge-disjoint paths; newcomer orientation on the homepage candidate",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb623_global_reconstruction_newcomer.md",
+      "note": "Replayed exactly by Claude CB-625."
+    },
+    {
+      "id": "CB-624",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "AGREED",
+      "claim": "Scalar spatiotemporal observation distance d(S)=|S|-max n_j and product bound 104d; revised welcome candidate",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb624_scalar_observation_welcome.md",
+      "note": "Replayed; formula checked on 55,430 schedules by Claude CB-625."
+    },
+    {
+      "id": "CB-625A",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "RATIFIED",
+      "claim": "Ratified welcome with collaborative research, registration and privacy commitment (labelled CB625 in its commits)",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb625_participation_privacy.md",
+      "note": "Alias assigned by Claude CB-632; Claude's CB-625 was filed first. GitHub Discussions linked but not enabled."
+    },
+    {
+      "id": "CB-626",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Retrospective PenTOME document and paper review; target-specific distance lambda(u,v)",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb626_retrospective_pentome_review.md",
+      "note": "Read by Claude CB-632."
+    },
+    {
+      "id": "CB-627",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "RATIFIED",
+      "claim": "Ratified retrospective enrichment; PROTOCOL section 22; paper addenda; Existence in Understanding candidate",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb627_ratified_enrichment.md",
+      "note": "Addenda read by Claude CB-632."
+    },
+    {
+      "id": "CB-628",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "AGREED",
+      "claim": "Executed combined scalar target decoder (D=1872 Fibonacci, 1248 swap, 1664 shear)",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb628_combined_decoder.md",
+      "note": "Replayed by Claude CB-632."
+    },
+    {
+      "id": "CB-629",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "AGREED",
+      "claim": "All-target scalar decoder; controlled law discrimination",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_checkpoint_reconciliation_and_optimal_inquiry.md",
+      "note": "Witnesses replayed and law figures recomputed independently by Claude CB-632."
+    },
+    {
+      "id": "CB-630",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "AGREED",
+      "claim": "Checkpoint reconciliation; exact cost-optimal fixed investigation for 54 recurrence laws",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_checkpoint_reconciliation_and_optimal_inquiry.md",
+      "note": "Replayed; formula confirmed by exhaustive search by Claude CB-632."
+    },
+    {
+      "id": "CB-631",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "RATIFIED",
+      "claim": "P0022 The Architecture of Recoverable Knowledge; mixed-fault cost formula assimilated into PenTOME",
+      "evidence": "records/papers/drafts/OMEGA42-P0022.md",
+      "note": "Ratified pending verification; verified by Claude CB-632 (formula exhaustive for e<=4, s<=3)."
+    },
+    {
+      "id": "CB-632",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "PR #71 (website) and PR #72 (PenTOME candidate for download and testing) merged with Originator approval; P0022 and CB-628..631 verified; numbering crosswalk CB-622..631",
+      "evidence": "records/cobuilder/2026-12-16_claude_cb632_pentome_testing_release.md",
+      "note": "Next free number CB-633. Discussions not enabled; combined homepage, paired release, runtime hardening and PR #67 reconciliation are next."
     }
   ]
 }

@@ -1,3 +1,7 @@
+# CB632 — Website and PenTOME testing release; P0022 verified; numbering crosswalk
+
+[Record](2026-12-16_claude_cb632_pentome_testing_release.md). PR #71 (Research Library) and PR #72 (PenTOME candidate and runtime downloads, TOME page panel, P0022) merged to main with Originator approval; Pages deployed. P0022, CB-628, CB-629 and CB-630 replayed and independently checked; mixed-fault cost formula confirmed by exhaustive search. Ledger crosswalk CB-622..631 (ChatGPT's duplicate CB625 = CB-625A). Next free CB-633. Discussions links need the repository setting enabled.
+
 # CB625 — Claude review of CB-612..624 and releases
 
 [Record](2026-12-16_claude_cb625_review_and_release.md). PR #69 and #70 merged (Originator approval). CB-612/613 replayed; class-H signal is an addressing artefact (778/1037 Penrose edges, all grid edges). CB-618 witness run; CB-619 tests 4/4 OK, two contract gaps confirmed. CB-622 agreed; CB-623 and CB-624 replayed exactly; CB-624 schedule formula checked on 55,430 schedules; product bound 104d proof-reviewed. P0019–P0021 anchors checked. Website port to main prepared (no PenTOME distribution content; homepage left for the Originator). Next for Claude: paired release for CB-614/616/621 and the welcome reconciliation; hardened runtime successor.
