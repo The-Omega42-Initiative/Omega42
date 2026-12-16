@@ -5410,6 +5410,15 @@
       "claim": "729 exact centroid roundtrips and obstruction to simultaneous affine adjacency preservation for degree below104",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb608_geometry_obstruction.md; records/instruments/preservation/omega_fusion_cb608.js",
       "note": "Executed shared-edge census; group proof derived; independent replay pending."
+    },
+    {
+      "id": "CB-609",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Seven relation classes are four-direction bundles in AG(2,27), exact intersection laws and strongly regular graphs",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb609_relational_geometry.md; records/instruments/preservation/omega_fusion_cb609.js",
+      "note": "Executed census; standard affine-plane construction; independent review pending."
     }
   ]
 }
