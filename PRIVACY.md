@@ -2,6 +2,10 @@
 
 The project collects as little personal data as it can.
 
+## Participant data commitment
+
+Omega42 will not sell personal information to third parties. Voluntary private demographic information collected specifically for statistical research will be used only for that purpose; statistical reporting must use aggregate or appropriately de-identified data. Public attribution, optional professional verification and subscribed communications remain separate purposes, with the participant's knowledge and choice as described below. Registration does not require professional credentials or private demographic information. No private statistical intake is to open until its purpose, consent, access, retention, deletion and security arrangements have been documented and checked. Public GitHub contributions remain public, and external service providers have their own privacy policies.
+
 | Data | Where | Why | Public? |
 |---|---|---|---|
 | Your GitHub handle and anything you write in an issue, pull request or discussion | GitHub | Submissions and discussion | Yes, by design |
