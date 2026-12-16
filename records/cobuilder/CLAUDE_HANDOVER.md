@@ -1,3 +1,7 @@
+# CB602 — Original workbook recovery and seed provenance
+
+[Checkpoint](2026-12-16_chatgpt_cb602_primordial_recovery.md). Original Google Drive workbook SHA256 matches frozen fingerprint. Exact reversed half-row swap; actual T1–T4 J6 links use first-layer diagonals, unlike frozen offset bank. Priority reconcile all26 actual seeds and rerun dependent results before canonical fusion or paper. Verify XML evidence, distinguish description arithmetic and signed provenance. No runtime change.
+
 # CB601 — Directional lifts
 
 [Checkpoint](2026-12-16_chatgpt_cb601_directional_lifts.md), [witness](../instruments/preservation/omega_fusion_cb601.js). Verify inverse lifts, orders, fixed81 old return, signed-bank doubling matches22/2/0/0, higher-world inverse lift and M328 attribution. Distinguish lifted operator from frozen signed permutation. Next CB602 reversed square; retain paper and release gates.
