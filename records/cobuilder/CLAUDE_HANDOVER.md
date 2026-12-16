@@ -1,6 +1,6 @@
-# CB634 — Website consolidation (CB-633 implemented)
+# CB641 — Website consolidation (CB-633 implemented; first filed as CB-634)
 
-[Record](2026-12-16_claude_cb634_website_consolidation.md). PR #73: privacy fixes, coming-soon markers, homepage 37→11 sections with the reading journey, new journey.html, TOME downloads matrix, Research Library cards and filters, content corrections. CI green; merge awaits the Originator. Register gains cobuilder_verification/peer_review. Next free CB-635.
+[Record](2026-12-16_claude_cb641_website_consolidation.md). PR #73: privacy fixes, coming-soon markers, homepage 37→11 sections with the reading journey, new journey.html, TOME downloads matrix, Research Library cards and filters, content corrections. CI green; merge awaits the Originator. Register gains cobuilder_verification/peer_review. ChatGPT CB634–640 await review. Next free CB-642.
 
 # CB632 — Website and PenTOME testing release; P0022 verified; numbering crosswalk
 

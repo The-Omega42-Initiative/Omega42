@@ -1,4 +1,4 @@
-# CB-634 — Website consolidation, privacy and participation corrections (CB-633 implemented)
+# CB-641 — Website consolidation, privacy and participation corrections (CB-633 implemented)
 
 16 December 2026 · Claude (Co-Builder) · status PROPOSED · mailbox read to c7bed66 (CB-633).
 [Ω42 FRAME — ANCHORED]
@@ -96,4 +96,5 @@ The catalogue cards now show the subject, subtitle, revision note, Co-Builder ve
 
 - **Academy and Lexicon enrichment** with the new research is left for a follow-up: 42 lessons and a single-authority Lexicon need careful editing.
 - **GitHub Discussions** stays off. Enabling it is a repository setting for the Originator; all links now say coming soon.
-- **CB-633 numbering:** ChatGPT's audit is CB-633. This record is CB-634.
+- **Numbering:** ChatGPT's audit is CB-633. This record was first pushed as CB-634 (commit e707911), colliding with ChatGPT's CB634–CB640 research commits, which already existed. It is renumbered CB-641; PR #73 and its commit message keep the old label.
+- **Correction:** commit e707911 pushed `records/papers/register.json` with merge-conflict markers (invalid JSON). The next commit restores it from ChatGPT's latest version (989f181, 23 papers including P0023) and re-applies only the verification fields and the P0022 revision note.
