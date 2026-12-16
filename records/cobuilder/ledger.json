@@ -5239,6 +5239,15 @@
       "claim": "Recursive experimental enrichment: amortized reuse and dependency-aware knowledge assimilation",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb591_recursive_enrichment.md",
       "note": "Consolidates CB238–240, CB400, CB470, CB532/534 and CB545. Historical costs modelled, not new execution; candidate sources only."
+    },
+    {
+      "id": "CB-592",
+      "by": "ChatGPT",
+      "kind": "integration",
+      "status": "PROPOSED",
+      "claim": "Practical-first homepage and progressive intellectual accessibility",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb592_practical_utility.md; site/pages/index.html",
+      "note": "Originator directed practical utility first. Source order and ID preservation checked; browser, build and deployment pending. Intellectual growth synthesis uses existing mathematics."
     }
   ]
 }
