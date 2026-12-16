@@ -149,3 +149,7 @@ Both original workbook layers are authentic, and generate exactly the same 729-e
 
 ## CB602C — Integer versus localized structural inclusion
 Exact integer Smith reduction gives second-layer A invariants (1,1,3,3,18,18), first-layer B (1,1,3,3,108,0), union C (1,1,3,3,9,18). Rank6 versus5. [C:A]=2, so odd-modulus images B⊆A although integer lattices are incomparable. At 3^k, k≥3, orders A=3^(6k−6), B=3^(5k−5). B obeys the exact hyperplane relation x1+x3+x4+x6=2(x2+x5); A need not. Preserve arithmetic jurisdiction, distinguish integer rank from finite-module size and transported orbit count; use invariant factors before expansion. Candidate guidance only; independent certificate, canonical qualification and empirical capability tests pending.
+
+
+## CB603 — Common-field reachability certificate
+Reuse UP04b-R1 common overfield, UP04a obstruction, CB487 golden-ring Penrose construction. In K=F27[phi]=F729, H=<phi,g> of order104 gives seven nonzero orbits, invariant x^104 exactly distinguishes them. Before searching under these declared multipliers, compare characters; mismatch proves unreachable within H, not absolute impossibility. A multiplier outside H generates the order-seven quotient, but needs explicit authorization as a mathematical operation. Keep characteristic-three field, characteristic-nine native ring, signed integer lattices and real Penrose geometry typed separately; no direct finite fivefold tiling or faithful replacement of native states. Candidate guidance, independent verification and matched ablation pending.
