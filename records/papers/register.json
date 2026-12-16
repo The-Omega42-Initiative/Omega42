@@ -455,6 +455,39 @@
         "consciousness-and-mind"
       ],
       "revision_note": "Includes dated optimal-inquiry record; independent manuscript review pending."
+    },
+    {
+      "id": "OMEGA42-P0023",
+      "title": "Beyond Penrose — The Complementary Geometries of Omega42",
+      "subtitle": "Towards a unified multi-geometric architecture of mathematical discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0023.md",
+      "sources": [
+        "CB-229",
+        "CB-329",
+        "CB-394",
+        "CB-563",
+        "CB-565",
+        "CB-608",
+        "CB-609",
+        "CB-625",
+        "CB-634",
+        "CB-635",
+        "CB-636",
+        "CB-637",
+        "CB-638",
+        "CB-639"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator explicit paper authoring instruction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "philosophy"
+      ],
+      "revision_note": "Initial manuscript; independent review of CB634–639 and full manuscript pending."
     }
   ]
 }
