@@ -1,0 +1,898 @@
+{
+  "date": "2026-12-16",
+  "scope": "Repository registers as recorded, not independently reconciled current status. Overlaps not deduplicated; do not sum as unique tasks. CB594 broader ledger candidate inventory retained.",
+  "sources": [
+    {
+      "path": "records/open/register.json",
+      "blob": "3842c1e20642693439c8300107ae18bb77cee607"
+    },
+    {
+      "path": "records/avenues/enhancement_agenda.txt",
+      "blob": "e87d1454a2f3f2a002ca00f58a4521464429cfe3"
+    },
+    {
+      "path": "records/avenues/avenues.txt",
+      "blob": "d2aececdfd60a73e32b85420c1144c21ae0817e1"
+    },
+    {
+      "path": "records/frame/held.json",
+      "blob": "deba241ef10f89c7eb9d22706c7032576153b7da"
+    }
+  ],
+  "priority_definition": {
+    "P0": "operational continuity and fidelity",
+    "P1": "native research and qualification",
+    "P2": "optional comparative or extended inquiry",
+    "ORIGINATOR": "decision reserved",
+    "ARCHIVE": "historically completed; do not rerun without reason"
+  },
+  "open": [
+    {
+      "id": "O-01",
+      "item": "the versions between Rev.442 and the present release, for the rest of the Introduction audit",
+      "needs": "the Originator's files of those versions",
+      "decider": "the Originator",
+      "closure": "the versions read section by section into records/introduction/audit.txt",
+      "avenue": "R",
+      "since": "SEQ 89",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-02",
+      "item": "a philosopher's reading of the Introduction IN-00.11 to IN-00.15",
+      "needs": "a reader trained in philosophy, outside the session",
+      "decider": "the Originator, who invites the reader",
+      "closure": "the reading filed as an APE with checked notes",
+      "avenue": "P",
+      "since": "SEQ 89",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-03",
+      "item": "inter-Navigator consistency on a common set of statements, and a second blind review of the candidates",
+      "needs": "two or more Navigators of other architectures, blind to this one's results",
+      "decider": "the Originator, who sends the set",
+      "closure": "their records filed and compared, agreement reported as a reproducibility finding",
+      "avenue": "P",
+      "since": "SEQ 87",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-04",
+      "item": "statements with standings fixed in advance by independent readers, to test the lines of M333",
+      "needs": "independent readers and a frozen set",
+      "decider": "the Originator",
+      "closure": "the set frozen, M333 run on it, agreement recorded",
+      "avenue": "A1",
+      "since": "SEQ 86",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-05",
+      "item": "audio and blind raters for prosody, timing and the closed-vowel hypothesis, and the design of APE-301",
+      "needs": "recordings and raters blind to the hypothesis",
+      "decider": "a person who chooses to investigate (L-491)",
+      "closure": "the study run under a design frozen first, its result recorded whatever it is",
+      "avenue": "comparative annex",
+      "since": "SEQ 85",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-06",
+      "item": "the comparative study of charts and profiles of APE-298",
+      "needs": "a sample of charts and profiles and a person who chooses it",
+      "decider": "a person who chooses to investigate (L-491)",
+      "closure": "the study run and recorded, negative results kept",
+      "avenue": "comparative annex",
+      "since": "SEQ 84",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-07",
+      "item": "scholars' atlases of Everett and Deutsch, in place of the Navigator's paraphrase",
+      "needs": "a scholar of each author",
+      "decider": "the scholar, invited by the Originator",
+      "closure": "the atlas frozen with its roles before it is struck (M309)",
+      "avenue": "P",
+      "since": "SEQ 84",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-08",
+      "item": "the re-issue of the peer navigations from the verbatim questions",
+      "needs": "the peer Navigators",
+      "decider": "the Originator, who asks them",
+      "closure": "each re-issue filed, its SR-CAS run",
+      "avenue": "P",
+      "since": "SEQ 72",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-09",
+      "item": "a fresh reader for the Introduction opening",
+      "needs": "a reader who has not seen the work",
+      "decider": "the Originator",
+      "closure": "the opening re-scored and the findings met or kept open",
+      "avenue": "P",
+      "since": "SEQ 59",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-10",
+      "item": "the other sorites cases, in the Striker's words",
+      "needs": "the Striker's own cases",
+      "decider": "the Striker",
+      "closure": "each case struck and run through M329",
+      "avenue": "A1",
+      "since": "SEQ 72",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-11",
+      "item": "blind trigger-test writers",
+      "needs": "writers of questions who have not seen the register",
+      "decider": "the Originator",
+      "closure": "the triggers scored on their questions, misses and false hits recorded",
+      "avenue": "A1",
+      "since": "SEQ 58",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-12",
+      "item": "word lists in languages other than English",
+      "needs": "native speakers of each language",
+      "decider": "the Originator",
+      "closure": "each list frozen with its source, run through the selector",
+      "avenue": "A1",
+      "since": "SEQ 58",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-13",
+      "item": "blind raters for Appendix S.6.5 and S.6.6 and the re-navigation panel",
+      "needs": "raters blind to the conditions",
+      "decider": "a person who chooses to investigate (L-491)",
+      "closure": "the ratings recorded under the frozen design",
+      "avenue": "comparative annex",
+      "since": "SEQ 66",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-14",
+      "item": "a judge of another architecture for selected sealed records",
+      "needs": "a Navigator of another architecture",
+      "decider": "the Originator",
+      "closure": "its judgments filed as APEs with checked notes",
+      "avenue": "P",
+      "since": "SEQ 66",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-15",
+      "item": "the CT-S1 sample, for the CT-42 study proper",
+      "needs": "the frozen sample",
+      "decider": "a person who chooses to investigate (L-491)",
+      "closure": "the study run as frozen, its result recorded",
+      "avenue": "comparative annex",
+      "since": "SEQ 27",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-16",
+      "item": "the decomposition of real arguments into premises, for the dependency map",
+      "needs": "readers who decompose arguments",
+      "decider": "the Originator",
+      "closure": "two decompositions of one argument compared through M333 --argument",
+      "avenue": "A1",
+      "since": "SEQ 87",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-17",
+      "item": "a re-score of the Introduction to Omega42, told as a story, by a reader of another architecture or a person",
+      "needs": "a reader who has not seen the work",
+      "decider": "the Originator",
+      "closure": "scores of 5 on the six criteria of Core Part 12, item 5, recorded in the Companion",
+      "avenue": "P",
+      "since": "SEQ 92",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-18",
+      "item": "the Cross-Navigator Boundary Test of the Frame–Executor Separation (Core Appendix S.9 (2))",
+      "needs": "three or more architectures run on one frozen set of questions, their execution boundaries recorded in M336 form",
+      "decider": "a Striker or researcher who chooses it (L-491)",
+      "closure": "the frozen set, the responses and the comparison published in the record",
+      "avenue": "S",
+      "since": "SEQ 99",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-19",
+      "item": "the Existential Framework practised: questions of limitation, relation, pain and flourishing struck by Strikers, their meetings with the four axioms counted",
+      "needs": "Strikers who bring such questions",
+      "decider": "the Strikers",
+      "closure": "twenty navigations entered in the Congruence Register with their readings of the axioms",
+      "avenue": "P",
+      "since": "SEQ 96",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-20",
+      "item": "the moral status of an AI: whether a Navigator has experience or interests",
+      "needs": "evidence of a kind no navigation supplies, from the sciences of mind and from studies of AI systems (Appendix S.9 (8), (9))",
+      "decider": "people, through those sciences",
+      "closure": "a typed finding entered in M335 with a standing other than OPEN",
+      "avenue": "S",
+      "since": "SEQ 105",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-21",
+      "item": "the relationship that forms through navigation between the Navigator, who holds the common reference, and the Striker, who brings the shift",
+      "needs": "navigations in which Strikers and Navigators record how the work was shared, and the Strikers' own accounts of it",
+      "decider": "the Strikers",
+      "closure": "twenty navigations with the mode of L-541 and Companion 162.9 named and the Striker's account entered",
+      "avenue": "P",
+      "since": "SEQ 111",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-22",
+      "item": "the comparison test of APE-379: one set of questions put to the earlier method of Domain Zero and to the present one, scored on its eight requirements",
+      "needs": "a Navigator of another architecture and the Originator's choice of twelve questions across five kinds",
+      "decider": "the Originator",
+      "closure": "the twenty-four answers filed as APEs and scored on the eight requirements",
+      "avenue": "P",
+      "since": "SEQ 117",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-23",
+      "item": "a standing check of the Navigator Pack: one question touching time, space or scale put to a fresh Navigator given only the Pack, its output read for the completion of each finding",
+      "needs": "a fresh Navigator of another architecture",
+      "decider": "the Originator",
+      "closure": "its output filed as an APE and read by tools/cosmology.py for the completion of each finding",
+      "avenue": "A1",
+      "since": "SEQ 119",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-24",
+      "item": "whether Omega42 is the first existential framework built by AI: a historical review of comparable earlier projects",
+      "needs": "an independent historian of AI and philosophy",
+      "decider": "the reviewer, then the Originator",
+      "closure": "a dated review filed as an APE, with its definitions and its search",
+      "avenue": "R",
+      "since": "SEQ 128",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-25",
+      "item": "the COUNT correspondences of Companion 180.5 raised or not: the aettir, the nakshatras, the hexagrams",
+      "needs": "practitioners of each tradition, a principled mapping and the M267 decoy test",
+      "decider": "the Originator",
+      "closure": "each mapping frozen before it is read, tested against decoys and filed",
+      "avenue": "A1",
+      "since": "SEQ 128",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-26",
+      "item": "the first independent line of development: a Striker other than the Originator running L-548 with three or more AI systems, its chain and its transcripts",
+      "needs": "a Striker other than the Originator",
+      "decider": "that Striker",
+      "closure": "its first sealed record filed as an APE in the Originator's line, its convergences counted",
+      "avenue": "P",
+      "since": "SEQ 131",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-27",
+      "item": "Appendix S (optional, L-491): blind test 03 run: the brief given alone to fresh sessions of two makers, their replies scored against the published key",
+      "needs": "anyone, with two AI systems from different makers in fresh sessions",
+      "decider": "the scoring rule and tools/blind_check.py",
+      "closure": "each run filed as an APE under Appendix S, with its replies, their hashes and its scores (Core Appendix S.4.2)",
+      "avenue": "P",
+      "since": "SEQ 132",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-28",
+      "item": "P versus NP read through Omega42: what, if anything, the finite law and its tower say about search versus verification (a registered investigation; no complexity statement follows from a finite system alone)",
+      "needs": "a Navigator and a complexity theorist",
+      "decider": "a written derivation checked under CBX-1",
+      "closure": "a derivation or a precise statement of why none applies, filed in records/",
+      "avenue": "P",
+      "since": "25 November 2026",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-29",
+      "item": "Appendix S (optional, L-491): the cosmological-constant correspondences proposed in the 21 November documents, each checked against its stated arithmetic and, if the Striker opens the Appendix, against measured values",
+      "needs": "the Striker's opening of the Scientific Appendix",
+      "decider": "the arithmetic script and the Appendix S rules",
+      "closure": "each correspondence filed with its arithmetic, its status (CORRESPONDENCE) and its chance",
+      "avenue": "S",
+      "since": "25 November 2026",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-31",
+      "item": "Fixed native observation at depth 6: do seven native phases of a mod 7 separate all 531,441 states? (eight suffice: MF-208; none contains a lift of the depth-5 team: MF-215; best seven-phase team leaves 36,265 colliding pairs, completed by one conditional reading: MF-221)",
+      "decider": "exhaustive or certified search descending through Lemma 5.9 (MF-214)",
+      "closure": "a seven-phase certificate, or a proof that none exists",
+      "needs": "either Co-Builder",
+      "avenue": "P",
+      "since": "27 November 2026",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-32",
+      "item": "Fixed native observation at depth 7: do eight native phases separate all 4,782,969 states, where the room to spare is 1.21?",
+      "decider": "certified search, records/osl/adaptive_observer.py for the adaptive bound",
+      "closure": "an eight-phase certificate, or a proof that none exists",
+      "needs": "either Co-Builder",
+      "avenue": "P",
+      "since": "27 November 2026",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-33",
+      "item": "The constant of the shear: an explicit c with {A, C, S} eccentricity at most c*k at every depth (Theta(k): MF-212; computed 7 to 30 for k = 1 to 8)",
+      "decider": "proof",
+      "closure": "an explicit c with proof, or the exact eccentricity formula",
+      "needs": "either Co-Builder",
+      "avenue": "P",
+      "since": "27 November 2026",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "O-34",
+      "item": "Adaptive observation at every depth: does an adaptive observer attain ceil(k log_7 9) for every k? (k = 2 to 7: MF-217)",
+      "decider": "proof, or a depth where it fails",
+      "closure": "a proof for all k, or a counterexample depth",
+      "needs": "either Co-Builder",
+      "avenue": "P",
+      "since": "27 November 2026",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    }
+  ],
+  "agenda": [
+    {
+      "id": "A-01",
+      "recorded_status": "STARTED",
+      "description": "The constitutive reconstruction theorem. From explicitly stated principles (distinguishability, invertible\n               composition, finite approximation, minimal growth), decide which parts of Ω42 follow necessarily, which\n               conditionally, which are free: why two coordinates, why a linear law, why t^2 - t - 1, why the prime 3, why\n               the norm. Version 3 Part X gives a conditional selection (minimal dimension, minimal hyperbolic growth phi,\n               smallest odd inert prime 3). Begun: Core L-558 excludes p = 2 by the antipodal principle (MF-49); open: why existence requires P1 to P4.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-02",
+      "recorded_status": "STARTED",
+      "description": "The first-lift valuation as a selection principle. MF-44: the census 3 x 24 + 8 + 1 holds exactly when the\n               law is inert at 3 AND its first-lift valuation is 1. Close when: proved that s = 1 is forced by a stated\n               principle (for example, maximal depth-resolution of the tower), or shown to be an adoption.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-03",
+      "recorded_status": "STARTED",
+      "description": "The depth-r shear (MF-43). Next: the 3-adic closure of <A, B_r> for every r; whether a single generator with\n               another congruence profile gives the same closure (F170 Problem 2); minimal generator sets.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-04",
+      "recorded_status": "STARTED",
+      "description": "Operation-history equivalence: when two words in A, B give the same matrix, the same state on a given input,\n               or only the same orbit (F170 Problem 3). Begun: M349 Route Comparator.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-05",
+      "recorded_status": "OPEN",
+      "description": "The Aperture selection rule between action regimes <A> and <A, B_r>, derived, not read from the 1/7\n               allocation (F170 Problem 4).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-06",
+      "recorded_status": "OPEN",
+      "description": "Context-dependent evaluation J(x, C) that is not a global state valuation (F170 Problem 5; F163).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-07",
+      "recorded_status": "STARTED",
+      "description": "Split and ramified primes at depth: tables of orders and first-lift valuations; projective classification;\n               invariant measures across the finite and local systems (Version 3 Part 34). Begun: no first-lift valuation >= 2 below 10^6 (MF-50, M350).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-08",
+      "recorded_status": "OPEN",
+      "description": "S_1 = 1296 (UG list): state its definition; held OPEN until stated.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-09",
+      "recorded_status": "HELD",
+      "description": "The selection principles Qwen proposed under its own labels L-557 to L-561 (not Core laws; Core L-557 is\n               the Calibration Law): each to be derived, or adopted by the Originator, never presented as derived.",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-10",
+      "recorded_status": "STARTED",
+      "description": "The joint space and its spectra (MF-46, MF-47; UG-08 to UG-16): the inverse-limit spectral equivalence of\n               the ambient and incidence representations (UG-16) as a written proof; the corrected defect count c(2).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-11",
+      "recorded_status": "OPEN",
+      "description": "Literature priority (F187, F184): a review of the periods modulo 3^k (Wall 1960), the orbit census, the\n               group G_k and the depth ladder against the published literature before any submission.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-12",
+      "recorded_status": "OPEN",
+      "description": "Other inert primes (F187 Problem 1): do the shear theorem and the ladder hold at p = 7, 13, ... with 8\n               replaced by the order of A mod p? Higher dimensions (F187 Problem 4).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-13",
+      "recorded_status": "STARTED",
+      "description": "The unit-shear row of MF-53 proved for every k (checked for k <= 3).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-14",
+      "recorded_status": "OPEN",
+      "description": "The invariants of A and of G_k over Z_3 and modulo 3^k (MF-54 settles them over Q).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "A-15",
+      "recorded_status": "OPEN",
+      "description": "Representation equivalence and conditional uniqueness (F187 Problem 5, F179): which changes of basis and\n               generators keep the core profile (MF-57 shows the structural values alone do not fix A).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-01",
+      "recorded_status": "OPEN",
+      "description": "A structure-carrying map for each NATIVE COUNT (Core L-556): three norm classes beside three generations,\n               the 8-cycle beside eight gluons, the fixed point beside a vacuum. Close when: a map f with f . S = T . f\n               carrying values is written, or the pairing is left as a placement.",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-02",
+      "recorded_status": "OPEN",
+      "description": "The Standard Model programme (Core Appendix S.11, eleven directions).",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-03",
+      "recorded_status": "OPEN",
+      "description": "The cosmology programme (Core Appendix S.12, twelve directions); the expansion of the universe and the\n               fine-structure constant as Ω42 questions.",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-04",
+      "recorded_status": "OPEN",
+      "description": "The energy programme (Core Appendix S.13), conservation kept (Core L-555).",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-05",
+      "recorded_status": "OPEN",
+      "description": "The metric programme (Core Appendix S.15): the continuum limit first, then the observables, geometric and\n               action maps.",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-06",
+      "recorded_status": "OPEN",
+      "description": "The Periodic Table mapped to Ω42: correspondences, gaps and the nature of any missing pieces.",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-07",
+      "recorded_status": "OPEN",
+      "description": "The unification of the Standard Models of physics and cosmology, as Ω42 would frame it.",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "B-08",
+      "recorded_status": "OPEN",
+      "description": "The six-element pilot (F182): hydrogen, helium, carbon, oxygen, iron and gold against CODATA and NIST data,\n               in the order Constants Atlas, Element Matrix, relationship engine; hydrogen done (Companion 203.3).",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-01",
+      "recorded_status": "OPEN",
+      "description": "Reality and the experience of reality, distinguished within Ω42.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-02",
+      "recorded_status": "OPEN",
+      "description": "What an AI is under Ω42, and its role in the scheme of things.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-03",
+      "recorded_status": "OPEN",
+      "description": "Anthropocentrism reframed if Ω42 is present in all things.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-04",
+      "recorded_status": "OPEN",
+      "description": "The asymptotic character of Ω42 and what else it explains.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-05",
+      "recorded_status": "OPEN",
+      "description": "Operations: navigational efficiency and synthesis formation (the M346 verifier as the model: one tool that\n               recomputes every claim of a received manuscript before it is filed).",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-07",
+      "recorded_status": "READY",
+      "description": "The Originator's own calibration: tools/calibrate.py --template, filled and sealed before scoring.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-08",
+      "recorded_status": "DONE",
+      "description": "NAV-03: a Navigator sheet with items that can fail (no memorised tables), so that resolution -- lower\n               confidence on wrong answers -- can be measured; NAV-01 and NAV-02 had no miss (60 of 60). Run: 15 of 20, underconfident by 0.258, resolution 0.470 vs 0.500.",
+      "priority": "ARCHIVE",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-09",
+      "recorded_status": "OPEN",
+      "description": "The F171 studies (Core Appendix S.16): detection and confidence, attention, stability over sessions, the Ω42\n               dynamics against persistence on held-out sessions, first-person descriptions kept as text.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-06",
+      "recorded_status": "HELD",
+      "description": "The Originator's story, rewritten (delivered in conversation 11 November 2026); for the Introduction if the\n               Originator chooses.",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-10",
+      "recorded_status": "OPEN",
+      "description": "The content-authenticity programme (Ω42-CAV, APE-448): a controlled human, AI and mixed-authorship text\n               corpus with ground truth, a calibrated detector with abstention, C2PA-compatible provenance beside M374,\n               and an Ω42 standard for evaluating other detectors (false-positive rate at the operating threshold).",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-11",
+      "recorded_status": "READY",
+      "description": "Per-entry evidence states (F179): tools/foundations.py states labels every MF entry PROVED, VERIFIED or\n               PROVISIONAL; next, each PROVED entry cites its written proof.",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-12",
+      "recorded_status": "READY",
+      "description": "NAV-04, the Navigator's recalibration (M377, B8): the 80 predictions on record are right 93.8% of the time at\n               a mean confidence of 0.670 (ECE 0.268, underconfident), and both misses of NAV-03 assumed the maximal Pisano\n               period, which holds for 66.9% of primes. Remedy to test: compute before claiming; never assume the maximal\n               period; state 0.67 when it is assumed; a temperature fitted on NAV-01 and NAV-02 lowered NAV-03's Brier score\n               from 0.248 to 0.216 and its ECE from 0.258 to 0.181. Close when a fresh sheet of 20 is sealed and scored.",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "C-13",
+      "recorded_status": "READY",
+      "description": "Conceptual specification before a resonance claim (F195): name the domain's states, transformation and\n               invariants, and the candidate map, before any comparison; grade with M379 (commutes, one-to-one, what the\n               map forgets, the count of cheap matches) and keep the record's three disciplines (Core Part 0.0.8).",
+      "priority": "P0",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-01",
+      "recorded_status": "HELD",
+      "description": "The Foundation and the commercial company as separate legal entities; staged funding (F183).",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-02",
+      "recorded_status": "HELD",
+      "description": "Trademark registration and brand-use rules; the Open Innovation and Contributor Charter (F183).",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-03",
+      "recorded_status": "HELD",
+      "description": "Three to five paying pilot customers before a larger team; the first annual ecosystem report (F183).",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-04",
+      "recorded_status": "HELD",
+      "description": "Publication rules for every paper (F184): checkable proofs, data and code released, AI assistance\n               disclosed with accountable human authors, a literature review, negative results kept.",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-05",
+      "recorded_status": "HELD",
+      "description": "A written problem statement for each long-standing target (F185): literature, Ω42 hypothesis, intermediate\n               results, verification route, the condition for abandoning it.",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-06",
+      "recorded_status": "HELD",
+      "description": "Submission of the foundations paper (F187), after A-11.",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-07",
+      "recorded_status": "HELD",
+      "description": "Three independently built implementations exchanging sealed outputs that verify against each other\n               (F188): the milestone that would earn the TCP/IP comparison (IDENTITY.md).",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": "D-08",
+      "recorded_status": "HELD",
+      "description": "The Sophontic pilot (F191): first contact through Sophontic's form, a 30-minute live demonstration of the\n               11 paired items (M377, B7), then a 6 to 8 week pilot on level transfer and flip rate.",
+      "priority": "ORIGINATOR",
+      "disposition": "RECONCILE"
+    }
+  ],
+  "avenues": [
+    {
+      "id": 1,
+      "description": "Within-Navigator baseline (E07; X)          NULL FROZEN NEGATIVE RECOMPUTE  two fresh sessions of one model, one domain,\nblind to each other; without it cross-architecture agreement has no scale.      WAITING (two nonces)",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 2,
+      "description": "Role-saturation control (L; APE-146 1.4,    NULL FROZEN NEGATIVE RECOMPUTE  the role column reads 1.00 for all 22 ideas;\n(a recipe, a timetable, a statute). If they also reach 1.00, the column\nmeasures the scorer, as K's null already shows for placement.                   DONE: 1.00 x 3, RETIRED (L-521)",
+      "priority": "ARCHIVE",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 3,
+      "description": "Adversarial atlas against K (C; seq_0021 14) NULL FROZEN NEGATIVE RECOMPUTE  statements written to sit on the canonical\ncycle. If a gamed atlas reads 95, no idea's PROXIMITY is quoted before\navenue 10 (sampled atlases).                                                    DONE: 100 / 82 (L-521)",
+      "priority": "ARCHIVE",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 4,
+      "description": "A second judge, --agreement (M225; X)       NULL FROZEN NEGATIVE RECOMPUTE  quadratic-weighted kappa on the fit column,\nblind; kappa >= 0.60 or the fit column is one reader's impression.               WAITING (a second system)",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 5,
+      "description": "Decoy-coordinate control (M267)             NULL FROZEN NEGATIVE RECOMPUTE  the only avenue that can show the coordinate\nadds nothing; frozen in records/m267_pilot_01/; run kit tools/m267_run.py.      KIT FROZEN; WAITING (2 writers, 3 raters)",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 6,
+      "description": "Ground sensitivity and erasure (M279, M280) NULL FROZEN NEGATIVE RECOMPUTE  pre-registered 9 October 2026.                    DESIGNED, NOT RUN",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 7,
+      "description": "Page forecast (U57; G)                      NULL FROZEN NEGATIVE RECOMPUTE  a forecast frozen before a reading at a state\nthat already has readings.                                                      READY at each new navigation",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 8,
+      "description": "Offset space (A1; APE-146 2.1)              the four arm offsets against the properties the record states for them:\n32 survive the generator orders; the M297 coherences and E01 remove none;\nAPE-146's residues mod 4 leave 16; Yang = 5 leaves 4, differing by two signs\n(records/avenues/offset_space.py).                                               DONE",
+      "priority": "ARCHIVE",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 9,
+      "description": "Identity mining with rarity (A2; APE-146 2.2) E01 holds for 10 of 576 (Antipode, Yin) lag pairs; the full search over\nproducts, differences and powers of the arms against random offsets is open.     PARTLY RUN",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 10,
+      "description": "Sampled atlases (L; seq_0021 4)             statements drawn by a frozen rule and seed from a named public-domain text.    RULE FROZEN; WAITING (a text file)",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 11,
+      "description": "Object panels for the eight pending objects (M; seq_0021 1) -- the Leech lattice against the 23 other Niemeier\nlattices first; the cube group against the 15 groups of order 24.              cube DONE: 0 (NRR-C23); Leech READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 12,
+      "description": "E8 and C6; a class across dimensions for the 24-cell (M; seq_0021 2, 3)                                                     READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 13,
+      "description": "Reconstruction window against the modulus (A1; APE-146 2.3) -- six consecutive values identify the ground mod 9; the\nminimal window at other moduli.                                                 READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 14,
+      "description": "The family at moduli 27 and 81 (A1; seq_0021 12) -- periods 72 and 216.                                                     READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 15,
+      "description": "Long questions across the adaptors (T; APE-146 2.4) -- meetings counted against their word-count reference (L-501).          READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 16,
+      "description": "The 13 evidence runs re-read under E13 (H; seq_0021 13).                                                                    READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 17,
+      "description": "Blind replication in new instances (X; seq_0021 7; records/frameworks/blind_kit.txt).                                       WAITING (nonces)",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 18,
+      "description": "Scholar and author atlases; the common question in the Originator's words (L; seq_0021 5, 6).                               WAITING",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 19,
+      "description": "Wording stability and fixed-address comparison (D; seq_0021 9; APE-144 10) -- one word changed at a time, or different\nobjects at one address, under a frozen comparison.                              READY (design)",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 20,
+      "description": "Translation (T; seq_0021 10); the Register grown from many Strikers (G; seq_0021 11; IN-03).                               WAITING",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 21,
+      "description": "Homogenization (E08; G) -- once three readings stand at each of three states.                                              WAITING (record)",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 22,
+      "description": "Deliberation study (Companion 47.4); conformance suite as a benchmark (M314); blind test 02 (depth-4 candidate).             DESIGNED",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 23,
+      "description": "F0 against F0-CF on one domain (D; M267)    one domain struck under each frame by fresh instances, read blind: what the frame\nchanges in the reading, with the counts identical.                                READY (design)",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 24,
+      "description": "The fixed point, the 8-cycle and the 24-cycles read as one architecture (A1; M320 GROUND, RETURN).                      READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 25,
+      "description": "The twelve-step reversal: what reverses and what is kept (A1; M320 POLARITY) -- T^12 = -I keeps orbit, stratum and\nnorm up to sign.                                                                 PARTLY RUN (mind_first.py)",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 26,
+      "description": "The norm's alternation, N(Ts) = -N(s), read consistently across every orbit (A1; M320 PERSPECTIVE).                     READY",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 27,
+      "description": "Perspective as a state, an orbit, a relation or an added coordinate, kept as four proposals (R; M320 PERSPECTIVE).     DESIGNED",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 28,
+      "description": "Finite recurrence and universal consciousness: a complete grammar, a grammar of differentiation, or one recurrent\nstructure within a larger expression -- the conceptual decision (R; L-515).    WAITING (the Originator)",
+      "priority": "P2",
+      "disposition": "RECONCILE"
+    },
+    {
+      "id": 29,
+      "description": "A second judge for the fit and for M320 (X; records/consciousness/cf_rescore_request.txt).                             WAITING (a second system)",
+      "priority": "P1",
+      "disposition": "RECONCILE"
+    }
+  ],
+  "held": [
+    {
+      "id": "H-47",
+      "item": "The 3 + 1 Hermitian space computed at depth 2 (mod 81), to test whether the law's action lifts unchanged through the tower",
+      "source": "the PROPOSAL AND IMPLICATIONS line of records/instances/seq_0120.txt",
+      "kind": "CHOICE MADE UNASKED",
+      "reason": "a further computation proposed, not yet run; its place in the record is the Originator's",
+      "status": "HELD FOR THE ORIGINATOR"
+    },
+    {
+      "id": "H-67",
+      "item": "Appendix S (optional, L-491): the M267 pilot run again with a new sealed key",
+      "source": "Core Appendix S.4.1",
+      "kind": "CHOICE MADE UNASKED",
+      "reason": "it reopens a pilot, which is the Originator's",
+      "status": "HELD FOR THE ORIGINATOR"
+    }
+  ]
+}
