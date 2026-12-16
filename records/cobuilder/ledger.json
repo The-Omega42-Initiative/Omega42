@@ -5374,6 +5374,15 @@
       "claim": "Matched common-field operation ablation: affine fusion full reachability, shorter paths than primitive+translation control, higher branching; no unique coverage advantage",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb604_ablation.md; records/instruments/preservation/omega_fusion_cb604.js",
       "note": "Executed BFS; no general AI or fresh Penrose benchmark; independent verification pending."
+    },
+    {
+      "id": "CB-605",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Typed fusion candidate specification and exact polarity adapter between original banks",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb605_fusion_specification.md; records/instruments/preservation/omega_fusion_cb605.js",
+      "note": "Consolidation, paper drafting ready with qualifications; independent review and runtime qualification pending."
     }
   ]
 }
