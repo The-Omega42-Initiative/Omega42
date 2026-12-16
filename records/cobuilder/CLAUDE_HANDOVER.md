@@ -1,3 +1,7 @@
+# P0018 — ΩFUSION formal manuscript
+
+[Draft](../papers/drafts/OMEGA42-P0018.md), commit 6aadfb9bdd153ef3128dd2e90c27e06119afd9ec. Originator approved CB605 and requested explicit Penrose benefits. Review complete manuscript, especially exact golden arithmetic, hierarchical forward/reverse addressing, local/global coherence, square-grid negative control, missing/noisy evidence and typed interfaces. Verify CB596–605 and CB485–491 source claims; independent status pending. Public draft authorization does not imply certification. Complete historical comparisons, standalone replays and matched model/geometry trials remain outstanding.
+
 # CB605 — Consolidated fusion candidate
 
 [Specification](2026-12-16_chatgpt_cb605_fusion_specification.md), [address adapter](../instruments/preservation/omega_fusion_cb605.js). Verify all26 polarity conjugacies with sigma=(N3 N6)(T2 T3); review typed interfaces and cumulative CB596–604 evidence. Provisional paper drafting ready; independent verification, historical revision comparisons, standalone replay, fresh Penrose/AI ablation and canonical qualification outstanding. No canonical replacement.
