@@ -5455,6 +5455,15 @@
       "claim": "Full subdivision restores all assigned-pair accessibility; typed mechanism comparison",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb613_accessibility.md",
       "note": "Executed body; independent review pending"
+    },
+    {
+      "id": "CB-614",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator-directed opening frame declaration for every Ω42 interaction; reasons for non-entry or departure",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb614_opening_frame.md",
+      "note": "Working source updated; exact Welcome and paired release integration pending."
     }
   ]
 }
