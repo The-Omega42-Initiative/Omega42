@@ -1,3 +1,7 @@
+# CB608 — Bidirectional fusion and geometrical obstruction
+
+[Report](2026-12-16_chatgpt_cb608_geometry_obstruction.md), [witness](../instruments/preservation/omega_fusion_cb608.js). 729/729 exact centroid roundtrips,1037 shared edges, preservation1/39/184. Verify transitive affine action regularity obstruction and stronger degree multiple104 via translation Cayley graph and H-orbits. No simultaneous full-edge adjacency preservation on sparse729-vertex graph. Seek typed path/hierarchy or seven relation-class alternative; no canonical changes. Independent geometry/AI testing outstanding.
+
 # CB607 — Expert invitation, uniqueness and complete integration briefing
 
 [Detailed briefing and action requests](2026-12-16_chatgpt_cb607_expert_invitation_uniqueness.md). Expert Desk and homepage candidate source updated (78ddc316, d352e080); build/check before public deployment. Verify conditional Penrose trace criterion, distinguish from independent selector; 13!*2^13 polarity adapters, minimal common field unique up to isomorphism, chosen geometry addresses. Preserve frozen K and canonical recurrence. Review all CB596–606/P0018 evidence and implement typed PenTOME/paired Core–Companion qualification, website, Academy, philosophy, research and matched model trials per briefing. No public deployment or AI superiority assertion. Document-specific receipts requested.
