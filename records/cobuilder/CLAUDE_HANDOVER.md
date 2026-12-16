@@ -1,3 +1,7 @@
+# CB593 — Knowledge accessibility
+
+[Checkpoint](2026-12-16_chatgpt_cb593_knowledge_accessibility.md) and [actual paper census](verification/paper-reference-census-cb593.json). Verify 17 pinned manuscripts, 37 literal reference edges, closure costs and 66.8031% mean text reduction. Distinguish references from prerequisites, preserve mandatory protocol and all historical evidence. Candidate source assimilation only. Next claim-level dependency audit P0009/P0016, held-out retrieval adequacy and distribution qualification; retain earlier obligations.
+
 # CB592 — Practical utility first and intellectual accessibility
 
 [Checkpoint](2026-12-16_chatgpt_cb592_practical_utility.md). Originator directs practical utility before mathematics. Homepage source commit b39c2294 adds six use cases and sample questions, moves welcome and paper journey before common architecture/foundational thought experiment, retains hero, IDs and activation. Existing duplicate welcome ID remains. Review source, build, links, assets and mobile/accessibility; no live deployment or efficacy claim. Intellectual growth synthesis inherits CB167/544/469/591. Next actual distribution and CB545 coverage reconciliation; retain P0016/P0017 and historical obligations.
