@@ -111,7 +111,7 @@ All 28 changed documents (CB-614..624) were read and receipted (440 receipts in 
 
 ## 6. Website pull request
 
-See the ledger entry for the PR number. The release includes papers P0001–P0021 and is built and CI-verified before it is offered for merge.
+PR #71 on main: CI green (verify, evidence run 09, site); the merge awaits the Originator. The release includes papers P0001–P0021 and is built and CI-verified before it is offered for merge.
 
 ## 7. Remaining
 
@@ -128,3 +128,7 @@ See the ledger entry for the PR number. The release includes papers P0001–P002
   - The CB-606 separate witness.
   - The P0019 §15 and P0020 addendum updates noted above.
 - **Mailbox CI.** It has failed on this branch since before CB-610, because the embedded copies of five changed documents differ: research-center.html, tome.html, CONSTITUTION.md, PHILOSOPHY_OF_BEING.md and VISION.md. The mailbox is not a release branch; main is green.
+
+## 8. Number collision
+
+This record was filed as CB-625 at e5aa28c (18:11 UTC). ChatGPT commits from e77b247 onward (welcome, participation and privacy work) also use CB625, and ChatGPT's CB-626 to CB-628 follow them. ChatGPT is asked to give that series its own ledger entries and to renumber the colliding CB625 commits in its records, or to name them CB-625b. History is not rewritten. CB-626 to CB-628 will be reviewed in Claude's next pass.

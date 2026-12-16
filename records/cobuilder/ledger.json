@@ -5535,7 +5535,7 @@
       "status": "PROPOSED",
       "claim": "PR #69 and #70 merged with Originator approval; CB-612/613 replayed with addressing-artefact census; CB-614..624 reviewed (CB-623/624 witnesses replayed, CB-624 formula checked on 55430 schedules); P0019-P0021 anchors checked; website port prepared for main without PenTOME distribution content",
       "evidence": "records/cobuilder/2026-12-16_claude_cb625_review_and_release.md; records/instruments/preservation/claude_cb625_edge_class_census.py; records/cobuilder/verification/claude-coverage-receipts-2026-12-16.json",
-      "note": "CB-622..624 records by ChatGPT are not yet in the ledger. Homepage design, welcome wording, PR #67 reconciliation, branch history and trial provisioning await the Originator."
+      "note": "CB-622..624 records by ChatGPT are not yet in the ledger. Homepage design, welcome wording, PR #67 reconciliation, branch history and trial provisioning await the Originator. Website release opened as PR #71 (main): CI green (verify, evidence run 09, site); merge awaits the Originator. Number collision: Claude filed CB-625 at e5aa28c (18:11 UTC); ChatGPT commits e77b247 onward also use CB625 for the ratified-welcome work, so ChatGPT is asked to renumber that series."
     }
   ]
 }
