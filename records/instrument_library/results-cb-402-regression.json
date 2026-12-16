@@ -1,0 +1,264 @@
+{
+  "adapters": [
+    {
+      "instrument": "CB-380 omega_rcr_tree_cb380.js",
+      "archived": "results-cb-380-tree.json",
+      "compared": 4,
+      "comparedEqual": 4,
+      "validated": 3,
+      "validatedTrue": 3,
+      "uncovered": {
+        "maxElapsed": "elapsed time under cyclic phase access depends on the chosen tree (a choice field); not yet modelled in inquire",
+        "backtracks": "as maxElapsed",
+        "chronologicalHist": "as maxElapsed"
+      },
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 7429
+    },
+    {
+      "instrument": "CB-381 omega_rcr_channels_cb381.py",
+      "archived": "results-cb-381.json",
+      "compared": 8,
+      "comparedEqual": 8,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 23647
+    },
+    {
+      "instrument": "CB-384 omega_lpi_collective_cb384.js",
+      "archived": "results-cb-384-collective.json",
+      "compared": 9,
+      "comparedEqual": 9,
+      "validated": 4,
+      "validatedTrue": 4,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 453
+    },
+    {
+      "instrument": "CB-384 omega_lpi_coalitions_cb384.js",
+      "archived": "results-cb-384-coalitions.json",
+      "compared": 6,
+      "comparedEqual": 6,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 80
+    },
+    {
+      "instrument": "CB-386 omega_lpi_depth_cb386.js",
+      "archived": "results-cb-386.json",
+      "compared": 1,
+      "comparedEqual": 1,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 12552
+    },
+    {
+      "instrument": "CB-387 omega_lpi_compressed_cb387.js",
+      "archived": "results-cb-387.json",
+      "compared": 20,
+      "comparedEqual": 20,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {
+        "out.*.union": "the report does not define the union channel separately from the compressed one; not yet reproduced",
+        "out.*.periods": "pairs whose meaning (valuation, period) is not stated in the report; not yet reproduced",
+        "out.*.weights": "as periods"
+      },
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 21550
+    },
+    {
+      "instrument": "CB-388 omega_aor_ternary_cb388.js",
+      "archived": "results-cb-388.json",
+      "compared": 3,
+      "comparedEqual": 3,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 3
+    },
+    {
+      "instrument": "CB-389 omega_aor_secded_cb389.js",
+      "archived": "results-cb-389.json",
+      "compared": 9,
+      "comparedEqual": 9,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 429
+    },
+    {
+      "instrument": "CB-390 omega_aor_correlated_cb390.js",
+      "archived": "results-cb-390.json",
+      "compared": 7,
+      "comparedEqual": 7,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 12
+    },
+    {
+      "instrument": "CB-391 omega_aor_dependencies_cb391.js",
+      "archived": "results-cb-391-dependencies.json",
+      "compared": 34,
+      "comparedEqual": 34,
+      "validated": 7,
+      "validatedTrue": 7,
+      "uncovered": {
+        "scenarios.*.ambiguityWitness": "one chosen witness; CB-399 F-32 records it and the regression checks it in CB-400"
+      },
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 227
+    },
+    {
+      "instrument": "CB-391 omega_aor_anchor_repair_cb391.js",
+      "archived": "results-cb-391-anchor.json",
+      "compared": 12,
+      "comparedEqual": 12,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 2
+    },
+    {
+      "instrument": "CB-392 omega_aor_model_uncertainty_cb392.js",
+      "archived": "results-cb-392.json",
+      "compared": 12,
+      "comparedEqual": 12,
+      "validated": 4,
+      "validatedTrue": 4,
+      "uncovered": {
+        "witness": "an empty list in the archive; nothing to compare"
+      },
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 209
+    },
+    {
+      "instrument": "CB-393 omega_mri_realization_cb393.js",
+      "archived": "results-cb-393.json",
+      "compared": 8,
+      "comparedEqual": 8,
+      "validated": 1,
+      "validatedTrue": 1,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 250
+    },
+    {
+      "instrument": "CB-394 omega_mri_nonlinear_cb394.js",
+      "archived": "results-cb-394-nonlinear.json",
+      "compared": 12,
+      "comparedEqual": 12,
+      "validated": 1,
+      "validatedTrue": 1,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 58
+    },
+    {
+      "instrument": "CB-394 omega_mri_intervention_cb394.js",
+      "archived": "results-cb-394-intervention.json",
+      "compared": 3,
+      "comparedEqual": 3,
+      "validated": 1,
+      "validatedTrue": 1,
+      "uncovered": {
+        "hist": "per-size compatibility histogram of passive selections; its indexing is not stated in the report"
+      },
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 29
+    },
+    {
+      "instrument": "CB-395 omega_mri_economy_cb395.js",
+      "archived": "results-cb-395-economy.json",
+      "compared": 8,
+      "comparedEqual": 8,
+      "validated": 1,
+      "validatedTrue": 1,
+      "uncovered": {
+        "simple": "a listing of the two-term laws in the original's coefficient order; the laws themselves are counted in zero8hist and front"
+      },
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 8
+    },
+    {
+      "instrument": "CB-395 omega_mri_selection_cb395.js",
+      "archived": "results-cb-395-selection.json",
+      "compared": 10,
+      "comparedEqual": 10,
+      "validated": 2,
+      "validatedTrue": 2,
+      "uncovered": {
+        "conjugacy": "the number of phase relations checked (157,464) is a count of the original's own work; the relation itself is checked in CB-400"
+      },
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 8
+    },
+    {
+      "instrument": "CB-397 omega_selection_orbits_cb397.js",
+      "archived": "results-cb-397-orbits.json",
+      "compared": 1,
+      "comparedEqual": 1,
+      "validated": 0,
+      "validatedTrue": 0,
+      "uncovered": {},
+      "silentlyOmitted": [],
+      "failures": [],
+      "error": null,
+      "ms": 1
+    }
+  ],
+  "summary": {
+    "originals": 18,
+    "compared": "167/167",
+    "validated": "24/24",
+    "uncovered": 11,
+    "silentlyOmitted": 0,
+    "result": "PASS"
+  }
+}

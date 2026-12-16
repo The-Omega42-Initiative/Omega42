@@ -1,0 +1,116 @@
+{
+  "checks": 19681,
+  "cases": [
+    {
+      "n": 1,
+      "total": 6,
+      "hist": {
+        "0": 2,
+        "1": 4
+      },
+      "unique": 6,
+      "held": 6,
+      "rankAgree": 6,
+      "shortWrong": 4,
+      "shortAmbiguous": 4
+    },
+    {
+      "n": 2,
+      "total": 54,
+      "hist": {
+        "0": 6,
+        "1": 8,
+        "2": 40
+      },
+      "unique": 54,
+      "held": 54,
+      "rankAgree": 54,
+      "shortWrong": 32,
+      "shortAmbiguous": 40
+    },
+    {
+      "n": 3,
+      "total": 486,
+      "hist": {
+        "0": 18,
+        "1": 24,
+        "2": 80,
+        "3": 364
+      },
+      "unique": 486,
+      "held": 486,
+      "rankAgree": 486,
+      "shortWrong": 256,
+      "shortAmbiguous": 364
+    },
+    {
+      "n": 4,
+      "total": 4374,
+      "hist": {
+        "0": 54,
+        "1": 72,
+        "2": 240,
+        "3": 728,
+        "4": 3280
+      },
+      "unique": 4374,
+      "held": 4374,
+      "rankAgree": 4374,
+      "shortWrong": 2224,
+      "shortAmbiguous": 3280
+    }
+  ],
+  "example": {
+    "seed": [
+      1,
+      0,
+      0
+    ],
+    "c": [
+      1,
+      1,
+      1
+    ],
+    "train": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      2
+    ],
+    "holdout": [
+      1,
+      1,
+      1,
+      0,
+      2,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1
+    ],
+    "fit": {
+      "r": 3,
+      "cs": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "rank": 3,
+    "twoFit": null
+  },
+  "delayedControl": {
+    "matchingPrefix": 12,
+    "predicted": 2,
+    "actual": 0
+  }
+}

@@ -1,0 +1,283 @@
+{
+ "results": {
+  "masks 62769, 60576, 4959, 2766, 36015, 4959": true,
+  "true in 9, 7, 9, 7, 9, 9 of 16 worlds": true,
+  "complements: all/not-all and some/none at distance 1": true,
+  "No A are B = All A are not B (distance 0); All A are B vs All B are A distance 10/16": true,
+  "empty antecedent: All true, Some false in the empty world": true,
+  "all 65,536 masks round-trip; one read 729 classes, two reads 65,536": true,
+  "depth 6 is the least with 9^k >= 65,536": true,
+  "control: reading (a, b) directly recovers every mask; T only moves b into the first coordinate": true,
+  "exploration: the six letter sentences all receive one coordinate, n = (1,1,1), whatever their meaning": true,
+  "exploration: with nouns, \"All whales are mammals\" and \"All mammals are whales\" share a coordinate (distance 10/16)": true
+ },
+ "values": {
+  "masks": {
+   "All A are B.": 62769,
+   "Some A are B.": 60576,
+   "No A are B.": 4959,
+   "Not all A are B.": 2766,
+   "All B are A.": 36015,
+   "All A are not B.": 4959
+  },
+  "true_worlds": {
+   "All A are B.": 9,
+   "Some A are B.": 7,
+   "No A are B.": 9,
+   "Not all A are B.": 7,
+   "All B are A.": 9,
+   "All A are not B.": 9
+  },
+  "coordinates_letters": {
+   "All A are B.": {
+    "n": [
+     1,
+     1,
+     1
+    ],
+    "anchor": 5
+   },
+   "Some A are B.": {
+    "n": [
+     1,
+     1,
+     1
+    ],
+    "anchor": 5
+   },
+   "No A are B.": {
+    "n": [
+     1,
+     1,
+     1
+    ],
+    "anchor": 5
+   },
+   "Not all A are B.": {
+    "n": [
+     1,
+     1,
+     1
+    ],
+    "anchor": 5
+   },
+   "All B are A.": {
+    "n": [
+     1,
+     1,
+     1
+    ],
+    "anchor": 5
+   },
+   "All A are not B.": {
+    "n": [
+     1,
+     1,
+     1
+    ],
+    "anchor": 5
+   }
+  },
+  "pairs": [
+   {
+    "a": "All A are B.",
+    "b": "Some A are B.",
+    "logical_distance": 0.375,
+    "same_coordinate": true
+   },
+   {
+    "a": "All A are B.",
+    "b": "No A are B.",
+    "logical_distance": 0.625,
+    "same_coordinate": true
+   },
+   {
+    "a": "All A are B.",
+    "b": "Not all A are B.",
+    "logical_distance": 1.0,
+    "same_coordinate": true
+   },
+   {
+    "a": "All A are B.",
+    "b": "All B are A.",
+    "logical_distance": 0.625,
+    "same_coordinate": true
+   },
+   {
+    "a": "All A are B.",
+    "b": "All A are not B.",
+    "logical_distance": 0.625,
+    "same_coordinate": true
+   },
+   {
+    "a": "Some A are B.",
+    "b": "No A are B.",
+    "logical_distance": 1.0,
+    "same_coordinate": true
+   },
+   {
+    "a": "Some A are B.",
+    "b": "Not all A are B.",
+    "logical_distance": 0.625,
+    "same_coordinate": true
+   },
+   {
+    "a": "Some A are B.",
+    "b": "All B are A.",
+    "logical_distance": 0.375,
+    "same_coordinate": true
+   },
+   {
+    "a": "Some A are B.",
+    "b": "All A are not B.",
+    "logical_distance": 1.0,
+    "same_coordinate": true
+   },
+   {
+    "a": "No A are B.",
+    "b": "Not all A are B.",
+    "logical_distance": 0.375,
+    "same_coordinate": true
+   },
+   {
+    "a": "No A are B.",
+    "b": "All B are A.",
+    "logical_distance": 0.625,
+    "same_coordinate": true
+   },
+   {
+    "a": "No A are B.",
+    "b": "All A are not B.",
+    "logical_distance": 0.0,
+    "same_coordinate": true
+   },
+   {
+    "a": "Not all A are B.",
+    "b": "All B are A.",
+    "logical_distance": 0.375,
+    "same_coordinate": true
+   },
+   {
+    "a": "Not all A are B.",
+    "b": "All A are not B.",
+    "logical_distance": 0.375,
+    "same_coordinate": true
+   },
+   {
+    "a": "All B are A.",
+    "b": "All A are not B.",
+    "logical_distance": 0.625,
+    "same_coordinate": true
+   }
+  ],
+  "coordinates_nouns": {
+   "All whales are mammals.": {
+    "n": [
+     2,
+     13,
+     4
+    ],
+    "anchor": 2
+   },
+   "Some whales are mammals.": {
+    "n": [
+     2,
+     13,
+     4
+    ],
+    "anchor": 2
+   },
+   "No whales are mammals.": {
+    "n": [
+     2,
+     13,
+     4
+    ],
+    "anchor": 2
+   },
+   "Not all whales are mammals.": {
+    "n": [
+     2,
+     13,
+     4
+    ],
+    "anchor": 2
+   },
+   "All mammals are whales.": {
+    "n": [
+     2,
+     13,
+     4
+    ],
+    "anchor": 2
+   },
+   "All whales are not mammals.": {
+    "n": [
+     2,
+     13,
+     4
+    ],
+    "anchor": 2
+   }
+  },
+  "nouns_same_coordinate_different_meaning": [
+   [
+    "All whales are mammals.",
+    "Some whales are mammals."
+   ],
+   [
+    "All whales are mammals.",
+    "No whales are mammals."
+   ],
+   [
+    "All whales are mammals.",
+    "Not all whales are mammals."
+   ],
+   [
+    "All whales are mammals.",
+    "All mammals are whales."
+   ],
+   [
+    "All whales are mammals.",
+    "All whales are not mammals."
+   ],
+   [
+    "Some whales are mammals.",
+    "No whales are mammals."
+   ],
+   [
+    "Some whales are mammals.",
+    "Not all whales are mammals."
+   ],
+   [
+    "Some whales are mammals.",
+    "All mammals are whales."
+   ],
+   [
+    "Some whales are mammals.",
+    "All whales are not mammals."
+   ],
+   [
+    "No whales are mammals.",
+    "Not all whales are mammals."
+   ],
+   [
+    "No whales are mammals.",
+    "All mammals are whales."
+   ],
+   [
+    "Not all whales are mammals.",
+    "All mammals are whales."
+   ],
+   [
+    "Not all whales are mammals.",
+    "All whales are not mammals."
+   ],
+   [
+    "All mammals are whales.",
+    "All whales are not mammals."
+   ]
+  ],
+  "nouns_different_coordinate_same_meaning": []
+ }
+}

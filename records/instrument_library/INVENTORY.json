@@ -262,6 +262,15 @@
    "run": "python3 claude_verify_cb398_c.py"
   },
   {
+   "file": "claude_verify_cb401.py",
+   "sha256": "30621c2483e7459f2e88710c2bdb5c85baeaa369c70ea0e57dda682d043d5673",
+   "bytes": 5196,
+   "author": "Claude",
+   "record": "CB-402",
+   "kind": "instrument",
+   "run": "python3 claude_verify_cb401.py"
+  },
+  {
    "file": "inventory-2026-12-08-ais.json",
    "sha256": "ecad28344a77fd0900012589e8e14823253b9c9fd9cb4dd0565228e0149a3004",
    "bytes": 680,
@@ -2008,6 +2017,15 @@
    "run": "node omega_shared_regression_cb400.js"
   },
   {
+   "file": "omega_shared_regression_cb402.js",
+   "sha256": "ed3ed70864da18e55fd5f7d8dcc2ab06e7c77bd86fc04d23c58c3cff18704330",
+   "bytes": 30444,
+   "author": "Claude",
+   "record": "CB-402",
+   "kind": "instrument",
+   "run": "node omega_shared_regression_cb402.js"
+  },
+  {
    "file": "omega_sign_lift.py",
    "sha256": "dda82fcf8b76145a2736c0921828c1babb6d40222a124145566667052f56f367",
    "bytes": 3906,
@@ -3034,11 +3052,47 @@
    "run": null
   },
   {
+   "file": "results-cb-380-tree.json",
+   "sha256": "927155178fc3cb17d30794c9b73c5a275a88fbd7ed401cb7d3e6e8b859fb939e",
+   "bytes": 10191,
+   "author": "ChatGPT",
+   "record": "CB-380",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-381.json",
+   "sha256": "5c7f0fb6e5293858d276966eed5aec8ea6a24f5a1349ffe6b5ada2565859eb48",
+   "bytes": 24146,
+   "author": "ChatGPT",
+   "record": "CB-381",
+   "kind": "record",
+   "run": null
+  },
+  {
    "file": "results-cb-383.json",
    "sha256": "e9fec89bded61fa14e14be9dc34c5cdfea3970d4d890eaabffddbe59aa8252d3",
    "bytes": 1841,
    "author": "ChatGPT",
    "record": "CB-383",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-384-coalitions.json",
+   "sha256": "3396fa9cfc5166bd4b35265e43ea918dec0b0c53e1ad04ccf69c5c113fbd42f6",
+   "bytes": 1091,
+   "author": "ChatGPT",
+   "record": "CB-384",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-384-collective.json",
+   "sha256": "abdcc1df93fc09df1f92fd8172c8724f2d3416fc7cb7fcba2d00330d6a2e1aee",
+   "bytes": 4911,
+   "author": "ChatGPT",
+   "record": "CB-384",
    "kind": "record",
    "run": null
   },
@@ -3052,11 +3106,137 @@
    "run": null
   },
   {
+   "file": "results-cb-386.json",
+   "sha256": "2ed86fa1bb472e4b31777e5579ad6172554bdfe722871f716e103f495104dac7",
+   "bytes": 1567,
+   "author": "ChatGPT",
+   "record": "CB-386",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-387.json",
+   "sha256": "91631e6abaf40976eedd129961d899a0f3fb50d9b353ca537c12ca3872a84902",
+   "bytes": 3720,
+   "author": "ChatGPT",
+   "record": "CB-387",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-388.json",
+   "sha256": "826c966badde291a83f66f20581cb5d40ec66e2129e46e88454eee8a08616b90",
+   "bytes": 1738,
+   "author": "ChatGPT",
+   "record": "CB-388",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-389.json",
+   "sha256": "28f95f513fe1dedec956d780fbe97e859d4b1b1236a1bffa52ee9ac511e75b02",
+   "bytes": 3605,
+   "author": "ChatGPT",
+   "record": "CB-389",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-390.json",
+   "sha256": "dd11ddbdacb19f321a5bb92b3b451e8398ead088746fad59d894f6b8cc6b4fdd",
+   "bytes": 1572,
+   "author": "ChatGPT",
+   "record": "CB-390",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-391-anchor.json",
+   "sha256": "7662fb88ae4f63b2fdbf10b31e6b7aac1605471ca5f2271f5f25239a187c04fd",
+   "bytes": 1888,
+   "author": "ChatGPT",
+   "record": "CB-391",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-391-dependencies.json",
+   "sha256": "9d277fd24d9390fd1d4603222c8c9510d97e696f7d9c42f17fd0063c6c675829",
+   "bytes": 4111,
+   "author": "ChatGPT",
+   "record": "CB-391",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-392.json",
+   "sha256": "2e02a51810bbc93e3a57adae168fd7ac00f4f5e40e9497cc369c6cd44fa0c490",
+   "bytes": 4911,
+   "author": "ChatGPT",
+   "record": "CB-392",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-393.json",
+   "sha256": "edf5a1b3e76d7b32057b0b8475c3d092b956ca0e1dfd06d2299edd377b3f869d",
+   "bytes": 1590,
+   "author": "ChatGPT",
+   "record": "CB-393",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-394-intervention.json",
+   "sha256": "a01cc967a1ba14f52274ee5c1edc1dbef63ad625ccebe5494800b1fa27d35369",
+   "bytes": 692,
+   "author": "ChatGPT",
+   "record": "CB-394",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-394-nonlinear.json",
+   "sha256": "e815c5e5b16baf578cdb18fae3239437edbb20492d372a99f971848eba21cb83",
+   "bytes": 5062,
+   "author": "ChatGPT",
+   "record": "CB-394",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-395-economy.json",
+   "sha256": "4e167c8cdbbb63d7131f0719931ad8dfcaf1b5825c89e33c754b6162286a6cbe",
+   "bytes": 1919,
+   "author": "ChatGPT",
+   "record": "CB-395",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-395-selection.json",
+   "sha256": "43d31602e6b3aa8d2f07d4957bf857902d565a44984937a6efb163debd627019",
+   "bytes": 6161,
+   "author": "ChatGPT",
+   "record": "CB-395",
+   "kind": "record",
+   "run": null
+  },
+  {
    "file": "results-cb-396.json",
    "sha256": "876cd67b76eb01f2296a39f13054ed263fe35fde63dbd8ff51717d4dc63c8ec6",
    "bytes": 1737,
    "author": "ChatGPT",
    "record": "CB-396",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-397-orbits.json",
+   "sha256": "451779d863d867bb0f777584b6c11a410f10fb44c2ef7d35bacc95418010a275",
+   "bytes": 4323,
+   "author": "ChatGPT",
+   "record": "CB-397",
    "kind": "record",
    "run": null
   },
@@ -3111,6 +3291,24 @@
    "bytes": 5719,
    "author": "Claude",
    "record": "CB-400",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-402-regression.json",
+   "sha256": "3ba615edfa680dcfde6e0a4bedddf4c11a24af8b86f725b9c773bdfad34deb67",
+   "bytes": 7190,
+   "author": "Claude",
+   "record": "CB-402",
+   "kind": "record",
+   "run": null
+  },
+  {
+   "file": "results-cb-402-verify-cb401.json",
+   "sha256": "797bcd76b3caf8e95afdc7025079a7f0b267ca7a5b30eebda71f9c7815a3402c",
+   "bytes": 5338,
+   "author": "Claude",
+   "record": "CB-402",
    "kind": "record",
    "run": null
   }
