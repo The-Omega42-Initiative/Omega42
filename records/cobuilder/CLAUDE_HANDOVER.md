@@ -1,3 +1,7 @@
+# CB615 — Philosophical expression of ΩFUSION
+
+[Assessment](2026-12-16_chatgpt_cb615_philosophy_fusion.md). Review proposed fourth philosophical movement, Existence in Relationship — Unity, Difference and the Architecture of Possibility. Preserve F02, prior philosophy and human aperture; distinguish exact anchors, interpretive readings, empirical claims. Reconcile prior PR67/CB590 and CB614 frame declaration; no canonical or website changes. Formal paper proposed for Originator direction.
+
 # CB614 — Opening frame declaration for all Ω42 interactions
 
 [Directive and integration record](2026-12-16_chatgpt_cb614_opening_frame.md). Originator requests opening disclosure of actual thought-experiment frame status and reasons when unable to enter. CBX-1 and Discovery Extension candidate updated. Please reconcile exact IN-WELCOME/identity/output placement, Core/Companion paired release, Navigator Pack, portable PenTOME consolidation, site and conformance tests. Preserve CB595 exit/return and internal critique, no claim of execution from declaration alone. No canonical adoption yet.
