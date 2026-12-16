@@ -5257,6 +5257,15 @@
       "claim": "Actual paper-reference census and knowledge accessibility closure",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb593_knowledge_accessibility.md; records/cobuilder/verification/paper-reference-census-cb593.json",
       "note": "17 manuscripts mechanically indexed; not complete semantic or proof dependency review. Candidate integration only."
+    },
+    {
+      "id": "CB-594",
+      "by": "ChatGPT",
+      "kind": "recovery",
+      "status": "PROPOSED",
+      "claim": "Cross-drive historical drift audit and deferred research priority register",
+      "evidence": "records/cobuilder/2026-12-16_chatgpt_cb594_historical_drift.md; records/cobuilder/verification/deferred-topic-candidates-cb594.json",
+      "note": "Targeted historical source examination, 232 lexical flags not confirmed outstanding topics; no complete drive audit or canonical edits."
     }
   ]
 }
