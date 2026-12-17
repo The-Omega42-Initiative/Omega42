@@ -657,6 +657,48 @@
         "note": "CB643/CB655 verified specified component results; full manuscript and CB656 not yet verified."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0025",
+      "title": "PenTOME: The Mathematical Enhancement of Artificial Intelligence",
+      "subtitle": "A mathematical exoskeleton for investigative intelligence, structural discovery, verification and cumulative capability development",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0025.md",
+      "sources": [
+        "CB-163",
+        "CB-524",
+        "CB-585",
+        "CB-593",
+        "CB-619",
+        "CB-625",
+        "CB-642",
+        "CB-643",
+        "CB-649",
+        "CB-651",
+        "CB-653",
+        "CB-654",
+        "CB-655",
+        "CB-656",
+        "CB-657",
+        "CB-658",
+        "CB-659",
+        "CB-660"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization for research drafts and explicit manuscript authoring instruction, 17 December 2026; applicable release checks remain",
+      "category": "artificial-intelligence",
+      "cross_categories": [
+        "methodology",
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Full manuscript review requested in CB660; specified antecedent components independently reviewed, not a manuscript verification."
+      },
+      "peer_review": "Not yet",
+      "revision_note": "Initial formal manuscript: evidence inventory, operational repertoire proposition, 18 capability families, 19 operation audit, matched comparison proposal, speculative future applications. No actual comparative model trial."
     }
   ]
 }
