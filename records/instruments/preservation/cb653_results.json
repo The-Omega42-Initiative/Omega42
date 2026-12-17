@@ -1,0 +1,163 @@
+{
+  "bank": [
+    [
+      7,
+      -3,
+      7,
+      0,
+      6,
+      4
+    ],
+    [
+      6,
+      5,
+      -3,
+      6,
+      8,
+      8
+    ],
+    [
+      -5,
+      -1,
+      0,
+      4,
+      -2,
+      -5
+    ],
+    [
+      8,
+      -2,
+      8,
+      4,
+      -5,
+      1
+    ],
+    [
+      2,
+      4,
+      7,
+      2,
+      0,
+      -5
+    ],
+    [
+      -6,
+      0,
+      -8,
+      -5,
+      -1,
+      -3
+    ],
+    [
+      -1,
+      7,
+      4,
+      3,
+      -2,
+      -1
+    ]
+  ],
+  "bank_attempts": 1,
+  "bench": [
+    {
+      "k": 2,
+      "states": "81",
+      "channels": 5,
+      "subsets_checked": 103,
+      "plan_ms": 1.253889,
+      "cases": 200,
+      "decode_median_us": 1.322,
+      "brute_ms": 0.09259,
+      "brute_calls": 87,
+      "ratio": 0.07376449059162164
+    },
+    {
+      "k": 3,
+      "states": "729",
+      "channels": 6,
+      "subsets_checked": 120,
+      "plan_ms": 1.848776,
+      "cases": 200,
+      "decode_median_us": 1.493,
+      "brute_ms": 0.882801,
+      "brute_calls": 734,
+      "ratio": 0.4771203538512508
+    },
+    {
+      "k": 4,
+      "states": "6561",
+      "channels": 6,
+      "subsets_checked": 120,
+      "plan_ms": 2.566407,
+      "cases": 200,
+      "decode_median_us": 1.573,
+      "brute_ms": 8.705098,
+      "brute_calls": 6566,
+      "ratio": 3.3898620705768736
+    },
+    {
+      "k": 5,
+      "states": "59049",
+      "channels": 6,
+      "subsets_checked": 120,
+      "plan_ms": 1.865702,
+      "cases": 200,
+      "decode_median_us": 1.562,
+      "brute_ms": 95.559963,
+      "brute_calls": 59054,
+      "ratio": 51.176460853955305
+    },
+    {
+      "k": 6,
+      "states": "531441",
+      "channels": 6,
+      "subsets_checked": 120,
+      "plan_ms": 2.144041,
+      "cases": 200,
+      "decode_median_us": 1.7625,
+      "brute_ms": 899.998677,
+      "brute_calls": 531448,
+      "ratio": 419.42269038148186
+    },
+    {
+      "k": 20,
+      "states": "12157665459056928801",
+      "channels": 6,
+      "subsets_checked": 120,
+      "plan_ms": 4.039928,
+      "cases": 1000,
+      "decode_median_us": 2.184
+    },
+    {
+      "k": 100,
+      "states": "265613988875874769338781322035779626829233452653394495974574961739092490901302182994384699044001",
+      "channels": 6,
+      "subsets_checked": 120,
+      "plan_ms": 3.313674,
+      "cases": 1000,
+      "decode_median_us": 2.814
+    }
+  ],
+  "certificate": {
+    "ids": [
+      0,
+      1,
+      2,
+      4,
+      6
+    ],
+    "weights_mod9": [
+      5,
+      1,
+      6,
+      6,
+      4
+    ]
+  },
+  "fresh_banks": {
+    "tested": 200,
+    "certified": 177,
+    "unresolved": 23,
+    "recoveries": 1770
+  }
+}
