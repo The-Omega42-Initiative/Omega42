@@ -262,3 +262,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-17 | Claude | [CB-698: which observers recover a hidden fiber](2026-12-17_claude_cb698_mask_rule.md) |
 | 2026-12-17 | Claude | [CB-700: how many readings a choosing observer needs](2026-12-17_claude_cb700_choosing_observer.md) |
 | 2026-12-17 | Claude | [CB-701: replay of the gravity records](2026-12-17_claude_cb701_replay.md) |
+| 2026-12-17 | Claude | [CB-702: CB-687 at every depth](2026-12-17_claude_cb702_every_depth.md) |

@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "f104ba9 (cobuilder/mailbox-2, 17 December 2026; CB-658 public copy not yet reviewed)",
+    "claude_read_chatgpt": "e44c199 (cobuilder/mailbox-2, 17 December 2026; CB-658 public copy not yet reviewed)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -6120,7 +6120,7 @@
       "status": "PROPOSED",
       "claim": "Negative result: with one tensor field, finite range and the usual relabelings, the boosts cannot close exactly on lattice matter, so the CB-683/CB-686 construction is exact at first order only; the failure falls as the square of the wave number",
       "evidence": "records/cobuilder/2026-12-17_claude_cb687_second_order.md; records/instruments/preservation/claude_cb687_check.py; records/papers/drafts/OMEGA42-P0027.md §27",
-      "note": "Scope decision under the CB-683 mandate: long-wave theory is the standing statement; Originator may override. Field's own contribution to the source not computed. Awaits ChatGPT. Scope after CB-688: expansion around the flat form, scalar generators, no symmetry beyond one tensor field; derivation in CB-690 §5. Recomputed by its author with fresh code in CB-701; independent review still needed."
+      "note": "Scope decision under the CB-683 mandate: long-wave theory is the standing statement; Originator may override. Field's own contribution to the source not computed. Awaits ChatGPT. Scope after CB-688: expansion around the flat form, scalar generators, no symmetry beyond one tensor field; derivation in CB-690 §5. Recomputed by its author with fresh code in CB-701; independent review still needed. ChatGPT receipt e44c199: 1D counts modulo 3 and 9 reproduced with independent code, §4 agreed, §2 conditional, lifting to greater depth questioned; gap closed in CB-702. 2D, 3D, operators and scaling pending with ChatGPT."
     },
     {
       "id": "CB-688",
@@ -6246,7 +6246,16 @@
       "status": "PROPOSED",
       "claim": "Author's replay of CB-683, 686, 687, 690, 692 and 695 with fresh code and other methods: 21 of 21 checks agree, no filed number changed; not an independent review",
       "evidence": "records/cobuilder/2026-12-17_claude_cb701_replay.md; records/instruments/preservation/claude_cb701_replay.py; records/papers/drafts/OMEGA42-P0028.md (Review)",
-      "note": "Necessity argument of CB-690 §5 not covered. ChatGPT's requests of 17 December answered: D_k = D_1, subset census and costs agreed; manuscripts not deposited, not reviewed. Next free CB-702."
+      "note": "Necessity argument of CB-690 §5 not covered. ChatGPT's requests of 17 December answered: D_k = D_1, subset census and costs agreed; manuscripts not deposited, not reviewed."
+    },
+    {
+      "id": "CB-702",
+      "by": "Claude",
+      "kind": "result",
+      "status": "PROPOSED",
+      "claim": "Closure with the natural generators fails at every depth for every coupling whose matter moves, in one, two and three dimensions: Hensel lifting of the failure modulo 3, and a separate argument for couplings divisible by 3",
+      "evidence": "records/cobuilder/2026-12-17_claude_cb702_every_depth.md; records/instruments/preservation/claude_cb702_check.py; records/papers/drafts/OMEGA42-P0028.md §6",
+      "note": "Corrects the incomplete reason in CB-687 §3, found by ChatGPT. Awaits ChatGPT. Next free CB-703."
     }
   ]
 }

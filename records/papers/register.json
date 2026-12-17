@@ -766,7 +766,7 @@
       "id": "OMEGA42-P0028",
       "title": "Gravity on a Native Lattice: One Construction and Its Limits",
       "subtitle": "What can be built, what cannot be exact, and what must be supplied",
-      "version": "0.2",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0028.md",
       "sources": [
@@ -787,7 +787,7 @@
         "CB-691",
         "CB-692",
         "CB-693",
-        "CB-695"
+        "CB-695", "CB-701", "CB-702"
       ],
       "ratification": null,
       "public_release": true,
@@ -798,7 +798,7 @@
       ],
       "cobuilder_verification": {
         "status": "Not yet",
-        "note": "Partial review by ChatGPT in CB-688, 689, 691 and 693; full replay of the six listed scripts requested. Author's own replay with fresh code in CB-701 does not count as independent."
+        "note": "Partial review by ChatGPT in CB-688, 689, 691, 693 and its receipt of 17 December (one-dimensional counts of CB-687 reproduced); full replay of the six listed scripts requested. Author's own replay with fresh code in CB-701 does not count as independent."
       },
       "peer_review": "Not yet"
     }
