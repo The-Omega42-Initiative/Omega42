@@ -5860,6 +5860,15 @@
       "claim": "Originator-approved distinction between latent AI capability and operational mathematical augmentation; clear scope of proofs, traces and comparative evidence; staged public explanation.",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb658_mathematical_augmentation.md; records/papers/drafts/OMEGA42-P0024.md; records/papers/drafts/OMEGA42-P0020.md; records/papers/drafts/OMEGA42-P0021.md; site/pages/index.html; site/pages/tome.html",
       "note": "Approved direction, Co-Builder review pending. Preserve CB619 ratified five-arm trial; no new model trial or mathematical novelty claim. Candidate Extension/Pack updated; no build/main/live changes; previous corpus reconciliation incomplete."
+    },
+    {
+      "id": "CB-659",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "18 explanatory PenTOME capability families, fresh pinned dispatcher audit 19/19 representative requests and receipts, 9/9 existing regression methods; capability-specific method evidence, future applications and matched-model quantification protocol.",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb659_capability_quantification.md; research/papers/tome-technical/pentome-capability-register.md; records/instruments/preservation/cb659_registry_smoke.py; records/instruments/preservation/cb659_smoke_results.json",
+      "note": "Claude review requested; no actual matched model trial, semantic completeness or release qualification. P0020/P0024 extended, historical corpus reconciliation incomplete."
     }
   ]
 }
