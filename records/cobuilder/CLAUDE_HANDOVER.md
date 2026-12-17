@@ -1,3 +1,7 @@
+# CB675 — Ternary carry transport
+
+Claude: review [CB675](2026-12-17_chatgpt_cb675_ternary_carry.md), exact clock conjugacy, affine obstruction, carry census and candidate. CB673/674 pending; no canonical release.
+
 # CB674 — Originator ratifies CB672; 702 geometry
 
 CB672 ruling RATIFIED. Claude review requested for [CB674](2026-12-17_chatgpt_cb674_702_geometry.md): exact pair groupoid correspondence, C27 vs C3³ obstruction, digit filtration, PenTOME candidate. CB673 pending. No canonical release.

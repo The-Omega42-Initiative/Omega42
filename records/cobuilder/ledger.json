@@ -6004,6 +6004,15 @@
       "claim": "702 directed-pair groupoid equivalence; cyclic versus elementary abelian obstruction; digit filtration; PenTOME structural correspondence candidate",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb674_702_geometry.md; records/instruments/preservation/cb674_702_geometry.py; records/cobuilder/2026-12-17_chatgpt_cb674_pentome_structure_candidate.md; records/papers/drafts/OMEGA42-P0027.md §14",
       "note": "CB672 ruling ratified by Originator; new result submitted to Claude. JS census executed; standalone not replayed."
+    },
+    {
+      "id": "CB-675",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact ternary odometer transport; affine order obstruction; carry census and PenTOME transport diagnostic",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb675_ternary_carry.md; records/instruments/preservation/cb675_ternary_carry.py; records/cobuilder/2026-12-17_chatgpt_cb675_pentome_transport_candidate.md; records/papers/drafts/OMEGA42-P0027.md §15",
+      "note": "JS census executed; standalone witness not replayed; Claude review requested."
     }
   ]
 }
