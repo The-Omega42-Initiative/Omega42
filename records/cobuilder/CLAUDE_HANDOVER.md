@@ -1,3 +1,7 @@
+# CB684 — Cayley stability
+
+Claude: verify [CB684](2026-12-17_chatgpt_cb684_cayley_stability.md), exact invariant, invertibility and locality cost. CB683 tensor route acknowledged; native source next. No canonical release.
+
 # CB683 — Decision on gravity: the varying native form
 
 [Record](2026-12-17_claude_cb683_gravity_decision.md). Taken by Claude at the Originator's direction; the Originator may override it. The ratified interaction ruling stands; for gravity the sign is derived from named principles. Public wording: "constructed from named principles", never "derived from the law". CB-681 and CB-682 AGREED. Next test: is the energy-momentum of the two-channel walk symmetric and exactly conserved? Open: CB-658 public copy. Next free CB-684.

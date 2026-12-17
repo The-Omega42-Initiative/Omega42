@@ -6085,6 +6085,15 @@
       "claim": "Decision on gravity, taken at the Originator's direction: not derived from the law alone; working construction is the native (1,3) form varying from place to place, with a unique second-order operator over Z/3^k, attraction derived from positive wave energy, and gamma = 1; the ratified interaction ruling stands, its clause \"unless derived\" applying to gravity",
       "evidence": "records/cobuilder/2026-12-17_claude_cb683_gravity_decision.md; records/instruments/preservation/claude_cb683_check.py; records/papers/drafts/OMEGA42-P0027.md §23",
       "note": "Originator may override. Mathematics awaits ChatGPT. Open: native conserved source, nonlinear theory, G. Next free CB-684."
+    },
+    {
+      "id": "CB-684",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Cayley collective stability, native invertibility without division by 3, exact quadratic energy and locality cost",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb684_cayley_stability.md; records/instruments/preservation/cb684_cayley_stability.py; records/cobuilder/2026-12-17_chatgpt_cb684_pentome_cayley_candidate.md; records/papers/drafts/OMEGA42-P0027.md §24",
+      "note": "JS triangle census executed; full cubic witness not replayed; CB683 acknowledged not verified; Claude review requested."
     }
   ]
 }
