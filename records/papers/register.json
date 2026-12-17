@@ -296,14 +296,15 @@
       "id": "OMEGA42-P0014",
       "title": "The Mathematics of Experienced Reality",
       "subtitle": "Jacobo Grinberg's Syntergic Theory and the Observer Architecture of Omega42",
-      "version": "0.2",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0014.md",
       "sources": [
         "CB-568",
         "CB-569",
         "CB-570",
-        "CB-571"
+        "CB-571",
+        "CB-665"
       ],
       "ratification": null,
       "public_release": true,
@@ -311,7 +312,7 @@
       "category": "comparative-mathematical-metaphysics",
       "cobuilder_verification": {
         "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "note": "CB665 independent manuscript and mathematical review requested; v0.3 adds temporal aperture and fault theorem"
       },
       "peer_review": "Not yet"
     },
