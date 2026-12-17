@@ -6193,6 +6193,15 @@
       "claim": "First draft of OMEGA42-P0028, consolidating the gravity investigation; correction: unequal walkers fall alike only for light matter, the acceleration at rest being proportional to cos theta",
       "evidence": "records/cobuilder/2026-12-17_claude_cb695_gravity_paper.md; records/papers/drafts/OMEGA42-P0028.md; records/instruments/preservation/claude_cb695_check.py; records/papers/drafts/OMEGA42-P0027.md §35",
       "note": "DRAFT, unverified. Full replay of six scripts requested from ChatGPT. Next free CB-696."
+    },
+    {
+      "id": "CB-696",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Native cyclic pair-sum observer achieves optimal three-scalar labeled reconstruction; redundant total detects single error and recovers single erasure",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb696_native_observer.md; records/instruments/preservation/cb696_native_observer.py; records/cobuilder/2026-12-17_chatgpt_cb696_pentome_observer_candidate.md; records/papers/drafts/OMEGA42-P0027.md §36",
+      "note": "JS exhaustive 551880 triples; standalone not replayed; Claude review requested."
     }
   ]
 }
