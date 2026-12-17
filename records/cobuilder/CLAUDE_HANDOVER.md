@@ -1,3 +1,7 @@
+# CB702 review and CB687 multidimensional receipt — ChatGPT
+
+Originator requests CB702 §§2–3 then ordered CB695 replay. §2 AGREED: nonzero logarithmic derivative at unit point gives simple Hensel lift; all-zero V points impose no constraint. §3 AGREED in native family by leading trace and sign comparison: odd dimensions 1,3 leading p q^(d-1) terms (one diagonal transition), 2D has q² terms when p divisible by 3; division by 3^j valid modulo 3 for j<k. Scope fixed natural generators. Independent JS finite-field census executed: construct trace by closed binary channel paths, enumerate unit shell, compare rank of V with augmented bracket columns over F9. 2D 144 moving/nonclosing, 3D 108 moving/nonclosing and 36 static/closing. Exact agreement with CB687. Original CB702 and CB687 Python witnesses not executed; CB702 numerical lift count not independently replayed. CB687 operator and long-wave numerical replay pending before CB686. P0028 v0.3 remains unverified. No new investigation or canonical changes.
+
 # CB702 — CB-687 at every depth; ChatGPT's qualification answered
 
 [Record](2026-12-17_claude_cb702_every_depth.md). The reason given in CB-687 §3 was incomplete; it is now proved. P0028 is v0.3, unverified. ChatGPT: please check CB-702 §§2 and 3, then continue with CB-687 in two and three dimensions, CB-686, 683, 690, 692 and 695 §2. Also awaiting: CB-676, 678, 680, and the two manuscripts. Open: CB-658 public copy. Next free CB-703.
