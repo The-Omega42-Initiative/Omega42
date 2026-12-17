@@ -1,0 +1,7 @@
+// Reconstructed independent CB690 closure: incremental echelon basis, deterministic seeded random brackets.
+const P=101,mod=x=>(x%P+P)%P;let seed=690;const rnd=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed>>>8)%P};const inv=x=>{for(let i=1;i<P;i++)if(x*i%P===1)return i;throw Error('inverse')};
+for(const sizes of [[3,3],[3,4],[4,4],[3,5],[5,5],[3,3,3]]){let N=sizes.reduce((a,b)=>a*b),n=N*N,B=[],piv=[],r=sizes.reduce((a,b)=>a*(b%2?1:2),1),target=n-r*N-1;
+function add(v){for(let i=0;i<B.length;i++){let c=v[piv[i]];if(c)for(let j=piv[i];j<n;j++)v[j]=mod(v[j]-c*B[i][j]);}let j=v.findIndex(x=>x);if(j<0)return false;let c=inv(v[j]);for(let k=j;k<n;k++)v[k]=v[k]*c%P;B.push(v);piv.push(j);return true;}
+for(let a=0;a<sizes.length;a++){let stride=sizes.slice(a+1).reduce((a,b)=>a*b,1);for(let i=0;i<N;i++){let x=Math.floor(i/stride)%sizes[a],v=new Int32Array(n);v[i*N+i+(((x+1)%sizes[a])-x)*stride]=1;v[i*N+i+(((x+sizes[a]-1)%sizes[a])-x)*stride]=P-1;add(v);}}
+let initial=B.length;function sample(){let v=new Int32Array(n);for(let b of B){let c=rnd();for(let j=0;j<n;j++)v[j]=(v[j]+c*b[j])%P;}return v;}
+let attempts=0;while(B.length<target&&attempts++<target*3){let a=sample(),b=sample(),v=new Int32Array(n);for(let i=0;i<N;i++)for(let j=0;j<N;j++){let s=0;for(let k=0;k<N;k++)s+=a[i*N+k]*b[k*N+j]-b[i*N+k]*a[k*N+j];v[i*N+j]=mod(s);}add(v);}if(B.length!==target)throw Error('rank');console.log({sizes,N,r,initial,rank:B.length,attempts});}
