@@ -605,6 +605,44 @@
         "note": "Witnesses replayed and key results checked independently by Claude (CB-643)"
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0024",
+      "title": "The Mathematics of Investigative Intelligence",
+      "subtitle": "Structural understanding, adaptive inquiry, intellectual economy and collective mathematical discernment",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0024.md",
+      "sources": [
+        "CB-389",
+        "CB-390",
+        "CB-466",
+        "CB-583",
+        "CB-584",
+        "CB-585",
+        "CB-640",
+        "CB-642",
+        "CB-643",
+        "CB-644",
+        "CB-645",
+        "CB-646",
+        "CB-647",
+        "CB-648"
+      ],
+      "ratification": "Originator approved manuscript authoring on 17 December 2026; manuscript verification and subsequent ratification distinct.",
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization and explicit Originator authoring instruction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "artificial-intelligence"
+      ],
+      "revision_note": "Initial synthesis. CB642 and CB644 independently reproduced by Claude CB643; CB645–648 and full manuscript await independent review. General all-error exact adaptive optimum remains open.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Independent manuscript review requested; antecedent verification is not manuscript verification."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }
