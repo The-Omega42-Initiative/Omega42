@@ -1,0 +1,77 @@
+{
+  "cohort": {
+    "1,0,0,0": {
+      "group_certified": 89,
+      "symbol_certified": 8,
+      "rescued": 81,
+      "selected_hist": {
+        "6": 31,
+        "5": 47,
+        "4": 9,
+        "7": 2
+      },
+      "tests": 1780,
+      "symbol_threshold": 7
+    },
+    "1,0,0,1": {
+      "group_certified": 32,
+      "symbol_certified": 0,
+      "rescued": 32,
+      "selected_hist": {
+        "8": 19,
+        "9": 7,
+        "10": 4,
+        "7": 2
+      },
+      "tests": 640,
+      "symbol_threshold": 8
+    },
+    "1,0,1,0": {
+      "group_certified": 0,
+      "symbol_certified": 0,
+      "rescued": 0,
+      "selected_hist": {},
+      "tests": 0,
+      "symbol_threshold": 9
+    },
+    "1,1,0,0": {
+      "group_certified": 8,
+      "symbol_certified": 0,
+      "rescued": 8,
+      "selected_hist": {
+        "9": 2,
+        "8": 4,
+        "10": 2
+      },
+      "tests": 160,
+      "symbol_threshold": 9
+    }
+  },
+  "raw_vote_correct": 0,
+  "provenance_correct": 6480,
+  "replication_cases": 6480,
+  "minimal_channels": 3,
+  "minimal_ties": 7,
+  "depth_control": [
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ]
+  ]
+}
