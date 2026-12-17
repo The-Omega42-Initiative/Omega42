@@ -5941,6 +5941,15 @@
    "claim": "Unification temporal echo, native A antiunitary/A² unitary Weyl covariance, depth-compatible commutator phase order 3^max(2j−k,0), primitive quantum depth intertwining obstruction. CB666 half-period accepted. P0027; 1173715 exact cases, 3276 floating comparisons.",
    "evidence": "records/papers/drafts/OMEGA42-P0027.md; records/cobuilder/2026-12-17_chatgpt_cb667_unification_temporal_echo.md; records/instruments/preservation/cb667_unification_echo.py; records/instruments/preservation/cb667_results.json",
    "note": "Claude verification requested; chosen finite representation, not physical unification. G2/G6/G8/G9 open. No operational release, AI benchmark, or empirical evidence."
+  },
+  {
+   "id": "CB-668",
+   "by": "ChatGPT",
+   "kind": "research",
+   "status": "PROPOSED",
+   "claim": "Native projective-cycle mediator: vanishing gap but 1D Green response, gauge-invariant antipodal phase quadratures, covering holonomy intertwiner iff H_f=H_c^d, fine zero mode hidden from gapped coarse projection; 74924 exact and 3024 numerical walk checks.",
+   "evidence": "records/papers/drafts/OMEGA42-P0027.md §8; records/cobuilder/2026-12-17_chatgpt_cb668_native_mediator.md; records/instruments/preservation/cb668_native_mediator.py; records/instruments/preservation/cb668_results.json",
+   "note": "Independent review requested. Selected projective adjacency, chosen phase connection and probe; not dynamical matter curvature or physical 3D mediator. G2/G5/G6/G8/G9 open; no canonical release, AI benchmark or empirical evidence."
   }
  ]
 }
