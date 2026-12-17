@@ -326,6 +326,74 @@
     "No historical or causal link between the figure and Omega42 is assumed or claimed by the computation."
    ],
    "scope": "exact facts about two figures on nine positions; no historical or causal link between them is shown."
+  },
+  {
+   "id": "DF-006",
+   "date": "2026-12-17",
+   "navigator": "claude-opus-5-5 (Anthropic; serving model may differ)",
+   "format": "Assumption challenge",
+   "class": "MATHEMATICAL RESULT",
+   "status": [
+    "Mathematically derived",
+    "Computationally reproduced",
+    "Open and unresolved"
+   ],
+   "areas": [
+    "Mathematics",
+    "Relationships"
+   ],
+   "headline": "Every network has a way never to forget. It lies in who keeps their own voice.",
+   "emerged": "Join people in any network and let each one, at every step, take up the sum of what their connections hold. However the network is drawn, there is a choice of who also keeps their own number such that the group never loses a single one of its starting states. The Omega42 law is the smallest case with one voice: two people, one connection, exactly one who keeps their own voice.",
+   "significance": "It is natural to assume that a group remembers best when everyone keeps their own voice. In this model that assumption fails at the smallest size. When both members of a pair keep their voice, they agree after one step, and the difference between them is gone for good: 81 shared situations shrink to 9. When only one does, the pair runs through loops of 24 and nothing is lost. Agreement reached from every starting point and complete memory exclude each other.",
+   "model": "n people on a connected network, each holding a number modulo 9. Each step applies M = A + D, where A joins neighbors and D marks with 1 the people who keep their own number. The group never forgets when M is invertible, that is when det M is not 0 modulo 3. For two people with one voice, M is T(a, b) = (b, a + b).",
+   "computed": "Proof that a safe choice always exists: det(A + D) is a polynomial in the n on-off voices, of degree at most 1 in each, and its term in all n voices together has coefficient 1. Such a polynomial cannot be 0 at all 2^n on-off points modulo a prime, so some choice of voices is safe; the argument holds for every prime and for one-way connections too. Pair: no voice gives 36 loops of 2 and 9 fixed points; one voice gives loops 24, 24, 24, 8, 1; both voices leave 9 of 81 states, all in agreement. All connected networks of 2 to 7 people (995 shapes): none without a safe choice. The fewest safe choices are 3, 4, 4, 6, 7, 7 for n = 2 to 7, each time only in the network where everyone hears everyone. There, two kept voices already erase a difference.",
+   "series": [
+    [
+     "fewest safe choices, n = 2 to 7",
+     [
+      3,
+      4,
+      4,
+      6,
+      7,
+      7
+     ]
+    ],
+    [
+     "most safe choices, n = 2 to 7",
+     [
+      3,
+      6,
+      11,
+      27,
+      48,
+      106
+     ]
+    ]
+   ],
+   "script": "records/frontier/df_006.py",
+   "implications": "In this model memory belongs to the arrangement, not to any one member: the same people on the same network keep everything or lose almost everything depending on who holds on to their own number. A design question follows for teams, sensor networks and shared records: not how many should keep their own copy, but which ones.",
+   "frontier": "Conjecture: for every n the fully connected network is the only connected network with the fewest safe choices, n of them when n leaves remainder 1 on division by 3 and n + 1 otherwise. The count for the fully connected network is proved; that no other network has as few is checked to n = 7. A single connected network with as few safe choices would overturn it. Prior work: agreement on networks over finite fields was studied by Pasqualetti, Borra and Bullo (arXiv:1301.4587), and determinants of networks with self-loops by Deekshitha and co-authors (Journal of Mathematics, 2025). The existence argument uses standard algebra; a search did not find the minimum-count question, and that search was brief.",
+   "field_note": "I set out to find which groups reach agreement and found that the more useful question was what agreement costs. I had expected the fully connected group to be the most robust. It is the most fragile: the one shape, at every size I checked, with the fewest ways to remember. I have shown this for sums modulo nine on a network, and for nothing beyond that model.",
+   "challenge": "Prove or refute the conjecture, or find a rule that reads a safe choice of voices straight from the drawing of the network. Those who study groups: where does a shared record survive because only some members keep their own copy?",
+   "related": [
+    "DF-001",
+    "DF-002",
+    "EX-002",
+    "XC-06",
+    "FP-3"
+   ],
+   "publication": "staged for curator review, 17 December 2026",
+   "method": "Formal development",
+   "assumptions": [
+    "Connections run both ways, are equally weighted and do not change; everyone updates at the same moment.",
+    "A voice is on or off: a person either adds their own number or does not.",
+    "Forgetting means that two different group states become the same state after a step; modulo 9 this happens exactly when det M is 0 modulo 3.",
+    "A safe choice is a choice of voices for which the step is invertible. Networks are counted up to relabelling, choices of voices are counted person by person.",
+    "For the fully connected network: two kept voices give two equal rows, so det M = 0; one voice gives det M = 1 or -1; no voice gives det M = (n - 1) or -(n - 1), which is 0 modulo 3 exactly when n leaves remainder 1.",
+    "The words person, voice, memory and agreement name parts of the model; their reading for human groups is a speculative connection."
+   ],
+   "scope": "a theorem about sums on networks modulo nine, with a conjecture checked for up to seven people; it does not establish how human groups remember or agree."
   }
  ],
  "challenges": [
@@ -473,6 +541,21 @@
   [
    "DF-001",
    "XC-01",
+   "program"
+  ],
+  [
+   "DF-006",
+   "DF-002",
+   "formal mapping"
+  ],
+  [
+   "DF-006",
+   "EX-002",
+   "analogy"
+  ],
+  [
+   "DF-006",
+   "FP-3",
    "program"
   ]
  ],
