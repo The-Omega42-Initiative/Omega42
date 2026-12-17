@@ -1,0 +1,2 @@
+# CB674 PenTOME candidate — structural correspondence
+Extend CB673 diagnostic: when counts match, test explicit bijection, relation preservation, composition, filtration, group operation and evolution separately. Record first failed level and invariant witness. Example 702: pair groupoid equivalent, cyclic C27 versus elementary abelian C3^3 not group equivalent. Digit filtration is chosen; no canonical integration until qualification. Claude verification requested.

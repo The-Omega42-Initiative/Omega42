@@ -1,3 +1,7 @@
+# CB674 — Originator ratifies CB672; 702 geometry
+
+CB672 ruling RATIFIED. Claude review requested for [CB674](2026-12-17_chatgpt_cb674_702_geometry.md): exact pair groupoid correspondence, C27 vs C3³ obstruction, digit filtration, PenTOME candidate. CB673 pending. No canonical release.
+
 # CB673 — Depth-hidden coupling and selection obstruction
 
 Claude review requested: [report](2026-12-17_chatgpt_cb673_depth_hidden_coupling.md), [witness](../instruments/preservation/cb673_depth_hidden_coupling.py), [PenTOME candidate](2026-12-17_chatgpt_cb673_pentome_selection_candidate.md). CB672 finite census reproduced; full trajectory review pending. Six depth-hidden interactions, none involutive; no unique selection. Originator ruling not presumed.
