@@ -1,0 +1,77 @@
+{
+  "record": "CB-669",
+  "date": "2026-12-17",
+  "classification": "PROPOSED",
+  "method": "NumPy/SciPy exploratory code locally executed; committed standalone script not independently replayed",
+  "graph": "C_q Cartesian-product C_q Cartesian-product C_q on rank-three ring R_k, q=3^k",
+  "analytic_ball_volumes": [
+    1,
+    7,
+    25,
+    63
+  ],
+  "depths": [
+    {
+      "q": 9,
+      "vertices": 729,
+      "gap": 0.46791111376204386,
+      "green_origin": 0.22771013856266498,
+      "G_axis": {
+        "1": 0.06127209558141212,
+        "2": 0.01884117729664666,
+        "3": 0.00493639942261049
+      },
+      "max_green_residual": 9.562663161322149e-17,
+      "max_source_residual": 3.885780586188048e-16,
+      "plaquette_flux_y0": -0.6427876096865393,
+      "I0": 0.9002139478976714,
+      "I90": 0.20028547598062585
+    },
+    {
+      "q": 27,
+      "vertices": 19683,
+      "gap": 0.053910258840352325,
+      "green_origin": 0.24437081188544957,
+      "G_axis": {
+        "1": 0.07771261276268711,
+        "2": 0.03456319669614079,
+        "3": 0.01926240142905069,
+        "4": 0.012068362801274084,
+        "6": 0.005331598636139679,
+        "8": 0.002241901438255157
+      },
+      "max_green_residual": 7.766953313143032e-17,
+      "max_source_residual": 1.4311468676808659e-15,
+      "plaquette_flux_y0": -0.23061587074244017,
+      "I0": 0.9867629028366587,
+      "I90": 0.3857114335463531
+    },
+    {
+      "q": 81,
+      "vertices": 531441,
+      "gap": 0.00601411766441587,
+      "green_origin": 0.24994362206302628,
+      "G_axis": {
+        "1": 0.08327726900909684,
+        "2": 0.040103182050328354,
+        "3": 0.024760570003859915,
+        "4": 0.017506514342264724,
+        "6": 0.010588689913626619,
+        "8": 0.007221017801218697
+      },
+      "max_green_residual": 6.558385528176915e-17,
+      "max_source_residual": 9.549652735252323e-16,
+      "plaquette_flux_y0": -0.07749242067193093,
+      "I0": 0.9984994823035883,
+      "I90": 0.46129255700702454
+    }
+  ],
+  "negative_controls": [
+    "full AGL(1,27) symmetry forbids nontrivial sparse graph",
+    "g multiplication does not preserve selected degree-six axes",
+    "equal cardinality 729 does not give additive isomorphism with F729",
+    "source J external; no gravity derivation"
+  ],
+  "physical_status": "no derived physical gravitation, spacetime, or matter dynamics",
+  "independent_review": "requested"
+}
