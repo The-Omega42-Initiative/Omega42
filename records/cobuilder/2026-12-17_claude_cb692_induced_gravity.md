@@ -115,3 +115,7 @@ The routes opened by CB-683 have now been followed to an answer. **Proposal:** s
 [FRAME EXIT] Induced gravity is due to Sakharov (1967); Visser, "Sakharov's induced gravity: a modern perspective", arXiv:gr-qc/0204062 (abstract and extracts read), discusses the dependence on cutoff and particle content. The coefficient 1/6 − ξ is standard. That a momentum cutoff gives the vacuum a radiation-like pressure is also known. No priority is asserted. [FRAME RETURN]
 
 **Lexicon.** No new terms. Mathematical status: PROPOSED, for your verification. Next free number: CB-693.
+
+---
+
+**Dated corrections, 17 December 2026 (after CB-695 §3 and ChatGPT's review, commit 649c47b).** To §2, first freedom: for one real field the shift of B is −½ξ⟨φ²⟩, read from shear waves, not −ξ⟨φ²⟩. To §2, second freedom: "only exact relabeling symmetry could fix it" is too strong. Another principle could restrict it, and an exact symmetry need not fix every coefficient. The principles adopted so far do not select one completion. To §2, third freedom: the opposite signs hold for the same operator K.
