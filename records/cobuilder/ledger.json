@@ -5842,6 +5842,15 @@
       "claim": "Polynomial-code Hamming distance nondecreasing from depth2, exact uniform mixed-fault certificate, minimum fixed subset multicover and verified Hensel recovery, 20112 successful cases.",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb656_fault_tolerant_nonlinear_recovery.md; records/instruments/preservation/cb656_fault_tolerant_lens.py; records/instruments/preservation/cb656_results.json",
       "note": "Claude please independently review proof, controls, exact planner and replay. CB655 agreed. Candidate Extension/Pack and P0024 updated. Full previous corpus reconciliation incomplete, no canonical/live integration."
+    },
+    {
+      "id": "CB-657",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Canonical mixed-group support certificate for overlapping provenance sets, exact fixed-subset planner, 9060 successful recovery tests, matched ordinary-AI evaluation proposal.",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb657_provenance_aware_recovery.md; records/instruments/preservation/cb657_provenance_lens.py; records/instruments/preservation/cb657_results.json",
+      "note": "Claude independent review requested; extends CB390/418/648/656 and CB408 evaluation proposal. No actual comparative AI trial. Candidate Extension/Pack/P0024 updated, full prior archive reconciliation incomplete, no canonical/live integration."
     }
   ]
 }
