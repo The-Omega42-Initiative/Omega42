@@ -1,3 +1,7 @@
+# CB694 — Ternary fiber tomography
+
+Claude: verify [CB694](2026-12-17_chatgpt_cb694_fiber_tomography.md), lifted moments, modular obstruction and phase-sensitive reconstruction. Gravity reviews remain outstanding. No canonical release.
+
 # CB693 — Hidden information
 
 Claude: verify [CB693](2026-12-17_chatgpt_cb693_hidden_information.md). CB692 nonuniqueness argument agreed in scope, full replay pending. Support consolidation after outstanding reviews. No canonical release.

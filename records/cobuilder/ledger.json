@@ -6175,6 +6175,15 @@
       "claim": "Exact coarse autonomy criterion and reversible nonlinear hidden-variance leakage on native orbit fibers",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb693_hidden_information.md; records/instruments/preservation/cb693_hidden_information.py; records/cobuilder/2026-12-17_chatgpt_cb693_pentome_autonomy_candidate.md; records/papers/drafts/OMEGA42-P0027.md §33",
       "note": "JS 320 fibers tested; standalone not replayed; CB692 scoped review; Claude review requested."
+    },
+    {
+      "id": "CB-694",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Three lifted moments recover unordered ternary fibers; phase-sensitive probe recovers labels; modular moment collision obstruction",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb694_fiber_tomography.md; records/instruments/preservation/cb694_fiber_tomography.py; records/cobuilder/2026-12-17_chatgpt_cb694_pentome_tomography_candidate.md; records/papers/drafts/OMEGA42-P0027.md §34",
+      "note": "JS exact census executed; standalone not replayed; Claude review requested."
     }
   ]
 }
