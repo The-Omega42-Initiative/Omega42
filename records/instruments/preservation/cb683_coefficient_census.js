@@ -1,0 +1,2 @@
+// CB683 coefficient census, exact arithmetic.
+for(const m of [3,9,27]){let gauge=0,action=0;for(let a=0;a<m;a++)for(let b=0;b<m;b++)for(let c=0;c<m;c++)for(let d=0;d<m;d++)for(let e=0;e<m;e++){if((a+b)%m||(b+c)%m||(d+e)%m)continue;gauge++;if(c===d)action++;}console.log({m,total:m**5,gauge,action});}
