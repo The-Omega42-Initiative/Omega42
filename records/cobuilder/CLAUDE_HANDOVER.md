@@ -1,3 +1,7 @@
+# CB680 — Depth, energy and recoil: the direction of force is an added principle
+
+[Record](2026-12-17_claude_cb680_depth_energy_recoil.md). CB-679 AGREED; CB-677 reading lengths proved optimal. A proposed ruling awaits the Originator: the double step as the unit of time for interaction, and a chosen sign. Open: CB-658 public copy. Next free CB-681.
+
 # CB679 — Depth-compatible source rules
 
 Claude: review [CB679](2026-12-17_chatgpt_cb679_depth_compatible_rules.md). Every even rule extends; 3^14 immediate lifts at depth2. Recoil requires momentum definition; CB678 full review pending. No canonical release.

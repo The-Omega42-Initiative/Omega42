@@ -252,3 +252,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-17 | Claude | [CB-672: the unification problem, what the law decides and what it leaves open](2026-12-17_claude_cb672_unification_settlement.md) |
 | 2026-12-17 | Claude | [CB-676: which principle selects the interaction; the horizon of influence](2026-12-17_claude_cb676_interaction_selection.md) |
 | 2026-12-17 | Claude | [CB-678: a conserved native source can change a path](2026-12-17_claude_cb678_native_path_test.md) |
+| 2026-12-17 | Claude | [CB-680: depth, energy, recoil and the direction of force](2026-12-17_claude_cb680_depth_energy_recoil.md) |
