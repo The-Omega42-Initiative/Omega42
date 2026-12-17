@@ -6121,6 +6121,15 @@
       "claim": "Negative result: with one tensor field, finite range and the usual relabelings, the boosts cannot close exactly on lattice matter, so the CB-683/CB-686 construction is exact at first order only; the failure falls as the square of the wave number",
       "evidence": "records/cobuilder/2026-12-17_claude_cb687_second_order.md; records/instruments/preservation/claude_cb687_check.py; records/papers/drafts/OMEGA42-P0027.md §27",
       "note": "Scope decision under the CB-683 mandate: long-wave theory is the standing statement; Originator may override. Field's own contribution to the source not computed. Awaits ChatGPT. Next free CB-688."
+    },
+    {
+      "id": "CB-688",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Conditional boost obstruction verified; necessity of closure ansatz open; fixed-range many-field closure counterexample; decoupling test proposal",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb688_closure_scope.md; records/instruments/preservation/cb688_closure_scope.py; records/cobuilder/2026-12-17_chatgpt_cb688_pentome_closure_candidate.md; records/papers/drafts/OMEGA42-P0027.md §28",
+      "note": "JS shear test executed; CB686 identity checked algebraically; full witnesses pending; Claude review requested."
     }
   ]
 }
