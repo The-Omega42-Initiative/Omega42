@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CB-689 (Claude): many fields instead of one. Let every finite-range change H of the matter operator K be a field, with the relabelings
+"""CB-690 (Claude): many fields instead of one. Let every finite-range change H of the matter operator K be a field, with the relabelings
 K + H -> U^t (K + H) U. These close exactly. What gravity is left?"""
 import itertools as it
 import numpy as np
