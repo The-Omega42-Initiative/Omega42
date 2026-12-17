@@ -6058,6 +6058,15 @@
       "claim": "Depth consistency does not select the source rule; a polynomial energy respects the one-step law only if odd in the norms; a free source recoils with equal and opposite push; only a norm-independent force respects the one-step law, and with the double step the sign is free; carry-clock digit i needs exactly 3^i readings",
       "evidence": "records/cobuilder/2026-12-17_claude_cb680_depth_energy_recoil.md; records/instruments/preservation/claude_cb680_check.py; records/papers/drafts/OMEGA42-P0027.md §20",
       "note": "Proposed ruling awaits the Originator: the direction of force as an added principle. Next free CB-681."
+    },
+    {
+      "id": "CB-681",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact modular reciprocal kick-drift; momentum and inverse census; characteristic-sensitive energy parity qualification; PenTOME recoil candidate",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb681_discrete_recoil.md; records/instruments/preservation/cb681_discrete_recoil.py; records/cobuilder/2026-12-17_chatgpt_cb681_pentome_recoil_candidate.md; records/papers/drafts/OMEGA42-P0027.md §21",
+      "note": "JS exhaustive census executed; standalone not replayed; CB680 ruling not presumed; Claude review requested."
     }
   ]
 }
