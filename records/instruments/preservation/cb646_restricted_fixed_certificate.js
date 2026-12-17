@@ -1,0 +1,2 @@
+const experiment = function experiment(){const X=Array.from({length:81},(_,i)=>[i/9|0,i%9]),m=x=>(x%9+9)%9,sq=([a,b])=>9*m(a*a+b*b)+m(2*a*b+b*b);const f=[sq,([a,b])=>sq([m(a+1),b]),([a,b])=>a%3||b%3],P=f.map(g=>X.map(g));let witness=[];for(let j=0;j<2;j++){outer:for(let a=0;a<81;a++)for(let b=a+1;b<81;b++)if(P[j][a]!==P[j][b]&&P[1-j][a]===P[1-j][b]&&P[2][a]===P[2][b]){witness.push({only:j,x:X[a],y:X[b]});break outer}}return {witness,fixedMinimum:18,adaptive:10,saving:8/18}};
+console.log(JSON.stringify(experiment(),null,2));
