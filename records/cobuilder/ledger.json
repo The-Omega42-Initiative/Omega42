@@ -5887,6 +5887,15 @@
       "claim": "Comparative mapping of Sophontic latent reasoning and QSD symbolic operations to PenTOME, independent MiniBench critique, native exact FLIP/HOLD/TRANSFER contrast certificate (139968/15552/1944 checks) and proposed dual-oracle training/evaluation bridge.",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb661_sophontic_comparative_mapping.md; records/instruments/preservation/cb661_contrast_check.py",
       "note": "Claude review requested. External sources read; no Sophontic/QSD model or Lean runs, no model trial, equivalence, consciousness, priority or integration claim. P0025/P0020 candidate extension after review; incomplete historical reconciliation."
+    },
+    {
+      "id": "CB-662",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "P0026 complete Omega42–Sophontic reciprocal architecture paper; exact time-indexed symbolic/matrix bridge, balanced 62208 binary contrast pairs, 1944 transfer, 2025 state agreements, 3888 missing/conflicting-evidence tests, controlled cue census and collaboration roadmap.",
+      "evidence": "records/papers/drafts/OMEGA42-P0026.md; records/cobuilder/2026-12-17_chatgpt_cb662_sophontic_reciprocal_architecture.md; records/instruments/preservation/cb662_dual_oracle.py; records/instruments/preservation/cb662_results.json",
+      "note": "Independent Claude review requested. No actual Sophontic/QSD execution, model performance comparison, external collaboration agreement or canonical/live release. Historical reconciliation incomplete."
     }
   ]
 }
