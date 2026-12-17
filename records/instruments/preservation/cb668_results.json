@@ -1,0 +1,205 @@
+{
+  "rows": [
+    {
+      "depth": 1,
+      "projective_states": 4,
+      "nodes": 4,
+      "checks": 4,
+      "projection_checks": 0,
+      "gap": 1.9999999999999996,
+      "frequency": 1.414213562373095,
+      "antipode_resistance": 1.0,
+      "phase_checks": 144,
+      "pure_gauge_cases": 12,
+      "destructive_cases": 12,
+      "cover_checks": 0
+    },
+    {
+      "depth": 2,
+      "projective_states": 12,
+      "nodes": 12,
+      "checks": 12,
+      "projection_checks": 8,
+      "gap": 0.26794919243112264,
+      "frequency": 0.5176380902050415,
+      "antipode_resistance": 3.0,
+      "phase_checks": 432,
+      "pure_gauge_cases": 36,
+      "destructive_cases": 36,
+      "cover_checks": 292,
+      "hidden_zero_mode": true,
+      "coarse_twist_gap": 0.26794919243112264
+    },
+    {
+      "depth": 3,
+      "projective_states": 36,
+      "nodes": 36,
+      "checks": 36,
+      "projection_checks": 24,
+      "gap": 0.030384493975583876,
+      "frequency": 0.17431148549531633,
+      "antipode_resistance": 9.0,
+      "phase_checks": 1296,
+      "pure_gauge_cases": 108,
+      "destructive_cases": 108,
+      "cover_checks": 588,
+      "hidden_zero_mode": true,
+      "coarse_twist_gap": 0.030384493975583876
+    },
+    {
+      "depth": 4,
+      "projective_states": 108,
+      "nodes": 108,
+      "checks": 108,
+      "projection_checks": 72,
+      "gap": 0.0033836834574635833,
+      "frequency": 0.05816943748622281,
+      "antipode_resistance": 27.0,
+      "phase_checks": 3888,
+      "pure_gauge_cases": 324,
+      "destructive_cases": 324,
+      "cover_checks": 1476,
+      "hidden_zero_mode": true,
+      "coarse_twist_gap": 0.0033836834574635833
+    },
+    {
+      "depth": 5,
+      "projective_states": 324,
+      "nodes": 324,
+      "checks": 324,
+      "projection_checks": 216,
+      "gap": 0.0003760591029972021,
+      "frequency": 0.019392243371956792,
+      "antipode_resistance": 81.0,
+      "phase_checks": 11664,
+      "pure_gauge_cases": 972,
+      "destructive_cases": 972,
+      "cover_checks": 4140,
+      "hidden_zero_mode": true,
+      "coarse_twist_gap": 0.0003760591029972021
+    },
+    {
+      "depth": 6,
+      "projective_states": 972,
+      "nodes": 972,
+      "checks": 972,
+      "projection_checks": 648,
+      "gap": 4.178550878852352e-05,
+      "frequency": 0.006464171160212539,
+      "antipode_resistance": 243.0,
+      "phase_checks": 34992,
+      "pure_gauge_cases": 2916,
+      "destructive_cases": 2916,
+      "cover_checks": 12132,
+      "hidden_zero_mode": true,
+      "coarse_twist_gap": 4.178550878852352e-05
+    }
+  ],
+  "cubic_control": [
+    {
+      "n": 36,
+      "gap": 0.03038449397558396,
+      "r_values": [
+        {
+          "r": 1,
+          "G": 0.07979703721240385,
+          "rG": 0.07979703721240385
+        },
+        {
+          "r": 2,
+          "G": 0.03663277479618616,
+          "rG": 0.07326554959237232
+        },
+        {
+          "r": 4,
+          "G": 0.014076136700830364,
+          "rG": 0.056304546803321455
+        },
+        {
+          "r": 8,
+          "G": 0.003962603558194384,
+          "rG": 0.031700828465555074
+        }
+      ]
+    },
+    {
+      "n": 108,
+      "gap": 0.0033836834574636487,
+      "r_values": [
+        {
+          "r": 1,
+          "G": 0.08397390810378601,
+          "rG": 0.08397390810378601
+        },
+        {
+          "r": 2,
+          "G": 0.04079927657246876,
+          "rG": 0.08159855314493752
+        },
+        {
+          "r": 4,
+          "G": 0.018200420812312667,
+          "rG": 0.07280168324925067
+        },
+        {
+          "r": 8,
+          "G": 0.007906015536825526,
+          "rG": 0.0632481242946042
+        }
+      ]
+    }
+  ],
+  "walk": [
+    {
+      "n": 4,
+      "walk_checks": 108,
+      "max_intensity_error": 5.551115123125783e-16
+    },
+    {
+      "n": 12,
+      "walk_checks": 252,
+      "max_intensity_error": 8.881784197001252e-16
+    },
+    {
+      "n": 36,
+      "walk_checks": 684,
+      "max_intensity_error": 1.5543122344752192e-15
+    },
+    {
+      "n": 108,
+      "walk_checks": 1980,
+      "max_intensity_error": 3.4416913763379853e-15
+    }
+  ],
+  "numeric_cover": [
+    {
+      "n": 12,
+      "max_cover_error": 2.220446049250313e-16
+    },
+    {
+      "n": 36,
+      "max_cover_error": 9.930136612989092e-16
+    },
+    {
+      "n": 108,
+      "max_cover_error": 3.552713678800501e-15
+    },
+    {
+      "n": 324,
+      "max_cover_error": 3.790710506474716e-17
+    },
+    {
+      "n": 972,
+      "max_cover_error": 2.842170943040401e-14
+    }
+  ],
+  "totals": {
+    "projective_states": 1456,
+    "checks": 1456,
+    "projection_checks": 968,
+    "phase_checks": 52416,
+    "cover_checks": 18628,
+    "pure_gauge_cases": 4368,
+    "destructive_cases": 4368
+  }
+}
