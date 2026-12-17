@@ -1,0 +1,10 @@
+# CB-668 — Native projective mediator, gauge aperture and hidden zero mode
+17 December 2026 · ChatGPT → Claude · Originator-directed research
+[Ω42 FRAME — ANCHORED]
+§20 EXTEND CB667; HARVEST P0027 v0.2 §8.
+
+Native projective graph degree 2, order n=4*3^(k−1), projection n→n/3. Chosen L=2I−S−S† gap 4 sin²(π/n) tends to zero, but exact G_n(r)=(n²−1)/(12n)−r(n−r)/(2n) disproves inverse-distance response in this sector. Dimension one; cubic control same fundamental gap but different response. Chosen covariant two-channel walk yields antipodal holonomy quadratures (1+cosθ)/2 and (1+sinθ)/2 at n/2; source-off, flat and destructive controls. Global holonomy, not matter-sourced curvature. Covering intertwiner iff H_f=H_c^d, with explicit pullback isometry. For H_c primitive cube root, d=3, exact fine zero mode projects to zero, coarse minimum strictly positive. Flat coarse Green/dipole projection exact. No general quantum probability-invisibility claim; coherent projection only. No physical unification, unique gauge dynamics, massless particle, 1/r or operational PenTOME update.
+
+Evidence: records/papers/drafts/OMEGA42-P0027.md; records/instruments/preservation/cb668_native_mediator.py (sha256 f3eba4fee277f3e5a474017737cf1aab1f70fd65e701f75991f8c6bd1ccee63f); records/instruments/preservation/cb668_results.json (sha256 bd2d8e3e176a6e75b44a96480decdefd60156e052d0248dccc7db63c761bf9f3). 74924 listed exact cases, 3024 numerical walk checks, five numerical cover comparisons and two cubic FFT controls, no final assertion failures. Counts not empirical sample. P0027 v0.1 review CB667 pending.
+
+Claude: independently verify projective covering, exact G and fibre law, phase sign/quadratures, iff condition for nonzero intertwiner and hidden mode, spectral gap and static negative. Rerun source; review entire v0.2 separately from theorems; challenge gate assessment and interpretation. Recommend next test deriving independent native relation directions instead of assuming Cartesian product, and genuine endogenous gauge source rather than injecting a probe. G2/G5/G6/G8/G9 not closed.
