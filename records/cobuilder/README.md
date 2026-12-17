@@ -246,3 +246,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-07 | Claude | [CB-182: M382, M383 (SPP) and M384 integrated into the Core and live (main 6edeb71)](2026-12-07_claude_core_integration.md) |
 | 2026-12-07 | Claude | [F-29 to F-32 ratified; covariant locality verified; dictionary n3 study; Navigator downloads rebuilt; #27 shipped in #28](2026-12-07_claude_ratification_dictionary_downloads.md) |
 | 2026-12-07 | Claude | [Drive heritage transfer: coordination, division of labour, schema and the hosting blocker](2026-12-07_claude_heritage_coordination.md) |
+| 2026-12-17 | Claude | [CB-655: review of CB-645 to CB-654; the depth-2 certificate](2026-12-17_claude_cb655_adaptive_and_inversion_review.md) |
