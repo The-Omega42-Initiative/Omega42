@@ -1,0 +1,143 @@
+{
+  "exact": [
+    {
+      "k": 1,
+      "q": 3,
+      "half_period": 4,
+      "half_period_states": 9,
+      "aperture_pairs": 16,
+      "cases": [
+        {
+          "j": 1,
+          "probes": 9,
+          "center": 1,
+          "phase_order": 3,
+          "recovery_checks": 18,
+          "pair_checks": 81
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "q": 9,
+      "half_period": 12,
+      "half_period_states": 81,
+      "aperture_pairs": 144,
+      "cases": [
+        {
+          "j": 1,
+          "probes": 9,
+          "center": 9,
+          "phase_order": 1,
+          "recovery_checks": 162,
+          "pair_checks": 81
+        },
+        {
+          "j": 2,
+          "probes": 81,
+          "center": 1,
+          "phase_order": 9,
+          "recovery_checks": 162,
+          "pair_checks": 6561
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "q": 27,
+      "half_period": 36,
+      "half_period_states": 729,
+      "aperture_pairs": 1296,
+      "cases": [
+        {
+          "j": 1,
+          "probes": 9,
+          "center": 9,
+          "phase_order": 1,
+          "recovery_checks": 1458,
+          "pair_checks": 81
+        },
+        {
+          "j": 2,
+          "probes": 81,
+          "center": 9,
+          "phase_order": 3,
+          "recovery_checks": 1458,
+          "pair_checks": 6561
+        },
+        {
+          "j": 3,
+          "probes": 729,
+          "center": 1,
+          "phase_order": 27,
+          "recovery_checks": 1458,
+          "pair_checks": 531441
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "q": 81,
+      "half_period": 108,
+      "half_period_states": 6561,
+      "aperture_pairs": 11664,
+      "cases": [
+        {
+          "j": 1,
+          "probes": 9,
+          "center": 9,
+          "phase_order": 1,
+          "recovery_checks": 13122,
+          "pair_checks": 81
+        },
+        {
+          "j": 2,
+          "probes": 81,
+          "center": 81,
+          "phase_order": 1,
+          "recovery_checks": 13122,
+          "pair_checks": 6561
+        },
+        {
+          "j": 3,
+          "probes": 729,
+          "center": 9,
+          "phase_order": 9,
+          "recovery_checks": 13122,
+          "pair_checks": 531441
+        },
+        {
+          "j": 4,
+          "probes": 6561,
+          "center": 1,
+          "phase_order": 81,
+          "recovery_checks": 13122,
+          "pair_checks": 13122
+        }
+      ]
+    }
+  ],
+  "matrices": [
+    {
+      "k": 1,
+      "q": 3,
+      "matrix_covariance_checks": 18,
+      "echo_phase_checks": 18,
+      "max_absolute_error": 1.894711961311747e-15
+    },
+    {
+      "k": 2,
+      "q": 9,
+      "matrix_covariance_checks": 162,
+      "echo_phase_checks": 162,
+      "max_absolute_error": 3.470690178994818e-14
+    },
+    {
+      "k": 3,
+      "q": 27,
+      "matrix_covariance_checks": 1458,
+      "echo_phase_checks": 1458,
+      "max_absolute_error": 4.822961778903376e-13
+    }
+  ]
+}
