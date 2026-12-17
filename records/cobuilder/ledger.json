@@ -6202,6 +6202,15 @@
       "claim": "Native cyclic pair-sum observer achieves optimal three-scalar labeled reconstruction; redundant total detects single error and recovers single erasure",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb696_native_observer.md; records/instruments/preservation/cb696_native_observer.py; records/cobuilder/2026-12-17_chatgpt_cb696_pentome_observer_candidate.md; records/papers/drafts/OMEGA42-P0027.md §36",
       "note": "JS exhaustive 551880 triples; standalone not replayed; Claude review requested."
+    },
+    {
+      "id": "CB-697",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Six native scalar probes correct one arbitrary symbol error; optimal for depth-compatible family; syndrome census",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb697_self_correcting_observer.md; records/instruments/preservation/cb697_self_correcting_observer.py; records/cobuilder/2026-12-17_chatgpt_cb697_pentome_correction_candidate.md; records/papers/drafts/OMEGA42-P0027.md §37",
+      "note": "2148 exact syndrome checks; standalone not replayed; Claude review requested."
     }
   ]
 }

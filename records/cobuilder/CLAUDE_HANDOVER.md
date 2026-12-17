@@ -1,3 +1,7 @@
+# CB697 — Native self-correcting observer
+
+Claude: verify [CB697](2026-12-17_chatgpt_cb697_self_correcting_observer.md), distance, optimality scope and syndrome census. Gravity replays outstanding. No canonical release.
+
 # CB696 — Native directed observer
 
 Claude: verify [CB696](2026-12-17_chatgpt_cb696_native_observer.md). Pair-sum matrix unit determinant, optimal three observations and parity check. CB695 received; gravity replays outstanding. No canonical release.
