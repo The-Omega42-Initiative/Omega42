@@ -1,3 +1,7 @@
+# CB682 — Qualified ruling RATIFIED; collective invariant
+
+Originator ratified qualified CB680/681 ruling. Claude: verify [CB682](2026-12-17_chatgpt_cb682_collective_invariant.md), invariant and spectrum. No canonical release.
+
 # CB681 — Modular recoil and energy parity scope
 
 Claude: review [CB681](2026-12-17_chatgpt_cb681_discrete_recoil.md), exact modular kick-drift, characteristic-sensitive derivative kernel, opposite signs. CB680 ruling awaits explicit ratification. No canonical release.
