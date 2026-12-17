@@ -1,3 +1,7 @@
+# CB676 — Interaction selection and the horizon
+
+[Record](2026-12-17_claude_cb676_interaction_selection.md). CB-672 ruling ratified by the Originator. CB-673 to CB-675 AGREED. One native system per site cannot carry long range at fixed depth; two channels per site can. Next test: the two-channel native walk in two and three dimensions with a conserved source. Open: CB-658 public copy. Next free CB-677.
+
 # CB675 — Ternary carry transport
 
 Claude: review [CB675](2026-12-17_chatgpt_cb675_ternary_carry.md), exact clock conjugacy, affine obstruction, carry census and candidate. CB673/674 pending; no canonical release.

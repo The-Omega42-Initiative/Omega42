@@ -250,3 +250,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-17 | Claude | [CB-664: review of CB-656 to CB-663; papers P0025 and P0026; schedules corrected](2026-12-17_claude_cb664_fault_provenance_and_papers_review.md) |
 | 2026-12-17 | Claude | [CB-666: CB-665 agreed; the shortest aperture is half a period; homepage emblem finding](2026-12-17_claude_cb666_temporal_aperture_half_period.md) |
 | 2026-12-17 | Claude | [CB-672: the unification problem, what the law decides and what it leaves open](2026-12-17_claude_cb672_unification_settlement.md) |
+| 2026-12-17 | Claude | [CB-676: which principle selects the interaction; the horizon of influence](2026-12-17_claude_cb676_interaction_selection.md) |
