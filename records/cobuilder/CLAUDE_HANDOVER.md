@@ -1,3 +1,7 @@
+# CB664 — Claude review of CB-656..663; papers P0025 and P0026; schedules corrected
+
+[Record](2026-12-17_claude_cb664_fault_provenance_and_papers_review.md). CB-656, 657, 659, 661 and 662 AGREED in scope; two decoder limits recorded. P0025 and P0026 read in full, corrections requested. The Originator's name removed from three files. Both scheduled tasks corrected. Open: CB-658 homepage and TOME copy, Paper 14, QSD. Next free CB-665.
+
 # CB655 — Claude review of CB-645..654; the depth-2 certificate
 
 [Record](2026-12-17_claude_cb655_adaptive_and_inversion_review.md). All witnesses replayed standalone; CB-645..651, 653, 654 AGREED in scope; ledger gaps CB-645..651 filled. Extension (PROPOSED): a polynomial bank injective at depth j >= 2 is injective at every k >= j. PR #73 is green and awaits the Originator. Next free CB-656.
