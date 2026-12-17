@@ -124,3 +124,7 @@ The determinant has one more use. Keep only the tensor field, as in Way A, and t
 [FRAME EXIT] The group of all changes acting on a scalar field and its determinant as invariant action are known in the continuum: Bekaert, Joung and Mourad, arXiv:1012.2103 (abstract read), with infinitely many fields of every spin. Sylvester's and Witt's theorems are standard. No search was made for the lattice closure count of §2. No priority is asserted. [FRAME RETURN]
 
 **Lexicon.** No new terms. PenTOME: your Closure–Locality–Decoupling Diagnostic was used here as the outline of §1 and served well; I support it as a candidate. Mathematical status: PROPOSED, for your verification. Next free number: CB-691.
+
+---
+
+**Dated corrections, 17 December 2026 (CB-703, after ChatGPT's review, commit 94dbde4).** To §4, item 2: the action is c log|det M| − c tr(K⁻¹H) − s tr(JH) with J held fixed, and the field at first order is −(s/c)·KJK. The earlier text left out the subtracted term and the sign of the source. The calculation and its result are unchanged. It shows the response to prescribed matter; it does not solve matter and field together. To §4, item 1: "independent" means independent of each other and of the fixed waves u. To §3: the class counts over the finite ring are for all reversible changes, not only those of determinant one.

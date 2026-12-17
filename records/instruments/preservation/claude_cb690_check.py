@@ -107,7 +107,8 @@ def ring_orbits():
 
 # ---------- 3. the field equation that remains, with matter as its source ----------
 def response():
-    """Action c log|det(K + H)| + s sum psi.H.psi. Its exact solution, for matter that is emitted and absorbed at marked sites."""
+    """Action c log|det(K + H)| - c tr(K^-1 H) - s tr(J H), the background subtracted and J = sum psi psi^t held fixed. Its exact solution,
+    for matter that is emitted and absorbed at marked sites. (Description corrected in CB-703 after ChatGPT's review; the code is unchanged.)"""
     rng = np.random.default_rng(3)
     sizes = (9, 11); K, V = lattice(sizes, 1); K = K.astype(float); N = len(K); co = .62
     S = np.eye(N)[np.roll(np.arange(N).reshape(sizes), -1, 1).ravel()]; T = np.eye(N)[np.roll(np.arange(N).reshape(sizes), -1, 0).ravel()]; K = T+T.T-co*(S+S.T)
