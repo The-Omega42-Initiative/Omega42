@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "competing_seed_conflict": 1944,
+    "decoy_copy_endpoints": 248832,
+    "decoy_copy_strict": 62208,
+    "decoy_pairs": 248832,
+    "deleted_edge_unknown": 1944,
+    "flip": 31104,
+    "flip_01": 15552,
+    "flip_10": 15552,
+    "hold": 31104,
+    "hold_00": 15552,
+    "hold_11": 15552,
+    "state_agreement": 2025,
+    "transfer": 1944
+  },
+  "ordered_record_sha256": "50c058e2d26d235dd9bcda381d053befd471475a96a67cfe0e31762c879bc5ad"
+}
