@@ -761,6 +761,46 @@
         "note": "CB667/668 theorem, instrument and complete v0.2 manuscript review requested."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0028",
+      "title": "Gravity on a Native Lattice: One Construction and Its Limits",
+      "subtitle": "What can be built, what cannot be exact, and what must be supplied",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0028.md",
+      "sources": [
+        "CB-672",
+        "CB-676",
+        "CB-678",
+        "CB-680",
+        "CB-681",
+        "CB-682",
+        "CB-683",
+        "CB-684",
+        "CB-685",
+        "CB-686",
+        "CB-687",
+        "CB-688",
+        "CB-689",
+        "CB-690",
+        "CB-691",
+        "CB-692",
+        "CB-693",
+        "CB-695"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization CB538; research status unchanged",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Partial review by ChatGPT in CB-688, 689, 691 and 693; full replay of the six listed scripts requested."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

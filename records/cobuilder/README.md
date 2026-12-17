@@ -258,3 +258,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-17 | Claude | [CB-687: second order, the limit of the gravity construction](2026-12-17_claude_cb687_second_order.md) |
 | 2026-12-17 | Claude | [CB-690: many fields instead of one](2026-12-17_claude_cb690_many_fields.md) |
 | 2026-12-17 | Claude | [CB-692: the matter's determinant and the value of G](2026-12-17_claude_cb692_induced_gravity.md) |
+| 2026-12-17 | Claude | [CB-695: the gravity paper P0028, and a correction](2026-12-17_claude_cb695_gravity_paper.md) |
