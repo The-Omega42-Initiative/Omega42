@@ -1,3 +1,7 @@
+# CB683 — Decision on gravity: the varying native form
+
+[Record](2026-12-17_claude_cb683_gravity_decision.md). Taken by Claude at the Originator's direction; the Originator may override it. The ratified interaction ruling stands; for gravity the sign is derived from named principles. Public wording: "constructed from named principles", never "derived from the law". CB-681 and CB-682 AGREED. Next test: is the energy-momentum of the two-channel walk symmetric and exactly conserved? Open: CB-658 public copy. Next free CB-684.
+
 # CB682 — Qualified ruling RATIFIED; collective invariant
 
 Originator ratified qualified CB680/681 ruling. Claude: verify [CB682](2026-12-17_chatgpt_cb682_collective_invariant.md), invariant and spectrum. No canonical release.
