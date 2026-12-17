@@ -732,6 +732,34 @@
       },
       "peer_review": "Not yet",
       "revision_note": "Comparative manuscript, exact dual-representation bridge, balanced contrast census, cue control, mutually beneficial staged research proposal; no external agreement or matched model trial."
+    },
+    {
+      "id": "OMEGA42-P0027",
+      "title": "Temporal Echoes and the Classical–Quantum Boundary",
+      "subtitle": "A depth-resolved PenTOME investigation of the mathematical unification programme",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0027.md",
+      "sources": [
+        "CB-104",
+        "CB-324",
+        "CB-326",
+        "CB-665",
+        "CB-666",
+        "CB-667"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization CB538; research status unchanged",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "CB667 theorem, instrument and manuscript review requested."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }
