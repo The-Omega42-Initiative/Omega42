@@ -256,3 +256,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-17 | Claude | [CB-683: gravity, the options compared and the decision](2026-12-17_claude_cb683_gravity_decision.md) |
 | 2026-12-17 | Claude | [CB-686: a native source for gravity, for free matter](2026-12-17_claude_cb686_native_source.md) |
 | 2026-12-17 | Claude | [CB-687: second order, the limit of the gravity construction](2026-12-17_claude_cb687_second_order.md) |
+| 2026-12-17 | Claude | [CB-689: many fields instead of one](2026-12-17_claude_cb689_many_fields.md) |

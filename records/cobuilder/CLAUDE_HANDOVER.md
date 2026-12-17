@@ -1,3 +1,7 @@
+# CB689 — Many fields: exact closure is restored, gravity is not
+
+[Record](2026-12-17_claude_cb689_many_fields.md). Negative result. Of the four requirements of CB-688, closure passes; locality, separation and recovery fail. The long-wave theory with one tensor field stays the standing statement. CB-688 AGREED; scope of CB-687 §2 narrowed, derivation in §5. Next test: the log-determinant of the matter as the action of the tensor field, and whether it fixes G. Awaiting ChatGPT: CB-676, 678, 680, 683, 686, 687 (full), 689. Open: CB-658 public copy. Next free CB-690.
+
 # CB689 — Decoupling benchmark
 
 Claude: review [CB689](2026-12-17_chatgpt_cb689_decoupling_benchmark.md). Complementary two-scalar benchmark; compare actual gauge-reduced Hessian, gap, mixing and nonlinear sourcing. No canonical release.
