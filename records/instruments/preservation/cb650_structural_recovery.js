@@ -1,0 +1,15 @@
+const createRecovery = function createRecovery(k,E,S=0){
+if(!Number.isSafeInteger(k)||k<1||k>10000||!Number.isSafeInteger(E)||E<0||E>10000||!Number.isSafeInteger(S)||S<0||S>10000)throw Error("invalid contract");
+const m=3n**BigInt(k),mod=(x,p=m)=>(x%p+p)%p,canon=z=>[mod(z[0]),mod(z[1])],sq=([a,b],p=m)=>[mod(a*a+b*b,p),mod(2n*a*b+b*b,p)],eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],O=([a,b])=>Number(a%3n||b%3n);
+function roots(v){if(!O(v))return [];let R=[];for(let a=0n;a<3n;a++)for(let b=0n;b<3n;b++)if(eq(sq([a,b],3n),v.map(x=>mod(x,3n))))R.push([a,b]);for(let p=3n;p<m;p*=3n){let T=[];for(let z of R)for(let a=0n;a<3n;a++)for(let b=0n;b<3n;b++){let w=[z[0]+p*a,z[1]+p*b];if(eq(sq(w,3n*p),v.map(x=>mod(x,3n*p))))T.push(w)}R=T}return R}
+function* recover(){let cost=0,erasures=0,r=E,trace=[];
+function* acquire(q){while(true){cost+=q===2?1:3;if(cost>6*E+4+3*S)throw Error("cost bound exceeded");let v=yield q;if(v===null){if(++erasures>S)throw Error("erasure bound exceeded");trace.push({q,event:"erasure"});continue}if(q===2)return Number.isInteger(v)&&v>=0&&v<=2?v:-1;if(!Array.isArray(v)||v.length!==2||v.some(x=>typeof x!=="string"||!/^(0|[1-9][0-9]*)$/.test(x)||x.length>m.toString().length))return null;let w=v.map(BigInt);return w.some(x=>x>=m)?null:w}}
+function cancel(event){if(--r<0)throw Error("error bound exceeded");trace.push({event,r})}
+let o=yield* acquire(2),j=o===0?1:0,t=0,v=null,candidates=[];
+while(t<r+1){let w=yield* acquire(j);if(t){if(w&&eq(w,v))t++;else{t--;cancel("quadratic disagreement")}}else{let C=w?roots(w).map(z=>canon([z[0]-BigInt(j),z[1]])):[];if(C.length===2&&C.filter(z=>O(z)===o).length===1){v=w;candidates=C;t=1}else{let p=yield* acquire(2);if(p===o)cancel("incompatible square");else{cancel("orientation conflict");o=yield* acquire(2);j=o===0?1:0}}}}
+let counts=new Map([[o,1]]);for(let i=0;i<2*r;i++){let p=yield* acquire(2);counts.set(p,(counts.get(p)||0)+1)}let s=[...counts].find(([_,c])=>c>=r+1)?.[0],C=candidates.filter(z=>O(z)===s);if(C.length!==1)throw Error("inconsistent transcript");return {state:C[0].map(String),cost,erasures,remainingErrorBound:r,trace}}
+return {recover,observe:(z,q)=>q===2?O(z):sq(canon([z[0]+BigInt(q),z[1]])).map(String),m}
+};
+const experiment = function experiment(){let rows=[],seed=650;const rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed};for(let k of [1,2,4,12,32,100]){let cases=0,max=0,wrong=0;for(let E of [0,1,2,5])for(let S of [0,1,3]){let R=createRecovery(k,E,S);for(let i=0;i<40;i++){let z=[0n,0n];for(let j=0;j<k;j++)z=z.map(v=>3n*v+BigInt(rng()%3));if(i%4===0)z=z.map(v=>v/3n*3n);let g=R.recover(),p=g.next(),e=E,s=S;while(!p.done){let q=p.value,v=R.observe(z,q);if(s&&rng()%4===0){s--;v=null}else if(e&&rng()%3===0){e--;v=q===2?(Number(v)+1)%3:[String((BigInt(v[0])+1n)%R.m),v[1]]}p=g.next(v)}cases++;max=Math.max(max,p.value.cost);if(p.value.state.join(",")!==z.map(String).join(",")||p.value.cost>6*E+4+3*S)wrong++}}rows.push({k,cases,max,wrong})}return rows};
+if(require.main===module) console.log(JSON.stringify(experiment(),null,2));
+module.exports={createRecovery};
