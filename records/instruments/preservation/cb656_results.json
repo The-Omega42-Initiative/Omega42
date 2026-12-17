@@ -1,0 +1,172 @@
+{
+  "cohort": {
+    "0,0": {
+      "certified": 199,
+      "all_depth_certified": 199,
+      "rescued": 0,
+      "paired_all_depth_probes": 387,
+      "paired_canonical_probes": 386,
+      "selected_hist": {
+        "2": 187,
+        "1": 12
+      },
+      "tests": 3980
+    },
+    "1,0": {
+      "certified": 169,
+      "all_depth_certified": 132,
+      "rescued": 37,
+      "paired_all_depth_probes": 674,
+      "paired_canonical_probes": 634,
+      "selected_hist": {
+        "5": 120,
+        "4": 34,
+        "6": 15
+      },
+      "tests": 3380
+    },
+    "1,1": {
+      "certified": 92,
+      "all_depth_certified": 37,
+      "rescued": 55,
+      "paired_all_depth_probes": 234,
+      "paired_canonical_probes": 224,
+      "selected_hist": {
+        "6": 61,
+        "7": 27,
+        "5": 4
+      },
+      "tests": 1840
+    },
+    "2,0": {
+      "certified": 11,
+      "all_depth_certified": 4,
+      "rescued": 7,
+      "paired_all_depth_probes": 28,
+      "paired_canonical_probes": 28,
+      "selected_hist": {
+        "7": 11
+      },
+      "tests": 220
+    }
+  },
+  "sampled_recoveries": 9420,
+  "targeted_fault_positions": 10692,
+  "claude_example_d1_d2_d3": [
+    0,
+    1,
+    1
+  ],
+  "bench": [
+    {
+      "k": 2,
+      "channels": 6,
+      "plan_ms": 5.124341,
+      "decode_ms": 0.078709,
+      "scan_ms": 0.198399,
+      "ratio": 0.03813128837893159
+    },
+    {
+      "k": 3,
+      "channels": 6,
+      "plan_ms": 5.101908,
+      "decode_ms": 0.083726,
+      "scan_ms": 2.187706,
+      "ratio": 0.42187821199876424
+    },
+    {
+      "k": 4,
+      "channels": 6,
+      "plan_ms": 5.153796,
+      "decode_ms": 0.107462,
+      "scan_ms": 21.0045,
+      "ratio": 3.992296139060278
+    },
+    {
+      "k": 5,
+      "channels": 6,
+      "plan_ms": 5.180437,
+      "decode_ms": 0.089615,
+      "scan_ms": 246.17383,
+      "ratio": 46.71184079398078
+    },
+    {
+      "k": 6,
+      "channels": 6,
+      "plan_ms": 5.061867,
+      "decode_ms": 0.096195,
+      "scan_ms": 2144.710872,
+      "ratio": 415.79780778129464
+    },
+    {
+      "k": 20,
+      "channels": 6,
+      "plan_ms": 5.424397,
+      "decode_ms": 0.236085
+    },
+    {
+      "k": 100,
+      "channels": 6,
+      "plan_ms": 5.241571,
+      "decode_ms": 0.554365
+    }
+  ],
+  "example_bank": [
+    [
+      6,
+      -5,
+      -7,
+      7,
+      -6,
+      8
+    ],
+    [
+      -6,
+      -1,
+      -2,
+      -6,
+      -4,
+      -4
+    ],
+    [
+      -5,
+      -8,
+      -4,
+      0,
+      8,
+      -5
+    ],
+    [
+      -7,
+      -8,
+      2,
+      5,
+      -1,
+      4
+    ],
+    [
+      -6,
+      2,
+      4,
+      0,
+      6,
+      -7
+    ],
+    [
+      1,
+      -5,
+      5,
+      -7,
+      5,
+      8
+    ],
+    [
+      5,
+      -3,
+      -6,
+      -6,
+      3,
+      7
+    ]
+  ]
+}
