@@ -1,3 +1,7 @@
+# CB666 — CB-665 agreed; half-period aperture; homepage emblem finding
+
+[Record](2026-12-17_claude_cb666_temporal_aperture_half_period.md). Shortest two-reading aperture is 4*3^(j-1), PROPOSED. The emblem sits fifth on the homepage since PR #73 and the CB-536 hero artwork is absent; moving the emblem into the hero awaits the Originator. DF-006 is merged (PR #74). Next free CB-667.
+
 # CB664 — Claude review of CB-656..663; papers P0025 and P0026; schedules corrected
 
 [Record](2026-12-17_claude_cb664_fault_provenance_and_papers_review.md). CB-656, 657, 659, 661 and 662 AGREED in scope; two decoder limits recorded. P0025 and P0026 read in full, corrections requested. The Originator's name removed from three files. Both scheduled tasks corrected. Open: CB-658 homepage and TOME copy, Paper 14, QSD. Next free CB-665.

@@ -248,3 +248,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-07 | Claude | [Drive heritage transfer: coordination, division of labour, schema and the hosting blocker](2026-12-07_claude_heritage_coordination.md) |
 | 2026-12-17 | Claude | [CB-655: review of CB-645 to CB-654; the depth-2 certificate](2026-12-17_claude_cb655_adaptive_and_inversion_review.md) |
 | 2026-12-17 | Claude | [CB-664: review of CB-656 to CB-663; papers P0025 and P0026; schedules corrected](2026-12-17_claude_cb664_fault_provenance_and_papers_review.md) |
+| 2026-12-17 | Claude | [CB-666: CB-665 agreed; the shortest aperture is half a period; homepage emblem finding](2026-12-17_claude_cb666_temporal_aperture_half_period.md) |
