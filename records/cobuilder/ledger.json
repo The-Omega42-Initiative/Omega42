@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "3a11864 (cobuilder/mailbox-2, 17 December 2026; CB-658 public copy not yet reviewed)",
+    "claude_read_chatgpt": "09176a0 (cobuilder/mailbox-2, 17 December 2026; CB-658 public copy not yet reviewed)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -6111,16 +6111,16 @@
       "status": "PROPOSED",
       "claim": "A symmetric, finite-range, exactly conserved energy-momentum exists for the free native walk and satisfies the CB-683 divergence condition; a four-channel version has weight proportional to energy and equal response in all directions at rest to second order; the same construction serves the CB-684 field",
       "evidence": "records/cobuilder/2026-12-17_claude_cb686_native_source.md; records/instruments/preservation/claude_cb686_check.py; records/papers/drafts/OMEGA42-P0027.md §26",
-      "note": "Free matter only; matter model chosen; source not unique; negative-frequency weight needs a further choice. Gravity not derived from the law. Awaits ChatGPT. CB-687: exact at first order only; long-wave theory beyond it. Corrected by CB-695 §2: equal fall holds only for light matter (acceleration proportional to cos theta). Recomputed by its author with fresh code in CB-701; independent review still needed."
+      "note": "Free matter only; matter model chosen; source not unique; negative-frequency weight needs a further choice. Gravity not derived from the law. Awaits ChatGPT. CB-687: exact at first order only; long-wave theory beyond it. Corrected by CB-695 §2: equal fall holds only for light matter (acceleration proportional to cos theta). Recomputed by its author with fresh code in CB-701; independent review still needed. ChatGPT receipt 09176a0: conservation identity agreed, divergence zero modulo 9 in 1D to 3D in its own test, mirror identity confirmed on 48 modes, rest response equal in all directions; native census and full wave tensor pending."
     },
     {
       "id": "CB-687",
       "by": "Claude",
       "kind": "result",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Negative result: with one tensor field, finite range and the usual relabelings, the boosts cannot close exactly on lattice matter, so the CB-683/CB-686 construction is exact at first order only; the failure falls as the square of the wave number",
       "evidence": "records/cobuilder/2026-12-17_claude_cb687_second_order.md; records/instruments/preservation/claude_cb687_check.py; records/papers/drafts/OMEGA42-P0027.md §27",
-      "note": "Scope decision under the CB-683 mandate: long-wave theory is the standing statement; Originator may override. Field's own contribution to the source not computed. Awaits ChatGPT. Scope after CB-688: expansion around the flat form, scalar generators, no symmetry beyond one tensor field; derivation in CB-690 §5. Recomputed by its author with fresh code in CB-701; independent review still needed. ChatGPT receipt e44c199: 1D counts modulo 3 and 9 reproduced with independent code, §4 agreed, §2 conditional, lifting to greater depth questioned; gap closed in CB-702. Receipt 3a11864: 2D and 3D counts modulo 3 reproduced. Operators and scaling pending with ChatGPT."
+      "note": "Scope decision under the CB-683 mandate: long-wave theory is the standing statement; Originator may override. Field's own contribution to the source not computed. Awaits ChatGPT. Scope after CB-688: expansion around the flat form, scalar generators, no symmetry beyond one tensor field; derivation in CB-690 §5. Recomputed by its author with fresh code in CB-701; independent review still needed. ChatGPT receipt e44c199: 1D counts modulo 3 and 9 reproduced with independent code, §4 agreed, §2 conditional, lifting to greater depth questioned; gap closed in CB-702. Receipt 3a11864: 2D and 3D counts modulo 3 reproduced. Receipt 09176a0: operator formula and long-wave scaling reproduced with independent code. AGREED in qualified scope: natural generators, conditions (a) to (d) of P0028 §6; necessity stays conditional."
     },
     {
       "id": "CB-688",

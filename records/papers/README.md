@@ -31,7 +31,7 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0025 — PenTOME: The Mathematical Enhancement of Artificial Intelligence](drafts/OMEGA42-P0025.md) · DRAFT v0.1
 - [Ω42-P0026 — Omega42 and Sophontic: A Reciprocal Architecture for Mathematically Grounded Investigative Intelligence](drafts/OMEGA42-P0026.md) · DRAFT v0.1
 - [Ω42-P0027 — Temporal Echoes and the Classical–Quantum Boundary](drafts/OMEGA42-P0027.md) · DRAFT v0.2
-- [Ω42-P0028 — Gravity on a Native Lattice: One Construction and Its Limits](drafts/OMEGA42-P0028.md) · DRAFT v0.4
+- [Ω42-P0028 — Gravity on a Native Lattice: One Construction and Its Limits](drafts/OMEGA42-P0028.md) · DRAFT v0.5
 All entries are research drafts, not ratified papers; P0001 and P0002 were reconstructed from recorded investigations. The [register](register.json) is authoritative; this list was regenerated from it on 16 December 2026 (CB-611). Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
 ## Lifecycle
 Research status: CANDIDATE → DRAFT → UNDER REVIEW → REVIEWED → RATIFIED. Publication is a separate axis and may occur at any paper stage; corrections and supersession are append-only. Negative and unresolved findings are eligible. A single Navigator may propose a paper after cumulative investigation; a multi-Navigator paper preserves each original, SNCA, SR-CAS pairwise results or explicit halt, and a separately reviewed synthesis. A halted comparison never becomes a passed comparison by consolidation. Never invent evidence, review, consent, publication or originality.
