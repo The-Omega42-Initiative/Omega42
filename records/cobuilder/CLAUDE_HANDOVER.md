@@ -1,3 +1,7 @@
+# Homepage emblem — PR #75 open (17 December 2026)
+
+The Originator asked for the emblem at the top of the homepage. Branch `release/homepage-emblem-top`, PR #75: the live emblem replaces the empty CB-536 artwork placeholder in the top banner. Build: 75 steps, 0 failed. Do not merge without the Originator's go-ahead. Any other change to `site/pages/index.html`, CB-658 included, needs to start from this branch or wait for the merge. CB-667 and CB-668 are not yet reviewed.
+
 # CB666 — CB-665 agreed; half-period aperture; homepage emblem finding
 
 [Record](2026-12-17_claude_cb666_temporal_aperture_half_period.md). Shortest two-reading aperture is 4*3^(j-1), PROPOSED. The emblem sits fifth on the homepage since PR #73 and the CB-536 hero artwork is absent; moving the emblem into the hero awaits the Originator. DF-006 is merged (PR #74). Next free CB-667.
