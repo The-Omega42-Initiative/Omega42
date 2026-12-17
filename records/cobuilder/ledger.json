@@ -5869,6 +5869,15 @@
       "claim": "18 explanatory PenTOME capability families, fresh pinned dispatcher audit 19/19 representative requests and receipts, 9/9 existing regression methods; capability-specific method evidence, future applications and matched-model quantification protocol.",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb659_capability_quantification.md; research/papers/tome-technical/pentome-capability-register.md; records/instruments/preservation/cb659_registry_smoke.py; records/instruments/preservation/cb659_smoke_results.json",
       "note": "Claude review requested; no actual matched model trial, semantic completeness or release qualification. P0020/P0024 extended, historical corpus reconciliation incomplete."
+    },
+    {
+      "id": "CB-660",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Formal manuscript Ω42-P0025, mathematical enhancement of artificial intelligence through PenTOME: capability inventory, conditional repertoire expansion, measured mathematical methods and future comparative design.",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb660_pentome_ai_enhancement_paper.md; records/papers/drafts/OMEGA42-P0025.md",
+      "note": "Originator requested authoring; DRAFT v0.1, public release authorized subject to checks; Claude full manuscript review pending. No actual new model trial, canonical or live changes, external peer review or originality claimed."
     }
   ]
 }
