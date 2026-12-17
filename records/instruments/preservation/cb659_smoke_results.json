@@ -1,0 +1,1112 @@
+{
+  "registry_count": 19,
+  "executed": 19,
+  "valid_receipts": 19,
+  "cases": {
+    "pentome.population": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth": 8
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.population",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "population",
+          "execution": "EXECUTED",
+          "result": {
+            "counts": [
+              1597,
+              2584
+            ],
+            "digital_roots": [
+              4,
+              1
+            ]
+          },
+          "trace": {
+            "request_sha256": "adb1bf89ab60ac32cb76717ba88ccee1ef2958cb5639c351d00e2b378b74ed2f",
+            "response_sha256": "feb67c37e637bd70b097f7a472f4a304d908129c6337c3c62f20a813a004bce9",
+            "contract": "depth 0..100; type-0/type-1 counts",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "0a53aa95a96b8d5a0828c01260cfa6385f036cfc9716c39952636469801ce793",
+          "response_sha256": "08b0b2051334fbfd07328be592cb3a1058b3b7d9adc6c38ab03009f6a4255fd1",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.retrieve": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth": 3,
+        "index": 0
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.retrieve",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "retrieve",
+          "execution": "EXECUTED",
+          "result": {
+            "kind": 0,
+            "vertices": [
+              [
+                [
+                  "-1/2",
+                  "1/2"
+                ],
+                [
+                  "0",
+                  "0"
+                ]
+              ],
+              [
+                [
+                  "-1/2",
+                  "1/2"
+                ],
+                [
+                  "-2",
+                  "1"
+                ]
+              ],
+              [
+                [
+                  "3/2",
+                  "-1/2"
+                ],
+                [
+                  "3/2",
+                  "-1/2"
+                ]
+              ]
+            ],
+            "centroid": [
+              [
+                "1/6",
+                "1/6"
+              ],
+              [
+                "-1/6",
+                "1/6"
+              ]
+            ]
+          },
+          "trace": {
+            "request_sha256": "6615dd08afbbea9a740d1879a12160592783ea720ade1eac91260512e0ed1b8d",
+            "response_sha256": "7c1ae0bcfe8dd63f20d1802b0c30a5d9c9e7cea83ba76914910c5954308ecf71",
+            "contract": "depth 0..100; zero-based valid index",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "3d044a31047c0862de869d5015a00705a6547470616c361b054182ac510a8f56",
+          "response_sha256": "adc60726726485feb07ab6dbaa1d267b50658d42b89c874266f9ad65a22a10e5",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.locate": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth": 2,
+        "point": [
+          "0",
+          "0"
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.locate",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "locate",
+          "execution": "EXECUTED",
+          "result": {
+            "confirmed": [
+              [
+                2,
+                3
+              ]
+            ],
+            "unexamined": [],
+            "tests": 6,
+            "complete": true
+          },
+          "trace": {
+            "request_sha256": "dfdc1a9cd98ddaa11723b610da389891333dbfca68e97a3a8588dff2e0f59ecf",
+            "response_sha256": "33e1ccb37946ee9ef4e1e9c2b4312147fbd0b3525c76a827546709eec219523e",
+            "contract": "closed box; optional radius and budget; incomplete results retain unexamined intervals",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "9df5c63f7031ffdc3535139685060ec58ba5d5f9df275998131e081743db5b4f",
+          "response_sha256": "a1b3013755678951c994b0b7aa983a6511f05608ce53a55179fcf38dedff0e03",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.infer": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth1": [
+          "1/2",
+          "1/2"
+        ],
+        "depth2": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/8",
+          "1/8"
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.infer",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "infer",
+          "execution": "EXECUTED",
+          "result": {
+            "ratios": [
+              [
+                "1/2",
+                "0"
+              ]
+            ],
+            "contract": "stationary ratio, fixed ordered topology, exact normalized area bags"
+          },
+          "trace": {
+            "request_sha256": "ea3670a8ccba0df987a7dbceeae33081b866b2970e5860af7185e0ff027d63d8",
+            "response_sha256": "ee779fd2b01e65d4d3a543a3b38d8a0aef1b57183e43edcc1ba352cd6f4ee45f",
+            "contract": "exact normalized area bags of size 2 and 5; fixed topology",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "6b6f49e82e7201ee15374410f03f57206447b58eb0879a44c7592647e95b402d",
+          "response_sha256": "8b58ae9ace476472823ad3f3974975ef60dcaa46d8e89205def41b6eb157df28",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.inquire": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "codes": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.inquire",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "inquire",
+          "execution": "EXECUTED",
+          "result": {
+            "compatible": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "next_query": 0,
+            "status": "ambiguous",
+            "mismatches": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          "trace": {
+            "request_sha256": "3920d7a1442c0afc08427a3479a1d04e5cb9892ccdaf833d173268a916df7c85",
+            "response_sha256": "481c12fb9e647730d7f5e1f1d2793b7ff20a3bd57c727f483d1eaddce8f28271",
+            "contract": "binary strings; optional transcript and errors; global mismatch budget",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "5663a428aa041cd186dead63ac93b8c7f7122b5809ff3751211ba7b24491e50f",
+          "response_sha256": "2760c466d0b382afb1927acff8266c1cd6ac363bcb6017e9cc09e30dd57e97fc",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.residual": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth": 3,
+        "values": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.residual",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "residual",
+          "execution": "EXECUTED",
+          "result": {
+            "hierarchy": {
+              "found": {
+                "0": 2
+              },
+              "reads": 5,
+              "oracle": "synthetic exact squared interval sums and signed leaf reads"
+            },
+            "binary": {
+              "found": {
+                "0": 2
+              },
+              "reads": 5,
+              "oracle": "synthetic exact squared interval sums and signed leaf reads"
+            }
+          },
+          "trace": {
+            "request_sha256": "3686036f343840958eec826b7010b03d8ea738c65b17044871f7976e6a546b05",
+            "response_sha256": "c010860bf06b5dff4b9d727c909311e710dd884b01431424b4083ce495b7a063",
+            "contract": "known baseline; synthetic exact squared sums and signed leaf reads",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "d8b2ce581d6e5a26abc1b53e8bf97ae861f29c0f22f32bb29417acff21aaef7e",
+          "response_sha256": "26486d89c476e8b8bcca7c9c4e4d00a063d9c593077a0ae55661dba64e0778d6",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.weighted_inquire": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth": 2,
+        "horizon": 8
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.weighted_inquire",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "weighted_inquire",
+          "execution": "EXECUTED",
+          "result": {
+            "compatible": [
+              [
+                "golden",
+                0
+              ],
+              [
+                "golden",
+                1
+              ],
+              [
+                "golden",
+                2
+              ],
+              [
+                "golden",
+                3
+              ],
+              [
+                "golden",
+                4
+              ]
+            ],
+            "next_question": {
+              "projection": "x",
+              "threshold": [
+                "-1/6",
+                "1/6"
+              ],
+              "relation": "<=",
+              "question_id": 1
+            },
+            "remaining": 8,
+            "status": "ambiguous",
+            "hypotheses": 5,
+            "menu_size": 11,
+            "error_budget": 1
+          },
+          "trace": {
+            "request_sha256": "21fc04b70da81e40245bb1dd8b633725c75680f2e3794cd0164d258944578fcb",
+            "response_sha256": "fd6efa2af9753aa9adef1424b07a20bb3947771bfa6b6cbb056ee8ddbdc024c0",
+            "contract": "golden depth <=6; multi depth <=4; boolean transcript",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "7d19e4818199dcd93121b94200aa3d569775471aa20111aa6d61fa0b216a06ed",
+          "response_sha256": "4205c7f21bc2d980ef6ad174d9ae62ec1e08f6400bee1ee12cce874908d53e22",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.graph": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "vertices": 3,
+        "modulus": 9,
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.graph",
+        "execution": "EXECUTED",
+        "native_response": {
+          "version": "0.3-candidate",
+          "operation": "graph",
+          "execution": "EXECUTED",
+          "result": {
+            "consistent": false,
+            "potential": [
+              0,
+              2,
+              6
+            ],
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "component_count": 1,
+            "violations": [
+              {
+                "edge": 1,
+                "residual": 1
+              }
+            ],
+            "solution_count": "0",
+            "single_edge_repairs": [],
+            "repair_scope": "one changed observed edge; only enumerated for inconsistent graph when requested; consistent does not imply fault-free"
+          },
+          "trace": {
+            "request_sha256": "21cdba25f33884136ec2f8ed7cb2c11da37280905edf2da1d4625937803b3592",
+            "response_sha256": "f59a62ada87e994e5a923a6b7df5071292334b8b2d7f4ab61734851b438bdaa2",
+            "contract": "modular differences; optional single-edge repair",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "9108cf3abb2c4051eb05e1e325d248653bbbf02844613f73768ef8a68dd65e1c",
+          "response_sha256": "ab19510f4f524eabd8a366a84ef4df3837b5769fa74b23893f4c64e9ecf96a2b",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.cyclotomic_retrieve": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth": 3,
+        "index": 0
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.cyclotomic_retrieve",
+        "execution": "EXECUTED",
+        "native_response": {
+          "execution": "EXECUTED",
+          "result": {
+            "kind": 0,
+            "vertices": [
+              [
+                -1,
+                0,
+                -1,
+                -1
+              ],
+              [
+                1,
+                2,
+                -1,
+                2
+              ],
+              [
+                1,
+                -1,
+                1,
+                -1
+              ]
+            ],
+            "centroid_numerator": [
+              1,
+              1,
+              -1,
+              0
+            ],
+            "centroid_denominator": 3,
+            "basis": "1,z,z^2,z^3; z=exp(2*pi*i/5)"
+          },
+          "version": "0.3-candidate",
+          "operation": "cyclotomic_retrieve",
+          "trace": {
+            "request_sha256": "1665a93634d1babcb7c5b975524ce6fac57fd5f7a9c40e7f0739c08f9b597503",
+            "response_sha256": "4175c5a5171c21ef9d74b4f1547c912bdbaf86b5f848740dabae171b9b0d3619",
+            "contract": "depth 0..100; integer coefficients in fifth-root ring",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "a253040970c474ab3d1e28396e694ba80d4c14b24c810e32061f54c9c486f4c8",
+          "response_sha256": "7ac45e3080d406a1b9600d021b3abfa80523eaa6fb466292f4d73a7a4ae0af3c",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "pentome.cyclotomic_orders": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "depth": 2
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "pentome.cyclotomic_orders",
+        "execution": "EXECUTED",
+        "native_response": {
+          "execution": "EXECUTED",
+          "result": {
+            "modulus": 9,
+            "states": "6561",
+            "orders": {
+              "phi": {
+                "order": 24,
+                "closure": true,
+                "prime_divisor_checks": {
+                  "2": true,
+                  "3": true
+                },
+                "verified": true
+              },
+              "rotation": {
+                "order": 5,
+                "closure": true,
+                "prime_divisor_checks": {
+                  "5": true
+                },
+                "verified": true
+              },
+              "combined": {
+                "order": 120,
+                "closure": true,
+                "prime_divisor_checks": {
+                  "2": true,
+                  "5": true,
+                  "3": true
+                },
+                "verified": true
+              }
+            }
+          },
+          "version": "0.3-candidate",
+          "operation": "cyclotomic_orders",
+          "trace": {
+            "request_sha256": "27676749eebcb9c8edb2659e71c76c19c28ec1f400242e62891c220f21f74b71",
+            "response_sha256": "e4116f5cc557e34f86544f7e6a9a9394bc392bdd89695660d447d3757f9431a0",
+            "contract": "3-adic depth 1..100; prime-divisor witnesses",
+            "scope": "execution receipt, not independent proof"
+          }
+        },
+        "receipt": {
+          "request_sha256": "c4056cb232d4a6d3018f5c45b3f42b64c146abf85d056a9422ead5b2d8f02d33",
+          "response_sha256": "c7ca75894edd3bf2d3e4f7e16895db2fb13e5f18d05d32b62a1263f0030a0b5a",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "observe.channelCensus": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "m": 9,
+        "set": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "observe.channelCensus",
+        "execution": "EXECUTED",
+        "native_response": {
+          "schema": "omega42.envelope/0.1",
+          "instrument_id": "omega_shared_modules_cb400",
+          "version": "1.0",
+          "source_ref": "records/instrument_library (CB-400)",
+          "operation": "observe.channelCensus",
+          "input": {
+            "m": 9,
+            "set": [
+              0,
+              2,
+              3,
+              4
+            ]
+          },
+          "status": "COMPUTED",
+          "exact_result": {
+            "states": 81,
+            "period": 24,
+            "classes": 81,
+            "complete": true,
+            "residualBits": 0,
+            "fiberHistogram": {
+              "1": 81
+            },
+            "identificationDepthHistogram": {
+              "5": 5,
+              "6": 26,
+              "7": 28,
+              "8": 18,
+              "9": 4
+            }
+          },
+          "assumptions": [
+            "noiseless deterministic observation unless stated",
+            "uniform prior for entropy and means"
+          ],
+          "limitations": [
+            "finite exact computation; no physical or empirical claim"
+          ],
+          "provenance": {
+            "modules": [
+              "observe 1.0 (CB-400)",
+              "inquire 1.0 (CB-400)",
+              "code 1.0 (CB-400)",
+              "realize 1.0 (CB-400)"
+            ]
+          }
+        },
+        "receipt": {
+          "request_sha256": "17bcfb8d7676af4cc6352c312050e38ec29f352f583a92554bb707deedc19618",
+          "response_sha256": "2e8077f8ad131986c91045f925b257e099cbd4b72f6d5961da58e1fc1dc92abf",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "inquire.oneBitOptimum": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "set": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "inquire.oneBitOptimum",
+        "execution": "EXECUTED",
+        "native_response": {
+          "schema": "omega42.envelope/0.1",
+          "instrument_id": "omega_shared_modules_cb400",
+          "version": "1.0",
+          "source_ref": "records/instrument_library (CB-400)",
+          "operation": "inquire.oneBitOptimum",
+          "input": {
+            "set": [
+              0,
+              2,
+              3,
+              4
+            ]
+          },
+          "status": "COMPUTED",
+          "exact_result": {
+            "complete": true,
+            "adaptiveWorst": 7,
+            "minimumTotalDepth": 520,
+            "optimalRootPhases": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "informationBound": 7,
+            "consecutiveWorst": 9
+          },
+          "assumptions": [
+            "noiseless deterministic observation unless stated",
+            "uniform prior for entropy and means"
+          ],
+          "limitations": [
+            "finite exact computation; no physical or empirical claim"
+          ],
+          "provenance": {
+            "modules": [
+              "observe 1.0 (CB-400)",
+              "inquire 1.0 (CB-400)",
+              "code 1.0 (CB-400)",
+              "realize 1.0 (CB-400)"
+            ]
+          }
+        },
+        "receipt": {
+          "request_sha256": "0bb81b3b8e1b3f385ea29d918aed195432d04c05c5ce353208033bf6c8803608",
+          "response_sha256": "8df59da65552d56a5edb79ed2f175e38a550b720672aaf114077a847886a44c3",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "code.analyse": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "q": 3,
+        "rows": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "code.analyse",
+        "execution": "EXECUTED",
+        "native_response": {
+          "schema": "omega42.envelope/0.1",
+          "instrument_id": "omega_shared_modules_cb400",
+          "version": "1.0",
+          "source_ref": "records/instrument_library (CB-400)",
+          "operation": "code.analyse",
+          "input": {
+            "q": 3,
+            "rows": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "status": "COMPUTED",
+          "exact_result": {
+            "length": 3,
+            "messages": 9,
+            "minDistance": 2,
+            "weights": {
+              "2": 6,
+              "3": 2
+            },
+            "single": {
+              "corrected": 0,
+              "rejected": 54,
+              "miscorrected": 0
+            },
+            "double": {
+              "corrected": 0,
+              "rejected": 54,
+              "miscorrected": 54
+            }
+          },
+          "assumptions": [
+            "noiseless deterministic observation unless stated",
+            "uniform prior for entropy and means"
+          ],
+          "limitations": [
+            "finite exact computation; no physical or empirical claim"
+          ],
+          "provenance": {
+            "modules": [
+              "observe 1.0 (CB-400)",
+              "inquire 1.0 (CB-400)",
+              "code 1.0 (CB-400)",
+              "realize 1.0 (CB-400)"
+            ]
+          }
+        },
+        "receipt": {
+          "request_sha256": "02a74f63c92b54cacd3b4e57e4549998743a2f6a9035db5be494259a80556f59",
+          "response_sha256": "63aff20e550818500587ebf1bc05452ab8c923b3360daceec2c583d139d1b263",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "realize.recurrence": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "p": 3,
+        "sequence": [
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "maxOrder": 4
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "realize.recurrence",
+        "execution": "EXECUTED",
+        "native_response": {
+          "schema": "omega42.envelope/0.1",
+          "instrument_id": "omega_shared_modules_cb400",
+          "version": "1.0",
+          "source_ref": "records/instrument_library (CB-400)",
+          "operation": "realize.recurrence",
+          "input": {
+            "maxOrder": 4,
+            "p": 3,
+            "sequence": [
+              1,
+              1,
+              2,
+              0,
+              2,
+              2,
+              1,
+              0,
+              1,
+              1,
+              2,
+              0
+            ]
+          },
+          "status": "COMPUTED",
+          "exact_result": {
+            "order": 2,
+            "fits": [
+              [
+                1,
+                1
+              ]
+            ],
+            "unique": true,
+            "linearComplexity": 2
+          },
+          "assumptions": [
+            "noiseless deterministic observation unless stated",
+            "uniform prior for entropy and means"
+          ],
+          "limitations": [
+            "finite exact computation; no physical or empirical claim"
+          ],
+          "provenance": {
+            "modules": [
+              "observe 1.0 (CB-400)",
+              "inquire 1.0 (CB-400)",
+              "code 1.0 (CB-400)",
+              "realize 1.0 (CB-400)"
+            ]
+          }
+        },
+        "receipt": {
+          "request_sha256": "c29e652f1160e1478d00ee825176a43b40565c3918a61890d8fedf94cc02ee5e",
+          "response_sha256": "363692be5d0ba0b1132feef5de8d335d10727589b732717f56da369d1bbfa168",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "realize.traceClasses": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "m": 9,
+        "n": 24
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "realize.traceClasses",
+        "execution": "EXECUTED",
+        "native_response": {
+          "schema": "omega42.envelope/0.1",
+          "instrument_id": "omega_shared_modules_cb400",
+          "version": "1.0",
+          "source_ref": "records/instrument_library (CB-400)",
+          "operation": "realize.traceClasses",
+          "input": {
+            "m": 9,
+            "n": 24
+          },
+          "status": "COMPUTED",
+          "exact_result": {
+            "traces": [
+              1,
+              2,
+              7,
+              8
+            ],
+            "perTrace": [
+              54,
+              54,
+              54,
+              54
+            ]
+          },
+          "assumptions": [
+            "noiseless deterministic observation unless stated",
+            "uniform prior for entropy and means"
+          ],
+          "limitations": [
+            "finite exact computation; no physical or empirical claim"
+          ],
+          "provenance": {
+            "modules": [
+              "observe 1.0 (CB-400)",
+              "inquire 1.0 (CB-400)",
+              "code 1.0 (CB-400)",
+              "realize 1.0 (CB-400)"
+            ]
+          }
+        },
+        "receipt": {
+          "request_sha256": "873029132747f1f3e9ff4c5fa1b88e7d6090165ed4d2c03b191d7eb0558d6106",
+          "response_sha256": "17abe7837a7baaa507ebf8df7a6351ad02d949e36642c9d3f0598a65cafb7b7e",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "observe.historyPartition": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "histories": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "observe.historyPartition",
+        "execution": "EXECUTED",
+        "native_response": {
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "largest_fiber": 2
+        },
+        "receipt": {
+          "request_sha256": "d63a0b50bb8482d8d8d9715588b9a8901ca188540ffed3e72fd164d5e246e0af",
+          "response_sha256": "cf88b0f4481a95b567bd04b990e6d26cab5564e48cfc0cc2c1eb7db1e2ae1189",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "inquire.minimaxExperiment": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "predictions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "inquire.minimaxExperiment",
+        "execution": "EXECUTED",
+        "native_response": {
+          "scores": [
+            2,
+            1,
+            1
+          ],
+          "optimal_experiments": [
+            1,
+            2
+          ]
+        },
+        "receipt": {
+          "request_sha256": "9a43153ddc42d5e8ce8f0498476c464f84bf19b12b53ee9ef53a2873070cc54d",
+          "response_sha256": "2069a1ed85d7495b14a5a22ef96e058e4e3a28a9839ebf69e20c34d7f78548bf",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "code.compatibleHistories": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "histories": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "observed": [
+          0,
+          1
+        ],
+        "errors": 1
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "code.compatibleHistories",
+        "execution": "EXECUTED",
+        "native_response": {
+          "compatible": [
+            0,
+            1
+          ],
+          "distances": [
+            1,
+            1
+          ],
+          "status": "AMBIGUOUS"
+        },
+        "receipt": {
+          "request_sha256": "75dae70d7d3f02dec41eaa29986976fd3b0781495dac66c7d7bc62903df023cc",
+          "response_sha256": "9e5acaead69cce5a8316d50be99adfa3c7a8951395a759975325d3fbb9df9ff6",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    },
+    "realize.shortestFinitePath": {
+      "execution": "EXECUTED",
+      "receipt_valid": true,
+      "input": {
+        "transitions": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "start": 0,
+        "target": 2
+      },
+      "response": {
+        "version": "0.2-assimilation-candidate",
+        "operation": "realize.shortestFinitePath",
+        "execution": "EXECUTED",
+        "native_response": {
+          "status": "UNREACHABLE",
+          "reachable": [
+            0,
+            1
+          ]
+        },
+        "receipt": {
+          "request_sha256": "134d3338cf6df7df0c86a8c949d986aad51a17063e281a93393b9b5771a21d84",
+          "response_sha256": "f5eb0e4ce8d46ea09480dc1d164e22f5fcf567c65c5df659aca521345a1d192d",
+          "scope": "integrity only; not proof or independent verification"
+        }
+      }
+    }
+  }
+}
