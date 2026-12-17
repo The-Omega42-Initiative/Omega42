@@ -26,6 +26,7 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0020 — PenTOME — An Integrated Architecture of Mathematical Investigation](drafts/OMEGA42-P0020.md) · DRAFT v0.1
 - [Ω42-P0021 — Omega42 as a Common Platform for Artificial Intelligence](drafts/OMEGA42-P0021.md) · DRAFT v0.1
 - [Ω42-P0022 — The Architecture of Recoverable Knowledge](drafts/OMEGA42-P0022.md) · DRAFT v0.1
+- [Ω42-P0023 — Beyond Penrose — The Complementary Geometries of Omega42](drafts/OMEGA42-P0023.md) · DRAFT v0.1
 All entries are research drafts, not ratified papers; P0001 and P0002 were reconstructed from recorded investigations. The [register](register.json) is authoritative; this list was regenerated from it on 16 December 2026 (CB-611). Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
 Evidence paths cited in the papers (records/cobuilder/, records/instruments/preservation/, ai/) refer to the research branch `cobuilder/mailbox-2` of this repository, where the investigations are preserved; this collection on main is the published copy (CB-625).
 ## Lifecycle

@@ -13,7 +13,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
-      "category": "mathematical-physics"
+      "category": "mathematical-physics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0002",
@@ -27,7 +32,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
-      "category": "mathematical-physics"
+      "category": "mathematical-physics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0003",
@@ -41,7 +51,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0004",
@@ -55,7 +70,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0005",
@@ -70,7 +90,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0006",
@@ -86,7 +111,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0007",
@@ -101,7 +131,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0008",
@@ -120,7 +155,12 @@
       "cross_categories": [
         "comparative-mathematical-metaphysics"
       ],
-      "revision_note": "CB628 dated addendum; independent replay pending."
+      "revision_note": "CB628 dated addendum; independent replay pending.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0009",
@@ -138,7 +178,12 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
       "category": "mathematical-foundations",
-      "revision_note": "CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending."
+      "revision_note": "CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0010",
@@ -161,7 +206,12 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
       "category": "mathematical-foundations",
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Key results recomputed independently by Claude (CB-610)"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0011",
@@ -185,7 +235,12 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
       "category": "mathematical-foundations",
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Key results recomputed independently by Claude (CB-610)"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0012",
@@ -207,7 +262,12 @@
       "category": "historical-architecture",
       "cross_categories": [
         "comparative-mathematical-metaphysics"
-      ]
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0013",
@@ -225,7 +285,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator approved authoring 2026-12-15",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Key results recomputed independently by Claude (CB-610)"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0014",
@@ -243,7 +308,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0015",
@@ -260,7 +330,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization",
-      "category": "comparative-mathematical-metaphysics"
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0016",
@@ -291,7 +366,12 @@
         "mathematical-foundations",
         "comparative-mathematical-metaphysics"
       ],
-      "revision_note": "CB628 dated addendum; independent replay pending."
+      "revision_note": "CB628 dated addendum; independent replay pending.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0017",
@@ -315,7 +395,12 @@
       "cross_categories": [
         "mathematical-foundations",
         "philosophy"
-      ]
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0018",
@@ -353,7 +438,12 @@
       "cross_categories": [
         "methodology"
       ],
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical anchors checked by Claude (CB-610, CB-611, CB-625)"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0019",
@@ -382,7 +472,12 @@
       "cross_categories": [
         "methodology"
       ],
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending."
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical anchors checked by Claude (CB-625)"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0020",
@@ -404,7 +499,12 @@
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
       "category": "methodology",
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending."
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical claims checked by Claude (CB-625)"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0021",
@@ -423,7 +523,12 @@
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
-      "category": "methodology"
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Illustration and scope reviewed by Claude (CB-625)"
+      },
+      "peer_review": "Not yet"
     },
     {
       "id": "OMEGA42-P0022",
@@ -454,7 +559,52 @@
         "methodology",
         "consciousness-and-mind"
       ],
-      "revision_note": "Includes dated optimal-inquiry record; independent manuscript review pending."
+      "revision_note": "Includes dated optimal-inquiry record. Co-Builder mathematical verification completed within its declared scope (Claude, CB-632); independent human peer review pending.",
+      "cobuilder_verification": {
+        "status": "Completed",
+        "note": "Verified within its declared scope by Claude (CB-632)"
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0023",
+      "title": "Beyond Penrose — The Complementary Geometries of Omega42",
+      "subtitle": "Towards a unified multi-geometric architecture of mathematical discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0023.md",
+      "sources": [
+        "CB-229",
+        "CB-329",
+        "CB-394",
+        "CB-563",
+        "CB-565",
+        "CB-608",
+        "CB-609",
+        "CB-625",
+        "CB-634",
+        "CB-635",
+        "CB-636",
+        "CB-637",
+        "CB-638",
+        "CB-639",
+        "CB-640",
+        "CB-642"
+      ],
+      "ratification": "Originator ratified multi-geometric research direction following CB639; mathematical proof and independent verification distinct.",
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator explicit paper authoring instruction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "philosophy"
+      ],
+      "revision_note": "Initial manuscript; independent review of CB634–639 and full manuscript pending. CB640 dated selection addendum; candidate guidance assimilated; independent review pending. CB642 dated addendum: matched-budget redundancy theorem and restricted-access synergy; independent review pending.",
+      "cobuilder_verification": {
+        "status": "Completed",
+        "note": "Witnesses replayed and key results checked independently by Claude (CB-643)"
+      },
+      "peer_review": "Not yet"
     }
   ]
 }
