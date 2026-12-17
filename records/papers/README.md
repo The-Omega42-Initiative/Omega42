@@ -17,7 +17,7 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0011 — The Mathematics of Collective Intelligence](drafts/OMEGA42-P0011.md) · DRAFT v0.1
 - [Ω42-P0012 — The Geometry of the Ancients](drafts/OMEGA42-P0012.md) · DRAFT v0.1
 - [Ω42-P0013 — The Tree of Existence](drafts/OMEGA42-P0013.md) · DRAFT v0.1
-- [Ω42-P0014 — The Mathematics of Experienced Reality](drafts/OMEGA42-P0014.md) · DRAFT v0.2
+- [Ω42-P0014 — The Mathematics of Experienced Reality](drafts/OMEGA42-P0014.md) · DRAFT v0.3
 - [Ω42-P0015 — The Mathematics of Becoming](drafts/OMEGA42-P0015.md) · DRAFT v0.1
 - [Ω42-P0016 — The Observer Observing Itself](drafts/OMEGA42-P0016.md) · DRAFT v0.1
 - [Ω42-P0017 — The Operationalised Thought Experiment](drafts/OMEGA42-P0017.md) · DRAFT v0.1
