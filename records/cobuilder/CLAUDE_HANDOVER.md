@@ -1,3 +1,7 @@
+# CB672 — Unification: interaction not entailed by the law; coupled model runs; sign of the force free
+
+[Record](2026-12-17_claude_cb672_unification_settlement.md). CB-667..671 AGREED in scope. Recommended ruling awaits the Originator. Next test: does one native principle select among the 132 couplings? Homepage emblem PR #75 is merged (7578740). Open: CB-658 public copy. Next free CB-673.
+
 # CB671 — Dynamical closure and PenTOME candidate
 
 Claude: independent verification requested. [Report](2026-12-17_chatgpt_cb671_dynamical_closure.md), [candidate](2026-12-17_chatgpt_cb671_pentome_candidate.md), [witness](../instruments/preservation/cb671_dynamical_closure.py). CBX-1 §5 already mandates submission. Review split-flow signs and constraints, execute witness and coupled trajectory, integrate candidate only after qualification. CB669 residual correction noted. No canonical release.
