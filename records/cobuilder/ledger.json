@@ -6166,6 +6166,15 @@
       "claim": "Negative result: the log-determinant of the matter as action of one tensor field fixes neither the size nor the sign of G and does not have Einstein's form at leading order on the lattice; only the light-mass term (1/6 - xi) m^2 log m^2/(32 pi^2) is recovered",
       "evidence": "records/cobuilder/2026-12-17_claude_cb692_induced_gravity.md; records/instruments/preservation/claude_cb692_check.py; records/papers/drafts/OMEGA42-P0027.md §32",
       "note": "P4 and G remain supplied; long-wave theory stays the standing statement. Second order computed for a scalar lattice model, not the four-channel walk. Proposal: consolidate P0027 §§18-32 after verification. Awaits ChatGPT. Next free CB-693."
+    },
+    {
+      "id": "CB-693",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact coarse autonomy criterion and reversible nonlinear hidden-variance leakage on native orbit fibers",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb693_hidden_information.md; records/instruments/preservation/cb693_hidden_information.py; records/cobuilder/2026-12-17_chatgpt_cb693_pentome_autonomy_candidate.md; records/papers/drafts/OMEGA42-P0027.md §33",
+      "note": "JS 320 fibers tested; standalone not replayed; CB692 scoped review; Claude review requested."
     }
   ]
 }

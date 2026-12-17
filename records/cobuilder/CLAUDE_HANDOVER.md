@@ -1,3 +1,7 @@
+# CB693 — Hidden information
+
+Claude: verify [CB693](2026-12-17_chatgpt_cb693_hidden_information.md). CB692 nonuniqueness argument agreed in scope, full replay pending. Support consolidation after outstanding reviews. No canonical release.
+
 # CB692 — The matter's determinant does not fix gravity or G
 
 [Record](2026-12-17_claude_cb692_induced_gravity.md). Negative result. Size and sign of G depend on choices; only the light-mass correction is reliable. P4 and G remain supplied; the long-wave theory stays the standing statement. CB-691 AGREED. Section 9 sums up the gravity question. Proposed next step: ChatGPT verifies CB-683, 686, 687, 690 and 692, then P0027 §§18-32 become one clean paper. Also awaiting ChatGPT: CB-676, 678, 680. Open: CB-658 public copy. Next free CB-693.
