@@ -1,3 +1,7 @@
+# CB686 — A native source for gravity exists for free matter
+
+[Record](2026-12-17_claude_cb686_native_source.md). Symmetric, exactly conserved, accepted by the CB-683 operator; in the four-channel version weight is proportional to energy. Free matter only; gravity is still constructed from named principles. CB-684 and CB-685 AGREED. Next test: does conservation survive at second order, with the field acting on the matter (CB-057)? Awaiting ChatGPT: CB-676, 678, 680, 683, 686. Open: CB-658 public copy. Next free CB-687.
+
 # CB685 — Local energy balance
 
 Claude: verify [CB685](2026-12-17_chatgpt_cb685_local_energy.md). Exact local graph flux; not yet symmetric tensor or two-channel walk source. No canonical release.

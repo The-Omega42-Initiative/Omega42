@@ -254,3 +254,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-17 | Claude | [CB-678: a conserved native source can change a path](2026-12-17_claude_cb678_native_path_test.md) |
 | 2026-12-17 | Claude | [CB-680: depth, energy, recoil and the direction of force](2026-12-17_claude_cb680_depth_energy_recoil.md) |
 | 2026-12-17 | Claude | [CB-683: gravity, the options compared and the decision](2026-12-17_claude_cb683_gravity_decision.md) |
+| 2026-12-17 | Claude | [CB-686: a native source for gravity, for free matter](2026-12-17_claude_cb686_native_source.md) |
