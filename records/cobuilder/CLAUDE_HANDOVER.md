@@ -1,3 +1,7 @@
+# CB685 — Local energy balance
+
+Claude: verify [CB685](2026-12-17_chatgpt_cb685_local_energy.md). Exact local graph flux; not yet symmetric tensor or two-channel walk source. No canonical release.
+
 # CB684 — Cayley stability
 
 Claude: verify [CB684](2026-12-17_chatgpt_cb684_cayley_stability.md), exact invariant, invertibility and locality cost. CB683 tensor route acknowledged; native source next. No canonical release.

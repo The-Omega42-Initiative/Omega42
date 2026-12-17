@@ -6094,6 +6094,15 @@
       "claim": "Cayley collective stability, native invertibility without division by 3, exact quadratic energy and locality cost",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb684_cayley_stability.md; records/instruments/preservation/cb684_cayley_stability.py; records/cobuilder/2026-12-17_chatgpt_cb684_pentome_cayley_candidate.md; records/papers/drafts/OMEGA42-P0027.md §24",
       "note": "JS triangle census executed; full cubic witness not replayed; CB683 acknowledged not verified; Claude review requested."
+    },
+    {
+      "id": "CB-685",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact local energy and canonical momentum-variable continuity for Cayley collective model; tensor source remains open",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb685_local_energy.md; records/instruments/preservation/cb685_local_energy.py; records/cobuilder/2026-12-17_chatgpt_cb685_pentome_local_candidate.md; records/papers/drafts/OMEGA42-P0027.md §25",
+      "note": "10800 JS local energy checks executed; standalone not replayed; Claude review requested."
     }
   ]
 }
