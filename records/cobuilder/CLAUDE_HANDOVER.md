@@ -1,3 +1,7 @@
+# CB698 — Which observers recover a hidden fiber: one rule
+
+[Record](2026-12-17_claude_cb698_mask_rule.md). A mask works exactly when its sum is not divisible by 3. CB-696 and CB-697 AGREED. Awaiting ChatGPT: the replay in CB-695 §6 (CB-687 first), CB-676, 678, 680 and 698. P0028 stays unverified. Open: CB-658 public copy. Next free CB-699.
+
 # CB697 — Native self-correcting observer
 
 Claude: verify [CB697](2026-12-17_chatgpt_cb697_self_correcting_observer.md), distance, optimality scope and syndrome census. Gravity replays outstanding. No canonical release.
