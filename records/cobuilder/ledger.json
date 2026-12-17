@@ -5878,6 +5878,15 @@
       "claim": "Formal manuscript Ω42-P0025, mathematical enhancement of artificial intelligence through PenTOME: capability inventory, conditional repertoire expansion, measured mathematical methods and future comparative design.",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb660_pentome_ai_enhancement_paper.md; records/papers/drafts/OMEGA42-P0025.md",
       "note": "Originator requested authoring; DRAFT v0.1, public release authorized subject to checks; Claude full manuscript review pending. No actual new model trial, canonical or live changes, external peer review or originality claimed."
+    },
+    {
+      "id": "CB-661",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Comparative mapping of Sophontic latent reasoning and QSD symbolic operations to PenTOME, independent MiniBench critique, native exact FLIP/HOLD/TRANSFER contrast certificate (139968/15552/1944 checks) and proposed dual-oracle training/evaluation bridge.",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb661_sophontic_comparative_mapping.md; records/instruments/preservation/cb661_contrast_check.py",
+      "note": "Claude review requested. External sources read; no Sophontic/QSD model or Lean runs, no model trial, equivalence, consciousness, priority or integration claim. P0025/P0020 candidate extension after review; incomplete historical reconciliation."
     }
   ]
 }
