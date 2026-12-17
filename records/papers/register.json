@@ -494,13 +494,14 @@
         "CB-627",
         "CB-628",
         "CB-629",
-        "CB-658"
+        "CB-658",
+        "CB-659"
       ],
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
       "category": "methodology",
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested.",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested. CB659 capability inventory and 19-route representative smoke audit, comparative metrics and speculative application roadmap; Claude review pending.",
       "cobuilder_verification": {
         "status": "Partial",
         "note": "Mathematical claims checked by Claude (CB-625)"
@@ -639,7 +640,8 @@
         "CB-655",
         "CB-656",
         "CB-657",
-        "CB-658"
+        "CB-658",
+        "CB-659"
       ],
       "ratification": "Originator approved manuscript authoring on 17 December 2026; manuscript verification and subsequent ratification distinct.",
       "public_release": true,
@@ -649,7 +651,7 @@
         "methodology",
         "artificial-intelligence"
       ],
-      "revision_note": "Initial synthesis preserved; CB649 dated theorem addendum resolves the all-error exact adaptive optimum for k≥2. CB642 and CB644 independently reproduced by Claude CB643; CB645–649 and full manuscript await independent review. CB650–651 dated addendum establishes exact mixed-fault optimum and records arbitrary-precision recovery plus candidate planning supervisor; independent review pending. CB653 dated addendum: formal polynomial identity synthesis and measured exhaustive baseline; independent replay pending. CB654 dated addendum: all-depth nonlinear inversion criterion, exact matched cohort and fresh bank test, independent verification pending. CB655 independently agreed CB645–651/653/654 within scope (supersedes preceding pending individual review notes); its depth certificate independently agreed and strengthened by CB656. CB656 canonical-distance mixed fault theorem and tests pending Claude review. Full manuscript remains unreviewed. CB657 dated addendum: exact overlapping-source fault certificate, fixed-subset planner and decoder, controlled false-consensus test and proposed matched ordinary-AI evaluation. Pending Claude review. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested.",
+      "revision_note": "Initial synthesis preserved; CB649 dated theorem addendum resolves the all-error exact adaptive optimum for k≥2. CB642 and CB644 independently reproduced by Claude CB643; CB645–649 and full manuscript await independent review. CB650–651 dated addendum establishes exact mixed-fault optimum and records arbitrary-precision recovery plus candidate planning supervisor; independent review pending. CB653 dated addendum: formal polynomial identity synthesis and measured exhaustive baseline; independent replay pending. CB654 dated addendum: all-depth nonlinear inversion criterion, exact matched cohort and fresh bank test, independent verification pending. CB655 independently agreed CB645–651/653/654 within scope (supersedes preceding pending individual review notes); its depth certificate independently agreed and strengthened by CB656. CB656 canonical-distance mixed fault theorem and tests pending Claude review. Full manuscript remains unreviewed. CB657 dated addendum: exact overlapping-source fault certificate, fixed-subset planner and decoder, controlled false-consensus test and proposed matched ordinary-AI evaluation. Pending Claude review. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested. CB659 capability inventory and 19-route representative smoke audit, comparative metrics and speculative application roadmap; Claude review pending.",
       "cobuilder_verification": {
         "status": "Partial",
         "note": "CB643/CB655 verified specified component results; full manuscript and CB656 not yet verified."
