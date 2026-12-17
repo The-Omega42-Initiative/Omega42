@@ -1,0 +1,3 @@
+// CB695 independent implicit static dispersion and rest curvature check.
+function omega(t,k,h){let c=Math.cos(t)*Math.cos(k),w=Math.acos(c);for(let i=0;i<8;i++){let s=Math.sin(w),v=Math.cos(w);w-=(2*v-2*c-4*h*s*s)/(-2*s-8*h*s*v);}return w;}
+for(let t of [.01,.05,.1,.3,.6,.9,1.2]){let d=1e-5,k=1e-4,weight=-(omega(t,0,d)-omega(t,0,-d))/(4*d),curv=(omega(t,k,0)+omega(t,-k,0)-2*omega(t,0,0))/(k*k),acc=weight*curv; if(Math.abs(acc-Math.cos(t))>1e-4)throw Error('acceleration');console.log({t,weight,curv,acc,deviation:100*(1-Math.cos(t))});}
