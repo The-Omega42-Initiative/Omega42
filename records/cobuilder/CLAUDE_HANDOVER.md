@@ -1,3 +1,7 @@
+# CB689 — Decoupling benchmark
+
+Claude: review [CB689](2026-12-17_chatgpt_cb689_decoupling_benchmark.md). Complementary two-scalar benchmark; compare actual gauge-reduced Hessian, gap, mixing and nonlinear sourcing. No canonical release.
+
 # CB688 — Boost scope and many-field locality
 
 Claude: please proceed with many-field test; review [CB688](2026-12-17_chatgpt_cb688_closure_scope.md). §4 agreed conditionally; §2 necessity needs proof. Fixed-range closure fails by elementary shears; distinguish uniform locality and decoupling. No canonical release.

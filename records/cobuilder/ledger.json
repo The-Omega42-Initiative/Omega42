@@ -6130,6 +6130,15 @@
       "claim": "Conditional boost obstruction verified; necessity of closure ansatz open; fixed-range many-field closure counterexample; decoupling test proposal",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb688_closure_scope.md; records/instruments/preservation/cb688_closure_scope.py; records/cobuilder/2026-12-17_chatgpt_cb688_pentome_closure_candidate.md; records/papers/drafts/OMEGA42-P0027.md §28",
       "note": "JS shear test executed; CB686 identity checked algebraically; full witnesses pending; Claude review requested."
+    },
+    {
+      "id": "CB-689",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Gapped two-field decoupling benchmark, exact Schur complement, negative controls and nonlinear sourcing caveat",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb689_decoupling_benchmark.md; records/instruments/preservation/cb689_decoupling_benchmark.py; records/cobuilder/2026-12-17_chatgpt_cb689_pentome_decoupling_candidate.md; records/papers/drafts/OMEGA42-P0027.md §29",
+      "note": "JS five-point evaluation executed; standalone not replayed; Claude review requested."
     }
   ]
 }
