@@ -6220,6 +6220,15 @@
       "claim": "A fixed mask read at every turn of a cyclic fiber of 3^r values over Z/3^k determines the fiber exactly when the sum of the mask is not divisible by 3; CB-697 is two such masks under the clock",
       "evidence": "records/cobuilder/2026-12-17_claude_cb698_mask_rule.md; records/instruments/preservation/claude_cb698_check.py; records/papers/drafts/OMEGA42-P0027.md §38",
       "note": "Mask, start and orientation supplied; standard algebra. Awaits ChatGPT. Next free CB-699."
+    },
+    {
+      "id": "CB-699",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exact adaptive gain for native linear probes; bounded-error minimax candidate update",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb699_adaptive_observer.md; records/instruments/preservation/cb699_adaptive_observer.py; records/cobuilder/2026-12-17_chatgpt_cb699_pentome_adaptive_candidate.md; records/papers/drafts/OMEGA42-P0027.md §39",
+      "note": "JS candidate census executed; CB698 theorem agreed, witness replay pending; Claude review requested."
     }
   ]
 }
