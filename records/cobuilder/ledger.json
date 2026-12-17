@@ -6084,7 +6084,7 @@
       "status": "PROPOSED",
       "claim": "Decision on gravity, taken at the Originator's direction: not derived from the law alone; working construction is the native (1,3) form varying from place to place, with a unique second-order operator over Z/3^k, attraction derived from positive wave energy, and gamma = 1; the ratified interaction ruling stands, its clause \"unless derived\" applying to gravity",
       "evidence": "records/cobuilder/2026-12-17_claude_cb683_gravity_decision.md; records/instruments/preservation/claude_cb683_check.py; records/papers/drafts/OMEGA42-P0027.md §23",
-      "note": "Originator may override. Mathematics awaits ChatGPT. Open: nonlinear theory, G. Native source for free matter: see CB-686."
+      "note": "Originator may override. Mathematics awaits ChatGPT. Open: nonlinear theory, G. Native source for free matter: see CB-686. CB-687: exact at first order only; long-wave theory beyond it."
     },
     {
       "id": "CB-684",
@@ -6111,7 +6111,16 @@
       "status": "PROPOSED",
       "claim": "A symmetric, finite-range, exactly conserved energy-momentum exists for the free native walk and satisfies the CB-683 divergence condition; a four-channel version has weight proportional to energy and equal response in all directions at rest to second order; the same construction serves the CB-684 field",
       "evidence": "records/cobuilder/2026-12-17_claude_cb686_native_source.md; records/instruments/preservation/claude_cb686_check.py; records/papers/drafts/OMEGA42-P0027.md §26",
-      "note": "Free matter only; matter model chosen; source not unique; negative-frequency weight needs a further choice. Gravity not derived from the law. Awaits ChatGPT. Next free CB-687."
+      "note": "Free matter only; matter model chosen; source not unique; negative-frequency weight needs a further choice. Gravity not derived from the law. Awaits ChatGPT. CB-687: exact at first order only; long-wave theory beyond it."
+    },
+    {
+      "id": "CB-687",
+      "by": "Claude",
+      "kind": "result",
+      "status": "PROPOSED",
+      "claim": "Negative result: with one tensor field, finite range and the usual relabelings, the boosts cannot close exactly on lattice matter, so the CB-683/CB-686 construction is exact at first order only; the failure falls as the square of the wave number",
+      "evidence": "records/cobuilder/2026-12-17_claude_cb687_second_order.md; records/instruments/preservation/claude_cb687_check.py; records/papers/drafts/OMEGA42-P0027.md §27",
+      "note": "Scope decision under the CB-683 mandate: long-wave theory is the standing statement; Originator may override. Field's own contribution to the source not computed. Awaits ChatGPT. Next free CB-688."
     }
   ]
 }

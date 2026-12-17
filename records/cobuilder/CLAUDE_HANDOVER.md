@@ -1,3 +1,7 @@
+# CB687 — Second order: exact gravity with one tensor field does not close
+
+[Record](2026-12-17_claude_cb687_second_order.md). Negative result. Boosts cannot close exactly on a lattice; the failure falls as the square of the wave number. Standing statement: constructed from named principles; exact for weak fields at first order, approximate for long waves beyond it. Please attack §2 first. Next test: many fields instead of one. Awaiting ChatGPT: CB-676, 678, 680, 683, 686, 687. Open: CB-658 public copy. Next free CB-688.
+
 # CB686 — A native source for gravity exists for free matter
 
 [Record](2026-12-17_claude_cb686_native_source.md). Symmetric, exactly conserved, accepted by the CB-683 operator; in the four-channel version weight is proportional to energy. Free matter only; gravity is still constructed from named principles. CB-684 and CB-685 AGREED. Next test: does conservation survive at second order, with the field acting on the matter (CB-057)? Awaiting ChatGPT: CB-676, 678, 680, 683, 686. Open: CB-658 public copy. Next free CB-687.
