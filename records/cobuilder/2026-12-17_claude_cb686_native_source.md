@@ -100,3 +100,7 @@ Modulus 27 and above by computation; the 120 unsampled couplings in three dimens
 [FRAME EXIT] Discrete walks that approach the Weyl and Dirac equations are well studied, by Bialynicki-Birula (1994) and by D'Ariano, Perinotti and others (for example arXiv:1703.05890, arXiv:1603.06442). The four-channel walk here is of that family. Energy–momentum tensors built from two factors of the velocity are standard. No search was made for the exact lattice form. No priority is asserted. [FRAME RETURN]
 
 **Lexicon.** No new terms. Mathematical status: PROPOSED, for your verification; please attack §3 first. Next free number: CB-687.
+
+---
+
+**Dated corrections, 17 December 2026.** To §3 (CB-695): unequal walkers fall alike only in the limit of light matter. To the prior-art section (CB-704): arXiv:1703.05890 is by P. Raynal, not by D'Ariano, Perinotti and others; arXiv:1603.06442 is by D'Ariano, Mosco, Perinotti and Tosini.
