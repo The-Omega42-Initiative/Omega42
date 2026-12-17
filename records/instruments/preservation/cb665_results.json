@@ -1,0 +1,127 @@
+{
+  "recurrence": [
+    {
+      "depth": 1,
+      "modulus": 3,
+      "period": 8,
+      "recovery_checks": 27
+    },
+    {
+      "depth": 2,
+      "modulus": 9,
+      "period": 24,
+      "recovery_checks": 729
+    },
+    {
+      "depth": 3,
+      "modulus": 27,
+      "period": 72,
+      "recovery_checks": 19683
+    },
+    {
+      "depth": 4,
+      "modulus": 81,
+      "period": 216,
+      "recovery_checks": 531441
+    }
+  ],
+  "mixed": [
+    {
+      "depth": 1,
+      "resolution_pairs": 1,
+      "configuration_checks": 9
+    },
+    {
+      "depth": 2,
+      "resolution_pairs": 4,
+      "configuration_checks": 324
+    },
+    {
+      "depth": 3,
+      "resolution_pairs": 9,
+      "configuration_checks": 6561
+    },
+    {
+      "depth": 4,
+      "resolution_pairs": 16,
+      "configuration_checks": 104976
+    }
+  ],
+  "faults": [
+    {
+      "modulus": 3,
+      "errors": 0,
+      "erasures": 0,
+      "readings": 2,
+      "checks": 9
+    },
+    {
+      "modulus": 3,
+      "errors": 1,
+      "erasures": 0,
+      "readings": 6,
+      "checks": 117
+    },
+    {
+      "modulus": 3,
+      "errors": 0,
+      "erasures": 1,
+      "readings": 4,
+      "checks": 45
+    },
+    {
+      "modulus": 3,
+      "errors": 1,
+      "erasures": 1,
+      "readings": 8,
+      "checks": 1233
+    },
+    {
+      "modulus": 3,
+      "errors": 2,
+      "erasures": 0,
+      "readings": 10,
+      "checks": 1809
+    },
+    {
+      "modulus": 9,
+      "errors": 0,
+      "erasures": 0,
+      "readings": 2,
+      "checks": 81
+    },
+    {
+      "modulus": 9,
+      "errors": 1,
+      "erasures": 0,
+      "readings": 6,
+      "checks": 3969
+    },
+    {
+      "modulus": 9,
+      "errors": 0,
+      "erasures": 1,
+      "readings": 4,
+      "checks": 405
+    },
+    {
+      "modulus": 9,
+      "errors": 1,
+      "erasures": 1,
+      "readings": 8,
+      "checks": 42201
+    },
+    {
+      "modulus": 9,
+      "errors": 2,
+      "erasures": 0,
+      "readings": 10,
+      "checks": 239841
+    }
+  ],
+  "totals": {
+    "recurrence": 551880,
+    "mixed": 111870,
+    "faults": 289710
+  }
+}
