@@ -1,12 +1,12 @@
 name: Register as a contributor
-description: Join the record as a contributor and receive the monthly newsletter. No submission is needed.
+description: Join the public record as a contributor. No submission is needed. (The monthly newsletter is coming soon.)
 title: '[Register] '
 labels:
 - registration
 body:
 - type: markdown
   attributes:
-    value: Registering lists your handle as a contributor (community/contributors.json) and makes you eligible for the monthly newsletter, which goes only to registered contributors, to everyone who submits Ω42-generated content, and to users of the commercial applications (community/NEWSLETTER.md). **Do not post your email here.** After acceptance you receive a private invitation from the newsletter provider, where you give your address and confirm it.
+    value: Registering lists your handle as a contributor (community/contributors.json) and makes you eligible for the monthly newsletter, which goes only to registered contributors, to everyone who submits Ω42-generated content, and to users of the commercial applications (community/NEWSLETTER.md). **Do not post your email here.** The newsletter and private registration are coming soon; until they open, no invitation is sent and only the public profile you give here is recorded.
 - type: input
   attributes:
     label: Name or handle for attribution
@@ -19,5 +19,5 @@ body:
     options:
     - label: I agree that anything I later submit is published under CC BY 4.0 (text) and Apache-2.0 (code), as CONTRIBUTING.md states.
       required: true
-    - label: I would like to receive the monthly newsletter.
+    - label: I would like to receive the monthly newsletter when it opens (coming soon).
       required: false

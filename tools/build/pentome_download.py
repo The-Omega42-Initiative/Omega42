@@ -18,7 +18,7 @@ RUNTIME = ['pentome_unified_cb524.py', 'pentome_candidate_v03.py', 'pentome_cand
            'pentome_cyclotomic.py', 'pentome_assimilation_cb524.py', 'pentome_trace_cb525.py',
            'omega_dispatch_cb400.js', 'omega_observe_cb400.js', 'omega_inquire_cb400.js', 'omega_code_cb400.js',
            'omega_realize_cb400.js', 'test_pentome_v03.py', 'test_pentome_assimilation_cb524.py',
-           'test_pentome_trace_cb525.py', 'test_pentome_runtime_cb619.py']
+           'test_pentome_trace_cb525.py', 'test_pentome_runtime_cb619.py', 'pentome_guard_cb643.py']
 
 STATUS = """> **Status: PenTOME candidate for testing.** Published for public testing with the Originator's approval
 > (16 December 2026). It is not a qualification of the Navigator Set: the evaluated release remains v1.2, and the
@@ -76,13 +76,16 @@ Save this file as `Omega42-PenTOME-Runtime.md`, then in an empty folder run:
 ```
 python3 -c "import re,sys;t=open(sys.argv[1],encoding='utf-8').read();[open(n,'w',encoding='utf-8').write(b+'\\n') for n,b in re.findall(r'\\n### FILE (\\S+)\\n[^\\n]*\\n\\x60{4}[a-z]*\\n(.*?)\\n\\x60{4}\\n',t,re.S)]" Omega42-PenTOME-Runtime.md
 sha256sum *.py *.js
-python3 test_pentome_v03.py && python3 test_pentome_assimilation_cb524.py && python3 test_pentome_trace_cb525.py && python3 test_pentome_runtime_cb619.py
+python3 test_pentome_v03.py && python3 test_pentome_assimilation_cb524.py && python3 test_pentome_trace_cb525.py && python3 test_pentome_runtime_cb619.py && python3 pentome_guard_cb643.py --selftest
+echo '{"operation":"pentome.population","input":{"depth":8}}' | python3 pentome_guard_cb643.py
 python3 -c "import pentome_unified_cb524 as U, json; print(json.dumps(U.execute({'operation':'registry','input':{}})['result'], indent=1))"
 ```
 
 Each file below is listed with the SHA-256 of its exact bytes and its repository path.
-Known contract gaps (CB-619, confirmed by execution): `pentome.graph` accepts a non-boolean `repair` value, and
-unknown input fields are not rejected. A hardened successor is planned; report other failures you find.
+Send requests through the guard entry point `pentome_guard_cb643.py` (CB-643). It closes the contract gaps found in
+CB-619: strict JSON (duplicate keys and non-finite numbers refused), per-operation field allowlists, and boolean flags
+for `pentome.graph` `repair` and `pentome.weighted_inquire` `multi`. Accepted requests pass unchanged to the original
+dispatcher, so results and receipts are the dispatcher's own. Report any other failures you find.
 
 ## Files
 """)]

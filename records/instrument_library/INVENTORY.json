@@ -2665,6 +2665,15 @@
    "run": "python3 pentome_cyclotomic.py"
   },
   {
+   "file": "pentome_guard_cb643.py",
+   "sha256": "53ba5d1e396b9e3cd4d9921c7ac70921ea09d98c95289d6bb3409d97a800a230",
+   "bytes": 5800,
+   "author": "Claude",
+   "record": "CB-643",
+   "kind": "instrument",
+   "run": "python3 pentome_guard_cb643.py"
+  },
+  {
    "file": "pentome_trace_cb525.py",
    "sha256": "79b14e42e5b7fdb1c03c43d1ee9f5ddecea27d051673b5b72a0400842fd3cad6",
    "bytes": 4472,

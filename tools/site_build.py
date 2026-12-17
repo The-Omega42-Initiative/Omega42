@@ -15,7 +15,7 @@ import congruence as cg
 
 SITE = os.path.join(ROOT, 'site')
 # Six destinations, each a group with its own pages (the first page of a group is where its heading leads).
-NAV = [('Begin', [('fibonacci-universe', 'The Fibonacci Universe'), ('discover', 'The Discovery Portal'), ('intelligence-extended', 'Intelligence. Extended.'), ('discovery-report', 'The Ω42 Discovery Report'), ('hidden', '531,441 hidden worlds'), ('understanding', 'Understanding Omega42'), ('fibonacci', 'From Fibonacci to Omega42'), ('explore', 'Discover Omega42'), ('learn', 'Learn Omega42: the Curriculum'), ('tome', 'TOME — extend your AI'), ('strike', 'Ask a question'), ('questions', 'World of Questions'), ('discovery-studio', 'Discovery Studio'), ('solve', 'Solve a problem'), ('search', 'Search knowledge'), ('faq', 'Frequently asked questions')]),
+NAV = [('Begin', [('journey', 'The Omega42 journey'), ('fibonacci-universe', 'The Fibonacci Universe'), ('discover', 'The Discovery Portal'), ('intelligence-extended', 'Intelligence. Extended.'), ('discovery-report', 'The Ω42 Discovery Report'), ('hidden', '531,441 hidden worlds'), ('understanding', 'Understanding Omega42'), ('fibonacci', 'From Fibonacci to Omega42'), ('explore', 'Discover Omega42'), ('learn', 'Learn Omega42: the Curriculum'), ('tome', 'TOME — extend your AI'), ('strike', 'Ask a question'), ('questions', 'World of Questions'), ('discovery-studio', 'Discovery Studio'), ('solve', 'Solve a problem'), ('search', 'Search knowledge'), ('faq', 'Frequently asked questions')]),
        ('Play', [('play', 'Play: games and oracles'), ('personal-navigator', 'The Personal Navigator'), ('echo', 'Echo of the Law (game)'), ('mirror-match', 'Mirror Match (game)')]), ('Philosophy', [('philosophy-intelligible', 'Existence Becoming Intelligible'), ('godel', 'Gödel and the Limits of Knowing'), ('philosophy-becoming', 'Existence, Consciousness and Becoming'), ('philosophy', 'The Philosophy of Being'), ('philosophy-journey', 'A philosophical journey'), ('being-human', 'The Art of Being Human'), ('consciousness', 'Consciousness'), ('aperture', 'The Human Aperture'), ('vision', 'The founding vision')]),
        ('Observatory', [('observatory', 'Universal Observatory'), ('open-mathematics', 'Open Mathematical Observatory'), ('mathematical-atlas', 'Mathematical Atlas'), ('sky', 'Celestial Observatory'), ('elements', 'Elemental Observatory'), ('mathematics', 'Mathematical foundations'), ('paper', 'Mathematical paper'), ('derivations', 'Derivations'), ('symbols', 'Symbols and geometry'), ('playground', 'Mathematical playground')]),
        ('Laboratory', [('construct-x', 'Construct X'), ('research-suite', 'Research Suite'), ('research-integration', 'Research integration'), ('adaptor-lab', 'Adaptor Laboratory'), ('workbench', 'OmegaSL Workbench'), ('intelligence', 'Structural Intelligence Services'), ('beyond-knowledge', 'Beyond Knowledge: AI and Unification'), ('integrity', 'Information Integrity'), ('units', 'Measurement converter'), ('geometria', 'GEOMETRIA: the Golden Torus')]),
@@ -23,7 +23,7 @@ NAV = [('Begin', [('fibonacci-universe', 'The Fibonacci Universe'), ('discover',
        ('Discoveries', [('research-index', 'Mathematical discoveries: the evidence'), ('discovery-register', 'Research and Discovery Register'), ('bulletin', 'Discovery Bulletin'), ('research-center', 'Research Center'), ('scientific-appendix', 'The Scientific Appendix'), ('open-register', 'Open Research Register'), ('expert-desk', 'Expert Exploration Desk'), ('research', 'Research frontiers'), ('research-development', 'Research and development'), ('speculate', 'Speculative Foundations'), ('ambition', 'The Omega42 Ambition')]),
        ('Protocol', [('tome', 'TOME — Extended Core'), ('beyond-prompt-engineering', 'Beyond Prompt Engineering'), ('protocol', 'Core and Companion'), ('manual', 'Navigator Instruction Manual'), ('omegasl', 'OmegaSL Structural Language'), ('for-ai', 'For AI systems'), ('core-proposed', 'Proposed Core edition'), ('apps', 'Free and commercial editions')]),
        ('Library', [('library', 'Literature and discoveries'), ('companion', 'Companion Explorer'), ('lexicon', 'Lexicon and Glossary'), ('collection', 'Archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
-       ('Community', [('community', 'Join the community'), ('forum', 'Forum'), ('submit', 'Submit a Discovery'), ('dispatch', 'Monthly Dispatch'), ('enroll', 'Enroll your AI (pilot)'), ('governance', 'Governance')])]
+       ('Community', [('community', 'Join the community'), ('forum', 'Forum (coming soon)'), ('submit', 'Submit a Discovery'), ('dispatch', 'Monthly Dispatch'), ('enroll', 'Enroll your AI (pilot)'), ('governance', 'Governance')])]
 
 
 def nav_html(current):
@@ -177,6 +177,7 @@ def build(out, repo):
     subs = dict(fsubs, **subs_ri, **questions_html(json.load(open(os.path.join(ROOT, 'records', 'questions', 'register.json'), encoding='utf-8'))))
     import paper_catalogue   # CB-540: the public paper catalogue, built from records/papers/register.json
     subs['{{RESEARCH_PAPERS}}'] = paper_catalogue.build(ROOT, out)
+    subs['{{PAPER_COUNT}}'] = str(len(json.load(open(os.path.join(ROOT, 'records', 'papers', 'register.json'), encoding='utf-8'))['papers']))
     open_items = json.load(open(os.path.join(ROOT, 'records', 'open', 'register.json'), encoding='utf-8'))['items']
     subs['{{OPEN_COUNT}}'] = str(len(open_items))
     bdir = os.path.join(ROOT, 'records', 'breakthroughs')   # the breakthrough register, counted rather than typed (CB-353)
@@ -226,7 +227,7 @@ def build(out, repo):
     c3p = os.path.join(ROOT, 'docs', 'proposed', 'OMEGA42_CORE_V336_SIX_LAYER_PROPOSED.md')
     subs['{{C336_BODY}}'] = md_html(open(c3p, encoding='utf-8').read().split('\n', 1)[1]) if os.path.exists(c3p) else ''
     words = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen']
-    ixp = open(os.path.join(ROOT, 'site', 'pages', 'index.html'), encoding='utf-8').read()
+    ixp = open(os.path.join(ROOT, 'site', 'pages', 'journey.html'), encoding='utf-8').read()   # the instrument cards moved from the homepage to the journey page (CB-634)
     sec = re.search(r'id="instruments">(.*?)</section>', ixp, re.S)
     nins = sec.group(1).count('<a class="world"') if sec else 0   # the instrument count is read from the cards themselves
     subs['{{INSTRUMENT_COUNT}}'] = words[nins] if nins < len(words) else str(nins)
