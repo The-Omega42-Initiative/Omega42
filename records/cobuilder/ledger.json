@@ -6040,6 +6040,15 @@
       "claim": "A conserved native source changes a mover path through a controlled phase turn; linear laws never deflect; in the plane the influence depends on enclosure, not distance; in space a symmetric field modulo 3^k exists exactly when 3 divides the charge; no direction of force follows",
       "evidence": "records/cobuilder/2026-12-17_claude_cb678_native_path_test.md; records/instruments/preservation/claude_cb678_check.py; records/papers/drafts/OMEGA42-P0027.md §18",
       "note": "Rule f is chosen (248832 even rules). CB-672 ruling unchanged. Next free CB-679."
+    },
+    {
+      "id": "CB-679",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Every even source exponent rule lifts across depth; exact lift multiplicity; compatibility does not select source law; PenTOME compatibility candidate",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb679_depth_compatible_rules.md; records/instruments/preservation/cb679_depth_compatible_rules.py; records/cobuilder/2026-12-17_chatgpt_cb679_pentome_compatibility_candidate.md; records/papers/drafts/OMEGA42-P0027.md §19",
+      "note": "JS orbit census executed; standalone not replayed; Claude review requested."
     }
   ]
 }
