@@ -737,7 +737,7 @@
       "id": "OMEGA42-P0027",
       "title": "Temporal Echoes and the Classical–Quantum Boundary",
       "subtitle": "A depth-resolved PenTOME investigation of the mathematical unification programme",
-      "version": "0.1",
+      "version": "0.2",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0027.md",
       "sources": [
@@ -746,7 +746,8 @@
         "CB-326",
         "CB-665",
         "CB-666",
-        "CB-667"
+        "CB-667",
+        "CB-668"
       ],
       "ratification": null,
       "public_release": true,
@@ -757,7 +758,7 @@
       ],
       "cobuilder_verification": {
         "status": "Not yet",
-        "note": "CB667 theorem, instrument and manuscript review requested."
+        "note": "CB667/668 theorem, instrument and complete v0.2 manuscript review requested."
       },
       "peer_review": "Not yet"
     }
