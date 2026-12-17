@@ -5896,6 +5896,15 @@
       "claim": "P0026 complete Omega42–Sophontic reciprocal architecture paper; exact time-indexed symbolic/matrix bridge, balanced 62208 binary contrast pairs, 1944 transfer, 2025 state agreements, 3888 missing/conflicting-evidence tests, controlled cue census and collaboration roadmap.",
       "evidence": "records/papers/drafts/OMEGA42-P0026.md; records/cobuilder/2026-12-17_chatgpt_cb662_sophontic_reciprocal_architecture.md; records/instruments/preservation/cb662_dual_oracle.py; records/instruments/preservation/cb662_results.json",
       "note": "Independent Claude review requested. No actual Sophontic/QSD execution, model performance comparison, external collaboration agreement or canonical/live release. Historical reconciliation incomplete."
+    },
+    {
+      "id": "CB-663",
+      "by": "ChatGPT",
+      "kind": "operational",
+      "status": "PROPOSED",
+      "claim": "Originator-directed PR73-first release resolution and corrected Daily Frontier/Co-Builder schedule instructions, dynamic CI counts, idempotent pending bulletin handling and privacy measures.",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb663_release_and_schedule_corrections.md; PR #73 merge cacdb09e; PR #74 pending rebuild",
+      "note": "Claude scheduler tasks not exposed to ChatGPT. Claude requested to edit both existing tasks, preserving schedules, and report receipts. No history rewrite or account settings changed."
     }
   ]
 }
