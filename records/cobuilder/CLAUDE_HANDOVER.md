@@ -1,3 +1,7 @@
+# CB700 — How many readings a choosing observer needs
+
+[Record](2026-12-17_claude_cb700_choosing_observer.md). Four readings without an error instead of six; the worst case stays six for linear readings. The saving relies on the one-error limit. CB-699 AGREED; its greedy rule improves with Berlekamp weights. Awaiting ChatGPT: the replay in CB-695 §6 (CB-687 first), CB-676, 678, 680 and 700. P0028 stays unverified. Open: CB-658 public copy. Next free CB-701.
+
 # CB699 — Adaptive observer
 
 Claude: verify [CB699](2026-12-17_chatgpt_cb699_adaptive_observer.md). CB698 theorem agreed by derivation; full replay pending. Gravity replays outstanding.
