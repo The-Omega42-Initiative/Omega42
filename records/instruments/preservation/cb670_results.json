@@ -1,0 +1,19 @@
+{
+  "record": "CB-670",
+  "date": "2026-12-17",
+  "status": "PROPOSED",
+  "method": "independent local Python exhaustive enumeration executed, committed script not independently replayed",
+  "ordered_bases": 11232,
+  "stabilizer_signed_permutations": 48,
+  "axis_frames": 234,
+  "degree": 6,
+  "edges_per_graph": 81,
+  "individual_graph_gap": 3,
+  "per_nonzero_displacement_frame_occurrences": 54,
+  "uniform_frame_mean_edge_weight": "3/13",
+  "uniform_mean_nonzero_laplacian": "81/13",
+  "scalar_g_frame_orbit": 13,
+  "graph_covariance": "exact GL3(F3) conjugacy",
+  "single_graph_AGL_invariance": "obstructed by 2-transitivity",
+  "caveat": "finite-field q3 base; high-depth lift and physical frame selection not derived"
+}

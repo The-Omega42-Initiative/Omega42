@@ -5959,6 +5959,15 @@
       "claim": "Construct X cubic rank-three graph C_(3^k)^3 with selected six basis moves, cubic local growth and gapless 1/r-asymptotic Green; chosen conserved-current quadratic action produces local U(1) plaquette flux detectable with complementary apertures. Full affine invariance no-go and non-isomorphism to F729 explicit.",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb669_construct_3d_mediator.md; records/instruments/preservation/cb669_construct_3d_mediator.py; records/instruments/preservation/cb669_results.json; records/papers/drafts/OMEGA42-P0027.md §9",
       "note": "Research proposal. Selected graph, rank-three lift, gauge action and J are additional definitions; no gravity or matter dynamics derived. Local numerical exploratory run, committed script standalone replay and Claude verification requested. §20 global archive review incomplete."
+    },
+    {
+      "id": "CB-670",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The 3D F3-vector space underlying Construct X supports 234 distinct six-axis local graphs, all isomorphic; full GL3-covariant family but no single AGL-invariant sparse graph. Uniform frame averaging yields a weighted complete graph (3/13 edges, gap81/13), erasing locality. Scalar g cycles through13 distinct frames.",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb670_frame_bundle.md; records/instruments/preservation/cb670_frame_bundle.py; records/instruments/preservation/cb670_results.json; records/papers/drafts/OMEGA42-P0027.md §10",
+      "note": "Scoped provisional extension to CB669, Python exploratory enumeration, standalone script/Claude verification requested. Extra frame-selection rule remains unresolved; no physical spacetime or AI benchmark claim."
     }
   ]
 }
