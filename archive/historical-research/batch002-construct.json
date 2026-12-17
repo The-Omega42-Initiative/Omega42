@@ -1,0 +1,42 @@
+[
+  {
+    "path": "archive/historical-research/original-construct/the-construct-explained.txt",
+    "title": "THE CONSTRUCT EXPLAINED.docx",
+    "provider": "OneDrive",
+    "modified": "2025-11-23T11:45:17Z",
+    "blob": "cecaaaa298e55362cad07f40a2bcf3a544808710",
+    "verified": true,
+    "redacted": false,
+    "representation": "extracted text"
+  },
+  {
+    "path": "archive/historical-research/original-construct/the-construct-concept.txt",
+    "title": "THE CONSTRUCT CONCEPT.docx",
+    "provider": "OneDrive",
+    "modified": "2025-10-30T05:21:51Z",
+    "blob": "1ec5501a7e8f6fe767a4257621bb2059a0484679",
+    "verified": true,
+    "redacted": false,
+    "representation": "extracted text"
+  },
+  {
+    "path": "archive/historical-research/original-construct/the-construct-theory-rtcm.txt",
+    "title": "The Construct Theory (RTCM).docx",
+    "provider": "OneDrive",
+    "modified": "2025-11-28T18:24:20Z",
+    "blob": "c92fc6d0482e1859d71158e67373218081cd9796",
+    "verified": true,
+    "redacted": false,
+    "representation": "extracted text"
+  },
+  {
+    "path": "archive/historical-research/original-construct/the-construct-theory-wdlc.txt",
+    "title": "The Construct Theory WDLC.docx",
+    "provider": "OneDrive",
+    "modified": "2025-11-15T11:23:59Z",
+    "blob": "9cb57f06e1147832345ef3c5992ef80311a816b4",
+    "verified": true,
+    "redacted": true,
+    "representation": "extracted text"
+  }
+]

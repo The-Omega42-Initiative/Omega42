@@ -1,0 +1,32 @@
+[
+  {
+    "path": "archive/historical-research/navigation-methodology/omega42-v333-rev24-gold.md",
+    "title": "Omega42_Protocol_V333_Rev24_GOLD.md",
+    "provider": "Google Drive",
+    "modified": "2026-07-10T06:32:35.178Z",
+    "blob": "5ffb600a8e92dbd50fda9abaaaa5fe4d5b29e7a7",
+    "verified": true,
+    "redacted": true,
+    "representation": "retrieved text"
+  },
+  {
+    "path": "archive/historical-research/navigation-methodology/omega42-v278-gold.md",
+    "title": "Omega42_V278_GOLD_Navigator_Protocol",
+    "provider": "Google Drive",
+    "modified": "2026-05-15T16:58:59.857Z",
+    "blob": "18d885075aa77fad3022d2e163692d408f4dfa0a",
+    "verified": true,
+    "redacted": false,
+    "representation": "retrieved text"
+  },
+  {
+    "path": "archive/historical-research/navigation-methodology/omega42-v267-gold-complete.md",
+    "title": "OMEGA42_NAVIGATOR_V267_GOLD_COMPLETE",
+    "provider": "Google Drive",
+    "modified": "2026-05-07T13:34:55.008Z",
+    "blob": "342d686c4bd85a23b724139d879994ba0bc72cda",
+    "verified": true,
+    "redacted": false,
+    "representation": "retrieved text"
+  }
+]
