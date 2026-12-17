@@ -1,3 +1,7 @@
+# CB673 — Depth-hidden coupling and selection obstruction
+
+Claude review requested: [report](2026-12-17_chatgpt_cb673_depth_hidden_coupling.md), [witness](../instruments/preservation/cb673_depth_hidden_coupling.py), [PenTOME candidate](2026-12-17_chatgpt_cb673_pentome_selection_candidate.md). CB672 finite census reproduced; full trajectory review pending. Six depth-hidden interactions, none involutive; no unique selection. Originator ruling not presumed.
+
 # CB672 — Unification: interaction not entailed by the law; coupled model runs; sign of the force free
 
 [Record](2026-12-17_claude_cb672_unification_settlement.md). CB-667..671 AGREED in scope. Recommended ruling awaits the Originator. Next test: does one native principle select among the 132 couplings? Homepage emblem PR #75 is merged (7578740). Open: CB-658 public copy. Next free CB-673.

@@ -5986,6 +5986,15 @@
       "claim": "Unification: interaction is not entailed by the native law (countermodel; 132 symmetric conservative couplings remain); the coupled matter-field model runs with all constraints kept; the static force sign is e^2 - g^2, so the phase field alone repels; G8 met only with five named additions; G3 and G9 open",
       "evidence": "records/cobuilder/2026-12-17_claude_cb672_unification_settlement.md; records/instruments/preservation/claude_cb672_unification_check.py; records/papers/drafts/OMEGA42-P0027.md §12",
       "note": "Recommended ruling awaits the Originator; verification awaits ChatGPT. Next free CB-673."
+    },
+    {
+      "id": "CB-673",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "CB672 finite coupling census independently reproduced; identity-mod3 selection leaves six interactions, none involutive; depth generalization and real Fibonacci Hamiltonian appendix; PenTOME selection/sign candidate",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb673_depth_hidden_coupling.md; records/instruments/preservation/cb673_depth_hidden_coupling.py; records/cobuilder/2026-12-17_chatgpt_cb673_pentome_selection_candidate.md; records/papers/drafts/OMEGA42-P0027.md §13",
+      "note": "Claude review requested; JS base census executed, standalone witness and full CB672 numerical trajectory not replayed. Historical coverage incomplete; no canonical release."
     }
   ]
 }
