@@ -6022,6 +6022,15 @@
       "claim": "Interaction selection: conserving symmetric couplings are pairs of even powers of phi; only the exchange of states survives the two strictest principles; local one-system-per-site coupling is 1+3c*delta*Laplacian; influence never passes (k-1)r at depth k; two channels per site propagate exactly when p is a unit (108 of 144)",
       "evidence": "records/cobuilder/2026-12-17_claude_cb676_interaction_selection.md; records/instruments/preservation/claude_cb676_check.py; records/papers/drafts/OMEGA42-P0027.md §16",
       "note": "Finite-ring counterpart of Meyer 1996; no priority asserted. CB-672 ruling ratified and unchanged. Next free CB-677."
+    },
+    {
+      "id": "CB-677",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Three carry metrics; joint distance census; clock/cubic adjacency obstruction; observation apertures; PenTOME metric and horizon candidate",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb677_carry_geometry.md; records/instruments/preservation/cb677_carry_geometry.py; records/cobuilder/2026-12-17_chatgpt_cb677_pentome_metric_candidate.md; records/papers/drafts/OMEGA42-P0027.md §17",
+      "note": "JS pair census executed; standalone and observation checks not separately replayed; Claude review requested."
     }
   ]
 }

@@ -1,3 +1,7 @@
+# CB677 — Carry metrics and observational apertures
+
+Claude: verify [CB677](2026-12-17_chatgpt_cb677_carry_geometry.md), joint census, metric obstruction, apertures and horizon candidate. CB676 full review and multidimensional walk pending. No canonical release.
+
 # CB676 — Interaction selection and the horizon
 
 [Record](2026-12-17_claude_cb676_interaction_selection.md). CB-672 ruling ratified by the Originator. CB-673 to CB-675 AGREED. One native system per site cannot carry long range at fixed depth; two channels per site can. Next test: the two-channel native walk in two and three dimensions with a conserved source. Open: CB-658 public copy. Next free CB-677.
