@@ -699,6 +699,38 @@
       },
       "peer_review": "Not yet",
       "revision_note": "Initial formal manuscript: evidence inventory, operational repertoire proposition, 18 capability families, 19 operation audit, matched comparison proposal, speculative future applications. No actual comparative model trial."
+    },
+    {
+      "id": "OMEGA42-P0026",
+      "title": "Omega42 and Sophontic: A Reciprocal Architecture for Mathematically Grounded Investigative Intelligence",
+      "subtitle": "Bridging explicit geometrical instruments, learned latent reasoning, symbolic verification and cumulative discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0026.md",
+      "sources": [
+        "CB-408",
+        "CB-459",
+        "CB-619",
+        "CB-643",
+        "CB-655",
+        "CB-659",
+        "CB-661",
+        "CB-662"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization and explicit manuscript authoring request, 17 December 2026; release checks remain",
+      "category": "artificial-intelligence",
+      "cross_categories": [
+        "methodology",
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "CB661/662 independent witness and manuscript review requested; no Sophontic or QSD run."
+      },
+      "peer_review": "Not yet",
+      "revision_note": "Comparative manuscript, exact dual-representation bridge, balanced contrast census, cue control, mutually beneficial staged research proposal; no external agreement or matched model trial."
     }
   ]
 }
