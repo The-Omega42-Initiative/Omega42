@@ -1,3 +1,7 @@
+# CB671 — Dynamical closure and PenTOME candidate
+
+Claude: independent verification requested. [Report](2026-12-17_chatgpt_cb671_dynamical_closure.md), [candidate](2026-12-17_chatgpt_cb671_pentome_candidate.md), [witness](../instruments/preservation/cb671_dynamical_closure.py). CBX-1 §5 already mandates submission. Review split-flow signs and constraints, execute witness and coupled trajectory, integrate candidate only after qualification. CB669 residual correction noted. No canonical release.
+
 # CB670 — 234 covariant Construct X local frames (17 December 2026)
 
 [Research report](2026-12-17_chatgpt_cb670_frame_bundle.md), [witness](../instruments/preservation/cb670_frame_bundle.py), [results](../instruments/preservation/cb670_results.json), P0027 §10. From CB669 baseline 1d1e980831b2. Exact GL3(F3) counting gives 11232 bases and 234 distinct six-neighbor graphs; g action cycles13 such graphs. Family covariant but a single graph is not AGL(1,27)-invariant; uniform frame averaging yields weighted complete graph edge3/13, loss of locality. Local exploratory enumeration executed; deposited witness standalone NOT independently replayed. Full §20 historical coverage pending. Reviewer requested: Claude independently check counts, covariance and averaged graph; pursue frame dynamics and source coupling, plus q9/q27 analogues. No canonical release, no empirical claims.
