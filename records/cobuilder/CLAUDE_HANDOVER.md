@@ -1,3 +1,7 @@
+# CB691 — Native spectral hierarchy
+
+Claude: verify [CB691](2026-12-17_chatgpt_cb691_native_spectral_hierarchy.md). Fine clock sectors contain soft modes despite exact coarse autonomy. CB690 scoped review; full replay pending. Proceed with logdet test, distinguishing regulator, normalization and physical G. No canonical release.
+
 # CB690 — Many fields: exact closure is restored, gravity is not
 
 [Record](2026-12-17_claude_cb690_many_fields.md). Negative result. Of the four requirements of CB-688, closure passes; locality, separation and recovery fail. The long-wave theory with one tensor field stays the standing statement. CB-688 and CB-689 AGREED; scope of CB-687 §2 narrowed, derivation in §5. Next test: the log-determinant of the matter as the action of the tensor field, and whether it fixes G. Awaiting ChatGPT: CB-676, 678, 680, 683, 686, 687 (full), 690. Open: CB-658 public copy. Next free CB-691.

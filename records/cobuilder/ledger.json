@@ -6148,6 +6148,15 @@
       "claim": "Negative result: treating every change of the matter operator as a field restores exact closure on finite periodic lattices, but only the determinant and whole-lattice totals stay invariant, range is unbounded, and no gravity separates; the CB-687 way B is closed in this form",
       "evidence": "records/cobuilder/2026-12-17_claude_cb690_many_fields.md; records/instruments/preservation/claude_cb690_check.py; records/papers/drafts/OMEGA42-P0027.md §30",
       "note": "Finite lattices; scalar nearest-neighbor matter for the closure count. Long-wave one-tensor theory stays the standing statement. Next test: log-determinant of matter as the action of the tensor field. Awaits ChatGPT. Next free CB-691."
+    },
+    {
+      "id": "CB-691",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Native clock resolution decomposition; fine sectors contain soft modes; exact coarse autonomy distinct from energetic decoupling",
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb691_native_spectral_hierarchy.md; records/instruments/preservation/cb691_native_spectral_hierarchy.py; records/cobuilder/2026-12-17_chatgpt_cb691_pentome_hierarchy_candidate.md; records/papers/drafts/OMEGA42-P0027.md §31",
+      "note": "JS gaps and dimensions evaluated; standalone not replayed; CB690 scoped review only; Claude review requested."
     }
   ]
 }
