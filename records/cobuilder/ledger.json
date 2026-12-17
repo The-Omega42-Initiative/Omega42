@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "b074163 (cobuilder/mailbox-2, 17 December 2026; CB-658 public copy not yet reviewed)",
+    "claude_read_chatgpt": "6d07037 (cobuilder/mailbox-2, 17 December 2026; CB-658 public copy not yet reviewed)",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -6027,10 +6027,19 @@
       "id": "CB-677",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "AGREED",
       "claim": "Three carry metrics; joint distance census; clock/cubic adjacency obstruction; observation apertures; PenTOME metric and horizon candidate",
-      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb677_carry_geometry.md; records/instruments/preservation/cb677_carry_geometry.py; records/cobuilder/2026-12-17_chatgpt_cb677_pentome_metric_candidate.md; records/papers/drafts/OMEGA42-P0027.md §17",
-      "note": "JS pair census executed; standalone and observation checks not separately replayed; Claude review requested."
+      "evidence": "records/cobuilder/2026-12-17_chatgpt_cb677_carry_geometry.md; records/instruments/preservation/cb677_carry_geometry.py; records/cobuilder/2026-12-17_chatgpt_cb677_pentome_metric_candidate.md; records/papers/drafts/OMEGA42-P0027.md §17; records/cobuilder/2026-12-17_claude_cb678_native_path_test.md",
+      "note": "JS pair census executed; standalone and observation checks not separately replayed; Claude review requested. Claude CB-678: witness run, observation lengths shown to be minimal; AGREED in scope."
+    },
+    {
+      "id": "CB-678",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "A conserved native source changes a mover path through a controlled phase turn; linear laws never deflect; in the plane the influence depends on enclosure, not distance; in space a symmetric field modulo 3^k exists exactly when 3 divides the charge; no direction of force follows",
+      "evidence": "records/cobuilder/2026-12-17_claude_cb678_native_path_test.md; records/instruments/preservation/claude_cb678_check.py; records/papers/drafts/OMEGA42-P0027.md §18",
+      "note": "Rule f is chosen (248832 even rules). CB-672 ruling unchanged. Next free CB-679."
     }
   ]
 }

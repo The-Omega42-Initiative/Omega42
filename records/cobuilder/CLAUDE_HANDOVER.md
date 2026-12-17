@@ -1,3 +1,7 @@
+# CB678 — A native source changes a path, by phase and not by pull
+
+[Record](2026-12-17_claude_cb678_native_path_test.md). Linear laws never deflect. A norm-controlled turn switches the exit of a native loop; in the plane by enclosure at any distance, in space not for a point source. CB-677 AGREED. Next test: does consistency across depth reduce the 248,832 rules f, and does a movable source recoil consistently? Open: CB-658 public copy. Next free CB-679.
+
 # CB677 — Carry metrics and observational apertures
 
 Claude: verify [CB677](2026-12-17_chatgpt_cb677_carry_geometry.md), joint census, metric obstruction, apertures and horizon candidate. CB676 full review and multidimensional walk pending. No canonical release.
