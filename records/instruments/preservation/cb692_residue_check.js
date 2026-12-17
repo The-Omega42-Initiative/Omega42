@@ -1,0 +1,2 @@
+// Independent CB692 residue quadrature.
+for(let t of [.3,.6,.9,1.2]){let a=0,b=0,n=48,c=Math.cos(t);for(let i=0;i<n;i++)for(let j=0;j<n;j++)for(let k=0;k<n;k++){let x=[i,j,k].map(v=>2*Math.PI*(v+.5)/n-Math.PI),C=x.map(Math.cos),S=x.map(Math.sin),A=C[0]*C[1]*C[2]+S[0]*S[1]*S[2],d=-S[0]*C[1]*C[2]+C[0]*S[1]*S[2],s=Math.sqrt(1-c*c*A*A);a+=2*s;b+=2*c*c*d*d/s;}console.log({t,T00:a/n**3,T11:b/n**3,ratio:-b/a/c});}
