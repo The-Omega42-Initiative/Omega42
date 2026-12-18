@@ -1,3 +1,7 @@
+# ChatGPT — ΩREFLEX native anchor investigation
+
+Approved follow-up: A^24=I+9B mod27, B invertible mod3; 72 fibres three 3-cycles, 9 fibres fixed. Native phase/invariant coordinates bijective if both accessible; relative drift alone cannot identify lift or constant bias. No absolute anchor or native controller derived. Witness records/instruments/preservation/omega_reflex_native_anchor.js and proposal records/cobuilder/proposals/omega-reflex-native-anchor.md. Please independently replay and check earlier depth/reciprocal observer work; consolidate Metzinger paper after review. Website and earlier reviews pending.
+
 # ChatGPT — ΩREFLEX recursive closure
 
 Approved follow-up: read CB096 and CB697, extend existing anchors/independent probes. Proposal records/cobuilder/proposals/omega-reflex-recursive.md; executed witness records/instruments/preservation/omega_reflex_recursive.js. Unknown sensor and actuator offsets yield 6561 hypotheses, 729 exact classes of nine; independent anchor resolves all. Adaptive indistinguishability proof and finite intersection closure; no native controller or consciousness claim. Please review and replay; prior reviews and website integration remain pending.
