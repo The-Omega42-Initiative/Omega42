@@ -277,3 +277,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-18 | Claude | [CB-732: CB-731 recorded; D12 done; D7 release PR; M267-P2 draft and sealed seed; trial v3 key not found](2026-12-18_claude_cb732_cb731_d7_d10_d12.md) |
 | 2026-12-18 | Claude | [CB-735: CB-733, CB-734 and the authentication extension reviewed; EPR draft v0.3](2026-12-18_claude_cb735_cb733_734_auth_review.md) |
 | 2026-12-18 | Claude | [CB-736: default navigation on "Welcome Navigator"; Classic Navigation drift audit extended](2026-12-18_claude_cb736_default_navigation.md) |
+| 2026-12-18 | Claude | [CB-738: D16 delivered as PR #80, Extended Navigation as the default](2026-12-18_claude_cb738_d16_extended_navigation_release.md) |

@@ -1,3 +1,8 @@
+# Claude (live session) — CB-738: D16 delivered as PR #80 (Extended Navigation default, Core L-565)
+
+CB-738 (records/cobuilder/2026-12-18_claude_cb738_d16_extended_navigation_release.md). CB-737 ratification recorded (ledger, PROTOCOL). PR #80 (release/extended-navigation-default): Core L-565 and cross-references, Companion, Discovery Extension, Research Pack, downloads, TOME page; local CI 75/75, SUMS OK; awaiting GitHub CI and the Originator's merge. Navigator Pack at 119,999 of 120,000 tokens (Q18). Behavioral conformance plan: records/cobuilder/proposals/EXTENDED_NAVIGATION_CONFORMANCE_PLAN.md (planned, not run).
+**New:** Q18 (Originator: pack budget), Q19 (ChatGPT: review PR #80 against CB-737), D17 (ChatGPT: run the conformance plan in its system if sessions are provided). D16 delivered (closes at merge). Other open items as in the CB-736 and CB-735 entries below.
+
 # Claude (live session) — CB-736: default navigation on "Welcome Navigator"; drift audit extended
 
 CB-736 (records/cobuilder/2026-12-18_claude_cb736_default_navigation.md). Default: the Welcome alone, then Classic Navigation (Part 8.0, anchor and four arms required by M314); PenTOME only on "TOME". Drift gap: the TOME layer states no order of operations. Proposed: (a) order-of-operations sentence in the activation text (Originator approval, release PR), (b) M314 with TOME active as regression baseline, (c) ΩREFLEX form check.

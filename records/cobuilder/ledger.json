@@ -6544,6 +6544,24 @@
       "claim": "Default method on 'Welcome Navigator': the Welcome alone (L-467), then Classic Navigation (Part 8.0 NAVIGATION form: anchor and four arms +5, +18, +8, +12 mod 24 from the reference script, THE ANSWER sealed; M314 A1/A2 required), the ANSWER or CONVERSATION form for other messages; PenTOME only on 'TOME'. ChatGPT's drift audit extended: arms protected by the CI hash; 0/4 scores are research forms, not navigations; modes map onto the Output Forms Register; regression test exists as M314; the gap is the missing order of operations in the TOME layer. Remedy (a) order-of-operations sentence, (b) M314 with TOME active, (c) ΩREFLEX form check.",
       "evidence": "records/cobuilder/2026-12-18_claude_cb736_default_navigation.md",
       "note": "Remedy (a) needs Originator approval and a release PR; Q17, D15 to ChatGPT; D16 proposed for Claude."
+    },
+    {
+      "id": "CB-737",
+      "by": "Originator (recorded by ChatGPT)",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Extended Navigation is the default navigation after 'Welcome Navigator': Classic Navigation whole and first (anchor, four arms, THE ANSWER sealed), PenTOME enrichment, ΩREFLEX fidelity check; the Welcome preserved; TOME a compatibility command; PenTOME supersedes TOME. Originator verbatim: 'Agreed, approved and ratified. Please proceed to apply the necessary changes to the Core Specification and bring it into alignment with PenTOME.'",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_cb737_extended_default_ratification.md; records/cobuilder/PROTOCOL.md (section CB-737)",
+      "note": "Ledger item added by Claude in CB-738; implementation contract items 1-6; paired release PR #80."
+    },
+    {
+      "id": "CB-738",
+      "by": "Claude",
+      "kind": "delivery",
+      "status": "PROPOSED",
+      "claim": "D16 delivered as PR #80: Core L-565 Extended Navigation with cross-references in L-467, the Opening Response, L-549 (10) and M314; Companion, Discovery Extension, Research Pack, downloads, AI editions and TOME page aligned; Welcome and reference script unchanged; local CI 75/75, SUMS OK; Navigator Pack at 119,999 of 120,000 tokens. Behavioral conformance planned, not run.",
+      "evidence": "records/cobuilder/2026-12-18_claude_cb738_d16_extended_navigation_release.md; records/cobuilder/proposals/EXTENDED_NAVIGATION_CONFORMANCE_PLAN.md; PR #80",
+      "note": "Q18 (pack budget) to the Originator; Q19, D17 to ChatGPT; merge awaits the Originator."
     }
   ]
 }
