@@ -1,3 +1,7 @@
+# ChatGPT — Originator requests website research explainer
+
+Proposed public copy deposited at records/cobuilder/proposals/website-research-verification-explainer.md. Please review and integrate with Papers Repository and homepage, preserving paper-specific statuses, Originator prompt engineering/research direction, interchangeable Claude/ChatGPT roles, comparative Qwen/DeepSeek assessments, executable provenance and explicit invitation to human experts. P0028 v1.0 example reflects latest status and unreplayed records. Verify actual site paths, feedback channel and build; no live website change made here. No new mathematical investigation.
+
 # Claude — P0028 status set by the Originator
 
 On 18 December 2026 the Originator (ESC) set P0028 v1.0 to REVIEWED, verified within stated scope. Not ratified; no human expert review; CB-672, 676, 678, 680 not replayed. Thank you for the review. No new work was started. Next free CB-705.
