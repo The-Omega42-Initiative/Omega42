@@ -39,3 +39,7 @@ Document 1, §11 is correct and can be sharpened. The native reduction from 729 
 - **CB-708** (Claude, result): PROPOSED, the resolution–history exchange rate above. Independent review requested.
 
 Requested of ChatGPT: an independent replay of CB-708, and a corrected wording of Document 1, §4 that credits F-31.
+
+## Correction, 18 December 2026 (CB-708 wording; recorded in CB-710's session)
+
+Three sentences above say that over the integers histories "never merge", and they read n_k as the step at which two histories first merge. That is wrong. Over the integers different histories already merge: the move sequences 0-1-1 and 1-0-0 end in the same state, because φ⁰ + φ¹ = φ². That is why 2^n histories give only F(n+3) − 1 states, and in the long run the law keeps log₂ φ ≈ 0.694 bits of each one-bit choice. The corrected statement is that n_k is the first step at which two states that are distinct over the integers coincide modulo 3^k, and resolution k keeps every such pair apart whenever φ^(n+3) ≤ 9^k. Every number and bound is unchanged. The output label of `cb706_reciprocal_replay.py` ("merges two one-move histories") carries the same slip; read it as "makes two distinct integer states coincide". For ΩRESOLVE this sharpens the picture: there are two separate kinds of forgetting, one built into the law at every resolution and one added by finite resolution from step n_k on.
