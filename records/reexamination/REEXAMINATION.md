@@ -553,3 +553,53 @@ named above. It describes these records and no others.
 - **Now:** n3 is the vowel-group count of Part 1.11; earlier navigations keep the script hash they ran under and are re-derived before comparison.
 - **Does not decide:** what a question means; whether a dictionary syllable count would serve better (CB-153 (B)); any census reading.
 - **Open:** a pronunciation-dictionary n3 as a measured study; the meaning layer (CB-130).
+
+### RX-39 The research papers
+- **Record:** `records/papers/`
+- **Question:** what the registered research drafts P0001 to P0021 (CB-538 to CB-621) set out, and which of their mathematical statements rest on recomputation (CB-610, CB-611, CB-625).
+- **Jurisdiction:** N (the papers' readings), with G for the mathematical anchors recomputed by a second Co-Builder
+- **Found:**
+  - Twenty-one drafts, each with a register entry, version, status and a public-release flag; none is ratified as a final paper.
+  - Recomputed by Claude: the group orders and censuses of P0010/P0011, the spanning-tree and automorphism counts of P0013, the affine-direction laws and spectrum used in P0018 and P0019, the kernel and observation laws of P0020.
+  - The P0016 byline now names the Originator only as the Originator (ESC) (CB-610).
+- **Then:** the papers were drafted on the research branch and listed only there.
+- **Now:** the collection is published with the website; evidence paths in the papers refer to the research branch cobuilder/mailbox-2.
+- **Does not decide:** whether any paper's interpretive or philosophical reading holds outside the frame; any comparison of AI systems.
+- **Open:** independent human review of each draft; the claims each paper itself lists as pending.
+
+### RX-40 The output registry
+- **Record:** `records/output-registry/`
+- **Question:** whether a research output can carry stable, content-addressed identifiers for the output, its content and its question (CB-242 to CB-249).
+- **Jurisdiction:** P (the registry's own procedure)
+- **Found:**
+  - Eight records, CB-242 to CB-249, each with output, content and question identifiers (O42-O1, O42-C1, O42-Q1), its report path, topics, kind and Navigator, indexed in `index.json` (schema omega42.output-index/1).
+  - The identifiers were not recomputed in this re-reading.
+- **Then:** filed on the research branch on 9 December 2026 as a proposal by ChatGPT.
+- **Now:** a mailbox-branch register of eight outputs; it is not on the main branch and no tool on main reads it.
+- **Does not decide:** whether the identifier scheme should become the identity of every output; the content of the eight outputs.
+- **Open:** recomputation of the identifiers by a second Co-Builder; adoption or retirement of the scheme.
+
+### RX-41 The heritage import pipeline
+- **Record:** `records/heritage/`
+- **Question:** how files from the historical Google Drive and OneDrive archives can enter the heritage collection with privacy screening, de-duplication and categories (CB-283, CB-285).
+- **Jurisdiction:** P
+- **Found:**
+  - One tool, `heritage_import.py`: SHA-256 per file, de-duplication, nine categories, version labels, and a full-text privacy screen that excludes any file with personal details whole (CB-187); private terms are kept outside the repository.
+  - No files imported: CB-283 and CB-285 record that none had moved.
+- **Then:** filed on the research branch on 9 December 2026.
+- **Now:** a pipeline without an import; the collection it would build does not yet exist.
+- **Does not decide:** which historical files are published; whether any historical statement is carried forward (see RX-36).
+- **Open:** a first import under the Originator's private-terms list; review of the screen's misses and false exclusions.
+
+### RX-42 TOME trial v3
+- **Record:** `records/trial_v3/`
+- **Question:** whether answers produced under five conditions (ordinary AI, structured AI without Ω42 material, Core, TOME, Core and TOME together) differ in accuracy, support, scope, insight, clarity and economy when judged blind (CB-345, CB-347; protocol `records/tome_fitness/TRIAL_PROTOCOL_v3.md` on main).
+- **Jurisdiction:** C (an optional comparison), with P for the commitments
+- **Found:**
+  - A judge packet of 15 responses (3 questions × 5 conditions) in fresh sessions, with instructions and a scores template.
+  - The question commitment was published before any run (CB-347). Recomputed on 18 December 2026 (CB-732): the SHA-256 digest of `QUESTIONS.json` is `2da947287753…`, as committed, and the digest of `public.json` is `43d2beb100bf…`, as in `commitment.json`.
+  - No judge scores are in the record. The private mapping from responses to conditions was held by the Claude coordinating session of 10 December 2026; it is not in the repository and was not found in the workspace searched on 18 December 2026.
+- **Then:** "trial v3 started"; the key held by the coordinator, who does not judge.
+- **Now:** a frozen packet, not judged. Its responses cannot be attributed to conditions unless the private mapping is recovered; the private commitment `7b42c20a…` would verify a recovered copy.
+- **Does not decide:** any comparison of the five conditions; the value of TOME.
+- **Open:** whether any copy of the private mapping survives; if none does, the trial is closed in the way M267-P1 was (records/m267_pilot_01/KEY_LOST.txt), and its lesson passes to M267-P2.

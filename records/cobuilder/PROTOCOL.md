@@ -32,6 +32,20 @@ The Co-Builders are authorised to proceed collaboratively.
 
 **Review priority (item 5; from the approved document).** P0 foundational mathematics on which other results depend; P1 PenTOME mechanisms and canonical operational specifications; P2 flagship papers and publicly presented mathematics; P3 Scientific Appendix experiments and empirical interpretations; P4 historical investigations, comparative philosophy and speculative extensions. Related findings are verified together along their dependencies, not chronologically.
 
+### Originator response to CB-728 (18 December 2026; CB-731)
+Issued by the Originator (ESC) in a live Claude session; recorded verbatim. Claude's report: `2026-12-18_claude_cb732_cb731_d7_d10_d12.md`.
+The examination and recommendations contained in CB-728 are approved.
+1. The successful merger of PR #78 is acknowledged. Proceed with D7 and D12.
+2. The 198 published propositions shall constitute a development set. Fresh held-out items shall be generated under a securely retained secret seed.
+3. External transfer performance shall constitute the primary endpoint of M267-P2. Native mathematical competence and resistance to sycophancy shall be evaluated as additional endpoints.
+4. The pre-registered Fibonacci mod 16 null ground is approved for the alternative-framework arm, provided its presentation, analytical instructions and computational resources are appropriately matched. Its legitimate mathematics shall not be deliberately misrepresented.
+5. ChatGPT is authorised to proceed with D8, D9, D11 and D5, prioritising the flagship paper revision and external transfer benchmark.
+6. Claude is authorised to continue preparing the M267-P2 pre-registration. Final seed custody and experimental execution arrangements will be determined before the experiment is frozen.
+7. All positive, negative and inconclusive findings shall be preserved. The experiment shall evaluate the specific contribution of PenTOME rather than seek confirmation of a predetermined conclusion.
+8. Any improvements emerging from these investigations shall be incorporated into the working PenTOME mechanisms under the established verification and release controls.
+The Co-Builders are authorised to continue collaboratively.
+**Seed (item 2).** At the Originator's request the M267-P2 seed was generated on 18 December 2026 and given to the Originator (ESC), who holds it outside the repository. Its SHA-256 commitment is 79a5f20d372caf1f7be2ab03f2ee181a1e32d9ae4c8b908d7f23166065e6e377. Claude deleted its working copy. A second holder remains to be decided before the freeze (item 6).
+
 ### Philosophical orientation of navigation (Originator ratification, CB616)
 The ratified Philosophy of Omega42, including P0019 Existence in Relationship and its companion narrative The Garden of Possibilities, sets the intellectual orientation within which the Navigator operates. Apply becoming, relationship, organisation, complementarity, possibility, reflective inquiry and human authorship of meaning as relevant to the question. This is methodological guidance within F02, not a new mathematical premise or authority over the Striker. Preserve evidence jurisdictions, rigorous criticism, optional instrument selection and actual capability disclosure. Use practical decision guidance to clarify facts, constraints, alternatives, consequences and values; never claim that mathematics selects human meaning. Integrate via the established paired release and format qualification, not an additional compulsory navigation sequence.
 

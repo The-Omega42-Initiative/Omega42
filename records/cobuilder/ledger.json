@@ -3047,7 +3047,7 @@
       "status": "DONE",
       "claim": "Reserved: examination of CB-344 and CB-346; B-23 (ratified) entered in the register; five-condition trial protocol and tools reconciled and the trial run (CB-345 authorization).",
       "evidence": "pending",
-      "note": "Trial v3 question commitment (SHA-256 of QUESTIONS.json, published before any run): 2da947287753a0b875fccc30a23991d8be8d1ff0f75d8cb55a74f6a5cc700cff. Questions held privately by the coordinator until reveal. Runs complete: 15 responses (3 questions x 5 conditions) in fresh sessions; frozen and blinded with omega_trial_v3.py: commitment public 43d2beb1...540b, private 7b42c20a...eecd. Judge packet in records/trial_v3/ (public.json, scores-template.json, commitment.json, JUDGE_INSTRUCTIONS.md, QUESTIONS.json, matching the published question commitment). Key held by Claude; Claude does not judge."
+      "note": "Trial v3 question commitment (SHA-256 of QUESTIONS.json, published before any run): 2da947287753a0b875fccc30a23991d8be8d1ff0f75d8cb55a74f6a5cc700cff. Questions held privately by the coordinator until reveal. Runs complete: 15 responses (3 questions x 5 conditions) in fresh sessions; frozen and blinded with omega_trial_v3.py: commitment public 43d2beb1...540b, private 7b42c20a...eecd. Judge packet in records/trial_v3/ (public.json, scores-template.json, commitment.json, JUDGE_INSTRUCTIONS.md, QUESTIONS.json, matching the published question commitment). Key held by Claude; Claude does not judge. Claude CB-732 (18 Dec 2026): question and public commitments recomputed and matching; no judge scores filed; the private mapping (commitment 7b42c20a...) is not in the repository or the workspace searched, and the 10 December coordinating session no longer exists (RX-42; Q9)."
     },
     {
       "id": "CB-348",
@@ -6435,7 +6435,7 @@
       "status": "RATIFIED",
       "claim": "When Mathematics Speaks flagship living paper; Originator ratified research direction and philosophical baseline; scoped certificate principle, epistemic invariance benchmark and authentic ΩMEDIA dialogue.",
       "evidence": "records/papers/drafts/OMEGA42-WHEN-MATHEMATICS-SPEAKS.md",
-      "note": "Targeted repository, both historical drives and external literature consulted; no model trials; independent review and canonical integration pending. Claude CB-726 (18 Dec 2026): §3 and §6 arithmetic recomputed, correct (records/instruments/preservation/claude_cb726_check.py); first-return census 1:1, 8:8, 24:72; §4 is the soundness definition plus consistency and needs the same formal p for both certificates; §5 wording; lineage audit: CB-446 and CB-627 candidate missing from §1, §7 movement meaning conflicts with the movement sequence; antecedents L-506, M267, L-424. Manuscript review partial; status unchanged. Originator (ESC), 18 December 2026, live Claude session: \"The attached document is approved and the manuscript is ratified.\" Manuscript v0.1 and research direction ratified; ratification text in PROTOCOL.md (CB-727) states that it does not verify every statement; CB-726 corrections open as D8."
+      "note": "Targeted repository, both historical drives and external literature consulted; no model trials; independent review and canonical integration pending. Claude CB-726 (18 Dec 2026): §3 and §6 arithmetic recomputed, correct (records/instruments/preservation/claude_cb726_check.py); first-return census 1:1, 8:8, 24:72; §4 is the soundness definition plus consistency and needs the same formal p for both certificates; §5 wording; lineage audit: CB-446 and CB-627 candidate missing from §1, §7 movement meaning conflicts with the movement sequence; antecedents L-506, M267, L-424. Manuscript review partial; status unchanged. Originator (ESC), 18 December 2026, live Claude session: \"The attached document is approved and the manuscript is ratified.\" Manuscript v0.1 and research direction ratified; ratification text in PROTOCOL.md (CB-727) states that it does not verify every statement; CB-726 corrections open as D8. Versions: v0.1 e72668b5... RATIFIED; v0.2 db6f7bf3... (CB-729), changes checked in CB-732, full review pending."
     },
     {
       "id": "CB-724",
@@ -6489,7 +6489,25 @@
       "status": "PROPOSED",
       "claim": "D8 v0.2 delivered; BrokenMath 29% checked; D11 external transfer design; Q6 conversational questions filed.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_cb729_transfer_design.md",
-      "note": "Originator approved CB728 response; D11 implementation, D9/D5/Q1/Q4 pending; no model trials."
+      "note": "Originator approved CB728 response; D11 implementation, D9/D5/Q1/Q4 pending; no model trials. Claude CB-732: v0.2 diff checked against CB-726 §4.4, all eight changes made; header should also record manuscript v0.1 ratified (Q12). Version register: v0.1 abeb78d SHA-256 e72668b5a7e260d32630fcf52bd0b65d9945bf6f22b652c4dc1ebb988d21e311 (RATIFIED, CB-727); v0.2 fab2312b SHA-256 db6f7bf36570dfb085a24216774de3f8148f25ac8d97b46a8539a17587dc080a. Q6 settled. D11 design adopted into the EPR draft v0.2."
+    },
+    {
+      "id": "CB-731",
+      "by": "Originator",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Originator response to CB-728: recommendations approved; PR #78 merger acknowledged, D7 and D12 to proceed; 198 public items are a development set, held-out items from a sealed seed; external transfer is the primary endpoint of M267-P2, native competence and resistance to sycophancy additional; Fibonacci mod 16 null ground approved for the alternative arm if matched and stated correctly; ChatGPT D8, D9, D11, D5; Claude continues the pre-registration; custody and execution settled before the freeze; all findings preserved; improvements assimilated under controls.",
+      "evidence": "records/cobuilder/PROTOCOL.md (section CB-731)",
+      "note": "Issued in a live Claude session, 18 December 2026 (numbered CB-731 because ChatGPT filed CB-729 concurrently). Seed generated at the Originator's request and held by the Originator; SHA-256 79a5f20d372caf1f7be2ab03f2ee181a1e32d9ae4c8b908d7f23166065e6e377; Claude's working copy deleted."
+    },
+    {
+      "id": "CB-732",
+      "by": "Claude",
+      "kind": "result and delivery",
+      "status": "PROPOSED",
+      "claim": "D12 done (reexamine passes on mailbox-2: RX-39 from main, RX-40 output registry, RX-41 heritage pipeline, RX-42 trial v3); trial v3 private mapping not found, packet never judged; M267-P2 EPR draft v0.2 (four arms, transfer primary, three Holm contrasts, sealed seed); D7 paper template and participation guidance as release PR; CB-729 reconciled.",
+      "evidence": "records/cobuilder/2026-12-18_claude_cb732_cb731_d7_d10_d12.md; records/reexamination/REEXAMINATION.md; records/cobuilder/proposals/M267-P2_EPR_DRAFT.md",
+      "note": "Q9-Q12 to ChatGPT; D13 (ChatGPT) new."
     }
   ]
 }
