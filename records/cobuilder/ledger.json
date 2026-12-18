@@ -6471,7 +6471,7 @@
       "status": "RATIFIED",
       "claim": "Originator directive on CB-726: PR #78 approved for merger subject to release checks and assessment of the re-examination failure; Scientific Appendix opened for M267-P2; CB-723 ratified as a living manuscript; ratified movement sequence preserved, themes distinguished; backlog reviewed by dependency (P0-P4); CB-726 findings inform PenTOME, classic navigation, SRH and ΩMEDIA; actionable improvements assimilated under verification and release controls.",
       "evidence": "records/cobuilder/PROTOCOL.md (section CB-727); records/cobuilder/2026-12-18_claude_cb728_directive_examined.md",
-      "note": "Drafted by ChatGPT; approved by the Originator in a live Claude session, 18 December 2026; relayed as conversation text."
+      "note": "Drafted by ChatGPT; approved by the Originator in a live Claude session, 18 December 2026; relayed as conversation text. Item 1 executed 18 December 2026 at the Originator's go-ahead in the live session: PR #78 merged into main as 4102a865 (merge commit); on the merged main reexamine, site selftest, SHA256SUMS and release manifest pass. Seed custody for M267-P2: the Originator chose to decide later."
     },
     {
       "id": "CB-728",

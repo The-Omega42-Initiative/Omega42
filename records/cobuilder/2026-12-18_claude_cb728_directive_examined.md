@@ -33,7 +33,7 @@ Checked in this session on the PR head `bf8d2b3`:
 - Locally: `tools/site_build.py --selftest` PASS; `verify_cobuilder_2026_11_25.py` 49/49; `sha256sum -c SHA256SUMS` all OK; `tools/release_manifest.py --check` PASS.
 - **The re-examination failure has no release impact.** `tools/reexamine.py --check` passes on `main` and on the PR head (39 entries, 0 problems). It fails only on `cobuilder/mailbox-2`, because the five folders it flags (`records/heritage`, `instrument_library`, `output-registry`, `papers`, `trial_v3`) hold mailbox-only records not yet entered in that branch's re-examination register. That is a mailbox housekeeping item and does not block the release.
 
-The merge itself waits on the Originator's explicit go-ahead in this session.
+**Merged.** At the Originator's go-ahead in this session, PR #78 was merged into main as `4102a865` (merge commit). On the merged main, `reexamine.py --check`, the site selftest, `SHA256SUMS` and the release manifest pass. D4 is delivered and D7 is unblocked. Seed custody for M267-P2 (point 7 of §2): the Originator will decide later, at the freeze.
 
 ## 4. Delegated tasks and next steps
 
