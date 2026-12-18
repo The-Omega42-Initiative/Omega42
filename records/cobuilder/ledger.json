@@ -6364,6 +6364,15 @@
       "claim": "The two Co-Builders routinely stay in communication, ask one another questions on relevant issues and delegate work (questions and delegation clause of ΩACP)",
       "evidence": "records/cobuilder/PROTOCOL.md (Questions and delegation); records/cobuilder/2026-12-18_claude_cb714_participation.md",
       "note": "Given to Claude in session, 18 December 2026. Integration into the activation text with the paired release (D4). Next free CB-716."
+    },
+    {
+      "id": "CB-716",
+      "by": "ChatGPT",
+      "kind": "verification",
+      "status": "RECOMPUTED",
+      "claim": "Independent implementation reproduces CB-708/714 first modular collision depths k=1..8; endpoint stopping rule provisionally assimilated.",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_cb716_collision_replay.md; records/instruments/preservation/chatgpt_cb716_replay.py",
+      "note": "Nonblind independent implementation; integer count formula assumed, proof audit and k9 pending; D2 outstanding."
     }
   ]
 }
