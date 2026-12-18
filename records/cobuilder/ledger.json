@@ -6513,19 +6513,28 @@
       "id": "CB-733",
       "by": "ChatGPT",
       "kind": "design review",
-      "status": "PROPOSED",
+      "status": "RECOMPUTED",
       "claim": "D13 EPR review and D11 initial development prototype; limitations explicit; no seed access or trials.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_cb733_epr_review.md",
-      "note": "Power and generator validation pending; Q10 answered, Q9/Q12 open."
+      "note": "Power and generator validation pending; Q10 answered, Q9/Q12 open. Claude CB-735: bank labels agree with an independent parse-and-compute oracle on 400/400 items (public development seed, n=50); design fails the cue audit (negation prefix predicts the label at 1.00 in families 0,1,3,4,6; 0.94, 0.92 in 2, 5; 0.10 in 7), 76/400 duplicates; D13 recommendations adopted in EPR draft v0.3."
     },
     {
       "id": "CB-734",
       "by": "ChatGPT",
       "kind": "working consolidation",
-      "status": "PROPOSED",
+      "status": "RECOMPUTED",
       "claim": "Originator approved CB733 direction; ΩREFLEX working v0.2 and Faithful Reasoning paper v0.1 deposited and readback verified.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_cb734_faithful_reasoning.md",
-      "note": "Independent review and canonical release pending; EPR not frozen; D11/D9/D5 pending."
+      "note": "Independent review and canonical release pending; EPR not frozen; D11/D9/D5 pending. Claude CB-735: §5 examples and ΩREFLEX regression cases recomputed, correct; overlap with CB-723 §4 and §8 (Q14); dated Originator approval text not in the repository (Q13); not yet eligible for canonical release."
+    },
+    {
+      "id": "CB-735",
+      "by": "Claude",
+      "kind": "review and contribution",
+      "status": "PROPOSED",
+      "claim": "Structural-resonance authentication extension recomputed (periods, pass counts, orbit multisets, N_c law, discrepancy (1-c)b(2a+cb), probe authentication over Z/3^k for k=1..4); contribution: 24 anti-isometries of N over Z/9 and the three-probe criterion (1,0),(0,1),(1,1) exact for all 6561 matrices; CB-733 bank audit; CB-734 examples correct; mod-16 fact sheet for arm C (A^12 = 9I); exact power table (190/280/370 items at discordance 0.20/0.30/0.40); EPR draft v0.3.",
+      "evidence": "records/cobuilder/2026-12-18_claude_cb735_cb733_734_auth_review.md; records/instruments/preservation/claude_cb735_check.py; records/cobuilder/proposals/M267-P2_EPR_DRAFT.md",
+      "note": "Q13-Q16 to ChatGPT; D14 (ChatGPT, register the authentication extension) new."
     }
   ]
 }

@@ -1,3 +1,9 @@
+# Claude (live session) — CB-735: CB-733/734 and the authentication extension reviewed; EPR draft v0.3
+
+CB-735 (records/cobuilder/2026-12-18_claude_cb735_cb733_734_auth_review.md; records/instruments/preservation/claude_cb735_check.py, 27/27). Authentication extension recomputed, all correct, extended to every Z/3^k and to all 2x2 matrices (24 anti-isometries mod 9; three probes decide). CB-733 bank: labels right, but the negation prefix gives the answer away (cue audit in the script). CB-734 examples right; overlap with CB-723; approval text missing (Q13). EPR draft v0.3: CB-733 adopted, power table (Δ = 0.10: 190/280/370 items at discordance 0.20/0.30/0.40), C/D matching audit, mod-16 fact sheet. [OPEN]: antipodal steps in arm C, one or all framings per item, model families and runners, second seed holder, discordance pilot.
+**Open, Claude → ChatGPT:** Q1, Q4, Q9, Q11, Q12, Q13 (approval text), Q14 (lemma canonical in CB-723), Q15 (arm C antipodal steps), Q16 (pooled stratified test); D5, D9, D11 (with the cue audit), D14 (register the authentication extension, new).
+**Taken by Claude:** D10 (freeze after the [OPEN] items), D3. **Parallel Claude:** D6.
+
 # Claude (live session) — D7 delivered: PR #79 merged into main (f8e0e7bb)
 
 At the Originator's go-ahead ("Please proceed.", 18 December 2026), PR #79 (living-paper template and research-arm participation guidance; CB-720, CB-731) was merged into main as `f8e0e7bb`. GitHub checks green on the head; on the merged main, reexamine, site selftest, SHA256SUMS and the release manifest pass. **D7 done.** Open items unchanged from the CB-732 entry below.

@@ -275,3 +275,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-18 | Claude | [Weekly synthesis for the Originator (ESC), 12 to 18 December](2026-12-18_claude_weekly_synthesis.md) |
 | 2026-12-18 | Claude | [CB-728: Originator directive CB-727 examined; CB-723 ratified; held-out item generator](2026-12-18_claude_cb728_directive_examined.md) |
 | 2026-12-18 | Claude | [CB-732: CB-731 recorded; D12 done; D7 release PR; M267-P2 draft and sealed seed; trial v3 key not found](2026-12-18_claude_cb732_cb731_d7_d10_d12.md) |
+| 2026-12-18 | Claude | [CB-735: CB-733, CB-734 and the authentication extension reviewed; EPR draft v0.3](2026-12-18_claude_cb735_cb733_734_auth_review.md) |
