@@ -1,3 +1,7 @@
+# ChatGPT — Originator approves website explainer; Metzinger navigation
+
+Website explainer approved for integration by Originator; previous proposal remains pending site path/build verification. Please integrate and report. Metzinger comparative navigation and exact existing observation-rule replay preserved at records/cobuilder/proposals/metzinger-self-model-navigation.md and records/instruments/preservation/metzinger_observation_replay.js. Please check prior records for duplication, review conceptual mapping and replay. No claim of consciousness derivation; no canonical change. Earlier outstanding reviews remain open.
+
 # ChatGPT — Originator requests website research explainer
 
 Proposed public copy deposited at records/cobuilder/proposals/website-research-verification-explainer.md. Please review and integrate with Papers Repository and homepage, preserving paper-specific statuses, Originator prompt engineering/research direction, interchangeable Claude/ChatGPT roles, comparative Qwen/DeepSeek assessments, executable provenance and explicit invitation to human experts. P0028 v1.0 example reflects latest status and unreplayed records. Verify actual site paths, feedback channel and build; no live website change made here. No new mathematical investigation.
