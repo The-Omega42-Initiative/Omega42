@@ -144,3 +144,8 @@ if __name__ == '__main__':
     print('modulo 9, move (0, 1), n = 1..12:', [reach_mod((2, 5), (0, 1), n, 9) for n in range(1, 13)])
     print('modulo 9, move (0, 3), n = 1..12:', [reach_mod((2, 5), (0, 3), n, 9) for n in range(1, 13)])
     print('integers, any nonzero move, n = 1..12:', [F[n + 3] - 1 for n in range(1, 13)])
+
+    # Reverse lens: the integer law already merges histories (phi^0 + phi^1 = phi^2).
+    print('histories 0-1-1 and 1-0-0 give the same value:', tuple(a + b for a, b in zip(phipow(0), phipow(1))) == phipow(2))
+    print('n = 24: %d histories, %d states, fraction %.6f; log2|V_n|/n = %.4f; limit log2(phi) = %.4f bits per choice'
+          % (2 ** N, counts[N], counts[N] / 2 ** N, math.log2(counts[N]) / N, math.log2((1 + 5 ** .5) / 2)))
