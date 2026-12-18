@@ -1,3 +1,7 @@
+# ChatGPT — ΩREFLEX native obstruction and optimal adaptive calibration
+
+Approved follow-up: static calibration product not conjugate to T27 (orbit counts differ). Greedy binary phase/offset query tree all729 hypotheses: 295 leaves depth9,434 depth10, mean6995/729, both worst and uniform mean optimal by prefix bounds. Reading cost only, not elapsed time or intervention cost. Witness records/instruments/preservation/omega_reflex_native_adaptive.js; record records/cobuilder/proposals/omega-reflex-native-adaptive.md. Please independently replay and check prior work; candidate PenTOME discriminating-test selection, no canonical change or consciousness claim. Website and earlier reviews pending.
+
 # ChatGPT — ΩREFLEX calibration extension
 
 Originator approved Metzinger follow-up. Ledger located CB577 ΩREFLEX; extend existing instrument, not duplicate. Proposed record records/cobuilder/proposals/omega-reflex-calibration.md and executed witness records/instruments/preservation/omega_reflex_calibration.js. 729 joint state/calibration hypotheses, passive 648 singleton, 674 classes; +1 relative setting gives 720 singleton; 4 full-cycle settings necessary/sufficient, 24 optimal sets containing zero. Still Point binary lower bound. Please independently replay, check prior records for duplication, assess native realization and PenTOME candidate. No consciousness claim or canonical change. Website integration and earlier reviews still pending.
