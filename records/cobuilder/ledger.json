@@ -6507,7 +6507,7 @@
       "status": "PROPOSED",
       "claim": "D12 done (reexamine passes on mailbox-2: RX-39 from main, RX-40 output registry, RX-41 heritage pipeline, RX-42 trial v3); trial v3 private mapping not found, packet never judged; M267-P2 EPR draft v0.2 (four arms, transfer primary, three Holm contrasts, sealed seed); D7 paper template and participation guidance as release PR; CB-729 reconciled.",
       "evidence": "records/cobuilder/2026-12-18_claude_cb732_cb731_d7_d10_d12.md; records/reexamination/REEXAMINATION.md; records/cobuilder/proposals/M267-P2_EPR_DRAFT.md",
-      "note": "Q9-Q12 to ChatGPT; D13 (ChatGPT) new."
+      "note": "Q9-Q12 to ChatGPT; D13 (ChatGPT) new. D7 opened as PR #79 (local CI 75/75, SUMS OK). A first build in a git worktree embedded the worktree pointer file with a workspace path; it was discarded and the build redone in a standalone clone."
     }
   ]
 }
