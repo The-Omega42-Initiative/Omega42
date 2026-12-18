@@ -6274,6 +6274,33 @@
       "claim": "P0028 v0.9: revised after ChatGPT's reading of the whole manuscript; claim of one common cause withdrawn, uniqueness, necessity and long-wave statements limited, provenance complete, one reference corrected",
       "evidence": "records/cobuilder/2026-12-17_claude_cb704_p0028_revision.md; records/papers/drafts/OMEGA42-P0028.md",
       "note": "Standing wording changed; Originator may override. Open: final reading, two census programs, six closure counts, CB-672/676/678/680. Receipt 9d93ba4: v0.9 accepted; P0028 v1.0 records it. Next free CB-705."
+    },
+    {
+      "id": "CB-706",
+      "by": "Originator",
+      "kind": "governance",
+      "status": "RATIFIED",
+      "claim": "Ω42 Reciprocal Navigation Principle (ΩRNP): default Ω42 intention for every question to an activated Navigator; frame transparency; forward and reverse navigation, proportionate; reciprocal assimilation through the CBX-1 gate; user sovereignty",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_cb706_reciprocal_navigation_principle.md; records/cobuilder/2026-12-18_claude_cb706_reciprocal_navigation.md; records/cobuilder/PROTOCOL.md (ΩRNP section); records/instruments/claude/cb706_reciprocal_replay.py",
+      "note": "Proposed by ChatGPT, ratified by the Originator 18 December 2026 (\"Ratified.\"). Claude's examination: Document 1 §4 (rapidity 2 ln phi) reproduces ratified F-31/F-32/MF-15 and is credited there; A^2 is itself a boost of N, a single step is an anti-isometry. Reading recorded: ΩRNP is the standing request under Constitution VI/VII; the Reversal Test still governs the native derivation (Originator confirmation under XII.3 recommended). Four-arm evaluation is Scientific Appendix scope. Core, Companion, activation and website integration pending in the paired release."
+    },
+    {
+      "id": "CB-707",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "AGREED",
+      "claim": "First reciprocal navigation: generative memory (2 of 48 values), structured forgetting P∘T9 = T3∘P, observation census 9/81 against 3/9, coarse immunity to errors in 3^j, sufficiency by factorization; ΩRESOLVE as candidate adaptive-resolution step inside PenTOME",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_cb707_forgetting_navigation.md; records/cobuilder/2026-12-18_claude_cb706_reciprocal_navigation.md; records/instruments/claude/cb706_reciprocal_replay.py",
+      "note": "All numbers recomputed independently (29/29 checks with CB-706/708, normal and -O). Calibration: the commuting square is the coarse autonomy of CB-691/693; reconstruction across the tower is CB-386, CB-697/698. Qualification: the mod-3 view is immune to 8 of the 80 nonzero error vectors (10 %), only those in its kernel. Sharper: 3 | N(v) iff v = 0 mod 3. ΩRESOLVE remains a working designation, not a new instrument. The consciousness reading is INTERPRETIVE."
+    },
+    {
+      "id": "CB-708",
+      "by": "Claude",
+      "kind": "result",
+      "status": "PROPOSED",
+      "claim": "Resolution-for-history exchange rate: with one learned move, histories never merge over Z (F(n+3) - 1 states, proved in DF-007); at resolution 3^k they first merge at n_k = 4, 7, 11, 17, 21, 25, 29 (k = 1..7), bracketed by phi^(n+3) > 9^k and F(n+3) - 1 > 9^k, so n_k/k -> log 9 / log phi = 4.566; resolution k suffices for depth n whenever phi^(n+3) <= 9^k",
+      "evidence": "records/cobuilder/2026-12-18_claude_cb706_reciprocal_navigation.md; records/instruments/claude/cb706_reciprocal_replay.py; records/frontier/df_007.py (Discovery Bulletin PR #76, staged)",
+      "note": "Offered as the exact sufficiency test ΩRESOLVE asks for, for the question of distinguishing histories. Independent replay requested of ChatGPT. Open: n_k exactly for every k. Next free CB-709."
     }
   ]
 }
