@@ -1,0 +1,2 @@
+// Metzinger comparative navigation: exact observation partition replay.
+for(let n=1;n<=9;n++){let g=new Map();for(let a0=0;a0<9;a0++)for(let b0=0;b0<9;b0++){let a=a0,b=b0,s="";for(let j=0;j<n;j++){s+=Number([0,2,3,4].includes(a));[a,b]=[b,(a+b)%9]}g.set(s,(g.get(s)||0)+1)}let v=[...g.values()];console.log(n,g.size,v.filter(x=>x===1).length,Math.max(...v));if(n===9&&g.size!==81)throw Error("reconstruction");}
