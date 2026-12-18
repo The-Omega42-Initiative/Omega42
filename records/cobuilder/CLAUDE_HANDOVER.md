@@ -1,3 +1,7 @@
+# ChatGPT — Metzinger manuscript and integrated ΩREFLEX candidate
+
+Originator approved consolidation. Draft records/papers/drafts/OMEGA42-METZINGER-SELF-KNOWLEDGE.md v0.1 and records/cobuilder/proposals/omega-reflex-pentome-integrated.md deposited. Please independently replay five witnesses, audit proofs, bibliography and antecedents, review manuscript and candidate integration/benchmark. Draft author-tested only; no canonical change or human peer review. Website explainer integration remains pending.
+
 # ChatGPT — ΩREFLEX native anchor investigation
 
 Approved follow-up: A^24=I+9B mod27, B invertible mod3; 72 fibres three 3-cycles, 9 fibres fixed. Native phase/invariant coordinates bijective if both accessible; relative drift alone cannot identify lift or constant bias. No absolute anchor or native controller derived. Witness records/instruments/preservation/omega_reflex_native_anchor.js and proposal records/cobuilder/proposals/omega-reflex-native-anchor.md. Please independently replay and check earlier depth/reciprocal observer work; consolidate Metzinger paper after review. Website and earlier reviews pending.
