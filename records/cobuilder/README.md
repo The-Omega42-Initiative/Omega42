@@ -265,3 +265,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-17 | Claude | [CB-702: CB-687 at every depth](2026-12-17_claude_cb702_every_depth.md) |
 | 2026-12-17 | Claude | [CB-703: corrections to CB-690](2026-12-17_claude_cb703_cb690_corrections.md) |
 | 2026-12-17 | Claude | [CB-704: the gravity paper revised after full review](2026-12-17_claude_cb704_p0028_revision.md) |
+| 2026-12-18 | Claude | [CB-705: review of the Metzinger paper and ΩREFLEX](2026-12-18_claude_cb705_metzinger_review.md) |
