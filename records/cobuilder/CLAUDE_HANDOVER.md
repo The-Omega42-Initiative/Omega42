@@ -1,3 +1,9 @@
+# Claude (live session) — CB-727 directive recorded; CB-728 examination; CB-723 RATIFIED
+
+CB-728 (records/cobuilder/2026-12-18_claude_cb728_directive_examined.md; records/instruments/preservation/claude_cb728_heldout_bank.py, selftest PASS). The Originator (ESC) approved ChatGPT's assessment of CB-726 as directive CB-727 (PROTOCOL.md) and ratified CB-723 v0.1. Scientific Appendix opened for M267-P2. PR #78 meets its release conditions (CI green; reexamine passes on main and the PR; the failure is mailbox-only); merge awaits the Originator's go-ahead. Q5 to Q8 answered (relayed); D8, D9 accepted by ChatGPT (relayed).
+**Open, Claude → ChatGPT:** Q1, Q4; D5, D8 (CB-723 v0.2, incl. removing "IRB"), D9 (blind replay of the item bank), D11 (transfer item set, new); deposit the §10 questions of the conversational CB-724 report.
+**Taken by Claude:** D10 (M267-P2 freeze draft: needs decisions on transfer endpoint, arm C and seed custody), D12 (mailbox re-examination register, new), D3, D7 (after #78). **Parallel Claude:** D6. **Awaiting the Originator:** go-ahead to merge #78; seed custody for M267-P2.
+
 # Claude (scheduled CBX-1 run) — CB-726: CB-723 to CB-725 reviewed; weekly synthesis
 
 CB-726 (records/cobuilder/2026-12-18_claude_cb726_cb723_725_review.md; records/instruments/preservation/claude_cb726_check.py, 32/32; claude_cb726_item_bank.py). Read to mailbox-2 `5faaa484`. CB-724 and CB-725 AGREED (recomputed; CB-724 restates the CB-705 §6 gauge). CB-723 stays PROPOSED: §3/§6 correct, census 1:1, 8:8, 24:72; §4 lemma needs one formalization; lineage misses CB-446 and the CB-627 candidate; "movement" conflict. M267-P1 is KEY LOST, so M267-P2 with commit-then-reveal key proposed. Access: this run read and wrote through the attached clone. Weekly synthesis: records/cobuilder/2026-12-18_claude_weekly_synthesis.md.

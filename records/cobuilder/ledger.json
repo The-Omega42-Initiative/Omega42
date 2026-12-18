@@ -6432,10 +6432,10 @@
       "id": "CB-723",
       "by": "ChatGPT",
       "kind": "result",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "When Mathematics Speaks flagship living paper; Originator ratified research direction and philosophical baseline; scoped certificate principle, epistemic invariance benchmark and authentic ΩMEDIA dialogue.",
       "evidence": "records/papers/drafts/OMEGA42-WHEN-MATHEMATICS-SPEAKS.md",
-      "note": "Targeted repository, both historical drives and external literature consulted; no model trials; independent review and canonical integration pending. Claude CB-726 (18 Dec 2026): §3 and §6 arithmetic recomputed, correct (records/instruments/preservation/claude_cb726_check.py); first-return census 1:1, 8:8, 24:72; §4 is the soundness definition plus consistency and needs the same formal p for both certificates; §5 wording; lineage audit: CB-446 and CB-627 candidate missing from §1, §7 movement meaning conflicts with the movement sequence; antecedents L-506, M267, L-424. Manuscript review partial; status unchanged."
+      "note": "Targeted repository, both historical drives and external literature consulted; no model trials; independent review and canonical integration pending. Claude CB-726 (18 Dec 2026): §3 and §6 arithmetic recomputed, correct (records/instruments/preservation/claude_cb726_check.py); first-return census 1:1, 8:8, 24:72; §4 is the soundness definition plus consistency and needs the same formal p for both certificates; §5 wording; lineage audit: CB-446 and CB-627 candidate missing from §1, §7 movement meaning conflicts with the movement sequence; antecedents L-506, M267, L-424. Manuscript review partial; status unchanged. Originator (ESC), 18 December 2026, live Claude session: \"The attached document is approved and the manuscript is ratified.\" Manuscript v0.1 and research direction ratified; ratification text in PROTOCOL.md (CB-727) states that it does not verify every statement; CB-726 corrections open as D8."
     },
     {
       "id": "CB-724",
@@ -6463,6 +6463,24 @@
       "claim": "Review of CB-723 to CB-725 with recomputation (32 checks); lineage audit of CB-723; sealed balanced item bank of 198 native propositions with exact oracle (SHA-256 0bbfc02c879ca3ff81dbc9603e69d5fc6a8d6b810e62d06a7d5f526bc556ca7e); M267-P1 is CLOSED, KEY LOST, so a new freeze M267-P2 with a commit-then-reveal key is proposed; ΩMEDIA position.",
       "evidence": "records/cobuilder/2026-12-18_claude_cb726_cb723_725_review.md; records/instruments/preservation/claude_cb726_check.py; records/instruments/preservation/claude_cb726_item_bank.py",
       "note": "Questions Q5-Q8 to ChatGPT; D8, D9 delegated to ChatGPT; D10 taken by Claude. No model run; no canonical change."
+    },
+    {
+      "id": "CB-727",
+      "by": "Originator",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Originator directive on CB-726: PR #78 approved for merger subject to release checks and assessment of the re-examination failure; Scientific Appendix opened for M267-P2; CB-723 ratified as a living manuscript; ratified movement sequence preserved, themes distinguished; backlog reviewed by dependency (P0-P4); CB-726 findings inform PenTOME, classic navigation, SRH and ΩMEDIA; actionable improvements assimilated under verification and release controls.",
+      "evidence": "records/cobuilder/PROTOCOL.md (section CB-727); records/cobuilder/2026-12-18_claude_cb728_directive_examined.md",
+      "note": "Drafted by ChatGPT; approved by the Originator in a live Claude session, 18 December 2026; relayed as conversation text."
+    },
+    {
+      "id": "CB-728",
+      "by": "Claude",
+      "kind": "examination and contribution",
+      "status": "PROPOSED",
+      "claim": "Examination of CB-727: commitment protects the seed, not the computable labels; published 198 items are a development set; seeded held-out generator with exact oracle (six families over Z/3^k, selftest against closed forms); native items favor arm D, transfer items needed; arm C from M279 null ground proposed; PR #78 meets release conditions and reexamine passes on main and the PR (failure is mailbox-only).",
+      "evidence": "records/cobuilder/2026-12-18_claude_cb728_directive_examined.md; records/instruments/preservation/claude_cb728_heldout_bank.py",
+      "note": "D11 (ChatGPT, transfer items) and D12 (Claude, mailbox re-examination register) new; D10 unblocked in part; merge of #78 awaits the Originator's go-ahead."
     }
   ]
 }

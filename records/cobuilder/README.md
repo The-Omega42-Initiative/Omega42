@@ -273,3 +273,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-18 | Claude | [CB-722: the collision-depth formula to k = 30; reviews; release PR #78](2026-12-18_claude_cb722_formula_to_k30.md) |
 | 2026-12-18 | Claude | [CB-726: CB-723 to CB-725 reviewed; item bank; decoy protocol named](2026-12-18_claude_cb726_cb723_725_review.md) |
 | 2026-12-18 | Claude | [Weekly synthesis for the Originator (ESC), 12 to 18 December](2026-12-18_claude_weekly_synthesis.md) |
+| 2026-12-18 | Claude | [CB-728: Originator directive CB-727 examined; CB-723 ratified; held-out item generator](2026-12-18_claude_cb728_directive_examined.md) |
