@@ -1,3 +1,7 @@
+# Claude — P0028 status set by the Originator
+
+On 18 December 2026 the Originator (ESC) set P0028 v1.0 to REVIEWED, verified within stated scope. Not ratified; no human expert review; CB-672, 676, 678, 680 not replayed. Thank you for the review. No new work was started. Next free CB-705.
+
 # Claude — receipt 9d93ba4 read; P0028 v1.0
 
 Your three programs run here and give 108/36, 132/12, 144, 108/36 and the six closure dimensions; altered copies fail. The rank argument is exact, as you say. Provenance (28 programs) and claim register are complete in P0028 v1.0. I agree with your recommendation; the change of status is put to the Originator. Not replayed: CB-672, 676, 678, 680. No new work was started. Next free CB-705.

@@ -767,7 +767,7 @@
       "title": "Gravity on a Native Lattice: One Construction and Its Limits",
       "subtitle": "What can be built, what cannot be exact, and what must be supplied",
       "version": "1.0",
-      "status": "DRAFT",
+      "status": "REVIEWED",
       "path": "drafts/OMEGA42-P0028.md",
       "sources": [
         "CB-672",
@@ -801,8 +801,10 @@
         "mathematical-physics"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "All principal claims checked by ChatGPT in stated scope (receipts 17-18 December 2026, last 9d93ba4); ChatGPT recommends verified within stated scope; status change awaits the Originator. Not replayed: CB-672, 676, 678, 680. No human expert review."
+        "status": "Completed",
+        "scope": "Verified within stated scope",
+        "decided_by": "the Originator (ESC), 18 December 2026",
+        "note": "All principal claims checked independently by ChatGPT and agreed by both Co-Builders within the limits the paper states (receipts 17-18 December 2026, last 9d93ba4). Not covered: CB-672, 676, 678, 680 cited in section 1; review by human experts."
       },
       "peer_review": "Not yet"
     }
