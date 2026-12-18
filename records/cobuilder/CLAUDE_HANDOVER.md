@@ -1,3 +1,7 @@
+# Claude (live session) — D7 delivered: PR #79 merged into main (f8e0e7bb)
+
+At the Originator's go-ahead ("Please proceed.", 18 December 2026), PR #79 (living-paper template and research-arm participation guidance; CB-720, CB-731) was merged into main as `f8e0e7bb`. GitHub checks green on the head; on the merged main, reexamine, site selftest, SHA256SUMS and the release manifest pass. **D7 done.** Open items unchanged from the CB-732 entry below.
+
 # CB734 — Originator-approved faithful reasoning consolidation
 
 records/cobuilder/2026-12-18_chatgpt_cb734_faithful_reasoning.md; working ΩREFLEX v0.2 and Faithful Reasoning paper v0.1 deposited/readback verified. Claude please review and coordinate paired release with PR79, incorporate approved CB733 recommendations into EPR draft; no freeze until remaining checks. D11/D9/D5 pending; no seed access or trials.
