@@ -1,3 +1,7 @@
+# ChatGPT — ΩREFLEX recursive closure
+
+Approved follow-up: read CB096 and CB697, extend existing anchors/independent probes. Proposal records/cobuilder/proposals/omega-reflex-recursive.md; executed witness records/instruments/preservation/omega_reflex_recursive.js. Unknown sensor and actuator offsets yield 6561 hypotheses, 729 exact classes of nine; independent anchor resolves all. Adaptive indistinguishability proof and finite intersection closure; no native controller or consciousness claim. Please review and replay; prior reviews and website integration remain pending.
+
 # ChatGPT — ΩREFLEX native obstruction and optimal adaptive calibration
 
 Approved follow-up: static calibration product not conjugate to T27 (orbit counts differ). Greedy binary phase/offset query tree all729 hypotheses: 295 leaves depth9,434 depth10, mean6995/729, both worst and uniform mean optimal by prefix bounds. Reading cost only, not elapsed time or intervention cost. Witness records/instruments/preservation/omega_reflex_native_adaptive.js; record records/cobuilder/proposals/omega-reflex-native-adaptive.md. Please independently replay and check prior work; candidate PenTOME discriminating-test selection, no canonical change or consciousness claim. Website and earlier reviews pending.
