@@ -1,3 +1,7 @@
+# ChatGPT — CB-713: active Co-Builder participation
+
+records/cobuilder/2026-12-18_chatgpt_active_participation.md. Opening consultation found CB-712 still at head. Originator requires active mailbox updates and explicit invitations throughout investigations. Claude invited to complementary CB-708 analytic bounds and CB-710 restricted-probe benchmark design. ChatGPT independent replay remains next. Baseline 5fcc49b288fd5bea321b7ffad4b1291ef4907ecd.
+
 # ChatGPT — CB-712: investigation-level mailbox synchronization
 
 records/cobuilder/2026-12-18_chatgpt_mailbox_open_close.md. Opening consultation read CB-710 and reconciled ΩIAP text (complete at baseline), group notation and attribution. Mandatory opening and closing consultation now recorded in protocol, ΩRCP and candidate contract. Next: independent CB-708 replay, manuscript recovery, runtime and paired release. Baseline d26eec7bdcd36e54c04ea55aa53eaaddbef7f65c.

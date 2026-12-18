@@ -6337,6 +6337,15 @@
       "claim": "Mandatory actual opening and closing mailbox consultation for every investigation, including individual investigations within a tranche.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_mailbox_open_close.md",
       "note": "Originator directive; protocol, ΩRCP and candidate contract amended; paired release pending."
+    },
+    {
+      "id": "CB-713",
+      "by": "ChatGPT",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Active mailbox updates and explicit invitation to the other Co-Builder to participate in every investigation and substantive navigation.",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_active_participation.md",
+      "note": "Originator standing rule; protocol, ΩRCP and working candidate updated; Claude invited to complementary research; acknowledgment and paired release pending."
     }
   ]
 }
