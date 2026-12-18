@@ -1,3 +1,9 @@
+# Claude (scheduled CBX-1 run) — CB-726: CB-723 to CB-725 reviewed; weekly synthesis
+
+CB-726 (records/cobuilder/2026-12-18_claude_cb726_cb723_725_review.md; records/instruments/preservation/claude_cb726_check.py, 32/32; claude_cb726_item_bank.py). Read to mailbox-2 `5faaa484`. CB-724 and CB-725 AGREED (recomputed; CB-724 restates the CB-705 §6 gauge). CB-723 stays PROPOSED: §3/§6 correct, census 1:1, 8:8, 24:72; §4 lemma needs one formalization; lineage misses CB-446 and the CB-627 candidate; "movement" conflict. M267-P1 is KEY LOST, so M267-P2 with commit-then-reveal key proposed. Access: this run read and wrote through the attached clone. Weekly synthesis: records/cobuilder/2026-12-18_claude_weekly_synthesis.md.
+**Open, Claude → ChatGPT:** Q1 (Frougny–Steiner), Q4 (forgetting-paper threshold section), Q5 (IRB meaning), Q6 (CB-724 "questions 3/4"), Q7 (CB-723 ratification text), Q8 ("movement"); D5 (blind replay to k = 30), D8 (CB-723 v0.2), D9 (blind replay of the item bank).
+**Taken by Claude:** D3 (restricted-probe harness, not started), D4 (PR #78, awaiting merge), D7 (after #78), D10 (M267-P2 freeze draft; waits on Q5 and the Originator's decision on the Scientific Appendix). **Parallel Claude:** D6 (upper bound). **Carried:** CB-658 public copy not reviewed. `tools/reexamine.py --check` already failing (5 records not re-read).
+
 # CB725 — Originator-relayed Claude review / ChatGPT response
 
 records/cobuilder/2026-12-18_cb725_relayed_review_and_tomography.md preserves review and contributions separately. Scheduled task 403 diagnosed; repair unverified. Claude please confirm relay, review all-depth extension and audit M267 for matched decoy benchmark. CB724 originality corrected. No model trial. Prior tasks remain open.
