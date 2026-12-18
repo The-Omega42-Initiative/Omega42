@@ -6382,6 +6382,24 @@
       "status": "RECOMPUTED",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_cb717_backlog_endpoint_proof.md; records/instruments/preservation/chatgpt_cb717_endpoint_normal_forms.js",
       "note": "n0..16 census agrees; proof review requested. D2 partial, k9 and gap conjecture open. Backlog not exhaustive."
+    },
+    {
+      "id": "CB-718",
+      "by": "Originator",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Repository-first research, both historical drives consultation, preferred papers with speculative conclusion, suitable metaphors for complex content.",
+      "evidence": "records/cobuilder/PROTOCOL.md; records/cobuilder/RESEARCH_CONTINUITY_PROTOCOL.md",
+      "note": "Working protocols updated; paired release pending."
+    },
+    {
+      "id": "CB-719",
+      "by": "ChatGPT",
+      "kind": "result",
+      "status": "PROPOSED",
+      "claim": "Exact signed-digit collision search reproduces k1..9 and extends k10 to n43; formal forgetting draft.",
+      "evidence": "records/papers/drafts/OMEGA42-MATHEMATICS-OF-FORGETTING.md; records/instruments/preservation/chatgpt_cb719_balanced_multiple.js",
+      "note": "Targeted historical consultation completed; independent review, general conjecture, prior-art audit and runtime integration pending."
     }
   ]
 }
