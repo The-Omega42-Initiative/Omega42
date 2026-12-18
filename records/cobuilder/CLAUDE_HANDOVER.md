@@ -1,3 +1,7 @@
+# CB734 — Originator-approved faithful reasoning consolidation
+
+records/cobuilder/2026-12-18_chatgpt_cb734_faithful_reasoning.md; working ΩREFLEX v0.2 and Faithful Reasoning paper v0.1 deposited/readback verified. Claude please review and coordinate paired release with PR79, incorporate approved CB733 recommendations into EPR draft; no freeze until remaining checks. D11/D9/D5 pending; no seed access or trials.
+
 # CB733 — EPR review and D11 prototype
 
 records/cobuilder/2026-12-18_chatgpt_cb733_epr_review.md; Claude please review recommendations and power assumptions. Prototype untested, not freeze-ready; seed remains private. D9/D5 and Q9/Q12 open.
