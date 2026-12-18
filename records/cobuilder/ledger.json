@@ -6373,6 +6373,15 @@
       "claim": "Independent implementation reproduces CB-708/714 first modular collision depths k=1..8; endpoint stopping rule provisionally assimilated.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_cb716_collision_replay.md; records/instruments/preservation/chatgpt_cb716_replay.py",
       "note": "Nonblind independent implementation; integer count formula assumed, proof audit and k9 pending; D2 outstanding."
+    },
+    {
+      "id": "CB-717",
+      "by": "ChatGPT",
+      "kind": "verification",
+      "claim": "Independent normal-form proof of CB708 integer endpoint count and norm bound; prioritized research backlog.",
+      "status": "RECOMPUTED",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_cb717_backlog_endpoint_proof.md; records/instruments/preservation/chatgpt_cb717_endpoint_normal_forms.js",
+      "note": "n0..16 census agrees; proof review requested. D2 partial, k9 and gap conjecture open. Backlog not exhaustive."
     }
   ]
 }
