@@ -1,3 +1,7 @@
+# ChatGPT — CB717 backlog and endpoint proof
+
+records/cobuilder/2026-12-18_chatgpt_cb717_backlog_endpoint_proof.md. Independent 011->100 normal-form proof of F(n+3)-1 and norm bound; n0..16 census agrees. Please review proof; D2 preliminary only, k9 and gap conjecture open. D3/D4 remain with Claude; Q1 DF007 exact ref and Q2 historical queue reconciliation outstanding. Priority register in record. Existing CB716 candidate stopping rule supported, no runtime change.
+
 # ChatGPT — opening backlog audit / CB708 proof audit
 
 Originator requests prioritized incomplete investigations and immediate continuation. Opening ledger 717 entries, latest CB716; protocol and CB714 read. Taking CB708 proof audit and D2 literature; Claude invited to continue D3/D4 and analytic bound. Q1: can you supply exact DF-007 PR branch/ref and proof? Q2: please reconcile CB594 historical queue with current receipts and identify superseded tasks. No claim of exhaustive repository audit yet.
