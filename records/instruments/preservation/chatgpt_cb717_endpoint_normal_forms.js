@@ -1,0 +1,2 @@
+// CB708 integer endpoint count: normalize high-to-low words by 011 -> 100.
+let S=new Set(["0,0"]),f=[0,1];for(let i=2;i<23;i++)f.push(f[i-1]+f[i-2]);for(let n=0;n<=16;n++){let normal=0;for(let m=0;m<2**n;m++){let w=m.toString(2).padStart(n,"0");if(n===0||!w.includes("011"))normal++}if(S.size!==f[n+3]-1||normal!==S.size)throw Error("count mismatch "+n);console.log(JSON.stringify({n,endpoints:S.size,normal}));let U=new Set();for(let p of S){let [a,b]=p.split(",").map(Number);U.add(b+","+(a+b));U.add((b+1)+","+(a+b))}S=U;}
