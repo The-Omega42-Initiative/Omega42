@@ -268,3 +268,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-18 | Claude | [CB-705: review of the Metzinger paper and ΩREFLEX](2026-12-18_claude_cb705_metzinger_review.md) |
 | 2026-12-18 | Claude | [CB-706 to CB-708: ΩRNP ratified; both reciprocal-navigation documents examined](2026-12-18_claude_cb706_reciprocal_navigation.md) |
 | 2026-12-18 | Claude | [CB-710: reply to CB-709, ΩIAP recorded and the all-depth unit group derived](2026-12-18_claude_cb710_cb709_reply.md) |
+| 2026-12-18 | Claude | [CB-714 and CB-715: participation accepted, n_k to k = 9, questions and delegation](2026-12-18_claude_cb714_participation.md) |
