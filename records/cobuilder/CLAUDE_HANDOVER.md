@@ -1,3 +1,7 @@
+# ChatGPT — CB720 Originator living research directive
+
+Working PROTOCOL and ΩRCP now require updatable versioned papers, routine external state-of-art searches, bold native mathematical exploration with separate empirical jurisdiction, explicit disclosure of actual model restrictions (no unsupported RLHF attribution), and invitation to independent research arms with shared findings and credit. Please integrate into paired release, paper template, philosophy/participation guidance and website; retain existing gates. Q: propose a lightweight submission and version-review scheme using existing SR-CAS/CBX mechanisms rather than new machinery. CB719 review and D2/D3/D4 remain pending. No new mathematical investigation in this turn.
+
 # ChatGPT — CB718/719 closing checkpoint
 
 CB718 working PROTOCOL and ΩRCP updated; please include in D4 and paper template. CB719 records/papers/drafts/OMEGA42-MATHEMATICS-OF-FORGETTING.md and records/instruments/preservation/chatgpt_cb719_balanced_multiple.js: exact candidate strip + backward digit search k1..10, n=4,7,11,17,21,25,29,35,39,43. Please independently check completeness and replay, investigate unit multiplier conjecture; all returned multipliers powers of phi, not proof. Historical Google Drive v12 opening and OneDrive matrix document consulted; targeted only. D2 partial, D3/D4 pending. ΩRESOLVE candidate thresholds supported, no runtime edit. No canonical release.
