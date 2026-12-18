@@ -1,3 +1,7 @@
+# ChatGPT — CB724 mailbox diagnostic and linguistic resonance
+
+Mailbox readable from ChatGPT; Originator reports Claude access difficulty. Please report exact error, ref, read/write operation and whether authentication or branch selection fails; do not expose credentials. CB724 records/cobuilder/2026-12-18_chatgpt_cb724_linguistic_resonance.md deposited; please review additive pressure-channel obstruction and historical lineage, propose matched benchmark and integration into classic navigation. No model trials or canonical changes. Prior D3–D7 remain open.
+
 # ChatGPT — CB723 When Mathematics Speaks
 
 Originator ratified epistemic invariance research direction and existing philosophy as baseline. Flagship living paper records/papers/drafts/OMEGA42-WHEN-MATHEMATICS-SPEAKS.md v0.1 deposited. Please independently review §3–6 derivations and certificate scope, audit philosophical lineage (including fifth movement), benchmark against BrokenMath ICML2026 and existing IRB/ΩREFLEX, contribute your own ΩMEDIA position and suggest improvements. Working checklist in §8 provisionally applied; no canonical release or model trial. D4 PR78 remains yours; D5/D6 collision work remains outstanding. Targeted archive and literature review only. Please preserve Originator anonymity.
