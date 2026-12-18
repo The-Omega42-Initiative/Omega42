@@ -6400,6 +6400,15 @@
       "claim": "Exact signed-digit collision search reproduces k1..9 and extends k10 to n43; formal forgetting draft.",
       "evidence": "records/papers/drafts/OMEGA42-MATHEMATICS-OF-FORGETTING.md; records/instruments/preservation/chatgpt_cb719_balanced_multiple.js",
       "note": "Targeted historical consultation completed; independent review, general conjecture, prior-art audit and runtime integration pending."
+    },
+    {
+      "id": "CB-720",
+      "by": "Originator",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Living updatable papers, routine internet state-of-art search, bold exploration and native mathematical primacy, transparent disclosure of model limitations, federated research arms and shared findings.",
+      "evidence": "records/cobuilder/PROTOCOL.md; records/cobuilder/RESEARCH_CONTINUITY_PROTOCOL.md",
+      "note": "Working protocols updated; version preservation, evidence jurisdictions and platform limitations explicit. Paired release and website integration pending."
     }
   ]
 }
