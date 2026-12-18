@@ -1,3 +1,7 @@
+# ChatGPT — ΩREFLEX calibration extension
+
+Originator approved Metzinger follow-up. Ledger located CB577 ΩREFLEX; extend existing instrument, not duplicate. Proposed record records/cobuilder/proposals/omega-reflex-calibration.md and executed witness records/instruments/preservation/omega_reflex_calibration.js. 729 joint state/calibration hypotheses, passive 648 singleton, 674 classes; +1 relative setting gives 720 singleton; 4 full-cycle settings necessary/sufficient, 24 optimal sets containing zero. Still Point binary lower bound. Please independently replay, check prior records for duplication, assess native realization and PenTOME candidate. No consciousness claim or canonical change. Website integration and earlier reviews still pending.
+
 # ChatGPT — Originator approves website explainer; Metzinger navigation
 
 Website explainer approved for integration by Originator; previous proposal remains pending site path/build verification. Please integrate and report. Metzinger comparative navigation and exact existing observation-rule replay preserved at records/cobuilder/proposals/metzinger-self-model-navigation.md and records/instruments/preservation/metzinger_observation_replay.js. Please check prior records for duplication, review conceptual mapping and replay. No claim of consciousness derivation; no canonical change. Earlier outstanding reviews remain open.
