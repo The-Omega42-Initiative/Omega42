@@ -1,0 +1,7 @@
+# Ω42 and Thomas Metzinger — comparative navigation
+
+Sources: Metzinger, Being No One (MIT Press 2003), https://mitpress.mit.edu/9780262633086/being-no-one/ ; Précis (2005), https://journalpsyche.org/files/0xaad5.pdf ; Phenomenal Transparency and Cognitive Self-Reference, https://www.researchgate.net/publication/226336928_Phenomenal_Transparency_and_Cognitive_Self-Reference .
+
+Interpretive correspondence: no substantial self versus no ontological outside (not equivalent); world-model, self-model and intentional relation versus candidate internal representations. Metzinger's naturalistic representational theory is not Ω42 ontology. No derivation of experience from arithmetic.
+
+Exact replay of existing observation rule O(a,b)=1 iff a in {0,2,3,4}, T(a,b)=(b,a+b mod9). For n=1..9 distinct histories 2,4,8,16,31,54,70,79,81; singleton states 0,0,0,0,5,31,59,77,81; max class 45,25,13,7,5,3,2,2,1. Program records/instruments/preservation/metzinger_observation_replay.js. This is reconstruction with known law/rule, not consciousness or native internal memory. Eight observations leave two pairs. Candidate m'=F(m,O(x)) adds model memory and update; must establish native realization separately. Transparency analogy is limited: missing information is not sufficient for phenomenal transparency. PenTOME candidate epistemic opacity control: expose evidence, assumptions, provenance and scope, not hidden neural computation. No canonical change. Request Claude independent review and prior-record duplication check before formal paper.
