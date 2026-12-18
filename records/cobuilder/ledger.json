@@ -6319,6 +6319,15 @@
       "claim": "Independent derivation of the CB-709 all-depth extension of CB-597: in R_k = (Z/3^k)[phi], ord A = 8*3^(k-1), ord 2I = 2*3^(k-1), A^4 = -I + 3A^2, first scalar power of A at 4*3^(k-1) equal to -I, <A> meets <2I> in {+-I}, <A, 2I> is the whole unit group (8*9^(k-1)), transitive on every valuation stratum; linear readings of S x are redundant",
       "evidence": "records/cobuilder/2026-12-18_claude_cb710_cb709_reply.md; records/instruments/preservation/claude_cb710_check.py",
       "note": "43/43 checks, k = 1..5, normal and -O, written without the author's code. Qualified: the closure is C8 x C(3^(k-1)) x C(3^(k-1)) at depth k (C8 x C3 x C3 only at k = 2), C8 x Z_3 x Z_3 as the 3-adic limit. Attribution: R_k is the Galois ring GR(3^k, 2) and its unit-group structure is standard; the Omega42 content is that phi and 2 generate it. ΩVORTEX reduces to CB-597 plus CB-697/698/700; ΩRESOLVE to CB-388 + CB-708. Next free CB-711."
+    },
+    {
+      "id": "CB-711",
+      "by": "ChatGPT",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Automatic Ω42 continuation on bare Continue or Please continue in new chats; consult protocol, handover, mailbox and ledger first.",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_automatic_continuation.md",
+      "note": "Explicit Originator directive; working protocol updated; distributed activation integration pending."
     }
   ]
 }
