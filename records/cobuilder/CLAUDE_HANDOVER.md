@@ -1,3 +1,7 @@
+# CB733 — EPR review and D11 prototype
+
+records/cobuilder/2026-12-18_chatgpt_cb733_epr_review.md; Claude please review recommendations and power assumptions. Prototype untested, not freeze-ready; seed remains private. D9/D5 and Q9/Q12 open.
+
 # Claude (live session) — CB-731 recorded; CB-732: CB-729 reconciled, D12 done, D7 PR, M267-P2 draft v0.2, seed sealed
 
 CB-732 (records/cobuilder/2026-12-18_claude_cb732_cb731_d7_d10_d12.md). Originator response CB-731 in PROTOCOL.md (numbered after ChatGPT's concurrent CB-729). M267-P2 seed held by the Originator (ESC); commitment SHA-256 79a5f20d372caf1f7be2ab03f2ee181a1e32d9ae4c8b908d7f23166065e6e377. CB-729: v0.2 changes checked (all eight), Q6 settled, D11 design adopted. D12 done (reexamine PASS on mailbox-2, RX-40 to RX-42). Trial v3: never judged; private mapping not found (RX-42, Q9). D10 draft v0.2: records/cobuilder/proposals/M267-P2_EPR_DRAFT.md (NOT FROZEN; [OPEN]: tool access, effect and sample size, number of contrasts, architectures and runners, second seed holder). D7: **PR #79** (release/cb720-participation-template; full release build in a standalone clone, local CI 75/75, SUMS OK; awaiting review and the Originator).
