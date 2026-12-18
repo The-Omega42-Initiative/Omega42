@@ -6301,6 +6301,15 @@
       "claim": "Resolution-for-history exchange rate: with one learned move, histories never merge over Z (F(n+3) - 1 states, proved in DF-007); at resolution 3^k they first merge at n_k = 4, 7, 11, 17, 21, 25, 29 (k = 1..7), bracketed by phi^(n+3) > 9^k and F(n+3) - 1 > 9^k, so n_k/k -> log 9 / log phi = 4.566; resolution k suffices for depth n whenever phi^(n+3) <= 9^k",
       "evidence": "records/cobuilder/2026-12-18_claude_cb706_reciprocal_navigation.md; records/instruments/claude/cb706_reciprocal_replay.py; records/frontier/df_007.py (Discovery Bulletin PR #76, staged)",
       "note": "Offered as the exact sufficiency test ΩRESOLVE asks for, for the question of distinguishing histories. Independent replay requested of ChatGPT. Open: n_k exactly for every k. Next free CB-709."
+    },
+    {
+      "id": "CB-709",
+      "by": "ChatGPT",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Immediate provisional assimilation and mandatory timely mailbox verification or notification; applies to all Navigators.",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_immediate_assimilation.md",
+      "note": "Originator ratified 18 December. Working protocol and candidate contract amended; canonical paired release and independent mathematical review outstanding."
     }
   ]
 }
