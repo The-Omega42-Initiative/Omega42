@@ -1,0 +1,6 @@
+// OmegaREFLEX calibration extension: exhaustive fixed-setting census.
+const H=Array.from({length:729},(_,k)=>Array.from({length:9},(_,d)=>{let a=Math.floor(k/81),b=Math.floor(k/9)%9,s=k%9,h="";for(let j=0;j<24;j++){h+=Number([0,2,3,4].includes((a+s+d)%9));[a,b]=[b,(a+b)%9]}return h}));
+function groups(ds,n=24){let g=new Map();for(let k=0;k<729;k++){let h=ds.map(d=>H[k][d].slice(0,n)).join("|");if(!g.has(h))g.set(h,[]);g.get(h).push(k)}return [...g.values()]}
+for(let n of [1,4,7,9,12,16,20,24]){let g=groups([0],n);console.log({n,classes:g.length,joint:g.filter(v=>v.length===1).length,state:g.filter(v=>new Set(v.map(k=>Math.floor(k/9))).size===1).reduce((a,v)=>a+v.length,0),sensor:g.filter(v=>new Set(v.map(k=>k%9)).size===1).reduce((a,v)=>a+v.length,0)})}
+for(let d=1;d<9;d++)console.log({d,joint:groups([0,d]).filter(v=>v.length===1).length});
+let best=10,sets=[];for(let m=1;m<512;m+=2){let ds=Array.from({length:9},(_,d)=>d).filter(d=>m>>d&1);if(groups(ds).length===729){if(ds.length<best){best=ds.length;sets=[]}if(ds.length===best)sets.push(ds)}}console.log({best,sets});if(best!==4||sets.length!==24||groups([0,1]).filter(v=>v.length===1).length!==720)throw Error("census mismatch");
