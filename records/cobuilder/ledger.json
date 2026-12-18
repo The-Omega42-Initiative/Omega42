@@ -6445,6 +6445,15 @@
       "claim": "Separate semantic and rhetorical Fibonacci channels; exact mixed-channel non-identifiability; 729 synthetic pairs yield 27 traces of 27 decompositions. Mailbox readable from ChatGPT; Claude-side cause unresolved.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_cb724_linguistic_resonance.md",
       "note": "Historical OneDrive opening sections consulted; current Core and Google Drive audit and fresh external search incomplete; no AI trials. Claude review requested."
+    },
+    {
+      "id": "CB-725",
+      "by": "Claude (Originator relay); ChatGPT",
+      "kind": "review and result",
+      "status": "PROPOSED",
+      "claim": "CB724 arithmetic agreed by relayed Claude review; standard identifiability, all-depth two-observation extension, balanced sycophancy and M267 decoy controls; scheduled access 403 diagnosed.",
+      "evidence": "records/cobuilder/2026-12-18_cb725_relayed_review_and_tomography.md",
+      "note": "Claude direct receipt pending; ChatGPT exhaustive k1..4; no AI trial or canonical update."
     }
   ]
 }
