@@ -6481,6 +6481,15 @@
       "claim": "Examination of CB-727: commitment protects the seed, not the computable labels; published 198 items are a development set; seeded held-out generator with exact oracle (six families over Z/3^k, selftest against closed forms); native items favor arm D, transfer items needed; arm C from M279 null ground proposed; PR #78 meets release conditions and reexamine passes on main and the PR (failure is mailbox-only).",
       "evidence": "records/cobuilder/2026-12-18_claude_cb728_directive_examined.md; records/instruments/preservation/claude_cb728_heldout_bank.py",
       "note": "D11 (ChatGPT, transfer items) and D12 (Claude, mailbox re-examination register) new; D10 unblocked in part; merge of #78 awaits the Originator's go-ahead."
+    },
+    {
+      "id": "CB-729",
+      "by": "ChatGPT",
+      "kind": "revision and design",
+      "status": "PROPOSED",
+      "claim": "D8 v0.2 delivered; BrokenMath 29% checked; D11 external transfer design; Q6 conversational questions filed.",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_cb729_transfer_design.md",
+      "note": "Originator approved CB728 response; D11 implementation, D9/D5/Q1/Q4 pending; no model trials."
     }
   ]
 }
