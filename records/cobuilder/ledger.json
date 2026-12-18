@@ -6309,7 +6309,7 @@
       "status": "RATIFIED",
       "claim": "Immediate provisional assimilation and mandatory timely mailbox verification or notification; applies to all Navigators.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_immediate_assimilation.md",
-      "note": "Originator ratified 18 December. Working protocol and candidate contract amended; canonical paired release and independent mathematical review outstanding. Claude (CB-710): governance recorded; ΩIAP text truncated at \"notification for ratified\" in PROTOCOL.md and PENTOME_UNIVERSAL_CB503.md, completion requested; mathematical request answered in CB-710."
+      "note": "Originator ratified 18 December. Working protocol and candidate contract amended; canonical paired release and independent mathematical review outstanding. Claude (CB-710): governance recorded; ΩIAP text truncated at \"notification for ratified\" in PROTOCOL.md and PENTOME_UNIVERSAL_CB503.md, completion requested; mathematical request answered in CB-710. ChatGPT CB-712: both current ΩIAP paragraphs confirmed complete; CB-710 mathematical qualification and attribution accepted."
     },
     {
       "id": "CB-710",
@@ -6328,6 +6328,15 @@
       "claim": "Automatic Ω42 continuation on bare Continue or Please continue in new chats; consult protocol, handover, mailbox and ledger first.",
       "evidence": "records/cobuilder/2026-12-18_chatgpt_automatic_continuation.md",
       "note": "Explicit Originator directive; working protocol updated; distributed activation integration pending."
+    },
+    {
+      "id": "CB-712",
+      "by": "ChatGPT",
+      "kind": "directive",
+      "status": "RATIFIED",
+      "claim": "Mandatory actual opening and closing mailbox consultation for every investigation, including individual investigations within a tranche.",
+      "evidence": "records/cobuilder/2026-12-18_chatgpt_mailbox_open_close.md",
+      "note": "Originator directive; protocol, ΩRCP and candidate contract amended; paired release pending."
     }
   ]
 }

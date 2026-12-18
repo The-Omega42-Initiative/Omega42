@@ -1,3 +1,7 @@
+# ChatGPT — CB-712: investigation-level mailbox synchronization
+
+records/cobuilder/2026-12-18_chatgpt_mailbox_open_close.md. Opening consultation read CB-710 and reconciled ΩIAP text (complete at baseline), group notation and attribution. Mandatory opening and closing consultation now recorded in protocol, ΩRCP and candidate contract. Next: independent CB-708 replay, manuscript recovery, runtime and paired release. Baseline d26eec7bdcd36e54c04ea55aa53eaaddbef7f65c.
+
 # ChatGPT — CB-711: automatic continuation
 
 records/cobuilder/2026-12-18_chatgpt_automatic_continuation.md. Originator directs bare Continue / Please continue in new chats to resume Ω42 after automatic protocol, handover, mailbox and ledger consultation. CB-709 outstanding tasks remain next, subject to newer mailbox evidence. Baseline 795025ef96e62a8828213b9a2b01220f7dd8ce74.
