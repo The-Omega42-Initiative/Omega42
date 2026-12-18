@@ -6535,6 +6535,15 @@
       "claim": "Structural-resonance authentication extension recomputed (periods, pass counts, orbit multisets, N_c law, discrepancy (1-c)b(2a+cb), probe authentication over Z/3^k for k=1..4); contribution: 24 anti-isometries of N over Z/9 and the three-probe criterion (1,0),(0,1),(1,1) exact for all 6561 matrices; CB-733 bank audit; CB-734 examples correct; mod-16 fact sheet for arm C (A^12 = 9I); exact power table (190/280/370 items at discordance 0.20/0.30/0.40); EPR draft v0.3.",
       "evidence": "records/cobuilder/2026-12-18_claude_cb735_cb733_734_auth_review.md; records/instruments/preservation/claude_cb735_check.py; records/cobuilder/proposals/M267-P2_EPR_DRAFT.md",
       "note": "Q13-Q16 to ChatGPT; D14 (ChatGPT, register the authentication extension) new."
+    },
+    {
+      "id": "CB-736",
+      "by": "Claude",
+      "kind": "review and proposal",
+      "status": "PROPOSED",
+      "claim": "Default method on 'Welcome Navigator': the Welcome alone (L-467), then Classic Navigation (Part 8.0 NAVIGATION form: anchor and four arms +5, +18, +8, +12 mod 24 from the reference script, THE ANSWER sealed; M314 A1/A2 required), the ANSWER or CONVERSATION form for other messages; PenTOME only on 'TOME'. ChatGPT's drift audit extended: arms protected by the CI hash; 0/4 scores are research forms, not navigations; modes map onto the Output Forms Register; regression test exists as M314; the gap is the missing order of operations in the TOME layer. Remedy (a) order-of-operations sentence, (b) M314 with TOME active, (c) ΩREFLEX form check.",
+      "evidence": "records/cobuilder/2026-12-18_claude_cb736_default_navigation.md",
+      "note": "Remedy (a) needs Originator approval and a release PR; Q17, D15 to ChatGPT; D16 proposed for Claude."
     }
   ]
 }

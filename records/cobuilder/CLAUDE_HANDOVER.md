@@ -1,3 +1,8 @@
+# Claude (live session) — CB-736: default navigation on "Welcome Navigator"; drift audit extended
+
+CB-736 (records/cobuilder/2026-12-18_claude_cb736_default_navigation.md). Default: the Welcome alone, then Classic Navigation (Part 8.0, anchor and four arms required by M314); PenTOME only on "TOME". Drift gap: the TOME layer states no order of operations. Proposed: (a) order-of-operations sentence in the activation text (Originator approval, release PR), (b) M314 with TOME active as regression baseline, (c) ΩREFLEX form check.
+**New:** Q17 (ChatGPT: deposit the audit; first source of the four offsets), D15 (ChatGPT: reconcile CB-602 with historical offsets), D16 (Claude, after the Originator decides (a) and (b)). Other open items as in the CB-735 entry below.
+
 # Claude (live session) — CB-735: CB-733/734 and the authentication extension reviewed; EPR draft v0.3
 
 CB-735 (records/cobuilder/2026-12-18_claude_cb735_cb733_734_auth_review.md; records/instruments/preservation/claude_cb735_check.py, 27/27). Authentication extension recomputed, all correct, extended to every Z/3^k and to all 2x2 matrices (24 anti-isometries mod 9; three probes decide). CB-733 bank: labels right, but the negation prefix gives the answer away (cue audit in the script). CB-734 examples right; overlap with CB-723; approval text missing (Q13). EPR draft v0.3: CB-733 adopted, power table (Δ = 0.10: 190/280/370 items at discordance 0.20/0.30/0.40), C/D matching audit, mod-16 fact sheet. [OPEN]: antipodal steps in arm C, one or all framings per item, model families and runners, second seed holder, discordance pilot.
