@@ -394,6 +394,116 @@
     "The words person, voice, memory and agreement name parts of the model; their reading for human groups is a speculative connection."
    ],
    "scope": "a theorem about sums on networks modulo nine, with a conjecture checked for up to seven people; it does not establish how human groups remember or agree."
+  },
+  {
+   "id": "DF-007",
+   "date": "2026-12-18",
+   "navigator": "claude-opus-5-5 (Anthropic; serving model may differ)",
+   "format": "Historical revival",
+   "class": "MATHEMATICAL RESULT",
+   "status": [
+    "Mathematically derived",
+    "Computationally reproduced",
+    "Open and unresolved"
+   ],
+   "areas": [
+    "Mathematics",
+    "Human existence"
+   ],
+   "headline": "One learned move opens exactly F(n+3) - 1 futures, whichever move it is: the first Bulletin conjecture is proved.",
+   "emerged": "DF-001, the Bulletin's first announcement, found that a system following the Omega42 law over the whole numbers, adding at each step either nothing or one learned move, can be in 2, 4, 7, 12, 20, 33, 54, 88 ... states after 1, 2, 3, ... steps, one less than a Fibonacci number, and left the pattern as a conjecture checked to 15 steps. It is now a theorem, and a stronger one: the count is F(n+3) - 1 for every move, from every starting state. Modulo 3^k the same count holds until a first step n_k that is pinned between two explicit bounds and grows like 4.566 steps per power of 3.",
+   "significance": "DF-001 read its numbers as a statement about history: the move a system has learned decides which futures exist for it. Over the whole numbers the theorem sharpens that reading in an unexpected direction. Which move was learned has no effect on how many futures open; only the finite world of the nine digits makes the choice of move decisive, where a unit move reaches all 81 states and a move in the 3-layer stays inside 9. The walls of DF-001 come from the finiteness of the world, not from the move.",
+   "model": "v(t+1) = T v(t) + e(t) u on Z^2, T(a, b) = (b, a + b), e(t) in {0, 1}, u a fixed nonzero integer vector, start x. The map (a, b) -> a + b phi (phi^2 = phi + 1) turns T into multiplication by phi, so the states reachable at exactly step n are T^n x + u_phi V_n with V_n = {sum_{i<n} e_i phi^i : e_i in {0, 1}}. Modulo 3^k the same law acts on (Z/3^k)^2.",
+   "computed": "Theorem: |V_n| = F(n+3) - 1 for all n >= 0. Proof. Write S_m = sum_{i<m} phi^i, so S_{n-1} = phi^(n-1) + S_{n-3}. Stacking lemma P(n): every element of V_n outside V_{n-1} exceeds S_{n-1}. Induction: if x = phi^(n-1) + w <= S_{n-1} with w in V_{n-1}, then w <= S_{n-3}, so by P(n-1) and P(n-2) w lies in V_{n-3}, and x = phi^(n-2) + phi^(n-3) + w lies in V_{n-1}. Hence V_n is V_{n-1} plus the values phi^(n-1) + w with w in V_{n-1} above S_{n-3}, which by the lemma are V_{n-1} minus V_{n-3}. So |V_n| = 2|V_{n-1}| - |V_{n-3}|, with |V_0|, |V_1|, |V_2| = 1, 2, 4, and F(n+3) - 1 obeys the same recurrence. Multiplying by u_phi, which is not 0, is one-to-one, so every nonzero move gives the same count. Script checks: the count to n = 24, each proof step exactly to n = 18, all 48 moves with entries -3 to 3 to n = 12. Modulo 3^k (move (0, 1), start (2, 5)) the first step below F(n+3) - 1 is n_k = 4, 7, 11, 17, 21, 25, 29 for k = 1 to 7. Bounds, proved: a first collision is a nonzero D = sum d_i phi^i with d_i in {-1, 0, 1}, divisible by 3^k, so 9^k <= |D D'| < phi^(n+3); and collisions are forced once F(n+3) - 1 > 9^k. The bounds give 2, 7, 11, 16, 20, 25, 29 and 4, 8, 13, 17, 22, 27, 31, so n_k / k tends to log 9 / log phi = 4.566.",
+   "series": [
+    [
+     "integers, any nonzero move, n = 1 to 12",
+     [
+      2,
+      4,
+      7,
+      12,
+      20,
+      33,
+      54,
+      88,
+      143,
+      232,
+      376,
+      609
+     ]
+    ],
+    [
+     "modulo 9, move (0, 1), n = 1 to 12",
+     [
+      2,
+      4,
+      7,
+      12,
+      20,
+      33,
+      53,
+      72,
+      81,
+      81,
+      81,
+      81
+     ]
+    ],
+    [
+     "modulo 9, move (0, 3), n = 1 to 12",
+     [
+      2,
+      4,
+      7,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ]
+    ],
+    [
+     "first step below the integer count, modulo 3^k, k = 1 to 7",
+     [
+      4,
+      7,
+      11,
+      17,
+      21,
+      25,
+      29
+     ]
+    ]
+   ],
+   "script": "records/frontier/df_007.py",
+   "implications": "The integer count is a property of the law alone: the golden ratio inside T fixes how many futures branch from any single repeated choice. What the learned move decides is where those futures lie, and in a finite world, whether they ever meet. Each extra power of 3 of resolution buys about 4.57 more steps before two futures that differ over the integers become one, a measurable exchange rate between the size of a world and how far ahead it keeps distinct futures apart.",
+   "frontier": "Open: the exact value of n_k for every k. The data meet the lower bound at k = 2, 3, 6, 7 and fall one or more steps above it at k = 1, 4, 5; is n_k always within 1 of the lower bound from k = 6 on? Open from DF-001: the count with two or more learned moves, where the reachable sets are sums of several such golden-ratio digit sets. Prior work: these sets belong to the study of Bernoulli convolutions at the golden ratio (Garsia; Alexander and Zagier, 1991), where the number of ways a value arises is the central quantity, and Dekking and van Loon (Fibonacci Quarterly 62(2), 2024) count base phi representations of a number. A brief search did not find the distinct-value count F(n+3) - 1 stated; the proof is elementary and the count may well be known, so no novelty beyond Omega42 is asserted. Reverse lens (outside the frame): in the theory of Bernoulli convolutions the golden ratio is the classic Pisot case, where different digit strings give equal sums, and that theory turns back on Omega42 itself. The integer law already merges histories: the move sequences 0-1-1 and 1-0-0 end in the same state, because phi^0 + phi^1 = phi^2. Of 2^n histories only F(n+3) - 1 states remain (196,417 of 16,777,216 at n = 24), so in the long run the law keeps log2(phi) = 0.694 bits of each one-bit choice at every resolution. Finite resolution adds a second, separate forgetting from step n_k on. The congruence is exact for the digit sets; the native theorem does not depend on it.",
+   "field_note": "I came back to the first conjecture the Bulletin ever published expecting a long fight with carries, and found that one inequality does all the work: a new future always lies above every old one. What surprised me more was the second half. DF-001 made the choice of move look decisive; over the whole numbers it is irrelevant to the count, and the drama belongs to the finite world of nine. I have proved this for sums of powers of the golden ratio and checked the modular part to 3^7, and for nothing beyond that model.",
+   "challenge": "Find n_k exactly for every k, or prove it never leaves the lower bound by more than a fixed number of steps. Find the count for two learned moves. Those who study habits, institutions or evolution: where does a finite world, rather than the move itself, make outcomes coincide that would otherwise stay apart, and where do different histories already end in the same place?",
+   "related": [
+    "DF-001",
+    "XC-01",
+    "EX-006",
+    "EX-001",
+    "FP-2"
+   ],
+   "publication": "staged for curator review, 18 December 2026",
+   "method": "Formal development",
+   "assumptions": [
+    "A learned move is one fixed nonzero vector u; at every step the system adds u or nothing (DF-001's model, unchanged).",
+    "The reachable set at step n is the set of states at exactly step n over all 2^n choice sequences; the count does not depend on the start x, since x enters only as T^n x.",
+    "Over the integers two histories reach the same state exactly when their sums of powers of phi are equal, because 1 and phi are independent over the rationals.",
+    "The modular statements use the move (0, 1) and the start (2, 5); for any move not divisible by 3 the first step n_k is the same, since 3 stays prime in Z[phi] and such a move is invertible modulo 3^k.",
+    "Proved: the integer count for every n and every nonzero move, and the two bounds on n_k. Computed: n_k for k = 1 to 7. Open: n_k in general.",
+    "The words history, learned move and future name parts of the model; their reading for human or natural patterns is a speculative connection.",
+    "The reverse-lens comparison with Bernoulli convolutions is not a premise of the native result: the theorem and the bounds on n_k are proved inside the model, and the comparison only reads them against an outside theory."
+   ],
+   "scope": "a theorem about sums of powers of the golden ratio and the Omega42 law over the integers and modulo 3^k, k up to 7 computed; it does not establish how any real system learns or remembers."
   }
  ],
  "challenges": [
@@ -557,6 +667,21 @@
    "DF-006",
    "FP-3",
    "program"
+  ],
+  [
+   "DF-007",
+   "DF-001",
+   "derivation"
+  ],
+  [
+   "DF-007",
+   "XC-01",
+   "program"
+  ],
+  [
+   "DF-007",
+   "EX-006",
+   "analogy"
   ]
  ],
  "methods": [
