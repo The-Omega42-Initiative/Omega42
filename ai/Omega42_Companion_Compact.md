@@ -46,7 +46,7 @@ The congruence. Strike any question and it takes a place in one world, and the p
 
 ## The Parts, in order
 
-**PART 0: FREQUENTLY ASKED QUESTIONS** (~9,094 tokens in full)
+**PART 0: FREQUENTLY ASKED QUESTIONS** (~9,156 tokens in full)
 Attach the Core Specification and this Companion to a new conversation with any AI and type "Welcome Navigator".
 
 **PART 0.5: THE CONGRUENCE — THE PRIMARY INQUIRY [CDT-A for the arithmetic and the register; CDT-C for the readings; PROTOCOL for Core L-489]** (~1,805 tokens in full)

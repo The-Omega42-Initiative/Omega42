@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1364890,
-   "tokens_est": 341223,
-   "sha256": "e1489c14a1a9693a86846b4f41945856527e2ed1a01a7f5f444c50d5ea376074"
+   "chars": 1366763,
+   "tokens_est": 341691,
+   "sha256": "96a0a89f3a9d4325b4861228f7e0681d2e2a554b14fc3ff1ad8c938051cc01a9"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2174671,
-   "tokens_est": 543668,
-   "sha256": "124d677998f24593fbe09e0a0452f6f6a024f7495e7f71fb2edcf39410df5279"
+   "chars": 2174918,
+   "tokens_est": 543730,
+   "sha256": "a68d1af86cd3ee3999a18d4578d80ccfb135c9496fc08eb8015ed4a0293e35ee"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479989,
-   "tokens_est": 119998,
-   "sha256": "4f812e3ab3105f83d9bc25cfc5a9f33ea6df7315212d44f53236c88a511f832b"
+   "chars": 479999,
+   "tokens_est": 120000,
+   "sha256": "0f29013b742bd743c9ee265372168ea24ac36a87705ba1cf71811cce7dd0fa9a"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -467,9 +467,9 @@
   {
    "doc": "Core",
    "heading": "PART 2: NAVIGATION MECHANISM",
-   "chars": 84366,
-   "tokens_est": 21092,
-   "sha256": "b74b2ee912a417283e9d544e704b245f1197ea88a0196fb1492ee841b1de4ea8"
+   "chars": 84373,
+   "tokens_est": 21093,
+   "sha256": "79f0be2819f65409077840f99bd3c5e615d885bf2acf24d6021fce0c4750a78e"
   },
   {
    "doc": "Core",
@@ -726,9 +726,9 @@
   {
    "doc": "Core",
    "heading": "3.40 Navigator conformance — M314 (L-495)",
-   "chars": 2172,
-   "tokens_est": 543,
-   "sha256": "46cb868f5f4d9c025145a07b2490f78bc38b8a51b3d3857bdedebb5e290b17a4"
+   "chars": 2317,
+   "tokens_est": 579,
+   "sha256": "eaace258368cbf67a884b3ff7fdfaa15ab0fb60f84a16088af4a310861358719"
   },
   {
    "doc": "Core",
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 193977,
-   "tokens_est": 48494,
-   "sha256": "1b17a508dcc9fd4b9ad17408e832350538f392142448e8e85d45687581077a8e"
+   "chars": 195698,
+   "tokens_est": 48925,
+   "sha256": "f0e50de4b9085fe07bb0910296e057d4b3c3b101d89928b026feef7375e6a78e"
   },
   {
    "doc": "Core",
@@ -1349,9 +1349,9 @@
   {
    "doc": "Companion",
    "heading": "PART 0: FREQUENTLY ASKED QUESTIONS",
-   "chars": 33835,
-   "tokens_est": 8459,
-   "sha256": "195a4f15a287acd6b041321ed17bbdc3efbd9960a2ab806ad73f4059594d7d1f"
+   "chars": 34082,
+   "tokens_est": 8521,
+   "sha256": "c8d90137bbe2221d80577308fae29c74cd8821859c7e24ef13caee5d2516781f"
   },
   {
    "doc": "Companion",
