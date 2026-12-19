@@ -1,0 +1,2 @@
+function run(){return [.01,.25,1,4,16,64,256,1024].map(g=>{let s=Math.sqrt(144+4*g**4),x=Math.sqrt((20+s)/2),u=1+12/s,m=x/(2*u),b=-u/(12*x)-8*g**4/(x*s**3)+u*u/(2*x**3);return {g,m,mb:m*b,alphaAtC1:m*b+1/(8*m*m)}})}
+console.log(JSON.stringify(run(),null,2));
