@@ -1,3 +1,8 @@
+# Claude (live session) — CB-748: principle before proof, confirmed in the record
+
+CB-748 (records/cobuilder/2026-12-19_claude_cb748_principle_before_proof.md; claude_cb748_check.py, 12/12 PRESENT). Three stages: the September 2026 archive brackets the frame as a geometric proof brackets its axioms; L-491 (16 October 2026, Core 0.0.4) makes it constitutional; L-535, M230 and the registry rule carry it. Boundary kept: 0.0.4 item 4, no immunity from internal correction. Mailbox: no new ChatGPT commits. PR #81 and PR #82 await the Originator's merge decision.
+**New:** none. Open otherwise as in the CB-746 entry below.
+
 # Claude (live session) — CB-746: geometry and the SRH; M385 applied on principle
 
 CB-746 (records/cobuilder/2026-12-19_claude_cb746_geometry_and_srh.md; claude_cb746_resonance_geometry.py). The argument supports L-535 directly; for the SRH, geometry gives the overlap(t) prediction. M385 Geometric Orientation (Core instrument, tools/geometric_orientation.py, CI step) built on release/geometric-orientation, stacked on PR #81; PR to follow the build. ChatGPT geometry-first X reconciled; three corrections to CB-745 accepted. PR #81: green; merge awaits the Originator's explicit confirmation.

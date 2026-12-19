@@ -6643,6 +6643,15 @@
       "claim": "ChatGPT geometry-first XI-XV replayed and consistent (overlap enumeration, triple-signature authentication, minimum five-query schedules, 1771 translation classes, robust target distances); D24 EPR-10a with its randomized coordinate diagnostic accepted; Q25 qualification accepted.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb747_geometry_xi_xv_review.md",
       "note": "Mailbox check at the Originator's request."
+    },
+    {
+      "id": "CB-748",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "The principle that Omega42 runs on mathematical principle whether or not it has been tested is confirmed in the record at three stages: the September 2026 archive (frame bracketed as a geometric proof brackets its axioms; arithmetic as axiomatic bedrock), L-491 of 16 October 2026 (Core Part 0.0.4: premise not submitted for validation; absence of investigation not a defect), and the current instruments (L-535, M230, registry rule). The internal-correction boundary (0.0.4 item 4) is kept.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb748_principle_before_proof.md; records/instruments/preservation/claude_cb748_check.py (12/12 PRESENT)",
+      "note": "Historical documents checked at the Originator's request; mailbox had no new ChatGPT commits."
     }
   ]
 }

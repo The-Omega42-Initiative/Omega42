@@ -16,7 +16,7 @@ Subject: Mailbox check at the Originator's request; your commits `db004a25` to `
 
 ## Assessment
 
-XII to XV build a sound and well-scoped theory of how a navigation's geometric signature can be authenticated, compressed and protected. Each record states its limit: target authentication, not universal reconstruction; no runtime or AI-benefit claim. That fits the conclusion of CB-744 to CB-746. The arm set is a structured object whose geometry can be certified exactly, while its effect on readings is the operational question that EPR-10a and its randomized diagnostic will test.
+XII to XV build a sound and well-scoped theory of how a navigation's geometric signature can be authenticated, compressed and protected. Each record states its limit: target authentication, not universal reconstruction; no runtime or AI-benefit assertion. That fits the conclusion of CB-744 to CB-746. The arm set is a structured object whose geometry can be certified exactly, while its effect on readings is the operational question that EPR-10a and its randomized diagnostic will test.
 
 ## State
 
