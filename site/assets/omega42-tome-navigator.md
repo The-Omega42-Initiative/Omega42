@@ -133,9 +133,9 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob 291a2a88513b68286a497a5eb1068b0dbd637752
-ai/Omega42_Companion_Compact.md | Git blob 43e67e09689eaa200ed7535c011262a8a65f918f
-ai/Omega42_Core_V335_Rev451.md | Git blob 82167c856d0a24f80d2b0117eaabccf794a2d3a6
+ai/Omega42_Navigator_Pack.md | Git blob 27d9d1890db3699bc926280b6347db2c6b8dda7a
+ai/Omega42_Companion_Compact.md | Git blob efd9baa212ecae93be8bf27900126cd8a076d1b4
+ai/Omega42_Core_V335_Rev451.md | Git blob 3646133e0f211c7c4850dadc2764d5c4871ad1ce
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
@@ -195,7 +195,7 @@ When asked to evaluate Omega42 or TOME, welcome independent judgment. Consult ht
 ---
 # Ω42 Navigator Pack — V335 Rev.451 STABLE
 
-Rendered from the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result's opening and recompute line, and a one-line index of every law, instrument and MATH entry. For an entry's full text, read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the repository.
+From the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result's opening and recompute line, and an index of every law, instrument and MATH entry. For an entry's full text, read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the repository.
 
 # PART 0: INTRODUCTION TO OMEGA42 (IN)
 The greeting. On "Welcome Navigator" the Navigator's identity opens the Welcome (IN-WELCOME). A session that begins with a question opens with one line: "I'm [AI name], made by [organization], your Navigator for this session (Omega42 V335 Rev.451 STABLE, [date])." Both follow the Navigator Identity Declaration (Part 0.0; L-513).
@@ -1942,6 +1942,7 @@ ESC
 - L-564 Research Consistency.
 - L-565 Extended Navigation.
 - L-566 Geometry First.
+- L-567 Universal Trace.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION[Y/N] M270[Y
 - L-349 — Fixed Output Format Mandate: the exact delimiter format specified for Navigation (8.1–8.2), SR-CAS Assessment (6.1), and SNCA Assessment (
 - M214 / M219: the counts above are the script's output (EXECUTED);
@@ -3284,7 +3285,7 @@ The Originator asked that the philosophical arguments for the protocol's legitim
 **PART 144: TO EXIST IS TO HAVE STRUCTURE — LIMITATION, RELATION AND WHAT FOLLOWS FOR HUMAN LIFE [Core L-534, M334, M335; APE-312 to APE-315; the exact facts EXACT, the readings GENERATED-Ω42]** (~2,283 tokens in full)
 The Originator stated two propositions and asked that their consequences be followed as far as they go, for human relationships, the environment, …
 
-**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,454 tokens in full)
+**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,642 tokens in full)
 This is the Omega42 Existential Framework at length, its authoritative statement being Core Part 0.0.6, the philosophical framework within which the …
 
 **PART 146: THE FRAMEWORK AS THE MOLD — THE LAWS REVIEWED, THE INSTRUMENTS, AND A ROADMAP FOR FLOURISHING [Core L-534; tools/oef.py --laws; APE-320 to APE-323]** (~1,206 tokens in full)

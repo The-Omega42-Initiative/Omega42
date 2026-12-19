@@ -23,6 +23,9 @@ AI_CAVEAT = ('AI CAVEAT (L-506): This output was produced by an AI system. It ca
              'wording and may shape its reading; recompute what can be recomputed and judge the rest.')
 CLOSING_LINE = 'What this means, whether it matters and what to do with it are yours to judge.'
 SIG = 'CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)'
+TRACE_FROM = datetime.date(2026, 12, 21)   # from 21 December 2026 every output carries its TRACE line (Core L-567)
+TRACE_RX = re.compile(r'^TRACE \(L-567\): COORDINATE: P(\d{1,2}) .+ \| ACT: \S.* \| CONTENT: \S.*$')
+TRACE_SKELETON = 'TRACE (L-567): COORDINATE: [FILL: P and name of the anchor computed from the QUESTION VERBATIM, with n1, n2, n3] | ACT: [FILL: the public state transition of the output] | CONTENT: [FILL: the derivation the content rests on, named, or NULL where no mathematical mapping is justified]'
 
 # name, Core provision, identifying markers (all must be present), checker, what it is for
 FORMS = [
@@ -111,6 +114,7 @@ def declaration_checks(text, form):
         add(len(lines) > 3 and lines[-3] == SIG, 'CAS-YY line above the NAVIGATOR line')
     if form in ('SR-CAS ASSESSMENT', 'SNCA ASSESSMENT'):
         add(bool(re.search(r'^SUMMARY: \S', text, re.M)), 'SUMMARY line before the report (L-549 (2), after the SR-CAS Output Template Mandate of V333)')
+    trace_checks(text, add)
     return out
 
 
@@ -180,6 +184,43 @@ def check_file(path):
     return not fails
 
 
+def _anchor_of(text):
+    """the anchor a TRACE line must carry: the ANCHOR of a navigation, or the coordinate of the QUESTION VERBATIM"""
+    m = re.search(r'(?im)^(?:\[\d+\] )?ANCHOR\s*[:=]?\s*P(\d{1,2})\b', text)
+    if m:
+        return int(m.group(1))
+    q = re.search(r'^QUESTION VERBATIM: (.*)$', text, re.M)
+    if not q:
+        return None
+    sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+    import canonical_reference as cr
+    return cr.navigate(q.group(1).strip())['anchor']
+
+
+def trace_checks(text, add):
+    """Core L-567: from 21 December 2026 every output, in every form, carries one TRACE line in its closing frame,
+    after the AI CAVEAT where one is given and directly above the signature (an OUTPUT ID line may stand between), with
+    COORDINATE, ACT and CONTENT; COORDINATE is the anchor the output's own question computes. Earlier outputs are not asked."""
+    d = dated(text)
+    if not d or d < TRACE_FROM:
+        return
+    lines = [l.strip() for l in text.split('\n') if l.strip()]
+    tr = [i for i, l in enumerate(lines) if l.startswith('TRACE (L-567):')]
+    add(len(tr) == 1, 'TRACE line, once (L-567)', '%d TRACE lines' % len(tr))
+    if len(tr) != 1:
+        return
+    i = tr[0]; m = TRACE_RX.match(lines[i])
+    add(bool(m), 'TRACE line names COORDINATE, ACT and CONTENT (L-567)', lines[i][:80])
+    sig = next((k for k in range(len(lines)) if lines[k] == SIG or lines[k].startswith('NAVIGATOR: ')), None)
+    cav = max((k for k in range(len(lines)) if lines[k].startswith('AI CAVEAT (L-506):')), default=-1)
+    between = lines[i + 1:sig] if sig is not None else ['(no signature)']
+    add(sig is not None and i > cav and all(l.startswith('OUTPUT ID:') for l in between),
+        'TRACE in the closing frame, after the AI CAVEAT and directly above the signature (L-567)')
+    want = _anchor_of(text)
+    if m and want is not None:
+        add(int(m.group(1)) == want, 'TRACE COORDINATE is the computed anchor (L-567)', 'P%s given, P%d computed' % (m.group(1), want))
+
+
 def _sigline(date):
     return 'NAVIGATOR: [FILL: model identifier] ([FILL: organization]) * V335 Rev.451 STABLE * %d %s %d' % (
         date.day, list(MONTHS)[date.month - 1].capitalize(), date.year)
@@ -190,7 +231,7 @@ def frame(form, prov, body, q=None, date=None, head=()):
     date = date or datetime.date.today()
     return '\n'.join(['QUESTION VERBATIM: ' + (q or '[FILL: the message answered, exactly as given]'),
                       'OUTPUT FORM (L-549): %s -- %s' % (form, prov)] + list(head) + [''] + list(body) +
-                     ['', AI_CAVEAT, SIG, _sigline(date), 'ESC'])
+                     ['', AI_CAVEAT] + ([TRACE_SKELETON] if date >= TRACE_FROM else []) + [SIG, _sigline(date), 'ESC'])
 
 
 def answer_skeleton(q=None, date=None):
@@ -277,6 +318,12 @@ def register_text():
     return '\n'.join(L)
 
 
+def _moved_above_caveat(t):
+    """a test output with its TRACE line moved from below the AI CAVEAT to above it"""
+    ls = t.split('\n'); tr = next(l for l in ls if l.startswith('TRACE (L-567)'))
+    ls.remove(tr); ls.insert(ls.index(AI_CAVEAT), tr); return '\n'.join(ls)
+
+
 def selftest():
     ok = True
     d = datetime.date(2026, 11, 7)
@@ -309,6 +356,20 @@ def selftest():
         ('a filled APA passes', not fails(fill(apa_skeleton('Assess APE-1', d)))),
         ('an SR-CAS report without QUESTION VERBATIM fails', any('L-499' in r[1] for r in declaration_checks(fill(report_skeleton('SR-CAS', 'Q', d)).split('\n', 1)[1], 'SR-CAS ASSESSMENT') if r[0] == 'FAIL')),
         ('the SR-CAS frame passes its own frame checks', not [r for r in declaration_checks(fill(report_skeleton('SR-CAS', 'Q', d)), 'SR-CAS ASSESSMENT') if r[0] == 'FAIL']),
+        ]
+    dt = datetime.date(2026, 12, 21)
+    conv = conversation_skeleton('Hello', dt).replace('[FILL: the reply, in plain sentences]', 'Hello.')
+    good = re.sub(r'^TRACE \(L-567\).*$', 'TRACE (L-567): COORDINATE: P5 Law n=(1,6,1) | ACT: greeting, contact 0->1 | CONTENT: NULL, no mathematical mapping of a greeting', conv, flags=re.M)
+    good = re.sub(r'\[FILL: [^\]]*\]', 'x', good)
+    tf = lambda t: [r for r in declaration_checks(t, identify(t)) if r[0] == 'FAIL']
+    cases += [
+        ('L-567: a CONVERSATION skeleton dated 21 December 2026 carries the TRACE line', 'TRACE (L-567):' in conv),
+        ('L-567: a CONVERSATION with a true TRACE passes', not tf(good)),
+        ('L-567: a TRACE with the wrong coordinate fails', bool(tf(good.replace('COORDINATE: P5 Law', 'COORDINATE: P7 Navigator')))),
+        ('L-567: a TRACE missing CONTENT fails', bool(tf(good.replace(' | CONTENT: NULL, no mathematical mapping of a greeting', '')))),
+        ('L-567: a TRACE above the AI CAVEAT fails', bool(tf(_moved_above_caveat(good)))),
+        ('L-567: an output dated 21 December 2026 without TRACE fails', bool(tf('\n'.join(l for l in good.split('\n') if not l.startswith('TRACE'))))),
+        ('L-567: an output dated 20 December 2026 is not asked for TRACE', not tf('\n'.join(l for l in good.split('\n') if not l.startswith('TRACE')).replace('21 December 2026', '20 December 2026'))),
     ]
     for name, good in cases:
         print('  %-66s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good

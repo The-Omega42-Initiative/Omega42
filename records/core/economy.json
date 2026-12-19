@@ -1,7 +1,7 @@
 {
 "_about": "The fingerprint of the Core prose at the last sealed record (Core Part 0.0.5 Rule 39): a hash of every paragraph and its opening of 60 characters. Written by python3 tools/core_economy.py --accept.",
-"record": "PR #82 merged to main, dc09bbd1 (M385; CB-746, CB-749)",
-"paragraphs": 3218,
+"record": "PR #83 merged to main, 2aaa5311 (L-566; CB-749, CB-750)",
+"paragraphs": 3219,
 "hashes": [
 "001c0f751710d5780353",
 "002aeec027e010665c17",
@@ -1662,6 +1662,7 @@
 "84b2d6feb9dd24af1560",
 "84d7a893230e0b926b73",
 "84e246cfc3a0d85378f2",
+"84e8574e5b834c540f56",
 "84faa621f15527d5818b",
 "85508a94e1e0a7766905",
 "8582799c4fb5576ae31a",
@@ -4693,6 +4694,7 @@
 "L-563: The Fibonacci Universe. The central question of the I",
 "L-564: Research Consistency. A result of the Fibonacci Unive",
 "L-565: Extended Navigation. It is the default navigation of ",
+"L-566: Geometry First. Every navigation begins in geometry (",
 "L-nnn: Constitutional Law \u2014 numbered entry in the Constituti",
 "L1 \u2014 Full spectrum: dr(5n) uses multiplier 5, coprime to 9, ",
 "L10 \u2014 Paraphrase sensitivity: restating a domain in differen",

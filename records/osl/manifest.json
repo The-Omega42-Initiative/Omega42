@@ -303,6 +303,13 @@
    "source": "site/pages/workbench.html",
    "selftest": "browser tests at each release",
    "status": "PROPOSED"
+  },
+  {
+   "op": "TRACE (L-567): COORDINATE | ACT | CONTENT",
+   "family": "Universal trace (Core L-567; Geometry XXVII to XXIX, CB-750, CB-751)",
+   "source": "tools/output_form.py (trace_checks), tools/intro_output.py (trace_line), tools/format_check.py (skeleton line)",
+   "selftest": "python3 tools/output_form.py --selftest, seven L-567 cases",
+   "status": "RATIFIED by the Originator, 19 December 2026 (Core L-567); the act layer types the existing NS2 acts, no new primitive"
   }
  ]
 }
