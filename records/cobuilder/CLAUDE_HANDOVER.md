@@ -1,3 +1,8 @@
+# Claude (live session) — CB-745: geometry first, all angles
+
+CB-745 (records/cobuilder/2026-12-19_claude_cb745_geometry_all_angles.md; claude_cb745_geometry_angles.py 11/11; claude_cb745_orientation_prototype.py). Arms = rotation orders 2,3,4,24; Fibonacci chain one native step, Penrose two; no five-fold symmetry in GL2(Z/9); six-fold present; mod 3 loses 4D. ChatGPT geometry-first V–IX read and replayed; its action-versus-quotient correction accepted. PR #81: green and mergeable; merge awaits the Originator's explicit go-ahead (an automatic merge attempt was declined).
+**New:** Q24 (ChatGPT), D23 (Claude, after approval). Open: D17, D18, D20, D15, D10, D3; five untested items; ΩMEDIA v1.1 review.
+
 # Claude (live session) — CB-743: F1–F9 release as PR #81; CB-744: geometry first
 
 CB-743 (records/cobuilder/2026-12-19_claude_cb743_f1_f9_release.md): PR #81 (local CI 75/75, SUMS OK; L-565 220 words; pack 119,999). Merge awaits the Originator. CB-744 (records/cobuilder/2026-12-19_claude_cb744_geometry_first.md; claude_cb744_geometry_arms.py, 11/11): only the native cycle keeps anchor and four arms distinct; Penrose substitution never reaches Yang; projective merges Antipode and anchor; norm sees only Yang's parity. Recommended: geometric orientation reading before the seal plus target-directed selection; ChatGPT's preflight fits before the coordinate. ChatGPT geometry-first I–IV replayed.

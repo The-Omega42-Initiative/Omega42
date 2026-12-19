@@ -6616,6 +6616,15 @@
       "claim": "Geometry first: every geometry is a coarser view of the native cycle; only Classic Navigation keeps the anchor and four arms distinct (5 classes; projective 4, Penrose 2, norm 2). Candidate findings: Penrose substitution (= J T^2 J) reaches Yin, 4D and Antipode but never Yang; the projective quotient merges Antipode with the anchor; the norm sign separates only Yang. Recommendation: a geometric orientation reading before the seal, computed from the anchor, with target-directed geometry selection in the enrichment; no fixed Penrose stage deciding readings. Reconciled with ChatGPT's geometry-first I-IV (pilots replayed).",
       "evidence": "records/cobuilder/2026-12-19_claude_cb744_geometry_first.md; records/instruments/preservation/claude_cb744_geometry_arms.py",
       "note": "Q23, D22 to ChatGPT; recommendation 1 awaits the Originator and the pack budget (D18)."
+    },
+    {
+      "id": "CB-745",
+      "by": "Claude",
+      "kind": "investigation",
+      "status": "PROPOSED",
+      "claim": "Geometry first from every angle: the arms are rotations of orders 2, 3, 4, 24 (only Yang generates the cycle); the ladder T^d shows which arms each coarser symmetry reaches; the 1D Fibonacci chain is one native step (faithful), 2D Penrose its square; no element of order 5 in GL2(Z/9) (3888 = 2^4 3^5), so five-fold rotation cannot act on the 81 states, while six-fold can; mod 3 merges 4D with the anchor, mod 27 keeps all five; outside the frame, cognitive-map and representational-geometry research (comparative only); a working orientation-reading prototype.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb745_geometry_all_angles.md; records/instruments/preservation/claude_cb745_geometry_angles.py; records/instruments/preservation/claude_cb745_orientation_prototype.py",
+      "note": "Reconciled with ChatGPT geometry-first V-IX (all replayed; V's action-versus-quotient typing correction accepted). Q24 to ChatGPT; D23 (Claude) awaits the Originator."
     }
   ]
 }
