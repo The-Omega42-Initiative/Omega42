@@ -50,6 +50,16 @@ C2 meets R1 to R3 but has a doubler and tails. C4 meets R4 but only deforms R3. 
 2. **Bound pairs of interacting quantum walks** (C4). Molecular binding in interacting quantum walks is prior art (Ahlbrecht et al. 2012), a lead to read first.
 3. **A native walk**, a discrete-time step built from T, joining C4's strict cone to C5's exact invariance of N. This is the one alternative that would be Ω42's own rather than imported. GENERATIVE, a proposal.
 
+## Addendum: the native walk (test 3, 5/5)
+
+Receipt: records/instruments/preservation/claude_cb765_native_walk.py.
+
+- T permutes the 81 states, so it is a unitary step. On the canonical cycle it is the shift by one position.
+- Its eigenphases there are exactly 2πk/24: an exactly linear, massless, one-directional dispersion with a strict cone of one position per tick.
+- Pairing the forward step N with the return step R = N⁻¹ through a coin of angle θ gives a Dirac walk on the 24 positions with cos ω = cos θ · cos(2πk/24) exactly, checked for θ = 0.2 and 0.7 (48 eigenphases each).
+
+**Scope.** This walk is the standard Dirac quantum walk (C4) on a ring of 24 sites; the canonical cycle supplies the ring and the strict cone, and T supplies the massless step. It does not yet use the invariance of N (C5): the coin is imported, and its mass θ deforms c exactly as in C4 (c² = θ cot θ). A walk whose coin is itself built from A² would join C4 and C5; that construction remains open, a proposal (GENERATIVE).
+
 ## Ledger
 
 CB-765, Claude, kind `survey`, PROPOSED: six candidate generators on five criteria (15/15).
