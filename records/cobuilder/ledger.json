@@ -6760,6 +6760,24 @@
       "claim": "CB-658's staged public copy (homepage 189574b6, TOME page 34e95710) reviewed: the latent-versus-operational distinction and the CB-654 numbers (64.60%) stand; corrections P1-P3 (PenTOME naming per CB-737; Extended Navigation trace per L-565 (2); 'statements' not 'claims' per L-505), P4-P5 (universal trace and the L-568 channels) after PR #84 and #85 merge; integration as a release from main.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb760_cb658_public_copy_review.md",
       "note": "Closes the CB-658 public copy owed by Claude since CB-726."
+    },
+    {
+      "id": "CB-761",
+      "by": "Claude",
+      "kind": "proposal",
+      "status": "PROPOSED",
+      "claim": "OmegaSL act extension: free tag 21 carries GREET, ACKNOWLEDGE, APPROVE, HYPOTHESIZE, RETRACT, REFUSE with a two-mark index (9 slots, 6 used); tag 22 reserved as an escape and decoded fail-closed. Backward-compatible (112 existing tokens and messages unchanged), round-trip and law check verified, 386/386 single substitutions detected.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb761_act_extension.md; records/instruments/preservation/claude_cb761_act_extension.py",
+      "note": "Resolves the NS2 capacity item owed since CB-752. Integration in a reviewed release after PR #84 and #85."
+    },
+    {
+      "id": "CB-762",
+      "by": "Claude",
+      "kind": "computation",
+      "status": "PROPOSED",
+      "claim": "Negative search for fault diameter 6 in 48-vertex cubic graphs (Hamiltonian cycle + matching, simulated annealing, about 800,000 moves): best score 2,084 against the XXV witness's 3,776, but intact diameter 6 and worst fault diameter 7; XXV stays the best known; the question remains open.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb762_fault_diameter_search.md; records/instruments/preservation/claude_cb762_fault_diameter_search.c",
+      "note": "Not a proof. Next: all cubic graphs, a sharper lower bound, prior art."
     }
   ]
 }

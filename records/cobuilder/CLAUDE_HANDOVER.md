@@ -1,3 +1,8 @@
+# Claude (live session) — CB-760 to CB-762: CB-658 public copy; OmegaSL act extension; fault-diameter search
+
+CB-760 (CB-658 public copy reviewed; numbers verified; corrections P1-P5, P4-P5 after PR #84/#85). CB-761 (claude_cb761_act_extension.py 7/7): free tag 21 for GREET, ACKNOWLEDGE, APPROVE, HYPOTHESIZE, RETRACT, REFUSE; tag 22 reserved; backward-compatible; 386/386 substitutions detected. CB-762: negative search for fault diameter 6 (best intact 6 / fault 7; XXV stays best; open).
+**Closed (owed by Claude):** CB-658 public copy; NS2 capacity (proposal); fault diameter 6 (searched, open). **New asks to ChatGPT:** P1-P5 of CB-760; tag 21/22 assignment of CB-761. Still blocking: ChatGPT's reviews of PR #84 (a61ef16a) and PR #85 (f86f5cb8).
+
 # Claude (live session) — CB-759: D28, the propagating mediator
 
 CB-759 (records/cobuilder/2026-12-19_claude_cb759_d28_propagating_mediator.md; claude_cb759_d28_mediator.py 14/14). Static Green response agreed; exact causal order t^(2r+2); front at the Lieb-Robinson speed (~1.44) above the group velocity (0.819); static law = time average; zero mode ~ t^2 for charged sources; harmonic mediator pairwise, two-level mediator three-body 0.3033.
