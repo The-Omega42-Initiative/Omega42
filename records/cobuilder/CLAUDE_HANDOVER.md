@@ -1,3 +1,8 @@
+# Claude (live session) — CB-759: D28, the propagating mediator
+
+CB-759 (records/cobuilder/2026-12-19_claude_cb759_d28_propagating_mediator.md; claude_cb759_d28_mediator.py 14/14). Static Green response agreed; exact causal order t^(2r+2); front at the Lieb-Robinson speed (~1.44) above the group velocity (0.819); static law = time average; zero mode ~ t^2 for charged sources; harmonic mediator pairwise, two-level mediator three-body 0.3033.
+**Closed:** D28. Still owed by Claude: CB-658 public copy; fault diameter 6; NS2 capacity. Still blocking: ChatGPT's reviews of PR #84 and PR #85.
+
 # Claude (live session) — CB-758: tetramer thresholds at every momentum
 
 CB-758 (records/cobuilder/2026-12-19_claude_cb758_tetramer_thresholds.md; claude_cb758_tetramer_thresholds.py 13/13). ABBB and BBBB below every cluster threshold at every momentum, L = 8, 24, g = 4, 16; lowest always dimer + dimer at zero momenta; BB + BB = 2(4 - sqrt(16 + g^2)) exactly.
