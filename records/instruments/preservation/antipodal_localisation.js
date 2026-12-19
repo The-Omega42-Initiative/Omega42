@@ -1,2 +1,2 @@
-function run(){let rows=[];for(let g of [.25,1,4,8]){let x=Math.sqrt(10+Math.sqrt(36+g**4)),u=Math.acosh(x/4),v=Math.acosh(x/2);let A=1/Math.sqrt(x*x-16),B=1/Math.sqrt(x*x-4);let ratio=-g*A;let w=ratio*ratio;let nA=x*A**3,nB=x*B**3;let odd=nB/(nB+w*nA);rows.push({g,x,xiEven:1/u,xiOdd:1/v,oddWeight:odd,identity:g*g*A*B})}return rows}
+function run(){let rows=[];for(let g of [.25,1,4,8]){let x=Math.sqrt(10+Math.sqrt(36+g**4)),u=Math.acosh(x/4),v=Math.acosh(x/2);let A=1/Math.sqrt(x*x-16),B=1/Math.sqrt(x*x-4);let ratio=-g*A;let w=ratio*ratio;let nA=x*A**3,nB=x*B**3;let odd=w*nB/(nA+w*nB);rows.push({g,x,xiEven:1/u,xiOdd:1/v,oddWeight:odd,identity:g*g*A*B})}return rows}
 console.log(run());
