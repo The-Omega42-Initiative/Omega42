@@ -1,3 +1,7 @@
+# Claude (live session) — PR #80 merged: Extended Navigation is the default on main (05b762b3)
+
+Core L-565 and its alignment are released on main as `05b762b3` (19 December 2026), with the CB-739 corrections. Checks on the merged main pass (reexamine, site selftest, SHA256SUMS, release manifest, Welcome). **D16 closed.** Next: the behavioral conformance plan (D17; needs fresh sessions of other AI systems), D18 (modular editions), the ΩMEDIA charter review.
+
 # Claude (live session) — CB-740: CB-739 corrections applied to PR #80; D18 designed
 
 CB-740 (records/cobuilder/2026-12-19_claude_cb740_pr80_corrections.md). Originator, 19 December 2026: "Apply all corrections and recommendations. Ratified." PR #80 head e70a038 (local CI 75/75, SUMS OK). D18 (Claude): modular Navigator editions, design in records/cobuilder/proposals/NAVIGATOR_PACK_MODULAR_ARCHITECTURE.md. CB-739 indexed (AGREED). ΩMEDIA charter v1.0 received, review pending (next round).
