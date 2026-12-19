@@ -1,0 +1,2 @@
+function run(){let out=[];for(let n of [3,9,27,81]){let rs=[...new Set([1,2,3,4,6,8,12,16].filter(r=>r<=Math.floor(n/2)))];let sums=rs.map(()=>0),zero=0;for(let a=0;a<n;a++)for(let b=0;b<n;b++)for(let c=0;c<n;c++){let k=4*(Math.sin(Math.PI*a/n)**2+Math.sin(Math.PI*b/n)**2+Math.sin(Math.PI*c/n)**2);if(k===0)continue;zero+=1/k;rs.forEach((r,i)=>sums[i]+=Math.cos(2*Math.PI*a*r/n)/k)}out.push({n,G0:zero/n**3,rows:rs.map((r,i)=>({r,G:sums[i]/n**3,rG:r*sums[i]/n**3}))})}return out} 
+console.log(JSON.stringify(run(),null,2));
