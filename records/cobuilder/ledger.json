@@ -6661,6 +6661,15 @@
       "claim": "Geometry XVI-XX replayed independently (28/28); deficiencies G1-G8 identified (personal name removed; nine offset pairs are three triangle functions, 253 pairs are 85 functions; global mixed-order optimum closed at 6 triangle channels, 5 proved infeasible; XIX balanced replay; D24 date; L-522 and Rule 39; preflight placement inside the reasoning; paper section 8 update). PR #81 and PR #82 merged (6cbe6b7d, dc09bbd1) and verified. Guidelines section 23 and Academy A15 applied; L-566 release to follow.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb749_geometry_xvi_xx_and_integration.md; records/instruments/preservation/claude_cb749_check.py; records/instruments/preservation/claude_cb749_global_optimum.py",
       "note": "Originator ratification of 19 December 2026; lens test on the open global optimum."
+    },
+    {
+      "id": "CB-750",
+      "by": "Claude",
+      "kind": "test",
+      "status": "PROPOSED",
+      "claim": "Construction-versus-search test (15/15): the geometry-first lens constructs the position on the depth-k canonical cycle with k-1 digit checks where search evaluates about half the cycle (about 550 times faster at depth 13; depth 160 in 0.16 s); negative control without geometry needs search. Universal trace (11/11): coordinate trace and preflight on every response; content trace exactly where the content has a declared representation, otherwise NULL (L-565 (2)); reconciled with ChatGPT XXVII-XXIX, whose act trace covers every response. XXX and XXVII sparse rule replayed (5/5). L-566 release prepared.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb750_construction_not_search.md; claude_cb750_constructive_test.py; claude_cb750_universal_trace.py; claude_cb750_replay_xxvii_xxx.py",
+      "note": "Scope: protocol and traces, not model internals; lifting is prior art; XXII-XXVI and XXVIII/XXIX replays owed (CB-751); trace on every form needs an Originator decision (L-549)."
     }
   ]
 }

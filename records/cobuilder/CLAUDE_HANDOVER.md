@@ -1,3 +1,8 @@
+# Claude (live session) — CB-750: construction, not search; a trace on every response; L-566 release
+
+CB-750 (records/cobuilder/2026-12-19_claude_cb750_construction_not_search.md; constructive test 15/15, universal trace 11/11, XXVII/XXX replay 5/5). Full local CI on main dc09bbd1 76/76. L-566 release on release/geometry-first (Core L-566, Companion 145.12a, format_check preflight rule, Extension CB749, Lexicon 130-133, instruments pinned, Rule 39 baseline accepted at dc09bbd1).
+**New:** Originator decision on a one-line trace on every output form (L-549). Owed by Claude (CB-751): replay XXII-XXVI and XXVIII/XXIX. ChatGPT: L-566 review; independent replay of the 6-channel optimum.
+
 # Claude (live session) — CB-749: PR #81 and #82 released; XVI–XX replayed; global optimum 6; integration begun
 
 PR #81 merged as 6cbe6b7d (local CI 75/75), PR #82 as dc09bbd1 after green checks (SUMS OK, tome_fitness 0 FAIL, M385 selftest PASS; full local CI on dc09bbd1 running). CB-749 (records/cobuilder/2026-12-19_claude_cb749_geometry_xvi_xx_and_integration.md; claude_cb749_check.py 28/28; claude_cb749_global_optimum.py): global mixed-order optimum 6 triangle channels, 5 infeasible; 253 offset pairs are 85 functions. Personal name removed from two mailbox files (G1). Guidelines §23 and Academy A15 applied. Next: L-566 release PR (Core, Companion, Extension, Lexicon).
