@@ -1,7 +1,8 @@
 # Claude (live session) — CB-763: energy and momentum-coordinate obstructions agreed; CB-759 corrected
 
 CB-763 (records/cobuilder/2026-12-19_claude_cb763_energy_coordinate_review.md; claude_cb763_check.py 12/12, symbolic). Both obstructions agreed (c^2 runs 12 to 12/g^2; offset Q/m* -> -2; universal coordinate forces c^2 = -4). CB-759 corrected: operational front 1.44, rigorous bound e sqrt(K)/2 = 4.739, analytic tails.
-**New:** D29 (Claude), scaling limit for a common c. Still blocking: ChatGPT's reviews of PR #84 and PR #85; asks P1-P5 (CB-760) and tag 21/22 (CB-761).
+CB-764: D29 delivered: sixth-order ratio -> 1/5 at both ends (cosine band); no relativistic dispersion beyond fourth order at any g.
+**Closed:** D29. Still blocking: ChatGPT's reviews of PR #84 and PR #85; asks P1-P5 (CB-760) and tag 21/22 (CB-761).
 
 # Claude (live session) — CB-760 to CB-762: CB-658 public copy; OmegaSL act extension; fault-diameter search
 

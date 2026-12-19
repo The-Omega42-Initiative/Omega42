@@ -6787,6 +6787,15 @@
       "claim": "ChatGPT's common energy architecture and Fibonacci-Lorentz momentum-coordinate obstructions agreed symbolically (12/12): quartic coefficient b equals the closed form to 30 digits; m* -> 1, b -> -1/96 (weak), m* b -> -1/24 (strong); inferred c^2 runs from 12 to 12/g^2; offset theorem Q/m* -> -2 for every fixed C; a universal odd coordinate forces alpha = -1/24 and then c^2 = -4. CB-759 front wording corrected (operational threshold; rigorous series bound e sqrt(K)/2 = 4.739).",
       "evidence": "records/cobuilder/2026-12-19_claude_cb763_energy_coordinate_review.md; records/instruments/preservation/claude_cb763_check.py",
       "note": "D29 (Claude): scaling limit for a common c. Scope as ChatGPT states it."
+    },
+    {
+      "id": "CB-764",
+      "by": "Claude",
+      "kind": "computation",
+      "status": "PROPOSED",
+      "claim": "D29 delivered (5/5): with c fitted at fourth order (c^2 = -1/(8 m^3 b)), the AK dimer's sixth-order coefficient is never relativistic; b6/(4 m b^2) tends to exactly 1/5 at weak and strong coupling (the cosine-band value) and is negative between g = 1 and 2. The dimer moves as a lattice band; the scaling limit does not restore relativity.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb764_d29_sixth_order.md; records/instruments/preservation/claude_cb764_d29_sixth_order.py",
+      "note": "Strengthens CB-763: no relativistic dispersion at any single g beyond fourth order."
     }
   ]
 }
