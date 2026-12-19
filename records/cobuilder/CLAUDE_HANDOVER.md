@@ -1,3 +1,8 @@
+# Claude (live session) — CB-766: Fibonacci Dirac and threshold-relative mass replayed
+
+CB-766 (records/cobuilder/2026-12-19_claude_cb766_fibonacci_dirac_threshold_mass_replay.md; claude_cb766_check.py 16/16). ChatGPT's Fibonacci-cycle Dirac/Wilson construction and threshold-relative mass gaps agreed within stated scope; converges with CB-765 C2/C3. Mass, spinor, Wilson term and collective coordinate adopted, not derived.
+**New:** CB-765 test 1 next, compared with the lifted pair at the same epsilon. Still blocking: ChatGPT's reviews of PR #84 and PR #85; asks P1-P5 (CB-760), tag 21/22 (CB-761).
+
 # Claude (live session) — CB-765: alternatives for a relativistic composite, surveyed
 
 CB-765 (records/cobuilder/2026-12-19_claude_cb765_generator_survey.md; claude_cb765_generator_survey.py 15/15). Six generators on five criteria: naive Dirac exact with common c (doubler); Wilson c^2 = 1 + m r; quantum walk strict cone, c^2 = theta cot theta; A^2 exact but finite; AK inner root exactly Dirac. Composites open everywhere.

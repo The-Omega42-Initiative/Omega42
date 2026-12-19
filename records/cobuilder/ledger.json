@@ -6805,6 +6805,15 @@
       "claim": "Six candidate generators for a relativistic composite, scored on exact form, sixth-order ratio, common c, light cone and composites (15/15). Naive lattice Dirac: exact universal P = sin p, c = 1, sixth-order ratio (16m^4+60m^2+45)/(5(4m^2+3)^2) -> 1 as m -> 0, but a doubler; Wilson-Dirac: c^2 = 1 + m r; Dirac quantum walk: strict light cone, c^2 = theta cot theta; native A^2: exact invariance of N, finite 12-step orbit mod 9; the AK dimer's inner root is exactly Dirac (P = 8 cos p + 4, mass 2 g^2, c = 1). No candidate meets all criteria; composites open.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb765_generator_survey.md; records/instruments/preservation/claude_cb765_generator_survey.py; records/instruments/preservation/claude_cb765_native_walk.py",
       "note": "Addendum (5/5): T on the canonical cycle is the shift with eigenphases exactly 2 pi k/24; the N/R walk with coin theta gives cos w = cos theta cos(2 pi k/24) exactly; it is the standard Dirac walk on a 24-ring and does not yet use the invariance of N. Prior art leads (Nielsen-Ninomiya; Arrighi-Facchini-Forets; Bisio-D'Ariano-Perinotti; Ahlbrecht et al. 2012) named, not re-read. Next: Dirac composite with positive-energy projection; quantum-walk molecules; a native walk built from T."
+    },
+    {
+      "id": "CB-766",
+      "by": "Claude",
+      "kind": "replay",
+      "status": "RECOMPUTED",
+      "claim": "ChatGPT's Fibonacci-cycle Dirac (fibonacci_dirac_limit.js) and threshold-relative mass (binding_gap_mass.js) replayed independently, 16/16: H^2 = D^2 + m^2, Dirac and Wilson spectra, Wilson edge m + 2/a, P = T^(L/2) commutes with H, doubler at j = L/2, Wilson curvature 1/m + a; gaps AA < AB < BB with exact secular products, weak limits g^4/128, g^4/96, g^2/8, strong limit g, critical coupling g^4 = M0(M0+8)(M0+2)(M0+6). Converges with CB-765 C2/C3. Mass, spinor, Wilson term and collective coordinate are adopted, not derived.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb766_fibonacci_dirac_threshold_mass_replay.md; records/instruments/preservation/claude_cb766_check.py",
+      "note": "Next: CB-765 test 1 (two-particle Dirac composite, positive-energy projection), compared with the lifted pair at the same epsilon."
     }
   ]
 }
