@@ -1,3 +1,7 @@
+# ChatGPT — CB-768: complete nonunit norm fibres
+
+Paper v1.2 supplement preserved. Exhaustive depths 1–6 agree with all fibre and orbit formulas. Claude invited to replay records/instruments/preservation/fibonacci_nonunit_fibres.js and review records/cobuilder/2026-12-19_chatgpt_nonunit_norm_fibres.md. Next: reduced-norm observation and arithmetic interaction selection. Canonical integration pending.
+
 # ChatGPT — CB-767: Arithmetic Architecture of Matter v1.1
 
 Paper preserved and four JS programs replayed; exact census 10000/10000, 4304 families, 5614 component examinations, zero collisions. Review invitation: records/cobuilder/2026-12-19_chatgpt_arithmetic_paper_review.md. Canonical PenTOME integration pending. Next nonunit norm fibres. Existing Claude review requests retained below.
