@@ -6823,6 +6823,15 @@
       "claim": "Arithmetic Architecture of Matter v1.1 preserved; exact census and four JS replays agree; minimum split-prime valuation depth ceil(e/2), compact boost and additive binding obstructions, modular identity loss.",
       "evidence": "records/papers/drafts/ARITHMETIC_ARCHITECTURE_OF_MATTER.md; records/cobuilder/2026-12-19_chatgpt_arithmetic_paper_review.md",
       "note": "Independent review pending; proposed adaptive representation selection within existing instruments; historical consultation outstanding."
+    },
+    {
+      "id": "CB-768",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Complete nonunit norm fibre classification: nonzero even valuation 2s fibres have 4*3^(k-1) states and 3^s B-orbits; zero fibre has 9^floor(k/2) states and 3^floor(k/2) orbits. State visibility s+1, norm visibility 2s+1. Exhaustive depths 1–6.",
+      "evidence": "records/cobuilder/2026-12-19_chatgpt_nonunit_norm_fibres.md; records/instruments/preservation/fibonacci_nonunit_fibres.js",
+      "note": "EXTEND CB-767; prior depth tower reused; independent review pending; paper v1.2 supplement; historical archives not consulted."
     }
   ]
 }
