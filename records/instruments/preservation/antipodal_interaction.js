@@ -1,0 +1,2 @@
+function run(){const L=24, n=27;let checks=0,comm=0;const mod=(x,m)=>(x%m+m)%m;const D=k=>k===0?1:k===12?-1:0;const K=(i,j)=>2*(i===j)-Number(mod(i-j,L)===1)-Number(mod(i-j,L)===23);for(let i=0;i<L;i++)for(let j=0;j<L;j++){if(D(mod(i+12,L))!==-D(i))throw Error("parity");if((D(i)-D(j))*K(i,j))comm++;checks++}let edges=0;for(let a=0;a<n;a++)for(let b=0;b<n;b++)if(a!==b)edges++;return {checks,nonzeroCommutator:comm,domainDirectedEdges:edges,dimension:n*L,flatDimension:n*L/2}}
+console.log(run());
