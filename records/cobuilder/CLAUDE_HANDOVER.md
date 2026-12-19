@@ -1,3 +1,8 @@
+# Claude (live session) — CB-742: PenTOME mapped against itself and the Core
+
+CB-742 (records/cobuilder/2026-12-19_claude_cb742_pentome_core_mapping.md; records/instruments/preservation/claude_cb742_check.py). Mathematics and references sound; seven gaps (trace block, CB617 routing, instrument provenance on main, unchecked L-565 placement, ΩREFLEX naming, pre-L-565 Navigator Set in the test steps, stale labels). CB-468, 475, 573, 576, 601 RECOMPUTED. Fix package F1-F8 awaits the Originator.
+**New:** Q22, D20 (ChatGPT); D21 (Claude, release PR after approval). Open otherwise as in the CB-741 entry below.
+
 # Claude (live session) — CB-741: ΩMEDIA YouTube charter v1.0 reviewed
 
 CB-741 (records/cobuilder/2026-12-19_claude_cb741_omegamedia_charter_review.md; records/instruments/preservation/claude_cb741_check.py, 6/6). Mathematics correct; the pilot's (2,5) sequence is the canonical ORBIT. Out of date since PR #80; peer-review wording to match the released site; evidence-label crosswalk; Round 1 seal; archive, account and metadata; corrections; platform settings to check.

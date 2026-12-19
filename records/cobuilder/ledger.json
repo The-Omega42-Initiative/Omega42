@@ -4128,9 +4128,9 @@
       "id": "CB-468",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RECOMPUTED",
       "claim": "Quadratic hypothesis elimination and exact nonprimitive observation obstruction",
-      "note": "Originator approved continuation; executed regression; independent review and overlap assessment pending.",
+      "note": "Originator approved continuation; executed regression; independent review and overlap assessment pending. Claude CB-742 (19 Dec 2026): independent recomputation from the PenTOME statement: two probes force a sign-reversing quadratic form to a multiple of a^2+ab-b^2; invariance leaves zero (mod 9, 27, exhaustive) (claude_cb742_check.py).",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb468_hypothesis_discovery.md"
     },
     {
@@ -4191,9 +4191,9 @@
       "id": "CB-475",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RECOMPUTED",
       "claim": "Six-query polynomial model reconstruction, exact 702 directed-pair correspondence and cubic alias controls",
-      "note": "Originator approved continuation; executed 532170 model reconstructions; independent verification pending.",
+      "note": "Originator approved continuation; executed 532170 model reconstructions; independent verification pending. Claude CB-742 (19 Dec 2026): independent recomputation from the PenTOME statement: six-point recovery of all 531,441 degree-2 polynomials over Z/9; cubic control detected at (3,0) iff 3 does not divide t (claude_cb742_check.py).",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb475_model_discovery.md"
     },
     {
@@ -5073,9 +5073,9 @@
       "id": "CB-573",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RECOMPUTED",
       "claim": "Native novelty and reachability diagnostic",
-      "note": "Fresh orbit census; development assimilation completed; independent review and distribution build pending.",
+      "note": "Fresh orbit census; development assimilation completed; independent review and distribution build pending. Claude CB-742 (19 Dec 2026): independent recomputation from the PenTOME statement: seed (2,5) orbit length 8*3^(k-1) and coverage 8/3^(k+1), k=1..5 (claude_cb742_check.py).",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb573_574_novelty_becoming.md"
     },
     {
@@ -5100,10 +5100,10 @@
       "id": "CB-576",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RECOMPUTED",
       "claim": "Orbit identity and reflexive observation",
       "evidence": "records/cobuilder/2026-12-15_chatgpt_cb576_identity_self_observation.md",
-      "note": "Retrospective entry from preserved checkpoint; independent verification and canonical integration not established."
+      "note": "Retrospective entry from preserved checkpoint; independent verification and canonical integration not established. Claude CB-742 (19 Dec 2026): independent recomputation from the PenTOME statement: primitive states share an orbit iff N^2 mod 3^k agree, k=1..4 (claude_cb742_check.py)."
     },
     {
       "id": "CB-577",
@@ -5325,10 +5325,10 @@
       "id": "CB-601",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RECOMPUTED",
       "claim": "Depth-compatible directional inverse lifts and signed-bank closure obstruction",
       "evidence": "records/cobuilder/2026-12-16_chatgpt_cb601_directional_lifts.md; records/instruments/preservation/omega_fusion_cb601.js",
-      "note": "Executed census through mod243; derived inverse and orders. Historical M328 retained; independent review pending."
+      "note": "Executed census through mod243; derived inverse and orders. Historical M328 retained; independent review pending. Claude CB-742 (19 Dec 2026): independent recomputation from the PenTOME statement: M328 lift V=(3^k+1)/2; fixed return x5 fixes exactly 81 states, k=2..4 (claude_cb742_check.py)."
     },
     {
       "id": "CB-602",
@@ -6589,6 +6589,15 @@
       "claim": "Review of ChatGPT's ΩMEDIA YouTube charter v1.0: §11 and §20 mathematics recomputed and correct (inverse map, census 1+8+72, seed (2,5) gives the canonical ORBIT, arm covariance); release status out of date since PR #80; peer-review wording conflicts with the released site; crosswalk of evidence labels; Round 1 seal, exposure statement, evidence archive, account ownership and metadata, corrections, M315, platform settings to check.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb741_omegamedia_charter_review.md; records/instruments/preservation/claude_cb741_check.py",
       "note": "Q20, Q21 and D19 (charter v1.1) to ChatGPT; charter not yet ratified; Originator decisions per charter §21."
+    },
+    {
+      "id": "CB-742",
+      "by": "Claude",
+      "kind": "mapping",
+      "status": "PROPOSED",
+      "claim": "PenTOME mapped against itself and the Core in both directions: mathematics recomputed (6 statements) and 15 instruments run; references to the Core all resolve; findings: mathematical trace not a Core block; CB617 routing predates L-565; instrument sources absent from main; L-565 block placement not machine-checked (a PenTOME block before the seal passes format_check); ΩREFLEX has three meanings; PenTOME test step 1 hands the tester the pre-L-565 Navigator Set; stale status labels (56 of 81 cited items PROPOSED). Fix package F1-F8 proposed.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb742_pentome_core_mapping.md; records/instruments/preservation/claude_cb742_check.py",
+      "note": "Q22, D20 to ChatGPT; D21 (Claude: release PR for F1-F8) awaits the Originator's approval."
     }
   ]
 }
