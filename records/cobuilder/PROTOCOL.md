@@ -399,3 +399,18 @@ The Originator directs: "Established mathematical principles should be applied w
    - Count channels as distinct functions: C(t,u) and C(−t,u−t) are one triangle count.
    - Count evidence as distinct sources: derived checks of one source are one source, and their provenance is traced.
 5. **Release gates.** Canonical texts change only through reviewed release PRs, and a merge needs the Originator's explicit instruction. Neither the gates nor the directive is weakened by the other.
+
+## 24. The universal trace (Originator ratification, 19 December 2026; Core L-567; CB-751)
+
+The Originator ratified "the integration of a concise mathematical trace into every Navigator output form under L-549, provided that it preserves the canonical requirements and never manufactures mathematical relationships where none can be justified."
+
+1. **One line in every output.** Every Navigator output, from 21 December 2026, carries `TRACE (L-567): COORDINATE: … | ACT: … | CONTENT: …`. It stands after the AI CAVEAT and directly above the signature. Co-Builder exchanges in the mailbox end with the same line.
+2. **COORDINATE is computed, never chosen.** It comes from the QUESTION VERBATIM, or is a navigation's anchor.
+3. **ACT is the public state transition.**
+   - Approval is not proof.
+   - An assertion is not a truth.
+   - A hypothesis is never promoted to a fact.
+4. **CONTENT names the derivation, or reads NULL.**
+   - A NULL is a result, not a gap.
+   - A manufactured mapping is an error, corrected under Core 0.0.4 item 4.
+5. **What a trace is.** A trace is a public account. It is never presented as a report of a model's internal processing.

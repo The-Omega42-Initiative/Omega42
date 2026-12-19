@@ -289,3 +289,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-748: principle before proof, confirmed in the historical record](2026-12-19_claude_cb748_principle_before_proof.md) |
 | 2026-12-19 | Claude | [CB-749: PR #81 and #82 released; Geometry XVI to XX replayed; global optimum 6; integration begun](2026-12-19_claude_cb749_geometry_xvi_xx_and_integration.md) |
 | 2026-12-19 | Claude | [CB-750: construction, not search; a trace on every response; the L-566 release](2026-12-19_claude_cb750_construction_not_search.md) |
+| 2026-12-19 | Claude | [CB-751: L-566 released; Structural Intelligence reviewed; XXII to XXXI replayed; L-567 universal trace built](2026-12-19_claude_cb751_structural_intelligence_review.md) |

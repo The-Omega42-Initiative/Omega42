@@ -6670,6 +6670,15 @@
       "claim": "Construction-versus-search test (15/15): the geometry-first lens constructs the position on the depth-k canonical cycle with k-1 digit checks where search evaluates about half the cycle (about 550 times faster at depth 13; depth 160 in 0.16 s); negative control without geometry needs search. Universal trace (11/11): coordinate trace and preflight on every response; content trace exactly where the content has a declared representation, otherwise NULL (L-565 (2)); reconciled with ChatGPT XXVII-XXIX, whose act trace covers every response. XXX and XXVII sparse rule replayed (5/5). L-566 release prepared.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb750_construction_not_search.md; claude_cb750_constructive_test.py; claude_cb750_universal_trace.py; claude_cb750_replay_xxvii_xxx.py",
       "note": "Scope: protocol and traces, not model internals; lifting is prior art; XXII-XXVI and XXVIII/XXIX replays owed (CB-751); trace on every form needs an Originator decision (L-549)."
+    },
+    {
+      "id": "CB-751",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "PR #83 merged (2aaa5311) with the Originator's four conditions verified, including the live Pages site (Lexicon 133 terms; Navigator Pack identical to main, L-566 indexed). Geometry XXII-XXVI, XXXI and the Structural Intelligence drafts' lemmas replayed (25/25), with an independent oracle for the XXVIII/XXIX act trace. Drafts assessed: Tier 2 crosswalk and established/conjectured labels requested. L-567 Universal Trace built (COORDINATE computed and checked, ACT, CONTENT or NULL; Welcome untouched; required from 21 December 2026). Guidelines section 24 and Academy A16 applied. SR-COM-001 answered: STATE(x) != STATE(Tx) except at (0,0); N^2 is shared by the eight-cycle and the fixed point, and (period, N^2) separates all five orbits.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb751_structural_intelligence_review.md; records/instruments/preservation/claude_cb751_check.py",
+      "note": "L-567 release PR follows; merge only on explicit Originator instruction."
     }
   ]
 }

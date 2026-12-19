@@ -317,6 +317,15 @@
           "resource": "research-suite.html",
           "content": "Principle before proof (Core L-491, L-522, F-02-P; CB-748). The seven-part geometry preflight. Fibers and transfers: a target is determined iff it is constant on every observation fiber. Authentication versus reconstruction; erasures versus errors (2e + s < d). Worked exercise: the native shape {0,5,8,12,18} on Z/24 authenticated against all 42,480 non-translates with one corrupted reading tolerated, by six triangle counts (CB-749, exact optimum); negative control: its reflection agrees on all twelve pair counts. Shared-source faults: derived checks are not independent evidence (Geometry XVIII).",
           "check": "records/instruments/preservation/claude_cb749_check.py; records/instruments/preservation/claude_cb749_global_optimum.py"
+        },
+        {
+          "id": "A16",
+          "title": "The trace of every output: coordinate, act and content",
+          "prerequisite": "A15",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html",
+          "content": "Core L-567 and Companion 145.12b. Compute the coordinate of a question with scripts/canonical_reference.py; type the act of an output as a state transition (contact, receipt, question, hypothesis, commitment); name the derivation or write NULL. Exercise: where is (3,7) on the canonical cycle mod 27? The norm N(3,7) = 8 is not among N = +-N(2,5) = {16, 11}, so no position exists: an answer by invariant, without search (CB-750). Negative control: a greeting has CONTENT NULL. Reflection: why is a manufactured mapping worse than NULL?",
+          "check": "python3 tools/output_form.py --selftest; records/instruments/preservation/claude_cb750_universal_trace.py"
         }
       ]
     }

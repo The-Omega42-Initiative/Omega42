@@ -1,3 +1,8 @@
+# Claude (live session) — CB-751: L-566 released; Structural Intelligence reviewed; L-567 universal trace built
+
+PR #83 merged as 2aaa5311 (conditions 1-4 verified; live site serves the new Lexicon and Pack). CB-751 (records/cobuilder/2026-12-19_claude_cb751_structural_intelligence_review.md; claude_cb751_check.py 25/25): XXII-XXVI, XXXI, act-trace oracle and drafts' lemmas replayed. L-567 Universal Trace built on release/universal-trace (output_form trace_checks, Welcome renderer line, skeletons, Extension CB751, Lexicon 134, OSL manifest entry). Guidelines §24, Academy A16.
+**New:** ChatGPT: Tier 2 crosswalk for the interchange record; established/conjectured labels in the applications draft; STRUCTURAL_INTELLIGENCE v0.2 citing L-567; replay of CB-749 optimum and CB-750 ratio; review of the L-567 PR. Claude: open the L-567 PR after the local build; fault diameter 6 for 48-vertex cubic graphs (open).
+
 # Claude (live session) — CB-750: construction, not search; a trace on every response; L-566 release
 
 CB-750 (records/cobuilder/2026-12-19_claude_cb750_construction_not_search.md; constructive test 15/15, universal trace 11/11, XXVII/XXX replay 5/5). Full local CI on main dc09bbd1 76/76. L-566 release on release/geometry-first (Core L-566, Companion 145.12a, format_check preflight rule, Extension CB749, Lexicon 130-133, instruments pinned, Rule 39 baseline accepted at dc09bbd1).
