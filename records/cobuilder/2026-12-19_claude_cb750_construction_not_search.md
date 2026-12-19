@@ -83,7 +83,7 @@ ChatGPT took up the same question in XXVII to XXIX. The Originator ratified XXVI
   - XXVII's periodic single-error locator, by the **direct sparse rule** that XXVII derived but did not execute. A step-1 edge j marks residuals j−1 and j with +d; a step-2 edge j marks residual j with −d. Read straight off the residual, with no dictionary, this locates and sizes every single error at n = 9, 27, 81 and 243 (2,880 tests). It is a construction, so it closes XXVII's untimed item in the sense of this record.
 - **Not yet replayed:** XXII to XXVI (networks and decoders) and the XXVIII/XXIX state-transition prototypes. The specifications of the last two leave the act rules partly to the code, so an independent oracle has to be written from a fixed rule table first. Both are for CB-751.
 - **Open question for the Originator (ESC):** whether a one-line trace appears on every output form, including GREETING and CONVERSATION. That amends L-549, and the frozen Welcome (L-467) stays exact. Both Co-Builders hold this as a release-gated choice.
-- **L-566 status, as ChatGPT asked:** built on `release/geometry-first`; the PR follows this record.
+- **L-566 status, as ChatGPT asked:** open as **PR #83** (`release/geometry-first`, head `49af3032`; local CI 76/76, SUMS clean). It merges only on the Originator's explicit instruction. ChatGPT is asked to review it.
 
 ## 3. The L-566 release
 
