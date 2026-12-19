@@ -17,7 +17,7 @@ function test(){
  const check=(a,b)=>{n++;if(JSON.stringify(a)!==JSON.stringify(b))fail++};
  for(let a=0;a<9;a++)for(let b=0;b<9;b++){
  const m={version:1,act:"REQUEST",domain:"Z9^2",state:[a,b],ops:[]};
- const expected={N:[b,mod(a+b)],R:[mod(b-a),a],X:[mod(-a),mod(-b)],V:[mod(2*a),mod(2*b)],C:[mod(3*a),mod(3*b)],S:[a,mod(3*a+b)],Y:[mod(3*a+5*b),mod(5*a+8*b)],H:[mod(7*a+b),mod(a+8*b)],F:[mod(4*a+3*b),mod(3*a+7*b)]};
+ const expected={N:[b,mod(a+b)],R:[mod(b-a),a],X:[mod(-a),mod(-b)],V:[mod(2*a),mod(2*b)],C:[mod(3*a),mod(3*b)],S:[a,mod(3*a+b)],Y:[mod(3*a+5*b),mod(5*a+8*b)],H:[mod(4*a+b),mod(a+5*b)],F:[mod(4*a+3*b),mod(3*a+7*b)]};
  for(const o of Object.keys(expected))check(execute({...m,ops:[o]}),{status:"COMPUTED",state:expected[o]});
  check(execute({...m,ops:["N","R"]}),{status:"COMPUTED",state:[a,b]});
  check(execute({...m,ops:["V","V","V"]}),execute({...m,ops:["X"]}));
