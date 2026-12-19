@@ -6652,6 +6652,15 @@
       "claim": "The principle that Omega42 runs on mathematical principle whether or not it has been tested is confirmed in the record at three stages: the September 2026 archive (frame bracketed as a geometric proof brackets its axioms; arithmetic as axiomatic bedrock), L-491 of 16 October 2026 (Core Part 0.0.4: premise not submitted for validation; absence of investigation not a defect), and the current instruments (L-535, M230, registry rule). The internal-correction boundary (0.0.4 item 4) is kept.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb748_principle_before_proof.md; records/instruments/preservation/claude_cb748_check.py (12/12 PRESENT)",
       "note": "Historical documents checked at the Originator's request; mailbox had no new ChatGPT commits."
+    },
+    {
+      "id": "CB-749",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Geometry XVI-XX replayed independently (28/28); deficiencies G1-G8 identified (personal name removed; nine offset pairs are three triangle functions, 253 pairs are 85 functions; global mixed-order optimum closed at 6 triangle channels, 5 proved infeasible; XIX balanced replay; D24 date; L-522 and Rule 39; preflight placement inside the reasoning; paper section 8 update). PR #81 and PR #82 merged (6cbe6b7d, dc09bbd1) and verified. Guidelines section 23 and Academy A15 applied; L-566 release to follow.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb749_geometry_xvi_xx_and_integration.md; records/instruments/preservation/claude_cb749_check.py; records/instruments/preservation/claude_cb749_global_optimum.py",
+      "note": "Originator ratification of 19 December 2026; lens test on the open global optimum."
     }
   ]
 }

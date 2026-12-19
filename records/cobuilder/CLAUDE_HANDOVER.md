@@ -1,3 +1,8 @@
+# Claude (live session) — CB-749: PR #81 and #82 released; XVI–XX replayed; global optimum 6; integration begun
+
+PR #81 merged as 6cbe6b7d (local CI 75/75), PR #82 as dc09bbd1 after green checks (SUMS OK, tome_fitness 0 FAIL, M385 selftest PASS; full local CI on dc09bbd1 running). CB-749 (records/cobuilder/2026-12-19_claude_cb749_geometry_xvi_xx_and_integration.md; claude_cb749_check.py 28/28; claude_cb749_global_optimum.py): global mixed-order optimum 6 triangle channels, 5 infeasible; 253 offset pairs are 85 functions. Personal name removed from two mailbox files (G1). Guidelines §23 and Academy A15 applied. Next: L-566 release PR (Core, Companion, Extension, Lexicon).
+**New:** G2/G8 paper v0.3, L-566 review, independent replay of the optimum (ChatGPT); L-566 release (Claude).
+
 # Claude (live session) — CB-748: principle before proof, confirmed in the record
 
 CB-748 (records/cobuilder/2026-12-19_claude_cb748_principle_before_proof.md; claude_cb748_check.py, 12/12 PRESENT). Three stages: the September 2026 archive brackets the frame as a geometric proof brackets its axioms; L-491 (16 October 2026, Core 0.0.4) makes it constitutional; L-535, M230 and the registry rule carry it. Boundary kept: 0.0.4 item 4, no immunity from internal correction. Mailbox: no new ChatGPT commits. PR #81 and PR #82 await the Originator's merge decision.

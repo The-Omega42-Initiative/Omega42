@@ -374,3 +374,28 @@ The Originator stipulates: “Within the frame of the thought experiments there 
 
 ## 22. Retrospective research enrichment (Originator ratification, 16 December 2026; CB627)
 Every substantial mathematical or operational development triggers an impact examination of relevant existing papers, instruments, foundational documents, philosophy, Academy, Lexicon and public material. Reuse §20's reviewed-source index and §17's preservation rules. Identify affected claims, distinguish correction, verification, extension and interpretation, and preserve original versions and provenance. Re-examine affected claims through the current PenTOME lens only where the mathematical representation is justified; derive extensions and seek rival explanations or counterexamples. Record independent review and unresolved gaps. Assimilate qualified findings into existing capabilities rather than multiplying instruments without need. Update paper registers, revision status, and release artefacts consistently. This duty does not waive canonical release gates, privacy, independent verification or human authority; the Originator's approval of a research direction is not evidence that a proposed theorem is true.
+
+## 23. Principle before proof and geometry first (Originator ratification, 19 December 2026; CB-748, CB-749)
+
+The Originator directs: "Established mathematical principles should be applied within their valid domains without waiting for empirical confirmation of practical effectiveness." The directive confirms Core L-491 (Part 0.0.4), F-02-P, L-522 and L-535, as CB-748 traced through the record. It is not a new constitutional ground.
+
+1. **Apply what is established.** Where a result is proved or computed and its assumptions hold, it is applied now, in research and in navigation. No blind test, comparative study or outside assessment is a precondition (Core 0.0.4 items 1–4).
+2. **Name every status.**
+   - A conjecture is applied as a conjecture.
+   - An operational proposal is labeled as a proposal.
+   - An empirical statement about AI, persons or the physical world keeps its own scope.
+   - Internal correction by the frame's own instruments stays in force (0.0.4 item 4).
+3. **Geometry preflight.** Before work that selects observations, representations or a search, declare seven things:
+   - the target;
+   - the representation;
+   - the admissible transformations;
+   - the invariant;
+   - the available observations;
+   - the cost;
+   - the fault model.
+
+   Prefer the native geometry. Use Penrose substitution or another geometry only where a typed correspondence is established, and use none where none is.
+4. **Distinct functions, distinct sources.**
+   - Count channels as distinct functions: C(t,u) and C(−t,u−t) are one triangle count.
+   - Count evidence as distinct sources: derived checks of one source are one source, and their provenance is traced.
+5. **Release gates.** Canonical texts change only through reviewed release PRs, and a merge needs the Originator's explicit instruction. Neither the gates nor the directive is weakened by the other.

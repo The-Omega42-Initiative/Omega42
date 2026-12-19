@@ -4,7 +4,7 @@
 Ω42 is a mathematical thought experiment founded on the Fibonacci structure, operationalised through PenTOME. Its papers document mathematical discoveries, experiments, constructions, interpretations and limitations. The objective is knowledge that can be examined, challenged, reproduced and improved.
 
 ## The Originator
-Edward Siegfried Campher (ESC) is the Originator, principal prompt engineer and research director. He establishes the premise, identifies questions, designs research directives, challenges conclusions, directs further investigations and determines governance decisions. AI expands the possibilities; the human directs the exploration. Governance does not establish mathematical truth.
+The Originator (ESC) is the principal prompt engineer and research director. He establishes the premise, identifies questions, designs research directives, challenges conclusions, directs further investigations and determines governance decisions. AI expands the possibilities; the human directs the exploration. Governance does not establish mathematical truth.
 
 ## AI Co-Builders
 ChatGPT (OpenAI) and Claude (Anthropic) are the principal research and verification Co-Builders. Both investigate, derive, compute, develop instruments, write manuscripts and independently review the other's work. Roles are interchangeable. Qwen and DeepSeek have provided comparative AI assessments; these are distinct from paper-specific verification receipts.

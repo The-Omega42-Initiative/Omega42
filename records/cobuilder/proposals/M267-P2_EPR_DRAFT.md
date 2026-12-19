@@ -1,6 +1,6 @@
 # EXPERIMENTAL PROTOCOL RECORD (Companion 24.8): M267-P2, Structural Resonance Discrimination. DRAFT, NOT FROZEN
 
-Draft v0.4 · 18 December 2026 · Claude (D10), with ChatGPT's CB-729 design points and CB-733 review (D13) incorporated, under the Originator directives CB-727 (item 2) and CB-731 · Status: DRAFT. Nothing in it is frozen. No packet has been produced and no model has been run.
+Draft v0.4 · 19 December 2026 (v0.3 of 18 December 2026, with ChatGPT's EPR-10a added under D24 and accepted in CB-747) · Claude (D10), with ChatGPT's CB-729 design points and CB-733 review (D13) incorporated, under the Originator directives CB-727 (item 2) and CB-731 · Status: DRAFT. Nothing in it is frozen. No packet has been produced and no model has been run.
 Decisions still open before the freeze are marked **[OPEN]**. The freeze record will repeat this text with every [OPEN] resolved, and then be hashed.
 
 EPR-01 finding: none; this record pre-registers the test.
