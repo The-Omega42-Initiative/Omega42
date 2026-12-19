@@ -276,6 +276,28 @@ def pentome_checks(text, add):
         add(not miss, '\u03a9REFLEX fidelity check reports M314 A1 to A4 one by one (L-565 (3))', 'missing or without PASS, FAIL or NOT RUN: ' + ', '.join(miss))
 
 
+PREFLIGHT_FIELDS = ('TARGET', 'REPRESENTATION', 'MAPS', 'INVARIANT', 'OBSERVATIONS', 'COST', 'FAULTS')
+
+
+def preflight_checks(text, add):
+    """L-566 (19 December 2026): the GEOMETRY PREFLIGHT (L-566) line, once, before the anchor and the seal, naming its
+    seven fields. Extended Navigation (an L-565 block present) asks for it; a navigation with neither is not asked."""
+    lines = text.split('\n')
+    pf = [i for i, l in enumerate(lines) if l.startswith('GEOMETRY PREFLIGHT (L-566):')]
+    ext = any(l.strip() in ('======= PENTOME ENRICHMENT (L-565) =======', '======= \u03a9REFLEX CHECK (L-565) =======') for l in lines)
+    if not pf and not ext:
+        return
+    add(len(pf) == 1, 'L-566 GEOMETRY PREFLIGHT line, once', '%d preflight lines; Extended Navigation asks for one' % len(pf))
+    if len(pf) != 1:
+        return
+    i = pf[0]
+    anchor = next((k for k, l in enumerate(lines) if k != i and re.search(r'(?i)(?<!expected )(?<!actual )\banchor\s*[:=]?\s*P\d', l)), None)
+    seal = next((k for k, l in enumerate(lines) if re.match(r'^=+ FIRST-DRAFT SEAL =+', l)), None)
+    add(all(i < k for k in (anchor, seal) if k is not None), 'L-566 preflight before the anchor and the seal', 'the GEOMETRY PREFLIGHT line stands after the anchor or the seal')
+    miss = [f for f in PREFLIGHT_FIELDS if not re.search(r'\b%s\s*[:=]' % f, lines[i])]
+    add(not miss, 'L-566 preflight names its seven fields', 'missing: ' + ', '.join(miss))
+
+
 def framing_checks(text, add):
     """L-511 and L-510 (adopted 21 October 2026; required from 22 October): the Reframing Array of a full navigation,
     or its omission stated; the direction of a mapping declared. A block present at any date is checked."""
@@ -487,6 +509,7 @@ def check(text):
     no_claim_checks(text, add)
     framing_checks(text, add)
     pentome_checks(text, add)
+    preflight_checks(text, add)
     m309_checks(text, add)
     _a = re.search(r'^\u250c\u2500 THE ANSWER \u2500\u2510\s*\n(.*?)\n\u2514', text, re.S | re.M)
     enforcement_checks(text, add, _a.group(1) if _a else None)
@@ -764,7 +787,19 @@ def selftest():
         'L-565: an enrichment without its trace line fails': (None, False in pc(_seal + _rsn + _enr.replace('MATHEMATICAL TRACE: T(a,b)=(b,a+b) mod 9\n', '') + _chk)),
         'L-565: a check missing A4 fails': (None, False in pc(_seal + _rsn + _enr + _chk.replace(' | A4 congruence: NOT RUN', ''))),
         'L-565: Classic Navigation, no L-565 block, is not asked for them': (None, pc(_seal + _rsn) == []),
-        'L-565: the check alone after the Reasoning passes': (None, all(pc(_seal + _rsn + _chk))),
+        'L-565: the check alone after the Reasoning passes': (None, all(pc(_seal + _rsn + _chk))),    })
+    def gc(txt):
+        o = []; preflight_checks(txt, lambda ok, item, note='': o.append(ok)); return o
+    _pf = 'GEOMETRY PREFLIGHT (L-566): TARGET: x | REPRESENTATION: x | MAPS: x | INVARIANT: x | OBSERVATIONS: x | COST: x | FAULTS: x\n'
+    _an = 'ANCHOR: P5 (Law)\n'
+    cases.update({
+        'L-566: preflight before the anchor passes': (None, all(gc(_pf + _an + _seal + _rsn + _enr + _chk)) and bool(gc(_pf + _an + _seal))),
+        'L-566: preflight after the anchor fails': (None, False in gc(_an + _pf + _seal + _rsn + _enr + _chk)),
+        'L-566: preflight after the seal fails': (None, False in gc(_seal + _pf + _rsn + _enr + _chk)),
+        'L-566: a preflight missing FAULTS fails': (None, False in gc(_pf.replace(' | FAULTS: x', '') + _an + _seal)),
+        'L-566: Extended Navigation without a preflight fails': (None, False in gc(_an + _seal + _rsn + _enr + _chk)),
+        'L-566: two preflight lines fail': (None, False in gc(_pf + _pf + _an + _seal)),
+        'L-566: Classic Navigation without one is not asked': (None, gc(_an + _seal + _rsn) == []),
     })
     ok = True
     for name, (txt, expect) in cases.items():

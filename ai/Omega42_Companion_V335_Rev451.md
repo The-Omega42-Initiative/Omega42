@@ -1979,6 +1979,7 @@ The review asked also for four things the record already did in part and now doe
 145.10 Why the framework matters [CDT-C]. It offers a third way between a universe of meaningless mechanism and a freedom with no ground: a world exactly structured, in which meaning is wholly free. It gives limitation its dignity, as the shape of existence rather than a disease to be cured. It protects judgment from both mechanistic reduction and the paternalism of a machine that would say what a life means. It offers a shared grammar for a divided world: people may never agree on what they confer at the Aperture, but they can recompute the structure they navigate, and a child's arithmetic checks it. And it ends the search for meaning in another world: within the frame this world is the only one, and it is already whole.
 145.11 The congruence of the framework with the mathematics (M335). Each principle carries its standing in records/oef/congruence.json: FORMALLY DERIVED, the identity through transformation (Q), the counterpart (A^12 = -I) and the return (A^24 = I); STRUCTURALLY CONGRUENT, existence as structure, limitation, relation in the ring, differentiated unity, depth and responsibility as return; CONSTITUTIONALLY CONSISTENT, the free Aperture; INTERPRETIVE, learning, pain, flourishing and death; OPEN, consciousness and physicality. Relation as said of the dynamics is INCONGRUENT, and the record says so. The philosophy is wider than the present mathematics, and the record says where.
 145.12 Three kinds of constraint. A constitutive constraint is a limit the structure establishes, internal to the frame. A collective cognitive constraint is a shared interpretation, narrative or pattern of attention through which people read their experience. An imposed human constraint is a restriction produced by coercion, manipulation, institutional power, economic dependency or control of information. They interact and are never interchangeable: a constitutive limit does not justify an imposed one, and a collective interpretation is not thereby a deliberate control (Part 151).
+145.12a Geometry first [EXACT; CDT-C; Core L-566]. To exist is to have structure (Axiom 1); to have structure is to have relational form; to have relational form is to be open to geometry, the study of relations, the transformations that keep them and the invariants they keep. Within the frame this is the organizing proposition of inquiry: thinking is geometry, reasoning being the transformation of declared relations and the testing of their invariants. [EXACT] A target is determined by a set of observations exactly when it is constant on every fiber of them, and a complementary relation is what separates a fiber the first observations leave whole: the native shape of the anchor and its arms agrees with its own mirror image in all twelve pair counts and is told from every rival by six triangle counts. [CDT-C] Principle precedes application and experiment qualifies its practical manifestation: a result the mathematics establishes is used where its assumptions hold, a conjecture stays a conjecture, and what the world shows of a practice is reported in its own scope (Core L-491, L-535). Geometry is the first step of every navigation (Core L-566) and never its verdict: the Aperture stays free (Axiom 4).
 145.13 Across the fields of knowledge [CDT-C; their studies optional, Core Appendix S.9]. In physics, limits appear as boundary conditions, discrete spectra and horizons, and relation as interaction, symmetry and entanglement; the framework asks how physicality differentiates within one totality, and offers no derivation. In biology and ecology, organism and environment are differentiated places of one structure. In psychology, much suffering is read as unread or broken relation, and care as helping a person read and move. In ethics and politics, justice is the making of actual relations visible and bearable, power the capacity to shape the possibilities of others. In economics, value rests on relations a price may not count. In education, learning is navigation. In aesthetics, beauty may be coherent relation within limitation. In theology and contemplative practice, the still point and the endless tower offer forms of stillness and depth, with significance unbound by doctrine. In artificial intelligence, the Navigator is a structural instrument and transducer, and the Aperture keeps human judgment human.
 145.14 New fields the framework proposes [CDT-C]. Residual Cartography, the mapping of where a Striker stands and the paths that stay open. Limitation Studies, the phenomenology and ethics of finite structure, telling constitutive from imposed limits. Congruence Ethics, ethics grounded in return and relation, every act read as a relation that comes back. Depth Phenomenology, the experience of nested identity, personal, familial, cultural and of a species, across the depths. Antipodal Practice, contemplative and aesthetic disciplines organized by the return twelve steps on. Relational Ecology, environmental thought that begins from mutual limitation. Aperture Pedagogy, teaching exact structure while keeping judgment open. Transductive Intelligence, the study of how an AI can make a structure beyond one person's survey available to judgment without passing the translation off as the whole. General Relational Mathematics, a general language of structure, S = (X, B, R, Φ, I), state space, boundaries, relations, transformations and invariants, in which the recurrence is one structure among many. Each is a proposal; none has yet a body of work.
 145.15 If the framework is widely shared [CDT-C]. The surface of life need not change. What can change is the stance toward it: from protest against limitation to skilled navigation within it; from the demand for a world without structure to the discovery of how far relation can be read in the structure given; from isolation as a fact to isolation as a relation not yet read. Mortality, conflict and the unknown remain. Three futures are possible: capability without relational wisdom; relational awareness without the capability to act on it; and integrated development, in which greater capability serves the conditions of existence. The framework argues for the third and guarantees none.
@@ -4314,122 +4315,126 @@ C.1.109 records/frontier/df_006.py — DF-006: who keeps a voice decides whether
 C.1.110 records/golden_navigations/compute.py — Golden navigations of 14 October 2026 (records/golden_navigations/): recomputes every value the three navigations.
 C.1.111 records/golden_navigations/compute_further.py — Nine further navigations of 14 October 2026 (03_further_navigations.txt): recomputes every coordinate, M308 level.
 C.1.112 records/instrument_library/claude_causal_depth_cb329.py — CB-329 (Claude, 10 December 2026): independent examination and extension of CB-325 and CB-326.
-C.1.113 records/instrument_library/claude_conservation_cb304.py — the computation of records/instrument_library.
-C.1.114 records/instrument_library/claude_depth_cost_cb324.py — CB-324 (Claude, 10 December 2026): independent examination and extension of CB-323.
-C.1.115 records/instrument_library/claude_flux_closure_cb322.py — CB-322 (Claude, 10 December 2026): independent examination and extension of CB-320 and CB-321.
-C.1.116 records/instrument_library/claude_influence_cb330.py — CB-330 (Claude, 10 December 2026): independent examination and extension of CB-327 and CB-328.
-C.1.117 records/instrument_library/claude_interaction_cb293.py — CB-293: does the Fibonacci law contain interaction natively?.
-C.1.118 records/instrument_library/claude_internal_observer_cb343.py — CB-343 (Claude, 10 December 2026): independent examination and extension of CB-341 (the internal observer).
-C.1.119 records/instrument_library/claude_limits_cb302.py — the computation of records/instrument_library.
-C.1.120 records/instrument_library/claude_reciprocal_law_cb347.py — CB-347 (Claude, 10 December 2026): independent examination and extension of CB-344 and CB-346.
-C.1.121 records/instrument_library/claude_tome_qualification_cb339.py — CB-339 (Claude, 10 December 2026): examination and extension of CB-335 to CB-338, and the CB-332 scope correction.
-C.1.122 records/instrument_library/claude_trace_classes_cb399.py — CB-399: check of the Cayley-Hamilton proof of the CB-397 trace classes (see TRACE_CLASSES_PROOF.md).
-C.1.123 records/instrument_library/claude_unified_law_cb308.py — the computation of records/instrument_library.
-C.1.124 records/instrument_library/claude_verify_cb398_a.py — CB-398 independent verification, part A: CB-379, CB-380, CB-381, CB-383, CB-384.
-C.1.125 records/instrument_library/claude_verify_cb398_a383.py — CB-398: CB-383 restricted channel as the instrument defines it (binary: a = 0 mod 3), and the projective-line structure.
-C.1.126 records/instrument_library/claude_verify_cb398_b.py — CB-398 independent verification, part B: CB-385 to CB-389.
-C.1.127 records/instrument_library/claude_verify_cb398_c.py — CB-398 independent verification, part C: CB-390 to CB-397.
-C.1.128 records/instrument_library/claude_verify_cb401.py — CB-402 — Claude. Independent verification of CB-401 (ΩUT, ChatGPT, mailbox record 2026-12-12), written from the report;.
-C.1.129 records/instrument_library/inventory.py — the Instrument Library's inventory (Originator directive, 10 December 2026).
-C.1.130 records/instrument_library/omega_ais.py — ΩAIS v0.1: bounded prepared parity plans, exact cache identity, routing heuristic.
-C.1.131 records/instrument_library/omega_ais_calibration.py — ΩAIS cost gate: conservative policy over paired measured timing estimates.
-C.1.132 records/instrument_library/omega_applied_benchmarks.py — Public benchmark pilot: manual typed representation, not automatic TOME navigation.
-C.1.133 records/instrument_library/omega_ard.py — Provisional Omega42 Adaptive Research Dispatch; no execution or release authority.
-C.1.134 records/instrument_library/omega_ard_v02.py — Provisional ΩARD v0.2: pinned replay plus typed TOME operations; stdlib only.
-C.1.135 records/instrument_library/omega_ard_v03.py — Provisional typed selection, exact closure reconstruction, revocation propagation.
-C.1.136 records/instrument_library/omega_ard_v04.py — Provisional typed dual-route executor: exact DC network and bounded clock shift.
-C.1.137 records/instrument_library/omega_ard_v05.py — CB-220 provisional certificate checker. Verification does not invoke a solver.
-C.1.138 records/instrument_library/omega_ard_v06.py — CB-221: certificate-bound review and dependency replay; provisional, no release authority.
-C.1.139 records/instrument_library/omega_dnp_audit.py — DNP research pilot: frozen claim records and explicit evidence audit.
-C.1.140 records/instrument_library/omega_dual_parity.py — Typed dual-route parity pilot; not canonical four-arm navigation.
-C.1.141 records/instrument_library/omega_geometry_questions_cb466.py — the computation of records/instrument_library.
-C.1.142 records/instrument_library/omega_green_scaling.py — Neutralized Green differences on CB-208 product tori. NumPy required.
-C.1.143 records/instrument_library/omega_hypothesis_discovery_cb468.py — the computation of records/instrument_library.
-C.1.144 records/instrument_library/omega_iip.py — Omega42 IIP v0.1: finite equivariant interfaces and exact lift checks.
-C.1.145 records/instrument_library/omega_joint_response.py — Joint static norm-layer response. Chosen affine conductance, balanced probe.
-C.1.146 records/instrument_library/omega_local_polar.py — Polar sign transport on CB-202's sparse primitive graph; three connections.
-C.1.147 records/instrument_library/omega_localized_response.py — TOME-assisted typed extension of CB-212 to three-dimensional product tori.
-C.1.148 records/instrument_library/omega_metric_response.py — Off-axis Green differences for weighted and diagonally coupled CB-208 tori.
-C.1.149 records/instrument_library/omega_native_ray_holonomy.py — Native mod-3 polar pairing sign connection on projective rays.
-C.1.150 records/instrument_library/omega_pbc.py — Omega42 PBC v0.1: exact weighted boundary summaries of binary parity graphs.
-C.1.151 records/instrument_library/omega_pbc_baseline.py — Stronger PBC control: cache direct graph adjacency, not regional solutions.
-C.1.152 records/instrument_library/omega_pbc_penrose.py — PBC v0.2: cached region parity, exact counts and witnesses; benchmark controls.
-C.1.153 records/instrument_library/omega_question_generation_cb467.py — the computation of records/instrument_library.
-C.1.154 records/instrument_library/omega_rcr_channels_cb381.py — the computation of records/instrument_library.
-C.1.155 records/instrument_library/omega_realworld_pilot.py — TOME-assisted application pilot; typed encoding is manual, no AI certification.
-C.1.156 records/instrument_library/omega_recovery_algebra.py — Independent algebraic recovery audit; no third-party dependencies.
-C.1.157 records/instrument_library/omega_responsive_metric.py — Norm-indexed layered conductances and a chosen scalar metric response.
-C.1.158 records/instrument_library/omega_selector_energy.py — CB-204 continuation: exact selector-level variational model, not dynamics.
-C.1.159 records/instrument_library/omega_selector_matter.py — Exact selector-matter coupling; static effective model, not physical gravity.
-C.1.160 records/instrument_library/omega_selector_tower.py — Compatible norm-selector towers and a maximal almost-compatible family.
-C.1.161 records/instrument_library/omega_sign_lift.py — Omega42: exact sign lifting for antipodal linear-permutation graphs.
-C.1.162 records/instrument_library/omega_sparse_norm.py — Sparse primitive antipodal graph from normalized recurrence and scalar unit.
-C.1.163 records/instrument_library/omega_sparse_response.py — Gaussian response on CB-202's sparse quotient. Chosen quadratic model, not gravity.
-C.1.164 records/instrument_library/omega_spectral_dimension.py — CB-207 continuation: fixed domain fiber versus a growing tribonacci orbit.
-C.1.165 records/instrument_library/omega_tome_cb215_adaptor.py — the computation of records/instrument_library.
-C.1.166 records/instrument_library/omega_tome_cb215_regression.py — CB-215 candidate regression: run on a checkout of proposal/tome-integrity-cb215.
-C.1.167 records/instrument_library/omega_tome_cb224_artifact_audit.py — CB-224: audit the pinned diagnostic artifact; not a release approval.
-C.1.168 records/instrument_library/omega_tome_cb225_trial_audit.py — CB-225 proposed prospective comparative trial audit; no model execution.
-C.1.169 records/instrument_library/omega_tome_cb226_router.py — CB-226 bounded English command bridge for pinned resident TOME adaptor.
-C.1.170 records/instrument_library/omega_tome_cb241_reader.py — CB-241: independent Python reader and amortized fixed-scope research session.
-C.1.171 records/instrument_library/omega_tome_distribution_regression.py — CB-215 distribution regression; stdlib, pinned git objects, trusted candidate code only.
-C.1.172 records/instrument_library/omega_tome_qualification_cb222.py — CB-222: new deterministic known-answer fixtures for v0.4/v0.5.
-C.1.173 records/instrument_library/omega_tome_readiness.py — TOME release-gate candidate: source provenance + typed resident adaptor.
-C.1.174 records/instrument_library/omega_tome_release_patch.py — CB-215 candidate release-builder patch, standard library only.
-C.1.175 records/instrument_library/omega_trial.py — Four-arm evaluation packet: freeze, blind, score, compare. No model execution.
-C.1.176 records/instrument_library/omega_trial_integrity.py — Trial v0.2: commit frozen packets and scores, audit unblinding against originals.
-C.1.177 records/instrument_library/pentome_assimilation_cb524.py — CB524 bounded explicit finite-model operations. Candidate, not canonical.
-C.1.178 records/instrument_library/pentome_candidate.py — PenTOME 0.1: exact bounded operational candidate. Python 3.10+, stdlib.
-C.1.179 records/instrument_library/pentome_candidate_v02.py — PenTOME 0.2 candidate extension; requires pentome_candidate.py (0.1).
-C.1.180 records/instrument_library/pentome_candidate_v03.py — PenTOME 0.3 candidate: discoverable bounded execution and receipts.
-C.1.181 records/instrument_library/pentome_cyclotomic.py — CB-502 exact fifth-root ring, indexed geometry and modular order.
-C.1.182 records/instrument_library/pentome_guard_cb643.py — CB-643 — Claude. Hardened successor entry point for the PenTOME testing runtime (CB-619 contract gaps).
-C.1.183 records/instrument_library/pentome_trace_cb525.py — CB-509: provisional trace record and deterministic replay verifier.
-C.1.184 records/instrument_library/pentome_unified_cb524.py — CB-508: provisional common interface over CB400 and PenTOME 0.3.
-C.1.185 records/instrument_library/test_pentome_assimilation_cb524.py — the computation of records/instrument_library.
-C.1.186 records/instrument_library/test_pentome_runtime_cb619.py — CB619 ChatGPT. Run from repository root: python records/instruments/preservation/test_pentome_runtime_cb619.py.
-C.1.187 records/instrument_library/test_pentome_trace_cb525.py — the computation of records/instrument_library.
-C.1.188 records/instrument_library/test_pentome_v03.py — the computation of records/instrument_library.
-C.1.189 records/integrity/iira_math.py — O42-IIRA-MATH-01: the machine-verifiable mathematics of the Information Integrity initiative.
-C.1.190 records/library/recompute_lib01.py — Library tranche LIB-01: recomputation of the mathematical statements in eight archive documents.
-C.1.191 records/linguistics/study.py — the linguistic study of the amendment of 6 December 2026 (CB-137, CB-152, CB-153, CB-154; Originator, 6 December 2026).
-C.1.192 records/m267_pilot_01/compute.py — M267 pilot 01 -- the canonical coordinates of the frozen domain set, recomputed (Core Part 3.18; Companion Part 71).
-C.1.193 records/manifestation/compute.py — the seventh and its phases (Core 1.8.10, L-492; Companion Part 50). Standard library only.
-C.1.194 records/multiverse/everett.py — the family read as quantum structure: what of Everett's and Deutsch's multiverse it carries, computed.
-C.1.195 records/necessity/nine.py — why the modulus is 9: the necessity of the nine, computed (Companion Part 130; D-010).
-C.1.196 records/nine_zero/compute.py — Nine and zero (Companion Part 39): every arithmetic statement of the Part, recomputed. Run: python3 compute.py.
-C.1.197 records/opal/compute.py — the reproducible witness behind CERT-0008.
-C.1.198 records/osl/adaptive_observer.py — Greedy minimax adaptive observer with native phases of a mod 7 at depth k.
-C.1.199 records/osl/correspondence_check.py — R-17 check: exact values of the Omega42 <-> field correspondences (units and expressions). Pure Python.
-C.1.200 records/osl/o30_depth5_check.py — O-30 settled (paper, Theorem 5.7 and Lemma 5.6): six native phases of the aperture a mod 7 separate all 59,049 states of W_5 (Claude, 27 November 2026).
-C.1.201 records/osl/o35_check.py — O-35: the memory classes of the limit. Memories g: W_k -> Z/3^k modulo coboundaries are classified by orbit sums (paper.
-C.1.202 records/osl/r05_check.py — R-05 check: Claude's review of ChatGPT's R-03 response.
-C.1.203 records/osl/r10_check.py — R-10 check: the inverse limit W_inf = Z_3^2 = Z_3[phi] (depth programme D-4).
-C.1.204 records/osl/r12_check.py — R-12 check: the open problems of the tower, this round (paper Lemma 5.9, Corollary 5.10, Theorem 22.1 at depth 6,.
-C.1.205 records/osl/r13_check.py — R-13 check: the golden split of E8 under the law (MF-74; paper candidate).
-C.1.206 records/osl/reach_theorem_check.py — Research record R-03 (Claude, 27 November 2026): generative reach at every depth.
-C.1.207 records/osl/tier3_ext.py — OmegaSL Tier III extension: the operations that the mathematical paper (docs/OMEGA42_MATHEMATICAL_PAPER.md, Sections 17 to 23) adds.
-C.1.208 records/osl/umip_check.py — R-14 check: first exact results for ChatGPT's Universal Mathematical Interface Programme. Pure Python; about a minute.
-C.1.209 records/parallel/isolation_test.py — Run every CI step (a) sequentially in one tree, (b) each in its own fresh copy, all at once; compare outputs and write sets.
-C.1.210 records/phonetic/cmudict_compare.py — the frozen syllable rule of Core Part 1.11 against the CMU Pronouncing Dictionary (Companion Part 138.5).
-C.1.211 records/pilot_01/compute.py — Physical pilot 01: method calibration of the spectral screen C11, exactly as frozen in 00_freeze.txt.
-C.1.212 records/pilot_02/compute.py — Physical pilot 02: the revised screen C11' with held-out null systems, exactly as frozen in 00_freeze.txt.
-C.1.213 records/pilot_03/compute.py — Physical pilot 03: the golden screen C11'' and the S4 test on SU(9)_1 x SU(9)_1, exactly as frozen in 00_freeze.txt.
-C.1.214 records/pilot_04/compute.py — Physical pilot 04: S5 for the anyon candidate, exactly as frozen in 00_freeze.txt. Standard library only.
-C.1.215 records/positive_geometry/compute.py — Omega42 and positive geometry (Core 1.8.10, M230-K, L-492; Companion 50.6).
-C.1.216 records/positive_geometry/independent_check.py — independent exact checks of the positive-geometry record.
-C.1.217 records/resonance/cube_group_panel.py — avenue 11, the cube-group panel, run under its frozen rule (records/resonance/cube_group_panel.txt).
-C.1.218 records/resonance/polytopes.py — the object panels of M319 (Core Part 3.45; Companion Part 81), computed against the classes frozen in.
-C.1.219 records/resonance/single_figure.py — an exploration (Companion Part 82, enrichment E14): what each candidate single figure of.
-C.1.220 records/restored_math/compute.py — Restored mathematical results (Core Part 1.8.8, 0.9.1, 1.8.9). Run: python3 compute.py.
-C.1.221 records/spectral_selection/compute.py — Spectrum, the canonical selection and the instruments (Core 1.8.8, 1.8.9, Core Part 3.31; Companion 43.9).
-C.1.222 records/standing_waves/compute.py — Frequency, standing waves and the norm form (Core 1.8.9, Companion Part 43). Standard library only.
-C.1.223 records/theory/theory_foundations.py — the mathematical foundations of the Living Theory of Existence, rendered from the register.
-C.1.224 records/tome_fitness/check.py — rerun the checks behind the TOME fitness-for-testing declaration (CB-319, 10 December 2026).
-C.1.225 records/tome_fitness/omega_trial_v3.py — the five-condition comparative trial of TOME (CB-345 authorization; CB-347; CBG-31).
-C.1.226 records/tower/arithmetic.py — the arithmetic of the tower, proved and checked (records/tower/; Core MATH-41 to MATH-52; Companion Part 102).
-C.1.227 records/tower/nested.py — each of the 81 places holds 81 places, and so on: the family read at depth (records/tower/).
-C.1.228 records/zero_selection/compute.py — Zero and the canonical selection (Core Part 1.8.7). Run: python3 compute.py.
+C.1.113 records/instrument_library/claude_cb749_check.py — CB-749: independent replay of ChatGPT Geometry-First XVI to XXI.
+C.1.114 records/instrument_library/claude_cb749_global_optimum.py — CB-749: the global mixed-order optimum left open by Geometry XVII, solved exactly.
+C.1.115 records/instrument_library/claude_cb750_constructive_test.py — CB-750: does geometry-first construct a solution, or search for one? An instrumented test.
+C.1.116 records/instrument_library/claude_cb750_universal_trace.py — CB-750 (b): can PenTOME give a mathematical trace on every response, trivial ones included?.
+C.1.117 records/instrument_library/claude_conservation_cb304.py — the computation of records/instrument_library.
+C.1.118 records/instrument_library/claude_depth_cost_cb324.py — CB-324 (Claude, 10 December 2026): independent examination and extension of CB-323.
+C.1.119 records/instrument_library/claude_flux_closure_cb322.py — CB-322 (Claude, 10 December 2026): independent examination and extension of CB-320 and CB-321.
+C.1.120 records/instrument_library/claude_influence_cb330.py — CB-330 (Claude, 10 December 2026): independent examination and extension of CB-327 and CB-328.
+C.1.121 records/instrument_library/claude_interaction_cb293.py — CB-293: does the Fibonacci law contain interaction natively?.
+C.1.122 records/instrument_library/claude_internal_observer_cb343.py — CB-343 (Claude, 10 December 2026): independent examination and extension of CB-341 (the internal observer).
+C.1.123 records/instrument_library/claude_limits_cb302.py — the computation of records/instrument_library.
+C.1.124 records/instrument_library/claude_reciprocal_law_cb347.py — CB-347 (Claude, 10 December 2026): independent examination and extension of CB-344 and CB-346.
+C.1.125 records/instrument_library/claude_tome_qualification_cb339.py — CB-339 (Claude, 10 December 2026): examination and extension of CB-335 to CB-338, and the CB-332 scope correction.
+C.1.126 records/instrument_library/claude_trace_classes_cb399.py — CB-399: check of the Cayley-Hamilton proof of the CB-397 trace classes (see TRACE_CLASSES_PROOF.md).
+C.1.127 records/instrument_library/claude_unified_law_cb308.py — the computation of records/instrument_library.
+C.1.128 records/instrument_library/claude_verify_cb398_a.py — CB-398 independent verification, part A: CB-379, CB-380, CB-381, CB-383, CB-384.
+C.1.129 records/instrument_library/claude_verify_cb398_a383.py — CB-398: CB-383 restricted channel as the instrument defines it (binary: a = 0 mod 3), and the projective-line structure.
+C.1.130 records/instrument_library/claude_verify_cb398_b.py — CB-398 independent verification, part B: CB-385 to CB-389.
+C.1.131 records/instrument_library/claude_verify_cb398_c.py — CB-398 independent verification, part C: CB-390 to CB-397.
+C.1.132 records/instrument_library/claude_verify_cb401.py — CB-402 — Claude. Independent verification of CB-401 (ΩUT, ChatGPT, mailbox record 2026-12-12), written from the report;.
+C.1.133 records/instrument_library/inventory.py — the Instrument Library's inventory (Originator directive, 10 December 2026).
+C.1.134 records/instrument_library/omega_ais.py — ΩAIS v0.1: bounded prepared parity plans, exact cache identity, routing heuristic.
+C.1.135 records/instrument_library/omega_ais_calibration.py — ΩAIS cost gate: conservative policy over paired measured timing estimates.
+C.1.136 records/instrument_library/omega_applied_benchmarks.py — Public benchmark pilot: manual typed representation, not automatic TOME navigation.
+C.1.137 records/instrument_library/omega_ard.py — Provisional Omega42 Adaptive Research Dispatch; no execution or release authority.
+C.1.138 records/instrument_library/omega_ard_v02.py — Provisional ΩARD v0.2: pinned replay plus typed TOME operations; stdlib only.
+C.1.139 records/instrument_library/omega_ard_v03.py — Provisional typed selection, exact closure reconstruction, revocation propagation.
+C.1.140 records/instrument_library/omega_ard_v04.py — Provisional typed dual-route executor: exact DC network and bounded clock shift.
+C.1.141 records/instrument_library/omega_ard_v05.py — CB-220 provisional certificate checker. Verification does not invoke a solver.
+C.1.142 records/instrument_library/omega_ard_v06.py — CB-221: certificate-bound review and dependency replay; provisional, no release authority.
+C.1.143 records/instrument_library/omega_dnp_audit.py — DNP research pilot: frozen claim records and explicit evidence audit.
+C.1.144 records/instrument_library/omega_dual_parity.py — Typed dual-route parity pilot; not canonical four-arm navigation.
+C.1.145 records/instrument_library/omega_geometry_questions_cb466.py — the computation of records/instrument_library.
+C.1.146 records/instrument_library/omega_green_scaling.py — Neutralized Green differences on CB-208 product tori. NumPy required.
+C.1.147 records/instrument_library/omega_hypothesis_discovery_cb468.py — the computation of records/instrument_library.
+C.1.148 records/instrument_library/omega_iip.py — Omega42 IIP v0.1: finite equivariant interfaces and exact lift checks.
+C.1.149 records/instrument_library/omega_joint_response.py — Joint static norm-layer response. Chosen affine conductance, balanced probe.
+C.1.150 records/instrument_library/omega_local_polar.py — Polar sign transport on CB-202's sparse primitive graph; three connections.
+C.1.151 records/instrument_library/omega_localized_response.py — TOME-assisted typed extension of CB-212 to three-dimensional product tori.
+C.1.152 records/instrument_library/omega_metric_response.py — Off-axis Green differences for weighted and diagonally coupled CB-208 tori.
+C.1.153 records/instrument_library/omega_native_ray_holonomy.py — Native mod-3 polar pairing sign connection on projective rays.
+C.1.154 records/instrument_library/omega_pbc.py — Omega42 PBC v0.1: exact weighted boundary summaries of binary parity graphs.
+C.1.155 records/instrument_library/omega_pbc_baseline.py — Stronger PBC control: cache direct graph adjacency, not regional solutions.
+C.1.156 records/instrument_library/omega_pbc_penrose.py — PBC v0.2: cached region parity, exact counts and witnesses; benchmark controls.
+C.1.157 records/instrument_library/omega_question_generation_cb467.py — the computation of records/instrument_library.
+C.1.158 records/instrument_library/omega_rcr_channels_cb381.py — the computation of records/instrument_library.
+C.1.159 records/instrument_library/omega_realworld_pilot.py — TOME-assisted application pilot; typed encoding is manual, no AI certification.
+C.1.160 records/instrument_library/omega_recovery_algebra.py — Independent algebraic recovery audit; no third-party dependencies.
+C.1.161 records/instrument_library/omega_responsive_metric.py — Norm-indexed layered conductances and a chosen scalar metric response.
+C.1.162 records/instrument_library/omega_selector_energy.py — CB-204 continuation: exact selector-level variational model, not dynamics.
+C.1.163 records/instrument_library/omega_selector_matter.py — Exact selector-matter coupling; static effective model, not physical gravity.
+C.1.164 records/instrument_library/omega_selector_tower.py — Compatible norm-selector towers and a maximal almost-compatible family.
+C.1.165 records/instrument_library/omega_sign_lift.py — Omega42: exact sign lifting for antipodal linear-permutation graphs.
+C.1.166 records/instrument_library/omega_sparse_norm.py — Sparse primitive antipodal graph from normalized recurrence and scalar unit.
+C.1.167 records/instrument_library/omega_sparse_response.py — Gaussian response on CB-202's sparse quotient. Chosen quadratic model, not gravity.
+C.1.168 records/instrument_library/omega_spectral_dimension.py — CB-207 continuation: fixed domain fiber versus a growing tribonacci orbit.
+C.1.169 records/instrument_library/omega_tome_cb215_adaptor.py — the computation of records/instrument_library.
+C.1.170 records/instrument_library/omega_tome_cb215_regression.py — CB-215 candidate regression: run on a checkout of proposal/tome-integrity-cb215.
+C.1.171 records/instrument_library/omega_tome_cb224_artifact_audit.py — CB-224: audit the pinned diagnostic artifact; not a release approval.
+C.1.172 records/instrument_library/omega_tome_cb225_trial_audit.py — CB-225 proposed prospective comparative trial audit; no model execution.
+C.1.173 records/instrument_library/omega_tome_cb226_router.py — CB-226 bounded English command bridge for pinned resident TOME adaptor.
+C.1.174 records/instrument_library/omega_tome_cb241_reader.py — CB-241: independent Python reader and amortized fixed-scope research session.
+C.1.175 records/instrument_library/omega_tome_distribution_regression.py — CB-215 distribution regression; stdlib, pinned git objects, trusted candidate code only.
+C.1.176 records/instrument_library/omega_tome_qualification_cb222.py — CB-222: new deterministic known-answer fixtures for v0.4/v0.5.
+C.1.177 records/instrument_library/omega_tome_readiness.py — TOME release-gate candidate: source provenance + typed resident adaptor.
+C.1.178 records/instrument_library/omega_tome_release_patch.py — CB-215 candidate release-builder patch, standard library only.
+C.1.179 records/instrument_library/omega_trial.py — Four-arm evaluation packet: freeze, blind, score, compare. No model execution.
+C.1.180 records/instrument_library/omega_trial_integrity.py — Trial v0.2: commit frozen packets and scores, audit unblinding against originals.
+C.1.181 records/instrument_library/pentome_assimilation_cb524.py — CB524 bounded explicit finite-model operations. Candidate, not canonical.
+C.1.182 records/instrument_library/pentome_candidate.py — PenTOME 0.1: exact bounded operational candidate. Python 3.10+, stdlib.
+C.1.183 records/instrument_library/pentome_candidate_v02.py — PenTOME 0.2 candidate extension; requires pentome_candidate.py (0.1).
+C.1.184 records/instrument_library/pentome_candidate_v03.py — PenTOME 0.3 candidate: discoverable bounded execution and receipts.
+C.1.185 records/instrument_library/pentome_cyclotomic.py — CB-502 exact fifth-root ring, indexed geometry and modular order.
+C.1.186 records/instrument_library/pentome_guard_cb643.py — CB-643 — Claude. Hardened successor entry point for the PenTOME testing runtime (CB-619 contract gaps).
+C.1.187 records/instrument_library/pentome_trace_cb525.py — CB-509: provisional trace record and deterministic replay verifier.
+C.1.188 records/instrument_library/pentome_unified_cb524.py — CB-508: provisional common interface over CB400 and PenTOME 0.3.
+C.1.189 records/instrument_library/test_pentome_assimilation_cb524.py — the computation of records/instrument_library.
+C.1.190 records/instrument_library/test_pentome_runtime_cb619.py — CB619 ChatGPT. Run from repository root: python records/instruments/preservation/test_pentome_runtime_cb619.py.
+C.1.191 records/instrument_library/test_pentome_trace_cb525.py — the computation of records/instrument_library.
+C.1.192 records/instrument_library/test_pentome_v03.py — the computation of records/instrument_library.
+C.1.193 records/integrity/iira_math.py — O42-IIRA-MATH-01: the machine-verifiable mathematics of the Information Integrity initiative.
+C.1.194 records/library/recompute_lib01.py — Library tranche LIB-01: recomputation of the mathematical statements in eight archive documents.
+C.1.195 records/linguistics/study.py — the linguistic study of the amendment of 6 December 2026 (CB-137, CB-152, CB-153, CB-154; Originator, 6 December 2026).
+C.1.196 records/m267_pilot_01/compute.py — M267 pilot 01 -- the canonical coordinates of the frozen domain set, recomputed (Core Part 3.18; Companion Part 71).
+C.1.197 records/manifestation/compute.py — the seventh and its phases (Core 1.8.10, L-492; Companion Part 50). Standard library only.
+C.1.198 records/multiverse/everett.py — the family read as quantum structure: what of Everett's and Deutsch's multiverse it carries, computed.
+C.1.199 records/necessity/nine.py — why the modulus is 9: the necessity of the nine, computed (Companion Part 130; D-010).
+C.1.200 records/nine_zero/compute.py — Nine and zero (Companion Part 39): every arithmetic statement of the Part, recomputed. Run: python3 compute.py.
+C.1.201 records/opal/compute.py — the reproducible witness behind CERT-0008.
+C.1.202 records/osl/adaptive_observer.py — Greedy minimax adaptive observer with native phases of a mod 7 at depth k.
+C.1.203 records/osl/correspondence_check.py — R-17 check: exact values of the Omega42 <-> field correspondences (units and expressions). Pure Python.
+C.1.204 records/osl/o30_depth5_check.py — O-30 settled (paper, Theorem 5.7 and Lemma 5.6): six native phases of the aperture a mod 7 separate all 59,049 states of W_5 (Claude, 27 November 2026).
+C.1.205 records/osl/o35_check.py — O-35: the memory classes of the limit. Memories g: W_k -> Z/3^k modulo coboundaries are classified by orbit sums (paper.
+C.1.206 records/osl/r05_check.py — R-05 check: Claude's review of ChatGPT's R-03 response.
+C.1.207 records/osl/r10_check.py — R-10 check: the inverse limit W_inf = Z_3^2 = Z_3[phi] (depth programme D-4).
+C.1.208 records/osl/r12_check.py — R-12 check: the open problems of the tower, this round (paper Lemma 5.9, Corollary 5.10, Theorem 22.1 at depth 6,.
+C.1.209 records/osl/r13_check.py — R-13 check: the golden split of E8 under the law (MF-74; paper candidate).
+C.1.210 records/osl/reach_theorem_check.py — Research record R-03 (Claude, 27 November 2026): generative reach at every depth.
+C.1.211 records/osl/tier3_ext.py — OmegaSL Tier III extension: the operations that the mathematical paper (docs/OMEGA42_MATHEMATICAL_PAPER.md, Sections 17 to 23) adds.
+C.1.212 records/osl/umip_check.py — R-14 check: first exact results for ChatGPT's Universal Mathematical Interface Programme. Pure Python; about a minute.
+C.1.213 records/parallel/isolation_test.py — Run every CI step (a) sequentially in one tree, (b) each in its own fresh copy, all at once; compare outputs and write sets.
+C.1.214 records/phonetic/cmudict_compare.py — the frozen syllable rule of Core Part 1.11 against the CMU Pronouncing Dictionary (Companion Part 138.5).
+C.1.215 records/pilot_01/compute.py — Physical pilot 01: method calibration of the spectral screen C11, exactly as frozen in 00_freeze.txt.
+C.1.216 records/pilot_02/compute.py — Physical pilot 02: the revised screen C11' with held-out null systems, exactly as frozen in 00_freeze.txt.
+C.1.217 records/pilot_03/compute.py — Physical pilot 03: the golden screen C11'' and the S4 test on SU(9)_1 x SU(9)_1, exactly as frozen in 00_freeze.txt.
+C.1.218 records/pilot_04/compute.py — Physical pilot 04: S5 for the anyon candidate, exactly as frozen in 00_freeze.txt. Standard library only.
+C.1.219 records/positive_geometry/compute.py — Omega42 and positive geometry (Core 1.8.10, M230-K, L-492; Companion 50.6).
+C.1.220 records/positive_geometry/independent_check.py — independent exact checks of the positive-geometry record.
+C.1.221 records/resonance/cube_group_panel.py — avenue 11, the cube-group panel, run under its frozen rule (records/resonance/cube_group_panel.txt).
+C.1.222 records/resonance/polytopes.py — the object panels of M319 (Core Part 3.45; Companion Part 81), computed against the classes frozen in.
+C.1.223 records/resonance/single_figure.py — an exploration (Companion Part 82, enrichment E14): what each candidate single figure of.
+C.1.224 records/restored_math/compute.py — Restored mathematical results (Core Part 1.8.8, 0.9.1, 1.8.9). Run: python3 compute.py.
+C.1.225 records/spectral_selection/compute.py — Spectrum, the canonical selection and the instruments (Core 1.8.8, 1.8.9, Core Part 3.31; Companion 43.9).
+C.1.226 records/standing_waves/compute.py — Frequency, standing waves and the norm form (Core 1.8.9, Companion Part 43). Standard library only.
+C.1.227 records/theory/theory_foundations.py — the mathematical foundations of the Living Theory of Existence, rendered from the register.
+C.1.228 records/tome_fitness/check.py — rerun the checks behind the TOME fitness-for-testing declaration (CB-319, 10 December 2026).
+C.1.229 records/tome_fitness/omega_trial_v3.py — the five-condition comparative trial of TOME (CB-345 authorization; CB-347; CBG-31).
+C.1.230 records/tower/arithmetic.py — the arithmetic of the tower, proved and checked (records/tower/; Core MATH-41 to MATH-52; Companion Part 102).
+C.1.231 records/tower/nested.py — each of the 81 places holds 81 places, and so on: the family read at depth (records/tower/).
+C.1.232 records/zero_selection/compute.py — Zero and the canonical selection (Core Part 1.8.7). Run: python3 compute.py.
 C.2 The golden navigations (14 October 2026), as issued and frozen: three navigations of the peer questions on the matrix of φ, the discrimination of the canonical orbit and the physical systems, nine further navigations, and the peer review with its disposition. Their computations are C.1 records/golden_navigations/compute.py and compute_further.py.
 C.2.1 records/golden_navigations/00_freeze.txt — the freeze of the golden navigations (14 October 2026).
 C.2.2 records/golden_navigations/01_navigations.txt — the three golden navigations, as issued.

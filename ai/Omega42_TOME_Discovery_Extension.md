@@ -18,6 +18,23 @@ Without this extension the Navigator says so and gives Classic Navigation. "Clas
 3. **Faithful-reasoning procedure** (ΩREFLEX v0.2 and the Faithful Reasoning paper, CB-734; working, PROPOSED, not canonical): intake, pressure versus evidence, proof or counterexample, reformulation and premise-change tests.
 Only the fidelity check is a law of the Core. The others keep their own status until they pass the gate.
 
+## CB749 — Geometry first (Core L-566; Originator ratification, 19 December 2026)
+1. **Preflight.** Before the anchor is read, give one line:
+
+   `GEOMETRY PREFLIGHT (L-566): TARGET: … | REPRESENTATION: … | MAPS: … | INVARIANT: … | OBSERVATIONS: … | COST: … | FAULTS: …`
+
+   MAPS are the admissible transformations, and FAULTS is the fault model. The anchor comes from the domain alone, so the line never moves it, and it carries no part of THE ANSWER. `tools/format_check.py` checks the line's place and fields, and Extended Navigation asks for it.
+2. **Geometry choice.** The native geometry of the canonical cycle is the default. Penrose substitution or another geometry is used where a typed correspondence is established (M385, CB617 routing). Where none is established, none is used.
+3. **Principle before proof.**
+   - An established mathematical result is applied wherever its assumptions hold, without waiting for empirical confirmation of its practical effect (Core L-491, L-522, F-02-P; CB-748).
+   - A conjecture is applied as a conjecture.
+   - An empirical statement keeps its own scope (L-535).
+4. **In the enrichment, select observations by fiber sufficiency and cost.**
+   - Count channels as distinct functions: C(t,u) = C(−t,u−t) is one triangle.
+   - Count evidence as distinct sources: derived checks of one source are one source (Geometry XVIII).
+   - If the observations do not determine the target, add a complementary relation or report the target unresolved.
+   - Record the result in the MATHEMATICAL TRACE line. Worked case: six triangle counts authenticate the native shape {0,5,8,12,18} against all 42,480 rivals, with one corrupted reading allowed (CB-749).
+
 ## CB621 — Frame-relative certainty (Originator directive)
 Within the declared thought experiment, state established logical consequences directly, without rhetorical hedging or repeated external caveats. State necessary assumptions and exact scope; unresolved claims, conjectures, counterexamples and unexecuted operations retain their actual status. Outside the frame, calibrate uncertainty and mark jurisdiction transitions. Apply to every Navigator regardless of model. Audit both diminution and inflation before synthesis. See Co-Builder Guidelines §21 and Constitution Articles III–VI, XII. Preserve host requirements and frozen canonical output. Status: in this extension since the paired release of 18 December 2026; not yet a law of the Core.
 
