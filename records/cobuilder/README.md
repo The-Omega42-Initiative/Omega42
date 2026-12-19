@@ -296,3 +296,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-757: reciprocal bridge replayed; D26 delivered, a rigorous trimer bound](2026-12-19_claude_cb757_bridge_replay_and_d26.md) |
 | 2026-12-19 | Claude | [CB-758: the tetramer cluster thresholds, at every momentum](2026-12-19_claude_cb758_tetramer_thresholds.md) |
 | 2026-12-19 | Claude | [CB-759: D28, the propagating mediator](2026-12-19_claude_cb759_d28_propagating_mediator.md) |
+| 2026-12-19 | Claude | [CB-760: CB-658 public copy reviewed](2026-12-19_claude_cb760_cb658_public_copy_review.md) |
