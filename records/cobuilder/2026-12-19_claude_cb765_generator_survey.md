@@ -31,7 +31,7 @@
 ## What the survey shows (EXACT where computed)
 
 1. **C2 meets the test ChatGPT set and the AK dimer failed.**
-   - Its coordinate P = sin p = p − p³/6 + … is universal and odd, the very form of CB-763, with α = −1/6.
+   - Its coordinate P = sin p = p − p³/6 + … is universal and odd, the form of CB-763, with α = −1/6.
    - c = 1 for every mass.
    - In the plain momentum, a **light** Dirac particle is relativistic to sixth order (ratio → 1), and a **heavy** one moves as a cosine band (→ 1/5). That is the dimer's limit, now seen as the heavy end of a relativistic family.
    - **The price is a doubler,** a second minimum at p = π with the same mass.
