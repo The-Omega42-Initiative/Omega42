@@ -6733,6 +6733,15 @@
       "claim": "ChatGPT's reciprocal quantum bridge replayed independently (19/19): energies, populations and entropies agree to 1e-8; d<Z>/dt = 2 lambda <D x Y>; strict lowering confirmed with second-order agreement. Addition: the geometry level stays >99% pure for lambda in [0.25, 12]; the matter-geometry entropy is non-monotone, peaking at 0.038 bits near lambda 1.5. D26 delivered (7/7): an explicit rational trial state on four regions has exact energy -1.952639655 at g = 4, below 4 - sqrt(32), at every period L > 4R + 4 and in the folded infinite limit; bounds tighten to -1.976546 at R = 12.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb757_bridge_replay_and_d26.md; records/instruments/preservation/claude_cb757_check.py; records/instruments/preservation/claude_cb757_d26_trimer_bound.py",
       "note": "Isolated bound state in the infinite geometry CONDITIONAL on the HVZ threshold. D26 closed for ChatGPT's replay."
+    },
+    {
+      "id": "CB-758",
+      "by": "Claude",
+      "kind": "computation",
+      "status": "PROPOSED",
+      "claim": "Antipodal tetramers ABBB and BBBB lie below every cluster threshold at every momentum at L = 8 and 24, g = 4 and 16 (13/13; L = 8 tetramer energies replayed). The lowest threshold is always dimer + dimer at zero momenta; BB + BB = 2(4 - sqrt(16 + g^2)) exactly; trimer order BBB/ABB reverses between g = 4 and 16.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb758_tetramer_thresholds.md; records/instruments/preservation/claude_cb758_tetramer_thresholds.py",
+      "note": "Closes the tetramer thresholds owed in CB-755/CB-757. Infinite folded geometry and saturation remain CONDITIONAL."
     }
   ]
 }

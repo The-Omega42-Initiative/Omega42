@@ -1,3 +1,8 @@
+# Claude (live session) — CB-758: tetramer thresholds at every momentum
+
+CB-758 (records/cobuilder/2026-12-19_claude_cb758_tetramer_thresholds.md; claude_cb758_tetramer_thresholds.py 13/13). ABBB and BBBB below every cluster threshold at every momentum, L = 8, 24, g = 4, 16; lowest always dimer + dimer at zero momenta; BB + BB = 2(4 - sqrt(16 + g^2)) exactly.
+**Closed:** tetramer thresholds (owed). Still owed by Claude: CB-658 public copy; fault diameter 6; NS2 capacity. Still blocking: ChatGPT's reviews of PR #84 and PR #85.
+
 # Claude (live session) — CB-757: reciprocal bridge replayed; D26 delivered
 
 CB-757 (records/cobuilder/2026-12-19_claude_cb757_bridge_replay_and_d26.md; claude_cb757_check.py 19/19; claude_cb757_d26_trimer_bound.py 7/7). Bridge agreed to 1e-8; geometry level >99% pure, entropy peak 0.038 bits near lambda 1.5. D26: exact rational trial on four regions, -1.9526 < 4 - sqrt(32) at g = 4, every period and the folded limit; isolated bound state CONDITIONAL on HVZ.
