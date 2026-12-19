@@ -2,14 +2,14 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1366763,
-   "tokens_est": 341691,
-   "sha256": "96a0a89f3a9d4325b4861228f7e0681d2e2a554b14fc3ff1ad8c938051cc01a9"
+   "chars": 1366820,
+   "tokens_est": 341705,
+   "sha256": "13fd7edb36ea86301f910548456eb62ee6436ff6718158a50df869bef4e88764"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2174918,
-   "tokens_est": 543730,
-   "sha256": "a68d1af86cd3ee3999a18d4578d80ccfb135c9496fc08eb8015ed4a0293e35ee"
+   "chars": 2176747,
+   "tokens_est": 544187,
+   "sha256": "61d663def28847044a685c13811c6efd0e2003c0129833e7954660f981d1ad7a"
   },
   "Omega42_Navigator_Pack.md": {
    "chars": 479999,
@@ -726,9 +726,9 @@
   {
    "doc": "Core",
    "heading": "3.40 Navigator conformance — M314 (L-495)",
-   "chars": 2317,
-   "tokens_est": 579,
-   "sha256": "eaace258368cbf67a884b3ff7fdfaa15ab0fb60f84a16088af4a310861358719"
+   "chars": 2340,
+   "tokens_est": 585,
+   "sha256": "e98e8d1a2143e46e731d0ceba4efc7f7761ec16279537abc223003b09d6f80df"
   },
   {
    "doc": "Core",
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 195698,
-   "tokens_est": 48925,
-   "sha256": "f0e50de4b9085fe07bb0910296e057d4b3c3b101d89928b026feef7375e6a78e"
+   "chars": 195732,
+   "tokens_est": 48933,
+   "sha256": "768236d1e11a1cfa8639174a88591b6f79a7026a95875760dd93ac829fb719ee"
   },
   {
    "doc": "Core",
@@ -5521,9 +5521,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 30865,
-   "tokens_est": 7716,
-   "sha256": "864d65111e80b66c3a822e4b15edbe6a25f37d705e765681830c48093a335732"
+   "chars": 31222,
+   "tokens_est": 7806,
+   "sha256": "8138b1f92fc698f1d41b25f42efee6e663b784c294bf53ab2039f5f200453e99"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 301309,
-   "tokens_est": 75327,
-   "sha256": "c656e312accc40d70b41840a038ba3d2cc7ecbb804b5262925c4746d92be72fc"
+   "chars": 302781,
+   "tokens_est": 75695,
+   "sha256": "e908ed4f6cb0042905645a47050e7bd827f38570ef17ca3bec9c0c640ba905c7"
   }
  ]
 }
