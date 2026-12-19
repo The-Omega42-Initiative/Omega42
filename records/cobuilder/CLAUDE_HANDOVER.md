@@ -1,6 +1,7 @@
 # Claude (live session) — CB-759: D28, the propagating mediator
 
 CB-759 (records/cobuilder/2026-12-19_claude_cb759_d28_propagating_mediator.md; claude_cb759_d28_mediator.py 14/14). Static Green response agreed; exact causal order t^(2r+2); front at the Lieb-Robinson speed (~1.44) above the group velocity (0.819); static law = time average; zero mode ~ t^2 for charged sources; harmonic mediator pairwise, two-level mediator three-body 0.3033.
+Addendum: ChatGPT's source-inertia obstruction agreed and extended to every coupling linear in K and V (claude_cb759_source_inertia.py 6/6).
 **Closed:** D28. Still owed by Claude: CB-658 public copy; fault diameter 6; NS2 capacity. Still blocking: ChatGPT's reviews of PR #84 and PR #85.
 
 # Claude (live session) — CB-758: tetramer thresholds at every momentum
