@@ -2,24 +2,24 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1369543,
-   "tokens_est": 342386,
-   "sha256": "977b2fc772d3259057228714d693544c2946f931f3aec375da800e38a2221890"
+   "chars": 1370818,
+   "tokens_est": 342705,
+   "sha256": "338bbc08c9a24d5199465d588c42762813d5446dd931cccd87915a277dae72a6"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2178565,
-   "tokens_est": 544642,
-   "sha256": "ee677e93d909e89909414f571623b8e499c1e86ffb7c0b3c609fe33b8179acb6"
+   "chars": 2179487,
+   "tokens_est": 544872,
+   "sha256": "4bc107533cefb090e9a8e3fa142ac624b13b784846844507ebd93b9f0aa076da"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479989,
-   "tokens_est": 119998,
-   "sha256": "45c40d895d470873649301efce26c0c7a4a7f09f831b56671f06c7b9be1ccba3"
+   "chars": 479997,
+   "tokens_est": 120000,
+   "sha256": "1a4d8a09ba1d0de90cd8c2efd2456b15a0f8b8bfa86526e3f6fd41aeb602ca7a"
   },
   "Omega42_Existential_Framework.md": {
-   "chars": 29101,
-   "tokens_est": 7276,
-   "sha256": "e1d21d4b58116dda55ea7bf9c304f1c5ecfba1285f0b52995977d5266d35d563"
+   "chars": 29852,
+   "tokens_est": 7463,
+   "sha256": "1bcc3de199e4f4be3fd66e0ee26e0dacc34c4419065495228352879c995c477d"
   }
  },
  "sections": [
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 197197,
-   "tokens_est": 49299,
-   "sha256": "33fe1f60d87966df9a00f4c374258206f4c81eb6cc702ad44dc0f0b4abed711c"
+   "chars": 198472,
+   "tokens_est": 49618,
+   "sha256": "4fa27032cb2e13d3fafa11c972bac8f8f724e03e688edb5bdd4a4a179e25bb0e"
   },
   {
    "doc": "Core",
@@ -2980,9 +2980,9 @@
   {
    "doc": "Companion",
    "heading": "PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact f",
-   "chars": 13818,
-   "tokens_est": 3455,
-   "sha256": "4c1f40562f03583d9b6ac2ad98ca6c6d90b43a9fe5068a29c07d40ae17031a56"
+   "chars": 14569,
+   "tokens_est": 3642,
+   "sha256": "1a69988161cf070b2390d3c3e07c8baf44036e806ab48752fce54717d1fe99fe"
   },
   {
    "doc": "Companion",
@@ -5521,9 +5521,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX C: THE COMPUTATIONAL RECORD [REFERENCE — Core L-493]",
-   "chars": 31821,
-   "tokens_est": 7955,
-   "sha256": "964a8815bc35812b0435888e24280d45009c5c81374d2d2131849e75e379a02f"
+   "chars": 31992,
+   "tokens_est": 7998,
+   "sha256": "15f77cb64bbed6c4208f803eb784e5fe4dbcae7202d2f71d915a0ef945c2fc10"
   },
   {
    "doc": "Companion",

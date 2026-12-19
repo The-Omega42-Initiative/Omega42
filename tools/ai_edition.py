@@ -109,9 +109,9 @@ def pack(md_core):
         if b.startswith('# PART 0: INTRODUCTION') and ('\n' + INTRO_CUT) in b:
             blocks[i] = b[:b.index('\n' + INTRO_CUT)] + ('\n\nThe rest of The Introduction, from IN-00.4 to IN-23, is in the full Core edition, '
                                                            'ai/Omega42_Core_V335_Rev451.md; it orients a reader and no step of a navigation depends on it.\n')
-    head = ('# Ω42 Navigator Pack — V335 Rev.451 STABLE\n\nRendered from the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), '
+    head = ('# Ω42 Navigator Pack — V335 Rev.451 STABLE\n\nFrom the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), '
             'and this pack is what a navigation needs: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, '
-            'the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result\'s opening and recompute line, and a one-line index of every law, instrument and MATH entry. For an entry\'s full text, read '
+            'the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result\'s opening and recompute line, and an index of every law, instrument and MATH entry. For an entry\'s full text, read '
             'ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the repository.\n')
     blocks = [compact_register(b) for b in blocks]
     idx = '\n## Index of laws, instruments and MATH entries (first sentence; full text in the Core)\n\n' + '\n'.join(index_lines(md_core)) + '\n'

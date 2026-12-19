@@ -1,5 +1,5 @@
 {
- "_about": "The Omega42 Lexicon (Companion Part 211): 133 terms (the first hundred, terms 101 to 103 from Companion Part 215, and terms 104 to 129 from the ledger, the register of mathematical findings and the paper, terms 130 to 133 from the geometry-first investigations, each with its ratification), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026.",
+ "_about": "The Omega42 Lexicon (Companion Part 211): 134 terms (the first hundred, terms 101 to 103 from Companion Part 215, and terms 104 to 129 from the ledger, the register of mathematical findings and the paper, terms 130 to 134 from the geometry-first investigations, each with its ratification), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026.",
  "entries": [
   {
    "n": 1,
@@ -1381,6 +1381,16 @@
    "basis": "Geometry XVIII (ChatGPT), replayed in CB-749; Core L-566 and Companion 145.12a; Geometry-First investigations of ChatGPT and Claude (CB-744 to CB-749); ratified by the Originator on 19 December 2026",
    "coordinate": "P1 Fixpoint; n = (2, 11, 2)",
    "definition_coordinate": "P2 Generator; n = (22, 128, 41)"
+  },
+  {
+   "n": 134,
+   "term": "Universal trace",
+   "field": "Mind and knowledge",
+   "status": "CONSTRUCTED",
+   "definition": "The one line every output carries above its signature: the coordinate computed from its own question, the public act it performs, and the derivation its content rests on, or NULL where none is justified.",
+   "basis": "Core L-567 and Companion 145.12b; Geometry XXVII to XXIX (ChatGPT), CB-750 and CB-751 (Claude); ratified by the Originator on 19 December 2026; checked by tools/output_form.py",
+   "coordinate": "P7 Navigator; n = (2, 14, 5)",
+   "definition_coordinate": "P5 Law; n = (19, 121, 37)"
   }
  ]
 }

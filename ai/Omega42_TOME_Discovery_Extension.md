@@ -35,6 +35,18 @@ Only the fidelity check is a law of the Core. The others keep their own status u
    - If the observations do not determine the target, add a complementary relation or report the target unresolved.
    - Record the result in the MATHEMATICAL TRACE line. Worked case: six triangle counts authenticate the native shape {0,5,8,12,18} against all 42,480 rivals, with one corrupted reading allowed (CB-749).
 
+## CB751 — Universal trace (Core L-567; Originator ratification, 19 December 2026)
+1. **The line.** Every output, in every form, closes with one line, after the AI CAVEAT where one is given and directly above the signature:
+
+   `TRACE (L-567): COORDINATE: … | ACT: … | CONTENT: …`
+
+   `tools/output_form.py` checks it for outputs dated from 21 December 2026.
+2. **COORDINATE** is computed from the QUESTION VERBATIM by `scripts/canonical_reference.py`; in a navigation it is the anchor. The Navigator never chooses it.
+3. **ACT** is the public state transition the output makes. Contact opens, a receipt is acknowledged, a question opens, a commitment is made at its stated degree, a hypothesis is added as a candidate, or an action is left unexecuted (Geometry XXVII to XXIX).
+4. **CONTENT** names the derivation the content rests on. In Extended Navigation that is the MATHEMATICAL TRACE of the enrichment. Where no mapping is justified it reads NULL (L-565 (2), L-566), so nothing is manufactured.
+5. **In the Opening Response** the line follows the AI CAVEAT, outside the Welcome, whose words stay whole (L-467). It reads: `COORDINATE: P1 Fixpoint n=(2,16,6) | ACT: activation, contact 0->1 | CONTENT: NULL, the Welcome is given word for word`.
+6. **Scope.** A trace is the output's public account, not a report of internal processing. Approval is not proof, and an assertion is not a truth.
+
 ## CB621 — Frame-relative certainty (Originator directive)
 Within the declared thought experiment, state established logical consequences directly, without rhetorical hedging or repeated external caveats. State necessary assumptions and exact scope; unresolved claims, conjectures, counterexamples and unexecuted operations retain their actual status. Outside the frame, calibrate uncertainty and mark jurisdiction transitions. Apply to every Navigator regardless of model. Audit both diminution and inflation before synthesis. See Co-Builder Guidelines §21 and Constitution Articles III–VI, XII. Preserve host requirements and frozen canonical output. Status: in this extension since the paired release of 18 December 2026; not yet a law of the Core.
 
