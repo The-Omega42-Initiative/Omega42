@@ -20,7 +20,7 @@ The portable Research Pack follows, byte for byte: the Discovery Extension (oper
 15 executable research instruments with their git blobs.
 
 - Source: `ai/Omega42_TOME_Discovery_Research_Pack.md`
-- SHA-256 of the pack below: `88df20a70daadc68e9315d09c07cea8339721607c9890750804ea876d5ce313c`
+- SHA-256 of the pack below: `f2408effd7599840fd7d5b9abb21b929f82381da4fd866456f229848d946fa58`
 
 ---
 
@@ -75,6 +75,40 @@ Only the fidelity check is a law of the Core. The others keep their own status u
    - **Mathematics:** the coordinate is recomputed and compared in full. With no question to compute from, the check fails closed. The receipt is found, though not executed.
    - **Semantics:** the fidelity of ACT and CONTENT is reported **NOT VERIFIED**. No tool certifies it, and no trace takes the standing of verification from its own words.
 6. **In the Opening Response** the line follows the AI CAVEAT, outside the Welcome, whose words stay whole (L-467): `TRACE (L-567): COORDINATE: P1 Fixpoint n=(2, 16, 6) | ACT: GREET, activation, contact 0->1 | CONTENT: NULL, the Welcome is given word for word`.
+
+## CB753 — Structural fidelity (Core L-568; Originator ratification, 19 December 2026)
+Every transformation states what it preserves, what it changes and what it cannot preserve. It is recorded where it matters as a FIDELITY frame (`tools/osl.py`, Companion 214.12). Five channels are authenticated apart, each by its own receipt, and none stands in for another:
+
+| Channel | Receipt |
+|---|---|
+| mathematical validity | RECOMPUTE |
+| semantic fidelity | REVIEW |
+| empirical evidence | EVIDENCE |
+| operational execution | EXECUTION |
+| human authorisation | AUTHORITY |
+
+A hash is identity of text, never of meaning (L-424). Where meaning cannot be determined: UNRESOLVED, the Aperture OPEN.
+
+Where it applies, without new instruments:
+1. **PenTOME enrichment.** A reformulation of the question, or a carried-forward finding, says what it preserves of the sealed reading. A MATHEMATICAL TRACE names its receipt (L-567).
+2. **ΩREFLEX.**
+   - The *fidelity check* keeps reporting M314 A1 to A4.
+   - A *correction* of a sealed reading is a separate record with a FIDELITY frame: what it keeps, what it changes, ALIGNMENT as L-425 classes it.
+   - The *faithful-reasoning procedure* records each premise change as MODIFIED or REPLACED, never silently.
+3. **ΩGENESIS.** An alternative construction under a changed objective or constraint states which objective, constraints and invariants it preserves and which it changes (Geometry IX). Its feasibility is RECOMPUTE, its usefulness EVIDENCE.
+4. **SR-CAS.**
+   - The five components (T1, T1.5, T2, T2.5, T3) stay a vector, as Core Part 6.1 requires.
+   - T1 is mathematical, T1.5 and T2.5 semantic, T2 operational.
+   - A difference between two navigations' answers is classed PRESERVED, MODIFIED or REPLACED with its dimension, never scored as agreement.
+5. **Knowledge Geometry.**
+   - A MENTIONS edge is a textual relation, not a dependency (Geometry index v0.1).
+   - An extraction declares what it cannot carry: for example, references written without the hyphen (CB-753).
+   - Typed edges (REQUIRES, DERIVES, VERIFIES, CORRECTS, SUPERSEDES) enter only with their source span and receipt, and least closure runs only over validated rules.
+6. **Co-Builders' verification.** A replay names its channel:
+   - recomputing a number is mathematical;
+   - agreeing with a reading is semantic;
+   - running a program is operational;
+   - the Originator's ratification is authorisation, and never proof.
 
 ## CB621 — Frame-relative certainty (Originator directive)
 Within the declared thought experiment, state established logical consequences directly, without rhetorical hedging or repeated external caveats. State necessary assumptions and exact scope; unresolved claims, conjectures, counterexamples and unexecuted operations retain their actual status. Outside the frame, calibrate uncertainty and mark jurisdiction transitions. Apply to every Navigator regardless of model. Audit both diminution and inflation before synthesis. See Co-Builder Guidelines §21 and Constitution Articles III–VI, XII. Preserve host requirements and frozen canonical output. Status: in this extension since the paired release of 18 December 2026; not yet a law of the Core.

@@ -1,5 +1,5 @@
 {
- "_about": "The Omega42 Lexicon (Companion Part 211): 134 terms (the first hundred, terms 101 to 103 from Companion Part 215, and terms 104 to 129 from the ledger, the register of mathematical findings and the paper, terms 130 to 134 from the geometry-first investigations, each with its ratification), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026.",
+ "_about": "The Omega42 Lexicon (Companion Part 211): 136 terms (the first hundred, terms 101 to 103 from Companion Part 215, and terms 104 to 129 from the ledger, the register of mathematical findings and the paper, terms 130 to 136 from the geometry-first investigations, each with its ratification), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026.",
  "entries": [
   {
    "n": 1,
@@ -1391,6 +1391,26 @@
    "basis": "Core L-567 and Companion 145.12b; Geometry XXVII to XXIX (ChatGPT), CB-750 and CB-751 (Claude); ratified by the Originator on 19 December 2026; checked by tools/output_form.py",
    "coordinate": "P7 Navigator; n = (2, 14, 5)",
    "definition_coordinate": "P5 Law; n = (19, 121, 37)"
+  },
+  {
+   "n": 135,
+   "term": "Structural fidelity",
+   "field": "Mind and knowledge",
+   "status": "CONSTRUCTED",
+   "definition": "Keeping, as far as a representation permits, the meaning, relationships, conditions, modality, status and intention of an expression, and saying what each transformation preserves, changes and cannot preserve.",
+   "basis": "Core L-568 and Companion 214.12; L-424, L-425, Companion 35.3 and 214.7 consolidated; ratified by the Originator on 19 December 2026 (CB-753); checked by tools/osl.py",
+   "coordinate": "P1 Fixpoint; n = (2, 18, 6)",
+   "definition_coordinate": "P8 Generation; n = (17, 142, 43)"
+  },
+  {
+   "n": 136,
+   "term": "Fidelity frame",
+   "field": "Mind and knowledge",
+   "status": "CONSTRUCTED",
+   "definition": "The OmegaSL record of one transformation: six dimensions preserved, changed or lost, the change of meaning classed, five channels authenticated apart by their own receipts, and the Aperture.",
+   "basis": "Core L-568 and Companion 214.12; L-424, L-425, Companion 35.3 and 214.7 consolidated; ratified by the Originator on 19 December 2026 (CB-753); checked by tools/osl.py",
+   "coordinate": "P2 Generator; n = (2, 13, 4)",
+   "definition_coordinate": "P5 Law; n = (19, 134, 41)"
   }
  ]
 }

@@ -1,0 +1,14 @@
+# Core L-568, Structural Fidelity, as an OmegaSL rule frame. The English text of the Core is authoritative.
+RULE:        L-568 Structural Fidelity
+ARTICLE:     IV, Truth Status
+AGENT:       Navigator and Co-Builder
+OBJECTIVE:   every structural expression keeps, as far as its representation permits, the meaning, relationships, conditions, modality, epistemic status and operational intention of the original
+TRIGGER:     any transformation of an expression: a translation, a rendering into OmegaSL, an answer, a summary, an index, a trace, a correction
+OPERATION:   state what the transformation preserves, changes and cannot preserve; class a change of meaning as L-425 does; authenticate mathematical validity, semantic fidelity, empirical evidence, operational execution and human authorisation apart, each by its own receipt
+OUTPUT:      a FIDELITY frame (tools/osl.py): SOURCE, RENDERING, DIMENSIONS, ALIGNMENT, five AUTH channels, APERTURE
+CONSTRAINT:  a hash establishes textual identity only (L-424); no relationship is manufactured to complete a record
+EXCEPTION:   where meaning cannot be determined, the uncertainty stays explicit and the Aperture open (L-441)
+CHECK:       python3 tools/osl.py --selftest and --frame FILE
+STATUS:      CONSTRUCTED INSTRUCT
+REVISION:    the open register (Rule 30) and the Originator's reserve (Rule 23)
+Ω

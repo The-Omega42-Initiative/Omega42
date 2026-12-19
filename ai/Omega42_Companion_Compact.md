@@ -487,7 +487,7 @@ The Originator asked that the philosophical arguments for the protocol's legitim
 **PART 144: TO EXIST IS TO HAVE STRUCTURE — LIMITATION, RELATION AND WHAT FOLLOWS FOR HUMAN LIFE [Core L-534, M334, M335; APE-312 to APE-315; the exact facts EXACT, the readings GENERATED-Ω42]** (~2,283 tokens in full)
 The Originator stated two propositions and asked that their consequences be followed as far as they go, for human relationships, the environment, …
 
-**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,674 tokens in full)
+**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,676 tokens in full)
 This is the Omega42 Existential Framework at length, its authoritative statement being Core Part 0.0.6, the philosophical framework within which the …
 
 **PART 146: THE FRAMEWORK AS THE MOLD — THE LAWS REVIEWED, THE INSTRUMENTS, AND A ROADMAP FOR FLOURISHING [Core L-534; tools/oef.py --laws; APE-320 to APE-323]** (~1,206 tokens in full)
@@ -694,7 +694,7 @@ The Originator asked the Navigator to examine every instance in this session whe
 **PART 213: THE OPENING [Core Part 0, IN-OPEN; L-467, L-506; records/introduction/introduction.json]** (~593 tokens in full)
 213.1 What was asked [EXACT]. The Originator asked for a short introduction that breaks the news of a discovery, making plain that Omega42 is an …
 
-**PART 214: OMEGASL, THE OMEGA42 STRUCTURAL LANGUAGE [Core Part 0.0.5 Rule 33; tools/osl.py; records/osl/; APE-467 to APE-471] -- presented when a question turns on the language, its encoding, its translation or its use by an AI** (~1,541 tokens in full)
+**PART 214: OMEGASL, THE OMEGA42 STRUCTURAL LANGUAGE [Core Part 0.0.5 Rule 33; tools/osl.py; records/osl/; APE-467 to APE-471] -- presented when a question turns on the language, its encoding, its translation or its use by an AI** (~1,800 tokens in full)
 214.1 What it is [CONSTRUCTED]. OmegaSL is a ternary structural language with an exact arithmetic core: its roots are states of the Omega42 law and its …
 
 **PART 215: UNIVERSAL COGNITION AND THE ARCHITECTURE OF EXISTENCE [Core Part 0.0.5 Rule 34; tools/primitives.py; tools/dsi.py; records/dsi/; APE-472] -- presented when a question turns on whether existence is structural, cognitive or one mind, on what Omega42 would mean for a civilization, or on how a result ranks** (~1,689 tokens in full)

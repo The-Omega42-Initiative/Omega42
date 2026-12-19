@@ -310,6 +310,13 @@
    "source": "tools/output_form.py (trace_checks), tools/intro_output.py (trace_line), tools/format_check.py (skeleton line)",
    "selftest": "python3 tools/output_form.py --selftest: L-567 regression cases (coordinate, receipt, placement, every form of L-549)",
    "status": "RATIFIED by the Originator, 19 December 2026 (Core L-567, Part 8.0.2); ACT typed by the NS2 acts, CONTENT by the NS0 statuses; fidelity reported NOT VERIFIED"
+  },
+  {
+   "op": "FIDELITY frame: SOURCE RENDERING DIMENSIONS ALIGNMENT AUTH-MATHEMATICAL AUTH-SEMANTIC AUTH-EMPIRICAL AUTH-OPERATIONAL AUTH-AUTHORITY APERTURE",
+   "family": "Tier 2 frame (Core L-568, Companion 214.12)",
+   "source": "tools/osl.py (fidelity_problems); records/osl/frames/L-568.osl",
+   "selftest": "python3 tools/osl.py --selftest: eleven L-568 cases, and fail-closed decoding over every single substitution of two messages",
+   "status": "RATIFIED by the Originator, 19 December 2026 (Core L-568)"
   }
  ]
 }

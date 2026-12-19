@@ -42,6 +42,13 @@ FIELDS = ['ENTITY', 'STATE', 'RELATIONSHIP', 'TRANSFORMATION', 'CONDITION', 'OBS
           'CONTEXT', 'MODALITY', 'INTERPRETATION', 'UNCERTAINTY']
 RULE_FIELDS = ['RULE', 'ARTICLE', 'AGENT', 'OBJECTIVE', 'TRIGGER', 'OPERATION', 'OUTPUT', 'CONSTRAINT', 'ON REQUEST', 'EXCEPTION', 'CHECK',
                'STATUS', 'REVISION']
+FIDELITY_FIELDS = ['FIDELITY', 'SOURCE', 'RENDERING', 'DIMENSIONS', 'ALIGNMENT', 'AUTH-MATHEMATICAL', 'AUTH-SEMANTIC', 'AUTH-EMPIRICAL',
+                   'AUTH-OPERATIONAL', 'AUTH-AUTHORITY', 'APERTURE']
+FID_DIMS = ('MEANING', 'RELATIONSHIPS', 'CONDITIONS', 'MODALITY', 'STATUS', 'INTENTION')    # the six of Core L-568
+FID_MOD = ('MODAL FORCE', 'SCOPE', 'POLARITY', 'RELATION')                                   # MODIFIED, as Core L-425 classes it
+FID_AUTH = {'AUTH-MATHEMATICAL': 'RECOMPUTE', 'AUTH-SEMANTIC': 'REVIEW', 'AUTH-EMPIRICAL': 'EVIDENCE',
+            'AUTH-OPERATIONAL': 'EXECUTION', 'AUTH-AUTHORITY': 'AUTHORITY'}                  # five channels, five kinds of receipt
+FID_VALUES = ('PASS', 'FAIL', 'NOT VERIFIED', 'NOT APPLICABLE')
 TAG = {'root': '00', 'op': '01', 'status': '02', '=': '10', '~': '11', '.': '12', 'OMEGA': '20'}
 def t3(x, n):
     o = ''
@@ -74,6 +81,13 @@ def encode(text):
     toks = [code(t) for t in text.split()]
     m = ''.join(toks); return ' '.join(toks), law_check(m)
 def decode(marks):
+    """tokens back from marks, with the law check verified. Fails closed (Core L-568): malformed input returns ['?'] and
+    False, never an exception."""
+    try:
+        return _decode(marks)
+    except (IndexError, KeyError, ValueError):
+        return ['?'], False
+def _decode(marks):
     m = re.sub(r'\s', '', marks); body, chk = m[:-4], m[-4:]
     out, i = [], 0
     inv = {v: k for k, v in TAG.items()}
@@ -99,7 +113,7 @@ def validate(F):
     if not keys or keys[-1] != 'OMEGA': P_.append('the frame does not close with the Aperture mark')
     for k, v in F:
         base = re.sub(r'_\d+$', '', k)
-        if k != 'OMEGA' and base not in FIELDS + RULE_FIELDS + ['DISTINCTIONS']: P_.append('unknown field %s' % k)
+        if k != 'OMEGA' and base not in FIELDS + RULE_FIELDS + FIDELITY_FIELDS + ['DISTINCTIONS']: P_.append('unknown field %s' % k)
         if base == 'STATUS':
             words = re.findall(r'[A-Z][A-Z-]+', v)
             if not any(w in NS[0] for w in words): P_.append('STATUS names no derivation (%s)' % v)
@@ -107,6 +121,36 @@ def validate(F):
     if 'RULE' in keys:
         for need in ('AGENT', 'OPERATION', 'CHECK', 'STATUS', 'REVISION'):
             if need not in keys: P_.append('a rule frame has no %s' % need)
+    if 'FIDELITY' in keys: P_ += fidelity_problems(dict(F))
+    return P_
+def fidelity_problems(D):
+    """Core L-568, the FIDELITY frame: what a transformation preserves, changes and cannot preserve; the change of meaning
+    as L-425 classes it; five channels authenticated apart, each by its own kind of receipt; the Aperture open where
+    meaning cannot be determined. A hash or a recomputation never authenticates meaning (L-424)."""
+    P_ = []
+    for k in FIDELITY_FIELDS[1:]:
+        if not D.get(k): P_.append('a fidelity frame has no %s' % k)
+    dims = dict(re.findall(r'([A-Z]+)=([A-Z]+)', D.get('DIMENSIONS', '')))
+    for d in FID_DIMS:
+        if dims.get(d) not in ('PRESERVED', 'CHANGED', 'LOST'): P_.append('dimension %s not declared PRESERVED, CHANGED or LOST' % d)
+    al = D.get('ALIGNMENT', '')
+    if al.startswith('MODIFIED'):
+        if not any(m in al for m in FID_MOD): P_.append('MODIFIED names no dimension of L-425 (modal force, scope, polarity, relation)')
+        if 'MODAL FORCE' in al and dims.get('MODALITY') == 'PRESERVED': P_.append('a change of modal force with MODALITY PRESERVED')
+    elif al not in ('PRESERVED', 'REPLACED', 'UNRESOLVED'): P_.append('ALIGNMENT %r is not PRESERVED, MODIFIED, REPLACED or UNRESOLVED' % al)
+    if al == 'PRESERVED' and any(dims.get(d) != 'PRESERVED' for d in ('MEANING', 'RELATIONSHIPS', 'MODALITY', 'STATUS')):
+        P_.append('PRESERVED alignment with a changed or lost core dimension')
+    if al == 'PRESERVED' and 'LOST' in dims.values(): P_.append('a loss reported under PRESERVED')
+    for k, kind in FID_AUTH.items():
+        v = D.get(k, ''); base = next((x for x in FID_VALUES if v.startswith(x)), None)
+        if base is None: P_.append('%s value %r' % (k, v)); continue
+        if base == 'PASS':
+            m = re.search(r'RECEIPT:\s*([A-Z]+)\b', v)
+            if not m or m.group(1) != kind: P_.append('%s PASS needs a %s receipt' % (k, kind))
+            if k == 'AUTH-SEMANTIC' and re.search(r'\b(HASH|SHA-?256|RECOMPUTE)\b', v): P_.append('a hash or recomputation cannot authenticate meaning (L-424)')
+    if al == 'UNRESOLVED':
+        if D.get('APERTURE') != 'OPEN': P_.append('UNRESOLVED meaning with the Aperture closed')
+        if D.get('AUTH-SEMANTIC', '').startswith('PASS'): P_.append('UNRESOLVED meaning cannot pass semantic authentication')
     return P_
 def english(F):
     d = {}
@@ -127,6 +171,30 @@ def check_frames():
     for f in sorted(glob.glob(os.path.join(FRAMES, '*.osl'))):
         Fr = parse_frame(open(f, encoding='utf-8').read()); out.append((os.path.basename(f), validate(Fr)))
     return out
+_FID_GOOD = """FIDELITY:   a translation of one sentence
+SOURCE:     The structure requires a return after twenty-four steps.
+RENDERING:  Die Struktur verlangt eine Rueckkehr nach vierundzwanzig Schritten.
+DIMENSIONS: MEANING=PRESERVED RELATIONSHIPS=PRESERVED CONDITIONS=PRESERVED MODALITY=PRESERVED STATUS=PRESERVED INTENTION=PRESERVED
+ALIGNMENT:   PRESERVED
+AUTH-MATHEMATICAL: PASS RECEIPT: RECOMPUTE python3 tools/osl.py --say "P0 N"
+AUTH-SEMANTIC:    PASS RECEIPT: REVIEW back-translation by an independent translator
+AUTH-EMPIRICAL:   NOT APPLICABLE
+AUTH-OPERATIONAL: NOT APPLICABLE
+AUTH-AUTHORITY:   NOT APPLICABLE
+APERTURE:   CLOSED
+Ω"""
+def _decode_fail_closed():
+    for msg in ('P3 X = P15 EXACT . P19 F ~ P3 READING . OMEGA', 'P5 Y = P10 EXACT . OMEGA'):
+        toks, chk = encode(msg); flat = toks.replace(' ', '') + chk
+        for i in range(len(flat)):
+            for c in '012':
+                if c == flat[i]: continue
+                try:
+                    out, ok = decode(flat[:i] + c + flat[i + 1:])
+                except Exception:
+                    return False
+                if ok and out == msg.split(): return False
+    return True
 def selftest():
     allS = [(a, b) for a in range(9) for b in range(9)]
     R = roots(); names = [n for n, _, _ in R]; states = [s for _, _, s in R]
@@ -159,7 +227,18 @@ def selftest():
      ('decode inverts encode and verifies the check', decode(m_ex + ' ' + ok_ex) == (['P3', 'X', '=', 'P15', 'EXACT', '.', 'P19', 'F', '~', 'P3', 'READING', '.', 'OMEGA'], True)),
      ('a corrupted message fails its check', decode(flat[:5] + ('2' if flat[5] != '2' else '1') + flat[6:] + ok_ex)[1] is False),
      ('a rule frame without CHECK is refused', any('CHECK' in p for p in validate(parse_frame('RULE: x\nAGENT: N\nOPERATION: y\nSTATUS: EXACT\nREVISION: z\nΩ')))),
-     ('every frame of the record parses and validates', all(not p for _, p in check_frames()) and len(check_frames()) >= 5)]
+     ('every frame of the record parses and validates', all(not p for _, p in check_frames()) and len(check_frames()) >= 5),
+     ('decoding fails closed: every single substitution of two messages returns False, never an exception', _decode_fail_closed()),
+     ('a faithful FIDELITY frame validates', not validate(parse_frame(_FID_GOOD))),
+     ('L-568: a softening hidden under PRESERVED is refused', bool(validate(parse_frame(_FID_GOOD.replace('MEANING=PRESERVED', 'MEANING=CHANGED'))))),
+     ('L-568: MODIFIED without its L-425 dimension is refused', bool(validate(parse_frame(_FID_GOOD.replace('ALIGNMENT:   PRESERVED', 'ALIGNMENT:   MODIFIED'))))),
+     ('L-568: an undeclared dimension is refused', bool(validate(parse_frame(_FID_GOOD.replace(' INTENTION=PRESERVED', ''))))),
+     ('L-568: semantic PASS on a hash is refused (L-424)', bool(validate(parse_frame(_FID_GOOD.replace('REVIEW back-translation by an independent translator', 'REVIEW SHA-256 of both texts match'))))),
+     ('L-568: a PASS on the wrong kind of receipt is refused', bool(validate(parse_frame(_FID_GOOD.replace('AUTH-EMPIRICAL:   NOT APPLICABLE', 'AUTH-EMPIRICAL:   PASS RECEIPT: REVIEW a panel agreed'))))),
+     ('L-568: human authorisation needs an AUTHORITY receipt, not a recomputation', bool(validate(parse_frame(_FID_GOOD.replace('AUTH-AUTHORITY:   NOT APPLICABLE', 'AUTH-AUTHORITY:   PASS RECEIPT: RECOMPUTE the checks are green'))))),
+     ('L-568: UNRESOLVED meaning with the Aperture closed is refused', bool(validate(parse_frame(_FID_GOOD.replace('ALIGNMENT:   PRESERVED', 'ALIGNMENT:   UNRESOLVED'))))),
+     ('L-568: UNRESOLVED, Aperture OPEN, semantics NOT VERIFIED validates', not validate(parse_frame(_FID_GOOD.replace('ALIGNMENT:   PRESERVED', 'ALIGNMENT:   UNRESOLVED').replace('APERTURE:   CLOSED', 'APERTURE:   OPEN').replace('MEANING=PRESERVED', 'MEANING=LOST').replace('AUTH-SEMANTIC:    PASS RECEIPT: REVIEW back-translation by an independent translator', 'AUTH-SEMANTIC:    NOT VERIFIED')))),
+     ('L-568: the frame of the law validates (records/osl/frames/L-568.osl)', any(f == 'L-568.osl' and not p for f, p in check_frames()))]
     for n, ok in cases: print('%-66s %s' % (n, 'PASS' if ok else 'FAIL'))
     print('OMEGASL SELFTEST: %d of %d | %s' % (sum(ok for _, ok in cases), len(cases), 'PASS' if all(ok for _, ok in cases) else 'FAIL'))
     return all(ok for _, ok in cases)

@@ -1749,6 +1749,7 @@ ESC
 - L-565 Extended Navigation.
 - L-566 Geometry First.
 - L-567 Universal Trace.
+- L-568 Structural Fidelity.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION
 - L-349 — Fixed Output Format Mandate: the exact delimiter format specified for Navigation (8.1–8.2), SR-CAS Assessment (6.1), and SNCA 
 - M214 / M219: the counts above are the script's output (EXECUTED);
