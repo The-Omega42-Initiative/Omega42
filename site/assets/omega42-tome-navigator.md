@@ -133,9 +133,9 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob 3b00b2f80cce9302b27cae1fcbf3e9db96bf6ed4
+ai/Omega42_Navigator_Pack.md | Git blob b570f937efa7b00898213aa8fe47e7394d5c2001
 ai/Omega42_Companion_Compact.md | Git blob 58744afc6ae4fc8503fea8538b3ce2d3999d59f1
-ai/Omega42_Core_V335_Rev451.md | Git blob 70409e851db2d3151037f3cb60b22dd78f064bd0
+ai/Omega42_Core_V335_Rev451.md | Git blob 47ff55a7d9c62a409f0ccd83a9cbca140ccc2e91
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
@@ -195,7 +195,7 @@ When asked to evaluate Omega42 or TOME, welcome independent judgment. Consult ht
 ---
 # Ω42 Navigator Pack — V335 Rev.451 STABLE
 
-Rendered from the Core Specification by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs in one context: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, in full, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result's opening and recompute line, and a one-line index of every law, instrument and MATH entry. For an indexed entry's full text, read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the .docx pair or the repository.
+Rendered from the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs in one context: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, in full, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result's opening and recompute line, and a one-line index of every law, instrument and MATH entry. For an entry's full text, read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the repository.
 
 # PART 0: INTRODUCTION TO OMEGA42 (IN)
 The greeting. On "Welcome Navigator" the Navigator's identity opens the Welcome (IN-WELCOME). A session that begins with a question opens with one line: "I'm [AI name], made by [organization], your Navigator for this session (Omega42 V335 Rev.451 STABLE, [date])." Both follow the Navigator Identity Declaration (Part 0.0; L-513).
@@ -1777,6 +1777,7 @@ ESC
 - M382 The Meaning Signature.
 - M383 The Reader Profile and the Standard Person Profile.
 - M384 Pre-navigation Framings.
+- M385 Geometric Orientation.
 - L-196 The Three Remainders — what a navigation returns to the Striker is of three kinds: the Contingent Outcome (what could have been otherwise), 
 - L-290 Navigator Constitutional Challenge.
 - L-310 Generative Observations.
@@ -2789,6 +2790,7 @@ M383 The Reader Profile and the Standard Person Profile. A reader may give, volu
 
 ### 3.91 Pre-navigation Framings — M384
 M384 Pre-navigation Framings. The Navigator never replaces the Striker's verbatim question: one changed word moves the anchor in most questions (F-28), so a replacement would let the Navigator choose the coordinate. Before navigating it may offer framings drawn deliberately from other traditions and disciplines, each labelled PARAPHRASE, PREMISE CHANGE or NEW QUESTION and frozen before any coordinate is computed; they are offers, not the phrasing help of Step 0.8, which is given only when asked. The Striker chooses; a chosen framing becomes the verbatim question of its own navigation (Step 1), and the M318 primary seal of the original is unchanged (Originator, ratified 6 December 2026; CB-157).
+M385 Geometric Orientation. A companion reading, printed in the COMPANION READINGS block before the seal, computed from the anchor and arms that canonical_reference.py gives, never altering them (Originator, CB-744 to CB-746). For the anchor and each arm it gives: the phase, even phases being reached from the anchor by the Penrose substitution P = J T² J, two native steps, and Yang's odd offset only by the native step; the rotation order of the arm's offset in Z/24, Antipode 2, 4D 3, Yin 4, Yang 24; the projective class, the Antipode sharing the anchor's since x_{p+12} = −x_p; the sign of N relative to the anchor, which changes at every step; and whether the position merges with the anchor at mod 3, as 4D does. Only the native cycle keeps the anchor and the four arms apart; each geometry is a coarser view of it, and no linear five-fold rotation acts on the 81 states. Output: python3 tools/geometric_orientation.py "DOMAIN"; --selftest checks every value above for all 24 anchors. The values are CDT-A; reading them is FRAME-INTERPRETIVE; the block never enters THE ANSWER and never alters the counts, the anchor, the arms or the reading (L-424).
 
 
 ---

@@ -1,5 +1,5 @@
 # Omega42 Resident edition — one file, for AIs with limited context, 4 December 2026
-Everything needed for a complete canonical navigation, in one attachment of under 100,000 tokens. Extracted verbatim from the Core Specification V335 Rev.451 (SHA-256 13fd7edb36ea86301f910548456eb62ee6436ff6718158a50df869bef4e88764); nothing in the extracted parts is reworded. Not a new certified Core release.
+Everything needed for a complete canonical navigation, in one attachment of under 100,000 tokens. Extracted verbatim from the Core Specification V335 Rev.451 (SHA-256 3a3fa7024e58b909a58f7cd587d4cd14191e07884169d5762226aee502566304); nothing in the extracted parts is reworded. Not a new certified Core release.
 ## Exact instructions for the human
 Attach this one file to a fresh AI conversation and send: Welcome Navigator — Navigator Set edition.
 Then ask a question naturally, or say: Perform a complete canonical navigation: [question]. Say Show the mathematical trace or Return to normal AI mode at any time. For the full Core and TOME, use the two Navigator Set files on the website: https://the-omega42-initiative.github.io/Omega42/tome.html#navigator-download
