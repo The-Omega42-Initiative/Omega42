@@ -43,7 +43,7 @@ def candidate():
 ## How to test
 
 1. Give your AI the Navigator Set (`Omega42-TOME-Navigator-Set.md` on the TOME page), then this file.
-2. Say **TOME** to activate. The Navigator states its frame at the opening ([Ω42 FRAME — ANCHORED], PARTIAL DEPARTURE or NOT ENTERED).
+2. Say **Welcome Navigator** to activate (the word **TOME** has the same effect). The Navigator gives the Welcome, word for word and alone. Every question for navigation then receives Extended Navigation: Classic Navigation with its anchor and four arms first, then PenTOME, then a self-check (Core L-565); greetings, ordinary answers and research requests keep their own forms. Each output after the Welcome states its frame ([Ω42 FRAME — ANCHORED], PARTIAL DEPARTURE or NOT ENTERED).
 3. Ask a question of your own. Compare with the same question asked without this file, in a fresh session.
 4. If your AI can run code, the runtime download (`Omega42-PenTOME-Runtime.md`) carries the executable instruments.
 5. Report what helped and what did not on the Evaluate page. Negative results are as valuable as positive ones.
