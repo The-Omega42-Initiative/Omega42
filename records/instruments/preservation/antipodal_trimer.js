@@ -1,0 +1,2 @@
+function run(){let out=[];for(let L of [8,24,72]){let hist={};for(let a=0;a<L;a++)for(let b=0;b<L;b++){let d=n=>((n%L+L)%L===0?1:((n%L+L)%L===L/2?-1:0));let v=d(a)+d(b)+d(a-b);hist[v]=(hist[v]||0)+1}out.push({L,hist})}return out}
+console.log(run());
