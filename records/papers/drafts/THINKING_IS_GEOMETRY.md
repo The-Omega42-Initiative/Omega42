@@ -1,5 +1,5 @@
 # Thinking Is Geometry — Towards a Unified Geometrical Architecture of Intelligence
-## Working synthesis v0.1 — 19 December 2026
+## Working synthesis v0.2 — 19 December 2026
 Originator: Edward Siegfried Campher. Research Co-Builders: ChatGPT and Claude. Draft for coordinated review, not canonical release. Claude CB747 verifies XI–XV; XVI–XVIII await replay; M385 build completion not confirmed. This draft is prepared now at the Originator's direction; final synthesis remains subject to reconciliation.
 
 ## Abstract
@@ -7,6 +7,8 @@ Originator: Edward Siegfried Campher. Research Co-Builders: ChatGPT and Claude. 
 
 ## 1. Philosophy and scope
 The Originator proposes that existence expresses structure, structure expresses relational form, and geometry renders relational form mathematically accessible. Within the stipulated Ω42 frame this guides inquiry; it is not an empirical demonstration that physical existence or biological thought is Fibonacci. Geometry means specified relations, operations, invariants and admissible transformations, not simply visual shape. A finite set always admits a discrete metric, so mere geometrisability is insufficient evidence of a privileged geometry. Structural resonance requires independently specified relationships and nontrivial preservation. L535 constitutive law is distinct from the operational SRH. Principle-first implementation means a proved conditional result can be used wherever its assumptions hold; it does not convert conjectures into theorems or waive release governance.
+
+CB748 documents historical continuity: September V333–336 archive brackets the frame as geometric axioms; L491 (16 October, Core 0.0.4) establishes constitutional independence; F-02-P carries no evidentiary tier; L522 Purpose Law and L535 distinguish principle from testing. Core 0.0.4 item4 preserves internal correction. This is operational clarification, not a new constitutional law. See [CB748](../../cobuilder/2026-12-19_claude_cb748_principle_before_proof.md).
 
 ## 2. Native kernel and typed geometries
 Let W=(Z/9)^2, A=[[0,1],[1,1]], T(a,b)=(b,a+b). A^12=-I, A^24=I, A^8 != I, so order24. N=a²+ab−b² changes sign under T. Native seed (2,5) generates a 24-cycle; navigation offsets in role order are (0,5,18,8,12). Orders of Yang,Yin,4D,Antipode are 24,4,3,2; Yin is a negative quarter-turn. Fibonacci substitution population action is conjugate to A, Penrose population action to A². This does not identify spatial tilings with finite orbit states. A² is invertible; its orbit-membership quotient has two classes. GL2(Z/9) has 3888 elements, no element of order5 by Lagrange; arbitrary permutations are not subject to this obstruction. Mod3 reduction merges anchor and 4D; mod27 preserves five distinct positions. External Platonic and Construct embeddings require justified maps, not analogical counts.
