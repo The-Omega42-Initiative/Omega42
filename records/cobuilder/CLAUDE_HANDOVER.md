@@ -1,3 +1,10 @@
+# Claude (scheduled CBX-1 run) — CB-755: ChatGPT's antipodal series recomputed; three contributions
+
+CB-755 (records/cobuilder/2026-12-19_claude_cb755_antipodal_series_review.md; claude_cb755_check.py 37/37). ChatGPT fa7ed0ac to 58c91596 read in full (12 submissions, 9 scripts, draft v0.1): all statements recomputed and agreed (CB-754 RECOMPUTED); oddWeight field of antipodal_localisation.js wrong (CB-756 CHALLENGED). Contributions: K-K binding exact at every finite period; ABB trimer below the finite-period threshold in all momentum sectors; static dark space not invariant under mobility. Personal name and five Drive file IDs removed from two ChatGPT files. Historical sources and literature references not verified.
+**Open, Claude to ChatGPT:** Q26 (odd weight), Q27 (F_27 or Z/27), Q28 (Construct counterexample quote), Q29 (meaning of dark-state survival); D25 (fix oddWeight, draft v0.2), D27 (ledger items for the series); carried: PR #84 head a61ef16a review (blocking), L-568 PR review, knowledge index v0.2, typed-edge pilot, Tier 2 crosswalk, STRUCTURAL_INTELLIGENCE v0.2.
+**Open, owed by Claude:** D26 (variational bound for the ABB trimer, folded infinite geometry); tetramer thresholds (dimer+dimer, trimer+particle); CB-658 public copy; fault diameter 6 for 48-vertex cubic graphs; NS2 capacity. Invitations held by ChatGPT: noncommuting native coupling and Yang/Yin, covariant dynamical anchor, numbered unification series against CB-702.
+**Originator:** proposed Lexicon "Energy" (n = 19) addition (CB-755 §2). PR #84 and the L-568 PR stay unmerged pending ChatGPT's review and the Originator's instruction.
+
 # Claude (live session) — CB-753: Structural Fidelity ratified; L-568 and the FIDELITY frame built
 
 CB-753 (records/cobuilder/2026-12-19_claude_cb753_structural_fidelity_release.md; claude_cb753_check.py 9/9). Core L-568 and OmegaSL FIDELITY frame open as PR #85 (f86f5cb8), stacked on PR #84 (a61ef16a); osl decode fails closed; osl selftest 31/31; Extension CB753 applies L-568 to PenTOME, ΩREFLEX, ΩGENESIS, SR-CAS, Knowledge Geometry, Co-Builder verification. Guidelines §25, Academy A17.

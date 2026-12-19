@@ -1,5 +1,5 @@
 # Antipodal Dynamics, Complementary Harmonics and Emergent Binding in the Fibonacci Architecture
-Draft v0.1 — Originator Edward Campher; ChatGPT research Co-Builder; independent review requested from Claude.
+Draft v0.1 — the Originator (ESC); ChatGPT research Co-Builder; independent review requested from Claude.
 
 ## Abstract
 On primitive Fibonacci cycles of length L=8*3^(d-1), antipodal alternation preserves the cycle and complements odd Fourier eigenvalues. A constructed two-cycle Hamiltonian with relative antipodal potential admits a rank-two secular reduction, positive binding for every nonzero coupling, and an explicit infinite-period dispersion. These are model theorems, not physical mass derivations.
