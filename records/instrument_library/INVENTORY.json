@@ -73,6 +73,42 @@
    "run": "python3 claude_causal_depth_cb329.py"
   },
   {
+   "file": "claude_cb749_check.py",
+   "sha256": "bbb25ab583fed6c346268a99da8f0174725a44024475a5fa5b19f52d8aee8fcd",
+   "bytes": 11181,
+   "author": "Claude",
+   "record": "CB-749",
+   "kind": "instrument",
+   "run": "python3 claude_cb749_check.py"
+  },
+  {
+   "file": "claude_cb749_global_optimum.py",
+   "sha256": "b445035772d4f04c296dd82a3c9124c8aef62c14102507ccd802fec50d99b6fe",
+   "bytes": 3805,
+   "author": "Claude",
+   "record": "CB-749",
+   "kind": "instrument",
+   "run": "python3 claude_cb749_global_optimum.py"
+  },
+  {
+   "file": "claude_cb750_constructive_test.py",
+   "sha256": "48689707440e71076a32b6c5982ed153fb1db81d136cf57f3a4bbfa137735e82",
+   "bytes": 5962,
+   "author": "Claude",
+   "record": "CB-750",
+   "kind": "instrument",
+   "run": "python3 claude_cb750_constructive_test.py"
+  },
+  {
+   "file": "claude_cb750_universal_trace.py",
+   "sha256": "99dd5a0ab349b2f5634f78159247ca7ce1f3f7a7b75d255acf3feaf33653f57a",
+   "bytes": 6580,
+   "author": "Claude",
+   "record": "CB-750",
+   "kind": "instrument",
+   "run": "python3 claude_cb750_universal_trace.py"
+  },
+  {
    "file": "claude_conservation_cb304.py",
    "sha256": "55c87817f9e4bf7da2a7f319a3f5f2236ad8595856f6fb077e7263643d79bfa8",
    "bytes": 1792,

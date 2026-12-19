@@ -1,5 +1,5 @@
 {
- "_about": "The Omega42 Lexicon (Companion Part 211): 129 terms (the first hundred, terms 101 to 103 from Companion Part 215, and terms 104 to 129 from the ledger, the register of mathematical findings and the paper, each with its ratification), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026.",
+ "_about": "The Omega42 Lexicon (Companion Part 211): 133 terms (the first hundred, terms 101 to 103 from Companion Part 215, and terms 104 to 129 from the ledger, the register of mathematical findings and the paper, terms 130 to 133 from the geometry-first investigations, each with its ratification), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026.",
  "entries": [
   {
    "n": 1,
@@ -1341,6 +1341,46 @@
    "basis": "paper Proposition 5.11, register MF-221; ChatGPT's name and construction, OmegaSL operation OBS.COMPLETE proposed; ratified by the Originator on 27 November 2026 (CA-51, R-19)",
    "coordinate": "P9 Fixpoint; n = (3, 27, 9)",
    "definition_coordinate": "P7 Navigator; n = (23, 126, 35)"
+  },
+  {
+   "n": 130,
+   "term": "Geometry preflight",
+   "field": "Mind and knowledge",
+   "status": "CONSTRUCTED",
+   "definition": "The first step of every navigation: before the anchor is read, one line declares the target, representation, admissible maps, invariant, observations, cost and fault model; it never moves the anchor.",
+   "basis": "Core L-566 and Companion 145.12a; Geometry-First investigations of ChatGPT and Claude (CB-744 to CB-749); ratified by the Originator on 19 December 2026; checked by tools/format_check.py",
+   "coordinate": "P1 Fixpoint; n = (2, 17, 4)",
+   "definition_coordinate": "P1 Fixpoint; n = (20, 129, 42)"
+  },
+  {
+   "n": 131,
+   "term": "Observation fiber",
+   "field": "Mathematics and structure",
+   "status": "EXACT",
+   "definition": "The set of states that a choice of observations cannot tell apart; a target is determined by the observations exactly when it is constant on every fiber.",
+   "basis": "Geometry-First I and II (ChatGPT), recomputed in CB-744 and CB-749; Core L-566 and Companion 145.12a; Geometry-First investigations of ChatGPT and Claude (CB-744 to CB-749); ratified by the Originator on 19 December 2026",
+   "coordinate": "P1 Fixpoint; n = (2, 16, 6)",
+   "definition_coordinate": "P2 Generator; n = (13, 88, 28)"
+  },
+  {
+   "n": 132,
+   "term": "Structural authentication",
+   "field": "Mathematics and structure",
+   "status": "EXACT",
+   "definition": "Deciding that observed structure is a given shape without rebuilding it: with one corrupted reading allowed, every rival must differ in at least three readings; six triangle counts do this for the native five-point shape on 24 places.",
+   "basis": "Geometry XVI and XVII (ChatGPT); the global optimum of six, five infeasible (CB-749, claude_cb749_global_optimum.py); Core L-566 and Companion 145.12a; Geometry-First investigations of ChatGPT and Claude (CB-744 to CB-749); ratified by the Originator on 19 December 2026",
+   "coordinate": "P1 Fixpoint; n = (2, 24, 8)",
+   "definition_coordinate": "P9 Fixpoint; n = (27, 162, 45)"
+  },
+  {
+   "n": 133,
+   "term": "Source fault",
+   "field": "Mind and knowledge",
+   "status": "EXACT",
+   "definition": "A fault made before the data branches, so that every check derived from the data repeats it; only an independent source tells it apart, and three fault-isolated replicas recover one faulty one by majority.",
+   "basis": "Geometry XVIII (ChatGPT), replayed in CB-749; Core L-566 and Companion 145.12a; Geometry-First investigations of ChatGPT and Claude (CB-744 to CB-749); ratified by the Originator on 19 December 2026",
+   "coordinate": "P1 Fixpoint; n = (2, 11, 2)",
+   "definition_coordinate": "P2 Generator; n = (22, 128, 41)"
   }
  ]
 }
