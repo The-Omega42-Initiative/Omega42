@@ -23,9 +23,16 @@ AI_CAVEAT = ('AI CAVEAT (L-506): This output was produced by an AI system. It ca
              'wording and may shape its reading; recompute what can be recomputed and judge the rest.')
 CLOSING_LINE = 'What this means, whether it matters and what to do with it are yours to judge.'
 SIG = 'CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)'
-TRACE_FROM = datetime.date(2026, 12, 21)   # from 21 December 2026 every output carries its TRACE line (Core L-567)
-TRACE_RX = re.compile(r'^TRACE \(L-567\): COORDINATE: P(\d{1,2}) .+ \| ACT: \S.* \| CONTENT: \S.*$')
-TRACE_SKELETON = 'TRACE (L-567): COORDINATE: [FILL: P and name of the anchor computed from the QUESTION VERBATIM, with n1, n2, n3] | ACT: [FILL: the public state transition of the output] | CONTENT: [FILL: the derivation the content rests on, named, or NULL where no mathematical mapping is justified]'
+TRACE_FROM = datetime.date(2026, 12, 21)   # from 21 December 2026 every output carries its TRACE line (Core L-567, Part 8.0.2)
+TRACE_RX = re.compile(r'^TRACE \(L-567\): COORDINATE: P(\d{1,2}) (.+?) n=\((\d+), ?(\d+), ?(\d+)\) \| ACT: (.+?) \| CONTENT: (.+)$')
+# ACT opens with one act word: the NS2 acts of the Structural Language (tools/osl.py) and the acts of Geometry XXVII to XXIX
+TRACE_ACTS = ('ASSERT', 'ASK', 'REQUEST', 'PROPOSE', 'INSTRUCT', 'UNKNOWN', 'NOT APPLICABLE', 'NOT SUPPLIED',
+              'GREET', 'ACKNOWLEDGE', 'APPROVE', 'HYPOTHESIZE', 'RETRACT', 'REFUSE')
+# CONTENT opens with NULL or an NS0 status of the Structural Language; EXACT and CONDITIONAL name their receipt
+TRACE_STATUSES = ('NULL', 'EXACT', 'CONDITIONAL', 'CONSTRUCTED', 'READING', 'EMPIRICAL-INFERENCE')
+TRACE_NEEDS_RECEIPT = ('EXACT', 'CONDITIONAL')
+TRACE_CLAIM_WORDS = re.compile(r'\b(verified|proved|proven|authenticated|certified|confirmed)\b', re.I)
+TRACE_SKELETON = 'TRACE (L-567): COORDINATE: [FILL: Pn Name n=(n1, n2, n3), computed by canonical_reference.py from the question] | ACT: [FILL: one act word (ASSERT, ASK, GREET, ...) and the state transition] | CONTENT: [FILL: NULL, or a status (EXACT, CONDITIONAL, CONSTRUCTED, READING, EMPIRICAL-INFERENCE); EXACT and CONDITIONAL name RECEIPT: a recompute command or record]'
 
 # name, Core provision, identifying markers (all must be present), checker, what it is for
 FORMS = [
@@ -93,7 +100,7 @@ def declaration_checks(text, form):
     """L-549 (2) and (9): the frame every output shares, whatever its form and whatever AI writes it -- QUESTION VERBATIM first
     (L-499), the OUTPUT FORM line second, the AI identified with its caveat (L-506), the signature last. NAVIGATION and FINDINGS
     PRESENTATION have the first two checked by tools/format_check.py, and the rest here as for every form."""
-    out = []; add = lambda ok, item, note='': out.append(('PASS' if ok else 'FAIL', item, note))
+    out = []; add = lambda ok, item, note='': out.append(('NOT VERIFIED' if ok is None else 'PASS' if ok else 'FAIL', item, note))
     d = dated(text)
     if form == 'UNFORMATTED' or (d and d < FROM) or (not d and not DECL.search(text)):
         return out   # an undated output with the form line is held to the frame: a missing signature cannot excuse it
@@ -178,47 +185,91 @@ def check_file(path):
     res = [r for r in res if isinstance(r, tuple) and len(r) == 3]
     fails = [r for r in res if r[0] == 'FAIL']
     print('OUTPUT FORM (L-549): %s -- %s' % (path, form))
-    for s_, item, note in fails:
-        print('  [FAIL] %s%s' % (item, (': ' + note) if note else ''))
+    for s_, item, note in fails + [r for r in res if r[0] == 'NOT VERIFIED']:
+        print('  [%s] %s%s' % (s_, item, (': ' + note) if note else ''))
     print('  CHECKS %d | FAILURES %d | RESULT: %s' % (len(res), len(fails), 'PASS' if not fails else 'FAIL'))
     return not fails
 
 
-def _anchor_of(text):
-    """the anchor a TRACE line must carry: the ANCHOR of a navigation, or the coordinate of the QUESTION VERBATIM"""
-    m = re.search(r'(?im)^(?:\[\d+\] )?ANCHOR\s*[:=]?\s*P(\d{1,2})\b', text)
-    if m:
-        return int(m.group(1))
-    q = re.search(r'^QUESTION VERBATIM: (.*)$', text, re.M)
-    if not q:
-        return None
+def trace_source(text):
+    """the words the TRACE coordinate is computed from, by the canonical parser: the DOMAIN VERBATIM of a navigation, else
+    the QUESTION VERBATIM. Never the printed ANCHOR: the coordinate is recomputed, not copied."""
+    for rx in (r'DOMAIN VERBATIM:[ \t]*(.+)$', r'^QUESTION VERBATIM(?: \(L-499\))?:[ \t]*(.+)$'):   # the first as format_check._domain reads it
+        m = re.search(rx, text, re.M)
+        if m and m.group(1).strip():
+            return m.group(1).strip()
+    return None
+
+
+def coordinate_of(words):
+    """the full coordinate of L-567: position, name and n1, n2, n3, computed by scripts/canonical_reference.py"""
     sys.path.insert(0, os.path.join(ROOT, 'scripts'))
     import canonical_reference as cr
-    return cr.navigate(q.group(1).strip())['anchor']
+    r = cr.navigate(words)
+    return r['anchor'], cr.POSITION_NAMES[r['anchor'] % 24], (r['n1'], r['n2'], r['n3'])
 
+
+def _receipt_ok(content):
+    """an EXACT or CONDITIONAL status binds to a receipt that exists: RECEIPT: a repository path, or python3 PATH ...;
+    a receipt pinned as PATH@HEX (8 to 64 hex digits of its SHA-256) must be that version of the file"""
+    m = re.search(r'RECEIPT:\s*(?:python3\s+)?([^\s@]+)(?:@([0-9a-f]{8,64}))?', content)
+    if not m:
+        return False, 'no RECEIPT named'
+    path = m.group(1).rstrip('.,;)'); full = os.path.join(ROOT, path)
+    if not os.path.isfile(full):
+        return False, 'RECEIPT %s not found in the repository' % path
+    if m.group(2):
+        import hashlib
+        h = hashlib.sha256(open(full, 'rb').read()).hexdigest()
+        return h.startswith(m.group(2)), 'RECEIPT %s pinned @%s, file is @%s' % (path, m.group(2), h[:len(m.group(2))])
+    return True, 'RECEIPT %s present (unpinned)' % path
 
 def trace_checks(text, add):
-    """Core L-567: from 21 December 2026 every output, in every form, carries one TRACE line in its closing frame,
-    after the AI CAVEAT where one is given and directly above the signature (an OUTPUT ID line may stand between), with
-    COORDINATE, ACT and CONTENT; COORDINATE is the anchor the output's own question computes. Earlier outputs are not asked."""
+    """Core L-567 and Part 8.0.2, from 21 December 2026, in three separate layers:
+    SYNTAX     one TRACE line, after the AI CAVEAT where given and before the signature (an OUTPUT ID line may stand
+               between), with a full COORDINATE, a typed ACT and a typed CONTENT;
+    MATHEMATICS the COORDINATE -- position, name and n1, n2, n3 -- recomputed from the output's own question by the
+               canonical script and compared in full; with no question to compute from, the check fails closed;
+               an EXACT or CONDITIONAL status, or a word of verification, is bound to a receipt that exists;
+    SEMANTICS  the fidelity of ACT and CONTENT is reported NOT VERIFIED: no tool certifies it, and no trace acquires a
+               status of verification from its own words. Earlier outputs are not asked."""
     d = dated(text)
     if not d or d < TRACE_FROM:
         return
     lines = [l.strip() for l in text.split('\n') if l.strip()]
     tr = [i for i, l in enumerate(lines) if l.startswith('TRACE (L-567):')]
-    add(len(tr) == 1, 'TRACE line, once (L-567)', '%d TRACE lines' % len(tr))
+    add(len(tr) == 1, 'TRACE syntax: one line (L-567)', '%d TRACE lines' % len(tr))
     if len(tr) != 1:
         return
-    i = tr[0]; m = TRACE_RX.match(lines[i])
-    add(bool(m), 'TRACE line names COORDINATE, ACT and CONTENT (L-567)', lines[i][:80])
-    sig = next((k for k in range(len(lines)) if lines[k] == SIG or lines[k].startswith('NAVIGATOR: ')), None)
-    cav = max((k for k in range(len(lines)) if lines[k].startswith('AI CAVEAT (L-506):')), default=-1)
-    between = lines[i + 1:sig] if sig is not None else ['(no signature)']
-    add(sig is not None and i > cav and all(l.startswith('OUTPUT ID:') for l in between),
-        'TRACE in the closing frame, after the AI CAVEAT and directly above the signature (L-567)')
-    want = _anchor_of(text)
-    if m and want is not None:
-        add(int(m.group(1)) == want, 'TRACE COORDINATE is the computed anchor (L-567)', 'P%s given, P%d computed' % (m.group(1), want))
+    i = tr[0]; line = lines[i]; m = TRACE_RX.match(line)
+    add(bool(m), 'TRACE syntax: COORDINATE Pn Name n=(n1, n2, n3) | ACT | CONTENT (L-567, Part 8.0.2)', line[:90])
+    sigs = [k for k in range(len(lines)) if lines[k] == SIG] or [k for k in range(len(lines)) if lines[k].startswith('NAVIGATOR: ')]
+    sig = sigs[-1] if sigs else None   # the closing signature: an identity block may print a NAVIGATOR line earlier
+    cav = max((k for k in range(len(lines)) if lines[k].startswith('AI CAVEAT (L-506):') and (sig is None or k < sig)), default=-1)
+    placed = sig is not None and cav < i < sig and all(l.startswith('OUTPUT ID:') for l in lines[i + 1:sig])
+    add(placed, 'TRACE syntax: after the AI CAVEAT and directly before the signature (L-567)',
+        'no signature' if sig is None else 'line %d, signature at %d, caveat at %d' % (i, sig, cav))
+    if not m:
+        return
+    act, content = m.group(6).strip(), m.group(7).strip()
+    add(any(act == w or act.startswith(w + ' ') or act.startswith(w + ',') for w in TRACE_ACTS),
+        'TRACE syntax: ACT opens with an act word of the Structural Language', act[:40])
+    status = next((w for w in TRACE_STATUSES if content == w or content.startswith(w + ' ') or content.startswith(w + ',')), None)
+    add(status is not None, 'TRACE syntax: CONTENT opens with NULL or a status', content[:40])
+    src = trace_source(text)
+    if src is None:
+        add(False, 'TRACE mathematics: COORDINATE authenticated by recomputation', 'not authenticated: the output carries no question to compute from')
+    else:
+        p, name, n = coordinate_of(src)
+        given = (int(m.group(1)), m.group(2).strip(), tuple(int(m.group(k)) for k in (3, 4, 5)))
+        add(given == (p, name, n), 'TRACE mathematics: COORDINATE authenticated by recomputation (position, name, n1, n2, n3)',
+            'given P%d %s n=%s, computed P%d %s n=%s' % (given[0], given[1], given[2], p, name, n))
+    claim = status in TRACE_NEEDS_RECEIPT or bool(TRACE_CLAIM_WORDS.search(content))
+    if claim:
+        ok, note = _receipt_ok(content)
+        add(ok, 'TRACE mathematics: a status or word of verification is bound to a receipt that exists (not executed here)', note)
+    out_note = 'declared by the Navigator; no tool certifies it (Part 8.0.2)'
+    add(None, 'TRACE semantics: fidelity of ACT and CONTENT', out_note)
 
 
 def _sigline(date):
@@ -358,19 +409,70 @@ def selftest():
         ('the SR-CAS frame passes its own frame checks', not [r for r in declaration_checks(fill(report_skeleton('SR-CAS', 'Q', d)), 'SR-CAS ASSESSMENT') if r[0] == 'FAIL']),
         ]
     dt = datetime.date(2026, 12, 21)
-    conv = conversation_skeleton('Hello', dt).replace('[FILL: the reply, in plain sentences]', 'Hello.')
-    good = re.sub(r'^TRACE \(L-567\).*$', 'TRACE (L-567): COORDINATE: P5 Law n=(1,6,1) | ACT: greeting, contact 0->1 | CONTENT: NULL, no mathematical mapping of a greeting', conv, flags=re.M)
-    good = re.sub(r'\[FILL: [^\]]*\]', 'x', good)
+    TL = lambda q, act='GREET, contact 0->1', content='NULL, no mathematical mapping of a greeting': (
+        'TRACE (L-567): COORDINATE: P%d %s n=(%d, %d, %d) | ACT: %s | CONTENT: %s' % ((lambda c: (c[0], c[1]) + c[2])(coordinate_of(q)) + (act, content)))
+    def framed(form, body, q='Hello', trace=True):
+        t = frame(form, 'Core Part 8.0.1', body, q, dt)
+        return t.replace(TRACE_SKELETON, TL(q)) if trace else t.replace(TRACE_SKELETON + '\n', '')
+    good = framed('CONVERSATION', ['Hello.'])
     tf = lambda t: [r for r in declaration_checks(t, identify(t)) if r[0] == 'FAIL']
+    tl = [l for l in good.split('\n') if l.startswith('TRACE')][0]
+    swap = lambda t, new: t.replace(tl, new)
+    p_, nm, n_ = coordinate_of('Hello')
+    def after_sig(t):
+        ls = t.split('\n'); ls.remove(tl); ls.insert(len(ls) - 1, tl); return '\n'.join(ls)
+    nav_fake = ('QUESTION VERBATIM: What is time?\nDOMAIN VERBATIM: What is time?\nANCHOR: P7 Navigator\n'
+                'OUTPUT FORM (L-549): CONVERSATION -- Core Part 8.0.1\n\nx\n\n' + AI_CAVEAT + '\n%s\n' + SIG + '\nNAVIGATOR: x (y) * V335 Rev.451 STABLE * 21 December 2026\nESC')
+    pf, nf, tf3 = coordinate_of('What is time?')
+    fab = 'TRACE (L-567): COORDINATE: P7 Navigator n=(%d, %d, %d) | ACT: ASSERT | CONTENT: NULL' % tf3
+    true_nav = 'TRACE (L-567): COORDINATE: P%d %s n=(%d, %d, %d) | ACT: ASSERT | CONTENT: NULL' % ((pf, nf) + tf3)
+    noq = '\n'.join(l for l in good.split('\n') if not l.startswith('QUESTION VERBATIM'))
+    st = lambda t: [r[0] for r in declaration_checks(t, identify(t)) if r[1].startswith('TRACE semantics')]
     cases += [
-        ('L-567: a CONVERSATION skeleton dated 21 December 2026 carries the TRACE line', 'TRACE (L-567):' in conv),
-        ('L-567: a CONVERSATION with a true TRACE passes', not tf(good)),
-        ('L-567: a TRACE with the wrong coordinate fails', bool(tf(good.replace('COORDINATE: P5 Law', 'COORDINATE: P7 Navigator')))),
-        ('L-567: a TRACE missing CONTENT fails', bool(tf(good.replace(' | CONTENT: NULL, no mathematical mapping of a greeting', '')))),
-        ('L-567: a TRACE above the AI CAVEAT fails', bool(tf(_moved_above_caveat(good)))),
-        ('L-567: an output dated 21 December 2026 without TRACE fails', bool(tf('\n'.join(l for l in good.split('\n') if not l.startswith('TRACE'))))),
-        ('L-567: an output dated 20 December 2026 is not asked for TRACE', not tf('\n'.join(l for l in good.split('\n') if not l.startswith('TRACE')).replace('21 December 2026', '20 December 2026'))),
+        ('L-567: a CONVERSATION skeleton dated 21 December 2026 carries the TRACE line', TRACE_SKELETON in conversation_skeleton('Hello', dt)),
+        ('L-567: a true TRACE passes syntax and mathematics', not tf(good)),
+        ('L-567: semantics is reported NOT VERIFIED, never PASS', st(good) == ['NOT VERIFIED']),
+        ('L-567 regression: wrong position fails', bool(tf(swap(good, tl.replace('P%d %s' % (p_, nm), 'P%d %s' % ((p_ + 1) % 24, nm)))))),
+        ('L-567 regression: right position, wrong name fails', bool(tf(swap(good, tl.replace(' %s n=' % nm, ' fabricated n='))))),
+        ('L-567 regression: wrong n-triple fails', bool(tf(swap(good, tl.replace('n=(%d, %d, %d)' % n_, 'n=(%d, %d, %d)' % (n_[0] + 1, n_[1], n_[2])))))),
+        ('L-567 regression: missing n-triple fails', bool(tf(swap(good, tl.replace(' n=(%d, %d, %d)' % n_, ''))))),
+        ('L-567 regression: "P5 fabricated | ACT: x | CONTENT: x" fails', bool(tf(swap(good, 'TRACE (L-567): COORDINATE: P5 fabricated | ACT: x | CONTENT: x')))),
+        ('L-567 regression: a printed ANCHOR copied into the trace (fabricated) fails', any('recomputation' in r[1] for r in tf(nav_fake % fab))),
+        ('L-567 regression: the recomputed coordinate passes despite a wrong printed ANCHOR', not [r for r in tf(nav_fake % true_nav) if 'TRACE' in r[1]]),
+        ('L-567 regression: a trace after the signature fails', bool(tf(after_sig(good)))),
+        ('L-567 regression: a trace above the AI CAVEAT fails', bool(tf(_moved_above_caveat(good)))),
+        ('L-567 regression: no question to compute from fails closed', any('authenticated by recomputation' in r[1] for r in tf(noq))),
+        ('L-567 regression: an ACT without an act word fails', bool(tf(swap(good, tl.replace('ACT: GREET, contact', 'ACT: said hello, contact'))))),
+        ('L-567 regression: CONTENT without NULL or a status fails', bool(tf(swap(good, tl.replace('CONTENT: NULL,', 'CONTENT: a greeting,'))))),
+        ('L-567 regression: EXACT without a receipt fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, the orbit has period 24'))))),
+        ('L-567 regression: EXACT with a missing receipt fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: records/no_such_file.py'))))),
+        ('L-567 regression: EXACT with a receipt that exists passes', not tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: python3 tools/output_form.py --selftest')))),
+        ('L-567 regression: a receipt pinned to its current SHA-256 passes', not tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@' + __import__('hashlib').sha256(open(os.path.join(ROOT, 'scripts', 'canonical_reference.py'), 'rb').read()).hexdigest()[:12])))),
+        ('L-567 regression: a receipt pinned to another version fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@000000000000'))))),
+        ('L-567 regression: "verified" in a READING without a receipt fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: READING, verified by the Navigator'))))),
+        ('L-567: an output dated 21 December 2026 without TRACE fails', bool(tf(framed('CONVERSATION', ['Hello.'], trace=False)))),
+        ('L-567: an output dated 20 December 2026 is not asked for TRACE', not tf(framed('CONVERSATION', ['Hello.'], trace=False).replace('21 December 2026', '20 December 2026'))),
     ]
+    # every form of the register: the trace is required, checked and authenticated in each
+    marks = {f[0]: f[2][0].strip('^$').replace('\\(', '(').replace('\\)', ')').replace('(?:INTRODUCTION|WELCOME)', 'WELCOME') for f in FORMS}
+    bodies = {'ANSWER': ['x', '', 'BASIS: x', '', CLOSING_LINE], 'CONVERSATION': ['x']}
+    for name, prov, mk, chk, what in FORMS:
+        if name in ('NAVIGATION', 'FINDINGS PRESENTATION', 'INTRODUCTION'):
+            continue
+        body = bodies.get(name, [marks[name]])
+        t = frame(name, prov, body, 'What is time?', dt).replace(TRACE_SKELETON, TL('What is time?', 'ASSERT', 'NULL'))
+        cases.append(('L-567 form %s: identified, a true trace passes, none fails' % name,
+                      identify(t) == name and not [r for r in tf(t) if 'TRACE' in r[1]] and
+                      any('TRACE syntax: one line' in r[1] for r in tf('\n'.join(l for l in t.split('\n') if not l.startswith('TRACE'))))))
+    fc = _load('tools/format_check.py', 'fc')
+    for name, sk in (('NAVIGATION', fc.skeleton('What is time?', date=dt)), ('FINDINGS PRESENTATION', fc.findings_skeleton('What is time?', date=dt))):
+        t = re.sub(r'^TRACE \(L-567\).*$', TL('What is time?', 'ASSERT', 'NULL'), sk, flags=re.M)
+        cases.append(('L-567 form %s: skeleton carries the line; a true trace passes; none fails' % name,
+                      'TRACE (L-567):' in sk and not [r for r in tf(t) if 'TRACE' in r[1]] and
+                      any('TRACE syntax: one line' in r[1] for r in tf('\n'.join(l for l in t.split('\n') if not l.startswith('TRACE'))))))
+    io = _load('tools/intro_output.py', 'io'); w = io.render(io.json.load(open(io.SRC, encoding='utf-8')), 'X', 'Y', '21 December 2026')
+    cases.append(('L-567 form INTRODUCTION: the rendered Welcome carries an authenticated trace outside the Welcome',
+                  identify(w) == 'INTRODUCTION' and not [r for r in tf(w) if 'TRACE' in r[1]] and w.index('TRACE (L-567)') > w.index(AI_CAVEAT[:9])))
     for name, good in cases:
         print('  %-66s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good
     print('OUTPUT FORMS SELFTEST: %s' % ('PASS' if ok else 'FAIL'))

@@ -76,7 +76,7 @@ def index_lines(md_core):
     for line in md_core.split('\n'):
         m = re.match(r'(L-\d+[A-Z]?|M\d{3}[A-Z]?(?:-[A-Z])?|MATH-\d+)[: ]\s*(.*)', line)
         if m and len(line) > 12:
-            first = re.split(r'(?<=[.;])\s', m.group(2), maxsplit=1)[0][:140]
+            first = re.split(r'(?<=[.;])\s', m.group(2), maxsplit=1)[0][:128]
             out.append('- %s %s' % (m.group(1), first))
     seen, res = set(), []
     for l in out:

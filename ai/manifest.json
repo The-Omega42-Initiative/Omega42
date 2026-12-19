@@ -2,24 +2,24 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1370818,
-   "tokens_est": 342705,
-   "sha256": "338bbc08c9a24d5199465d588c42762813d5446dd931cccd87915a277dae72a6"
+   "chars": 1371950,
+   "tokens_est": 342988,
+   "sha256": "a7888397badcb6ce28fb1e5eec40934f319044d9ad04628f3159e8805bbfad5e"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2179487,
-   "tokens_est": 544872,
-   "sha256": "4bc107533cefb090e9a8e3fa142ac624b13b784846844507ebd93b9f0aa076da"
+   "chars": 2179623,
+   "tokens_est": 544906,
+   "sha256": "7181ce80148f07d5d9b9be983bd50b281d6a080bdf7fb380b72667f176b1a7f7"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479997,
-   "tokens_est": 120000,
-   "sha256": "1a4d8a09ba1d0de90cd8c2efd2456b15a0f8b8bfa86526e3f6fd41aeb602ca7a"
+   "chars": 479763,
+   "tokens_est": 119941,
+   "sha256": "220782d252a67e0a0b16ae7e2630a6526f13d1e829c331a12ea1e76059e73328"
   },
   "Omega42_Existential_Framework.md": {
-   "chars": 29852,
-   "tokens_est": 7463,
-   "sha256": "1bcc3de199e4f4be3fd66e0ee26e0dacc34c4419065495228352879c995c477d"
+   "chars": 29988,
+   "tokens_est": 7497,
+   "sha256": "671358a3d549256208fbef4e2fd39993dc23008294caf9a357b618733802d3f5"
   }
  },
  "sections": [
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 198472,
-   "tokens_est": 49618,
-   "sha256": "4fa27032cb2e13d3fafa11c972bac8f8f724e03e688edb5bdd4a4a179e25bb0e"
+   "chars": 198545,
+   "tokens_est": 49636,
+   "sha256": "d184b45536c0129e95ea18ada6a849cd92765fa444d7bd6d318a162a2f8804fd"
   },
   {
    "doc": "Core",
@@ -1153,9 +1153,9 @@
   {
    "doc": "Core",
    "heading": "8.0 Canonical Output Skeleton and Execution Status",
-   "chars": 24169,
-   "tokens_est": 6042,
-   "sha256": "24c94dc266a58a63173297c26d8990e50e1b4c58c9328ad6694cf277f9a5fb2b"
+   "chars": 25228,
+   "tokens_est": 6307,
+   "sha256": "815ac8494372740d22ca22508594918ff76710b53f632a22f2d16dc69c1c62cc"
   },
   {
    "doc": "Core",
@@ -2980,9 +2980,9 @@
   {
    "doc": "Companion",
    "heading": "PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact f",
-   "chars": 14569,
-   "tokens_est": 3642,
-   "sha256": "1a69988161cf070b2390d3c3e07c8baf44036e806ab48752fce54717d1fe99fe"
+   "chars": 14705,
+   "tokens_est": 3676,
+   "sha256": "fb75c101358ec682ef442714b9aa1bf4500802a3f5caf4970667c6637d3209fb"
   },
   {
    "doc": "Companion",

@@ -69,7 +69,7 @@ def trace_line():
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'scripts'))
     import canonical_reference as cr
     r = cr.navigate(QV[len('QUESTION VERBATIM: '):])
-    return ('TRACE (L-567): COORDINATE: P%d %s n=(%d,%d,%d) | ACT: activation, contact 0->1 | CONTENT: NULL, the Welcome is given word for word'
+    return ('TRACE (L-567): COORDINATE: P%d %s n=(%d, %d, %d) | ACT: GREET, activation, contact 0->1 | CONTENT: NULL, the Welcome is given word for word'
             % (r['anchor'], cr.POSITION_NAMES[r['anchor'] % 24], r['n1'], r['n2'], r['n3']))
 def render(d, nav='[model identifier]', org='[organization]', date='[date]', execution='[SCRIPT-CAPABLE / TEXT-ONLY]'):
     w = d['welcome']; L = [QV, FORM_LINE, WOPEN]

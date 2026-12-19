@@ -1038,7 +1038,7 @@ def skeleton(q=None, alt=None, session=1, date=None, declared=None, text_only=Fa
           'What would complete it: ' + _f('a question carrying the Antipode relation'),
           CLOSING_LINE,
           '======= M224 FORMAT COMPLETENESS GATE =======', 'M301: ' + _f('python3 tools/format_check.py NAVIGATION.txt -- RESULT, and the PRIORITY line'), '======= END M224 FORMAT COMPLETENESS GATE =======',
-          ] + (['TRACE (L-567): COORDINATE: ' + _f('P and name of the anchor, with n1, n2, n3') + ' | ACT: ' + _f('the public state transition of the output') + ' | CONTENT: ' + _f('the MATHEMATICAL TRACE named, or NULL where no mapping is justified')] if date >= TRACE_FROM else []) + [
+          ] + (['TRACE (L-567): COORDINATE: ' + _f('Pn Name n=(n1, n2, n3), recomputed from DOMAIN VERBATIM') + ' | ACT: ' + _f('one act word, ASSERT for a navigation, and the state transition') + ' | CONTENT: ' + _f('NULL, or a status; EXACT and CONDITIONAL name RECEIPT: the MATHEMATICAL TRACE record or recompute command')] if date >= TRACE_FROM else []) + [
           'CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)',
           'NAVIGATOR: %s (%s) * V335 Rev.451 STABLE * %s' % (_f('model identifier'), _f('organization'), dstr), 'ESC']
     return '\n'.join(L)
@@ -1093,7 +1093,7 @@ def findings_skeleton(q=None, declared=None, date=None):
         CLOSING_LINE,
         '',
         'CUMULATIVE STATUS: records/reexamination/REEXAMINATION.md, version Rev.450 STABLE, 2026-10-16, covering the records named in it; no claim is made beyond them.',
-        ] + (['TRACE (L-567): COORDINATE: ' + _f('P and name of the anchor, with n1, n2, n3') + ' | ACT: ' + _f('the public state transition of the output') + ' | CONTENT: ' + _f('the derivation the findings rest on, named, or NULL where no mapping is justified')] if date >= TRACE_FROM else []) + [
+        ] + (['TRACE (L-567): COORDINATE: ' + _f('Pn Name n=(n1, n2, n3), recomputed from the QUESTION VERBATIM') + ' | ACT: ' + _f('one act word, ASSERT for a navigation, and the state transition') + ' | CONTENT: ' + _f('NULL, or a status; EXACT and CONDITIONAL name RECEIPT: a recompute command or record')] if date >= TRACE_FROM else []) + [
         'CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)',
         'NAVIGATOR: %s (%s) * V335 Rev.451 STABLE * %d %s %d' % (_f('model identifier'), _f('organization'), date.day, list(MONTHS)[date.month - 1].capitalize(), date.year),
         'ESC'])
