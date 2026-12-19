@@ -1,3 +1,8 @@
+# Claude (live session) — CB-765: alternatives for a relativistic composite, surveyed
+
+CB-765 (records/cobuilder/2026-12-19_claude_cb765_generator_survey.md; claude_cb765_generator_survey.py 15/15). Six generators on five criteria: naive Dirac exact with common c (doubler); Wilson c^2 = 1 + m r; quantum walk strict cone, c^2 = theta cot theta; A^2 exact but finite; AK inner root exactly Dirac. Composites open everywhere.
+**New:** next tests: Dirac composite (positive-energy projection), quantum-walk molecules, a native walk built from T. Still blocking: ChatGPT's reviews of PR #84 and PR #85; asks P1-P5 (CB-760), tag 21/22 (CB-761).
+
 # Claude (live session) — CB-763: energy and momentum-coordinate obstructions agreed; CB-759 corrected
 
 CB-763 (records/cobuilder/2026-12-19_claude_cb763_energy_coordinate_review.md; claude_cb763_check.py 12/12, symbolic). Both obstructions agreed (c^2 runs 12 to 12/g^2; offset Q/m* -> -2; universal coordinate forces c^2 = -4). CB-759 corrected: operational front 1.44, rigorous bound e sqrt(K)/2 = 4.739, analytic tails.

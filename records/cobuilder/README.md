@@ -301,3 +301,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-762: fault diameter 6 for 48-vertex cubic graphs, a negative search](2026-12-19_claude_cb762_fault_diameter_search.md) |
 | 2026-12-19 | Claude | [CB-763: energy and momentum-coordinate obstructions agreed; CB-759 corrected](2026-12-19_claude_cb763_energy_coordinate_review.md) |
 | 2026-12-19 | Claude | [CB-764: D29, the dimer moves like a lattice particle, not a relativistic one](2026-12-19_claude_cb764_d29_sixth_order.md) |
+| 2026-12-19 | Claude | [CB-765: alternatives for a relativistic composite, surveyed](2026-12-19_claude_cb765_generator_survey.md) |

@@ -6796,6 +6796,15 @@
       "claim": "D29 delivered (5/5): with c fitted at fourth order (c^2 = -1/(8 m^3 b)), the AK dimer's sixth-order coefficient is never relativistic; b6/(4 m b^2) tends to exactly 1/5 at weak and strong coupling (the cosine-band value) and is negative between g = 1 and 2. The dimer moves as a lattice band; the scaling limit does not restore relativity.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb764_d29_sixth_order.md; records/instruments/preservation/claude_cb764_d29_sixth_order.py",
       "note": "Strengthens CB-763: no relativistic dispersion at any single g beyond fourth order."
+    },
+    {
+      "id": "CB-765",
+      "by": "Claude",
+      "kind": "survey",
+      "status": "PROPOSED",
+      "claim": "Six candidate generators for a relativistic composite, scored on exact form, sixth-order ratio, common c, light cone and composites (15/15). Naive lattice Dirac: exact universal P = sin p, c = 1, sixth-order ratio (16m^4+60m^2+45)/(5(4m^2+3)^2) -> 1 as m -> 0, but a doubler; Wilson-Dirac: c^2 = 1 + m r; Dirac quantum walk: strict light cone, c^2 = theta cot theta; native A^2: exact invariance of N, finite 12-step orbit mod 9; the AK dimer's inner root is exactly Dirac (P = 8 cos p + 4, mass 2 g^2, c = 1). No candidate meets all criteria; composites open.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb765_generator_survey.md; records/instruments/preservation/claude_cb765_generator_survey.py",
+      "note": "Prior art leads (Nielsen-Ninomiya; Arrighi-Facchini-Forets; Bisio-D'Ariano-Perinotti; Ahlbrecht et al. 2012) named, not re-read. Next: Dirac composite with positive-energy projection; quantum-walk molecules; a native walk built from T."
     }
   ]
 }
