@@ -1,0 +1,2 @@
+function run(){const L=24,m=x=>(x%L+L)%L,d=x=>m(x)===0?1:m(x)===12?-1:0;let checks=0,nonzero=0;for(let x=0;x<L;x++)for(let r=0;r<L;r++){let v=d(x-r);if(v!==d(x+1-r-1)||d(x+12-r)!==-v||d(x-r-12)!==-v)throw Error("symmetry");checks++;if(v)nonzero++}return {checks,nonzero,dimension:L*L,darkOddDimension:L*(L/2-1)}}
+console.log(run());
