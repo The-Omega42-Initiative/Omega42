@@ -83,3 +83,9 @@ records/instruments/preservation/fibonacci_arithmetic_bridge.js
 records/instruments/preservation/fibonacci_norm_shells.js
 records/instruments/preservation/fibonacci_norm_identity.js
 records/instruments/preservation/fibonacci_multiprime_identity.js
+
+
+## Version 1.2 supplement — complete nonunit norm fibres
+
+# Complete modular norm fibres — EXTEND CB-767
+Opening handover, protocol and targeted ledger read (CB-386, CB-488, CB-286 antecedents identified; not full replay). Let k>=1, B=A². For x=3^s u primitive, s<k, orbit length 4*3^(k-s-1), via B order on units at depth k-s. N(x)=3^(2s)N(u). For nonzero residue q with valuation 2s<k, primitive u modulo 3^(k-s) has norm q/3^(2s) modulo 3^(k-2s). Unit fibre size 4*3^(k-2s-1) times 9^s lifts =4*3^(k-1). Divide by orbit length: 3^s distinct B orbits. Odd valuation fibres empty. Zero fibre iff s>=ceil(k/2), size 9^floor(k/2); its orbits count 1+sum_{d=1..floor(k/2)}2*3^(d-1)=3^floor(k/2). Total B orbits 1+sum_{d=1..k}2*3^(d-1)=3^k. Full orbit invariant: s and reduced norm N(u) mod3^(k-s), not merely N(x) mod3^k. For fixed global q=3^(2s)q0, all global families still merge into one orbit at each depth k>s (divide by 3^s and use unit theorem); k<=s all reduce to zero. First nonzero at k=s+1; zero norm persists until k=2s+1. Distinguish exact global zero from finite zero. Census all states depths1..6, all norm residues, all B orbit lengths and counts passed; code records/instruments/preservation/fibonacci_nonunit_fibres.js. Reuses depth tower, extends fibre classification. Proposed Observer diagnostic: distinguish state visibility from invariant visibility, divide common valuation before classifying. No physical inference. Historical archives not consulted; independent Claude review invited; canonical integration pending.
