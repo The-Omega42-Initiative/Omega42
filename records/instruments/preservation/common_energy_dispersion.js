@@ -1,0 +1,2 @@
+function run(){return [.25,1,2,4,8,16,32].map(g=>{let s=Math.sqrt(144+4*g**4),x=Math.sqrt((20+s)/2),u=1+12/s,m=x/(2*u),e4=-u/(12*x)-8*g**4/(x*s**3)+u*u/(2*x**3),E=p=>{let a=16*Math.cos(p/2)**2;return 4-Math.sqrt((a+4+Math.sqrt((a-4)**2+4*g**4))/2)},h=.02,fd=(E(2*h)-4*E(h)+6*E(0)-4*E(-h)+E(-2*h))/(24*h**4);if(Math.abs(fd-e4)>1e-4)throw Error("quartic");return {g,m,e4,fd,c2:-1/(8*m**3*e4),requiredOffsetAtC1:m+x-4}})} 
+console.log(JSON.stringify(run(),null,2));
