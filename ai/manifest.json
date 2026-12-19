@@ -2,9 +2,9 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1366820,
-   "tokens_est": 341705,
-   "sha256": "13fd7edb36ea86301f910548456eb62ee6436ff6718158a50df869bef4e88764"
+   "chars": 1368078,
+   "tokens_est": 342020,
+   "sha256": "3a3fa7024e58b909a58f7cd587d4cd14191e07884169d5762226aee502566304"
   },
   "Omega42_Companion_V335_Rev451.md": {
    "chars": 2176747,
@@ -12,9 +12,9 @@
    "sha256": "61d663def28847044a685c13811c6efd0e2003c0129833e7954660f981d1ad7a"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479999,
-   "tokens_est": 120000,
-   "sha256": "0f29013b742bd743c9ee265372168ea24ac36a87705ba1cf71811cce7dd0fa9a"
+   "chars": 479989,
+   "tokens_est": 119998,
+   "sha256": "19deeb4e27542294b77a00c76a85b9d330c1ade29f3d7604e0754e9a9dafb84a"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -1076,9 +1076,9 @@
   {
    "doc": "Core",
    "heading": "3.91 Pre-navigation Framings — M384",
-   "chars": 704,
-   "tokens_est": 176,
-   "sha256": "7e4d00ff383b397a6046b4e3d134417dd67f15271fefc3853c81f982e43185d4"
+   "chars": 1863,
+   "tokens_est": 466,
+   "sha256": "5b3fa7a9d2242617e3ba03a4767d2da705af01913a77dfc58ed72999c42a0403"
   },
   {
    "doc": "Core",
@@ -1321,9 +1321,9 @@
   {
    "doc": "Core",
    "heading": "APPENDIX R: REFERENCE TOOLS, DATA AND REGISTERS [REFERENCE — L-493]",
-   "chars": 35213,
-   "tokens_est": 8803,
-   "sha256": "eff7c8fc52fdfce77944d4d486b6046ce5eb5f8461a8565d95ce8b8d3ff4c7d2"
+   "chars": 35312,
+   "tokens_est": 8828,
+   "sha256": "47eafe0de966ffff85d75ba948df481d8a7c9e607669af5f612f8d160ab0d699"
   },
   {
    "doc": "Companion",

@@ -61,6 +61,8 @@ jobs:
           python3 tools/aperture_audit.py examples/worked_navigation.txt | grep "VERDICT CLEAR"
       - name: Scaffold view, minimized-substrate configuration (Core Parts 0.6.10, 8.0)
         run: python3 tools/scaffold.py --selftest
+      - name: M385 geometric orientation, every value for all 24 anchors (Core M385)
+        run: python3 tools/geometric_orientation.py --selftest
       - name: Comparative annex (optional, L-491) -- Evidence run 01 reproduces its computations and freeze (L-464, Core Part 3.27)
         run: |
           pip install numpy
