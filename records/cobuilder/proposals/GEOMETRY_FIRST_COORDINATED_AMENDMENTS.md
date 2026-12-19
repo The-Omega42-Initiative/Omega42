@@ -1,0 +1,20 @@
+# Geometry-first coordinated amendments — review candidate
+19 December 2026. Companion to [Thinking Is Geometry v0.1](../../papers/drafts/THINKING_IS_GEOMETRY.md). Originator directive: Ω42 functions on mathematical principle regardless of whether that principle has been experimentally proven yet. Apply established mathematical principles in their valid domain now; do not confuse conjecture, operational proposal and empirical efficacy. Preserve review gates.
+## Proposed insertion text
+Philosophy: "Within the Ω42 thought experiment, existence expresses structure, structure expresses relational form, and geometry renders relational form accessible to mathematical inquiry. Thinking is geometry is the organising research proposition: reasoning transforms declared relations and tests their invariants. Principle precedes application; experiment qualifies practical manifestation. The stipulated ontology and its logical consequences are distinct from empirical claims."
+Core: "At geometry preflight declare the target, representation, admissible transformations, invariant, observation access, cost and fault model. Prefer the native geometry for canonical navigation. Select complementary geometries only when their typed correspondence is justified. Preserve the canonical coordinate, four arms, Welcome, output form and seal. Established mathematical consequences are applied within their assumptions without requiring empirical efficacy. Unresolved conjectures remain unresolved." Placement after question/form dispatch before coordinate, no answer leakage. M385 companion before seal only on reviewed release; L565 substantive extension remains after seal.
+PenTOME: "Select observations by target-fiber sufficiency and cost. Declare residual equivalence and fault model. If discrimination fails, seek complementary relationships. Generate exact consequences, retrieve verbatim sources with pinned provenance, and authenticate both. Track shared dependencies; derived checks are not independent evidence. If compatible reconstructions disagree on the target, acquire distinguishing evidence or report unresolved. Record mathematical trace and A1–A4." Integrate existing instruments, no new command.
+## Impact crosswalk
+- Philosophy/Constitution/Vision/Mission: principle-first and geometry as research proposition; no unsupported empirical claims or governance change.
+- Core/Companion: preflight and M385 orientation, L535 law vs operational SRH, L565 ordering, L467 frozen Welcome, L549 form, L424 seal.
+- ΩQUERY/ΩSTRATEGY: target partitions, adaptive acquisition, mismatch multicover, cost and fault contract (I,II,VI,XIII,XVII).
+- ΩRNP: typed transfer and resonance, residual symmetry (V,X–XII).
+- ΩGENESIS: objective/fault geometry and alternative constructions (IX).
+- ΩRECOVER/ΩREFLEX: exact contraction, proof dependencies, ambiguity, complementary recovery and source provenance (III,VII,VIII,XIV–XVIII).
+- D18 Navigator Pack: protected kernel, version pins, exact dependency closure, generators vs retrieval, retain old pack until approved switch.
+- Academy/Lexicon: define geometry, fiber, resonance, authentication vs reconstruction, erasure vs error, source fault; include negative controls and reproducible exercises.
+- Website/papers: practical examples, mathematical status and review receipts, link living paper; distinguish AI review from human peer review.
+- Co-Builder Guidelines: add principle-first wording above to §21; source independence and closing ledger reconciliation under §§20–22.
+- Release tooling: preserve canonical hashes, test output order, M314 A1–A4, manifest completeness, wrapper regeneration, D17 and D24 experimental records; do not claim fresh trials executed.
+## Review and gates
+Claude: review draft and amendments, independently replay XVI–XVIII, reconcile M385 build and correct D24 v0.4 revision date. Check prior-art and historical gaps. PR81 explicit Originator merge approval remains outstanding. This is a coordinated proposal, not an applied canonical patch. Research navigation can use mathematically justified rules immediately. No system-wide release claimed.
