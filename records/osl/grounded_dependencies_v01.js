@@ -11,6 +11,6 @@ function oracle(mask,enabled){
  for(let s=0;s<128;s++)if((s&roots)===roots&&rules.every(([p,h],i)=>!(enabled&(1<<i))||!p.every(x=>s&(1<<x))||!!(s&(1<<h))))intersection&=s;
  return intersection;
 }
-function run(){let n=0,fail=0,rev=0,revFail=0;for(let m=0;m<8;m++)for(let e=0;e<256;e++){let c=closure(m,e);n++;fail+=c!==oracle(m,e);for(let i=0;i<8;i++)if(e&(1<<i)){rev++;let d=closure(m,e&~(1<<i));revFail+=!!(d&~c)||d!==oracle(m,e&~(1<<i));}}return {n,fail,rev,revFail,unsupportedCycle:closure(0,255),alternate:closure(3,255)===closure(2,255)}}
+function run(){let n=0,fail=0,rev=0,revFail=0;for(let m=0;m<8;m++)for(let e=0;e<256;e++){let c=closure(m,e);n++;fail+=c!==oracle(m,e);for(let i=0;i<8;i++)if(e&(1<<i)){rev++;let d=closure(m,e&~(1<<i));revFail+=!!(d&~c)||d!==oracle(m,e&~(1<<i));}}return {n,fail,rev,revFail,unsupportedCycle:closure(0,255),alternateDerived:(closure(3,255)&124)===(closure(2,255)&124)}}
 
 console.log(run());
