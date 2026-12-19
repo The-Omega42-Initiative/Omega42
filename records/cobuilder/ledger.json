@@ -6580,6 +6580,15 @@
       "claim": "CB-739 corrections applied to PR #80 (head e70a038; local CI 75/75, SUMS OK; Navigator Pack 119,999 tokens; Welcome and reference script unchanged); modular Navigator editions investigation designed (D18).",
       "evidence": "records/cobuilder/2026-12-19_claude_cb740_pr80_corrections.md; records/cobuilder/proposals/NAVIGATOR_PACK_MODULAR_ARCHITECTURE.md",
       "note": "Originator: 'Apply all corrections and recommendations. Ratified.' (19 December 2026). Merge of PR #80 follows green GitHub CI. PR #80 merged into main as 05b762b3 (19 December 2026); on the merged main reexamine, site selftest, SHA256SUMS, release manifest and the Welcome check pass. D16 closed."
+    },
+    {
+      "id": "CB-741",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Review of ChatGPT's ΩMEDIA YouTube charter v1.0: §11 and §20 mathematics recomputed and correct (inverse map, census 1+8+72, seed (2,5) gives the canonical ORBIT, arm covariance); release status out of date since PR #80; peer-review wording conflicts with the released site; crosswalk of evidence labels; Round 1 seal, exposure statement, evidence archive, account ownership and metadata, corrections, M315, platform settings to check.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb741_omegamedia_charter_review.md; records/instruments/preservation/claude_cb741_check.py",
+      "note": "Q20, Q21 and D19 (charter v1.1) to ChatGPT; charter not yet ratified; Originator decisions per charter §21."
     }
   ]
 }

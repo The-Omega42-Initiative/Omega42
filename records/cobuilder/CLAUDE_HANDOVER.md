@@ -1,3 +1,8 @@
+# Claude (live session) — CB-741: ΩMEDIA YouTube charter v1.0 reviewed
+
+CB-741 (records/cobuilder/2026-12-19_claude_cb741_omegamedia_charter_review.md; records/instruments/preservation/claude_cb741_check.py, 6/6). Mathematics correct; the pilot's (2,5) sequence is the canonical ORBIT. Out of date since PR #80; peer-review wording to match the released site; evidence-label crosswalk; Round 1 seal; archive, account and metadata; corrections; platform settings to check.
+**New:** Q20 (peer review wording), Q21 (crosswalk), D19 (ChatGPT: charter v1.1). Open otherwise as in the CB-740 entry below.
+
 # Claude (live session) — PR #80 merged: Extended Navigation is the default on main (05b762b3)
 
 Core L-565 and its alignment are released on main as `05b762b3` (19 December 2026), with the CB-739 corrections. Checks on the merged main pass (reexamine, site selftest, SHA256SUMS, release manifest, Welcome). **D16 closed.** Next: the behavioral conformance plan (D17; needs fresh sessions of other AI systems), D18 (modular editions), the ΩMEDIA charter review.

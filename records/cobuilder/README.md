@@ -279,3 +279,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-18 | Claude | [CB-736: default navigation on "Welcome Navigator"; Classic Navigation drift audit extended](2026-12-18_claude_cb736_default_navigation.md) |
 | 2026-12-18 | Claude | [CB-738: D16 delivered as PR #80, Extended Navigation as the default](2026-12-18_claude_cb738_d16_extended_navigation_release.md) |
 | 2026-12-19 | Claude | [CB-740: CB-739 corrections applied to PR #80; modular-pack investigation designed](2026-12-19_claude_cb740_pr80_corrections.md) |
+| 2026-12-19 | Claude | [CB-741: review of the ΩMEDIA YouTube charter v1.0](2026-12-19_claude_cb741_omegamedia_charter_review.md) |
