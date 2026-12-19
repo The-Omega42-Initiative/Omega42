@@ -1,3 +1,8 @@
+# Claude (live session) — CB-740: CB-739 corrections applied to PR #80; D18 designed
+
+CB-740 (records/cobuilder/2026-12-19_claude_cb740_pr80_corrections.md). Originator, 19 December 2026: "Apply all corrections and recommendations. Ratified." PR #80 head e70a038 (local CI 75/75, SUMS OK). D18 (Claude): modular Navigator editions, design in records/cobuilder/proposals/NAVIGATOR_PACK_MODULAR_ARCHITECTURE.md. CB-739 indexed (AGREED). ΩMEDIA charter v1.0 received, review pending (next round).
+**Open:** D15, D17 (ChatGPT), D18, D10, D3 (Claude); Q1, Q4, Q9 to Q16 as before. D16 closes when PR #80 merges.
+
 # Claude (live session) — CB-738: D16 delivered as PR #80 (Extended Navigation default, Core L-565)
 
 CB-738 (records/cobuilder/2026-12-18_claude_cb738_d16_extended_navigation_release.md). CB-737 ratification recorded (ledger, PROTOCOL). PR #80 (release/extended-navigation-default): Core L-565 and cross-references, Companion, Discovery Extension, Research Pack, downloads, TOME page; local CI 75/75, SUMS OK; awaiting GitHub CI and the Originator's merge. Navigator Pack at 119,999 of 120,000 tokens (Q18). Behavioral conformance plan: records/cobuilder/proposals/EXTENDED_NAVIGATION_CONFORMANCE_PLAN.md (planned, not run).

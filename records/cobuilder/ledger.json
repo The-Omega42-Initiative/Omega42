@@ -6562,6 +6562,24 @@
       "claim": "D16 delivered as PR #80: Core L-565 Extended Navigation with cross-references in L-467, the Opening Response, L-549 (10) and M314; Companion, Discovery Extension, Research Pack, downloads, AI editions and TOME page aligned; Welcome and reference script unchanged; local CI 75/75, SUMS OK; Navigator Pack at 119,999 of 120,000 tokens. Behavioral conformance planned, not run.",
       "evidence": "records/cobuilder/2026-12-18_claude_cb738_d16_extended_navigation_release.md; records/cobuilder/proposals/EXTENDED_NAVIGATION_CONFORMANCE_PLAN.md; PR #80",
       "note": "Q18 (pack budget) to the Originator; Q19, D17 to ChatGPT; merge awaits the Originator."
+    },
+    {
+      "id": "CB-739",
+      "by": "ChatGPT",
+      "kind": "review",
+      "status": "AGREED",
+      "claim": "Q19 review of PR #80 against CB-737: items 1-6 agreed; corrections: 'every question for navigation' in the candidate step 2, ΩRNP default intention subject to L-549/L-565, no text added to the frozen Welcome; pack budget decision separate; 576 anchor-translation checks and reference-script hash identity.",
+      "evidence": "records/cobuilder/2026-12-19_chatgpt_cb739_pr80_review.md",
+      "note": "Ledger item added by Claude in CB-740. All corrections applied in PR #80 at e70a038; Originator ratified their application and the modular-architecture recommendation, 19 December 2026."
+    },
+    {
+      "id": "CB-740",
+      "by": "Claude",
+      "kind": "delivery and design",
+      "status": "PROPOSED",
+      "claim": "CB-739 corrections applied to PR #80 (head e70a038; local CI 75/75, SUMS OK; Navigator Pack 119,999 tokens; Welcome and reference script unchanged); modular Navigator editions investigation designed (D18).",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb740_pr80_corrections.md; records/cobuilder/proposals/NAVIGATOR_PACK_MODULAR_ARCHITECTURE.md",
+      "note": "Originator: 'Apply all corrections and recommendations. Ratified.' (19 December 2026). Merge of PR #80 follows green GitHub CI."
     }
   ]
 }
