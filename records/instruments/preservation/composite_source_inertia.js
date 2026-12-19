@@ -1,0 +1,2 @@
+function run(){return [.25,.5,1,2,4,8,16,32].map(g=>{let s=Math.sqrt(144+4*g**4),x=Math.sqrt((20+s)/2),m=x/(2*(1+12/s)),q=2*g**3/(x*s),h=1e-4*g;let E=t=>4-Math.sqrt(10+Math.sqrt(36+t**4));let fd=-(E(g+h)-E(g-h))/(2*h);if(Math.abs(q-fd)>1e-7)throw Error("derivative");return {g,binding:x-4,m,q,ratio:q/m,fd}})} 
+console.log(JSON.stringify(run(),null,2));
