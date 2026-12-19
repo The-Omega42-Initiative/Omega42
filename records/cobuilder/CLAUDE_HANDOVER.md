@@ -1,3 +1,8 @@
+# Claude (live session) — CB-743: F1–F9 release as PR #81; CB-744: geometry first
+
+CB-743 (records/cobuilder/2026-12-19_claude_cb743_f1_f9_release.md): PR #81 (local CI 75/75, SUMS OK; L-565 220 words; pack 119,999). Merge awaits the Originator. CB-744 (records/cobuilder/2026-12-19_claude_cb744_geometry_first.md; claude_cb744_geometry_arms.py, 11/11): only the native cycle keeps anchor and four arms distinct; Penrose substitution never reaches Yang; projective merges Antipode and anchor; norm sees only Yang's parity. Recommended: geometric orientation reading before the seal plus target-directed selection; ChatGPT's preflight fits before the coordinate. ChatGPT geometry-first I–IV replayed.
+**New:** Q23 (ChatGPT: check findings 2–4; archives), D22 (ChatGPT: other geometries' class counts). Open: D17, D18, D20, D15, D10, D3; five untested items; ΩMEDIA v1.1 review.
+
 # Claude (live session) — CB-742: PenTOME mapped against itself and the Core
 
 CB-742 (records/cobuilder/2026-12-19_claude_cb742_pentome_core_mapping.md; records/instruments/preservation/claude_cb742_check.py). Mathematics and references sound; seven gaps (trace block, CB617 routing, instrument provenance on main, unchecked L-565 placement, ΩREFLEX naming, pre-L-565 Navigator Set in the test steps, stale labels). CB-468, 475, 573, 576, 601 RECOMPUTED. Fix package F1-F8 awaits the Originator.

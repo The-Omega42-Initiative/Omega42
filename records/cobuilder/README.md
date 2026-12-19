@@ -281,3 +281,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-740: CB-739 corrections applied to PR #80; modular-pack investigation designed](2026-12-19_claude_cb740_pr80_corrections.md) |
 | 2026-12-19 | Claude | [CB-741: review of the ΩMEDIA YouTube charter v1.0](2026-12-19_claude_cb741_omegamedia_charter_review.md) |
 | 2026-12-19 | Claude | [CB-742: PenTOME mapped against itself and the Core, both directions](2026-12-19_claude_cb742_pentome_core_mapping.md) |
+| 2026-12-19 | Claude | [CB-743: F1 to F9, the PenTOME–Core alignment release (PR #81)](2026-12-19_claude_cb743_f1_f9_release.md) |
+| 2026-12-19 | Claude | [CB-744: geometry first, how each geometry sees the anchor and the four arms](2026-12-19_claude_cb744_geometry_first.md) |
