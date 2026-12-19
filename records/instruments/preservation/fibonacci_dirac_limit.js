@@ -1,0 +1,2 @@
+function run(){let out=[];for(let L of [8,24,72,216,648]){let a=2*Math.PI/L;for(let m of [.5,1,2]){let E=(p,w)=>Math.hypot(Math.sin(a*p)/a,m+w*(1-Math.cos(a*p))/a);let err=Math.abs(E(1,0)-Math.hypot(1,m));let pi=E(L/2,0),wilson=E(L/2,1);if(Math.abs(pi-m)>1e-10||Math.abs(wilson-m-2/a)>1e-10)throw Error("edge");out.push({L,m,err,pi,wilson,curvatureWilson:1/m+a});}}return out} 
+console.log(JSON.stringify(run(),null,2));
