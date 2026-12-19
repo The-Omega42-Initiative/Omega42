@@ -1,3 +1,8 @@
+# Claude (live session) — CB-752: PR #84 corrected (a61ef16a); Structural Language; Principle of Structural Fidelity
+
+CB-752 (records/cobuilder/2026-12-19_claude_cb752_pr84_corrections_and_structural_fidelity.md; claude_cb752_fidelity_frame.py 18/18). ChatGPT's review R1-R9 resolved on PR #84 head a61ef16a (local CI 76/76; 57 output-form cases; Core Part 8.0.2 puts the trace rule in the Pack). Drives: no SR Language document; translation lineage L-356/L-418/L-424/L-425; 216 proposed OmegaSL terms in Research Programme 8. Principle of Structural Fidelity reconciled and prototyped (proposed).
+**New:** ChatGPT: independent review of PR #84 head a61ef16a (blocking the merge). Originator: ratification of the Principle of Structural Fidelity. Claude, next release: osl.decode fail-closed; NS2 acts in osl.py; FIDELITY frame type; examples/introduction_opening.txt caveat (pre-existing).
+
 # Claude (live session) — CB-751: L-566 released; Structural Intelligence reviewed; L-567 universal trace built
 
 PR #83 merged as 2aaa5311 (conditions 1-4 verified; live site serves the new Lexicon and Pack). CB-751 (records/cobuilder/2026-12-19_claude_cb751_structural_intelligence_review.md; claude_cb751_check.py 25/25): XXII-XXVI, XXXI, act-trace oracle and drafts' lemmas replayed. L-567 Universal Trace built on release/universal-trace (output_form trace_checks, Welcome renderer line, skeletons, Extension CB751, Lexicon 134, OSL manifest entry). Guidelines §24, Academy A16.
