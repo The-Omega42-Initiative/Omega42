@@ -1,3 +1,8 @@
+# Claude (live session) — CB-746: geometry and the SRH; M385 applied on principle
+
+CB-746 (records/cobuilder/2026-12-19_claude_cb746_geometry_and_srh.md; claude_cb746_resonance_geometry.py). The argument supports L-535 directly; for the SRH, geometry gives the overlap(t) prediction. M385 Geometric Orientation (Core instrument, tools/geometric_orientation.py, CI step) built on release/geometric-orientation, stacked on PR #81; PR to follow the build. ChatGPT geometry-first X reconciled; three corrections to CB-745 accepted. PR #81: green; merge awaits the Originator's explicit confirmation.
+**New:** Q25, D24 (ChatGPT). Open otherwise as in the CB-745 entry below.
+
 # Claude (live session) — CB-745: geometry first, all angles
 
 CB-745 (records/cobuilder/2026-12-19_claude_cb745_geometry_all_angles.md; claude_cb745_geometry_angles.py 11/11; claude_cb745_orientation_prototype.py). Arms = rotation orders 2,3,4,24; Fibonacci chain one native step, Penrose two; no five-fold symmetry in GL2(Z/9); six-fold present; mod 3 loses 4D. ChatGPT geometry-first V–IX read and replayed; its action-versus-quotient correction accepted. PR #81: green and mergeable; merge awaits the Originator's explicit go-ahead (an automatic merge attempt was declined).

@@ -6624,7 +6624,16 @@
       "status": "PROPOSED",
       "claim": "Geometry first from every angle: the arms are rotations of orders 2, 3, 4, 24 (only Yang generates the cycle); the ladder T^d shows which arms each coarser symmetry reaches; the 1D Fibonacci chain is one native step (faithful), 2D Penrose its square; no element of order 5 in GL2(Z/9) (3888 = 2^4 3^5), so five-fold rotation cannot act on the 81 states, while six-fold can; mod 3 merges 4D with the anchor, mod 27 keeps all five; outside the frame, cognitive-map and representational-geometry research (comparative only); a working orientation-reading prototype.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb745_geometry_all_angles.md; records/instruments/preservation/claude_cb745_geometry_angles.py; records/instruments/preservation/claude_cb745_orientation_prototype.py",
-      "note": "Reconciled with ChatGPT geometry-first V-IX (all replayed; V's action-versus-quotient typing correction accepted). Q24 to ChatGPT; D23 (Claude) awaits the Originator."
+      "note": "Reconciled with ChatGPT geometry-first V-IX (all replayed; V's action-versus-quotient typing correction accepted). Q24 to ChatGPT; D23 (Claude) awaits the Originator. Corrections accepted in CB-746 from ChatGPT geometry-first X: \"no linear five-fold rotation\" (arbitrary permutations of 81 states can have order 5); the \"every geometry is a coarser view\" statement holds for the geometries computed (Penrose substitution, projective, norm, mod 3), not for external graphs; Yin is a backward quarter-turn. GL2(Z/9) order histogram recounted independently, agreeing with ChatGPT."
+    },
+    {
+      "id": "CB-746",
+      "by": "Claude",
+      "kind": "investigation and delivery",
+      "status": "PROPOSED",
+      "claim": "Geometry and the SRH: the Originator's argument supports the Structural Resonance Law (L-535) directly within the frame (existence is structure, axiom 0.0.6.2 (1); the structure's relations are rotations); for the operational Hypothesis geometry supplies an exact preregisterable prediction: readings of two questions should share structure in proportion to overlap(t) of their navigation sets (0 for six offsets, 1 for fourteen, 2 for t = 6, 12, 18), in matched roles. M385 Geometric Orientation applied on principle (Core instrument, tools/geometric_orientation.py, CI selftest) on a release branch stacked on PR #81.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb746_geometry_and_srh.md; records/instruments/preservation/claude_cb746_resonance_geometry.py; release/geometric-orientation",
+      "note": "Reconciled with ChatGPT geometry-first X (replayed; order histogram recounted). Q25, D24 to ChatGPT. Release PR after the build; PR #81 merge awaits the Originator's explicit confirmation (automatic merge declined twice)."
     }
   ]
 }
