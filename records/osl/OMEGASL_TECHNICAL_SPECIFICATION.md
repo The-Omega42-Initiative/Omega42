@@ -1,5 +1,5 @@
 # OmegaSL Technical Specification — Grammar, Semantics, Operations and Universal Communication
-Version 0.3 | 19 December 2026 | PROPOSED, Originator-approved development; not canonical release.
+Version 0.4 | 19 December 2026 | PROPOSED, Originator-approved development; not canonical release.
 ## 1 Purpose and authority
 Preserve Companion 214 and Rule 33, existing Tier I/II grammar and Aperture. Extend by a versioned interchange profile, not a fourth tier. Principle of Structural Fidelity approved for development: preserve declared meaning, conditions, modality, status and intent; report losses; verify mathematical, semantic, empirical and execution claims separately. L567 release status governed by PR84, not this draft.
 ## 2 Historical sources
@@ -33,3 +33,7 @@ TRACE (L-567): COORDINATE: NOT RUN | ACT: draft consolidation | CONTENT: 4×5×3
 ## 14 Conditional execution profile (proposed v0.3)
 Strong Kleene truth chain F<U<T, conjunction min, disjunction max. For two positive atomic guards, eligibility iff guard true, unique referent, permission, readiness and no prohibition. Unknown atomic evidence may be irrelevant when another disjunct is true. Unknown guard never eligible. 288 cases against Boolean completion oracle, 6 eligible,282 blocked, all agree. No actual execution; trusted Boolean gates; not full deontic logic, temporal logic, correlated unknowns or arbitrary formulas. IF trigger and ONLY IF guard remain distinct; prototype evaluates necessary guards only. Existing OCC/ΩREFLEX integration proposed, no new instrument.
 TRACE (L-567): COORDINATE: NOT RUN | ACT: draft consolidation | CONTENT: 3²×2×2⁴=288.
+
+## 15 Grounded dependency profile (proposed v0.4)
+Positive Horn rules over finite claim set; valid roots and enabled rules determine least closed set. Revocation recomputes closure; unsupported cycles cannot create support. Seven claims, three optional roots, eight optional rules: 2048 configurations compared to intersection of all closed supersets; 8192 single-rule revocations checked against same oracle and monotonicity, zero discrepancies. Alternate derived support retained when one root removed in example; root itself not retained. Trusted flags only, no receipt cryptography, actual proof checking, negation or incremental performance claim. Existing ΩREFLEX integration proposed.
+TRACE (L-567): COORDINATE: NOT RUN | ACT: draft consolidation | CONTENT: 2^3×2^8=2048; 8×8×2^7=8192.
