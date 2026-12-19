@@ -285,3 +285,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-744: geometry first, how each geometry sees the anchor and the four arms](2026-12-19_claude_cb744_geometry_first.md) |
 | 2026-12-19 | Claude | [CB-745: geometry first, explored from every angle](2026-12-19_claude_cb745_geometry_all_angles.md) |
 | 2026-12-19 | Claude | [CB-746: geometry and the Structural Resonance Hypothesis; M385 applied on principle](2026-12-19_claude_cb746_geometry_and_srh.md) |
+| 2026-12-19 | Claude | [CB-747: geometry-first XI to XV reviewed; D24 accepted](2026-12-19_claude_cb747_geometry_xi_xv_review.md) |

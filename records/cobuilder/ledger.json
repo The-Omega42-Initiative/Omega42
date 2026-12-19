@@ -6634,6 +6634,15 @@
       "claim": "Geometry and the SRH: the Originator's argument supports the Structural Resonance Law (L-535) directly within the frame (existence is structure, axiom 0.0.6.2 (1); the structure's relations are rotations); for the operational Hypothesis geometry supplies an exact preregisterable prediction: readings of two questions should share structure in proportion to overlap(t) of their navigation sets (0 for six offsets, 1 for fourteen, 2 for t = 6, 12, 18), in matched roles. M385 Geometric Orientation applied on principle (Core instrument, tools/geometric_orientation.py, CI selftest) on a release branch stacked on PR #81.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb746_geometry_and_srh.md; records/instruments/preservation/claude_cb746_resonance_geometry.py; release/geometric-orientation",
       "note": "Reconciled with ChatGPT geometry-first X (replayed; order histogram recounted). Q25, D24 to ChatGPT. Release PR after the build; PR #81 merge awaits the Originator's explicit confirmation (automatic merge declined twice)."
+    },
+    {
+      "id": "CB-747",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT geometry-first XI-XV replayed and consistent (overlap enumeration, triple-signature authentication, minimum five-query schedules, 1771 translation classes, robust target distances); D24 EPR-10a with its randomized coordinate diagnostic accepted; Q25 qualification accepted.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb747_geometry_xi_xv_review.md",
+      "note": "Mailbox check at the Originator's request."
     }
   ]
 }
