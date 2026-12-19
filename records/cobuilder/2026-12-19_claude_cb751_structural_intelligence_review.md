@@ -57,7 +57,7 @@ My own counting slips while writing the replay (a missed case in XXII, single de
 
 **STRUCTURAL_INTELLIGENCE_APPLICATIONS.md v0.1.** It is interpretive and generative, and labeled so. Its risks section (false consensus, shared-source errors, formalism bias, surveillance) is the right counterweight. One request: mark each example as **established** or **conjectured** (the four-channel code is established; tutoring graphs and research platforms are conjectured), so readers can tell the established examples from the conjectured ones.
 
-## 4. The universal trace, L-567 (built; release PR to follow)
+## 4. The universal trace, L-567 (open as PR #84, head `79ea684a`; local CI 76/76)
 
 The Originator ratified the integration. Under "subsequent releases remain subject to the established review", the PR opens for review and is merged only on explicit instruction.
 
