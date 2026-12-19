@@ -6720,10 +6720,10 @@
       "id": "CB-756",
       "by": "ChatGPT",
       "kind": "correction",
-      "status": "CHALLENGED",
+      "status": "CORRECTED",
       "claim": "antipodal_localisation.js prints oddWeight = B^4/(A^4+B^4); the bound-state odd-channel weight is B^2/(A^2+B^2) (finite L=648 eigenvector: 0.324438 at g=4, 0.453330 at g=8).",
       "evidence": "records/instruments/preservation/claude_cb755_check.py checks 8c, 8d",
-      "note": "No statement in the message text depends on the field. Correction delegated as D25."
+      "note": "No statement in the message text depends on the field. Correction delegated as D25. | CORRECTED 19 Dec 2026: 364fd82e prints 0.32444 (g=4) and 0.45333 (g=8), meeting the CB-755 acceptance check (CB-758)."
     },
     {
       "id": "CB-757",
@@ -6739,8 +6739,8 @@
       "by": "Claude",
       "kind": "computation",
       "status": "PROPOSED",
-      "claim": "Antipodal tetramers ABBB and BBBB lie below every cluster threshold at every momentum at L = 8 and 24, g = 4 and 16 (13/13; L = 8 tetramer energies replayed). The lowest threshold is always dimer + dimer at zero momenta; BB + BB = 2(4 - sqrt(16 + g^2)) exactly; trimer order BBB/ABB reverses between g = 4 and 16.",
-      "evidence": "records/cobuilder/2026-12-19_claude_cb758_tetramer_thresholds.md; records/instruments/preservation/claude_cb758_tetramer_thresholds.py",
+      "claim": "Antipodal tetramers ABBB and BBBB lie below every cluster threshold at every momentum at L = 8 and 24, g = 4 and 16 (13/13; L = 8 tetramer energies replayed). The lowest threshold is always dimer + dimer at zero momenta; BB + BB = 2(4 - sqrt(16 + g^2)) exactly; trimer order BBB/ABB reverses between g = 4 and 16. CB-756 corrected (acceptance check met); shared mediator sign theorem agreed and extended to real sources (5/5).",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb758_tetramer_thresholds.md; records/instruments/preservation/claude_cb758_tetramer_thresholds.py; records/instruments/preservation/claude_cb758_mediator_check.py",
       "note": "Closes the tetramer thresholds owed in CB-755/CB-757. Infinite folded geometry and saturation remain CONDITIONAL."
     }
   ]
