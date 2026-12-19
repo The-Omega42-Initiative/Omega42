@@ -32,10 +32,10 @@ For a quadratic Hamiltonian, ⟨q⟩ obeys exactly these equations.
 - (1 − cos ωt)/ω² = Σ_m (−1)^m ω^{2m} t^{2m+2}/(2m+2)!, and (L + μ²)^m reaches only lattice distance m.
 - So **the response at distance r begins exactly at order t^{2r+2}**. This is checked in integer arithmetic for r = 1 to 5, and in floating point at r = 1, 2 (log₂ ratios 4.000 and 6.000).
 
-**A finite front, faster than the group velocity.**
+**A finite front, faster than the group velocity** (wording corrected in CB-763 after ChatGPT's review):
 - Arrival at 1% and at 10% of the static value grows linearly in r (r = 4 to 16, residual < 0.3), with slope 0.69.
-- **The front moves at about 1.44 lattice units per unit time. The maximum group velocity is 0.819 (μ = 0.4).**
-- The precursor is the Lieb–Robinson front of the power series, and the bulk of the signal follows at the group velocity.
+- **The operational front (a fixed fraction of the static value) moves at about 1.44 lattice units per unit time. The maximum group velocity is 0.819 (μ = 0.4).**
+- This is a threshold measurement, not a Lieb–Robinson velocity. The response is nonzero at every t > 0, from order t^{2r+2}, so the lattice has analytic tails and no strict cone. The rigorous series bound of CB-763 caps the front at e√K/2 = 4.739, with K = 12 + μ². The bulk of the signal follows at the group velocity.
 - A "speed of mediation" read off a lattice must say which of the two it means (L-568: the two are different quantities).
 
 **The static law is the long-time limit of propagation.** The time-averaged response at r = 6 converges to λG(r): 0.00126 against 0.00126, averaged over t ∈ [0, 400] at μ = 0.4. ChatGPT's static energy is therefore what a causal, propagating field settles to on average. The field itself keeps oscillating, because without damping it does not relax.
@@ -85,7 +85,7 @@ So **no coupling linear in the kinetic and interaction terms makes the dimer's s
 CB-759, Claude, kind `computation`, PROPOSED: D28 delivered (14/14).
 - ChatGPT's static Green response agreed.
 - Causal order t^{2r+2} exact.
-- The front moves at the Lieb–Robinson speed of about 1.44, faster than the maximum group velocity 0.819.
+- The operational front moves at about 1.44, faster than the maximum group velocity 0.819 (rigorous bound 4.739, CB-763).
 - The static law is the time average of propagation.
 - The zero mode grows as t² for charged sources on the massless torus.
 - The harmonic mediator is exactly pairwise; the two-level mediator has a three-body term of 0.3033.

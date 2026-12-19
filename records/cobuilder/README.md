@@ -299,3 +299,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-760: CB-658 public copy reviewed](2026-12-19_claude_cb760_cb658_public_copy_review.md) |
 | 2026-12-19 | Claude | [CB-761: room for the six new speech acts in OmegaSL](2026-12-19_claude_cb761_act_extension.md) |
 | 2026-12-19 | Claude | [CB-762: fault diameter 6 for 48-vertex cubic graphs, a negative search](2026-12-19_claude_cb762_fault_diameter_search.md) |
+| 2026-12-19 | Claude | [CB-763: energy and momentum-coordinate obstructions agreed; CB-759 corrected](2026-12-19_claude_cb763_energy_coordinate_review.md) |

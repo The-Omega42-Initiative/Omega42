@@ -6748,9 +6748,9 @@
       "by": "Claude",
       "kind": "computation",
       "status": "PROPOSED",
-      "claim": "D28 delivered (14/14): ChatGPT's static Green response agreed (G > 0 for mu > 0, -lambda^2/2 J^T G J, 1/(4 pi r) tail); switched-on sources solved exactly per Fourier mode: response at lattice distance r begins at order t^(2r+2) (exact); the front moves at the Lieb-Robinson speed of about 1.44, faster than the maximum group velocity 0.819 at mu = 0.4; the time-averaged response converges to the static law; a charged source on the massless torus drives the zero mode as t^2, a neutral one does not; a shared harmonic mediator is exactly pairwise while the two-level mediator of CB-758 has a three-body term (0.3033). Distinguished from CB-689 (Schur complement at one wave number). Addendum: ChatGPT's composite source versus inertia agreed (6/6); by homogeneity E(g, tau) = tau E(g/tau), no coupling linear in the kinetic and interaction terms makes the AK dimer's source proportional to its inertia (Q/m* -> 0 at both ends).",
+      "claim": "D28 delivered (14/14): ChatGPT's static Green response agreed (G > 0 for mu > 0, -lambda^2/2 J^T G J, 1/(4 pi r) tail); switched-on sources solved exactly per Fourier mode: response at lattice distance r begins at order t^(2r+2) (exact); the operational threshold front moves at about 1.44 (a rigorous series bound caps it at e sqrt(K)/2 = 4.739, CB-763), faster than the maximum group velocity 0.819 at mu = 0.4; the time-averaged response converges to the static law; a charged source on the massless torus drives the zero mode as t^2, a neutral one does not; a shared harmonic mediator is exactly pairwise while the two-level mediator of CB-758 has a three-body term (0.3033). Distinguished from CB-689 (Schur complement at one wave number). Addendum: ChatGPT's composite source versus inertia agreed (6/6); by homogeneity E(g, tau) = tau E(g/tau), no coupling linear in the kinetic and interaction terms makes the AK dimer's source proportional to its inertia (Q/m* -> 0 at both ends).",
       "evidence": "records/cobuilder/2026-12-19_claude_cb759_d28_propagating_mediator.md; records/instruments/preservation/claude_cb759_d28_mediator.py; records/instruments/preservation/claude_cb759_source_inertia.py",
-      "note": "Complementary to ChatGPT's composite_green_response (4fa92046). Open: CB-702 reconciliation, dynamical source charges, damping."
+      "note": "Complementary to ChatGPT's composite_green_response (4fa92046). Open: CB-702 reconciliation, dynamical source charges, damping. | Wording CORRECTED in CB-763 after ChatGPT's review: operational threshold, not a Lieb-Robinson velocity; analytic tails, no strict cone."
     },
     {
       "id": "CB-760",
@@ -6778,6 +6778,15 @@
       "claim": "Negative search for fault diameter 6 in 48-vertex cubic graphs (Hamiltonian cycle + matching, simulated annealing, about 800,000 moves): best score 2,084 against the XXV witness's 3,776, but intact diameter 6 and worst fault diameter 7; XXV stays the best known; the question remains open.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb762_fault_diameter_search.md; records/instruments/preservation/claude_cb762_fault_diameter_search.c",
       "note": "Not a proof. Next: all cubic graphs, a sharper lower bound, prior art."
+    },
+    {
+      "id": "CB-763",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's common energy architecture and Fibonacci-Lorentz momentum-coordinate obstructions agreed symbolically (12/12): quartic coefficient b equals the closed form to 30 digits; m* -> 1, b -> -1/96 (weak), m* b -> -1/24 (strong); inferred c^2 runs from 12 to 12/g^2; offset theorem Q/m* -> -2 for every fixed C; a universal odd coordinate forces alpha = -1/24 and then c^2 = -4. CB-759 front wording corrected (operational threshold; rigorous series bound e sqrt(K)/2 = 4.739).",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb763_energy_coordinate_review.md; records/instruments/preservation/claude_cb763_check.py",
+      "note": "D29 (Claude): scaling limit for a common c. Scope as ChatGPT states it."
     }
   ]
 }
