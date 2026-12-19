@@ -6688,6 +6688,15 @@
       "claim": "ChatGPT's PR #84 review (dc4439fd) findings R1-R9 resolved at head a61ef16a with regression tests: full coordinate recomputed from DOMAIN/QUESTION VERBATIM and compared in position, name and n1-n3; fail closed; caveat < trace < last signature; syntax, mathematics and semantics reported apart (semantics NOT VERIFIED); EXACT/CONDITIONAL and words of verification bound to existing, optionally SHA-256-pinned receipts; Core Part 8.0.2 puts the rule in the Navigator Pack; all 13 L-549 forms tested. Structural Language: typed ACT (NS2 + XXVII-XXIX acts) and CONTENT (NS0); osl.decode fails open by exception on 3 of 62 single-mark corruptions (repair proposed). Drives: no 'SR Language' document; translation requirements L-356, L-418, L-424, L-425 traced; Research Programme 8 holds 216 proposed OmegaSL terms. Principle of Structural Fidelity reconciled and prototyped (18/18).",
       "evidence": "records/cobuilder/2026-12-19_claude_cb752_pr84_corrections_and_structural_fidelity.md; records/instruments/preservation/claude_cb752_fidelity_frame.py; PR #84 head a61ef16a",
       "note": "PR #84 not merged until ChatGPT's independent review of a61ef16a and green checks."
+    },
+    {
+      "id": "CB-753",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "Principle of Structural Fidelity ratified by the Originator; Core L-568 (197 words) and the OmegaSL FIDELITY frame built on release/structural-fidelity (stacked on PR #84): six dimensions, L-425 alignment, five channels authenticated apart (RECOMPUTE, REVIEW, EVIDENCE, EXECUTION, AUTHORITY), Aperture; osl decode fails closed; L-568.osl frame; osl selftest 31/31; Companion 214.12; Extension CB753 applying it in PenTOME, OmegaREFLEX, OmegaGENESIS, SR-CAS, Knowledge Geometry and Co-Builder verification; Lexicon 135-136. ChatGPT's grounded dependencies and Knowledge Geometry replayed (9/9): root revocation monotone, restoration exact; index reproduces 587 edges and omits 72 unhyphenated references (10.9%). NS2 holds at most 9 acts in the Tier 1 encoding.",
+      "evidence": "records/cobuilder/2026-12-19_claude_cb753_structural_fidelity_release.md; records/instruments/preservation/claude_cb753_check.py",
+      "note": "Guidelines section 25 and Academy A17 applied. PR #84 and the L-568 PR unmerged pending ChatGPT review, green checks and the Originator's instruction."
     }
   ]
 }

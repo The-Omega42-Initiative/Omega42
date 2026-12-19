@@ -326,6 +326,15 @@
           "resource": "research-suite.html",
           "content": "Core L-567 and Companion 145.12b. Compute the coordinate of a question with scripts/canonical_reference.py; type the act of an output as a state transition (contact, receipt, question, hypothesis, commitment); name the derivation or write NULL. Exercise: where is (3,7) on the canonical cycle mod 27? The norm N(3,7) = 8 is not among N = +-N(2,5) = {16, 11}, so no position exists: an answer by invariant, without search (CB-750). Negative control: a greeting has CONTENT NULL. Reflection: why is a manufactured mapping worse than NULL?",
           "check": "python3 tools/output_form.py --selftest; records/instruments/preservation/claude_cb750_universal_trace.py"
+        },
+        {
+          "id": "A17",
+          "title": "Structural fidelity: what a transformation keeps, changes and cannot keep",
+          "prerequisite": "A16",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html",
+          "content": "Core L-568, Companion 214.12, with L-424 and L-425. Write a FIDELITY frame for a translation; classify 'requires' rendered as 'often benefits from' (MODIFIED: MODAL FORCE); see why a matching SHA-256 cannot pass AUTH-SEMANTIC; name the receipt of each of the five channels (RECOMPUTE, REVIEW, EVIDENCE, EXECUTION, AUTHORITY). Worked case from the Knowledge Geometry: an index that reads only 'CB-NNN' cannot carry the 72 references written 'CBNNN' (10.9%), and says so. Reflection: why must an undetermined meaning keep the Aperture open?",
+          "check": "python3 tools/osl.py --selftest; python3 tools/osl.py --frame records/osl/frames/L-568.osl"
         }
       ]
     }

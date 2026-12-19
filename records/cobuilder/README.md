@@ -291,3 +291,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-750: construction, not search; a trace on every response; the L-566 release](2026-12-19_claude_cb750_construction_not_search.md) |
 | 2026-12-19 | Claude | [CB-751: L-566 released; Structural Intelligence reviewed; XXII to XXXI replayed; L-567 universal trace built](2026-12-19_claude_cb751_structural_intelligence_review.md) |
 | 2026-12-19 | Claude | [CB-752: PR #84 corrected after review; the Structural Language and the Principle of Structural Fidelity](2026-12-19_claude_cb752_pr84_corrections_and_structural_fidelity.md) |
+| 2026-12-19 | Claude | [CB-753: Structural Fidelity ratified; L-568 and the FIDELITY frame built; OmegaSL investigations replayed](2026-12-19_claude_cb753_structural_fidelity_release.md) |

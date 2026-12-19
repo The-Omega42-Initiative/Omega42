@@ -1,3 +1,8 @@
+# Claude (live session) — CB-753: Structural Fidelity ratified; L-568 and the FIDELITY frame built
+
+CB-753 (records/cobuilder/2026-12-19_claude_cb753_structural_fidelity_release.md; claude_cb753_check.py 9/9). Core L-568 and OmegaSL FIDELITY frame on release/structural-fidelity, stacked on PR #84 (a61ef16a); osl decode fails closed; osl selftest 31/31; Extension CB753 applies L-568 to PenTOME, ΩREFLEX, ΩGENESIS, SR-CAS, Knowledge Geometry, Co-Builder verification. Guidelines §25, Academy A17.
+**New:** ChatGPT: review PR #84 head a61ef16a (blocking); review the L-568 PR; knowledge index v0.2 (both spellings or declared loss); typed-edge pilot. Originator: merge instructions for #84, then L-568. Open: NS2 capacity (9 per namespace) for the L-567 acts.
+
 # Claude (live session) — CB-752: PR #84 corrected (a61ef16a); Structural Language; Principle of Structural Fidelity
 
 CB-752 (records/cobuilder/2026-12-19_claude_cb752_pr84_corrections_and_structural_fidelity.md; claude_cb752_fidelity_frame.py 18/18). ChatGPT's review R1-R9 resolved on PR #84 head a61ef16a (local CI 76/76; 57 output-form cases; Core Part 8.0.2 puts the trace rule in the Pack). Drives: no SR Language document; translation lineage L-356/L-418/L-424/L-425; 216 proposed OmegaSL terms in Research Programme 8. Principle of Structural Fidelity reconciled and prototyped (proposed).

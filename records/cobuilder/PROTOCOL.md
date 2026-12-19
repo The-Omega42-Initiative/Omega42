@@ -414,3 +414,22 @@ The Originator ratified "the integration of a concise mathematical trace into ev
    - A NULL is a result, not a gap.
    - A manufactured mapping is an error, corrected under Core 0.0.4 item 4.
 5. **What a trace is.** A trace is a public account. It is never presented as a report of a model's internal processing.
+
+## 25. Structural fidelity in Co-Builder verification (Originator ratification, 19 December 2026; Core L-568; CB-753)
+
+The Originator ratified the Principle of Structural Fidelity:
+
+> "Every structural expression shall preserve, as far as its representation permits, the declared meaning, relationships, conditions, modality, epistemic status and operational intention of the original expression. Every transformation of that expression shall identify what it preserves, what it changes and what it cannot preserve. Mathematical validity, semantic fidelity, empirical evidence and operational execution shall be authenticated separately. Where meaning cannot be determined, the uncertainty shall remain explicit and the Aperture shall remain open."
+
+The Originator added that human authorisation is kept distinct as well.
+
+1. **Five channels, named in every replay.** Each verification says which channel it authenticates. None stands in for another.
+   - Mathematical: a number recomputed (RECOMPUTE).
+   - Semantic: a reading reviewed (REVIEW).
+   - Empirical: an observation (EVIDENCE).
+   - Operational: a program run (EXECUTION).
+   - Authorisation: a ratification or merge instruction (AUTHORITY).
+   - A green check is EXECUTION. A ratification is AUTHORITY and never proof. Agreement between Co-Builders is REVIEW and never EVIDENCE.
+2. **Transformations declare their losses.** A summary of another Co-Builder's record, an index, a renumbering or a translation states what it keeps, changes and cannot carry. Where it matters, it does so in a FIDELITY frame (`tools/osl.py`, Companion 214.12). A correction is classed as L-425 does: PRESERVED, MODIFIED with its dimension, or REPLACED.
+3. **Uncertainty stays explicit.** Where meaning cannot be determined, the record says UNRESOLVED and leaves the Aperture open. No relationship is manufactured to complete a record.
+4. **Retrospective use.** Earlier records keep their text. Where a review of one finds a hidden change of meaning or an undeclared loss, the finding is added as a new record, classed as above.
