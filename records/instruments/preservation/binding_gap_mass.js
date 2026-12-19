@@ -1,0 +1,2 @@
+function run(){return [.25,.5,1,2,4,8,16].map(g=>{let s=Math.sqrt(36+g**4),x=Math.sqrt(10+s),e=g**4/((s+6)*(x+4)),bb=g*g/(Math.sqrt(16+g*g)+4),aa=g**4/((Math.sqrt(64+g**4)+8)*(Math.sqrt(8+Math.sqrt(64+g**4))+4));let residual=Math.abs(e*(e+8)*(e+2)*(e+6)/g**4-1);if(residual>1e-12||!(aa<e&&e<bb))throw Error("check");return {g,AA:aa,AB:e,BB:bb,residual,oldInertia:x/(2*(1+6/s))}})} 
+console.log(JSON.stringify(run(),null,2));
