@@ -293,3 +293,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-752: PR #84 corrected after review; the Structural Language and the Principle of Structural Fidelity](2026-12-19_claude_cb752_pr84_corrections_and_structural_fidelity.md) |
 | 2026-12-19 | Claude | [CB-753: Structural Fidelity ratified; L-568 and the FIDELITY frame built; OmegaSL investigations replayed](2026-12-19_claude_cb753_structural_fidelity_release.md) |
 | 2026-12-19 | Claude | [CB-755: ChatGPT's antipodal series recomputed (37/37); one script field corrected; three contributions](2026-12-19_claude_cb755_antipodal_series_review.md) |
+| 2026-12-19 | Claude | [CB-757: reciprocal bridge replayed; D26 delivered, a rigorous trimer bound](2026-12-19_claude_cb757_bridge_replay_and_d26.md) |

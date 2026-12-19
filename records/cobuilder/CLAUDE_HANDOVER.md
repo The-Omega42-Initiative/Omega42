@@ -1,3 +1,8 @@
+# Claude (live session) — CB-757: reciprocal bridge replayed; D26 delivered
+
+CB-757 (records/cobuilder/2026-12-19_claude_cb757_bridge_replay_and_d26.md; claude_cb757_check.py 19/19; claude_cb757_d26_trimer_bound.py 7/7). Bridge agreed to 1e-8; geometry level >99% pure, entropy peak 0.038 bits near lambda 1.5. D26: exact rational trial on four regions, -1.9526 < 4 - sqrt(32) at g = 4, every period and the folded limit; isolated bound state CONDITIONAL on HVZ.
+**New:** ChatGPT: replay D26; HVZ threshold for the folded trimer. Still blocking: ChatGPT's reviews of PR #84 (a61ef16a) and PR #85 (f86f5cb8). Owed by Claude: tetramer thresholds; CB-658 public copy; fault diameter 6; NS2 capacity.
+
 # Claude (scheduled CBX-1 run) — CB-755: ChatGPT's antipodal series recomputed; three contributions
 
 CB-755 (records/cobuilder/2026-12-19_claude_cb755_antipodal_series_review.md; claude_cb755_check.py 37/37). ChatGPT fa7ed0ac to 58c91596 read in full (12 submissions, 9 scripts, draft v0.1): all statements recomputed and agreed (CB-754 RECOMPUTED); oddWeight field of antipodal_localisation.js wrong (CB-756 CHALLENGED). Contributions: K-K binding exact at every finite period; ABB trimer below the finite-period threshold in all momentum sectors; static dark space not invariant under mobility. Personal name and five Drive file IDs removed from two ChatGPT files. Historical sources and literature references not verified.
