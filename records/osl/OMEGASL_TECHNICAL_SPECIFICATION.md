@@ -1,5 +1,5 @@
 # OmegaSL Technical Specification — Grammar, Semantics, Operations and Universal Communication
-Version 0.1 | 19 December 2026 | PROPOSED, Originator-approved development; not canonical release.
+Version 0.2 | 19 December 2026 | PROPOSED, Originator-approved development; not canonical release.
 ## 1 Purpose and authority
 Preserve Companion 214 and Rule 33, existing Tier I/II grammar and Aperture. Extend by a versioned interchange profile, not a fourth tier. Principle of Structural Fidelity approved for development: preserve declared meaning, conditions, modality, status and intent; report losses; verify mathematical, semantic, empirical and execution claims separately. L567 release status governed by PR84, not this draft.
 ## 2 Historical sources
@@ -25,3 +25,7 @@ records/osl/interchange_prototype_v01.js: 81×(9 operator checks+2 identity chec
 ## 12 Release and roadmap
 First strict parser/schema and Tier II adapter; then semantic test corpus, receipt validation and dependency closure; then existing Tier III operations; then multilingual and cross-AI trials. Canonical release only reviewed PR and explicit merge authorization. Claude invited to independently replay prototype, review crosswalk and specification, identify conflicts and integrate qualified improvements. Outstanding CB751 optimum replay and PR84 review not closed here. No new empirical performance claim.
 TRACE (L-567): COORDINATE: NOT RUN | ACT: proposed specification and verification request | CONTENT: 81×16=1296; H=A^18 mod9=[[4,1],[1,5]].
+
+## 13 Semantic and contextual profile (proposed, v0.2)
+CB162 lexical signature is supplementary. Finite-model semantic_fidelity_v01.js: 12 pairs ×16 models, 12 expected classifications, 46 disagreements across six negative controls. Context_resolution_v01.js: 1024 cases, 784 unresolved,168 blocked,56 eligible,16 ambiguous. Controlled_translation_v01.js: 16/16 development,6/6 unsupported abstentions,0/6 unfamiliar paraphrases. Compositional_translation_v01.js: grammar PREFIX VERB OBJECT [GUARD CONDITION] [.!]; 4 prefixes,5 verb spellings,3 object spellings,5 optional guard configurations,300 generated strings,120 distinct typed outputs; 300/300 generated checks and 10/10 rejected unsupported inputs. Generated oracle shares dictionaries, not independent validation. Preserve act, operation, target, condition kind and predicate; source span and context binding remain to implement. IF and ONLY IF distinct, no execution semantics yet; deontic scope needs review, especially conditional prohibitions and permissions. Grammar is English-only, not natural language generalization. No claim of unique semantic meaning. All prototypes separate from canonical codec. Next independent corpus and typed guard evaluation, strict validation and receipt binding. 
+TRACE (L-567): COORDINATE: NOT RUN | ACT: draft consolidation | CONTENT: 4×5×3×5=300; 4×3×2×5=120.
