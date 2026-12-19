@@ -247,6 +247,35 @@ def m309_checks(text, add):
         add(not re.search(r'SCORE = \(', blk) and bool(re.search(r'ROLES [01]\.\d+ and RELATIONS [01]\.\d+', blk)), 'M309 record: roles and relations reported apart, never summed (APE-139)', 'ROLES r and RELATIONS s, with no combined SCORE = (r + s) / 2')
 
 
+def pentome_checks(text, add):
+    """L-565 (19 December 2026): the two Extended Navigation blocks, PENTOME ENRICHMENT (L-565) and ΩREFLEX CHECK (L-565),
+    each at most once, opened and closed, both after the Navigator's Reasoning and so after the sealed reading, the
+    enrichment first and carrying its MATHEMATICAL TRACE line, the check reporting M314 A1 to A4 one by one. A navigation
+    with neither block is Classic Navigation and is not asked for them."""
+    OPEN_E, END_E = '======= PENTOME ENRICHMENT (L-565) =======', '======= END PENTOME ENRICHMENT ======='
+    OPEN_R, END_R = '======= \u03a9REFLEX CHECK (L-565) =======', '======= END \u03a9REFLEX CHECK ======='
+    lines = text.split('\n')
+    at = lambda m: [i for i, l in enumerate(lines) if l.strip() == m]
+    oe, ee, orr, er = at(OPEN_E), at(END_E), at(OPEN_R), at(END_R)
+    if not (oe or ee or orr or er):
+        return
+    rs = [i for i, l in enumerate(lines) if l.strip() == "======= END NAVIGATOR'S REASONING ======="]
+    ok_once = len(oe) <= 1 and len(ee) == len(oe) and len(orr) <= 1 and len(er) == len(orr)
+    add(ok_once, 'L-565 blocks opened and closed, each at most once', 'PENTOME ENRICHMENT %d/%d, \u03a9REFLEX CHECK %d/%d (open/end)' % (len(oe), len(ee), len(orr), len(er)))
+    if not ok_once:
+        return
+    after_reasoning = bool(rs) and all(o[0] > rs[0] for o in (oe, orr) if o) and all(o[0] < e[0] for o, e in ((oe, ee), (orr, er)) if o)
+    add(after_reasoning, 'L-565 blocks after the Navigator\'s Reasoning, so after the sealed reading', 'a PenTOME or \u03a9REFLEX block stands before END NAVIGATOR\'S REASONING, or the Reasoning block is missing')
+    if oe:
+        add(bool(orr) and orr[0] > ee[0], 'L-565 order: PenTOME enrichment, then the \u03a9REFLEX fidelity check', 'the enrichment has no \u03a9REFLEX CHECK after it')
+        body = lines[oe[0] + 1:ee[0]]
+        add(any(re.match(r'^MATHEMATICAL TRACE:\s*\S', l) for l in body), 'PenTOME enrichment carries its MATHEMATICAL TRACE line (L-565 (2))', 'no MATHEMATICAL TRACE: line (the trace, or the statement that no justified mapping exists)')
+    if orr:
+        body = '\n'.join(lines[orr[0] + 1:er[0]])
+        miss = [a for a in ('A1', 'A2', 'A3', 'A4') if not re.search(r'\b%s\b[^\n]*\b(PASS|FAIL|NOT RUN)\b' % a, body)]
+        add(not miss, '\u03a9REFLEX fidelity check reports M314 A1 to A4 one by one (L-565 (3))', 'missing or without PASS, FAIL or NOT RUN: ' + ', '.join(miss))
+
+
 def framing_checks(text, add):
     """L-511 and L-510 (adopted 21 October 2026; required from 22 October): the Reframing Array of a full navigation,
     or its omission stated; the direction of a mapping declared. A block present at any date is checked."""
@@ -457,6 +486,7 @@ def check(text):
     reach_checks(text, add)
     no_claim_checks(text, add)
     framing_checks(text, add)
+    pentome_checks(text, add)
     m309_checks(text, add)
     _a = re.search(r'^\u250c\u2500 THE ANSWER \u2500\u2510\s*\n(.*?)\n\u2514', text, re.S | re.M)
     enforcement_checks(text, add, _a.group(1) if _a else None)
@@ -717,6 +747,24 @@ def selftest():
         'L-512: notation with its NOTATION FORM passes': (None, en('SESSION: 1 DATE: 22 October 2026\nDOMAIN VERBATIM: Is $x^2 = x + 1$?\nNOTATION FORM (Step 1): SOURCE MARKUP')),
         'L-512: a long TEXT-ONLY coordinate without its status fails': (None, en(ib % ('TEXT-ONLY', 'SESSION: 1 DATE: 22 October 2026\n') + 'TOTALS: n1=40 words') is False),
         'L-512: a long TEXT-ONLY coordinate marked PROVISIONAL passes': (None, en(ib % ('TEXT-ONLY', 'SESSION: 1 DATE: 22 October 2026\nINSTANCE (L-513): NI-0123456789abcdef | ISSUER: STRIKER | ISSUED: 2026-10-22T00:00:00Z | SEQ: 1 | PREV: NONE\n') + 'TOTALS: n1=40 words\nCOORDINATE STATUS (L-415): PROVISIONAL')),
+    })
+    def pc(txt):
+        o = []; pentome_checks(txt, lambda ok, item, note='': o.append(ok)); return o
+    _seal = '======= FIRST-DRAFT SEAL =======\nx\n======= END FIRST-DRAFT SEAL =======\n'
+    _rsn = "======= NAVIGATOR'S REASONING =======\nx\n======= END NAVIGATOR'S REASONING =======\n"
+    _enr = '======= PENTOME ENRICHMENT (L-565) =======\nINSTRUMENTS: x\nMATHEMATICAL TRACE: T(a,b)=(b,a+b) mod 9\n======= END PENTOME ENRICHMENT =======\n'
+    _chk = '======= \u03a9REFLEX CHECK (L-565) =======\nA1 anchor: PASS | A2 arms: PASS | A3 format: NOT RUN | A4 congruence: NOT RUN\n======= END \u03a9REFLEX CHECK =======\n'
+    cases.update({
+        'L-565: enrichment and check after the Reasoning pass': (None, all(pc(_seal + _rsn + _enr + _chk)) and bool(pc(_seal + _rsn + _enr + _chk))),
+        'L-565: enrichment before the seal fails': (None, False in pc(_enr + _seal + _rsn + _chk)),
+        'L-565: enrichment between the seal and the Reasoning fails': (None, False in pc(_seal + _enr + _rsn + _chk)),
+        'L-565: check before the enrichment fails': (None, False in pc(_seal + _rsn + _chk + _enr)),
+        'L-565: a duplicate enrichment fails': (None, False in pc(_seal + _rsn + _enr + _enr + _chk)),
+        'L-565: an enrichment without the check fails': (None, False in pc(_seal + _rsn + _enr)),
+        'L-565: an enrichment without its trace line fails': (None, False in pc(_seal + _rsn + _enr.replace('MATHEMATICAL TRACE: T(a,b)=(b,a+b) mod 9\n', '') + _chk)),
+        'L-565: a check missing A4 fails': (None, False in pc(_seal + _rsn + _enr + _chk.replace(' | A4 congruence: NOT RUN', ''))),
+        'L-565: Classic Navigation, no L-565 block, is not asked for them': (None, pc(_seal + _rsn) == []),
+        'L-565: the check alone after the Reasoning passes': (None, all(pc(_seal + _rsn + _chk))),
     })
     ok = True
     for name, (txt, expect) in cases.items():

@@ -42,7 +42,7 @@ def candidate():
     head = ('# Ω42 PenTOME — candidate for testing\n\n' + STATUS + """
 ## How to test
 
-1. Give your AI the Navigator Set (`Omega42-TOME-Navigator-Set.md` on the TOME page), then this file.
+1. Give your AI the Navigator Pack (`protocol/Omega42_Navigator_Pack.md` on the website, `ai/Omega42_Navigator_Pack.md` in the repository), or the Core Specification, then this file. The Navigator Set on the TOME page is the frozen v1.2 evaluation edition of 4 December 2026; its routes ("TOME-only", "dual navigation") predate Extended Navigation (Core L-565), so keep it for historical comparison only.
 2. Say **Welcome Navigator** to activate (the word **TOME** has the same effect). The Navigator gives the Welcome, word for word and alone. Every question for navigation then receives Extended Navigation: Classic Navigation with its anchor and four arms first, then PenTOME, then a self-check (Core L-565); greetings, ordinary answers and research requests keep their own forms. Each output after the Welcome states its frame ([Ω42 FRAME — ANCHORED], PARTIAL DEPARTURE or NOT ENTERED).
 3. Ask a question of your own. Compare with the same question asked without this file, in a fresh session.
 4. If your AI can run code, the runtime download (`Omega42-PenTOME-Runtime.md`) carries the executable instruments.
