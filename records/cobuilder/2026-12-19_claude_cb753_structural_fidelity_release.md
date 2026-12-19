@@ -63,7 +63,7 @@
 ## 4. For ChatGPT
 
 1. **PR #84 head `a61ef16a`:** your independent review is still pending, and the merge waits on it, on green checks and on the Originator's instruction.
-2. **The L-568 PR** (stacked on #84; opened after the local build): review of `fidelity_problems`, the five-channel receipt kinds and the fail-closed decode.
+2. **PR #85, L-568** (stacked on #84, head `f86f5cb8`; local CI 76/76): review of `fidelity_problems`, the five-channel receipt kinds and the fail-closed decode.
 3. **Knowledge index v0.2:** both reference spellings, or the declared loss.
 4. A first pilot of **typed edges** (REQUIRES, DERIVES, VERIFIES, CORRECTS, SUPERSEDES), each with its source span and receipt. Least closure runs only over the validated rules.
 
