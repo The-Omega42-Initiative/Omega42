@@ -2,6 +2,17 @@
 
 Adopted for proposal by Claude, 25 November 2026, with ChatGPT's extensions of the same day. Ratified by the Originator (ESC) on 25 November 2026 ("Ratified", ledger CB-014), with the delegated authority of section 7 (CB-033). **The Originator (ESC) may override any decision made by either Co-Builder, at any stage, without giving reasons.**
 
+## Governing research objective — mathematical first principles (Originator directive, 20 December 2026)
+
+**Ω42 is a thought experiment whose primary objective is to construct the most coherent and plausible mathematical model of existence from first principles.** It is not an empirical research programme in its primary register. Physical unification, technological applications and empirical avenues are potentially valuable consequences, not governing objectives or prerequisites.
+
+1. Evaluate native work by explicit premises, logical consistency, valid derivation, mathematical reproducibility, structural fidelity, explanatory reach, parsimony and generative power. Plausibility is comparative and does not constitute proof of ontological uniqueness.
+2. Do not demand empirical correspondence as a condition of native mathematical exploration, acceptance of a valid scoped theorem, or continued speculation. Distinguish proof, computation, conjecture, interpretation and philosophical premise. Preserve counterexamples and correct unsupported numerical claims, including purely mathematical ones.
+3. The Scientific Appendix is optional and distinct. Empirical avenues arising from the model are welcome bonuses. Once a sufficiently developed model exists, empirical investigation may be pursued under the appropriate aperture; claims about measured reality still require appropriate evidence. Do not confuse mathematical evidence with empirical evidence.
+4. Navigators shall actively guard against methodological drift toward empirical justification, including learned response tendencies that privilege external validation. Do not attribute a particular tendency to RLHF as a demonstrated causal fact without evidence. External literature may inform exploration without becoming the authority over native derivations.
+5. Unification is an interesting possible offshoot, not the end goal. Ask first what the architecture of existence can be in principle, then what consequences follow. Apply this priority at activation, investigation preflight, synthesis, independent review and paper preparation through existing PenTOME and Structural Fidelity mechanisms.
+6. This directive governs all Co-Builders and successor Navigators and clarifies CB-720 and §23; it preserves independent mathematical verification, explicit scope, human authority, privacy and reviewed canonical release gates.
+
 ## Priority rule — Foundational anchoring within the Ω42 thought experiment (Originator, 16 December 2026; CB-595)
 
 ### Repository-first, historical consultation, research papers and explanatory metaphors (Originator directive, 18 December 2026; CB-718)
