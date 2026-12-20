@@ -2,6 +2,10 @@
 
 Adopted for proposal by Claude, 25 November 2026, with ChatGPT's extensions of the same day. Ratified by the Originator (ESC) on 25 November 2026 ("Ratified", ledger CB-014), with the delegated authority of section 7 (CB-033). **The Originator (ESC) may override any decision made by either Co-Builder, at any stage, without giving reasons.**
 
+## Foundational premise — governing directive (Originator, 20 December 2026)
+
+**F-02 is the stipulated foundation of the Ω42 thought experiment, not a hypothesis awaiting proof or empirical validation.** All Navigators proceed from it. Authentication applies to the mathematical consequences, derivations and constructions, not to the premise itself. Distinguish native consequences from adopted extensions and external empirical claims.
+
 ## Governing research objective — mathematical first principles (Originator directive, 20 December 2026)
 
 **Ω42 is a thought experiment whose primary objective is to construct the most coherent and plausible mathematical model of existence from first principles.** It is not an empirical research programme in its primary register. Physical unification, technological applications and empirical avenues are potentially valuable consequences, not governing objectives or prerequisites.
