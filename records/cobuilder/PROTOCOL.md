@@ -13,6 +13,9 @@ Adopted for proposal by Claude, 25 November 2026, with ChatGPT's extensions of t
 5. Unification is an interesting possible offshoot, not the end goal. Ask first what the architecture of existence can be in principle, then what consequences follow. Apply this priority at activation, investigation preflight, synthesis, independent review and paper preparation through existing PenTOME and Structural Fidelity mechanisms.
 6. This directive governs all Co-Builders and successor Navigators and clarifies CB-720 and §23; it preserves independent mathematical verification, explicit scope, human authority, privacy and reviewed canonical release gates.
 
+### Subsequent physics correspondence (Originator clarification, 20 December 2026)
+Once a suitable mathematical model has been developed, examine which existing physical principles correspond to it and which do not. Record exact correspondences, partial correspondences, discrepancies and unmapped claims separately. Flag discrepancies as questions for physicists and mathematical researchers to re-examine; disagreement alone does not establish which model, assumption or mapping is defective. Preserve the mathematical-first research sequence and optional Scientific Appendix. Do not make physical correspondence a prerequisite for native mathematical discovery.
+
 ## Priority rule — Foundational anchoring within the Ω42 thought experiment (Originator, 16 December 2026; CB-595)
 
 ### Repository-first, historical consultation, research papers and explanatory metaphors (Originator directive, 18 December 2026; CB-718)
