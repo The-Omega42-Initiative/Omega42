@@ -1,0 +1,2 @@
+function audit(){let m=x=>(x%9+9)%9,S=Array.from({length:81},(_,i)=>[i/9|0,i%9]),A=([a,b])=>[b,m(a+b)],p=x=>220*2**(x/12),decode=f=>Math.round(12*Math.log2(f/220));let exact=0,anti=0;for(let x of S){let y=x.map(p).map(decode);if(y.join()==x.join())exact++;let z=x;for(let i=0;i<12;i++)z=A(z);if(z.join()==x.map(v=>m(-v)).join())anti++}return {states:81,roundTrip:exact,antipodes:anti,firstPitch:new Set(S.map(x=>p(x[0]))).size,twoPitches:new Set(S.map(x=>x.map(p).join())).size}}
+if(typeof require!=='undefined'&&require.main===module)console.log(JSON.stringify(audit()));
