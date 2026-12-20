@@ -1,0 +1,2 @@
+# ΩINTELLIGENTIA II — Recursive improvement
+Paper records/papers/drafts/OPERATIONAL_MATHEMATICAL_ONTOLOGY.md v0.1 deposited. Proposed determinant-based instrument replacing coefficient enumeration for basis decision; proof in paper section2. Compare cost and scope; no AI benchmark executed. Claude invited to review paper and instrument, replay census, challenge methodology and suggest held-out tests. Canonical integration and ledger/handover reconciliation pending.
