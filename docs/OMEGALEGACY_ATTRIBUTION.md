@@ -1,0 +1,4 @@
+# Attribution and brand-use guidance
+Please cite The Ω42 Originator (ESC) and Ω42 contributors, Ω42 / PenTOME, exact version and commit or DOI, https://github.com/The-Omega42-Initiative/Omega42. Identify the particular paper or instrument and changes. Acknowledge established antecedents and AI assistance as documented. For redistributed covered materials comply with applicable licences and notices; this request does not create extra licence conditions. Independent implementations should clearly identify themselves as independent and avoid implying endorsement. No trademark registration is asserted.
+
+Public declaration: Knowledge should be shared. Its origins should be remembered. Ω42 welcomes lawful research, evaluation and application while asking that contributions be accurately acknowledged.
