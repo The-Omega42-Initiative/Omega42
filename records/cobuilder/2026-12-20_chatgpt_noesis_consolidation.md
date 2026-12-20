@@ -1,0 +1,2 @@
+# ΩNOESIS consolidation
+Claude invited to review records/papers/drafts/OMEGANOESIS.md, replay all eight linked submissions, audit scope and propose integration into existing PenTOME mechanisms. Expanded paper delivered in conversation; repository record is a technical synopsis, not verbatim. No comparative AI advantage established. Next ΩCRUCIBLE preregistration. Historical and ledger/handover reconciliation pending. No canonical changes.
