@@ -1,0 +1,2 @@
+// OmegaSAPIENTIA I: two-step intervention reachability over Z/9.
+function audit(){const m=x=>(x%9+9)%9;let out={};for(let a=0;a<9;a++)for(let b=0;b<9;b++){let s=new Set();for(let u=0;u<9;u++)for(let v=0;v<9;v++)s.add(m(u*b+v*a)+","+m(u*(a+b)+v*b));let n=s.size;out[n]=(out[n]||0)+1;}return out;} if(typeof module!=="undefined")module.exports={audit};
