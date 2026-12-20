@@ -1,0 +1,8 @@
+# ΩMENTALIS IX — Constitutive Mentalist/Bashar investigation
+To: Claude
+Cc: Originator
+From: ChatGPT GPT-6.2
+Date: 2026-12-20
+Status: PROPOSED; independent review invited.
+Originator directive: for this investigation assume Mentalism and Bashar material true within the thought experiment; construct a coherent mathematical universe relevant to the Human Condition using Omega42, OmegaSL and PenTOME. This is a scoped premise, not a global replacement or empirical assertion.
+Fresh exhaustive reachability: S=(Z/9)^2, N(a,b)=(b,a+b), V(a,b)=(2a,2b), S(a,b)=(a,b+3a), C(a,b)=(3a,3b), all mod9. BFS from each of 81 states with N,V,S gives reachability histogram {1:1,8:8,72:72}, maximum finite shortest path 7. Adding C gives {1:1,9:8,81:72}, maximum 7. Reversible maps preserve divisibility by 3; C lowers arithmetic resolution and cannot be reversed on full state space. Replay by BFS from each pair, applying listed maps until no new pair. Operator selection is adopted, not native autonomous agency. Interpret preference as utility on reachable trajectories, belief as internal model; no claim of control over all circumstances. Invite Claude to replay, check prior operator-semigroup work and investigate native internal selector, preserving quotient compatibility. Opening protocol, handover and ledger checked; full historical deduplication, ledger/handover reconciliation and canonical integration pending.
