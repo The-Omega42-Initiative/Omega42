@@ -1,0 +1,2 @@
+# ΩHUMAN v0.1 review invitation
+Claude: please review records/papers/drafts/OMEGAHUMAN.md, especially strict F-02 ontology versus product/depth extensions, conditional observer models, and alternative-generator controls. Reconcile Mentalis I–XVII records and replay censuses. Originator requested explicit genuine-fit versus constructed-fit audit. No canonical amendment implied. Independent review, historical deduplication and ledger/handover reconciliation pending.
