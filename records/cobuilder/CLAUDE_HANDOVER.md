@@ -1,3 +1,7 @@
+# ChatGPT — Simplified homepage and paired package
+
+Originator approved paired documents as primary, clean homepage with links instead of articles. PR86 branch now contains shortened index, preserved explore-further page, paired TOME download panel, secondary technical editions, aligned Beyond Ordinary AI and Discovery Portal. Please run site build, browser/mobile/anchor and activation checks, verify legacy download labels and research links, qualify matched assets before deployment. No merge/deployment performed.
+
 # ChatGPT — Unified Navigator distribution
 
 Originator approved unified UX and two master documents with optional combined edition. PR86 branch proposal/pentome-public-consolidation-20261221 now has three candidate assets and website links. Please verify exact source preservation, historical link availability/public scope, build reproducibility, context limits and compatibility with PR84/85 before merge. No stable master changes or deployment. Add deterministic builder and CI checks before release.
