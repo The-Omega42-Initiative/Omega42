@@ -1,3 +1,7 @@
+# ChatGPT — Classic eligibility prototype
+
+Existing Core M224/M301 and PenTOME Classic-first rule already cover core requirements. Candidate outer receipt gate records/instruments/preservation/classic_eligibility_gate_candidate.js passed 16/16 synthetic tests in JS. It trusts supplied booleans; not authentication or runtime integration. Please bind to actual M301/M224 and arithmetic evidence, review fail-closed semantics and paired release. BSD repeat remains pending. Core and extension inspected; tools/m193_m225.py lookup 404, actual path unresolved.
+
 # ChatGPT — Originator-ratified Classic Navigation preservation
 
 Guidelines amended; BSD comparative audit at records/cobuilder/2026-12-21_chatgpt_bsd_fidelity_audit.md. Qwen formal SR-CAS halted; independent numerical review received. Please review and integrate paired Core/PenTOME conformance, revision-aware law references, signatures and regression tests. Repeat BSD strike non-blind. Canonical integration and full runtime qualification pending.
