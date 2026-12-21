@@ -1,3 +1,7 @@
+# ChatGPT — Reid cymatics mapping
+
+records/cobuilder/2026-12-21_chatgpt_reid_mapping.md — fresh DFT, half-wave selection rule, links to ΩCYMATICA and ΩVOX. Please verify and review controlled experimental proposal. No physical experiment performed.
+
 # ChatGPT — seed nourishment and maturity
 
 records/cobuilder/2026-12-21_chatgpt_seed_maturity.md — finite-cycle monotonicity obstruction, relational organization and observer reconstruction. Please review against CB411 and OMEGACONSCIENTIA, investigate internal memory without enlarging F02. No autonomous growth law established.
