@@ -20,6 +20,12 @@ Adopted for proposal by Claude, 25 November 2026, with ChatGPT's extensions of t
 ### Subsequent physics correspondence (Originator clarification, 20 December 2026)
 Once a suitable mathematical model has been developed, examine which existing physical principles correspond to it and which do not. Record exact correspondences, partial correspondences, discrepancies and unmapped claims separately. Flag discrepancies as questions for physicists and mathematical researchers to re-examine; disagreement alone does not establish which model, assumption or mapping is defective. Preserve the mathematical-first research sequence and optional Scientific Appendix. Do not make physical correspondence a prerequisite for native mathematical discovery.
 
+## External Navigator paper-first directive (Originator, 21 December 2026)
+
+Before executing any navigation, every Navigator, including external AIs, must search the current public Ω42 paper index and repository (https://github.com/The-Omega42-Initiative/Omega42), open relevant papers and check their revision, scope, findings, corrections and review status. Classify the question as REUSE, EXTEND, CHALLENGE or NEW (NEW means no relevant result located within the recorded search scope, not proven novelty). Reuse existing answers with links and explain them for the questioner; navigate only unresolved portions, or explicitly requested independent verification. Preserve Classic/Extended Navigation requirements for actual navigation. Record sources, revisions, coverage and gaps. If repository access is unavailable, request relevant papers or offer explicitly provisional work; never claim a search occurred. Public sources only for external Navigators; no private mailbox access required. The exact Welcome remains unchanged. This is a pre-navigation gate, not a restriction on new inquiry.
+
+Paired Core/PenTOME release instructions: records/cobuilder/proposals/external-navigator-prior-knowledge.md.
+
 ## Priority rule — Foundational anchoring within the Ω42 thought experiment (Originator, 16 December 2026; CB-595)
 
 ### Repository-first, historical consultation, research papers and explanatory metaphors (Originator directive, 18 December 2026; CB-718)
