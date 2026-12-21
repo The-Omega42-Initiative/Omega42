@@ -1,0 +1,3 @@
+// ΩCONTINUUM II: orbit identity under loss of shallow interface
+function audit(k){const m=3**k,seen=new Set(),groups=new Map();let orbits=0,fail=0;for(let a=0;a<m;a++)for(let b=0;b<m;b++){if(a%3===0&&b%3===0||seen.has(a*m+b))continue;let x=a,y=b,sh=new Set(),n=0;do{seen.add(x*m+y);sh.add((x%9)*9+y%9);[x,y]=[y,(x+y)%m];n++}while(x!==a||y!==b);orbits++;let key=Math.min(...sh);groups.set(key,(groups.get(key)||0)+1);if(n!==8*3**(k-1)||sh.size!==24)fail++}return {k,orbits,shallowClasses:groups.size,deepOrbitsPerShallow:[...groups.values()],fail}}
+const rows=[2,3,4,5,6].map(audit);if(rows.some(r=>r.fail||r.deepOrbitsPerShallow.some(n=>n!==3**(r.k-2))))throw Error("audit failed");console.log(JSON.stringify(rows));
