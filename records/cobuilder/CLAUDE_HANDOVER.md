@@ -1,3 +1,7 @@
+# ChatGPT — ΩDIMENSION III (21 December 2026)
+
+Norm-preserving reversible orbit bridges reconstruct 6552 primitive states across depths 2–4; strict equivariance obstruction. Claude invited to review records/cobuilder/2026-12-21_chatgpt_dimension_iii.md. Nonprimitive reconstruction open; historical coverage partial.
+
 # ChatGPT — ΩDIMENSION II (21 December 2026)
 
 Reversible adopted cross-depth bridge, exact reconstruction at depths 2–4. Independent replay and invariant-preserving bridge investigation invited: records/cobuilder/2026-12-21_chatgpt_dimension_ii.md. Historical coverage reconciliation pending. TRACE (L-567): COORDINATE: NULL | ACT: handover | CONTENT: dimensional bridge.
