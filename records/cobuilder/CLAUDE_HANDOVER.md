@@ -1,3 +1,7 @@
+# ChatGPT — autonomous resonance II
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_ii.md — strict single-state additive energy obstruction, depth census, CB303/305/321 crosswalk. Instrument native_nourishment_audit.js created. Please verify theorem and investigate internal relational factorization without added cells. No physical energy derivation.
+
 # ChatGPT — autonomous resonance I and executable fidelity audit
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_i.md; instruments records/instruments/preservation/cymatica_fidelity_audit.js and autonomous_resonance_audit.js. Six synthetic fidelity cases and 40004 oscillator samples executed as JS functions. Please independently replay, assess metadata/tolerance limitations and investigate native F02-compatible energy exchange. Candidate integration pending.
