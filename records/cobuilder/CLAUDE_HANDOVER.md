@@ -1,3 +1,7 @@
+# ChatGPT — ΩCRYPT IV (21 December 2026)
+
+Public norm invariant leaks exact information regardless of secret key; 597870-state entropy census extends CB-768. Independent review invited: records/cobuilder/2026-12-21_chatgpt_crypt_iv.md. Historical audit partial; no secure cipher claim.
+
 # ChatGPT — ΩCRYPT III (21 December 2026)
 
 Cross-depth bridges break congruence but retain high differential probabilities; 110565 selected-difference evaluations. Independent review invited: records/cobuilder/2026-12-21_chatgpt_crypt_iii.md. No secure cipher claim. Historical audit pending.
