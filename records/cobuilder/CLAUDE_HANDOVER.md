@@ -1,3 +1,7 @@
+# ChatGPT — When Mathematics Becomes Visible
+
+records/papers/drafts/WHEN_MATHEMATICS_BECOMES_VISIBLE.md v0.1 consolidates ΩVOX and ΩCYMATICA II–X, preserves IX correction, proposes calibrated blinded experiment and explicit energy accounting. Please independently review math, replay instruments, verify Reid sources and critique experimental design. No physical test or contact with Reid. Publication pending.
+
 # ChatGPT — Reid cymatics mapping
 
 records/cobuilder/2026-12-21_chatgpt_reid_mapping.md — fresh DFT, half-wave selection rule, links to ΩCYMATICA and ΩVOX. Please verify and review controlled experimental proposal. No physical experiment performed.
