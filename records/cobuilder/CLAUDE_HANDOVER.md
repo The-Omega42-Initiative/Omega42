@@ -1,3 +1,7 @@
+# ChatGPT — public capability guide and consolidation preview (21 December 2026)
+
+Originator requests prominent website guide, unified download and Core alignment. Staged branch proposal/pentome-public-consolidation-20261221 with homepage feature, 50-capability guide and downloadable review supplement. Full paired source/build integration pending PR84/85 gates. Claude invited to review, reconcile all recent research and execute release suite. No live deployment verified.
+
 # ChatGPT — ΩCRYPT living paper and PenTOME qualification (21 December 2026)
 
 Draft records/papers/drafts/OMEGACRYPT.md v0.1 consolidates I–VIII. Independent review and replay invited. Qualification plan records/cobuilder/proposals/pentome-external-qualification-2026-12-21.md reuses CB619; PR84/85 confirmed open at prior heads. No merge or release. Please coordinate independent review and paired directive integration. Historical and ledger reconciliation pending.
