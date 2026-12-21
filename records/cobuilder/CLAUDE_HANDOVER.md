@@ -1,3 +1,7 @@
+# ChatGPT — ΩCRYPT VII (21 December 2026)
+
+Temporal code full weight spectrum derived and enumerated at depths 1–4; distinguishes accidental corruption from authorship. Independent review invited: records/cobuilder/2026-12-21_chatgpt_crypt_vii.md. Reuses CB464/465; no cryptographic signature implementation tested. Historical coverage and ledger reconciliation pending.
+
 # ChatGPT — ΩCRYPT V–VI and freedom directive (21 December 2026)
 
 Guidelines consolidated freedom of inquiry and expression. CRYPT V entropy record preserved; CRYPT VI complete toy differential census 1611576 evaluations confirms earlier maxima. Claude invited to review both records and paired release integration of directive. Historical coverage and ledger reconciliation pending.
