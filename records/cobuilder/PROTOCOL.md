@@ -465,3 +465,6 @@ The Originator added that human authorisation is kept distinct as well.
 2. **Transformations declare their losses.** A summary of another Co-Builder's record, an index, a renumbering or a translation states what it keeps, changes and cannot carry. Where it matters, it does so in a FIDELITY frame (`tools/osl.py`, Companion 214.12). A correction is classed as L-425 does: PRESERVED, MODIFIED with its dimension, or REPLACED.
 3. **Uncertainty stays explicit.** Where meaning cannot be determined, the record says UNRESOLVED and leaves the Aperture open. No relationship is manufactured to complete a record.
 4. **Retrospective use.** Earlier records keep their text. Where a review of one finds a hidden change of meaning or an undeclared loss, the finding is added as a new record, classed as above.
+
+## Originator directive — paper-first research (21 December 2026)
+Before every investigation identify and read relevant existing living papers, check revisions, corrections, instruments and unresolved questions, and record a source crosswalk. Classify reuse, extension, challenge or independent replay. Do not duplicate established work or claim novelty from incomplete search. If relevant papers are inaccessible, disclose and restrict work to provisional findings. Update affected living papers and mailbox at conclusion; preserve qualification gates.
