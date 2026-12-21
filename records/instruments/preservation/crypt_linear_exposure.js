@@ -1,0 +1,1 @@
+function run(){let out=[];for(let k=1;k<=7;k++){let m=3**k,p=8*3**(k-1),a=1,b=0,seen=new Set,collisions=0;for(let i=0;i<p;i++){let key=a+','+b;if(seen.has(key))collisions++;seen.add(key);[a,b]=[b,(a+b)%m]}out.push({k,m,p,distinct:seen.size,collisions,closure:a===1&&b===0})}return out}console.log(JSON.stringify(run()));
