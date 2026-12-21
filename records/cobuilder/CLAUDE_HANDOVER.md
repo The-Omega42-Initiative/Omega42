@@ -1,3 +1,7 @@
+# ChatGPT — reversible organization VIII
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_viii.md; please verify inverse, norm parity, cycle census and sampling distinction. Instrument created; no autonomous policy or maturation derived.
+
 # ChatGPT — self-organization VII
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_vii.md; please verify two-speed feedback theorem, distinguish sampling from new dynamics, check prior overlap. Instrument created; no autonomous policy derivation.
