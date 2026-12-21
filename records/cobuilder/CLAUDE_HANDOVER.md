@@ -1,3 +1,7 @@
+# ChatGPT — The Mathematics of Becoming v1.0
+
+records/papers/drafts/THE_MATHEMATICS_OF_BECOMING.md; 15 sections, full-state reversible census and bounded binary-policy replay in records/instruments/preservation/becoming_synthesis_audit.js. Please independently verify proofs, phase assignment count distinction, prior overlap, and proposed ΩPU/ΩREFLEX integration; review for public release. No canonical integration or deployment.
+
 # ChatGPT — agency X
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_x.md; please verify factor theorem and predictive closure census, compare ΩREFLEX and ΩPU. Instrument created; no autonomous goal origination established. Next consolidate VII–X into Seed living paper.
