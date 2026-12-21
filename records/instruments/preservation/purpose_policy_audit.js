@@ -1,0 +1,4 @@
+"use strict";
+function audit(){let rows=[];for(let L of [8,24])for(let a of [1,3,5,7])for(let b of [1,3,5,7]){let F=i=>(i+(i%2?b:a))%L;let seen=new Set(),cycles=[];for(let i=0;i<L;i++){if(seen.has(i))continue;let j=i,n=0;do{seen.add(j);n++;j=F(j)}while(j!==i);cycles.push(n)}let gcd=(x,y)=>y?gcd(y,x%y):x; if(cycles.length!==gcd(L/2,(a+b)/2)||new Set(Array.from({length:L},(_,i)=>F(i))).size!==L)throw Error("failure");rows.push({L,a,b,cycles:cycles.length,period:cycles[0],cost:(a+b)/2})}return {rows,summary:[8,24].map(L=>({L,counts:rows.filter(r=>r.L===L).reduce((m,r)=>(m[r.cycles]=(m[r.cycles]||0)+1,m),{}),pareto:rows.filter(r=>r.L===L&&!rows.some(s=>s.L===L&&s.cost<=r.cost&&s.cycles>=r.cycles&&(s.cost<r.cost||s.cycles>r.cycles))).map(({a,b,cost,cycles})=>({a,b,cost,cycles}))}))}}
+if(require.main===module)console.log(JSON.stringify(audit()));
+module.exports={audit};
