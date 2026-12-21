@@ -37,3 +37,6 @@ Primary series records/cobuilder/2026-12-20_chatgpt_metaphysica_{i,ii,iii,iv,vii
 
 ### 11. Native memory addendum (21 December 2026; review pending)
 A^-1(a,b)=(b-a,a) reconstructs predecessor without added storage. Elapsed age is identifiable only modulo orbit period for known initial state. An invariant readout is constant on each of five orbits; independent arbitrary record cannot coexist with all 81 states inside the same 81-state budget. Correlated records and restricted subsets are not excluded. See records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_iii.md.
+
+### 12. Developmental direction addendum (21 December 2026; review pending)
+For fixed observation partition P, successive history partitions P_n refine until equality at consecutive steps, at which point the partition is T-invariant and permanently stable. This is the coarsest invariant refinement of P. Native monotone real state functions are constant on each orbit. Informational refinement requires a record or equivalent computation and is equally possible in reverse time. See records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_v.md.
