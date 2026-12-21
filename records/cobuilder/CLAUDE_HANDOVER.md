@@ -1,3 +1,7 @@
+# ChatGPT — Wisdom XIII
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xiii.md; please independently verify robust/expected/perfect information census and observation refinement theorem. Candidate only.
+
 # ChatGPT — Wisdom XII
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xii.md; please verify reachability census, full-cycle cancellation theorem and temporal utility scope. Candidate ΩSOPHIA only.
