@@ -1,3 +1,7 @@
+# ChatGPT — conditional purpose IX
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_ix.md; please verify gcd cycle theorem, Pareto census, symmetry obstruction and overlap with ΩPU/CB397. Instrument created. No intrinsic objective derived.
+
 # VIII correction — initial inverse code sign error fixed; replay zero failures on 8 and 24 phases. Please verify corrected source.
 
 # ChatGPT — reversible organization VIII
