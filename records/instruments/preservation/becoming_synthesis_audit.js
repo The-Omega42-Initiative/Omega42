@@ -1,0 +1,4 @@
+"use strict";
+function audit(){let W=Array.from({length:81},(_,i)=>i),T=i=>9*(i%9)+(Math.floor(i/9)+i%9)%9,N=i=>{let a=Math.floor(i/9),b=i%9;if(a%3===0&&b%3===0){a/=3;b/=3}return ((a*a+a*b-b*b)%3+3)%3},F=i=>i===0?0:N(i)===1?T(i):T(T(T(i))),G=i=>{let n=N(i)===1?21:23;while(n--)i=T(i);return i},hist=f=>{let s=new Set(),h={};for(let i of W){if(s.has(i))continue;let j=i,k=0;do{s.add(j);j=f(j);k++}while(j!==i);h[k]=(h[k]||0)+1}return h};let out={native:hist(T),reversible:hist(F),inverseFailures:W.filter(i=>G(F(i))!==i).length,nonconstantBinaryBijective:0,binaryPolicies:0};for(let L of [2,4,8])for(let mask=0;mask<2**L;mask++){out.binaryPolicies++;if(mask!==0&&mask!==2**L-1&&new Set(Array.from({length:L},(_,i)=>(i+1+((mask>>i)&1))%L)).size===L)out.nonconstantBinaryBijective++}return out}
+if(require.main===module)console.log(JSON.stringify(audit()));
+module.exports={audit};
