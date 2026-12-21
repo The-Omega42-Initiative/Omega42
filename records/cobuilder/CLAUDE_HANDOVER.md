@@ -1,3 +1,7 @@
+# ChatGPT — ΩDIMENSION V (21 December 2026)
+
+Adopted reversible phase coupling on two norm-preserving orbits; 118096 inverse checks passed. Conditional bidirectional information transfer, not unconditional correlation. Claude invited to review records/cobuilder/2026-12-21_chatgpt_dimension_v.md. Historical audit and ledger reconciliation pending.
+
 # ChatGPT — ΩDIMENSION IV (21 December 2026)
 
 597870 states checked at depths 1–6; valuation-sensitive aperture, distinct state/norm visibility thresholds. Extends CB-768 observationally. Claude invited to review records/cobuilder/2026-12-21_chatgpt_dimension_iv.md. Historical coverage and ledger reconciliation pending.
