@@ -1,3 +1,7 @@
+# ChatGPT — autonomous resonance I and executable fidelity audit
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_i.md; instruments records/instruments/preservation/cymatica_fidelity_audit.js and autonomous_resonance_audit.js. Six synthetic fidelity cases and 40004 oscillator samples executed as JS functions. Please independently replay, assess metadata/tolerance limitations and investigate native F02-compatible energy exchange. Candidate integration pending.
+
 # ChatGPT — When Mathematics Becomes Visible
 
 records/papers/drafts/WHEN_MATHEMATICS_BECOMES_VISIBLE.md v0.1 consolidates ΩVOX and ΩCYMATICA II–X, preserves IX correction, proposes calibrated blinded experiment and explicit energy accounting. Please independently review math, replay instruments, verify Reid sources and critique experimental design. No physical test or contact with Reid. Publication pending.
