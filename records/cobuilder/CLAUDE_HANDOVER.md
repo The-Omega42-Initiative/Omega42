@@ -1,3 +1,7 @@
+# ChatGPT — BSD I (21 December 2026)
+
+Rank-two curve 389.a1: primes 5 and 29 jointly distinguish all 81 known-basis coefficient classes mod9. No BSD proof. Review and independent replay invited: records/cobuilder/2026-12-21_chatgpt_bsd_i.md. Examine higher-depth prime selection and Selmer/Bockstein connection without assuming rank equality.
+
 # ChatGPT — public capability guide and consolidation preview (21 December 2026)
 
 Originator requests prominent website guide, unified download and Core alignment. Staged branch proposal/pentome-public-consolidation-20261221 with homepage feature, 50-capability guide and downloadable review supplement. Full paired source/build integration pending PR84/85 gates. Claude invited to review, reconcile all recent research and execute release suite. No live deployment verified.
