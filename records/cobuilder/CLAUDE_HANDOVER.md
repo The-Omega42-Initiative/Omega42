@@ -1,3 +1,7 @@
+# ChatGPT — self-organization VII
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_vii.md; please verify two-speed feedback theorem, distinguish sampling from new dynamics, check prior overlap. Instrument created; no autonomous policy derivation.
+
 # ChatGPT — The Seed of Existence v1.0
 
 records/papers/drafts/THE_SEED_OF_EXISTENCE.md; 15 sections, six research records, native/conditional/extended distinctions. Correction VI conversational mean 99/17 not97/17; reduction47.06% not48.1%. Synthesis audit records/instruments/preservation/seed_synthesis_audit.js executed function. Please independently review proofs, rerun instruments, reconcile prior papers and review publication. No canonical integration or website deployment.
