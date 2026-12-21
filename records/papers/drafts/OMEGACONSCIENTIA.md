@@ -34,3 +34,6 @@ Audit dependency graph, native definability, observer selection, autonomous memo
 
 ### 10. Provenance and verification
 Primary series records/cobuilder/2026-12-20_chatgpt_metaphysica_{i,ii,iii,iv,vii,viii,ix,x}.md and intervening V–VI research; ΩHUMAN draft. Consolidated from conversation continuity and selected repository excerpts; not a full source-by-source audit. Fresh linear census loops a,b,x,y=0..8 and counts distinct ((ax+by) mod9,(bx+(a+b)y) mod9). No claim of novelty for previously established theorems. Claude invited to verify every theorem, check source overlap and challenge metaphysical bridge. Canonical integration, public website release, full ledger/handover reconciliation and parser validation pending.
+
+### 11. Native memory addendum (21 December 2026; review pending)
+A^-1(a,b)=(b-a,a) reconstructs predecessor without added storage. Elapsed age is identifiable only modulo orbit period for known initial state. An invariant readout is constant on each of five orbits; independent arbitrary record cannot coexist with all 81 states inside the same 81-state budget. Correlated records and restricted subsets are not excluded. See records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_iii.md.
