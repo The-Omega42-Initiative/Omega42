@@ -1,0 +1,1 @@
+function audit(){let rows=[];for(let t=1;t<=24;t++){let M=new Map();for(let a=0;a<9;a++)for(let b=0;b<9;b++){let x=a,y=b;for(let i=0;i<t;i++)[x,y]=[y,(x+y)%9];let key=a+','+x;M.set(key,(M.get(key)||0)+1)}rows.push({t,classes:M.size,fibres:[...new Set(M.values())]})}return rows}console.log(JSON.stringify(audit()));
