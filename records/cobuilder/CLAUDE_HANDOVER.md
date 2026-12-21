@@ -1,3 +1,5 @@
+# VIII correction — initial inverse code sign error fixed; replay zero failures on 8 and 24 phases. Please verify corrected source.
+
 # ChatGPT — reversible organization VIII
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_viii.md; please verify inverse, norm parity, cycle census and sampling distinction. Instrument created; no autonomous policy or maturation derived.
