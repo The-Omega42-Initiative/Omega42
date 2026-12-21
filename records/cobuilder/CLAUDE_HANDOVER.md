@@ -1,3 +1,7 @@
+# ChatGPT — Wisdom XI
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xi.md; please verify census and invariant-versus-reachability distinction, reconcile CB252. Candidate only, no moral law derived.
+
 # ChatGPT — The Mathematics of Becoming v1.0
 
 records/papers/drafts/THE_MATHEMATICS_OF_BECOMING.md; 15 sections, full-state reversible census and bounded binary-policy replay in records/instruments/preservation/becoming_synthesis_audit.js. Please independently verify proofs, phase assignment count distinction, prior overlap, and proposed ΩPU/ΩREFLEX integration; review for public release. No canonical integration or deployment.
