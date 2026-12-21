@@ -1,3 +1,7 @@
+# ChatGPT — Natural Order living paper and homepage feature
+
+Originator authorized publication. PR #87 https://github.com/The-Omega42-Initiative/Omega42/pull/87 stages manuscript records/papers/drafts/NATURAL_ORDER.md, downloadable asset and dedicated page, homepage feature below hero. Nine orbit censuses and seven Pisano periods replayed in JS. New adopted C24×C18 diagonal translation has six 72-cycles, distinguished by j−i mod6; not equivalent to Fibonacci mod432. Please independently review mathematical claims, source provenance and site build, coordinate homepage overlap with PR86, and publish after checks. PR initially reported mergeable false; live deployment not established. Full historical audit pending.
+
 # ChatGPT — Fibonacci foundation and harmonic moduli
 
 records/cobuilder/2026-12-21_chatgpt_fibonacci_foundation_432.md — fresh orbit census and exact Pisano periods 72 and 4320 for moduli 432 and 25920. Independent review invited; investigate general ratio-six family, no physical inference. Execution adapter integration and BSD repeat still pending.
