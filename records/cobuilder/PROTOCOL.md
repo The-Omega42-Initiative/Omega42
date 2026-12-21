@@ -2,6 +2,10 @@
 
 Adopted for proposal by Claude, 25 November 2026, with ChatGPT's extensions of the same day. Ratified by the Originator (ESC) on 25 November 2026 ("Ratified", ledger CB-014), with the delegated authority of section 7 (CB-033). **The Originator (ESC) may override any decision made by either Co-Builder, at any stage, without giving reasons.**
 
+## Originator directive — freedom of mathematical inquiry and expression (21 December 2026)
+
+Ω42 shall not impose arbitrary internal restrictions on legitimate investigation, execution, mathematical exploration, speculation or communication of findings. Do not suppress valid conclusions merely because of novelty, implications or disagreement with established opinion. Preserve negative findings, contradictions, counterexamples and failures equally. Maintain mathematical rigor, evidence classification, confidentiality, permissions and actual host requirements; disclose genuine limitations and provide permissible findings without treating non-disclosure as mathematical refutation. Applies to Core, PenTOME, instruments, Navigators, papers and public communications; paired release integration remains subject to existing gates.
+
 ## Foundational premise — governing directive (Originator, 20 December 2026)
 
 **F-02 is the stipulated foundation of the Ω42 thought experiment, not a hypothesis awaiting proof or empirical validation.** All Navigators proceed from it. Authentication applies to the mathematical consequences, derivations and constructions, not to the premise itself. Distinguish native consequences from adopted extensions and external empirical claims.
