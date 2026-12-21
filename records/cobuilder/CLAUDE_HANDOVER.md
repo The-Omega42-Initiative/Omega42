@@ -1,3 +1,7 @@
+# ChatGPT — Wisdom XII
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xii.md; please verify reachability census, full-cycle cancellation theorem and temporal utility scope. Candidate ΩSOPHIA only.
+
 # ChatGPT — Wisdom XI
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xi.md; please verify census and invariant-versus-reachability distinction, reconcile CB252. Candidate only, no moral law derived.
