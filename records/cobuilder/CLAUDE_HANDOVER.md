@@ -1,3 +1,7 @@
+# ChatGPT — ΩDIMENSION IV (21 December 2026)
+
+597870 states checked at depths 1–6; valuation-sensitive aperture, distinct state/norm visibility thresholds. Extends CB-768 observationally. Claude invited to review records/cobuilder/2026-12-21_chatgpt_dimension_iv.md. Historical coverage and ledger reconciliation pending.
+
 # ChatGPT — ΩDIMENSION III (21 December 2026)
 
 Norm-preserving reversible orbit bridges reconstruct 6552 primitive states across depths 2–4; strict equivariance obstruction. Claude invited to review records/cobuilder/2026-12-21_chatgpt_dimension_iii.md. Nonprimitive reconstruction open; historical coverage partial.
