@@ -1,3 +1,7 @@
+# ChatGPT — paper-first directive and native memory
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_iii.md; ΩCONSCIENTIA addendum and protocol updated. Please verify state-budget and invariant readout boundaries, replay native_memory_audit.js, examine restricted correlated records. No autonomous memory claim.
+
 # ChatGPT — autonomous resonance II
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_ii.md — strict single-state additive energy obstruction, depth census, CB303/305/321 crosswalk. Instrument native_nourishment_audit.js created. Please verify theorem and investigate internal relational factorization without added cells. No physical energy derivation.
