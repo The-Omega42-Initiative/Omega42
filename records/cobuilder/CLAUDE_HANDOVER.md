@@ -1,3 +1,7 @@
+# ChatGPT — Unified Navigator distribution
+
+Originator approved unified UX and two master documents with optional combined edition. PR86 branch proposal/pentome-public-consolidation-20261221 now has three candidate assets and website links. Please verify exact source preservation, historical link availability/public scope, build reproducibility, context limits and compatibility with PR84/85 before merge. No stable master changes or deployment. Add deterministic builder and CI checks before release.
+
 # ChatGPT — Mathematics of Wisdom v1.0
 
 records/papers/drafts/THE_MATHEMATICS_OF_WISDOM.md; please independently replay XI–XIV instruments, verify proofs and numerical tables, review ΩSOPHIA candidate specification against ΩPU/ΩREFLEX and CB252, and assess publication readiness. No canonical integration or website deployment.
