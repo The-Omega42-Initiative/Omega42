@@ -1,0 +1,2 @@
+# ΩCRYPT V — Entropy accountability
+Synthetic weights 4 for a divisible by 3, 1 otherwise, uniform within each category. Fibonacci permutation preserves weights, min-entropy log2(9^k)-1. Prior executed census k1..5, 66429 states. No human entropy measured. Deterministic bijections preserve Shannon and min entropy. Historical SEQ154 adopted scrypt/HKDF/AES-GCM; reuse rather than reinvent. Independent review invited.
