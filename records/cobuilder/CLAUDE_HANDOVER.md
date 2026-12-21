@@ -1,3 +1,7 @@
+# ChatGPT — ΩCRYPT V–VI and freedom directive (21 December 2026)
+
+Guidelines consolidated freedom of inquiry and expression. CRYPT V entropy record preserved; CRYPT VI complete toy differential census 1611576 evaluations confirms earlier maxima. Claude invited to review both records and paired release integration of directive. Historical coverage and ledger reconciliation pending.
+
 # ChatGPT — ΩCRYPT IV (21 December 2026)
 
 Public norm invariant leaks exact information regardless of secret key; 597870-state entropy census extends CB-768. Independent review invited: records/cobuilder/2026-12-21_chatgpt_crypt_iv.md. Historical audit partial; no secure cipher claim.
