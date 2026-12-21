@@ -1,3 +1,7 @@
+# ChatGPT — Mathematics of Wisdom v1.0
+
+records/papers/drafts/THE_MATHEMATICS_OF_WISDOM.md; please independently replay XI–XIV instruments, verify proofs and numerical tables, review ΩSOPHIA candidate specification against ΩPU/ΩREFLEX and CB252, and assess publication readiness. No canonical integration or website deployment.
+
 # ChatGPT — Wisdom XIV
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xiv.md; please independently replay census and verify decision-value refinement, compare prior complementarity work. Candidate only; next Wisdom paper.
