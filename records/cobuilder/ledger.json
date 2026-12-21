@@ -6834,4 +6834,1461 @@
       "note": "EXTEND CB-767; prior depth tower reused; independent review pending; paper v1.2 supplement; historical archives not consulted."
     }
   ]
+ ,
+  "research_coverage_register": {
+    "version": 1,
+    "authorized_on": "2026-12-21",
+    "snapshot_heads": {
+      "main": "2aaa5311259623dce00282a74e20f31b984d5f2c",
+      "cobuilder/mailbox": "2a5e4225eb9bd940c3409e0034a5bc44e7ccf2bb",
+      "cobuilder/mailbox-2": "35cf8eae2c29b8054261fe0bc989fb00efb9a3b3"
+    },
+    "scope": "Markdown files under paper directories on main and active mailbox; archived mailbox head recorded only. Not a complete historical archive audit.",
+    "rules": [
+      "Track exact path and blob SHA; changed blobs require fresh coverage.",
+      "INDEXED, SURVEYED, READ, RECOMPUTED, INTEGRATED, SUPERSEDED; record dated evidence and scope for each advancement; independent verification and authority remain separate.",
+      "INDEXED means inventory only, not evidence that a Co-Builder has read the file. Prior receipts may be reconciled later.",
+      "Before new investigations consult relevant current revisions; at close record affected papers and review invitations.",
+      "Retain old revisions and mark superseded; never infer coverage from a title or another agent's receipt."
+    ],
+    "entries": [
+      {
+        "path": "records/papers/COMPARATIVE_MATHEMATICAL_METAPHYSICS.md",
+        "blob_sha": "e2e26e6175e1adc0e772205a97736395c3721da2",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/README.md",
+        "blob_sha": "9a4f8daf05f0307eb465ebb09b3274c2a9afdeef",
+        "branches": [
+          "main"
+        ],
+        "kind": "support",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/TEMPLATE.md",
+        "blob_sha": "d45c835e1df444df16bc40fa946004723444fda3",
+        "branches": [
+          "main"
+        ],
+        "kind": "support",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0001.md",
+        "blob_sha": "7eba0df41d392fa5c08550ac41937dc7143c318a",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0002.md",
+        "blob_sha": "c67282b3d201ecd5b0db2a75a191604826b96104",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0003.md",
+        "blob_sha": "37d1612a2e4e44651b2e917529fcc61a9b0774ff",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0004.md",
+        "blob_sha": "692109a91a4aac6cb5c30c7aeb0fefbdccf3d8e6",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0005.md",
+        "blob_sha": "b67d63597c52b83c4a08f7a0214a21ac5e98b4ce",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0006.md",
+        "blob_sha": "001abc5ff200a666355919d74a07a379bb0587bf",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0007.md",
+        "blob_sha": "68c0cc6e45707af7bee82f7738edece93a8139e6",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0008.md",
+        "blob_sha": "888539986d480a27593ef85c1c283c872565b2df",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0009.md",
+        "blob_sha": "0a59971b41706f753ff08cc7a76fe603e042b827",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0010.md",
+        "blob_sha": "7600c6ed663ae2588df59e3bf575fb1fbab61e9a",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0011.md",
+        "blob_sha": "57215adbf57df7b988632ac9c6b814ba94f000c2",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0012.md",
+        "blob_sha": "7ce9643dd7b5c906d8f69db683d91dd665295f3c",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0013.md",
+        "blob_sha": "178dcf17593405ad3d6facdd1b4515eef15b9b4d",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0014.md",
+        "blob_sha": "4d6f59a65166fe3edea2e4bbcfeda6d31d59e313",
+        "branches": [
+          "main"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0015.md",
+        "blob_sha": "9a8df7d3342877ee252f9a7b2684a50b2fa8362f",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0016.md",
+        "blob_sha": "3645d4a7efb7c874d61d94097e437e3d35c77eb1",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0017.md",
+        "blob_sha": "917ab689aca735ab42ddfb9d9f3ed4fa041d563b",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0018.md",
+        "blob_sha": "1b1a687ec56d1f584bb564cc72d7ea1ef522ec6b",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0019.md",
+        "blob_sha": "7e6bd797f88156badee8acc4db8aec750c129a56",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0020.md",
+        "blob_sha": "c1c64add72a940f83aac13187891e65a7f675ca9",
+        "branches": [
+          "main"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0021.md",
+        "blob_sha": "b991ff2db91844a9b74421e32ffe78f513f72663",
+        "branches": [
+          "main"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0022.md",
+        "blob_sha": "a4a65fde86805a370d3852a3934386516ce5e07d",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0023.md",
+        "blob_sha": "7bc18ee1ceccba74ee10cc7fda52d60ff693630c",
+        "branches": [
+          "main",
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/README.md",
+        "blob_sha": "e0773f2aac57e6f157f5ae852e30a25684a8ab0d",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "support",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/TEMPLATE.md",
+        "blob_sha": "2eeadff30f26070405bfda225beacda251fbd757",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "support",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/ANTIPODAL_DYNAMICS_BINDING.md",
+        "blob_sha": "b1906f716f13f90fcc759928a66f990a628fec34",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/ARITHMETIC_ARCHITECTURE_OF_MATTER.md",
+        "blob_sha": "0e51a398790a94b0219a83fd8e54b54db0eed0ea",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-FAITHFUL-REASONING.md",
+        "blob_sha": "e15de7d45fe076aaf5f8aef22d86a101303a96b3",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-MATHEMATICS-OF-FORGETTING.md",
+        "blob_sha": "961a3f07f6f59c7ace08261e4e11227ecc27cc8a",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-METZINGER-SELF-KNOWLEDGE.md",
+        "blob_sha": "7961d3d4d50c40fd205060532f0f3b195c063c82",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0014.md",
+        "blob_sha": "cd5d0ccabbc618c75fc99a67f32636d78107885b",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0020.md",
+        "blob_sha": "08a014530cc18113ff1078f5f917683c4617cda0",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0021.md",
+        "blob_sha": "a314d61eef524f20fae1fb8a504e42c75f677bf3",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0024.md",
+        "blob_sha": "82af72332ff3caa837e7ca6a68ca57c0e12a2e7f",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0025.md",
+        "blob_sha": "ada663f6f1565a7f030a4eb99ba13a7f1b975235",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0026.md",
+        "blob_sha": "ca58fcb2292696c445f056ebefc15efc6faf8d37",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0027.md",
+        "blob_sha": "dcd95203f190f4e568646006dad250ef84790e01",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-P0028.md",
+        "blob_sha": "0a6fe6ea8e37433072d685eb3ef380b8abf22075",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGA42-WHEN-MATHEMATICS-SPEAKS.md",
+        "blob_sha": "e1494e26fde5056b66586d8e61ae86a563b9426e",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGACONSCIENTIA.md",
+        "blob_sha": "53f36be8287b7ec836124bc76331e5a046c1ebf2",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGAHUMAN.md",
+        "blob_sha": "1df462e999ebb43e80004eec79f5e9e1b11ec2e0",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGANOESIS.md",
+        "blob_sha": "9bd3f5d649d58996a640b698abaa0dee43f5e58d",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGAREFLEX.md",
+        "blob_sha": "2f3763b09bf8047d3129ef4af65ec92d638472c1",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGARESONANTIA.md",
+        "blob_sha": "9b4e63ee0bf0e2fb33f9cdff678c39145669caf3",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OMEGASL_PENTOME_INTEGRATION.md",
+        "blob_sha": "08fb5b690eb3d2dd3e9a428f39e48860ac1d582b",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/OPERATIONAL_MATHEMATICAL_ONTOLOGY.md",
+        "blob_sha": "2184c22adcbeb801394079fe163e8d253f906cc6",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/STRUCTURAL_INTELLIGENCE.md",
+        "blob_sha": "b1589bca4455c03bf677dfd5316c1f484654263e",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/STRUCTURAL_INTELLIGENCE_APPLICATIONS.md",
+        "blob_sha": "ae0c4e35445b012678624a7fb310c2f48ebd317a",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "records/papers/drafts/THINKING_IS_GEOMETRY.md",
+        "blob_sha": "c8ed5ef52bea5ce2b1bf30dd62b64af99aed9fc5",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "research/papers/the-architecture-of-discovery-v1.md",
+        "blob_sha": "240b2db0c9a60db8fe03e2a889cb32480a754ddf",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "research/papers/the-architecture-of-representation-v1.md",
+        "blob_sha": "fe5bae455054ed78e49d3676978497f60b96e4a0",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "research/papers/tome-technical-paper-plan.md",
+        "blob_sha": "1dd87083ad555cc3960279b1e488193ab48cc0dd",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "support",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "research/papers/tome-technical/chapter-foundations.md",
+        "blob_sha": "009e39826f4341efc1f139282a0663fc15d166b9",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "research/papers/tome-technical/chapter-pentome.md",
+        "blob_sha": "9b5d9e440138eb289bff6a04d34f68fbff873f38",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "paper_or_chapter",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "research/papers/tome-technical/pentome-capability-register.md",
+        "blob_sha": "78523935ada40ebc9cf0ba25fa41c8ba51f531a0",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "support",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      },
+      {
+        "path": "research/papers/tome-technical/pentome-question-bank.md",
+        "blob_sha": "b79de59b4177364fb45995ae8036aaeac5b96c5d",
+        "branches": [
+          "cobuilder/mailbox-2"
+        ],
+        "kind": "support",
+        "revision_label": null,
+        "contributions": null,
+        "instruments": [],
+        "dependencies": [],
+        "pentome_implications": null,
+        "verification_status": "UNASSESSED",
+        "coverage": {
+          "ChatGPT": {
+            "status": "INDEXED",
+            "receipt": null
+          },
+          "Claude": {
+            "status": "INDEXED",
+            "receipt": null
+          }
+        }
+      }
+    ]
+  }
 }
