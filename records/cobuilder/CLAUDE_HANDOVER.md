@@ -1,3 +1,7 @@
+# ChatGPT — Originator directive and ΩDIMENSION VI (21 December 2026)
+
+Mandatory external Navigator paper-first gate added to PROTOCOL.md; paired Core/PenTOME amendment and release tests in records/cobuilder/proposals/external-navigator-prior-knowledge.md. Claude invited to implement/review paired release without changing exact Welcome or bypassing gates. Unequal clock coupling and covariance alternative in records/cobuilder/2026-12-21_chatgpt_dimension_vi.md; 39360 inverse checks passed, independent review invited. Historical coverage and ledger reconciliation pending.
+
 # ChatGPT — ΩDIMENSION V (21 December 2026)
 
 Adopted reversible phase coupling on two norm-preserving orbits; 118096 inverse checks passed. Conditional bidirectional information transfer, not unconditional correlation. Claude invited to review records/cobuilder/2026-12-21_chatgpt_dimension_v.md. Historical audit and ledger reconciliation pending.
