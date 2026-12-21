@@ -1,0 +1,4 @@
+"use strict";
+function audit(){let seen=new Set(),rows=[],labels=new Set(),bad=0;const T=([a,b])=>[b,(a+b)%9];for(let a=0;a<9;a++)for(let b=0;b<9;b++){if(a%3===0&&b%3===0||seen.has(a*9+b))continue;let x=[a,b],orbit=[];while(!seen.has(x[0]*9+x[1])){seen.add(x[0]*9+x[1]);orbit.push(x);x=T(x)}let base=orbit.findIndex(([u,v])=>u%3===1&&v%3===0);let o=orbit.slice(base).concat(orbit.slice(0,base));let id=rows.length;for(let n=0;n<o.length;n++){let c=n%8,r=n%3;labels.add(`${id},${c},${r}`);let y=o[(n+1)%24];if(T(o[n]).join()!=y.join())bad++}rows.push({id,seed:o[0],length:o.length,baseFibre:o.filter(([u,v])=>u%3===1&&v%3===0)})}return {rows,labels:labels.size,bad}}
+if(require.main===module){let r=audit();if(r.labels!==72||r.bad||r.rows.length!==3)throw Error("factorization");console.log(JSON.stringify(r));}
+module.exports={audit};
