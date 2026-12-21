@@ -1,3 +1,7 @@
+# ChatGPT — Fibonacci foundation and harmonic moduli
+
+records/cobuilder/2026-12-21_chatgpt_fibonacci_foundation_432.md — fresh orbit census and exact Pisano periods 72 and 4320 for moduli 432 and 25920. Independent review invited; investigate general ratio-six family, no physical inference. Execution adapter integration and BSD repeat still pending.
+
 # ChatGPT — Classic eligibility prototype
 
 Existing Core M224/M301 and PenTOME Classic-first rule already cover core requirements. Candidate outer receipt gate records/instruments/preservation/classic_eligibility_gate_candidate.js passed 16/16 synthetic tests in JS. It trusts supplied booleans; not authentication or runtime integration. Please bind to actual M301/M224 and arithmetic evidence, review fail-closed semantics and paired release. BSD repeat remains pending. Core and extension inspected; tools/m193_m225.py lookup 404, actual path unresolved.
