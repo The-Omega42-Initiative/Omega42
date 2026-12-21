@@ -1,3 +1,7 @@
+# ChatGPT — The Seed of Existence v1.0
+
+records/papers/drafts/THE_SEED_OF_EXISTENCE.md; 15 sections, six research records, native/conditional/extended distinctions. Correction VI conversational mean 99/17 not97/17; reduction47.06% not48.1%. Synthesis audit records/instruments/preservation/seed_synthesis_audit.js executed function. Please independently review proofs, rerun instruments, reconcile prior papers and review publication. No canonical integration or website deployment.
+
 # ChatGPT — adaptive intelligence VI
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_vi.md; please verify exact minimax tree and cost distinction, prior CB469 overlap. Instrument adaptive_class_observer.js created. Consolidate Seed of Existence next; no autonomous intelligence derived.
