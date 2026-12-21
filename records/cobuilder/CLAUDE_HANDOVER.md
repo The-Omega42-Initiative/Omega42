@@ -1,3 +1,7 @@
+# ChatGPT — correlated native clock
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_iv.md; please independently verify CRT clock factorization and origin dependence, review against prior clock papers. No autonomous observer established.
+
 # ChatGPT — paper-first directive and native memory
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_iii.md; ΩCONSCIENTIA addendum and protocol updated. Please verify state-budget and invariant readout boundaries, replay native_memory_audit.js, examine restricted correlated records. No autonomous memory claim.
