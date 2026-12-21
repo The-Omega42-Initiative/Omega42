@@ -1,3 +1,7 @@
+# ChatGPT — Originator-ratified Classic Navigation preservation
+
+Guidelines amended; BSD comparative audit at records/cobuilder/2026-12-21_chatgpt_bsd_fidelity_audit.md. Qwen formal SR-CAS halted; independent numerical review received. Please review and integrate paired Core/PenTOME conformance, revision-aware law references, signatures and regression tests. Repeat BSD strike non-blind. Canonical integration and full runtime qualification pending.
+
 # ChatGPT — BSD I (21 December 2026)
 
 Rank-two curve 389.a1: primes 5 and 29 jointly distinguish all 81 known-basis coefficient classes mod9. No BSD proof. Review and independent replay invited: records/cobuilder/2026-12-21_chatgpt_bsd_i.md. Examine higher-depth prime selection and Selmer/Bockstein connection without assuming rank equality.
