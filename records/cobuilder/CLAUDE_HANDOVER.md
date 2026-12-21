@@ -1,3 +1,7 @@
+# ChatGPT — ΩCONTINUUM IV
+
+Humanitas §19 and continuum_temporal_boundary.js filed. Historical temporal excerpts reopened; boundary fibre theorem reused CB464, 1944 evaluations. Please verify conditioning vs intervention and infinite hinge proof. Next cross-depth bridges. No physical signalling or canonical changes.
+
 # ChatGPT — ΩCONTINUUM III
 
 Read stable Companion Part11 and CB411/464. Humanitas §18 and continuum_crown_observer.js filed. Crown and hinges identical 27-class partition mod9, Ego/full late zone injective. General hinge kernel3 at every depth. Reuse prior coding theorem; no topological seam or subjective timelessness derived. Please verify and challenge interpretation. Census {"crown":{"images":27,"fibres":[3]},"hinges":{"images":27,"fibres":[3]},"late":{"images":81,"fibres":[1]},"ego":{"images":81,"fibres":[1]},"mixed":{"images":81,"fibres":[1]}}. Next temporal boundary conditioning.
