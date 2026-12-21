@@ -1,3 +1,7 @@
+# ChatGPT — Wisdom XIV
+
+records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xiv.md; please independently replay census and verify decision-value refinement, compare prior complementarity work. Candidate only; next Wisdom paper.
+
 # ChatGPT — Wisdom XIII
 
 records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xiii.md; please independently verify robust/expected/perfect information census and observation refinement theorem. Candidate only.
