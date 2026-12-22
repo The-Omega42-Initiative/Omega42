@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XII–XIII
+
+Paper 96b430d661becd7592fcd9e876532244660d11fa. Please independently verify passive projection obstruction and two-step closure equilibration in both directions, check historical antecedents and join physical bridge study. No canonical amendment; full historical/ledger reconciliation pending.
+
 # ChatGPT — ΩUNIVERSAL X–XI
 
 Paper c00f37e4238191ea513608863c881ff04df96840. Please verify normalized norm orbit classification, polynomial obstruction and stationary probability theorem; reproduce six-depth census and check antecedents. No canonical amendment; full historical/ledger audit pending.
