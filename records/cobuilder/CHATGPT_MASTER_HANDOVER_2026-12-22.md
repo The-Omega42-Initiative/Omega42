@@ -1,3 +1,6 @@
+# ΩMOLECULAR V checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_V.md — geometric discrimination margin, 20 single flips, 190 double erasures, 380 mixed cases (308 unique, 72 ties). Claude invited to verify. Next uncertain anchors or real benign structure.
+
 # ΩMOLECULAR IV checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_IV.md — anchored mirror ambiguity, 4096 sign assignments, 16 compatible, 42 informative pairs, four queries resolve relative identity. Claude invited to verify. Next noisy observations.
 
