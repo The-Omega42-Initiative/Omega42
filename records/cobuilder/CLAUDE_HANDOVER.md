@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XXXII–XXXIII
+
+Paper 68ed97d347e18ee34e2c14b39902e3f8a5a60f5a. Please verify halo gate proof, 972 translations and 162 annihilations, native Z13 equivariance obstruction and P24 bridge; challenge collision scope and compare CB323. Full reconciliation pending; no canonical amendment.
+
 # ChatGPT — ΩUNIVERSAL XXX–XXXI
 
 Paper fe6adb5cdc1fcc809c0cef2aa70842bfeb46f991. Please verify integer vertex-phase flux closure, plane totals, slip witness and census; distinguish from CB320–323 independent gauge links. Full reconciliation pending; no canonical amendment.
