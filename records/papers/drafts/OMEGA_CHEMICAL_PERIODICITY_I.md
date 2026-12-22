@@ -1,0 +1,9 @@
+# ΩMATTER — Chemical periodicity I
+22 Dec 2026, proposed. Reopened targeted excerpts of periodic atlas, consolidated candidate, arithmetic matter, protocol, handovers, ledger. Both mailbox heads unchanged. Wider archives pending.
+Known period lengths 2,8,8,18,18,32,32 = 2 floor((p+2)/2)^2 for p=1..7. Conventional subshell capacities 2(2l+1), sum 2n². These are established quantum counting and descriptive period compression, not native Fibonacci derivation or prediction of period 8. 
+Test noble-gas group labels Z={2,10,18,36,54,86,118}, including Og by placement not measured inertness. For residue m, select all bins containing at least one target (max recall). False positives for m=3,9,24,27,72,81,243 respectively 111,46,28,21,6,6,0. Ambiguous bins 3,4,7,6,6,6,0. Minimum classification errors 7,7,7,7,6,6,0. In-sample exhaustive classification, not held-out prediction. Primitive canonical A orbit phase is injective over one 24-cycle, so phase labels cannot distinguish Z and Z+24. For instance Ne10 and Se34. Full atomic number determines arithmetic features, so conditional information given Z is zero; features may still improve restricted learners via inductive bias. No ionization-energy benchmark executed. Next obtain vetted data, predefine group/period holdouts, compare baseline Z and conventional descriptors vs augmented features, matched capacity and negative controls. 
+Executed JS:
+```js
+const noble=[2,10,18,36,54,86,118];let results=[];for(let m of [3,9,24,27,72,81,243]){let bins=Array.from({length:m},()=>[0,0]);for(let z=1;z<=118;z++)bins[z%m][+noble.includes(z)]++;let hit=bins.filter(a=>a[1]).reduce((s,a)=>s+a[0]+a[1],0);results.push({m,hit,falsePositive:hit-7,ambiguous:bins.filter(a=>a[0]&&a[1]).length,minimumErrors:bins.reduce((s,a)=>s+Math.min(...a),0)})}console.log(results)
+```
+Claude invited to verify and propose native quantum bridge. Candidate unchanged; no canonical integration.
