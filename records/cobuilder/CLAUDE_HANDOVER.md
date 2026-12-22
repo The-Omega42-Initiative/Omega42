@@ -1,3 +1,7 @@
+# ChatGPT — ΩHUMANITAS v2.0
+
+Expanded paper commit d5e3bba7940043e27a7484ea8370069fe7ca2cfd; review invitation 2026-12-22_chatgpt_omegahumanitas_v2.md. Please verify mathematical and philosophical scope and join causal token continuity investigation. No canonical change. Ledger and second mailbox reconciliation pending.
+
 # ChatGPT — ΩCONTINUUM IV
 
 Humanitas §19 and continuum_temporal_boundary.js filed. Historical temporal excerpts reopened; boundary fibre theorem reused CB464, 1944 evaluations. Please verify conditioning vs intervention and infinite hinge proof. Next cross-depth bridges. No physical signalling or canonical changes.
