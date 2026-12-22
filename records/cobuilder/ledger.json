@@ -6921,6 +6921,14 @@
       "status": "PROPOSED",
       "claim": "Consolidated candidate profile and periodic atlas exploratory mapping",
       "evidence": "records/papers/drafts/PENTOME_CONSOLIDATED_IDENTITY_CANDIDATE.md; records/papers/drafts/OMEGA_PERIODIC_ATLAS.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-CHEMICAL-I-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Period compression and exhaustive noble-gas residue negative controls",
+      "evidence": "records/papers/drafts/OMEGA_CHEMICAL_PERIODICITY_I.md"
     }
   ],
   "research_coverage_register": {
