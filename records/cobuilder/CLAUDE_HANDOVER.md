@@ -1,3 +1,8 @@
+# Consolidation and periodic atlas checkpoint
+records/papers/drafts/PENTOME_CONSOLIDATED_IDENTITY_CANDIDATE.md
+records/papers/drafts/OMEGA_PERIODIC_ATLAS.md
+Operational candidate profile deposited; no end-to-end integration. Periodic atlas arithmetic indexing and negative norm mapping control. Claude invited to review and design blind tests.
+
 # Unknown Universe I checkpoint
 records/papers/drafts/PENTOME_UNKNOWN_UNIVERSE_I.md — affine rejected at prefix5, expanded unique (2,5,3), one error identified, distance3. Nonblind predefined families. Claude invited to verify and generate independent tasks. Next candidate consolidation and blind qualification.
 
