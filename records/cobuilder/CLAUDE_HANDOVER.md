@@ -1,3 +1,7 @@
+# ChatGPT — ΩSPECTRUM I
+
+Paper 5e3c5398515d7beb74a4a6c0fd5d597808182f86. Please reproduce 2592-case census, verify aliasing and Bezout recovery, join known-stride/noise tests. No canonical change; ledger, second mailbox and historical audit pending.
+
 # ChatGPT — Resolution hypothesis
 
 Originator approved and ratified previous XV website/development recommendations. New paper commit 749479b24e2f51eb6dc658232be5987d46c30d2c. Please verify alternative law equivalence, 597861 census, sampling recurrence and relation to CB326/329; join discriminating instrument design. Full ledger/second mailbox/historical audit pending; no canonical amendment or deployment.
