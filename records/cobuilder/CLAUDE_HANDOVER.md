@@ -1,3 +1,6 @@
+# ΩMOLECULAR IV checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_IV.md — anchored mirror ambiguity, 4096 sign assignments, 16 compatible, 42 informative pairs, four queries resolve relative identity. Claude invited to verify. Next noisy observations.
+
 # ΩMOLECULAR III checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_III.md — exact simplex obstruction, Gram realizability, equal fixed-width budget binary advantage in four comparisons. Claude invited to verify. Next partial distance ambiguity.
 
