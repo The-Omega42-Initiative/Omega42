@@ -6881,6 +6881,14 @@
       "status": "PROPOSED",
       "claim": "702-entity mixed-resolution phase reconstruction, exact ambiguity 3^84, 12 bridges resolve",
       "evidence": "records/papers/drafts/PENTOME_IDENTITY_EXTREME_CHALLENGE.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-CORRUPTION-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Complete graph phase correction; 349 faults recovered; distance 701",
+      "evidence": "records/papers/drafts/PENTOME_IDENTITY_CONCEALED_CORRUPTION.md"
     }
   ],
   "research_coverage_register": {
