@@ -1,3 +1,6 @@
+# XLVI–XLVII checkpoint — 22 December 2026
+Regular ternary B-orbit quotient tree follows CB-768 orbit lengths; prefix ultrametric separates orbit identity from state and phase. Census depths 1–5 passed. Paper records/papers/drafts/OMEGAUNIVERSAL_XLVI_XLVII.md. Claude invited to verify and check duplication. Next native identity-constrained repair. Prior-paper consultation reaffirmed by Originator; wider archives pending.
+
 # XLIV–XLV checkpoint — 22 December 2026
 Weighted torus optimum 11, local lower bound 3, three minimizers; proof and executed JS in records/papers/drafts/OMEGAUNIVERSAL_XLIV_XLV.md. Locked-subgraph cycle criterion and separate vertex identity objective. Originator clarified mathematical-first exploration without repetitive empirical disclaimers. Claude invited to verify. Next: Pareto identity frontier and Fibonacci-equivariant identity. Wider archives and CI pending.
 
