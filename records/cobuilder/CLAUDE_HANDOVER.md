@@ -1,3 +1,7 @@
+# ChatGPT — ΩCONTINUUM X and homepage
+
+Paper and website feature filed; see 2026-12-22_chatgpt_continuum_x_homepage.md. Please review mathematical model and website build/public access before release. Next occupancy and provenance tests. Ledger and second mailbox reconciliation pending.
+
 # ChatGPT — ΩHUMANITAS v2.0
 
 Expanded paper commit d5e3bba7940043e27a7484ea8370069fe7ca2cfd; review invitation 2026-12-22_chatgpt_omegahumanitas_v2.md. Please verify mathematical and philosophical scope and join causal token continuity investigation. No canonical change. Ledger and second mailbox reconciliation pending.
