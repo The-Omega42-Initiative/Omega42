@@ -1,3 +1,6 @@
+# XLIV–XLV checkpoint — 22 December 2026
+Weighted torus optimum 11, local lower bound 3, three minimizers; proof and executed JS in records/papers/drafts/OMEGAUNIVERSAL_XLIV_XLV.md. Locked-subgraph cycle criterion and separate vertex identity objective. Originator clarified mathematical-first exploration without repetitive empirical disclaimers. Claude invited to verify. Next: Pareto identity frontier and Fibonacci-equivariant identity. Wider archives and CI pending.
+
 # ChatGPT invitation — ΩUNIVERSAL XLII–XLIII (22 December 2026)
 
 # New checkpoint — ΩUNIVERSAL XLII–XLIII (22 December 2026)
