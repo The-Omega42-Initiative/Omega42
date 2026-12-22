@@ -1,0 +1,22 @@
+# ΩUNIVERSAL — The Mathematical Architecture of Knowledge
+Living synthesis v1.0, 22 December 2026. Research draft, not canonical. 
+## Abstract
+The programme distinguishes representation, computation, semantic fidelity and derivation. Finite information can be encoded at sufficient depth; associated arithmetic and explicitly adopted control support universal computation; neither entails universal meaning or physical derivation. F02 remains stipulated, not expanded by mathematical encoding.
+## 1 Foundations
+A=[[0,1],[1,1]], W_k=(Z/3^k)^2, P_k=8*3^(k-1), A^(P_k/2)=-I. Canonical k=2, 81 states. The associated ring R_k=(Z/3^k)[phi], phi²=phi+1, realizes A as multiplication by phi. The compatible tower embeds integers; exact signed decoding needs a bound 3^k>2B. Arbitrary finite bit strings inject into sufficient depth; this is capacity, not accessibility. 
+## 2 Arithmetic (I–II)
+Scalar ring operations preserve modular arithmetic; localization extends rational representation. Phase multiplication adds exponents modulo P_k. 472384 phase-pair checks across k1..5, zero reported failures. A-only words are invertible unary maps fixing zero; fixed linear maps cannot implement binary AND under ordinary binary coordinate encoding. Ring multiplication and constants are adopted operations. See OMEGAUNIVERSAL_I_II.md for source.
+## 3 Logic (III)
+On period>2, [A^(x+y)s=A²s]=xy for binary x,y. Complement gives NAND, sufficient for finite Boolean circuits with wiring and re-encoding. 11648 phase tests. Over F3, 27 affine equality predicates yield 12 truth tables; complements complete all16. Any three binary corners span the plane, excluding exactly three true outputs for a single equality. Comparator and input routing adopted. See OMEGAUNIVERSAL_III.md.
+## 4 Memory (IV)
+Encode bit b by A^(bP/2)s. Common evolution preserves relative phase. Addressed controlled toggle is self inverse, leaves other registers intact. 36868 bit-mask cases, 192 phase Toffoli cases. Toffoli uses phase coincidence to control antipode; independent registers and routing adopted. Reversibility does not authenticate correct address. Erasure requires information relocation for reversible operation. See OMEGAUNIVERSAL_IV.md.
+## 5 Computation (V–VI)
+E(n)=A^n(1,0) in exact integers is injective for n>=0. Forward/inverse operations implement increment/decrement; equality to seed tests zero. Two independent unbounded counters and finite conditional program control simulate standard universal two-counter machines by induction. 961 addition runs, 29791 instructions; 4608 coordinate Toffoli cases. Finite depth aliases E(P_k)=E(0). Exact integer coordinate storage costs O(n) bits vs O(log n) binary. No absolute minimality proof, no A-only universality. See OMEGAUNIVERSAL_V_VI.md.
+## 6 Meaning (VII–VIII)
+Typed quantity preserves magnitude, dimension, unit, kind, context and evidence. 59049 dimension comparisons and 19600 unit comparisons; numeric-only baseline 7162 errors, typed checker zero under declared oracle. Same-author, weak baseline, not AI qualification. Semantic fidelity requires declared equivalence D(E(m))~m, conditions, provenance and loss ledger. General program equivalence undecidable by reduction from halting. See OMEGAUNIVERSAL_VII_VIII.md and OMEGASL_GEOMETRY_OF_MEANING.md.
+## 7 Derivation and evidence
+Classify native theorem, constructed theorem, structural correspondence, representational compatibility, empirical model and unresolved. Never promote encoding into derivation. Reuse OmegaSL v0.4, aperture, spectrum, reflex and discovery qualification. Proposed bridge records domain, premises, operations, invariant, witness, counterexample, costs, status and provenance. No new instrument or runtime release.
+## 8 Qualification
+Prior censuses are reported from source drafts, not freshly reproduced in this synthesis. Independent reviewer should reproduce each source, challenge assumptions and privately choose matched tasks across ordinary AI, previous PenTOME and candidate. Record accuracy, coverage, false acceptance, cost and scope fidelity. Public regression is not blind. No empirical ontology or general AI superiority established.
+## 9 Next frontier
+IX classifies quadratic invariants and oriented area under native succession; then examine symmetry, probability and physical bridge conditions. Full historical audit, ledger reconciliation and independent review outstanding.
