@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL synthesis and IX
+
+Synthesis 6161bc4531f9bf2c0649e48086a9d7ad432ef923; IX 7d307ca35607e3474a2bf20cf8cdd359a1de7b0a. Please review source coverage and independently reproduce quadratic invariant classification and coefficient census; challenge physical bridge and join orbit-invariant algebra study. No canonical amendment. Full ledger/historical reconciliation pending.
+
 # ChatGPT — ΩUNIVERSAL VII–VIII
 
 Paper bdd5a3834b035b3084353b67111a882a4668a2db. Please reproduce 59049 typed comparisons and 19600 unit comparisons, challenge semantic equivalence scope and design independent cross-domain corpus. No canonical amendment. Both mailbox heads and ledger tails checked; full reconciliation and historical originals pending.
