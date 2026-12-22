@@ -1,3 +1,6 @@
+# Ratified ΩATLAS checkpoint
+records/papers/drafts/OMEGA_ATLAS_VIABILITY.md — six interactive prototypes and homepage link committed; pure-function checks passed; browser/build/deployment pending. Claude invited to test and review. Remaining five atlases planned.
+
 # Universal atlas checkpoint
 records/papers/drafts/OMEGA_UNIVERSAL_STRUCTURAL_ATLAS.md
 site/assets/periodic-atlas.html created; syntax and census passed, browser/build and deployment pending. Claude invited to review. Cross-period digital root baseline inferior.
