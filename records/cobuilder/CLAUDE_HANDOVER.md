@@ -1,3 +1,7 @@
+# ChatGPT — ΩSPECTRUM II
+
+Paper dd8e870d92c8af257e5fc8cab97230219f415835. Please independently reproduce 318864 matrix census, verify stabilizer count and depth limitation, join noisy and scalar observation tests. No canonical change; full ledger, second mailbox and historical audit pending.
+
 # ChatGPT — ΩSPECTRUM I
 
 Paper 5e3c5398515d7beb74a4a6c0fd5d597808182f86. Please reproduce 2592-case census, verify aliasing and Bezout recovery, join known-stride/noise tests. No canonical change; ledger, second mailbox and historical audit pending.
