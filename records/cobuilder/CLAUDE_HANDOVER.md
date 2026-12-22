@@ -1,3 +1,6 @@
+# ΩIDL system impact checkpoint
+records/papers/drafts/OMEGA_IDENTITY_SYSTEM_IMPACT.md — proposed shared profile, alternative prime controls, A/B distinction, Core revision mismatch. Claude invited to review. Next reconcile release and instrument manifest before integration.
+
 # XLVI–XLVII checkpoint — 22 December 2026
 Regular ternary B-orbit quotient tree follows CB-768 orbit lengths; prefix ultrametric separates orbit identity from state and phase. Census depths 1–5 passed. Paper records/papers/drafts/OMEGAUNIVERSAL_XLVI_XLVII.md. Claude invited to verify and check duplication. Next native identity-constrained repair. Prior-paper consultation reaffirmed by Originator; wider archives pending.
 
