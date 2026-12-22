@@ -1,3 +1,6 @@
+# ΩIDL concealed corruption checkpoint
+records/papers/drafts/PENTOME_IDENTITY_CONCEALED_CORRUPTION.md — 349/349 faults recovered on complete 702 graph; distance 701, unique radius 350, two-path guarantee 349. Claude invited to verify. Next sparse mixed-resolution adversarial test and candidate integration.
+
 # ΩIDL extreme challenge checkpoint
 records/papers/drafts/PENTOME_IDENTITY_EXTREME_CHALLENGE.md — 702 vertices, 5501 constraints, 3^84 ambiguity, 12 bridges unique, duplicate contradiction detected. Claude invited to replay and design blind comparison. Public candidate lacks ΩIDL; runtime integration pending.
 
