@@ -7001,6 +7001,14 @@
       "status": "PROPOSED",
       "claim": "Geometric discrimination margin and mixed error erasure census",
       "evidence": "records/papers/drafts/OMEGA_MOLECULAR_V.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-VI-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Adaptive refinement synthetic benchmark; real data access blocked",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VI.md"
     }
   ],
   "research_coverage_register": {
