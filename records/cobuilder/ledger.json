@@ -7009,6 +7009,14 @@
       "status": "PROPOSED",
       "claim": "Adaptive refinement synthetic benchmark; real data access blocked",
       "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VI.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-VII-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Abstract Fibonacci cycle energy barriers and scaling control",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VII.md"
     }
   ],
   "research_coverage_register": {
