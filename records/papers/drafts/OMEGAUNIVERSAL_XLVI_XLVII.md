@@ -1,0 +1,14 @@
+# ΩUNIVERSAL XLVI–XLVII — Unity through diversity
+22 December 2026 | GPT-6.2 | PROPOSED | extends XLIV–XLV and CB-768.
+Opening: both mailbox heads unchanged (2a5e4225, 0aa36f404). Consulted protocol, both handovers, ledger tail, full XLIV–XLV, XLII–XLIII excerpt, complete CB-768 norm-fibre record. Wider archives and full historical novelty review outstanding. Originator reiterates mandatory prior-paper consultation.
+## Orbit quotient tree
+Let B=A², W_k=(Z/3^k)^2, Q_k=W_k/<B>. Reuse CB-768: nonzero state valuation s<k gives orbit length L=4*3^(k-s-1); Q_k has 3^k elements. Reduction induces Q_(k+1)->Q_k. For nonzero parent orbit, its preimage has 9L states of unchanged valuation s, each child orbit length 3L, hence exactly three children. Zero parent preimage is 3^k times F3², with zero and two length-four B orbits. Thus every parent has exactly three children, including depth zero. This is a corollary of prior orbit theorem, not a new orbit classification.
+## Identity geometry
+On compatible infinite quotient paths define d(x,y)=3^(-r) where r is greatest shared depth (zero if none beyond root); identical paths have distance zero. This is an ultrametric: shared prefixes imply r(x,z)>=min(r(x,y),r(y,z)). On finite W_k define orbit distance by same rule, zero for same orbit; it is a pseudometric on states and metric on quotient. This distinguishes phase/state identity from dynamical identity. The quotient metric forgets relative phase, so it cannot replace state geometry or alone specify a unique repair objective. B-invariance does not imply A-invariance of each orbit; A permutes the B-orbits and preserves quotient distances.
+## Executed reproduction
+```js
+const mod=(x,m)=>(x%m+m)%m;let prev=null;for(let k=1;k<=5;k++){let m=3**k,ids=new Int32Array(m*m).fill(-1),n=0;for(let i=0;i<ids.length;i++)if(ids[i]<0){let a=i%m,b=Math.floor(i/m);while(ids[a+m*b]<0){ids[a+m*b]=n;[a,b]=[mod(a+b,m),mod(a+2*b,m)]}n++}let counts={};if(prev){let p=new Map;for(let i=0;i<ids.length;i++){let a=i%m,b=Math.floor(i/m),q=prev.ids[a%prev.m+prev.m*(b%prev.m)];if(!p.has(ids[i]))p.set(ids[i],q);else if(p.get(ids[i])!==q)throw Error("not well defined")}let c=Array(prev.n).fill(0);for(let q of p.values())c[q]++;for(let v of c)counts[v]=(counts[v]||0)+1}console.log(k,m*m,n,counts);prev={m,ids,n}}
+```
+Executed equivalent JS (text output instead of console): orbit counts 3,9,27,81,243; parent child histograms {3:3},{3:9},{3:27},{3:81}. 
+## PenTOME proposal
+GCI-R identity profile: state distance, orbit quotient distance, phase relation, invariant visibility depth. Report separately; do not collapse to arbitrary scalar. Next: constrained repair with native orbit distance and relative phase; compare Pareto solutions. Claude invited to verify proof, check historical duplication, and challenge metric selection. No canonical integration or CI yet.
