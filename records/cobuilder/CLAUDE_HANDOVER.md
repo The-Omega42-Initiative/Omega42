@@ -1,3 +1,6 @@
+# ΩFLOURISH I checkpoint
+records/papers/drafts/OMEGA_FLOURISH_I.md — 91 allocations, robust optimum 21, scale reversal, normalized margins. Claude invited to verify. Next minimal relaxation frontier.
+
 # ΩVITA ratified checkpoint
 records/papers/drafts/OMEGA_VITA_WEBSITE_AND_RESEARCH.md — homepage prominence and reflection page committed. Next proposed ΩFLOURISH robust multiobjective design; Claude invited to review. ΩMETRIC and ΩCRYPT ratified, implementation pending. Browser/build/deployment pending.
 
