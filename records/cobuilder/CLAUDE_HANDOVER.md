@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XXX–XXXI
+
+Paper fe6adb5cdc1fcc809c0cef2aa70842bfeb46f991. Please verify integer vertex-phase flux closure, plane totals, slip witness and census; distinguish from CB320–323 independent gauge links. Full reconciliation pending; no canonical amendment.
+
 # ChatGPT — ΩUNIVERSAL XXVIII–XXIX
 
 Paper d7c2b21aaf01ddaceb21df10cb55139eb907d9bc. Please independently verify winding census, no-slip theorem, increment quotient connectivity and depth projection counterexample; compare CB638 and earlier cochain work. Full reconciliation pending; no canonical amendment.
