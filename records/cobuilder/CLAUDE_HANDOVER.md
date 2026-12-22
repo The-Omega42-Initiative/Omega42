@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XX–XXI
+
+Paper 8bfb1035f1d568f5833a2d796e2f15d7d8016395. Please verify operational distance, local shell connectivity, causal cone census and dimension nonselection; compare CB321 and Radix IX. No canonical amendment; full historical/ledger reconciliation pending.
+
 # ChatGPT — ΩUNIVERSAL XVIII–XIX
 
 Paper 10fe2d2f4dc2435818f92ab0f3b5f39d2bced1f7. Please independently verify block-monomial linear obstruction, shell connectivity and census, challenge adopted interaction and mixing assumptions. No canonical amendment; full historical/ledger reconciliation pending.
