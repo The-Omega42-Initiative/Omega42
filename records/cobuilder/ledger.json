@@ -6889,6 +6889,14 @@
       "status": "PROPOSED",
       "claim": "Complete graph phase correction; 349 faults recovered; distance 701",
       "evidence": "records/papers/drafts/PENTOME_IDENTITY_CONCEALED_CORRUPTION.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-MIXED-RESILIENCE-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Mixed-resolution input separation equals minimum full-prime cut; exhaustive check distance 4",
+      "evidence": "records/papers/drafts/PENTOME_MIXED_RESOLUTION_RESILIENCE.md"
     }
   ],
   "research_coverage_register": {
