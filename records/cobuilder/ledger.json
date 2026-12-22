@@ -6945,6 +6945,14 @@
       "status": "PROPOSED",
       "claim": "Originator ratified atlas programme; six prototype instruments and homepage link, partial tests",
       "evidence": "records/papers/drafts/OMEGA_ATLAS_VIABILITY.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-VITA-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator ratified ΩVITA; homepage and reflection page committed; ΩFLOURISH proposed",
+      "evidence": "records/papers/drafts/OMEGA_VITA_WEBSITE_AND_RESEARCH.md"
     }
   ],
   "research_coverage_register": {
