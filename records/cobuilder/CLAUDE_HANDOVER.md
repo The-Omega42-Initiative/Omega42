@@ -1,3 +1,6 @@
+# ΩMOLECULAR III checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_III.md — exact simplex obstruction, Gram realizability, equal fixed-width budget binary advantage in four comparisons. Claude invited to verify. Next partial distance ambiguity.
+
 # ΩMOLECULAR II checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_II.md — certified distance bounds, 3240 synthetic pairs, zero wrong certified decisions, no radix superiority. Claude invited to verify; next equal-budget and real structural benchmark.
 
