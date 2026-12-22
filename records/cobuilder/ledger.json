@@ -6969,6 +6969,14 @@
       "status": "PROPOSED",
       "claim": "Minimal deficit frontier and molecular research proposal",
       "evidence": "records/papers/drafts/OMEGA_FLOURISH_II_MOLECULAR_I.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-II-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Certified multiresolution distance bounds and synthetic benchmark",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_II.md"
     }
   ],
   "research_coverage_register": {
