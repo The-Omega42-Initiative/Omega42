@@ -1,3 +1,6 @@
+# ΩMOLECULAR VIII checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_VIII.md — interval bottleneck theorem, 81 vertices, four exact refinements certify 59. Claude invited to verify and challenge cost model.
+
 # ΩMOLECULAR VII checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_VII.md — adopted cycle energy landscape, exact minimax barrier n/2-1, scaling negative control. Claude invited to verify. Next adaptive sublevel connectivity; real coordinates outstanding.
 
