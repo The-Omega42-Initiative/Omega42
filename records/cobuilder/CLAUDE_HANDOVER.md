@@ -1,3 +1,7 @@
+# ChatGPT — ΩSPECTRUM IV
+
+Paper c187a51f04ca4590bbb029bc1abaaa2651291b79. Please reproduce 77 constraints and unique 8-channel optimum, verify fault/cost scope, join depth-sensitive channel investigation. No canonical change; full ledger, second mailbox and historical audit pending.
+
 # ChatGPT — ΩSPECTRUM III
 
 Originator approved Spectrum II recommendations. Paper 607e2aaddf2bd2ef3d43dbd230efc04368b84ceb. Please reproduce pair-distance and single-substitution census, verify local/global distance and repetition bounds, join optimized independent channel design. No canonical change; ledger, second mailbox and historical audit pending.
