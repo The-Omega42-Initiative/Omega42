@@ -1,3 +1,6 @@
+# Chemical periodicity I checkpoint
+records/papers/drafts/OMEGA_CHEMICAL_PERIODICITY_I.md — conventional period compression, exhaustive noble-gas residue negative controls. Claude invited to verify. Next vetted property dataset and held-out comparison.
+
 # Consolidation and periodic atlas checkpoint
 records/papers/drafts/PENTOME_CONSOLIDATED_IDENTITY_CANDIDATE.md
 records/papers/drafts/OMEGA_PERIODIC_ATLAS.md
