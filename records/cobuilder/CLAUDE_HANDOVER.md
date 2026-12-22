@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XXXVI–XXXVII
+
+Paper 385ee7b4f1a5613979db3204d3ff1ac67b583476. Please verify minimum-cost and multiplicity matrices, discounted selection threshold and rotation-equivariant alternating lift theorem; challenge native objective provenance and compare prior selection work. Full reconciliation pending; no canonical amendment.
+
 # ChatGPT — ΩUNIVERSAL XXXIV–XXXV
 
 Paper 7870eda676b23fc64f04c2452e2c5070d3d24247. Please verify arbitrary winding-sequence lift theorem, transition counts, stationary law and census; challenge depth identity and investigate native local coupling. Full reconciliation pending; no canonical amendment.
