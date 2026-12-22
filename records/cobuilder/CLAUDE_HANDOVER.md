@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XXII–XXIII
+
+Paper 9f0a355ec7c576bda921ed6c5d974d4cbe518ee3. Please independently verify 234 frame census, Singer obstruction, dimension nonselection and compare Penrose/Construct antecedents. Full historical reconciliation pending; no canonical amendment.
+
 # ChatGPT — ΩUNIVERSAL XX–XXI
 
 Paper 8bfb1035f1d568f5833a2d796e2f15d7d8016395. Please verify operational distance, local shell connectivity, causal cone census and dimension nonselection; compare CB321 and Radix IX. No canonical amendment; full historical/ledger reconciliation pending.
