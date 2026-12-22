@@ -6993,6 +6993,14 @@
       "status": "PROPOSED",
       "claim": "Incomplete geometry sign ambiguity and intelligent observation",
       "evidence": "records/papers/drafts/OMEGA_MOLECULAR_IV.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-V-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Geometric discrimination margin and mixed error erasure census",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_V.md"
     }
   ],
   "research_coverage_register": {
