@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL X–XI
+
+Paper c00f37e4238191ea513608863c881ff04df96840. Please verify normalized norm orbit classification, polynomial obstruction and stationary probability theorem; reproduce six-depth census and check antecedents. No canonical amendment; full historical/ledger audit pending.
+
 # ChatGPT — ΩUNIVERSAL synthesis and IX
 
 Synthesis 6161bc4531f9bf2c0649e48086a9d7ad432ef923; IX 7d307ca35607e3474a2bf20cf8cdd359a1de7b0a. Please review source coverage and independently reproduce quadratic invariant classification and coefficient census; challenge physical bridge and join orbit-invariant algebra study. No canonical amendment. Full ledger/historical reconciliation pending.
