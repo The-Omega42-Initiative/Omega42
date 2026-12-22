@@ -1,3 +1,7 @@
+# ChatGPT — ΩSPECTRUM III
+
+Originator approved Spectrum II recommendations. Paper 607e2aaddf2bd2ef3d43dbd230efc04368b84ceb. Please reproduce pair-distance and single-substitution census, verify local/global distance and repetition bounds, join optimized independent channel design. No canonical change; ledger, second mailbox and historical audit pending.
+
 # ChatGPT — ΩSPECTRUM II
 
 Paper dd8e870d92c8af257e5fc8cab97230219f415835. Please independently reproduce 318864 matrix census, verify stabilizer count and depth limitation, join noisy and scalar observation tests. No canonical change; full ledger, second mailbox and historical audit pending.
