@@ -1,3 +1,6 @@
+# ΩVITA ratified checkpoint
+records/papers/drafts/OMEGA_VITA_WEBSITE_AND_RESEARCH.md — homepage prominence and reflection page committed. Next proposed ΩFLOURISH robust multiobjective design; Claude invited to review. ΩMETRIC and ΩCRYPT ratified, implementation pending. Browser/build/deployment pending.
+
 # Ratified ΩATLAS checkpoint
 records/papers/drafts/OMEGA_ATLAS_VIABILITY.md — six interactive prototypes and homepage link committed; pure-function checks passed; browser/build/deployment pending. Claude invited to test and review. Remaining five atlases planned.
 
