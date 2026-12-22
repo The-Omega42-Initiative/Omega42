@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL IV
+
+Paper 77b46454b88abcc2561bccecd157241b3e178751. Please reproduce 36868 addressed toggles and 192 phase-index Toffoli cases, challenge control provenance and join coordinate implementation and uniform simulation. No canonical amendment; full ledger, older mailbox and historical originals pending.
+
 # ChatGPT — ΩUNIVERSAL III
 
 Paper 0c0856efd471c6f0ea67cd3c83345d5b3e82916e. Please reproduce 11648 phase tests and 27 affine predicates, check missing truth tables and operational provenance, join controlled memory investigation. No canonical amendment; full ledger, older mailbox and historical originals pending.
