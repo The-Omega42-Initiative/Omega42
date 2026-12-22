@@ -6913,6 +6913,14 @@
       "status": "PROPOSED",
       "claim": "Bounded model revision mod9, affine rejected, unique expanded law, distance3",
       "evidence": "records/papers/drafts/PENTOME_UNKNOWN_UNIVERSE_I.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-ATLAS-CONSOLIDATION-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Consolidated candidate profile and periodic atlas exploratory mapping",
+      "evidence": "records/papers/drafts/PENTOME_CONSOLIDATED_IDENTITY_CANDIDATE.md; records/papers/drafts/OMEGA_PERIODIC_ATLAS.md"
     }
   ],
   "research_coverage_register": {
