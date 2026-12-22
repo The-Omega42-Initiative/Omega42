@@ -1,0 +1,5 @@
+const M=[],mod=x=>(x%9+9)%9;
+for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let c=0;c<9;c++)for(let d=0;d<9;d++)if((a*d-b*c)%3)M.push([a,b,c,d]);
+const rows=M.map(([a,b,c,d])=>[a,b,c,d,mod(a+d),mod(a*d-b*c)]);
+const positive=i=>rows[i][4]===1&&rows[i][5]===8;
+for(const mode of ["fixed","greedy","target"]){let s={queries:0,max:0,leaves:0};function rec(ids,avail,depth){let pos=ids.filter(positive).length;if(pos===0||pos===ids.length){s.queries+=depth*ids.length;s.max=Math.max(s.max,depth);s.leaves++;return}let best=avail[0],score=Infinity;for(let j of avail){let bins=Array.from({length:9},()=>[0,0]);for(let i of ids){let b=bins[rows[i][j]];b[0]++;b[1]+=+positive(i)}let v=bins.reduce((z,[n,p])=>z+(mode==="target"?p&&p<n?n:0:n*n),0);if(v<score){score=v;best=j}if(mode==="fixed")break}let groups=Array.from({length:9},()=>[]);for(let i of ids)groups[rows[i][best]].push(i);for(let g of groups)if(g.length)rec(g,avail.filter(j=>j!==best),depth+1)}rec(M.map((_,i)=>i),[0,1,2,3,4,5],0);console.log(mode,s,s.queries/M.length)}
