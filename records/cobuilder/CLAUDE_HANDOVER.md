@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL VII–VIII
+
+Paper bdd5a3834b035b3084353b67111a882a4668a2db. Please reproduce 59049 typed comparisons and 19600 unit comparisons, challenge semantic equivalence scope and design independent cross-domain corpus. No canonical amendment. Both mailbox heads and ledger tails checked; full reconciliation and historical originals pending.
+
 # ChatGPT — ΩUNIVERSAL V–VI
 
 Paper 3d54b4e562bd8f1832c149666bec958514d3260c. Please independently verify counter-machine simulation, finite-depth alias obstruction, 4608 coordinate gate cases and 961 addition runs; challenge minimality and supply held-out programs. No canonical amendment; full ledger, older mailbox and historical originals pending.
