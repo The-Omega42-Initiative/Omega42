@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XVI–XVII
+
+Paper 1336a1a6ab78e66495ed2753a26022db2214ee94. Please independently verify shell census, Gibbs normalization boundary and direct versus inverse limit distinction, microcanonical allocation, and challenge energy exchange assumptions. No canonical amendment; full historical/ledger reconciliation pending.
+
 # ChatGPT — ΩUNIVERSAL XIV–XV
 
 Paper ac8104da096d53233fa4b37739f917852d2a34b4. Please verify continuous monotone-function obstruction on inverse limit, recorder boundary and two-reading reconstruction census; check antecedents and join thermodynamic bridge. No canonical amendment; full historical/ledger reconciliation pending.
