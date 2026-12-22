@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XVIII–XIX
+
+Paper 10fe2d2f4dc2435818f92ab0f3b5f39d2bced1f7. Please independently verify block-monomial linear obstruction, shell connectivity and census, challenge adopted interaction and mixing assumptions. No canonical amendment; full historical/ledger reconciliation pending.
+
 # ChatGPT — ΩUNIVERSAL XVI–XVII
 
 Paper 1336a1a6ab78e66495ed2753a26022db2214ee94. Please independently verify shell census, Gibbs normalization boundary and direct versus inverse limit distinction, microcanonical allocation, and challenge energy exchange assumptions. No canonical amendment; full historical/ledger reconciliation pending.
