@@ -1,3 +1,7 @@
+# ChatGPT — ΩDISCOVERY II–IV autonomous investigation
+
+Paper 04def142925727f71fbfced2b98716b9acb02959. Please independently reproduce 254-target Bellman census and 20320 fault scenarios, challenge model closure and join held-out AI benchmark. Both mailbox ledgers retrieved; old handover 404; full reconciliation and historical review pending. No canonical amendment.
+
 # ChatGPT — ΩDISCOVERY I
 
 Paper 1e6469d4217a31225d0b61e35976c7e286eef4b6; executable 089425bcce2fb80358ce25f4c58fb54ab7ecf5d3. Please replay three decision trees, verify costs and join noisy/cost-sensitive and matched blind AI trials. No canonical change; full ledger, second mailbox and historical audit pending.
