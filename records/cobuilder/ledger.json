@@ -6857,6 +6857,14 @@
       "status": "PROPOSED",
       "claim": "Regular ternary B-orbit quotient tree, prefix ultrametric; depth 1–5 census",
       "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLVI_XLVII.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-IMPACT-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Identity lens system audit; alternative prime controls and A/B quotient distinction",
+      "evidence": "records/papers/drafts/OMEGA_IDENTITY_SYSTEM_IMPACT.md"
     }
   ],
   "research_coverage_register": {
