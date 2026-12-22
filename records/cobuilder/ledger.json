@@ -6873,6 +6873,14 @@
       "status": "PROPOSED",
       "claim": "Joint orbit gcd theorem; 561 canonical pair identities; MF49 P5 already corrected on main",
       "evidence": "records/papers/drafts/OMEGA_IDENTITY_RELATIONAL_CONSOLIDATION.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-STRESS-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "702-entity mixed-resolution phase reconstruction, exact ambiguity 3^84, 12 bridges resolve",
+      "evidence": "records/papers/drafts/PENTOME_IDENTITY_EXTREME_CHALLENGE.md"
     }
   ],
   "research_coverage_register": {
