@@ -6897,6 +6897,14 @@
       "status": "PROPOSED",
       "claim": "Mixed-resolution input separation equals minimum full-prime cut; exhaustive check distance 4",
       "evidence": "records/papers/drafts/PENTOME_MIXED_RESOLUTION_RESILIENCE.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-OBSERVATION-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Optimal 20-edge quotient design, 43720 exhaustive single-error recoveries",
+      "evidence": "records/papers/drafts/PENTOME_INTELLIGENT_OBSERVATION.md"
     }
   ],
   "research_coverage_register": {
