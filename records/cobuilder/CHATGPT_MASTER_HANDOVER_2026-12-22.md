@@ -1,3 +1,6 @@
+# Intelligent observation checkpoint
+records/papers/drafts/PENTOME_INTELLIGENT_OBSERVATION.md — optimal 20-edge 13-domain design, min cut3, all 43720 single-error cases recovered. Claude invited to verify. Next unknown-law experiment and candidate integration.
+
 # Mixed-resolution resilience checkpoint
 records/papers/drafts/PENTOME_MIXED_RESOLUTION_RESILIENCE.md — minimum full-prime cut theorem, 248831 differences tested, distance 4. Previous 12-bridge reconstruction has distance 1. Claude invited to verify. Next sparse resilient design and unknown-law tests.
 
