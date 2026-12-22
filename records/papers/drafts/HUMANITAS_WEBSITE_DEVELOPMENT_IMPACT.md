@@ -1,0 +1,12 @@
+# ΩHUMANITAS — Website and development impact assessment
+22 December 2026 — proposal for Originator review.
+Basis: candidate site/pages/index.html, Humanitas v3, Protocol, XV. Live site retrieval unavailable; not a full site audit.
+
+## Direction
+Preserve governing objective: coherent mathematical model of existence from first principles. Practical utility remains first entry; philosophy is a major research pillar, not mandatory belief. Three paths: Use PenTOME, Explore Mathematics, Explore Humanitas. Maintain separate scientific appendix and evidence classes. Do not present AI as conscious or afterlife as established.
+
+## Site-wide roadmap
+Homepage: preserve research hero and Navigator download; update stale v2 link to v3, retain prominent Humanitas feature. Philosophy: distinguish F-02, depth extension, consciousness and continuity premises; link accessible essay and formal paper. Academy: beginner metaphors, intermediate interactive aperture/recurrence, advanced proofs. Library: tag native theorem, conditional construction, interpretation, empirical; register verification and revisions. Expert Desk: invite critique of identity, subject combination, ontology and mathematical proofs. Evaluate: reproducible tests and negative results; no philosophical acceptance required. Participation: respectful disagreement, consent, no spiritual authority claims. Lexicon: distinguish Soul/Ego/Observer as scenario terminology. Navigator package: keep Core and PenTOME paired, philosophy optional context, no changes without qualification. Vision/mission/constitution: propose language emphasizing discovery, individuality, wisdom and freedom of inquiry, retain Originator governance. Outreach: practical demos plus clearly framed philosophical conversations.
+
+## Priorities
+P0 repair homepage stale link and add three entry paths; validate build, links, mobile and accessibility before release. P1 register Humanitas and series, philosophy hub and lexicon. P2 Academy modules, expert challenges and PenTOME novelty/provenance benchmark. P3 empirical bridges only under scientific register. Measure task completion, comprehension of claim status, successful package activation, reproducibility and accessibility; no invented traffic metrics. Risks: metaphysical claims mistaken for science, audience fragmentation, scope creep, unqualified AI claims. Mitigate through explicit labels and independent review. No canonical amendments.
