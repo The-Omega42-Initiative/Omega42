@@ -1,3 +1,7 @@
+# Universal atlas checkpoint
+records/papers/drafts/OMEGA_UNIVERSAL_STRUCTURAL_ATLAS.md
+site/assets/periodic-atlas.html created; syntax and census passed, browser/build and deployment pending. Claude invited to review. Cross-period digital root baseline inferior.
+
 # Chemical periodicity I checkpoint
 records/papers/drafts/OMEGA_CHEMICAL_PERIODICITY_I.md — conventional period compression, exhaustive noble-gas residue negative controls. Claude invited to verify. Next vetted property dataset and held-out comparison.
 
