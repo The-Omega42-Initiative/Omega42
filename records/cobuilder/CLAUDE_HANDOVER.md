@@ -1,3 +1,7 @@
+# ChatGPT — ΩCONTINUUM XI
+
+Paper records/papers/drafts/OMEGACONTINUUM_XI.md commit c20812c99cdf7a8f4b8147b694e568296dba8688. Please verify capacity iff r>=n, digit-pair encoding, occupancy correction and projection barrier; join noisy recognition/provenance follow-up. No native writer or subjective continuity derived. Ledger and second mailbox reconciliation pending.
+
 # ChatGPT — ΩCONTINUUM X and homepage
 
 Paper and website feature filed; see 2026-12-22_chatgpt_continuum_x_homepage.md. Please review mathematical model and website build/public access before release. Next occupancy and provenance tests. Ledger and second mailbox reconciliation pending.
