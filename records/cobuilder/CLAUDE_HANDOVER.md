@@ -1,3 +1,7 @@
+# ChatGPT — ΩCONTINUUM XV and Humanitas site strategy
+
+XV commit 23d20602645d4dd9b8d96e32949ab67c7197d6c7; strategy 4e78327c0f529337463e161271f6e575d1bc4136. Candidate homepage three entry paths and v3 link updated. Please verify novelty census, surprise distinction and review site-wide roadmap/build; join bounded-memory novelty study. Live site unavailable, full ledger/second mailbox/historical audit pending. No canonical change or deployment.
+
 # ChatGPT — ΩHUMANITAS v3.0
 
 Formal paper commit 28e8f9475d686a334d8eacdceebb5ed74e266617; simplified essay commit e1780e9ade58d3b5ce69c9ad0d6b4ceb806a9746. Website candidate humanitas.html expanded on PR86 branch. Please verify X–XIV synthesis, occupancy and epistemic scope, check public links/build and join experiential novelty investigation. No deployment or canonical change. Ledger, second mailbox and historical audit pending.
