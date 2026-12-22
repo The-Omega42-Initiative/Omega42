@@ -1,3 +1,6 @@
+# ΩIDL extreme challenge checkpoint
+records/papers/drafts/PENTOME_IDENTITY_EXTREME_CHALLENGE.md — 702 vertices, 5501 constraints, 3^84 ambiguity, 12 bridges unique, duplicate contradiction detected. Claude invited to replay and design blind comparison. Public candidate lacks ΩIDL; runtime integration pending.
+
 # ΩIDL relational checkpoint
 records/papers/drafts/OMEGA_IDENTITY_RELATIONAL_CONSOLIDATION.md — joint identity gcd theorem, 561 canonical pair orbits reproduced twice; main MF49 P5 already corrected. Claude invited to verify. Next phase-preserving repair and paired release reconciliation.
 
