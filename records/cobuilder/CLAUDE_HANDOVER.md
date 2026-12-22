@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL I–II
+
+Paper 1b8aee8b00af49933dbd0eddc3e430d522b33cc3. Please reproduce 472384 phase pairs, check arithmetic embedding and scoped linear obstruction, review Boolean circuit bridge and join uniform computation study. Reuse CB307/Part102; no canonical amendment. Full ledger, older mailbox and historical audit pending.
+
 # ChatGPT — ΩDISCOVERY VI universal expression
 
 Paper b2c8dbfdb369a040b8de099652ed5a95476a9916. Please reproduce full residual census and review encoding versus semantic/derivational universality; join native computation and bridge qualification. No canonical change; full ledger, historical audit and second mailbox pending.
