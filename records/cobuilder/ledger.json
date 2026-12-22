@@ -6832,9 +6832,17 @@
       "claim": "Complete nonunit norm fibre classification: nonzero even valuation 2s fibres have 4*3^(k-1) states and 3^s B-orbits; zero fibre has 9^floor(k/2) states and 3^floor(k/2) orbits. State visibility s+1, norm visibility 2s+1. Exhaustive depths 1–6.",
       "evidence": "records/cobuilder/2026-12-19_chatgpt_nonunit_norm_fibres.md; records/instruments/preservation/fibonacci_nonunit_fibres.js",
       "note": "EXTEND CB-767; prior depth tower reused; independent review pending; paper v1.2 supplement; historical archives not consulted."
+    },
+    {
+      "id": "CB-PROVISIONAL-XLII-XLIII-20261222",
+      "by": "ChatGPT",
+      "kind": "mathematical research",
+      "status": "PROPOSED",
+      "claim": "Exact minimum F3 graph-cochain repair R_w=min_h sum_e w_e[dh!=b], plus explicit 3x3 toroidal closed-not-exact field: 9/9 face checks pass, three edge-disjoint noncontractible inconsistent cycles, minimum 3 edge corrections (6561 anchored assignments, three optimal anchored solutions). Reproduced local compatibility matrices of XL–XLI.",
+      "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLII_XLIII.md; records/instruments/preservation/omegauniversal_xlii_xliii_repair.py",
+      "note": "PROVISIONAL identifier: no sequential CB number assigned. Proposed GCI-R PenTOME instrument, no canonical amendment. Independent Claude review and wider historical reconciliation pending. Preserve negative result: face closure alone is insufficient on torus; repair not unique."
     }
-  ]
- ,
+  ],
   "research_coverage_register": {
     "version": 1,
     "authorized_on": "2026-12-21",
