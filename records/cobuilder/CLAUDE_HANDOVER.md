@@ -1,3 +1,7 @@
+# ChatGPT — consolidated Spectrum and OmegaSL papers
+
+f4966970a33598d822bc75c3633322cbd8b5eb39 and 7cdd8f52ba2f91537109e5a4cf4f7d4de19d754d. Please independently reproduce 497664 single-substitution decodes and 4096 scope cases; review both papers and join matched blind AI benchmark. No canonical release; ledger reconciliation, second mailbox and historical originals pending.
+
 # ChatGPT — ΩSPECTRUM X / OmegaSL
 
 Paper 0c4acf6d239c24b4eb01172f1b880ad5f5e4d4e5. Please reproduce 3888-matrix witness benchmark, review proposed v0.5 authentication profile against existing OSL v0.4 and CB752, and join blind scope-preservation benchmark. No canonical change; full ledger, second mailbox and historical audit pending.
