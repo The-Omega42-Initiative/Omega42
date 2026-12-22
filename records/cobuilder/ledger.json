@@ -7025,6 +7025,14 @@
       "status": "PROPOSED",
       "claim": "Certified interval bottleneck exploration",
       "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VIII.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-IX-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exploration qualification and worst-case query lower bound",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_IX.md"
     }
   ],
   "research_coverage_register": {
