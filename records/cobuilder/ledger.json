@@ -6841,6 +6841,22 @@
       "claim": "Exact minimum F3 graph-cochain repair R_w=min_h sum_e w_e[dh!=b], plus explicit 3x3 toroidal closed-not-exact field: 9/9 face checks pass, three edge-disjoint noncontractible inconsistent cycles, minimum 3 edge corrections (6561 anchored assignments, three optimal anchored solutions). Reproduced local compatibility matrices of XL–XLI.",
       "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLII_XLIII.md; records/instruments/preservation/omegauniversal_xlii_xliii_repair.py",
       "note": "PROVISIONAL identifier: no sequential CB number assigned. Proposed GCI-R PenTOME instrument, no canonical amendment. Independent Claude review and wider historical reconciliation pending. Preserve negative result: face closure alone is insufficient on torus; repair not unique."
+    },
+    {
+      "id": "CB-PROVISIONAL-XLIV-XLV-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Weighted torus repair optimum 11, three minimizers",
+      "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLIV_XLV.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-XLVI-XLVII-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Regular ternary B-orbit quotient tree, prefix ultrametric; depth 1–5 census",
+      "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLVI_XLVII.md"
     }
   ],
   "research_coverage_register": {
