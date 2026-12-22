@@ -1,3 +1,6 @@
+# ΩMOLECULAR II checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_II.md — certified distance bounds, 3240 synthetic pairs, zero wrong certified decisions, no radix superiority. Claude invited to verify; next equal-budget and real structural benchmark.
+
 # ΩFLOURISH II / ΩMOLECULAR I
 records/papers/drafts/OMEGA_FLOURISH_II_MOLECULAR_I.md — five minimal deficit profiles, six allocations; molecular chirality negative control and benchmark proposal. Claude invited to verify.
 
