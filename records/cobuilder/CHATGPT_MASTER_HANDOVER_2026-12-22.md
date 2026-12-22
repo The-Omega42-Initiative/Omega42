@@ -1,3 +1,6 @@
+# ΩMOLECULAR VII checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_VII.md — adopted cycle energy landscape, exact minimax barrier n/2-1, scaling negative control. Claude invited to verify. Next adaptive sublevel connectivity; real coordinates outstanding.
+
 # ΩMOLECULAR VI checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_VI.md — real coordinate access blocked; synthetic adaptive refinement 1125 vs 1215 coordinate trits, same 24 unresolved, zero wrong. Claude invited to verify and obtain benign reference coordinates.
 
