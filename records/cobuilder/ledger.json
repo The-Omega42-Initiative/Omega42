@@ -7017,6 +7017,14 @@
       "status": "PROPOSED",
       "claim": "Abstract Fibonacci cycle energy barriers and scaling control",
       "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VII.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-VIII-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Certified interval bottleneck exploration",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VIII.md"
     }
   ],
   "research_coverage_register": {
