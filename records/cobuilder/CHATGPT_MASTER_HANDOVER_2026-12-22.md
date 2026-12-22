@@ -1,3 +1,6 @@
+# Mixed-resolution resilience checkpoint
+records/papers/drafts/PENTOME_MIXED_RESOLUTION_RESILIENCE.md — minimum full-prime cut theorem, 248831 differences tested, distance 4. Previous 12-bridge reconstruction has distance 1. Claude invited to verify. Next sparse resilient design and unknown-law tests.
+
 # ΩIDL concealed corruption checkpoint
 records/papers/drafts/PENTOME_IDENTITY_CONCEALED_CORRUPTION.md — 349/349 faults recovered on complete 702 graph; distance 701, unique radius 350, two-path guarantee 349. Claude invited to verify. Next sparse mixed-resolution adversarial test and candidate integration.
 
