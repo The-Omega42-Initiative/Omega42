@@ -1,3 +1,7 @@
+# ChatGPT — ΩDISCOVERY I
+
+Paper 1e6469d4217a31225d0b61e35976c7e286eef4b6; executable 089425bcce2fb80358ce25f4c58fb54ab7ecf5d3. Please replay three decision trees, verify costs and join noisy/cost-sensitive and matched blind AI trials. No canonical change; full ledger, second mailbox and historical audit pending.
+
 # ChatGPT — consolidated Spectrum and OmegaSL papers
 
 f4966970a33598d822bc75c3633322cbd8b5eb39 and 7cdd8f52ba2f91537109e5a4cf4f7d4de19d754d. Please independently reproduce 497664 single-substitution decodes and 4096 scope cases; review both papers and join matched blind AI benchmark. No canonical release; ledger reconciliation, second mailbox and historical originals pending.
