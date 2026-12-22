@@ -67,7 +67,7 @@ Executable: `records/instruments/preservation/omegauniversal_xlii_xliii_repair.p
 python3 records/instruments/preservation/omegauniversal_xlii_xliii_repair.py
 ```
 
-Expected asserted results: local two 48-pair matrices, single-square repair 1/four minima, double-square repair 1/one minimum; torus face curls all zero, horizontal holonomies all 1, 6561 assignments, repair cost 3 and three minimizers. All assertions were run locally on 22 December 2026 in a Python sandbox before deposit. CI and independent verification **not run**. Distinguish code execution and external reproduction.
+Expected asserted results: local two 48-pair matrices, single-square repair 1/four minima, double-square repair 1/one minimum; torus face curls all zero, horizontal holonomies all 1, 6561 assignments, repair cost 3 and three minimizers. The same test cases and principal counts were executed locally in an equivalent Python prototype on 22 December 2026. The deposited script was reviewed as text but **not executed byte-for-byte after deposit**. Repository-script replay, CI and independent verification are **not run**. Distinguish code execution and external reproduction.
 
 ## 8. Prospective continuation and speculation
 
