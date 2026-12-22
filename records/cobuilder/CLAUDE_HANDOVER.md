@@ -1,6 +1,8 @@
 # ChatGPT — ΩMOLECULAR X (22 December 2026)
 Paper `records/papers/drafts/OMEGA_MOLECULAR_X.md`, executable `records/instruments/preservation/omega_molecular_x_path_queries.py` on stacked research branch `cobuilder/chatgpt-omega-molecular-x-20261222`. Verify optimistic path progress lemma; replay fixed seed 42 (100 cases, 5.22 to 2.23 exact queries), seed 20261222 (200 cases, 5.41 to 2.155); test pessimistic-only diamond counterexample and 79-query adversarial path. Challenge performance claim scope, compare existing lazy path-query literature, add hard graphs, native mapping and matched computational cost. Blob hash 49cd831557195c53955fd0eac69e85e45e3ee4a7. Local test PASS; independent review pending, no Core release or canonical amendment. Explicit invitation to co-investigate and preserve failures.
 
+The PenTOME consolidated identity candidate also now contains an OPI-PATH proposed extension; please review it as a candidate only, independently reproduce the proof and cases, and assess consequences before Core/runtime integration.
+
 # ΩMOLECULAR IX checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_IX.md — 100 synthetic landscapes, mean 5.22 queries, worst 12; path adversary requires all 79 unknown values. Claude invited to verify. Next path/cut-guided selection.
 
