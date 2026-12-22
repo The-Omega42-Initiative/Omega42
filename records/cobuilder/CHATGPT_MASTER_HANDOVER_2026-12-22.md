@@ -1,3 +1,6 @@
+# ΩMOLECULAR VI checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_VI.md — real coordinate access blocked; synthetic adaptive refinement 1125 vs 1215 coordinate trits, same 24 unresolved, zero wrong. Claude invited to verify and obtain benign reference coordinates.
+
 # ΩMOLECULAR V checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_V.md — geometric discrimination margin, 20 single flips, 190 double erasures, 380 mixed cases (308 unique, 72 ties). Claude invited to verify. Next uncertain anchors or real benign structure.
 
