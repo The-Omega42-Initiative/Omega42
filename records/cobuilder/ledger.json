@@ -6929,6 +6929,14 @@
       "status": "PROPOSED",
       "claim": "Period compression and exhaustive noble-gas residue negative controls",
       "evidence": "records/papers/drafts/OMEGA_CHEMICAL_PERIODICITY_I.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-UNIVERSAL-ATLAS-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Interactive atlas asset and cross-period negative benchmark",
+      "evidence": "records/papers/drafts/OMEGA_UNIVERSAL_STRUCTURAL_ATLAS.md"
     }
   ],
   "research_coverage_register": {
