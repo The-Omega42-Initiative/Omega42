@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XXVIII–XXIX
+
+Paper d7c2b21aaf01ddaceb21df10cb55139eb907d9bc. Please independently verify winding census, no-slip theorem, increment quotient connectivity and depth projection counterexample; compare CB638 and earlier cochain work. Full reconciliation pending; no canonical amendment.
+
 # ChatGPT — ΩUNIVERSAL XXVI–XXVII
 
 Paper 4d5e64bcccf7d8a7ce9303ba9b744c29251b62da. Please verify wall census, coloring formula, weak minima and zero-barrier removal; challenge stability provenance and compare prior matter/topology work. Full reconciliation pending; no canonical amendment.
