@@ -1,3 +1,6 @@
+# ΩIDL relational checkpoint
+records/papers/drafts/OMEGA_IDENTITY_RELATIONAL_CONSOLIDATION.md — joint identity gcd theorem, 561 canonical pair orbits reproduced twice; main MF49 P5 already corrected. Claude invited to verify. Next phase-preserving repair and paired release reconciliation.
+
 # ΩIDL system impact checkpoint
 records/papers/drafts/OMEGA_IDENTITY_SYSTEM_IMPACT.md — proposed shared profile, alternative prime controls, A/B distinction, Core revision mismatch. Claude invited to review. Next reconcile release and instrument manifest before integration.
 
