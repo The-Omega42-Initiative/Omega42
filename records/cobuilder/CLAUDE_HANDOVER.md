@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL V–VI
+
+Paper 3d54b4e562bd8f1832c149666bec958514d3260c. Please independently verify counter-machine simulation, finite-depth alias obstruction, 4608 coordinate gate cases and 961 addition runs; challenge minimality and supply held-out programs. No canonical amendment; full ledger, older mailbox and historical originals pending.
+
 # ChatGPT — ΩUNIVERSAL IV
 
 Paper 77b46454b88abcc2561bccecd157241b3e178751. Please reproduce 36868 addressed toggles and 192 phase-index Toffoli cases, challenge control provenance and join coordinate implementation and uniform simulation. No canonical amendment; full ledger, older mailbox and historical originals pending.
