@@ -6985,6 +6985,14 @@
       "status": "PROPOSED",
       "claim": "Global geometric coherence and equal-bit negative control",
       "evidence": "records/papers/drafts/OMEGA_MOLECULAR_III.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-IV-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Incomplete geometry sign ambiguity and intelligent observation",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_IV.md"
     }
   ],
   "research_coverage_register": {
