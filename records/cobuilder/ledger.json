@@ -6905,6 +6905,14 @@
       "status": "PROPOSED",
       "claim": "Optimal 20-edge quotient design, 43720 exhaustive single-error recoveries",
       "evidence": "records/papers/drafts/PENTOME_INTELLIGENT_OBSERVATION.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-UNKNOWN-I-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Bounded model revision mod9, affine rejected, unique expanded law, distance3",
+      "evidence": "records/papers/drafts/PENTOME_UNKNOWN_UNIVERSE_I.md"
     }
   ],
   "research_coverage_register": {
