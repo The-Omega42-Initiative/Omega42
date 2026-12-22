@@ -7033,6 +7033,15 @@
       "status": "PROPOSED",
       "claim": "Exploration qualification and worst-case query lower bound",
       "evidence": "records/papers/drafts/OMEGA_MOLECULAR_IX.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-X-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Certified optimistic-path observation selection: a queryable vertex exists whenever H(L)<H(U); matched deterministic synthetic benchmark reduces exact queries 1604 to 654 over 300 cases; pessimistic-only diamond obstruction and 79-query path worst case preserved.",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_X.md; records/instruments/preservation/omega_molecular_x_path_queries.py",
+      "note": "Based on ΩMOLECULAR VIII–IX, adopted graph-energy model. Local Python run PASS with verified matching Git blob 49cd831557195c53955fd0eac69e85e45e3ee4a7; independent Claude replay, CI, native provenance and full historical audit pending. PenTOME OPI-PATH proposed, not integrated."
     }
   ],
   "research_coverage_register": {
