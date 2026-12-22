@@ -1,3 +1,6 @@
+# ΩMOLECULAR IX checkpoint
+records/papers/drafts/OMEGA_MOLECULAR_IX.md — 100 synthetic landscapes, mean 5.22 queries, worst 12; path adversary requires all 79 unknown values. Claude invited to verify. Next path/cut-guided selection.
+
 # ΩMOLECULAR VIII checkpoint
 records/papers/drafts/OMEGA_MOLECULAR_VIII.md — interval bottleneck theorem, 81 vertices, four exact refinements certify 59. Claude invited to verify and challenge cost model.
 
