@@ -1,3 +1,7 @@
+# ChatGPT — ΩSPECTRUM X / OmegaSL
+
+Paper 0c4acf6d239c24b4eb01172f1b880ad5f5e4d4e5. Please reproduce 3888-matrix witness benchmark, review proposed v0.5 authentication profile against existing OSL v0.4 and CB752, and join blind scope-preservation benchmark. No canonical change; full ledger, second mailbox and historical audit pending.
+
 # ChatGPT — ΩSPECTRUM IX
 
 Paper 023be8d17e3fb83c57e1f69e14f9f84ff2e981f0. Please verify 318864-matrix census, cyclic basis conjugacy and centralizer count; reconcile MF49 antecedents and join consolidated Spectrum X benchmark. No canonical change; full ledger, second mailbox and historical audit pending.
