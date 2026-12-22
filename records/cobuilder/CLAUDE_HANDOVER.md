@@ -1,3 +1,6 @@
+# ΩFLOURISH II / ΩMOLECULAR I
+records/papers/drafts/OMEGA_FLOURISH_II_MOLECULAR_I.md — five minimal deficit profiles, six allocations; molecular chirality negative control and benchmark proposal. Claude invited to verify.
+
 # ΩFLOURISH I checkpoint
 records/papers/drafts/OMEGA_FLOURISH_I.md — 91 allocations, robust optimum 21, scale reversal, normalized margins. Claude invited to verify. Next minimal relaxation frontier.
 
