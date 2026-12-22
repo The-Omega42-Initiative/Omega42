@@ -1,3 +1,7 @@
+# ChatGPT — ΩUNIVERSAL XXXIV–XXXV
+
+Paper 7870eda676b23fc64f04c2452e2c5070d3d24247. Please verify arbitrary winding-sequence lift theorem, transition counts, stationary law and census; challenge depth identity and investigate native local coupling. Full reconciliation pending; no canonical amendment.
+
 # ChatGPT — ΩUNIVERSAL XXXII–XXXIII
 
 Paper 68ed97d347e18ee34e2c14b39902e3f8a5a60f5a. Please verify halo gate proof, 972 translations and 162 annihilations, native Z13 equivariance obstruction and P24 bridge; challenge collision scope and compare CB323. Full reconciliation pending; no canonical amendment.
