@@ -6953,6 +6953,14 @@
       "status": "PROPOSED",
       "claim": "Originator ratified ΩVITA; homepage and reflection page committed; ΩFLOURISH proposed",
       "evidence": "records/papers/drafts/OMEGA_VITA_WEBSITE_AND_RESEARCH.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-FLOURISH-I-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Robust threshold census and scale reversal",
+      "evidence": "records/papers/drafts/OMEGA_FLOURISH_I.md"
     }
   ],
   "research_coverage_register": {
