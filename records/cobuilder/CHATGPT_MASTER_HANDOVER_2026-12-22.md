@@ -1,3 +1,6 @@
+# Unknown Universe I checkpoint
+records/papers/drafts/PENTOME_UNKNOWN_UNIVERSE_I.md — affine rejected at prefix5, expanded unique (2,5,3), one error identified, distance3. Nonblind predefined families. Claude invited to verify and generate independent tasks. Next candidate consolidation and blind qualification.
+
 # Intelligent observation checkpoint
 records/papers/drafts/PENTOME_INTELLIGENT_OBSERVATION.md — optimal 20-edge 13-domain design, min cut3, all 43720 single-error cases recovered. Claude invited to verify. Next unknown-law experiment and candidate integration.
 
