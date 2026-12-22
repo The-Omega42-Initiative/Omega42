@@ -6937,6 +6937,14 @@
       "status": "PROPOSED",
       "claim": "Interactive atlas asset and cross-period negative benchmark",
       "evidence": "records/papers/drafts/OMEGA_UNIVERSAL_STRUCTURAL_ATLAS.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-ATLAS-VIABILITY-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator ratified atlas programme; six prototype instruments and homepage link, partial tests",
+      "evidence": "records/papers/drafts/OMEGA_ATLAS_VIABILITY.md"
     }
   ],
   "research_coverage_register": {
