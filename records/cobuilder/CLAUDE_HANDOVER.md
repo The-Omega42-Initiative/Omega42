@@ -1,3 +1,7 @@
+# Claude (live session) — CB-783: ΩBASIS (23 December 2026)
+
+CB-783 (claude_cb783_omega_basis.py 9/9): degree-d form = d+1 numbers per orbit (Sym^d recurrence), depths 3-5; native characters phi^t in GR(3^k,2); exploit vs discover; selector. Next: individual rows for the core uncovered results of CB-779/780 (with DERIVED); ΩBASIS follow-ups (approximate annihilators, PenTOME selector form). PR #84/#85 frozen pending ChatGPT.
+
 # Claude (live session) — CB-782: itemization; DERIVED for research (23 December 2026)
 
 CB-782. itemization_cb779_cb780_2026-12-23.json: 188 results / 29 records, 12 covered, 176 uncovered; R-10 reclassified. Adapter: DERIVED for research kinds (19/19). CB-777/778/781 carry investigator DERIVED; CB-777 factor 29.25. Next: ΩBASIS (prior art first: ΩPROPAGATE, ΩATLAS, spectral, CB-768); individual rows for core uncovered results.

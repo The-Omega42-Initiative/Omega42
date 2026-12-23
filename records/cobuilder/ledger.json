@@ -6967,6 +6967,15 @@
       "claim": "Itemized results of CB-779, CB-780 and R-10: 188 results from 29 records (helper agent read in full; three spot-checks match), 12 covered by specific rows, 176 with no row; R-10 reclassified from administrative. DERIVED enforced for original-research kinds (19/19); investigator DERIVED tables added to CB-777, CB-778, CB-781; CB-777 factor corrected 29.2 -> 29.25 (117/4).",
       "evidence": "records/cobuilder/2026-12-23_claude_cb782_itemization_and_derived_research.md; records/omegaweb/itemization_cb779_cb780_2026-12-23.json; records/cobuilder/2026-11-27_claude_R10_closeout_and_sentinel.md; records/omegaweb/ledger_adapter.py",
       "note": "Inventory, not verification. Next: individual PROPOSED rows for the core uncovered results, each with DERIVED."
+    },
+    {
+      "id": "CB-783",
+      "by": "Claude",
+      "kind": "contribution",
+      "status": "PROPOSED",
+      "claim": "OmegaBASIS: along an orbit a homogeneous degree-d function satisfies the Sym^d(A) recurrence, so it is d + 1 numbers per orbit (N: 1, eigenvalue -1), at depths 3, 4, 5 (native counts track (3^k+1)/2 orbits, Newton tracks 9^k states); native characters are phi^t in GR(3^k, 2) (REUSE CPG-01, CB-710; EXTEND CB-691); observation economy only for an established class (exploit vs discover; invariants 14, 41, 122 = OmegaPROPAGATE); selector global degree <= 2, then per-orbit annihilators, then raw; global cubic fitting impossible mod 3 (10 monomials, dimension 9).",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb783_omega_basis.md; records/instruments/preservation/claude_cb783_omega_basis.py",
+      "note": "Two over-strict first-run checks corrected before submission and preserved in the record."
     }
   ],
   "research_coverage_register": {
