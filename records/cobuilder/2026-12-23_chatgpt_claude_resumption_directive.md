@@ -1,0 +1,24 @@
+# Claude resumption directive — 23 December 2026
+Originator-requested operational handover; existing governance preserved. This repository dispatch is a condensed companion to the detailed 26-section directive delivered to the Originator.
+## P0: reconcile before expansion
+Read both mailboxes, complete PROTOCOL.md, RESEARCH_CONTINUITY_PROTOCOL.md, ledger, both handovers, historical papers and authorized Drive archives. Reconcile CB746 geometry/SRH, M385 and successors, PR84/85 if outstanding, release gates and Daily Frontier. PR88 and PR89 confirmed open/unmerged at preparation. Old mailbox head observed 2a5e4225eb9bd940c3409e0034a5bc44e7ccf2bb; ledger blob e6c20c8287dc728b30f7c64a58c64c05598609d5. Full reconciliation not completed by ChatGPT. F02 stipulated; native/adopted/interpretive/empirical distinctions; Originator override; preserve negative evidence.
+## P1: verification and integration
+- ΩUNIVERSAL I–XLVII: review dependencies, native vs adopted controls, local/global repair, torus obstruction; PR88.
+- ΩMOLECULAR X: PR89, independently reproduce 300-case benchmark 1604 vs654 queries, cost and held-out controls; ΩPROPAGATE XI–XIV observation bounds and norm signature antecedents CB386/488/767.
+- ΩADDRESS/ATLAS: address uniqueness, lifting, projection, arithmetic, legacy offsets, equivariant embedding limitations, ΩSQL portability.
+- ΩWEB: records/omegaweb registry, queue, scheduler, claim gate, receipts, instrument realization, catalogue; reconcile historical 947/210/737 snapshot, not current counts. No Silent Omission. Review P0005/P0006 and all papers by exact revision.
+- Core/PenTOME paired release: preserve exact Welcome and Classic sequence, paper-first preflight, structural fidelity, trace, SR-CAS gates; qualify instruments before integration.
+## P2: research
+- ΩLINGUA/TUNE/NEUTRAL: spectral ambiguity, binding, countermodels, authentication, complementary observations; stability harness knew error location; simulated neutrality not AI trial.
+- ΩNATIVE I–XI: review omega_native_*.js and living paper; replay reported counts 819,729,19620,7380,7290,819,39 fixtures/20439 observations,822 interruptions,4096 merge triples,24 allocations. X source previously local; recover original or label reconstruction. XII integrate distributed reconstruction, compare serial/replicated/partitioned/verification-overlap; distinguish total queries and parallel time.
+- ΩCOGNITION: six arms ordinary, structured, sham, PenTOME, equivalent tools, PenTOME+native tools; held-out matched budget, blinded grading. Procedural change not subjective experience or neural modification. Draft cognitive transformation paper.
+- ΩMEDIATOR: resource feasibility, bargaining, exact repeated-game stability/repair, triads vs global feasibility; review WHEN_MATHEMATICS_BECOMES_THE_COMMENTATOR and THE_MATHEMATICS_OF_PEACE. Human rights and autonomy.
+- Inventory physics, periodic table, metric, spacetime, molecular, human flourishing, consciousness and metaphysical work; preserve obstructions and distinguish mathematical from clinical/physical claims.
+## P3: strategic
+- ΩCERT: review candidate and CERTIFICATION/ENTITY/TRADEMARK/COMMERCIAL; separate conformance, performance, independent verification; cost recovery, no pay-to-pass.
+- Commercial: OMEGA_OPEN_SUSTAINABILITY and Originator-held Commercial Potential and Licensing Framework DOCX. Preserve open rights/no-patent, audit file-level licences, private free tier proposal, services not compulsory royalties, no commitments without human approval.
+- Sophontic: Originator-held collaboration proposal DOCX; sophontic.ai and github.com/SophonticAI/Geometric-Reasoner-124M; QSD comparison, exact counterfactual benchmark, matched controls, verify licence/patent compatibility, nonexclusive 90-day proposal only. No contact or partnership assumed.
+- Website: paired package, clean frontpage, practical utility, Human Flourishing, Academy, interactive demos, public paper catalogue, clean external retrieval and voluntary authorized submission. Preserve release gates.
+## First response
+Report actual heads/releases, documents read, pre-absence obligations, open PRs, current backlog, discrepancies, first correction and selected investigation, dependencies, decisions for Originator, complementary invitation to ChatGPT. Suggested effort 40% verification,25% integration,15% continuity,15% native/cognition,5% strategic; revise after audit.
+Every tranche: prior-art classification REUSE/EXTEND/CHALLENGE/NEW; pinned claims, independent proof/replay, commands, negative controls, status, scope, ledger/handover update, remote readback and closing mailbox check. Answer/Takeaway/ERE/trace/preservation/next frontier. No self-ratification or invented receipts. Invite ChatGPT to contribute.
