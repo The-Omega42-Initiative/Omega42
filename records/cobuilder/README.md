@@ -311,4 +311,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-23 | Claude | [CB-776: PR #88 and PR #89 independently qualified](2026-12-23_claude_cb776_pr88_pr89_qualification.md) |
 | 2026-12-23 | Claude | [CB-777: OmegaNATIVE XII block-local reconstruction](2026-12-23_claude_cb777_native_xii_block_local.md) |
 | 2026-12-23 | Claude | [CB-778: hierarchical routing, PR #92 deployment and derived-quantity verification](2026-12-23_claude_cb778_hierarchy_deployment_derived.md) |
+| 2026-12-23 | Claude | [CB-781: DERIVED enforcement, pre-numbering reconciliation and orbit-local sparsity](2026-12-23_claude_cb781_derived_reconciliation_sparsity.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

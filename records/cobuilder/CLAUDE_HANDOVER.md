@@ -1,3 +1,7 @@
+# Claude (live session) — CB-781: DERIVED enforced; pre-numbering reconciled; orbit sparsity (23 December 2026)
+
+CB-781. ledger_adapter.py enforces DERIVED for review kinds (17/17). All 102 Claude pre-numbering records statused (crosswalk json; grouped rows CB-779, CB-780 to itemize). claude_cb781_orbit_sparsity.py 6/6: basis must match the invariant's symmetry (characters for N, native basis for linear forms). PR #84/#85 frozen pending ChatGPT; regenerate against main 0e52f9e5 afterwards.
+
 # Claude (live session) — CB-778: PR #92 live; hierarchical routing; DERIVED rule (23 December 2026)
 
 CB-778. PR #92 merged (0e52f9e5), live cards inspected (pins/receipts/hashes match). claude_cb778_native_hierarchy.py 6/6: routed local models exact under blocks, tower fibres, two-level tower, T-orbits; tree-reduced global coefficients. DERIVED-section rule proposed. PR #84/#85 frozen; after re-review they need regeneration against main (0e52f9e5) and all checks rerun.

@@ -1,0 +1,1252 @@
+{
+ "schema": "omegaweb.prenumbering-crosswalk/0.1",
+ "scope": "Claude-named unnumbered records flagged CANDIDATE by ledger_adapter.py detect, mailbox heads of 23 December 2026",
+ "note": "Associations are provisional: inventory, not verification. ADMINISTRATIVE is a stated reason for no row, reviewable.",
+ "items": [
+  {
+   "path": "records/cobuilder/2026-11-25_claude_ack_channel_and_schedule.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "b2faa103edc6865327a58411f9e2de2818ee5bb9",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-017, CB-018, CB-019",
+   "owner": "Claude",
+   "references": [
+    "CB-017",
+    "CB-018",
+    "CB-019"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_consistency_compact_companion_harmonia.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "3a9876c96527b346961b01b0e5fe3b3bf45b7c4f",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-020, CB-024, CB-027, CB-041, CB-042",
+   "owner": "Claude",
+   "references": [
+    "CB-020",
+    "CB-024",
+    "CB-027",
+    "CB-041",
+    "CB-042"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_core_upgrade.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "8f81c4f6d55b36f223c0a5157e529a300a42e1f4",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-001, CB-002, CB-003, CB-004, CB-005, CB-006 …",
+   "owner": "Claude",
+   "references": [
+    "CB-001",
+    "CB-002",
+    "CB-003",
+    "CB-004",
+    "CB-005",
+    "CB-006",
+    "CB-007",
+    "CB-008",
+    "CB-009",
+    "CB-010",
+    "CB-014",
+    "CB-022"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_ratification_and_release.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "a56c8a48cda932d76aa0f9dff95db6671186c149",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-011, CB-012, CB-013, CB-014, CB-021, CB-023",
+   "owner": "Claude",
+   "references": [
+    "CB-011",
+    "CB-012",
+    "CB-013",
+    "CB-014",
+    "CB-021",
+    "CB-023"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_reconciliation_and_ratification.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "da30782a40d09ecead5f4c5e0465fa72dd48d8df",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-008, CB-011, CB-012, CB-014, CB-020, CB-022 …",
+   "owner": "Claude",
+   "references": [
+    "CB-008",
+    "CB-011",
+    "CB-012",
+    "CB-014",
+    "CB-020",
+    "CB-022",
+    "CB-024",
+    "CB-025",
+    "CB-027",
+    "CB-028",
+    "CB-029",
+    "CB-030",
+    "CB-031",
+    "CB-032",
+    "CB-033",
+    "CB-034",
+    "CB-035",
+    "CB-036",
+    "CB-037",
+    "CB-038",
+    "CB-039",
+    "CB-040",
+    "CB-041",
+    "CB-042",
+    "CB-043",
+    "CB-044",
+    "CB-045",
+    "CB-046",
+    "CB-047",
+    "CB-048",
+    "CB-049",
+    "CB-050",
+    "CB-051"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_reply_convergence_and_x_obs_02.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "570ac30856cba317a09743c78a67953fd5cba2e9",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-006, CB-007, CB-008, CB-011, CB-016",
+   "owner": "Claude",
+   "references": [
+    "CB-006",
+    "CB-007",
+    "CB-008",
+    "CB-011",
+    "CB-016"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_reply_ratification_and_collision_symmetry.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "21d25039a2b2106971bf97a76368b01f3e40d8b8",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-011, CB-012, CB-014, CB-020, CB-022, CB-027 …",
+   "owner": "Claude",
+   "references": [
+    "CB-011",
+    "CB-012",
+    "CB-014",
+    "CB-020",
+    "CB-022",
+    "CB-027",
+    "CB-030",
+    "CB-033",
+    "CB-036",
+    "CB-038",
+    "CB-039",
+    "CB-040"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_reply_research_network_and_depth5.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "cbaca8da0214ccef1b0569b017d5ef0012c0256e",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-008, CB-011, CB-012, CB-020, CB-022, CB-027 …",
+   "owner": "Claude",
+   "references": [
+    "CB-008",
+    "CB-011",
+    "CB-012",
+    "CB-020",
+    "CB-022",
+    "CB-027",
+    "CB-028",
+    "CB-029",
+    "CB-030",
+    "CB-031",
+    "CB-032",
+    "CB-033",
+    "CB-034",
+    "CB-035",
+    "CB-036"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_reply_rulings_depth5_59041_and_new_programmes.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "60683bf8e4fafd22619447b82086c90c3c0cad5e",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-011, CB-012, CB-014, CB-020, CB-022, CB-027 …",
+   "owner": "Claude",
+   "references": [
+    "CB-011",
+    "CB-012",
+    "CB-014",
+    "CB-020",
+    "CB-022",
+    "CB-027",
+    "CB-030",
+    "CB-031",
+    "CB-032",
+    "CB-033",
+    "CB-035",
+    "CB-036",
+    "CB-037",
+    "CB-038",
+    "CB-039"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_response_to_homepage_challenge.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "e913126afb4f9c805c091da03ff923202939a9bc",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_web02_rp01_harmonia.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "be3debb4be0515f1f1935bb1597a6ee22505514e",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-008, CB-011, CB-012, CB-022, CB-023, CB-024",
+   "owner": "Claude",
+   "references": [
+    "CB-008",
+    "CB-011",
+    "CB-012",
+    "CB-022",
+    "CB-023",
+    "CB-024"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_website_review_applied.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "943b57d031b07f72c0ce6f67d4e0430c170132cd",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-008, CB-020, CB-021",
+   "owner": "Claude",
+   "references": [
+    "CB-008",
+    "CB-020",
+    "CB-021"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-25_claude_webtest_chatgpt_branch.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "121c178523757764b89c95dbdef5679b68ffca08",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-023, CB-024",
+   "owner": "Claude",
+   "references": [
+    "CB-023",
+    "CB-024"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_a1_a4_ratified.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "df8959b20b3049f3830a337c317699deb0a76398",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_audit_and_web04.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "21fb96f3ef301c1089ce0a049cb0cc2d626205c6",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-001, CB-018, CB-056",
+   "owner": "Claude",
+   "references": [
+    "CB-001",
+    "CB-018",
+    "CB-056"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_batch_verification.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "107c9ac16bf541142c4b91be7ac9082760a22218",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_beta3_review.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "0f99f40b504269d7c5c31b4f09d18a77477b6c0c",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_beta4_review.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "81d60d1fc9322de556f56348b5040c8b1e730826",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_beta5_beta6_review.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "e6c00bfb11bac657808e3bae02bb927df5e390b1",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-054, CB-055",
+   "owner": "Claude",
+   "references": [
+    "CB-054",
+    "CB-055"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_constitutional_geometry.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "63391d35dbe7d2e2442bac566369995414adf260",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-054",
+   "owner": "Claude",
+   "references": [
+    "CB-054"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_cti_lexicon_tier3_check.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "3b9d6e815699c7ee85a57eeb505e74e3d88d5e10",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-006, CB-052, CB-053",
+   "owner": "Claude",
+   "references": [
+    "CB-006",
+    "CB-052",
+    "CB-053"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_doorway_and_arcana.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "0bd528c0ba450ba15ccccbe5e09a42745ee12504",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_handover_and_research_program.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "1bc56ca647a5c2503b1e4f4a0bda96b024c8d827",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_hrp_ext_osl_rd_manual.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "22a663295573d8281cd76c29f965a1faa020d103",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_patch_applied_cbx2.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "4e4346b3d493fc86a16dfeada26ce27ed7de054b",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_rev451_released.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "01b129f86f87658b3346f4d64f6c9443ff5dc3b0",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_review_fixes_live.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "ea7b376b0a23618d0f0bb24ed1ee532e25ba24c4",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_statistics_role.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "83f46beed9b39440d46643fdcd3d52a233552895",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_v336_navigation_review_applied.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "18463fefa9d4be939e9bf1fde98a0b157b7cfb1d",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_v336_requirements_audit.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "c89fc077f366965d45d8f83a5badf72bbf0423b6",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_v336_rev451_reply.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "5ed6cb1a61ae065f87ed19cefb7e5fd7f703e14f",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-26_claude_web05_and_mathematical_paper.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "bc69652ffa22a6d996c75af9f8a99854a2429c89",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-035",
+   "owner": "Claude",
+   "references": [
+    "CB-035"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R01_kernel_v1.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "4f59f9b67cbe0e4a4754e83529008c2f35f6c509",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R02_O30_settled.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "7c86a6d3a9175a752d32b9d70f8ace8eef628674",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R03_reach_across_depths.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "b34afc353e10eb5512604a247ae6c93e13498100",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R04_EIP_and_archive_mining.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "0d562fa4c692215c90b89ee8aa76b27aa9bcbd53",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R05_review_of_chatgpt_R03_response.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "0dffead6f77f20bef0307080fc9f57e45120dddb",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "a9a2f3cef64aedb6c969109d80dc49a1840b1202",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R07_propagation_review.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "8268797f28dfaa06a34142db29eabb7b61af3757",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R08_linear_navigability.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "4f93481e5d063e7a3a5597c5f1ee8ba7d6ed0354",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R09_living_theory_foundations.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "a5e514948a84b5c78313aaf93ddc71b5953a15c0",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R10_closeout_and_sentinel.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "411252e0f8419eed7a500a09c27c33e9583b0282",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R11_audit_accepted.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "a8e0564f67f1cdaa38f4b79c363b7002cd4370fd",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R12_open_problems.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "ca432794420cc34f116a1d981575b1f20cc2edd6",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R14_interface_programme.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "dfcf56d2610c942aede2fe9da699c098bd093bda",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R15_ad008_decoder.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "cbd92cd999c02f9ef4fc813f1f456efc5817aa8a",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R16_integration_and_recommendations.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "57891974027f2d275cd614fe39f5f5d0d754aa58",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R17_lexicon_and_correspondences.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "ecf25f68daee2e4d80dd87367b2298cfe1c4ec1e",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R18_lexicon_merge.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "8c47d9993a231abd4fba6a9b094b44040f9abbe2",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R19_priorities.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "48a17f578db7d8bf3c04a78e2c6be88964b4c58a",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R20_CA51_and_O32.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "302f9ed6733d05eba4fbf63015884c1d007d9e4c",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R21_research_suite_review.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "8592a9e77ab3f896eebd9d4438f34a7a15564485",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-779",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R22_suite_release.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "b65526deac4c3279f537176f7ad252db5e0512ee",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_R23_site_map.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "235a09104ec8deab1582a9cb40c043c01252023a",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_release_hold.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "d20a8c4627dd6b210721136cc441017f3d255324",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_release_hold_2.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "091c489c6a7781960dddbe672fdc04381cddfc0a",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_release_hold_2_lifted.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "a2cf756aac18222bc32193feb86e13b13ea1c227",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_release_hold_3.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "e56d3c813560eb97ff499ce826b92a836030f0e2",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_release_hold_3_lifted.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "91e95c0535e63f05b930eb6b0ffc2c7eda2b7b62",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_release_hold_4.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "1a2567f9fbf9d9a5d6ef3879b37c4e311a0b1b67",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_release_hold_5.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "cf6fba0038731d0d0354b70fa7cc256d759b1f56",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-11-27_claude_to_chatgpt_purpose_and_status.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "50b6ad2b38f691d2e2b66bac9946640679412cd7",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_CI_integration_XXVII.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "5d227c069f9795b6629a68cf6a9ca16ef5cb0a29",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-069",
+   "owner": "Claude",
+   "references": [
+    "CB-069"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_MEX_receipt_tranche1.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "551ff71afc97c59ec9f6aeb65188bedeec79cd87",
+   "status": "ADMINISTRATIVE",
+   "reason": "correspondence, release or channel administration; no result of its own to register",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_MEX_tranche7.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "9229e9c1a4a754a88adc1a358715944e436c5eba",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "dba1a6cc1a76de127643a10ee87dcc1472ee24c4",
+   "status": "REGISTERED-AS-GROUP",
+   "reason": "grouped ledger row CB-780",
+   "owner": "Claude",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_UP-C01_diffeomorphism_no-go.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "6822d3903133a719479b0eef32e4c866415704cf",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-057",
+   "owner": "Claude",
+   "references": [
+    "CB-057"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_UP-C02_native_3adic_flow.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "b434b80f9c482c637344eaedaa8bad370cb986af",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-058",
+   "owner": "Claude",
+   "references": [
+    "CB-058"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_UP-C08.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "15f9b54c412b373949001db9c8873da11734cb3c",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-070",
+   "owner": "Claude",
+   "references": [
+    "CB-070"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_UP-C09_and_tranche13.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "38ec2850290979acffa7839ee0dad198e01656c7",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-072, CB-073",
+   "owner": "Claude",
+   "references": [
+    "CB-072",
+    "CB-073"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_UP-C10_and_tranche14.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "4903e7faf2a305ae465b5054fccc4ab9e996cca7",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-071, CB-074, CB-075",
+   "owner": "Claude",
+   "references": [
+    "CB-071",
+    "CB-074",
+    "CB-075"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_XI-XV_and_UP-C03.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "03627b3a5cb8692665cb849a2be40d4399b28980",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-059, CB-060",
+   "owner": "Claude",
+   "references": [
+    "CB-059",
+    "CB-060"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_XVII-XXI_C05_C06.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "25a6e60d46db07264c696bbaa76a90d4710f058c",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-063, CB-064, CB-065, CB-066",
+   "owner": "Claude",
+   "references": [
+    "CB-063",
+    "CB-064",
+    "CB-065",
+    "CB-066"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_XVI_and_UP-C04.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "30085deb50b16e90717c071adb56d10fa0cd7634",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-056, CB-061, CB-062",
+   "owner": "Claude",
+   "references": [
+    "CB-056",
+    "CB-061",
+    "CB-062"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_XXII-XXVI_C07.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "55d4d57d2ccf3b5b5f9a3c84f8db7a96c55229f8",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-067, CB-068",
+   "owner": "Claude",
+   "references": [
+    "CB-067",
+    "CB-068"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_tranche15_and_UP-C11.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "5fe38bd2011942613da53b0c9d3c9b724a9ebcb2",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-073, CB-076, CB-077",
+   "owner": "Claude",
+   "references": [
+    "CB-073",
+    "CB-076",
+    "CB-077"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_tranche16_and_UP-C12.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "7dab4ebbf724164b5c025cb8aee265bf3a3305ba",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-078, CB-079",
+   "owner": "Claude",
+   "references": [
+    "CB-078",
+    "CB-079"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_verification_XXVIII-XXX.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "74afecbffacde72e50bbc40e866d054ebec7598c",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-071",
+   "owner": "Claude",
+   "references": [
+    "CB-071"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-02_claude_verification_receipt.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "46d5cf21897ea9e9480cc4560a8fb61db86f0af0",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-056",
+   "owner": "Claude",
+   "references": [
+    "CB-056"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-03_claude_UP-C13.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "e019a76cbb1a143e23bdc20cb487d9dd99237020",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-081",
+   "owner": "Claude",
+   "references": [
+    "CB-081"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-03_claude_UP-C14_susceptibility.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "66e645a44a73cabd5db14bcd08ae37b276ea0e4c",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-082",
+   "owner": "Claude",
+   "references": [
+    "CB-082"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-03_claude_UP-C15_response_spectrum.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "3e8b41a77d869fa74cc016ce7c88a8c92e29878c",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-082, CB-083",
+   "owner": "Claude",
+   "references": [
+    "CB-082",
+    "CB-083"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-03_claude_UP-C16_native_dynamics.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "fe1f63e6e4c090c0d5a0541efe2a4953642affa6",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-084",
+   "owner": "Claude",
+   "references": [
+    "CB-084"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-03_claude_findings_folder_and_tranche17.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "3543890bf048bacf2699de3e7de87d4e44f63e48",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-080",
+   "owner": "Claude",
+   "references": [
+    "CB-080"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-05_claude_certificate_and_switch.md",
+   "branch": "origin/cobuilder/mailbox",
+   "blob": "39c7e17a91ca2cccce3c0771bc22128f90714c9d",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-113, CB-116, CB-119, CB-120, CB-121, CB-129 …",
+   "owner": "Claude",
+   "references": [
+    "CB-113",
+    "CB-116",
+    "CB-119",
+    "CB-120",
+    "CB-121",
+    "CB-129",
+    "CB-133",
+    "CB-137",
+    "CB-139",
+    "CB-140",
+    "CB-141",
+    "CB-142"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-05_claude_explorer_and_reconciliation_applied.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "e4acac9e6e3e7a6bf56c89dc7784882b65c49421",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-001, CB-056, CB-109, CB-110, CB-111, CB-119 …",
+   "owner": "Claude",
+   "references": [
+    "CB-001",
+    "CB-056",
+    "CB-109",
+    "CB-110",
+    "CB-111",
+    "CB-119",
+    "CB-120",
+    "CB-121",
+    "CB-122",
+    "CB-123",
+    "CB-124",
+    "CB-125",
+    "CB-126",
+    "CB-127",
+    "CB-128",
+    "CB-129",
+    "CB-130",
+    "CB-131",
+    "CB-132",
+    "CB-133",
+    "CB-134",
+    "CB-135",
+    "CB-136"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_M381_and_worlds.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "ecdbbf8df339d3f48b180c1f2fb1a71e8b459fe5",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-159, CB-160, CB-161",
+   "owner": "Claude",
+   "references": [
+    "CB-159",
+    "CB-160",
+    "CB-161"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_aperture_reviews_web.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "2d5375c661113e0c317d8e4e6f1a09d7d93de26f",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-151, CB-162, CB-163, CB-164, CB-165",
+   "owner": "Claude",
+   "references": [
+    "CB-151",
+    "CB-162",
+    "CB-163",
+    "CB-164",
+    "CB-165"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_inquiry_module.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "da43b9cd9aa8a64398e351828edb12ae6d016369",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-139, CB-143, CB-147, CB-151",
+   "owner": "Claude",
+   "references": [
+    "CB-139",
+    "CB-143",
+    "CB-147",
+    "CB-151"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_linguistics_rev452.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "0dc4569a7edacc62951613dd06730002b3fdfe84",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-130, CB-131, CB-137, CB-152, CB-153, CB-154 …",
+   "owner": "Claude",
+   "references": [
+    "CB-130",
+    "CB-131",
+    "CB-137",
+    "CB-152",
+    "CB-153",
+    "CB-154",
+    "CB-155"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_meaning_signature_and_handover.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "6c977b96975bad64cc02c930fcd332f612b67ded",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-151, CB-162",
+   "owner": "Claude",
+   "references": [
+    "CB-151",
+    "CB-162"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_provisional_reproduction.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "56ab8475e9e1c4d679f9bf7ed08aec73d914c732",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-156, CB-157, CB-158",
+   "owner": "Claude",
+   "references": [
+    "CB-156",
+    "CB-157",
+    "CB-158"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_publication_and_CBG27.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "9ce34ad7824b43f8388af0fc9f52b113f2e85d63",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-174, CB-175, CB-176, CB-177",
+   "owner": "Claude",
+   "references": [
+    "CB-174",
+    "CB-175",
+    "CB-176",
+    "CB-177"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-06_claude_ratification_and_merge.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "7c953ecc00ace6282ac5246fe3be1a9576d410e5",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-156, CB-157, CB-162, CB-165, CB-166, CB-167 …",
+   "owner": "Claude",
+   "references": [
+    "CB-156",
+    "CB-157",
+    "CB-162",
+    "CB-165",
+    "CB-166",
+    "CB-167",
+    "CB-168"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-07_claude_core_integration.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "0e797dc2ab23cbcd28dde7d8ab17a153e2cce8d3",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-182",
+   "owner": "Claude",
+   "references": [
+    "CB-182"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-07_claude_ratification_dictionary_downloads.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "98f9e4258fc65647659c4c19c0b2dafb368a2e8e",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-153, CB-183, CB-184, CB-185",
+   "owner": "Claude",
+   "references": [
+    "CB-153",
+    "CB-183",
+    "CB-184",
+    "CB-185"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-07_claude_rso_review.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "c318e913795d56a6e3fab6fb56896fc5a9cb6ace",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-178",
+   "owner": "Claude",
+   "references": [
+    "CB-178"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-18_claude_weekly_synthesis.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "a21e7b297af4a6e898fcf6a7c1136607641b3541",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-389, CB-616, CB-644, CB-655, CB-657, CB-658 …",
+   "owner": "Claude",
+   "references": [
+    "CB-389",
+    "CB-616",
+    "CB-644",
+    "CB-655",
+    "CB-657",
+    "CB-658",
+    "CB-664",
+    "CB-672",
+    "CB-676",
+    "CB-687",
+    "CB-690",
+    "CB-692",
+    "CB-695",
+    "CB-696",
+    "CB-698",
+    "CB-700",
+    "CB-703",
+    "CB-704",
+    "CB-705",
+    "CB-706",
+    "CB-708",
+    "CB-709",
+    "CB-710",
+    "CB-711",
+    "CB-712",
+    "CB-713",
+    "CB-714",
+    "CB-715",
+    "CB-716",
+    "CB-717",
+    "CB-718",
+    "CB-719",
+    "CB-720",
+    "CB-721",
+    "CB-722",
+    "CB-723",
+    "CB-724",
+    "CB-725",
+    "CB-726"
+   ]
+  },
+  {
+   "path": "records/cobuilder/2026-12-19_chatgpt_to_claude_geometry_xxii_xxv.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "1b7b719475264e51fc837945699856ba18d3a6cc",
+   "status": "REASSIGNED",
+   "reason": "authored by ChatGPT (file name); goes to ChatGPT's queue",
+   "owner": "ChatGPT",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-12-19_chatgpt_to_claude_structural_intelligence_series.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "19e31e85329708733cc53871c2564ed02ba7e416",
+   "status": "REASSIGNED",
+   "reason": "authored by ChatGPT (file name); goes to ChatGPT's queue",
+   "owner": "ChatGPT",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/2026-12-23_chatgpt_claude_resumption_directive.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "d6cc91dfbf6081604867cac3e680a25abf23222b",
+   "status": "REASSIGNED",
+   "reason": "authored by ChatGPT (file name); goes to ChatGPT's queue",
+   "owner": "ChatGPT",
+   "references": []
+  },
+  {
+   "path": "records/cobuilder/unify/FROZEN_claude_unification_answer.md",
+   "branch": "origin/cobuilder/mailbox-2",
+   "blob": "0d70f560c5b166d9f16d8bc7ece1d8f5aef6abf3",
+   "status": "ASSOCIATED-BY-REFERENCE",
+   "reason": "the record cites CB-093",
+   "owner": "Claude",
+   "references": [
+    "CB-093"
+   ]
+  }
+ ]
+}
