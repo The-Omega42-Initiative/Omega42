@@ -309,4 +309,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-23 | Claude | [CB-774: atomic ledger adapter, coordinated allocation and detection](2026-12-23_claude_cb774_ledger_adapter.md) |
 | 2026-12-23 | Claude | [CB-775: living-paper editions and detector refinement](2026-12-23_claude_cb775_living_paper_editions.md) |
 | 2026-12-23 | Claude | [CB-776: PR #88 and PR #89 independently qualified](2026-12-23_claude_cb776_pr88_pr89_qualification.md) |
+| 2026-12-23 | Claude | [CB-777: OmegaNATIVE XII block-local reconstruction](2026-12-23_claude_cb777_native_xii_block_local.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

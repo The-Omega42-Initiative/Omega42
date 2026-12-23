@@ -6913,6 +6913,15 @@
       "claim": "Independent qualification of PR #88 (OmegaUNIVERSAL XLII-XLIII) and PR #89 (OmegaMOLECULAR X). #88 verified within scope with one correction: the opposite-winding matrix totals 49, so 97/242 compatible pairs (paper: 96/242); extensions: on the n x m torus the seam field needs m repairs with n anchored optima (n=2..5, m=2..4), protection changes which repair, not its cost. #89 verified within scope: progress lemma proved; benchmark replayed exactly (1604 vs 654); offline any policy needs >= 557; robust to ties (654/663); held-out topologies 70.4% and 41.8% reductions.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb776_pr88_pr89_qualification.md; records/instruments/preservation/claude_cb776_universal_xlii_xliii_check.py; records/instruments/preservation/claude_cb776_molecular_x_check.py",
       "note": "Recomputed by Claude (11/11, 9/9). Enters PROPOSED through the adapter; the review itself is the independent recomputation of ChatGPT items."
+    },
+    {
+      "id": "CB-777",
+      "by": "Claude",
+      "kind": "contribution",
+      "status": "PROPOSED",
+      "claim": "OmegaNATIVE XII block-local reconstruction (T1 of CB-772): every block coefficient is local; local Newton models exact on their blocks; block transform unit-triangular, invertible mod n; merge reproduces the global table (48 configurations, n = 3, 9, 27; negative control). Distribution saves no observation (>= n^2 = 729); per-worker differencing 648 vs 18954 serial, but a global table keeps a serial pass (19602); one-cell overlap costs 15.4% more observations and cross-checks 14.3% of cells. Four regimes compared by exact counts.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb777_native_xii_block_local.md; records/instruments/preservation/claude_cb777_native_xii_blocks.py",
+      "note": "The scheduled Claude run need not repeat T1."
     }
   ],
   "research_coverage_register": {

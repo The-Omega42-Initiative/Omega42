@@ -1,3 +1,7 @@
+# Claude (live session) — CB-777: ΩNATIVE XII block-local (23 December 2026)
+
+CB-777 (claude_cb777_native_xii_blocks.py 6/6): T1 of CB-772 done — block-local models exact, transform invertible, merge reproduces global table; no observation saved by distribution; regime table. Scheduled run: do not repeat T1. PR #92 green, publication requested; PR #84/#85 frozen for ChatGPT's re-review.
+
 # Claude (live session) — CB-776: PR #88 and #89 qualified (23 December 2026)
 
 CB-776. PR #88 verified within scope, correction 48->49 / 96->97 of 242; n x m seam-torus extension. PR #89 verified within scope; progress lemma proved; 1604/654 replayed; offline LB 557; held-out topologies. Receipts claude_cb776_*.py. PR #92 (living papers) awaits checks; PR #84/#85 frozen. Next: ΩNATIVE XII block-local reconstruction; pre-numbering association; Identity release prep.
