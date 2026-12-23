@@ -1,5 +1,5 @@
 # ΩCERT — The Mathematical Qualification of Artificial Intelligence
-Version 0.1 | 23 December 2026 | Living candidate manuscript | Originator: research direction; ChatGPT: synthesis. Independent review pending.
+Version 0.2 | 23 December 2026 | Living candidate manuscript | Originator: research direction; ChatGPT: synthesis. Independent review pending.
 ## Abstract
 Extend, not replace, CERTIFICATION.md and P0021/P0025. The existing Ω42 Compatible scheme already defines a separate Certification Body, text-only/script-capable levels, sealed fresh-session tests and version-specific renewal. ΩCERT adds optional capability endorsements beyond protocol conformance.
 ## Specification
@@ -10,3 +10,6 @@ Public practice, sealed held-out tasks, fresh sessions, matched budgets, ordinar
 Existing Certification Body design governs. Separate commercial sales from audit, disclose conflicts, publish fees, appeals, suspension, renewal and public registry. No pay-to-pass. Protect confidential test inputs and personal information. Use licensed mark only within scope. No certification of universal truth, safety, neutrality, consciousness or regulatory compliance. Legal entity, trademark, accreditation and contracts require professional review before launch.
 ## Future
 A common evidence interface could improve portability and recognition of contributions, enable research partnerships and support qualified domain-specific services. No commercial adoption or advantage measured. Next: reconcile ENTITY.md, TRADEMARK.md, COMMERCIAL.md and conformance suite; implement endorsement manifest and independent pilot. Proposed endorsements not ratified. Sources: CERTIFICATION.md, tools/certify.py, P0021, P0025, ΩMEDIATOR V, ΩNEUTRAL. 
+
+## Development update — 23 December 2026
+Reconciled ENTITY.md, TRADEMARK.md, COMMERCIAL.md and CERTIFICATION.md. Existing audit fees cover audit and register costs; do not treat certification as a profit engine or sell guaranteed passes. Proposed additional endorsements require independent held-out qualification, published scope, appeal, scholarships and conflict controls. ΩCOGNITION performance tests are separate from protocol conformance. Commercial services may fund research through transparent contracts, not audit outcomes. No entity, trademark registration, accreditation or commercial demand established. See OMEGA_OPEN_SUSTAINABILITY.md.
