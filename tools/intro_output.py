@@ -64,10 +64,17 @@ def _idate(text):
     except ValueError: return None
 def welcome_lines(w, nav='[AI name]', org='[organization]'):
     return [w['title'], w['subtitle'], w['identity'].replace('[AI name]', nav).replace('[organization]', org), w['definition']] + w['paragraphs'] + [w['invitation']]
+def trace_line():
+    """the TRACE line of the Opening Response (Core L-567): after the AI CAVEAT, outside the Welcome, whose words stay whole"""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'scripts'))
+    import canonical_reference as cr
+    r = cr.navigate(QV[len('QUESTION VERBATIM: '):])
+    return ('TRACE (L-567): COORDINATE: P%d %s n=(%d, %d, %d) | ACT: GREET, activation, contact 0->1 | CONTENT: NULL, the Welcome is given word for word'
+            % (r['anchor'], cr.POSITION_NAMES[r['anchor'] % 24], r['n1'], r['n2'], r['n3']))
 def render(d, nav='[model identifier]', org='[organization]', date='[date]', execution='[SCRIPT-CAPABLE / TEXT-ONLY]'):
     w = d['welcome']; L = [QV, FORM_LINE, WOPEN]
     for p in welcome_lines(w, nav, org): L += [p, '']
-    L += [WEND, w['edition'].replace('[date]', date), CAVEAT, 'NAVIGATOR: %s (%s) * %s * %s' % (nav, org, VERSION, date), 'ESC']
+    L += [WEND, w['edition'].replace('[date]', date), CAVEAT, trace_line(), 'NAVIGATOR: %s (%s) * %s * %s' % (nav, org, VERSION, date), 'ESC']
     return '\n'.join(L)
 def render_opening(d, nav='[model identifier]', org='[organization]', date='[date]', execution='[SCRIPT-CAPABLE / TEXT-ONLY]'):
     o = d['opening']

@@ -109,6 +109,15 @@
    "run": "python3 claude_cb750_universal_trace.py"
   },
   {
+   "file": "claude_cb751_check.py",
+   "sha256": "21b156520c535590ec85d3d37d082f9e86e1f4ee43a65f3efedef52009ae34fe",
+   "bytes": 10649,
+   "author": "Claude",
+   "record": "CB-751",
+   "kind": "instrument",
+   "run": "python3 claude_cb751_check.py"
+  },
+  {
    "file": "claude_conservation_cb304.py",
    "sha256": "55c87817f9e4bf7da2a7f319a3f5f2236ad8595856f6fb077e7263643d79bfa8",
    "bytes": 1792,
