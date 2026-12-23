@@ -1,0 +1,16 @@
+# Ω42 — Open Mathematics, Sustainable Intelligence
+Version 0.1 | 23 December 2026 | Candidate living strategy paper; independent review and Originator ratification pending.
+## Mission
+Preserve free access to mathematics, protocol, reference tools and published research under existing LICENSES.md and PATENT_PLEDGE.md. Charge for optional services, not permission to investigate. Reuse COMMERCIAL.md, ENTITY.md, TRADEMARK.md, CERTIFICATION.md; do not change locked provisions. Existing hosted free app proposal exchanges readings for access; recommend a private limited free tier and separately opt-in publication, subject to approval and privacy review.
+## Revenue sequence
+Start with voluntary supporters, transparent sponsored research and paid workshops/implementation assistance. Next pilot managed private research workspaces, hosted compute/API, provenance and reproducibility support. Later official-edition brand licensing and enterprise support, after demonstrated demand. Certification Body independently recovers audit/register costs under existing policy, never pay-to-pass. No exclusive ownership of mathematics, compulsory royalties, sale of private readings or sponsor veto over findings.
+## Precedents
+Linux Foundation training and certification https://www.linuxfoundation.org/blog/blog/building-a-sustainable-open-source-community-training-and-certifications ; Blender funding policy https://fund.blender.org/funding-policy/ . Analogies not revenue forecasts.
+## Illustrative monthly ZAR model
+100 supporters x R100=10000; 2 workshops x R5000=10000; 1 support contract x R15000=15000; total R35000. Illustrative fixed costs R25000 including founder compensation, admin, research, infrastructure; variable costs 20% revenue; operating surplus R3000 before tax. Break-even R31250. At 50% revenue loss, deficit R11000. Six-month fixed-cost reserve R150000, not currently funded. Prices and costs are unvalidated assumptions, not quotes or forecast.
+## Governance and rollout
+Separate public stewardship, commercial operations and independent certification as ENTITY.md provides. Publish annual accounts, sponsor conflicts and negative results. Fair disclosed founder compensation, attribution and succession; local legal/tax review before accepting funds or transferring marks. First 30 days: verify rights, cost inventory, public demo, interviews; next 30: paid workshop pilot and support letters; next 30: review actual unit economics, renewals and demand before expansion. No hiring or commitments against speculative income.
+## Ultimate potential
+PenTOME may organize reasoning; ΩNATIVE may supply exact tools; ΩWEB may preserve portable evidence; SR-CAS may enable independent collaboration. ΩCOGNITION should test distinctive gains against ordinary, structured, sham and tool-matched controls. Reusable instrument economy B+Nd<Nc; no guaranteed self-improvement or consciousness. Long-term vision is interoperable mathematical research infrastructure, not monopoly or control of AI. Human purposes and rights remain human-governed.
+## Qualification
+Read commercial, entity, trademark, certification and native/certification candidate papers. No market interviews, legal opinion, paid pilots or cognitive trial executed. Proposed terms only. Claude invited to challenge economics, governance and mathematical scope.
