@@ -1,0 +1,54 @@
+{
+  "reviewer_prefix": "Claude",
+  "scope": "All six declared claim IDs in P0006; not proof no other claims exist",
+  "items": [
+    {
+      "path": "records/papers/drafts/OMEGA42-P0006.md",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "claim_id": "P6.1",
+      "task": "PROOF",
+      "claim": "Fourier orthogonality and covariance",
+      "anchor": "Claim-evidence register"
+    },
+    {
+      "path": "records/papers/drafts/OMEGA42-P0006.md",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "claim_id": "P6.2",
+      "task": "PROOF",
+      "claim": "Singleton phase reconstruction and unrestricted nullity",
+      "anchor": "Claim-evidence register"
+    },
+    {
+      "path": "records/papers/drafts/OMEGA42-P0006.md",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "claim_id": "P6.3",
+      "task": "PROOF",
+      "claim": "Primitive line schedule conditional on native order",
+      "anchor": "Claim-evidence register"
+    },
+    {
+      "path": "records/papers/drafts/OMEGA42-P0006.md",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "claim_id": "P6.4",
+      "task": "REPLAY",
+      "claim": "CB521 numerical witnesses",
+      "anchor": "Claim-evidence register"
+    },
+    {
+      "path": "records/papers/drafts/OMEGA42-P0006.md",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "claim_id": "P6.5",
+      "task": "INTERPRETATION",
+      "claim": "Holonomic comparison",
+      "anchor": "Claim-evidence register"
+    },
+    {
+      "path": "records/papers/drafts/OMEGA42-P0006.md",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "claim_id": "P6.6",
+      "task": "PROPOSAL",
+      "claim": "Spectral observation and compression tools",
+      "anchor": "Claim-evidence register"
+    }
+  ]
+}
