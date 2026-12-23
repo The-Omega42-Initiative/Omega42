@@ -1,3 +1,7 @@
+# Claude (live session) — CB-784, CB-785: ΩBASIS II; aliases; individual registration (23 December 2026)
+
+CB-784 (claude_cb784_omega_basis_ii.py 11/11): CB-783 qualifications accepted (cubic coefficients non-unique, not non-existent; Fourier obstruction 3 | L; errors isometric over Z/3^k, amplified over R); Kempner canonical forms; identifier_aliases.json (MF-222 CMD, MF-223 resonance chain PROPOSED). CB-785: 188 results mapped (ledger, register, aliases, paper, Companion); 38 new registered as CB-786..CB-799. Next: approximate-annihilator observation economy; PenTOME ΩBASIS instrument form. PR #84/#85 frozen pending ChatGPT.
+
 # Claude (live session) — CB-783: ΩBASIS (23 December 2026)
 
 CB-783 (claude_cb783_omega_basis.py 9/9): degree-d form = d+1 numbers per orbit (Sym^d recurrence), depths 3-5; native characters phi^t in GR(3^k,2); exploit vs discover; selector. Next: individual rows for the core uncovered results of CB-779/780 (with DERIVED); ΩBASIS follow-ups (approximate annihilators, PenTOME selector form). PR #84/#85 frozen pending ChatGPT.

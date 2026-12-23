@@ -1,0 +1,84 @@
+{
+ "schema": "omegaweb.identifier-aliases/0.1",
+ "rule": "An identifier belongs to its earliest AUTHORIZED assignment (a ratified amendment or register entry). Earlier or later unauthorized uses are preserved as written in their records and listed here with the sense they carried; a result that still needs an identifier receives a new one, PROPOSED until verification and ratification. Historical records are never edited.",
+ "items": [
+  {
+   "identifier": "MF-207",
+   "authoritative": {
+    "sense": "six native phases (0, 5, 44, 199, 243, 562) separate the 59,049 states of W_5 (paper Theorem 5.7)",
+    "authority": "CA-45, ratified by the Originator (ESC) 27 November 2026",
+    "register": "records/math/results.json; Core 0.0.10.207; Companion 216.1.207"
+   },
+   "other_uses": [
+    {
+     "record": "records/cobuilder/2026-11-26_claude_beta3_review.md",
+     "branch": "cobuilder/mailbox",
+     "sense": "proposed for the depth-k memory decomposition (CMD); MF-197 is its depth-2 case",
+     "status": "proposal, never entered",
+     "new_identifier": "MF-222 (PROPOSED)"
+    },
+    {
+     "record": "records/cobuilder/2026-11-26_claude_unified_website_built.md",
+     "branch": "cobuilder/mailbox",
+     "sense": "\"still owed: MF-207 to MF-209\" in the 26 November sense",
+     "status": "reference to the proposals",
+     "new_identifier": null
+    }
+   ]
+  },
+  {
+   "identifier": "MF-208",
+   "authoritative": {
+    "sense": "eight native phases (0, 11, 502, 510, 737, 777, 1820, 1842) separate W_6: 7 <= m_6 <= 8 (paper Proposition 5.8)",
+    "authority": "CA-45, ratified 27 November 2026",
+    "register": "records/math/results.json; Core 0.0.10.208"
+   },
+   "other_uses": [
+    {
+     "record": "records/cobuilder/2026-11-26_claude_beta4_review.md",
+     "branch": "cobuilder/mailbox",
+     "sense": "proposed for the resonance chain F <= F_B <= R_O <= R_H",
+     "status": "proposal, never entered",
+     "new_identifier": "MF-223 (PROPOSED)"
+    },
+    {
+     "record": "records/cobuilder/2026-11-26_claude_constitutional_geometry.md",
+     "branch": "cobuilder/mailbox",
+     "sense": "the same chain, cited as MF-208, MF-209",
+     "status": "reference to the proposal",
+     "new_identifier": "MF-223 (PROPOSED)"
+    }
+   ]
+  },
+  {
+   "identifier": "MF-209",
+   "authoritative": {
+    "sense": "from (2, 5) exactly {A, C, S}, {A, V, C} and {A, V, C, S} reach every state of W_k, k >= 2 (paper Theorem 20.3)",
+    "authority": "CA-45, ratified 27 November 2026",
+    "register": "records/math/results.json; Core 0.0.10.209"
+   },
+   "other_uses": [
+    {
+     "record": "records/cobuilder/2026-11-26_claude_constitutional_geometry.md",
+     "branch": "cobuilder/mailbox",
+     "sense": "part of the chain citation \"MF-208, MF-209\"",
+     "status": "reference to the proposal",
+     "new_identifier": "MF-223 (PROPOSED)"
+    }
+   ]
+  }
+ ],
+ "proposed": [
+  {
+   "identifier": "MF-222",
+   "sense": "the memory decomposition at every depth k (CMD; MF-197 is k = 2)",
+   "status": "PROPOSED: needs independent recomputation and ratification before entry in records/math/results.json"
+  },
+  {
+   "identifier": "MF-223",
+   "sense": "the resonance chain F <= F_B <= R_O <= R_H",
+   "status": "PROPOSED: needs independent recomputation and ratification before entry"
+  }
+ ],
+ "note": "The register on main ends at MF-221; MF-222 and MF-223 are the next free numbers. Assigning them in the register is a canonical change (release, Rule 39, Originator)."
+}

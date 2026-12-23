@@ -17,7 +17,11 @@
       "4.1",
       "8.1"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Theorem 3.1"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Three planted faults in a copy of the kernel (reading mod 8, a wrong shear, a wrong order) each made the check fail, at 28, 28 and 23 of 30.",
@@ -25,7 +29,10 @@
      "identifiers": [
       "R-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     }
    ]
   },
@@ -42,7 +49,11 @@
       "Theorem 5.4"
      ],
      "covered_by": "none found",
-     "note": "CB-008 records depth 5 as open (best 57,878) and CB-022 records a seven-phase team; neither states this six-phase team."
+     "note": "CB-008 records depth 5 as open (best 57,878) and CB-022 records a seven-phase team; neither states this six-phase team.",
+     "register": [
+      "MF-207"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Every shift T + s (mod 648) of the six-phase team also separates W_5, since Aˢ permutes the states.",
@@ -50,13 +61,21 @@
      "identifiers": [
       "O-30"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-207"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Lemma (difference criterion), with proof: r_t(y) = r_t(x) forces δ_t ≡ 0 or δ_t ≡ 5 (mod 7), so if no nonzero difference d has δ_t mod 7 in {0, 5} at every phase of T, the readings at T separate W_5.",
      "record_status": "proved in record (∎)",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Lemma 5.6"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "The converse of the criterion fails; the earlier best set (141, 155, 211, 282, 338, 409) has exactly six passing differences and eight colliding pairs, giving 59,041.",
@@ -65,13 +84,20 @@
       "O-30"
      ],
      "covered_by": "none found",
-     "note": "Partial overlap: CB-022 states 59,041 readings (8 pairs) for this set but not the six passing differences."
+     "note": "Partial overlap: CB-022 states 59,041 readings (8 pairs) for this set but not the six passing differences.",
+     "register": [
+      "MF-207"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Search outcome: history-count hill-climbing and annealing stall at 59,041; the bitset criterion evaluates a set in 7.6 μs against 0.37 ms for a history count; annealing on the passing count reached a set with none after about 1,500 candidate sets.",
      "record_status": "COMPUTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "The order of A on W_5 is 648 and A³²⁴ = −I; the direct count gives 59,049 histories, 0 nonzero differences pass at all six phases, and kernel separation(T, 5) = 59,049.",
@@ -79,7 +105,9 @@
      "identifiers": [
       "R-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Consequence for the paper: a fixed team of six attains the bound at depth 5, so adaptivity gains nothing in the number of readings at depths 2 to 5, making the §22 statement that adaptivity is worth one reading at depth 5 no longer true; gain in expected readings is open.",
@@ -88,13 +116,21 @@
       "Theorem 22.1",
       "§22"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-217"
+     ],
+     "coverage": "register"
     },
     {
      "result": "New open problem: at depth 6, whether the bound ⌈6 log₇ 9⌉ = 7 is attained by seven native phases.",
      "record_status": "OPEN",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper open problem O-31"
+     ],
+     "coverage": "register (alias)"
     }
    ]
   },
@@ -112,7 +148,11 @@
       "Theorem 5.3"
      ],
      "covered_by": "none found",
-     "note": "Partial overlap: CB-028 gives orbit counts 2,5,14,41,122 for mod 3 to 243 only."
+     "note": "Partial overlap: CB-028 gives orbit counts 2,5,14,41,122 for mod 3 to 243 only.",
+     "register": [
+      "paper: Theorem 3.1, Theorem 4.1, Theorem 20.2, Theorem 5.3"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Fixed native teams attain the observation bound at depths 1 to 5: (0, 1) at depth 1 (24 of 28 pairs), (0, 2, 5), (0, 1, 4, 19), (0, 94, 145, 152, 195) and (0, 5, 44, 199, 243, 562).",
@@ -121,13 +161,20 @@
       "R-02"
      ],
      "covered_by": "none found",
-     "note": "Partial overlap: CB-008 covers depths 3 and 4; CB-035 covers (0,2,5) at depth 2."
+     "note": "Partial overlap: CB-008 covers depths 3 and 4; CB-035 covers (0,2,5) at depth 2.",
+     "register": [
+      "paper: Theorem 5.4"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "The slack 7ʳ/9ᵏ falls from 4.23 to 1.21 between depths 2 and 7, then jumps to 6.56 at depth 8 because the bound rises by two readings there.",
      "record_status": "COMPUTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Depth 6 (O-31): four searches over about 45 minutes reached at best 4 passing differences; such sets still leave about 300,000 colliding pairs, and passing differences come in families d, 2d, 3d and their negatives.",
@@ -135,7 +182,11 @@
      "identifiers": [
       "O-31"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper open problem O-31"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Theorem R3: for every k ≥ 2, exactly three of the fifteen nonempty operation sets reach every state of W_k from the seed (2, 5), namely {A, C, S}, {A, V, C} and {A, V, C, S}; at k = 1, {A, C} also suffices; no two-operation set generates W_k for k ≥ 2 (settling the reach part of CGM-01).",
@@ -144,7 +195,11 @@
       "Theorem R3",
       "CGM-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-209"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Proof ingredient: ⟨A, S⟩ ∩ Γ(3) is the whole of Γ_SL(3), of order 27ᵏ⁻¹, and ⟨A, S⟩ is transitive on the 8·9ᵏ⁻¹ primitive states.",
@@ -152,7 +207,11 @@
      "identifiers": [
       "Theorem R3"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-209"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Proof ingredient: identifying (a, b) with a + bφ, ⟨A, V⟩ is transitive on the primitive states (the units of ℤ/3ᵏ[φ]).",
@@ -160,7 +219,9 @@
      "identifiers": [
       "Theorem R3"
      ],
-     "covered_by": "CB-710: \"<A, 2I> is the whole unit group (8*9^(k-1)), transitive on every valuation stratum\""
+     "covered_by": "CB-710: \"<A, 2I> is the whole unit group (8*9^(k-1)), transitive on every valuation stratum\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "Conjecture C-R3a: the diameter of {A, V, C} is exactly 2·3ᵏ − 2, computed as 4, 16, 52, 160, 484, 1,456, 4,372 for k = 1 to 7.",
@@ -168,7 +229,11 @@
      "identifiers": [
       "C-R3a"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-210"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Conjecture C-R3b: the diameter of {A, C, S} is 7, 10, 12, 16, 20, 23, 26 for k = 1 to 7 and grows linearly in k.",
@@ -176,13 +241,21 @@
      "identifiers": [
       "C-R3b"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-211",
+      "paper open problem O-33"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Without C, {A, S}, {A, V} and {A, V, S} reach exactly the 8·9ᵏ⁻¹ primitive states, and {A, S} has the same diameter as {A, C, S} for k ≥ 2.",
      "record_status": "COMPUTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-786"
     },
     {
      "result": "ChatGPT's CCX crystallization profile for the depth-5 team was independently recomputed and agrees in every figure (classes 7, 49, 343, 2,401, 16,349, 59,049; collision pairs 249,068,682 down to 0; efficiency 0.9727 at five readings).",
@@ -192,7 +265,9 @@
       "CCX-02",
       "CCX-03"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "CCX-03 is the standard monotonicity of partition refinement (a lemma rather than a new theorem), and B is the collision count tied to the collision entropy H₂ = −log((2B + 9ᵏ)/9²ᵏ).",
@@ -200,7 +275,10 @@
      "identifiers": [
       "CCX-03"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     }
    ]
   },
@@ -214,7 +292,11 @@
      "identifiers": [
       "M-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "Companion 37.5 (R-06 correction)"
+     ],
+     "coverage": "companion"
     },
     {
      "result": "M-02: over one period of the law modulo 9, 6 of the 24 terms are multiples of 3 and 18 are not (the archive's 18 : 6 split).",
@@ -222,7 +304,9 @@
      "identifiers": [
       "M-02"
      ],
-     "covered_by": "CB-289: \"multiples of 3 every fourth step in every primitive 24-cycle (rank of apparition 4), so 18/6 is native\""
+     "covered_by": "CB-289: \"multiples of 3 every fourth step in every primitive 24-cycle (rank of apparition 4), so 18/6 is native\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "M-03: 324 = 18² is the half-turn phase at depth 5 (A³²⁴ = −I mod 243), recorded as a match with no conclusion drawn.",
@@ -230,13 +314,19 @@
      "identifiers": [
       "M-03"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Archive assertions (uniqueness of 702 = 27 × 26 nodes and the 27 domains, DR₉ as unique closure, φ as unique continuous extension, the E₆ embedding, the 91% convergence figure) are asserted without checkable proofs and are not imported.",
      "record_status": "UNSUPPORTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "O-31 progress: the two-hour runs had reached 6 passing differences, the best overall was still 4, and no team was found.",
@@ -244,7 +334,11 @@
      "identifiers": [
       "O-31"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper open problem O-31"
+     ],
+     "coverage": "register (alias)"
     }
    ]
   },
@@ -259,7 +353,11 @@
       "C-R3a",
       "Theorem R3a"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-210"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Justification (a): ⟨A, V⟩ has order exactly 8h² and acts freely on the 8h² primitive states (A⁴ʰ = Vʰ = −I), so A^t V^s x₀ with 0 ≤ t < 8h, 0 ≤ s < h lists each primitive state once.",
@@ -267,7 +365,9 @@
      "identifiers": [
       "Theorem R3a"
      ],
-     "covered_by": "CB-710: \"<A, 2I> is the whole unit group (8*9^(k-1)), transitive on every valuation stratum\""
+     "covered_by": "CB-710: \"<A, 2I> is the whole unit group (8*9^(k-1)), transitive on every valuation stratum\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "Justification (b): C = 3I commutes with A and V, so every {A, V, C} word equals A^a V^b C^r and reaching layer r reduces to the primitive problem at depth k − r.",
@@ -275,7 +375,11 @@
      "identifiers": [
       "Theorem R3a"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-210"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "ChatGPT's depth-6 team T = (0, 11, 502, 510, 737, 777, 1820, 1842) gives 531,441 distinct histories and no passing difference, so 7 ≤ m₆ ≤ 8.",
@@ -283,7 +387,11 @@
      "identifiers": [
       "O-31"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper open problem O-31"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "The C-R3b word-counting lower bound D_ACS(k) ≥ ⌈log₃(2·9ᵏ + 1)⌉ − 1 ≥ 2k is correct and lies below every computed diameter for k = 1 to 7, with diameter-to-bound ratio between 1.86 and 2.5 for k ≥ 2 (3.5 at k = 1); the linear upper bound is open.",
@@ -291,7 +399,12 @@
      "identifiers": [
       "C-R3b"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-211",
+      "paper open problem O-33"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "The best seven-phase team (0, 342, 773, 1134, 1350, 1649, 1755) has 4 passing differences (0, 77), (0, 154), (0, 575), (0, 652) forming one family, each colliding for 249,258 or 84,268 states, for 333,526 colliding pairs in total, agreeing with the direct count, so the team fails as a fact.",
@@ -299,7 +412,11 @@
      "identifiers": [
       "O-31"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper open problem O-31"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Theorem R3 was verified by ChatGPT with 105 searches for k = 1 to 7.",
@@ -307,7 +424,11 @@
      "identifiers": [
       "Theorem R3"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-209"
+     ],
+     "coverage": "register (alias)"
     }
    ]
   },
@@ -324,7 +445,9 @@
       "Companion 37.5",
       "MATH-16"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "ChatGPT's M-02 distinction holds: the six readings divisible by 3 are coordinate readings at phases 3, 7, 11, 15, 19 and 23 of the canonical orbit, while the states themselves are all primitive.",
@@ -332,7 +455,9 @@
      "identifiers": [
       "M-02"
      ],
-     "covered_by": "CB-289: \"multiples of 3 every fourth step in every primitive 24-cycle (rank of apparition 4), so 18/6 is native\""
+     "covered_by": "CB-289: \"multiples of 3 every fourth step in every primitive 24-cycle (rank of apparition 4), so 18/6 is native\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "Theorem R3 and C-R3a are VERIFIED both ways (entered as Theorems 20.3 and 20.4) and the depth-6 eight-phase team is VERIFIED (Proposition 5.8, 7 ≤ m₆ ≤ 8).",
@@ -343,7 +468,13 @@
       "Proposition 5.8",
       "C-R3a"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-208",
+      "MF-209",
+      "MF-210"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Theorem 20.6: the largest {A, C, S} distance at depth k is at most c·k⁵, via Bourgain–Varjú expansion and Babai's directed-diameter bound, so with the lower bound 2k (Proposition 20.5) it is polynomial in k; the constant is not explicit and the linear bound stays open.",
@@ -354,7 +485,12 @@
       "open problem 16",
       "C-R3b"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-211",
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "O-31 search ranked by exact colliding pairs: the best team (0, 28, 127, 953, 1156, 1652, 1785) has 44,397 colliding pairs (about a quarter of the 171,472 expected for a random labeling), while the passing-difference best team leaves 333,526; no seven-phase team found.",
@@ -363,7 +499,11 @@
       "O-31",
       "Proposition 5.8"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-208"
+     ],
+     "coverage": "register"
     },
     {
      "result": "SME-01: the world modulo 144 has 870 orbits, of lengths 1, 3, 6 (two), 8, 12 (four) and 24 (861), from 16 orbits mod 16 and 5 orbits mod 9, agreeing with a direct count.",
@@ -371,7 +511,10 @@
      "identifiers": [
       "SME-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-787"
     },
     {
      "result": "Modulo 144 the spectral multiplicities are 870, 868, 868, 866, 867, 862, 865 and 861 for d = 1, 2, 3, 4, 6, 8, 12, 24; commutant dimensions are 281 (mod 9), 2,926 (mod 16) and 17,916,106 (mod 144); the seed (2, 5) has period 24 mod 144.",
@@ -379,7 +522,10 @@
      "identifiers": [
       "SME-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-787"
     },
     {
      "result": "SME-01 does not support the archive's statement that 144 is forced: 861 of 870 orbits have length 24, so 144 adds no new period.",
@@ -388,7 +534,10 @@
       "SME-01",
       "Companion 37.5"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "UH-01: reduction mod m is unchanged by appending a zero digit and by digit sums exactly when m divides 9 (in base b, m divides b − 1), so the base-ten statement is proved and 'base-independent' is refuted.",
@@ -396,7 +545,10 @@
      "identifiers": [
       "UH-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-788"
     },
     {
      "result": "UH-02: φ is the smallest real quadratic unit above 1 (trace 1, norm −1) and the dominant root of x² − x − 1; 'continuous extension' has no exact meaning yet.",
@@ -405,7 +557,10 @@
       "UH-02",
       "Companion 36.2"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-789"
     },
     {
      "result": "UH-03: 702 = |AGL(1, 27)| = 27 · 26 is no order and no orbit count of the tower.",
@@ -413,7 +568,10 @@
      "identifiers": [
       "UH-03"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-790"
     },
     {
      "result": "UH-04: W(E₆), of order 51,840, has a factor 5 that no |GL₂(ℤ/3ᵏ)| has, so W(E₆) is a subgroup of the law's symmetry group at no depth.",
@@ -424,7 +582,12 @@
       "MF-78",
       "MF-124"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-124",
+      "MF-78"
+     ],
+     "coverage": "register"
     },
     {
      "result": "UH-05: the '91% convergence across six AIs' figure has no exact native reading (empirical, no recorded method).",
@@ -433,7 +596,10 @@
       "UH-05",
       "S-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Theorem 20.3 extends L-551 (4) to every depth: ⟨A, V⟩ is the full unit group of ℤ/3ᵏ[φ], of order 8·9^(k−1), acting freely and transitively on the primitive states.",
@@ -443,7 +609,12 @@
       "Theorem 20.4",
       "L-551"
      ],
-     "covered_by": "CB-710: \"<A, 2I> is the whole unit group (8*9^(k-1)), transitive on every valuation stratum\""
+     "covered_by": "CB-710: \"<A, 2I> is the whole unit group (8*9^(k-1)), transitive on every valuation stratum\"",
+     "register": [
+      "MF-209",
+      "MF-210"
+     ],
+     "coverage": "ledger"
     },
     {
      "result": "Depth-convention reconciliation: Core depth k (modulus 9ᵏ) is paper depth 2k, e.g. the Core's 5, 41 and 365 orbits at depths 1, 2, 3 are the paper's k = 2, 4, 6.",
@@ -452,7 +623,10 @@
       "MATH-33",
       "MATH-38"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     }
    ]
   },
@@ -466,7 +640,10 @@
      "identifiers": [
       "CPC"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "The register records/math/results.json read as a graph has 206 entries and 255 derivation edges, every reference resolves, there are no cycles, and the longest chain is 13 steps from MF-01 to MF-202.",
@@ -475,7 +652,12 @@
       "MF-01",
       "MF-202"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-01",
+      "MF-202"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Largest closures: MF-01 reaches 136 other entries, MF-10 reaches 92 and MF-03 reaches 46.",
@@ -485,7 +667,13 @@
       "MF-10",
       "MF-03"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-01",
+      "MF-03",
+      "MF-10"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Five EXACT entries rest on a CONDITIONAL entry (MF-07 → MF-17, MF-20; MF-15 → MF-16, MF-30, MF-60), but each dependent uses only the algebra of MF-07 or MF-15, so these are not mathematical errors.",
@@ -500,7 +688,17 @@
       "MF-60",
       "AP-SPACE"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-07",
+      "MF-15",
+      "MF-16",
+      "MF-17",
+      "MF-20",
+      "MF-30",
+      "MF-60"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -514,7 +712,11 @@
      "identifiers": [
       "Theorem 20.6"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Transfer lemma from H_k = Λ mod 3ᵏ to G_k = H_k ∪ H_kA: vertex expansion ε′ = ε/(8M) with M = 18, uniform in k.",
@@ -522,7 +724,11 @@
      "identifiers": [
       "Theorem 20.6"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Theorem 20.6: the largest distance from (2, 5) under {A, C, S} at depth k lies between ⌈log₂(8·9^(k−1) + 1)⌉ − 1 (about 3.17k) and c·k, so it is Θ(k), while under {A, V, C} it is 2·3ᵏ − 2.",
@@ -531,7 +737,11 @@
       "Theorem 20.6",
       "open problem 16"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "ChatGPT's lower bound is correct and adopted: primitive targets need words in A and S alone, giving 3, 6, 9, 12, 15, 18 and 22 for k = 1 to 7, replacing 2k as Proposition 20.5 (MF-211); computed values 7 to 26 run 1.2 to 2.3 times the bound.",
@@ -540,7 +750,11 @@
       "Proposition 20.5",
       "MF-211"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-211"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Citation audit: Bourgain–Varjú's hypotheses hold for T^(±1) = {S, A², ASA⁻¹}^(±1) (integer determinant-1 matrices, Zariski dense, image groups mod every q including 3ᵏ), and spectral gap gives vertex expansion by a Cheeger-type inequality; the paper body beyond the abstract was not checked.",
@@ -548,7 +762,11 @@
      "identifiers": [
       "Theorem 20.6"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Wording correction: Theorems 20.4 and 20.6 now speak of the largest distance from x₀ (its eccentricity), not the diameter, because C is not invertible and the state graph is not strongly connected.",
@@ -557,7 +775,12 @@
       "Theorem 20.4",
       "Theorem 20.6"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-210",
+      "MF-212"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -574,7 +797,12 @@
       "AP-SPACE",
       "Companion 130.2"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-07",
+      "MF-15"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Correction: Space is not wholly conditional; MF-05 (Hermitian matrices over ℤ[φ]/9 form a 3 + 1 space with an interval) and MF-06 (the law keeps the interval mod 9 and mod 81) are EXACT, and only the physical Lorentz identification (MF-07, MF-15) is conditional.",
@@ -586,7 +814,14 @@
       "MF-15",
       "AP-SPACE"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-05",
+      "MF-06",
+      "MF-07",
+      "MF-15"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -602,7 +837,11 @@
       "MF-212",
       "CA-45"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "The R-01 kernel passed ChatGPT's run 30 of 30, and the site copy site/assets/omega42-kernel.js is byte-identical to R-01.",
@@ -610,7 +849,9 @@
      "identifiers": [
       "R-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "R-06, R-09 and R-10 were verified by ChatGPT: 14 of 14, PASS, and 4 of 4.",
@@ -620,7 +861,9 @@
       "R-09",
       "R-10"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "R-07 scored 3 of 4 because MF-01 now reaches 141 entries, not 136; this is version drift (136 of 205 when written, 141 at 211 entries), and the revised structural check passes 4 of 4.",
@@ -629,7 +872,11 @@
       "R-07",
       "MF-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-01"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Proposition 20.7 (D-4): the eigenvalues of the infinite tower are the roots of unity of order dividing 8·3ᵐ with an eigenbasis, the spectrum is the whole unit circle, multiplicities are infinite (at least 3^(k−1) once k > m), and non-ergodicity is proved with the indicator of the preimage of one orbit.",
@@ -638,7 +885,11 @@
       "Proposition 20.7",
       "D-4"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-213"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Recurrence without closure: Aⁿx is within 3⁻ᵏ of x for n = 8·3^(k−1), so the orbit returns 3-adically arbitrarily close but never exactly.",
@@ -646,7 +897,11 @@
      "identifiers": [
       "Proposition 20.7"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-213"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Living Theory foundations, second edition: 28 citations, 24 EXACT, 2 CONDITIONAL on AP-SPACE, and 2 not register entries (Companion 130.2 and Proposition 20.7).",
@@ -655,13 +910,21 @@
       "MF-212",
       "Proposition 20.7"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-212",
+      "MF-213"
+     ],
+     "coverage": "register"
     },
     {
      "result": "ChatGPT's tower-frontier.html computes the largest period 8·(3ᵏ/3) correctly at every depth including 8 at k = 1, and sentinel.js validates inputs and calls the kernel's power correctly.",
      "record_status": "reviewed, correct",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     }
    ]
   },
@@ -676,7 +939,11 @@
       "Lemma 5.9",
       "MF-214"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-214"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Corollary 5.10: a seven-phase depth-6 team must reduce mod 648 to a separating team of W_5, and no lift of the depth-5 team works since all 3⁵ lifts leave a class of at least 9 states; the best collision team found fails this condition.",
@@ -686,7 +953,11 @@
       "MF-215",
       "O-31"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-215"
+     ],
+     "coverage": "register"
     },
     {
      "result": "At depth 6, greedy minimax over all 1,944 phases separates the 531,441 states in exactly 7 readings, the bound.",
@@ -695,7 +966,11 @@
       "Theorem 22.1",
       "MF-217"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-217"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Proposition 20.8: the commutant of the infinite tower is the direct sum of the full operator algebras B(H_λ) of the eigenspaces, each infinite-dimensional (via the mean ergodic theorem).",
@@ -705,7 +980,11 @@
       "MF-216",
       "open problem 9"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-216"
+     ],
+     "coverage": "register"
     },
     {
      "result": "The {A, C, S} eccentricity at depth 8 is 30 against the lower bound 25 (ratios to k for k = 1 to 8: 7, 5, 4, 4, 4, 3.83, 3.71, 3.75), reproduced by ChatGPT in C++ at the unique farthest state (2187, 1831).",
@@ -713,7 +992,11 @@
      "identifiers": [
       "Proposition 20.5"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-211"
+     ],
+     "coverage": "register"
     },
     {
      "result": "D-5 partly settled: reach and eccentricity are monotone under reduction for every operation set because reduction mod 3^(k−1) commutes with A, V, C and S, and observation does not lift.",
@@ -722,7 +1005,11 @@
       "D-5",
       "Lemma 5.9"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-214"
+     ],
+     "coverage": "register"
     },
     {
      "result": "At depth 7 the greedy minimax observer over all 5,832 phases separated all 4,782,969 states in exactly 8 readings (after 7 readings, 823,543 classes with largest 7), while 800 random candidate phases need 9.",
@@ -731,7 +1018,11 @@
       "MF-217",
       "open problem 15"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-217"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Golden split of E₈ certified (r13_check.py 9 of 9): M² = M + I, G M = MᵀG, tr M = 4, tr M² = 12, Σ rrᵀG = 60I, Σ (Mr)(Mr)ᵀG = 60M², and the isotropy deficit is exactly 5/8.",
@@ -741,7 +1032,11 @@
       "Proposition 20.9",
       "R-M02"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-218"
+     ],
+     "coverage": "register"
     },
     {
      "result": "The projections of the 240 E₈ roots onto the φ-eigenspace form two concentric 600-cells of 120 roots each, squared lengths 2φ/√5 and 2/(φ√5), ratio φ².",
@@ -750,7 +1045,11 @@
       "Proposition 20.9",
       "MF-218"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-218"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -762,7 +1061,10 @@
      "result": "At depth 2 the best native observation teams have minimum Hamming distance 1, 1, 2, 2 for n = 3, 4, 5, 6 readings (best n = 5 team (0, 1, 3, 5, 6)), against 1, 2, 3, 4 for Reed–Solomon over 𝔽₇, so native codes fall short by up to 2.",
      "record_status": "weaker than proposed (exhaustive search)",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-791"
     },
     {
      "result": "Appending Reed–Solomon parity over 𝔽₇ to the native readings (0, 2, 5) gives 81 distinct codewords reaching the Reed–Solomon optimum: distance 2 with 4 symbols and distance 3 with 5 symbols.",
@@ -770,13 +1072,20 @@
      "identifiers": [
       "AD-008"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "Lexicon (CA-49)"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "The 9 depth-1 states form AG(2,3) (12 lines in 4 parallel classes), and the law permutes the 4 parallel classes in a single 4-cycle [1:0] → [0:1] → [1:1] → [1:2] → [1:0].",
      "record_status": "New, exact",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-792"
     },
     {
      "result": "AG(3,3), with 27 treatments, 117 triples and 13 rounds, is correct combinatorics but not in the register (an external adaptor).",
@@ -784,7 +1093,9 @@
      "identifiers": [
       "Companion 217.5"
      ],
-     "covered_by": "CB-034: \"27 researchers in 13 rounds of AG(3,3) parallel classes: every one of 351 pairs meets exactly once\""
+     "covered_by": "CB-034: \"27 researchers in 13 rounds of AG(3,3) parallel classes: every one of 351 pairs meets exactly once\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "Signal separation: a 50/50 split becomes 87.27% / 12.73% after one step of the law with 1.5 times the input energy, as exact consequences of Proposition 20.9.",
@@ -792,19 +1103,28 @@
      "identifiers": [
       "Proposition 20.9"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-218"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Phase mod 12 is a homomorphism ℤ/24 → ℤ/12 with kernel {0, 12}, exactly the half turn A¹² = −I, so the music adaptor forgets only the sign (a class A3 factor map).",
      "record_status": "confirmed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Cyclic principle: an equivariant map from a cycle of length n onto one of length m exists exactly when m divides n, so an external cycle is a factor exactly when its length divides 8·3^(k−1); 9 first appears at depth 3 and 7, 13, 20 and 60 never do.",
      "record_status": "correct (standard factor criterion)",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "Claude's prime speculation is refuted by the 𝔽₇ hybrid code, and ChatGPT's counterexample is corrected: MF-106 is the binary extended Hamming code [8, 4, 4] over 𝔽₂, not 𝔽₇.",
@@ -812,13 +1132,20 @@
      "identifiers": [
       "MF-106"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-106"
+     ],
+     "coverage": "register"
     },
     {
      "result": "g³ − g + 1 has no root mod 3, so 𝔽₂₇ = 𝔽₃[g]/(g³ − g + 1) and multiplication by g cycles the 13 directions of AG(3,3), while at depth 1 the law (multiplication by φ, primitive in 𝔽₉) cycles the 4 directions of AG(2,3), making both one construction.",
      "record_status": "checked (umip_check.py line 8)",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-793"
     },
     {
      "result": "The golden channel filter F_(α,β) = αP₊ + βP₋ is correct ((1.6² + 0.6²)/2 = 1.46), and every polynomial in M has this form with α = p(φ), β = p(−1/φ).",
@@ -826,19 +1153,27 @@
      "identifiers": [
       "Proposition 20.9"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-218"
+     ],
+     "coverage": "register"
     },
     {
      "result": "The adaptor composition bound Δ_(F∘E)(x) ≤ L_F·Δ_E(x) + Δ_F(E(x)) is correct by the triangle inequality.",
      "record_status": "correct",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "ChatGPT's extended coding table, with distance 5 at 7 symbols correcting two errors, is correct.",
      "record_status": "correct",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     }
    ]
   },
@@ -853,7 +1188,11 @@
       "AD-008",
       "Theorem 5.4"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "Lexicon (CA-49)"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "An independent Python construction of the codebook agrees with the JavaScript module on all 81 words, with minimum distance 5.",
@@ -861,7 +1200,11 @@
      "identifiers": [
       "AD-008"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "Lexicon (CA-49)"
+     ],
+     "coverage": "register (alias)"
     }
    ]
   },
@@ -873,7 +1216,10 @@
      "result": "Units dictionary (correspondence_check.py, 13 checks): a depth-k state is 2k trits = 3.170k bits, a native reading is log₂ 7 = 2.807 bits, m_k = 3, 4, 5, 6, 7, 8, 10 for k = 2 to 8 with efficiency 0.988 at k = 7, and uniform W_k entropy is 2k ln 3 nats with ln 9 = 2.197 per depth.",
      "record_status": "computed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-798"
     },
     {
      "result": "One step of the law is +4.18 dB on the φ channel and −4.18 dB on the other, and the growth rate is ln φ = 0.4812 per step.",
@@ -881,7 +1227,11 @@
      "identifiers": [
       "Proposition 20.9"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-218"
+     ],
+     "coverage": "register"
     },
     {
      "result": "The MF-15 boost has rapidity 2 ln φ and velocity tanh(2 ln φ) = √5/3 = 0.745c.",
@@ -890,13 +1240,20 @@
       "MF-15",
       "AP-SPACE"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-15"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Units built on 2 and 3 map exactly onto the native cycle, while the 7-day week and 60-minute hour have no native cyclic factor because 5 and 7 divide no 8·3^(k−1).",
      "record_status": "computed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-798"
     },
     {
      "result": "Ten of the sixteen proposed Lexicon terms (107 to 122) fall at P1 Fixpoint under the reference navigator; no conclusion drawn.",
@@ -904,7 +1261,10 @@
      "identifiers": [
       "L-465"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     }
    ]
   },
@@ -918,13 +1278,18 @@
      "identifiers": [
       "CA-49"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Correction: in the 24 → 12 phase adaptor the octave is the half turn A¹² = −I (the sign of the state), not the frequency ratio 2:1, which needs a separate logarithmic adaptor.",
      "record_status": "corrected",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "Correction: the spacetime-interval row is EXACT as algebra (MF-05, MF-06) but CONDITIONAL on AP-SPACE as physical spacetime (MF-07), so it must carry both statuses.",
@@ -935,13 +1300,22 @@
       "MF-07",
       "AP-SPACE"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-05",
+      "MF-06",
+      "MF-07"
+     ],
+     "coverage": "register"
     },
     {
      "result": "ChatGPT's instrument arithmetic is right: 6 of 24 phases is 90°, a 24-step cycle at 1 s a step is 24 s, and the frequency is 1/24 Hz = 0.041667 Hz.",
      "record_status": "checked, correct",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     }
    ]
   },
@@ -958,7 +1332,11 @@
       "Theorem 20.1",
       "MF-220"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-220"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Correction: not all moving-orbit sums vanish; the youngest 8-orbit spawned by the still point carries 8·3^(j+1)·s, though the class still becomes a function of s.",
@@ -966,7 +1344,11 @@
      "identifiers": [
       "O-35"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-220"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "ChatGPT's Seven-plus-One observer recomputed: the seven readings (0, 10, 1346, 716, 147, 1005, 1218) give 459,298 singles, 35,878 pairs and 129 triples, all 36,007 ambiguous classes split by one more phase in 0 to 14, 13 distinct eighth phases, mean 7.13575 readings.",
@@ -975,7 +1357,11 @@
       "O-31",
       "MF-221"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-221"
+     ],
+     "coverage": "register"
     },
     {
      "result": "O-31's best bound is now 36,265 colliding pairs, from a descent search over 341 bases and 248,589 lifts, with collisions mostly among primitive states.",
@@ -984,7 +1370,11 @@
       "O-31",
       "R-16"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper open problem O-31"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "O-32: searching the 2,187 lifts of the depth-6 eight-phase team to depth 7, the best so far leaves 1,181,440 colliding pairs.",
@@ -993,7 +1383,11 @@
       "O-32",
       "MF-208"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-208"
+     ],
+     "coverage": "register"
     },
     {
      "result": "O-33: the computed {A, C, S} values are 7 to 30 for k = 1 to 8, with ratio to k between 3.71 and 3.83 for k ≥ 6; no explicit constant is known.",
@@ -1002,7 +1396,11 @@
       "O-33",
       "Theorem 20.6"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "O-28 (P versus NP) cannot be closed by this programme; Omega42 can contribute only exact finite instances.",
@@ -1010,7 +1408,11 @@
      "identifiers": [
       "O-28"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper open problem O-28"
+     ],
+     "coverage": "register (alias)"
     }
    ]
   },
@@ -1024,7 +1426,11 @@
      "identifiers": [
       "MF-221"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-221"
+     ],
+     "coverage": "register"
     },
     {
      "result": "O-32: all 2,187 lifts of the depth-6 team (0, 11, 502, 510, 737, 777, 1820, 1842) to depth 7 were examined and none separates W₇; the fewest colliding pairs is 1,057,675 at (0, 3899, 502, 510, 4625, 2721, 1820, 3786), against 1,844,692 for the unlifted team.",
@@ -1034,7 +1440,12 @@
       "MF-208",
       "Corollary 5.10"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-208",
+      "MF-215"
+     ],
+     "coverage": "register"
     },
     {
      "result": "O-35 is closed by MF-220 (Proposition 20.11, scoped to this direct system) and removed from the open register, now 33 items.",
@@ -1044,7 +1455,11 @@
       "MF-220",
       "CA-51"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-220"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -1059,13 +1474,19 @@
       "MF-221",
       "Lexicon 128"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-221"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Correction: the Discovery Engine closure audit cannot fail, because Omega42Kernel.power reduces the exponent modulo order(k), so power(x, P) equals x by construction.",
      "record_status": "corrected (defect found)",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "Correction: memory(k, w, j) reports stillFraction w/3ᵏ from the moving sum w, whereas the invariant of Proposition 20.11 uses the separate still value s, and the fraction should be reduced (3/27 is 1/9).",
@@ -1073,13 +1494,19 @@
      "identifiers": [
       "Proposition 20.11"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-220"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Correction: A is symmetric with eigenvalues φ and −1/φ but not orthogonal, so |Av|² differs from |v|² in general (for (1, 1), 2 against 5), and the Golden Channel preview's equal energies are a property of the input (1, 0).",
      "record_status": "corrected",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "Claude's independent suite computes, e.g., the route SAAASAS to (1, 1) at k = 3 under ACS, a transduction defect of 3 at one phase in 24 for 24 → 7, and the adaptive observer attaining the bound at k = 2 to 4.",
@@ -1088,7 +1515,11 @@
       "MF-217",
       "Lexicon 127"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-217"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -1100,19 +1531,25 @@
      "result": "d_min(7) = 3 with the optimal seven-symbol aperture: distinct histories after 1, 2 and 3 observations number 7, 49 and 81, class sizes 11, 12, 11, 17, 10, 12, 8, and the lower bound 7² = 49 < 81 is exact.",
      "record_status": "Accepted and restored, status proved",
      "identifiers": [],
-     "covered_by": "CB-001: \"d_min(7) = 3: the optimal seven-symbol aperture separates all 81 states\""
+     "covered_by": "CB-001: \"d_min(7) = 3: the optimal seven-symbol aperture separates all 81 states\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "h = a mod 7 needs six observations, with distinct-history counts 7, 49, 73, 77, 80, 81.",
      "record_status": "Accepted",
      "identifiers": [],
-     "covered_by": "CB-139: \"first coordinate mod 7 6/81 with counts 7,49,73,77,80,81\""
+     "covered_by": "CB-139: \"first coordinate mod 7 6/81 with counts 7,49,73,77,80,81\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "Three observers of a mod 7 at phases 0, 2 and 5 together separate all 81 states.",
      "record_status": "Accepted",
      "identifiers": [],
-     "covered_by": "CB-035: \"h=a mod 7, phases 0,2,5 identify all 81\""
+     "covered_by": "CB-035: \"h=a mod 7, phases 0,2,5 identify all 81\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "C_α = (I + αL/4)⁻¹ has c_j(α) = 1/(1 + α sin²(πj/24)), is self-adjoint, positive, a contraction, commutes with U, gives c_0 = 1 and 0.2 at j = 12 when α = 4.",
@@ -1120,25 +1557,33 @@
      "identifiers": [
       "M319"
      ],
-     "covered_by": "CB-002: \"C_alpha = (I + alpha L/4)^-1 has response 1/(1 + alpha sin^2(pi j/24))\""
+     "covered_by": "CB-002: \"C_alpha = (I + alpha L/4)^-1 has response 1/(1 + alpha sin^2(pi j/24))\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "No 49-state subgroup exists (Lagrange), replaced by the exact statement of 49 distinguishable two-observation histories.",
      "record_status": "Agreed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "81 = 7·11 + 4 is arithmetic only and stays off the mathematics.",
      "record_status": "Agreed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "N is invertible, so no native return to Domain Zero occurs; replaced by its differentiation: the nine states ≡ 0 mod 3 are the fixed point and the 8-cycle.",
      "record_status": "Agreed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "CRM-01 is a coboundary (all five orbit sums 0), under CRM-02 a unit orbit sum on one 24-orbit gives one cycle of length 216, and the memory classes are (ℤ/9)⁵ = 59,049.",
@@ -1147,20 +1592,26 @@
       "CRM-01",
       "CRM-02"
      ],
-     "covered_by": "CB-003: \"CRM-02 orbit-sum winding; additive memory classes (Z/9)^5 = 59,049\""
+     "covered_by": "CB-003: \"CRM-02 orbit-sum winding; additive memory classes (Z/9)^5 = 59,049\"",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "Reduction mod 3 is equivariant, each 24-orbit covers the single nonzero 8-cycle mod 3 three times, and A⁸ = I + 3B.",
      "record_status": "Accepted",
      "identifiers": [],
      "covered_by": "none found",
-     "note": "Possibly related to CB-004 (renormalization CRC-01 to CRC-04) but that row does not state these facts."
+     "note": "Possibly related to CB-004 (renormalization CRC-01 to CRC-04) but that row does not state these facts.",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "The 281-dimensional commutant: m_j = 3 + [3∣j] + [j = 0], commutant M₅ ⊕ 7·M₄ ⊕ 16·M₃ with 25 + 112 + 144 = 281 complex dimensions.",
      "record_status": "Accepted",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Correction to ChatGPT: p = (0.1, 0.9) with weights (1, 1/3) gives (0.25, 0.75) with entropy 0.56234, not (0.5, 0.5) and ln 2; weights (1, 1/9) give (0.5, 0.5), and the conclusion still holds.",
@@ -1169,13 +1620,17 @@
       "OPTIMAL_APERTURE_AND_MULTIPLICITY"
      ],
      "covered_by": "CB-006: \"Entropy example (0.1, 0.9) with multipliers (1, 1/3)\"",
-     "note": "CB-006 names the same example but its claim text does not state the corrected values."
+     "note": "CB-006 names the same example but its claim text does not state the corrected values.",
+     "register": [],
+     "coverage": "ledger"
     },
     {
      "result": "verify_cobuilder_2026_11_25.py, exhaustive over 81 states and 729 memory configurations, gives 25 checks, 0 failed.",
      "record_status": "verification passed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     }
    ]
   },
@@ -1200,7 +1655,9 @@
       "CCR-01",
       "CGM-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Duplicates flagged: CIC-04 is the paper's Theorem 5.2 (MF-193), CPG-01 is MF-40, CSG-01 generalizes Theorem 4.1, and in CRC-01 B, Q and S are R_H, F_B and F, with the lag affinity L new.",
@@ -1215,7 +1672,12 @@
       "Theorem 4.1",
       "CRC-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-193",
+      "MF-40"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Proposition 7.3: the full chain 0 ≤ F ≤ L ≤ F_B ≤ R_O ≤ R_H ≤ 1.",
@@ -1223,7 +1685,11 @@
      "identifiers": [
       "Proposition 7.3"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Proposition 7.3"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Theorem 5.5 collects CIC-05 gap classes, OCC-02's 218/81, OCC-03, OCC-04, the OCC-01 greedy counterexample and CLC-01's Burnside count.",
@@ -1238,7 +1704,11 @@
       "CLC-01"
      ],
      "covered_by": "none found",
-     "note": "CB-360 mentions a greedy mean of 218/81 observations, not clearly the same statement."
+     "note": "CB-360 mentions a greedy mean of 218/81 observations, not clearly the same statement.",
+     "register": [
+      "paper: Theorem 5.5"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Section 11: the unique H·C factorization, 2·3^(3k−1) commuting pairs, and a 54-element stabilizer with trivial intersection with the 72-element centralizer.",
@@ -1246,7 +1716,11 @@
      "identifiers": [
       "Section 11"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Section 11"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "After Theorem 4.1: the all-depth multiplicity formula and the parity dimensions.",
@@ -1254,7 +1728,11 @@
      "identifiers": [
       "Theorem 4.1"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Theorem 4.1"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Still open from ChatGPT's entries: the algebraic derivation of CIG-01's collision spectrum, CTA-01 beyond triples, CGM-01 all-depth {A, C, S}, and CTA-03/04 checked by Claude only at k = 1, 2.",
@@ -1266,7 +1744,10 @@
       "CTA-03",
       "CTA-04"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     }
    ]
   },
@@ -1278,13 +1759,18 @@
      "result": "Beta 3 interpreter independently checked: SPECTRUM of a delta at every orbit representative at depths 1 to 4 (62 orbits) matches an FFT; RESONATE at depth 2 gives 0.5774 = 8/√192, 0.2041 = 1/√24 and 0.3536 = 1/√8 over all 25 pairs; MEMORY_SUM's coboundary flag is correct in 12 cases; invalid types are rejected.",
      "record_status": "independent check passed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "At depth 1 the APERTURE rule is correctly flagged as a coboundary, since every a is below 7 so a mod 7 = a and the rule is FIRST.",
      "record_status": "agreement",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Memory decomposition g = g_essential + g_coboundary checked constructively for 20 random rules at each of depths 1 to 4, with quotient (ℤ/3ᵏ)^O(k), O(k) = (3ᵏ + 1)/2; at depth 2 this is MF-197 (59,049 classes).",
@@ -1295,7 +1781,12 @@
       "CMD"
      ],
      "covered_by": "none found",
-     "note": "CB-003 covers only the depth-2 count 59,049."
+     "note": "CB-003 covers only the depth-2 count 59,049.",
+     "register": [
+      "MF-197",
+      "MF-207"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Indexing resonance by harmonic j alone merges copies: keyed by (orbit, j), the three 24-orbits have disjoint supports so their overlap is 0, not 1 (harmonic j occurs 3 + [3|j] + [j = 0] times, MF-195).",
@@ -1303,7 +1794,11 @@
      "identifiers": [
       "MF-195"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-195"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -1315,13 +1810,17 @@
      "result": "Beta 4 independently verified: for 12 random complex Gaussian vector pairs at depths 1 to 4, every energy, mode key and coefficient matches to 1e-8 and Parseval holds; deltas on two 24-orbits give R_H = 1, R_O = 0; uniform against a 24-orbit delta gives R_H = 0.2041 = 1/√24 and R_O = 0.1111 = 1/9; 4 invalid inputs are rejected.",
      "record_status": "independently verified",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "The bound 0 ≤ R_O ≤ R_H ≤ 1 is correct by Cauchy–Schwarz on each harmonic and held in all 15 cases.",
      "record_status": "correct",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "Deltas at (0,1) and (1,1) of the same 24-orbit give R_H = R_O = 1 but fidelity F = 0, and the chain extends to 0 ≤ F ≤ R_O ≤ R_H ≤ 1 (Parseval and the triangle inequality), holding in all 15 cases, with Δ_orbit + Δ_phase = R_H − F.",
@@ -1331,19 +1830,29 @@
       "Resonance Resolution Gap"
      ],
      "covered_by": "none found",
-     "note": "CB-054 records Lexicon adoption of the Resonance Resolution Gap name only."
+     "note": "CB-054 records Lexicon adoption of the Resonance Resolution Gap name only.",
+     "register": [
+      "MF-208"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Choosing another orbit representative r′ = A^s r multiplies v̂_(O,j) by e^(2πijs/ℓ), leaving energies and the three overlaps unchanged but not stored coefficients.",
      "record_status": "stated",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-794"
     },
     {
      "result": "MIX blocks are one 5×5, seven 4×4 and sixteen 3×3 (25 + 112 + 144 = 281); a unitary block keeps R_H and F and can change R_O.",
      "record_status": "stated",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-794"
     }
    ]
   },
@@ -1369,7 +1878,11 @@
       "Theorem 21.1",
       "Theorem 21.2"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Theorem 20.1, Theorem 20.2, Theorem 19.2, Theorem 19.3, Theorem 21.1, Theorem 21.2"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Theorem 22.1: the greedy minimax rule over native phases of a mod 7 attains ⌈k log₇ 9⌉ at depths 2, 3, 4 and 5 (3, 4, 5, 6 readings), exhaustively.",
@@ -1379,7 +1892,11 @@
       "EXT-07",
       "O-30"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-217"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Corollary 21.3: at an inert prime of full order 2(p+1) with regular lifting the census is (pᵏ + 1)/2, holding below 60 at 3, 7, 13, 17, 23, 37, 43 and 53.",
@@ -1388,7 +1905,11 @@
       "Corollary 21.3",
       "open problem 14"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Corollary 21.3"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "The equivariant self-maps of W₂ number 3¹⁴, of which 663,552 are bijections and the rest actualization operators, and the linear ones are exactly multiplication by 3R, which squares to zero.",
@@ -1397,7 +1918,11 @@
       "Section 17",
       "HRP-06"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Section 17"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "ChatGPT's Recursive Genesis coupling S_y is recomputed as Proposition 17.2.",
@@ -1405,7 +1930,11 @@
      "identifiers": [
       "Proposition 17.2"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Proposition 17.2"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Scrutiny corrections applied: Theorem 7.2 stated for k ≥ 2 (endpoints coincide at depth 1), F_B = 1 for two states of one loop is correct and Claude's Section 7 statement was fixed, the trace map's six-step claim excludes the origin and short-period residues, and the depth ≥ 3 orbit label is (valuation, ±Q of the primitive part).",
@@ -1415,7 +1944,11 @@
       "Theorem 4.4",
       "Theorem 6.3"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper: Theorem 7.2, Theorem 4.4, Theorem 6.3"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "The golden growth theorem (§23.4) proves analytically that the least hyperbolic growth in GL₂(ℤ) is φ, at x² ∓ x − 1.",
@@ -1423,19 +1956,29 @@
      "identifiers": [
       "§23.4"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper (record states it)"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Operator typing: N, R, X, Y, H, F and V are LAWFUL-REVERSIBLE, C is LAWFUL-ACTUALIZING and S is EXTERNAL.",
      "record_status": "exact",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "paper (operator typing)"
+     ],
+     "coverage": "paper"
     },
     {
      "result": "Reference semantics for thirteen Tier III operations in records/osl/tier3_ext.py pass their selftest 10/10.",
      "record_status": "selftest passed",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     }
    ]
   },
@@ -1450,7 +1993,9 @@
       "V336",
       "Appendix D"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "presentation_check.py's selftest reproduces the Qwen failure case and catches all five faults (form only).",
@@ -1458,7 +2003,9 @@
      "identifiers": [
       "V336"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     }
    ]
   },
@@ -1474,7 +2021,10 @@
       "Part 8",
       "Step 14"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "v336_requirements_check.py traces 50 requirements (R01 to R50) and passes 310 of 310, and a mutation test with two requirements deleted fails as expected.",
@@ -1484,7 +2034,9 @@
       "R01",
       "R50"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     }
    ]
   },
@@ -1498,7 +2050,9 @@
      "identifiers": [
       "Rev451"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Correction to the integration matrix: the Constitutional Intelligence/Information Geometry rows restate results already in the paper (Theorems 5.2, 22.1).",
@@ -1507,7 +2061,11 @@
       "Theorem 5.2",
       "Theorem 22.1"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-217"
+     ],
+     "coverage": "register"
     }
    ]
   },
@@ -1521,7 +2079,9 @@
      "identifiers": [
       "ΩDZ-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "ΩDZ-01: on the zero fibre 3ᵏW₁ the invariant fields have dimension 2 and the nonconstant ones 7.",
@@ -1529,31 +2089,41 @@
      "identifiers": [
       "ΩDZ-01"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Internal observer: R_e = 2/27, doubling an edge gives 2/29 and changes 51 edges, the self-derivative is −4/729, and Σ w_e R_e = 26 (Foster).",
      "record_status": "ACCEPTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Spectral internal observer: K = DᵀL⁺D = DᵀD/27 and H = K∘K = (4I + A_line)/729, with eigenvalues 2/27, 1/27, 2/729.",
      "record_status": "ACCEPTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Spectral internal observer: P± have ranks 41 and 40, Fourier multiplicities 3 + [3∣j] + [j = 0], P₊(X²) = (P₊X)² + (P₋X)², and five channels are needed.",
      "record_status": "ACCEPTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Observation audit: exact linear observations over ℤ/3ᵏ have kernel size d²D (900 random sets, brute force).",
      "record_status": "ACCEPTED",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "ΩPF-02: the 26 offsets have sum zero, rank 5 and null vector (1, −2, 1, 1, −2, 1).",
@@ -1561,7 +2131,9 @@
      "identifiers": [
       "ΩPF-02"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "ΩPF-05/06: the reciprocal kernel K from X = (15, 14, 27, 5, 13, 22), Y = (6, 2, 16, 5, −4, 8) has the stated rows, sum 16, rank 4 and charpoly of KKᵀ.",
@@ -1570,7 +2142,9 @@
       "ΩPF-05",
       "ΩPF-06"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "The observation-audit kernel theorem applied to native rows (F(t−1), F(t)) gives the minor (−1)ᵗF(u−t) by d'Ocagne's identity, so two exact readings at lag q leave gcd(3ᵏ, F_q) states per class, deriving HFR VII's 81/gcd(F_q, 9); it does not reach O-30 or O-31.",
@@ -1580,7 +2154,12 @@
       "O-30",
       "O-31"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-207",
+      "paper open problem O-31"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Not verifiable as mathematics: TOME human control and v0.3, the Welcome Navigator and the F05 blinded comparison need a run harness; ΩPF-03/04 and the ΩPF-05 coverage counterexample depend on an unopened workbook; UP-82, UP-83 and UP-84 are on no branch.",
@@ -1594,14 +2173,19 @@
       "UP-84",
       "F05"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Running total for tranches 1 to 7: 84 statements, 81 accepted, 2 true but untestable as written, 1 needing a source, 0 declined (tranche 7: 8 of 8 accepted).",
      "record_status": "verification tally",
      "identifiers": [],
      "covered_by": "none found",
-     "note": "CB-056 gives a later tally (tranches 1–8: 93 statements, 90 accepted), not these numbers."
+     "note": "CB-056 gives a later tally (tranches 1–8: 93 statements, 90 accepted), not these numbers.",
+     "register": [],
+     "coverage": "verification outcome"
     }
    ]
   },
@@ -1614,7 +2198,9 @@
      "record_status": "verification tally",
      "identifiers": [],
      "covered_by": "none found",
-     "note": "CB-056 gives a later tally (tranches 1–8: 93/90/2/1/0), not these numbers."
+     "note": "CB-056 gives a later tally (tranches 1–8: 93/90/2/1/0), not these numbers.",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "The dossier (LII) wrongly doubted the rotor-table entry 0.495179, which is correct: 0.8·sin²(√1.25·2) = 0.495179.",
@@ -1622,14 +2208,20 @@
      "identifiers": [
       "LII"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "X ↦ AXAᵀ is proper and orthochronous: a boost of rapidity 2 ln φ composed with a half-turn (eigenvalues φ², φ⁻², −1, −1).",
      "record_status": "stated completely (correction)",
      "identifiers": [],
      "covered_by": "none found",
-     "note": "CB-179 mentions native SO+(3,1) and rapidity 2 ln(phi) but not this decomposition."
+     "note": "CB-179 mentions native SO+(3,1) and rapidity 2 ln(phi) but not this decomposition.",
+     "register": [
+      "Companion (Lorentz geometry)"
+     ],
+     "coverage": "companion"
     },
     {
      "result": "Three tests cannot fail (Genesis-02 recall, Genesis-03 'corruption', DZR correction formula): the statements are true by linearity, but the tests are not evidence.",
@@ -1641,7 +2233,10 @@
       "Genesis-03",
       "DZR"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "UP-64: the translator inverse is right with variables ordered (x₁, x₂, x₃, x₄) ↦ (x₁+x₂+x₄, x₃, x₂+x₄, −x₂), not in the record's order.",
@@ -1649,7 +2244,9 @@
      "identifiers": [
       "UP-64"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "correction"
     },
     {
      "result": "MULTIVERSE-04 executed: the 729-dimensional orthogonal U has ranks 81, 161, …, 721, 729.",
@@ -1657,7 +2254,10 @@
      "identifiers": [
       "MULTIVERSE-04"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-795"
     },
     {
      "result": "NGC-10: Q_k = |k|²(tr B² − tr(B)²) computed directly has signature (52, 26, 84), the same as L(h) in XLV–XLVII and K(h) = −ChCᵀ.",
@@ -1668,7 +2268,10 @@
       "XLVI",
       "XLVII"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-796"
     },
     {
      "result": "UP-109: the eight quartic invariants on AG(3,3) are confirmed by orbit computation under AGL(3,3).",
@@ -1676,7 +2279,10 @@
      "identifiers": [
       "UP-109"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-797"
     },
     {
      "result": "Not verifiable: the NGC-11/13 candidate-action Hessian (52, 38, 72) and reflection average (72, 42, 48) (scripts never committed), and the numerical tables UP-75 to UP-79, UP-122 to UP-140, UP-57 to UP-60, UP-55 and UP-56 stay source-reported.",
@@ -1693,13 +2299,18 @@
       "UP-55",
       "UP-56"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "The linear spin-2 bookkeeping is a consistent discretization: 52 transverse-traceless modes and signature (52, 26, 84) over 162, matching linearized gravity counting on a 27-site periodic lattice.",
      "record_status": "verified (model choice noted)",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "Every route to nonlinear closure examined fails or is unresolved: UP-41 (Jacobi fails), UP-43 (no invariant form), UP-44/45 (symmetry reduces to the 27 translations), UP-70 (lapse bracket does not close), NGC-11/13 (target Hessian not recovered), UP-32/34 (no global branch).",
@@ -1715,19 +2326,26 @@
       "UP-32",
       "UP-34"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     },
     {
      "result": "No physical prediction follows; physical unification, the Standard Model, cosmology and chemistry stay unresolved.",
      "record_status": "assessment",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "new result",
+     "registered_as": "CB-799"
     },
     {
      "result": "Omega42-specific accepted results with reuse value: A^(8·3^(k−1)) = I + 3ᵏC_k with C_k invertible mod 3; D_k = 1 + 5(27ᵏ − 1)/13; the lag classification 81/gcd(F_q, 9); the seven-step observation code with distance ⌊3m/4⌋ at every depth; dark-sector multiplicities 8·3^(2k−1) and 16·3^(2k−1).",
      "record_status": "accepted; register candidates",
      "identifiers": [],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     }
    ]
   },
@@ -1744,7 +2362,13 @@
       "MF-207",
       "MF-208"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-202",
+      "MF-207",
+      "MF-208"
+     ],
+     "coverage": "register"
     },
     {
      "result": "D-2 adaptive observer attained at k = 2 to 5 (paper Theorem 22.1); OPEN beyond.",
@@ -1753,7 +2377,11 @@
       "D-2",
       "Theorem 22.1"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-217"
+     ],
+     "coverage": "register"
     },
     {
      "result": "D-3: the {A, C, S} distance is Theta(k), proof complete, audit of Bourgain-Varju pending (Theorem 20.6; lower bound about 3.17k, MF-211).",
@@ -1763,7 +2391,12 @@
       "Theorem 20.6",
       "MF-211"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-211",
+      "MF-212"
+     ],
+     "coverage": "register"
     },
     {
      "result": "Proposition D-4: L2(W_infinity) is the closure of the union of the A-invariant spaces L2(W_k); an eigenvalue of order d has multiplicity equal to the number of orbits of W_k of length divisible by d.",
@@ -1771,7 +2404,11 @@
      "identifiers": [
       "D-4"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [
+      "MF-213"
+     ],
+     "coverage": "register (alias)"
     },
     {
      "result": "Sentinel code review: the code is correct (recomputes (2, 5) under A for n <= 10,000 steps, reports VERIFIED or REJECTED).",
@@ -1779,11 +2416,53 @@
      "identifiers": [
       "Sentinel"
      ],
-     "covered_by": "none found"
+     "covered_by": "none found",
+     "register": [],
+     "coverage": "verification outcome"
     }
    ]
   }
  ],
  "schema": "omegaweb.itemization/0.1",
- "note": "Itemization of CB-779 and CB-780 (28 records, by a helper agent, read in full; spot-checked by Claude: O-32 2,187 lifts, AD-008 64,638 words = 81 x 798, O-30 phases (0, 5, 44, 199, 243, 562) match the sources) and R-10 (by Claude). Inventory, not verification."
+ "note": "Itemization of CB-779 and CB-780 (28 records, by a helper agent, read in full; spot-checked by Claude: O-32 2,187 lifts, AD-008 64,638 words = 81 x 798, O-30 phases (0, 5, 44, 199, 243, 562) match the sources) and R-10 (by Claude). Inventory, not verification.",
+ "aliases_used": {
+  "Theorem R3": [
+   "MF-209"
+  ],
+  "Theorem R3a": [
+   "MF-210"
+  ],
+  "C-R3a": [
+   "MF-210"
+  ],
+  "O-30": [
+   "MF-207"
+  ],
+  "D-4": [
+   "MF-213"
+  ],
+  "O-35": [
+   "MF-220"
+  ],
+  "C-R3b": [
+   "MF-211",
+   "paper open problem O-33"
+  ],
+  "O-31": [
+   "paper open problem O-31"
+  ],
+  "O-32": [
+   "paper open problem O-32"
+  ],
+  "O-33": [
+   "paper open problem O-33"
+  ],
+  "O-28": [
+   "paper open problem O-28"
+  ],
+  "AD-008": [
+   "Lexicon (CA-49)"
+  ]
+ },
+ "coverage_note": "coverage: ledger = a specific ledger row; register = records/math/results.json by MF id or paper theorem number; register (alias) = by an earlier name (R-06, R-16) or by the paper open problems and the Lexicon; none = no specific home found"
 }
