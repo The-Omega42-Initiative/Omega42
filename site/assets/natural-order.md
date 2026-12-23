@@ -40,7 +40,7 @@ Comparative foundational selection is a proposed extension: specify admissible r
 
 ## 9. Reproducibility and review
 
-The following standard-library Python code reproduces the finite census and period values. The equivalent loops were executed in JavaScript for this edition; all nine census rows and seven period values matched the prior record. Independent review of this manuscript is invited. Earlier Ω42 records CB-396, CB-397 and the 21 December foundation investigation supply provenance. No human peer review or empirical validation is claimed.
+The following standard-library Python code reproduces the finite census and period values. The equivalent loops were executed in JavaScript for this edition; all nine census rows and seven period values matched the prior record. Independent review of this manuscript is invited. Earlier Ω42 records CB-396, CB-397 and the 21 December foundation investigation supply provenance.
 
 ```python
 def period(m):

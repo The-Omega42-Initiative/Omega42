@@ -6478,8 +6478,8 @@ X.4.7 site/assets/Omega42-PenTOME-Consolidation-Preview.md — PenTOME consolida
 X.4.8 site/assets/Omega42-PenTOME-Runtime.md — Ω42 PenTOME runtime — candidate for testing.
 X.4.9 site/assets/Omega42-Resident-Edition.md — Omega42 Resident edition — one file, for AIs with limited context, 4 December 2026.
 X.4.10 site/assets/Omega42-TOME-Navigator-Set.md — Omega42 Navigator Set — coordinated evaluation edition, 4 December 2026.
-X.4.11 site/assets/Omega42-Unified-Core.md — Ω42 Unified Navigator — approved distribution guidance (21 December 2026).
-X.4.12 site/assets/Omega42-Unified-PenTOME.md — Ω42 Unified Navigator — approved distribution guidance (21 December 2026).
+X.4.11 site/assets/Omega42-Unified-Core.md — Ω42 Core Specification — unified candidate (document 1 of 2).
+X.4.12 site/assets/Omega42-Unified-PenTOME.md — Ω42 PenTOME — unified candidate (document 2 of 2).
 X.4.13 site/assets/The-Fibonacci-Universe.md — The Fibonacci Universe — what if Fibonacci lies at the heart of existence?.
 X.4.14 site/assets/The-Omega42-Discovery-Report.md — Ω42 — What If We Have Only Begun to Discover What Existence Is?.
 X.4.15 site/assets/Understanding-Omega42.md — Understanding Ω42 — a new architecture of discovery.
@@ -6663,14 +6663,15 @@ X.4.192 site/py/strike.py — strike.py -- the free Strike app's computation (si
 X.4.193 site/test/domains.json — the data of site/test.
 X.4.194 site/test/doorway_check.mjs — website code (doorway_check.mjs).
 X.4.195 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.196 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.197 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.198 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.199 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.200 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.201 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.202 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.203 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.196 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
+X.4.197 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.198 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.199 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.200 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.201 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.202 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.203 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.204 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.

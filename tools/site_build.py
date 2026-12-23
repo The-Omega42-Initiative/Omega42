@@ -72,6 +72,18 @@ def level(points):
     return next(name for lim, name in LEVELS if points >= lim)
 
 
+# Living papers (Originator, 23 December 2026): a link into a working branch (the mailbox or a proposal) follows research
+# as it changes, so it is marked as the latest living edition and never passes for the reviewed text. A link pinned to a
+# commit, or into main, is left as it is.
+LIVING_RX = re.compile(r'(<a\b[^>]*\bhref="https://github\.com/The-Omega42-Initiative/Omega42/(?:blob|tree)/(?:cobuilder|proposal)/[^"]*"[^>]*>.*?</a>)(?!\s*<span class="living-tag")', re.S | re.I)
+LIVING_TAG = (' <span class="living-tag" title="This link follows a working branch: its content changes as research continues, '
+              'and it is not the reviewed edition. Reviewed editions are cited by commit.">latest living edition</span>')
+
+
+def mark_living_links(page):
+    return LIVING_RX.sub(lambda m: m.group(1) + LIVING_TAG, page)
+
+
 def build(out, repo):
     cfg = json.load(open(os.path.join(SITE, 'config.json'), encoding='utf-8'))
     repo = repo or cfg['repo']
@@ -328,6 +340,7 @@ def build(out, repo):
         environment = environments.get(os.path.splitext(f)[0], 'genesis')
         page = page.replace('<body>', '<body data-environment="%s">' % environment, 1)
         for k, v in subs.items(): page = page.replace(k, v)
+        page = mark_living_links(page)
         open(os.path.join(out, f), 'w', encoding='utf-8').write(page); pages.append(f)
 
 
