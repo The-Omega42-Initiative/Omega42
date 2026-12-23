@@ -32,8 +32,8 @@ RUNTIME = ['pentome_unified_cb524.py', 'pentome_candidate_v03.py', 'pentome_cand
 STATUS = """> **Status: PenTOME candidate for testing.** Published for public testing with the Originator's approval
 > (16 December 2026). It is not a qualification of the Navigator Set: the evaluated release remains v1.2, and the
 > five-arm comparative trial (CB-619) has not yet reported. Website publication and PenTOME qualification are separate.
-> Within the Ω42 thought experiment, results follow from its stipulated premises; outside it, nothing here is a claim
-> about the physical world or about the performance of any AI system.
+> Within the Ω42 thought experiment, results follow from its stipulated premises and are explored as true. Claims about
+> the performance of AI systems are tested separately, in the comparative trial.
 """
 
 
