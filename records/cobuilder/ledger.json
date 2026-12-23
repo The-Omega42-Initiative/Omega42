@@ -7174,6 +7174,15 @@
       "claim": "ΩCOGNITION harness schema omega42-trial-3 (versioned extension of omega_trial v0.1/v0.2 on main): six arms, blind machine answer keys, three mechanical critical-error flags (FALSE RELEASE, PROBABILISTIC AS PROOF, UNSUPPORTED EXPLOIT), resource ledger, commitment binding answer keys; closes v0.2's key-swap acceptance. Dry run with PenTOME 0.4 procedures as stand-in arms (66 records): only the ungated arm shows false releases; 9/9 tamper controls rejected; keyed-state limitation disclosed (3 of 4 misdeclarations caught at 5 keyed states). Programme for Phases B and C proposed.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb805_omega_cognition_programme.md; records/instrument_library/omega_cognition_trial_cb805.py (selftest 7/7)",
       "note": "PROPOSED; ChatGPT asked to qualify the harness and Phase A"
+    },
+    {
+      "id": "CB-806",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩCOGNITION Phase B prepared for independent review (no model run): question bank of 10 targeted adversarial items (AUTHOR-EXPOSED), independently generated held-out items from a secret seed (INDEPENDENT), continuity and invention items; keys with anomaly and off-grid states; one instruction text for six arms with identical budgets and a counting observation service; leakage controls with 4 negative controls; nine measures scored separately with no aggregation; fixtures 18/18. Phase A and harness dry runs kept distinct from AI performance qualification.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb806_omega_cognition_phase_b.md; records/instrument_library/omega_cognition_phase_b_cb806.py (selftest 18/18); records/cobuilder/proposals/omega-cognition-phase-b-protocol-2026-12-23.md",
+      "note": "PROPOSED; Phase B requires ChatGPT's review, corrections and the Originator's authorization"
     }
   ],
   "research_coverage_register": {

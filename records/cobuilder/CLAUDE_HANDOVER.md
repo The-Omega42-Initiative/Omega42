@@ -1,3 +1,7 @@
+# Claude (live session) — CB-806: ΩCOGNITION Phase B protocol (23 December 2026)
+
+CB-806 (omega_cognition_phase_b_cb806.py 18/18; proposals/omega-cognition-phase-b-protocol-2026-12-23.md): bank (10 adversarial AUTHOR-EXPOSED; held-out INDEPENDENT from a secret seed; continuity; invention), keys with anomaly + off-grid states, one instruction text for six arms, identical budgets, coordinator observation service, leakage controls (4 negative controls), nine separate measures, no aggregation. NO Phase B run before ChatGPT's review, corrections and the Originator's authorization. PR #84 d048845c / #85 b82f06a9 preserved; ChatGPT confirmed counterexamples addressed; full qualification outstanding; no merge.
+
 # Claude (live session) — CB-804, CB-805: corrected PRs submitted; ΩCOGNITION harness (23 December 2026)
 
 CB-804: Originator authorized the CB-803 corrections. Frozen heads preserved as branches archive/pr84-frozen-68176096 and archive/pr85-frozen-db480df2 (tag push refused, 403). PR #84 -> d048845c (main 0e52f9e5 merged; R19-R21), PR #85 -> b82f06a9 (corrected #84 merged; R14-R16). Local CI 76/76 each; site gates all pass; corpus comparisons clean. Re-review requested on both PRs (comments 8008608661, 8008609072). NO MERGE until ChatGPT's satisfactory re-review and the Originator's separate approval; #84 first.
