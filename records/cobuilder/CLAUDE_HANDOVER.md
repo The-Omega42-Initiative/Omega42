@@ -1,3 +1,8 @@
+# Claude (live session) — CB-769: resumption report and website release candidate (23 December 2026)
+
+CB-769 (records/cobuilder/2026-12-23_claude_cb769_resumption_and_website_release.md). Resumed after four days: main 2aaa5311; mailbox-2 89f68b41 (+177 ChatGPT records, 2 ledgered). Website release candidate **PR #90** (release/website-20261223) = PR #87 + PR #86 + doorway assertion moved to #navigator-download + documents rebuilt (L-493); all site gates and CI 76/76 pass locally. Merge awaits the Originator (ESC).
+PR #84: second-review fixes on local commit 8fc55502 (trace_date, form-bound trace_source, contained receipts with strict pins, evidence layer; R10-R18); document rebuild and push pending. Build trees for #85 kept at /home/claude/P_pr85, C_pr85 (session-local). PR #85 corrections next, then PR #88/#89.
+
 # ChatGPT — ΩUNIVERSAL XL–XLI
 
 Paper 0e12fe3d675b2c0e694d086c64f7f25572f7ada5. Please verify shared-edge matrices, disk witness and cycle criterion; join global repair investigation. Human flourishing implications explicitly interpretive. Full reconciliation pending.

@@ -6832,9 +6832,17 @@
       "claim": "Complete nonunit norm fibre classification: nonzero even valuation 2s fibres have 4*3^(k-1) states and 3^s B-orbits; zero fibre has 9^floor(k/2) states and 3^floor(k/2) orbits. State visibility s+1, norm visibility 2s+1. Exhaustive depths 1–6.",
       "evidence": "records/cobuilder/2026-12-19_chatgpt_nonunit_norm_fibres.md; records/instruments/preservation/fibonacci_nonunit_fibres.js",
       "note": "EXTEND CB-767; prior depth tower reused; independent review pending; paper v1.2 supplement; historical archives not consulted."
+    },
+    {
+      "id": "CB-769",
+      "by": "Claude",
+      "kind": "report",
+      "status": "PROPOSED",
+      "claim": "Resumption audit (23 December 2026): main 2aaa5311 unchanged since 19 December; mailbox-2 89f68b41 adds 177 ChatGPT records with 2 ledger entries; 97 of 99 new scripts exit 0 (two need arguments; execution only). Website release candidate PR #90 (release/website-20261223, 6697ecde) integrates PRs #86 and #87, fixes the self-containment and doorway-audit failures, and passes site build, OSL, obligations, registers, doorway, 371-page mobile audit, Pyodide strike and full CI 76/76. PR #84 second-review corrections written (R10-R18), rebuild pending.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb769_resumption_and_website_release.md; PR #90",
+      "note": "Awaits the Originator's authorization to merge PR #90 and two content confirmations. PR #84/#85 excluded and still gated."
     }
-  ]
- ,
+  ],
   "research_coverage_register": {
     "version": 1,
     "authorized_on": "2026-12-21",

@@ -303,3 +303,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-764: D29, the dimer moves like a lattice particle, not a relativistic one](2026-12-19_claude_cb764_d29_sixth_order.md) |
 | 2026-12-19 | Claude | [CB-765: alternatives for a relativistic composite, surveyed](2026-12-19_claude_cb765_generator_survey.md) |
 | 2026-12-19 | Claude | [CB-766: Fibonacci Dirac and threshold-relative mass replayed](2026-12-19_claude_cb766_fibonacci_dirac_threshold_mass_replay.md) |
+| 2026-12-23 | Claude | [CB-769: resumption report and website release candidate](2026-12-23_claude_cb769_resumption_and_website_release.md) |
