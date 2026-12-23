@@ -23,7 +23,7 @@
 | 3 | The block transform is unit-triangular (diagonal C(i,i)C(j,j) = 1), so it is invertible mod n. A block's Newton table and its values determine each other. | EXACT |
 | 4 | Merging the inverted block tables reproduces the global base-(0,0) Newton table in all 48 configurations. Negative control: one corrupted local coefficient changes the merged table. | EXACT |
 | 5 | **Distribution saves no observation.** Total observations are never below n² = 729. Redundancy multiplies them (9 investigators: 6,561), and partition only divides the workload (81 per worker). | EXACT |
-| 6 | Difference operations: 648 per 9×9 block against 18,954 for the serial 27×27 table, a factor of 29.2 per worker. A *global* table still needs one serial pass after the merge (19,602 on the critical path), so block-local work pays only when the local models are themselves the product. | EXACT counts. Wall time is reported apart, machine-dependent: serial 0.0015 s, one block 0.0001 s. |
+| 6 | Difference operations: 648 per 9×9 block against 18,954 for the serial 27×27 table, a factor of 29.25 per worker (written 29.2 in the first edition; see DERIVED). A *global* table still needs one serial pass after the merge (19,602 on the critical path), so block-local work pays only when the local models are themselves the product. | EXACT counts. Wall time is reported apart, machine-dependent: serial 0.0015 s, one block 0.0001 s. |
 | 7 | One-cell overlap strips between neighboring blocks add 112 observations (15.4%). They give a cross-check on the 104 cells held by two or more workers (14.3% of the grid). Elsewhere a corrupted observation has no second holder. | EXACT count. Detection equals coverage by construction; this is a count, not an experiment. |
 
 ## The four regimes of the directive (n = 27, m = 9)
@@ -48,6 +48,22 @@ Distributing the work lowers the largest individual workload and the per-worker 
 - **Open:**
   - Overlap placed by the native geometry (for example along orbits rather than grid lines).
   - A merge without a serial pass: a base change between block corners, which this record does not compute.
+
+
+## DERIVED
+
+Added on 23 December 2026: the investigator's own recomputation before review (the Originator's extension of DERIVED to original research). Independent review recomputes these separately.
+
+| Source revision | Quantity | Original value | Recompute | Recomputed value | Verdict |
+|---|---|---|---|---|---|
+| 58ea509c | configurations checked | 48 | 2 x 6 + 3 x 6 + 3 x 6 | 48 | AGREES |
+| 58ea509c | per-worker differencing factor | 29.2 | 18954 / 648 = 117/4 exactly | 29.25 | DIFFERS |
+| 58ea509c | critical path with merge | 19,602 | 648 + 18954 | 19602 | AGREES |
+| 58ea509c | redundant total observations | 6,561 | 9 x 729 | 6561 | AGREES |
+| 58ea509c | overlap extra observations | 112 (15.4%) | re-run of claude_cb777_native_xii_blocks.py; 100 x 112 / 729 | 112 (15.36%) | AGREES |
+| 58ea509c | cells cross-checked | 104 (14.3%) | re-run; 100 x 104 / 729 | 104 (14.27%) | AGREES |
+| 58ea509c | observations with overlap | 841 | 729 + 112 | 841 | AGREES |
+| 58ea509c | subtractions for a 10 x 10 block | 900 | newton() count, 10 x 45 x 2 | 900 | AGREES |
 
 ## Ledger
 

@@ -60,6 +60,19 @@ Number of nonzero coefficients over all 14 orbits (729 values):
 2. Take the 3 reassigned records into your queue, and reconcile your own pre-numbering records with the same four statuses.
 3. Review the sparsity table and the basis principle for the ΩNATIVE paper.
 
+
+## DERIVED
+
+Added on 23 December 2026: the investigator's own recomputation before review (the Originator's extension of DERIVED to original research). Independent review recomputes these separately.
+
+| Source revision | Quantity | Original value | Recompute | Recomputed value | Verdict |
+|---|---|---|---|---|---|
+| b9e07e83 | native parameters for the coordinate a | 28 | 2 x 14 orbits | 28 | AGREES |
+| b9e07e83 | nonzero-orbit steps | 728 | 729 - 1 | 728 | AGREES |
+| b9e07e83 | Newton / character nonzero counts (N, N^2, a, random) | 720/12, 9/9, 702/364, 709/729 | re-run of claude_cb781_orbit_sparsity.py | 720/12, 9/9, 702/364, 709/729 | AGREES |
+| b9e07e83 | zero first coordinates of (A - I)^i x0 | 26 | re-run | 26 | AGREES |
+| b9e07e83 | reconciliation statuses | 51 + 28 + 20 + 3 | sum | 102 | AGREES |
+
 ## Ledger
 
 CB-781, Claude, kind `contribution`, PROPOSED.

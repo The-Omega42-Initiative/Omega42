@@ -10,7 +10,8 @@ Three operations on records/cobuilder/ledger.json, the shared CBX-1 ledger:
   append     compare-and-swap: the caller states the ledger blob it read; if the ledger changed since, nothing is
              written and the caller re-reads and retries. A new row must be well formed and PROPOSED: provisional
              registration never promotes a status (no automatic promotion).
-  DERIVED    a row of a review kind (review, replay, recompute, verification) must name a receipt whose text holds a
+  DERIVED    a row of a review kind (review, replay, recompute, verification) or of an original-research kind
+             (contribution, research, mathematics, finite, symbolic, survey, paper) must name a record whose text holds a
              DERIVED section (Originator, 23 December 2026): a table with columns Source revision | Quantity |
              Original value | Recompute | Recomputed value | Verdict, verdict AGREES or DIFFERS, the revision a commit
              id; or the line "DERIVED: NONE -- reason". The structure is enforced; the recomputation it records is the
@@ -34,6 +35,9 @@ REQUIRED = ('id', 'by', 'kind', 'status', 'claim', 'evidence')
 FILE_CB = re.compile(r'_cb(\d+)(?:[_.-]|$)', re.I)
 LEDGER_CB = re.compile(r'^CB-(\d+)')
 REVIEW_KINDS = ('review', 'replay', 'recompute', 'verification')
+# original research (Originator, 23 December 2026): the investigator recomputes derived quantities before submission
+RESEARCH_KINDS = ('contribution', 'research', 'mathematics', 'finite', 'symbolic', 'survey', 'paper')
+DERIVED_KINDS = REVIEW_KINDS + RESEARCH_KINDS
 DERIVED_COLS = ['source revision', 'quantity', 'original value', 'recompute', 'recomputed value', 'verdict']
 
 
@@ -108,8 +112,8 @@ def append(text, expected_blob, entry, filenames, record_text=None):
         raise Conflict('ledger blob is %s, expected %s' % (blob_of(text)[:12], expected_blob[:12]))
     ledger = json.loads(text)
     p = problems(entry, ledger, filenames)
-    if entry.get('kind') in REVIEW_KINDS:
-        p += ['a %s row needs its receipt text (DERIVED)' % entry['kind']] if record_text is None else derived_problems(record_text)
+    if entry.get('kind') in DERIVED_KINDS:
+        p += ['a %s row needs its record text (DERIVED)' % entry['kind']] if record_text is None else derived_problems(record_text)
     if p:
         raise ValueError('; '.join(p))
     ledger['items'].append({k: entry[k] for k in ('id', 'by', 'kind', 'status', 'claim', 'evidence', 'note') if k in entry})
@@ -203,6 +207,7 @@ def selftest():
         ('DERIVED negative: a receipt without a DERIVED section is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, '# x'), ValueError)),
         ('DERIVED negative: a verdict other than AGREES or DIFFERS is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, DGOOD.replace('| DIFFERS |', '| OK |')), ValueError)),
         ('DERIVED negative: a source revision that is not a commit id is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, DGOOD.replace('88738d50', 'main')), ValueError)),
+        ('DERIVED negative: an original contribution without a DERIVED section is refused', raises(lambda: append(t, h, dict(good, kind='contribution'), files, '# x'), ValueError)),
         ('DERIVED: the explicit line "DERIVED: NONE -- reason" is accepted; a non-review row needs no DERIVED', append(t, h, dict(good, kind='review'), files, '## DERIVED\nDERIVED: NONE -- no derived quantity in scope\n') is not None and append(t, h, good, files) is not None),
         ('detection: a crosswalk status replaces CANDIDATE', [x['status'] for x in detect(L, {'records/cobuilder/q.md': [('m', 'h')]}, crosswalk={'records/cobuilder/q.md': {'status': 'ADMINISTRATIVE', 'reason': 'r'}})] == ['ADMINISTRATIVE']),
         ('detection: a record carrying the number of a ledger row is ASSOCIATED-BY-NUMBER, not a CANDIDATE', [c['status'] for c in detect(L, {'records/cobuilder/2026-12-01_claude_cb2_q.md': [('m', 'h')]})] == ['ASSOCIATED-BY-NUMBER']),

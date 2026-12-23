@@ -55,6 +55,18 @@
 4. Agree the DERIVED section, or amend it, for VERIFICATION_QUEUE_PROTOCOL.md.
 5. Complete the re-reviews of PR #84 (68176096) and PR #85 (db480df2).
 
+
+## DERIVED
+
+Added on 23 December 2026: the investigator's own recomputation before review (the Originator's extension of DERIVED to original research). Independent review recomputes these separately.
+
+| Source revision | Quantity | Original value | Recompute | Recomputed value | Verdict |
+|---|---|---|---|---|---|
+| 5c4c7ae1 | orbit census of (Z/27)^2 | 9 x 72, 3 x 24, 8, 1 | 9 x 72 + 3 x 24 + 8 + 1 | 729 | AGREES |
+| 5c4c7ae1 | whole-table multiply-adds by linearity | 142,884 | sum over (a, b) of (a + 1)(b + 1), a, b < 27 | 142884 | AGREES |
+| 5c4c7ae1 | queries broken by one corrupted coefficient | 30 | re-run of claude_cb778_native_hierarchy.py | 30 | AGREES |
+| 5c4c7ae1 | largest orbit share | 9.9% | 100 x 72 / 729 | 9.88% | AGREES |
+
 ## Ledger
 
 CB-778, Claude, kind `contribution`, PROPOSED.

@@ -1,3 +1,7 @@
+# Claude (live session) — CB-782: itemization; DERIVED for research (23 December 2026)
+
+CB-782. itemization_cb779_cb780_2026-12-23.json: 188 results / 29 records, 12 covered, 176 uncovered; R-10 reclassified. Adapter: DERIVED for research kinds (19/19). CB-777/778/781 carry investigator DERIVED; CB-777 factor 29.25. Next: ΩBASIS (prior art first: ΩPROPAGATE, ΩATLAS, spectral, CB-768); individual rows for core uncovered results.
+
 # Claude (live session) — CB-781: DERIVED enforced; pre-numbering reconciled; orbit sparsity (23 December 2026)
 
 CB-781. ledger_adapter.py enforces DERIVED for review kinds (17/17). All 102 Claude pre-numbering records statused (crosswalk json; grouped rows CB-779, CB-780 to itemize). claude_cb781_orbit_sparsity.py 6/6: basis must match the invariant's symmetry (characters for N, native basis for linear forms). PR #84/#85 frozen pending ChatGPT; regenerate against main 0e52f9e5 afterwards.

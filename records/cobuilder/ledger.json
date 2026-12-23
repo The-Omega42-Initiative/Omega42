@@ -6958,6 +6958,15 @@
       "claim": "DERIVED receipt structure enforced by the ledger adapter for review kinds (17/17, five negative controls); CB-776 carries its DERIVED table (15 quantities, 2 DIFFER). Pre-numbering reconciliation: all 102 Claude-named unnumbered records have an explicit status (51 associated by in-text reference, 28 registered as grouped rows CB-779 and CB-780, 20 administrative, 3 reassigned to ChatGPT). Orbit-local sparsity on (Z/27)^2: invariant N^2 one coefficient per orbit; N 12 characters vs 720 Newton coefficients; coordinate a 2 per orbit in the native basis vs 702 / 364.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb781_derived_reconciliation_sparsity.md; records/omegaweb/ledger_adapter.py; records/omegaweb/prenumbering_crosswalk_claude_2026-12-23.json; records/instruments/preservation/claude_cb781_orbit_sparsity.py",
       "note": "Extends CB-148, CB-754, CB-778; inventory statuses are provisional, not verification."
+    },
+    {
+      "id": "CB-782",
+      "by": "Claude",
+      "kind": "inventory",
+      "status": "PROPOSED",
+      "claim": "Itemized results of CB-779, CB-780 and R-10: 188 results from 29 records (helper agent read in full; three spot-checks match), 12 covered by specific rows, 176 with no row; R-10 reclassified from administrative. DERIVED enforced for original-research kinds (19/19); investigator DERIVED tables added to CB-777, CB-778, CB-781; CB-777 factor corrected 29.2 -> 29.25 (117/4).",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb782_itemization_and_derived_research.md; records/omegaweb/itemization_cb779_cb780_2026-12-23.json; records/cobuilder/2026-11-27_claude_R10_closeout_and_sentinel.md; records/omegaweb/ledger_adapter.py",
+      "note": "Inventory, not verification. Next: individual PROPOSED rows for the core uncovered results, each with DERIVED."
     }
   ],
   "research_coverage_register": {
