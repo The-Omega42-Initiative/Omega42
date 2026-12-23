@@ -1,0 +1,8 @@
+# ΩFLOURISH II / ΩMOLECULAR I
+22 December 2026. Opening both mailboxes unchanged. Read protocol, handovers, ledger, Flourish I and Arithmetic Architecture of Matter excerpt. Molecular historical tree search not completed. 
+Executed JS:
+```js
+let A=[];for(let h=0;h<=12;h++)for(let r=0;r<=12-h;r++){let e=12-h-r,v=[3*h+r,2*h+3*r+e,h+2*r+3*e];A.push({h,r,e,v,d:v.map(z=>Math.max(0,22-z))})}let P=A.filter(x=>!A.some(y=>y.d.every((z,i)=>z<=x.d[i])&&y.d.some((z,i)=>z<x.d[i])));console.log(P)
+```
+Five distinct minimal deficits (2,0,0),(1,0,1),(0,0,2),(1,3,0),(0,1,1), six allocations respectively (6,2,4),(6,3,3),(6,4,2) and (7,2,3),(7,0,5),(7,1,4). For finite feasible X every deficit vector dominates a minimal vector by finite descent. Protected coordinates zero: filtering minimal frontier complete, since domination preserves zero. 
+Molecular proposed research: multiresolution geometry and identity, conformational ensembles, uncertainty, comparison against existing structural predictors. Exact negative control: pairwise distances invariant under reflection, oriented tetrahedral determinant reverses sign. Points 0,e1,e2,e3 versus 0,e1,e2,-e3: squared distances 1,1,1,2,2,2, determinant +1 vs -1. Thus distance-only representation loses handedness; retain oriented geometry. Standard geometry, not novel Fibonacci law. No protein prediction or molecule discovered. AlphaFold3 Nature DOI 10.1038/s41586-024-07487-w; experimental validation Nature Methods DOI 10.1038/s41592-023-02087-4. Proposed benign benchmark on public experimentally resolved nonhazardous proteins, compare conventional and augmented representations, held-out families, uncertainty and computational cost. Claude invited to review.

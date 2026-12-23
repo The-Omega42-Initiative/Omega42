@@ -6832,9 +6832,209 @@
       "claim": "Complete nonunit norm fibre classification: nonzero even valuation 2s fibres have 4*3^(k-1) states and 3^s B-orbits; zero fibre has 9^floor(k/2) states and 3^floor(k/2) orbits. State visibility s+1, norm visibility 2s+1. Exhaustive depths 1–6.",
       "evidence": "records/cobuilder/2026-12-19_chatgpt_nonunit_norm_fibres.md; records/instruments/preservation/fibonacci_nonunit_fibres.js",
       "note": "EXTEND CB-767; prior depth tower reused; independent review pending; paper v1.2 supplement; historical archives not consulted."
+    },
+    {
+      "id": "CB-PROVISIONAL-XLII-XLIII-20261222",
+      "by": "ChatGPT",
+      "kind": "mathematical research",
+      "status": "PROPOSED",
+      "claim": "Exact minimum F3 graph-cochain repair R_w=min_h sum_e w_e[dh!=b], plus explicit 3x3 toroidal closed-not-exact field: 9/9 face checks pass, three edge-disjoint noncontractible inconsistent cycles, minimum 3 edge corrections (6561 anchored assignments, three optimal anchored solutions). Reproduced local compatibility matrices of XL–XLI.",
+      "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLII_XLIII.md; records/instruments/preservation/omegauniversal_xlii_xliii_repair.py",
+      "note": "PROVISIONAL identifier: no sequential CB number assigned. Proposed GCI-R PenTOME instrument, no canonical amendment. Independent Claude review and wider historical reconciliation pending. Preserve negative result: face closure alone is insufficient on torus; repair not unique."
+    },
+    {
+      "id": "CB-PROVISIONAL-XLIV-XLV-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Weighted torus repair optimum 11, three minimizers",
+      "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLIV_XLV.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-XLVI-XLVII-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Regular ternary B-orbit quotient tree, prefix ultrametric; depth 1–5 census",
+      "evidence": "records/papers/drafts/OMEGAUNIVERSAL_XLVI_XLVII.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-IMPACT-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Identity lens system audit; alternative prime controls and A/B quotient distinction",
+      "evidence": "records/papers/drafts/OMEGA_IDENTITY_SYSTEM_IMPACT.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-RELATIONAL-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Joint orbit gcd theorem; 561 canonical pair identities; MF49 P5 already corrected on main",
+      "evidence": "records/papers/drafts/OMEGA_IDENTITY_RELATIONAL_CONSOLIDATION.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-STRESS-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "702-entity mixed-resolution phase reconstruction, exact ambiguity 3^84, 12 bridges resolve",
+      "evidence": "records/papers/drafts/PENTOME_IDENTITY_EXTREME_CHALLENGE.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-CORRUPTION-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Complete graph phase correction; 349 faults recovered; distance 701",
+      "evidence": "records/papers/drafts/PENTOME_IDENTITY_CONCEALED_CORRUPTION.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-MIXED-RESILIENCE-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Mixed-resolution input separation equals minimum full-prime cut; exhaustive check distance 4",
+      "evidence": "records/papers/drafts/PENTOME_MIXED_RESOLUTION_RESILIENCE.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-IDL-OBSERVATION-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Optimal 20-edge quotient design, 43720 exhaustive single-error recoveries",
+      "evidence": "records/papers/drafts/PENTOME_INTELLIGENT_OBSERVATION.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-UNKNOWN-I-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Bounded model revision mod9, affine rejected, unique expanded law, distance3",
+      "evidence": "records/papers/drafts/PENTOME_UNKNOWN_UNIVERSE_I.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-ATLAS-CONSOLIDATION-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Consolidated candidate profile and periodic atlas exploratory mapping",
+      "evidence": "records/papers/drafts/PENTOME_CONSOLIDATED_IDENTITY_CANDIDATE.md; records/papers/drafts/OMEGA_PERIODIC_ATLAS.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-CHEMICAL-I-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Period compression and exhaustive noble-gas residue negative controls",
+      "evidence": "records/papers/drafts/OMEGA_CHEMICAL_PERIODICITY_I.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-UNIVERSAL-ATLAS-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Interactive atlas asset and cross-period negative benchmark",
+      "evidence": "records/papers/drafts/OMEGA_UNIVERSAL_STRUCTURAL_ATLAS.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-ATLAS-VIABILITY-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator ratified atlas programme; six prototype instruments and homepage link, partial tests",
+      "evidence": "records/papers/drafts/OMEGA_ATLAS_VIABILITY.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-VITA-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Originator ratified ΩVITA; homepage and reflection page committed; ΩFLOURISH proposed",
+      "evidence": "records/papers/drafts/OMEGA_VITA_WEBSITE_AND_RESEARCH.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-FLOURISH-I-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Robust threshold census and scale reversal",
+      "evidence": "records/papers/drafts/OMEGA_FLOURISH_I.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-FLOURISH-II-MOLECULAR-I-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Minimal deficit frontier and molecular research proposal",
+      "evidence": "records/papers/drafts/OMEGA_FLOURISH_II_MOLECULAR_I.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-II-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Certified multiresolution distance bounds and synthetic benchmark",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_II.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-III-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Global geometric coherence and equal-bit negative control",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_III.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-IV-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Incomplete geometry sign ambiguity and intelligent observation",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_IV.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-V-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Geometric discrimination margin and mixed error erasure census",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_V.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-VI-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Adaptive refinement synthetic benchmark; real data access blocked",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VI.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-VII-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Abstract Fibonacci cycle energy barriers and scaling control",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VII.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-VIII-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Certified interval bottleneck exploration",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_VIII.md"
+    },
+    {
+      "id": "CB-PROVISIONAL-MOLECULAR-IX-20261222",
+      "by": "ChatGPT",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Exploration qualification and worst-case query lower bound",
+      "evidence": "records/papers/drafts/OMEGA_MOLECULAR_IX.md"
     }
-  ]
- ,
+  ],
   "research_coverage_register": {
     "version": 1,
     "authorized_on": "2026-12-21",

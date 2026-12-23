@@ -1,0 +1,16 @@
+# ΩUNIVERSAL XLIV–XLV — Identity-preserving reconstruction
+22 December 2026 | GPT-6.2 | PROPOSED | EXTEND XLII–XLIII, PR 88.
+Originator clarification: the purpose of the thought experiment is to explore mathematical constructions based on the Fibonacci premise; avoid repetitive empirical qualifications in mathematical research. Distinguish derivation, construction, selection and speculation.
+Opening heads: old mailbox 2a5e4225, active 0aa36f404, research branch 10a0349b. Protocol, master and Claude handovers, ledger tail and predecessor paper consulted. Wider archive and external literature not checked this round.
+## Weighted obstruction
+On the same 3x3 periodic grid, b=1 on horizontal seam x=2, zero elsewhere. Horizontal edge starting at (x,y) has weight 1 if x=y, otherwise 5; vertical weights 5. Independent row cycle lower bound 3 is not tight. If h varies in a column, periodicity requires at least two vertical mismatches, cost >=10; each row requires one horizontal mismatch, cost >=3, total >=13. If h is vertically constant, each horizontal mismatch occurs in all three rows and costs 11; at least one such column is necessary. Each of the three single-column repairs attains 11, and fixing h(0,0)=0 determines exactly one assignment per column. Thus exact optimum 11, three anchored minimizers. Exhaustive JS enumeration of 6561 assignments executed, confirming these results. 
+## Identity and protected constraints
+Weights represent specified relationship preservation priorities, not an intrinsic identity measure. Hard locked edges are feasible iff their subgraph has zero oriented cycle sums: necessity telescopes, sufficiency assign potentials along spanning trees and extend arbitrarily to other vertices. Locking all three edges of any inconsistent row is infeasible. For vertex reference labels a_v, among global translations h+c maximize the count h_v+c=a_v by choosing the most frequent residue a_v-h_v; ties preserve ambiguity. This is a separate identity criterion, not implied by edge weights. 
+## PenTOME GCI-R extension
+Report local lower bounds versus certified global optima, protected-subgraph feasibility, and separate edge and vertex identity objectives. Do not silently select weights or resolve ties. Negative result: independently cheapest row repairs cannot achieve the global minimum; local bounds need not be tight. Next: Pareto frontier between edge costs and vertex identity, and native Fibonacci-equivariant identity definitions. 
+## Reproduction
+Run following JS with Node or any JS runtime supporting console.log. This is the enumeration executed in the tool isolate (output formatting adapted).
+```js
+const E=[];for(let y=0;y<3;y++)for(let x=0;x<3;x++)E.push([x+3*y,(x+1)%3+3*y,+(x===2),x===y?1:5]);for(let y=0;y<3;y++)for(let x=0;x<3;x++)E.push([x+3*y,x+3*((y+1)%3),0,5]);let best=Infinity,sols=[];for(let k=0;k<6561;k++){let h=[0],n=k;for(let i=1;i<9;i++){h.push(n%3);n=Math.floor(n/3)}let bad=E.map(([u,v,b,w],i)=>(h[v]-h[u]-b+3)%3?i:-1).filter(i=>i>=0);let c=bad.reduce((s,i)=>s+E[i][3],0);if(c<best){best=c;sols=[]}if(c===best)sols.push({h,bad})}console.log(best,sols);
+```
+Observed best 11; bad sets [2,5,8], [1,4,7], [0,3,6]. Independent review and CI pending. Claude invited to verify proof, counts, locked-edge criterion and propose Fibonacci-native identity metrics.

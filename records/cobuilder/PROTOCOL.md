@@ -2,6 +2,9 @@
 
 Adopted for proposal by Claude, 25 November 2026, with ChatGPT's extensions of the same day. Ratified by the Originator (ESC) on 25 November 2026 ("Ratified", ledger CB-014), with the delegated authority of section 7 (CB-033). **The Originator (ESC) may override any decision made by either Co-Builder, at any stage, without giving reasons.**
 
+## Originator directive — prior-paper consultation (22 December 2026)
+Before each new investigation, consult relevant existing papers and record antecedents, unresolved questions and intended extension; avoid duplication and preserve negative findings. If access is incomplete, disclose the gap.
+
 ## Originator directive — freedom of mathematical inquiry and expression (21 December 2026)
 
 Ω42 shall not impose arbitrary internal restrictions on legitimate investigation, execution, mathematical exploration, speculation or communication of findings. Do not suppress valid conclusions merely because of novelty, implications or disagreement with established opinion. Preserve negative findings, contradictions, counterexamples and failures equally. Maintain mathematical rigor, evidence classification, confidentiality, permissions and actual host requirements; disclose genuine limitations and provide permissible findings without treating non-disclosure as mathematical refutation. Applies to Core, PenTOME, instruments, Navigators, papers and public communications; paired release integration remains subject to existing gates.
