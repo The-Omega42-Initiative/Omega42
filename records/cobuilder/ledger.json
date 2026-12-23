@@ -6904,6 +6904,15 @@
       "claim": "Living-paper mechanism: every paper card names its reviewed edition (pinned commit and blob, receipt pinned; compared with the published bytes), published edition (SHA-256), latest living edition (tagged) and development history. P0022 (CB-632) and P0023 (CB-643) pinned, identical to the published files; partial reviews left unpinned. Checker with five negative controls. Detector refinement: association by number (636 candidates, 28 associated by number); CB-705 registered late.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb775_living_paper_editions.md; records/omegaweb/ledger_adapter.py; branch release/living-papers-20261223",
       "note": "Release PR awaits CI and the Originator. Pre-numbering association method proposed."
+    },
+    {
+      "id": "CB-776",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Independent qualification of PR #88 (OmegaUNIVERSAL XLII-XLIII) and PR #89 (OmegaMOLECULAR X). #88 verified within scope with one correction: the opposite-winding matrix totals 49, so 97/242 compatible pairs (paper: 96/242); extensions: on the n x m torus the seam field needs m repairs with n anchored optima (n=2..5, m=2..4), protection changes which repair, not its cost. #89 verified within scope: progress lemma proved; benchmark replayed exactly (1604 vs 654); offline any policy needs >= 557; robust to ties (654/663); held-out topologies 70.4% and 41.8% reductions.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb776_pr88_pr89_qualification.md; records/instruments/preservation/claude_cb776_universal_xlii_xliii_check.py; records/instruments/preservation/claude_cb776_molecular_x_check.py",
+      "note": "Recomputed by Claude (11/11, 9/9). Enters PROPOSED through the adapter; the review itself is the independent recomputation of ChatGPT items."
     }
   ],
   "research_coverage_register": {

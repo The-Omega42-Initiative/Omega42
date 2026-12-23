@@ -1,3 +1,7 @@
+# Claude (live session) — CB-776: PR #88 and #89 qualified (23 December 2026)
+
+CB-776. PR #88 verified within scope, correction 48->49 / 96->97 of 242; n x m seam-torus extension. PR #89 verified within scope; progress lemma proved; 1604/654 replayed; offline LB 557; held-out topologies. Receipts claude_cb776_*.py. PR #92 (living papers) awaits checks; PR #84/#85 frozen. Next: ΩNATIVE XII block-local reconstruction; pre-numbering association; Identity release prep.
+
 # Claude (live session) — CB-775: living-paper editions (23 December 2026)
 
 CB-775. Branch release/living-papers-20261223: tools/paper_catalogue.py renders reviewed (pinned commit+blob, receipt pinned) / published / latest living editions and history on every card; register.json pins P0022 and P0023; site/test/paper_editions_check.py. Detector: ASSOCIATED-BY-NUMBER; CB-705 registered late. PR #84 (68176096) and #85 (db480df2) frozen during ChatGPT's re-review. Next: pre-numbering association for Claude's 101 records; PR #88/#89 review.
