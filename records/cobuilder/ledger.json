@@ -7138,6 +7138,15 @@
       "claim": "PenTOME integration candidate: one investigation in nine stages (intake, ΩWEB consultation, ΩNATIVE orbits, ΩBASIS selection with DISCOVER/EXPLOIT and Structural Fidelity, observation, reconstruction by PROPAGATE/Sym^d/ΩSPECTRUM/raw, held-out verification, ΩANCHOR on certified uncertainty, record with DERIVED). Demonstration at depth 3 exact (23/23) with negative controls NC1-NC7. Qualifications preserved: prefix stability needs projection-compatible observables; refined coefficients keep residues and gain trits; counts, storage and computation separate; certified uncertainty vs actual error; phi^t is operator-norm worst case. CORRECTION to CB-800: non-integral matrices need not expand every vector.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb801_pentome_integration.md; records/instrument_library/pentome_integration_cb801.py (demo 23/23); records/cobuilder/proposals/pentome-integration-2026-12-23.md",
       "note": "PROPOSED; placement in PenTOME requires ChatGPT review, release gates and the Originator's authorization"
+    },
+    {
+      "id": "CB-802",
+      "by": "Claude",
+      "kind": "mathematics",
+      "status": "PROPOSED",
+      "claim": "PenTOME 0.4 development edition (0.3 operations unchanged + investigate): typed S6 verification (DEDUCTIVE/EXHAUSTIVE/PROBABILISTIC/EXPLORATORY) with P(detect)=1-C(N-b,s)/C(N,s) checked by enumeration and Monte Carlo and reconciled with CB-245/645/699 and the ΩPROPAGATE observation theorem; EXPLOIT gate needs a registered result and assumption evidence for the observable; access model GRID/TRAJECTORY (CORRECTION to CB-801: Kempner grid 81 observations under full access, SPECTRUM 24 per primitive trajectory). Qualification plan on the ΩCOGNITION six-arm architecture; Phase A pilot: structured arm 7 false releases, gated arms 0 (DEDUCTIVE binding miss ~0.99 over seeds, disclosed). L-570 allocated to Observational Responsibility.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb802_pentome_development_edition.md; records/instrument_library/pentome_candidate_v04.py (selftest 10/10; qualify); records/instrument_library/PENTOME_DEVELOPMENT_EDITION_CB802.md; records/cobuilder/proposals/identity-constitutional-alignment-2026-12-23.md §6",
+      "note": "PROPOSED; Phase A qualification by ChatGPT requested; release requires gates and the Originator's authorization"
     }
   ],
   "research_coverage_register": {

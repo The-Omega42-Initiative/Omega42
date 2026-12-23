@@ -86,8 +86,11 @@ Proposed by the Originator (ESC) on 23 December 2026 and recorded here for ratif
 **Placement (proposed).**
 - **Core L-570, Observational Responsibility.** The text above, as the law. The ΩANCHOR regimes go in the Companion, not in the law.
 - **Constitution, Article I §5.** One sentence: "Observation and extrapolation are kept distinct; fresh evidence is sought where uncertainty exceeds the investigation's requirement, and redundant observation is avoided where the law reconstructs (Core L-570)."
-- **The Originator decides the following:**
-  - the L-number, which is subject to allocation at release;
-  - its ratification;
-  - whether it joins this release or a later one.
+- **Approval and allocation (CB-802).** The Originator (ESC) approved the principle for this package on 23 December 2026. **L-570 is allocated.** This was checked on 23 December 2026 against the Core on every remote branch:
+  - main ends at L-566;
+  - L-567 is on PR #84 and L-568 on PR #85;
+  - L-569 is drafted above (Foundational Fidelity);
+  - L-570 is used on no branch.
+
+  The allocation holds only if L-567 to L-569 are released in that order. If they are not, the number moves to the next free law at release, and this note is updated. Publication remains subject to release authorization.
 - **Relation to existing principles.** It complements the Principle of Task-Relative Intelligence (requirements are task-relative) and L-568 (a finite test is not an unrestricted theorem).

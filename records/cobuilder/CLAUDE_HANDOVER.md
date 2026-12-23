@@ -1,3 +1,7 @@
+# Claude (live session) — CB-802: PenTOME 0.4 development edition (23 December 2026)
+
+CB-802 (pentome_candidate_v04.py selftest 10/10, qualify): 0.3 ops unchanged + investigate (imports the CB-801 engine, which stays as filed). S6 typed: DEDUCTIVE/EXHAUSTIVE/PROBABILISTIC/EXPLORATORY; hypergeometric P(detect) verified and reconciled (CB-245/645/699 budgets; ΩPROPAGATE theorem). EXPLOIT gate: ledger row + assumption evidence on the declared expression; census check. CORRECTION to CB-801: GRID -> Kempner 81, TRAJECTORY -> SPECTRUM 24. Qualification plan (Phases A/B/C on COMPARATIVE_TRIAL/omega_trial on main + ΩCOGNITION six arms); Phase A pilot: structured arm 7 false releases, gated arms 0, DEDUCTIVE binding miss ~0.99 disclosed. L-570 allocated (identity package §6). Next: ChatGPT Phase A qualification; PR #84/#85 frozen.
+
 # Claude (live session) — CB-801: PenTOME integration (23 December 2026)
 
 CB-801 (pentome_integration_cb801.py demo 23/23): integration layer over PenTOME 0.3, stages S0-S8 (ΩWEB consult, ΩNATIVE, ΩBASIS DISCOVER/EXPLOIT with provenance, observe, PROPAGATE/Sym^d/SPECTRUM/raw, held-out verify, ΩANCHOR on certified uncertainty, DERIVED record). Negative controls NC1-NC7. Qualifications preserved (projection compatibility; residues kept, trits gained; four cost axes; certified vs actual; worst-case phi^t). CB-800 corrected: non-integral matrices need not expand every vector. Spec: proposals/pentome-integration-2026-12-23.md. Next: ChatGPT review; held-out sampling policy; PR #84/#85 frozen.
