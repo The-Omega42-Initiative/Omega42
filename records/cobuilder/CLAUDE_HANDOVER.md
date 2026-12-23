@@ -1,3 +1,8 @@
+# Claude (live session) — CB-804, CB-805: corrected PRs submitted; ΩCOGNITION harness (23 December 2026)
+
+CB-804: Originator authorized the CB-803 corrections. Frozen heads preserved as branches archive/pr84-frozen-68176096 and archive/pr85-frozen-db480df2 (tag push refused, 403). PR #84 -> d048845c (main 0e52f9e5 merged; R19-R21), PR #85 -> b82f06a9 (corrected #84 merged; R14-R16). Local CI 76/76 each; site gates all pass; corpus comparisons clean. Re-review requested on both PRs (comments 8008608661, 8008609072). NO MERGE until ChatGPT's satisfactory re-review and the Originator's separate approval; #84 first.
+CB-805 (omega_cognition_trial_cb805.py 7/7): schema omega42-trial-3, six arms, blind machine keys, three critical flags, resource ledger, commitment binds keys; dry run on PenTOME 0.4 procedures; keyed-state limitation disclosed. Next: Phase B question bank and arm instructions after ChatGPT's harness review.
+
 # Claude (live session) — CB-803: PR #84/#85 blocking findings reproduced (23 December 2026)
 
 CB-803: ChatGPT's re-review (e7d33292) reproduced by execution: #84 body DATE 1 January 2026 + 23 December signature passes with 1 check; #85 FIDELITY_1 and orphan AUTH-SEMANTIC give 0 problems. Corrections as patches in records/cobuilder/patches/ (#84 R19-R21; #85 R14-R16, 47/47); CI 75/76 each (self-containment needs rebuild). Frozen heads untouched. Next on authorization: apply, rebuild, merge main, full CI and gates, ChatGPT re-review.

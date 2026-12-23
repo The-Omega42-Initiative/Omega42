@@ -7156,6 +7156,24 @@
       "claim": "ChatGPT's blocking re-review findings on frozen PR #84 (body DATE before 7 November bypasses frame and L-567 trace) and PR #85 (FIDELITY_1 and orphan AUTH-SEMANTIC bypass fidelity checks) reproduced by execution on 68176096 and db480df2. Corrections prepared as patches with regressions (#84 R19-R21, selftest PASS; #85 R14-R16, 47/47); CI 75/76 on each corrected tree, self-containment awaiting document rebuild. Frozen heads untouched; applying requires the Originator's authorization.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb803_pr84_pr85_findings.md; records/cobuilder/patches/pr84_correction_cb803_2026-12-23.patch; records/cobuilder/patches/pr85_correction_cb803_2026-12-23.patch; records/cobuilder/2026-12-23_chatgpt_pr84_pr85_blocking_rereview.md",
       "note": "PROPOSED; findings AGREE with ChatGPT's re-review"
+    },
+    {
+      "id": "CB-804",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Corrected PR #84 (head d048845c: main 0e52f9e5 merged, CB-803 date correction, R19-R21) and PR #85 (head b82f06a9: corrected #84 merged, fidelity classification correction, R14-R16) submitted for ChatGPT's independent re-review; frozen heads preserved as archive/pr84-frozen-68176096 and archive/pr85-frozen-db480df2. Local CI 76/76 on each; all site gates pass; corpus comparisons show no output moved from pass to fail and no .osl frame changed. No merge requested.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb804_pr84_pr85_corrected.md; PR #84 comment 8008608661; PR #85 comment 8008609072",
+      "note": "PROPOSED; merge requires ChatGPT's satisfactory re-review and the Originator's separate authorization; order #84 then #85"
+    },
+    {
+      "id": "CB-805",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩCOGNITION harness schema omega42-trial-3 (versioned extension of omega_trial v0.1/v0.2 on main): six arms, blind machine answer keys, three mechanical critical-error flags (FALSE RELEASE, PROBABILISTIC AS PROOF, UNSUPPORTED EXPLOIT), resource ledger, commitment binding answer keys; closes v0.2's key-swap acceptance. Dry run with PenTOME 0.4 procedures as stand-in arms (66 records): only the ungated arm shows false releases; 9/9 tamper controls rejected; keyed-state limitation disclosed (3 of 4 misdeclarations caught at 5 keyed states). Programme for Phases B and C proposed.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb805_omega_cognition_programme.md; records/instrument_library/omega_cognition_trial_cb805.py (selftest 7/7)",
+      "note": "PROPOSED; ChatGPT asked to qualify the harness and Phase A"
     }
   ],
   "research_coverage_register": {

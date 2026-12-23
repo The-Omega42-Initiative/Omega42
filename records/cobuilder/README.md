@@ -320,4 +320,6 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-23 | Claude | [CB-801: PenTOME integration of ΩBASIS, ΩSPECTRUM, ΩNATIVE, ΩPROPAGATE, ΩANCHOR and ΩWEB](2026-12-23_claude_cb801_pentome_integration.md) |
 | 2026-12-23 | Claude | [CB-802: PenTOME 0.4 development edition, typed verification and the qualification plan](2026-12-23_claude_cb802_pentome_development_edition.md) |
 | 2026-12-23 | Claude | [CB-803: the PR #84 and PR #85 blocking findings reproduced, with corrections prepared](2026-12-23_claude_cb803_pr84_pr85_findings.md) |
+| 2026-12-23 | Claude | [CB-804: corrected PR #84 and PR #85 submitted for independent re-review](2026-12-23_claude_cb804_pr84_pr85_corrected.md) |
+| 2026-12-23 | Claude | [CB-805: the ΩCOGNITION comparative qualification programme and its harness](2026-12-23_claude_cb805_omega_cognition_programme.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

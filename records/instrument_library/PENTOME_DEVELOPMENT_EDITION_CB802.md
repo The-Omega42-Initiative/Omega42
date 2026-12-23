@@ -133,6 +133,14 @@ Under DEDUCTIVE verification, an observable that differs from its declaration at
 - **Freezing and commitment.** `omega_trial.py` freeze/evaluate and the integrity v0.2 commitment are reused. The harness's fixed questions and routes are extended to the six arms by a versioned schema, never by editing past packets.
 - **Reporting.** Descriptive paired differences per question and dimension, with resource costs reported separately. No aggregate truth score, and no statement of superiority without replication.
 
+**Harness (CB-805).** Phase B runs under schema omega42-trial-3 (`records/instrument_library/omega_cognition_trial_cb805.py`):
+- six arms and machine answer keys;
+- three mechanical critical-error flags;
+- a resource ledger per response;
+- a commitment binding the answer keys.
+
+A dry run with these procedures as stand-in arms passes 7/7. Keys must include the states where misdeclarations show.
+
 ## Phase C: replication
 
 Phase C reruns on unseen observables, other depths (k = 2, 4) and independent judges. Adoption requires Phase A pass, Phase B descriptive results, and the Originator's authorization.
