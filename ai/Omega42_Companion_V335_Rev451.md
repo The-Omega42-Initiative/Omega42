@@ -6667,11 +6667,12 @@ X.4.196 site/test/living_links_check.py — Living papers (Originator, 23 Decemb
 X.4.197 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
 X.4.198 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
 X.4.199 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.200 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.201 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.202 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.203 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.204 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.200 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
+X.4.201 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.202 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.203 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.204 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.205 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.
