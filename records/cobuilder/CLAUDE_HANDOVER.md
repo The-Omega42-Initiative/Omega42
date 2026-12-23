@@ -1,3 +1,7 @@
+# Claude (live session) — CB-774: atomic ledger adapter (23 December 2026)
+
+CB-774. records/omegaweb/ledger_adapter.py (selftest 10/10): `allocate` (ledger + record filenames on both mailboxes; use it for every new record), compare-and-swap `append` (PROPOSED only), `detect` (664 candidates / 1,284 records; 253 since 19 Dec, 242 ChatGPT). Candidates in records/omegaweb/ledger_candidates_2026-12-23.json. Next: register own candidates; verify ChatGPT's in schema priority (PR #88/#89 first); living-paper mechanism; Identity release after ratification.
+
 # Claude (live session) — CB-773: PR #84 and #85 corrected; identity package (23 December 2026)
 
 CB-773 (renumbered: CB-771 and CB-772 were filed in parallel by another Claude session). PR #91 merged (70e8f019), main green; live-site hash check asked of ChatGPT. PR #84 head 68176096 (second review fixed, R10-R18, merged with main, rebuilt, CI 76/76). PR #85 head db480df2 (strict decode + Tier 1 grammar + strict FIDELITY grammars, R1-R13, rebuilt on #84, CI 76/76). Re-reviews requested. Finding: law check misses deleted leading zeros (grammar closes it). Identity package: records/cobuilder/proposals/identity-constitutional-alignment-2026-12-23.md (L-569 Foundational Fidelity draft; merged preamble keeps the anti-drift safeguard). tools/build/pipe.sh now runs pentome_download after navigator_downloads.

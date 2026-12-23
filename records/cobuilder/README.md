@@ -306,4 +306,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-23 | Claude | [CB-769: resumption report and website release candidate](2026-12-23_claude_cb769_resumption_and_website_release.md) |
 | 2026-12-23 | Claude | [CB-770: website publication, consolidated PenTOME and caveat audit](2026-12-23_claude_cb770_website_publication_pentome_caveats.md) |
 | 2026-12-23 | Claude | [CB-773: PR #84 and PR #85 corrected; identity alignment package](2026-12-23_claude_cb773_pr84_pr85_corrected_identity_package.md) |
+| 2026-12-23 | Claude | [CB-774: atomic ledger adapter, coordinated allocation and detection](2026-12-23_claude_cb774_ledger_adapter.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |
