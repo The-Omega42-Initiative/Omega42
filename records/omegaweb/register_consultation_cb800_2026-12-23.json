@@ -1,0 +1,576 @@
+{
+ "schema": "omegaweb.register-consultation/0.1",
+ "record": "CB-800",
+ "date": "2026-12-23",
+ "tool": "records/omegaweb/register_consult.py (selftest 12/12)",
+ "input": "records/omegaweb/itemization_cb779_cb780_2026-12-23.json, the 38 results classified \"new result\"",
+ "rule": "A result is called unregistered only when the tool reports UNREGISTERED or ID-ONLY AND a reader found no register reference; a strong hit is confirmed or rejected by a reader, sense first. The itemization file is left as filed under CB-782; this file records the consultation.",
+ "recall": "on the 108 results the itemization had already matched to a ledger row, register entry, alias, paper or Companion section, the tool gave a strong register-text hit for 25 and some hit for 63: UNREGISTERED from the tool is necessary, not sufficient",
+ "items": [
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R01_kernel_v1.md",
+   "result": "Three planted faults in a copy of the kernel (reading mod 8, a wrong shear, a wrong order) each made the check fail, at 28, 28 and 23 of 30.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5410",
+    "strength": "ID-ONLY",
+    "ids": [
+     "R-01"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R02_O30_settled.md",
+   "result": "Search outcome: history-count hill-climbing and annealing stall at 59,041; the bitset criterion evaluates a set in 7.6 μs against 0.37 ms for a history count; annealing on the passing count reached a set with none after about 1,500 candidate sets.",
+   "tool_verdict": "ARCHIVED-ELSEWHERE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 7032 embeds site/assets/Omega42-Core-Navigator-Set.md",
+    "strength": "NUMERIC",
+    "ids": [],
+    "numbers": [
+     "1500",
+     "59041"
+    ]
+   },
+   "reader_decision": "ASSOCIATION",
+   "reader_note": "the Navigator Set embedded in the Companion repeats the 59,041 stall from the same research line; no register entry"
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R03_reach_across_depths.md",
+   "result": "The slack 7ʳ/9ᵏ falls from 4.23 to 1.21 between depths 2 and 7, then jumps to 6.56 at depth 8 because the bound rises by two readings there.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-786",
+   "record": "records/cobuilder/2026-11-27_claude_R03_reach_across_depths.md",
+   "result": "Without C, {A, S}, {A, V} and {A, V, S} reach exactly the 8·9ᵏ⁻¹ primitive states, and {A, S} has the same diameter as {A, C, S} for k ≥ 2.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R03_reach_across_depths.md",
+   "result": "CCX-03 is the standard monotonicity of partition refinement (a lemma rather than a new theorem), and B is the collision count tied to the collision entropy H₂ = −log((2B + 9ᵏ)/9²ᵏ).",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R04_EIP_and_archive_mining.md",
+   "result": "M-03: 324 = 18² is the half-turn phase at depth 5 (A³²⁴ = −I mod 243), recorded as a match with no conclusion drawn.",
+   "tool_verdict": "REGISTERED-CANDIDATE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 2857",
+    "strength": "NUMERIC",
+    "ids": [],
+    "numbers": [
+     "243",
+     "324"
+    ]
+   },
+   "reader_decision": "REJECTED",
+   "reader_note": "Companion 227.1 uses 324 as an orbit count of the trace-map census mod 243, a different sense; the half-turn reading A^324 = -I mod 243 is not registered"
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R04_EIP_and_archive_mining.md",
+   "result": "Archive assertions (uniqueness of 702 = 27 × 26 nodes and the 27 domains, DR₉ as unique closure, φ as unique continuous extension, the E₆ embedding, the 91% convergence figure) are asserted without checkable proofs and are not imported.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 2938",
+    "strength": "WEAK",
+    "ids": [],
+    "numbers": [
+     "702"
+    ]
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-787",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "SME-01: the world modulo 144 has 870 orbits, of lengths 1, 3, 6 (two), 8, 12 (four) and 24 (861), from 16 orbits mod 16 and 5 orbits mod 9, agreeing with a direct count.",
+   "tool_verdict": "ARCHIVED-ELSEWHERE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5891 embeds records/cobuilder/RESEARCH_LOG.md",
+    "strength": "ID+NUM",
+    "ids": [
+     "SME-01"
+    ],
+    "numbers": [
+     "144",
+     "870"
+    ]
+   },
+   "reader_decision": "ASSOCIATION",
+   "reader_note": "RESEARCH_LOG.md (embedded in the Companion) carries the R-06 log line; no register entry"
+  },
+  {
+   "registered_as": "CB-787",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "Modulo 144 the spectral multiplicities are 870, 868, 868, 866, 867, 862, 865 and 861 for d = 1, 2, 3, 4, 6, 8, 12, 24; commutant dimensions are 281 (mod 9), 2,926 (mod 16) and 17,916,106 (mod 144); the seed (2, 5) has period 24 mod 144.",
+   "tool_verdict": "REGISTERED-CANDIDATE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 3096",
+    "strength": "NUMERIC",
+    "ids": [],
+    "numbers": [
+     "144",
+     "281"
+    ]
+   },
+   "reader_decision": "CONFIRMED IN PART",
+   "reader_note": "the commutant dimension 281 mod 9 is MF-195; the multiplicities mod 144, the commutants 2,926 (mod 16) and 17,916,106 (mod 144) and the period of (2, 5) stay new under CB-787"
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "SME-01 does not support the archive's statement that 144 is forced: 861 of 870 orbits have length 24, so 144 adds no new period.",
+   "tool_verdict": "ARCHIVED-ELSEWHERE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5891 embeds records/cobuilder/RESEARCH_LOG.md",
+    "strength": "ID+NUM",
+    "ids": [
+     "SME-01"
+    ],
+    "numbers": [
+     "144",
+     "870"
+    ]
+   },
+   "reader_decision": "ASSOCIATION",
+   "reader_note": "as above, RESEARCH_LOG.md log line of R-06"
+  },
+  {
+   "registered_as": "CB-788",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "UH-01: reduction mod m is unchanged by appending a zero digit and by digit sums exactly when m divides 9 (in base b, m divides b − 1), so the base-ten statement is proved and 'base-independent' is refuted.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5891 embeds records/cobuilder/RESEARCH_LOG.md",
+    "strength": "ID-ONLY",
+    "ids": [
+     "UH-01"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-789",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "UH-02: φ is the smallest real quadratic unit above 1 (trace 1, norm −1) and the dominant root of x² − x − 1; 'continuous extension' has no exact meaning yet.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-790",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "UH-03: 702 = |AGL(1, 27)| = 27 · 26 is no order and no orbit count of the tower.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 2938",
+    "strength": "WEAK",
+    "ids": [],
+    "numbers": [
+     "702"
+    ]
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "UH-05: the '91% convergence across six AIs' figure has no exact native reading (empirical, no recorded method).",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5891 embeds records/cobuilder/RESEARCH_LOG.md",
+    "strength": "ID-ONLY",
+    "ids": [
+     "UH-05"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md",
+   "result": "Depth-convention reconciliation: Core depth k (modulus 9ᵏ) is paper depth 2k, e.g. the Core's 5, 41 and 365 orbits at depths 1, 2, 3 are the paper's k = 2, 4, 6.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 1356",
+    "strength": "WEAK",
+    "ids": [],
+    "numbers": [
+     "365"
+    ]
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R07_propagation_review.md",
+   "result": "CPC mathematics: the closure sequence D₀ ⊆ D₁ ⊆ … is stationary after at most |V| − |D₀| steps, D* is the reachable set computable by BFS in O(|V| + |E|), cycles do not affect termination, strongly connected components are the mutually dependent sets, and the invalidation closure is contained in the reach closure.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R11_audit_accepted.md",
+   "result": "ChatGPT's tower-frontier.html computes the largest period 8·(3ᵏ/3) correctly at every depth including 8 at k = 1, and sentinel.js validates inputs and calls the kernel's power correctly.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-791",
+   "record": "records/cobuilder/2026-11-27_claude_R14_interface_programme.md",
+   "result": "At depth 2 the best native observation teams have minimum Hamming distance 1, 1, 2, 2 for n = 3, 4, 5, 6 readings (best n = 5 team (0, 1, 3, 5, 6)), against 1, 2, 3, 4 for Reed–Solomon over 𝔽₇, so native codes fall short by up to 2.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-792",
+   "record": "records/cobuilder/2026-11-27_claude_R14_interface_programme.md",
+   "result": "The 9 depth-1 states form AG(2,3) (12 lines in 4 parallel classes), and the law permutes the 4 parallel classes in a single 4-cycle [1:0] → [0:1] → [1:1] → [1:2] → [1:0].",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R14_interface_programme.md",
+   "result": "Phase mod 12 is a homomorphism ℤ/24 → ℤ/12 with kernel {0, 12}, exactly the half turn A¹² = −I, so the music adaptor forgets only the sign (a class A3 factor map).",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-793",
+   "record": "records/cobuilder/2026-11-27_claude_R14_interface_programme.md",
+   "result": "g³ − g + 1 has no root mod 3, so 𝔽₂₇ = 𝔽₃[g]/(g³ − g + 1) and multiplication by g cycles the 13 directions of AG(3,3), while at depth 1 the law (multiplication by φ, primitive in 𝔽₉) cycles the 4 directions of AG(2,3), making both one construction.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-798",
+   "record": "records/cobuilder/2026-11-27_claude_R17_lexicon_and_correspondences.md",
+   "result": "Units dictionary (correspondence_check.py, 13 checks): a depth-k state is 2k trits = 3.170k bits, a native reading is log₂ 7 = 2.807 bits, m_k = 3, 4, 5, 6, 7, 8, 10 for k = 2 to 8 with efficiency 0.988 at k = 7, and uniform W_k entropy is 2k ln 3 nats with ln 9 = 2.197 per depth.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-798",
+   "record": "records/cobuilder/2026-11-27_claude_R17_lexicon_and_correspondences.md",
+   "result": "Units built on 2 and 3 map exactly onto the native cycle, while the 7-day week and 60-minute hour have no native cyclic factor because 5 and 7 divide no 8·3^(k−1).",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R17_lexicon_and_correspondences.md",
+   "result": "Ten of the sixteen proposed Lexicon terms (107 to 122) fall at P1 Fixpoint under the reference navigator; no conclusion drawn.",
+   "tool_verdict": "REGISTERED-CANDIDATE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 1554",
+    "strength": "NUMERIC",
+    "ids": [],
+    "numbers": [
+     "107",
+     "122"
+    ]
+   },
+   "reader_decision": "REJECTED",
+   "reader_note": "Companion 123.7 lists Companion Part numbers 107 and 122, a different sense; the Lexicon holds the terms 107 to 122 but not their navigator placement"
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R18_lexicon_merge.md",
+   "result": "Of ChatGPT's 23 proposed terms, fifteen are already covered by ratified Lexicon entries (proposed as aliases) and six are new, proposed as entries 123 to 128.",
+   "tool_verdict": "ARCHIVED-ELSEWHERE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "LEX",
+    "unit": "lexicon entry Primitive state",
+    "strength": "ID-ONLY",
+    "ids": [
+     "CA-49"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "ASSOCIATION",
+   "reader_note": "the ratified Lexicon entries the result counts are themselves the register; the count of 15 covered and 6 new is a review outcome, not an entry"
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-27_claude_R18_lexicon_merge.md",
+   "result": "ChatGPT's instrument arithmetic is right: 6 of 24 phases is 90°, a 24-step cycle at 1 s a step is 24 s, and the frequency is 1/24 Hz = 0.041667 Hz.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-26_claude_batch_verification.md",
+   "result": "Still open from ChatGPT's entries: the algebraic derivation of CIG-01's collision spectrum, CTA-01 beyond triples, CGM-01 all-depth {A, C, S}, and CTA-03/04 checked by Claude only at k = 1, 2.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 3617",
+    "strength": "ID-ONLY",
+    "ids": [
+     "CIG-01",
+     "CTA-01"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-26_claude_beta3_review.md",
+   "result": "At depth 1 the APERTURE rule is correctly flagged as a coboundary, since every a is below 7 so a mod 7 = a and the rule is FIRST.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-794",
+   "record": "records/cobuilder/2026-11-26_claude_beta4_review.md",
+   "result": "Choosing another orbit representative r′ = A^s r multiplies v̂_(O,j) by e^(2πijs/ℓ), leaving energies and the three overlaps unchanged but not stored coefficients.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-794",
+   "record": "records/cobuilder/2026-11-26_claude_beta4_review.md",
+   "result": "MIX blocks are one 5×5, seven 4×4 and sixteen 3×3 (25 + 112 + 144 = 281); a unitary block keeps R_H and F and can change R_O.",
+   "tool_verdict": "REGISTERED-CANDIDATE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 3096",
+    "strength": "NUMERIC",
+    "ids": [],
+    "numbers": [
+     "112",
+     "144",
+     "281"
+    ]
+   },
+   "reader_decision": "CONFIRMED IN PART",
+   "reader_note": "the block decomposition one 5x5, seven 4x4, sixteen 3x3 (281 = 25 + 112 + 144) is MF-195 (Companion 235.2); the clause \"a unitary block keeps R_H and F and can change R_O\" is not in MF-195 and stays new under CB-794"
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-11-26_claude_v336_requirements_audit.md",
+   "result": "Finding: V336 Layer 6 cited Part 8 and Step 14 by reference only, so none of the plain-language rules was written out (Layer 6 rewritten).",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-12-02_claude_MEX_tranche7.md",
+   "result": "Not verifiable as mathematics: TOME human control and v0.3, the Welcome Navigator and the F05 blinded comparison need a run harness; ΩPF-03/04 and the ΩPF-05 coverage counterexample depend on an unopened workbook; UP-82, UP-83 and UP-84 are on no branch.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5679 embeds records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+    "strength": "ID-ONLY",
+    "ids": [
+     "UP-82",
+     "UP-83",
+     "UP-84"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+   "result": "Three tests cannot fail (Genesis-02 recall, Genesis-03 'corruption', DZR correction formula): the statements are true by linearity, but the tests are not evidence.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5464",
+    "strength": "ID-ONLY",
+    "ids": [
+     "CA-52"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-795",
+   "record": "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+   "result": "MULTIVERSE-04 executed: the 729-dimensional orthogonal U has ranks 81, 161, …, 721, 729.",
+   "tool_verdict": "ARCHIVED-ELSEWHERE",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5493 embeds records/cobuilder/2026-11-30-CHATGPT-MEX-MASTER-VERIFICATION.md",
+    "strength": "ID+NUM",
+    "ids": [
+     "MULTIVERSE-04"
+    ],
+    "numbers": [
+     "729"
+    ]
+   },
+   "reader_decision": "ASSOCIATION",
+   "reader_note": "ChatGPT's MEX master verification (embedded) names MULTIVERSE-04 and the 729-dimensional space as a plan; the executed ranks are recorded only in the source record"
+  },
+  {
+   "registered_as": "CB-796",
+   "record": "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+   "result": "NGC-10: Q_k = |k|²(tr B² − tr(B)²) computed directly has signature (52, 26, 84), the same as L(h) in XLV–XLVII and K(h) = −ChCᵀ.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP-EMBED",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5705 embeds records/cobuilder/2026-12-02_claude_verification_receipt.md",
+    "strength": "ID-ONLY",
+    "ids": [
+     "NGC-10"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-797",
+   "record": "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+   "result": "UP-109: the eight quartic invariants on AG(3,3) are confirmed by orbit computation under AGL(3,3).",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5550",
+    "strength": "ID-ONLY",
+    "ids": [
+     "UP-109"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+   "result": "Not verifiable: the NGC-11/13 candidate-action Hessian (52, 38, 72) and reflection average (72, 42, 48) (scripts never committed), and the numerical tables UP-75 to UP-79, UP-122 to UP-140, UP-57 to UP-60, UP-55 and UP-56 stay source-reported.",
+   "tool_verdict": "ID-ONLY",
+   "self_copies": 1,
+   "top_hit": {
+    "source": "COMP",
+    "unit": "Omega42_Companion_Document_V335_Rev451_STABLE.docx para 5614",
+    "strength": "ID-ONLY",
+    "ids": [
+     "UP-122"
+    ],
+    "numbers": []
+   },
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  },
+  {
+   "registered_as": "CB-799",
+   "record": "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md",
+   "result": "No physical prediction follows; physical unification, the Standard Model, cosmology and chemistry stay unresolved.",
+   "tool_verdict": "UNREGISTERED",
+   "self_copies": 1,
+   "top_hit": null,
+   "reader_decision": "NO STRONG HIT",
+   "reader_note": ""
+  }
+ ]
+}

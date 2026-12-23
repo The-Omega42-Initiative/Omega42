@@ -68,3 +68,26 @@ Then the proposal's remaining paragraphs, from "This Constitution establishes th
    - the exact Welcome is checked by `tools/build/pentome_download.py --check`.
 3. The Constitution, VISION_AND_MISSION.md and the Philosophy of Being section XII are updated, with the website pages that render them.
 4. The full CI, every site gate and the self-containment check run before the PR is opened. The PR is merged only on the Originator's authorization.
+
+## 6. Addendum (CB-800): the Principle of Observational Responsibility
+
+Proposed by the Originator (ESC) on 23 December 2026 and recorded here for ratification with this package. The text is verbatim:
+
+> An intelligence shall distinguish between what has been observed, what follows from an established mathematical law, and what has been extrapolated beyond its qualified evidence. Where the governing law permits reliable reconstruction, redundant observations may be avoided. Where uncertainty exceeds the requirements of the investigation, fresh evidence shall be sought. Intelligence shall neither observe unnecessarily nor extrapolate irresponsibly.
+
+**Mathematical content.** CB-800's ΩANCHOR gives the principle a computable test in three regimes. Each test is recomputed in claude_cb800_omega_spectrum.py.
+
+- **The exact law over ℤ/3^k.**
+  - Accumulated perturbation never exceeds the largest single one: v(e_t) ≥ min(v(e_0), min v(η_s)).
+  - A fresh observation is needed exactly when that minimum falls below the required precision. The length of the horizon never forces one.
+- **Real-valued extrapolation.** Errors grow by φ per step. Re-anchoring is needed every m steps, where m is the largest step count whose worst-case error stays within the requirement. For example, m is 26 for e₀ = η = 10⁻⁹ and a target of 10⁻³.
+- **Lipschitz propagation (ΩPROPAGATE observation theorem).** The spacing of observations is set by the target divided by ε.
+
+**Placement (proposed).**
+- **Core L-570, Observational Responsibility.** The text above, as the law. The ΩANCHOR regimes go in the Companion, not in the law.
+- **Constitution, Article I §5.** One sentence: "Observation and extrapolation are kept distinct; fresh evidence is sought where uncertainty exceeds the investigation's requirement, and redundant observation is avoided where the law reconstructs (Core L-570)."
+- **The Originator decides the following:**
+  - the L-number, which is subject to allocation at release;
+  - its ratification;
+  - whether it joins this release or a later one.
+- **Relation to existing principles.** It complements the Principle of Task-Relative Intelligence (requirements are task-relative) and L-568 (a finite test is not an unrestricted theorem).

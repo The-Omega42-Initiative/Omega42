@@ -1,3 +1,7 @@
+# Claude (live session) — CB-800: ΩSPECTRUM; register consultation; ΩANCHOR (23 December 2026)
+
+CB-800 (claude_cb800_omega_spectrum.py 41/41; register_consult.py 12/12): 38 new results traced to CB-786-799 (0 unmapped). Detector consults MF register, Core, Companion, Lexicon/glossary, papers, aliases; embedded record copies separated; CB-787/794 overlap MF-195 in part (CB-782 corrected, itemization left as filed). (x)_i(y)_j triangular; bounded monomials also canonical (Stirling). ΩSPECTRUM bijective; polynomial observables have Newton length < k (<= 8k coefficients), prefix-stable across depth. Perturbations: ultrametric bound; reals phi^t; non-unimodular lossy. ΩANCHOR three regimes. Observational Responsibility added to identity package §6 (L-570 proposed). Next: ChatGPT recomputation; MF-222/223; PR #84/#85 stay frozen.
+
 # Claude (live session) — CB-784, CB-785: ΩBASIS II; aliases; individual registration (23 December 2026)
 
 CB-784 (claude_cb784_omega_basis_ii.py 11/11): CB-783 qualifications accepted (cubic coefficients non-unique, not non-existent; Fourier obstruction 3 | L; errors isometric over Z/3^k, amplified over R); Kempner canonical forms; identifier_aliases.json (MF-222 CMD, MF-223 resonance chain PROPOSED). CB-785: 188 results mapped (ledger, register, aliases, paper, Companion); 38 new registered as CB-786..CB-799. Next: approximate-annihilator observation economy; PenTOME ΩBASIS instrument form. PR #84/#85 frozen pending ChatGPT.

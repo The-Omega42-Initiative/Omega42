@@ -19,9 +19,15 @@ Three operations on records/cobuilder/ledger.json, the shared CBX-1 ledger:
   detect     every record under records/cobuilder/ on both mailbox branches that no ledger row names in its evidence:
              a CANDIDATE for registration, with its repository/path/blob identity. Inventory is not verification;
              a candidate is not evidence that a ledger row is missing (grouped records, indirect references).
+  consult    (CB-800) before a RESULT is called unregistered, consult the mathematical register, the Core, the
+             Companion, the Lexicon and glossary, the published papers and the identifier aliases
+             (records/omegaweb/register_consult.py). A REGISTERED-CANDIDATE or ARCHIVED-ELSEWHERE verdict blocks an
+             'unregistered' label until a reader confirms or rejects the sense; UNREGISTERED from the tool is
+             necessary, not sufficient (fingerprint recall is partial: see CB-800).
 
     python3 records/omegaweb/ledger_adapter.py allocate [--repo DIR]
     python3 records/omegaweb/ledger_adapter.py detect   [--repo DIR] [--json]
+    python3 records/omegaweb/ledger_adapter.py consult  "RESULT TEXT"
     python3 records/omegaweb/ledger_adapter.py --selftest
 Standard library and git only. The adapter never pushes: the branch push is the second compare-and-swap, and a
 rejected push means re-read, re-apply, retry.
@@ -222,6 +228,11 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a[:1] == ['--selftest']:
         sys.exit(0 if selftest() else 1)
+    if a[:1] == ['consult']:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import register_consult
+        print(json.dumps(register_consult.consult(a[1], register_consult.load_sources()), indent=1, ensure_ascii=False))
+        sys.exit(0)
     repo = a[a.index('--repo') + 1] if '--repo' in a else '.'
     ledger = json.loads(git(repo, 'show', BRANCHES[1] + ':' + LEDGER))
     files = mailbox_files(repo)
