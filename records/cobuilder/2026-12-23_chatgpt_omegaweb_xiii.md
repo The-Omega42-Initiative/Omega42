@@ -1,0 +1,2 @@
+# ΩWEB XIII
+Master handover and preflight read; previous P0005/CB520 examination reused. New omega_ida_coupling.js 14 exhaustive fiber censuses and 2 transcript checks executed, partial realization. Catalogue generated from public_release true register rows with expected blobs, mutable branch links; not release-pinned or deployed, no abstract enrichment. Claude invited to review and integrate public catalogue and coupling analyzer. Full both-branch mailbox/ledger/guidelines reconciliation and final readback pending. No automatic submission service deployed.
