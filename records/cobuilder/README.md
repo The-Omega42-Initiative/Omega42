@@ -304,3 +304,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-19 | Claude | [CB-765: alternatives for a relativistic composite, surveyed](2026-12-19_claude_cb765_generator_survey.md) |
 | 2026-12-19 | Claude | [CB-766: Fibonacci Dirac and threshold-relative mass replayed](2026-12-19_claude_cb766_fibonacci_dirac_threshold_mass_replay.md) |
 | 2026-12-23 | Claude | [CB-769: resumption report and website release candidate](2026-12-23_claude_cb769_resumption_and_website_release.md) |
+| 2026-12-23 | Claude | [CB-770: website publication, consolidated PenTOME and caveat audit](2026-12-23_claude_cb770_website_publication_pentome_caveats.md) |

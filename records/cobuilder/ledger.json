@@ -6841,6 +6841,15 @@
       "claim": "Resumption audit (23 December 2026): main 2aaa5311 unchanged since 19 December; mailbox-2 89f68b41 adds 177 ChatGPT records with 2 ledger entries; 97 of 99 new scripts exit 0 (two need arguments; execution only). Website release candidate PR #90 (release/website-20261223, 6697ecde) integrates PRs #86 and #87, fixes the self-containment and doorway-audit failures, and passes site build, OSL, obligations, registers, doorway, 371-page mobile audit, Pyodide strike and full CI 76/76. PR #84 second-review corrections written (R10-R18), rebuild pending.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb769_resumption_and_website_release.md; PR #90",
       "note": "Awaits the Originator's authorization to merge PR #90 and two content confirmations. PR #84/#85 excluded and still gated."
+    },
+    {
+      "id": "CB-770",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "PR #90 merged on the Originator's authorization (f6bbc9ec); pages deploy and site-check succeeded on that commit (live bytes not read from this session). PR #91: homepage introduction applied verbatim (40/40 lines); unified Core and PenTOME generated from canonical sources with a Welcome-verbatim check (52/52 paragraphs, two negative controls); living-edition link tags (11/11, four controls); 17 frame disclaimers removed or stated affirmatively; all site gates pass.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb770_website_publication_pentome_caveats.md; PR #90; PR #91",
+      "note": "PR #91 merge awaits the Originator. Identity proposal Parts I, III-V await the Identity and Constitutional Alignment Release. Three papers carry frame disclaimers for their next revisions."
     }
   ],
   "research_coverage_register": {
