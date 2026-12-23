@@ -1,6 +1,37 @@
 """CB540: build public paper catalogue from the authoritative register.
-CB-634: richer cards (subject, subtitle, revision note, Co-Builder verification, peer review, release) and subject filters."""
+CB-634: richer cards (subject, subtitle, revision note, Co-Builder verification, peer review, release) and subject filters.
+Living papers (Originator, 23 December 2026): every card names its editions --
+  published edition   this site's copy, with its SHA-256;
+  reviewed edition    the exact revision a Co-Builder reviewed, pinned by commit and git blob, with the review's receipt;
+                      the build compares the pinned blob with the published bytes and says whether they are the same;
+  latest living edition  the paper on the working branch, which changes as research continues;
+  development history the commits of the paper and the ledger records it rests on.
+A reviewed edition is never edited in place: improvements arrive as new revisions with their own status."""
 import json, html, re, hashlib
+
+REPO_URL = "https://github.com/The-Omega42-Initiative/Omega42"
+LIVING_BRANCH = "cobuilder/mailbox-2"
+HEX40 = re.compile(r"[0-9a-f]{40}")
+
+
+def git_blob(data):
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def editions(p, data):
+    """the editions of one paper: validated, with the published-versus-reviewed comparison computed from the bytes"""
+    out = {"published": {"sha256": hashlib.sha256(data).hexdigest(), "blob": git_blob(data)}}
+    r = p.get("reviewed_edition")
+    if r is not None:
+        if not (HEX40.fullmatch(r.get("commit", "")) and HEX40.fullmatch(r.get("blob", "")) and r.get("path", "").startswith("records/papers/")
+                and re.fullmatch(r"CB-\d+", r.get("review", "")) and r.get("receipt", "").startswith("records/cobuilder/")
+                and HEX40.fullmatch(r.get("receipt_commit", ""))):
+            raise ValueError("malformed reviewed_edition: " + p["id"])
+        out["reviewed"] = dict(r, same_as_published=(r["blob"] == out["published"]["blob"]))
+    lv = p.get("living_edition") or {"branch": LIVING_BRANCH, "path": "records/papers/" + p["path"]}
+    out["living"] = {"branch": lv["branch"], "path": lv["path"], "url": "%s/blob/%s/%s" % (REPO_URL, lv["branch"], lv["path"])}
+    out["history"] = {"url": "%s/commits/%s/%s" % (REPO_URL, lv["branch"], lv["path"]), "sources": list(p.get("sources", []))}
+    return out
 from pathlib import Path
 
 LABELS = {
@@ -12,6 +43,22 @@ LABELS = {
     "comparative-mathematical-metaphysics": "Comparative research",
     "historical-architecture": "History and architecture",
 }
+
+
+def edition_rows(ed, e):
+    r = ed.get("reviewed")
+    if r:
+        rev = ('<a href="%s/blob/%s/%s">%s at %s</a> (%s; <a href="%s/blob/%s/%s">receipt</a>). %s' % (
+            REPO_URL, r["commit"], e(r["path"]), e(r["path"].split("/")[-1]), r["commit"][:8], e(r["review"]), REPO_URL, r["receipt_commit"], e(r["receipt"]),
+            "The published edition is the reviewed edition." if r["same_as_published"] else "The published edition has changed since that review."))
+    else:
+        rev = "No reviewed edition is pinned yet."
+    return ('<dt>Reviewed edition</dt><dd>%s</dd>'
+            '<dt>Published edition</dt><dd>this site, SHA-256 <code>%s</code></dd>'
+            '<dt>Latest living edition</dt><dd><a href="%s">%s on %s</a></dd>'
+            '<dt>Development history</dt><dd><a href="%s">commits</a>%s</dd>' % (
+                rev, ed["published"]["sha256"][:16] + "…", e(ed["living"]["url"]), e(ed["living"]["path"].split("/")[-1]), e(ed["living"]["branch"]),
+                e(ed["history"]["url"]), (" · ledger " + ", ".join(e(x) for x in ed["history"]["sources"])) if ed["history"]["sources"] else ""))
 
 
 def label(c):
@@ -41,6 +88,7 @@ def build(root, out):
         row.update(path="papers/"+name,sha256=hashlib.sha256(data).hexdigest())
         for k in ("subtitle","category","cross_categories","cobuilder_verification","peer_review","revision_note"):
             if k in p: row[k]=p[k]
+        ed=editions(p,data); row["editions"]=ed
         rows.append(row)
         cat=p.get("category","other"); allc=[cat]+list(p.get("cross_categories",[]))
         for c in allc:
@@ -55,7 +103,8 @@ def build(root, out):
             f'<dl class="paper-status"><dt>Co-Builder mathematical verification</dt><dd>{e(ver["status"])}'
             + (f' <span class="note">({e(ver["note"])})</span>' if ver.get("note") and ver["status"]!="Not yet" else "") +
             f'</dd><dt>Independent human peer review</dt><dd>{e(p.get("peer_review","Not yet"))}</dd>'
-            f'<dt>Public release</dt><dd>Authorized</dd></dl>'
+            f'<dt>Public release</dt><dd>Authorized</dd>'
+            + edition_rows(ed, e) + '</dl>'
             f'<a href="papers/{name}">Read the paper (Markdown)</a> · <a href="submit.html">Question, test or improve this paper</a></article>')
     (Path(out)/"api/papers.json").write_text(json.dumps({"papers":rows},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     if not cards:
