@@ -1,0 +1,1476 @@
+{
+  "schema_version": 1,
+  "scope": "mailbox-2 dated ChatGPT markdown 19–23 Dec inclusive; exact evidence path extraction only; not full backlog",
+  "source_tree": "396d0bd63d6bace26fb5d8f0fb6748c0f673d389",
+  "ledger_items": 772,
+  "priority_external_prs": [
+    88,
+    89
+  ],
+  "records": [
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_binding.md",
+      "blob": "2e7be8b2dfdb55e8827ffe661fb40a36b7d35764",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_collective.md",
+      "blob": "dedac8a91bda986f8e96493866c10769075ceb48",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_dispersion.md",
+      "blob": "ba14dc229d317e2e66a2f5cc69a62907004cd2c5",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_dynamics.md",
+      "blob": "d79ad4b4448a6b272b4fd03c80bf7562630fca6b",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_interaction.md",
+      "blob": "d958e51c667f0c4be1e6fc002ddcd8e11121f333",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_localisation.md",
+      "blob": "37d5282010b3a659ec80bac9ef625039b4af55ba",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_tetramer.md",
+      "blob": "46033d7acea878fd93b51e835cc226b4ede90e74",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_antipodal_trimer_spectrum.md",
+      "blob": "8a0a83c8466c2d79245e44b103fa70b6dadcdcdb",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_arithmetic_paper_review.md",
+      "blob": "9cca42664e4246da97d2910b530cded0cba96e78",
+      "association": "PATH_MATCH_REVISION_UNCHECKED",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_binding_gap_mass.md",
+      "blob": "28f22a3a6c426d41f6dadbd4b967b0a904c16833",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_cb739_pr80_review.md",
+      "blob": "6cced1b23753e1634216b8828e6a02fd6c061ede",
+      "association": "PATH_MATCH_REVISION_UNCHECKED",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_cb742_resolution_contract.md",
+      "blob": "f70d7f3f050d124bee1a838c6039ac09e3d9bd54",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_common_energy_architecture.md",
+      "blob": "3826ac621eab37395ff8096db5eeda5c0ad1db70",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_compact_boost_obstruction.md",
+      "blob": "1ebf76ef16baf1d15e183dc63c37a507c77f5cc0",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_composite_green_response.md",
+      "blob": "436614d20511559c757b198fc06fea7945d144ed",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_composite_source_inertia.md",
+      "blob": "7738fb234849bc6cb2f331393c11249db3bf7848",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_energy_frequency_distinction.md",
+      "blob": "8fa8fb0462ee820ecfc91c45bbcb3f464446ed33",
+      "association": "PATH_MATCH_REVISION_UNCHECKED",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_fibonacci_arithmetic_bridge.md",
+      "blob": "5993b30f634303b0c2a7f5a8566bc95a852f7b2c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_fibonacci_dirac_limit.md",
+      "blob": "01f711bc6628519a875dcb0c375841200b27f629",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_fibonacci_lorentz_coordinate.md",
+      "blob": "261a36c4c3c128c4264bb2996ed419e80a1a63c3",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_fibonacci_multiprime_identity.md",
+      "blob": "c74c75adae911eec70f6781e5b96ca4cb925cd4e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_fibonacci_norm_identity.md",
+      "blob": "b4e52a6cc4e7724bdedcf00f787fd9a3caa85b09",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_fibonacci_norm_shells.md",
+      "blob": "986cade39bfb82bb632fc751009a5f16f75f7857",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_adaptive_network.md",
+      "blob": "c9a14bc09d0c7574329c22826ee1e179379949c9",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_adaptive_resolution.md",
+      "blob": "b5890b763e67e70e22aa40678dcf72edabb05647",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_coherence_contraction.md",
+      "blob": "a35212ff4e1dfa7ffe98df6f62197f184d8440dc",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_constructive_network.md",
+      "blob": "2a61a474edfce2766f26e35d103f71dabfa7b643",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_constructive_tomography.md",
+      "blob": "7afc1eb0c06b4081a3f74a140d8c47aacf178369",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_decoder_benchmark.md",
+      "blob": "67bc892837ab9d6c24d7f52af61ac5c96c3b93c6",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_diameter_optimum.md",
+      "blob": "195f255ee314ccd6d3ecfeebefeef9188c3f513e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_fault_diameter.md",
+      "blob": "99cb8dbecf5db11afea30e1153c449abd2ddd5c2",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_forgetting.md",
+      "blob": "824ba5c8edec8a1ccc05860dd8d1c85402a3e21e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_higher_order_resonance.md",
+      "blob": "08dcebd24d9d34fc09c17a2d89e96e3f96a2dfe0",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_honeycomb_network.md",
+      "blob": "27dec5c893fd8c5d936f964407b5a456f4dddfe3",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_imagination.md",
+      "blob": "28d1d37fef88ae646d129335c989565f5f19c78e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_interoperability.md",
+      "blob": "18dc403bc1394be677c42f7d3131a5894a010862",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_navigation.md",
+      "blob": "7f34f1e2da26af87020ab01662c909ce4205a67a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_optimization.md",
+      "blob": "c076571589c1804cdada1935d9739c1dc3b37ea1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_optimized_correction.md",
+      "blob": "bed14b22914fbcdae581c30a0a27d510d5fa0032",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_osl_universal_trace.md",
+      "blob": "e312226c4deaafd2be3d6e51fa667a367fb00702",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_predictive_resonance.md",
+      "blob": "5159516f8fb058190e409ea6f6c1300b1085d56c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_proof_geometry.md",
+      "blob": "3d0ab76d50907ff4d8aa289b9d99c92f86d68c8b",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_receipt_binding.md",
+      "blob": "f57a0fe36ec565c34bc86cc25dc8a50b5e6974a0",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_resilience.md",
+      "blob": "57001a95215e6e2a3128329c0ccfd5e71f22aef7",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_self_correction.md",
+      "blob": "447541c4129dd36a6fcad04fe6d340f33e58cd2a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_shared_faults.md",
+      "blob": "d189dd69398445e7069b03197d25a17a665f11bd",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_structural_expression_applications.md",
+      "blob": "1f5e683f715424ef28d336e0095de0d3108a8477",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_structural_identity.md",
+      "blob": "82da1e1c9e8ec3cf2fe2123392d80143107eb77f",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_structural_memory.md",
+      "blob": "19c5a5a06c0584168e608a44dc5b3a7b232b3e12",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_structural_resonance.md",
+      "blob": "bb2fb91dcb745aefd84f6ec70969c79b4fa25d5c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_substitution_hierarchy.md",
+      "blob": "481e415e6dbb514e5493f89d781532bea0283dc4",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_syndrome_decoder.md",
+      "blob": "ae653699e00739f0c088aed62367a780089cafb8",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_truth_trace.md",
+      "blob": "45d504b406dedaaeb576ee28d56fef84bd928202",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_geometry_first_universal_trace.md",
+      "blob": "d3dd02d7e91f0f152c47a384044cfa97bea83f3e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_historical_unification_recovery.md",
+      "blob": "31856ea6d382918af92789801d5d351cd5e192f3",
+      "association": "PATH_MATCH_REVISION_UNCHECKED",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_mobile_antipodal_spectrum.md",
+      "blob": "42040f845eb697cc056461bb4bfe2c63a8c7959a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_nonunit_norm_fibres.md",
+      "blob": "ff61a45d301b7a19131133224a1da0e70a534ef9",
+      "association": "PATH_MATCH_REVISION_UNCHECKED",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_omegamedia_charter_review_request.md",
+      "blob": "71359670f4807cdf68910cbc602b9f61d78761a9",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_compositional_translation.md",
+      "blob": "862e269236f19a51d0f2d2fbbb394e12cb14e324",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_conditional_execution.md",
+      "blob": "a652eed5923931761a9bcec36710ae9d24cc7e99",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_context_resolution.md",
+      "blob": "34208a8fd19a971833b98a3751b77a53ff8235fa",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_controlled_translation.md",
+      "blob": "2546353e39d050de1e84f52cc0d89f1f2b3af68f",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_grounded_dependencies.md",
+      "blob": "45e3d446a6dd0f756a52c3a099a1c4f4126f9a86",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_historical_recovery_expansion.md",
+      "blob": "23c4de941ad68ffb41d7896d0de9feba3da04956",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_knowledge_geometry.md",
+      "blob": "feb34643322ba623f1e397f7dd4ffbfc8dbe9427",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_osl_semantic_fidelity.md",
+      "blob": "8abfb45ee1a53e285ec46bba7b874931f49a00fe",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_pentome_reciprocal_architecture_audit.md",
+      "blob": "72e4cf13b01df460f75b0eca7a973cfa7e525639",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_pr84_l567_review.md",
+      "blob": "848ef4b7fb610205b87484509905b215ec1a4849",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_projected_dirac_pair.md",
+      "blob": "dfb45851c65ee56504b33096d005e9ce707c0489",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_projected_dirac_renormalisation.md",
+      "blob": "bdc856d43873e6e1010abf83e8fe3bb1c1787184",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_projected_dirac_scaling.md",
+      "blob": "3daa5be6dc7d04d8604455a7b039c9ee037d8f7c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_reciprocal_quantum_bridge.md",
+      "blob": "31d337fbe7fe4b3cfcb6b967fc8a776ff7ca2ea1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_reciprocal_ratification_and_d19.md",
+      "blob": "687a7ed93303734f9aa5cf3ea3e21f3c5f46bffe",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_relational_antipodal_anchor.md",
+      "blob": "9886131a13fb61aca46ca6e692c410e108040a8e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_release_reviews_cb760_cb761.md",
+      "blob": "6bfcbf8b9619870ff54e452d40ea24d454990e35",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_shared_quantum_mediator.md",
+      "blob": "e499b53a21b57986270e74f18b345a7c392013e1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_to_claude_geometry_xxii_xxv.md",
+      "blob": "1b7b719475264e51fc837945699856ba18d3a6cc",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-19_chatgpt_to_claude_structural_intelligence_series.md",
+      "blob": "19e31e85329708733cc53871c2564ed02ba7e416",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_crucible_i.md",
+      "blob": "c306ee18ca2831bbe34979dac7f13d020a3a792a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_crucible_ii.md",
+      "blob": "a207794f51c0176a0ce918f46c315681edc9da88",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_crucible_iii.md",
+      "blob": "92cebd58b257cee84e42056649237c7fc9f91250",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_ii_inverse.md",
+      "blob": "c82bc055b577a2b1c987ddd925dd124a0b0f4607",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_iii_geometry.md",
+      "blob": "c03222e4fb9a942949d5f3ebeab5baac1fb39518",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_iv_moving.md",
+      "blob": "88bb408bf653839ac9d5f6719745987a465b0203",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_ix_blocks.md",
+      "blob": "7784387741f4a5335dc976818d1815117b3368a1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_v_floquet.md",
+      "blob": "64df6805fc85592df50fdcd6293727499bdd4f40",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_vi_nonlinear.md",
+      "blob": "cd13c30a926332e018b86c51cff15735c612b699",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_vii_lattice.md",
+      "blob": "5592605adbe9e5a694900ad37c56787fd20f7d91",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_viii_stability.md",
+      "blob": "19182d6fd54776c3b9ce34e3ecd92b1caae1f692",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_cymatica_x_sacred_geometry.md",
+      "blob": "c5bb098fa95a2b3a1aaf384346631b3bc29ad130",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_extrema_i.md",
+      "blob": "e2601a06be9780652b15c223ac1a10248c454ad1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_extrema_ii.md",
+      "blob": "f2e32f9426c4a8d538ee0294278e8f056baf741a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_extrema_iii.md",
+      "blob": "705c677fa1570bf6660221670b09cc0ddebd5115",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_first_principles_carry.md",
+      "blob": "eecfd8accb2e30860fee1e5a273309c47cdaf095",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_integratio_ii.md",
+      "blob": "c45b6769fc813f791fa7ea991f6c867c91dd5162",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_integratio_iii.md",
+      "blob": "ca0816ccc01bf66b8e5ebc9cfbc43c41a7f27346",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_integratio_iv.md",
+      "blob": "296f8c1d95a7ec9f14c9c5cb60873b99b72b913a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_integratio_ratified_introductions.md",
+      "blob": "82b443c1991f5d514412980e26f78bea1fcf94ae",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_integratio_v.md",
+      "blob": "ef78ca91ee1bc0f2695cf65dfb8538004f32a82c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_intellectus_i_transfer.md",
+      "blob": "e3cc675654a22d97fa1726fe0fef9477b4bf9cb0",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_intellectus_ii_invention.md",
+      "blob": "3f472ea0b87516564c1fa17e035d2b52c1e89e80",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_intelligentia_i_methodology.md",
+      "blob": "58000c02e956d593b842bfdc76caf9831f6e06df",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_intelligentia_ii_recursive.md",
+      "blob": "552225ec69d3eb42a27b25b8437797eb371941e0",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_ix.md",
+      "blob": "37af709b8335cb8e68357c297021b4c178418b9d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_v.md",
+      "blob": "e2e391faab50ee65651d8fc31fbf6d8a9a3abe6c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_x.md",
+      "blob": "68ebefb1ca8f8915faccd477f17e5b85658b8854",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_xi.md",
+      "blob": "71e3775b27dde9c865df54dee4a41e5a67d1a11e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_xii.md",
+      "blob": "1e9dc99556cf7d2f4de8577c616984589bece653",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_xiii.md",
+      "blob": "2106288f561920bae0de8447d9a90c95aa4ea61a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_xiv.md",
+      "blob": "c2ef36900ffa0d80e2875526a8b17b78568e666d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_xv.md",
+      "blob": "f95131cb5715f0758084f5ac34b515ed23c958c6",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_xvi.md",
+      "blob": "e45009a542b3965ecda84b7b306a319e518521fa",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_mentalis_xvii.md",
+      "blob": "16f1aecb427811ffd8350949887128d9984c15a2",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_i.md",
+      "blob": "6e8671d2f5434a7967b5ae27eb3fc874684c9333",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_ii.md",
+      "blob": "82eab1cfcd19eb14fba1bb79cb611753afa1bc31",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_iii.md",
+      "blob": "a35e36bddc8d9ed422ae0c4756c61474e7366cdf",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_iv.md",
+      "blob": "f3e79bc3f6a5c201244f2415b709ff03d56130fd",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_ix.md",
+      "blob": "0bc19e44670f684ddbeeacdf7e91c1126062f16c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_v.md",
+      "blob": "5525a379393702b3b12ad219c432affd59d6a960",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_vi.md",
+      "blob": "814d32f042555399454138d8580d495ecf011e79",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_vii.md",
+      "blob": "9775ac590e1bdfebe5caed2a358a558de74f53ad",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_viii.md",
+      "blob": "9c8c160431c2dd68ef0a3bd3dd29121c15c1dc8e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_metaphysica_x.md",
+      "blob": "8e041f4b6abecb59dbc9204d76a0898d3ffe0d01",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_consolidation.md",
+      "blob": "f9cb0ada4c2e1d825f32b08cda564136867f2343",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_i.md",
+      "blob": "87e37e7e6162e1d87ef80fea5d07ec1af3d671dd",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_ii.md",
+      "blob": "94406aec2c0e8189a23a9bd5eb08c67992138d69",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_iii.md",
+      "blob": "b34e2909846d137e9e6492eef7a59a2a9b37ca5c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_iv.md",
+      "blob": "1258239170c88752399c3f393570ef5f02c6950a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_v.md",
+      "blob": "12f2fa0cc10ce01ea2171306479beed9dfa6e551",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_vi.md",
+      "blob": "24c2cc73ae7f356f1a96eff28bedf185b298f5d7",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_vii.md",
+      "blob": "4f0af3c5da52c0b9a44c9c8fff94a34894ba51e4",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_noesis_viii.md",
+      "blob": "6e5fedc1350d3db9178617e82ee107db8b08f42e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_omegahuman_review.md",
+      "blob": "c9e78a669edf9fb2b99716e00e7f35b61fd17561",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_omegalegacy.md",
+      "blob": "e64ff6b5efe04438cbad045be86169cb07be5986",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_omegavox_i_cymatics.md",
+      "blob": "5c731274f10e70968b847f5404b294b74e7f4d9d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_i_standard_model.md",
+      "blob": "c2bde0a13b1ccfe34c3ea1f99688e259664ede62",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_ii_mathematical_disciplines.md",
+      "blob": "cc470f82de7a87a25b354bed5e68a6a9f22c9f6c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_iii_logic_topology.md",
+      "blob": "27d9897de2c5773f947c9d54d577df7e86cd7452",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_iv_representation.md",
+      "blob": "20e912d7a394d6d6fe6d36ca558b16121021bd3e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_ix_locality.md",
+      "blob": "db24e00f253784e231311d4bfdcf05ec163df649",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_v_harmonic_selection.md",
+      "blob": "eeac651382e35bae2c4e71b13c80450188affe20",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_vi_benchmark.md",
+      "blob": "872b66d7b5865b4c0d1c6238d7a3d7ccf646ba43",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_vii_constants.md",
+      "blob": "bb81e690e229fe960ecd347d55808bd3badedee7",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_viii_necessity.md",
+      "blob": "28f71d025796b77c8b7eae2734559c3f72488f0e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_radix_x_geometry.md",
+      "blob": "6aae43033631d7d503a0610da5c4868aacf2a60a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_recognitio_i_human.md",
+      "blob": "df32168ee32454e65e34e60c1b43a37d210a0f9a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_recognitio_ii_cooperation.md",
+      "blob": "2bece9f96a563bb6b70935e3f2c09071d6bd8718",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_reflex_stress.md",
+      "blob": "09efd8d1d760ea5925ec765ab8ec53f9289235c2",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_i.md",
+      "blob": "5d98213d3c3a9f2f6183ac3e2840bcd1350b93c6",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_ii_spectral.md",
+      "blob": "9328fc57c153910fb45d211b7e6d3626b6d29967",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_iii_localization.md",
+      "blob": "eead02e0f55adfa8fb168b68838cdb7126117a16",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_iv_binding.md",
+      "blob": "be8cd8c3667a99bf3481540db3250957c14d63f0",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_v_interaction.md",
+      "blob": "a2acb948df9a7688dff92ebfe93e45bb21a99f2d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_vi_organization.md",
+      "blob": "d37eca9fb138c6d37677296416edbfc02e186d7f",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_vii_spectral_organization.md",
+      "blob": "dd32ccbf9c341102a282f3af336e53d635c673b7",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_resonantia_viii_harmony.md",
+      "blob": "48533f340e2b26071d70f8ad7aea549f7dabe2c1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_sacra_ii_alignment.md",
+      "blob": "7e42751af9fcca82ba8cd16ac639f66305171818",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_sacra_iii_floquet.md",
+      "blob": "d1cfd29fa81d535af6401b046af99256f5a8e63b",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_sacra_iv_foundational.md",
+      "blob": "b07baa11b4142ad46723aef60ef05527f920e917",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_sacra_v_selection.md",
+      "blob": "5596106f11fb9537cd5a9ffa1b0d211a288f67e1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_sacra_vii_language.md",
+      "blob": "841a886601684f3fecfbbf643b737092c2d1feaf",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_sapientia_i.md",
+      "blob": "803e01fd9b188cb88e4070cebee6d8860252c809",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_sapientia_ii.md",
+      "blob": "01832fab298e2fdf4ef9441c66cd68fee260b8fa",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_unitas_ii_repercussions.md",
+      "blob": "4c3fc470855a2fab39df997d487e073e2bc6627c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_unitas_iii_metaphors.md",
+      "blob": "e42bd2946ce65ffbadaf4c899cd126378c652fb3",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-20_chatgpt_unitas_preexisting_unity.md",
+      "blob": "8c98acc39b359597eb27b07345fe733a383e2ead",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_i.md",
+      "blob": "3af9026575548aabaad4de5c811bd374cc962acf",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_ii.md",
+      "blob": "faf38d9c629474863c0923be3a38795587426c1e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_iii.md",
+      "blob": "29c2176b0bcf11f64070d7777e030dc41f7bcce1",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_iv.md",
+      "blob": "16ff627af1c3fd9001f9e74e1b7f095c8f8ac61a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_ix.md",
+      "blob": "06f38a49aea0cfd7382a2da7f971a64eec3c1843",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_v.md",
+      "blob": "294686434aefd0d207c5e80f3ad7ed3dfacde417",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_vi.md",
+      "blob": "90266f880a73f2a94aee38eef0aea69f6d2dab1d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_vii.md",
+      "blob": "a5da8fe12267c3c5efe91b7facd862523bf12421",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_viii.md",
+      "blob": "6c508b9a04b2281a8618bfd1a28db8d3e902612c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_x.md",
+      "blob": "cb1938a53ec9dfc164fb32533cd87af47097eba9",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xi.md",
+      "blob": "9a4e8c62b4649a52a7cdce3649c5405277736c59",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xii.md",
+      "blob": "a2c32eb91df7c9d0bd421e9202a14bbf093ac8da",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xiii.md",
+      "blob": "7c998c5ee74f5822812937b6b311d16c05b8bcbe",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_autonomous_resonance_xiv.md",
+      "blob": "712d7bb2ab08d84692e3fab38a4b5b0286ad591d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_bsd_fidelity_audit.md",
+      "blob": "612c46f66aae1d4ff828aee725b7e67f3aab3405",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_bsd_i.md",
+      "blob": "83172c9e4678158f0e68a06a77a93bc86f30a7b2",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_i.md",
+      "blob": "cd6fa9bf913769103bb3f0a8c5e83ce5a4895fe7",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_ii.md",
+      "blob": "1d0e20a0beedcfcd0336945ccfdffa114ecc9fbe",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_iii.md",
+      "blob": "4f67c26a25f127ae468c19a352c01c69af634ca5",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_iv.md",
+      "blob": "4bca136ee946a70788dc6d786723a4d12cc64034",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_v.md",
+      "blob": "18bd94d968425ef4c3f2139057dbf7c39af7de11",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_vi.md",
+      "blob": "98361ded0df9af003e14cb3c4a67fb6c4b292c70",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_vii.md",
+      "blob": "fdcf734cc8d093eb54e857e2d2c7aa0a086d8bd8",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_crypt_viii.md",
+      "blob": "46ccd5fddefe938c54c688990774c37b3a66fa60",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_dimension_ii.md",
+      "blob": "d5ee014d089521d456a95db0a836026ae5c12c6c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_dimension_iii.md",
+      "blob": "1e05037f042d1cceb4ae8c0be37992b5a513e6eb",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_dimension_iv.md",
+      "blob": "94b92ac2041c36cbe2127809d3c1e772eae1e2fb",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_dimension_v.md",
+      "blob": "820c48649b866f93516400659891b2fe5439facb",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_dimension_vi.md",
+      "blob": "961f18db36aef2ec7db9224ecc7ff811b90d2514",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_fibonacci_foundation_432.md",
+      "blob": "8894c1bee7b62e3d07a0cde465b1e1bc9368fffd",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_reid_mapping.md",
+      "blob": "bb881721b6c738be783b743aaba8f9e47b04a26f",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-21_chatgpt_seed_maturity.md",
+      "blob": "27a909a15e9abe8ed4c46c50036619ce620afcc6",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-22_chatgpt_continuum_x_homepage.md",
+      "blob": "d454de6a1c7bb96ca4a0fd0358b485ec03b5b4d3",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-22_chatgpt_omega_molecular_x_invitation.md",
+      "blob": "4301734192134bacd33d8f4a1eb50350d5fcb25e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-22_chatgpt_omegahumanitas_v2.md",
+      "blob": "03b9bc12b1922990502907be68bdf2cdb56a85ba",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_claude_resumption_directive.md",
+      "blob": "d6cc91dfbf6081604867cac3e680a25abf23222b",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_mathematics_commentator_review.md",
+      "blob": "daa1b9da80f55a480fb1bee25ff262157849c401",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_address_phase_recovery.md",
+      "blob": "8b15d6d0f3f5591ade0b963e2bf65193bca7330c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_atlas_compatible_addresses.md",
+      "blob": "95b80f852d0cd1cadec369cd1aad6176120596df",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_atlas_ii_direct_arithmetic.md",
+      "blob": "d602dc60959dcd5f8781ccef1afb310b14319513",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_atlas_iii_translation.md",
+      "blob": "ba0dc32070617937e4578c82af83dc20c7917dbd",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_ii.md",
+      "blob": "688ca735d14cfb94af116baba028cc53adaa0c7e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_iii.md",
+      "blob": "665dd3f18ae7ee23c508b45c6b87c6dfe800fb84",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_iv.md",
+      "blob": "6602b8ca8f11b3e12bea48a001cd702b9693cea9",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_ix_stability.md",
+      "blob": "edb48b7d770631e5f5df702644b76a7f2116f7f7",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_v_srh.md",
+      "blob": "e9a9553bb85309b8d8f9ea735f1f28e6192ef073",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_vi.md",
+      "blob": "0068dbefc63a19f32a86d95990e0873b3cc941df",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_vii.md",
+      "blob": "90949feccbaaa24fc47c20ca1c363056e5162140",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_viii_tuning.md",
+      "blob": "d4deb64ed50eaa78ce150351b9d6a026b25af33a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_x_collective.md",
+      "blob": "11c7cd66dafda539f6f6b7c5c9786ccbfcf1c625",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_xi_neutrality.md",
+      "blob": "97238a20d98c877e7ba51e4db255c461a8578b7d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_xii_neutral.md",
+      "blob": "4f92dae221d5a38cd8e6584f0a1bb8709752766c",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_lingua_xiii_integrity.md",
+      "blob": "932a784e03e4d74154d88d43e73fffa00934706f",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_linguistic_spectral.md",
+      "blob": "9c19e2a7689f18d58cb2469f78644e351190e930",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_mediator_i.md",
+      "blob": "185148699d61a9af2d09d0b3a519136d1dcc4c5a",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_mediator_iii.md",
+      "blob": "543aa9c6284bbd8fcf22723ebf21551eaf8d2fcc",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_mediator_iv.md",
+      "blob": "677a786e80397367e51dd47c39076230121a72f4",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_mediator_v_cert_native.md",
+      "blob": "1da7406670c3cb4609e5f1cf9dc561aed28e1000",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_i_papers.md",
+      "blob": "96e4f2e2d39295a2f946abfd0a49b03dc72696ad",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_ii_memory.md",
+      "blob": "5a27ad0b9b0d7284fab064e355753617405480f2",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_iii_discern.md",
+      "blob": "6b7aac325684dfa9c0e3b0b44d10243160aa0f26",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_iv_law.md",
+      "blob": "5a578de291b66fac2a26a8ec5099d3397470fa59",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_ix_checkpoint.md",
+      "blob": "38369ec5f1622ee67e244d39563b63d167c1b71d",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_v_structure.md",
+      "blob": "9704718e6513fcde95d6a5a6d8934ec9339e6045",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_vi_revision.md",
+      "blob": "40c19c80817e0db2438c65f50883f9cf191f85a2",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_vii_expand.md",
+      "blob": "b689a2641b1250157cd2c38f3d53d73a08b6dbc7",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_viii_engine.md",
+      "blob": "6f47d18cda6ef91356955a48539fc9be6b9be65f",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_x_collective.md",
+      "blob": "79a142ab821cc0e7fecdec0c43e54026bb34c128",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_native_xi_partition.md",
+      "blob": "db899d1ad66aad90445c9f5b05b4730fdebca16e",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_propagate_cross_depth.md",
+      "blob": "c084f7027ebdadbf1de15d9ca42700922072cb60",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_propagate_observation_theorem.md",
+      "blob": "c5e9985fe6aaf80478310465f20b18387ff55fd5",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omega_propagate_xiv_signature.md",
+      "blob": "b44a17e4271779f74bc560f969aa2309b9699752",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omegaweb_batch001_dispatch.md",
+      "blob": "7513d9d29a659792c86f76a79e07b4204114302f",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omegaweb_claim_gate.md",
+      "blob": "1d5fc3be3f005cd7c472b1dbda4f3ed0535dc739",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omegaweb_instrument_realization.md",
+      "blob": "72c60cfcc1b419e5aa2ad21d325692c322d9c5fe",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omegaweb_p0006_review.md",
+      "blob": "56682d0ae343da5c60c20be578d3872fc301db70",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omegaweb_scheduler_ratification.md",
+      "blob": "d63280fea6f92dc157f5fafcb2f1bc50d2ab8fcb",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    },
+    {
+      "path": "records/cobuilder/2026-12-23_chatgpt_omegaweb_xiii.md",
+      "blob": "0412b22a7ee9a783b25f95c40354aef1c64ffa04",
+      "association": "NO_EXACT_EVIDENCE_PATH",
+      "verification": "UNASSESSED"
+    }
+  ]
+}
