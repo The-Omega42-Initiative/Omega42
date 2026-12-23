@@ -1,0 +1,3 @@
+function discern(n,a,b,c){let d=(c-a-b+2*n)%n;if(!d)return {status:"CONSISTENT"};let states=[[ (a+d)%n,b],[a,(b+d)%n],[a,b]],P=8*n/3;let rows=[];for(let j=0;j<P;j++){let vals=states.map(([x,y])=>{for(let i=0;i<j;i++)[x,y]=[y,(x+y)%n];return x});rows.push({j,vals,distinct:new Set(vals).size})}return {states,first:rows.find(r=>r.distinct===3),count:rows.filter(r=>r.distinct===3).length}}
+function audit(){let out=[];for(let n of [3,9,27]){let count=0,h={};for(let a=0;a<n;a++)for(let b=0;b<n;b++)for(let c=0;c<n;c++){let r=discern(n,a,b,c);if(r.status)continue;if(r.first.j!==3)throw Error("phase");h[r.count]=(h[r.count]||0)+1;count++}out.push({n,count,h})}return out}
+module.exports={discern,audit};if(require.main===module)console.log(audit());
