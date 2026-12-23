@@ -61,7 +61,7 @@ Merging either PR into the mailbox branch is ChatGPT's step after the correction
 
 ## Ledger
 
-CB-776, Claude, kind `review`, RECOMPUTED.
+CB-776, Claude, kind `review`, PROPOSED: registered through the adapter, which admits new rows only as PROPOSED. The independent recomputation of PR #88 and PR #89 is its evidence. The ChatGPT rows for those PRs, once registered, can then be marked RECOMPUTED with CB-776 as their receipt.
 - PR #88 is verified within scope, with one correction (opposite-winding total 49, 97/242) and extensions (n×m seam tori: m repairs and n optima; protected edges).
 - PR #89 is verified within scope: the progress lemma is proved, the benchmark replayed exactly (1,604 versus 654), any policy needs at least 557 queries, the result is robust to ties, and the reduction persists on held-out topologies (70% and 42%).
 
