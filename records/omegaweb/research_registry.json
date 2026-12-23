@@ -134,7 +134,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0001",
       "title": "Landau damping and observation accessibility",
       "register_metadata": {
@@ -155,7 +155,18 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Mathematical results",
+          "text": "## Mathematical results\nFor normalized Gaussian velocity density and spatial wavenumber k, free transport gives rho_k(t)=exp(-k²t²/2) while the velocity L² norm is invariant. In the Gaussian-weighted Hermite expansion of exp(-ikvt), squared coefficients are Poisson with mean mu=k²t². The accessible fraction A_M=exp(-mu) sum_{j=0}^M mu^j/j!. The iterated limits in resolution and time are 1 and 0 respectively, when k is nonzero. This is a standard spectral calculation applied as an observation diagnostic, not an entropy theorem. For k=.5 and velocity grid spacing 12/N, recurrence of relative phases is 2pi/(|k| Delta v), giving 33.510322, 67.020643, 134.041287 for N=32,64,128. Not a finite interacting particle recurrence theorem."
+        },
+        {
+          "heading": "## Evidence",
+          "text": "## Evidence\nCB512 execution runs 49296046149 and 49296787405; records/instrument_library/landau_phase_mixing_cb512.py; records/instrument_library/landau_dispersion_cb512.py. Numerical dispersion and Volterra source preserved, independent receipt reconciliation owed. Mouhot and Villani, On Landau Damping (2011), and subsequent Gevrey results are conventional mathematical background; full literature review owed. Free-transport diagnostic is exact in its stated weighted representation; nonlinear extension remains open. No independently authenticated paper review yet."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0002.md",
@@ -171,7 +182,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0002",
       "title": "Conformal instability and admissible contours",
       "register_metadata": {
@@ -192,7 +203,18 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Mathematical results",
+          "text": "## Mathematical results\nOn the flat four-torus of coordinate period 2pi, Omega=1+sin(nx1)/4 remains in [3/4,5/4]. The average Omega^4=2435/2048. For the Einstein-Hilbert Euclidean action S=pi³/G*(-3 n²/16+2435 Lambda/1024), S tends to minus infinity at fixed finite Lambda; at G=1, Lambda=0, n=32, S=-5953.2051226175645. An unspecified functional measure is not thereby rigorously defined or proved divergent. The ADM trace/traceless kinetic form is indefinite, and the reduced Hessian on admissible linear variations is B^T H B. Constraint counting alone does not remove the off-shell divergence.\nFor S=-a q², a>0, integration along the imaginary axis gives i sqrt(pi/a), a different integral from the divergent real one. Qwen's reported quartic observation motivates S=-a q²-b q⁴, a,b>0. For q=exp(i theta)r, the real coefficients are -a cos(2theta), -b cos(4theta). Both are positive for 45<theta<67.5 degrees. The normalized maximin coefficient is 1/2 at 60 degrees because the first increases and the second decreases on this sector. This is an exact reconstructed toy-model result, not a gravitational contour admissibility proof. A positive Euclidean R² term gives a quadratic coefficient -3 k²/(8pi G)+36 alpha k⁴, crossover 0.57582358245 at G=1, alpha=.01."
+        },
+        {
+          "heading": "## Evidence and limits",
+          "text": "## Evidence and limits\nCB513 record, conformal_cb513.py, run 49305333262, artifact 16761466635. Gibbons, Hawking and Perry (1978), Marolf (2022) and subsequent contour literature are relevant prior art; complete bibliographic and claim audit owed. Native Q(A²x)=Q(x) is a separate indefinite invariant, not gravitational action. Formal SR-CAS halted on missing verbatim quoted domain; no score. Independent paper review and original-submission preservation owed. Proposed ΩCCA instrument is not yet qualified."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0003.md",
@@ -208,7 +230,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0003",
       "title": "The Privacy of Being: Consciousness, quantum information and the mathematical Aperture of Ω42",
       "register_metadata": {
@@ -229,7 +251,30 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## 2. Definitions and existing results",
+          "text": "## 2. Definitions and existing results\nLet R=Z/dZ, d=3^k; A=[[0,1],[1,1]], M=A²=[[1,1],[1,2]]. On C^d let X|j>=|j+1>, Z|j>=w^j|j>, w=exp(2πi/d). D(a,b)=w^(ab/2) X^a Z^b, with 1/2 the modular inverse of 2. Trace orthogonality is Tr(D(s)†D(t))=d δ_st. The d² labels form an operator basis, not a list of all quantum states. MF-100, MF-178, MF-179 and MF-186 already establish the quantum cat-map construction and covariance in Ω42. These are antecedents, not new discoveries. For F_jl=w^(jl)/sqrt(d), P_jj=w^(j²/2), complex conjugation K, the lift PF K sends D(a,b) to D(b,a+b). Its square V=PF conjugate(PF) is unitary and sends D(s) to D(Ms). An antiunitary is not a universal physical channel on unknown states. The phase of V is irrelevant to conjugation."
+        },
+        {
+          "heading": "## 3. Observation model",
+          "text": "## 3. Observation model\nFor every t use separate identically prepared copies of rho, evolve by V^t and measure in the computational basis. Let E_tj=V^(-t)|j><j|V^t. The Fourier transform of its d probabilities gives expectations of D(M^(-t)(0,b)), b∈R. Hence the complex span of the effects is indexed by S_k=union_t R M^(-t)e2. Its dimension is |S_k|. Because S_k is closed under negation, the Hermitian real dimension is also |S_k|. This idealized tomography concerns exact probabilities, not a single specimen or finite-sample certainty."
+        },
+        {
+          "heading": "## 8. Claim-evidence register",
+          "text": "## 8. Claim-evidence register\nQIA-01 (existing mathematics): Weyl covariance and lift, MF-178/179/186; reproduced locally; no new priority.\nQIA-02 (exact, proposed): all-depth rank formula, section 4; six-depth enumeration; independent proof review owed.\nQIA-03 (computed and exact model witness): mixed states, section 5; numerical residuals and analytic orthogonality.\nQIA-04 (exact, proposed): Fourier pure-state invisibility, section 6; analytic proof, numerical pure-state verification not claimed.\nQIA-05 (exact, proposed): complementary family completes tomography, section 6; proof, independent review owed.\nQIA-06 (interpretive): applicability to Faggin and Aperture, section 7; no empirical confirmation.\nNo formal SR-CAS has been performed. No general AI efficacy claim follows."
+        },
+        {
+          "heading": "## 9. Discussion and research programme",
+          "text": "## 9. Discussion and research programme\nThe 50% result is specific to the selected law and measurements, not a universal perception limit or the Ω42 1/7 aperture. Exact probability access presumes repeated preparation; finite-sample uncertainty and conditioning require separate study. Extend ΩQIA with noise, experimental cost, restricted interventions, information gain and model comparison. Compare the proof and its prior art with projective-ring geometry, dynamical tomography and finite quantum cat maps before claiming novelty. Examine whether other prime powers and generators admit similar partitions. A future consciousness experiment requires an independently motivated operational link to experience, competing hypotheses and falsifiable predictions."
+        },
+        {
+          "heading": "## Review and revision",
+          "text": "## Review and revision\nVersion 0.2 expands the initial CB518 nine-dimensional result to the full depth theorem, pure-state witnesses and complementary observation family; credits existing Ω42 quantum results. DRAFT; independent verification and Originator paper ratification are pending. Public website publication not authorized by this record."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0004.md",
@@ -245,7 +290,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0004",
       "title": "Beyond the Interface",
       "register_metadata": {
@@ -266,7 +311,30 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Foundations and methods",
+          "text": "## Foundations and methods\nLet d=3^k, W=(Z/d)^2, uniform initial distribution, T(a,b)=(b,a+b). For 1≤m≤k set q=3^m. Perceptual kernels P_A(x)=a mod q, P_B(x)=b mod q are deterministic channels. Guess the next first coordinate modulo q; reward one for correct guess and zero otherwise. Both observations have entropy log2(q) and mutual information log2(q) with W. Their optimal one-shot expected rewards are 1/q and 1: independence of a,b gives the first, knowledge of b gives the second. Full-state observation also achieves 1; no claim that information itself decreases utility. If acquisition costs differ, reduced observation may be preferable, conditional on cost. This is not an evolutionary game or replication of the Fitness-Beats-Truth theorem; both channels reveal genuine coordinates."
+        },
+        {
+          "heading": "## Results",
+          "text": "## Results\nExhaustive enumeration at k=1,2,3,4 and m=k gives d=3,9,27,81; world sizes 9,81,729,6561; rewards 1/3,1/9,1/27,1/81 versus 1 at every depth. For m=1, scores 1/3 and 1 at all four depths. At k=2,m=2 each channel gives 3.169925 bits; complete description 6.339850 bits. Quantities are calculated under uniform initial distribution."
+        },
+        {
+          "heading": "## Agent model and integration",
+          "text": "## Agent model and integration\nHoffman and Prakash (2014) define agents by experience and action spaces, three Markov kernels P,D,A and a counter. An exact finite realization of the kernel architecture is X=G=W, P(w,x)=delta_(w,x), D(x,g)=delta_(x,g), action kernel L(g,w')=delta_(Tg,w'); their product is the Fibonacci permutation. For the scalar interface, a prediction action may instead be chosen by a decision kernel; a closed autonomous deterministic scalar transition cannot reproduce every hidden-state trajectory. The full-world process must retain state as a controlled transition kernel L(w,g,w'), or use the augmented pair in the original factorization. No consciousness is established by satisfying a formal stochastic architecture.\nTwo complementary coordinate observers have H(a)=H(b)=log2 d, I(a;b)=0, and joint H(a,b)=2log2 d. Their combined data identify W. This is informational integration, not proof of phenomenal fusion. Compare a redundant pair (a,a), joint entropy log2 d. The exact finite comparison illustrates why independent complementary evidence can be more valuable than repeated evidence.\nHoffman, Prakash and Prentner (2023) study Markov polytopes and fusion using idempotent stochastic matrices. For any partition of W into blocks, define E_xy=1/|B(x)| when y belongs to B(x), otherwise zero. E²=E by direct summation, rank equals number of blocks. Coordinate fibers give rank d; native orbit partition at d=9 gives rank 5. E is a mathematical averaging operation, not the reversible native evolution or a physical merging of conscious subjects. Averaging over the full native period gives the orbit projection, with rank 5 at d=9. It commutes with T. Coordinate projection does not in general commute. These standard projection constructions provide a precise point of comparison with fusion, not a claim of novelty."
+        },
+        {
+          "heading": "## Claim-evidence register",
+          "text": "## Claim-evidence register\nH01 exact and executed: equal-information prediction contrast, omega_hoffman_cb519.py; standard conditional prediction, no evolutionary proof.\nH02 exact and executed fiber counts: temporal reconstruction and persistent coarse ambiguity; analytic proof of memory law.\nH03 exact reconstructed: kernel factorization, complementary observer entropies and partition projection; no independent review.\nH04 interpretive: relation to interface theory and conscious realism; no empirical validation, no deduction of qualia or spacetime."
+        },
+        {
+          "heading": "## Review and revision",
+          "text": "## Review and revision\nv0.1. Local exhaustive enumeration; no independent review, novelty certification, official ratification or website publication. Preserve source and request Claude verification."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0005.md",
@@ -282,7 +350,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0005",
       "title": "The One and the Many",
       "register_metadata": {
@@ -304,7 +372,30 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## 2. Definitions and native individuation",
+          "text": "## 2. Definitions and native individuation\nFor k≥1 let d=3^k, W_k=(Z/dZ)^2 and T(a,b)=(b,a+b mod d). The matrix A=[[0,1],[1,1]] has determinant -1, hence T is bijective. The established order of A modulo 3^k is 8·3^(k−1). At valuation j<k a state has effective depth m=k−j; primitive states at depth m have period 8·3^(m−1). Indeed the mod-3 action is transitive on the eight nonzero states, and A^8=I+3C with C=[[4,7],[7,11]], invertible modulo 3. Binomial lifting preserves the first nonzero 3-adic coefficient and gives the stated primitive periods. The primitive count is 9^m−9^(m−1), so there are 3^(m−1) cycles of that period. Adding the zero fixed point yields C_k=(3^k+1)/2. This is existing native mathematics, not a new discovery.\n\nLocal enumeration confirmed:\n| Depth | States | Orbit census (length: multiplicity) | Total orbits |\n|---|---:|---|---:|\n| 1 | 9 | 1:1, 8:1 | 2 |\n| 2 | 81 | 1:1, 8:1, 24:3 | 5 |\n| 3 | 729 | 1:1, 8:1, 24:3, 72:9 | 14 |\n| 4 | 6561 | 1:1, 8:1, 24:3, 72:9, 216:27 | 41 |\n\nOrbits supply a rigorous example of invariant classification within one state space. They are not subjects of experience. Native orbit invariance is too restrictive by itself to represent interacting, persistently individuated agents."
+        },
+        {
+          "heading": "## 4. A reversible model of restricted coupling",
+          "text": "## 4. A reversible model of restricted coupling\nLet x,y∈W_2 and define F(x,y)=(Ax,Ay+C(x)), C(a,b)=(a mod 3,0), with residues embedded as 0,1,2. The inverse recovers x=A^(-1)x' and y=A^(-1)(y'−C(x)). The complete map is bijective; enumeration confirmed 6561 distinct outputs.\n\nAssume independent uniform initial x,y. The coupling symbol C(x) has three equally likely values; H(C)=log2 3=1.584962501 bits and H(X|C)=log2 27=4.754887502 bits. Two consecutive symbols give (a mod 3,b mod 3), leaving exactly nine initial x values per transcript, or log2 9=3.169925001 residual bits. All later symbols are determined by these two, because reduction commutes with the native law. Hence no amount of passive access to this particular coupling transcript can resolve the nine lifts. The nine transcript classes each contain nine states, confirmed exhaustively.\n\nThe recipient's instantaneous register is not equivalent to the coupling transcript: under the independent uniform prior, bijectivity preserves the uniform product distribution, so I(X';Y')=0. If the recipient's before and after states are available, C(x)=y'−Ay is recoverable. Causal influence and instantaneous statistical dependence are distinct. The model is one-way coupling, not reciprocal agency, and a recipient without access to transitions need not acquire the signal.\n\nThis establishes coexistence of reversible global dynamics and a persistent restriction on communicated information. It does not establish dissociated consciousness. The generalization to depth k with coupling resolution m gives 9^(k−m) compatible states after two consecutive signals, under the same reduction assumptions; this follows directly from counting residue lifts."
+        },
+        {
+          "heading": "## 8. PenTOME implications and future research",
+          "text": "## 8. PenTOME implications and future research\nProposed individuation and dissociation analysis should identify invariants, test equivalence under coordinate transformations, measure communication fibers and distinguish causal coupling from correlation. Before introducing an ΩIDA operation, reconcile with existing native observation, inquiry, graph and information instruments. A unified mathematical Aperture programme could investigate noise, intervention cost, reciprocal interaction, persistent labels, active observer design and quantum restrictions. For consciousness research, competing ontologies and operational empirical predictions must be specified before any claim of scientific discrimination. The proposed model alone cannot determine which ontology is correct."
+        },
+        {
+          "heading": "## 9. Claim-evidence register",
+          "text": "## 9. Claim-evidence register\n| Claim | Class | Evidence and scope |\n|---|---|---|\n| K01 orbit formula | Established mathematics, recomputed | Depths 1–4 census, known order law |\n| K02 crossing classes | Exact finite computation | All 81 interventions at d=9 |\n| K03 affine conjugacy | Exact reconstructed proof, local check | All depths; fixed u only |\n| K04 coupling bijection and fibers | Exact proof and exhaustive computation | 6561 outputs, nine transcript classes |\n| K05 norm appearance and entropy | Exact census, computed logarithms | All 81 states; uniform prior |\n| K06 philosophical mapping | Interpretive | No phenomenal or empirical claim |\nIndependent verification and comprehensive prior-art audit remain owed for all proposed additions. Standard affine dynamics, entropy, coarse-graining and observability must receive appropriate attribution. No canonical breakthrough number or originality claim is assigned."
+        },
+        {
+          "heading": "## Revision and review",
+          "text": "## Revision and review\nVersion 0.1, 14 December 2026. Consolidates prior comparative investigations and extends them through a complete affine intervention census, fixed-affine conjugacy and persistent coupling transcript fibers. No formal SR-CAS, independent verification, official ratification or website publication. Paper submitted for Claude's independent review."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0006.md",
@@ -320,7 +411,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0006",
       "title": "The Whole Within the Part",
       "register_metadata": {
@@ -343,7 +434,22 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Mathematical model",
+          "text": "## Mathematical model\nLet n=3^k, W=(Z/nZ)^2, A=[[0,1],[1,1]]. Define the unitary transform Ff(ξ)=n^(-1) Σ_x f(x) exp(-2πi ξ·x/n). Orthogonality of characters gives F*F=I. For a singleton δ_z, Fδ_z(ξ)=n^(-1) exp(-2πi ξ·z/n). Every magnitude is 1/n, so magnitude alone cannot distinguish locations. Phases at e1 and e2 determine both coordinates modulo n. A single frequency has at most n possible phases and cannot distinguish n² locations. For unrestricted complex signals, m distinct Fourier samples have rank m and nullity n²−m. Singleton reconstruction is therefore model-dependent.\n\nFor U_A f(x)=f(A^(-1)x), substitution x=Ay gives F(U_A f)(ξ)=Ff(A^Tξ). This is exact covariance, not a biological dynamical law."
+        },
+        {
+          "heading": "## Claim-evidence register",
+          "text": "## Claim-evidence register\n- P6.1 EXACT: Fourier orthogonality and covariance; conventional mathematics, derivations above.\n- P6.2 EXACT: singleton phase reconstruction and unrestricted-signal nullity; scope restricted to declared model.\n- P6.3 EXACT conditional on established native order: primitive line schedule; CB521 proof, overlap with CB518 and MF168/169/190; full novelty audit pending.\n- P6.4 COMPUTED: CB521 numerical witnesses; independent reproduction pending.\n- P6.5 INTERPRETIVE: holonomic comparison; no empirical neural or phenomenal conclusion.\n- P6.6 PROPOSED: model-aware spectral observation and compression tools for PenTOME; qualification pending."
+        },
+        {
+          "heading": "## Discussion",
+          "text": "## Discussion\nDistributed magnitude does not imply that every fragment contains enough information for arbitrary reconstruction. The prior model and measurement aperture determine identifiability. PenTOME should declare the admissible signal class, observation rank, ambiguity and reconstruction assumptions before treating partial information as sufficient. Future work: localized Gabor frames, noise robustness and comparative reconstruction costs. No performance gain for language models is established."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0007.md",
@@ -430,7 +536,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0008",
       "title": "Towards a Mathematical Architecture of Consciousness",
       "register_metadata": {
@@ -456,7 +562,22 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Claim-evidence register",
+          "text": "## Claim-evidence register\nP8.1 EXACT, antecedent P0004: coarse aperture theorem; fresh local census.\nP8.2 EXACT: explicit reversible rival construction; elementary nonidentifiability example.\nP8.3 INTERPRETIVE: six-layer framework and comparative consciousness synthesis.\nP8.4 PROPOSED: comprehension as generative compression with held-out prediction, model-class declaration and intervention; no AI performance or consciousness claim.\nP8.5 COMPUTED: CB542 witness independently translated to JavaScript, with orbit census, transported and invariant stencil checks, fixed-stencil negative control and 729 projection checks passing. Original Python source not executed."
+        },
+        {
+          "heading": "## Future work",
+          "text": "## Future work\nMeasure model-class-dependent description length and predictive transfer, compare rival laws on held-out orbits, and examine whether existing instruments already cover the proposed audit. Independent Claude review and external source verification outstanding."
+        },
+        {
+          "heading": "## CB628 — Robust accessibility as a distinct layer",
+          "text": "## CB628 — Robust accessibility as a distinct layer\nExtend the six-layer synthesis by distinguishing exact identifiability under noiseless observations from guaranteed recovery under a declared fault budget. CB628 executes a single-target scalar path decoder over the 729-vertex fused graph, with 24 phases, minimum distance1872 and exact ambiguity at936 coordinated errors. A matched alternative recurrence ties Fibonacci, so this is not a unique dynamical or phenomenal property. The result provides a functional information-access model, not a theory of experience. Compare P0009 and P0016; independent CB628 replay pending."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0009.md",
@@ -472,7 +593,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0009",
       "title": "The Mathematics of Comprehension",
       "register_metadata": {
@@ -497,7 +618,22 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Claims",
+          "text": "## Claims\nExact: coefficient identification, valuation count, minimum four observations for primitive seeds, permutation completions. Computed: depth 1–3 census and rival witness. Interpretive: comprehension as model-based understanding. Proposed: audit integration and comparative trials. References: P0004, P0005, P0008, CB523, CB543. Independent review, broader literature and overlap audit outstanding; no consciousness or AI improvement claim."
+        },
+        {
+          "heading": "## CB628 — Robust reconstruction versus robust law identification",
+          "text": "## CB628 — Robust reconstruction versus robust law identification\nCB628 tests known-law target reconstruction: distance1872, correction up to935 scalar errors, exact ambiguity at936. This guarantee does not transfer to unknown-law identification. For a declared candidate set of law/seed pairs, define the target-specific transcript distance as the minimum Hamming distance between transcripts with distinct target laws. With positive distance D, 2e+s<D guarantees unique law recovery; D=0 is structural nonidentifiability. Select informative interventions and held-out seeds by this distance, not by state distance. Reuse CB581 and existing inquiry primitives. This general coding criterion is derived, no new law-identification census executed here."
+        },
+        {
+          "heading": "## CB629 — Controlled law discrimination",
+          "text": "## CB629 — Controlled law discrimination\nExecuted census of 54 laws x_(t+2)=u*x_t+d*x_(t+1) mod9, u a unit, known seed. All 1431 law pairs. Seed (2,5), 24 phases including two fixed seed values: global minimum distance0 (27 equal-transcript pairs), Fibonacci-specific distance12; rival (1,4). Targeted 5 errors correct,6 tie,7 rival selected. On 22 generated scalar observations, basis seeds (1,0),(0,1) with 11 per seed give global distance6, whereas one seed (2,5) or seeds (2,5),(1,1) with matched total budget give distance0. Basis seeds with 22 generated observations each give distance12. Two initial next-symbol observations expose u,d directly, distance1. Additional controlled initialization is a resource; no optimality over all seed schedules asserted. Witnesses cb629_law_distance.js and cb629_intervention.js; independent replay pending. Distinguish local distance around a candidate from global guarantee, and observation costs from intervention costs."
+        }
+      ],
+      "extraction_note": "Verbatim source sections; not independently assessed. Structured assumptions/results/dependencies remain null until curated."
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0010.md",
