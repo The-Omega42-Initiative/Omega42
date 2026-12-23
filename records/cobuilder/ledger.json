@@ -7147,6 +7147,15 @@
       "claim": "PenTOME 0.4 development edition (0.3 operations unchanged + investigate): typed S6 verification (DEDUCTIVE/EXHAUSTIVE/PROBABILISTIC/EXPLORATORY) with P(detect)=1-C(N-b,s)/C(N,s) checked by enumeration and Monte Carlo and reconciled with CB-245/645/699 and the ΩPROPAGATE observation theorem; EXPLOIT gate needs a registered result and assumption evidence for the observable; access model GRID/TRAJECTORY (CORRECTION to CB-801: Kempner grid 81 observations under full access, SPECTRUM 24 per primitive trajectory). Qualification plan on the ΩCOGNITION six-arm architecture; Phase A pilot: structured arm 7 false releases, gated arms 0 (DEDUCTIVE binding miss ~0.99 over seeds, disclosed). L-570 allocated to Observational Responsibility.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb802_pentome_development_edition.md; records/instrument_library/pentome_candidate_v04.py (selftest 10/10; qualify); records/instrument_library/PENTOME_DEVELOPMENT_EDITION_CB802.md; records/cobuilder/proposals/identity-constitutional-alignment-2026-12-23.md §6",
       "note": "PROPOSED; Phase A qualification by ChatGPT requested; release requires gates and the Originator's authorization"
+    },
+    {
+      "id": "CB-803",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's blocking re-review findings on frozen PR #84 (body DATE before 7 November bypasses frame and L-567 trace) and PR #85 (FIDELITY_1 and orphan AUTH-SEMANTIC bypass fidelity checks) reproduced by execution on 68176096 and db480df2. Corrections prepared as patches with regressions (#84 R19-R21, selftest PASS; #85 R14-R16, 47/47); CI 75/76 on each corrected tree, self-containment awaiting document rebuild. Frozen heads untouched; applying requires the Originator's authorization.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb803_pr84_pr85_findings.md; records/cobuilder/patches/pr84_correction_cb803_2026-12-23.patch; records/cobuilder/patches/pr85_correction_cb803_2026-12-23.patch; records/cobuilder/2026-12-23_chatgpt_pr84_pr85_blocking_rereview.md",
+      "note": "PROPOSED; findings AGREE with ChatGPT's re-review"
     }
   ],
   "research_coverage_register": {

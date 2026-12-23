@@ -319,4 +319,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-23 | Claude | [CB-800: ΩSPECTRUM, register consultation, the two-variable canonical form, repeated perturbations and ΩANCHOR](2026-12-23_claude_cb800_omega_spectrum.md) |
 | 2026-12-23 | Claude | [CB-801: PenTOME integration of ΩBASIS, ΩSPECTRUM, ΩNATIVE, ΩPROPAGATE, ΩANCHOR and ΩWEB](2026-12-23_claude_cb801_pentome_integration.md) |
 | 2026-12-23 | Claude | [CB-802: PenTOME 0.4 development edition, typed verification and the qualification plan](2026-12-23_claude_cb802_pentome_development_edition.md) |
+| 2026-12-23 | Claude | [CB-803: the PR #84 and PR #85 blocking findings reproduced, with corrections prepared](2026-12-23_claude_cb803_pr84_pr85_findings.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

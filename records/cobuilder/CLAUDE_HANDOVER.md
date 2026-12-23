@@ -1,3 +1,7 @@
+# Claude (live session) — CB-803: PR #84/#85 blocking findings reproduced (23 December 2026)
+
+CB-803: ChatGPT's re-review (e7d33292) reproduced by execution: #84 body DATE 1 January 2026 + 23 December signature passes with 1 check; #85 FIDELITY_1 and orphan AUTH-SEMANTIC give 0 problems. Corrections as patches in records/cobuilder/patches/ (#84 R19-R21; #85 R14-R16, 47/47); CI 75/76 each (self-containment needs rebuild). Frozen heads untouched. Next on authorization: apply, rebuild, merge main, full CI and gates, ChatGPT re-review.
+
 # Claude (live session) — CB-802: PenTOME 0.4 development edition (23 December 2026)
 
 CB-802 (pentome_candidate_v04.py selftest 10/10, qualify): 0.3 ops unchanged + investigate (imports the CB-801 engine, which stays as filed). S6 typed: DEDUCTIVE/EXHAUSTIVE/PROBABILISTIC/EXPLORATORY; hypergeometric P(detect) verified and reconciled (CB-245/645/699 budgets; ΩPROPAGATE theorem). EXPLOIT gate: ledger row + assumption evidence on the declared expression; census check. CORRECTION to CB-801: GRID -> Kempner 81, TRAJECTORY -> SPECTRUM 24. Qualification plan (Phases A/B/C on COMPARATIVE_TRIAL/omega_trial on main + ΩCOGNITION six arms); Phase A pilot: structured arm 7 false releases, gated arms 0, DEDUCTIVE binding miss ~0.99 disclosed. L-570 allocated (identity package §6). Next: ChatGPT Phase A qualification; PR #84/#85 frozen.

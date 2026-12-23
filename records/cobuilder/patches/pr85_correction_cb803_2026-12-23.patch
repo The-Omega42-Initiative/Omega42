@@ -1,0 +1,30 @@
+diff --git a/tools/osl.py b/tools/osl.py
+index d36108f4..ca3f34b7 100644
+--- a/tools/osl.py
++++ b/tools/osl.py
+@@ -147,7 +147,14 @@ def validate(F):
+     if 'RULE' in keys:
+         for need in ('AGENT', 'OPERATION', 'CHECK', 'STATUS', 'REVISION'):
+             if need not in keys: P_.append('a rule frame has no %s' % need)
+-    if 'FIDELITY' in keys: P_ += fidelity_problems(F)
++    # explicit classification (PR #85 re-review, 23 December 2026): a frame carrying any fidelity field IS a fidelity
++    # frame, checked whole; fidelity fields are singletons and never numbered
++    fid = [k for k in keys if re.sub(r'_\d+$', '', k) in FIDELITY_FIELDS]
++    for k in fid:
++        if re.sub(r'_\d+$', '', k) != k: P_.append('numbered fidelity field %s: fidelity fields are singletons' % k)
++    if fid:
++        if 'FIDELITY' not in keys: P_.append('fidelity field(s) %s outside a fidelity frame (no FIDELITY line)' % ', '.join(sorted(set(fid))))
++        P_ += fidelity_problems(F)
+     return P_
+ AUTH_RX = re.compile(r'^(?:PASS RECEIPT: (RECOMPUTE|REVIEW|EVIDENCE|EXECUTION|AUTHORITY) (\S.*)|FAIL(?: (\S.*))?|NOT VERIFIED|NOT APPLICABLE)$')
+ DIM_RX = re.compile(r'^[A-Z]+=[A-Z]+(?: [A-Z]+=[A-Z]+)*$')
+@@ -307,6 +314,9 @@ def selftest():
+      ('R11 L-568: receipts are reported as declarations, by channel', receipts(parse_frame(_FID_GOOD)) == [('AUTH-MATHEMATICAL', 'RECOMPUTE', 'python3 tools/osl.py --say "P0 N"'), ('AUTH-SEMANTIC', 'REVIEW', 'back-translation by an independent translator')]),
+      ('R12 law check: a deleted leading 0 leaves it unchanged ((0, 0) is fixed by 0); the grammar refuses the message', law_check('0' + '2021') == law_check('2021') and not grammatical(['C', 'OMEGA', '.', 'N', 'P6', 'OMEGA', 'A19'])),
+      ('R13 grammar: both worked messages are grammatical; a message without OMEGA is not', grammatical('P3 X = P15 EXACT . P19 F ~ P3 READING . OMEGA'.split()) and grammatical('P5 Y = P10 EXACT . OMEGA'.split()) and not grammatical('P5 Y = P10 EXACT .'.split())),
++     ('R14 L-568 re-review: a numbered FIDELITY_1 marker cannot bypass the fidelity checks', any('numbered fidelity field FIDELITY_1' in x for x in validate(parse_frame('FIDELITY_1: x\nOMEGA')))),
++     ('R15 L-568 re-review: an orphan AUTH-SEMANTIC field is refused and the frame checked whole', any('outside a fidelity frame' in x for x in validate(parse_frame('AUTH-SEMANTIC: PASS RECEIPT: RECOMPUTE x\nOMEGA'))) and any('has no AUTH-MATHEMATICAL' in x for x in validate(parse_frame('AUTH-SEMANTIC: PASS RECEIPT: RECOMPUTE x\nOMEGA')))),
++     ('R16 control: the L-568 frame still validates, and an ordinary frame with numbered ordinary fields is untouched', not validate(parse_frame(_FID_GOOD)) and not [x for x in validate(parse_frame('ENTITY_1: a\nENTITY_2: b\nOMEGA')) if 'fidelity' in x]),
+      ('L-568: the frame of the law validates (records/osl/frames/L-568.osl)', any(f == 'L-568.osl' and not p for f, p in check_frames()))]
+     for n, ok in cases: print('%-66s %s' % (n, 'PASS' if ok else 'FAIL'))
+     print('OMEGASL SELFTEST: %d of %d | %s' % (sum(ok for _, ok in cases), len(cases), 'PASS' if all(ok for _, ok in cases) else 'FAIL'))
