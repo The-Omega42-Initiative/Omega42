@@ -7129,6 +7129,15 @@
       "claim": "ΩSPECTRUM hybrid transform over GR(3^k,2) (characters of tau on the 8-part, Newton on the 3-part): bijective (k=2,3,4); phi^t x0 has 1 character and k Newton terms; every polynomial observable has H[chi][n]=0 for n>=k with v(H)>=n (<=8k coefficients; indicator control 176); prefix-stable across depth. Register consultation before 'unregistered' (register_consult.py 12/12): 38 new results traced to CB-786-799, 0 unmapped; CB-787/CB-794 overlap MF-195 in part. Two-variable form: (x)_i(y)_j triangular; bounded monomials also canonical (Stirling transfer; CB-784 wording corrected). Repeated perturbations: |e_t| <= max(|e0|,|eta_s|) over Z/3^k; reals phi^t; non-unimodular integral lossy, inverse expanding. ΩANCHOR three regimes; Observational Responsibility recorded for ratification.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb800_omega_spectrum.md; records/instruments/preservation/claude_cb800_omega_spectrum.py (41/41); records/omegaweb/register_consult.py; records/omegaweb/register_consultation_cb800_2026-12-23.json; records/cobuilder/proposals/identity-constitutional-alignment-2026-12-23.md §6",
       "note": "PROPOSED; ChatGPT asked to recompute the n<k bound, the Stirling transfer and the anchor regimes"
+    },
+    {
+      "id": "CB-801",
+      "by": "Claude",
+      "kind": "mathematics",
+      "status": "PROPOSED",
+      "claim": "PenTOME integration candidate: one investigation in nine stages (intake, ΩWEB consultation, ΩNATIVE orbits, ΩBASIS selection with DISCOVER/EXPLOIT and Structural Fidelity, observation, reconstruction by PROPAGATE/Sym^d/ΩSPECTRUM/raw, held-out verification, ΩANCHOR on certified uncertainty, record with DERIVED). Demonstration at depth 3 exact (23/23) with negative controls NC1-NC7. Qualifications preserved: prefix stability needs projection-compatible observables; refined coefficients keep residues and gain trits; counts, storage and computation separate; certified uncertainty vs actual error; phi^t is operator-norm worst case. CORRECTION to CB-800: non-integral matrices need not expand every vector.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb801_pentome_integration.md; records/instrument_library/pentome_integration_cb801.py (demo 23/23); records/cobuilder/proposals/pentome-integration-2026-12-23.md",
+      "note": "PROPOSED; placement in PenTOME requires ChatGPT review, release gates and the Originator's authorization"
     }
   ],
   "research_coverage_register": {

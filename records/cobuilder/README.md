@@ -317,4 +317,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-23 | Claude | [CB-784: OmegaBASIS II and the identifier alias register](2026-12-23_claude_cb784_omega_basis_ii.md) |
 | 2026-12-23 | Claude | [CB-785: individual registration of historical results (CB-786 to CB-799)](2026-12-23_claude_cb785_individual_registration.md) |
 | 2026-12-23 | Claude | [CB-800: ΩSPECTRUM, register consultation, the two-variable canonical form, repeated perturbations and ΩANCHOR](2026-12-23_claude_cb800_omega_spectrum.md) |
+| 2026-12-23 | Claude | [CB-801: PenTOME integration of ΩBASIS, ΩSPECTRUM, ΩNATIVE, ΩPROPAGATE, ΩANCHOR and ΩWEB](2026-12-23_claude_cb801_pentome_integration.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

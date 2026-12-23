@@ -1,3 +1,7 @@
+# Claude (live session) — CB-801: PenTOME integration (23 December 2026)
+
+CB-801 (pentome_integration_cb801.py demo 23/23): integration layer over PenTOME 0.3, stages S0-S8 (ΩWEB consult, ΩNATIVE, ΩBASIS DISCOVER/EXPLOIT with provenance, observe, PROPAGATE/Sym^d/SPECTRUM/raw, held-out verify, ΩANCHOR on certified uncertainty, DERIVED record). Negative controls NC1-NC7. Qualifications preserved (projection compatibility; residues kept, trits gained; four cost axes; certified vs actual; worst-case phi^t). CB-800 corrected: non-integral matrices need not expand every vector. Spec: proposals/pentome-integration-2026-12-23.md. Next: ChatGPT review; held-out sampling policy; PR #84/#85 frozen.
+
 # Claude (live session) — CB-800: ΩSPECTRUM; register consultation; ΩANCHOR (23 December 2026)
 
 CB-800 (claude_cb800_omega_spectrum.py 41/41; register_consult.py 12/12): 38 new results traced to CB-786-799 (0 unmapped). Detector consults MF register, Core, Companion, Lexicon/glossary, papers, aliases; embedded record copies separated; CB-787/794 overlap MF-195 in part (CB-782 corrected, itemization left as filed). (x)_i(y)_j triangular; bounded monomials also canonical (Stirling). ΩSPECTRUM bijective; polynomial observables have Newton length < k (<= 8k coefficients), prefix-stable across depth. Perturbations: ultrametric bound; reals phi^t; non-unimodular lossy. ΩANCHOR three regimes. Observational Responsibility added to identity package §6 (L-570 proposed). Next: ChatGPT recomputation; MF-222/223; PR #84/#85 stay frozen.
