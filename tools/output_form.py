@@ -96,14 +96,40 @@ def dated(text):
     return None
 
 
+BODY_DATE = re.compile(r'\bDATE:\s*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})')
+
+
+def signature_date(text):
+    """the date of the closing signature: the last NAVIGATOR line"""
+    for l in reversed([l.strip() for l in text.split('\n') if l.strip()]):
+        m = TRACE_SIG_DATE.match(l)
+        if m:
+            try:
+                return datetime.date(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1)))
+            except (KeyError, ValueError):
+                return None
+    return None
+
+
 def declaration_checks(text, form):
     """L-549 (2) and (9): the frame every output shares, whatever its form and whatever AI writes it -- QUESTION VERBATIM first
     (L-499), the OUTPUT FORM line second, the AI identified with its caveat (L-506), the signature last. NAVIGATION and FINDINGS
     PRESENTATION have the first two checked by tools/format_check.py, and the rest here as for every form."""
     out = []; add = lambda ok, item, note='': out.append(('NOT VERIFIED' if ok is None else 'PASS' if ok else 'FAIL', item, note))
-    d = dated(text)
-    if form == 'UNFORMATTED' or (d and d < FROM) or (not d and not DECL.search(text)):
+    sig = signature_date(text); body = dated(text)
+    d = sig or body                 # the closing signature is authoritative (PR #84 re-review, 23 December 2026)
+    known = [x for x in (sig, body) if x]
+    exempt = bool(known) and all(x < FROM for x in known)   # a legacy output: every date it carries precedes 7 November 2026
+    if form == 'UNFORMATTED' or exempt or (not d and not DECL.search(text)):
         return out   # an undated output with the form line is held to the frame: a missing signature cannot excuse it
+    bd = BODY_DATE.search(text)
+    if sig and bd:
+        try:
+            bdate = datetime.date(int(bd.group(3)), MONTHS[bd.group(2).lower()], int(bd.group(1)))
+        except (KeyError, ValueError):
+            bdate = None
+        add(bdate == sig, 'DATE line agrees with the closing signature',
+            'DATE %s, signature %s: contradictory dates are rejected' % (bdate, sig) if bdate != sig else '')
     lines = [l.strip() for l in text.split('\n') if l.strip()]
     while len(lines) > 3 and re.match(r'^======= END [A-Z0-9 ()\'-]+ =======$', lines[-1]):
         lines.pop()   # a template that closes its marker after the signature (the APE of Part 9.5.2)
@@ -533,6 +559,12 @@ def selftest():
         ('L-567 regression R16: a malformed pin fails, never read as unpinned', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@latest'))))),
         ('L-567 regression R17: an uppercase or short pin fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@ABCDEF12')))) and bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@abc'))))),
         ('L-567 regression R18: a located receipt is reported as evidence, never as mathematical authentication', all('authentic' not in r[1].split('(')[0] for r in declaration_checks(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: tools/output_form.py')), 'CONVERSATION') if 'receipt' in r[1])),
+        ('L-567 regression R19: a body DATE before 7 November cannot exempt a signature dated 23 December (re-review reproducer)',
+         bool(fails('QUESTION VERBATIM: test\nOUTPUT FORM (L-549): CONVERSATION -- test\nDATE: 1 January 2026\nNAVIGATOR: Test (Test) * V335 Rev.451 STABLE * 23 December 2026\nESC\n'))),
+        ('L-567 regression R20: a DATE line contradicting the signature fails as contradictory',
+         any('contradictory' in r[2] for r in fails('QUESTION VERBATIM: test\nOUTPUT FORM (L-549): CONVERSATION -- test\nDATE: 1 January 2026\nNAVIGATOR: Test (Test) * V335 Rev.451 STABLE * 23 December 2026\nESC\n'))),
+        ('L-567 control R21: a historical output, every date before 7 November 2026, stays exempt',
+         not fails('QUESTION VERBATIM: test\nOUTPUT FORM (L-549): CONVERSATION -- test\nDATE: 1 October 2026\nNAVIGATOR: Test (Test) * V335 Rev.451 STABLE * 1 October 2026\nESC\n')),
         ('L-567: an output dated 21 December 2026 without TRACE fails', bool(tf(framed('CONVERSATION', ['Hello.'], trace=False)))),
         ('L-567: an output dated 20 December 2026 is not asked for TRACE', not tf(framed('CONVERSATION', ['Hello.'], trace=False).replace('21 December 2026', '20 December 2026'))),
     ]

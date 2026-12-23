@@ -564,7 +564,15 @@
         "status": "Completed",
         "note": "Verified within its declared scope by Claude (CB-632)"
       },
-      "peer_review": "Not yet"
+      "peer_review": "Not yet",
+      "reviewed_edition": {
+        "commit": "1308515d71c6216f92100848b3f692d7084a4efc",
+        "blob": "a4a65fde86805a370d3852a3934386516ce5e07d",
+        "path": "records/papers/drafts/OMEGA42-P0022.md",
+        "review": "CB-632",
+        "receipt": "records/cobuilder/2026-12-16_claude_cb632_pentome_testing_release.md",
+        "receipt_commit": "7007b97d9948ddf34fe6ecfafebbeb2456463844"
+      }
     },
     {
       "id": "OMEGA42-P0023",
@@ -604,7 +612,15 @@
         "status": "Completed",
         "note": "Witnesses replayed and key results checked independently by Claude (CB-643)"
       },
-      "peer_review": "Not yet"
+      "peer_review": "Not yet",
+      "reviewed_edition": {
+        "commit": "ffa91f1484520f503b18afbfc334dd0d55cd87cd",
+        "blob": "7bc18ee1ceccba74ee10cc7fda52d60ff693630c",
+        "path": "records/papers/drafts/OMEGA42-P0023.md",
+        "review": "CB-643",
+        "receipt": "records/cobuilder/2026-12-17_claude_cb643_multigeometric_review.md",
+        "receipt_commit": "a31a41c0953664effe295ab0e810ef12456e507b"
+      }
     }
   ]
 }
