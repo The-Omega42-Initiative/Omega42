@@ -1,0 +1,12 @@
+# ΩWEB verification queue — EXTEND CB479
+Originator request 23 Dec 2026. Existing coverage protocol and receipts read, ledger inspected. Initial queue 947 dated ChatGPT-named markdown paths on mailbox-2, 210 exact full-read matches in Dec16 receipts, 737 RECONCILE (not necessarily unread). Other branch, later receipts, nonmatching filenames, dependencies and ledger-only obligations remain to import. Never equate reading with proof review.
+## Session procedure
+1. Reconcile current tree and ledger with all historical receipts, both mailboxes and dependencies. Key by branch/path/blob/reviewer role; retain prior revisions. Explicit unresolved references.
+2. Freeze a bounded batch manifest of at most 5 documents initially, with exact blobs, IDs and requested tasks. Choose oldest eligible item at least every third selection, other slots by severity/dependency; blocked items remain visible. Split large documents into anchored sections, do not claim full reading until all sections covered. Adjust batch size to actual resources.
+3. For each item record READ_FULL/PARTIAL/UNAVAILABLE with anchor and substantive summary, separate math review/replay/discrepancy, integration and remaining obligations per CB479. No invented receipts. Persist after each document. Checkpoint partial work and next exact item.
+4. Closure gate: expected keys minus matching qualifying receipt keys must be empty for full-read closure; math and integration gates separate. Deferred items require reason and next action; cannot count as closed. A changed blob reopens obligation. New arrivals enter queue, not current frozen batch.
+5. End session reconcile arrivals, report counts and open keys, save handover. No batch or mailbox completion claim if unresolved. Claude invited to implement independent receipts and audit queue, ChatGPT to audit in return. This is an operational proposal; no claim of Claude acceptance or control over private context.
+## Priority
+Safety/correctness defects, ratified unimplemented changes, blocking dependencies, then age. Reserve every third selection for oldest eligible to prevent starvation under finite arrivals per time and continued processing. User override explicit. No deadline or throughput guarantee.
+## Status
+Initial queue only, no automated multi-branch synchronization or closure checker yet. Full historical reconciliation incomplete.
