@@ -50,7 +50,7 @@ These give the GCI-R proposal (§6) a concrete test of protected constraints: pr
   - Random graph of degree about 4: 523 against 155, 70.4% fewer.
   - 9×9 grid: 304 against 177, 41.8% fewer.
   - The reduction depends on the topology.
-- **Not tested:** nonuniform query costs, noisy intervals, and computation time. The paper does not claim them. No molecular or biological statement follows; the paper keeps that distinction.
+- **Not tested:** nonuniform query costs, noisy intervals, and computation time. The paper does not assert them. No molecular or biological statement follows; the paper keeps that distinction.
 
 ## Recommendations
 
