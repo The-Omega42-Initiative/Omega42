@@ -46,7 +46,7 @@ Of the 38 new results, the mathematical ones are registered below individually, 
 | CB-798 | Units correspondences | 2026-11-27_claude_R17_lexicon_and_correspondences.md | computed | not recomputed |
 | CB-799 | Assessments and negative findings of the R-series and the 26 November / 2 December reviews (grouped) | 2026-11-26_claude_batch_verification.md, 2026-11-26_claude_beta3_review.md, 2026-11-26_claude_v336_requirements_audit.md, 2026-11-27_claude_R01_kernel_v1.md, 2026-11-27_claude_R02_O30_settled.md, 2026-11-27_claude_R03_reach_across_depths.md, 2026-11-27_claude_R04_EIP_and_archive_mining.md, 2026-11-27_claude_R06_outstanding_issues.md, 2026-11-27_claude_R07_propagation_review.md, 2026-11-27_claude_R11_audit_accepted.md, 2026-11-27_claude_R14_interface_programme.md, 2026-11-27_claude_R17_lexicon_and_correspondences.md, 2026-11-27_claude_R18_lexicon_merge.md, 2026-12-02_claude_MEX_tranche7.md, 2026-12-02_claude_MEX_unification_verification.md | various (UNSUPPORTED, not evidence, not verifiable, OPEN, as | not recomputed; preserved as negative results |
 
-Each row's claim is the source record's own wording, and each row names its source record. Five rows have derived quantities recomputed by records/instruments/preservation/claude_cb785_registration_check.py (6/6, SHA-256 begins 63f5ed1c). Independent verification of every row stays a separate step.
+Each row's statement is the source record's own wording, and each row names its source record. Five rows have derived quantities recomputed by records/instruments/preservation/claude_cb785_registration_check.py (6/6, SHA-256 begins 63f5ed1c). Independent verification of every row stays a separate step.
 
 ## DERIVED
 
