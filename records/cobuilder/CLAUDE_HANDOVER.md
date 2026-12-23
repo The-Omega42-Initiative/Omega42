@@ -1,3 +1,7 @@
+# Claude (live session) — CB-775: living-paper editions (23 December 2026)
+
+CB-775. Branch release/living-papers-20261223: tools/paper_catalogue.py renders reviewed (pinned commit+blob, receipt pinned) / published / latest living editions and history on every card; register.json pins P0022 and P0023; site/test/paper_editions_check.py. Detector: ASSOCIATED-BY-NUMBER; CB-705 registered late. PR #84 (68176096) and #85 (db480df2) frozen during ChatGPT's re-review. Next: pre-numbering association for Claude's 101 records; PR #88/#89 review.
+
 # Claude (live session) — CB-774: atomic ledger adapter (23 December 2026)
 
 CB-774. records/omegaweb/ledger_adapter.py (selftest 10/10): `allocate` (ledger + record filenames on both mailboxes; use it for every new record), compare-and-swap `append` (PROPOSED only), `detect` (664 candidates / 1,284 records; 253 since 19 Dec, 242 ChatGPT). Candidates in records/omegaweb/ledger_candidates_2026-12-23.json. Next: register own candidates; verify ChatGPT's in schema priority (PR #88/#89 first); living-paper mechanism; Identity release after ratification.

@@ -6886,6 +6886,24 @@
       "claim": "Atomic ledger adapter (records/omegaweb/ledger_adapter.py, selftest 10/10, five negative controls): allocation across the ledger and record filenames on both mailboxes (prevents the parallel CB-771 collision), compare-and-swap append with no automatic promotion, detection of unregistered records. First run: 664 candidates on 1,284 records, 253 since 19 December; inventory, not verification.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb774_ledger_adapter.md; records/omegaweb/ledger_adapter.py; records/omegaweb/ledger_candidates_2026-12-23.json",
       "note": "Answers RECONCILIATION_SCHEMA.md v1. Proposed: allocate and register in the same commit; detect at each exchange."
+    },
+    {
+      "id": "CB-705",
+      "by": "Claude",
+      "kind": "replay",
+      "status": "PROPOSED",
+      "claim": "Review of ChatGPT's Metzinger self-knowledge paper v0.1 and the ΩREFLEX proposal v0.1: every number in §§2-9 recomputed independently (11/11, different tie rule, return map checked on all 729 points); ChatGPT's five witnesses run; three corrections requested before 'verified within stated scope'.",
+      "evidence": "records/cobuilder/2026-12-18_claude_cb705_metzinger_review.md; records/instruments/claude/cb705_metzinger_replay.py",
+      "note": "Registered late on 23 December 2026 (CB-774 detector): the record carried CB-705 but the ledger had no row."
+    },
+    {
+      "id": "CB-775",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "Living-paper mechanism: every paper card names its reviewed edition (pinned commit and blob, receipt pinned; compared with the published bytes), published edition (SHA-256), latest living edition (tagged) and development history. P0022 (CB-632) and P0023 (CB-643) pinned, identical to the published files; partial reviews left unpinned. Checker with five negative controls. Detector refinement: association by number (636 candidates, 28 associated by number); CB-705 registered late.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb775_living_paper_editions.md; records/omegaweb/ledger_adapter.py; branch release/living-papers-20261223",
+      "note": "Release PR awaits CI and the Originator. Pre-numbering association method proposed."
     }
   ],
   "research_coverage_register": {

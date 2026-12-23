@@ -97,8 +97,11 @@ def mailbox_files(repo, branches=BRANCHES):
     return out
 
 
-def detect(ledger, files):
+def detect(ledger, files, by_number=True):
+    """CANDIDATES: records no ledger row names by path or file name, and (by_number) whose cbN is not a ledger row CB-N.
+    A record associated only by its number is reported apart (ASSOCIATED-BY-NUMBER), never as verified."""
     named = ' '.join(str(x.get('evidence', '')) + ' ' + str(x.get('note', '')) for x in ledger['items'])
+    rows = {int(m.group(1)) for x in ledger['items'] for m in [LEDGER_CB.match(x.get('id', ''))] if m}
     cands = []
     for path, seen in sorted(files.items()):
         base = os.path.basename(path)
@@ -106,8 +109,13 @@ def detect(ledger, files):
             continue
         if path in named or base in named:
             continue
+        k = FILE_CB.search(base)
+        if by_number and k and int(k.group(1)) in rows:
+            cands.append({'path': path, 'sightings': [{'branch': b, 'blob': h} for b, h in seen], 'status': 'ASSOCIATED-BY-NUMBER',
+                          'note': 'ledger row CB-%s exists but does not name this path' % k.group(1)})
+            continue
         cands.append({'path': path, 'sightings': [{'branch': b, 'blob': h} for b, h in seen], 'status': 'CANDIDATE',
-                      'note': 'no ledger row names this path; inventory, not verification'})
+                      'note': 'no ledger row names this path or carries its number; inventory, not verification'})
     return cands
 
 
@@ -138,6 +146,7 @@ def selftest():
         ('negative: a new row entering as VERIFIED is refused (no automatic promotion)', raises(lambda: append(t, h, dict(good, status='VERIFIED'), files), ValueError)),
         ('negative: a row without evidence is refused', raises(lambda: append(t, h, dict(good, evidence=''), files), ValueError)),
         ('detection: unnamed records are CANDIDATES, named ones are not', [c['path'] for c in detect(L, {'a.md': [('m', 'h')], 'records/cobuilder/q.md': [('m', 'h')]})] == ['records/cobuilder/q.md']),
+        ('detection: a record carrying the number of a ledger row is ASSOCIATED-BY-NUMBER, not a CANDIDATE', [c['status'] for c in detect(L, {'records/cobuilder/2026-12-01_claude_cb2_q.md': [('m', 'h')]})] == ['ASSOCIATED-BY-NUMBER']),
     ]
     for n, ok in cases:
         print('%-84s %s' % (n, 'PASS' if ok else 'FAIL'))
@@ -163,7 +172,13 @@ if __name__ == '__main__':
             for x in c:
                 k = re.match(r'(\d{4}-\d{2}-\d{2})?_?([a-z]+)?', os.path.basename(x['path']))
                 by.setdefault((k.group(2) or 'other'), []).append(x)
-            print('LEDGER DETECTION: %d records on %d branches, %d CANDIDATES (inventory, not verification)' % (len(files), len(BRANCHES), len(c)))
+            cc = [x for x in c if x['status'] == 'CANDIDATE']
+            print('LEDGER DETECTION: %d records on %d branches, %d CANDIDATES, %d ASSOCIATED-BY-NUMBER (inventory, not verification)' % (
+                len(files), len(BRANCHES), len(cc), len(c) - len(cc)))
+            by = {}
+            for x in cc:
+                k = re.match(r'(\d{4}-\d{2}-\d{2})?_?([a-z]+)?', os.path.basename(x['path']))
+                by.setdefault((k.group(2) or 'other'), []).append(x)
             for k, v in sorted(by.items()):
                 print('  %-10s %d' % (k, len(v)))
         sys.exit(0)
