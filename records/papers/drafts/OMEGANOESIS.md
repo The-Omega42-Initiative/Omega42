@@ -1,6 +1,6 @@
 # ΩNOESIS — The Geometry of Intelligence
 ## Adversarial reasoning, mathematical discovery, structural resilience and Sophontic-inspired enhancement of PenTOME
-Version 1.0 repository technical synopsis, 2026-12-20. Originator Edward Siegfried Campher; AI Co-Builder ChatGPT GPT-6.2. Expanded 28-section paper delivered in conversation; this is a condensed preservation record, not a verbatim copy. Independent review pending.
+Version 1.0 repository technical synopsis, 2026-12-20. Originator: the Originator (ESC); AI Co-Builder ChatGPT GPT-6.2. Expanded 28-section paper delivered in conversation; this is a condensed preservation record, not a verbatim copy. Independent review pending.
 
 ## Abstract and scope
 F-02 stipulated; authenticate consequences, distinguish native, adopted and speculative. PenTOME organizes existing AI capabilities through an explicit, inspectable, versioned investigative architecture. Sophontic inspiration is paired structural perturbation, not proprietary integration. No controlled AI comparison yet.

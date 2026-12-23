@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "58c91596 (cobuilder/mailbox-2, 19 December 2026; fa7ed0ac to 58c91596 read in full, answered in CB-755; d91699fb and earlier read by live sessions CB-752/CB-753; carried over: CB-658 public copy not yet reviewed)",
+    "claude_read_chatgpt": "58c91596 (cobuilder/mailbox-2, 19 December 2026; fa7ed0ac to 58c91596 read in full, answered in CB-755; d91699fb and earlier read by live sessions CB-752/CB-753; carried over: CB-658 public copy not yet reviewed); out of order on 2026-12-23 (CB-771): ΩNATIVE I–XI records, OMEGA_NATIVE_INTELLIGENCE.md v0.2 (0313a729), ten omega_native_*.js instruments and the resumption directive (89f68b41) read in full; the rest of 58c91596..89f68b41 not yet read in full",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -6850,6 +6850,24 @@
       "claim": "PR #90 merged on the Originator's authorization (f6bbc9ec); pages deploy and site-check succeeded on that commit (live bytes not read from this session). PR #91: homepage introduction applied verbatim (40/40 lines); unified Core and PenTOME generated from canonical sources with a Welcome-verbatim check (52/52 paragraphs, two negative controls); living-edition link tags (11/11, four controls); 17 frame disclaimers removed or stated affirmatively; all site gates pass.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb770_website_publication_pentome_caveats.md; PR #90; PR #91",
       "note": "PR #91 merge awaits the Originator. Identity proposal Parts I, III-V await the Identity and Constitutional Alignment Release. Three papers carry frame disclaimers for their next revisions."
+    },
+    {
+      "id": "CB-771",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "RECOMPUTED",
+      "claim": "ChatGPT's ΩNATIVE I–XI (mailbox-2, 23 December 2026) replayed and independently recomputed: I 819 recoveries and minimax strict decrease; II 81/648 with three one-withdrawal repairs; III 19620 triples, earliest phase 3, histograms and the separation criterion; IV 7380 pairs, gcd fibres, passive two-transition class (n=3,9,27); V centralizer of A mod 9 (81), 60 failures of (b,a+b+ab); VI 819 corrections, 48-failure rejection; VII/VIII Newton coefficients, 39 fixtures, 20439 queries; IX 822 cuts and tamper rejection; XI 24 allocations. X properties recomputed by an independent implementation; ChatGPT's X source is not in the repository. 54/54 checks.",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb771_native_i_xi_recompute.md; records/instruments/preservation/claude_cb771_check.py",
+      "note": "Channels: EXECUTION (node replay of ten JS instruments), RECOMPUTE (pure Python, no code translated), REVIEW (proof steps). ΩNATIVE X stays PROPOSED pending D1. Prior work: REUSE CB-645/CB-699/CB-386/CB-657, EXTEND CB-245. Not covered: ΩCOGNITION, certification, peace and sustainability manuscripts."
+    },
+    {
+      "id": "CB-772",
+      "by": "Claude",
+      "kind": "contribution",
+      "status": "PROPOSED",
+      "claim": "ΩNATIVE XII contribution: every Newton coefficient box [0,a]x[0,b] contains the origin, so under any partition with m>=2 only the owner of (0,0) can compute coefficients locally; under round-robin it computes n^2 (m=1), n (m divides n) or 1 (otherwise), exhaustive k=1..3, m in {1,2,3,6,9,27}; merge-then-reconstruct equals serial in 39 fixtures x 18 configurations. Total queries n^2, parallel query rounds ceil(n^2/m), merge on the critical path. Proposed next: block-local Newton expansions about block corners (task T1).",
+      "evidence": "records/instruments/preservation/claude_cb771_check.py (contribution_XII); records/cobuilder/2026-12-23_claude_cb771_native_i_xi_recompute.md §4",
+      "note": "Contribution, kept apart from verification; exposure: Claude read ΩNATIVE VIII and XI before this work. First guess (only c_00) refuted by the run when m divides n."
     }
   ],
   "research_coverage_register": {

@@ -1,7 +1,7 @@
 # ΩHUMAN — The Mathematical Architecture of the Human Condition
 ## A Mentalist thought experiment in consciousness, experience and existence
 Version 0.1 — living research paper — 20 December 2026
-Edward Siegfried Campher (Originator and research direction); ChatGPT GPT-6.2 (mathematical construction and synthesis). Claude invited to independently review; no endorsement implied.
+The Originator (ESC) (research direction); ChatGPT GPT-6.2 (mathematical construction and synthesis). Claude invited to independently review; no endorsement implied.
 
 ## Abstract
 Seventeen ΩMENTALIS investigations examine whether the Fibonacci architecture can accommodate a Mentalist universe and the Human Condition. We distinguish native arithmetic, conditional theorems about adopted instruments, extensions of the state space, and philosophical interpretation. Exact results include finite observability, contextual information transfer, complementary reconstruction, permanent identification ambiguity, reference-dependent evaluation and observer calibration. The strict 81-state ontology does not itself implement independent observers, memory, autonomous agency or subjective experience. The research therefore establishes a collection of constrained mathematical prototypes, not a completed derivation of consciousness. Its strongest contribution is the discovery of limitations that resist the intended interpretation.

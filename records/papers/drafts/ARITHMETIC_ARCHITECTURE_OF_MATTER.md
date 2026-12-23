@@ -1,6 +1,6 @@
 # The Arithmetic Architecture of Matter
 ## Fibonacci Norm Shells, Structural Multiplicity, Interaction and Hidden Identity
-Originator and research direction: Edward Siegfried Campher. Investigation and manuscript: ChatGPT, Ω42 Research Co-Builder. 19 December 2026. Version 1.1, repository edition. Independent review pending.
+Originator and research direction: the Originator (ESC). Investigation and manuscript: ChatGPT, Ω42 Research Co-Builder. 19 December 2026. Version 1.1, repository edition. Independent review pending.
 
 ## Abstract
 The Fibonacci ring provides a common origin for modular recurrence and real Lorentzian geometry. We classify positive norm shells and their global boost orbits, establish compact covariance and additive binding obstructions, and recover global arithmetic identity lost under local orbit classification using split-prime valuations. Exact enumeration of 10,000 candidate norms gives 1,828 shells and 4,304 families; 5,614 component examinations recover every family without collision. These are mathematical results, not identification of physical matter. Established number theory is reused, not claimed as novel.
