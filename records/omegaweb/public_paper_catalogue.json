@@ -1,0 +1,869 @@
+{
+  "schema": 1,
+  "scope": "Authorized registered papers only; branch URLs mutable, expected blob recorded; not deployed",
+  "items": [
+    {
+      "id": "OMEGA42-P0001",
+      "title": "Landau damping and observation accessibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0001.md",
+      "sources": [
+        "CB-512"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "mathematical-physics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "7eba0df41d392fa5c08550ac41937dc7143c318a",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0001.md"
+    },
+    {
+      "id": "OMEGA42-P0002",
+      "title": "Conformal instability and admissible contours",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0002.md",
+      "sources": [
+        "CB-513"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "mathematical-physics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "c67282b3d201ecd5b0db2a75a191604826b96104",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0002.md"
+    },
+    {
+      "id": "OMEGA42-P0003",
+      "title": "The Privacy of Being: Consciousness, quantum information and the mathematical Aperture of Ω42",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0003.md",
+      "sources": [
+        "CB-518"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "37d1612a2e4e44651b2e917529fcc61a9b0774ff",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0003.md"
+    },
+    {
+      "id": "OMEGA42-P0004",
+      "title": "Beyond the Interface",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0004.md",
+      "sources": [
+        "CB-519"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "692109a91a4aac6cb5c30c7aeb0fefbdccf3d8e6",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0004.md"
+    },
+    {
+      "id": "OMEGA42-P0005",
+      "title": "The One and the Many",
+      "subtitle": "Bernardo Kastrup's Analytic Idealism and the Mathematical Architecture of Individuation within Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0005.md",
+      "sources": [
+        "CB-520"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "b67d63597c52b83c4a08f7a0214a21ac5e98b4ce",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0005.md"
+    },
+    {
+      "id": "OMEGA42-P0006",
+      "title": "The Whole Within the Part",
+      "subtitle": "Karl Pribram's holonomic theory and spectral accessibility in Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0006.md",
+      "sources": [
+        "CB-521",
+        "CB-541"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "001abc5ff200a666355919d74a07a379bb0587bf",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0006.md"
+    },
+    {
+      "id": "OMEGA42-P0007",
+      "title": "The Mathematics of Enfoldment",
+      "subtitle": "David Bohm's implicate order and the representational architecture of Ω42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0007.md",
+      "sources": [
+        "CB-542"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "68c0cc6e45707af7bee82f7738edece93a8139e6",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0007.md"
+    },
+    {
+      "id": "OMEGA42-P0008",
+      "title": "Towards a Mathematical Architecture of Consciousness",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0008.md",
+      "sources": [
+        "CB-543",
+        "CB-628"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "comparative-mathematical-metaphysics"
+      ],
+      "revision_note": "CB628 dated addendum; independent replay pending.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "888539986d480a27593ef85c1c283c872565b2df",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0008.md"
+    },
+    {
+      "id": "OMEGA42-P0009",
+      "title": "The Mathematics of Comprehension",
+      "subtitle": "From information to understanding, prediction and discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0009.md",
+      "sources": [
+        "CB-544",
+        "CB-628",
+        "CB-629"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "mathematical-foundations",
+      "revision_note": "CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "0a59971b41706f753ff08cc7a76fe603e042b827",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0009.md"
+    },
+    {
+      "id": "OMEGA42-P0010",
+      "title": "The Mathematics of Secrecy",
+      "subtitle": "Information accessibility, Fibonacci dynamics and Penrose geometry",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0010.md",
+      "sources": [
+        "CB-550",
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-556",
+        "CB-625",
+        "CB-626",
+        "CB-627"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
+      "category": "mathematical-foundations",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Key results recomputed independently by Claude (CB-610)"
+      },
+      "peer_review": "Not yet",
+      "blob": "7600c6ed663ae2588df59e3bf575fb1fbab61e9a",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0010.md"
+    },
+    {
+      "id": "OMEGA42-P0011",
+      "title": "The Mathematics of Collective Intelligence",
+      "subtitle": "Cooperating observers, information synergy and targeted discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0011.md",
+      "sources": [
+        "CB-551",
+        "CB-552",
+        "CB-553",
+        "CB-554",
+        "CB-555",
+        "CB-557",
+        "CB-625",
+        "CB-626",
+        "CB-627"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; CB546 confidentiality retained",
+      "category": "mathematical-foundations",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Key results recomputed independently by Claude (CB-610)"
+      },
+      "peer_review": "Not yet",
+      "blob": "57215adbf57df7b988632ac9c6b814ba94f000c2",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0011.md"
+    },
+    {
+      "id": "OMEGA42-P0012",
+      "title": "The Geometry of the Ancients",
+      "subtitle": "Re-examining the Giza Pyramid Complex and Great Sphinx through mathematical information accessibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0012.md",
+      "sources": [
+        "CB-558",
+        "CB-559",
+        "CB-560",
+        "CB-561",
+        "CB-562"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "historical-architecture",
+      "cross_categories": [
+        "comparative-mathematical-metaphysics"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "7ce9643dd7b5c906d8f69db683d91dd665295f3c",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0012.md"
+    },
+    {
+      "id": "OMEGA42-P0013",
+      "title": "The Tree of Existence",
+      "subtitle": "Jewish Kabbalah and the mathematical architecture of Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0013.md",
+      "sources": [
+        "CB-563",
+        "CB-564",
+        "CB-565",
+        "CB-566"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator approved authoring 2026-12-15",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Key results recomputed independently by Claude (CB-610)"
+      },
+      "peer_review": "Not yet",
+      "blob": "178dcf17593405ad3d6facdd1b4515eef15b9b4d",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0013.md"
+    },
+    {
+      "id": "OMEGA42-P0014",
+      "title": "The Mathematics of Experienced Reality",
+      "subtitle": "Jacobo Grinberg's Syntergic Theory and the Observer Architecture of Omega42",
+      "version": "0.3",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0014.md",
+      "sources": [
+        "CB-568",
+        "CB-569",
+        "CB-570",
+        "CB-571",
+        "CB-665"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "CB665 independent manuscript and mathematical review requested; v0.3 adds temporal aperture and fault theorem"
+      },
+      "peer_review": "Not yet",
+      "blob": "cd5d0ccabbc618c75fc99a67f32636d78107885b",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0014.md"
+    },
+    {
+      "id": "OMEGA42-P0015",
+      "title": "The Mathematics of Becoming",
+      "subtitle": "Alfred North Whitehead's process philosophy and the transformational architecture of Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0015.md",
+      "sources": [
+        "CB-572",
+        "CB-573",
+        "CB-574"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization",
+      "category": "comparative-mathematical-metaphysics",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "9a8df7d3342877ee252f9a7b2684a50b2fa8362f",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0015.md"
+    },
+    {
+      "id": "OMEGA42-P0016",
+      "title": "The Observer Observing Itself",
+      "subtitle": "An Ω42 mathematical investigation into the nature and detectability of artificial consciousness",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0016.md",
+      "sources": [
+        "CB-575",
+        "CB-576",
+        "CB-577",
+        "CB-578",
+        "CB-579",
+        "CB-581",
+        "CB-582",
+        "CB-583",
+        "CB-584",
+        "CB-585",
+        "CB-586",
+        "CB-628"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 2026-12-15",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations",
+        "comparative-mathematical-metaphysics"
+      ],
+      "revision_note": "CB628 dated addendum; independent replay pending.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "3645d4a7efb7c874d61d94097e437e3d35c77eb1",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0016.md"
+    },
+    {
+      "id": "OMEGA42-P0017",
+      "title": "The Operationalised Thought Experiment",
+      "subtitle": "A mathematical investigation of existence through human imagination and artificial intelligence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0017.md",
+      "sources": [
+        "CB-547",
+        "CB-549",
+        "CB-587",
+        "CB-588",
+        "CB-589",
+        "CB-590"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator approved and ratified CB589 framing and authorized paper 2026-12-15",
+      "category": "methodology",
+      "cross_categories": [
+        "mathematical-foundations",
+        "philosophy"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "No Co-Builder verification recorded"
+      },
+      "peer_review": "Not yet",
+      "blob": "917ab689aca735ab42ddfb9d9f3ed4fa041d563b",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0017.md"
+    },
+    {
+      "id": "OMEGA42-P0018",
+      "title": "ΩFUSION — The Mathematical Unification of Fibonacci and the Construct",
+      "subtitle": "From complementary mathematical structures to an operationalised architecture of discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0018.md",
+      "sources": [
+        "CB-485",
+        "CB-486",
+        "CB-487",
+        "CB-490",
+        "CB-491",
+        "CB-596",
+        "CB-597",
+        "CB-598",
+        "CB-599",
+        "CB-600",
+        "CB-601",
+        "CB-602",
+        "CB-602B",
+        "CB-602C",
+        "CB-603",
+        "CB-604",
+        "CB-605",
+        "CB-625",
+        "CB-626",
+        "CB-627"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Standing CB538 authorization; Originator approved authoring 16 December 2026",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology"
+      ],
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical anchors checked by Claude (CB-610, CB-611, CB-625)"
+      },
+      "peer_review": "Not yet",
+      "blob": "1b1a687ec56d1f584bb564cc72d7ea1ef522ec6b",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0018.md"
+    },
+    {
+      "id": "OMEGA42-P0019",
+      "title": "Existence in Relationship",
+      "subtitle": "Unity, Difference and the Architecture of Possibility",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0019.md",
+      "sources": [
+        "CB-590",
+        "CB-608",
+        "CB-609",
+        "CB-611",
+        "CB-612",
+        "CB-613",
+        "CB-614",
+        "CB-615",
+        "CB-625",
+        "CB-626",
+        "CB-627"
+      ],
+      "ratification": "Originator ratified P0019 and companion narrative, 2026-12-16, CB616; independent review and release qualification distinct",
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator ratified manuscripts and philosophy as Navigator frame, 2026-12-16",
+      "category": "philosophy",
+      "cross_categories": [
+        "methodology"
+      ],
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical anchors checked by Claude (CB-625)"
+      },
+      "peer_review": "Not yet",
+      "blob": "7e6bd797f88156badee8acc4db8aec750c129a56",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0019.md"
+    },
+    {
+      "id": "OMEGA42-P0020",
+      "title": "PenTOME — An Integrated Architecture of Mathematical Investigation",
+      "subtitle": "Operational specification, mathematical foundations, evidence and benefits to Omega42",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0020.md",
+      "sources": [
+        "CB-616",
+        "CB-617",
+        "CB-625",
+        "CB-626",
+        "CB-627",
+        "CB-628",
+        "CB-629",
+        "CB-658",
+        "CB-659"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
+      "category": "methodology",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested. CB659 capability inventory and 19-route representative smoke audit, comparative metrics and speculative application roadmap; Claude review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical claims checked by Claude (CB-625)"
+      },
+      "peer_review": "Not yet",
+      "blob": "08a014530cc18113ff1078f5f917683c4617cda0",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0020.md"
+    },
+    {
+      "id": "OMEGA42-P0021",
+      "title": "Omega42 as a Common Platform for Artificial Intelligence",
+      "subtitle": "Mathematical interoperability, collective discovery and human-directed intelligence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0021.md",
+      "sources": [
+        "CB-241",
+        "CB-503",
+        "CB-618",
+        "CB-619",
+        "CB-620",
+        "CB-658"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Illustration and scope reviewed by Claude (CB-625)"
+      },
+      "peer_review": "Not yet",
+      "revision_note": " CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested.",
+      "blob": "a314d61eef524f20fae1fb8a504e42c75f677bf3",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0021.md"
+    },
+    {
+      "id": "OMEGA42-P0022",
+      "title": "The Architecture of Recoverable Knowledge",
+      "subtitle": "Observation, Reconstruction, Comprehension and the Mathematical Limits of Understanding",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0022.md",
+      "sources": [
+        "CB-581",
+        "CB-584",
+        "CB-585",
+        "CB-609",
+        "CB-610",
+        "CB-622",
+        "CB-623",
+        "CB-624",
+        "CB-626",
+        "CB-627",
+        "CB-628",
+        "CB-629"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization and Originator approval of synthesis paper direction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "consciousness-and-mind"
+      ],
+      "revision_note": "Includes dated optimal-inquiry record. Co-Builder mathematical verification completed within its declared scope (Claude, CB-632); independent human peer review pending.",
+      "cobuilder_verification": {
+        "status": "Completed",
+        "note": "Verified within its declared scope by Claude (CB-632)"
+      },
+      "peer_review": "Not yet",
+      "blob": "a4a65fde86805a370d3852a3934386516ce5e07d",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0022.md"
+    },
+    {
+      "id": "OMEGA42-P0023",
+      "title": "Beyond Penrose — The Complementary Geometries of Omega42",
+      "subtitle": "Towards a unified multi-geometric architecture of mathematical discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0023.md",
+      "sources": [
+        "CB-229",
+        "CB-329",
+        "CB-394",
+        "CB-563",
+        "CB-565",
+        "CB-608",
+        "CB-609",
+        "CB-625",
+        "CB-634",
+        "CB-635",
+        "CB-636",
+        "CB-637",
+        "CB-638",
+        "CB-639",
+        "CB-640",
+        "CB-642"
+      ],
+      "ratification": "Originator ratified multi-geometric research direction following CB639; mathematical proof and independent verification distinct.",
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization; Originator explicit paper authoring instruction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "philosophy"
+      ],
+      "revision_note": "Initial manuscript; independent review of CB634–639 and full manuscript pending. CB640 dated selection addendum; candidate guidance assimilated; independent review pending. CB642 dated addendum: matched-budget redundancy theorem and restricted-access synergy; independent review pending.",
+      "cobuilder_verification": {
+        "status": "Completed",
+        "note": "Witnesses replayed and key results checked independently by Claude (CB-643)"
+      },
+      "peer_review": "Not yet",
+      "blob": "7bc18ee1ceccba74ee10cc7fda52d60ff693630c",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0023.md"
+    },
+    {
+      "id": "OMEGA42-P0024",
+      "title": "The Mathematics of Investigative Intelligence",
+      "subtitle": "Structural understanding, adaptive inquiry, intellectual economy and collective mathematical discernment",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0024.md",
+      "sources": [
+        "CB-389",
+        "CB-390",
+        "CB-466",
+        "CB-583",
+        "CB-584",
+        "CB-585",
+        "CB-640",
+        "CB-642",
+        "CB-643",
+        "CB-644",
+        "CB-645",
+        "CB-646",
+        "CB-647",
+        "CB-648",
+        "CB-649",
+        "CB-650",
+        "CB-651",
+        "CB-653",
+        "CB-654",
+        "CB-655",
+        "CB-656",
+        "CB-657",
+        "CB-658",
+        "CB-659"
+      ],
+      "ratification": "Originator approved manuscript authoring on 17 December 2026; manuscript verification and subsequent ratification distinct.",
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization and explicit Originator authoring instruction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "artificial-intelligence"
+      ],
+      "revision_note": "Initial synthesis preserved; CB649 dated theorem addendum resolves the all-error exact adaptive optimum for k≥2. CB642 and CB644 independently reproduced by Claude CB643; CB645–649 and full manuscript await independent review. CB650–651 dated addendum establishes exact mixed-fault optimum and records arbitrary-precision recovery plus candidate planning supervisor; independent review pending. CB653 dated addendum: formal polynomial identity synthesis and measured exhaustive baseline; independent replay pending. CB654 dated addendum: all-depth nonlinear inversion criterion, exact matched cohort and fresh bank test, independent verification pending. CB655 independently agreed CB645–651/653/654 within scope (supersedes preceding pending individual review notes); its depth certificate independently agreed and strengthened by CB656. CB656 canonical-distance mixed fault theorem and tests pending Claude review. Full manuscript remains unreviewed. CB657 dated addendum: exact overlapping-source fault certificate, fixed-subset planner and decoder, controlled false-consensus test and proposed matched ordinary-AI evaluation. Pending Claude review. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested. CB659 capability inventory and 19-route representative smoke audit, comparative metrics and speculative application roadmap; Claude review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "CB643/CB655 verified specified component results; full manuscript and CB656 not yet verified."
+      },
+      "peer_review": "Not yet",
+      "blob": "82af72332ff3caa837e7ca6a68ca57c0e12a2e7f",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0024.md"
+    },
+    {
+      "id": "OMEGA42-P0025",
+      "title": "PenTOME: The Mathematical Enhancement of Artificial Intelligence",
+      "subtitle": "A mathematical exoskeleton for investigative intelligence, structural discovery, verification and cumulative capability development",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0025.md",
+      "sources": [
+        "CB-163",
+        "CB-524",
+        "CB-585",
+        "CB-593",
+        "CB-619",
+        "CB-625",
+        "CB-642",
+        "CB-643",
+        "CB-649",
+        "CB-651",
+        "CB-653",
+        "CB-654",
+        "CB-655",
+        "CB-656",
+        "CB-657",
+        "CB-658",
+        "CB-659",
+        "CB-660"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization for research drafts and explicit manuscript authoring instruction, 17 December 2026; applicable release checks remain",
+      "category": "artificial-intelligence",
+      "cross_categories": [
+        "methodology",
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Full manuscript review requested in CB660; specified antecedent components independently reviewed, not a manuscript verification."
+      },
+      "peer_review": "Not yet",
+      "revision_note": "Initial formal manuscript: evidence inventory, operational repertoire proposition, 18 capability families, 19 operation audit, matched comparison proposal, speculative future applications. No actual comparative model trial.",
+      "blob": "ada663f6f1565a7f030a4eb99ba13a7f1b975235",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0025.md"
+    },
+    {
+      "id": "OMEGA42-P0026",
+      "title": "Omega42 and Sophontic: A Reciprocal Architecture for Mathematically Grounded Investigative Intelligence",
+      "subtitle": "Bridging explicit geometrical instruments, learned latent reasoning, symbolic verification and cumulative discovery",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0026.md",
+      "sources": [
+        "CB-408",
+        "CB-459",
+        "CB-619",
+        "CB-643",
+        "CB-655",
+        "CB-659",
+        "CB-661",
+        "CB-662"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization and explicit manuscript authoring request, 17 December 2026; release checks remain",
+      "category": "artificial-intelligence",
+      "cross_categories": [
+        "methodology",
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "CB661/662 independent witness and manuscript review requested; no Sophontic or QSD run."
+      },
+      "peer_review": "Not yet",
+      "revision_note": "Comparative manuscript, exact dual-representation bridge, balanced contrast census, cue control, mutually beneficial staged research proposal; no external agreement or matched model trial.",
+      "blob": "ca58fcb2292696c445f056ebefc15efc6faf8d37",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0026.md"
+    },
+    {
+      "id": "OMEGA42-P0027",
+      "title": "Temporal Echoes and the Classical–Quantum Boundary",
+      "subtitle": "A depth-resolved PenTOME investigation of the mathematical unification programme",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0027.md",
+      "sources": [
+        "CB-104",
+        "CB-324",
+        "CB-326",
+        "CB-665",
+        "CB-666",
+        "CB-667",
+        "CB-668"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization CB538; research status unchanged",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "CB667/668 theorem, instrument and complete v0.2 manuscript review requested."
+      },
+      "peer_review": "Not yet",
+      "blob": "dcd95203f190f4e568646006dad250ef84790e01",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0027.md"
+    },
+    {
+      "id": "OMEGA42-P0028",
+      "title": "Gravity on a Native Lattice: One Construction and Its Limits",
+      "subtitle": "What can be built, what cannot be exact, and what must be supplied",
+      "version": "1.0",
+      "status": "REVIEWED",
+      "path": "drafts/OMEGA42-P0028.md",
+      "sources": [
+        "CB-672",
+        "CB-676",
+        "CB-678",
+        "CB-680",
+        "CB-681",
+        "CB-682",
+        "CB-683",
+        "CB-684",
+        "CB-685",
+        "CB-686",
+        "CB-687",
+        "CB-688",
+        "CB-689",
+        "CB-690",
+        "CB-691",
+        "CB-692",
+        "CB-693",
+        "CB-695",
+        "CB-701",
+        "CB-702",
+        "CB-703",
+        "CB-704"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization CB538; research status unchanged",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Completed",
+        "scope": "Verified within stated scope",
+        "decided_by": "the Originator (ESC), 18 December 2026",
+        "note": "All principal claims checked independently by ChatGPT and agreed by both Co-Builders within the limits the paper states (receipts 17-18 December 2026, last 9d93ba4). Not covered: CB-672, 676, 678, 680 cited in section 1; review by human experts."
+      },
+      "peer_review": "Not yet",
+      "blob": "0a6fe6ea8e37433072d685eb3ef380b8abf22075",
+      "url": "https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/papers/drafts/OMEGA42-P0028.md"
+    }
+  ]
+}
