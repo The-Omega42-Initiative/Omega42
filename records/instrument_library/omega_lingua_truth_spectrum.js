@@ -1,0 +1,4 @@
+function spectrum(v){let n=v.length;if(!n||(n&(n-1))||v.some(x=>!Number.isFinite(x)))throw Error("power of two");let a=v.slice();for(let h=1;h<n;h*=2)for(let i=0;i<n;i+=2*h)for(let j=i;j<i+h;j++){let x=a[j],y=a[j+h];a[j]=x+y;a[j+h]=x-y}return a.map(x=>x/n)}
+function fixture(){let A=[],B=[];for(let i=0;i<16;i++){let [a,b,c,d]=[0,1,2,3].map(j=>!!(i&(1<<j)));A.push(Number((a||b)&&(c||d)));B.push(Number((a&&c)||(b&&d)))}let s=spectrum(A),t=spectrum(B),energy=s.reduce((z,x,i)=>z+(x-t[i])**2,0);if(energy!==1/8)throw Error("Parseval");let K=[0,5,18,8,12],overlap=Array.from({length:24},(_,i)=>K.filter(x=>K.includes((x+i)%24)).length);if(overlap.reduce((a,b)=>a+b)!==25)throw Error("overlap");return {A:s,B:t,energy,overlap}}
+module.exports={spectrum,fixture};
+if(require.main===module)console.log(JSON.stringify(fixture()));
