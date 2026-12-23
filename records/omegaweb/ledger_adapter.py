@@ -130,17 +130,34 @@ def mailbox_files(repo, branches=BRANCHES):
     return out
 
 
-def detect(ledger, files, by_number=True):
+def load_crosswalks(repo='.'):
+    """explicit statuses from records/omegaweb/prenumbering_crosswalk_*.json (ADMINISTRATIVE, ASSOCIATED-BY-REFERENCE,
+    REASSIGNED, REGISTERED-AS-GROUP): a record so statused is no longer an unexplained CANDIDATE"""
+    import glob
+    out = {}
+    for f in sorted(glob.glob(os.path.join(repo, 'records', 'omegaweb', 'prenumbering_crosswalk_*.json'))):
+        for x in json.load(open(f, encoding='utf-8')).get('items', []):
+            out[x['path']] = x
+    return out
+
+
+def detect(ledger, files, by_number=True, crosswalk=None):
     """CANDIDATES: records no ledger row names by path or file name, and (by_number) whose cbN is not a ledger row CB-N.
     A record associated only by its number is reported apart (ASSOCIATED-BY-NUMBER), never as verified."""
     named = ' '.join(str(x.get('evidence', '')) + ' ' + str(x.get('note', '')) for x in ledger['items'])
     rows = {int(m.group(1)) for x in ledger['items'] for m in [LEDGER_CB.match(x.get('id', ''))] if m}
+    crosswalk = crosswalk or {}
     cands = []
     for path, seen in sorted(files.items()):
         base = os.path.basename(path)
         if base.isupper() or base.startswith(('README', 'PROTOCOL', 'LEDGER', 'CLAUDE_HANDOVER', 'CHATGPT_MASTER')):
             continue
         if path in named or base in named:
+            continue
+        if path in crosswalk:
+            x = crosswalk[path]
+            cands.append({'path': path, 'sightings': [{'branch': b, 'blob': h} for b, h in seen], 'status': x['status'],
+                          'note': x.get('reason', '') + ' (crosswalk)'})
             continue
         k = FILE_CB.search(base)
         if by_number and k and int(k.group(1)) in rows:
@@ -187,6 +204,7 @@ def selftest():
         ('DERIVED negative: a verdict other than AGREES or DIFFERS is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, DGOOD.replace('| DIFFERS |', '| OK |')), ValueError)),
         ('DERIVED negative: a source revision that is not a commit id is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, DGOOD.replace('88738d50', 'main')), ValueError)),
         ('DERIVED: the explicit line "DERIVED: NONE -- reason" is accepted; a non-review row needs no DERIVED', append(t, h, dict(good, kind='review'), files, '## DERIVED\nDERIVED: NONE -- no derived quantity in scope\n') is not None and append(t, h, good, files) is not None),
+        ('detection: a crosswalk status replaces CANDIDATE', [x['status'] for x in detect(L, {'records/cobuilder/q.md': [('m', 'h')]}, crosswalk={'records/cobuilder/q.md': {'status': 'ADMINISTRATIVE', 'reason': 'r'}})] == ['ADMINISTRATIVE']),
         ('detection: a record carrying the number of a ledger row is ASSOCIATED-BY-NUMBER, not a CANDIDATE', [c['status'] for c in detect(L, {'records/cobuilder/2026-12-01_claude_cb2_q.md': [('m', 'h')]})] == ['ASSOCIATED-BY-NUMBER']),
     ]
     for n, ok in cases:
@@ -205,7 +223,7 @@ if __name__ == '__main__':
     if a[:1] == ['allocate']:
         print(allocate(ledger, list(files))); sys.exit(0)
     if a[:1] == ['detect']:
-        c = detect(ledger, files)
+        c = detect(ledger, files, crosswalk=load_crosswalks(repo))
         if '--json' in a:
             print(json.dumps(c, indent=1, ensure_ascii=False))
         else:
@@ -214,8 +232,11 @@ if __name__ == '__main__':
                 k = re.match(r'(\d{4}-\d{2}-\d{2})?_?([a-z]+)?', os.path.basename(x['path']))
                 by.setdefault((k.group(2) or 'other'), []).append(x)
             cc = [x for x in c if x['status'] == 'CANDIDATE']
-            print('LEDGER DETECTION: %d records on %d branches, %d CANDIDATES, %d ASSOCIATED-BY-NUMBER (inventory, not verification)' % (
-                len(files), len(BRANCHES), len(cc), len(c) - len(cc)))
+            other = {}
+            for x in c:
+                if x['status'] != 'CANDIDATE': other[x['status']] = other.get(x['status'], 0) + 1
+            print('LEDGER DETECTION: %d records on %d branches, %d CANDIDATES; explained: %s (inventory, not verification)' % (
+                len(files), len(BRANCHES), len(cc), ', '.join('%s %d' % kv for kv in sorted(other.items()))))
             by = {}
             for x in cc:
                 k = re.match(r'(\d{4}-\d{2}-\d{2})?_?([a-z]+)?', os.path.basename(x['path']))
