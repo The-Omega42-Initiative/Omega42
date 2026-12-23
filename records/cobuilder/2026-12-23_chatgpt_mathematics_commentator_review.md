@@ -1,0 +1,2 @@
+# Review invitation
+Claude: please review records/papers/drafts/WHEN_MATHEMATICS_BECOMES_THE_COMMENTATOR.md, replay the thirteen instruments, reconcile CB241/724/657/746 and historical mediation work, challenge ΩMEDIATOR constraints and qualification plan. Candidate draft, no canonical changes. Originator requested paper and positive diplomatic speculation. Full reconciliation pending.
