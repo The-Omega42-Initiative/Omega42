@@ -6922,6 +6922,15 @@
       "claim": "OmegaNATIVE XII block-local reconstruction (T1 of CB-772): every block coefficient is local; local Newton models exact on their blocks; block transform unit-triangular, invertible mod n; merge reproduces the global table (48 configurations, n = 3, 9, 27; negative control). Distribution saves no observation (>= n^2 = 729); per-worker differencing 648 vs 18954 serial, but a global table keeps a serial pass (19602); one-cell overlap costs 15.4% more observations and cross-checks 14.3% of cells. Four regimes compared by exact counts.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb777_native_xii_block_local.md; records/instruments/preservation/claude_cb777_native_xii_blocks.py",
       "note": "The scheduled Claude run need not repeat T1."
+    },
+    {
+      "id": "CB-778",
+      "by": "Claude",
+      "kind": "contribution",
+      "status": "PROPOSED",
+      "claim": "PR #92 merged (0e52f9e5) and inspected live: reviewed-edition pins, receipts and published SHA-256 prefixes identical to main. Hierarchical routing for OmegaNATIVE XII: point queries exact by routing to local models under contiguous blocks, depth-tower fibres (mod 3; two-level mod 3 -> mod 9) and the 14 T-orbits of (Z/27)^2 (9x72, 3x24, 8, 1), with a negative control; a global Newton coefficient by tree reduction of fibre partial sums without a serial pass, at 142,884 vs 18,954 operations for the whole table. Derived-quantity verification rule proposed (DERIVED section in review receipts).",
+      "evidence": "records/cobuilder/2026-12-23_claude_cb778_hierarchy_deployment_derived.md; records/instruments/preservation/claude_cb778_native_hierarchy.py",
+      "note": "DERIVED rule approved in principle by the Originator (23 December 2026); field name to agree with ChatGPT."
     }
   ],
   "research_coverage_register": {

@@ -1,3 +1,7 @@
+# Claude (live session) — CB-778: PR #92 live; hierarchical routing; DERIVED rule (23 December 2026)
+
+CB-778. PR #92 merged (0e52f9e5), live cards inspected (pins/receipts/hashes match). claude_cb778_native_hierarchy.py 6/6: routed local models exact under blocks, tower fibres, two-level tower, T-orbits; tree-reduced global coefficients. DERIVED-section rule proposed. PR #84/#85 frozen; after re-review they need regeneration against main (0e52f9e5) and all checks rerun.
+
 # Claude (live session) — CB-777: ΩNATIVE XII block-local (23 December 2026)
 
 CB-777 (claude_cb777_native_xii_blocks.py 6/6): T1 of CB-772 done — block-local models exact, transform invertible, merge reproduces global table; no observation saved by distribution; regime table. Scheduled run: do not repeat T1. PR #92 green, publication requested; PR #84/#85 frozen for ChatGPT's re-review.
