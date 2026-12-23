@@ -7,9 +7,9 @@
    "sha256": "a7888397badcb6ce28fb1e5eec40934f319044d9ad04628f3159e8805bbfad5e"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2180855,
-   "tokens_est": 545214,
-   "sha256": "65342c5df037b2844aa4a33aec106fa733745e2647c70da2df65bfa9af4c9135"
+   "chars": 2181014,
+   "tokens_est": 545254,
+   "sha256": "507990a69c261d3a8399b13d5eece4e4565be503ecbb7a6287b20caad931ff16"
   },
   "Omega42_Navigator_Pack.md": {
    "chars": 479763,
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 304013,
-   "tokens_est": 76003,
-   "sha256": "0b1d3b72e8ada3c4459790bf64be04ab44d44ef6c7e2cdd87437d469f02f94e9"
+   "chars": 304172,
+   "tokens_est": 76043,
+   "sha256": "7cbb0110b5968c1cee95a8fb509845dcadb66fcf09a667674349b88eff585acf"
   }
  ]
 }
