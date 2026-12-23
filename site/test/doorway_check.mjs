@@ -8,7 +8,7 @@ try {
  const root=page.locator('.omega-hero-emblem');
  assert.equal(await page.locator('.doorway-svg').count(),1);
  assert.equal(await root.locator('.dw-nodes .dn').count(),9);
- assert.equal(await page.locator('#doorway .dw-downloads a[download]').count(),2);
+ assert.equal(await page.locator('#navigator-download a[download]').count(),2); // the two documents of the paired package, on the homepage
  await page.waitForFunction(()=>document.querySelector('.dw-phase').textContent==='phase 1');
  const state=await root.locator('.dw-state').textContent();
  assert.equal(state,'state (5, 7)');
