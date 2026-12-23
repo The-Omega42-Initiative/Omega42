@@ -10,6 +10,11 @@ Three operations on records/cobuilder/ledger.json, the shared CBX-1 ledger:
   append     compare-and-swap: the caller states the ledger blob it read; if the ledger changed since, nothing is
              written and the caller re-reads and retries. A new row must be well formed and PROPOSED: provisional
              registration never promotes a status (no automatic promotion).
+  DERIVED    a row of a review kind (review, replay, recompute, verification) must name a receipt whose text holds a
+             DERIVED section (Originator, 23 December 2026): a table with columns Source revision | Quantity |
+             Original value | Recompute | Recomputed value | Verdict, verdict AGREES or DIFFERS, the revision a commit
+             id; or the line "DERIVED: NONE -- reason". The structure is enforced; the recomputation it records is the
+             reviewer's and stays a separate, independent requirement. The row still enters as PROPOSED.
   detect     every record under records/cobuilder/ on both mailbox branches that no ledger row names in its evidence:
              a CANDIDATE for registration, with its repository/path/blob identity. Inventory is not verification;
              a candidate is not evidence that a ledger row is missing (grouped records, indirect references).
@@ -28,6 +33,8 @@ NEW_STATUS = 'PROPOSED'
 REQUIRED = ('id', 'by', 'kind', 'status', 'claim', 'evidence')
 FILE_CB = re.compile(r'_cb(\d+)(?:[_.-]|$)', re.I)
 LEDGER_CB = re.compile(r'^CB-(\d+)')
+REVIEW_KINDS = ('review', 'replay', 'recompute', 'verification')
+DERIVED_COLS = ['source revision', 'quantity', 'original value', 'recompute', 'recomputed value', 'verdict']
 
 
 class Conflict(Exception):
@@ -71,12 +78,38 @@ def problems(entry, ledger, filenames):
     return out
 
 
-def append(text, expected_blob, entry, filenames):
-    """compare-and-swap on the ledger text: returns the new text, or raises Conflict / ValueError"""
+def derived_problems(md):
+    """the DERIVED section of a review receipt: present, well formed, each row complete"""
+    m = re.search(r'^#+\s*DERIVED\b[^\n]*\n(.*?)(?=^#+\s|\Z)', md, re.M | re.S)
+    if not m:
+        return ['the receipt has no DERIVED section']
+    body = m.group(1)
+    if re.search(r'^DERIVED:\s*NONE\s*--\s*\S', body, re.M):
+        return []
+    rows = [[c.strip() for c in l.strip().strip('|').split('|')] for l in body.splitlines() if l.strip().startswith('|')]
+    if len(rows) < 3:
+        return ['DERIVED has no table rows (or the line DERIVED: NONE -- reason)']
+    head = [c.lower() for c in rows[0]]
+    if head != DERIVED_COLS:
+        return ['DERIVED columns are %s, expected %s' % (head, DERIVED_COLS)]
+    out = []
+    for r in rows[2:]:
+        if len(r) != 6 or not all(r):
+            out.append('DERIVED row incomplete: %s' % r); continue
+        if not re.fullmatch(r'[0-9a-f]{7,40}', r[0]): out.append('DERIVED source revision %r is not a commit id' % r[0])
+        if r[5] not in ('AGREES', 'DIFFERS'): out.append('DERIVED verdict %r is not AGREES or DIFFERS' % r[5])
+    return out
+
+
+def append(text, expected_blob, entry, filenames, record_text=None):
+    """compare-and-swap on the ledger text: returns the new text, or raises Conflict / ValueError.
+    record_text: the receipt (the first record named in evidence), required for review kinds (DERIVED)."""
     if blob_of(text) != expected_blob:
         raise Conflict('ledger blob is %s, expected %s' % (blob_of(text)[:12], expected_blob[:12]))
     ledger = json.loads(text)
     p = problems(entry, ledger, filenames)
+    if entry.get('kind') in REVIEW_KINDS:
+        p += ['a %s row needs its receipt text (DERIVED)' % entry['kind']] if record_text is None else derived_problems(record_text)
     if p:
         raise ValueError('; '.join(p))
     ledger['items'].append({k: entry[k] for k in ('id', 'by', 'kind', 'status', 'claim', 'evidence', 'note') if k in entry})
@@ -124,7 +157,9 @@ def selftest():
                                 {'id': 'CB-2', 'by': 'ChatGPT', 'kind': 'x', 'status': 'PROPOSED', 'claim': 'c', 'evidence': 'b.md'}]}
     files = ['records/cobuilder/2026-12-23_claude_cb3_x.md', 'records/cobuilder/2026-12-23_claude_cb004_y.md']
     t = json.dumps(L, indent=2) + '\n'; h = blob_of(t)
-    good = {'id': 'CB-5', 'by': 'Claude', 'kind': 'replay', 'status': 'PROPOSED', 'claim': 'c', 'evidence': 'records/cobuilder/z.md'}
+    good = {'id': 'CB-5', 'by': 'Claude', 'kind': 'instrument', 'status': 'PROPOSED', 'claim': 'c', 'evidence': 'records/cobuilder/z.md'}
+    DGOOD = ('# r\n## DERIVED\n| Source revision | Quantity | Original value | Recompute | Recomputed value | Verdict |\n|---|---|---|---|---|---|\n'
+             '| 88738d50 | opposite-winding total | 48 | sum of the matrix | 49 | DIFFERS |\n## Next\n')
     def raises(f, exc):
         try:
             f(); return False
@@ -146,6 +181,12 @@ def selftest():
         ('negative: a new row entering as VERIFIED is refused (no automatic promotion)', raises(lambda: append(t, h, dict(good, status='VERIFIED'), files), ValueError)),
         ('negative: a row without evidence is refused', raises(lambda: append(t, h, dict(good, evidence=''), files), ValueError)),
         ('detection: unnamed records are CANDIDATES, named ones are not', [c['path'] for c in detect(L, {'a.md': [('m', 'h')], 'records/cobuilder/q.md': [('m', 'h')]})] == ['records/cobuilder/q.md']),
+        ('DERIVED: a review row with a complete DERIVED table is appended', append(t, h, dict(good, kind='review'), files, DGOOD) is not None),
+        ('DERIVED negative: a review row without its receipt text is refused', raises(lambda: append(t, h, dict(good, kind='review'), files), ValueError)),
+        ('DERIVED negative: a receipt without a DERIVED section is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, '# x'), ValueError)),
+        ('DERIVED negative: a verdict other than AGREES or DIFFERS is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, DGOOD.replace('| DIFFERS |', '| OK |')), ValueError)),
+        ('DERIVED negative: a source revision that is not a commit id is refused', raises(lambda: append(t, h, dict(good, kind='review'), files, DGOOD.replace('88738d50', 'main')), ValueError)),
+        ('DERIVED: the explicit line "DERIVED: NONE -- reason" is accepted; a non-review row needs no DERIVED', append(t, h, dict(good, kind='review'), files, '## DERIVED\nDERIVED: NONE -- no derived quantity in scope\n') is not None and append(t, h, good, files) is not None),
         ('detection: a record carrying the number of a ledger row is ASSOCIATED-BY-NUMBER, not a CANDIDATE', [c['status'] for c in detect(L, {'records/cobuilder/2026-12-01_claude_cb2_q.md': [('m', 'h')]})] == ['ASSOCIATED-BY-NUMBER']),
     ]
     for n, ok in cases:

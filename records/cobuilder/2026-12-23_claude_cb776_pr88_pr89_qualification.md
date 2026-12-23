@@ -52,6 +52,29 @@ These give the GCI-R proposal (§6) a concrete test of protected constraints: pr
   - The reduction depends on the topology.
 - **Not tested:** nonuniform query costs, noisy intervals, and computation time. The paper does not assert them. No molecular or biological statement follows; the paper keeps that distinction.
 
+
+## DERIVED
+
+Added on 23 December 2026 under the Originator's DERIVED requirement. Every derived quantity of the two papers was recomputed from its inputs, not copied. Scripts are in records/instruments/preservation/.
+
+| Source revision | Quantity | Original value | Recompute | Recomputed value | Verdict |
+|---|---|---|---|---|---|
+| 88738d50967037582cc30f872a9ad82ec0ee8a73 | equal-winding total | 48 | sum of [[9,12,0],[12,9,3],[0,3,0]] | 48 | AGREES |
+| 88738d50967037582cc30f872a9ad82ec0ee8a73 | opposite-winding total | 48 | sum of [[10,9,1],[9,18,0],[1,0,1]] (claude_cb776_universal_xlii_xliii_check.py) | 49 | DIFFERS |
+| 88738d50967037582cc30f872a9ad82ec0ee8a73 | compatible pairs of 242 | 96 | 48 + 49 | 97 | DIFFERS |
+| 88738d50967037582cc30f872a9ad82ec0ee8a73 | anchored lifts on the 3x3 torus | 6561 | 3^8 | 6561 | AGREES |
+| 88738d50967037582cc30f872a9ad82ec0ee8a73 | minimum torus repair | 3 | transfer matrix and exhaustion (claude_cb776_universal_xlii_xliii_check.py) | 3 | AGREES |
+| 88738d50967037582cc30f872a9ad82ec0ee8a73 | optimal anchored solutions | 3 | transfer matrix and exhaustion (claude_cb776_universal_xlii_xliii_check.py) | 3 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | exact queries, first-overlap, 300 cases | 1604 | own implementation, 522 + 1082 (claude_cb776_molecular_x_check.py) | 1604 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | exact queries, optimistic-path-first | 654 | own implementation, 223 + 431 (claude_cb776_molecular_x_check.py) | 654 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | queries saved | 950 | 1604 - 654 | 950 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | reduction | 59.23% | 100 x 950 / 1604 | 59.23% | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | means, first 100 cases | 5.220 / 2.230 | 522 / 100, 223 / 100 | 5.22 / 2.23 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | means, next 200 cases | 5.410 / 2.155 | 1082 / 200, 431 / 200 | 5.41 / 2.155 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | means, all 300 | 5.347 / 2.180 | 1604 / 300, 654 / 300 | 5.347 / 2.18 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | maxima (100; 200) | 12, 7; 13, 8 | own implementation (claude_cb776_molecular_x_check.py) | 12, 7; 13, 8 | AGREES |
+| d9c56f62a9986289b78e781ec7e8ad4464a974fb | break-even cost ratio | 0.97309 | 1 - 2.18 / 81 | 0.97309 | AGREES |
+
 ## Recommendations
 
 - **PR #88:** correct "48 … 96/242" to "48 and 49 … 97/242" in §3. The rest is verified within scope. The GCI-R instrument stays PROPOSED until the protected-constraint behavior above is part of its tests.
