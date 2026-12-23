@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "scope": "Initial candidates only; historical census incomplete",
+  "items": [
+    {
+      "id": "P6.6",
+      "proposal": "Model-aware spectral observation and compression",
+      "status": "PARTIAL_IMPLEMENTATION",
+      "path": "records/instrument_library/omega_spectral_aperture.js",
+      "commit": "0cb299d70eb920ad487051e593aa8b91c1d620b6",
+      "tests": "7 functional and 819 exact singleton roundtrips passed in JS isolate",
+      "remaining": "noise, localized frames, compression cost and independent qualification"
+    },
+    {
+      "id": "P0005-OMEGAIDA",
+      "proposal": "Individuation and dissociation analysis",
+      "status": "RECONCILE_EXISTING",
+      "remaining": "Read complete P0005 and existing graph/inquiry instruments before implementation"
+    }
+  ]
+}
