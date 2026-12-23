@@ -1,0 +1,3 @@
+function discover(n,obs){let C=Array.from({length:n},(_,i)=>i).filter(c=>obs.every(([a,b,y])=>(a+c*b)%n===y));return {status:C.length===0?"OUTSIDE":C.length===1?"IDENTIFIED":"UNRESOLVED",C,next:C.length>1?[0,1]:null}}
+function audit(){let out=[];for(let n of [3,9,27,81]){let hist={},total=0;for(let c=0;c<n;c++)for(let b=0;b<n;b++){let r=discover(n,[[0,b,c*b%n]]),g=(a,b)=>b?g(b,a%b):a;if(r.C.length!==g(b,n)||!r.C.includes(c))throw Error("fiber");let s=discover(n,[[0,b,c*b%n],[0,1,c]]);if(s.C.length!==1||s.C[0]!==c)throw Error("probe");hist[r.C.length]=(hist[r.C.length]||0)+1;total++}out.push({n,total,hist})}if(discover(9,[[0,0,1]]).status!=="OUTSIDE")throw Error("outside");return out}
+module.exports={discover,audit};if(require.main===module)console.log(audit());
