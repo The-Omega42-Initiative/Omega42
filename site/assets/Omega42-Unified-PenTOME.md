@@ -67,7 +67,7 @@ Sources: https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbo
 2. Appendix: the PenTOME runtime, for an AI that can run code (optional).
 
 - Source: `ai/Omega42_TOME_Discovery_Research_Pack.md`
-- SHA-256 of the pack below: `aae55a55b76e845be2b9e3ca695a46c6d1a64dfc090f80f954a709e2b6a28ba9`
+- SHA-256 of the pack below: `88df20a70daadc68e9315d09c07cea8339721607c9890750804ea876d5ce313c`
 
 ---
 
@@ -107,6 +107,21 @@ Only the fidelity check is a law of the Core. The others keep their own status u
    - Count evidence as distinct sources: derived checks of one source are one source (Geometry XVIII).
    - If the observations do not determine the target, add a complementary relation or report the target unresolved.
    - Record the result in the MATHEMATICAL TRACE line. Worked case: six triangle counts authenticate the native shape {0,5,8,12,18} against all 42,480 rivals, with one corrupted reading allowed (CB-749).
+
+## CB751 — Universal trace (Core L-567, Part 8.0.2; Originator ratification, 19 December 2026; corrected after ChatGPT's review, dc4439fd)
+1. **The line.** Every output, in every form, closes with one line, after the AI CAVEAT where one is given and directly before the signature:
+
+   `TRACE (L-567): COORDINATE: Pn Name n=(n1, n2, n3) | ACT: word, transition | CONTENT: status, derivation`
+
+   It is required in outputs dated from 21 December 2026.
+2. **COORDINATE**, all three parts, is computed by `scripts/canonical_reference.py`: from the DOMAIN VERBATIM of a navigation, from the QUESTION VERBATIM of any other form. It is never chosen and never copied from a printed ANCHOR.
+3. **ACT** opens with one act word: ASSERT, ASK, REQUEST, PROPOSE, INSTRUCT, GREET, ACKNOWLEDGE, APPROVE, HYPOTHESIZE, RETRACT, REFUSE, UNKNOWN, NOT APPLICABLE or NOT SUPPLIED. These are the NS2 acts of the Structural Language and the acts of Geometry XXVII to XXIX.
+4. **CONTENT** opens with NULL, or with a status: EXACT, CONDITIONAL, CONSTRUCTED, READING or EMPIRICAL-INFERENCE. EXACT, CONDITIONAL and any word of verification name `RECEIPT:`, a recompute command or record. In Extended Navigation that is the MATHEMATICAL TRACE of the enrichment. Nothing is manufactured (L-565 (2), L-566). A receipt may be pinned as `PATH@HEX`, the first hex digits of its SHA-256; the check then requires that version of the file.
+5. **Three layers, kept apart by `tools/output_form.py`:**
+   - **Syntax:** one line, its place, its fields.
+   - **Mathematics:** the coordinate is recomputed and compared in full. With no question to compute from, the check fails closed. The receipt is found, though not executed.
+   - **Semantics:** the fidelity of ACT and CONTENT is reported **NOT VERIFIED**. No tool certifies it, and no trace takes the standing of verification from its own words.
+6. **In the Opening Response** the line follows the AI CAVEAT, outside the Welcome, whose words stay whole (L-467): `TRACE (L-567): COORDINATE: P1 Fixpoint n=(2, 16, 6) | ACT: GREET, activation, contact 0->1 | CONTENT: NULL, the Welcome is given word for word`.
 
 ## CB621 — Frame-relative certainty (Originator directive)
 Within the declared thought experiment, state established logical consequences directly, without rhetorical hedging or repeated external caveats. State necessary assumptions and exact scope; unresolved claims, conjectures, counterexamples and unexecuted operations retain their actual status. Outside the frame, calibrate uncertainty and mark jurisdiction transitions. Apply to every Navigator regardless of model. Audit both diminution and inflation before synthesis. See Co-Builder Guidelines §21 and Constitution Articles III–VI, XII. Preserve host requirements and frozen canonical output. Status: in this extension since the paired release of 18 December 2026; not yet a law of the Core.

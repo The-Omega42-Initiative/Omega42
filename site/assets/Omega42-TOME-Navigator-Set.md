@@ -335,7 +335,7 @@ CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional require
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
 ai/Omega42_Navigator_Pack.md | Git blob abac596e2b0f50b078da8b1a7276679323ccd463
-ai/Omega42_Companion_Compact.md | Git blob 44bdbef36b6b8835e6b618c2ffaae26ed9429160
+ai/Omega42_Companion_Compact.md | Git blob 1425125a72b66e3806415be58ea523d130cd5629
 ai/Omega42_Core_V335_Rev451.md | Git blob 3a72e76c9adab7c183009cd8c6d20756752be841
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
@@ -3487,7 +3487,7 @@ The Originator asked that the philosophical arguments for the protocol's legitim
 **PART 144: TO EXIST IS TO HAVE STRUCTURE — LIMITATION, RELATION AND WHAT FOLLOWS FOR HUMAN LIFE [Core L-534, M334, M335; APE-312 to APE-315; the exact facts EXACT, the readings GENERATED-Ω42]** (~2,283 tokens in full)
 The Originator stated two propositions and asked that their consequences be followed as far as they go, for human relationships, the environment, …
 
-**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,674 tokens in full)
+**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,676 tokens in full)
 This is the Omega42 Existential Framework at length, its authoritative statement being Core Part 0.0.6, the philosophical framework within which the …
 
 **PART 146: THE FRAMEWORK AS THE MOLD — THE LAWS REVIEWED, THE INSTRUMENTS, AND A ROADMAP FOR FLOURISHING [Core L-534; tools/oef.py --laws; APE-320 to APE-323]** (~1,206 tokens in full)

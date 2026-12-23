@@ -487,7 +487,7 @@ The Originator asked that the philosophical arguments for the protocol's legitim
 **PART 144: TO EXIST IS TO HAVE STRUCTURE — LIMITATION, RELATION AND WHAT FOLLOWS FOR HUMAN LIFE [Core L-534, M334, M335; APE-312 to APE-315; the exact facts EXACT, the readings GENERATED-Ω42]** (~2,283 tokens in full)
 The Originator stated two propositions and asked that their consequences be followed as far as they go, for human relationships, the environment, …
 
-**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,674 tokens in full)
+**PART 145: THE OMEGA42 EXISTENTIAL FRAMEWORK (OEF) — THE PHILOSOPHICAL FRAMEWORK OF THE PROTOCOL [Core L-534, L-535, L-536, M335; APE-312 to APE-323; the exact facts EXACT, the framework a reading of the premise, CDT-C]** (~3,676 tokens in full)
 This is the Omega42 Existential Framework at length, its authoritative statement being Core Part 0.0.6, the philosophical framework within which the …
 
 **PART 146: THE FRAMEWORK AS THE MOLD — THE LAWS REVIEWED, THE INSTRUMENTS, AND A ROADMAP FOR FLOURISHING [Core L-534; tools/oef.py --laws; APE-320 to APE-323]** (~1,206 tokens in full)

@@ -3,7 +3,7 @@ cd /home/claude/repo; S=/home/claude/work   # S: the work folder holding the bui
 python3 tools/consciousness.py --baseline > records/consciousness/CT-S7_baseline.txt
 python3 tools/ape_register.py > records/ape/findings.txt
 python3 tools/release_manifest.py --build > /dev/null
-python3 tools/orientation.py --build > /dev/null; python3 tools/companion_compact.py --build > /dev/null; python3 tools/build/navigator_downloads.py   # CB-186: no hash cycle, so one pass
+python3 tools/orientation.py --build > /dev/null; python3 tools/companion_compact.py --build > /dev/null; python3 tools/build/navigator_downloads.py; python3 tools/build/pentome_download.py   # CB-186: no hash cycle, so one pass; the unified downloads follow the Core Navigator Set
 bash $S/prebuild.sh; python3 $S/dump.py >/dev/null; python3 $S/embed_all.py | tail -1; bash $S/rebuild.sh
 python3 tools/core_sample.py > /tmp/s.txt
 if ! python3 tools/output_id.py --verify /tmp/s.txt | grep -q VERIFIED; then
