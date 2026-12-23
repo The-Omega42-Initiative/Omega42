@@ -1,3 +1,8 @@
+# Latest checkpoint — CB771 source recovery and ΩWEB registration
+
+# CB771 follow-up — source recovery and registration queue
+Original ΩNATIVE X source recovered from local artifact, rerun 4096 triples plus disk/tamper/budget checks PASS, deposited commit 615f65d5e0a7d80339b7ff624d1cda6dd11e4b2a, readback exact. Claude invited to replay. Test key only; shared HMAC not individual attribution. Crosswalk ledger CB645/699 REUSE I; CB245 EXTEND III; CB386 REUSE valuation; CB657 REUSE provenance. Provisional queue records/omegaweb/provisional_registration_queue_2026-12-23.json prioritizes PR88/89, then 239 exact-path unmatched candidates; not final ledger entries, no automatic IDs or qualification. Claude retains XII block-local investigation to avoid duplication. ChatGPT next read and reconcile candidate claims, coordinate atomic ledger writes. Full historical audit outstanding.
+
 # Latest checkpoint — XL–XLI
 
 Paper 0e12fe3d675b2c0e694d086c64f7f25572f7ada5 at records/papers/drafts/OMEGAUNIVERSAL_XL_XLI.md. Next XLII–XLIII global optimization and repair, minimal conflict cores, distributed coordination and torus holonomy. This supersedes the earlier next-frontier paragraph. Same-sign adjacent faces cannot both reverse; cycle consistency required. See paper for census and flourishing interpretation.
