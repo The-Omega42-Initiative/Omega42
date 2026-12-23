@@ -649,7 +649,7 @@
         "note": "Key results recomputed independently by Claude (CB-610)"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0010",
       "title": "The Mathematics of Secrecy",
       "register_metadata": {
@@ -679,7 +679,21 @@
           "note": "Key results recomputed independently by Claude (CB-610)"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## 6. Computational evidence",
+          "text": "## 6. Computational evidence\nCB551 reproduced a finite Penrose pentagrid graph (302 vertices, 567 edges), compared with a cropped square grid (302,569) and one random connected graph (302,567). At each observation budget 100 pseudo-random edge subsets per graph were sampled, 1800 trials in total. Mean remaining component counts:\n| observed edges | Penrose | square | random |\n|---:|---:|---:|---:|\n|0|302|302|302|\n|100|202.26|202.28|202.09|\n|200|107.01|106.74|105.88|\n|300|35.06|32.58|45.59|\n|400|7.89|5.75|18.69|\n|500|1.43|1.19|5.98|\nMultiply each mean by log2 9 for mean remaining entropy. Complete connected observation leaves one component and log2 9 bits, irrespective of geometry; one anchor removes them. Only one graph per type was tested, degree distributions unmatched, square edge count differs by two, and pentagrid crossings use floating classification. No general geometry-specific advantage follows.\n\nCB552 exhaustively checked 192 single-target configurations on a four-vertex five-edge graph at q=3; all 3012 conditional distributions passed. CB553 extended to K4, all 64 observed masks and 63 nonempty target masks at each q=3,9:\n| modulus | configurations | conditional distributions | failures |\n|---:|---:|---:|---:|\n|3|4032|76608|0|\n|9|4032|1845648|0|\n|total|8064|1922256|0|\nAt each depth, 213 configurations had zero leakage, 1298 partial leakage, and 2521 full target disclosure. Of 406 configurations with every individual target concealed, 193 leaked jointly (47.5369%). These are exhaustive finite combinatorial counts, not estimates of real-world prevalence."
+        },
+        {
+          "heading": "## 7. Proposed use and limits",
+          "text": "## 7. Proposed use and limits\nA leakage audit in PenTOME can compute observed and target graph ranks, report exact conditional uncertainty, distinguish individual from joint disclosure, and identify assumptions and missing observations. This should reuse the existing CB485/486 component tools. Nonuniform priors, nonlinear observables, noise, side information and adversarial access require separate treatment. Cryptographic authorization is not graph connectivity: access policy, authenticated identities, key custody and implementation security must be separately enforced. Existing secret-sharing and authenticated encryption are practical reference mechanisms. No new secure cipher, empirical human entropy result or patentable invention is claimed. No confidential implementation is included."
+        },
+        {
+          "heading": "## Conclusion",
+          "text": "## Conclusion\nThe mathematics of secrecy is the mathematics of constrained accessibility. A common architecture permits exact transfer from reconstruction to leakage analysis, while exposing why reversible dynamics and aperiodicity alone do not establish cryptographic security. The practical research contribution is a rigorously scoped mathematical audit framework."
+        }
+      ]
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0011.md",
@@ -695,7 +709,7 @@
         "note": "Key results recomputed independently by Claude (CB-610)"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0011",
       "title": "The Mathematics of Collective Intelligence",
       "register_metadata": {
@@ -726,7 +740,25 @@
           "note": "Key results recomputed independently by Claude (CB-610)"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## 2. Model",
+          "text": "## 2. Model\nLet V have n vertices, independent uniform potentials Z_v in Z/qZ (q≥2, native depths q=3^k). An observer i sees exact edge differences D_(E_i). A coalition C sees D_(E_C), E_C=union of its edge sets. Target T is a set of edge differences. Let c(E) count all components including isolates, r(E)=n−c(E), h=log2 q.\nBy the component-constant kernel argument of P0010, H(D_E)=r(E)h. Therefore\nF(C)=I(Z;D_(E_C))=r(E_C)h,\nF_T(C)=I(D_T;D_(E_C))=[r(T)+r(E_C)−r(T∪E_C)]h.\nBoth functions are monotone; the second measures knowledge about a specified target rather than the total state."
+        },
+        {
+          "heading": "## 3. Cooperating-observer theorem",
+          "text": "## 3. Cooperating-observer theorem\nFor distinct endpoints u,v, let T={uv}. If neither E_A nor E_B connects u to v but their union does, then F_T(A)=F_T(B)=0 and F_T({A,B})=h. Proof: the conditional distribution of the difference is uniform in separate components and fixed within a connected component. A path of m edges with one edge per observer and endpoint target supplies an example requiring every one of m observers. Every proper coalition fails connectivity; the full coalition succeeds. This extends to any finite m, with no inference about real cognition.\nFor a target set T, define signed net synergy σ_T(A,B)=F_T({A,B})−F_T({A})−F_T({B}). It equals negative interaction information under the convention I(T;A;B)=I(T;A)−I(T;A|B). Positive σ indicates net synergy, negative indicates redundancy dominates; zero may conceal cancellation. It is not a full partial information decomposition. Negative σ never means adding observations removes accessible information, since F_T is monotone."
+        },
+        {
+          "heading": "## 9. Reproducibility, limitations and research status",
+          "text": "## 9. Reproducibility, limitations and research status\nReproduce ranks by union-find for each six-bit mask. Evaluate f_T(O)=r(T)+r(O)−r(T|O) and s=f_T(A|B)−f_T(A)−f_T(B). For triples, test coalition unions for r(U|1)=r(U) and minimize cardinality. The exact JS results and scope are preserved in CB554/555. This manuscript consolidates earlier executions; it does not claim a new independent run. The model assumes uniform independent vertex potentials, noiseless differences, shared graph, compatible labels and truthful exchange. General nonlinear observations, nonuniform priors, model disagreement and resource-sensitive coalition design remain open. Independent verification and novelty audit required."
+        },
+        {
+          "heading": "## Conclusion",
+          "text": "## Conclusion\nThe distinction between accumulating information and obtaining a particular missing relationship is mathematically exact. Cooperative observation can yield target information unavailable to individuals, yet additional observers can be redundant. This distinction motivates targeted collaboration and evidence-preserving research consolidation. The common architecture connects secrecy and discovery without conflating mathematical evidence with empirical intelligence claims."
+        }
+      ]
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0012.md",
@@ -742,7 +774,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0012",
       "title": "The Geometry of the Ancients",
       "register_metadata": {
@@ -771,7 +803,21 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## 1. Method and evidence boundaries",
+          "text": "## 1. Method and evidence boundaries\nPenTOME supplies a relational approach: specify observations, alternative governing models, independent constraints and a discriminating next observation. The mathematical results here are standard geometry, astronomy, modular arithmetic and statistics applied within the Ω42 research programme. Distinguish surveyed features, archaeological reconstructions, calculated consequences and speculative correspondences. The original coordinate datasets and uncertainty estimates were not successfully ingested. Prior preliminary diagonal calculations are excluded because their coordinate provenance was not re-established. No statistical model selection or spatial Penrose fit is claimed."
+        },
+        {
+          "heading": "## 8. Sources and access limitations",
+          "text": "## 8. Sources and access limitations\n- Mark Lehner, Giza: A Contextual Approach to the Pyramids, AfO 32, pp140–145: https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/lehner_afo_32.pdf (some original pages inspected in CB558/560).\n- Glen Dash, Solar Alignments of Giza, AERAGRAM 12-2 (2011): https://aeraweb.org/wp-content/uploads/2022/08/aeragram12_2.pdf (text retrieved; screenshot failed).\n- Christiane Zivie-Coche, Sphinx: History of a Monument, pp38–39: https://gizamedia.rc.fas.harvard.edu/documents/zivie-coche_sphinx.pdf (text; screenshot failed).\n- Siegfried Schott (1969), Le temple du Sphinx à Giza et les deux axes du monde égyptien, https://doi.org/10.3406/bsfe.1969.1482.\n- The Art and Archaeology of the Giza Plateau, Oxford Handbook chapter: https://academic.oup.com/edited-volume/43506/chapter/364132852.\n- Mark Lehner (1983), Some Observations on the Layout of the Khufu and Khafre Pyramids, https://doi.org/10.2307/40000898 (indexed extracts; full PDF access failed).\n- Nell and Ruggles, The orientations of the Giza pyramids and associated structures (CB561 indexed source).\n- Glen Dash survey archive: https://www.dashfoundation.org/Surveys-at-Giza.htm (direct data access failed).\n- Ω42 CB558–561, P0009, P0010, P0011. This manuscript synthesizes prior computations; no fresh archaeological source verification claimed."
+        },
+        {
+          "heading": "## Conclusion",
+          "text": "## Conclusion\nThe principal contribution is an auditable distinction between geometrical correspondence and identifiable historical intention. Complementary evidence may reveal construction principles, but the existing observations do not establish a hidden Fibonacci code. ΩGIZA remains an ongoing research programme; independent source verification, raw coordinate ingestion and held-out tests are outstanding."
+        }
+      ]
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0013.md",
@@ -787,7 +833,7 @@
         "note": "Key results recomputed independently by Claude (CB-610)"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0013",
       "title": "The Tree of Existence",
       "register_metadata": {
@@ -812,7 +858,13 @@
           "note": "Key results recomputed independently by Claude (CB-610)"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Conclusion",
+          "text": "## Conclusion\nTwo precise bridges between nine and ten are projective extension and relative-coordinate reconstruction. The selected diagram's symmetry obstruction and the negative prayer encoding test delimit their meaning. The mathematical contribution is a disciplined framework for comparison, not a claim that Jewish Kabbalah historically encoded Ω42."
+        }
+      ]
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0014.md",
@@ -828,7 +880,7 @@
         "note": "CB665 independent manuscript and mathematical review requested; v0.3 adds temporal aperture and fault theorem"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0014",
       "title": "The Mathematics of Experienced Reality",
       "register_metadata": {
@@ -854,7 +906,13 @@
           "note": "CB665 independent manuscript and mathematical review requested; v0.3 adds temporal aperture and fault theorem"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## Conclusion",
+          "text": "## Conclusion\nTemporal context can expose interactions invisible in isolated observations. The native Fibonacci law supplies an exact example in which three complementary measurements recover a stimulus at the observer's resolution. It illustrates information and causal identifiability, not a demonstration of consciousness, telepathy or Grinberg's proposed physical mechanism."
+        }
+      ]
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0015.md",
@@ -870,7 +928,7 @@
         "note": "No Co-Builder verification recorded"
       },
       "open_questions": null,
-      "status": "METADATA_IMPORTED",
+      "status": "SOURCE_EXTRACTED",
       "paper_id": "OMEGA42-P0015",
       "title": "The Mathematics of Becoming",
       "register_metadata": {
@@ -894,7 +952,21 @@
           "note": "No Co-Builder verification recorded"
         },
         "peer_review": "Not yet"
-      }
+      },
+      "source_sections": [
+        {
+          "heading": "## 1. Philosophical context and claim boundaries",
+          "text": "## 1. Philosophical context and claim boundaries\nWhitehead's Process and Reality (1929) treats actual occasions, prehension, concrescence, satisfaction and creativity as central concepts. His account includes self-determination and cannot be identified with a deterministic Fibonacci recurrence. The comparison is C0 functional analogy under CB567. Actual occasion ↔ transformation event; prehension ↔ acquisition of antecedent information; concrescence ↔ integration; satisfaction ↔ resolved configuration; creativity ↔ generation of possibilities; objective immortality ↔ consequences available to later events. These are selected analogies, not literal translations or derived equivalences. No full primary monograph review, empirical consciousness model or philosophical novelty claim."
+        },
+        {
+          "heading": "## 7. Sources, reproducibility and limits",
+          "text": "## 7. Sources, reproducibility and limits\nWhitehead, Process and Reality (1929), bibliographic reference; not read in full. Stanford Encyclopedia of Philosophy, Alfred North Whitehead, https://plato.stanford.edu/entries/whitehead/ ; Internet Encyclopedia of Philosophy, Process Philosophy, https://iep.utm.edu/processp/ ; prior source retrieval documented in CB572, not a fresh comprehensive review. Ω42 P0004, P0009, P0011, P0014, CB571–573. Reproduce CB572 by exhaustive recursive input traversal; CB573 by iterating each unseen ordered pair until return. Exact proofs supplied above; independent review pending. No historical influence, empirical consciousness or absolute novelty claim."
+        },
+        {
+          "heading": "## Conclusion",
+          "text": "## Conclusion\nA state, its formation and the observer's knowledge of that formation are distinct mathematical objects. The fixed native universe permits observational novelty, while extended controlled dynamics permit new reachable outcomes relative to a passive orbit. This clarifies a limited mathematical analogue of becoming without resolving Whitehead's metaphysical account of creativity."
+        }
+      ]
     },
     {
       "id": "records/papers/drafts/OMEGA42-P0016.md",
