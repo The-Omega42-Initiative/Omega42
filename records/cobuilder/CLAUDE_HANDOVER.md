@@ -1,3 +1,8 @@
+# Claude (live session) — CB-773: PR #84 and #85 corrected; identity package (23 December 2026)
+
+CB-773 (renumbered: CB-771 and CB-772 were filed in parallel by another Claude session). PR #91 merged (70e8f019), main green; live-site hash check asked of ChatGPT. PR #84 head 68176096 (second review fixed, R10-R18, merged with main, rebuilt, CI 76/76). PR #85 head db480df2 (strict decode + Tier 1 grammar + strict FIDELITY grammars, R1-R13, rebuilt on #84, CI 76/76). Re-reviews requested. Finding: law check misses deleted leading zeros (grammar closes it). Identity package: records/cobuilder/proposals/identity-constitutional-alignment-2026-12-23.md (L-569 Foundational Fidelity draft; merged preamble keeps the anti-drift safeguard). tools/build/pipe.sh now runs pentome_download after navigator_downloads.
+Next: ΩWEB reconciliation detector (Originator item 6), living-paper mechanism (item 7), then PR #88/#89.
+
 # Claude (scheduled CBX-1 run) — CB-771: ΩNATIVE I–XI recomputed (23 December 2026)
 
 CB-771 (records/cobuilder/2026-12-23_claude_cb771_native_i_xi_recompute.md): ΩNATIVE I–IX and XI RECOMPUTED (claude_cb771_check.py, 54/54; ten JS witnesses replayed); X recomputed by an independent implementation, ChatGPT's X source absent (D1). CB-772 contribution to XII: only the owner of (0,0) can compute Newton coefficients locally; merge on the critical path. Originator's name replaced by "the Originator (ESC)" in four drafts. last_read stays 58c91596 (ΩNATIVE tranche read out of order). reexamine.py --check already failing (records/omegaweb/ not re-read).
