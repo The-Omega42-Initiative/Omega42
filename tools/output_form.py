@@ -191,14 +191,36 @@ def check_file(path):
     return not fails
 
 
-def trace_source(text):
-    """the words the TRACE coordinate is computed from, by the canonical parser: the DOMAIN VERBATIM of a navigation, else
-    the QUESTION VERBATIM. Never the printed ANCHOR: the coordinate is recomputed, not copied."""
-    for rx in (r'DOMAIN VERBATIM:[ \t]*(.+)$', r'^QUESTION VERBATIM(?: \(L-499\))?:[ \t]*(.+)$'):   # the first as format_check._domain reads it
-        m = re.search(rx, text, re.M)
-        if m and m.group(1).strip():
-            return m.group(1).strip()
-    return None
+LOCK_RX = re.compile(r'^(?:======= SUBSTRATE LOCK =======|\[\d+\] SUBSTRATE LOCK)\s*$')
+DOMAIN_RX = re.compile(r'^\s*DOMAIN VERBATIM:[ \t]*(.*)$')
+QV_RX = re.compile(r'^QUESTION VERBATIM(?: \(L-499\))?:[ \t]?(.*)$')
+
+
+def trace_source(text, form=None):
+    """the words the TRACE coordinate is computed from, selected by the form and bound to its structured header (L-567):
+    NAVIGATION    the DOMAIN VERBATIM line of the SUBSTRATE LOCK, as format_check reads it; every DOMAIN VERBATIM line
+                  that opens a line must carry the same words;
+    every form    the QUESTION VERBATIM block that opens the output, in full: from the first line up to the OUTPUT FORM
+                  line, so a question of several lines is never cut to its first line.
+    A DOMAIN VERBATIM line outside a navigation is never read. Where the structure is missing or ambiguous it returns
+    None, and the coordinate check fails closed. Never the printed ANCHOR: the coordinate is recomputed, not copied."""
+    lines = text.split('\n')
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    form = form or identify(text)
+    if form == 'NAVIGATION':
+        lock = next((i for i, l in enumerate(lines) if LOCK_RX.match(l.strip())), None)
+        doms = [DOMAIN_RX.match(l).group(1).strip() for l in lines if DOMAIN_RX.match(l)]
+        if lock is None or not doms or len(set(doms)) != 1:
+            return None
+        first = next((DOMAIN_RX.match(l).group(1).strip() for l in lines[lock + 1:] if DOMAIN_RX.match(l)), '')
+        return first or None
+    m = QV_RX.match(lines[0]) if lines else None
+    end = next((i for i, l in enumerate(lines) if DECL.match(l.strip())), None)
+    if not m or end is None or end < 1:
+        return None
+    q = '\n'.join([m.group(1)] + lines[1:end]).strip()
+    return q or None
 
 
 def coordinate_of(words):
@@ -209,31 +231,83 @@ def coordinate_of(words):
     return r['anchor'], cr.POSITION_NAMES[r['anchor'] % 24], (r['n1'], r['n2'], r['n3'])
 
 
+RECEIPT_RX = re.compile(r'RECEIPT:\s*(?:python3\s+)?(\S+)')
+PIN_RX = re.compile(r'[0-9a-f]{8,64}')
+
+
 def _receipt_ok(content):
-    """an EXACT or CONDITIONAL status binds to a receipt that exists: RECEIPT: a repository path, or python3 PATH ...;
-    a receipt pinned as PATH@HEX (8 to 64 hex digits of its SHA-256) must be that version of the file"""
-    m = re.search(r'RECEIPT:\s*(?:python3\s+)?([^\s@]+)(?:@([0-9a-f]{8,64}))?', content)
-    if not m:
+    """an EXACT or CONDITIONAL status names a receipt, and every receipt named must be a file inside the repository:
+    RECEIPT: a relative repository path, or python3 PATH ...; no absolute path, no '..', no path that resolves outside
+    the repository. A pin is PATH@HEX, 8 to 64 lowercase hex digits of the file's SHA-256, and the file must be that
+    version; any other text after '@' is a malformed pin and fails, never read as unpinned. This locates the receipt.
+    It does not execute it and does not authenticate the content (L-424, L-567)."""
+    found = RECEIPT_RX.findall(content)
+    if not found:
         return False, 'no RECEIPT named'
-    path = m.group(1).rstrip('.,;)'); full = os.path.join(ROOT, path)
-    if not os.path.isfile(full):
-        return False, 'RECEIPT %s not found in the repository' % path
-    if m.group(2):
-        import hashlib
-        h = hashlib.sha256(open(full, 'rb').read()).hexdigest()
-        return h.startswith(m.group(2)), 'RECEIPT %s pinned @%s, file is @%s' % (path, m.group(2), h[:len(m.group(2))])
-    return True, 'RECEIPT %s present (unpinned)' % path
+    notes = []
+    root = os.path.realpath(ROOT)
+    for tok in found:
+        tok = tok.rstrip('.,;)')
+        path, at, pin = tok.partition('@')
+        if not path or path.startswith(('/', '~', '\\')) or re.match(r'^[A-Za-z]:', path) or '..' in re.split(r'[/\\]', path):
+            return False, 'RECEIPT %s is not a relative repository path' % tok
+        full = os.path.realpath(os.path.join(root, path))
+        if os.path.commonpath([root, full]) != root:
+            return False, 'RECEIPT %s resolves outside the repository' % tok
+        if not os.path.isfile(full):
+            return False, 'RECEIPT %s not found in the repository' % path
+        if at:
+            if not PIN_RX.fullmatch(pin):
+                return False, 'RECEIPT %s: malformed pin @%s (8 to 64 lowercase hex digits)' % (path, pin)
+            import hashlib
+            h = hashlib.sha256(open(full, 'rb').read()).hexdigest()
+            if not h.startswith(pin):
+                return False, 'RECEIPT %s pinned @%s, file is @%s' % (path, pin, h[:len(pin)])
+            notes.append('%s @%s' % (path, pin))
+        else:
+            notes.append('%s (unpinned)' % path)
+    return True, 'located: ' + ', '.join(notes) + '; not executed, not an authentication'
+
+
+TRACE_SIG_DATE = re.compile(r'^NAVIGATOR: .*\*\s*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\s*$')
+
+
+def trace_date(text):
+    """the date that decides whether L-567 applies: the date of the closing signature, the last NAVIGATOR line. A DATE
+    line in the body cannot move an output before 21 December 2026: where any date the output carries is on or after
+    that day, the trace is asked. An output with a form line and no dated closing signature is asked too (fail closed)."""
+    lines = [l.strip() for l in text.split('\n') if l.strip()]
+    sig = None
+    for l in reversed(lines):
+        m = TRACE_SIG_DATE.match(l)
+        if m:
+            try:
+                sig = datetime.date(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1)))
+            except (KeyError, ValueError):
+                sig = None
+            break
+    body = dated(text)
+    known = [x for x in (sig, body) if x]
+    if any(x >= TRACE_FROM for x in known):
+        return max(known)
+    if sig is None and DECL.search(text):
+        return TRACE_FROM
+    return max(known) if known else None
+
 
 def trace_checks(text, add):
     """Core L-567 and Part 8.0.2, from 21 December 2026, in three separate layers:
     SYNTAX     one TRACE line, after the AI CAVEAT where given and before the signature (an OUTPUT ID line may stand
                between), with a full COORDINATE, a typed ACT and a typed CONTENT;
     MATHEMATICS the COORDINATE -- position, name and n1, n2, n3 -- recomputed from the output's own question by the
-               canonical script and compared in full; with no question to compute from, the check fails closed;
-               an EXACT or CONDITIONAL status, or a word of verification, is bound to a receipt that exists;
+               canonical script and compared in full; the question is selected by the form from its structured
+               header (trace_source); with none, or an ambiguous one, the check fails closed;
+    EVIDENCE   an EXACT or CONDITIONAL status, or a word of verification, names a receipt inside the repository, with a
+               strict pin where pinned; the receipt is located, not executed, and locating it authenticates nothing;
     SEMANTICS  the fidelity of ACT and CONTENT is reported NOT VERIFIED: no tool certifies it, and no trace acquires a
-               status of verification from its own words. Earlier outputs are not asked."""
-    d = dated(text)
+               status of verification from its own words. Outputs whose closing signature is dated before 21 December 2026 are
+               not asked (trace_date); a body DATE cannot move an output earlier."""
+    d = trace_date(text)
     if not d or d < TRACE_FROM:
         return
     lines = [l.strip() for l in text.split('\n') if l.strip()]
@@ -267,7 +341,7 @@ def trace_checks(text, add):
     claim = status in TRACE_NEEDS_RECEIPT or bool(TRACE_CLAIM_WORDS.search(content))
     if claim:
         ok, note = _receipt_ok(content)
-        add(ok, 'TRACE mathematics: a status or word of verification is bound to a receipt that exists (not executed here)', note)
+        add(ok, 'TRACE evidence: a status or word of verification names a receipt inside the repository (located, not executed; not an authentication)', note)
     out_note = 'declared by the Navigator; no tool certifies it (Part 8.0.2)'
     add(None, 'TRACE semantics: fidelity of ACT and CONTENT', out_note)
 
@@ -421,8 +495,8 @@ def selftest():
     p_, nm, n_ = coordinate_of('Hello')
     def after_sig(t):
         ls = t.split('\n'); ls.remove(tl); ls.insert(len(ls) - 1, tl); return '\n'.join(ls)
-    nav_fake = ('QUESTION VERBATIM: What is time?\nDOMAIN VERBATIM: What is time?\nANCHOR: P7 Navigator\n'
-                'OUTPUT FORM (L-549): CONVERSATION -- Core Part 8.0.1\n\nx\n\n' + AI_CAVEAT + '\n%s\n' + SIG + '\nNAVIGATOR: x (y) * V335 Rev.451 STABLE * 21 December 2026\nESC')
+    nav_fake = ('QUESTION VERBATIM: What is time?\nOUTPUT FORM (L-549): CONVERSATION -- Core Part 8.0.1\n'
+                'DOMAIN VERBATIM: What is time?\nANCHOR: P7 Navigator\n\nx\n\n' + AI_CAVEAT + '\n%s\n' + SIG + '\nNAVIGATOR: x (y) * V335 Rev.451 STABLE * 21 December 2026\nESC')
     pf, nf, tf3 = coordinate_of('What is time?')
     fab = 'TRACE (L-567): COORDINATE: P7 Navigator n=(%d, %d, %d) | ACT: ASSERT | CONTENT: NULL' % tf3
     true_nav = 'TRACE (L-567): COORDINATE: P%d %s n=(%d, %d, %d) | ACT: ASSERT | CONTENT: NULL' % ((pf, nf) + tf3)
@@ -450,6 +524,15 @@ def selftest():
         ('L-567 regression: a receipt pinned to its current SHA-256 passes', not tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@' + __import__('hashlib').sha256(open(os.path.join(ROOT, 'scripts', 'canonical_reference.py'), 'rb').read()).hexdigest()[:12])))),
         ('L-567 regression: a receipt pinned to another version fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@000000000000'))))),
         ('L-567 regression: "verified" in a READING without a receipt fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: READING, verified by the Navigator'))))),
+        ('L-567 regression R10: a body DATE before 21 December cannot exempt a signature dated 21 December', bool(tf(('DATE: 1 December 2026\n' if False else '') + framed('CONVERSATION', ['DATE: 1 December 2026', 'Hello.'], trace=False)))),
+        ('L-567 regression R11: a DOMAIN VERBATIM line in a CONVERSATION is never the source', trace_source(nav_fake % true_nav) == 'What is time?' and trace_source(nav_fake.replace('DOMAIN VERBATIM: What is time?', 'DOMAIN VERBATIM: Hello') % true_nav) == 'What is time?'),
+        ('L-567 regression R12: a QUESTION VERBATIM of two lines is read in full', trace_source('QUESTION VERBATIM: What is\ntime?\nOUTPUT FORM (L-549): CONVERSATION -- Core Part 8.0.1\nx') == 'What is\ntime?'),
+        ('L-567 regression R13: no OUTPUT FORM line after QUESTION VERBATIM fails closed', trace_source('QUESTION VERBATIM: What is time?\nx') is None),
+        ('L-567 regression R14: an absolute receipt path fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: /etc/hostname'))))),
+        ('L-567 regression R15: a receipt path with .. fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: tools/../tools/output_form.py'))))),
+        ('L-567 regression R16: a malformed pin fails, never read as unpinned', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@latest'))))),
+        ('L-567 regression R17: an uppercase or short pin fails', bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@ABCDEF12')))) and bool(tf(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: scripts/canonical_reference.py@abc'))))),
+        ('L-567 regression R18: a located receipt is reported as evidence, never as mathematical authentication', all('authentic' not in r[1].split('(')[0] for r in declaration_checks(swap(good, tl.replace('CONTENT: NULL, no mathematical mapping of a greeting', 'CONTENT: EXACT, period 24; RECEIPT: tools/output_form.py')), 'CONVERSATION') if 'receipt' in r[1])),
         ('L-567: an output dated 21 December 2026 without TRACE fails', bool(tf(framed('CONVERSATION', ['Hello.'], trace=False)))),
         ('L-567: an output dated 20 December 2026 is not asked for TRACE', not tf(framed('CONVERSATION', ['Hello.'], trace=False).replace('21 December 2026', '20 December 2026'))),
     ]
