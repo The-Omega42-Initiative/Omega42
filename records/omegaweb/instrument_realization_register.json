@@ -14,8 +14,11 @@
     {
       "id": "P0005-OMEGAIDA",
       "proposal": "Individuation and dissociation analysis",
-      "status": "RECONCILE_EXISTING",
-      "remaining": "Read complete P0005 and existing graph/inquiry instruments before implementation"
+      "status": "PARTIAL_IMPLEMENTATION",
+      "remaining": "affine and appearance interface, independent qualification, integration",
+      "path": "records/instrument_library/omega_ida_coupling.js",
+      "commit": "a33db899a87dacef582d4a71221de036f64302dd",
+      "tests": "14 exhaustive fiber censuses and 2 transcript checks"
     }
   ]
 }
