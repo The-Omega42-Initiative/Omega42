@@ -1,0 +1,15 @@
+{
+ "schema": "omega42-trial-4/roles",
+ "note": "Appointments by the Originator (ESC); pseudonymous identifiers; each appointee signs the independence declaration.",
+ "originator": "the Originator (ESC)",
+ "question_generator": [],
+ "coordinator": [],
+ "judges": [],
+ "participating_models": [],
+ "judge_families": [],
+ "declaration": [
+  "I hold no role other than the one appointed",
+  "I have not seen the private keys or held-out items (unless my role holds them)",
+  "I am not of a model family whose outputs I judge"
+ ]
+}

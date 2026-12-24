@@ -324,4 +324,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-23 | Claude | [CB-805: the ΩCOGNITION comparative qualification programme and its harness](2026-12-23_claude_cb805_omega_cognition_programme.md) |
 | 2026-12-23 | Claude | [CB-806: the ΩCOGNITION Phase B protocol, question bank and six-arm instructions](2026-12-23_claude_cb806_omega_cognition_phase_b.md) |
 | 2026-12-24 | Claude | [CB-807: the revised ΩCOGNITION Phase B protocol and the mechanical pipeline qualification](2026-12-24_claude_cb807_omega_cognition_protocol_v2.md) |
+| 2026-12-24 | Claude | [CB-808: final qualifications of the ΩCOGNITION protocol and operational readiness](2026-12-24_claude_cb808_omega_cognition_readiness.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

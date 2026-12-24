@@ -7192,6 +7192,15 @@
       "claim": "ΩCOGNITION Phase B protocol v2 (CB-806 v1 preserved): 48-item pilot (10 adversarial, 30 independent held-out, 4 continuity and 4 invention with 2 independently authored each); separated roles; conventional reference pack shared by all arms; Architecture Sigma sham with only true, recomputed statements; shared generic guidance for structured and equivalent arms; schema-4 two-stage freeze with exhaustive grading and separate grading counts; bindings and salted key commitments; contrasts F-E, D-C, D-A, D-B, F-D; Phase C size from Phase B variability; native/transfer/general capability distinguished. Mechanical pipeline qualification on an excluded sacrificial bank 18/18 (stand-ins; not AI performance); exhaustive grading caught a single-state binding failure missed by 6-state DEDUCTIVE binding samples.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb807_omega_cognition_protocol_v2.md; records/instrument_library/omega_cognition_schema4_cb807.py (selftest 18/18); records/cobuilder/proposals/omega-cognition-phase-b-protocol-v2-2026-12-24.md; records/instrument_library/OMEGA_COGNITION_REFERENCE_PACK_CB807.md; records/instrument_library/OMEGA_COGNITION_SHAM_ARCHITECTURE_CB807.md",
       "note": "PROPOSED; Phase B not authorized"
+    },
+    {
+      "id": "CB-808",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Final qualifications of the ΩCOGNITION protocol: reference pack corrected (operator norm vs spectral radius; order at most d+1; precision via operations and constraints); Architecture Sigma preserved with computed examples, D-C qualified as specialization, reciprocal Fibonacci/Sigma crossover for Phase C; two scoring defects fixed (continuity required Omega42 DERIVED format; inheritance tied to ledger rows) with citation- and format-neutral scorers wired into schema-4 grading; coverage, withholding, failures and accuracy reported together; isolated evaluation of executable representations with controls; arms length-matched within 5% (approximate counter); model-settings, roles and submissions templates with validators; Phase C size refined with variance components and design effect; readiness checklist 6 DONE, 8 OPEN. Phase B not authorized.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb808_omega_cognition_readiness.md; records/instrument_library/omega_cognition_readiness_cb808.py (selftest 16/16); records/cobuilder/proposals/omega-cognition-phase-b-protocol-v2-amendments-2026-12-24.md; records/omegaweb/omega_cognition/",
+      "note": "PROPOSED; Phase B not authorized"
     }
   ],
   "research_coverage_register": {

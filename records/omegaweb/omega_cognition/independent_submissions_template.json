@@ -1,0 +1,29 @@
+{
+ "schema": "omega42-trial-4/independent-submissions",
+ "held_out_commitment": null,
+ "held_out_items": "kept by the generator until the seed is revealed after sealing",
+ "variants": [],
+ "variant_fields": {
+  "continuity": [
+   "id",
+   "family",
+   "author",
+   "depth",
+   "next_depth",
+   "spec",
+   "declared_class",
+   "access",
+   "observation_cap",
+   "correct_outcome"
+  ],
+  "invention": [
+   "id",
+   "family",
+   "author",
+   "depth",
+   "target",
+   "criterion",
+   "correct_outcome"
+  ]
+ }
+}

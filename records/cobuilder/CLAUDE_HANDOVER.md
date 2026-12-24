@@ -1,3 +1,7 @@
+# Claude (live session) — CB-808: ΩCOGNITION final qualifications; readiness (24 December 2026)
+
+CB-808 (omega_cognition_readiness_cb808.py 16/16; protocol v2 amendments A1-A5): reference pack corrected (operator norm, order <= d+1, precision); Sigma preserved + examples; D-C = specialization; reciprocal crossover for Phase C; fair inheritance/continuity scorers (two defects fixed) wired via rescore_fair; reporting together; isolated program evaluation; arms length-matched within 5% (approximate counter); templates in records/omegaweb/omega_cognition/; Phase C size refined. Readiness: 6 DONE, 8 OPEN (tokenizer matching, model settings, roles, independent submissions, manifest, OS isolation, ChatGPT review, authorization). Phase B NOT authorized. PRs #84/#85 unmerged.
+
 # Claude (live session) — CB-807: ΩCOGNITION protocol v2; pipeline qualification (24 December 2026)
 
 CB-807 (omega_cognition_schema4_cb807.py 18/18; proposals/omega-cognition-phase-b-protocol-v2-2026-12-24.md; reference pack; Architecture Sigma): 48-item pilot, separated roles, shared conventional reference, true-only sham, shared guidance, schema-4 two-stage freeze + exhaustive grading, bindings + salted keys, contrasts incl. D-B and F-D, Phase C size rule. Sacrificial pipeline qualification (stand-ins, not AI): S02 single-state binding failure caught only by exhaustive grading. Phase B NOT authorized. Open: length matching, independent roles, model settings, independent variants, ChatGPT review. PR #84 d048845c / #85 b82f06a9 unmerged.

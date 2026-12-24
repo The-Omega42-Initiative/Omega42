@@ -1,0 +1,20 @@
+{
+ "schema": "omega42-trial-4/model-settings",
+ "note": "Proposed fixed values; TBD fields are filled by the coordinator for each participating model and bound at preregistration.",
+ "models": {
+  "MODEL-1 (to be named by the coordinator)": {
+   "provider": "TBD",
+   "model_id": "TBD",
+   "version_or_snapshot": "TBD",
+   "temperature": 0,
+   "top_p": 1,
+   "max_output_tokens": 8000,
+   "seed_or_none": "provider seed if supported, else none (recorded)",
+   "system_prompt_sha256": "6c66499004165b405842c714ceae14b86845b4b3a4ddda027a22f4b3f402a20c",
+   "tools_sha256": "TBD (per arm, digest of the tool bundle)",
+   "context_window": "TBD (>= 80000)",
+   "retry_policy": "no retries on content; one retry on transport failure, logged",
+   "timeout_seconds": 900
+  }
+ }
+}

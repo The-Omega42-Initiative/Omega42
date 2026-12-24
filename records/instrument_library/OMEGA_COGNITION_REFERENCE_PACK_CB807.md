@@ -53,9 +53,16 @@ The text is original exposition. Results are attributed to their standard source
 ## 6. Linear recurrences and symmetric powers
 
 - **Recurrences from matrices.** If v_(t+1) = M v_t, then every linear functional of v_t satisfies the recurrence whose characteristic polynomial is that of M (Cayley–Hamilton).
-- **Degree-d forms.** A homogeneous degree-d form in the coordinates of v_t is a linear functional of the symmetric power Sym^d(v_t). It therefore satisfies a recurrence of order d + 1, whose characteristic roots are the products λ₁^i λ₂^(d−i) (Elaydi 2005, for recurrences).
+- **Degree-d forms.** A homogeneous degree-d form in the coordinates of v_t is a linear functional of the symmetric power Sym^d(v_t). It therefore satisfies a recurrence of order **at most** d + 1, whose characteristic roots are among the products λ₁^i λ₂^(d−i) (Elaydi 2005, for recurrences).
+  - The minimal order can be smaller: the form may be annihilated by a proper factor of the characteristic polynomial.
+  - Example: for the Fibonacci matrix, N(a, b) = a² + ab − b² satisfies N(v_(t+1)) = −N(v_t), a recurrence of order 1. The characteristic polynomial of Sym² is (x + 1)(x² − 3x + 1).
 - **Mixed degrees.** A polynomial mixing degrees 0 to d needs the joint annihilator.
-- **Over the reals.** Iterating a recurrence magnifies initial errors by up to the spectral radius per step, in the worst case (the operator norm). Errors along contracting directions shrink.
+- **Over the reals: spectral radius and operator norm are different.**
+  - The worst-case magnification of an error in one step is the operator norm ‖M‖, and in t steps ‖M^t‖.
+  - The spectral radius ρ(M) is the asymptotic growth rate: ‖M^t‖^(1/t) → ρ(M) (Gelfand's formula). In general ρ(M) ≤ ‖M‖.
+  - For a non-normal matrix, ‖M^t‖ can exceed ρ(M)^t by a large factor for many steps (transient growth). "Errors grow by ρ per step" is therefore not a valid worst-case bound for general real matrices.
+  - For a symmetric (more generally, normal) matrix, ‖M^t‖₂ = ρ(M)^t. The Fibonacci matrix [[0,1],[1,1]] is symmetric, so its worst-case growth is exactly φ^t (φ = (1 + √5)/2) in the Euclidean norm.
+  - In every case, errors along contracting eigendirections shrink.
 
 ## 7. Designing observations
 
@@ -76,7 +83,11 @@ The text is original exposition. Results are attributed to their standard source
 
 - **p-adic size.** The size |x|_p is ultrametric: |x + y| ≤ max(|x|, |y|) (Gouvêa 1997).
 - **Repeated perturbation.** For an isometry M and e_(t+1) = M e_t + η_t, the size of e_t never exceeds the largest of |e₀| and the |η_s|.
-- **Precision.** Results computed from data known to p^j are known only to p^j. Higher precision requires better observations, not more computation.
+- **Precision.** Data known to p^j fix a derived quantity to the precision that the operations and constraints carry, which need not be p^j.
+  - **Operations can lose precision.** Dividing by p loses a digit.
+  - **Operations can gain precision.** Multiplying by p gains one: if x is known mod p^j, then px is known mod p^(j+1).
+  - **Structure can gain precision.** A known structural constraint can raise the certified precision without new observations. Examples: the value is known to be an integer in a range, or to be a polynomial of bounded degree, or to be invariant on an orbit whose other points are known more precisely.
+  - **The general rule.** Certified precision is what follows from the data, the operations and the constraints together. Where that falls short of the requirement, better observations are needed: more computation on the same data cannot help unless it uses a further constraint.
 
 ## 10. Sources
 
