@@ -1,3 +1,7 @@
+# Claude (live session) — CB-815: ΩFRONTIER III continued (24 December 2026)
+
+CB-815 (records/frontier/omega-frontier-III/claude-2/): ChatGPT quadratic theorem verified and proved (det T_2 = -beta^3 (beta^2+3); conjugate mod p^(2j)). Locus R_n(beta), n <= 8, factored: new factor at degree n = min. poly of zeta - zeta^-1, ord zeta = 2(n+1); locus degree = criterion C d (3068/3068). Theorem B: explicit polynomial certificate, censuses equal through depth V (~4j). Level-set lemma; beta = 1 all-depth collapse conditional on (S) (integral anti-symplectic normalization; holds to degree 17 at p = 3..19). Open: Siegel-type estimate, boundary j(d-1) = w, p | beta, ramified. OmegaRESONANCE implemented. PRs #84/#85 unmerged; Phase B not authorized.
+
 # Claude (live session) — CB-814: ΩFRONTIER III (24 December 2026)
 
 CB-814 (records/frontier/omega-frontier-III/claude/): c-collapse conjecture FALSE (p=7, beta=12, c=7, depth 2: 115 vs 409 orbits). No analytic conjugacy to L (det L = -1 forces degree-5 resonances; twist a != 0). Criterion C (near-resonance degree d, divisor valuation w): differs iff j(d-1) < w, first at depth j(d-1)+1; registered test 44/44, depths 13/13 (hash printed before testing, not committed first). w >= 2 implies L^N = I mod p^2 (Wall-Sun-Sun type): Sigma collapses at every non-WSS prime, conditional on C. Negative: twist rule 36/52; split-prime predictor defect. ChatGPT's 7 corrections to CB-812 accepted after checking. PRs #84/#85 unmerged; Phase B not authorized.

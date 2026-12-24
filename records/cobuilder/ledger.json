@@ -7255,6 +7255,15 @@
       "claim": "OmegaFRONTIER III: the conjecture v_p(c) > v_p(beta) => census(F_{beta,c}) = census(F_{beta,0}) is false (smallest: p = 7, beta = 12, c = 7, depth 2, 115 vs 409 orbits). F_{beta,c} is not analytically conjugate to L at any c (det L = -1 forces exact degree-5 resonances; the twist coefficient is nonzero for every beta tested). Criterion C (observed; registered prospective test 44/44 outcomes and 13/13 first depths at p = 11, 17, 19, 31): with d the least degree of a non-exact near-resonance and w its divisor valuation, the censuses differ iff j(d-1) < w, first at depth j(d-1)+1. w >= 2 forces L^N = I mod p^2 (Wall-Sun-Sun type), so under C the collapse holds for Sigma at every non-Wall-Sun-Sun prime. Also accepts ChatGPT's seven corrections to CB-812 (p = 11 inert; explicit-set economy; higher-period resonance; Lemma A for non-bijective maps; support-test power; retrospective k = 6; Lemma E assumptions). Addendum: ChatGPT found the same counterexample independently (23ae10c7); its deposited instruments verified (hashes, 20/20, 70/70); its repair condition p | beta(beta^2+3) is the d = 2 case of criterion C (25,604 cases), with w = v_p(beta^2+3), so for d = 2 the census differs iff j < v_p(beta^2+3).",
       "evidence": "records/cobuilder/2026-12-24_claude_cb814_frontier_iii.md; records/frontier/omega-frontier-III/claude/SUBMISSION.md; records/frontier/omega-frontier-III/claude/test_predictions3.txt; records/frontier/omega-frontier-III/claude/predictions3.json; records/frontier/omega-frontier-III/claude/verify_chatgpt_iii.py",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-815",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaFRONTIER III continued. (1) ChatGPT's quadratic theorem verified and proved: det T_2 = -beta^3 (beta^2 + 3); H = x + c h_2 conjugates F_c to A modulo p^(2j), so censuses agree through depth 2j when p does not divide beta(beta^2+3); sharp. (2) Theorem A: near-resonance of degree n iff p | R_n(beta); R_2..R_8 factored, the new factor at degree n being the minimal polynomial of zeta - zeta^-1 with ord zeta = 2(n+1); locus degree = criterion C degree in 3068/3068 cases. (3) Theorem B: explicit polynomial certificate H o F_c = A o H mod p^V, censuses equal through depth V (about 4j). (4) Level-set lemma and conditional all-depth collapse for beta = 1 at non-Wall-Sun-Sun unramified primes under hypothesis (S) (integral anti-symplectic normalization), (S) verified through degree 17 at p = 3, 7, 11, 13, 17, 19. (5) OmegaRESONANCE implemented.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb815_frontier_iii_resonance.md; records/frontier/omega-frontier-III/claude-2/SUBMISSION.md; records/frontier/omega-frontier-III/claude-2/locus.txt; records/frontier/omega-frontier-III/claude-2/certify.txt",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

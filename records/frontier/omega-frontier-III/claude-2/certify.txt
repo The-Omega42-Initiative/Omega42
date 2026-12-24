@@ -1,0 +1,36 @@
+p=7  beta=12    j=1: certified equal through depth V = none (H not integral) | observed first difference 2      | consistent True
+p=7  beta=12    j=2: certified equal through depth V = none (H not integral) | observed first difference -(<=4) | consistent True
+p=3  beta=5     j=1: certified equal through depth V = none (H not integral) | observed first difference 3      | consistent True
+p=3  beta=5     j=2: certified equal through depth V = 6    | observed first difference -(<=7) | consistent True
+p=3  beta=22    j=1: certified equal through depth V = none (H not integral) | observed first difference 3      | consistent True
+p=3  beta=22    j=2: certified equal through depth V = none (H not integral) | observed first difference 5      | consistent True
+p=7  beta=37    j=1: certified equal through depth V = none (H not integral) | observed first difference 2      | consistent True
+p=7  beta=37    j=2: certified equal through depth V = none (H not integral) | observed first difference 3      | consistent True
+p=13 beta=45    j=1: certified equal through depth V = none (H not integral) | observed first difference 2      | consistent True
+p=13 beta=45    j=2: certified equal through depth V = none (H not integral) | observed first difference -(<=3) | consistent True
+p=17 beta=1421  j=1: certified equal through depth V = none (H not integral) | observed first difference 3      | consistent True
+p=17 beta=1421  j=2: certified equal through depth V = 5    | observed first difference -(<=3) | consistent True
+p=11 beta=103   j=1: certified equal through depth V = none (H not integral) | observed first difference 4      | consistent True
+p=11 beta=103   j=2: certified equal through depth V = 4    | observed first difference -(<=4) | consistent True
+p=3  beta=1     j=1: certified equal through depth V = 4    | observed first difference -(<=7) | consistent True
+p=3  beta=1     j=2: certified equal through depth V = 8    | observed first difference -(<=7) | consistent True
+p=5  beta=1     j=1: certified equal through depth V = 4    | observed first difference -(<=5) | consistent True
+p=5  beta=1     j=2: certified equal through depth V = 8    | observed first difference -(<=5) | consistent True
+p=7  beta=1     j=1: certified equal through depth V = 4    | observed first difference -(<=4) | consistent True
+p=7  beta=1     j=2: certified equal through depth V = 8    | observed first difference -(<=4) | consistent True
+p=11 beta=1     j=1: certified equal through depth V = 3    | observed first difference -(<=4) | consistent True
+p=11 beta=1     j=2: certified equal through depth V = 7    | observed first difference -(<=4) | consistent True
+p=13 beta=1     j=1: certified equal through depth V = 4    | observed first difference -(<=3) | consistent True
+p=13 beta=1     j=2: certified equal through depth V = 8    | observed first difference -(<=3) | consistent True
+p=3  beta=2     j=1: certified equal through depth V = 4    | observed first difference -(<=7) | consistent True
+p=3  beta=2     j=2: certified equal through depth V = 8    | observed first difference -(<=7) | consistent True
+p=7  beta=2     j=1: certified equal through depth V = none (H not integral) | observed first difference -(<=4) | consistent True
+p=7  beta=2     j=2: certified equal through depth V = 7    | observed first difference -(<=4) | consistent True
+p=5  beta=3     j=1: certified equal through depth V = 4    | observed first difference -(<=5) | consistent True
+p=5  beta=3     j=2: certified equal through depth V = 8    | observed first difference -(<=5) | consistent True
+p=7  beta=3     j=1: certified equal through depth V = 4    | observed first difference -(<=4) | consistent True
+p=7  beta=3     j=2: certified equal through depth V = 8    | observed first difference -(<=4) | consistent True
+p=11 beta=19    j=1: certified equal through depth V = none (H not integral) | observed first difference -(<=4) | consistent True
+p=11 beta=19    j=2: certified equal through depth V = 6    | observed first difference -(<=4) | consistent True
+p=3  beta=4     j=1: certified equal through depth V = none (H not integral) | observed first difference -(<=7) | consistent True
+p=3  beta=4     j=2: certified equal through depth V = 7    | observed first difference -(<=7) | consistent True

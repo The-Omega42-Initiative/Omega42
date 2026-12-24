@@ -1,0 +1,9 @@
+beta=12 (DEG 9): W1 W2 = 1 at degree 5: True, at degree 9: True
+   p=7  j=1 criterion C (d, w) = (2, 2): min step margin -3 at n=8 (need >= 1); resonant margin min j(n-1)+kappa = 2 at n=5 vs w0 = 2
+   p=7  j=2 criterion C (d, w) = (2, 2): min step margin 0 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 6 at n=5 vs w0 = 2
+beta=5 (DEG 9): W1 W2 = 1 at degree 5: True, at degree 9: True
+   p=3  j=1 criterion C (d, w) = (3, 3): min step margin -4 at n=9 (need >= 1); resonant margin min j(n-1)+kappa = 2 at n=5 vs w0 = 3
+   p=3  j=2 criterion C (d, w) = (3, 3): min step margin 1 at n=3 (need >= 1); resonant margin min j(n-1)+kappa = 6 at n=5 vs w0 = 3
+beta=37 (DEG 9): W1 W2 = 1 at degree 5: True, at degree 9: True
+   p=7  j=1 criterion C (d, w) = (2, 3): min step margin -8 at n=8 (need >= 1); resonant margin min j(n-1)+kappa = -1 at n=9 vs w0 = 3
+   p=7  j=2 criterion C (d, w) = (2, 3): min step margin -1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 5 at n=5 vs w0 = 3

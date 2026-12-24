@@ -1,0 +1,1 @@
+locus degree = criterion-C degree: 3068 cases, 0 mismatches

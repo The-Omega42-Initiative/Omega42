@@ -1,0 +1,21 @@
+beta=1 (DEG 17): W1 W2 = 1 at degree 5: True, at degree 9: True
+   p=3  j=1 criterion C (d, w) = (3, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 6 at n=5 vs w0 = 1
+   p=3  j=2 criterion C (d, w) = (3, 1): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 10 at n=5 vs w0 = 1
+   p=7  j=1 criterion C (d, w) = (7, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 4 at n=5 vs w0 = 1
+   p=7  j=2 criterion C (d, w) = (7, 1): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 8 at n=5 vs w0 = 1
+   p=11 j=1 criterion C (d, w) = (4, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 4 at n=5 vs w0 = 1
+   p=11 j=2 criterion C (d, w) = (4, 1): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 8 at n=5 vs w0 = 1
+   p=13 j=1 criterion C (d, w) = (13, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 4 at n=5 vs w0 = 1
+   p=13 j=2 criterion C (d, w) = (13, 1): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 8 at n=5 vs w0 = 1
+   p=17 j=1 criterion C (d, w) = (17, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 4 at n=5 vs w0 = 1
+   p=17 j=2 criterion C (d, w) = (17, 1): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 8 at n=5 vs w0 = 1
+   p=19 j=1 criterion C (d, w) = (8, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 4 at n=5 vs w0 = 1
+   p=19 j=2 criterion C (d, w) = (8, 1): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 8 at n=5 vs w0 = 1
+beta=2 (DEG 17): W1 W2 = 1 at degree 5: True, at degree 9: True
+   p=7  j=1 criterion C (d, w) = (2, 1): min step margin 0 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 3 at n=5 vs w0 = 1
+   p=7  j=2 criterion C (d, w) = (2, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 7 at n=5 vs w0 = 1
+   p=3  j=1 criterion C (d, w) = (3, 1): min step margin 1 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 4 at n=5 vs w0 = 1
+   p=3  j=2 criterion C (d, w) = (3, 1): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 8 at n=5 vs w0 = 1
+beta=4 (DEG 17): W1 W2 = 1 at degree 5: True, at degree 9: True
+   p=3  j=1 criterion C (d, w) = (3, 2): min step margin 0 at n=3 (need >= 1); resonant margin min j(n-1)+kappa = 3 at n=5 vs w0 = 2
+   p=3  j=2 criterion C (d, w) = (3, 2): min step margin 2 at n=2 (need >= 1); resonant margin min j(n-1)+kappa = 7 at n=5 vs w0 = 2
