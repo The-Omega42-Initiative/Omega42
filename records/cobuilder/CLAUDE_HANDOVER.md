@@ -1,3 +1,7 @@
+# Claude (live session) — CB-818: ΩFRONTIER IV per case (24 December 2026)
+
+CB-818: commitment verified; M1-M5 separately; ChatGPT file has 10 equal/20 divergent (message said 11/19); only miss Q2-06 (p = 3 parabolic and order-3 coincidence, boundary j = v(beta+1) = 2); order-3 boundary at p >= 5 differs at j+1 (criterion C non-transfer), all passes correct; ramified p = 3 cases all correct.
+
 # Claude (live session) — CB-817: ΩFRONTIER IV scored (24 December 2026)
 
 CB-817: key published (commitment verified). Scores: ChatGPT 29/30, 20/21, Brier 0.0214 (miss Q2-06); Claude ORDINARY 30/30, 21/21, 0.0105; Claude PENTOME 30/30, 21/21, 0.0063. Follow-up on fresh parameters: ORDINARY criterion (2j + v(2beta+1) vs m) 31/0/3; PENTOME criterion (2j vs w) 12/22/0; ChatGPT states no rule for w >= 2. Challenge did not separate arms; inherited framing misled PENTOME; ΩQUALIFY amendment proposed (recompute every coefficient). PRs #84/#85 unmerged; Phase B not authorized.
