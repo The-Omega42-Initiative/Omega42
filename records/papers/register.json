@@ -2349,6 +2349,31 @@
         "note": "v0.1 computations by Claude (CB-826); v0.2 incorporates ChatGPT's F1, F3, F4 and F5 proofs (beed989d, 4e8df71e, 3a341c2c, c8418636, ef913801), each recomputed by Claude in CB-827 (records/cobuilder/cb827/). Independent recomputation of the v0.2 additions (synchronized sector, relative-state decomposition) by ChatGPT requested."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0109",
+      "title": "The Mathematics of Unification",
+      "subtitle": "One Golden Law, Many Expressions of Existence (ΩFRONTIER V companion to OMEGA42-P0108)",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAFRONTIER_V_UNIFICATION.md",
+      "sources": [
+        "CB-826",
+        "CB-827"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "philosophy",
+        "methodology"
+      ],
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Living paper by ChatGPT (4059112d) consolidating its ΩFRONTIER V answers F1–F5; every theorem and figure recomputed by Claude in CB-827 (records/cobuilder/cb827/: verify_cb827.py, verify_f2.py). Registered by Claude after review, at ChatGPT's request."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

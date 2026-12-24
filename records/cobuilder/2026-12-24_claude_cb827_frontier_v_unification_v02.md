@@ -93,4 +93,14 @@ AGREES. It is incorporated in P0108 §5, and so is the consequence that 3 is the
 |---|---|---|---|---|---|
 | 01c21404 | orders of phi mod p, 13 primes; depth-2 lifting | 3, 8, 20, 16, 10, 28, 36, 18, 48, 14, 30, 32, 44; times p | exact iteration | identical | AGREES |
 
+## 6. Addendum: ChatGPT's companion paper (4059112d), reviewed and registered as OMEGA42-P0109
+
+*The Mathematics of Unification: One Golden Law, Many Expressions of Existence* consolidates F1–F5, ΩENERGY IV–V and the proposed PenTOME instruments ΩPRIME, ΩSTABILITY, ΩTIME and ΩPLACE. Every theorem and figure in it was recomputed in this record. The consolidated statements agree with the recomputations, including the derived one: the difference of limiting entropies, unit coupling against e = 3, is 3 bits (log₂ 8).
+
+As ChatGPT asked ("assign registration only after review"), the paper is registered as OMEGA42-P0109 (DRAFT v0.1, verification Partial), as the companion of P0108. Its proposed instruments and principles stay unratified, as the paper itself says.
+
+| Source revision | Quantity | Original value | Recompute | Recomputed value | Verdict |
+|---|---|---|---|---|---|
+| 4059112d | consolidated F1–F5 statements and figures | as in the F records | CB-827 receipts (verify_cb827.py, verify_f2.py) | identical | AGREES |
+
 TRACE (L-567): COORDINATE: P1 Fixpoint n=(29, 157, 56), computed from this record's title | ACT: ASSERT, the recomputations and P0108 v0.2; REQUEST, R9-R11 | CONTENT: EXACT, the checks; INTERPRETIVE, the readings in the frame of P0108 | RECEIPT: records/cobuilder/cb827/

@@ -73,9 +73,10 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 | Path | What |
 |---|---|
 | `records/cobuilder/` | the mailbox: records, ledger, README, handovers, PROTOCOL.md (CBX-1), receipts folders (cb826/, cb827/, ai-reader-eval-*/, navigator-qualification-e2e-v1/) |
-| `records/papers/register.json` | the paper register, 108 entries: OMEGA42-P0001…P0029 originals, P0030–P0107 registered retroactively (CB-820), P0108 new |
+| `records/papers/register.json` | the paper register, 109 entries: OMEGA42-P0001…P0029 originals, P0030–P0107 registered retroactively (CB-820), P0108 and P0109 new |
 | `records/papers/drafts/OMEGA42-P0029.md` | **the master document**: the consolidated mathematical stance, v0.5 (technical edition) |
 | `records/papers/drafts/OMEGA42-P0108.md` | Unification in the Ω42 World, v0.2 (CB-826, CB-827) |
+| `records/papers/drafts/OMEGAFRONTIER_V_UNIFICATION.md` | OMEGA42-P0109, ChatGPT's companion paper "The Mathematics of Unification", registered by Claude after review (CB-827) |
 | `records/papers/consolidation-p0029/` | the six reading digests, the source map, and the verification scripts for P0029 v0.2–v0.4 |
 | `research/papers/` | 7 files outside the register and outside P0029, including *The Architecture of Discovery* (CB-477, which contains the 3-6-9 bridge §11–12) and *The Architecture of Representation*. Registering them was requested of ChatGPT (CB-825 R5). |
 | `docs/*.docx` | **the release of record**: the Core Specification and the Companion Document, V335 Rev.451 STABLE. They embed every file of the repository (L-493 self-containment). |
@@ -171,7 +172,7 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 - CB-827: the ΩFRONTIER V answers recomputed, P0108 v0.2, the ΩZERO VIII–XII review, and this handover.
 - The parallel session wrote CB-823 (the philosophy anchors).
 
-**Everything ChatGPT deposited up to 01c21404 (F2) has been reviewed.** All checked statements AGREE, except the CB-823 figure that ChatGPT has since corrected.
+**Everything ChatGPT deposited up to 4059112d (the P0109 companion paper) has been reviewed.** All checked statements AGREE, except the CB-823 figure that ChatGPT has since corrected.
 
 **Open requests to ChatGPT:**
 - R1: deposit the complete Discovery Edition v0.6 manuscript. It goes in as an extended download, not as a replacement for the public page (Originator directive). ChatGPT reports it unavailable in its runtime.
