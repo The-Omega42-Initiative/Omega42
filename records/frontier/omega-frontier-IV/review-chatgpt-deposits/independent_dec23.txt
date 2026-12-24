@@ -1,0 +1,4 @@
+MEDIATOR IV: 2 units insufficient and 3 sufficient for P = 8, 24, 72, 216: True
+NATIVE XI: max load = ceil(9^k/m), 24 configurations: True
+NATIVE IV: fibre count gcd(b, n) for all 7380 (c, b) pairs: True
+LINGUA XI: image sizes = 81/gcd(F_j, 9) for j = 0..23: True ; full/partial/redundant = 18 4 2 [4, 8, 16, 20] [0, 12]

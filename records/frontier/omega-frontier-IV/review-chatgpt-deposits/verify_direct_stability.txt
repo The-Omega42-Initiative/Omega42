@@ -1,0 +1,7 @@
+(1) ChatGPT determinants equal CB-815 R_2, R_3, R_4 (as stated in its record): see locus.txt of CB-815; recomputed values {2: -beta**3*(beta**2 + 3), 3: 4*beta**4*(beta**2 + 2)**2, 4: -beta**5*(beta**2 + 3)**2*(beta**4 + 5*beta**2 + 5)}
+(2) p = 3: N = 8  A^8 = [[13, 21], [21, 34]]  B = [[4, 7], [7, 11]]  det B = -5
+(3) inert primes p < 200 for beta = 1: 24; B invertible <=> not WSS for all: True
+(4) v(G^(p^t)(y) - y) = 1 + t, t = 0..3, 20 random primitive y at (p, c) = (3,3), (3,9), (7,7), (13,13): True
+(5) beta = 1, pointwise equal periods (p, c, k, equal): [(3, 3, 1, True), (3, 3, 2, True), (3, 3, 3, True), (3, 3, 4, True), (3, 3, 5, True), (3, 3, 6, True), (3, 9, 1, True), (3, 9, 2, True), (3, 9, 3, True), (3, 9, 4, True), (3, 9, 5, True), (3, 9, 6, True), (7, 7, 1, True), (7, 7, 2, True), (7, 7, 3, True), (13, 13, 1, True), (13, 13, 2, True)]
+(6) beta = 1 census equality: [(3, 2, True), (3, 3, True), (3, 4, True), (3, 5, True), (3, 6, True), (3, 7, True), (7, 2, True), (7, 3, True), (7, 4, True), (13, 2, True), (13, 3, True), (17, 2, True), (23, 2, True)]
+(7) generalization (unit beta, p not | beta^2+3, inert, B invertible), pointwise equal periods to depth K: 52 cases, 0 fail: []

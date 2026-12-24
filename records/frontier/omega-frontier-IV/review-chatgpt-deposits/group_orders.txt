@@ -1,0 +1,5 @@
+j=1: |G| = 40 (claim 40) AGREES; maximal element order 40 -> cyclic True
+j=2: |G| = 120 (claim 120) AGREES; maximal element order 120 -> cyclic True
+j=3: |G| = 360 (claim 360) AGREES; maximal element order 120 -> cyclic False
+j=4: |G| = 360 (claim 360) AGREES; maximal element order 120 -> cyclic False
+k = 1 orbit census 1 + 80/g1 + 6480/g2 = 57 (claim 57 = 1 + 2 + 54)
