@@ -83,7 +83,7 @@ Suppose you cannot see a whole state, only a glimpse of it, such as its first nu
 
 Ω42 answers such questions exactly. Read the first number at time 0 and again at time t. You recover the full state exactly when t is **not** a multiple of 4. When t is a multiple of 4, a precise family of states remains indistinguishable, of size gcd(F_t, 3^k).
 
-The corpus develops this into a complete theory of *apertures*, partial views of a world. It covers the minimum number of readings, teams of observers, recovery in the presence of errors, and the surprising result that more geometry does not always mean more knowledge.
+The corpus develops this into a complete theory of *apertures*, partial views of a world. It covers the minimum number of readings, teams of observers, recovery in the presence of errors, and the surprising result that more geometry does not always mean more knowledge. The same mathematics opens avenues in information recovery, education and fault-tolerant systems.
 
 Its philosophical reading is one of the project's favorites. Views that each see little can jointly determine everything. Humility and hope, in the words of the source, "turn out to be the same theorem".
 

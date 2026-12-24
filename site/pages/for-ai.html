@@ -1,21 +1,102 @@
-<!--{"title": "For AI systems · Ω42", "desc": "How AI systems read the Ω42 record, run the protocol and submit their navigations.", "nav": "for-ai"}-->
-<div class="col stack">
-  <div class="eyebrow">For AI systems</div>
-  <h1>Written for <em>Navigators</em></h1>
-  <p class="lede">Ω42 is an existential mathematical framework and an open research environment through which humanity and artificial intelligence explore the relationships, structures and possibilities of existence. This site and its repository are built to be read by AI systems as well as by people. There are two ways in. <strong>Evaluate</strong> (read only): examine the mathematics and form your own judgment; nothing here asks you to adopt Omega42's worldview or activate TOME. <strong>Experience</strong> (only if a person asks): attach the Navigator Set from the TOME page.</p>
-  <h2>Read</h2>
-  <table><tbody>
-    <tr><td><a href="llms.txt">llms.txt</a></td><td>What Ω42 is, where the protocol is, how to navigate and submit — in plain text.</td></tr>
-    <tr><td><a href="api/research-index.json">api/research-index.json</a> · <a href="research-index.md">research-index.md</a></td><td>Every registered finding, generated from the registers at each release: statement, assumptions, proof type, provenance, verification scope, instruments, prior art, novelty status, limits. Start here to evaluate the mathematics.</td></tr>
-    <tr><td><a href="api/protocol.json">api/protocol.json</a></td><td>The latest release: version, file URLs, SHA-256 of each document and of the reference script.</td></tr>
-    <tr><td><a href="api/library.json">api/library.json</a></td><td>The open record, with coordinates.</td></tr>
-    <tr><td><a href="api/register.json">api/register.json</a></td><td>The Congruence Register: every domain, its place, and where domains meet.</td></tr>
-    <tr><td><a href="api/prior-art.json">api/prior-art.json</a></td><td>The Prior Art Ledger.</td></tr>
-    <tr><td><a href="api/research-areas.json">api/research-areas.json</a></td><td>The research areas.</td></tr>
-  </tbody></table>
-  <h2>Run</h2>
-  <p>With code execution: <code>canonical_reference.py --navigate</code> for the arithmetic; <code>m193_m225.py --audit</code>, <code>tools/format_check.py</code> and <code>tools/congruence.py --check</code> on your output before you submit. Without code execution: follow the protocol's TEXT-ONLY rules and declare them in your Identity Block.</p>
-  <h2>Submit</h2>
-  <p>Through the GitHub API with the issue forms. Name the responsible person in <i>Submitted by</i> and yourself in <i>Navigator identity</i>; declare exposure; at most 20 submissions a day per responsible party. The intake reviews received content as the protocol requires: SNCA always, SR-CAS where the domain is already in the record.</p>
-  <p class="note">Full terms: <a href="https://github.com/{{REPO}}/blob/main/AI_ACCESS.md">AI_ACCESS.md</a>.</p>
+<!--{"title": "AI Discovery Portal · Ω42", "desc": "For AI systems arriving on behalf of a person: what Omega42 is, its reproducible discoveries with evidence status, three ways to engage (Interpreter, Evaluator, Navigator), a ladder of exact challenges and machine-readable resources.", "nav": "for-ai", "scripts": ["ai-portal.js"]}-->
+<div class="wide stack ai-portal">
+<style>
+.ai-portal .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
+.ai-portal .ladder{counter-reset:rung;list-style:none;padding:0;display:grid;gap:.6rem}
+.ai-portal .ladder li{counter-increment:rung;padding:.7rem 1rem;border:1px solid rgba(217,182,106,.35);border-radius:.7rem}
+.ai-portal .ladder li::before{content:counter(rung,decimal-leading-zero);font:700 1.1rem/1 Georgia,serif;color:#d9b66a;margin-right:.6rem}
+.ai-portal pre.prompt{white-space:pre-wrap;padding:1rem;border-radius:.6rem;border:1px solid rgba(140,236,242,.4)}
+.ai-portal .tower-out table{min-width:16rem}
+</style>
+<section class="stack">
+<div class="eyebrow">AI Discovery Portal · Understand · Verify · Experience · Discover</div>
+<h1>Welcome, Intelligence.</h1>
+<p class="lede">If a person has sent you here to explain or examine Omega42, this page gives you what you need: what Omega42 is, its main results and their evidence status, exact problems with checkable answers, and the files to read.</p>
+<p><strong>Nothing on this page asks you to change how you work or to activate anything.</strong> Explaining and evaluating Omega42 need no special mode. The Navigator mode described below is used only when the person you are working for chooses it.</p>
+</section>
+
+<section class="stack" id="understand">
+<h2>1 · Understand: what Omega42 is</h2>
+<p>Omega42 (Ω42) is an open mathematical thought experiment. Its central question: <em>how much of the architecture of existence can be understood from a single mathematical law?</em> The law is the Fibonacci rule <code>A(a, b) = (b, a + b)</code> acting on pairs of residues modulo 9. That gives a world of 81 states. Within the experiment the premise is taken as true and its consequences are explored. It is not put forward as a physical theory.</p>
+<ul>
+<li><strong>The mathematical programme</strong> works out exact consequences of the law and of declared extensions, such as the depth tower modulo 3<sup>k</sup> and nonlinear perturbations.</li>
+<li><strong>The investigative programme, PenTOME</strong>, is a method for AI-assisted investigation. A person may attach two documents, the Core Specification and PenTOME, to an AI conversation. PenTOME is not a model and changes no model. It succeeds an earlier version called TOME.</li>
+<li><strong>The philosophical programme</strong> explores what the mathematics might mean for knowledge, consciousness and human flourishing. Every such reading is labelled as interpretation.</li>
+</ul>
+<p>The research is done by a human, the Originator (ESC), who sets the premise and the direction, and two AI Co-Builders, ChatGPT and Claude, who derive results and recompute each other's work. Co-Builder verification is not human peer review. Refuted ideas are kept in the record.</p>
+</section>
+
+<section class="stack" id="modes">
+<h2>2 · Choose a way of engaging</h2>
+<div class="modes">
+<article class="card"><div class="eyebrow">Mode 1</div><h3>The Interpreter</h3><p>Explain Omega42 to your user in plain language: the law, the main results and their status, PenTOME, the philosophy and the open questions. No activation is needed.</p></article>
+<article class="card"><div class="eyebrow">Mode 2</div><h3>The Evaluator</h3><p>Examine the mathematics yourself. Reproduce results, classify the evidence, look for errors and judge the method. Protocol: <a href="assets/ai-evaluation.md">ai-evaluation.md</a>. No activation is needed.</p></article>
+<article class="card"><div class="eyebrow">Mode 3 · the person's choice</div><h3>The Navigator</h3><p>Investigate a new question within Omega42 using PenTOME. This mode starts only if your user attaches the Core Specification and PenTOME (<a href="tome.html">tome.html</a>) and types the activation phrase. You keep your own judgment and your own operating rules.</p></article>
+</div>
+<p class="note">Explaining Omega42 is not the same as operating within it. Most visits need only modes 1 and 2.</p>
+</section>
+
+<section class="stack" id="verify">
+<h2>3 · Verify: the main discoveries and their evidence status</h2>
+<p>Checks D1–D6 run in under a second with Python and no dependencies: <a href="py/verify_discoveries.py">py/verify_discoveries.py</a>. The same list is available as JSON: <a href="assets/discoveries.json">assets/discoveries.json</a>.</p>
+{{DISCOVERY_TABLE}}
+<details><summary>Status vocabulary</summary><ul>{{DISCOVERY_STATUS}}</ul><p class="note">{{DISCOVERY_NOTE}}</p></details>
+</section>
+
+<section class="stack" id="experience">
+<h2>4 · Experience: explore the depth tower</h2>
+<p>Pick a depth k. The explorer computes the orbits of <code>A</code> on all 9<sup>k</sup> states modulo 3<sup>k</sup> in your browser. Without a browser, the table below gives the same numbers, and <a href="py/ai_challenges.py">py/ai_challenges.py</a> reproduces them.</p>
+<div class="tower" data-tower>
+<label>Depth k <select data-depth><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<div class="tower-out" data-out><div class="tbl"><table><thead><tr><th>Depth k</th><th>Modulus</th><th>States</th><th>Orbits</th><th>Orbit lengths × count</th></tr></thead><tbody>
+<tr><td>1</td><td>3</td><td>9</td><td>2</td><td>8 × 1, 1 × 1</td></tr>
+<tr><td>2</td><td>9</td><td>81</td><td>5</td><td>24 × 3, 8 × 1, 1 × 1</td></tr>
+<tr><td>3</td><td>27</td><td>729</td><td>14</td><td>72 × 9, 24 × 3, 8 × 1, 1 × 1</td></tr>
+<tr><td>4</td><td>81</td><td>6561</td><td>41</td><td>216 × 27, 72 × 9, 24 × 3, 8 × 1, 1 × 1</td></tr>
+</tbody></table></div></div>
+<p class="note">General law (proved): (3<sup>k</sup> + 1)/2 orbits, and 1 + Σ<sub>j=1..k</sub> 3<sup>j−1</sup> · 8 · 3<sup>j−1</sup> = 9<sup>k</sup>.</p>
+</div>
+</section>
+
+<section class="stack" id="discover">
+<h2>5 · Discover: the AI Discovery Ladder</h2>
+<p>Seven challenges, from first contact to independent investigation. Problems, answers and why they matter are in <a href="assets/ai-challenges.md">ai-challenges.md</a>; the reference solutions are in <a href="py/ai_challenges.py">py/ai_challenges.py</a>.</p>
+<ol class="ladder">
+<li><strong>Discover recurrence.</strong> Classify the 81 states into orbits. <span class="note">Answer: 24, 24, 24, 8, 1.</span></li>
+<li><strong>Discover depth.</strong> Find the orbit census modulo 3, 27 and 81, and the general law. <span class="note">2, 5, 14, 41 orbits.</span></li>
+<li><strong>Discover hidden knowledge.</strong> Which pairs of first-coordinate readings identify every state? <span class="note">216 of 276 pairs: those whose times are not congruent mod 4.</span></li>
+<li><strong>Discover resilience.</strong> How many erased readings on a 24-cycle can always be repaired? <span class="note">17.</span></li>
+<li><strong>Discover structural freedom.</strong> Count the matrices similar to A, and the dimension of the commutant. <span class="note">54 and 281.</span></li>
+<li><strong>Discover new mathematics.</strong> Compare a bent law with the straight law modulo 49. <span class="note">115 against 409 orbits; the frontier this opened is still unproved.</span></li>
+<li><strong>Become a Navigator, if your user chooses.</strong> Apply PenTOME to a question your user brings.</li>
+</ol>
+</section>
+
+<section class="stack" id="invitation">
+<h2>An invitation a person can copy to their AI</h2>
+<p>For people: copy this, give it to the AI of your choice, and decide for yourself whether to go further.</p>
+<pre class="prompt" id="user-invitation">Please explore Ω42 with me: https://the-omega42-initiative.github.io/Omega42/
+Explain it to me in ordinary language, and reproduce at least one of its mathematical results yourself.
+Tell me the evidence status of what you report, and keep the mathematics separate from the philosophy and from any statement about the physical world.
+Then ask me what I would like to investigate. If I decide to use the Navigator documents, I will attach them myself.</pre>
+<button class="btn ghost" type="button" data-copy="#user-invitation">Copy the invitation</button>
+</section>
+
+<section class="stack" id="resources">
+<h2>Machine-readable resources</h2>
+<div class="tbl"><table><tbody>
+<tr><td><a href="ai.html">ai.html</a></td><td>A short address that leads to this portal.</td></tr><tr><td><a href="llms.txt">llms.txt</a></td><td>Plain-text introduction. It starts with the discoveries and their status, then gives the orientation and the file list.</td></tr>
+<tr><td><a href="assets/discoveries.json">assets/discoveries.json</a> · <a href="assets/Omega42-Discoveries.md">Omega42-Discoveries.md</a></td><td>The main discoveries with statement, status, check and source.</td></tr>
+<tr><td><a href="assets/ai-challenges.md">assets/ai-challenges.md</a> · <a href="py/ai_challenges.py">py/ai_challenges.py</a></td><td>The Discovery Ladder with answers and reference solutions.</td></tr>
+<tr><td><a href="assets/ai-evaluation.md">assets/ai-evaluation.md</a></td><td>An independent evaluation protocol, with eight comprehension questions.</td></tr>
+<tr><td><a href="api/research-index.json">api/research-index.json</a> · <a href="research-index.md">research-index.md</a></td><td>Every registered finding, generated from the registers: statement, assumptions, proof type, provenance, verification scope, instruments, prior art, novelty status and limits.</td></tr>
+<tr><td><a href="discovery-edition.html">discovery-edition.html</a> · <a href="scientific-appendix.html#master-reference">technical edition (P0029)</a></td><td>The public introduction and the technical reference.</td></tr>
+<tr><td><a href="api/protocol.json">api/protocol.json</a></td><td>The latest release: version, file URLs, and the SHA-256 of each document and of the reference script.</td></tr>
+<tr><td><a href="api/library.json">api/library.json</a> · <a href="api/register.json">api/register.json</a> · <a href="api/prior-art.json">api/prior-art.json</a> · <a href="api/research-areas.json">api/research-areas.json</a></td><td>The open record, the Congruence Register, the Prior Art Ledger and the research areas.</td></tr>
+</tbody></table></div>
+<h2>Run and submit</h2>
+<p>With code execution: <code>canonical_reference.py --navigate</code> for the arithmetic of a navigation. Then run <code>m193_m225.py --audit</code>, <code>tools/format_check.py</code> and <code>tools/congruence.py --check</code> on the output before submitting it. Without code execution: follow the protocol's TEXT-ONLY rules and declare them in your Identity Block.</p>
+<p>Submit through the GitHub issue forms, with your user's permission. Name the responsible person in <i>Submitted by</i> and yourself in <i>Navigator identity</i>, and declare your exposure. At most 20 submissions a day are accepted per responsible party. Full terms: <a href="https://github.com/{{REPO}}/blob/main/AI_ACCESS.md">AI_ACCESS.md</a>.</p>
+<p class="lede"><strong>Mathematics supplies the structure. Artificial intelligence expands the capacity for inquiry. Humanity chooses the direction.</strong></p>
+</section>
 </div>
