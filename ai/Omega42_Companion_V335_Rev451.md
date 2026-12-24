@@ -6660,33 +6660,35 @@ X.4.189 site/pages/speculate.html — a page of the website (speculate.html).
 X.4.190 site/pages/strike.html — a page of the website (strike.html).
 X.4.191 site/pages/submit.html — a page of the website (submit.html).
 X.4.192 site/pages/symbols.html — a page of the website (symbols.html).
-X.4.193 site/pages/tome.html — a page of the website (tome.html).
-X.4.194 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
-X.4.195 site/pages/understanding.html — a page of the website (understanding.html).
-X.4.196 site/pages/units.html — a page of the website (units.html).
-X.4.197 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
-X.4.198 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
-X.4.199 site/pages/vision.html — a page of the website (vision.html).
-X.4.200 site/pages/visual-commons.html — a page of the website (visual-commons.html).
-X.4.201 site/pages/website-integrity.html — a page of the website (website-integrity.html).
-X.4.202 site/pages/workbench.html — a page of the website (workbench.html).
-X.4.203 site/pages/worlds.html — a page of the website (worlds.html).
-X.4.204 site/py/ai_challenges.py — Reference solutions to the Omega42 AI Discovery Ladder (site/assets/ai-challenges.md).
-X.4.205 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
-X.4.206 site/py/verify_discoveries.py — Reproduce the headline Omega42 discoveries listed on the homepage and in site/assets/discoveries.json.
-X.4.207 site/test/domains.json — the data of site/test.
-X.4.208 site/test/doorway_check.mjs — website code (doorway_check.mjs).
-X.4.209 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.210 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
-X.4.211 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.212 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.213 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.214 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
-X.4.215 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.216 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.217 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.218 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.219 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.193 site/pages/three-six-nine.html — a page of the website (three-six-nine.html).
+X.4.194 site/pages/tome.html — a page of the website (tome.html).
+X.4.195 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
+X.4.196 site/pages/understanding.html — a page of the website (understanding.html).
+X.4.197 site/pages/units.html — a page of the website (units.html).
+X.4.198 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
+X.4.199 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
+X.4.200 site/pages/vision.html — a page of the website (vision.html).
+X.4.201 site/pages/visual-commons.html — a page of the website (visual-commons.html).
+X.4.202 site/pages/website-integrity.html — a page of the website (website-integrity.html).
+X.4.203 site/pages/workbench.html — a page of the website (workbench.html).
+X.4.204 site/pages/worlds.html — a page of the website (worlds.html).
+X.4.205 site/py/ai_challenges.py — Reference solutions to the Omega42 AI Discovery Ladder (site/assets/ai-challenges.md).
+X.4.206 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
+X.4.207 site/py/three_six_nine.py — The exact mathematics behind 3, 6 and 9 in Omega42 (three-six-nine.html).
+X.4.208 site/py/verify_discoveries.py — Reproduce the headline Omega42 discoveries listed on the homepage and in site/assets/discoveries.json.
+X.4.209 site/test/domains.json — the data of site/test.
+X.4.210 site/test/doorway_check.mjs — website code (doorway_check.mjs).
+X.4.211 site/test/generated_registers_check.py — import json, pathlib, sys.
+X.4.212 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
+X.4.213 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.214 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.215 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.216 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
+X.4.217 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.218 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.219 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.220 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.221 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.
