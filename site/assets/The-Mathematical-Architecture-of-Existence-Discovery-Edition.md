@@ -45,7 +45,7 @@ The nine-hour clock can be refined: 27 hours, 81 hours, 243 hours, and on withou
 
 At every depth the pattern is exact. Depth k has (3^k + 1)/2 orbits, and they come in a precise ladder of lengths: one still point, then 1 orbit of length 8, 3 of length 24, 9 of length 72, and so on, each rung three times as many orbits, each three times as long.
 
-At the top of the tower sits a single infinite object, the 3-adic numbers, where the Fibonacci law becomes multiplication by the golden ratio φ.
+At the top of the tower sits a single infinite object, the 3-adic golden integers ℤ₃[φ], where the Fibonacci law becomes multiplication by the golden ratio φ.
 
 ## 3. Counting what cannot be listed
 
