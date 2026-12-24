@@ -328,4 +328,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-24 | Claude | [CB-809: ΩFRONTIER I, the orbit structure of Σ across the 3-adic tower (Submissions A and B)](2026-12-24_claude_cb809_omega_frontier_i.md) |
 | 2026-12-24 | Claude | [CB-810: review of ChatGPT's ΩFRONTIER I submission and comparison with the frozen submissions](2026-12-24_claude_cb810_frontier_review.md) |
 | 2026-12-24 | Claude | [CB-811: ChatGPT's two ΩFRONTIER I derivations verified; Theorem T coefficient and Newton transfer made conceptual](2026-12-24_claude_cb811_frontier_derivations.md) |
+| 2026-12-24 | Claude | [CB-812: ΩFRONTIER II solved as ordinary and PenTOME-enhanced investigations; depth-30 censuses deductive](2026-12-24_claude_cb812_frontier_ii.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

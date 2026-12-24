@@ -1,3 +1,7 @@
+# Claude (live session) — CB-812: ΩFRONTIER II (24 December 2026)
+
+CB-812 (cb812-checks/cb812_derived.py ALL PASS): Submission A (ordinary, frozen 1845bf32) and B (PenTOME, frozen 9e2621e1) in records/frontier/omega-frontier-II/. Depth-30 censuses of A-D deductive (A 308834954749777; B 377467075506907; C 1.8796e27; D 2.1433e33) via the certified propagator + T_A (1-D resonance), T_C (inert), T_D (Z_7 normal form, unit resonant coefficients, support lemma k <= 30) + leave lemmas. Resonance locus beta^2 in {0,1,2,3,4}; reversal census(beta) = census(-beta); c classes <= k+1; cubic: 11/13 deductive at depth 30. B adds registers, Fibonacci/Pisano native identification, pre-registered sampling, OmegaQUALIFY failure depth k = 6, T_C at all p = 2 mod 3 (Sigma p = 11 depth 30), T_D at p = 13. A and B not independent; author-exposed. Awaiting the Originator's assessment. PRs #84/#85 unmerged; Phase B not authorized.
+
 # Claude (live session) — CB-811: ChatGPT's ΩFRONTIER I derivations (24 December 2026)
 
 CB-811 (review-chatgpt-2/verify_discoveries.py PASS): D1 verified (A = 4Q(I-2J)w, Q = det[w,Jw] = N(zeta), kappa = 4(1-2 lambda)); CORRECTION I-2J = -J(I+J), not (I+J)(I-J) = 2I-J. D2 verified and sharpened: decimation L1*ord(A) in AGL(2,3) = 8, 8, 12, 30 gives the coefficientwise identity, so CB-809 B 6.2 is now unconditional (recorded here; frozen files untouched). Small-valuation checks of Theorem T remain necessary (units in degree 4..8 jets). ΩQUALIFY endorsed as spec only.

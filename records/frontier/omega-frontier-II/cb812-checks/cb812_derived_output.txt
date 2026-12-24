@@ -1,0 +1,9 @@
+sum L*n = p^60 at depth 30, A-D                                                  PASS
+depth-30 orbit totals equal the sum of the distribution                          PASS
+instrument = exhaustive census, 25 comparisons                                   PASS
+instrument = tree search, 74 comparisons                                         PASS
+T_D unit coefficients at p = 7 (parametrized re-implementation in B)             PASS
+Sigma at p = 3 orbit counts (OmegaFRONTIER I: 4, 9, 40, 169, 736, 2923)          PASS
+fresh samples: SUPPORT pass for A-D                                              PASS
+cubic-only D model differs from tree search first at k = 6                       PASS
+ALL PASS

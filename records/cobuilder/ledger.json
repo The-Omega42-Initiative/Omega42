@@ -7228,6 +7228,15 @@
       "claim": "ChatGPT's OmegaFRONTIER I follow-up verified: (1) A(w) = 4 Q(w)(I - 2J)w exact, Q(w) = det[w, Jw] = N(zeta), det(I - 2J) = 3, so v_pi(A(w)) = 3 v_pi(w) + 1 conceptually and kappa = 4(1 - 2 lambda); CORRECTION: (I + J)(I - J) = 2I - J, the correct factorization is I - 2J = -J(I + J). (2) Delta_G lemma correct; coefficientwise identity reduces to the affine reduction of the return map; decimation L1 * ord(A) in AGL(2,3) (8, 8, 12, 30) makes CB-809 B section 6.2 unconditional for every Sigma_1 cycle at every depth; pointwise control u^3 fails. Negative finding: degree-4..8 coefficients of H include units, so the small-valuation checks of Theorem T stay necessary under coefficient dominance. OmegaQUALIFY endorsed as a specification.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb811_frontier_derivations.md; records/frontier/omega-frontier-I/review-chatgpt-2/verify_discoveries.py; verify_output.txt",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-812",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaFRONTIER II solved twice: Submission A (ordinary, frozen 1845bf32) and Submission B (PenTOME, frozen 9e2621e1, inherits A, not independent). Depth-30 orbit counts deductive: A (3,2) 308834954749777; B (3,3) 377467075506907; C (5,1) 1879622663060824076334635419; D (7,1) 2143293036733392454581058160858665, from the lifting lemma, G/E propagation, family theorems T_A, T_C, T_D (Z_7 normal form with unit resonant coefficients, support lemma k <= 30) and leave lemmas. Resonance locus beta^2 in {0,1,2,3,4} in Z_p; reversal and scaling equivalences in (beta, c); cubic transfer 11/13 deductive at depth 30. B: T_C for every prime p = 2 mod 3 (Sigma p = 11 depth 30), T_D at p = 13, OmegaQUALIFY failure-depth prediction confirmed, pre-registered sampling passes.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb812_frontier_ii.md; records/frontier/omega-frontier-II/cb812-checks/cb812_derived.py; records/frontier/omega-frontier-II/submission-A-ordinary/SUBMISSION.md; records/frontier/omega-frontier-II/submission-B-pentome/SUBMISSION.md",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
