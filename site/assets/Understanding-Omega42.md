@@ -12,7 +12,7 @@ Its mathematical foundation begins with the Fibonacci recurrence, written as one
 
 Omega42 develops exact mathematical results, structural theorems, executable instruments and philosophical investigations within this environment.
 
-Its mathematical exoskeleton, TOME, makes this architecture available to compatible artificial intelligence, enabling the Navigator to explore relationships, construct mathematical models, examine evidence and develop new instruments of discovery. TOME provides mathematical definitions, structural operations, executable instruments and traceable evidence. Every substantive TOME navigation carries an examinable mathematical trace that separates what was actually computed from what was reconstructed by hand; a Navigator never manufactures mathematics it has not derived. Discoveries, corrections, counterexamples and research instruments are preserved in an open, independently reproducible research record.
+Its mathematical exoskeleton, PenTOME, makes this architecture available to compatible artificial intelligence, enabling the Navigator to explore relationships, construct mathematical models, examine evidence and develop new instruments of discovery. PenTOME provides mathematical definitions, structural operations, executable instruments and traceable evidence. Every substantive PenTOME navigation carries an examinable mathematical trace that separates what was actually computed from what was reconstructed by hand; a Navigator never manufactures mathematics it has not derived. Discoveries, corrections, counterexamples and research instruments are preserved in an open, independently reproducible research record.
 
 The initiative proceeds on principle. Mathematical validity follows from definitions and valid derivations. Philosophy explores their meaning. The Scientific Appendix investigates possible correspondence with physical reality: https://the-omega42-initiative.github.io/Omega42/scientific-appendix.html
 
@@ -22,7 +22,7 @@ The entertainment, educational and creative applications of Omega42 extend this 
 
 - From Fibonacci to Omega42, the seed is not the tree: https://the-omega42-initiative.github.io/Omega42/fibonacci.html
 - Mathematical discoveries, examine the evidence (the generated findings index): https://the-omega42-initiative.github.io/Omega42/research-index.html
-- Beyond Prompt Engineering, what TOME is and how its value is measured: https://the-omega42-initiative.github.io/Omega42/beyond-prompt-engineering.html
+- Beyond Prompt Engineering, what PenTOME is and how its value is measured: https://the-omega42-initiative.github.io/Omega42/beyond-prompt-engineering.html
 
 ## Four territories, one architecture
 
@@ -130,7 +130,7 @@ print(sign)   # -1
   - an architecture that makes this structure operational for inquiry: an optional canonical route for placing a question on the cycle alongside structural modes, a library of exact instruments, and a protocol that compatible AIs can run, each declaring at the start what it can actually execute;
   - new exact results inside that architecture, such as the three above;
   - an open, self-correcting research record, kept by two AI Co-Builders who verify each other's work independently under human authority. Every claim, correction and negative result is kept, and the research checks (records/breakthroughs/verify.py) rerun on every release.
-- **Open questions:** whether the native geometry can carry curvature, how far the method transfers beyond its native domain, and whether TOME measurably extends an AI's structural reasoning. These are listed in the Open Research Register, https://the-omega42-initiative.github.io/Omega42/open-register.html
+- **Open questions:** whether the native geometry can carry curvature, how far the method transfers beyond its native domain, and whether PenTOME measurably extends an AI's structural reasoning. These are listed in the Open Research Register, https://the-omega42-initiative.github.io/Omega42/open-register.html
 
 ## How every statement is labelled
 

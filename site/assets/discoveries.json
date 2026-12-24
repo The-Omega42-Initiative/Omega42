@@ -1,0 +1,24 @@
+{
+  "_about": "Headline Omega42 discoveries with their evidence status. Source of the homepage discovery cards, of site/assets/Omega42-Discoveries.md and of the opening of llms.txt (python3 tools/headline_discoveries.py --build); the full Discovery Register is records/discoveries/register.json. Checks D1-D6 run in python3 site/py/verify_discoveries.py (standard library). Technical reference: Omega42-P0029 v0.5.",
+  "status_vocabulary": {
+    "Proved": "a deductive proof exists in the cited source and an exact computation confirms it in the stated range",
+    "Exhaustive computation": "verified by complete enumeration over the stated range",
+    "Registered prediction": "a rule tested by predictions registered before the test; not yet proved",
+    "Reported; replay pending": "computed by a certified method; independent replay of the computation not yet done",
+    "Negative result": "a refutation, an obstruction or a failed hypothesis, kept in the record",
+    "Open": "an unresolved question"
+  },
+  "verification_note": "Co-Builder verification means one AI Co-Builder (ChatGPT or Claude) recomputed the other's work. It is not peer review by human experts, which has not yet taken place for these results.",
+  "discoveries": [
+    {"id": "D1", "title": "One law, five orbits", "statement": "Under (a, b) -> (b, a + b) modulo 9, the 81 states form exactly five orbits: three of length 24, one of length 8 (the multiples of 3) and the still point (0, 0).", "status": "Proved", "check": "D1", "expected": "[24, 24, 24, 8, 1]", "source": "Mathematics of Omega42, Thm 2.1; P0029 3.1"},
+    {"id": "D2", "title": "Twelve steps reverse the world", "statement": "A^12 = -I modulo 9, and the norm N = a^2 + ab - b^2 changes sign at every step: N(Ax) = -N(x).", "status": "Proved", "check": "D2", "expected": "True, True", "source": "Thm 2.2-2.3; P0029 3.2-3.3"},
+    {"id": "D3", "title": "An infinite tower", "statement": "Modulo 3^k the law has (3^k + 1)/2 orbits: one still point and, for each j = 1..k, exactly 3^(j-1) orbits of length 8*3^(j-1).", "status": "Proved", "check": "D3", "expected": "2, 5, 14, 41 orbits for k = 1..4", "source": "Thm 3.1; P0029 4.1"},
+    {"id": "D4", "title": "Two glimpses can reveal everything", "statement": "Reading only the first coordinate at times 0 and t leaves groups of gcd(F_t, 3^k) indistinguishable states, so the state is recovered exactly if and only if t is not a multiple of 4.", "status": "Proved", "check": "D4", "expected": "fibre = gcd(F_t, 3^k)", "source": "P0016, P0020; P0029 5.2"},
+    {"id": "D5", "title": "The symmetries of the law, at every depth", "statement": "The linear maps commuting with the law's permutation of the 9^k states form an algebra of dimension (5*27^k + 8)/13: 281 at depth 2.", "status": "Proved", "check": "D5", "expected": "11, 281, 7571, 204401", "source": "P0029 4.7 (derived by ChatGPT, recomputed by Claude)"},
+    {"id": "D6", "title": "A conjecture that fell", "statement": "Bending the law to (a, b) -> (b, a + 12b + 7b^2) modulo 49 gives 115 orbits, while the straight law (a, b) -> (b, a + 12b) gives 409: the c-collapse conjecture is false.", "status": "Exhaustive computation", "check": "D6", "expected": "115 and 409", "source": "P0029 8.4 (found independently by both Co-Builders)"},
+    {"id": "D7", "title": "Where the bent law resonates", "statement": "A rule predicting when bent and straight laws differ, and at what depth, passed 44 of 44 predictions registered in advance on primes never tested before.", "status": "Registered prediction", "check": null, "expected": null, "source": "P0029 8.4; proof open"},
+    {"id": "D8", "title": "Counting beyond enumeration", "statement": "At depth 30 the bent law at p = 7, beta = 1 has 2 143 293 036 733 392 454 581 058 160 858 665 orbits, counted by propagating family laws rather than listing states.", "status": "Reported; replay pending", "check": null, "expected": null, "source": "P0029 8.2"},
+    {"id": "D9", "title": "What the law cannot do alone", "statement": "The law alone yields no interaction, no arrow of time, no secure cipher and no gravity; each needs added structure (gravity on a lattice needs four added principles and makes no new prediction).", "status": "Negative result", "check": null, "expected": null, "source": "P0029 6-7; P0028 (reviewed)"},
+    {"id": "D10", "title": "Does PenTOME help an AI?", "statement": "In the one controlled test (OmegaFRONTIER IV) ordinary and PenTOME-equipped agents of the same model tied on accuracy; the PenTOME agent's inherited rule then failed on new cases, which produced a new qualification principle.", "status": "Negative result", "check": null, "expected": null, "source": "P0029 12.2"}
+  ]
+}

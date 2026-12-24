@@ -27,6 +27,9 @@ jobs:
           python3 site/test/generated_registers_check.py _site
           python3 site/test/living_links_check.py _site
           python3 site/test/paper_editions_check.py _site
+          python3 tools/headline_discoveries.py --check
+          python3 site/py/verify_discoveries.py
+          python3 site/py/ai_challenges.py
       - name: Full-site responsive browser audit
         run: |
           npm install --no-save playwright

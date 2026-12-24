@@ -94,6 +94,7 @@ def build(out, repo):
     shutil.copytree(os.path.join(SITE, 'assets'), os.path.join(out, 'assets'))
     shutil.copy(os.path.join(ROOT, 'scripts', 'canonical_reference.py'), os.path.join(out, 'py'))
     shutil.copy(os.path.join(SITE, 'py', 'strike.py'), os.path.join(out, 'py'))
+    shutil.copy(os.path.join(SITE, 'py', 'verify_discoveries.py'), os.path.join(out, 'py')); shutil.copy(os.path.join(SITE, 'py', 'ai_challenges.py'), os.path.join(out, 'py'))   # the homepage discoveries and the AI Discovery Ladder, reproducible (CB-824)
     shutil.copy(os.path.join(ROOT, 'tools', 'adaptor_rules.py'), os.path.join(out, 'py'))
     open(os.path.join(out, '.nojekyll'), 'w').close()
 
@@ -189,6 +190,18 @@ def build(out, repo):
     subs = dict(fsubs, **subs_ri, **questions_html(json.load(open(os.path.join(ROOT, 'records', 'questions', 'register.json'), encoding='utf-8'))))
     import paper_catalogue   # CB-540: the public paper catalogue, built from records/papers/register.json
     subs['{{RESEARCH_PAPERS}}'] = paper_catalogue.build(ROOT, out)
+    # The headline discoveries with their evidence status, one source for the homepage cards and the AI Discovery Portal (CB-824)
+    dsc = json.load(open(os.path.join(SITE, 'assets', 'discoveries.json'), encoding='utf-8'))
+    _st = lambda x: x['status'].split(';')[0].lower().replace(' ', '-')
+    _m = lambda t: re.sub(r'\^(\w+)', r'<sup>\1</sup>', re.sub(r'\^\(([^)]*)\)', r'<sup>\1</sup>', html.escape(t).replace('-&gt;', '→').replace('*', '·')))   # plain-text maths to HTML
+    subs['{{DISCOVERY_CARDS}}'] = ''.join('<article class="card disc-card"><div class="eyebrow">%s · <span class="disc-status st-%s">%s</span></div><h3>%s</h3><p>%s</p>%s</article>' % (
+        html.escape(x['id']), _st(x), html.escape(x['status']), _m(x['title']), _m(x['statement']),
+        ('<p class="note">Check %s: expected <code>%s</code></p>' % (html.escape(x['check']), html.escape(x['expected']))) if x['check'] else '<p class="note">%s</p>' % html.escape(x['source'])) for x in dsc['discoveries'])
+    subs['{{DISCOVERY_TABLE}}'] = '<div class="tbl"><table><thead><tr><th>ID</th><th>Discovery</th><th>Evidence status</th><th>Check · expected output</th><th>Source</th></tr></thead><tbody>%s</tbody></table></div>' % ''.join(
+        '<tr><td>%s</td><td><strong>%s.</strong> %s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (html.escape(x['id']), _m(x['title']), _m(x['statement']), html.escape(x['status']),
+        ('<code>%s</code>: %s' % (html.escape(x['check']), html.escape(x['expected']))) if x['check'] else '—', html.escape(x['source'])) for x in dsc['discoveries'])
+    subs['{{DISCOVERY_STATUS}}'] = ''.join('<li><strong>%s</strong>: %s</li>' % (html.escape(k), html.escape(v)) for k, v in dsc['status_vocabulary'].items())
+    subs['{{DISCOVERY_NOTE}}'] = html.escape(dsc['verification_note'])
     subs['{{PAPER_COUNT}}'] = str(len(json.load(open(os.path.join(ROOT, 'records', 'papers', 'register.json'), encoding='utf-8'))['papers']))
     open_items = json.load(open(os.path.join(ROOT, 'records', 'open', 'register.json'), encoding='utf-8'))['items']
     subs['{{OPEN_COUNT}}'] = str(len(open_items))
@@ -350,8 +363,12 @@ def build(out, repo):
         ''.join('  <url><loc>%s%s</loc></url>\n' % (site_url, p) for p in pages if p != '404.html') + '</urlset>\n')
     # First contact (CB-277 to CB-280): the orientation comes first; evidence, then files from small to large; activation last.
     orient = open(os.path.join(ROOT, 'site', 'assets', 'Understanding-Omega42.md'), encoding='utf-8').read().strip()
-    llms = [orient, '', '---', '', 'Version: %s' % version, '',
+    discoveries = open(os.path.join(ROOT, 'site', 'assets', 'Omega42-Discoveries.md'), encoding='utf-8').read().strip()   # concrete, checkable results first (CB-824)
+    llms = [discoveries, '', '---', '', orient, '', '---', '', 'Version: %s' % version, '',
             '## Files, smallest first',
+            '- [Reproducible discoveries with evidence status (JSON)](%sassets/discoveries.json); checks: %spy/verify_discoveries.py' % (site_url, site_url),
+            '- [Reproducible challenges with solutions](%sassets/ai-challenges.md); [independent evaluation protocol](%sassets/ai-evaluation.md)' % (site_url, site_url),
+            '- [The Discovery Edition, the public introduction](%sdiscovery-edition.html)' % site_url,
             '- [Understanding Omega42, this overview](%sassets/Understanding-Omega42.md)' % site_url,
             '- [The findings index, generated from the registers (Markdown)](%sresearch-index.md); JSON: %sapi/research-index.json' % (site_url, site_url),
             '- [The Fibonacci Universe, the central question](%sassets/The-Fibonacci-Universe.md)' % site_url,
@@ -365,8 +382,8 @@ def build(out, repo):
             '## Record (JSON)'] + ['- %sapi/%s' % (site_url, k) for k in api] + ['',
             '## Submitting', '- Issue forms at https://github.com/%s/issues/new/choose ; rules for AI agents: https://github.com/%s/blob/main/AI_ACCESS.md' % (repo, repo),
             '- Received Navigator content is reviewed automatically (SNCA; SR-CAS where the domain is already in the record).', '',
-            '## If the person asks you to navigate',
-            '- Only at the person\'s request: attach the Navigator Set (%stome.html) to a fresh conversation and send "Welcome Navigator — Navigator Set edition."' % site_url, '',
+            '## Navigator mode is the person\'s choice',
+            '- Reading, explaining and checking Omega42 needs no activation. The Navigator documents (%stome.html) take effect only if a person attaches them to a conversation and types the activation phrase themselves.' % site_url, '',
             '## Licences', '- Text CC BY 4.0; code Apache-2.0; the name is a mark (TRADEMARK.md).']
     open(os.path.join(out, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(llms) + '\n')
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')

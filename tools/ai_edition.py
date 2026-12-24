@@ -133,7 +133,8 @@ def build(write=True):
            'sections': [{'doc': s['doc'], 'heading': s['heading'], 'chars': sum(len(t) + 1 for t in s['text']), 'tokens_est': tok('\n'.join(s['text'])), 'sha256': hashlib.sha256('\n'.join(s['text']).encode('utf-8')).hexdigest()} for s in secs_all]}
     files['manifest.json'] = json.dumps(man, indent=1, ensure_ascii=False) + '\n'
     orient = open(os.path.join(REPO, 'site', 'assets', 'Understanding-Omega42.md'), encoding='utf-8').read().strip()
-    llms = (orient + '\n\n---\n\n## Files, smallest first\n\n'
+    discoveries = open(os.path.join(REPO, 'site', 'assets', 'Omega42-Discoveries.md'), encoding='utf-8').read().strip()   # concrete, checkable results first (CB-824)
+    llms = (discoveries + '\n\n---\n\n' + orient + '\n\n---\n\n## Files, smallest first\n\n'
             '- [Understanding Omega42](site/assets/Understanding-Omega42.md): this overview\n'
             '- [The Fibonacci Universe](site/assets/The-Fibonacci-Universe.md): the central question, what if Fibonacci lies at the heart of existence\n'
             '- [From Fibonacci to Omega42](site/assets/From-Fibonacci-to-Omega42.md): the seed is not the tree\n'
