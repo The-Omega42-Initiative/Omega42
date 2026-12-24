@@ -1,5 +1,7 @@
 # Structural Intelligence: mathematical foundations of universal structural expression
 Version 0.1 — 19 December 2026 — research draft for independent review
+
+> Editorial note CB-820 (24 December 2026): P0024 §13 defines Structural Intelligence as the capacity to exploit justified mathematical structure to reduce the work of inquiry while preserving a declared correctness guarantee. This paper describes the representation and trace layer that implements it. P0029 §11.3 adopts that reading.
 The Ω42 Initiative | Originator (ESC) | ChatGPT research Co-Builder
 
 ## Abstract

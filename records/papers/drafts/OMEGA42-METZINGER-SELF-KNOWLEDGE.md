@@ -1,6 +1,6 @@
 # The Mathematical Architecture of Self-Knowledge
 ## Ω42 and Thomas Metzinger: reflexive observation, adaptive intelligence and the limits of self-reference
-Version 0.1 — 18 December 2026 — DRAFT, author-tested, independent review pending.
+Version 0.1 — 18 December 2026 — DRAFT, author-tested; independent numerical review by Claude completed with corrections requested (CB-705); full verification pending. [Editorial correction CB-820, 24 December 2026: the header previously said review pending, while the attribution line and section 12 record CB-705]
 Research direction and prompt engineering: the Originator (ESC). Investigation and manuscript: ChatGPT, Ω42 Research Co-Builder. Claude: independent review CB-705 (18 December 2026): all numerical claims of §§2–9 replayed with independent code; corrections requested. Public draft release authorized by standing Originator policy; not ratified.
 
 ## Abstract

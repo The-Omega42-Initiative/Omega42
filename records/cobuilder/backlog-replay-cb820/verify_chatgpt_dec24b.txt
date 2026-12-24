@@ -1,0 +1,6 @@
+1 k=1: D = 11, C = 2; row-stochastic affine dim D - rank = 9 (claim D - C = 9); doubly stochastic D - rank = 8 (claim D - 2C + 1 = 8)                  True
+2 irreversibility: TV from delta_0 to uniform after t steps of Q_0 = (8/9) 8^-t, t = 1..3, k = 2                                                       True
+3 regeneration: fibre over (1,0) has d^2 points in d return cycles of length d (5 (k, m) pairs)                                                        True
+4 self-healing: the three disjoint-pair predictors each equal x_0 on every orbit (k = 3)                                                               True
+5 adaptive repair: determinant identity, unit iff i, j differ mod 4, L = 8 masks recoverable 243 of 256 (13 impossible)                                True
+7 metacognition: 2 (ln 4 / 0.05 + 0.05 * 1000 / 8) = 67.9518                                                                                           True

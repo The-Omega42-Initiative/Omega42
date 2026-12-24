@@ -7300,6 +7300,15 @@
       "claim": "Consolidated paper OMEGA42-P0029 (DRAFT v0.1): the mathematical stance of Omega42 and PenTOME, from all 112 repository papers (six full-reading digests with typed statements) and the verified OmegaFRONTIER records CB-809..CB-818; every statement typed; central native-law statements recomputed (8/8 hold); consolidated negative register; 16 corrections of corpus inconsistencies (sources unchanged); PenTOME evidence reported without superiority (no matched trial in the corpus, no separation in OmegaFRONTIER I-IV).",
       "evidence": "records/cobuilder/2026-12-24_claude_cb819_consolidated_paper.md; records/papers/drafts/OMEGA42-P0029.md; records/papers/consolidation-p0029/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-820",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Remaining issues resolved on the Originator's instruction: twelve corpus corrections applied as marked editorial notes (frozen submissions untouched); 78 unregistered papers registered as OMEGA42-P0030..P0107 (public release under the 15 December directive, privacy scan clean, catalogue builds 107 papers); OMEGA42-P0029 v0.3 (merge of Claude's and ChatGPT's parallel v0.2: corrections applied, reconciled evaluation design, ChatGPT's spectral theorem and construct-fusion sections verified independently; public); replay of all 793 executable instruments deposited 4-22 December in isolated copies: 735 exit 0, no failed check, two defects reported to their authors (path defect in academy_curriculum_cb281.py, stale Core pin in stage_pentome_pair_cb528.py). Seven ChatGPT research records of 24 December checked (admissible transformations, irreversibility, regeneration obstruction, self-healing, adaptive repair, Hedge bound): all checked statements hold; two learning simulations not replayed.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb820_issues_resolved.md; records/cobuilder/backlog-replay-cb820/; records/papers/register.json; records/papers/drafts/OMEGA42-P0029.md; records/papers/consolidation-p0029/verify_p0029_v02_chatgpt.py; records/cobuilder/backlog-replay-cb820/verify_chatgpt_dec24b.py",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -48,7 +48,7 @@ Return is not repetition for its own sake. A loop that closes is a pattern that 
 
 ## V Generation and comprehension
 
-> The anchor · the seeds 2 and 5 are inverses modulo 9: 2 × 5 ≡ 1. Seed 2 runs the cycle 1 → 2 → 4 → 8 → 7 → 5; seed 5 runs it backwards.
+> The anchor · the seeds 2 and 5 are inverses modulo 9: 2 × 5 ≡ 1. Seed 2 runs the cycle 1 → 2 → 4 → 8 → 7 → 5; seed 5 runs it backwards. [Editorial correction CB-820, 24 December 2026: this cycle is multiplication by 2 on the units modulo 9, a different dynamics from the Fibonacci law]
 
 To make and to understand are one movement traveled in two directions. Generation unfolds a structure forward; comprehension folds it back to its source. Neither is complete without the other. A creator who never understands what was made, and a scholar who never makes, each hold half of the circle. Omega42 reads the inverse seeds as a picture of a mind that both brings forth and takes in.
 

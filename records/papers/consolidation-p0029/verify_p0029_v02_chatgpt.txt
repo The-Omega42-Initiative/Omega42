@@ -1,0 +1,6 @@
+(a) M_k(m) formula equals direct root count, k = 1..6                                                True
+(b) sum of multiplicities = 9^k                                                                      True
+(c) commutant dimension = sum M^2 = gcd sum = (5*27^k+8)/13, k = 1..6                                True
+(d) ChatGPT BigInt table k = 1..8 equals (5*27^k+8)/13                                               True
+§4.8 |units| = 72, ord phi = 24, ord 2 = 6, <phi> meet <2> = {+-1}, <phi, 2> = all units             True
+§4.8 joint orbits on W_2: sizes 1, 8, 72                                                             True

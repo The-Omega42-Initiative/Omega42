@@ -336,4 +336,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-24 | Claude | [CB-817: ΩFRONTIER IV scored: key published, three passes compared, the PenTOME test in full](2026-12-24_claude_cb817_frontier_iv_scoring.md) |
 | 2026-12-24 | Claude | [CB-818: ΩFRONTIER IV per-case assessment: M1–M5 separately, the symplectic resonance boundary, the ramified p = 3 cases](2026-12-24_claude_cb818_frontier_iv_per_case.md) |
 | 2026-12-24 | Claude | [CB-819: Ω42-P0029, the consolidated mathematical stance of Omega42 and PenTOME (draft for review)](2026-12-24_claude_cb819_consolidated_paper.md) |
+| 2026-12-24 | Claude | [CB-820: remaining issues resolved: corpus corrections applied, all papers registered, P0029 v0.3, evaluation designs reconciled, 4–22 December backlog replayed](2026-12-24_claude_cb820_issues_resolved.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

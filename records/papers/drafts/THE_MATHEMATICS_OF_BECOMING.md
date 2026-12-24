@@ -1,4 +1,6 @@
 # The Mathematics of Becoming
+
+> Editorial note CB-820 (24 December 2026): not the same paper as register entry OMEGA42-P0015, which shares this title and concerns Whitehead.
 ## Self-Organization, Purpose, Agency and the Freedom of Intelligence
 Living paper v1.0 | 21 December 2026 | Ω42 Initiative | Originator-directed research; ChatGPT GPT-6.2 Co-Builder; independent review invited.
 

@@ -1,0 +1,104 @@
+records/cobuilder/academy_curriculum_cb281.py	retry --selftest	1	FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-claude-omega42/d9db726c-a5cd-50ae-adf0-4bba9bfb1adb/scratchpad/replay_bac
+records/cobuilder/omega_nri.py	needs arguments (no self-test)	2	omega_nri.py: error: the following arguments are required: mode
+records/cobuilder/presentation_check.py	retry --selftest	0	5 of 5 selftests PASS
+records/construct/primordial/affine_proof.py	needs arguments (no self-test)	1	IndexError: list index out of range
+records/construct/primordial/freeze.py	needs arguments (no self-test)	1	IndexError: list index out of range
+records/instrument_library/pentome_format_cb510.py	retry with import paths	0	
+records/instrument_library/pentome_format_cb529.py	retry with import paths	0	
+records/instrument_library/pentome_format_cb531.py	retry with import paths	0	
+records/instrument_library/test_pentome_format_cb510.py	retry with import paths	0	CB510: 20 constitutional adapter assertions passed
+records/instrument_library/test_pentome_format_cb529.py	retry with import paths	0	CB529: 20 constitutional adapter assertions passed
+records/instrument_library/test_pentome_format_cb531.py	retry with import paths	0	CB531: research record regression passed
+records/instruments/preservation/cb687_ring_multidim.js	retry	0	{ m: 3, d: 3, out: { 'true/false': 108, 'false/true': 36 } }
+records/instruments/preservation/omega_academy_cb267_check.js	retry	1	Node.js v22.23.5
+records/instruments/preservation/omega_delivery_gate_cb412.py	needs arguments (no self-test)	2	omega_delivery_gate_cb412.py: error: the following arguments are required: --reference
+records/instruments/preservation/omega_lexicon_cb268_check.js	retry	1	Node.js v22.23.5
+records/instruments/preservation/omega_tome_cb215_regression.py	needs arguments (no self-test)	2	omega_tome_cb215_regression.py: error: the following arguments are required: repo
+records/instruments/preservation/omega_tome_cb224_artifact_audit.py	needs arguments (no self-test)	1	IndexError: list index out of range
+records/instruments/preservation/omega_tome_cb225_trial_audit.py	retry --selftest	0	CB225 TRIAL AUDIT PASS 16 controls; 144 synthetic records; no model trials
+records/instruments/preservation/omega_tome_cb241_reader.py	needs arguments (no self-test)	1	ValueError: usage: reader.py PACKET EXPECTED_MODEL
+records/instruments/preservation/omega_trial_integrity.py	needs arguments (no self-test)	2	omega_trial_integrity.py: error: the following arguments are required: command
+records/osl/adaptive_observer.py	needs arguments (no self-test)	1	IndexError: list index out of range
+records/osl/umip_check.py	retry with import paths	0	8 of 8 checks passed
+records/phonetic/cmudict_compare.py	retry with import paths	2	listed pronunciation counted. The rule defines n3 and is not changed by this comparison. Standard library only.
+site/assets/discovery-studio.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/doorway.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/first-experiment.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/integrity.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/international.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/mathematical-atlas.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/observatory.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/osl-research-console.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/playground.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/research-integration.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/research-suite.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/sentinel.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/assets/symbols.js	browser-only (needs a page DOM)	1	Node.js v22.23.5
+site/py/strike.py	retry with import paths	0	
+site/test/doorway_check.mjs	retry	1	Node.js v22.23.5
+site/test/generated_registers_check.py	needs arguments (no self-test)	1	IndexError: list index out of range
+site/test/mobile_integrity.mjs	retry	1	Node.js v22.23.5
+site/test/strike_node.mjs	retry	1	Node.js v22.23.5
+tools/ai_edition.py	retry --selftest	0	AI EDITION SELFTEST: 7 of 7
+tools/aperture_audit.py	retry --selftest	0	M281 LEXICAL SELFTEST: PASS (4/4)
+tools/blind_check.py	retry --selftest	0	BLIND CHECK SELFTEST: PASS {'invertible': True, 'preserves': False, 'reverses': True, 'order': 24, 'census': {1: 1, 8: 1, 24: 3}, 'trace': 2, 'det': 8
+tools/build/embed_all.py	retry with import paths	124	
+tools/build/stage_pentome_pair_cb528.py	retry with import paths	1	ValueError: pinned input mismatch: docs/Omega42_Core_Specification_V335_Rev451_STABLE.docx
+tools/companion_compact.py	retry --selftest	0	COMPANION COMPACT SELFTEST: PASS
+tools/consistency_check.py	needs arguments (no self-test)	2	Exit status 0 when no CONFLICT is found, 1 otherwise. INFO lines are not conflicts.
+tools/constructions.py	retry --selftest	0	CONSTRUCTIONS SELFTEST: 7 of 7 | PASS
+tools/core_economy.py	retry --selftest	0	CORE ECONOMY SELFTEST: 11 of 11 | PASS
+tools/core_math.py	retry --selftest	0	CORE MATHEMATICS SELFTEST: PASS
+tools/core_voice.py	retry --selftest	0	CORE VOICE SELFTEST: 6 of 6 | PASS
+tools/d0lineage.py	retry --selftest	0	DOMAIN ZERO LINEAGE SELFTEST: 14 of 14
+tools/dsi.py	retry --selftest	0	DSI SELFTEST: 15 of 15 | PASS
+tools/encroachment.py	retry --selftest	0	ENCROACHMENT SELFTEST: 15 of 15
+tools/extract_embedded.py	needs arguments (no self-test)	2	Standard library only.
+tools/fibonacci_hamiltonian.py	retry --selftest	0	FIBONACCI HAMILTONIAN SELFTEST: 7 of 7 | PASS
+tools/fields.py	retry --selftest	0	FIELDS SELFTEST: 18 of 18 | PASS
+tools/frame_audit.py	retry --selftest	0	M286 SELFTEST: PASS (50/50)
+tools/fullstatement.py	retry --selftest	0	FULL STATEMENT SELFTEST: 9 of 9
+tools/geometry_physics.py	retry --selftest	0	GEOMETRY AND PHYSICS SELFTEST: 19 of 19 | PASS
+tools/independent_check.py	needs arguments (no self-test)	1	IndexError: list index out of range
+tools/intro_output.py	retry --selftest	0	INTRODUCTION OUTPUT SELFTEST: 26 of 26
+tools/inventory_compare.py	retry --selftest	0	INVENTORY SELFTEST: PASS ['CES-56', 'L-284', 'M199']
+tools/judgment.py	retry --selftest	0	JUDGMENT BOUNDARY SELFTEST: 7 of 7
+tools/lab_selftest.js	retry	1	Node.js v22.23.5
+tools/lexicon.py	retry --selftest	0	LEXICON SELFTEST: 28 of 28 | PASS
+tools/m267_run.py	retry --selftest	1	FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-claude-omega42/d9db726c-a5cd-50ae-adf0-4bba9bfb1adb/scratchpad/replay_bac
+tools/manifestation.py	retry --selftest	0	M312 SELFTEST: PASS
+tools/oef.py	retry --selftest	0	OEF INSTRUMENTS SELFTEST: 22 of 22
+tools/optics.py	retry --selftest	0	OPTICS SELFTEST: 4 of 4 | PASS
+tools/osl.py	retry --selftest	0	OMEGASL SELFTEST: 20 of 20 | PASS
+tools/output_id.py	retry --selftest	0	OUTPUT ID SELFTEST: PASS (3/3)
+tools/own_first.py	retry --selftest	0	OWN FIRST SELFTEST: 3 of 3
+tools/phase.py	retry --selftest	0	M331 SELFTEST: 5 of 5
+tools/phonetic.py	retry --selftest	0	M332 SELFTEST: 5 of 5
+tools/physics_map.py	retry with import paths	2	Standard library only.
+tools/provenance.py	retry --selftest	0	PROVENANCE SELFTEST: 5 of 5
+tools/pvir.py	retry --selftest	0	PVIR SELFTEST: PASS
+tools/quantum.py	retry --selftest	0	QUANTUM SELFTEST: 7 of 7 | PASS
+tools/quantum_foundations.py	retry --selftest	0	QUANTUM FOUNDATIONS SELFTEST: 9 of 9 | PASS
+tools/quasicrystal2d.py	retry --selftest	0	QUASICRYSTAL2D SELFTEST: 3 of 3 | PASS
+tools/reexamine.py	retry --selftest	0	RE-EXAMINATION SELFTEST: PASS
+tools/register_graph.py	retry --selftest	0	REGISTER GRAPH SELFTEST: PASS
+tools/relativity.py	retry --selftest	0	RELATIVITY SELFTEST: 12 of 12 | PASS
+tools/restored_instruments.py	retry --selftest	0	RESTORED INSTRUMENTS SELFTEST: PASS (26/26)
+tools/scaffold.py	retry --selftest	0	SCAFFOLD SELFTEST: PASS (4/4)
+tools/sealed_keys.py	retry --selftest	0	SEALED KEYS SELFTEST: PASS
+tools/setup_repo.py	retry with import paths	1	same for the site at every build, from $GITHUB_REPOSITORY.
+tools/site_coherence.py	retry with import paths	2	Standard library only.
+tools/spectra.py	retry --selftest	0	SPECTRA SELFTEST: 3 of 3 | PASS
+tools/spectral.py	retry --selftest	0	M298 SELFTEST: PASS (5/5)
+tools/srcas_check.py	retry --selftest	0	SR-CAS / SNCA FORMAT SELFTEST: 9 of 9
+tools/standing.py	retry --selftest	0	M333 SELFTEST: 7 of 7
+tools/structures.py	retry --selftest	0	STRUCTURES SELFTEST: 4 of 4 | PASS
+tools/test_seed_pairs.py	needs arguments (no self-test)	1	IndexError: list index out of range
+tools/tolerance.py	retry --selftest	0	M329 SELFTEST: 9 of 9
+tools/tower_math.py	retry --selftest	0	TOWER MATHEMATICS SELFTEST: PASS
+tools/tower_numeric.py	retry --selftest	124	
+tools/validation.py	retry --selftest	0	VALIDATION SELFTEST: 8 of 8 | PASS
+tools/wave_atlas.py	retry --selftest	0	WAVE ATLAS SELFTEST: 6 of 6 | PASS
+tools/waves.py	retry --selftest	0	WAVES SELFTEST: 6 of 6 | PASS
+tools/wheel.py	retry --selftest	0	M330 SELFTEST: 7 of 7
+tools/zero_tools.py	retry --selftest	0	ZERO TOOLS SELFTEST: PASS (11/11)

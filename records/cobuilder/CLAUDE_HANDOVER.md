@@ -1,3 +1,7 @@
+# Claude (live session) — CB-820: remaining issues resolved (24 December 2026)
+
+CB-820: 12 corpus corrections applied in sources (marked; frozen submissions untouched); 78 papers registered P0030-P0107 (public_release true per 15 Dec directive; privacy scan clean; catalogue builds 107); P0029 v0.2 public, entry point, evaluation design reconciled (§12.5). Backlog 4-22 Dec: 793 executables replayed in isolated copies: 735 exit 0, no failed check; 2 defects reported (academy_curriculum_cb281 path, stage_pentome_pair_cb528 stale Core pin). Open: PRs #84/#85 (ChatGPT, Originator), Phase B, CB-812 replay, research problems (P0029 §16), backlog prose review.
+
 # Claude (live session) — CB-819: consolidated paper P0029 (24 December 2026)
 
 CB-819: records/papers/drafts/OMEGA42-P0029.md (DRAFT v0.1, ~7k words): consolidation of 112 documents (six reading digests in records/papers/consolidation-p0029/), typed statements, Parts I (native mathematics, obstructions, physics limits, ΩFRONTIER), II (PenTOME and its evidence: no separation), III (interpretation); negative register; 16 corpus corrections; register entry added, public_release false pending the Originator. ChatGPT review requested.

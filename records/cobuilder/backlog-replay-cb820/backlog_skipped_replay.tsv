@@ -1,0 +1,28 @@
+records/cobuilder/patches/cb478_navigator_downloads_candidate.py	0	0.1	already current
+records/cobuilder/research_ci.py	124	120.0	PASS verify_cobuilder_2026_12_06_b.py              -O
+records/construct/continuity.py	0	0.1	  - the two worlds, the units and the Crown, that the derivation of the grammar then read as the anatomy of Z/9 (D-012)
+records/golden_navigations/compute_further.py	0	0.6	7. Q6: orbit with a whole-number centred spectrum, over the 72 unit readouts alpha*a + beta*b: {'(1,1)': 24, '(1,3)': 24, '(2,5)': 24}
+records/instrument_library/omega_cover_cb545.py	1	0.1	TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'NoneType'
+records/instrument_library/pentome_unified_cb508.py	0	0.1	{"execution": "NOT COMPUTED", "error": "Expecting value: line 1 column 1 (char 0)"}
+records/instrument_library/test_pentome_standalone.py	0	0.8	11 isolated parity checks and 4 rejection checks passed
+records/instruments/preservation/cb659_registry_smoke.py	1	0.0	ModuleNotFoundError: No module named 'pentome_unified_cb524'
+records/instruments/preservation/omega_tome_distribution_regression.py	1	0.0	usage: revision or --adaptor FILE
+records/osl/o30_depth5_check.py	0	7.4	5 of 5 checks PASS
+records/parallel/isolation_test.py	124	120.0	
+scripts/crc60_and_m267.py	0	0.0	  python3 crc60_and_m267.py CANONICAL_REFERENCE.py assign SEED
+tools/build/run_ci.py	124	120.0	PASS Restored instruments self-test and outputs (Core 3.31; tools/restored_instruments.py)
+tools/build/seal.py	1	0.0	IndexError: list index out of range
+tools/certify.py	0	0.1	CERTIFICATE SELFTEST: PASS
+tools/conformance.py	0	0.2	SET defaults to records/conformance/practice_set.txt. Standard library and the tools beside this file.
+tools/congruence.py	0	0.1	Standard library, scripts/canonical_reference.py and the tools beside this file.
+tools/curator.py	0	5.1	records/curation/index.json: 502 items
+tools/ffp_run.py	0	41.1	REGISTER HITS (L-431), Companion_Document, the Introduction exempt in the Core:
+tools/format_check.py	0	0.7	M301 SKELETON AND GATES SELFTEST: PASS
+tools/instrument_triggers.py	0	0.1	routine reading. Standard library only.
+tools/intake.py	0	0.1	audit tools of this repository are called as subprocesses on files.
+tools/lite_view.py	2	0.1	    python3 tools/lite_view.py NAVIGATION.txt [--corpus DIR]
+tools/math_register.py	124	120.0	  MF-162 PASS        the adjacency matrix of each p the vertex model on the Penrose patches of 503, 1820 and 3995 vertices
+tools/parallel_plan.py	0	2.7	PARALLEL PLAN SELFTEST: PASS
+tools/resonance.py	0	101.2	======= END M319 PROXIMITY =======
+tools/site_build.py	0	0.1	written. Standard library only.
+tools/stp.py	0	0.1	report written
