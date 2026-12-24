@@ -1,0 +1,4 @@
+PASS III-F relabeling control: conjugated drive, interactions, initial state and observable give the identical signal: max difference 1.8e-13
+PASS III-F min cut <= min weighted degree <= 2W/N (200 random weighted graphs): 
+PASS III-F Potts bonds: minimum nonconstant energy = min cut, independent of q (q = 8, 24; complete weighted graph, n = 4): 
+ALL PASS

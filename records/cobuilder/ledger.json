@@ -7408,6 +7408,15 @@
       "claim": "ΩPHYSICS III-E recomputed (AGREES); two-qutrit Weil spectrum derived from characters; frequency locking of the native-law Floquet chain; P0111 v0.2, P0110 v0.3",
       "evidence": "records/cobuilder/2026-12-25_claude_cb831_locking_weil_spectrum_physics_iiie.md; records/cobuilder/cb831/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-832",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Fibre theorem over primitive relative states (4 fixed, 9^(k-1)-1 four-cycles, 9^(k-1) five-cycles, F^20 = id; k <= 6); three coupled worlds census; ΩPHYSICS III-F recomputed (AGREES); P0108 v0.3, P0111 v0.3",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb832_fibre_theorem_many_worlds_physics_iiif.md; records/cobuilder/cb832/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

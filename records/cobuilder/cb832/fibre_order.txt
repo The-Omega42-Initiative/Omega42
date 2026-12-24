@@ -1,0 +1,7 @@
+k 1 L 8 primitive deltas tested 1 last: fixed 4 four-cycles 0 five-cycles 1 F^4 or F^5 = id everywhere True
+k 2 L 24 primitive deltas tested 3 last: fixed 4 four-cycles 8 five-cycles 9 F^4 or F^5 = id everywhere True
+k 3 L 72 primitive deltas tested 9 last: fixed 4 four-cycles 80 five-cycles 81 F^4 or F^5 = id everywhere True
+k 4 L 216 primitive deltas tested 27 last: fixed 4 four-cycles 728 five-cycles 729 F^4 or F^5 = id everywhere True
+k 5 L 648 primitive deltas tested 3 last: fixed 4 four-cycles 6560 five-cycles 6561 F^4 or F^5 = id everywhere True
+k 6 L 1944 primitive deltas tested 1 last: fixed 4 four-cycles 59048 five-cycles 59049 F^4 or F^5 = id everywhere True
+ALL PASS

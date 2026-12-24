@@ -1,0 +1,139 @@
+k 1 delta (0, 1) L 8 multipliers (cycle length: count) {1: 4, 5: 1}
+k 2 delta (0, 1) L 24 multipliers (cycle length: count) {1: 4, 4: 8, 5: 9}
+k 2 delta (0, 2) L 24 multipliers (cycle length: count) {1: 4, 4: 8, 5: 9}
+k 2 delta (0, 3) L 8 multipliers (cycle length: count) {1: 24, 3: 4, 15: 3}
+k 2 delta (0, 4) L 24 multipliers (cycle length: count) {1: 4, 4: 8, 5: 9}
+k 3 delta (0, 1) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 2) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 3) L 24 multipliers (cycle length: count) {1: 324, 5: 81}
+k 3 delta (0, 4) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 5) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 6) L 24 multipliers (cycle length: count) {1: 324, 5: 81}
+k 3 delta (0, 7) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 8) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 9) L 8 multipliers (cycle length: count) {1: 24, 3: 100, 15: 27}
+k 3 delta (0, 10) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 11) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 3 delta (0, 12) L 24 multipliers (cycle length: count) {1: 324, 5: 81}
+k 3 delta (0, 13) L 72 multipliers (cycle length: count) {1: 4, 4: 80, 5: 81}
+k 4 delta (0, 1) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 2) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 3) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 4) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 5) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 6) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 7) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 8) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 9) L 24 multipliers (cycle length: count) {1: 648, 3: 756, 5: 243, 15: 162}
+k 4 delta (0, 10) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 11) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 12) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 13) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 14) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 15) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 16) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 17) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 18) L 24 multipliers (cycle length: count) {1: 648, 3: 756, 5: 243, 15: 162}
+k 4 delta (0, 19) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 20) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 21) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 22) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 23) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 24) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 25) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 26) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 27) L 8 multipliers (cycle length: count) {1: 24, 3: 208, 9: 252, 15: 81, 45: 54}
+k 4 delta (0, 28) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 29) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 30) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 31) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 32) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 33) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 34) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 35) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 36) L 24 multipliers (cycle length: count) {1: 648, 3: 756, 5: 243, 15: 162}
+k 4 delta (0, 37) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 38) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 4 delta (0, 39) L 72 multipliers (cycle length: count) {1: 2916, 5: 729}
+k 4 delta (0, 40) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}
+k 5 delta (0, 1) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 2) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 4) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 5) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 7) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 8) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 10) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 11) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 13) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 14) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 16) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 17) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 19) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 20) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 22) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 23) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 25) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 26) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 28) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 29) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 31) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 32) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 34) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 35) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 37) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 38) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 40) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 41) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 43) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 44) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 46) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 47) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 49) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 50) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 52) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 53) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 55) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 56) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 58) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 59) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 61) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 62) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 64) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 65) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 67) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 68) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 70) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 71) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 73) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 74) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 76) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 77) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 79) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 80) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 82) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 83) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 85) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 86) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 88) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 89) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 91) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 92) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 94) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 95) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 97) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 98) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 100) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 101) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 103) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 104) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 106) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 107) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 109) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 110) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 112) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 113) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 115) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 116) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 118) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 119) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}
+k 5 delta (0, 121) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}

@@ -1,0 +1,8 @@
+m 3 none orbits 92 periods {1: 1, 8: 91} primes [2] | weak (3e) same census as none: True
+m 3 edge orbits 54 periods {1: 2, 2: 1, 5: 1, 8: 40, 40: 10} primes [2, 5] | weak (3e) same census as none: True
+m 3 path orbits 58 periods {1: 4, 2: 6, 5: 3, 6: 2, 8: 29, 10: 3, 32: 2, 40: 9} primes [2, 3, 5] | weak (3e) same census as none: True
+m 3 triangle orbits 46 periods {1: 5, 2: 10, 5: 4, 8: 9, 27: 6, 28: 3, 40: 3, 41: 6} primes [2, 3, 5, 7, 41] | weak (3e) same census as none: True
+m 9 none orbits 22205 periods [1, 8, 24] primes [2, 3] | weak (3e) same census as none: True
+m 9 edge orbits 6637 periods [1, 2, 4, 8, 12, 15, 24, 30, 96, 120] primes [2, 3, 5] | weak (3e) same census as none: True
+m 9 path orbits 6875 periods [1, 2, 4, 6, 8, 12, 15, 18, 24, 30, 36, 72, 96, 120] primes [2, 3, 5] | weak (3e) same census as none: True
+m 9 triangle orbits 3459 periods [1, 2, 4, 5, 8, 10, 12, 15, 20, 24, 26, 27, 30, 36, 40, 54, 60, 72, 84, 96, 120, 123, 168, 216, 246, 2460] primes [2, 3, 5, 7, 13, 41] | weak (3e) same census as none: True

@@ -2330,12 +2330,13 @@
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
       "subtitle": "One structure, many shadows: unification through the lens of PenTOME",
-      "version": "0.2",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
         "CB-826",
-        "CB-827"
+        "CB-827",
+        "CB-832"
       ],
       "ratification": null,
       "public_release": true,
@@ -2404,12 +2405,13 @@
       "id": "OMEGA42-P0111",
       "title": "Time Crystals and the Ω42 World",
       "subtitle": "Clocks that tick by arithmetic, and clocks that tick because many parts hold each other in step",
-      "version": "0.2",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0111.md",
       "sources": [
         "CB-830",
-        "CB-831"
+        "CB-831",
+        "CB-832"
       ],
       "ratification": null,
       "public_release": true,

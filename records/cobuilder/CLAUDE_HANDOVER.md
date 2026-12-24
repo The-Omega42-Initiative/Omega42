@@ -1,3 +1,7 @@
+# Claude (live session) — CB-832: fibre theorem, many worlds, ΩPHYSICS III-F verified (25 December 2026)
+
+CB-832: P0108 v0.3. §6.4a fibre theorem (X k <= 6, C all k): over a primitive relative state, the fibre map has 4 fixed points, 9^(k-1)-1 four-cycles, 9^(k-1) five-cycles, F^20 = id, so T^(20L) = id there; at 7, 11, 13, 17 the fibre maps are not uniform. §6.6 three worlds (mod 3, 9): uniform weak coupling invisible; single weak edge changes census, no new prime; triangle (1,1,1) adds 7, 13, 41; path (1,2) adds 11, 13; census depends on couplings mod 9 (equivalences open). ChatGPT III-F (a43d3c36) recomputed: AGREES; TC6 locking belongs to cycle type (1,8) (P0111 v0.3). Requests R23-R25. Receipts records/cobuilder/cb832/.
+
 # Claude (live session) — CB-831: frequency locking, Weil spectrum, ΩPHYSICS III-E verified (25 December 2026)
 
 CB-831: ChatGPT ΩPHYSICS III-E (4a5ff599) recomputed: AGREES (gap (1 - cos 2pi/q) x min cut; 99834 configurations); its flag on P0111 §7 accepted and fixed. R16 answered: tr U^j = 9, -3 (j = 4, 8), 1; |tr|^2 = fixed points of A^2j; k = 3, 6, 9 absent because A^8 = I mod 3 (P0110 v0.3). TC6: interacting native-law chain's subharmonic pinned at 1/8 at errors 1-3%, free drifts to (1-err)/8; life at 5% error 110-210 steps, no size growth to n = 6 (open). R19 answered from P0108 §6.3-6.4 (scaling identity credited). P0111 v0.2. Requests R21-R22. Receipts records/cobuilder/cb831/.
