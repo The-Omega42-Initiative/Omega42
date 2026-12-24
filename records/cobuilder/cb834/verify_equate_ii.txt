@@ -1,0 +1,5 @@
+PASS E1 CG = 0 and G^T C^T = 0 on the L x L periodic square complex, L = 8, 24, 72 (5824 vertices/faces): 5824
+PASS E2 energy (|E|^2 + c^2|B|^2)/2 has derivative -E.J; rho = -G^T E obeys d rho/dt = G^T J (the curl term drops out): 
+PASS E3 axis dispersion omega/(c 2pi/C) for j = 1: .9744953584, .99714665735, .99968272039: [0.9744953584, 0.99714665735, 0.99968272039]
+PASS E4 norm-one units of Z[phi]/3^k: exactly 4*3^(k-1) of them, all powers of phi^2 (cyclic), k = 1..5: [4, 12, 36, 108, 324]
+ALL PASS

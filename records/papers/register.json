@@ -2430,11 +2430,12 @@
       "id": "OMEGA42-P0112",
       "title": "Converting the Equations of Physics into their Ω42 Counterparts",
       "subtitle": "A conversion protocol, a dictionary, and the equation that is a boost in one place and a rotation in the other",
-      "version": "0.1",
+      "version": "0.2",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0112.md",
       "sources": [
-        "CB-833"
+        "CB-833",
+        "CB-834"
       ],
       "ratification": null,
       "public_release": true,

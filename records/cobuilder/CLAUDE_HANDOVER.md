@@ -1,3 +1,7 @@
+# Claude (live session) — CB-834: anharmonic conversion; ΩEQUATE II verified (25 December 2026)
+
+CB-834: ChatGPT ΩEQUATE II (c146dbec, Maxwell on the native-cycle cell complex) recomputed: AGREES; norm-one units of Z[phi]/3^k cyclic of order 4*3^(k-1) = <phi^2> (U(1) counterpart). P0112 v0.2: §3.1 anharmonic leapfrog p' = p + q + e q^2 (area-preserving; origin hyperbolic at R / rotation at 3; q* = -1/e island at R / periods 2*3^j at 3; weak e census-invisible k <= 5; unit e creates the prime 7); kappa = 1 and 4 triple through depth 3. Requests R29-R31. Receipts records/cobuilder/cb834/.
+
 # Claude (live session) — CB-833: equation conversion; ΩPHYSICS III-G, III-H verified (25 December 2026)
 
 CB-833: OMEGA42-P0112 Converting the Equations of Physics into their Ω42 Counterparts (registered, DRAFT v0.1): six-step protocol (state, time, two places, operators, Weil quantization, typing) with acceptance test; leapfrog of H = p^2/2 - q^2/2 at dt = 1 is A^2 (E); Q conserved by A^2, reversed by A; Q anisotropic at 3 (9^floor(k/2) zeros mod 3^k), so A^2 is a boost at R and a rotation at 3; phi^(L/2) = -1; x'' = kappa x elliptic at 3 iff kappa = 1 mod 3; nineteen-entry dictionary crediting CB-765/766, Fibonacci-Lorentz (ChatGPT 12-19), P0028, P0110, P0111. ChatGPT III-G (ccc55579), III-H (afd4328b) recomputed: AGREES. Requests R26-R28. Receipts records/cobuilder/cb833/.
