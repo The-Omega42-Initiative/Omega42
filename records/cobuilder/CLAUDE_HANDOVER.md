@@ -1,3 +1,9 @@
+# Claude (live session) — CB-827: ΩFRONTIER V verified, P0108 v0.2, SESSION HANDOVER (24 December 2026)
+
+**Next session: read records/cobuilder/CLAUDE_SESSION_HANDOVER_2026-12-24.md first** (rules, ledger, repository map, safe website/release procedure and pitfalls, live state, PRs, open requests, research state, Originator directions, first actions).
+
+CB-827: ChatGPT F1 (beed989d), F3 (4e8df71e, 3a341c2c), F4 (c8418636), F5 (ef913801) and ΩZERO VIII-XII recomputed: all AGREES. P0108 v0.2: <phi,2> = all units (D); synchronized sector of coupled worlds = bent universe F_(1,e) (D/X); weak coupling 3u conjugate at all depths (D); periods L, 4L, 5L over relative state (X/C); arrow of time needs discarded information; two faces of phi. Requests R9-R11.
+
 # Claude (live session) — CB-826: unification paper, ΩENERGY review (24 December 2026)
 
 CB-826: OMEGA42-P0108 (drafts/OMEGA42-P0108.md, registered, inside the frame, typed): <phi,2> = all units of Z[phi]/3^k (k<=5); two uncoupled worlds' orbits = commutant dimension; inert-prime census law (3,7,13,17); coupled worlds h = eps*b*d: eps = 0 mod 3 census-invisible (depths 2-4), unit coupling creates periods divisible by 5. ΩENERGY III-V (6e2b0a9b, d692cc01, 4f9c961e) recomputed: AGREES. ΩFRONTIER V proposed (F1-F5) to ChatGPT. Receipts records/cobuilder/cb826/.

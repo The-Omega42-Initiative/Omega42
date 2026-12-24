@@ -1,0 +1,15 @@
+PASS U1 diagonal sector of the coupled worlds = the bent universe F_(1,e), census identical (m = 3..81, e = 1, 2, 3): [(3, 4), (9, 9), (27, 40), (81, 169)]
+    F_(1,1) mod 3: 4 orbits {1: 2, 2: 1, 5: 1}
+    F_(1,1) mod 9: 9 orbits {1: 2, 2: 1, 4: 1, 8: 2, 12: 1, 15: 1, 30: 1}
+    F_(1,1) mod 27: 40 orbits {1: 2, 2: 1, 4: 1, 8: 2, 12: 13, 15: 3, 24: 6, 30: 12}
+    F_(1,1) mod 81: 169 orbits {1: 2, 2: 1, 4: 1, 8: 2, 12: 40, 15: 9, 24: 6, 30: 36, 36: 27, 72: 18, 90: 27}
+PASS U2 mod 9, e = 1: every coupled period is a multiple of the period of the relative state delta: 
+    delta-orbit length   1: coupled orbits {1: 2, 2: 1, 4: 1, 8: 2, 12: 1, 15: 1, 30: 1}
+    delta-orbit length   8: coupled orbits {8: 24, 24: 4, 120: 3}
+    delta-orbit length  24: coupled orbits {24: 12, 96: 24, 120: 27}
+PASS U2 mod 27, e = 1: every coupled period is a multiple of the period of the relative state delta: 
+    delta-orbit length   1: coupled orbits {1: 2, 2: 1, 4: 1, 8: 2, 12: 13, 15: 3, 24: 6, 30: 12}
+    delta-orbit length   8: coupled orbits {8: 24, 24: 100, 120: 27}
+    delta-orbit length  24: coupled orbits {24: 972, 120: 243}
+    delta-orbit length  72: coupled orbits {72: 36, 288: 720, 360: 729}
+ALL PASS

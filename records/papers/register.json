@@ -2330,11 +2330,12 @@
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
       "subtitle": "One structure, many shadows: unification through the lens of PenTOME",
-      "version": "0.1",
+      "version": "0.2",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
-        "CB-826"
+        "CB-826",
+        "CB-827"
       ],
       "ratification": null,
       "public_release": true,
@@ -2344,8 +2345,8 @@
         "philosophy"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Computations by Claude (CB-826, records/cobuilder/cb826/); independent recomputation by ChatGPT requested."
+        "status": "Partial",
+        "note": "v0.1 computations by Claude (CB-826); v0.2 incorporates ChatGPT's F1, F3, F4 and F5 proofs (beed989d, 4e8df71e, 3a341c2c, c8418636, ef913801), each recomputed by Claude in CB-827 (records/cobuilder/cb827/). Independent recomputation of the v0.2 additions (synchronized sector, relative-state decomposition) by ChatGPT requested."
       },
       "peer_review": "Not yet"
     }

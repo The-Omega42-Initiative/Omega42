@@ -1,0 +1,12 @@
+PASS F1 <phi> cap <2> = {+-1}; phi^(4*3^(k-1)) = -1 = 2^(3^(k-1)); group size 8*9^(k-1), k <= 6: [(3, 8, 2, 8), (9, 24, 6, 72), (27, 72, 18, 648), (81, 216, 54, 5832), (243, 648, 162, 52488), (729, 1944, 486, 472392)]
+PASS F3a difference evolves by A for every state (mod 9); diagonal five-cycle mod 3; T_e(lam x) = lam T_(e lam)(x); censuses mod 3; fixed points: ([(0, 1), (1, 2), (2, 1), (1, 1), (1, 0)], {1: 2, 2: 1, 5: 1, 8: 4, 40: 1}, [(0, 0, 0, 0), (8, 8, 8, 8)])
+PASS F3b A^8 = [[13,21],[21,34]], (A^8-I)/3 = [[4,7],[7,11]], det -5; homological operator on quadratic maps invertible mod 3 (rank 40 of 40); e = 3, 9, 27 censuses equal uncoupled at mod 81: 40
+PASS F3c every primitive state mod 27 has exact period 72 for e = 3 and e = 6: 
+PASS F4 exact no-reset marginal entropies versus independent reset (m = 9, e = 1, 3; m = 27, e = 1): ([-0.0, 3.169925, 5.635422, 5.497076], 5.172821, 6.16992, 8.002405, 9.339845)
+PASS F5 v3(phi^(8*3^(k-1)) - 1) = k, k = 1..6; digit counts of F_n: ([1, 2, 3, 4, 5, 6], [2, 5, 15, 45, 136, 406])
+PASS Z8 A^(L/2) = -I mod 3^k, k = 1..5; (7,4) -> (2,5) under negation mod 9: 
+PASS Z9 Walsh coefficients of ||z||^2: C00 = |y|^2 + |s|^2, C11 = 2 y.s, C10 = C01 = 0: 
+PASS Z10 g.v = 2; challenge F(+-(y+v)) = 518, 510; baseline 12, 8; even part 514; lambda = 3, b = 7: ((np.int64(518), np.int64(510)), (np.int64(12), np.int64(8)), Fraction(3, 1))
+PASS Z11 36 quadratic/affine accepted, 24 cubic rejected; ternary validation: pure cubic 0 errors, mixed cubic 1944 errors in 12 cases: (36, 24, 0, 1944)
+PASS Z12 median restores values; cubic coefficient and fault flag correct in 120 of 120 cases: 120
+ALL PASS
