@@ -1,0 +1,19 @@
+D1a  A(w) = 4 Q(w) (I - 2J) w on a 19 x 19 integer box: True
+D1b  J^2 - J + I = 0: True
+     (I + J)(I - J) = ((1, 1), (-1, 2)) ; I - 2J = ((-1, 2), (-2, 1)) ; equal: False (ChatGPT's factorisation)
+     -J (I + J) = ((-1, 2), (-2, 1)) ; equal to I - 2J: True (a correct factorisation: uniformiser times the unit -J)
+D1c  det(I - 2J) = 3 (norm 3, so v_pi = 1); det(I - J) = 1 (unit)
+D1d  v_3(Q(w)) = v_pi(w), i.e. v_pi(Q(w)) = 2 v_pi(w), for every w != 0 in a 27 x 27 box: True
+D1e  hence v_pi(A(w)) = 3 v_pi(w) + 1 (rechecked on the box): True
+R    minimal 3-adic valuation of the coefficients of H in degrees 4..8: {4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+     dominance from coefficient valuations for v_3(w) = 1, 2: {1: False, 2: False}
+D2a  depth 4: every cycle, decimation by L1 * ord(A) (8, 12, 30): largest nonzero Newton index {8: 2, 30: 1, 12: 0} < k: True
+D2a  depth 5: every cycle, decimation by L1 * ord(A) (8, 12, 30): largest nonzero Newton index {8: 3, 30: 1, 12: 1} < k: True
+D2a  depth 6: every cycle, decimation by L1 * ord(A) (8, 12, 30): largest nonzero Newton index {8: 4, 30: 1, 12: 1} < k: True
+D2b  disc of (0, 0), return map Sigma^8: Sigma^D(x0) - x0 = (0, 0) mod 81 (0 mod 9) and Jacobian = I mod 3: coefficientwise identity mod 3: True
+D2b  disc of (-1, -1), return map Sigma^8: Sigma^D(x0) - x0 = (0, 0) mod 81 (0 mod 9) and Jacobian = I mod 3: coefficientwise identity mod 3: True
+D2b  disc of (0, -1), return map Sigma^12: Sigma^D(x0) - x0 = (0, 0) mod 81 (0 mod 9) and Jacobian = I mod 3: coefficientwise identity mod 3: True
+D2b  disc of (1, 1), return map Sigma^30: Sigma^D(x0) - x0 = (0, 0) mod 81 (0 mod 9) and Jacobian = I mod 3: coefficientwise identity mod 3: True
+D2c  negative control: G(u) = u^3 (pointwise = u mod 3, not coefficientwise): largest nonzero Newton index over u: 8 (>= k = 3: True)
+     control: G(u) = u + 3(u^2 + 1) (coefficientwise = id mod 3): largest nonzero Newton index 2 (< 3: True)
+VERIFY DISCOVERIES: PASS

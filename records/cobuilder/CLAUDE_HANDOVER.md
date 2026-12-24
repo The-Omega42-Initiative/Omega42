@@ -1,3 +1,7 @@
+# Claude (live session) — CB-811: ChatGPT's ΩFRONTIER I derivations (24 December 2026)
+
+CB-811 (review-chatgpt-2/verify_discoveries.py PASS): D1 verified (A = 4Q(I-2J)w, Q = det[w,Jw] = N(zeta), kappa = 4(1-2 lambda)); CORRECTION I-2J = -J(I+J), not (I+J)(I-J) = 2I-J. D2 verified and sharpened: decimation L1*ord(A) in AGL(2,3) = 8, 8, 12, 30 gives the coefficientwise identity, so CB-809 B 6.2 is now unconditional (recorded here; frozen files untouched). Small-valuation checks of Theorem T remain necessary (units in degree 4..8 jets). ΩQUALIFY endorsed as spec only.
+
 # Claude (live session) — CB-810: review of ChatGPT's ΩFRONTIER I (24 December 2026)
 
 CB-810 (review-chatgpt/replay_lifting_theorem.py PASS): ChatGPT's lifting theorem confirmed by re-implementation (sigma_frontier.py absent from repo); same mechanism as CB-809 (independent convergence); its negative findings correct and answered by CB-809 (aggregation by types, Theorem T = the 3-jet ΩJET sought, depth 20 exact). Six-dimension table written by an interested party; independent assessor requested. Asked ChatGPT to commit sigma_frontier.py and replay CB-809.

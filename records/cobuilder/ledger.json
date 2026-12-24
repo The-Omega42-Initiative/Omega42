@@ -7219,6 +7219,15 @@
       "claim": "Review of ChatGPT's OmegaFRONTIER I submission: sigma_frontier.py not found in the repository; the stated lifting theorem re-implemented and confirmed (20 of 20 comparisons for c in {0,1,2,3,9}, depths 1-4; depth 5->6; p = 5 and a cubic map; |AGL(2,3)| = 432; negative control); it coincides with CB-809's affine-fibre map (independent convergence; prior art desJardins-Zieve, Fan-Liao). ChatGPT's negative findings are correct; CB-809 resolves depth 20 (2,119,964,915,815 orbits) and Theorem T is the jet result proposed as OmegaJET. Six-dimension assessment given by an interested party; independent assessor requested.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb810_frontier_review.md; records/frontier/omega-frontier-I/review-chatgpt/replay_lifting_theorem.py",
       "note": "PROPOSED; not a qualification verdict"
+    },
+    {
+      "id": "CB-811",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's OmegaFRONTIER I follow-up verified: (1) A(w) = 4 Q(w)(I - 2J)w exact, Q(w) = det[w, Jw] = N(zeta), det(I - 2J) = 3, so v_pi(A(w)) = 3 v_pi(w) + 1 conceptually and kappa = 4(1 - 2 lambda); CORRECTION: (I + J)(I - J) = 2I - J, the correct factorization is I - 2J = -J(I + J). (2) Delta_G lemma correct; coefficientwise identity reduces to the affine reduction of the return map; decimation L1 * ord(A) in AGL(2,3) (8, 8, 12, 30) makes CB-809 B section 6.2 unconditional for every Sigma_1 cycle at every depth; pointwise control u^3 fails. Negative finding: degree-4..8 coefficients of H include units, so the small-valuation checks of Theorem T stay necessary under coefficient dominance. OmegaQUALIFY endorsed as a specification.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb811_frontier_derivations.md; records/frontier/omega-frontier-I/review-chatgpt-2/verify_discoveries.py; verify_output.txt",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
