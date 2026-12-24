@@ -1,0 +1,5 @@
+PASS Q1 fusing one more Fibonacci anyon is the Omega42 law A; n anyons from vacuum: multiplicities (F_(n-1), F_n) of (1, tau): tau^n = F_(n-1) + F_n tau, n <= 29
+PASS Q1b quantum dimension of tau = phi (d^2 = d + 1); dim of n-anyon space with trivial total charge = F_(n-1): phi = 1.618034
+PASS Q2 Weil quantization of the cat map A^2 on N = 3, 9, 27: unitary, Egorov (conjugation acts on Weyl operators by a symplectic matrix of the same order), quantum (projective) period = classical period of A^2 mod N: [(3, True, True, 4, 4), (9, True, True, 12, 12), (27, True, True, 36, 36)]
+PASS Q3 Fibonacci convergents F_n/F_(n+1) -> 1/phi, error ~ phi^(-2n)/sqrt5 (slowest of all continued fractions): [1.0, 0.5, 0.6666666666666666, 0.6, 0.625, 0.6153846153846154]
+ALL PASS

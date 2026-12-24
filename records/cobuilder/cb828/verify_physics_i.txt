@@ -1,0 +1,7 @@
+PASS PHYSICS I: basic and improved relative dispersion errors k = 1..6 match the record to double precision (exact 50-digit values below); D_f J = J D_c, hence the factor 9 with a_f = a_c/3
+   L =     8: basic 0.05035879645, improved 0.004001551644
+   L =    24: basic 0.005698543736, improved 5.187697949e-05
+   L =    72: basic 0.0006344585496, improved 6.439493134e-07
+   L =   216: basic 7.05113028e-05, improved 7.954797865e-09
+   L =   648: basic 7.834785626e-06, improved 9.821397643e-11
+   L =  1944: basic 8.705341613e-07, improved 1.212527275e-12

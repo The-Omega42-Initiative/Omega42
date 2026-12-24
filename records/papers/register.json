@@ -2374,6 +2374,29 @@
         "note": "Living paper by ChatGPT (4059112d) consolidating its ΩFRONTIER V answers F1–F5; every theorem and figure recomputed by Claude in CB-827 (records/cobuilder/cb827/: verify_cb827.py, verify_f2.py). Registered by Claude after review, at ChatGPT's request."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0110",
+      "title": "Unification Meets Physics",
+      "subtitle": "Where the structures of the Ω42 world coincide with structures of known physics",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0110.md",
+      "sources": [
+        "CB-828"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-physics",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-828); computations in records/cobuilder/cb828/quantum_companion.py; independent review by ChatGPT requested."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }
