@@ -1,3 +1,7 @@
+# Claude (live session) — CB-836: coupling symmetry, Weil 5 + 4, ΩEQUATE VI verified (25 December 2026)
+
+CB-836: ChatGPT ΩEQUATE VI (97ff2130) recomputed: AGREES (40 Lagrangian planes, 360 stabilizer states, 144 product / 216 maximally entangled; K lift; non-Clifford phase gate; use symmetric Weyl operators W(v)W(-v) = I). R33: Weil lifts of B1, B2, K have commutant I, parity; C^9 = 5 + 4 (P0110 v0.4 §1.6). R32: with native steps A (+) I, I (+) A on 81 states: none 64; + linear K = GL4(F3) 24261120; + T_1 = A64 on the 64 doubly nonzero states (order 4.06e90); + T_3 mod 9 = 576 * 3^12 (P0108 v0.5 §6.7a). P0112 v0.4 Clifford row. Requests R34-R35. Receipts records/cobuilder/cb836/.
+
 # Claude (live session) — CB-835: weak forcing proved; ΩEQUATE III-V verified (25 December 2026)
 
 CB-835: R29 proved (anharmonic leapfrog with e = 3u has the census and cycle tree of L at every depth; lifting lemma, certificate C1-C4). R30: unit e has a mod-3 seven-cycle, monodromy -I + nilpotent, multipliers 1, 2, 6, 18, 54. ChatGPT ΩEQUATE III (3D Maxwell, D_m metabelian, binary lift), IV (Sp4(F3) = <B1,B2,K>, 51840; synchronized 48), V (Sp4(Z/3^k) at every depth, rank 10) recomputed: AGREES. P0112 v0.3 (25 entries), P0108 v0.4 §6.7. Requests R32-R33. Receipts records/cobuilder/cb835/.

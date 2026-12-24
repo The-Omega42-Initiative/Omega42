@@ -2330,14 +2330,15 @@
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
       "subtitle": "One structure, many shadows: unification through the lens of PenTOME",
-      "version": "0.4",
+      "version": "0.5",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
         "CB-826",
         "CB-827",
         "CB-832",
-        "CB-835"
+        "CB-835",
+        "CB-836"
       ],
       "ratification": null,
       "public_release": true,
@@ -2381,13 +2382,14 @@
       "id": "OMEGA42-P0110",
       "title": "Unification Meets Physics",
       "subtitle": "Where the structures of the Ω42 world coincide with structures of known physics",
-      "version": "0.3",
+      "version": "0.4",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0110.md",
       "sources": [
         "CB-828",
         "CB-829",
-        "CB-831"
+        "CB-831",
+        "CB-836"
       ],
       "ratification": null,
       "public_release": true,
@@ -2431,13 +2433,14 @@
       "id": "OMEGA42-P0112",
       "title": "Converting the Equations of Physics into their Ω42 Counterparts",
       "subtitle": "A conversion protocol, a dictionary, and the equation that is a boost in one place and a rotation in the other",
-      "version": "0.3",
+      "version": "0.4",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0112.md",
       "sources": [
         "CB-833",
         "CB-834",
-        "CB-835"
+        "CB-835",
+        "CB-836"
       ],
       "ratification": null,
       "public_release": true,

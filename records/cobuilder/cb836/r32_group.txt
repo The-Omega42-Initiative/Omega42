@@ -1,0 +1,10 @@
+m 3 none order 64 orbit sizes [1, 8, 8, 64]
+m 3 linear K order 24261120 orbit sizes [1, 80]
+m 3 quadratic e=1 order 4.0604e+90 orbit sizes [1, 8, 8, 64]
+m 3 quadratic e=3 order 64 orbit sizes [1, 8, 8, 64]
+   orbit of size 8 action order 8 is alternating or symmetric: False factorial False
+   orbit of size 8 action order 8 is alternating or symmetric: False factorial False
+   orbit of size 64 action order 63443466092942082051716694667580740401432758087272596099400947187607352115200000000000000 is alternating or symmetric: True factorial True
+m 9 none order 576 orbit sizes [1, 8, 8, 24, 24, 24, '...']
+m 9 quadratic e=3 order 306110016 orbit sizes [1, 8, 8, 24, 24, 24, '...']
+EXIT 0
