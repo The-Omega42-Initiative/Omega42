@@ -7210,6 +7210,15 @@
       "claim": "OmegaFRONTIER I for Sigma(a,b)=(b,a+b+b^2) mod 3^k: census verified to depth 10 (4, 9, 40, ..., 826,693); affine-fibre lifting with cycle types G, I, H1, H2, U4, D and persistence lemmas (k>=2); Theorem T: Sigma^12 - id at the exact 2-cycle (integer monodromy of order 6) has v_pi(H(w)) = 3 v_pi(w) + 1 in Z_3[omega], giving c12(k) = (3^(E_k)-3)/6; closed-form census at every depth K>=5 (checked to 10 exhaustively, to 12 for the twelve-family, to 40 against the propagator); depth 20: 2,119,964,915,815 orbits; unit c conjugate to c=1, c = 0 mod 3 has the native tower census. Submission B (PenTOME) adds native identification, registered inheritance, typed verification, depth-14 fresh sampling, a conditional OmegaSPECTRUM transfer and a census-gate finding. A and B are not independent (same model, sequential).",
       "evidence": "records/cobuilder/2026-12-24_claude_cb809_omega_frontier_i.md; records/frontier/omega-frontier-I/submission-A-ordinary/; records/frontier/omega-frontier-I/submission-B-pentome/",
       "note": "PROPOSED; for the Originator's comparative assessment and independent recomputation"
+    },
+    {
+      "id": "CB-810",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Review of ChatGPT's OmegaFRONTIER I submission: sigma_frontier.py not found in the repository; the stated lifting theorem re-implemented and confirmed (20 of 20 comparisons for c in {0,1,2,3,9}, depths 1-4; depth 5->6; p = 5 and a cubic map; |AGL(2,3)| = 432; negative control); it coincides with CB-809's affine-fibre map (independent convergence; prior art desJardins-Zieve, Fan-Liao). ChatGPT's negative findings are correct; CB-809 resolves depth 20 (2,119,964,915,815 orbits) and Theorem T is the jet result proposed as OmegaJET. Six-dimension assessment given by an interested party; independent assessor requested.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb810_frontier_review.md; records/frontier/omega-frontier-I/review-chatgpt/replay_lifting_theorem.py",
+      "note": "PROPOSED; not a qualification verdict"
     }
   ],
   "research_coverage_register": {

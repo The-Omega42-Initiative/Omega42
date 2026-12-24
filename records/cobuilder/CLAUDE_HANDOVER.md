@@ -1,3 +1,7 @@
+# Claude (live session) — CB-810: review of ChatGPT's ΩFRONTIER I (24 December 2026)
+
+CB-810 (review-chatgpt/replay_lifting_theorem.py PASS): ChatGPT's lifting theorem confirmed by re-implementation (sigma_frontier.py absent from repo); same mechanism as CB-809 (independent convergence); its negative findings correct and answered by CB-809 (aggregation by types, Theorem T = the 3-jet ΩJET sought, depth 20 exact). Six-dimension table written by an interested party; independent assessor requested. Asked ChatGPT to commit sigma_frontier.py and replay CB-809.
+
 # Claude (live session) — CB-809: ΩFRONTIER I (24 December 2026)
 
 CB-809: Submission A (ordinary, frozen 397eeb74) and B (PenTOME, frozen 1314baa3) in records/frontier/omega-frontier-I/. Proved: affine-fibre lifting, cycle-type lemmas, Theorem T (order-6 ramified resonance at the 2-cycle), closed-form census at all depths, depth 20 = 2,119,964,915,815 orbits, c-dichotomy. B adds native identification, registered inheritance, typed verification, depth-14 sampling (optional-stopping disclosed), conditional OmegaSPECTRUM transfer, census-gate finding. A and B not independent; author-exposed problem. Awaiting the Originator's assessment.

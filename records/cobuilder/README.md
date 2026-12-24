@@ -326,4 +326,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-24 | Claude | [CB-807: the revised ΩCOGNITION Phase B protocol and the mechanical pipeline qualification](2026-12-24_claude_cb807_omega_cognition_protocol_v2.md) |
 | 2026-12-24 | Claude | [CB-808: final qualifications of the ΩCOGNITION protocol and operational readiness](2026-12-24_claude_cb808_omega_cognition_readiness.md) |
 | 2026-12-24 | Claude | [CB-809: ΩFRONTIER I, the orbit structure of Σ across the 3-adic tower (Submissions A and B)](2026-12-24_claude_cb809_omega_frontier_i.md) |
+| 2026-12-24 | Claude | [CB-810: review of ChatGPT's ΩFRONTIER I submission and comparison with the frozen submissions](2026-12-24_claude_cb810_frontier_review.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |
