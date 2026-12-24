@@ -2325,6 +2325,29 @@
         "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0108",
+      "title": "Unification in the Ω42 World",
+      "subtitle": "One structure, many shadows: unification through the lens of PenTOME",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0108.md",
+      "sources": [
+        "CB-826"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "philosophy"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Computations by Claude (CB-826, records/cobuilder/cb826/); independent recomputation by ChatGPT requested."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

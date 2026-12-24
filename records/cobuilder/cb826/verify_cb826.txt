@@ -1,0 +1,23 @@
+PASS A1 OmegaENERGY III: R J_l = i^-l J_l, M J_l = J_(l+1), RM = -i MR, Parseval, reconstruction, phase-error bound cos^2: L=24
+PASS A2 OmegaENERGY IV: ring spectrum, J*J = I, SJ = JS, KJ = JK, coupled spectrum {w^2, w^2 + 2g} plus complement shifted by g: L=24 -> 72
+PASS A3 OmegaENERGY V: J f = f(red)/3 with J*J = I, SJ = JS; primitive orbit L lifts to three 3L-cycles; rank P = L on the 9L preimage; coupled spectrum: k = 1, 2
+PASS A4 OmegaENERGY V: uniform normalized excitation on nine fiber sites, squared amplitude per site: 1/9 each, total 1
+PASS B1 <phi, 2> = all units of Z[phi]/3^k, k = 1..5 (order 8*9^(k-1)); orders of phi and 2: [(3, 8, 8, 8, 2), (9, 72, 72, 24, 6), (27, 648, 648, 72, 18), (81, 5832, 5832, 216, 54), (243, 52488, 52488, 648, 162)]
+PASS B2 joint orbits of Fibonacci and doubling on the 81 states (the three 24-cycles fuse): [1, 8, 72]
+   census mod 3^1: {1: 1, 8: 1} (orbits 2)
+   census mod 3^2: {1: 1, 8: 1, 24: 3} (orbits 5)
+   census mod 3^3: {1: 1, 8: 1, 24: 3, 72: 9} (orbits 14)
+   census mod 7^1: {1: 1, 16: 3} (orbits 4)
+   census mod 7^2: {1: 1, 16: 3, 112: 21} (orbits 25)
+   census mod 13^1: {1: 1, 28: 6} (orbits 7)
+   census mod 17^1: {1: 1, 36: 8} (orbits 9)
+   census mod 5^1: {1: 1, 4: 1, 20: 1} (orbits 3)
+   census mod 5^2: {1: 1, 4: 1, 20: 6, 100: 5} (orbits 13)
+   census mod 11^1: {1: 1, 5: 2, 10: 11} (orbits 14)
+   census mod 11^2: {1: 1, 5: 2, 10: 11, 55: 2, 110: 131} (orbits 147)
+PASS B3 inert primes 3, 7, 13, 17: census = one still point plus (p^2-1)p^(j-1)/N orbits of length N p^(j-1) per layer: [(3, 1, 8, 2), (3, 2, 8, 5), (3, 3, 8, 14), (7, 1, 16, 4), (7, 2, 16, 25), (13, 1, 28, 7), (17, 1, 36, 9)]
+   coupled worlds, eps = 0: 281 orbits, lengths {1: 1, 8: 10, 24: 270}
+   coupled worlds, eps = 1: 103 orbits, lengths {1: 2, 2: 1, 4: 1, 8: 26, 12: 1, 15: 1, 24: 16, 30: 1, 96: 24, 120: 30}
+   coupled worlds, eps = 3: 281 orbits, lengths {1: 1, 8: 10, 24: 270}
+PASS B4 uncoupled product census equals sum of gcd over orbit pairs; coupling changes the census: (281, 103, 281)
+ALL PASS

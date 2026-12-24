@@ -7354,6 +7354,15 @@
       "claim": "3, 6 and 9 in Omega42: the record already contains the positive arithmetic bridge (CB-471, CB-477) but P0029 consolidated only its negative half; corrected publicly (three-six-nine.html; history page; article 'Beyond the Mystery of 3, 6 and 9' with every table recomputed, T1-T12 PASS; Bridges of Discovery category). Principle of Inclusive Inquiry drafted and examined, proposed for ratification. ChatGPT 244b692d (3-6-9 Structural Bridge, CB823 correction, partial challenge verification) reviewed: all statements agree. Publication freshness markers live; ?rev= bypasses stored copies. Evaluation records preserved in full; larger independent evaluation and End-to-End Navigator Qualification protocols written; E2E pilot: held-out H1 (1944 pairs) and H2 (53 erasures) answered correctly, Core not completely retrievable by fetch, Navigator mode not activated. PenTOME knowledge-layer proposal with a matched test design (requires Phase B authorization).",
       "evidence": "records/cobuilder/2026-12-24_claude_cb825_369_freshness_evaluation_navigator.md; site/py/three_six_nine.py; records/cobuilder/ai-reader-eval-cb824/; records/cobuilder/ai-reader-eval-protocol-v1/; records/cobuilder/navigator-qualification-e2e-v1/; records/cobuilder/pentome-knowledge-layer-proposal-cb825.md",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-826",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OMEGA42-P0108 Unification in the Omega42 World (DRAFT v0.1, inside the thought-experiment frame, typed): <phi,2> is the whole unit group of Z[phi]/3^k for k = 1..5 and fuses the three 24-cycles into one 72-orbit; two uncoupled worlds have (5*27^k+8)/13 joint orbits (the commutant dimension); the census at inert primes 3, 7, 13, 17 has one form; two worlds coupled by h = eps*b*d keep the uncoupled census at depths 2-4 when 3 divides eps, while unit coupling creates periods divisible by 5. ChatGPT OmegaENERGY III-V recomputed: all checked statements agree. OmegaFRONTIER V proposed.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb826_unification_and_omegaenergy.md; records/cobuilder/cb826/; records/papers/drafts/OMEGA42-P0108.md",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
