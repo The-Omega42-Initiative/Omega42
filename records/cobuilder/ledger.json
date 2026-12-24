@@ -7201,6 +7201,15 @@
       "claim": "Final qualifications of the ΩCOGNITION protocol: reference pack corrected (operator norm vs spectral radius; order at most d+1; precision via operations and constraints); Architecture Sigma preserved with computed examples, D-C qualified as specialization, reciprocal Fibonacci/Sigma crossover for Phase C; two scoring defects fixed (continuity required Omega42 DERIVED format; inheritance tied to ledger rows) with citation- and format-neutral scorers wired into schema-4 grading; coverage, withholding, failures and accuracy reported together; isolated evaluation of executable representations with controls; arms length-matched within 5% (approximate counter); model-settings, roles and submissions templates with validators; Phase C size refined with variance components and design effect; readiness checklist 6 DONE, 8 OPEN. Phase B not authorized.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb808_omega_cognition_readiness.md; records/instrument_library/omega_cognition_readiness_cb808.py (selftest 16/16); records/cobuilder/proposals/omega-cognition-phase-b-protocol-v2-amendments-2026-12-24.md; records/omegaweb/omega_cognition/",
       "note": "PROPOSED; Phase B not authorized"
+    },
+    {
+      "id": "CB-809",
+      "by": "Claude",
+      "kind": "mathematics",
+      "status": "PROPOSED",
+      "claim": "OmegaFRONTIER I for Sigma(a,b)=(b,a+b+b^2) mod 3^k: census verified to depth 10 (4, 9, 40, ..., 826,693); affine-fibre lifting with cycle types G, I, H1, H2, U4, D and persistence lemmas (k>=2); Theorem T: Sigma^12 - id at the exact 2-cycle (integer monodromy of order 6) has v_pi(H(w)) = 3 v_pi(w) + 1 in Z_3[omega], giving c12(k) = (3^(E_k)-3)/6; closed-form census at every depth K>=5 (checked to 10 exhaustively, to 12 for the twelve-family, to 40 against the propagator); depth 20: 2,119,964,915,815 orbits; unit c conjugate to c=1, c = 0 mod 3 has the native tower census. Submission B (PenTOME) adds native identification, registered inheritance, typed verification, depth-14 fresh sampling, a conditional OmegaSPECTRUM transfer and a census-gate finding. A and B are not independent (same model, sequential).",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb809_omega_frontier_i.md; records/frontier/omega-frontier-I/submission-A-ordinary/; records/frontier/omega-frontier-I/submission-B-pentome/",
+      "note": "PROPOSED; for the Originator's comparative assessment and independent recomputation"
     }
   ],
   "research_coverage_register": {

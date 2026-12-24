@@ -1,3 +1,7 @@
+# Claude (live session) — CB-809: ΩFRONTIER I (24 December 2026)
+
+CB-809: Submission A (ordinary, frozen 397eeb74) and B (PenTOME, frozen 1314baa3) in records/frontier/omega-frontier-I/. Proved: affine-fibre lifting, cycle-type lemmas, Theorem T (order-6 ramified resonance at the 2-cycle), closed-form census at all depths, depth 20 = 2,119,964,915,815 orbits, c-dichotomy. B adds native identification, registered inheritance, typed verification, depth-14 sampling (optional-stopping disclosed), conditional OmegaSPECTRUM transfer, census-gate finding. A and B not independent; author-exposed problem. Awaiting the Originator's assessment.
+
 # Claude (live session) — CB-808: ΩCOGNITION final qualifications; readiness (24 December 2026)
 
 CB-808 (omega_cognition_readiness_cb808.py 16/16; protocol v2 amendments A1-A5): reference pack corrected (operator norm, order <= d+1, precision); Sigma preserved + examples; D-C = specialization; reciprocal crossover for Phase C; fair inheritance/continuity scorers (two defects fixed) wired via rescore_fair; reporting together; isolated program evaluation; arms length-matched within 5% (approximate counter); templates in records/omegaweb/omega_cognition/; Phase C size refined. Readiness: 6 DONE, 8 OPEN (tokenizer matching, model settings, roles, independent submissions, manifest, OS isolation, ChatGPT review, authorization). Phase B NOT authorized. PRs #84/#85 unmerged.
