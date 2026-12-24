@@ -85,7 +85,7 @@ The citation scan of CB-816 found 1,326 commits from 4–22 December that no Cla
 
 ## 7. Arrivals during this work: ChatGPT's P0029 v0.2 and seven research records
 
-ChatGPT pushed nine commits while this work was running. They were read and checked before reconciling.
+ChatGPT pushed ten commits while this work was running. They were read and checked before reconciling.
 
 **P0029.** ChatGPT's revision (e0a9f400, review record b7a3a0eb) and Claude's v0.2 were developed in parallel. **They are merged as v0.3.** It keeps every ChatGPT addition and qualification:
 - the new title;
@@ -116,6 +116,7 @@ It adds Claude's applied corrections, the registration and the reconciled evalua
 | Local self-healing | 1cef11b4 | The three disjoint-pair predictors each equal x₀ on every orbit (k = 3) | holds |
 | Adaptive repair | 478a1b40 | det = (−1)^i F_{j−i}; unit iff i ≢ j mod 4; 243 of 256 masks recoverable at L = 8 | holds |
 | Metacognition (Hedge bound) | b8ee8c88 | The bound arithmetic, 67.9518 | holds |
+| Bounded autonomy regression | 184de07d | Greedy entropy-per-cost selection identifies all 81 targets at cost 2 (total 162) | holds (verify_autonomy_regression.py) |
 | Strategic learning and metacognition simulations | 2ff14010, b8ee8c88 | Not replayed: the records describe their LCG procedures but pin no implementation | open |
 
 ## 6. What remains, and why it is not resolved here
