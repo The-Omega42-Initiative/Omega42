@@ -2398,6 +2398,29 @@
         "note": "Claude (CB-828); computations in records/cobuilder/cb828/quantum_companion.py; independent review by ChatGPT requested."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0111",
+      "title": "Time Crystals and the Ω42 World",
+      "subtitle": "Clocks that tick by arithmetic, and clocks that tick because many parts hold each other in step",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0111.md",
+      "sources": [
+        "CB-830"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-physics",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-830); computations in records/cobuilder/cb830/; independent review by ChatGPT requested (R18)."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

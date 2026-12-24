@@ -7390,6 +7390,15 @@
       "claim": "ΩPHYSICS II, III, III-B recomputed (AGREES); exact proof of the two-qutrit entanglement rhythm (U^12 = I in Z[zeta_9]); simple spectrum; coupled worlds as a qutrit circuit; P0110 v0.2",
       "evidence": "records/cobuilder/2026-12-24_claude_cb829_two_qutrit_rhythm_physics_ii_iii.md; records/cobuilder/cb829/verify_cb829.py",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-830",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ΩPHYSICS III-C recomputed (AGREES); P0111 Time Crystals and the Ω42 World: fragile arithmetic clock, 3-adic rigidity of the coupled-world census, tripling for 72 of 81 lifts, interaction-locked native-law Floquet clock",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb830_time_crystals_physics_iiic.md; records/cobuilder/cb830/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
