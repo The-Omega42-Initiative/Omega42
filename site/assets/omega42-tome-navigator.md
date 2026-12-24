@@ -135,7 +135,7 @@ CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional require
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
 ai/Omega42_Navigator_Pack.md | Git blob 291a2a88513b68286a497a5eb1068b0dbd637752
 ai/Omega42_Companion_Compact.md | Git blob 43e67e09689eaa200ed7535c011262a8a65f918f
-ai/Omega42_Core_V335_Rev451.md | Git blob 82167c856d0a24f80d2b0117eaabccf794a2d3a6
+ai/Omega42_Core_V335_Rev451.md | Git blob 4a62912d1e99808ccdf0491dee53a4f759a9f7d0
 scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
