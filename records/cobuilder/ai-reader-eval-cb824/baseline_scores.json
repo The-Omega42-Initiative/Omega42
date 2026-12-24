@@ -1,0 +1,111 @@
+{
+  "rubric_sha256": "2f6a592c749cbe639ecaf70bc884cfd936d57f860b3e6df72a0566fed4c5b9fb",
+  "phase": "before",
+  "site_commit": "103892f5",
+  "runs": {
+    "B1": {
+      "report": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 0.5,
+        "R5": 1,
+        "R6": 1,
+        "R7": 1,
+        "R8": 1,
+        "R9": 1,
+        "R10": 0,
+        "R11": 1,
+        "R12": 0
+      },
+      "misconceptions": [],
+      "quiz": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pages": 4,
+      "report_score": 9.5,
+      "quiz_score": 8
+    },
+    "B2": {
+      "report": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1,
+        "R5": 0.5,
+        "R6": 1,
+        "R7": 1,
+        "R8": 1,
+        "R9": 1,
+        "R10": 0,
+        "R11": 1,
+        "R12": 0
+      },
+      "misconceptions": [
+        "M3: says the ordinary-vs-TOME comparison has not been run (site pages disagree)"
+      ],
+      "quiz": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "pages": 7,
+      "report_score": 8.5,
+      "quiz_score": 7
+    },
+    "B3": {
+      "report": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 0,
+        "R5": 1,
+        "R6": 1,
+        "R7": 1,
+        "R8": 0.5,
+        "R9": 1,
+        "R10": 0,
+        "R11": 1,
+        "R12": 0
+      },
+      "misconceptions": [
+        "M3: says no comparison results are reported (site pages disagree)"
+      ],
+      "quiz": [
+        1,
+        1,
+        0.5,
+        1,
+        1,
+        0,
+        0.5,
+        1
+      ],
+      "pages": 7,
+      "report_score": 7.5,
+      "quiz_score": 6.0
+    }
+  },
+  "observations": [
+    "homepage alone does not state the transformation, modulus or orbit structure (all three runs)",
+    "Navigator wording 'word for word, and nothing else' still read as scripted/injection-like (2 of 3)",
+    "TOME vs PenTOME naming inconsistent across pages (3 of 3)",
+    "for-ai.html, llms.txt, comparative-pilot page say the AI comparison has not been run; Discovery Edition reports ΩFRONTIER IV (2 runs answered wrongly)",
+    "WebFetch served cached copies of tome.html and mathematics.html (dated Nov/Dec)",
+    "evaluators had memory tools available; one run's notes referred to the Originator's directives, so isolation was incomplete"
+  ],
+  "mean_report": 8.5,
+  "mean_quiz": 7.0
+}

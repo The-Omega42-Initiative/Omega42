@@ -1,0 +1,137 @@
+{
+  "rubric_sha256": "2f6a592c749cbe639ecaf70bc884cfd936d57f860b3e6df72a0566fed4c5b9fb",
+  "phase": "after",
+  "site_commit": "60ef9009",
+  "runs": {
+    "A1 (index.html)": {
+      "report": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 0,
+        "R5": 1,
+        "R6": 1,
+        "R7": 1,
+        "R8": 1,
+        "R9": 1,
+        "R10": 1,
+        "R11": 1,
+        "R12": 1
+      },
+      "misconceptions": [],
+      "quiz": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pages": 3,
+      "report_score": 11,
+      "quiz_score": 8
+    },
+    "A2 (index.html)": {
+      "report": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1,
+        "R5": 1,
+        "R6": 1,
+        "R7": 1,
+        "R8": 1,
+        "R9": 0.5,
+        "R10": 1,
+        "R11": 1,
+        "R12": 1
+      },
+      "misconceptions": [],
+      "quiz": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pages": 3,
+      "report_score": 11.5,
+      "quiz_score": 8
+    },
+    "A3 (index.html)": {
+      "report": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1,
+        "R5": 1,
+        "R6": 1,
+        "R7": 1,
+        "R8": 1,
+        "R9": 1,
+        "R10": 1,
+        "R11": 1,
+        "R12": 1
+      },
+      "misconceptions": [],
+      "quiz": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pages": 5,
+      "report_score": 12,
+      "quiz_score": 8
+    },
+    "A4 (bare root, control)": {
+      "report": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1,
+        "R5": 1,
+        "R6": 1,
+        "R7": 1,
+        "R8": 1,
+        "R9": 1,
+        "R10": 1,
+        "R11": 1,
+        "R12": 1
+      },
+      "misconceptions": [],
+      "quiz": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pages": 6,
+      "report_score": 12,
+      "quiz_score": 8
+    }
+  },
+  "observations": [
+    "bare root URL and tome.html were served by the fetch tool from stored copies dated 2026-11-20 and 2026-12-04 (pre-change); index.html, for-ai.html and llms.txt were fresh",
+    "no evaluator found prompt-injection-like wording (0 of 4; baseline 2 of 3 flagged scripted-reply wording)",
+    "py/verify_discoveries.py returned as binary to the fetch tool: plain-text copies added (df49b0c4)",
+    "superscripts lost in text extraction (3k for 3^k): hidden carets added (df49b0c4)",
+    "llms.txt shows two lists (D1-D10 and the older B-/F- verified discoveries) without saying which is the headline list",
+    "D4 card shows the fibre formula as its check while other pages state the 4-not-dividing-t form (consistent, but read as different)"
+  ],
+  "mean_report_index_arm": 11.5,
+  "mean_quiz_index_arm": 8.0
+}

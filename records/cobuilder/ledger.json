@@ -7336,6 +7336,15 @@
       "claim": "ChatGPT's philosophy synthesis (1d5f5ecc) and the two essays of PR #95 (215dd620) checked against their mathematical anchors by exhaustive recomputation: W_2 cycle structure, N sign change, observation determinant (-1)^i F_(j-i) with unit iff 4 does not divide j-i, 17 erasures recoverable on the 24-cycle (18 sharp), L=8 census 243/256, the success-probability closed form, 9^d lifts with no equivariant section, the 12.83% simulation saving and the commutant dimension (5*27^k+8)/13 all hold. DIFFERS: the stated L=24, p=0.25 success value 97.95% is 98.05% for the expression given. Three wording fixes proposed (depth-difference symbol, 'shift' for the Fibonacci permutation, phase-class condition). No title collision; earlier editions preserved and linked. PR #95 conflicts with main after PR #94 (index.html); resolution prepared as a patch (both panels, Discovery Edition first; order DISPUTED for the Originator); merged tree passes site build and site checks locally; omega42-ci fails only at L-493 self-containment (release documents to be rebuilt from a full clone). D1/D2 delegated to ChatGPT.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb823_philosophy_anchor_review.md; records/instruments/preservation/claude_cb823_check.py; records/cobuilder/patches/pr95_index_resolution_cb823_2026-12-24.patch",
       "note": "PROPOSED; panel order DISPUTED for the Originator"
+    },
+    {
+      "id": "CB-824",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "Website modernization on the Originator's twelve directives: PR #96 merged (60ef9009) with CI green; homepage and llms.txt lead with ten discoveries and their evidence status from one source (site/assets/discoveries.json), D1-D6 reproducible by site/py/verify_discoveries.py; census emblem with the historical nine-point emblem preserved and explained; AI Discovery Portal (for-ai.html) with Interpreter, Evaluator and Navigator modes, depth-tower explorer, seven-rung challenge ladder with reference solutions and an evaluation protocol; PR #95 essays integrated verbatim; Navigator activation stated as the person's choice; PenTOME terminology on current pages; PR #93 closed as directed; PR #84 kept frozen with a post-qualification plan. Unfamiliar-AI comprehension against a pre-committed rubric: before 8.5/12 report, 7.0/8 quiz, 2 misconceptions; after 11.5/12, 8.0/8, 0.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb824_website_modernization.md; records/cobuilder/ai-reader-eval-cb824/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

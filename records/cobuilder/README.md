@@ -340,4 +340,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-24 | Claude | [CB-821: master document P0029 v0.4 verified and revised to v0.5; flaws, research directions, recommendations, speculation](2026-12-24_claude_cb821_master_document_review.md) |
 | 2026-12-24 | Claude | [CB-822: the Discovery Edition live on the frontpage (PR #94 merged); PR #93 superseded; how an AI reads the website](2026-12-24_claude_cb822_discovery_edition_live.md) |
 | 2026-12-24 | Claude | [CB-823: review of the philosophy synthesis (1d5f5ecc) and of PR #95 (anchors, overlap, site checks, mergeability)](2026-12-24_claude_cb823_philosophy_anchor_review.md) |
+| 2026-12-24 | Claude | [CB-824: website modernization (PR #96): discoveries first, modern emblem, AI Discovery Portal, philosophy integrated; AI evaluation before 8.5/12 and 7.0/8, after 11.5/12 and 8.0/8](2026-12-24_claude_cb824_website_modernization.md) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |
