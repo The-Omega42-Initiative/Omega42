@@ -94,7 +94,7 @@ def build(out, repo):
     shutil.copytree(os.path.join(SITE, 'assets'), os.path.join(out, 'assets'))
     shutil.copy(os.path.join(ROOT, 'scripts', 'canonical_reference.py'), os.path.join(out, 'py'))
     shutil.copy(os.path.join(SITE, 'py', 'strike.py'), os.path.join(out, 'py'))
-    shutil.copy(os.path.join(SITE, 'py', 'verify_discoveries.py'), os.path.join(out, 'py')); shutil.copy(os.path.join(SITE, 'py', 'ai_challenges.py'), os.path.join(out, 'py')); [shutil.copy(os.path.join(SITE, 'py', n + '.py'), os.path.join(out, 'py', n + '.txt')) for n in ('verify_discoveries', 'ai_challenges')]   # the homepage discoveries and the AI Discovery Ladder, reproducible (CB-824)
+    shutil.copy(os.path.join(SITE, 'py', 'verify_discoveries.py'), os.path.join(out, 'py')); shutil.copy(os.path.join(SITE, 'py', 'ai_challenges.py'), os.path.join(out, 'py')); [shutil.copy(os.path.join(SITE, 'py', n + '.py'), os.path.join(out, 'py', n + e)) for n in ('verify_discoveries', 'ai_challenges', 'three_six_nine') for e in ('.py', '.txt')]   # the homepage discoveries and the AI Discovery Ladder, reproducible (CB-824)
     shutil.copy(os.path.join(ROOT, 'tools', 'adaptor_rules.py'), os.path.join(out, 'py'))
     open(os.path.join(out, '.nojekyll'), 'w').close()
 
@@ -189,6 +189,15 @@ def build(out, repo):
                '{{RESEARCH_INDEX_COUNTS}}': '%d breakthroughs, %d findings and %d Discovery Register entries' % (rindex['counts']['breakthroughs'], rindex['counts']['findings'], rindex['counts']['discoveries'])}
     subs = dict(fsubs, **subs_ri, **questions_html(json.load(open(os.path.join(ROOT, 'records', 'questions', 'register.json'), encoding='utf-8'))))
     import paper_catalogue   # CB-540: the public paper catalogue, built from records/papers/register.json
+    # Publication revision and build time on every page, in api/freshness.json and in llms.txt, so that a reader can
+    # tell a stored copy from the live site (CB-825). The revision is the commit the site was built from.
+    revision = os.environ.get('GITHUB_SHA') or ''
+    if not revision:
+        try: revision = __import__('subprocess').run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        except Exception: revision = ''
+    revision = revision or 'unknown'
+    built = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    subs['{{REVISION}}'], subs['{{REVISION_SHORT}}'], subs['{{BUILT}}'] = revision, revision[:8], built
     subs['{{RESEARCH_PAPERS}}'] = paper_catalogue.build(ROOT, out)
     # The headline discoveries with their evidence status, one source for the homepage cards and the AI Discovery Portal (CB-824)
     dsc = json.load(open(os.path.join(SITE, 'assets', 'discoveries.json'), encoding='utf-8'))
@@ -385,6 +394,16 @@ def build(out, repo):
             '## Navigator mode is the person\'s choice',
             '- Reading, explaining and checking Omega42 needs no activation. The Navigator documents (%stome.html) take effect only if a person attaches them to a conversation and types the activation phrase themselves.' % site_url, '',
             '## Licences', '- Text CC BY 4.0; code Apache-2.0; the name is a mark (TRADEMARK.md).']
+    fresh_line = ('Published revision %s, built %s. Every page carries the same revision in its footer and in <meta name="omega42-revision">. '
+                  'If a page you fetched shows an older revision, or none, it is a stored copy: fetch it again with ?rev=%s appended, '
+                  'or compare with %sapi/freshness.json.' % (subs['{{REVISION}}'], subs['{{BUILT}}'], subs['{{REVISION_SHORT}}'], site_url))
+    llms = [fresh_line, ''] + llms
+    json.dump({'_about': 'Publication freshness of the Omega42 website (CB-825). A fetched page whose omega42-revision differs from this revision is a stored copy.',
+               'revision': subs['{{REVISION}}'], 'revision_short': subs['{{REVISION_SHORT}}'], 'built_utc': subs['{{BUILT}}'], 'site_url': site_url,
+               'cache_busting': 'append ?rev=%s to any page address to bypass a stored copy' % subs['{{REVISION_SHORT}}'],
+               'principal_pages': ['index.html', 'for-ai.html', 'discovery-edition.html', 'llms.txt', 'tome.html', 'scientific-appendix.html', 'three-six-nine.html'],
+               'markers': {'html_meta': 'omega42-revision, omega42-built', 'footer': 'Published revision', 'llms.txt': 'Published revision'}},
+              open(os.path.join(out, 'api', 'freshness.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     open(os.path.join(out, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(llms) + '\n')
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     entries = ''.join('<entry><id>%s#%s</id><title>%s</title><updated>%sT00:00:00Z</updated><link href="https://github.com/%s/blob/main/%s"/>'

@@ -30,6 +30,9 @@ jobs:
           python3 tools/headline_discoveries.py --check
           python3 site/py/verify_discoveries.py
           python3 site/py/ai_challenges.py
+          python3 site/py/three_six_nine.py
+          python3 -c "import json;d=json.load(open('_site/api/freshness.json'));import sys;sys.exit(0 if d['revision']!='unknown' else 1)"
+          grep -q 'name="omega42-revision"' _site/index.html && grep -q 'Published revision' _site/llms.txt
       - name: Full-site responsive browser audit
         run: |
           npm install --no-save playwright
