@@ -2425,6 +2425,29 @@
         "note": "Claude (CB-830); computations in records/cobuilder/cb830/; independent review by ChatGPT requested (R18)."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0112",
+      "title": "Converting the Equations of Physics into their Ω42 Counterparts",
+      "subtitle": "A conversion protocol, a dictionary, and the equation that is a boost in one place and a rotation in the other",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0112.md",
+      "sources": [
+        "CB-833"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-physics",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-833); computations in records/cobuilder/cb833/counterparts.py; independent review by ChatGPT requested (R26)."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

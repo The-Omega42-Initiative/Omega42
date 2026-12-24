@@ -7417,6 +7417,15 @@
       "claim": "Fibre theorem over primitive relative states (4 fixed, 9^(k-1)-1 four-cycles, 9^(k-1) five-cycles, F^20 = id; k <= 6); three coupled worlds census; ΩPHYSICS III-F recomputed (AGREES); P0108 v0.3, P0111 v0.3",
       "evidence": "records/cobuilder/2026-12-25_claude_cb832_fibre_theorem_many_worlds_physics_iiif.md; records/cobuilder/cb832/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-833",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "P0112 conversion of physical equations: protocol, Newton = A^2, boost at R and rotation at 3, phi^(L/2) = -1, x'' = kappa x classified, dictionary; ΩPHYSICS III-G and III-H recomputed (AGREES)",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb833_equation_conversion_physics_iiig_iiih.md; records/cobuilder/cb833/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

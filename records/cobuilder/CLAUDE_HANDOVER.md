@@ -1,3 +1,7 @@
+# Claude (live session) — CB-833: equation conversion; ΩPHYSICS III-G, III-H verified (25 December 2026)
+
+CB-833: OMEGA42-P0112 Converting the Equations of Physics into their Ω42 Counterparts (registered, DRAFT v0.1): six-step protocol (state, time, two places, operators, Weil quantization, typing) with acceptance test; leapfrog of H = p^2/2 - q^2/2 at dt = 1 is A^2 (E); Q conserved by A^2, reversed by A; Q anisotropic at 3 (9^floor(k/2) zeros mod 3^k), so A^2 is a boost at R and a rotation at 3; phi^(L/2) = -1; x'' = kappa x elliptic at 3 iff kappa = 1 mod 3; nineteen-entry dictionary crediting CB-765/766, Fibonacci-Lorentz (ChatGPT 12-19), P0028, P0110, P0111. ChatGPT III-G (ccc55579), III-H (afd4328b) recomputed: AGREES. Requests R26-R28. Receipts records/cobuilder/cb833/.
+
 # Claude (live session) — CB-832: fibre theorem, many worlds, ΩPHYSICS III-F verified (25 December 2026)
 
 CB-832: P0108 v0.3. §6.4a fibre theorem (X k <= 6, C all k): over a primitive relative state, the fibre map has 4 fixed points, 9^(k-1)-1 four-cycles, 9^(k-1) five-cycles, F^20 = id, so T^(20L) = id there; at 7, 11, 13, 17 the fibre maps are not uniform. §6.6 three worlds (mod 3, 9): uniform weak coupling invisible; single weak edge changes census, no new prime; triangle (1,1,1) adds 7, 13, 41; path (1,2) adds 11, 13; census depends on couplings mod 9 (equivalences open). ChatGPT III-F (a43d3c36) recomputed: AGREES; TC6 locking belongs to cycle type (1,8) (P0111 v0.3). Requests R23-R25. Receipts records/cobuilder/cb832/.

@@ -1,0 +1,20 @@
+PASS K1 leapfrog of H = p^2/2 - kappa q^2/2, dt = 1, is [[1+kappa,1],[kappa,1]]; kappa = 1 gives [[2,1],[1,1]] = S A^2 S; even Fibonacci numbers obey x(t+1) - 2x(t) + x(t-1) = x(t): [[kappa + 1, 1], [kappa, 1]]
+PASS K2 det A = -1, det A^2 = 1: A is antisymplectic, A^2 symplectic: 
+PASS K3 Q(Av) = -Q(v) and Q(A^2 v) = Q(v) identically: 
+PASS K4 Q isotropic over R (roots of t^2 - t - 1: phi, -1/phi); Q = 0 mod 3^k has exactly 9^floor(k/2) solutions (anisotropic at 3), k = 1..6: [1, 9, 9, 81, 81, 729]
+PASS K5 A^2 (the inverted oscillator) has order 4*3^(k-1) mod 3^k, and A^(L/2) = -I: phi^(L/2) = -1 in Z[phi]/3^k, k = 1..6: 
+   kappa (-4, 'real parabolic', 'reducible mod 3', [2, 6, 18])
+   kappa (-3, 'real elliptic', 'reducible mod 3', [3])
+   kappa (-2, 'real elliptic', 'irreducible mod 3', [4])
+   kappa (-1, 'real elliptic', 'reducible mod 3', [6])
+   kappa (0, 'real parabolic', 'reducible mod 3', [1, 3, 9])
+   kappa (1, 'real hyperbolic', 'irreducible mod 3', [12])
+   kappa (2, 'real hyperbolic', 'reducible mod 3', [6, 18])
+   kappa (3, 'real hyperbolic', 'reducible mod 3', [3, 9])
+   kappa (4, 'real hyperbolic', 'irreducible mod 3', [12])
+   kappa (5, 'real hyperbolic', 'reducible mod 3', [2, 6, 18])
+PASS K6 x'' = kappa x at the two places: real elliptic iff -4 < kappa < 0; irreducible mod 3 iff kappa = 1 mod 3, and then all primitive vectors mod 9 share one orbit size: 
+PASS K7 invariant functions of the native law on W_k (constant on orbits): (3^k+1)/2 of them, k = 1..5: 
+PASS K8 lattice d'Alembert at Courant number 1 on Z/L, data mod 3^k: exact solution f(x+t) + g(x-t), recurrence after L steps (k = 2, 3): 
+PASS K9 Donoho-Stark |supp f||supp f^| >= 9 on Z/9 (3000 random f); equality 3 x 3 for 3Z/9; Weyl ZX = w XZ: 9
+ALL PASS
