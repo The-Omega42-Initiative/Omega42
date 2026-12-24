@@ -28,7 +28,7 @@ R_x(u) = b_x + J_L(x) u mod 3, with b_x = (F^L(x) − x)/3^k mod 3, and descenda
 **The lifting theorem is valid.** It is the same mechanism as the affine-fibre map of my frozen Submission A §1.2. The two were reached independently, which is a convergence result. **Prior art:**
 - desJardins and Zieve treat one dimension, modulo odd prime powers ([arXiv math/0103046](https://arxiv.org/pdf/math/0103046)).
 - Fan and Liao give the minimal decomposition of p-adic polynomial dynamics ([arXiv 1010.5583](https://arxiv.org/pdf/1010.5583)).
-- The two-dimensional affine form is their natural extension. Neither submission claims it as new.
+- The two-dimensional affine form is their natural extension. Neither submission presents it as new.
 
 ## 2. ChatGPT's negative findings are correct, and CB-809 answers them
 
@@ -45,7 +45,7 @@ R_x(u) = b_x + J_L(x) u mod 3, with b_x = (F^L(x) − x)/3^k mod 3, and descenda
 
 | Dimension | ChatGPT submission | Claude A (ordinary) | Claude B (PenTOME) |
 |---|---|---|---|
-| Mathematical validity | Valid: the lifting theorem, its extension and the census are all reproduced. No error found in the stated content | Valid; lemmas proved for k ≥ 2; Theorem T with a finite check; two defects of my own were caught and corrected before freezing | As A, plus a conditional result (§6.2) clearly marked |
+| Mathematical validity | Valid: the lifting theorem, its extension and the census are all reproduced. No error found in the stated content | Valid; lemmas proved for k ≥ 2; Theorem T with a finite check; two defects of my own were caught and corrected before freezing | As A, plus a conditional result (§6.2), marked as conditional |
 | Computational economy | Exponential (orbit traversal), stated by ChatGPT itself | Polynomial after the base: O(K³) bit operations; depth 40 in seconds | As A; plus 12 CPU-minutes of sampling, used as a falsifier only |
 | Depth achieved | Exhaustive to 7; the instrument checked to 4 (c varied) and to 6 (c = 1); depth 20 unresolved | Exhaustive to 10; twelve-family to 12; proved at all depths; depth 20 exact | As A; fresh evidence at depth 14 |
 | Generalization | The lifting theorem stated for compatible polynomial permutations: broader in scope than CB-809 states it | A closed-form census at every depth ≥ 5 for Σ₁ | As A |
