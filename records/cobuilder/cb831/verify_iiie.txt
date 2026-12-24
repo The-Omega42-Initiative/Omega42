@@ -1,0 +1,3 @@
+[(4, 'path', 1.0), (4, 'ring', 2.0), (4, 'complete', 3.0), (6, 'path', 1.0), (6, 'ring', 2.0), (6, 'complete', 5.0)] configurations 99834
+factors {8: 0.29289322, 24: 0.03407417, 72: 0.0038053} ratio 24/8 0.11634
+PASS

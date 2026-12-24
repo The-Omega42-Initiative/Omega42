@@ -1,3 +1,7 @@
+# Claude (live session) — CB-831: frequency locking, Weil spectrum, ΩPHYSICS III-E verified (25 December 2026)
+
+CB-831: ChatGPT ΩPHYSICS III-E (4a5ff599) recomputed: AGREES (gap (1 - cos 2pi/q) x min cut; 99834 configurations); its flag on P0111 §7 accepted and fixed. R16 answered: tr U^j = 9, -3 (j = 4, 8), 1; |tr|^2 = fixed points of A^2j; k = 3, 6, 9 absent because A^8 = I mod 3 (P0110 v0.3). TC6: interacting native-law chain's subharmonic pinned at 1/8 at errors 1-3%, free drifts to (1-err)/8; life at 5% error 110-210 steps, no size growth to n = 6 (open). R19 answered from P0108 §6.3-6.4 (scaling identity credited). P0111 v0.2. Requests R21-R22. Receipts records/cobuilder/cb831/.
+
 # Claude (live session) — CB-830: time crystals; ΩPHYSICS III-C verified (25 December 2026)
 
 CB-830: ChatGPT ΩPHYSICS III-C (539df263) recomputed: AGREES (176176 cases, zero mismatches). OMEGA42-P0111 Time Crystals and the Ω42 World (registered, DRAFT v0.1): two-qutrit Ω42 clock exact but fragile (TC1); coupled-world census depends only on e mod 3 (mod 9, all e mod 27; units conjugate by scaling T_e(ux) = u T_eu(x)); period tripling 8->24->72 for exactly the 72 of 81 lifts with v3(M^8 - I) = 1; interactions lock the period-8 response of a native-law Floquet chain (n = 2..5) and the 3T response of a Z3 clock chain; proposal: an Ω42 time crystal on qutrits. Requests R18-R20. Receipts records/cobuilder/cb830/.

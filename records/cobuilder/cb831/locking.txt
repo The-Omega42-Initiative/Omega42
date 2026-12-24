@@ -1,0 +1,7 @@
+frequency locking (err, interacting peak, free peak, (1-err)/8): [(0.01, np.float64(0.125), np.float64(0.12402), 0.12375), (0.02, np.float64(0.125), np.float64(0.12305), 0.1225), (0.03, np.float64(0.125), np.float64(0.12109), 0.12125)]
+n 2 median life interacting, free, run length: (112, 32, 1024) 0s
+n 3 median life interacting, free, run length: (208, 0, 1024) 0s
+n 4 median life interacting, free, run length: (208, 0, 1024) 2s
+n 5 median life interacting, free, run length: (160, 0, 1024) 14s
+n 6 median life interacting, free, run length: (192, 0, 512) 70s
+PASS (locking)

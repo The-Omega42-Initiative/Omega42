@@ -7399,6 +7399,15 @@
       "claim": "ΩPHYSICS III-C recomputed (AGREES); P0111 Time Crystals and the Ω42 World: fragile arithmetic clock, 3-adic rigidity of the coupled-world census, tripling for 72 of 81 lifts, interaction-locked native-law Floquet clock",
       "evidence": "records/cobuilder/2026-12-25_claude_cb830_time_crystals_physics_iiic.md; records/cobuilder/cb830/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-831",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ΩPHYSICS III-E recomputed (AGREES); two-qutrit Weil spectrum derived from characters; frequency locking of the native-law Floquet chain; P0111 v0.2, P0110 v0.3",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb831_locking_weil_spectrum_physics_iiie.md; records/cobuilder/cb831/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

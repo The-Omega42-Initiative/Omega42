@@ -2379,12 +2379,13 @@
       "id": "OMEGA42-P0110",
       "title": "Unification Meets Physics",
       "subtitle": "Where the structures of the Ω42 world coincide with structures of known physics",
-      "version": "0.2",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0110.md",
       "sources": [
         "CB-828",
-        "CB-829"
+        "CB-829",
+        "CB-831"
       ],
       "ratification": null,
       "public_release": true,
@@ -2403,11 +2404,12 @@
       "id": "OMEGA42-P0111",
       "title": "Time Crystals and the Ω42 World",
       "subtitle": "Clocks that tick by arithmetic, and clocks that tick because many parts hold each other in step",
-      "version": "0.1",
+      "version": "0.2",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0111.md",
       "sources": [
-        "CB-830"
+        "CB-830",
+        "CB-831"
       ],
       "ratification": null,
       "public_release": true,

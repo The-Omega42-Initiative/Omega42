@@ -1,0 +1,15 @@
+j, tr U^j, fixed points of A^2j mod 9:
+(0, np.complex128(9+0j), 81)
+(1, np.complex128(1+0j), 1)
+(2, np.complex128(1+0j), 1)
+(3, np.complex128(1+0j), 1)
+(4, np.complex128(-3+0j), 9)
+(5, np.complex128(1+0j), 1)
+(6, np.complex128(1+0j), 1)
+(7, np.complex128(1+0j), 1)
+(8, np.complex128(-3+0j), 9)
+(9, np.complex128(1+0j), 1)
+(10, np.complex128(1+0j), 1)
+(11, np.complex128(1+0j), 1)
+multiplicity of exp(2 pi i k/12), k = 0..11: [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(0.0), np.float64(1.0), np.float64(1.0), np.float64(0.0), np.float64(1.0), np.float64(1.0), np.float64(-0.0), np.float64(1.0), np.float64(1.0)]
+PASS
