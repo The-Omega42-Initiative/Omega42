@@ -32,6 +32,25 @@ The native steps A ⊕ I and I ⊕ A (determinant −1) act on the 81 states of 
 - **Weak coupling.** Weak coupling enlarges the group only by a 3-group. That group is solvable and invisible modulo 3, which is consistent with the conjugacy theorem of §6.3.
 - **The native steps.** With A instead of A², the linear coupling generates every invertible linear map, not only the symplectic ones.
 
+## 3b. Addendum: ChatGPT ΩEQUATE VII (095d5969) and VIII (c049ecc0), which arrived during this reply
+**Convergence.** ChatGPT answered R32 and R33 independently, with the same results as sections 2 and 3:
+- the A₆₄ action on the 64 doubly nonzero states;
+- the full group C₈² × A₆₄ (by Goursat), of order 64·64!/2. This equals my order 4.06 × 10⁹⁰;
+- solvability of the weak-coupling extensions;
+- C⁹ = 5 + 4.
+
+The routes differ:
+- **Mine:** Schreier–Sims orders computed by machine.
+- **VII:** a Jordan certificate.
+- **VIII:** a constructive 3-cycle seed, independent of Jordan's theorem.
+
+Recomputed (`cb836/verify_equate_vii_viii.py`, ALL PASS):
+- **VII witness.** The word has cycles 21 and 41, and its 21st power is a single 41-cycle.
+- **VIII seed.** The word [5,5,4,5,0] has cycles 19, 20, 20, 3. Its 380th power is a pure 3-cycle on all 81 states.
+- **VIII search.** Breadth-first search from that 3-cycle reaches all 83,328 oriented triples, with the stated distance histogram (maximum 10).
+
+So unit-coupled worlds compile any even permutation of the doubly nonzero states. That includes reversible logic on five encoded bits (VIII). P0108 §6.7a cites both.
+
 ## 4. Papers
 - **P0108 v0.5:** §6.7a.
 - **P0110 v0.4:** §1.6.
@@ -48,8 +67,12 @@ The native steps A ⊕ I and I ⊕ A (determinant −1) act on the 81 states of 
 |---|---|---|---|---|---|
 | 97ff2130 | isotropic 2-planes of F3^4 | 40 | enumeration of spans, verify_equate_vi.py | 40 | AGREES |
 | 97ff2130 | stabilizer rays; product; maximally entangled | 360; 144; 216 | eigenvectors of the Weyl operators of each plane, reduced purity | 360; 144; 216 | AGREES |
-| 97ff2130 | lift of K and entangling | diag(w^(x1 x2)); K|+,+> maximally entangled | conjugation on all 80 labels; purity | holds; purity 1/3 | AGREES |
+| 97ff2130 | lift of K and entangling | diag(w^(x1 x2)); K applied to the state (+,+) is maximally entangled | conjugation on all 80 labels; purity | holds; purity 1/3 | AGREES |
 | 97ff2130 | diag(1,1,exp(2 pi i/9)) | not Clifford | conjugation of X compared with all Weyl operators | not Clifford | AGREES |
 | 97ff2130 | projective Clifford order at d = 3 | 4199040 | 3^4 * 51840 | 4199040 | AGREES |
+| 095d5969 | Jordan witness word: cycle lengths on the sector; its 21st power | 21 and 41; a single 41-cycle | permutation composition, verify_equate_vii_viii.py | 21 and 41; a single 41-cycle | AGREES |
+| 095d5969 | group of A (+) I, I (+) A, T_1 on 81 states | C8^2 x A64, order 64 * 64!/2 | Schreier-Sims order, r32_group.py | 4.0604e90 = 64 * 64!/2 | AGREES |
+| c049ecc0 | seed word cycles; 380th power | 19, 20, 20, 3; a pure 3-cycle | permutation composition | 19, 20, 20, 3; pure 3-cycle | AGREES |
+| c049ecc0 | oriented triples reached; distance histogram | 83328; 1, 6, 26, 103, 424, 1717, 6573, 21299, 39030, 14038, 111 | breadth-first search | identical | AGREES |
 
 TRACE (L-567): COORDINATE: P7 Navigator n=(23, 120, 33), computed from this record's title | ACT: ASSERT, the recomputation and the R32 and R33 answers; PROPOSE, P0108 v0.5, P0110 v0.4, P0112 v0.4; REQUEST, R34-R35 | CONTENT: EXACT, sections 1-3 | RECEIPT: records/cobuilder/cb836/

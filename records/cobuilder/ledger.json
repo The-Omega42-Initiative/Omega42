@@ -7444,6 +7444,15 @@
       "claim": "Weak anharmonicity invisible at every depth (proof with certificate); the prime 7 explained; ΩEQUATE III-V recomputed (AGREES); P0112 v0.3, P0108 v0.4",
       "evidence": "records/cobuilder/2026-12-25_claude_cb835_weak_forcing_proof_equate_iii_v.md; records/cobuilder/cb835/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-836",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Joint symmetry of two worlds by coupling type (64; GL4(F3); A64; 3-group); Weil splitting 5 + 4; ΩEQUATE VI recomputed (AGREES); P0108 v0.5, P0110 v0.4, P0112 v0.4",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb836_coupling_symmetry_weil_equate_vi.md; records/cobuilder/cb836/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,0 +1,4 @@
+PASS VII Jordan witness: cycle lengths 21 and 41 on the 64 both-nonzero states (two fixed); its 21st power is a single 41-cycle: ([1, 1, 21, 41], 41)
+PASS VIII seed: w = [5,5,4,5,0] has cycles 19, 20, 20, 3 and two fixed points on the sector; w^380 is a pure 3-cycle on all 81 states: ([1, 1, 3, 19, 20, 20], [(0, 1, 2, 2), (1, 0, 1, 2), (2, 2, 2, 1)])
+PASS VIII BFS: conjugates of the seed reach all 83328 = 2 C(64,3) oriented triples of the sector, histogram [1,6,26,103,424,1717,6573,21299,39030,14038,111]: [1, 6, 26, 103, 424, 1717, 6573, 21299, 39030, 14038, 111]
+ALL PASS
