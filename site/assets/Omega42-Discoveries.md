@@ -2,7 +2,7 @@
 
 Omega42 is an open mathematical thought experiment. One stipulated law, the Fibonacci rule (a, b) -> (b, a + b) on pairs of residues modulo 9, and the exact consequences that follow from it. Within the experiment the premise is taken as true; nothing here asserts it as physics.
 
-Every result below carries its evidence status. Checks D1-D6 run in under a second with Python and no dependencies: https://the-omega42-initiative.github.io/Omega42/py/verify_discoveries.py
+Every result below carries its evidence status. Checks D1-D6 run in under a second with Python and no dependencies: https://the-omega42-initiative.github.io/Omega42/py/verify_discoveries.py (plain text: https://the-omega42-initiative.github.io/Omega42/py/verify_discoveries.txt)
 
 | ID | Discovery | Status | Check, expected output |
 |---|---|---|---|

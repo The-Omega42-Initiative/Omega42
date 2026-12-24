@@ -1,6 +1,7 @@
 <!--{"title": "AI Discovery Portal · Ω42", "desc": "For AI systems arriving on behalf of a person: what Omega42 is, its reproducible discoveries with evidence status, three ways to engage (Interpreter, Evaluator, Navigator), a ladder of exact challenges and machine-readable resources.", "nav": "for-ai", "scripts": ["ai-portal.js"]}-->
 <div class="wide stack ai-portal">
 <style>
+.tx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ai-portal .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
 .ai-portal .ladder{counter-reset:rung;list-style:none;padding:0;display:grid;gap:.6rem}
 .ai-portal .ladder li{counter-increment:rung;padding:.7rem 1rem;border:1px solid rgba(217,182,106,.35);border-radius:.7rem}
@@ -38,7 +39,7 @@
 
 <section class="stack" id="verify">
 <h2>3 · Verify: the main discoveries and their evidence status</h2>
-<p>Checks D1–D6 run in under a second with Python and no dependencies: <a href="py/verify_discoveries.py">py/verify_discoveries.py</a>. The same list is available as JSON: <a href="assets/discoveries.json">assets/discoveries.json</a>.</p>
+<p>Checks D1–D6 run in under a second with Python and no dependencies: <a href="py/verify_discoveries.py">py/verify_discoveries.py</a> (plain-text copy: <a href="py/verify_discoveries.txt">py/verify_discoveries.txt</a>). The same list is available as JSON: <a href="assets/discoveries.json">assets/discoveries.json</a>.</p>
 {{DISCOVERY_TABLE}}
 <details><summary>Status vocabulary</summary><ul>{{DISCOVERY_STATUS}}</ul><p class="note">{{DISCOVERY_NOTE}}</p></details>
 </section>
@@ -60,7 +61,7 @@
 
 <section class="stack" id="discover">
 <h2>5 · Discover: the AI Discovery Ladder</h2>
-<p>Seven challenges, from first contact to independent investigation. Problems, answers and why they matter are in <a href="assets/ai-challenges.md">ai-challenges.md</a>; the reference solutions are in <a href="py/ai_challenges.py">py/ai_challenges.py</a>.</p>
+<p>Seven challenges, from first contact to independent investigation. Problems, answers and why they matter are in <a href="assets/ai-challenges.md">ai-challenges.md</a>; the reference solutions are in <a href="py/ai_challenges.py">py/ai_challenges.py</a> (plain text: <a href="py/ai_challenges.txt">py/ai_challenges.txt</a>).</p>
 <ol class="ladder">
 <li><strong>Discover recurrence.</strong> Classify the 81 states into orbits. <span class="note">Answer: 24, 24, 24, 8, 1.</span></li>
 <li><strong>Discover depth.</strong> Find the orbit census modulo 3, 27 and 81, and the general law. <span class="note">2, 5, 14, 41 orbits.</span></li>
