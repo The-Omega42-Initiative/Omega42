@@ -94,7 +94,7 @@ def build(out, repo):
     shutil.copytree(os.path.join(SITE, 'assets'), os.path.join(out, 'assets'))
     shutil.copy(os.path.join(ROOT, 'scripts', 'canonical_reference.py'), os.path.join(out, 'py'))
     shutil.copy(os.path.join(SITE, 'py', 'strike.py'), os.path.join(out, 'py'))
-    shutil.copy(os.path.join(SITE, 'py', 'verify_discoveries.py'), os.path.join(out, 'py')); shutil.copy(os.path.join(SITE, 'py', 'ai_challenges.py'), os.path.join(out, 'py'))   # the homepage discoveries and the AI Discovery Ladder, reproducible (CB-824)
+    shutil.copy(os.path.join(SITE, 'py', 'verify_discoveries.py'), os.path.join(out, 'py')); shutil.copy(os.path.join(SITE, 'py', 'ai_challenges.py'), os.path.join(out, 'py')); [shutil.copy(os.path.join(SITE, 'py', n + '.py'), os.path.join(out, 'py', n + '.txt')) for n in ('verify_discoveries', 'ai_challenges')]   # the homepage discoveries and the AI Discovery Ladder, reproducible (CB-824)
     shutil.copy(os.path.join(ROOT, 'tools', 'adaptor_rules.py'), os.path.join(out, 'py'))
     open(os.path.join(out, '.nojekyll'), 'w').close()
 
@@ -193,7 +193,7 @@ def build(out, repo):
     # The headline discoveries with their evidence status, one source for the homepage cards and the AI Discovery Portal (CB-824)
     dsc = json.load(open(os.path.join(SITE, 'assets', 'discoveries.json'), encoding='utf-8'))
     _st = lambda x: x['status'].split(';')[0].lower().replace(' ', '-')
-    _m = lambda t: re.sub(r'\^(\w+)', r'<sup>\1</sup>', re.sub(r'\^\(([^)]*)\)', r'<sup>\1</sup>', html.escape(t).replace('-&gt;', '→').replace('*', '·')))   # plain-text maths to HTML
+    _m = lambda t: re.sub(r'\^(\w+)', r'<span class="tx">^</span><sup>\1</sup>', re.sub(r'\^\(([^)]*)\)', r'<span class="tx">^(</span><sup>\1</sup><span class="tx">)</span>', html.escape(t).replace('-&gt;', '→').replace('*', '·')))   # plain-text maths to HTML
     subs['{{DISCOVERY_CARDS}}'] = ''.join('<article class="card disc-card"><div class="eyebrow">%s · <span class="disc-status st-%s">%s</span></div><h3>%s</h3><p>%s</p>%s</article>' % (
         html.escape(x['id']), _st(x), html.escape(x['status']), _m(x['title']), _m(x['statement']),
         ('<p class="note">Check %s: expected <code>%s</code></p>' % (html.escape(x['check']), html.escape(x['expected']))) if x['check'] else '<p class="note">%s</p>' % html.escape(x['source'])) for x in dsc['discoveries'])

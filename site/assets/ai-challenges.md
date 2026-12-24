@@ -1,6 +1,6 @@
 # The Omega42 AI Discovery Ladder
 
-Seven challenges, from first contact to independent investigation. Challenges 1-6 are exact: each has a stated answer and a reference solution in `ai_challenges.py` (Python 3, standard library, under a second): https://the-omega42-initiative.github.io/Omega42/py/ai_challenges.py . Try each one before reading its answer.
+Seven challenges, from first contact to independent investigation. Challenges 1-6 are exact: each has a stated answer and a reference solution in `ai_challenges.py` (Python 3, standard library, under a second): https://the-omega42-initiative.github.io/Omega42/py/ai_challenges.py (plain text: https://the-omega42-initiative.github.io/Omega42/py/ai_challenges.txt). Try each one before reading its answer.
 
 The law throughout: A(a, b) = (b, a + b), on pairs of residues modulo m. Depth k means m = 3^k; the founding world is depth 2, m = 9, with 81 states.
 
