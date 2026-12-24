@@ -59,7 +59,7 @@ The Core Specification and Companion Document (docx) were not re-read. They are 
 
 ## 4. Inconsistencies reported to the authors (§15 of P0029)
 
-- **Stale abstracts.** The main paper's abstract claims a depth-5 adaptivity saving that its own body retracts. P0024's abstract calls a resolved conjecture open.
+- **Stale abstracts.** The main paper's abstract states a depth-5 adaptivity saving that its own body retracts. P0024's abstract calls a resolved conjecture open.
 - **Status contradictions.** README against P0028; the P0013 header; the Metzinger review status.
 - **Definitions and wording.** Two definitions of structural intelligence. "3 is the smallest inert prime", although 2 is also inert. The P0008 rival construction needs orbit length ≥ 3. The *Philosophy of Being* seed anchor is multiplication by 2, not the law.
 - **Collisions and scope.** A title collision with P0015. P0027's scope has grown well beyond its registered version.
