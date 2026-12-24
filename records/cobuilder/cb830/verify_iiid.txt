@@ -1,0 +1,3 @@
+frames 2912 both non-unit 0 half both-unit at every k True
+coefficients 121 mismatches 0 differ from native 40
+PASS
