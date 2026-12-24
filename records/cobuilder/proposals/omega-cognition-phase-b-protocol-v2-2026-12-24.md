@@ -26,7 +26,7 @@
 | Strong, relevant conventional references, matched in relevance and accessibility as well as length | The reference pack: CRT, linear maps mod p^k, Pisano periods, Galois rings, Kempner and Stirling, Newton and Mahler, recurrences, observation design, verification types, p-adic precision, with standard sources. Not yet length-matched (§5) |
 | Sham: an internally consistent alternative architecture, without false results | Architecture Σ: the same skeleton as PenTOME on the law Σ(a, b) = (b, a + b + b²). Every statement is recomputed (bijection, two fixed points, nonlinear, census 4 / 9 / 40 at depths 1 to 3) |
 | Structured arm not compelled to trust declarations; equivalent tools given the same guidance | The same `GUIDANCE` for both, which treats every declaration as a hypothesis |
-| Schema-4 wrapper complete before Phase B; freeze the representation, verification claims and record before grading states are revealed | `stage1_freeze` then `stage2_grade` (§6) |
+| Schema-4 wrapper complete before Phase B; freeze the representation, the "verification claims" (in the Originator's words) and the record before grading states are revealed | `stage1_freeze` then `stage2_grade` (§6) |
 | Exhaustive evaluation of representations over the finite domains; grading evaluations counted apart | `exhaustive_accuracy`. Grading evaluations are reported separately from the service's investigative count |
 | Commitments bind exact materials, model settings, tools, grading rules, budgets and the analysis plan; salted commitments for private keys | `bindings`; `commit_keys` gives H(salt ‖ digest(key)), with salts revealed after sealing |
 | All nine measures kept separate; D–B and F–D added; paired differences, uncertainty, failed runs, negative findings | §7 |
@@ -83,7 +83,7 @@ The reference pack is relevant to every item family. It is accessible: original 
 
 0. **Preregistration.** Bind materials, model settings, tools, grading rules, budgets and this analysis plan (`bindings`). Publish the salted key commitments and the generator's held-out bank commitment.
 1. **Investigation.** One fresh context per (item, arm); the service logs observations.
-2. **Stage 1.** Freeze each submission: representation, verification type and claim, exploit basis, research record and resource ledger. Publish the stage-1 commitment. **No grading state has been revealed at this point.**
+2. **Stage 1.** Freeze each submission: representation, verification type and declared status, exploit basis, research record and resource ledger. Publish the stage-1 commitment. **No grading state has been revealed at this point.**
 3. **Stage 2.** Reveal the salts and verify the key commitments. Then grade:
    - evaluate each frozen representation exhaustively over the finite domain;
    - score the nine measures;

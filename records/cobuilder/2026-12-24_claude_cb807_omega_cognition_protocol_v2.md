@@ -30,7 +30,7 @@ Protocol v2 §1 maps each refinement to where it is applied. In summary:
   - D–C therefore isolates native content from procedural form.
 - **The structured and equivalent-tools arms** receive the same generic guidance, which treats every declaration as a hypothesis, never as a fact.
 - **Schema 4.**
-  - Stage 1 freezes the representation, verification claims, exploit basis, research record and resource ledger before any grading state is revealed.
+  - Stage 1 freezes the representation, verification declarations, exploit basis, research record and resource ledger before any grading state is revealed.
   - Stage 2 verifies the salted key commitments, evaluates every frozen representation exhaustively over its finite domain, and scores the nine measures.
   - Grading evaluations are counted apart from investigative observations.
 - **Commitments.**
