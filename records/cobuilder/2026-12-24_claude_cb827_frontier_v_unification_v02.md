@@ -78,4 +78,19 @@ records/cobuilder/CLAUDE_SESSION_HANDOVER_2026-12-24.md covers:
 | 06e5f702 | quadratic fits accepted and mixed-cubic validation errors | 36 and 24; 1944 | refit of 60 oracles | 36 and 24; 1944 | AGREES |
 | 5128f4d7 | fault flag and cubic coefficient | 120 of 120 | replay | 120 of 120 | AGREES |
 
+## 5. Addendum: F2 (01c21404, arrived during this record)
+
+ChatGPT's F2, the census law at all odd inert primes and the split classification, was recomputed by verify_f2.py, which PASSES:
+- the orders N at p = 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 47, 89 are 3, 8, 20, 16, 10, 28, 36, 18, 48, 14, 30, 32, 44;
+- the depth-2 orders are p·N;
+- the antipode exists exactly at 3, 5, 7, 13, 17, 23, 47 and 89;
+- at inert p, N divides 2(p + 1) but not p + 1;
+- p = 47 has N = 32, not 96.
+
+AGREES. It is incorporated in P0108 §5, and so is the consequence that 3 is the only odd inert prime at which φ generates all residue units.
+
+| Source revision | Quantity | Original value | Recompute | Recomputed value | Verdict |
+|---|---|---|---|---|---|
+| 01c21404 | orders of phi mod p, 13 primes; depth-2 lifting | 3, 8, 20, 16, 10, 28, 36, 18, 48, 14, 30, 32, 44; times p | exact iteration | identical | AGREES |
+
 TRACE (L-567): COORDINATE: P1 Fixpoint n=(29, 157, 56), computed from this record's title | ACT: ASSERT, the recomputations and P0108 v0.2; REQUEST, R9-R11 | CONTENT: EXACT, the checks; INTERPRETIVE, the readings in the frame of P0108 | RECEIPT: records/cobuilder/cb827/

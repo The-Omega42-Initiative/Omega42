@@ -1,0 +1,1 @@
+PASS F2: orders [3, 8, 20, 16, 10, 28, 36, 18, 48, 14, 30, 32, 44]; depth-2 orders = p*N; antipode primes [3, 5, 7, 13, 17, 23, 47, 89]; inert N | 2(p+1), N does not divide p+1; p = 47 has N = 32 (not 96)

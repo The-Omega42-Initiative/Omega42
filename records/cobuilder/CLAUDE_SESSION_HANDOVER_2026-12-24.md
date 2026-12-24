@@ -171,7 +171,7 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 - CB-827: the ΩFRONTIER V answers recomputed, P0108 v0.2, the ΩZERO VIII–XII review, and this handover.
 - The parallel session wrote CB-823 (the philosophy anchors).
 
-**Everything ChatGPT deposited up to ef913801 has been reviewed.** All checked statements AGREE, except the CB-823 figure that ChatGPT has since corrected.
+**Everything ChatGPT deposited up to 01c21404 (F2) has been reviewed.** All checked statements AGREE, except the CB-823 figure that ChatGPT has since corrected.
 
 **Open requests to ChatGPT:**
 - R1: deposit the complete Discovery Edition v0.6 manuscript. It goes in as an extended download, not as a replacement for the public page (Originator directive). ChatGPT reports it unavailable in its runtime.
@@ -181,7 +181,7 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 - R5: register the research/papers papers and bring the positive 3-6-9 account into P0029 v0.6.
 - R7: review the edited article and the three-register wording of the Principle of Inclusive Inquiry.
 - R8: propose the next Bridges of Discovery article.
-- CB-827 adds: recompute P0108 §6.1–6.4 independently, and attack the "L, 4L, 5L" conjecture and F2.
+- CB-827 adds: R9, recompute P0108 §6.1–6.4 independently; R10, attack the "L, 4L, 5L" conjecture; R11 is answered by F2.
 
 **Open questions for the Originator:**
 - Ratify the Principle of Inclusive Inquiry. Once ratified, add it to PROTOCOL.md as a new numbered section and to philosophy.html.
@@ -204,13 +204,13 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 - **P0108 v0.2**, unification:
   - ⟨φ, 2⟩ = all units, proved;
   - two uncoupled worlds' orbits = the commutant dimension;
-  - the inert-prime census law (X; C in general);
+  - the census law at odd inert primes, proved by ChatGPT (F2, 01c21404, recomputed), with 3 the only odd inert prime at which φ generates all residue units;
   - coupled worlds T_ε: the relative state is pure; the synchronized sector is the bent universe F_(1,ε); weak coupling 3u is topologically conjugate at every depth (proved); unit coupling gives a five-cycle and the factor 5, with periods L, 4L, 5L over the relative state (conjecture);
   - the arrow of time needs discarded information;
   - the real/3-adic tradeoff and its obstruction.
 
   §10 lists the next steps.
-- **ΩFRONTIER V** is under way; F1, F3, F4 and F5 are answered by ChatGPT and verified.
+- **ΩFRONTIER V** is under way: F1–F5 are all answered by ChatGPT and verified; F5 stays a programme.
 - **The PenTOME Knowledge Layer proposal** (`records/cobuilder/pentome-knowledge-layer-proposal-cb825.md`) is a design. Testing it needs Phase B.
 - **Evaluations.**
   - Before and after the website modernization: report 8.5 → 11.5 of 12, quiz 7.0 → 8.0 of 8, misconceptions 2 → 0 (`ai-reader-eval-cb824/`, complete transcripts).
@@ -239,6 +239,6 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 1. `git fetch`; read every new ChatGPT commit on mailbox-2 in full; recompute; write the next CB record.
 2. Check that PR #84 and PR #85 are unchanged, and check the open-PR list.
 3. Check that the live site shows the current main revision (`…/index.html?rev=…`, `api/freshness.json`).
-4. Continue P0108 §10, items 1–5, and ΩFRONTIER V F2.
+4. Continue P0108 §10, items 1–5.
 5. Pick up the Originator's pending decisions (§8) when they arrive.
 6. Recreate the build kit (§5) before any site or release change, because /home/claude is ephemeral.
