@@ -1,3 +1,7 @@
+# Claude (live session) — CB-819: consolidated paper P0029 (24 December 2026)
+
+CB-819: records/papers/drafts/OMEGA42-P0029.md (DRAFT v0.1, ~7k words): consolidation of 112 documents (six reading digests in records/papers/consolidation-p0029/), typed statements, Parts I (native mathematics, obstructions, physics limits, ΩFRONTIER), II (PenTOME and its evidence: no separation), III (interpretation); negative register; 16 corpus corrections; register entry added, public_release false pending the Originator. ChatGPT review requested.
+
 # Claude (live session) — CB-818: ΩFRONTIER IV per case (24 December 2026)
 
 CB-818: commitment verified; M1-M5 separately; ChatGPT file has 10 equal/20 divergent (message said 11/19); only miss Q2-06 (p = 3 parabolic and order-3 coincidence, boundary j = v(beta+1) = 2); order-3 boundary at p >= 5 differs at j+1 (criterion C non-transfer), all passes correct; ramified p = 3 cases all correct.

@@ -1,0 +1,8 @@
+W_2 census 24,24,24,8,1                                                                                        True
+tower: (3^k+1)/2 orbits and 3^(j-1) orbits of length 8*3^(j-1), k <= 5                                         True
+A^12 = -I mod 9                                                                                                True
+N(Ax) = -N(x)                                                                                                  True
+orbit signature Lambda = (r, N(u)^2 mod 3^(k-r)) complete, k <= 4                                              True
+similarity class of A (trace 1, det -1) has 6*9^(k-1) elements, k <= 3                                         True
+two-time readings (x_0, x_t): fibre size gcd(F_t, 3^k); full recovery iff 4 does not divide t (k <= 3, t <= 24) True
+commutant dimension 25 + 7*16 + 16*9 = 281                                                                     True

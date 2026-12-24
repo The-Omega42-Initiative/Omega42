@@ -1,0 +1,17 @@
+docs/OMEGA42_MATHEMATICAL_PAPER.md
+docs/PHILOSOPHY_OF_BEING.md
+records/papers/drafts/OMEGA42-P0001.md
+records/papers/drafts/OMEGA42-P0012.md
+records/papers/drafts/OMEGA42-P0013.md
+records/papers/drafts/OMEGACONTINUUM_X.md
+records/papers/drafts/OMEGACONTINUUM_XIV.md
+records/papers/drafts/OMEGADISCOVERY_II_IV.md
+records/papers/drafts/OMEGADISCOVERY_V.md
+records/papers/drafts/OMEGAREFLEX.md
+records/papers/drafts/OMEGASPECTRUM_I.md
+records/papers/drafts/OMEGAUNIVERSAL_IV.md
+records/papers/drafts/OMEGAUNIVERSAL_XVIII_XIX.md
+records/papers/drafts/OMEGAUNIVERSAL_XXX_XXXI.md
+records/papers/drafts/OMEGAUNIVERSAL_X_XI.md
+records/papers/drafts/OPERATIONAL_MATHEMATICAL_ONTOLOGY.md
+records/papers/drafts/STRUCTURAL_INTELLIGENCE_APPLICATIONS.md

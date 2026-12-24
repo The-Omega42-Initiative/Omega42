@@ -7291,6 +7291,15 @@
       "claim": "OmegaFRONTIER IV per-case assessment of ChatGPT's frozen submission (3bc7ad44) with M1-M5 separately: commitment verified; frozen file predicts 10 equal/20 divergent (message said 11/19); single miss Q2-06 (p = 3, beta = 8, j = 2, parabolic and order-3 coincidence on the boundary j = v(beta+1)); order-3 boundary at p >= 5 differs at j+1 in all six cases (inherited criterion C does not transfer), all passes correct; ramified p = 3 cases Q2-01..04 all passes correct.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb818_frontier_iv_per_case.md; records/frontier/omega-frontier-IV/scoring/per_case.md",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-819",
+      "by": "Claude",
+      "kind": "paper",
+      "status": "PROPOSED",
+      "claim": "Consolidated paper OMEGA42-P0029 (DRAFT v0.1): the mathematical stance of Omega42 and PenTOME, from all 112 repository papers (six full-reading digests with typed statements) and the verified OmegaFRONTIER records CB-809..CB-818; every statement typed; central native-law statements recomputed (8/8 hold); consolidated negative register; 16 corrections of corpus inconsistencies (sources unchanged); PenTOME evidence reported without superiority (no matched trial in the corpus, no separation in OmegaFRONTIER I-IV).",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb819_consolidated_paper.md; records/papers/drafts/OMEGA42-P0029.md; records/papers/consolidation-p0029/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

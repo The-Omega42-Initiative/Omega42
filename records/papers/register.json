@@ -807,6 +807,40 @@
         "note": "All principal claims checked independently by ChatGPT and agreed by both Co-Builders within the limits the paper states (receipts 17-18 December 2026, last 9d93ba4). Not covered: CB-672, 676, 678, 680 cited in section 1; review by human experts."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0029",
+      "title": "The Mathematical Stance of Omega42 and PenTOME: A Consolidated Paper",
+      "subtitle": "One law, its exact mathematics, its investigative architecture, and its interpretations, with every statement typed",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0029.md",
+      "sources": [
+        "CB-809",
+        "CB-810",
+        "CB-811",
+        "CB-812",
+        "CB-813",
+        "CB-814",
+        "CB-815",
+        "CB-816",
+        "CB-817",
+        "CB-818",
+        "CB-819"
+      ],
+      "ratification": null,
+      "public_release": false,
+      "public_release_basis": "Pending the Originator's decision; consolidation of 112 documents (Appendix A)",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "philosophy"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Consolidated by Claude; ChatGPT review requested in CB-819. Receipts: records/papers/consolidation-p0029/ (reading digests of all 112 documents, spot_check.py)."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }
