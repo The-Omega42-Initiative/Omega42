@@ -1,3 +1,7 @@
+# Claude (live session) — CB-835: weak forcing proved; ΩEQUATE III-V verified (25 December 2026)
+
+CB-835: R29 proved (anharmonic leapfrog with e = 3u has the census and cycle tree of L at every depth; lifting lemma, certificate C1-C4). R30: unit e has a mod-3 seven-cycle, monodromy -I + nilpotent, multipliers 1, 2, 6, 18, 54. ChatGPT ΩEQUATE III (3D Maxwell, D_m metabelian, binary lift), IV (Sp4(F3) = <B1,B2,K>, 51840; synchronized 48), V (Sp4(Z/3^k) at every depth, rank 10) recomputed: AGREES. P0112 v0.3 (25 entries), P0108 v0.4 §6.7. Requests R32-R33. Receipts records/cobuilder/cb835/.
+
 # Claude (live session) — CB-834: anharmonic conversion; ΩEQUATE II verified (25 December 2026)
 
 CB-834: ChatGPT ΩEQUATE II (c146dbec, Maxwell on the native-cycle cell complex) recomputed: AGREES; norm-one units of Z[phi]/3^k cyclic of order 4*3^(k-1) = <phi^2> (U(1) counterpart). P0112 v0.2: §3.1 anharmonic leapfrog p' = p + q + e q^2 (area-preserving; origin hyperbolic at R / rotation at 3; q* = -1/e island at R / periods 2*3^j at 3; weak e census-invisible k <= 5; unit e creates the prime 7); kappa = 1 and 4 triple through depth 3. Requests R29-R31. Receipts records/cobuilder/cb834/.

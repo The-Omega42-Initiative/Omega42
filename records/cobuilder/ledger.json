@@ -7435,6 +7435,15 @@
       "claim": "Anharmonic conversion (mirrored fixed points, weak coupling invisible, unit coupling creates the prime 7); inert spring constants through depth 3; ΩEQUATE II recomputed (AGREES); P0112 v0.2",
       "evidence": "records/cobuilder/2026-12-25_claude_cb834_anharmonic_maxwell_equate_ii.md; records/cobuilder/cb834/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-835",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Weak anharmonicity invisible at every depth (proof with certificate); the prime 7 explained; ΩEQUATE III-V recomputed (AGREES); P0112 v0.3, P0108 v0.4",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb835_weak_forcing_proof_equate_iii_v.md; records/cobuilder/cb835/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,0 +1,7 @@
+PASS C1 L = [[2,1],[1,1]] has order 4 mod 3; (L^4 - I)/3 is invertible mod 3 (v3(L^4 - I) = 1): 4
+PASS C2 for e = 3u (u = 0, 1, 2) and every primitive x mod 3, g(x) = (T^4(x) - x)/3 mod 3 is nonzero: 
+PASS C2b lifting lemma along the tower: T^(4*3^(j-1))(x) = x + 3^j g_j(x) with g_j = g mod 3, j = 1..4, e = 3, 6: 
+PASS C3 on x = 3y, T_e becomes y -> T_(3e)(y): the non-primitive layers are again weak, so induction on the valuation applies: 
+PASS C4 census of T_3 and T_6 equals the census of L at every depth k = 1..6 (direct): 
+PASS R30 unit e = 1: mod 3 the map is 2 fixed points + one 7-cycle; the Jacobian of T^7 along it has trace 1 mod 3; lifts multiply 7 by 1, 2, 6, 18, 54 (k = 1..5): ([(0, 1), (1, 1), (1, 0), (0, 2), (2, 2), (1, 2), (2, 1)], [[1], [1, 2, 6], [1, 2, 6], [1, 2, 6, 18], [1, 2, 6, 54]], [[2, 0], [1, 2]])
+ALL PASS

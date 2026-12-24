@@ -1,0 +1,7 @@
+PASS III-1 CG = 0 and HC = 0 (curl grad = 0, div curl = 0) on the periodic L^3 complex, L = 8, 24: 57344
+PASS III-2 Fourier curl has rank 2 for nonzero modes (two transverse polarizations): 
+PASS III-3 commutators of D_m (m = 4*3^(k-1)) fill <r^2>, sizes 2, 6, 18, 54; 4(16+144+1296+11664) = 52480 pairs: [2, 6, 18, 54]
+PASS III-4 binary dihedral lift: r of angle pi/m, j^2 = r^m = -I, j r j^-1 = r^-1 (order 4m, quotient by +-I is D_m): 
+PASS IV closures mod 3: <B1,B2> = 16, <B1,B2,K> = 51840 = |Sp4(F3)|, <B1B2,K> = 48; all generators symplectic: (16, 51840, 48)
+PASS V K^(3^s) = I + 3^s N exactly (N^2 = 0); conjugates of N lie in sp4(F3) and span it (rank 10); hence |G_k| = 51840 * 3^(10(k-1)) = |Sp4(Z/3^k)|: 10
+ALL PASS
