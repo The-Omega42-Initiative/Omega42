@@ -1,0 +1,24 @@
+Appendix A rows: 112 unique paths: 112
+Appendix A paths missing from tree: []
+register entries: 107 with a path: 107
+Appendix A status lines that differ from the register: 0
+register P0029: {'version': '0.3', 'status': 'DRAFT', 'verification': 'Partial', 'public_release': True}
+Markdown under records/papers: 116  under research/papers: 7  total: 123
+Markdown files under the two trees not in Appendix A: 16
+   records/papers/TEMPLATE.md
+   records/papers/consolidation-p0029/batch1_digest.md
+   records/papers/consolidation-p0029/batch2_digest.md
+   records/papers/consolidation-p0029/batch3_digest.md
+   records/papers/consolidation-p0029/batch4_digest.md
+   records/papers/consolidation-p0029/batch5_digest.md
+   records/papers/consolidation-p0029/batch6_digest.md
+   records/papers/consolidation-p0029/source_map.md
+   records/papers/drafts/OMEGA42-P0029.md
+   research/papers/the-architecture-of-discovery-v1.md
+   research/papers/the-architecture-of-representation-v1.md
+   research/papers/tome-technical-paper-plan.md
+   research/papers/tome-technical/chapter-foundations.md
+   research/papers/tome-technical/chapter-pentome.md
+   research/papers/tome-technical/pentome-capability-register.md
+   research/papers/tome-technical/pentome-question-bank.md
+Appendix A docs/ entries: 5

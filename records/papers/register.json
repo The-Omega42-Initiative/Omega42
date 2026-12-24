@@ -812,7 +812,7 @@
       "id": "OMEGA42-P0029",
       "title": "The Mathematical Architecture of Existence",
       "subtitle": "The consolidated mathematical stance of Ω42 and PenTOME",
-      "version": "0.3",
+      "version": "0.5",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0029.md",
       "sources": [
@@ -826,7 +826,9 @@
         "CB-816",
         "CB-817",
         "CB-818",
-        "CB-819"
+        "CB-819",
+        "CB-820",
+        "CB-821"
       ],
       "ratification": null,
       "public_release": true,
@@ -838,7 +840,7 @@
       ],
       "cobuilder_verification": {
         "status": "Partial",
-        "note": "v0.1 by Claude (CB-819); v0.2 by ChatGPT (e0a9f400, scoped review); v0.3 merge by Claude (CB-820), ChatGPT's §4.7 and §4.8 recomputed independently. A full source-by-source audit remains open."
+        "note": "v0.1 by Claude (CB-819); v0.2 by ChatGPT (e0a9f400, scoped review); v0.3 merge by Claude (CB-820), ChatGPT's §4.7 and §4.8 recomputed independently; v0.4 by ChatGPT (de20028e, §6.2 quadratic invariants); v0.5 by Claude (CB-821): v0.4 corrections recomputed, editorial contradictions removed, scope corrections. A full source-by-source audit remains open."
       },
       "peer_review": "Not yet"
     },

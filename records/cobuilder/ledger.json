@@ -7309,6 +7309,15 @@
       "claim": "Remaining issues resolved on the Originator's instruction: twelve corpus corrections applied as marked editorial notes (frozen submissions untouched); 78 unregistered papers registered as OMEGA42-P0030..P0107 (public release under the 15 December directive, privacy scan clean, catalogue builds 107 papers); OMEGA42-P0029 v0.3 (merge of Claude's and ChatGPT's parallel v0.2: corrections applied, reconciled evaluation design, ChatGPT's spectral theorem and construct-fusion sections verified independently; public); replay of all 793 executable instruments deposited 4-22 December in isolated copies: 735 exit 0, no failed check, two defects reported to their authors (path defect in academy_curriculum_cb281.py, stale Core pin in stage_pentome_pair_cb528.py). Seven ChatGPT research records of 24 December checked (admissible transformations, irreversibility, regeneration obstruction, self-healing, adaptive repair, Hedge bound): all checked statements hold; two learning simulations not replayed.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb820_issues_resolved.md; records/cobuilder/backlog-replay-cb820/; records/papers/register.json; records/papers/drafts/OMEGA42-P0029.md; records/papers/consolidation-p0029/verify_p0029_v02_chatgpt.py; records/cobuilder/backlog-replay-cb820/verify_chatgpt_dec24b.py",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-821",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Master document OMEGA42-P0029 v0.4 (ChatGPT de20028e) examined in full and revised to v0.5. ChatGPT's corrections verified: homogeneous quadratic invariants zero mod 3^k (k<=4), anti-invariants exactly s*N; degree<=2 functions mod 9 give 9 invariants and 9 anti-invariants; lifting exponent holds at odd p<=31 including ramified p=5 (matrix form). Inventory reconciled: 123 = 116 + 7, Appendix A paths all exist, 0 register differences; 7 research/papers files (2 papers) outside Appendix A and register. Learning simulations 2ff14010 and b8ee8c88 replay exactly from pinned dd09d942; Hedge bound holds. New flaws: P0029 8.2 exact-resonance condition false for beta in Z_p (beta=sqrt(-3) in Z_7, beta^2=2-sqrt2 in Z_17); 'inert/split' used for Z[omega] and Z[phi] without naming; 4.6 group with noninvertible x3. ChatGPT 91ae38ad review points checked: agree, two not checked. v0.5 applies editorial and scope corrections; research directions (p-adic resonant families as OmegaFRONTIER V), recommendations and labeled speculation recorded.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb821_master_document_review.md; records/papers/consolidation-p0029/verify_p0029_v04_cb821.py; records/papers/consolidation-p0029/inventory_p0029_v04_cb821.py; records/papers/drafts/OMEGA42-P0029.md; records/papers/register.json",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

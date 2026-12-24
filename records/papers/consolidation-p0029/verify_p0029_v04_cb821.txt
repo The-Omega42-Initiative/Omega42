@@ -1,0 +1,58 @@
+== 1. Quadratic (anti-)invariants, homogeneous, mod 3^k
+k=1: invariant quadratic forms (as functions) = 1; anti-invariant = 3; all anti-invariants are s*N: True
+k=2: invariant quadratic forms (as functions) = 1; anti-invariant = 9; all anti-invariants are s*N: True
+k=3: invariant quadratic forms (as functions) = 1; anti-invariant = 27; all anti-invariants are s*N: True
+k=4: invariant quadratic forms (as functions) = 1; anti-invariant = 81; all anti-invariants are s*N: True
+== 1b. All polynomial functions of degree <= 2 mod 9 (6 coefficients)
+degree<=2 invariant functions mod 9: 9 (constants only = 9); anti-invariant: 9 (multiples of N = 9)
+additive invariants (Z/9)^2->Z/9: [(0, 0)]; det(A-I) = -1 (a unit, so invariant homomorphisms to any abelian group vanish)
+N(Ax) = -N(x) mod 9: True; N^2 invariant: True
+== 2. v_p(A^(Nm)-I) = v_p(A^N-I) + v_p(m), Fibonacci matrix A
+p= 3 [inert in Z[phi]]: N=8, v(A^N-I)=1, failures m<=40: []
+p= 7 [inert in Z[phi]]: N=16, v(A^N-I)=1, failures m<=40: []
+p=11 [split in Z[phi]]: N=10, v(A^N-I)=1, failures m<=40: []
+p=13 [inert in Z[phi]]: N=28, v(A^N-I)=1, failures m<=40: []
+p=17 [inert in Z[phi]]: N=36, v(A^N-I)=1, failures m<=40: []
+p=19 [split in Z[phi]]: N=18, v(A^N-I)=1, failures m<=40: []
+p=23 [inert in Z[phi]]: N=48, v(A^N-I)=1, failures m<=40: []
+p=29 [split in Z[phi]]: N=14, v(A^N-I)=1, failures m<=40: []
+p=31 [split in Z[phi]]: N=30, v(A^N-I)=1, failures m<=40: []
+p= 5 [ramified (p=5 divides disc 5) in Z[phi]]: N=20, v(A^N-I)=1, failures m<=40: []
+== 3. Exact resonance at period <= 2 for F(a,b)=(b, a+beta*b+b^2), beta in Z_p
+p=7: beta = sqrt(-3) in Z_7 mod 7^10 = 271934553; beta mod 7 = 2; beta^2 mod 7^10 = -3: True
+  origin monodromy order mod 7^1..7^10: [6, 6, 6, 6] (finite and constant = exact resonance; beta^2=-3 not in {0,1,2,3,4})
+p=17: beta^2 = 2 - sqrt2 in Z_17; beta mod 17 = 8; F^2(0,r)=(0,r) mod 17^10: True
+  2-cycle monodromy trace mod 17 = 6; order mod 17^1,17^2,17^5,17^10: [8, 8, 8, 8]
+  beta^2 mod 17 = 13, not in {0,1,2,3,4}: exact resonance outside the stated set (beta non-rational in Z_17)
+  integer beta with 2-cycle root-of-unity trace: [-2, -1, 0, 1, 2] (beta^2 in {0,1,4}; 2 and 3 are not integer squares)
+== 4. Splitting of p in Z[phi] (disc 5) versus Z[omega] (disc -3)
+p= 5: Z[phi] ramified  Z[omega] inert
+p= 7: Z[phi] inert     Z[omega] split
+p=11: Z[phi] split     Z[omega] inert
+p=13: Z[phi] inert     Z[omega] split
+p=17: Z[phi] inert     Z[omega] inert
+p=19: Z[phi] split     Z[omega] split
+p=23: Z[phi] inert     Z[omega] inert
+== 5. Direction/norm information at k=2; square image fraction
+primitive states 72, directions 12, norm values [1, 2, 4, 5, 7, 8] counts [12]; I(direction;norm) = 1.000000 bits (uniform prior on primitive states)
+equal direction and norm -> exactly a +/- pair: True
+k=1: square image fraction = 5/9 = 0.555556  (limit 9/20 = 0.45)
+k=2: square image fraction = 37/81 = 0.456790  (limit 9/20 = 0.45)
+k=3: square image fraction = 329/729 = 0.451303  (limit 9/20 = 0.45)
+k=4: square image fraction = 2953/6561 = 0.450084  (limit 9/20 = 0.45)
+k=5: square image fraction = 26573/59049 = 0.450016  (limit 9/20 = 0.45)
+== 6. C = x3 on W_k
+k=2: |image of x3| = 9 of 81; C^k = 0: True
+k=3: |image of x3| = 81 of 729; C^k = 0: True
+== 7. x -> 1-x on Z/2^k: cycle lengths
+k=1: 1 cycles, lengths [2]
+k=2: 2 cycles, lengths [2]
+k=3: 4 cycles, lengths [2]
+k=4: 8 cycles, lengths [2]
+k=5: 16 cycles, lengths [2]
+k=6: 32 cycles, lengths [2]
+== 8. Strategic block means (2ff14010) sum to the replayed totals
+block-mean totals [599208, 506239, 578646, 522332]; replay totals [599208, 506239, 578646, 522332]
+stationary: meta minus best expert per run = 3.10 acquisitions; Hedge bound 67.9518; within bound: True
+reversal: meta minus best expert per run = 25.20 acquisitions; Hedge bound 67.9518; within bound: True
+rapid: meta minus best expert per run = 54.72 acquisitions; Hedge bound 67.9518; within bound: True
