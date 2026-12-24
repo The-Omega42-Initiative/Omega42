@@ -1,0 +1,5 @@
+terms of degree <= 2 in H: {0: {}, 1: {}}
+J = D(Sigma^2)(p0) = [[1, -1], [1, 0]]
+cubic part equals 4 Q (I - 2J) w: True
+det(I - 2J) = 3
+Q anisotropic mod 5 (Q(s,t) = 0 mod 5 only for s = t = 0): True

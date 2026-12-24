@@ -1,0 +1,28 @@
+p=3 beta=0 c=1 d=1  depth 2..7  (agree = or differ x, then explicit-set size): =15 =19 =89 =80 =425 =479
+p=3 beta=1 c=1 d=1  depth 2..7  (agree = or differ x, then explicit-set size): =9 =17 =83 =2 =2 =2
+p=3 beta=2 c=1 d=1  depth 2..7  (agree = or differ x, then explicit-set size): =7 =11 =2 =2 =2 =2
+p=3 beta=1 c=0 d=1  depth 2..7  (agree = or differ x, then explicit-set size): =5 =2 =2 =2 =2 =2
+p=3 beta=2 c=0 d=1  depth 2..7  (agree = or differ x, then explicit-set size): =15 =51 =375 =375 =375 =375
+p=3 beta=1 c=1 d=2  depth 2..7  (agree = or differ x, then explicit-set size): =7 =31 =166 =814 =85 =85
+p=5 beta=1 c=1 d=1  depth 2..5  (agree = or differ x, then explicit-set size): =21 =16 =16 =16
+p=5 beta=2 c=1 d=1  depth 2..5  (agree = or differ x, then explicit-set size): =9 =23 =68 =193
+p=5 beta=1 c=0 d=1  depth 2..5  (agree = or differ x, then explicit-set size): =37 =358 =333 =7833
+p=5 beta=3 c=2 d=1  depth 2..5  (agree = or differ x, then explicit-set size): =9 =23 =48 =48
+p=7 beta=1 c=1 d=1  depth 2..4  (agree = or differ x, then explicit-set size): =63 =1036 =5838
+p=7 beta=2 c=1 d=1  depth 2..4  (agree = or differ x, then explicit-set size): =39 =171 =171
+p=7 beta=3 c=0 d=1  depth 2..4  (agree = or differ x, then explicit-set size): =63 =105 =105
+Depth 30 by the propagator without family laws (exact at every depth: Lemma A on explicit cycles, Lemmas G/E on aggregates);
+it is feasible exactly when the explicit set stays bounded. Cap: 20000 explicit cycles.
+  p=3 beta=0 c=1 d=1: explicit set passed the cap at depth 10 (resonance; family law needed; UNRESOLVED at depth 30)
+  p=3 beta=1 c=1 d=1: depth-30 orbits 377467075506859; explicit set at depths 10/20/30: [2, 2, 2]; 0.0s
+  p=3 beta=2 c=1 d=1: depth-30 orbits 148699150957247; explicit set at depths 10/20/30: [2, 2, 2]; 0.0s
+  p=3 beta=1 c=0 d=1: depth-30 orbits 102945566047325; explicit set at depths 10/20/30: [2, 2, 2]; 0.0s
+  p=3 beta=2 c=0 d=1: depth-30 orbits 1406922735979983; explicit set at depths 10/20/30: [375, 375, 375]; 0.2s
+  p=3 beta=1 c=1 d=2: depth-30 orbits 995140471790779; explicit set at depths 10/20/30: [85, 85, 85]; 0.1s
+  p=5 beta=1 c=1 d=1: depth-30 orbits 651925802230834960941; explicit set at depths 10/20/30: [16, 16, 16]; 0.0s
+  p=5 beta=2 c=1 d=1: depth-30 orbits 353902578353881835933; explicit set at depths 10/20/30: [193, 193, 193]; 1.3s
+  p=5 beta=1 c=0 d=1: explicit set passed the cap at depth 6 (resonance; family law needed; UNRESOLVED at depth 30)
+  p=5 beta=3 c=2 d=1: depth-30 orbits 316649675369262695313; explicit set at depths 10/20/30: [48, 48, 48]; 0.5s
+  p=7 beta=1 c=1 d=1: depth-30 orbits 135772692703455745148318275; explicit set at depths 10/20/30: [5838, 5838, 5838]; 17.5s
+  p=7 beta=2 c=1 d=1: depth-30 orbits 26295897005807634435840495; explicit set at depths 10/20/30: [171, 171, 171]; 0.3s
+  p=7 beta=3 c=0 d=1: depth-30 orbits 29515802761620814162678063; explicit set at depths 10/20/30: [105, 105, 105]; 0.1s

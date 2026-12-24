@@ -1,0 +1,56 @@
+(U) unit scaling: all units c mod p^k, p=3 (k<=4) and p=5 (k<=3), beta 0..4
+(R) reversal census(beta) = census(-beta): p=3 k<=5, p=5 k<=4, p=7 k<=3, p=11 k<=2, beta 1..4
+(P) p-power rescaling: p=3 (k+j<=6), p=5 (k+j<=4), beta 0..4
+(N) census constant on each valuation class v_p(c) in {0..k}; classes (valuation classes, distinct censuses):
+   p=3 beta=0 k=1: valuation classes 2, distinct censuses 2
+   p=3 beta=0 k=2: valuation classes 3, distinct censuses 3
+   p=3 beta=0 k=3: valuation classes 4, distinct censuses 4
+   p=3 beta=0 k=4: valuation classes 5, distinct censuses 5
+   p=3 beta=1 k=1: valuation classes 2, distinct censuses 2
+   p=3 beta=1 k=2: valuation classes 3, distinct censuses 2
+   p=3 beta=1 k=3: valuation classes 4, distinct censuses 2
+   p=3 beta=1 k=4: valuation classes 5, distinct censuses 2
+   p=3 beta=2 k=1: valuation classes 2, distinct censuses 2
+   p=3 beta=2 k=2: valuation classes 3, distinct censuses 2
+   p=3 beta=2 k=3: valuation classes 4, distinct censuses 2
+   p=3 beta=2 k=4: valuation classes 5, distinct censuses 2
+   p=3 beta=3 k=1: valuation classes 2, distinct censuses 2
+   p=3 beta=3 k=2: valuation classes 3, distinct censuses 3
+   p=3 beta=3 k=3: valuation classes 4, distinct censuses 3
+   p=3 beta=3 k=4: valuation classes 5, distinct censuses 3
+   p=3 beta=4 k=1: valuation classes 2, distinct censuses 2
+   p=3 beta=4 k=2: valuation classes 3, distinct censuses 2
+   p=3 beta=4 k=3: valuation classes 4, distinct censuses 2
+   p=3 beta=4 k=4: valuation classes 5, distinct censuses 2
+   p=5 beta=0 k=1: valuation classes 2, distinct censuses 2
+   p=5 beta=0 k=2: valuation classes 3, distinct censuses 3
+   p=5 beta=0 k=3: valuation classes 4, distinct censuses 4
+   p=5 beta=1 k=1: valuation classes 2, distinct censuses 2
+   p=5 beta=1 k=2: valuation classes 3, distinct censuses 2
+   p=5 beta=1 k=3: valuation classes 4, distinct censuses 2
+   p=5 beta=2 k=1: valuation classes 2, distinct censuses 2
+   p=5 beta=2 k=2: valuation classes 3, distinct censuses 2
+   p=5 beta=2 k=3: valuation classes 4, distinct censuses 2
+   p=5 beta=3 k=1: valuation classes 2, distinct censuses 2
+   p=5 beta=3 k=2: valuation classes 3, distinct censuses 2
+   p=5 beta=3 k=3: valuation classes 4, distinct censuses 2
+   p=5 beta=4 k=1: valuation classes 2, distinct censuses 2
+   p=5 beta=4 k=2: valuation classes 3, distinct censuses 2
+   p=5 beta=4 k=3: valuation classes 4, distinct censuses 2
+1216 checks, 0 failures
+(N2) grouping of valuation classes v_p(c) by census (classes with equal censuses share a letter):
+   p=3 beta=0 k=5  v(c)=0..5 -> abcdef
+   p=3 beta=1 k=5  v(c)=0..5 -> abbbbb
+   p=3 beta=2 k=5  v(c)=0..5 -> abbbbb
+   p=3 beta=3 k=5  v(c)=0..5 -> abcccc
+   p=3 beta=4 k=5  v(c)=0..5 -> abbbbb
+   p=5 beta=0 k=3  v(c)=0..3 -> abcd
+   p=5 beta=1 k=3  v(c)=0..3 -> abbb
+   p=5 beta=2 k=3  v(c)=0..3 -> abbb
+   p=5 beta=3 k=3  v(c)=0..3 -> abbb
+   p=5 beta=4 k=3  v(c)=0..3 -> abbb
+   p=7 beta=0 k=3  v(c)=0..3 -> abcd
+   p=7 beta=1 k=3  v(c)=0..3 -> abbb
+   p=7 beta=2 k=3  v(c)=0..3 -> abbb
+   p=7 beta=3 k=3  v(c)=0..3 -> abbb
+   p=7 beta=4 k=3  v(c)=0..3 -> abbb

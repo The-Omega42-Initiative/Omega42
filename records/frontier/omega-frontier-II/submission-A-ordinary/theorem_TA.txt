@@ -1,0 +1,7 @@
+linear part of H at p0: [[-4, 4], [-4, 4]]
+constant terms: 0 0
+H1 - H2 has linear part: 0 0
+u = g(v) to order v^6: 9*v**6/8 - v**5 + v**4/4 - v**3/2 - v**2
+phi(v) = (H1 - H2)(g(v), v), coefficients v^0..v^6: [0, 0, 0, 4, -2, 3, -9/2]
+3-adic valuations: [None, None, None, 0, 0, 1, 2]
+H1 linear in u coefficient -4 is a 3-adic unit: True; denominators of g are powers of 2: True
