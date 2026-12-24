@@ -1,0 +1,53 @@
+p=11 beta=19  s=0 j=1 v(a)=-2  predicted DIFFERS observed EQUAL   (to depth 3) MISS
+p=11 beta=19  s=0 j=2 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=102 s=0 j=1 v(a)=-2  predicted DIFFERS observed EQUAL   (to depth 3) MISS
+p=11 beta=102 s=0 j=2 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=1   s=0 j=1 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=1   s=0 j=2 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=2   s=0 j=1 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=2   s=0 j=2 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=3   s=0 j=1 v(a)=-1  predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=3   s=0 j=2 v(a)=-1  predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=4   s=0 j=1 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=11 beta=4   s=0 j=2 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=45  s=0 j=1 v(a)=-2  predicted DIFFERS observed DIFFERS (first at depth 2) HIT
+p=13 beta=45  s=0 j=2 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=124 s=0 j=1 v(a)=-3  predicted DIFFERS observed DIFFERS (first at depth 2) HIT
+p=13 beta=124 s=0 j=2 v(a)=-3  predicted DIFFERS observed DIFFERS (first at depth 3) HIT
+p=13 beta=1   s=0 j=1 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=1   s=0 j=2 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=2   s=0 j=1 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=2   s=0 j=2 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=3   s=0 j=1 v(a)=-1/2 predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=3   s=0 j=2 v(a)=-1/2 predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=4   s=0 j=1 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=13 beta=4   s=0 j=2 v(a)=0   predicted EQUAL   observed EQUAL   (to depth 3) HIT
+p=3  beta=3   s=1 j=2 v(a)=-3  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=3  beta=3   s=1 j=3 v(a)=-3  predicted EQUAL   observed EQUAL   (to depth 7) HIT
+p=3  beta=6   s=1 j=2 v(a)=-3  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=3  beta=6   s=1 j=3 v(a)=-3  predicted EQUAL   observed EQUAL   (to depth 7) HIT
+p=3  beta=12  s=1 j=2 v(a)=-3  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=3  beta=12  s=1 j=3 v(a)=-3  predicted EQUAL   observed EQUAL   (to depth 7) HIT
+p=3  beta=15  s=1 j=2 v(a)=-3  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=3  beta=15  s=1 j=3 v(a)=-3  predicted EQUAL   observed EQUAL   (to depth 7) HIT
+p=3  beta=9   s=2 j=3 v(a)=-6  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=3  beta=9   s=2 j=4 v(a)=-6  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=3  beta=18  s=2 j=3 v(a)=-6  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=3  beta=18  s=2 j=4 v(a)=-6  predicted DIFFERS observed EQUAL   (to depth 7) MISS
+p=5  beta=5   s=1 j=2 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 5) HIT
+p=5  beta=5   s=1 j=3 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 5) HIT
+p=5  beta=10  s=1 j=2 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 5) HIT
+p=5  beta=10  s=1 j=3 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 5) HIT
+p=5  beta=15  s=1 j=2 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 5) HIT
+p=5  beta=15  s=1 j=3 v(a)=-2  predicted EQUAL   observed EQUAL   (to depth 5) HIT
+p=5  beta=25  s=2 j=3 v(a)=-5  predicted DIFFERS observed EQUAL   (to depth 5) MISS
+p=5  beta=25  s=2 j=4 v(a)=-5  predicted DIFFERS observed EQUAL   (to depth 5) MISS
+p=7  beta=7   s=1 j=2 v(a)=-3  predicted DIFFERS observed EQUAL   (to depth 4) MISS
+p=7  beta=7   s=1 j=3 v(a)=-3  predicted EQUAL   observed EQUAL   (to depth 4) HIT
+p=7  beta=14  s=1 j=2 v(a)=-3  predicted DIFFERS observed EQUAL   (to depth 4) MISS
+p=7  beta=14  s=1 j=3 v(a)=-3  predicted EQUAL   observed EQUAL   (to depth 4) HIT
+p=7  beta=21  s=1 j=2 v(a)=-3  predicted DIFFERS observed EQUAL   (to depth 4) MISS
+p=7  beta=21  s=1 j=3 v(a)=-3  predicted EQUAL   observed EQUAL   (to depth 4) HIT
+p=3  beta=22  s=0 j=3 v(a)=-4  predicted DIFFERS observed EQUAL   (to depth 9) MISS
+p=7  beta=306 s=0 j=4 v(a)=-4  predicted EQUAL   observed EQUAL   (to depth 5) HIT
+36 of 52 predictions hit

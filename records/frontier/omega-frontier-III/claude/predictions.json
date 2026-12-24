@@ -1,0 +1,470 @@
+[
+{
+"p": 11,
+"beta": 19,
+"j": 1,
+"va": "-2",
+"s": 0,
+"predict": "DIFFERS",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 19,
+"j": 2,
+"va": "-2",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 102,
+"j": 1,
+"va": "-2",
+"s": 0,
+"predict": "DIFFERS",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 102,
+"j": 2,
+"va": "-2",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 1,
+"j": 1,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 1,
+"j": 2,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 2,
+"j": 1,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 2,
+"j": 2,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 3,
+"j": 1,
+"va": "-1",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 3,
+"j": 2,
+"va": "-1",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 4,
+"j": 1,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 11,
+"beta": 4,
+"j": 2,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 45,
+"j": 1,
+"va": "-2",
+"s": 0,
+"predict": "DIFFERS",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 45,
+"j": 2,
+"va": "-2",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 124,
+"j": 1,
+"va": "-3",
+"s": 0,
+"predict": "DIFFERS",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 124,
+"j": 2,
+"va": "-3",
+"s": 0,
+"predict": "DIFFERS",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 1,
+"j": 1,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 1,
+"j": 2,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 2,
+"j": 1,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 2,
+"j": 2,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 3,
+"j": 1,
+"va": "-1/2",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 3,
+"j": 2,
+"va": "-1/2",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 4,
+"j": 1,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 13,
+"beta": 4,
+"j": 2,
+"va": "0",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 3
+},
+{
+"p": 3,
+"beta": 3,
+"j": 2,
+"va": "-3",
+"s": 1,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 3,
+"j": 3,
+"va": "-3",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 6,
+"j": 2,
+"va": "-3",
+"s": 1,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 6,
+"j": 3,
+"va": "-3",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 12,
+"j": 2,
+"va": "-3",
+"s": 1,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 12,
+"j": 3,
+"va": "-3",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 15,
+"j": 2,
+"va": "-3",
+"s": 1,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 15,
+"j": 3,
+"va": "-3",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 9,
+"j": 3,
+"va": "-6",
+"s": 2,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 9,
+"j": 4,
+"va": "-6",
+"s": 2,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 18,
+"j": 3,
+"va": "-6",
+"s": 2,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 3,
+"beta": 18,
+"j": 4,
+"va": "-6",
+"s": 2,
+"predict": "DIFFERS",
+"depth_limit": 7
+},
+{
+"p": 5,
+"beta": 5,
+"j": 2,
+"va": "-2",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 5
+},
+{
+"p": 5,
+"beta": 5,
+"j": 3,
+"va": "-2",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 5
+},
+{
+"p": 5,
+"beta": 10,
+"j": 2,
+"va": "-2",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 5
+},
+{
+"p": 5,
+"beta": 10,
+"j": 3,
+"va": "-2",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 5
+},
+{
+"p": 5,
+"beta": 15,
+"j": 2,
+"va": "-2",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 5
+},
+{
+"p": 5,
+"beta": 15,
+"j": 3,
+"va": "-2",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 5
+},
+{
+"p": 5,
+"beta": 25,
+"j": 3,
+"va": "-5",
+"s": 2,
+"predict": "DIFFERS",
+"depth_limit": 5
+},
+{
+"p": 5,
+"beta": 25,
+"j": 4,
+"va": "-5",
+"s": 2,
+"predict": "DIFFERS",
+"depth_limit": 5
+},
+{
+"p": 7,
+"beta": 7,
+"j": 2,
+"va": "-3",
+"s": 1,
+"predict": "DIFFERS",
+"depth_limit": 4
+},
+{
+"p": 7,
+"beta": 7,
+"j": 3,
+"va": "-3",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 4
+},
+{
+"p": 7,
+"beta": 14,
+"j": 2,
+"va": "-3",
+"s": 1,
+"predict": "DIFFERS",
+"depth_limit": 4
+},
+{
+"p": 7,
+"beta": 14,
+"j": 3,
+"va": "-3",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 4
+},
+{
+"p": 7,
+"beta": 21,
+"j": 2,
+"va": "-3",
+"s": 1,
+"predict": "DIFFERS",
+"depth_limit": 4
+},
+{
+"p": 7,
+"beta": 21,
+"j": 3,
+"va": "-3",
+"s": 1,
+"predict": "EQUAL",
+"depth_limit": 4
+},
+{
+"p": 3,
+"beta": 22,
+"j": 3,
+"va": "-4",
+"s": 0,
+"predict": "DIFFERS",
+"depth_limit": 9
+},
+{
+"p": 7,
+"beta": 306,
+"j": 4,
+"va": "-4",
+"s": 0,
+"predict": "EQUAL",
+"depth_limit": 5
+}
+]

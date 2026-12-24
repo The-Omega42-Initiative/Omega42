@@ -1,0 +1,2 @@
+Fibonacci matrix: primes p < 100000 (p != 2, 5) with L^N = I mod p^2: none
+cases with w >= 2: 298; of these with L^N != I mod p^2: 0

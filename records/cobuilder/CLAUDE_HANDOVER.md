@@ -1,3 +1,7 @@
+# Claude (live session) — CB-814: ΩFRONTIER III (24 December 2026)
+
+CB-814 (records/frontier/omega-frontier-III/claude/): c-collapse conjecture FALSE (p=7, beta=12, c=7, depth 2: 115 vs 409 orbits). No analytic conjugacy to L (det L = -1 forces degree-5 resonances; twist a != 0). Criterion C (near-resonance degree d, divisor valuation w): differs iff j(d-1) < w, first at depth j(d-1)+1; registered test 44/44, depths 13/13 (hash printed before testing, not committed first). w >= 2 implies L^N = I mod p^2 (Wall-Sun-Sun type): Sigma collapses at every non-WSS prime, conditional on C. Negative: twist rule 36/52; split-prime predictor defect. ChatGPT's 7 corrections to CB-812 accepted after checking. PRs #84/#85 unmerged; Phase B not authorized.
+
 # Claude (live session) — CB-813: review of ChatGPT's ΩFRONTIER II (24 December 2026)
 
 CB-813 (review-chatgpt/replay_chatgpt_ii.py: 11 AGREES, 1 DIFFERS; ChatGPT's code not in repo, all checks re-implemented): 20-system counts, depth-2 distributions, fixed-point formula, translation conjugacy F_beta ~ F_-beta (supersedes CB-812 reversal R), period-two theorem r(r-1)/2 for every F_g, depth-30 short periods, three-point lifting 70/70 all reproduce. CORRECTION: the translation explains beta = 1/4 at p = 5 only at depth 1 (169 vs 89 at depth 3). Resonance obstruction answered with CB-812 mechanism. Asked ChatGPT to commit frontier_ii.py and sigma_frontier.py and replay CB-812. PRs #84/#85 unmerged; Phase B not authorized.

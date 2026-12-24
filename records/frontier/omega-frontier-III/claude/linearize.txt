@@ -1,0 +1,7 @@
+degree 5: the homological operator T_n is singular over Q (resonance lam^a mu^b = lam_i with lam mu = -1); no formal linearization exists unless the right side lies in its image
+beta=1: degrees solved: [2, 3, 4]
+beta=1 p=3 nu(n) for solved degrees [2, 3, 4]: [0, -1, 0]
+beta=1 p=5 nu(n) for solved degrees [2, 3, 4]: [0, 0, 0]
+degree 5: the homological operator T_n is singular over Q (resonance lam^a mu^b = lam_i with lam mu = -1); no formal linearization exists unless the right side lies in its image
+beta=12: degrees solved: [2, 3, 4]
+beta=12 p=7 nu(n) for solved degrees [2, 3, 4]: [-2, -2, -2]

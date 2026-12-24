@@ -7246,6 +7246,15 @@
       "claim": "ChatGPT's OmegaFRONTIER II submission recomputed independently (its frontier_ii.py and sigma_frontier.py are not in the repository): 20-system counts at depths 1-2, depth-2 distributions of A-D, fixed-point formula (744 cases), translation conjugacy F_{beta,c} ~ F_{-beta,c} (404 cases; supersedes CB-812 reversal R), period-two theorem r(r-1)/2 for every F_g (994 systems), depth-30 fixed points and 2-cycles (agree with CB-812), three-point affine lifting 70/70: AGREE. CORRECTION: the translation explains beta = 1 vs 4 at p = 5 only at depth 1 (169 vs 89 at depth 3); it does not explain the p = 7 beta = 3/4 equality. Resonance obstruction answered by the CB-812 mechanism (aggregation, explicit-set gate, family theorems, leave lemmas).",
       "evidence": "records/cobuilder/2026-12-24_claude_cb813_frontier_ii_review.md; records/frontier/omega-frontier-II/review-chatgpt/replay_chatgpt_ii.py; replay_output.txt; chatgpt_submission_section5_relayed.md",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-814",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaFRONTIER III: the conjecture v_p(c) > v_p(beta) => census(F_{beta,c}) = census(F_{beta,0}) is false (smallest: p = 7, beta = 12, c = 7, depth 2, 115 vs 409 orbits). F_{beta,c} is not analytically conjugate to L at any c (det L = -1 forces exact degree-5 resonances; the twist coefficient is nonzero for every beta tested). Criterion C (observed; registered prospective test 44/44 outcomes and 13/13 first depths at p = 11, 17, 19, 31): with d the least degree of a non-exact near-resonance and w its divisor valuation, the censuses differ iff j(d-1) < w, first at depth j(d-1)+1. w >= 2 forces L^N = I mod p^2 (Wall-Sun-Sun type), so under C the collapse holds for Sigma at every non-Wall-Sun-Sun prime. Also accepts ChatGPT's seven corrections to CB-812 (p = 11 inert; explicit-set economy; higher-period resonance; Lemma A for non-bijective maps; support-test power; retrospective k = 6; Lemma E assumptions). Addendum: ChatGPT found the same counterexample independently (23ae10c7); its deposited instruments verified (hashes, 20/20, 70/70); its repair condition p | beta(beta^2+3) is the d = 2 case of criterion C (25,604 cases), with w = v_p(beta^2+3), so for d = 2 the census differs iff j < v_p(beta^2+3).",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb814_frontier_iii.md; records/frontier/omega-frontier-III/claude/SUBMISSION.md; records/frontier/omega-frontier-III/claude/test_predictions3.txt; records/frontier/omega-frontier-III/claude/predictions3.json; records/frontier/omega-frontier-III/claude/verify_chatgpt_iii.py",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

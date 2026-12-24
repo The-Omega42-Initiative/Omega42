@@ -1,0 +1,11 @@
+p=17 beta=7     d=3 w=1 j=1 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=7     d=3 w=1 j=2 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=10    d=3 w=1 j=1 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=10    d=3 w=1 j=2 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=24    d=3 w=2 j=1 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=24    d=3 w=2 j=2 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=265   d=3 w=2 j=1 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=265   d=3 w=2 j=2 predicted EQUAL   observed EQUAL   HIT
+p=17 beta=1421  d=3 w=3 j=1 predicted DIFFERS observed DIFFERS HIT depth predicted 3 observed 3 HIT
+p=17 beta=1421  d=3 w=3 j=2 predicted EQUAL   observed EQUAL   HIT
+predictions2.json: 10 of 10 outcome predictions hit; first-depth predictions 1 of 1

@@ -1,0 +1,8 @@
+p=3 beta=1: non-resonant terms left []; twist a = 0 + -9/2 r ; v_p(a) = 2
+p=3 beta=2: non-resonant terms left []; twist a = 0 + -23/56 r ; v_p(a) = 0
+p=3 beta=4: non-resonant terms left []; twist a = 0 + -85/3648 r ; v_p(a) = -1
+p=3 beta=5: non-resonant terms left []; twist a = 0 + -769/91350 r ; v_p(a) = -2
+p=3 beta=22: non-resonant terms left []; twist a = 0 + -157363/25621931016 r ; v_p(a) = -4
+p=7 beta=1: non-resonant terms left []; twist a = 0 + -9/2 r ; v_p(a) = 0
+p=7 beta=12: non-resonant terms left []; twist a = 0 + -28361/228699072 r ; v_p(a) = -2
+p=7 beta=37: non-resonant terms left []; twist a = 0 + -10022469/21802988474638 r ; v_p(a) = -3

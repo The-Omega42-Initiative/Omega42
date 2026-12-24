@@ -1,0 +1,13 @@
+p=3 done; failures so far 3
+p=5 done; failures so far 3
+p=7 done; failures so far 6
+p=11 done; failures so far 6
+p=13 done; failures so far 8
+COUNTEREXAMPLE p=3 beta=5 c=p^1 first differs at depth 3; (o, eps, e0) = (4, -1, 3)
+COUNTEREXAMPLE p=3 beta=22 c=p^1 first differs at depth 3; (o, eps, e0) = (4, -1, 5)
+COUNTEREXAMPLE p=3 beta=22 c=p^2 first differs at depth 5; (o, eps, e0) = (4, -1, 5)
+COUNTEREXAMPLE p=7 beta=12 c=p^1 first differs at depth 2; (o, eps, e0) = (6, 1, 2)
+COUNTEREXAMPLE p=7 beta=37 c=p^1 first differs at depth 2; (o, eps, e0) = (6, 1, 3)
+COUNTEREXAMPLE p=7 beta=37 c=p^2 first differs at depth 3; (o, eps, e0) = (6, 1, 3)
+COUNTEREXAMPLE p=13 beta=45 c=p^1 first differs at depth 2; (o, eps, e0) = (6, 1, 2)
+COUNTEREXAMPLE p=13 beta=124 c=p^1 first differs at depth 2; (o, eps, e0) = (6, 1, 3)
