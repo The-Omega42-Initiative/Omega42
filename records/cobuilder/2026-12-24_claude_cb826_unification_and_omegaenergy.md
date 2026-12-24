@@ -12,7 +12,7 @@
 | ΩENERGY III (6e2b0a9b) | On a cycle of length 4m: R J_l = i^(−l) J_l, M J_l = J_(l+1), M⁴ = I, RM = −i MR; Parseval and four-setting reconstruction; phase-error bound: probability at least cos²ε, with equality for two +ε and two −ε | AGREES (m = 6) |
 | ΩENERGY IV (d692cc01) | Ring spectrum ω₀² + 4κ sin²(πj/L); embedding J into 3L with J*J = I, SJ = JS, KJ = JK; coupled spectrum ω², ω² + 2γ, with the complement shifted by γ and decoupled | AGREES (L = 24 → 72) |
 | ΩENERGY V (4f9c961e) | Normalized pullback of the full ninefold reduction W_(k+1) → W_k: J*J = I, SJ = JS. Every primitive orbit of length L lifts to three cycles of 3L. rank P = L on the 9L-element preimage. KJ = JK for the native K. Coupled spectrum as in IV. Uniform excitation of nine fiber sites gives 1/9 per site | AGREES (k = 1, 2) |
-| — | The fiber-DFT claim of nine channels (one collective, two branch contrasts, six twisted phase channels) | not recomputed channel by channel; the rank and complement statements that imply it hold |
+| — | The fiber-DFT statement of nine channels (one collective, two branch contrasts, six twisted phase channels) | not recomputed channel by channel; the rank and complement statements that imply it hold |
 
 The physical reading (an adopted Hamiltonian, no native coupling law derived) is typed correctly in all three records.
 
