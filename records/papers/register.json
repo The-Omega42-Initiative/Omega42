@@ -2379,11 +2379,12 @@
       "id": "OMEGA42-P0110",
       "title": "Unification Meets Physics",
       "subtitle": "Where the structures of the Ω42 world coincide with structures of known physics",
-      "version": "0.1",
+      "version": "0.2",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0110.md",
       "sources": [
-        "CB-828"
+        "CB-828",
+        "CB-829"
       ],
       "ratification": null,
       "public_release": true,

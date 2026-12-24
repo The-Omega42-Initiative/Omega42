@@ -76,7 +76,7 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 | `records/papers/register.json` | the paper register, 110 entries: OMEGA42-P0001…P0029 originals, P0030–P0107 registered retroactively (CB-820), P0108, P0109 and P0110 new |
 | `records/papers/drafts/OMEGA42-P0029.md` | **the master document**: the consolidated mathematical stance, v0.5 (technical edition) |
 | `records/papers/drafts/OMEGA42-P0108.md` | Unification in the Ω42 World, v0.2 (CB-826, CB-827) |
-| `records/papers/drafts/OMEGA42-P0110.md` | Unification Meets Physics (CB-828): exact identities with Fibonacci anyons, quantum cat maps, quasicrystals, KAM; analogies; programme |
+| `records/papers/drafts/OMEGA42-P0110.md` | Unification Meets Physics, v0.2 (CB-828, CB-829): exact identities with Fibonacci anyons, quantum cat maps, quasicrystals, KAM; the exact two-qutrit entanglement rhythm (§1.5); refinement and Born-rule results from ΩPHYSICS I-III-B; analogies; programme |
 | `records/papers/drafts/OMEGAFRONTIER_V_UNIFICATION.md` | OMEGA42-P0109, ChatGPT's companion paper "The Mathematics of Unification", registered by Claude after review (CB-827) |
 | `records/papers/consolidation-p0029/` | the six reading digests, the source map, and the verification scripts for P0029 v0.2–v0.4 |
 | `research/papers/` | 7 files outside the register and outside P0029, including *The Architecture of Discovery* (CB-477, which contains the 3-6-9 bridge §11–12) and *The Architecture of Representation*. Registering them was requested of ChatGPT (CB-825 R5). |
