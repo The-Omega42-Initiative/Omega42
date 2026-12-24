@@ -2,23 +2,24 @@
 <div class="col stack">
 <div class="eyebrow">3 · 6 · 9 · exact and checkable</div>
 <h1>3, 6, 9: what the numbers do</h1>
+<p class="note">The long read: <a href="beyond-369.html"><strong>Beyond the Mystery of 3, 6 and 9 — The Mathematics Behind the Pattern</strong></a>. This page lists the exact statements and their checks.</p>
 <p class="lede">Many people come to Omega42 through 3, 6 and 9: through Nikola Tesla's fascination with threes, or through Marko Rodin's vortex mathematics and its pattern 1 → 2 → 4 → 8 → 7 → 5, with 3 and 6 standing apart and 9 at the centre. If that brought you here, you are in the right place. The pattern you noticed points to something real, and Omega42 is built on it.</p>
 <h2>The prime 3 is the backbone of Omega42</h2>
 <p>The Omega42 world is the Fibonacci rule (a, b) → (b, a + b) on a clock of nine hours, and 9 = 3 × 3. Almost everything exact in Omega42 comes from the prime 3:</p>
 <ul>
 <li>The deeper worlds run modulo 3, 9, 27, 81 and so on, the powers of 3.</li>
-<li>In the golden integers ℤ[φ], the prime 3 is <em>inert</em>: it cannot be split. That is why every depth has exact laws.</li>
+<li>In the golden integers ℤ[φ], the prime 3 is <em>inert</em>: x² − x − 1 cannot be split modulo 3, and it makes a nine-element field. Together with the exact lifting property v₃(A⁸ − I) = 1, this is why every depth has exact laws.</li>
 <li>Apart from the still point, every orbit length has the form 8 · 3<sup>j</sup>: 8, 24, 72, 216 and so on. Twelve steps reverse the world, and 24 return it home.</li>
-<li>The <strong>Wheel</strong> is one of the five orbits of the 81-state world. It is made entirely of 3, 6 and 9. These are the eight states whose two numbers are both 3, 6 or 9 (9 written as 0).</li>
+<li>The <strong>Wheel</strong> is one of the five orbits of the 81-state world, and it is made entirely of 3, 6 and 9. It consists of the eight ordered pairs whose two numbers are both 3, 6 or 9, with 9 standing for 0; the ninth such pair, (9, 9), is the Still Point. The familiar triangle of three residues is the scalar shadow of this nine-point square.</li>
 </ul>
 <h2>Seven exact statements you can check</h2>
-<p>Each one is proved, and each is computed in <a href="py/three_six_nine.py">three_six_nine.py</a> (plain text: <a href="py/three_six_nine.txt">three_six_nine.txt</a>), which runs in under a second with Python and no dependencies.</p>
+<p>Each one is proved, and each is computed in <a href="py/three_six_nine.py">three_six_nine.py</a> (plain text: <a href="py/three_six_nine.txt">three_six_nine.txt</a>), which runs in under a second with Python and no dependencies. The same file also checks every table of the article (statements T8–T12).</p>
 <ol>
 <li><strong>Digital roots and 3.</strong> A whole number's digit sum, repeated until one digit is left, is 3, 6 or 9 exactly when the number is a multiple of 3. The digital root is the remainder on the nine-hour clock.</li>
 <li><strong>Every fourth Fibonacci number.</strong> Exactly the Fibonacci numbers F<sub>4</sub>, F<sub>8</sub>, F<sub>12</sub> and so on have digital root 3, 6 or 9. The roots at those places run 3, 3, 9, 6, 6, 9, then repeat.</li>
 <li><strong>A 24-beat rhythm.</strong> The digital roots of the Fibonacci numbers repeat every 24 terms: 1, 1, 2, 3, 5, 8, 4, 3, 7, 1, 8, 9, 8, 8, 7, 6, 4, 1, 5, 6, 2, 8, 1, 9.</li>
 <li><strong>The vortex hexad is doubling.</strong> Doubling on the nine-hour clock sends 1 → 2 → 4 → 8 → 7 → 5 → 1 and 3 ↔ 6, and leaves 9 (= 0) fixed.</li>
-<li><strong>Doubling and Fibonacci are bound by 4.</strong> At every depth, modulo 3, 9, 27, 81 and 243, the Fibonacci period is four times the doubling period: 8 and 2, 24 and 6, 72 and 18, 216 and 54, 648 and 162. Both laws respect the same layers of divisibility by 3.</li>
+<li><strong>Doubling and Fibonacci are bound by 4.</strong> At every depth, modulo 3, 9, 27, 81 and 243, the Fibonacci period is four times the doubling period: 8 and 2, 24 and 6, 72 and 18, 216 and 54, 648 and 162. Both laws respect the same layers of divisibility by 3, though they act on different spaces: doubling on single residues, Fibonacci on pairs.</li>
 <li><strong>The Wheel.</strong> The eight states built from 3, 6 and 9 form a single Fibonacci orbit: (0, 3) → (3, 3) → (3, 6) → (6, 0) → (0, 6) → (6, 6) → (6, 3) → (3, 0) → back to (0, 3).</li>
 <li><strong>3, 6, 9 mark the blind moments.</strong> Suppose you can see only the first number of a state, at the start and again t steps later. You can reconstruct the whole state exactly when F<sub>t</sub> does <em>not</em> have digital root 3, 6 or 9, that is, when t is not a multiple of 4. The 3-6-9 places of the Fibonacci sequence are exactly the moments at which two glimpses are not enough.</li>
 </ol>
@@ -27,7 +28,7 @@
 <p>One practical rule comes from experience. A digit sum of 3, 6 or 9 in a <em>count</em> only says that the count is a multiple of 3. A count such as 702 = 27 × 26 shows it because of how it is built, not as a separate sign. Digit sums also change with the number base and with rounding. So Omega42 records digital roots alongside its results as description, and does not count them as proof. That keeps the real pattern above, the prime 3, from being diluted by coincidences.</p>
 <h2>Go further</h2>
 <ul>
-<li><a href="index.html#discoveries">The discoveries</a>: the main results, each with its evidence status.</li>
+<li><a href="beyond-369.html">Beyond the Mystery of 3, 6 and 9</a>: the full article.</li><li><a href="bridges.html">Bridges of Discovery</a>: where communities of inquiry meet, and the Principle of Inclusive Inquiry.</li><li><a href="index.html#discoveries">The discoveries</a>: the main results, each with its evidence status.</li>
 <li><a href="discovery-edition.html">The Discovery Edition</a>: the whole story for every reader.</li>
 <li><a href="history.html#historical-emblem">The historical emblem</a>: the nine-point figure that carried 3-6-9 on the first homepage.</li>
 <li><a href="speculate.html">Speculative Foundations</a>: where open ideas are welcome, labelled as such.</li>

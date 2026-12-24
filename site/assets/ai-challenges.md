@@ -14,7 +14,7 @@ The law throughout: A(a, b) = (b, a + b), on pairs of residues modulo m. Depth k
 **Problem.** Repeat challenge 1 modulo 3, 27 and 81. Find the general pattern.
 **Answer.** There are 2, 5, 14 and 41 orbits at depths 1 to 4. In general there are (3^k + 1)/2 orbits: the fixed point and, for j = 1..k, exactly 3^(j-1) orbits of length 8*3^(j-1).
 **Status.** Proved; exhaustively checked for k <= 4 here.
-**Why it matters.** The finite world is the first level of an infinite tower whose limit is multiplication by the golden ratio in the 3-adic integers.
+**Why it matters.** The finite world is the first level of an infinite tower whose limit is multiplication by φ on the 3-adic golden integers ℤ₃[φ], which are not the ordinary 3-adic integers ℤ₃: φ is not in ℤ₃, because 3 is inert.
 
 ## 3. Discover hidden knowledge
 **Problem.** You may read only the first coordinate of the state, at two times i < j in 0..23. For which of the 276 pairs do the two readings identify every state modulo 9?
@@ -23,7 +23,7 @@ The law throughout: A(a, b) = (b, a + b), on pairs of residues modulo m. Depth k
 **Why it matters.** What can be known depends on how observations are related, not only on how many there are.
 
 ## 4. Discover resilience
-**Problem.** A state runs once around its 24-cycle. Some of the 24 first-coordinate readings are erased, and you know which. What is the largest number of erasures that can always be repaired?
+**Problem.** Take the 24-phase observation window: the first coordinate of A^i x for i = 0..23, for any state x modulo 9. States on the 8-cycle or at the Still Point repeat within the window, which is allowed. Some of the 24 readings are erased, and you know which. What is the largest number of erasures that can always be repaired?
 **Answer.** 17. A set of known phases determines the state exactly when it contains two phases in different classes mod 4. Seven known phases always do; the six phases of one class never do.
 **Status.** Proved; exhaustive at depth 2.
 **Why it matters.** This is an exact erasure code built from nothing but the law.
