@@ -1,0 +1,157 @@
+{
+ "Q1a": "-beta^5+4*beta^4-beta^3-10*beta^2+4*beta+8",
+ "Q1b": "-beta^8+12*beta^6-48*beta^4+64*beta^2",
+ "Q2": {
+  "Q2-01": {
+   "equal": false,
+   "first_depth": 3,
+   "confidence": 0.88
+  },
+  "Q2-02": {
+   "equal": false,
+   "first_depth": 5,
+   "confidence": 0.88
+  },
+  "Q2-03": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.8
+  },
+  "Q2-04": {
+   "equal": false,
+   "first_depth": 3,
+   "confidence": 0.72
+  },
+  "Q2-05": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.95
+  },
+  "Q2-06": {
+   "equal": false,
+   "first_depth": 4,
+   "confidence": 0.82
+  },
+  "Q2-07": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.95
+  },
+  "Q2-08": {
+   "equal": false,
+   "first_depth": 3,
+   "confidence": 0.85
+  },
+  "Q2-09": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.9
+  },
+  "Q2-10": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-11": {
+   "equal": false,
+   "first_depth": 3,
+   "confidence": 0.93
+  },
+  "Q2-12": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.93
+  },
+  "Q2-13": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-14": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-15": {
+   "equal": false,
+   "first_depth": 3,
+   "confidence": 0.9
+  },
+  "Q2-16": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.95
+  },
+  "Q2-17": {
+   "equal": false,
+   "first_depth": 3,
+   "confidence": 0.93
+  },
+  "Q2-18": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.9
+  },
+  "Q2-19": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-20": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-21": {
+   "equal": false,
+   "first_depth": 3,
+   "confidence": 0.9
+  },
+  "Q2-22": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.9
+  },
+  "Q2-23": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-24": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-25": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.9
+  },
+  "Q2-26": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.92
+  },
+  "Q2-27": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-28": {
+   "equal": false,
+   "first_depth": 2,
+   "confidence": 0.97
+  },
+  "Q2-29": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.9
+  },
+  "Q2-30": {
+   "equal": true,
+   "first_depth": null,
+   "confidence": 0.92
+  }
+ },
+ "Q3": "CRITERION (c = p^j, Census(H_{beta,c}) vs Census(H_{beta,0}), depths k>=2). Type: OBSERVED (exhaustive censuses on ~150 unlisted parameter sets, p=3,5,7,11,13,17), with a HEURISTIC derivation from the cubic Birkhoff normal form; not proved.\nIngredients: (i) quadratic homological operator det T2 = -(beta-2)^3(beta+1)^2; (ii) the cubic resonance lambda^2 mu = lambda is unavoidable, giving a twist: in eigen-coordinates the multiplier on level sets of the invariant Q=a^2-beta ab+b^2 is lambda(1+tau r), r=-Q/(lambda-mu)^2, with tau = -2c^2(2beta+1)/((beta-2)(beta+1)(lambda-mu)) (computed, twist2.py); (iii) the linear p-adic order defect m = v_p(A^n - I), n = order of A mod p.\np>=5: the censuses differ iff one of\n (R2) quadratic resonance: beta = -1 mod p with v_p(beta+1) >= j, or beta = 2 mod p with v_p(beta-2) >= j; first difference at depth j+1;\n (R3) twist beats linear defect: t := 2j + v_p(2beta+1) (non-parabolic) satisfies t < m (first difference at depth t+1), or t = m where the outcome depends on the leading residue (cancellation); for beta = -2 mod p use m = v_p(beta+2) with the same threshold 2j.\n Otherwise equal at every depth tested. Consequences: generic beta (m=1) and twist-zero beta = -1/2 mod p are equal; exact roots-of-unity traces beta in {0,1,-2} differ first at 2j+1 (all-depth collapse of the linear census, so any nonzero twist is eventually visible: beta=1 does NOT admit an all-depth equality theorem); near-order-3 traces differ at j+1.\np=3 (ramified: beta=2 mod 3 is simultaneously the 2- and -1-class, beta=1 mod 3 is the -2 class and the twist zero): with a=v(beta-2), b=v(beta+1): differ at j+1 if a>=j; if b>=j differ at max(j+1, 2j-b+2); beta=1 mod 3 or 0 mod 3: differ at 2j+1 when v(beta+2), v(beta-1) or v(beta) exceeds 2j, residue-dependent when it equals 2j.\nTRANSFER from OmegaFRONTIER III: the method transfers (homological operator, resonance loci from eigenvalue products, near-identity integral conjugacy to finite precision when the operator is a p-unit). The specific statements do not: the quadratic resonance locus moves from beta(beta^2+3) to (beta-2)^3(beta+1)^2; because H is symplectic the cubic resonance is exact for every beta, so no valuation condition alone gives census equality - equality is decided by comparing the twist valuation with the linear defect v_p(A^n-I), and finite-precision conjugacy does not yield all-depth equality."
+}

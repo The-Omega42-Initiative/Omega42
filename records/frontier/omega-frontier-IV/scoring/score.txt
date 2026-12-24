@@ -1,0 +1,2 @@
+ordinary  M1 Q1a True, Q1b True | M2 outcome 30/30 | M3 first depth 21/21 | M4 Brier 0.0105
+pentome   M1 Q1a True, Q1b True | M2 outcome 30/30 | M3 first depth 21/21 | M4 Brier 0.0063

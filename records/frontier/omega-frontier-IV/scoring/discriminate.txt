@@ -1,0 +1,36 @@
+p=5  beta=1     j=1 N=6  w=8 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('DIFFERS', 3)    pentome ('DIFFERS', 3)    | ordinary HIT, pentome HIT
+p=5  beta=1     j=2 N=6  w=8 v(2b+1)=0 | truth ('DIFFERS', 5)    | ordinary ('DIFFERS', 5)    pentome ('DIFFERS', 5)    | ordinary HIT, pentome HIT
+p=5  beta=25    j=1 N=4  w=2 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('ABSTAIN', None) pentome ('DIFFERS', 3)    | ordinary abstain, pentome HIT
+p=7  beta=10    j=1 N=8  w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=7  beta=59    j=1 N=8  w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=7  beta=157   j=1 N=8  w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=7  beta=206   j=1 N=8  w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=7  beta=255   j=1 N=8  w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=7  beta=304   j=1 N=8  w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=7  beta=1     j=1 N=6  w=8 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('DIFFERS', 3)    pentome ('DIFFERS', 3)    | ordinary HIT, pentome HIT
+p=7  beta=10    j=2 N=8  w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('EQUAL', None)   | ordinary HIT, pentome HIT
+p=7  beta=39    j=1 N=8  w=2 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('ABSTAIN', None) pentome ('DIFFERS', 3)    | ordinary abstain, pentome HIT
+p=11 beta=27    j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=148   j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=269   j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=390   j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=511   j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=632   j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=874   j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=995   j=1 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=11 beta=1     j=1 N=6  w=8 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('DIFFERS', 3)    pentome ('DIFFERS', 3)    | ordinary HIT, pentome HIT
+p=11 beta=27    j=2 N=12 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('EQUAL', None)   | ordinary HIT, pentome HIT
+p=11 beta=36    j=1 N=5  w=3 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('DIFFERS', 3)    pentome ('DIFFERS', 3)    | ordinary HIT, pentome HIT
+p=13 beta=6     j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=175   j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=344   j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=513   j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=851   j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=1020  j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=1189  j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=1358  j=1 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('DIFFERS', 3)    | ordinary HIT, pentome MISS
+p=13 beta=1     j=1 N=6  w=8 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('DIFFERS', 3)    pentome ('DIFFERS', 3)    | ordinary HIT, pentome HIT
+p=13 beta=6     j=2 N=14 w=2 v(2b+1)=1 | truth ('EQUAL', None)   | ordinary ('EQUAL', None)   pentome ('EQUAL', None)   | ordinary HIT, pentome HIT
+p=13 beta=29    j=1 N=14 w=2 v(2b+1)=0 | truth ('DIFFERS', 3)    | ordinary ('ABSTAIN', None) pentome ('DIFFERS', 3)    | ordinary abstain, pentome HIT
+ordinary: 31 hits, 0 misses, 3 abstentions
+pentome: 12 hits, 22 misses, 0 abstentions

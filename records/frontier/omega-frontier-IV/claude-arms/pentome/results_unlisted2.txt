@@ -1,0 +1,14 @@
+P13 p=3 beta=35 j=2 K=6 parabolic N=3 w=2 vb1=2 vbm2=1 vbp2=0 v2b1=0 | result: 4 | pred: 4 HIT | depths [4] skipped [3] diff(len:N-L) {3: 243, 9: -81}
+P14 p=3 beta=62 j=2 K=6 parabolic N=3 w=2 vb1=2 vbm2=1 vbp2=0 v2b1=0 | result: 4 | pred: 4 HIT | depths [4] skipped [3] diff(len:N-L) {3: 243, 9: -81}
+P15 p=3 beta=44 j=2 K=6 parabolic N=3 w=2 vb1=2 vbm2=1 vbp2=0 v2b1=0 | result: 4 | pred: 4 HIT | depths [3, 4]  diff(len:N-L) {3: 243, 9: -81}
+P16 p=3 beta=71 j=2 K=6 parabolic N=3 w=2 vb1=2 vbm2=1 vbp2=0 v2b1=0 | result: 4 | pred: 4 HIT | depths [3, 4]  diff(len:N-L) {3: 243, 9: -81}
+Q11 p=3 beta=37 j=1 K=6 ramified N=6 w=2 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: EQUAL | pred: ? ? | depths [3, 4, 5, 6] skipped [2] 
+Q12 p=3 beta=46 j=1 K=6 ramified N=6 w=2 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: 3 | pred: ? ? | depths [3] skipped [2] diff(len:N-L) {6: 81, 18: -27}
+Q13 p=3 beta=64 j=1 K=6 ramified N=6 w=2 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: EQUAL | pred: ? ? | depths [3, 4, 5, 6] skipped [2] 
+Q14 p=3 beta=73 j=1 K=6 ramified N=6 w=2 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: 3 | pred: ? ? | depths [3] skipped [2] diff(len:N-L) {6: 81, 18: -27}
+Q15 p=3 beta=28 j=1 K=6 ramified N=6 w=3 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: 4 | pred: ? ? | depths [4] skipped [2, 3] diff(len:N-L) {18: -243, 54: 81}
+Q16 p=3 beta=55 j=1 K=6 ramified N=6 w=3 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: 4 | pred: ? ? | depths [4] skipped [2, 3] diff(len:N-L) {18: -243, 54: 81}
+Q17 p=3 beta=28 j=2 K=6 ramified N=6 w=3 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: EQUAL | pred: ? ? | depths [4, 5, 6] skipped [3] 
+Q18 p=3 beta=55 j=2 K=6 ramified N=6 w=3 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: EQUAL | pred: ? ? | depths [4, 5, 6] skipped [3] 
+Q19 p=3 beta=82 j=1 K=6 ramified N=6 w=4 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: 5 | pred: ? ? | depths [5] skipped [2, 3, 4] diff(len:N-L) {6: -2187, 18: -1458, 162: 243}
+Q20 p=3 beta=82 j=2 K=6 ramified N=6 w=4 vb1=0 vbm2=0 vbp2=1 v2b1=1 | result: EQUAL | pred: ? ? | depths [5, 6] skipped [3, 4] 

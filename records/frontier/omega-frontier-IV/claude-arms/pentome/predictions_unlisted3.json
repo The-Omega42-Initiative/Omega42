@@ -1,0 +1,5 @@
+{"note": "Round 3, registered before running. p=3 ramified, j=1, w=v(beta-1)=1: classes of Q2-03 (beta=4 mod 9, v(beta+2)=1) and Q2-04 (beta=7 mod 9, v(beta+2)=2). Prediction EQUAL through depth 6 (from Q3,Q4,Q5). Re-registered: invalid JSON fixed by dropping S13/S14 (they would share residues with listed cases below depth 4).",
+ "tests": [
+  ["S1",3,31,1,6,"EQUAL"],["S2",3,58,1,6,"EQUAL"],["S3",3,40,1,6,"EQUAL"],["S4",3,49,1,6,"EQUAL"],["S5",3,67,1,6,"EQUAL"],["S6",3,76,1,6,"EQUAL"],
+  ["S7",3,34,1,6,"EQUAL"],["S8",3,61,1,6,"EQUAL"],["S9",3,43,1,6,"EQUAL"],["S10",3,70,1,6,"EQUAL"],["S11",3,88,1,6,"EQUAL"],["S12",3,85,1,6,"EQUAL"]
+ ]}

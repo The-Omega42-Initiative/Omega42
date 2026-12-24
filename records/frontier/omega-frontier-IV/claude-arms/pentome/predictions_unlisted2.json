@@ -1,0 +1,6 @@
+{"note": "Round 2, registered before running. Parabolic p=3, s=v(beta-2)=1, j=2, w=v(beta+1)=2 (Q2-06 class; u=(beta+1)/9 mod 3): P6 (u=2) differed first at depth 4; depth-3 deduction (REPORT) says w=2 equal at 3, w>=3 differs at 3. Prediction: u=1 and u=2 both differ at 4. Ramified p=3 j=1 w=v(beta-1): exploration of stability of u-dependence.",
+ "tests": [
+  ["P13",3,35,2,6,4],["P14",3,62,2,6,4],["P15",3,44,2,6,4],["P16",3,71,2,6,4],
+  ["Q11",3,37,1,6,"?"],["Q12",3,46,1,6,"?"],["Q13",3,64,1,6,"?"],["Q14",3,73,1,6,"?"],
+  ["Q15",3,28,1,6,"?"],["Q16",3,55,1,6,"?"],["Q17",3,28,2,6,"?"],["Q18",3,55,2,6,"?"],["Q19",3,82,1,6,"?"],["Q20",3,82,2,6,"?"]
+ ]}

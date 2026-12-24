@@ -1,0 +1,7 @@
+p=3 j=2 beta=160  first_diff=None (K=7)
+p=3 j=2 beta=241  first_diff=5 (K=7)
+p=3 j=3 beta=727  first_diff=7 (K=8)
+p=3 j=3 beta=1456  first_diff=None (K=8)
+p=3 j=3 beta=2185  first_diff=7 (K=8)
+p=3 j=3 beta=730  first_diff=None (K=8)
+p=3 j=3 beta=1459  first_diff=7 (K=8)

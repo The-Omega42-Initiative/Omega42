@@ -1,0 +1,10 @@
+det T_2 (6x6 monomial matrix)  = -(beta - 2)**3*(beta + 1)**2   expanded: -beta**5 + 4*beta**4 - beta**3 - 10*beta**2 + 4*beta + 8
+R_2 (resultants)               = -(beta - 2)**3*(beta + 1)**2
+charpoly T_3 lowest terms      : [(0, 0), (1, 0), (2, -beta**2*(beta - 2)**3*(beta + 2)**3), (3, -beta*(beta - 2)**3*(beta + 2)**3*(beta**2 + 1))]
+R_3 via charpoly (Q(0))        = -beta**2*(beta - 2)**3*(beta + 2)**3   expanded: -beta**8 + 12*beta**6 - 48*beta**4 + 64*beta**2
+R_3 (resultants)               = -beta**2*(beta - 2)**3*(beta + 2)**3   expanded: -beta**8 + 12*beta**6 - 48*beta**4 + 64*beta**2
+R_4 = -(beta - 2)**5*(beta + 1)**4*(beta**2 + beta - 1)**2
+R_5 = -beta**4*(beta - 2)**5*(beta - 1)**2*(beta + 1)**2*(beta + 2)**5
+R_6 = -(beta - 2)**7*(beta + 1)**4*(beta**2 + beta - 1)**4*(beta**3 + beta**2 - 2*beta - 1)**2
+R_7 = -beta**6*(beta - 2)**7*(beta - 1)**4*(beta + 1)**4*(beta + 2)**7*(beta**2 - 2)**2
+R_8 = -(beta - 2)**9*(beta + 1)**6*(beta**2 + beta - 1)**4*(beta**3 - 3*beta + 1)**2*(beta**3 + beta**2 - 2*beta - 1)**4

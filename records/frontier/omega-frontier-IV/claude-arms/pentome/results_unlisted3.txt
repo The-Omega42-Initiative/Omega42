@@ -1,0 +1,12 @@
+S1 p=3 beta=31 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=1 v2b1=2 | result: EQUAL | pred: EQUAL HIT | depths [4, 5, 6] skipped [2, 3] 
+S2 p=3 beta=58 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=1 v2b1=2 | result: EQUAL | pred: EQUAL HIT | depths [4, 5, 6] skipped [2, 3] 
+S3 p=3 beta=40 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=1 v2b1=4 | result: EQUAL | pred: EQUAL HIT | depths [3, 4, 5, 6] skipped [2] 
+S4 p=3 beta=49 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=1 v2b1=2 | result: EQUAL | pred: EQUAL HIT | depths [3, 4, 5, 6] skipped [2] 
+S5 p=3 beta=67 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=1 v2b1=3 | result: EQUAL | pred: EQUAL HIT | depths [3, 4, 5, 6] skipped [2] 
+S6 p=3 beta=76 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=1 v2b1=2 | result: EQUAL | pred: EQUAL HIT | depths [3, 4, 5, 6] skipped [2] 
+S7 p=3 beta=34 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=2 v2b1=1 | result: 4 | pred: EQUAL MISS | depths [4] skipped [2, 3] diff(len:N-L) {2: 9, 6: 24, 18: -9}
+S8 p=3 beta=61 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=2 v2b1=1 | result: 4 | pred: EQUAL MISS | depths [4] skipped [2, 3] diff(len:N-L) {2: 9, 6: 24, 18: -9}
+S9 p=3 beta=43 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=2 v2b1=1 | result: EQUAL | pred: EQUAL HIT | depths [3, 4, 5, 6] skipped [2] 
+S10 p=3 beta=70 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=2 v2b1=1 | result: EQUAL | pred: EQUAL HIT | depths [3, 4, 5, 6] skipped [2] 
+S11 p=3 beta=88 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=2 v2b1=1 | result: 5 | pred: EQUAL MISS | depths [5] skipped [2, 3, 4] diff(len:N-L) {2: 9, 6: 24, 18: 72, 54: -27}
+S12 p=3 beta=85 j=1 K=6 ramified N=6 w=1 vb1=0 vbm2=0 vbp2=1 v2b1=2 | result: EQUAL | pred: EQUAL HIT | depths [5, 6] skipped [2, 3, 4] 

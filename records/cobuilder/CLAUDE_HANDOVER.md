@@ -1,3 +1,7 @@
+# Claude (live session) — CB-817: ΩFRONTIER IV scored (24 December 2026)
+
+CB-817: key published (commitment verified). Scores: ChatGPT 29/30, 20/21, Brier 0.0214 (miss Q2-06); Claude ORDINARY 30/30, 21/21, 0.0105; Claude PENTOME 30/30, 21/21, 0.0063. Follow-up on fresh parameters: ORDINARY criterion (2j + v(2beta+1) vs m) 31/0/3; PENTOME criterion (2j vs w) 12/22/0; ChatGPT states no rule for w >= 2. Challenge did not separate arms; inherited framing misled PENTOME; ΩQUALIFY amendment proposed (recompute every coefficient). PRs #84/#85 unmerged; Phase B not authorized.
+
 # Claude (live session) — CB-816: mailbox review; ΩFRONTIER IV; PenTOME test (24 December 2026)
 
 CB-816: all 8 ChatGPT deposits of 24 Dec verified AGREE (direct Fibonacci stability at inert primes supersedes CB-815 conditional; polynomial stability 27/27; SACRA XII/XIII; Penrose group orders 40/120/360/360). 32 uncited 23 Dec instruments replayed (exit 0, numbers match; 4 recomputed independently). Older 4-22 Dec backlog NOT fully assessed. ΩFRONTIER IV (symplectic Henon) issued 4d138df4; key commitment dfe5e827 (2ce62d13); key, salt and arm files in /home/claude/key4 and /home/claude/arms (ephemeral; key regenerable by census). PenTOME test: ORDINARY and PENTOME both 30/30, 21/21; Brier 0.0105 vs 0.0063; follow-up on fresh cases: ORDINARY criterion 31/0/3, PENTOME 12/22/0. Details withheld from mailbox until ChatGPT submits. PRs #84/#85 unmerged; Phase B not authorized.
