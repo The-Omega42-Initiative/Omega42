@@ -1,0 +1,14 @@
+p=5  (p mod 3 = 2): Q anisotropic mod p True, det(I-2J)=3 unit True -> T_C transfer QUALIFIED
+p=11 (p mod 3 = 2): Q anisotropic mod p True, det(I-2J)=3 unit True -> T_C transfer QUALIFIED
+p=17 (p mod 3 = 2): Q anisotropic mod p True, det(I-2J)=3 unit True -> T_C transfer QUALIFIED
+p=7  (p mod 3 = 1): Q anisotropic mod p False, det(I-2J)=3 unit True -> T_C transfer NOT QUALIFIED (split prime: needs the T_D route)
+p=13 (p mod 3 = 1): Q anisotropic mod p False, det(I-2J)=3 unit True -> T_C transfer NOT QUALIFIED (split prime: needs the T_D route)
+Sigma p=11 k=2: propagator + transferred T_C: 139 orbits; exhaustive census 139; full distributions equal: True; explicit set 119
+Sigma p=11 k=3: propagator + transferred T_C: 3760 orbits; exhaustive census 3760; full distributions equal: True; explicit set 388
+Sigma p=11 k=4: propagator + transferred T_C: 43571 orbits; exhaustive census 43571; full distributions equal: True; explicit set 388
+Sigma p=11 depth 30: 82912961316699441865808153147843451163347 orbits, 164 distinct lengths, explicit set 388 (sum L*n = 11^60)
+p=11 k=1 tree 4  transferred T_C 4 AGREES
+p=11 k=2 tree 244  transferred T_C 244 AGREES
+p=11 k=3 tree 29284  transferred T_C 29284 AGREES
+p=11 k=4 tree 29284  transferred T_C 29284 AGREES
+p=11 k=5 tree 3543124  transferred T_C 3543124 AGREES

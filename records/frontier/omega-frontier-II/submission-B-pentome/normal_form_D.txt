@@ -1,0 +1,5 @@
+normal form of Sigma^2 at p0 over Z_7 to degree 5 (mod 7^9): all non-resonant terms removed
+H_N component 1: (monomial: 7-adic valuation) {(0, 5): 0, (2, 1): 0, (3, 2): 0}
+H_N component 2: (monomial: 7-adic valuation) {(1, 2): 0, (2, 3): 0, (5, 0): 0}
+coefficients z1^2 z2, z2^5 (comp 1) and z1 z2^2, z1^5 (comp 2) are 7-adic units: True [0, 0, 0, 0]
+H_N has no terms of degree <= 2: True

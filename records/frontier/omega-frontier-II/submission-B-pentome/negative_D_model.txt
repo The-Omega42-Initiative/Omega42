@@ -1,0 +1,6 @@
+k=2 tree 104         cubic-only model 104        AGREES   with resonant quintic terms 104        AGREES
+k=3 tree 4808        cubic-only model 4808       AGREES   with resonant quintic terms 4808       AGREES
+k=4 tree 62432       cubic-only model 62432      AGREES   with resonant quintic terms 62432      AGREES
+k=5 tree 638672      cubic-only model 638672     AGREES   with resonant quintic terms 638672     AGREES
+k=6 tree 11529608    cubic-only model 14353184   DIFFERS  with resonant quintic terms 11529608   AGREES
+k=7 tree 149884832   cubic-only model 169649864  DIFFERS  with resonant quintic terms 149884832  AGREES

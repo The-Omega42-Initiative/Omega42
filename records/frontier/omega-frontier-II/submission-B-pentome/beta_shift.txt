@@ -1,0 +1,26 @@
+p=3  beta=0   beta+m*p (m=1..p-1) same census as beta, depths 2..6: == xx xx xx xx
+p=3  beta=1   beta+m*p (m=1..p-1) same census as beta, depths 2..6: =x xx xx xx xx
+p=3  beta=2   beta+m*p (m=1..p-1) same census as beta, depths 2..6: xx xx xx xx xx
+p=5  beta=0   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ==== xxxx xxxx
+p=5  beta=1   beta+m*p (m=1..p-1) same census as beta, depths 2..4: x=== xxxx xxxx
+p=5  beta=2   beta+m*p (m=1..p-1) same census as beta, depths 2..4: x=== xxxx xxxx
+p=5  beta=3   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ==x= x=xx x=xx
+p=5  beta=4   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ==x= xxxx xxxx
+p=7  beta=0   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ====== xxxxxx xxxxxx
+p=7  beta=1   beta+m*p (m=1..p-1) same census as beta, depths 2..4: =x==== xxxxxx xxxxxx
+p=7  beta=2   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ====== xxxxxx xxxxxx
+p=7  beta=3   beta+m*p (m=1..p-1) same census as beta, depths 2..4: x===== x=x=== x=x===
+p=7  beta=4   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ====x= ==x=x= ==x=x=
+p=7  beta=5   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ====== x===xx x===xx
+p=7  beta=6   beta+m*p (m=1..p-1) same census as beta, depths 2..4: ===x== =x=x=x =x=x=x
+p=11 beta=0   beta+m*p (m=1..p-1) same census as beta, depths 2..3: ========== xxxxxxxxxx
+p=11 beta=1   beta+m*p (m=1..p-1) same census as beta, depths 2..3: ======x=== xxxxxxxxxx
+p=11 beta=2   beta+m*p (m=1..p-1) same census as beta, depths 2..3: ====x===== xxxxxxxxxx
+p=11 beta=3   beta+m*p (m=1..p-1) same census as beta, depths 2..3: ========x= x=xx===xx=
+p=11 beta=4   beta+m*p (m=1..p-1) same census as beta, depths 2..3: =====x==== xxxxxxxxxx
+p=11 beta=5   beta+m*p (m=1..p-1) same census as beta, depths 2..3: x========= xxxxxxxxxx
+p=11 beta=6   beta+m*p (m=1..p-1) same census as beta, depths 2..3: ========x= =x==x==xxx
+p=11 beta=7   beta+m*p (m=1..p-1) same census as beta, depths 2..3: ===x====== xxxxxxxxxx
+p=11 beta=8   beta+m*p (m=1..p-1) same census as beta, depths 2..3: x========= xx===xx=x=
+p=11 beta=9   beta+m*p (m=1..p-1) same census as beta, depths 2..3: ====x===== xxxxxxxxxx
+p=11 beta=10  beta+m*p (m=1..p-1) same census as beta, depths 2..3: ==x======= ==x=xx=x=x

@@ -1,0 +1,4 @@
+first depth where R_cubic and the qualified representation differ (any p): k = 6
+valuation pairs in the difference at that depth: [(1, 4), (1, 5), (1, 6), (4, 1), (5, 1), (6, 1)]
+tree search (p = 7): R_cubic agrees at k = 2..5 and first differs at k = 6 -> prediction CONFIRMED
+p = 13 tree search reaches k <= 5 only: it cannot discriminate the two representations (both agree below k = 6)

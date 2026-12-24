@@ -1,0 +1,1 @@
+support lemma checked for all k <= 30, thresholds k and k+1 (the leave count), all valuation pairs: PASS

@@ -1,0 +1,7 @@
+k=1 |S_k|=4 exact_period_points=0 cycles=0
+k=2 |S_k|=100 exact_period_points=0 cycles=0
+k=3 |S_k|=1500 exact_period_points=0 cycles=0
+k=4 |S_k|=31500 exact_period_points=30000 cycles=500
+k=5 |S_k|=31500 exact_period_points=0 cycles=0
+k=6 |S_k|=781500 exact_period_points=0 cycles=0
+k=7 |S_k|=19531500 exact_period_points=18750000 cycles=312500

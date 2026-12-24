@@ -1,0 +1,12 @@
+affine fibre lifting lemma             tool: UNREGISTERED          (top hits: none)
+                                       reader: ARCHIVED: OmegaFRONTIER I submissions and CB-809/810/811 (this participant and ChatGPT, OmegaLIFT); prior art desJardins-Zieve (1-D), Fan-Liao
+Fibonacci tower near the fixed point   tool: UNREGISTERED          (top hits: none)
+                                       reader: REGISTERED by reading (p = 3): OMEGA42 paper Theorem 3.1, the tower census; p = 5, 7, 11 extensions UNREGISTERED; Pisano periods are classical (Wall 1960)
+T_C at inert primes                    tool: UNREGISTERED          (top hits: none)
+                                       reader: p = 3 version ARCHIVED (OmegaFRONTIER I Theorem T); inert-prime form UNREGISTERED by reading; not novelty evidence
+T_D at split primes                    tool: UNREGISTERED          (top hits: none)
+                                       reader: UNREGISTERED by reading; not novelty evidence (Birkhoff normal forms over Z_p are classical)
+c-family collapse                      tool: UNREGISTERED          (top hits: none)
+                                       reader: p = 3, beta = 1 half ARCHIVED (OmegaFRONTIER I c-family dichotomy); general form UNREGISTERED
+reversal symmetry                      tool: UNREGISTERED          (top hits: none)
+                                       reader: UNREGISTERED by reading; standard reversibility argument

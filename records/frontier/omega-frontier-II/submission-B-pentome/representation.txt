@@ -1,0 +1,23 @@
+p=7 beta 3 vs 4, depth 2: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=7 beta 3 vs 4, depth 3: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=7 beta 3 vs -3, depth 2: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=7 beta 3 vs -3, depth 3: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=5 beta 1 vs -1, depth 2: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=5 beta 1 vs -1, depth 3: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=3 beta 2 vs -2, depth 2: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=3 beta 2 vs -2, depth 3: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=11 beta 3 vs 8, depth 2: censuses equal True; lifting representations equal True (0 differing cycle records)
+p=11 beta 3 vs 8, depth 3: censuses equal True; lifting representations equal True (0 differing cycle records)
+-- records made invariant under J -> J^-1 (the reversal symmetry F_beta ~ (F_-beta)^-1):
+p=7 beta 3 vs 4, depth 2: inversion-invariant lifting representations equal True (0 differing)
+p=7 beta 3 vs 4, depth 3: inversion-invariant lifting representations equal True (0 differing)
+p=7 beta 3 vs -3, depth 2: inversion-invariant lifting representations equal True (0 differing)
+p=7 beta 3 vs -3, depth 3: inversion-invariant lifting representations equal True (0 differing)
+p=5 beta 1 vs -1, depth 2: inversion-invariant lifting representations equal True (0 differing)
+p=5 beta 1 vs -1, depth 3: inversion-invariant lifting representations equal True (0 differing)
+p=3 beta 2 vs -2, depth 2: inversion-invariant lifting representations equal True (0 differing)
+p=3 beta 2 vs -2, depth 3: inversion-invariant lifting representations equal True (0 differing)
+p=11 beta 3 vs 8, depth 2: inversion-invariant lifting representations equal True (0 differing)
+p=11 beta 3 vs 8, depth 3: inversion-invariant lifting representations equal True (0 differing)
+-- p=7, beta 3 vs 4: family-free propagator (exact at every depth) to depth 30:
+   depths 2..30 with identical length distributions: 29 of 29; depth-30 orbits 20929387412785668224444445 / 20929387412785668224444445

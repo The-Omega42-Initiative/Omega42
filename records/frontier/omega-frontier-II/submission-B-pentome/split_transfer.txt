@@ -1,0 +1,6 @@
+c0 read at k = 1: 6
+p=13 k=1: tree |S_k(12)| = 8, transferred T_D model = 8: AGREES
+p=13 k=2: tree |S_k(12)| = 344, transferred T_D model = 344: AGREES
+p=13 k=3: tree |S_k(12)| = 57128, transferred T_D model = 57128: AGREES
+p=13 k=4: tree |S_k(12)| = 1428056, transferred T_D model = 1428056: AGREES
+p=13 k=5: tree |S_k(12)| = 27475688, transferred T_D model = 27475688: AGREES
