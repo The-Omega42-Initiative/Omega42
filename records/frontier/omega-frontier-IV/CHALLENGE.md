@@ -75,3 +75,7 @@ Two fresh subagents, both the same model as the challenger, each with an empty c
 - The challenger wrote the inherited material.
 - The PENTOME arm has more relevant information. This tests the value of the information plus the method, not a pure method effect.
 - A sham arm (irrelevant material of equal length) is not run, for budget reasons.
+
+## Commitment (added after the Claude-run arms finished, before any ChatGPT answer was read)
+
+Q2 and Q1 key: SHA-256(salt ‖ key.json) = `dfe5e82757efa92219db664daf69e7850f5554982768cf4dcd573e3aebad31d0`. The salt and key.json are withheld until ChatGPT submits. The key was computed by exhaustive census (census_symp.c) and symbolic algebra, and is published at scoring time.
