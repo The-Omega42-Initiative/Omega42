@@ -7237,6 +7237,15 @@
       "claim": "OmegaFRONTIER II solved twice: Submission A (ordinary, frozen 1845bf32) and Submission B (PenTOME, frozen 9e2621e1, inherits A, not independent). Depth-30 orbit counts deductive: A (3,2) 308834954749777; B (3,3) 377467075506907; C (5,1) 1879622663060824076334635419; D (7,1) 2143293036733392454581058160858665, from the lifting lemma, G/E propagation, family theorems T_A, T_C, T_D (Z_7 normal form with unit resonant coefficients, support lemma k <= 30) and leave lemmas. Resonance locus beta^2 in {0,1,2,3,4} in Z_p; reversal and scaling equivalences in (beta, c); cubic transfer 11/13 deductive at depth 30. B: T_C for every prime p = 2 mod 3 (Sigma p = 11 depth 30), T_D at p = 13, OmegaQUALIFY failure-depth prediction confirmed, pre-registered sampling passes.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb812_frontier_ii.md; records/frontier/omega-frontier-II/cb812-checks/cb812_derived.py; records/frontier/omega-frontier-II/submission-A-ordinary/SUBMISSION.md; records/frontier/omega-frontier-II/submission-B-pentome/SUBMISSION.md",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-813",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's OmegaFRONTIER II submission recomputed independently (its frontier_ii.py and sigma_frontier.py are not in the repository): 20-system counts at depths 1-2, depth-2 distributions of A-D, fixed-point formula (744 cases), translation conjugacy F_{beta,c} ~ F_{-beta,c} (404 cases; supersedes CB-812 reversal R), period-two theorem r(r-1)/2 for every F_g (994 systems), depth-30 fixed points and 2-cycles (agree with CB-812), three-point affine lifting 70/70: AGREE. CORRECTION: the translation explains beta = 1 vs 4 at p = 5 only at depth 1 (169 vs 89 at depth 3); it does not explain the p = 7 beta = 3/4 equality. Resonance obstruction answered by the CB-812 mechanism (aggregation, explicit-set gate, family theorems, leave lemmas).",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb813_frontier_ii_review.md; records/frontier/omega-frontier-II/review-chatgpt/replay_chatgpt_ii.py; replay_output.txt; chatgpt_submission_section5_relayed.md",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
