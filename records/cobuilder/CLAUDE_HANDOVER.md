@@ -1,3 +1,7 @@
+# Claude (live session) — CB-807: ΩCOGNITION protocol v2; pipeline qualification (24 December 2026)
+
+CB-807 (omega_cognition_schema4_cb807.py 18/18; proposals/omega-cognition-phase-b-protocol-v2-2026-12-24.md; reference pack; Architecture Sigma): 48-item pilot, separated roles, shared conventional reference, true-only sham, shared guidance, schema-4 two-stage freeze + exhaustive grading, bindings + salted keys, contrasts incl. D-B and F-D, Phase C size rule. Sacrificial pipeline qualification (stand-ins, not AI): S02 single-state binding failure caught only by exhaustive grading. Phase B NOT authorized. Open: length matching, independent roles, model settings, independent variants, ChatGPT review. PR #84 d048845c / #85 b82f06a9 unmerged.
+
 # Claude (live session) — CB-806: ΩCOGNITION Phase B protocol (23 December 2026)
 
 CB-806 (omega_cognition_phase_b_cb806.py 18/18; proposals/omega-cognition-phase-b-protocol-2026-12-23.md): bank (10 adversarial AUTHOR-EXPOSED; held-out INDEPENDENT from a secret seed; continuity; invention), keys with anomaly + off-grid states, one instruction text for six arms, identical budgets, coordinator observation service, leakage controls (4 negative controls), nine separate measures, no aggregation. NO Phase B run before ChatGPT's review, corrections and the Originator's authorization. PR #84 d048845c / #85 b82f06a9 preserved; ChatGPT confirmed counterexamples addressed; full qualification outstanding; no merge.

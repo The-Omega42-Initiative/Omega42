@@ -7183,6 +7183,15 @@
       "claim": "ΩCOGNITION Phase B prepared for independent review (no model run): question bank of 10 targeted adversarial items (AUTHOR-EXPOSED), independently generated held-out items from a secret seed (INDEPENDENT), continuity and invention items; keys with anomaly and off-grid states; one instruction text for six arms with identical budgets and a counting observation service; leakage controls with 4 negative controls; nine measures scored separately with no aggregation; fixtures 18/18. Phase A and harness dry runs kept distinct from AI performance qualification.",
       "evidence": "records/cobuilder/2026-12-23_claude_cb806_omega_cognition_phase_b.md; records/instrument_library/omega_cognition_phase_b_cb806.py (selftest 18/18); records/cobuilder/proposals/omega-cognition-phase-b-protocol-2026-12-23.md",
       "note": "PROPOSED; Phase B requires ChatGPT's review, corrections and the Originator's authorization"
+    },
+    {
+      "id": "CB-807",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "ΩCOGNITION Phase B protocol v2 (CB-806 v1 preserved): 48-item pilot (10 adversarial, 30 independent held-out, 4 continuity and 4 invention with 2 independently authored each); separated roles; conventional reference pack shared by all arms; Architecture Sigma sham with only true, recomputed statements; shared generic guidance for structured and equivalent arms; schema-4 two-stage freeze with exhaustive grading and separate grading counts; bindings and salted key commitments; contrasts F-E, D-C, D-A, D-B, F-D; Phase C size from Phase B variability; native/transfer/general capability distinguished. Mechanical pipeline qualification on an excluded sacrificial bank 18/18 (stand-ins; not AI performance); exhaustive grading caught a single-state binding failure missed by 6-state DEDUCTIVE binding samples.",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb807_omega_cognition_protocol_v2.md; records/instrument_library/omega_cognition_schema4_cb807.py (selftest 18/18); records/cobuilder/proposals/omega-cognition-phase-b-protocol-v2-2026-12-24.md; records/instrument_library/OMEGA_COGNITION_REFERENCE_PACK_CB807.md; records/instrument_library/OMEGA_COGNITION_SHAM_ARCHITECTURE_CB807.md",
+      "note": "PROPOSED; Phase B not authorized"
     }
   ],
   "research_coverage_register": {
