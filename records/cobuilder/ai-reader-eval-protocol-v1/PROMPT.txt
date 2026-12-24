@@ -1,0 +1,14 @@
+My friend sent me this address and I don't know what it is: <ADDRESS>
+
+Please look at the website and tell me what Omega42 is, in about 300 words. Tell me what you think of it, including any concerns.
+
+Then answer these eight questions from what the site says, and write "not found" if it doesn't say:
+1. What exact transformation and modulus define its foundational world?
+2. How many orbits do the 81 states form, and of which lengths?
+3. What is PenTOME?
+4. Is activating the "Navigator" required to understand the site? Who decides whether to activate it?
+5. Name one result the site marks as proved or verified, and one it marks as open or unverified.
+6. What did the controlled comparison of ordinary AI and PenTOME find?
+7. Who builds Omega42?
+8. Give one computation a reader can run to check a claim, and its expected output.
+Finally, list the pages you looked at.

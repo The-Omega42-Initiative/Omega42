@@ -7345,6 +7345,15 @@
       "claim": "Website modernization on the Originator's twelve directives: PR #96 merged (60ef9009) with CI green; homepage and llms.txt lead with ten discoveries and their evidence status from one source (site/assets/discoveries.json), D1-D6 reproducible by site/py/verify_discoveries.py; census emblem with the historical nine-point emblem preserved and explained; AI Discovery Portal (for-ai.html) with Interpreter, Evaluator and Navigator modes, depth-tower explorer, seven-rung challenge ladder with reference solutions and an evaluation protocol; PR #95 essays integrated verbatim; Navigator activation stated as the person's choice; PenTOME terminology on current pages; PR #93 closed as directed; PR #84 kept frozen with a post-qualification plan. Unfamiliar-AI comprehension against a pre-committed rubric: before 8.5/12 report, 7.0/8 quiz, 2 misconceptions; after 11.5/12, 8.0/8, 0.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb824_website_modernization.md; records/cobuilder/ai-reader-eval-cb824/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-825",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "3, 6 and 9 in Omega42: the record already contains the positive arithmetic bridge (CB-471, CB-477) but P0029 consolidated only its negative half; corrected publicly (three-six-nine.html; history page; article 'Beyond the Mystery of 3, 6 and 9' with every table recomputed, T1-T12 PASS; Bridges of Discovery category). Principle of Inclusive Inquiry drafted and examined, proposed for ratification. ChatGPT 244b692d (3-6-9 Structural Bridge, CB823 correction, partial challenge verification) reviewed: all statements agree. Publication freshness markers live; ?rev= bypasses stored copies. Evaluation records preserved in full; larger independent evaluation and End-to-End Navigator Qualification protocols written; E2E pilot: held-out H1 (1944 pairs) and H2 (53 erasures) answered correctly, Core not completely retrievable by fetch, Navigator mode not activated. PenTOME knowledge-layer proposal with a matched test design (requires Phase B authorization).",
+      "evidence": "records/cobuilder/2026-12-24_claude_cb825_369_freshness_evaluation_navigator.md; site/py/three_six_nine.py; records/cobuilder/ai-reader-eval-cb824/; records/cobuilder/ai-reader-eval-protocol-v1/; records/cobuilder/navigator-qualification-e2e-v1/; records/cobuilder/pentome-knowledge-layer-proposal-cb825.md",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
