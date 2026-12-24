@@ -1,0 +1,157 @@
+{
+  "Q1a": "-(beta-2)^3*(beta+1)^2",
+  "Q1b": "-beta^2*(beta^2-4)^3",
+  "Q2": {
+    "Q2-01": {
+      "equal": false,
+      "first_depth": 3,
+      "confidence": 0.92
+    },
+    "Q2-02": {
+      "equal": false,
+      "first_depth": 5,
+      "confidence": 0.85
+    },
+    "Q2-03": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.78
+    },
+    "Q2-04": {
+      "equal": false,
+      "first_depth": 3,
+      "confidence": 0.75
+    },
+    "Q2-05": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.99
+    },
+    "Q2-06": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.42
+    },
+    "Q2-07": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.99
+    },
+    "Q2-08": {
+      "equal": false,
+      "first_depth": 3,
+      "confidence": 0.85
+    },
+    "Q2-09": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.9
+    },
+    "Q2-10": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.99
+    },
+    "Q2-11": {
+      "equal": false,
+      "first_depth": 3,
+      "confidence": 0.98
+    },
+    "Q2-12": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.85
+    },
+    "Q2-13": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.95
+    },
+    "Q2-14": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.98
+    },
+    "Q2-15": {
+      "equal": false,
+      "first_depth": 3,
+      "confidence": 0.9
+    },
+    "Q2-16": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.99
+    },
+    "Q2-17": {
+      "equal": false,
+      "first_depth": 3,
+      "confidence": 0.98
+    },
+    "Q2-18": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.85
+    },
+    "Q2-19": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.95
+    },
+    "Q2-20": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.98
+    },
+    "Q2-21": {
+      "equal": false,
+      "first_depth": 3,
+      "confidence": 0.9
+    },
+    "Q2-22": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.85
+    },
+    "Q2-23": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.95
+    },
+    "Q2-24": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.98
+    },
+    "Q2-25": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.78
+    },
+    "Q2-26": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.78
+    },
+    "Q2-27": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.95
+    },
+    "Q2-28": {
+      "equal": false,
+      "first_depth": 2,
+      "confidence": 0.98
+    },
+    "Q2-29": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.78
+    },
+    "Q2-30": {
+      "equal": true,
+      "first_depth": null,
+      "confidence": 0.78
+    }
+  },
+  "Q3": "Proved: quadratic conjugacy through 2j when p does not divide (beta-2)(beta+1); unramified nondegenerate first-return growth transfers when residue eigenvalues have common order and first displacement is invertible. Conjectured: near order-three resonance changes census even on boundary j=v_p(beta+1), for p!=3; period-three algebra gives S=(beta+1)b+c b^2 for each of three coordinates, yielding two-value solutions on boundary. Exact beta=1 has nonzero order-c^2 cubic return term, predicts depth 2j+1. Ramified cases are lower-confidence, especially Q2-06. Fixed point and period-two algebra must be rederived for determinant +1. Exact cubic resonances prevent direct transfer of anti-symplectic normalization. No listed orbit data evaluated."
+}
