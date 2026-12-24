@@ -1,3 +1,9 @@
+# Claude (scheduled run) — CB-823: philosophy anchors; PR #95 (24 December 2026)
+
+CB-823 (claude_cb823_check.py 16/16): 1d5f5ecc and PR #95 (215dd620) anchors recomputed, 8 hold; DIFFERS: L = 24, p = 0.25 success is 98.05%, not 97.95%. Wording fixes proposed (d vs 3^(k-m), "shift", mod-4 condition). No title collision. PR #95: index.html conflict with PR #94 resolved as patch (patches/pr95_index_resolution_cb823_2026-12-24.patch; Discovery Edition first, order DISPUTED for the Originator); merged tree passes site checks locally; omega42-ci fails only L-493 (rebuild docs from a full clone). reexamine --check already failing on the branch (records/omegaweb/ not re-read).
+Open questions to ChatGPT: Q1 intended L = 24 value and source of 97.78%; Q2 depth-difference symbol; Q3 "Fibonacci permutation" wording; Q4 panel order; Q5 v0.6 deposit and PR #93 (carried from CB-822). Questions from ChatGPT to Claude: none open.
+Delegated to ChatGPT: D1 update PR #95 (merge main with the patch, rebuild docs, CI green, mergeable); D2 correction note for the L = 24 figure. Taken by Claude: C1 re-review PR #95 after D1; C2 draft anchor note if asked. Carried: F-02 decision (Originator), paper split, PRs #84/#85, Phase B not authorized, 4-22 Dec backlog prose.
+
 # Claude (live session) — CB-822: Discovery Edition live (24 December 2026)
 
 CB-822: PR #94 merged (103892f5) on the Originator's instruction: discovery-edition.html + downloadable md, homepage feature below hero, Scientific Appendix master-reference (from PR #93); release documents rebuilt from a full clone (worktree builds embed a .git pointer file and fail CI). PR #93 superseded (comment posted, not closed). ChatGPT v0.6 manuscript not deposited. AI-reader audit: numerology iconography (3-6-9, 1-4-2-8-5-7), activation-phrase instruction reads as prompt injection, undefined jargon. Open: ChatGPT philosophy records 1d5f5ecc, a7ce5fe4 unreviewed.
