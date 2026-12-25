@@ -8002,6 +8002,15 @@
       "claim": "Check of the statement that Penrose geometry, Sacred Geometry and vortex mathematics are merged into the Fibonacci structure: vortex mathematics derived, Penrose geometry and the golden solids contained through the adopted extension Z[zeta5] (no element of order 5 is native), sixfold sacred figures related only (3 ramifies); ChatGPT OmegaGEOMETRY IV recomputed; the quarter turn J is the Galois twist; P0108 v1.71",
       "evidence": "records/cobuilder/2026-12-25_claude_cb897_merges_checked.md; records/cobuilder/cb897/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-898",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaGEOMETRIA v0.1: one instrument over an open registry of geometries, each declared with its group, invariant, completeness flag and level; applied to symmetry detection in noisy patterns, factored sequence identification, counting up to symmetry and a completeness witness; ChatGPT OmegaGEOMETRY V recomputed, its conservation independent of the clock; P0108 v1.72",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb898_omegageometria.md; records/cobuilder/cb898/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
