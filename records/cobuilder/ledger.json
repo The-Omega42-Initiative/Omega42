@@ -7678,6 +7678,15 @@
       "claim": "The law of record histories proved at every depth: primitive relations alone; valuation j classes 2*3^(6j) while k <= 7j, 3^(6j) beyond; histogram checked to depth 7; P0108 v1.37",
       "evidence": "records/cobuilder/2026-12-25_claude_cb861_stratum_law.md; records/cobuilder/cb861/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-862",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "What each interaction lets an observer know: eps b d records fix S and D up to sign and are blind on val X + val Y >= k; pair-force records fix D and not S; ChatGPT ΩMEMORY III recomputed; P0108 v1.38",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb862_interaction_observers.md; records/cobuilder/cb862/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,0 +1,11 @@
+   k = 1 eps b d histogram {1: 8, 2: 28, 17: 1}; blind class 17 states
+   k = 1 pair-force histogram {9: 9}
+   k = 2 eps b d histogram {2: 2268, 9: 72, 18: 64, 225: 1}; blind class 225 states
+   k = 2 pair-force histogram {81: 72, 729: 1}
+   k = 3 eps b d histogram {2: 183708, 9: 648, 18: 7776, 162: 72, 324: 12, 2673: 1}; blind class 2673 states
+   k = 3 pair-force histogram {729: 648, 59049: 1}
+PASS E1 eps b d: every generic class is exactly the exchange pair (k = 1 to 3): 
+PASS E2 eps b d: the blind class is exactly {val X + val Y >= k} (k = 1 to 3): 
+PASS E3 pair force: for primitive D each class is all S with that D (m^2 states, D fixed) (k = 1 to 3): 
+PASS E5 internal observer: classes of exactly 3^(2g) states, g = val X0 (k = 1 to 3); stable after at most 4 records: records needed: 3
+ALL PASS
