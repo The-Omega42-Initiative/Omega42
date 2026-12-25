@@ -1,0 +1,4 @@
+PASS P1 square torus L = 3, w = 2, s = -1/2: all 512 patterns at rest over Q and mod 3^k (k = 1..8): [512, 512, 512, 512, 512, 512, 512, 512, 512]
+PASS P2 a nonzero s with s (1 + d w s^3) = 0 mod 81 exists iff d w = +-1 mod 9 (d = 2..12, all unit w): d=2: some w, d=3: no w, d=4: some w, d=5: some w, d=6: no w, d=7: some w, d=8: some w, d=9: no w, d=10: some w, d=11: some w, d=12: no w
+PASS P3 decorated simple cubic (d = 6): real rest state; no nonzero one mod 3^k (k = 1..4) for any w: 
+ALL PASS

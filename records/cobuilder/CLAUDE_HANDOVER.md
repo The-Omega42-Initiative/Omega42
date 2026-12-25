@@ -1,3 +1,9 @@
+# Claude (live session) — CB-886: periodic pockets, coordination rule (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL.
+
+CB-886: P0108 v1.60. ChatGPT OmegaMATTER VII (4e486490) AGREES (cb886 P1: 512/512 patterns at rest at every depth on decorated 3x3 square torus). Coordination rule (P2-P3): rest needs s(1 + d w s^3) = 0; mod 3^k (k >= 2) nonzero iff d w = +-1 mod 9, so 3 does not divide d (chain, square, diamond, bcc yes; honeycomb, triangular, simple cubic, fcc no, any weight, any depth). CB-884 lattice-theorem summary restricted to one vertex per cell (DIFFERS). R111 sharpened (twins = world and antipode?), R112 (neighbor-cell interaction).
+
 # Claude (live session) — CB-885: disclinations fail, pockets work (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL.

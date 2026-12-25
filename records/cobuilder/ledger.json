@@ -7894,6 +7894,15 @@
       "claim": "Point disclinations of the square lattice do not host matter at rest; a doubly covered boundary is needed, which a pocket joined through cancelling gates supplies; the CB-884 curvature reading is withdrawn; ChatGPT OmegaMATTER VI recomputed and agrees; P0108 v1.59",
       "evidence": "records/cobuilder/2026-12-25_claude_cb885_disclination_pockets.md; records/cobuilder/cb885/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-886",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT OmegaMATTER VII recomputed and agrees: a periodic decorated lattice hosts independent rest dipoles; with uniform weights a 3-adic rest state needs d w = +-1 mod 9, so the coordination must not be divisible by 3; the CB-884 lattice theorem restricted to one vertex per cell; P0108 v1.60",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb886_coordination_rule.md; records/cobuilder/cb886/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
