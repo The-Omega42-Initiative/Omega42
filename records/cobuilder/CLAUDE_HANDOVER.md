@@ -1,3 +1,9 @@
+# Claude (live session) — CB-875: the fork is one bit (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
+
+CB-875: P0108 v1.51. Fork r = 4 vs r = 6 = whether 3 | r - 1: classes 3^min(v3(r-1), k-1); degenerate fixed point (Hensel fails); pure 3-power cycles iff 3 | r - 1 (tested k = 2..5, over the degenerate point). Correction: CB-874's 'period-3 orbit at depth 2' holds only for eps = +-1, +-2 mod 9 (DIFFERS row). R99 refined; R100 (factor 5 in r = 2, 6, 8, 12). No new ChatGPT work. Next: put the selected pair force into L2(R) x L2(Q3) (item 3), or wait for R99.
+
 # Claude (live session) — CB-874: native selection of the interaction (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).

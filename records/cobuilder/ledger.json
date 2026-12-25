@@ -7795,6 +7795,15 @@
       "claim": "Five native principles select the pair force eps (b - d)^4 up to three coupling classes and exclude eps b d; ChatGPT OmegaLOCALITY I recomputed and agrees; the choice between minimal degree and a unique class remains; P0108 v1.50",
       "evidence": "records/cobuilder/2026-12-25_claude_cb874_native_selection.md; records/cobuilder/cb874/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-875",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The fork of the native selection is one bit, whether 3 divides r - 1, deciding the number of coupling classes, a degenerate equilibrium and pure 3-power rhythms together; P0108 v1.51",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb875_fork_one_bit.md; records/cobuilder/cb875/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
