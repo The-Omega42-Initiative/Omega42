@@ -1,0 +1,18 @@
+== F (pair)
+  k=1 (0, 0) len1: {1: 1}  (0, 1) len2: {1: 1}  (0, 2) len5: {1: 1}  (1, 1) len1: {1: 1}
+  k=2 (0, 0) len1: {1: 1, 8: 1}  (0, 1) len2: {3: 3}  (0, 2) len5: {3: 1, 6: 1}  (1, 1) len1: {3: 1, 6: 1}
+  k=3 (0, 0) len1: {1: 1, 8: 1, 24: 3}  (0, 1) len2: {9: 9}  (0, 2) len5: {9: 1, 18: 4}  (1, 1) len1: {9: 1, 18: 4}
+  k=4 (0, 0) len1: {1: 1, 8: 1, 24: 3, 72: 9}  (0, 1) len2: {27: 27}  (0, 2) len5: {27: 1, 54: 13}  (1, 1) len1: {27: 1, 54: 13}
+  k=5 (0, 0) len1: {1: 1, 8: 1, 24: 3, 72: 9, 216: 27}  (0, 1) len2: {81: 81}  (0, 2) len5: {81: 1, 162: 40}  (1, 1) len1: {81: 1, 162: 40}
+  k=6 (0, 0) len1: {1: 1, 8: 1, 24: 3, 72: 9, 216: 27, 648: 81}  (0, 1) len2: {243: 243}  (0, 2) len5: {243: 1, 486: 121}  (1, 1) len1: {243: 1, 486: 121}
+== G (bent)
+  k=1 (0, 0) len1: {1: 1}  (0, 1) len2: {1: 1}  (0, 2) len5: {1: 1}  (1, 1) len1: {1: 1}
+  k=2 (0, 0) len1: {1: 1, 8: 1}  (0, 1) len2: {1: 1, 2: 1, 6: 1}  (0, 2) len5: {3: 1, 6: 1}  (1, 1) len1: {1: 1, 8: 1}
+  k=3 (0, 0) len1: {1: 1, 8: 1, 24: 3}  (0, 1) len2: {1: 1, 2: 1, 6: 13}  (0, 2) len5: {3: 3, 6: 12}  (1, 1) len1: {1: 1, 8: 1, 24: 3}
+  k=4 (0, 0) len1: {1: 1, 8: 1, 24: 3, 72: 9}  (0, 1) len2: {1: 1, 2: 1, 6: 40, 18: 27}  (0, 2) len5: {3: 9, 6: 36, 18: 27}  (1, 1) len1: {1: 1, 8: 1, 24: 3, 72: 9}
+  k=5 (0, 0) len1: {1: 1, 8: 1, 24: 3, 72: 9, 216: 27}  (0, 1) len2: {1: 1, 2: 1, 6: 364, 54: 81}  (0, 2) len5: {9: 9, 18: 117, 54: 81}  (1, 1) len1: {1: 1, 8: 1, 24: 3, 72: 9, 216: 27}
+  k=6 (0, 0) len1: {1: 1, 8: 1, 24: 3, 72: 9, 216: 27, 648: 81}  (0, 1) len2: {1: 1, 2: 1, 6: 1093, 18: 729, 162: 243}  (0, 2) len5: {27: 9, 54: 360, 162: 243}  (1, 1) len1: {1: 1, 8: 1, 24: 3, 72: 9, 216: 27, 648: 81}
+PASS L1 pair-force relative world, k = 1..7: zero class = the native census; 2-cycle class: 3^(k-1) orbits of period 2*3^(k-1); 5-cycle class: one orbit of period 5*3^(k-1) and (3^(k-1)-1)/2 of period 10*3^(k-1); degenerate fixed point: one of period 3^(k-1) and (3^(k-1)-1)/2 of period 2*3^(k-1): 
+PASS L2 the bent universe G keeps bounded short orbits at every depth (periods 1, 2, 6 in the 2-cycle class; fixed points persist), unlike F: 
+PASS L3 (R56) observable: pure 3-power periods > 1 occur in the pair-force world (mod 9: [3], mod 27: [9]) and never in the e b d world ([], []): 
+ALL PASS

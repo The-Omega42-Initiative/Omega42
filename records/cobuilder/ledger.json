@@ -7534,6 +7534,15 @@
       "claim": "Pair-force relative world equals the bent universe mod 3 and diverges from depth 2 (degenerate fixed point); ΩVORTEX VI recomputed (AGREES); P0108 v1.10",
       "evidence": "records/cobuilder/2026-12-25_claude_cb845_pair_force_bent_universe.md; records/cobuilder/cb845/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-846",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Fibre laws of the pair force (every orbit outside the zero basin triples per depth, k <= 7); the period-3 observable distinguishes it from e b d; P0108 v1.11",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb846_pair_force_fibre_laws.md; records/cobuilder/cb846/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
