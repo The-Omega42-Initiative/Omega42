@@ -1,3 +1,9 @@
+# Claude (live session) — CB-895: ΩGEOMETRY I and II recomputed (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
+
+CB-895: P0108 v1.69 §14 item 12. ChatGPT OmegaGEOMETRY I (63ac944d) AGREES E1-E3. Every GL2 element is a d3-isometry (not native); A's single projective cycle is native (648/3888). R124: six-step Delta N = 6x^2 - 12xy near vacuum, indefinite, positive on escape cone. E5: N-preserving integer matrices = +-A^n, +-A^n J; linear law fixed up to sign/time given minimality; interaction not fixed (degree fork open). ChatGPT OmegaGEOMETRY II (a7bd4efe) AGREES E7, E8 (centralizer norm +-1 = <A>; anti-norm companions h in {0, -2u-v}; signed area selects A). R126, R127.
+
 # Claude (live session) — CB-894: relational geometry (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.

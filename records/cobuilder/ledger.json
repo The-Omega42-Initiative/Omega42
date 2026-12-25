@@ -7975,6 +7975,15 @@
       "claim": "OmegaCOMPLETION relational geometry: ChatGPT VII recomputed and agrees; the complete marked invariant is a ratio in Z[phi]/3^k; temporal equivalence is the finer class of +-N; the norm form is anisotropic at 3 and indefinite at the real place, where A squared is a hyperbolic rotation; P0108 v1.68",
       "evidence": "records/cobuilder/2026-12-25_claude_cb894_relational_geometry.md; records/cobuilder/cb894/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-895",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaGEOMETRY I and II recomputed and agree; the projective isometry is shared by every invertible map while the single projective cycle is specific to A; R124 answered: the six-step change of the norm near the vacuum is indefinite and positive on the escape cone; the norm form fixes the linear law up to sign and time direction given minimality, not the interaction; P0108 v1.69",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb895_geometry_i.md; records/cobuilder/cb895/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
