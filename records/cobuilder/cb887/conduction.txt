@@ -1,0 +1,7 @@
+PASS C1 antisymmetric sector invariant; each cell runs (p, q) -> (q, p + q + d w q^4) alone (exact and mod 3^5): 
+PASS C2 gate response 4 w q^3 (2z - u - v); u + v - 2z at q = -1/2, w = 2; zero at q = 0: 
+PASS C3 depth 1: every unit is a cube mod 3, so any d w prime to 3 permits a rest amplitude: 
+PASS C4 linear coupling gate-cell iff the cell is occupied; a gate signal stays in its occupied cluster; a gate between empty cells stays alone: cells reached from the cluster gate: [(0, 0), (0, 1)]; from an empty gate: 1 vertex
+PASS C5 3-adic transmission: valuation j through an occupied cell, >= 4j through an empty one (mod 3^9): 
+PASS C6 one occupied cell: linear spectrum has moduli off the unit circle: moduli off 1: [np.float64(0.1926), np.float64(0.3028), np.float64(0.618), np.float64(1.618), np.float64(3.3028), np.float64(5.1926)]
+ALL PASS

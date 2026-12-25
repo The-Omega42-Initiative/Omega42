@@ -7903,6 +7903,15 @@
       "claim": "ChatGPT OmegaMATTER VII recomputed and agrees: a periodic decorated lattice hosts independent rest dipoles; with uniform weights a 3-adic rest state needs d w = +-1 mod 9, so the coordination must not be divisible by 3; the CB-884 lattice theorem restricted to one vertex per cell; P0108 v1.60",
       "evidence": "records/cobuilder/2026-12-25_claude_cb886_coordination_rule.md; records/cobuilder/cb886/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-887",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT OmegaMATTER VIII recomputed and agrees: decorated pockets are exactly isolated; linearized, gates couple only to occupied cells, so signals travel only through occupied clusters, and empty cells transmit only at quartic 3-adic order; P0108 v1.61",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb887_conduction.md; records/cobuilder/cb887/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
