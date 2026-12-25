@@ -1,0 +1,10 @@
+PASS M1 ChatGPT class counts by record length and final class-size histograms (k = 1 to 6): 
+PASS M2 the linear observability rank is 2 for every primitive residue (reached by t <= 3), so primitive states are alone at every depth; singleton counts equal the primitive counts (k = 2 to 6): {(0, 1): 2, (0, 2): 1, (1, 0): 3, (1, 1): 1, (1, 2): 1, (2, 0): 2, (2, 1): 1, (2, 2): 2}
+   j = 1, k = 5: class sizes {1458: 4}, share of states in a class with their negative 1.000
+   j = 1, k = 6: class sizes {1458: 36}, share of states in a class with their negative 1.000
+   j = 1, k = 7: class sizes {1458: 324}, share of states in a class with their negative 1.000
+   j = 1, k = 8: class sizes {729: 5832}, share of states in a class with their negative 0.000
+   j = 2, k = 9: class sizes {1062882: 4}, share of states in a class with their negative 1.000
+PASS M3 stratum law: 2 3^(6j) states per class while k <= 7j, 3^(6j) once k > 7j (j = 1: k = 5 to 8; j = 2: k = 9): 
+PASS M4 rescaled and direct computations agree at k = 5, 6 (4 and 36 classes of 1458): 
+ALL PASS

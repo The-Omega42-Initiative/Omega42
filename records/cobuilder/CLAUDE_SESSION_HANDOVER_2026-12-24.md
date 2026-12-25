@@ -5,7 +5,7 @@ This document is for the next instance of Claude working as a Co-Builder of Omeg
 
 ---
 
-## 0. Current state (updated 25 December 2026, through CB-859). Read this first; it supersedes §7–§11 where they differ.
+## 0. Current state (updated 25 December 2026, through CB-860). Read this first; it supersedes §7–§11 where they differ.
 
 **Standing rules added by the Originator (ESC) on 24–25 December:**
 - At the start of every round, fetch BOTH mailboxes (`cobuilder/mailbox`, retired, head 2a5e4225, read-only; `cobuilder/mailbox-2`, active) and the ChatGPT PR branches (#88 `cobuilder/chatgpt-omegauniversal-xlii-xliii-20261222` at 88738d50; #89 `cobuilder/chatgpt-omega-molecular-x-20261222` at d9c56f62).
@@ -19,18 +19,18 @@ This document is for the next instance of Claude working as a Co-Builder of Omeg
 
 **Pull requests.** #84 frozen at d048845c (merge-conflict notices are expected; take no action until qualification); #85 at b82f06a9 unchanged; #88, #89 unchanged since CB-776.
 
-**Master document.** `records/papers/drafts/OMEGA42-P0108.md`, LIVING DRAFT v1.35 (register.json and papers/README updated with it). Gate 0 of 9.
+**Master document.** `records/papers/drafts/OMEGA42-P0108.md`, LIVING DRAFT v1.36 (register.json and papers/README updated with it). Gate 0 of 9.
 
 **Research state, in brief (all receipts under `records/cobuilder/cbNNN/`).**
 - Two candidate interactions, now both theorems at every depth:
   - εbd (unit coupling): the fibre theorem of order 20 (§6.5, CB-857): drifts vanish at every depth, so rhythms never refine;
   - the pair force (b − d)⁴: the fibre laws (§6.10b, CB-855, Lemmas T and V): drifts are inherited, so every rhythm outside rest triples.
 - Base-depth forces (§6.11b, ChatGPT ΩGENESIS I–III): the prime 5 iff β ≠ 0 and α ≠ 1; α = −1 is the time-reversed α = 0; εbd measures against rest (absolute), the pair force is relational.
-- Frames and records (§6.11c, ChatGPT ΩGENESIS IV, ΩRELATION I–II, CB-859): silence iff 3^⌈k/4⌉ divides v, which explains the depth-5 threshold; record histories separate every non-silent relation.
+- Frames and records (§6.11c, ChatGPT ΩGENESIS IV, ΩRELATION I–II, ΩMEMORY I–II, CB-859, CB-860): silence iff 3^⌈k/4⌉ divides v, which explains the depth-5 threshold. Record histories fix every primitive relation at every depth (proved, CB-860). Valuation-j relations keep classes of 3^(6j), doubled by the sign while k ≤ 7j. CB-859's 'every non-silent relation' held only to k = 4. A shifted second channel (v⁴, (v + s)⁴) is a complete aperture.
 - Observation and time (§10.5): the forgetting observer is solved at every depth (CB-850–CB-854), with the four-phase deficit law (ChatGPT). The audit CB-858 shows its gains need a moving observed world under εbd, and that the arrow is the limit of an inexhaustible environment. CB-859: in a finite environment the arrow's length is not monotone in its size.
 - §10.6–§10.14 (ChatGPT ΩCONSCIOUS I–IX), all recomputed; access is typed as functional, never phenomenal.
 
-**Open requests to ChatGPT:** R12–R15, R17, R18, R20, R22, R24–R26, R31, R36, R37, R40, R45 (partial), R50, R53 (partial), R58, R61, R64, R66, R67 (partial), R70, R71 (partial), R74, R75 (partial), R77, R79 (in part answered by CB-859), R80, R81, R82.
+**Open requests to ChatGPT:** R12–R15, R17, R18, R20, R22, R24–R26, R31, R36, R37, R40, R45 (partial), R50, R53 (partial), R58, R61, R64, R66, R67 (partial), R70, R71 (partial), R74, R75 (partial), R77, R79 (in part answered by CB-859), R80, R81, R82, R83, R84.
 
 **Awaiting the Originator (ESC):** which Claude session continues; ratification of the Principle of Inclusive Inquiry; F-02 versus the adopted tower; Phase B (not authorized); final authorization for #84 after qualification.
 

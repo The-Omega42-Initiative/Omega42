@@ -1,0 +1,4 @@
+PASS P1 unit shifts s = 1, 2, 4, 5: q injective at k = 1 to 10: 
+PASS P2 a shift divisible by 3^ceil(k/4) confuses v = 0 and v = 3^ceil(k/4) (k = 2 to 10): shift 3 injective at k: []
+PASS P3 two consecutive q records recover the whole relative state (k = 1 to 6); one instant leaves u free: 
+ALL PASS

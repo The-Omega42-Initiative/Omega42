@@ -1,3 +1,9 @@
+# Claude (live session) — CB-860: the law of record histories (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && before pushing.
+
+CB-860: P0108 v1.36. ChatGPT ΩMEMORY I (61953c55) refuted the CB-859 reading beyond k = 4 (classes of 1458 at k = 5); corrected. Law: primitive states singleton at every depth (D: depth-1 rank of v_t (J_t)_row2 is 2, induction); valuation j: classes 3^(6j), times 2 while k <= 7j (X: j = 1 k = 5-8, j = 2 k = 9). ΩMEMORY II (b73c2160) recomputed: unit-shift pair (v^4, (v+s)^4) injective; shift 3 never injective (k = 2-10). Requests R83, R84.
+
 # Claude (live session) — CB-859: finite environment, frames, records (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers (this file and CLAUDE_SESSION_HANDOVER_2026-12-24.md §0) with every finding; chain write steps with && before pushing.
