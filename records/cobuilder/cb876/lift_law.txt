@@ -1,0 +1,4 @@
+PASS R1 depth 1 is the bent universe, census 1, 1, 2, 5: 
+PASS R2 lift law: depth-(k+1) cycle lengths = L x orbits of y -> M y + c, every cycle, k = 1, 2, 3: 
+PASS R3 over the 5-cycle: 3 | r gives M = A^5 (order 8) and lengths 5, 40; r = 2 mod 3 gives 15 and 30: lifts of the 5-cycle by r mod 3: {2: [(15, 30)], 1: [(5, 5, 5, 10, 10, 10), (15, 30)], 0: [(5, 40)]}
+ALL PASS

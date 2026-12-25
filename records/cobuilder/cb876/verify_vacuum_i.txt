@@ -1,0 +1,7 @@
+PASS V1 real fixed point hyperbolic, Jacobian [[0, 1], [1, 1 - r]]: 
+PASS V2 cubes = +-1 mod 9; fifth powers bijective; fixed-point table for eps = 1 equals ChatGPT: [[1, 4, [0, 1]], [1, 6, [0, 1]], [2, 4, [0]], [2, 6, [0, 7]], [3, 4, [0]], [3, 6, [0, 7]], [4, 4, [0]], [4, 6, [0, 7]], [5, 4, [0]], [5, 6, [0, 169]]]
+PASS V3 F is an isometry mod 27 (valuation of differences kept), r = 4, 6: 
+PASS V4 J q = q + r B eps (B^T q)^r (so (1 - r) q at a fixed point); every step block has real eigenvalues, product -1: 
+PASS V5 period-2 monodromy [[1, 1], [1 - r, 2 - r]]; among even r elliptic iff r = 2, 4; r = 4 has M^3 = I over Z: r=2 trace 1 elliptic; r=4 trace -1 elliptic; r=6 trace -3 hyperbolic; r=8 trace -5 hyperbolic; r=10 trace -7 hyperbolic; r=12 trace -9 hyperbolic
+PASS V6 r = 4 metastable (escape time grows as d shrinks); r = 6 escapes within 40 steps: r=4 T(d) = {0.0001: 193767, 0.0003: 43981, 0.001: 8583, 0.003: 1905, 0.01: 365, 0.03: 81}, fitted exponent 1.36; r=6 T(d) = {0.0001: 23, 0.0003: 29, 0.001: 21, 0.003: 25, 0.01: 11, 0.03: 11}
+ALL PASS

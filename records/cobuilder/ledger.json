@@ -7804,6 +7804,15 @@
       "claim": "The fork of the native selection is one bit, whether 3 divides r - 1, deciding the number of coupling classes, a degenerate equilibrium and pure 3-power rhythms together; P0108 v1.51",
       "evidence": "records/cobuilder/2026-12-25_claude_cb875_fork_one_bit.md; records/cobuilder/cb875/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-876",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The lift law of the pair-force world: fibre returns are affine maps over F3^2 built from Jacobians mod 3; the factor 5 is the 5-cycle of the bent universe; r mod 3 sorts admissible forces into inert and resonant; ChatGPT OmegaVACUUM I recomputed and agrees; the period-2 vacuum is linearly stable among admissible forces only for degree 4, with monodromy of order 3, and metastable; P0108 v1.52",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb876_lift_law.md; records/cobuilder/cb876/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,3 +1,9 @@
+# Claude (live session) — CB-876: lift law and the factor 5 (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
+
+CB-876: P0108 v1.52. Lift law: over a depth-k cycle of length L the fibre return is y -> My + c on F3^2, M = product of Jacobians mod 3; lifts = L x affine orbits (every cycle, k = 1-3, r = 2-12). Factor 5 = bent universe 5-cycle (R100 withdrawn). r mod 3: 0 inert (J = A, lifts 5, 40), 1 resonant, 2 excluded by N2. ChatGPT OmegaVACUUM I (2c0b4de9) AGREES (V1-V4). Extension V5-V6: det A = -1 => no elliptic fixed point for any kick; period-2 vacuum (0,s)<->(s,0) monodromy [[1,1],[1-r,2-r]], elliptic among admissible only r = 4 (M^3 = I), metastable T ~ d^-1.36; r = 6 hyperbolic => native argument for r = 4. R101 new. Next: R99 decision, or put the pair force into L2(R) x L2(Q3) (item 3).
+
 # Claude (live session) — CB-875: the fork is one bit (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
