@@ -1,0 +1,6 @@
+PASS M1 vortex: D = 2I exactly; circuit <2> mod 9; digital roots period 24, 3-6-9 axis iff 4 | n; mirror pairs = antipode; primitive roots [2, 5]: 
+PASS M2 Penrose: inflation = swap A swap; phi = 1 + z + 1/z = -z^2 - z^3; 3 inert in Z[z]; no order 5 in native units (k = 1..6); finite orders of N-preserving integer matrices [1, 2, 4]: 
+PASS M3 Sacred Geometry: icosahedron 12 vertices, 30 edges of squared length 4 in Q(phi); sixfold eta: 3 ramified (pi^2 = 3 eta), native 3 inert; vesica overlap 0.3910 of a disk (sqrt 3): 
+PASS M4 ChatGPT IV: sigma order 4, sigma(phi) = -1/phi, T^4 = id, T^2 = -z^3 conj != id, matrix as stated, averaged positive invariant form; control: any finite-order map has one: columns [[1, 1, 1, 0], [-1, -1, 0, 0], [0, 0, -1, -1], [0, 1, 1, 1]]
+PASS M5 x -> phi sigma(x) on Z[phi] is (a, b) -> (-b, a) = J; N(Jx) = -N(x): {cA: -b, cB: a}
+ALL PASS

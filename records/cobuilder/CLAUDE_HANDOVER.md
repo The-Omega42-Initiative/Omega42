@@ -1,3 +1,9 @@
+# Claude (live session) — CB-897: the three merges checked (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
+
+CB-897: P0108 v1.71 (§5.6 reworded with levels; §14 item 12). Originator's merge statement checked: vortex DERIVED; Penrose and golden solids CONTAINED (no order-5 element natively, Z[zeta5] adopted); sixfold sacred RELATED (Q(sqrt-3), 3 ramified). ChatGPT OmegaGEOMETRY IV (8d744540) AGREES; J = phi*sigma Galois twist. R130, R131.
+
 # Claude (live session) — CB-896: practical examples (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
