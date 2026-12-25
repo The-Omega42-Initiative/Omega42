@@ -1,0 +1,9 @@
+k=1 w=0.04 units=8  M=429  M*w/units=2.145
+k=1 w=0.02 units=8  M=495  M*w/units=1.238
+k=1 w=0.01 units=8  M=538  M*w/units=0.672
+k=2 w=0.04 units=72  M=1560  M*w/units=0.867
+k=2 w=0.02 units=72  M=1656  M*w/units=0.460
+k=2 w=0.01 units=72  M=3282  M*w/units=0.456
+k=3 w=0.04 units=648  M=9845  M*w/units=0.608
+k=3 w=0.02 units=648  M=14849  M*w/units=0.458
+k=3 w=0.01 units=648  M=34539  M*w/units=0.533

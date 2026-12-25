@@ -7759,6 +7759,15 @@
       "claim": "The vortex degree law is exact from depth 3: the degree-7 merging mod 9 is a coincidence of cycle types; classes equal cycle types at mod 27 and 81 for degrees 2 to 8; ChatGPT OmegaFUSION I recomputed and agrees; P0108 v1.46",
       "evidence": "records/cobuilder/2026-12-25_claude_cb870_degree_law_depth.md; records/cobuilder/cb870/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-871",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The cost of two-place fusion: the least exponent reaching every unit mod 3^k in every log-scale window of width w is at least (N-1)/2 and measures about 0.5 N/w, N = 8 9^(k-1); the CB-870 guess is corrected; P0108 v1.47",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb871_fusion_budget.md; records/cobuilder/cb871/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

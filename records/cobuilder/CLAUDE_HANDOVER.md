@@ -1,3 +1,9 @@
+# Claude (live session) — CB-871: fusion budget (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.
+
+CB-871: P0108 v1.47. R96 in part: least exponent M(k,w) reaching every unit mod 3^k in every log window w: 2M+1 >= N = 8*9^(k-1) (D); measured M*w/N about 0.46-0.87 (k = 2, 3); CB-870 guess 3^k/w DIFFERS (corrected). Upper bound open (needs Diophantine bound on log phi/log 2). No new ChatGPT work.
+
 # Claude (live session) — CB-870: degree law exact from depth 3 (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.
