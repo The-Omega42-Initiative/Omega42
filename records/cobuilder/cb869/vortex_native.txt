@@ -1,0 +1,16 @@
+PASS G1 A^2 - A + I = 2I over the integers: 
+PASS G2 scalar powers only at 0 and P/2; ord 2 = 2 3^(k - 1); <A> meets <D> in +-I; <A, D> = all 8 9^(k - 1) units, regular on primitive states (k <= 4); C = D A^-4 of order 3^(k - 1) (k = 1 to 6): 
+   r = 2: predicted classes [[1, 2, 4, 5, 7, 8]]; distinct censuses among them: 1
+   r = 3: predicted classes [[1, 4, 7], [2, 5, 8]]; distinct censuses among them: 2
+   r = 4: predicted classes [[1, 8], [2, 7], [4, 5]]; distinct censuses among them: 3
+   r = 5: predicted classes [[1, 4, 7], [2, 5, 8]]; distinct censuses among them: 2
+   r = 6: predicted classes [[1, 2, 4, 5, 7, 8]]; distinct censuses among them: 1
+   r = 7: predicted classes [[1], [2], [4], [5], [7], [8]]; distinct censuses among them: 4
+PASS G3 inside every predicted class the census mod 9 is identical (r = 2 to 7): {2: (1, 1), 3: (2, 2), 4: (3, 3), 5: (2, 2), 6: (1, 1), 7: (6, 4)}
+   mod 27, r = 2: 1 classes of sizes [18]
+   mod 27, r = 3: 2 classes of sizes [9, 9]
+   mod 27, r = 4: 3 classes of sizes [6, 6, 6]
+PASS G4 mod 27, r = 2, 3, 4: two members of each predicted class have identical censuses: 
+PASS G5 Fibonacci digital roots: period 24, F(n + 12) = -F(n) (mirror pairs = native antipode), multiples of 3 exactly at 4 | n, on the 3-6-9 axis: 
+PASS G6 the Fibonacci-chain inflation matrix [[1,1],[1,0]] is conjugate to A by the letter swap (Sw M Sw = A): 
+ALL PASS

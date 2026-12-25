@@ -1,3 +1,9 @@
+# Claude (live session) — CB-869: vortex mathematics derived (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.
+
+CB-869: P0108 v1.45 §5.6. Originator asked whether vortex mathematics derives from the native Fibonacci structure (like Penrose) and its advantages. Answer: yes, as a symmetry: D = A^2 - A + I (ChatGPT 0c6c09dc, recomputed); mirror pairs = A^12 = -I, 3-6-9 axis = 3R, circuit = <D>, triads = units mod 3; degree law: coupling classes = cosets of <2^(r-1)> (r = 2 circuit, 3/5 triads, 4 mirror pairs, 7 six classes but 4 censuses); Penrose inflation = A at the real place. Advantages: classification, diagnosis, addressing, bridge. Request R95.
+
 # Claude (live session) — CB-868: W5 residual law in part (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.

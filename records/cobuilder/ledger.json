@@ -7741,6 +7741,15 @@
       "claim": "The residual eps b d record law in part: an exact scaling symmetry, generic classes are exact group orbits; ChatGPT ΩINVENTION I recomputed; P0108 v1.44",
       "evidence": "records/cobuilder/2026-12-25_claude_cb868_w5_residual.md; records/cobuilder/cb868/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-869",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Vortex mathematics derived from the native law: doubling = A^2 - A + I; every vortex pattern native; the degree law classifies coupling strengths by circuit, triads or mirror pairs; Penrose inflation is A at the real place; P0108 v1.45",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb869_vortex_native.md; records/cobuilder/cb869/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
