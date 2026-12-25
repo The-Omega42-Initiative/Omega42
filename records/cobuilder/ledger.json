@@ -7669,6 +7669,15 @@
       "claim": "The law of record histories: primitive relations observable at every depth (proved), strata 3^(6j) doubled by the sign while k <= 7j; ChatGPT ΩMEMORY I and II recomputed; CB-859 wording corrected; P0108 v1.36",
       "evidence": "records/cobuilder/2026-12-25_claude_cb860_record_histories.md; records/cobuilder/cb860/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-861",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The law of record histories proved at every depth: primitive relations alone; valuation j classes 2*3^(6j) while k <= 7j, 3^(6j) beyond; histogram checked to depth 7; P0108 v1.37",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb861_stratum_law.md; records/cobuilder/cb861/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

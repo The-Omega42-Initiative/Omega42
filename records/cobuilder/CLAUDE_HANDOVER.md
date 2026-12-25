@@ -1,3 +1,9 @@
+# Claude (live session) — CB-861: stratum law proved (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && before pushing.
+
+CB-861: P0108 v1.37. R83 answered: record-history classes of F(u,v) = (v, u+v+2v^4): primitive singletons; valuation j with 4j < k: 2*3^(6j) if k <= 7j else 3^(6j) (D via L1: A's depth-1 classes {D,-D}; L2: rank 2; L3: sign-breaking system inconsistent, drift delta' = A delta + 4 v^4 e2); silent set one class; L4 histogram = partition refinement k = 1-7. No new ChatGPT work this round. Requests R84 (extended), R85.
+
 # Claude (live session) — CB-860: the law of record histories (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && before pushing.

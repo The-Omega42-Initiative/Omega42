@@ -1,0 +1,12 @@
+PASS L1 depth-1 record classes of A are exactly the pairs {D, -D}: 
+PASS L2 rank of E -> (v_t (A^t E)_2)_t is 2 for every primitive residue: 
+PASS L3 the sign-breaking system v_t (delta_t + A^t E)_2 = 0 has no solution for any primitive residue (augmented rank 3): 
+   k = 1: predicted {1: 9} | direct {1: 9}
+   k = 2: predicted {1: 72, 9: 1} | direct {1: 72, 9: 1}
+   k = 3: predicted {1: 648, 81: 1} | direct {1: 648, 81: 1}
+   k = 4: predicted {1: 5832, 729: 1} | direct {1: 5832, 729: 1}
+   k = 5: predicted {1: 52488, 729: 1, 1458: 4} | direct {1: 52488, 729: 1, 1458: 4}
+   k = 6: predicted {1: 472392, 1458: 36, 6561: 1} | direct {1: 472392, 1458: 36, 6561: 1}
+   k = 7: predicted {1: 4251528, 1458: 324, 59049: 1} | direct {1: 4251528, 1458: 324, 59049: 1}
+PASS L4 the predicted class histogram equals partition refinement at k = 1 to 7: 
+ALL PASS
