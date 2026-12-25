@@ -2329,8 +2329,8 @@
     {
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
-      "subtitle": "One structure, many shadows: unification through the lens of PenTOME",
-      "version": "0.9",
+      "subtitle": "The living unification master: one law, two places, many worlds",
+      "version": "1.0",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
@@ -2341,7 +2341,8 @@
         "CB-836",
         "CB-837",
         "CB-838",
-        "CB-839"
+        "CB-839",
+        "CB-840"
       ],
       "ratification": null,
       "public_release": true,

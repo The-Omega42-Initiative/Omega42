@@ -1,3 +1,7 @@
+# Claude (live session) — CB-840: P0108 v1.0, the living unification master (25 December 2026)
+
+CB-840: at the Originator's direction ("Consolidate our work into one unification document and update it as we go"), P0108 rewritten as v1.0: status box, Part I one-page picture, Part II results §1-§11 (two places §5, interaction §6, many worlds §7, symmetry §8, quantum §9, time/energy §10, fields §11), Part III obstructions §12, single gate §13 (0 of 9), open problems §14, Part IV maintenance §16, annexes §17, history with v0.9 section map §18, register §19. ChatGPT's §12 folded in. UPDATE P0108 AFTER EVERY INVESTIGATION per §16. Request R45.
+
 # Claude (live session) — CB-839: the solenoid; ΩEQUATE XI-XIII verified (25 December 2026)
 
 CB-839: ChatGPT ΩEQUATE XI (solenoid; common shear bijective iff alpha, beta = 0 mod 3, 3^(3k-2)), XII (skew product; curvature compression 1/M; three-world common-kick censuses) and XIII (P0108 §12.2: weak cubic drift certificate, Fix(T^8) = 6561) recomputed: AGREES. R39: A acts on the solenoid S^2 = (R^2 x Z3^2)/Z^2; Fix(A^n) = 3-free part of |det(A^n - I)| (n <= 16 exact); entropy log phi. P0108 is the living unification master (directive recorded by ChatGPT in §12); my edits merged as v0.9 after a concurrent-edit conflict (header only). Requests R42-R44. Receipts records/cobuilder/cb839/.

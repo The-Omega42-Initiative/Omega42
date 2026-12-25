@@ -7480,6 +7480,15 @@
       "claim": "ΩEQUATE XI, XII, XIII recomputed (AGREES); the native law on the solenoid as one dynamics at both places (fixed points = 3-free part of det(A^n - I)); P0108 v0.9",
       "evidence": "records/cobuilder/2026-12-25_claude_cb839_solenoid_equate_xi_xii.md; records/cobuilder/cb839/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-840",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "P0108 v1.0: consolidated living unification master (one structure, one gate, one register, maintenance protocol)",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb840_unification_master_v1.md; records/papers/drafts/OMEGA42-P0108.md",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

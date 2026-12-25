@@ -75,7 +75,7 @@ open(LA.LEDGER, 'w', encoding='utf-8').write(new)
 | `records/cobuilder/` | the mailbox: records, ledger, README, handovers, PROTOCOL.md (CBX-1), receipts folders (cb826/, cb827/, ai-reader-eval-*/, navigator-qualification-e2e-v1/) |
 | `records/papers/register.json` | the paper register, 112 entries: OMEGA42-P0001…P0029 originals, P0030–P0107 registered retroactively (CB-820), P0108–P0112 new |
 | `records/papers/drafts/OMEGA42-P0029.md` | **the master document**: the consolidated mathematical stance, v0.5 (technical edition) |
-| `records/papers/drafts/OMEGA42-P0108.md` | Unification in the Ω42 World, v0.9, the living unification master (CB-826, CB-827, CB-832, CB-835–CB-839, ChatGPT v0.8 §12: fibre theorem, many worlds, symmetry of coupled worlds, §11 completion requirements and tests T1–T9) |
+| `records/papers/drafts/OMEGA42-P0108.md` | **the living unification master**, v1.0 (CB-840): update it after every investigation (its §16 protocol); P0109–P0112 are its annexes |
 | `records/papers/drafts/OMEGA42-P0112.md` | Converting the Equations of Physics into their Ω42 Counterparts, v0.1 (CB-833): protocol, Newton = A², two places, dictionary |
 | `records/papers/drafts/OMEGA42-P0111.md` | Time Crystals and the Ω42 World, v0.1 (CB-830): fragile arithmetic clock, 3-adic rigidity, interaction-locked native-law Floquet clock, proposal of an Ω42 time crystal |
 | `records/papers/drafts/OMEGA42-P0110.md` | Unification Meets Physics, v0.2 (CB-828, CB-829): exact identities with Fibonacci anyons, quantum cat maps, quasicrystals, KAM; the exact two-qutrit entanglement rhythm (§1.5); refinement and Born-rule results from ΩPHYSICS I-III-B; analogies; programme |

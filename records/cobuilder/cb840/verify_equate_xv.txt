@@ -1,0 +1,2 @@
+PASS XV D = 2I commutes with A; D^3 = A^12 = -I mod 9; |<A, D>| = 72; orbits 1, 8, 72; N(Dx) = 4N(x); D: 12 six-cycles on primitive states, four 2-cycles on nonzero multiples of 3; D permutes the three 24-cycles cyclically: (72, [1, 8, 72])
+ALL PASS

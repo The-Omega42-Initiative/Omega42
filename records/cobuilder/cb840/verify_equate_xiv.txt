@@ -1,0 +1,2 @@
+PASS XIV translation compatibility of T^8 and T^24 by 9u mod 27 (2000 samples); Fix(T^8) = 6561 and Fix(T^24) = 4782969 mod 27; census 1:1, 8:820, 24:199017, 72:5314410: (6561, 4782969, 820, 199017, 5314410)
+ALL PASS
