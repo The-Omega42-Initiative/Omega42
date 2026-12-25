@@ -1,0 +1,9 @@
+PASS V1 N(Ax) = -N(x), N(Dx) = 4N(x), AD = DA (mod 9, 27, 81): Fibonacci turns within a norm shell (up to sign), doubling moves between shells: 
+PASS V2 T_e(D x) = D T_(2e)(x): doubling conjugates coupling 2e to coupling e (all e and all states mod 9; all e, 300 states each mod 27): 
+PASS V3 2 is a primitive root mod 3^k (k = 1..8); doubling orbits on couplings are the valuation shells: mod 9 [[0], [1, 2, 4, 5, 7, 8], [3, 6]]: 
+PASS V4 census constant on each doubling orbit: circuit {1,2,4,8,7,5} one census, axis {3,6} = centre {0} (mod 9); likewise mod 27 for samples: (10, 3)
+PASS V5 chi_y(Dx) = chi_y(x)^2 = sigma_2(chi_y(x)); Gal(Q(zeta_9)/Q) = (Z/9)^x = [1, 2, 4, 5, 7, 8] = <2> (the vortex circuit): 
+PASS V6 the Galois conjugates sigma_a(U), a in (Z/9)^x, are unitary with U^12 = I and the same purity rhythm 1/3, 1, ...; D has det 4 mod 9, so it is not a symplectic (unitary) symmetry: [0.333333333, 1.0, 0.333333333, 1.0, 0.333333333, 1.0]
+PASS V7 an irrational probability takes three values, one per vortex pair {1,8}, {2,7}, {4,5} ([np.float64(0.0004041089), np.float64(0.153050005), np.float64(0.3465458861)]); doubling cycles them; their sum is 1/2: 
+PASS V8 OmegaVORTEX I face census (winding 0, +1, -1, excluded) for q = 8, 24, 72 as reported: 
+ALL PASS

@@ -7489,6 +7489,15 @@
       "claim": "P0108 v1.0: consolidated living unification master (one structure, one gate, one register, maintenance protocol)",
       "evidence": "records/cobuilder/2026-12-25_claude_cb840_unification_master_v1.md; records/papers/drafts/OMEGA42-P0108.md",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-841",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Vortex doubling as scale symmetry, coupling equivalence (vortex diagram = phase diagram of the coupling) and Galois symmetry of the native phases; ΩVORTEX I census recomputed (AGREES); P0108 v1.2",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb841_vortex_scale_coupling_galois.md; records/cobuilder/cb841/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

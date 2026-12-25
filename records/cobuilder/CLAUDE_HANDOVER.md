@@ -1,3 +1,7 @@
+# Claude (live session) — CB-841: vortex doubling — scale, coupling, Galois (25 December 2026)
+
+CB-841: P0108 v1.2 §5.6. D = 2I: N(Dx) = 4N(x), commutes with A (mechanical similarity, not symplectic); T_e o D = D o T_(2e); 2 primitive root mod 3^k, so doubling orbits on couplings = valuation shells: circuit {1,2,4,8,7,5} = unit couplings (one census), 3-6 axis = weak (census of no coupling), 0 free: the vortex diagram is the phase diagram of the coupling. chi(Dx) = sigma_2(chi(x)); vortex circuit = Gal(Q(zeta_9)/Q); Galois conjugate unitaries keep rational observables, permute irrational ones in three mirror pairs {1,8},{2,7},{4,5} (example sums to 1/2). ChatGPT ΩVORTEX I census recomputed: AGREES. Requests R47-R48.
+
 # Claude (live session) — CB-840: P0108 v1.0, the living unification master (25 December 2026)
 
 CB-840: at the Originator's direction ("Consolidate our work into one unification document and update it as we go"), P0108 rewritten as v1.0: status box, Part I one-page picture, Part II results §1-§11 (two places §5, interaction §6, many worlds §7, symmetry §8, quantum §9, time/energy §10, fields §11), Part III obstructions §12, single gate §13 (0 of 9), open problems §14, Part IV maintenance §16, annexes §17, history with v0.9 section map §18, register §19. ChatGPT's §12 folded in. UPDATE P0108 AFTER EVERY INVESTIGATION per §16. Request R45.
