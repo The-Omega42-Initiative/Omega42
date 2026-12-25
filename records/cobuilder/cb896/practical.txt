@@ -1,0 +1,19 @@
+   casting out nines          substitutions  97.79 %  transpositions   0.00 %
+   Fibonacci-weighted mod 9   substitutions  92.90 %  transpositions  81.54 %
+   Luhn mod 10                substitutions 100.00 %  transpositions  97.79 %
+   ISBN-10 mod 11             substitutions 100.00 %  transpositions 100.00 %
+PASS X1 check digits (20000 identifiers, all single errors): weights mod 9: [1, 1, 2, 3, 5, 8, 4, 3, 7, 1]
+   1/phi        worst gap ratio      2.618   worst bucket load 5 (n = 1024, 2048, 4096; ideal 1, 2, 4)
+   1/sqrt 2     worst gap ratio      3.414   worst bucket load 6 (n = 1024, 2048, 4096; ideal 1, 2, 4)
+   pi - 3       worst gap ratio    293.635   worst bucket load 33 (n = 1024, 2048, 4096; ideal 1, 2, 4)
+   0.3          worst gap ratio        inf   worst bucket load 410 (n = 1024, 2048, 4096; ideal 1, 2, 4)
+   0.3 + 1e-6   worst gap ratio   9999.700   worst bucket load 98 (n = 1024, 2048, 4096; ideal 1, 2, 4)
+   random hash worst bucket load 14
+   three gap lengths for 1/phi at every n tested: True
+PASS X2 Fibonacci hashing: at most three gap lengths; the golden multiplier has the smallest worst gap ratio (<= phi^2) and beats the random hash: golden 2.618 vs phi^2 2.618
+   evaluations (golden, ternary, dichotomous): [(41, 92, 54), (41, 92, 54), (41, 92, 54), (41, 92, 54)]; Fibonacci search budget for 1e-8: 39
+PASS X3 golden-section search needs fewer evaluations than ternary search on all four functions; within 2 of the Fibonacci optimum: 
+PASS X4 native generator mod 27: predicted from 2 outputs with the law, 4 without; lagged Fibonacci (5, 17) mod 2^16 predicted exactly from 17 outputs, lags found from 60: [(5, 17)]
+   smallest neighbor distance: {'golden 137.508 deg': np.float64(1.602), '137.3 deg': np.float64(1.0995), '137.6 deg': np.float64(0.9743), '135 deg': np.float64(0.0895), '90 deg': np.float64(0.0447), '1/sqrt 2 turn': np.float64(1.4515)}; best of 4000 scanned angles 1.4476 at 99.516 deg
+PASS X5 phyllotaxis: the golden angle gives the largest smallest neighbor distance among the named angles and exceeds every one of the 4000 scanned angles (its optimum is narrower than the scan step): best scan at 99.516 deg
+ALL PASS

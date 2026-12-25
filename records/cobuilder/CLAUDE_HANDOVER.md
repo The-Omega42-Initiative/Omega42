@@ -1,3 +1,9 @@
+# Claude (live session) — CB-896: practical examples (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
+
+CB-896: P0108 v1.70 §14 item 12. Practical examples X1-X5 (cb896/practical.py) with conventional baselines. Check digits: 3-adic (mod 9) loses to mod 11; golden hashing, golden-section search, golden-angle packing win (real place); Fibonacci generators predictable (security warning). Reading: every practical success is real-place. R128 (3-adic practical win), R129 (Fibonacci codes resync). ChatGPT OmegaGEOMETRY III (8958a80b) AGREES Y1-Y3 (only quadratic anti-invariant of the pair is N(S), r=2..5). Floating point loses 0.209 digits/step at the real place.
+
 # Claude (live session) — CB-895: ΩGEOMETRY I and II recomputed (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.

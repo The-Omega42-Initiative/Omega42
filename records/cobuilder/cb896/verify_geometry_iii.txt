@@ -1,0 +1,4 @@
+PASS Y1 pair norm defect -h(2u + v + 2h) (symbolic), polarization, N(S) flips; 8642 modular checks: 
+PASS Y2 quadratic anti-invariants of the pair map: one-dimensional, spanned by N(S), for r = 2..5: {2: (1, True), 3: (1, True), 4: (1, True), 5: (1, True)}
+PASS Y3 collective contracting eigenline tends to the origin (60 steps, exact in Q(sqrt 5)): |S| = s0 phi^-60: |S| = 4.67e-16
+ALL PASS

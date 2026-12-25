@@ -7984,6 +7984,15 @@
       "claim": "OmegaGEOMETRY I and II recomputed and agree; the projective isometry is shared by every invertible map while the single projective cycle is specific to A; R124 answered: the six-step change of the norm near the vacuum is indefinite and positive on the escape cone; the norm form fixes the linear law up to sign and time direction given minimality, not the interaction; P0108 v1.69",
       "evidence": "records/cobuilder/2026-12-25_claude_cb895_geometry_i.md; records/cobuilder/cb895/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-896",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Practical examples of the native geometry against conventional baselines: check digits (the mod-9 ring loses to a prime modulus), Fibonacci hashing, golden-section search, predictability of Fibonacci-type generators and golden-angle packing; every practical success comes from the real place; ChatGPT OmegaGEOMETRY III recomputed and agrees (the collective norm is the only quadratic anti-invariant of the pair); P0108 v1.70",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb896_practical_examples.md; records/cobuilder/cb896/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
