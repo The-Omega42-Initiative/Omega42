@@ -7570,6 +7570,15 @@
       "claim": "Records at the coarse grain at two grains; ΩCONSCIOUS II recomputed, all values agree; P0108 v1.19",
       "evidence": "records/cobuilder/2026-12-25_claude_cb849_coarse_records.md; records/cobuilder/cb849/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-850",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The forgetting observer: entropy rises at most 4 steps then records periodic again; ΩCONSCIOUS III recomputed, all agree; P0108 v1.21",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb850_forgetting_observer.md; records/cobuilder/cb850/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

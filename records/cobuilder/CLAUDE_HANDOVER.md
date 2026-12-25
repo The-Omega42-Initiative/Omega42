@@ -1,3 +1,7 @@
+# Claude (live session) — CB-850: the forgetting observer (25 December 2026)
+
+CB-850: P0108 v1.21 §10.5 (R63); ChatGPT v1.20 ΩCONSCIOUS III §10.8 recomputed (cb850/verify_conscious_iii.py W1-W5), all AGREE; pair coarse record period 20 = half the state revival 40. Observer forgets fine digits each step. Joint entropy monotone (D), constant from t <= 4 (X); then records periodic, 8 (weak) / 40 (unit, pair). Gain in trits: weak 0 (k=2), 2 (k=3); unit 2(k-1); pair 16(k-1)/9. Record not monotone. Requests R65 (all-depth proofs), R66.
+
 # Claude (live session) — CB-849: coarse records (25 December 2026)
 
 CB-849: P0108 v1.19 §10.5 (R62); ChatGPT v1.18 ΩCONSCIOUS II §10.7 recomputed (cb849/verify_conscious_ii.py V1-V5), all AGREE; the two coarse grains (Y alone, both sides) are complementary. Coarse record I(X mod 3; Y mod 3): 0 at all times for weak coupling (D); periodic for unit (every 40) and pair (every 20), max 2.281 / 3.170 bits, identical at m = 9 and 27; fine-only record 75-99% of times. Reading: a record is permanent only for an observer who discards the digits holding it (bridge to §10.1). Requests R63-R64.

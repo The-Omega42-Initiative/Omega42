@@ -1,0 +1,15 @@
+   m  9 none entropy gain 0.0000 trits, constant from t = 0 | late record period 1, max -0.000 bits, coarse part max -0.000, wholly coarse True
+   m  9 weak entropy gain 0.0000 trits, constant from t = 0 | late record period 8, max 3.170 bits, coarse part max -0.000, wholly coarse False
+   m  9 unit entropy gain 2.0000 trits, constant from t = 4 | late record period 40, max 2.281 bits, coarse part max 2.281, wholly coarse True
+   m  9 pair entropy gain 1.7778 trits, constant from t = 4 | late record period 40, max 3.170 bits, coarse part max 3.170, wholly coarse False
+   m 27 none entropy gain -0.0000 trits, constant from t = 0 | late record period 1, max 0.000 bits, coarse part max 0.000, wholly coarse True
+   m 27 weak entropy gain 2.0000 trits, constant from t = 2 | late record period 8, max 3.170 bits, coarse part max 0.000, wholly coarse False
+   m 27 unit entropy gain 4.0000 trits, constant from t = 4 | late record period 40, max 2.281 bits, coarse part max 2.281, wholly coarse True
+   m 27 pair entropy gain 3.5556 trits, constant from t = 4 | late record period 40, max 3.170 bits, coarse part max 3.170, wholly coarse False
+PASS F1 the joint entropy never decreases (all couplings, m = 9, 27): 
+PASS F2 it is constant from t = 4 at the latest: [0, 0, 4, 4, 0, 2, 4, 4]
+PASS F3 after saturation the record is periodic: 8 (weak), 40 (unit, pair): 
+PASS F4 entropy gain in trits: none 0; weak 0, 2; unit 2(k - 1); pair 16(k - 1)/9: 
+PASS F5 late unit record wholly coarse (max 2.281); late weak record max log2 9 with no coarse part: 
+PASS F6 the record is not monotone for any coupling: 
+ALL PASS

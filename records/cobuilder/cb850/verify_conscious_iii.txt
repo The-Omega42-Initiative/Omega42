@@ -1,0 +1,13 @@
+PASS W1 transfer L commutes with A + A, sends (x, 0) to (0, x), and has the stated inverse (544644 pairs checked): 
+PASS W2 copy C is a bijection on the joint register and commutes with A + A; C(x, 0) = (x, x): 
+PASS W3 the relation d = y - x evolves by A: 
+PASS W5 the coarse record is the same with and without refreshing (m = 9, 27): refreshing cannot act on the coarse view: 
+   m  9 weak coarse record: period 1, max -0.000000, first zero [1]
+   m  9 unit coarse record: period 40, max 2.281036, first zero [39]
+   m  9 pair coarse record: period 20, max 3.169925, first zero [20]
+   m 27 weak coarse record: period 1, max 0.000000, first zero [1]
+   m 27 unit coarse record: period 40, max 2.281036, first zero [39]
+   m 27 pair coarse record: period 20, max 3.169925, first zero [20]
+PASS W4 state revival of the nine coarse classes: weak 8, unit 40, pair 40 (ChatGPT); coarse record max 0, 2.281036, 3.169925; first zeros unit 39, pair 20: {'weak': 8, 'unit': 40, 'pair': 40}
+PASS W4b the pair-force coarse record repeats at half the state revival (20 of 40); the unit record at the full state revival (40): 
+ALL PASS
