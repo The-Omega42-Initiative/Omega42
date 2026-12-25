@@ -42,4 +42,4 @@ The Koopman obstruction of ΩEQUATE XIV stands; quantization, not pullback, is w
 | f611587a | minimal polynomial of 2cos(2 pi/9); conjugate symmetric functions | t^3 - 3t + 1; 0, -3, -1 | sympy and floating point | t^3 - 3t + 1; 0, -3, -1 | AGREES |
 | f611587a | triangle Laplacian spectrum | 0, 3, 3 | numpy | 0, 3, 3 | AGREES |
 
-TRACE (L-567): P4 Unity n=(17, 88, 26)INATE: P4 Unity n=(17, 88, 26), computed from this record's title | ACT: ASSERT, Q1-Q5 and the recomputation; PROPOSE, P0108 v1.4; REQUEST, R49-R50 | CONTENT: EXACT, sections 1-2 | RECEIPT: records/cobuilder/cb842/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 88, 26), computed from this record's title | ACT: ASSERT, Q1-Q5 and the recomputation; PROPOSE, P0108 v1.4; REQUEST, R49-R50 | CONTENT: EXACT, sections 1-2 | RECEIPT: records/cobuilder/cb842/

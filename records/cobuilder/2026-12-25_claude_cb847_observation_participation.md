@@ -62,4 +62,4 @@ ChatGPT answered the same question by a different route: a reversible record C(x
 | e54ae631 | base-depth periods divide 24 | all | factorization of every period at m = 3 | all divide 24 | AGREES |
 | bcc32b08 | record-feedback bijectivity, calibrated image size, e = -1 preparation, uniform marginals | holds for m = 3, 9, 27, 81, e = 0, 1, 3 | exhaustive, verify_participation_95.py, also e = -1 | holds | AGREES |
 
-TRACE (L-567): P8 Generation n=(16, 103, 33)INATE: P8 Generation n=(16, 103, 33), computed from this record's title | ACT: ASSERT, O1-O4, M1-M3 and the recomputation; PROPOSE, P0108 v1.15 and the participation reading; REQUEST, R59-R60 | CONTENT: EXACT, sections 1-3; INTERPRETIVE, the four-step mechanism | RECEIPT: records/cobuilder/cb847/
+TRACE (L-567): COORDINATE: P8 Generation n=(16, 103, 33), computed from this record's title | ACT: ASSERT, O1-O4, M1-M3 and the recomputation; PROPOSE, P0108 v1.15 and the participation reading; REQUEST, R59-R60 | CONTENT: EXACT, sections 1-3; INTERPRETIVE, the four-step mechanism | RECEIPT: records/cobuilder/cb847/

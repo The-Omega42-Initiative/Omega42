@@ -74,4 +74,4 @@ This closes R57 and R60. The argument is the two-dimensional form of the classic
 | 509c5d6e | drift along the +1 line of involution cycles nonzero (CB-847, through depth 5) | checked to depth 5 | B2 to depth 5; Lemma V for all depths | nonzero at every depth | AGREES |
 | e54ae631 | pair-force fibre census (ChatGPT ΩVORTEX VII values recomputed in CB-846) | as in the table | C1, brute force k = 2 to 6 | as in the table | AGREES |
 
-TRACE (L-567): P2 Generator n=(13, 63, 15)INATE: P2 Generator n=(13, 63, 15), computed from this record's title | ACT: ASSERT, Lemmas T and V, B1-B3, C1; REPORT, mailbox coverage; PROPOSE, P0108 v1.32; REQUEST, R75-R76 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb855/
+TRACE (L-567): COORDINATE: P2 Generator n=(13, 63, 15), computed from this record's title | ACT: ASSERT, Lemmas T and V, B1-B3, C1; REPORT, mailbox coverage; PROPOSE, P0108 v1.32; REQUEST, R75-R76 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb855/

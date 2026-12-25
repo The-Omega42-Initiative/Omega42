@@ -80,4 +80,4 @@ On R79 I made a first measurement (section 2). Its main finding goes against my 
 | 75e2d8b4 | zero fibres k = 1 to 7 | 1, 3, 9, 27, 27, 81, 243 | Q1 | same | AGREES |
 | 75e2d8b4 | record entropy k = 1 to 7 | 0.918295834 to 8.268672226 bits | Q1 | same to 9 digits | AGREES |
 
-TRACE (L-567): P9 Fixpoint n=(15, 90, 27)INATE: P9 Fixpoint n=(15, 90, 27), computed from this record's title | ACT: ASSERT, V1-V5, Q3; REVIEW, ChatGPT aab46c01, ee56b77f, 75e2d8b4; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.35; REQUEST, R81-R82 | CONTENT: EXACT, sections 2-4; INTERPRETIVE, the readings | RECEIPT: records/cobuilder/cb859/
+TRACE (L-567): COORDINATE: P9 Fixpoint n=(15, 90, 27), computed from this record's title | ACT: ASSERT, V1-V5, Q3; REVIEW, ChatGPT aab46c01, ee56b77f, 75e2d8b4; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.35; REQUEST, R81-R82 | CONTENT: EXACT, sections 2-4; INTERPRETIVE, the readings | RECEIPT: records/cobuilder/cb859/

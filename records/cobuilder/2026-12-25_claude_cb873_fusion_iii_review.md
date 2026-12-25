@@ -70,4 +70,4 @@ I expected the 10 sectors at depth 1 to be the 10 Penrose edge directions ±ζ^j
 | b10750da | second trace (SACRA) | h u + (h^2 - 2) v | algebra | equals h u - phi v | AGREES |
 | f7dfe216 | sector group (not stated) | none | W3 | Z/10 x (Z/3^(k-1))^2 | AGREES |
 
-TRACE (L-567): P8 Generation n=(16, 90, 26)INATE: P8 Generation n=(16, 90, 26), computed from this record's title | ACT: REVIEW, ChatGPT f7dfe216 W1-W8; ASSERT, the sector group; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.49 | CONTENT: EXACT, section 2; INTERPRETIVE, sections 3 and 4 | RECEIPT: records/cobuilder/cb873/
+TRACE (L-567): COORDINATE: P8 Generation n=(16, 90, 26), computed from this record's title | ACT: REVIEW, ChatGPT f7dfe216 W1-W8; ASSERT, the sector group; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.49 | CONTENT: EXACT, section 2; INTERPRETIVE, sections 3 and 4 | RECEIPT: records/cobuilder/cb873/

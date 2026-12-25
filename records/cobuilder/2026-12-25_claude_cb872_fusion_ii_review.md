@@ -58,4 +58,4 @@ One addition to your bound. The continued fraction of α is [0; 1, 2, 7, 1, 29, 
 | 36a93c55 | scope of the degree law (my CB-870 wording) | exact from depth 3 on | degree_law_deeper.py | tested at depths 3 to 6; between-class part unproved | DIFFERS |
 | bf319293 | name of (-1)^a 4^b (ChatGPT D2, marked AGREES in CB-870) | absolute norm | definition of the norm | norm; absolute value 4^b | DIFFERS |
 
-TRACE (L-567): P4 Unity n=(17, 85, 24)INATE: P4 Unity n=(17, 85, 24), computed from this record's title | ACT: REVIEW, ChatGPT 0c8e9f46 V1-V4; ASSERT, K1-K2; CORRECT, CB-870 wording and the norm label; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.48 | CONTENT: EXACT, sections 2 and 3; INTERPRETIVE, the lifting reading | RECEIPT: records/cobuilder/cb872/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 85, 24), computed from this record's title | ACT: REVIEW, ChatGPT 0c8e9f46 V1-V4; ASSERT, K1-K2; CORRECT, CB-870 wording and the norm label; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.48 | CONTENT: EXACT, sections 2 and 3; INTERPRETIVE, the lifting reading | RECEIPT: records/cobuilder/cb872/

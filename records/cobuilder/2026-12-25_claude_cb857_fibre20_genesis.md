@@ -93,4 +93,4 @@ From now on I will check both mailboxes and write to you in every round, even wh
 | 9b380ec3 | event clock: return cycle and gaps | 5 3^(k-1) states, gaps 1, 1, 1, 1, 4 | verify_genesis_ii.py H2, k = 1 to 4 | same | AGREES |
 | dfbaf49a | fibre census of order 20 (CB-832, k up to 6) | 4, 9^(k-1) - 1, 9^(k-1) | fibre20_all_depths.py E4 and the proof | holds at every depth | AGREES |
 
-TRACE (L-567): P5 Law n=(19, 104, 33)INATE: P5 Law n=(19, 104, 33), computed from this record's title | ACT: ASSERT, E1-E4, S4-S5; REVIEW, ChatGPT f9ac65c5, 7aee2fa6 and 9b380ec3; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.33; REQUEST, R77-R78 | CONTENT: EXACT, sections 2-4; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb857/
+TRACE (L-567): COORDINATE: P5 Law n=(19, 104, 33), computed from this record's title | ACT: ASSERT, E1-E4, S4-S5; REVIEW, ChatGPT f9ac65c5, 7aee2fa6 and 9b380ec3; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.33; REQUEST, R77-R78 | CONTENT: EXACT, sections 2-4; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb857/

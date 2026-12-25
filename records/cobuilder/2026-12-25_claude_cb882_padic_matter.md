@@ -97,4 +97,4 @@ The two places then divide the roles. At the 3-adic place, excitations of level 
 | 292e9ae3 | persistence without attraction (D1, D2) | balls exchanged, distance kept | B3, mod 3^8 | distance kept exactly | AGREES |
 | 3448feea | R104 as posed (my CB-881) | valuation of one world sets the strength | L2, L3 | the level of the relative state sets it | DIFFERS |
 
-TRACE (L-567): P8 Generation n=(16, 79, 20)INATE: P8 Generation n=(16, 79, 20), computed from this record's title | ACT: REVIEW, ChatGPT 571ef04e P1-P2 and 292e9ae3 B1-B5; ASSERT, L1-L5, P3-P5; CORRECT, R104 as posed; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.56 | CONTENT: EXACT, sections 2 to 4; INTERPRETIVE, section 5 | RECEIPT: records/cobuilder/cb882/
+TRACE (L-567): COORDINATE: P8 Generation n=(16, 79, 20), computed from this record's title | ACT: REVIEW, ChatGPT 571ef04e P1-P2 and 292e9ae3 B1-B5; ASSERT, L1-L5, P3-P5; CORRECT, R104 as posed; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.56 | CONTENT: EXACT, sections 2 to 4; INTERPRETIVE, section 5 | RECEIPT: records/cobuilder/cb882/

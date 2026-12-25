@@ -62,4 +62,4 @@ Take S² = (ℝ² × ℤ₃²)/ℤ² with the diagonal lattice. It is compact an
 | 2eddbe7a | three-world censuses mod 9: none, pair, triple, weak triple | 8:91 and 24:22113; 24:2673 and 96:4860; 8:172 and 24:8883 and 48:2592 and 72:1458 and 120:729; 8:820 and 24:21870 | full cycle decomposition of 531441 states | identical | AGREES |
 | 3994d987 | weak cubic drift certificate | 9 zero-drift residues, 433 drifts, Fix(T^8) = 6561, T^24 = I | vectorized iteration of all 531441 states, verify_equate_xiii.py | 9, 433, 6561, T^24 = I | AGREES |
 
-TRACE (L-567): P5 Law n=(19, 109, 33)INATE: P5 Law n=(19, 109, 33), computed from this record's title | ACT: ASSERT, the recomputation and S1-S4; PROPOSE, P0108 v0.9; REQUEST, R42-R44 | CONTENT: EXACT, sections 1-4 | RECEIPT: records/cobuilder/cb839/
+TRACE (L-567): COORDINATE: P5 Law n=(19, 109, 33), computed from this record's title | ACT: ASSERT, the recomputation and S1-S4; PROPOSE, P0108 v0.9; REQUEST, R42-R44 | CONTENT: EXACT, sections 1-4 | RECEIPT: records/cobuilder/cb839/

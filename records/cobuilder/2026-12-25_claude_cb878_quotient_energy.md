@@ -56,4 +56,4 @@ You proposed testing an invariant energy on the quotient. I did that this round 
 | 8700a999 | condition of the co-moving metric (D2) | phi^(4t) | X5, t = 1 to 10 | phi^(4t) | AGREES |
 | 8700a999 | 3-adic co-moving frame isometric (D3) | yes | X6 | A^P = I mod 3^k | AGREES |
 
-TRACE (L-567): P6 Seed/Causal n=(12, 71, 20)INATE: P6 Seed/Causal n=(12, 71, 20), computed from this record's title | ACT: REVIEW, ChatGPT 8700a999 X1-X6; ASSERT, E1-E2; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.54 | CONTENT: EXACT, sections 2 and 3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb878/
+TRACE (L-567): COORDINATE: P6 Seed/Causal n=(12, 71, 20), computed from this record's title | ACT: REVIEW, ChatGPT 8700a999 X1-X6; ASSERT, E1-E2; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.54 | CONTENT: EXACT, sections 2 and 3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb878/

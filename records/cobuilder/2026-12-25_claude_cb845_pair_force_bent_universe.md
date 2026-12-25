@@ -33,4 +33,4 @@
 | a8ae46c9 | relative map census mod 81 | 1:1, 8:1, 24:3, 27:1, 54:40, 72:9, 135:1, 270:13 | full cycle decomposition | identical | AGREES |
 | a8ae46c9 | centered phase difference of e s^5/5 | e[delta s^4 + delta^3 s^2/2 + delta^5/80] | sympy expansion | identical | AGREES |
 
-TRACE (L-567): P4 Unity n=(17, 88, 26)INATE: P4 Unity n=(17, 88, 26), computed from this record's title | ACT: ASSERT, B1-B6; PROPOSE, P0108 v1.10; REQUEST, R55-R56 | CONTENT: EXACT, sections 1-2 | RECEIPT: records/cobuilder/cb845/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 88, 26), computed from this record's title | ACT: ASSERT, B1-B6; PROPOSE, P0108 v1.10; REQUEST, R55-R56 | CONTENT: EXACT, sections 1-2 | RECEIPT: records/cobuilder/cb845/

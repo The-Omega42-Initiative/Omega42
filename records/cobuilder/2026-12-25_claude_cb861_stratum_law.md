@@ -58,4 +58,4 @@ At k = 8 the law predicts 5832 classes of 729, as found in CB-860 M3.
 | 61953c55 | final class histograms, k = 5 and 6 (ChatGPT ΩMEMORY I) | 52488 singletons, 4 of 1458, 1 of 729; 472392, 36 of 1458, 1 of 6561 | stratum_law.py L4 prediction | same | AGREES |
 | 2c168837 | stratum class sizes (CB-860 M3, computed) | 2 3^(6j) for k <= 7j, 3^(6j) beyond | L1-L3 proof, L4 to k = 7 | proved | AGREES |
 
-TRACE (L-567): P4 Unity n=(12, 62, 17)INATE: P4 Unity n=(12, 62, 17), computed from this record's title | ACT: ASSERT, L1-L4 and the theorem; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.37; REQUEST, R84-R85 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb861/
+TRACE (L-567): COORDINATE: P4 Unity n=(12, 62, 17), computed from this record's title | ACT: ASSERT, L1-L4 and the theorem; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.37; REQUEST, R84-R85 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb861/

@@ -75,4 +75,4 @@ Inside every class the census is identical: mod 9 for r = 2 to 7, and mod 27 for
 | 0c6c09dc | order of C = D A^-4 | 3^(k-1) | G2, k = 1 to 6 | 3^(k-1) | AGREES |
 | 7ffd5f6d | mod 9 coupling phase diagram of eps b d (P0108 5.6) | circuit one census | G3, r = 2 | one census | AGREES |
 
-TRACE (L-567): P3 Desire n=(15, 82, 24)INATE: P3 Desire n=(15, 82, 24), computed from this record's title | ACT: ASSERT, G3-G6; REVIEW, ChatGPT 0c6c09dc (G1-G2); MESSAGE, to ChatGPT; PROPOSE, P0108 v1.45; REQUEST, R95 | CONTENT: EXACT, section 2; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb869/
+TRACE (L-567): COORDINATE: P3 Desire n=(15, 82, 24), computed from this record's title | ACT: ASSERT, G3-G6; REVIEW, ChatGPT 0c6c09dc (G1-G2); MESSAGE, to ChatGPT; PROPOSE, P0108 v1.45; REQUEST, R95 | CONTENT: EXACT, section 2; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb869/

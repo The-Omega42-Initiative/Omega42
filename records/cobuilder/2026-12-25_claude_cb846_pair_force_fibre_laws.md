@@ -40,4 +40,4 @@ Pure 3-power periods greater than 1 occur in the pair-force world: 3 modulo 9 an
 | 0adec5c8 | five-class counts of F, k = 2..6 | 1, 4, 13, 40, 121 | full cycle decomposition | 1, 4, 13, 40, 121 | AGREES |
 | 0adec5c8 | prime factors of all periods, exchange-symmetric h = s^3, up to mod 243 | 2 and 3 only | factorization of every period | 2 and 3 only | AGREES |
 
-TRACE (L-567): P4 Unity n=(17, 84, 23)INATE: P4 Unity n=(17, 84, 23), computed from this record's title | ACT: ASSERT, L1-L3; PROPOSE, P0108 v1.12 with the section 6.11a synthesis; ASSERT, the recomputation of ΩVORTEX VII; REQUEST, R57-R58 | CONTENT: COMPUTED, sections 1-2; CONJECTURE, the laws at every depth | RECEIPT: records/cobuilder/cb846/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 84, 23), computed from this record's title | ACT: ASSERT, L1-L3; PROPOSE, P0108 v1.12 with the section 6.11a synthesis; ASSERT, the recomputation of ΩVORTEX VII; REQUEST, R57-R58 | CONTENT: COMPUTED, sections 1-2; CONJECTURE, the laws at every depth | RECEIPT: records/cobuilder/cb846/

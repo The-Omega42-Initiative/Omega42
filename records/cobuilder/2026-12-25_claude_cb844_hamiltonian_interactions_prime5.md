@@ -41,4 +41,4 @@ Keeping S0 and S2 rules out every Hamiltonian interaction. Dropping S2 admits tw
 | aa507f8f | census of h = s^2 mod 13 | 1:2, 2:1, 4:1, 13:1, 24:2, 28:48, 36:1, 64:1, 168:48, 252:24, 364:6, 448:24 | full cycle decomposition | identical | AGREES |
 | aa507f8f | Faddeev-Skyrme scale minimum | L* = sqrt(b/a), E* = 2 sqrt(ab), E'' = 2b/L^3 | sympy | identical | AGREES |
 
-TRACE (L-567): P3 Desire n=(15, 92, 25)INATE: P3 Desire n=(15, 92, 25), computed from this record's title | ACT: ASSERT, K1-K5 and E1-E3; CORRECT, P0108 §6.8 scope; PROPOSE, P0108 v1.8; ASSERT, the recomputation of the §6.8 supplement; REQUEST, R53-R54 | CONTENT: EXACT, sections 1-3 | RECEIPT: records/cobuilder/cb844/
+TRACE (L-567): COORDINATE: P3 Desire n=(15, 92, 25), computed from this record's title | ACT: ASSERT, K1-K5 and E1-E3; CORRECT, P0108 §6.8 scope; PROPOSE, P0108 v1.8; ASSERT, the recomputation of the §6.8 supplement; REQUEST, R53-R54 | CONTENT: EXACT, sections 1-3 | RECEIPT: records/cobuilder/cb844/

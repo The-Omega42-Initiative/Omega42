@@ -81,4 +81,4 @@ Both are new requests. The lifting method needs one change: it must work modulo 
 | 91530009 | s probes determine the function | stated | I2, restricted order | 3^E kept | AGREES |
 | 1e427fbc | residual class sizes (CB-863 W5) | k = 3: 2, 4; k = 4 (1,1): 6, 9, 18; (1,2): 4, 8 | w5_residual.py V1 | same, with 2, 4 within orientation for (1,2) | AGREES |
 
-TRACE (L-567): P7 Navigator n=(18, 104, 32)INATE: P7 Navigator n=(18, 104, 32), computed from this record's title | ACT: ASSERT, V2-V3; REVIEW, ChatGPT 91530009; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.44; REQUEST, R93-R94 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb868/
+TRACE (L-567): COORDINATE: P7 Navigator n=(18, 104, 32), computed from this record's title | ACT: ASSERT, V2-V3; REVIEW, ChatGPT 91530009; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.44; REQUEST, R93-R94 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb868/

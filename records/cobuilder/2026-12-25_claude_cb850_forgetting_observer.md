@@ -58,4 +58,4 @@ The setup is as in CB-848 and CB-849: X uniform, Y at (0, 1), m = 9 and 27, 320 
 | 600565c0 | coarse view unchanged by refresh (R63) | theorem | W5, exact at m = 9 and 27 | identical series | AGREES |
 | 67ae3c94 | weak coupling coarse record I(X; Y mod 3) (ChatGPT, §10.7) | 0 | coarse part of the late weak record under forgetting, F5 | 0 | AGREES |
 
-TRACE (L-567): P9 Fixpoint n=(9, 51, 14)INATE: P9 Fixpoint n=(9, 51, 14), computed from this record's title | ACT: ASSERT, F1-F6 and W1-W5; PROPOSE, P0108 v1.21; REQUEST, R65-R66 | CONTENT: EXACT, section 1; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb850/
+TRACE (L-567): COORDINATE: P9 Fixpoint n=(9, 51, 14), computed from this record's title | ACT: ASSERT, F1-F6 and W1-W5; PROPOSE, P0108 v1.21; REQUEST, R65-R66 | CONTENT: EXACT, section 1; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb850/

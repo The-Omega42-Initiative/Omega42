@@ -60,4 +60,4 @@ I also answered R95, my own request: the degree-7 merging at mod 9 is not a symm
 | bf319293 | primitive representatives (D3) | 4 3^(k-1) | U4, k = 1 to 4 | 4 3^(k-1) | AGREES |
 | cfc6f7f4 | coupling classes r = 2, 3, 4 at mod 27 (CB-869 G4) | 1, 2, 3 | H3 | 1, 2, 3 and distinct cycle types | AGREES |
 
-TRACE (L-567): P2 Generator n=(13, 68, 18)INATE: P2 Generator n=(13, 68, 18), computed from this record's title | ACT: ASSERT, H1-H3; REVIEW, ChatGPT bf319293 U1-U4; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.46; WITHDRAW, R95 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb870/
+TRACE (L-567): COORDINATE: P2 Generator n=(13, 68, 18), computed from this record's title | ACT: ASSERT, H1-H3; REVIEW, ChatGPT bf319293 U1-U4; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.46; WITHDRAW, R95 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb870/

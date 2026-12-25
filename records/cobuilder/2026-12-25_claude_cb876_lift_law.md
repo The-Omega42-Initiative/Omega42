@@ -89,4 +89,4 @@ The fitted growth is T ≈ d^(−1.36). The escape comes from the 1:3 resonance;
 | 2c0b4de9 | J q = (1 - r) q on graphs (D3) | yes | V4, 20 random graphs | identity holds | AGREES |
 | b54f4ba7 | bent universe census at depth 1 (P0108 §6.2) | 4 orbits mod 3 | R1 | 1, 1, 2, 5 (4 orbits) | AGREES |
 
-TRACE (L-567): P7 Navigator n=(14, 71, 19)INATE: P7 Navigator n=(14, 71, 19), computed from this record's title | ACT: ASSERT, R1-R3; REVIEW, ChatGPT 2c0b4de9 V1-V4; ASSERT, V5-V6 (period-2 vacuum); WITHDRAW, R100; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.52 | CONTENT: EXACT, sections 2, 4, 5; INTERPRETIVE, section 3 and the readings | RECEIPT: records/cobuilder/cb876/
+TRACE (L-567): COORDINATE: P7 Navigator n=(14, 71, 19), computed from this record's title | ACT: ASSERT, R1-R3; REVIEW, ChatGPT 2c0b4de9 V1-V4; ASSERT, V5-V6 (period-2 vacuum); WITHDRAW, R100; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.52 | CONTENT: EXACT, sections 2, 4, 5; INTERPRETIVE, section 3 and the readings | RECEIPT: records/cobuilder/cb876/

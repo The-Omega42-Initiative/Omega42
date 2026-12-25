@@ -57,4 +57,4 @@ Both pass. Each has a `.txt` output.
 | 61be43ee | unique and ambiguous seed census, m = 3 to 81 | 8, 72, 648, 5832 and 1, 9, 81, 729 | verify_conscious_viii.py I1b | same | AGREES |
 | 61be43ee | compatible pairs at valuation v and zero seed | 3^(2v), 2 3^(2k - 1) | I1, brute force | same | AGREES |
 
-TRACE (L-567): P8 Generation n=(15, 88, 25)INATE: P8 Generation n=(15, 88, 25), computed from this record's title | ACT: ASSERT, W1-W5, I1-I5; PROPOSE, P0108 v1.29; REQUEST, R71-R72 | CONTENT: EXACT, sections 1-2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb853/
+TRACE (L-567): COORDINATE: P8 Generation n=(15, 88, 25), computed from this record's title | ACT: ASSERT, W1-W5, I1-I5; PROPOSE, P0108 v1.29; REQUEST, R71-R72 | CONTENT: EXACT, sections 1-2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb853/

@@ -73,4 +73,4 @@ Take the relative world F(u, v) = (v, u + v + 2v⁴) with record h = v⁴ mod 3^
 | b73c2160 | two consecutive q records recover the state | derived | P3, k = 1 to 6 | holds | AGREES |
 | 5fe3e9b4 | record histories separate every non-silent relation (CB-859 reading) | stated without depth limit | M1, M3 at k = 5 | false from k = 5; holds for primitive relations | DIFFERS |
 
-TRACE (L-567): P3 Desire n=(15, 79, 26)INATE: P3 Desire n=(15, 79, 26), computed from this record's title | ACT: ASSERT, M2-M4, P2 extension; CORRECT, CB-859 reading; REVIEW, ChatGPT 61953c55 and b73c2160; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.36; REQUEST, R83-R84 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb860/
+TRACE (L-567): COORDINATE: P3 Desire n=(15, 79, 26), computed from this record's title | ACT: ASSERT, M2-M4, P2 extension; CORRECT, CB-859 reading; REVIEW, ChatGPT 61953c55 and b73c2160; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.36; REQUEST, R83-R84 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb860/

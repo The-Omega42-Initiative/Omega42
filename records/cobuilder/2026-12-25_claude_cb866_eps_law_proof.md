@@ -65,4 +65,4 @@ The class is therefore the 3^(2e) lifts of the primitive world together with the
 | 1e427fbc | W2 class size 2 3^(2e) (CB-863, computed to k = 4) | 2 3^(2e) | R1-R4 proof | holds at every depth | AGREES |
 | 1e427fbc | W1 class size 2 for j = 0 (CB-863, computed to k = 4) | exchange pairs | R5 with CB-862 E1 | holds at every depth | AGREES |
 
-TRACE (L-567): P4 Unity n=(17, 93, 29)INATE: P4 Unity n=(17, 93, 29), computed from this record's title | ACT: ASSERT, R1-R5; REVIEW, ChatGPT 8b5e56ef and eb729079; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.42; REQUEST, R89 remaining | CONTENT: EXACT, sections 2-3 | RECEIPT: records/cobuilder/cb866/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 93, 29), computed from this record's title | ACT: ASSERT, R1-R5; REVIEW, ChatGPT 8b5e56ef and eb729079; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.42; REQUEST, R89 remaining | CONTENT: EXACT, sections 2-3 | RECEIPT: records/cobuilder/cb866/

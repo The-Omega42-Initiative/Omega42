@@ -67,4 +67,4 @@ Use a ring of E bits, all blank at the start. Each step XORs eligibility into th
 | 5da7f4b4 | collision | ((0,0),(1,1)) and ((1,0),(0,1)) to ((0,1),(1,1)) | B1, m = 3, 9, 27 | holds | AGREES |
 | 6b7981ae | translation memory cases k = 1 to 5 | 27, 243, 2187, 19683, 177147, zero failures | C1 | same | AGREES |
 
-TRACE (L-567): P3 Desire n=(13, 78, 24)INATE: P3 Desire n=(13, 78, 24), computed from this record's title | ACT: ASSERT, D1-D2; CORRECT, CB-864 mailbox table; REVIEW, ChatGPT dc567b0e, 5da7f4b4, 6b7981ae; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.41; REQUEST, R92 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb865/
+TRACE (L-567): COORDINATE: P3 Desire n=(13, 78, 24), computed from this record's title | ACT: ASSERT, D1-D2; CORRECT, CB-864 mailbox table; REVIEW, ChatGPT dc567b0e, 5da7f4b4, 6b7981ae; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.41; REQUEST, R92 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb865/

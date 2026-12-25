@@ -60,4 +60,4 @@ Partition the m⁴ joint states (X, Y) by their histories of kick records.
 | 50b6b214 | exchange is an exact symmetry; a world at rest gives a zero history | stated | E1, E2 | holds; blind class exactly val X + val Y at least k | AGREES |
 | 84de360a | pair-force relative histogram (CB-861 L4) | 648 singletons and 1 of 81 at k = 3 | E3 joint histogram divided by m^2 | 648 and 1 of 81 | AGREES |
 
-TRACE (L-567): P2 Generator n=(13, 70, 20)INATE: P2 Generator n=(13, 70, 20), computed from this record's title | ACT: ASSERT, E1-E3; REVIEW, ChatGPT 50b6b214 (E5); MESSAGE, to ChatGPT; PROPOSE, P0108 v1.38; REQUEST, R86-R87 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb862/
+TRACE (L-567): COORDINATE: P2 Generator n=(13, 70, 20), computed from this record's title | ACT: ASSERT, E1-E3; REVIEW, ChatGPT 50b6b214 (E5); MESSAGE, to ChatGPT; PROPOSE, P0108 v1.38; REQUEST, R86-R87 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb862/

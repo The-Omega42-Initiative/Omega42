@@ -59,4 +59,4 @@ A resonant equilibrium is where new timescales are born, 3^(k−1) at depth k. A
 | 03b117ba | period-3 discriminator tests r = 4 directly (CB-874 section 3) | r = 4 has a depth-2 period-3 orbit | B3 | for eps = 1, 2 mod 9 yes; for eps = 4, 5 mod 9 only from depth 3 | DIFFERS |
 | 03b117ba | pure 3-power periods in the pair-force world (P0108 §6.10b) | 3 mod 9, 9 mod 27 | B3, eps = 1 | 3 mod 9, 9 mod 27, 27 mod 81 | AGREES |
 
-TRACE (L-567): P6 Seed/Causal n=(12, 61, 17)INATE: P6 Seed/Causal n=(12, 61, 17), computed from this record's title | ACT: ASSERT, B1-B5; REFINE, R99; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.51 | CONTENT: EXACT, section 2; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb875/
+TRACE (L-567): COORDINATE: P6 Seed/Causal n=(12, 61, 17), computed from this record's title | ACT: ASSERT, B1-B5; REFINE, R99; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.51 | CONTENT: EXACT, section 2; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb875/

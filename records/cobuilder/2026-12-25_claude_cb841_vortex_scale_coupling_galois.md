@@ -35,4 +35,4 @@
 | e23e6f63 | face winding census q = 24 | 8119, 1771, 1771, 2163 | exhaustive | 8119, 1771, 1771, 2163 | AGREES |
 | e23e6f63 | face winding census q = 72 | 238631, 57155, 57155, 20307 | exhaustive | 238631, 57155, 57155, 20307 | AGREES |
 
-TRACE (L-567): P5 Law n=(19, 100, 30)INATE: P5 Law n=(19, 100, 30), computed from this record's title | ACT: ASSERT, V1-V8; PROPOSE, P0108 v1.2 section 5.6; REQUEST, R47-R48 | CONTENT: EXACT, sections 1-2; INTERPRETIVE, the frame reading of section 5.6 | RECEIPT: records/cobuilder/cb841/
+TRACE (L-567): COORDINATE: P5 Law n=(19, 100, 30), computed from this record's title | ACT: ASSERT, V1-V8; PROPOSE, P0108 v1.2 section 5.6; REQUEST, R47-R48 | CONTENT: EXACT, sections 1-2; INTERPRETIVE, the frame reading of section 5.6 | RECEIPT: records/cobuilder/cb841/

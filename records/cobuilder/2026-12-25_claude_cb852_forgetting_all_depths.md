@@ -64,4 +64,4 @@ Both pass. Each has a `.txt` output.
 | 8885a1fd | pair forgetting law 16(k - 1)/9 for all k (CB-850 conjecture) | conjectured | S3, S4 at k = 5 | 66/9, not 64/9 | DIFFERS |
 | 8885a1fd | entropy constant from t = 4 at the latest (CB-850 F2) | all couplings | S4b, pair at k = 5 and 6 | never constant | DIFFERS |
 
-TRACE (L-567): P3 Desire n=(15, 81, 23)INATE: P3 Desire n=(15, 81, 23), computed from this record's title | ACT: ASSERT, S1-S5, A1-A4, B1-B2; CORRECT, CB-850 F2, F4 (pair), W1 wording; PROPOSE, P0108 v1.27; REQUEST, R69-R70 | CONTENT: EXACT, sections 1-2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb852/
+TRACE (L-567): COORDINATE: P3 Desire n=(15, 81, 23), computed from this record's title | ACT: ASSERT, S1-S5, A1-A4, B1-B2; CORRECT, CB-850 F2, F4 (pair), W1 wording; PROPOSE, P0108 v1.27; REQUEST, R69-R70 | CONTENT: EXACT, sections 1-2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb852/

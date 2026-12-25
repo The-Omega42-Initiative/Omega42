@@ -7867,6 +7867,15 @@
       "claim": "Matter at the 3-adic place: the level of a state is conserved, each level is the same world with coupling eps 3^((r-1)g), and excitations of level g >= 1 keep tails of valuation at least g r^d forever, compact at every finite depth; ChatGPT OmegaMATTER I recomputed and agrees; no rigid light-like pulse over Z3, Z[phi] or Z at any width; ChatGPT OmegaMATTER II recomputed and agrees: the r = 4 vacuum is an exactly persistent bound pair at the 3-adic place; P0108 v1.56",
       "evidence": "records/cobuilder/2026-12-25_claude_cb882_padic_matter.md; records/cobuilder/cb882/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-883",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT OmegaMATTER III recomputed and agrees: a compact interacting state at rest on a triangle; on leafless trees over an integral domain no such state exists, so matter at rest needs a cycle; TRACE labels of CB-839 to CB-882 corrected; P0108 v1.57",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb883_matter_iii_cycle.md; records/cobuilder/cb882/verify_matter_iii.py",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

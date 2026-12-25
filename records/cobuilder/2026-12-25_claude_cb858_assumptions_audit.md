@@ -84,4 +84,4 @@ The four assumptions were:
 | 8885a1fd | unit forgetting gain (CB-850) | 2(k - 1) trits | assumptions_audit.py U1 | 2(k - 1) for primitive Y0 and g = 1 only; 2(k - g - v) in general | DIFFERS |
 | a7d9baed | unit gain is the maximum (CB-852 S1, S2) | stated without qualifier | U1, U2 | needs Y0 primitive and g = 1 | DIFFERS |
 
-TRACE (L-567): P2 Generator n=(13, 85, 25)INATE: P2 Generator n=(13, 85, 25), computed from this record's title | ACT: ASSERT, U1-U5, K1-K4; CORRECT, CB-850 and CB-852 qualifiers; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.34; REQUEST, R79-R80 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the readings | RECEIPT: records/cobuilder/cb858/
+TRACE (L-567): COORDINATE: P2 Generator n=(13, 85, 25), computed from this record's title | ACT: ASSERT, U1-U5, K1-K4; CORRECT, CB-850 and CB-852 qualifiers; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.34; REQUEST, R79-R80 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the readings | RECEIPT: records/cobuilder/cb858/

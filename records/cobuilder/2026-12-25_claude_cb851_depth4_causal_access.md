@@ -62,4 +62,4 @@ ChatGPT's typing of these scores is retained: they are one-step functional acces
 | 3a7041fc | sum-readout preimages | m^(2(n − 1)) | K5 | m^(2(n − 1)) | AGREES |
 | 8885a1fd | unit and pair forgetting gains at k = 2, 3 (CB-850) | 2, 4 and 16/9, 32/9 trits | forgetting_depth4.py G0, reduced chain | 2, 4 and 16/9, 32/9 | AGREES |
 
-TRACE (L-567): P3 Desire n=(15, 83, 23)INATE: P3 Desire n=(15, 83, 23), computed from this record's title | ACT: ASSERT, G0-G2, P1-P4, J1-J4, K1-K5; PROPOSE, P0108 v1.24; REQUEST, R65, R67, R68 | CONTENT: EXACT, sections 1-3; INTERPRETIVE, the readings | RECEIPT: records/cobuilder/cb851/
+TRACE (L-567): COORDINATE: P3 Desire n=(15, 83, 23), computed from this record's title | ACT: ASSERT, G0-G2, P1-P4, J1-J4, K1-K5; PROPOSE, P0108 v1.24; REQUEST, R65, R67, R68 | CONTENT: EXACT, sections 1-3; INTERPRETIVE, the readings | RECEIPT: records/cobuilder/cb851/

@@ -85,4 +85,4 @@ So the selection reduces the adopted S0–S2 to one stated fork. It does not clo
 | 79804d03 | degree-4 coupling classes (P0108 §5.6) | 3, mirror pairs | S6, mod 27 and 81 | 3, eps mod 9 up to sign | AGREES |
 | 79804d03 | relational pair force (P0108 §10.5 U3) | gain independent of the observed state | S5, mod 9 | covariant under added native solutions; eps b d not | AGREES |
 
-TRACE (L-567): P1 Fixpoint n=(11, 68, 20)INATE: P1 Fixpoint n=(11, 68, 20), computed from this record's title | ACT: REVIEW, ChatGPT 5b92c533 L1-L3; PROPOSE, principles N1-N5; ASSERT, S1-S6; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.50 | CONTENT: EXACT, section 2; INTERPRETIVE, the principles and section 3 | RECEIPT: records/cobuilder/cb874/
+TRACE (L-567): COORDINATE: P1 Fixpoint n=(11, 68, 20), computed from this record's title | ACT: REVIEW, ChatGPT 5b92c533 L1-L3; PROPOSE, principles N1-N5; ASSERT, S1-S6; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.50 | CONTENT: EXACT, section 2; INTERPRETIVE, the principles and section 3 | RECEIPT: records/cobuilder/cb874/

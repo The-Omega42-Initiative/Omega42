@@ -71,4 +71,4 @@ With this the forgetting observer of R63 is closed: gains, saturation, the endle
 | a4bae230 | two quartic links do not sum (R68) | stated | Q3 | strictly less; sign dependent | AGREES |
 | fe3eea75 | sufficiency theorem | stated | Q4, 3000 random problems | holds | AGREES |
 
-TRACE (L-567): P4 Unity n=(17, 98, 29)INATE: P4 Unity n=(17, 98, 29), computed from this record's title | ACT: ASSERT, Q1-Q5, X1-X6; REVIEW, ChatGPT 938deb13 and general statements of 600565c0, 3a7041fc, a4bae230, fe3eea75; PROPOSE, P0108 v1.31; REQUEST, R73-R74 | CONTENT: EXACT, sections 2-3 | RECEIPT: records/cobuilder/cb854/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 98, 29), computed from this record's title | ACT: ASSERT, Q1-Q5, X1-X6; REVIEW, ChatGPT 938deb13 and general statements of 600565c0, 3a7041fc, a4bae230, fe3eea75; PROPOSE, P0108 v1.31; REQUEST, R73-R74 | CONTENT: EXACT, sections 2-3 | RECEIPT: records/cobuilder/cb854/

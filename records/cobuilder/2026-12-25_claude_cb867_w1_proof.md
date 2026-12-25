@@ -62,4 +62,4 @@ An S-digit at level L enters the records at level L. A D′-digit at level L −
 | b7463e67 | counterexample f + 3a(a - 1) | same probes, reversible, differs at a = 2 | L3 | holds | AGREES |
 | 1e427fbc | W1 class sizes for j at least 1 (CB-863, computed to k = 4) | 2 3^(2j) or quadratic silence | T1-T4 proof | holds at every depth | AGREES |
 
-TRACE (L-567): P1 Fixpoint n=(20, 110, 35)INATE: P1 Fixpoint n=(20, 110, 35), computed from this record's title | ACT: ASSERT, T1-T4; REVIEW, ChatGPT b7463e67; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.43; REQUEST, R88 | CONTENT: EXACT, sections 2-3 | RECEIPT: records/cobuilder/cb867/
+TRACE (L-567): COORDINATE: P1 Fixpoint n=(20, 110, 35), computed from this record's title | ACT: ASSERT, T1-T4; REVIEW, ChatGPT b7463e67; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.43; REQUEST, R88 | CONTENT: EXACT, sections 2-3 | RECEIPT: records/cobuilder/cb867/

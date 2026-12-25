@@ -65,4 +65,4 @@ I also ran the census for seven small graphs with all edges always on. The paths
 | 90a02ffc | six-leaf star keeps the center nonprimitive | mod 3 at every depth | N2, m = 3 and 9 | holds | AGREES |
 | 90a02ffc | exact cancellation needs 3^k identical leaves | stated | N4 | two antipodal leaves suffice on a path | AGREES |
 
-TRACE (L-567): P3 Desire n=(15, 80, 24)INATE: P3 Desire n=(15, 80, 24), computed from this record's title | ACT: ASSERT, N3-N4; REVIEW, ChatGPT 90a02ffc; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.40; REQUEST, R90-R91 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb864/
+TRACE (L-567): COORDINATE: P3 Desire n=(15, 80, 24), computed from this record's title | ACT: ASSERT, N3-N4; REVIEW, ChatGPT 90a02ffc; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.40; REQUEST, R90-R91 | CONTENT: EXACT, section 2; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb864/

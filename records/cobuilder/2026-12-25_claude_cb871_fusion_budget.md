@@ -57,4 +57,4 @@ I assumed the scale cost and the address cost would add, so that a finer address
 | 36a93c55 | exponents for every unit mod 9 in every 1 % window (CB-870 U2) | exponent a up to 3457 over 12 windows | fusion_cost.py, k = 2, w = 0.01 | 3282 over 49 windows, same order | AGREES |
 | bf319293 | number of units reached by phi^a 2^b mod 3^k (ChatGPT D1) | all units | fusion_cost.py unit table | 8, 72, 648 for k = 1, 2, 3 | AGREES |
 
-TRACE (L-567): P6 Seed/Causal n=(12, 63, 17)INATE: P6 Seed/Causal n=(12, 63, 17), computed from this record's title | ACT: ASSERT, the counting bound; MEASURE, M(k, w); CORRECT, CB-870 guess; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.47 | CONTENT: EXACT, section 2 bound and table; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb871/
+TRACE (L-567): COORDINATE: P6 Seed/Causal n=(12, 63, 17), computed from this record's title | ACT: ASSERT, the counting bound; MEASURE, M(k, w); CORRECT, CB-870 guess; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.47 | CONTENT: EXACT, section 2 bound and table; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb871/

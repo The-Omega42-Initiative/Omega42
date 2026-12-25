@@ -66,4 +66,4 @@ Let i, i′ be the valuations of X and Y, j that of X − Y, and e = i + i′. A
 | fea09a37 | valuations invariant under eps b d | stated | G3 | holds | AGREES |
 | f9432878 | eps b d blind class equals val X + val Y at least k (CB-862 E2) | k = 1 to 3 | W3 at k = 4; ChatGPT proof | holds at every depth | AGREES |
 
-TRACE (L-567): P4 Unity n=(17, 92, 31)INATE: P4 Unity n=(17, 92, 31), computed from this record's title | ACT: ASSERT, W1-W5; REVIEW, ChatGPT fea09a37; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.39; REQUEST, R88-R89 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb863/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 92, 31), computed from this record's title | ACT: ASSERT, W1-W5; REVIEW, ChatGPT fea09a37; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.39; REQUEST, R88-R89 | CONTENT: EXACT, sections 2-3; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb863/

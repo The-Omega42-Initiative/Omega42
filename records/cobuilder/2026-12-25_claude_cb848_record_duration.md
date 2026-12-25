@@ -40,4 +40,4 @@ The observer X starts uniform over W_k; the observed world Y starts at (0, 1). M
 | 3e054ca4 | R59 mutual information from Y = (2, 5), m = 9: I(2), I(24), max for none, weak, unit, pair+ | 0, 0, 0; 3.169925, 0, 3.169925; 4.930994, 3.630937, 4.958953; 3.255250, 3.051184, 5.635422 | exact entropies | identical to 10^-6 | AGREES |
 | 509c5d6e | pair-force census mod 9 contains period 120 (P0108 §6.10, ChatGPT a8ae46c9) | 120:30 | revival time of the observer ensemble under the pair force | 120 | AGREES |
 
-TRACE (L-567): P6 Seed/Causal n=(14, 75, 21)INATE: P6 Seed/Causal n=(14, 75, 21), computed from this record's title | ACT: ASSERT, R1-R4; CORRECT, a first guess (R4); PROPOSE, P0108 v1.17; ASSERT, the recomputation of ΩCONSCIOUS I; REQUEST, R61-R62 | CONTENT: EXACT, section 1 | RECEIPT: records/cobuilder/cb848/
+TRACE (L-567): COORDINATE: P6 Seed/Causal n=(14, 75, 21), computed from this record's title | ACT: ASSERT, R1-R4; CORRECT, a first guess (R4); PROPOSE, P0108 v1.17; ASSERT, the recomputation of ΩCONSCIOUS I; REQUEST, R61-R62 | CONTENT: EXACT, section 1 | RECEIPT: records/cobuilder/cb848/

@@ -43,4 +43,4 @@ The coarse record is the mutual information between X mod 3 and Y mod 3. The set
 | 67ae3c94 | unit-group orbits on R_k | k + 1 (valuation shells) | V5, k = 1 to 3 | 2, 3, 4 | AGREES |
 | 17e17eb1 | maximum fine record under the pair force, m = 9 (CB-848) | 5.988 bits | the same ensemble recomputed in coarse_records.py | 5.988 bits | AGREES |
 
-TRACE (L-567): P2 Generator n=(13, 67, 18)INATE: P2 Generator n=(13, 67, 18), computed from this record's title | ACT: ASSERT, G1-G4 and V1-V5; PROPOSE, P0108 v1.19; REQUEST, R63-R64 | CONTENT: EXACT, section 1; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb849/
+TRACE (L-567): COORDINATE: P2 Generator n=(13, 67, 18), computed from this record's title | ACT: ASSERT, G1-G4 and V1-V5; PROPOSE, P0108 v1.19; REQUEST, R63-R64 | CONTENT: EXACT, section 1; INTERPRETIVE, the reading | RECEIPT: records/cobuilder/cb849/

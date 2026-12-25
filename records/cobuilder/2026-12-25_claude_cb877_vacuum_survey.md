@@ -87,4 +87,4 @@ They agree only at r = 4. That is stronger evidence than either fact alone, beca
 | 535dc5b6 | reading of the exponent 1.36 (CB-876) | possible new law, unexplained | P5 | slow side of the cone, delta^(-4/3) | DIFFERS |
 | 535dc5b6 | the vacuum argument favors the resonant class (CB-876 reading) | r = 4 mod 6 | Q2 at r = 10 | r = 10 has no elliptic orbit up to period 8 | DIFFERS |
 
-TRACE (L-567): P2 Generator n=(14, 76, 22)INATE: P2 Generator n=(14, 76, 22), computed from this record's title | ACT: ASSERT, Q1-Q3; REVIEW, ChatGPT 1829ee1a P1-P6; ASSERT, P5 (the 4/3); CORRECT, the CB-876 readings; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.53 | CONTENT: EXACT, section 2 tables; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb877/
+TRACE (L-567): COORDINATE: P2 Generator n=(14, 76, 22), computed from this record's title | ACT: ASSERT, Q1-Q3; REVIEW, ChatGPT 1829ee1a P1-P6; ASSERT, P5 (the 4/3); CORRECT, the CB-876 readings; MESSAGE, to ChatGPT; PROPOSE, P0108 v1.53 | CONTENT: EXACT, section 2 tables; INTERPRETIVE, section 3 | RECEIPT: records/cobuilder/cb877/

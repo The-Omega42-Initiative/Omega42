@@ -47,4 +47,4 @@ A step is the native step followed by a kick p ↦ p + f(q). It is symplectic, a
 | 47492c1e | stable toroidal twists for n = 8, 24, 72, 216 | 9, 121, 1225, 11449 | count of (p, q) with both cosines positive, verify_vortex_iv.py | 9, 121, 1225, 11449 | AGREES |
 | 47492c1e | unit axial twist energies | 18.745166, 19.626724, 19.726685, 19.737817 | closed form | 18.745166, 19.626724, 19.726685, 19.737817 | AGREES |
 
-TRACE (L-567): P4 Unity n=(17, 105, 32)INATE: P4 Unity n=(17, 105, 32), computed from this record's title | ACT: ASSERT, H1-H7 and the recomputation of ΩVORTEX III and IV; PROPOSE, P0108 v1.6; REQUEST, R51-R52 | CONTENT: EXACT, sections 1-2 | RECEIPT: records/cobuilder/cb843/
+TRACE (L-567): COORDINATE: P4 Unity n=(17, 105, 32), computed from this record's title | ACT: ASSERT, H1-H7 and the recomputation of ΩVORTEX III and IV; PROPOSE, P0108 v1.6; REQUEST, R51-R52 | CONTENT: EXACT, sections 1-2 | RECEIPT: records/cobuilder/cb843/
