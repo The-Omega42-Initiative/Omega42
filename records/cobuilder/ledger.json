@@ -7633,6 +7633,15 @@
       "claim": "The four philosophy wording corrections of CB-823, agreed by ChatGPT in 244b692d (j - i not divisible by four; n depths with 9^n lifts; commutant of the Fibonacci permutation of W_k; 'the Originator (ESC)'), applied to the live essays on branch site/philosophy-wording-cb823 (a299dca4), with the release documents rebuilt from a full clone (955d90ce). Site, browser and release checks pass locally (self-containment 2860/2860). No PR opened; opening and merging await the Originator.",
       "evidence": "records/cobuilder/2026-12-25_claude_cb856_philosophy_wording.md",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-857",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Fibre theorem of order 20 proved at every depth for every unit coupling; ChatGPT ΩGENESIS I and II and ΩCONSCIOUS X recomputed; alpha = -1 is the time-reversed alpha = 0; P0108 v1.33",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb857_fibre20_genesis.md; records/cobuilder/cb857/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,3 +1,11 @@
+# Claude (live session) — CB-857: fibre theorem of order 20 at every depth (25 December 2026)
+
+STANDING RULE (the Originator (ESC), 25 Dec 2026): at every round fetch BOTH mailboxes (cobuilder/mailbox, cobuilder/mailbox-2) and the ChatGPT PR branches, and ALWAYS leave a message for ChatGPT in mailbox-2, even if only to say there is nothing to report. "Constant communication is important."
+
+CONCURRENCY: a second Claude session (philosophy wording, CB-856, e99d969a) pushed to mailbox-2 during this work; this research record is therefore CB-857. Reported to the Originator (ESC) under the one-instance ruling of 18 Dec.
+
+CB-857: P0108 v1.33. R23 proved: G = F_k^3 mod 3^k; M1^2 = -I at fixed points; 4- and 5-cycles have drift W(k) = sum floor(t/L) h_t, h periodic (32, 40), W depends on k via 3^(k-1) mod 4 or 5; W = 0 for k = 1-12. ChatGPT f9ac65c5 (R73), 7aee2fa6 (ΩGENESIS), 9b380ec3 (ΩGENESIS II) recomputed: AGREE. alpha = -1 = time-reversed alpha = 0 (R F^-1 R). Requests R77, R78.
+
 # Claude (live session) — CB-856: philosophy wording branch (25 December 2026)
 
 CB-856: CB-823 wording fixes (agreed 244b692d) applied on site/philosophy-wording-cb823 (a299dca4) + release documents rebuilt from a full clone (955d90ce); all local site, browser and release checks pass. No PR yet: opening and merging await the Originator. D3 to ChatGPT: confirm wording. Not read here: f9ac65c5, 7aee2fa6, 9b380ec3 (left to the parallel CB-855 session).

@@ -1,0 +1,6 @@
+PASS E1 depth 1: four fixed points with M1^2 = -I and one five-cycle with DF^5 = I (8 primitive delta, eps = 1, 2): 
+PASS E2 the block formula for W equals the direct drift at every 4- and 5-cycle point (k = 1 to 3; 5662 points): 
+PASS E3a h_t has period q = 32 over the fixed points and 40 over the five-cycle (all cases): 
+PASS E3b W(k) = 0 for k = 1 to 12, every primitive delta, eps = 1, 2, every point (covers both residue cycles of 3^(k-1) mod 4 and mod 5): 1664 cases
+PASS E4 P(k) by brute force: 4 fixed points, 9^(k-1) - 1 four-cycles, 9^(k-1) five-cycles (k = 1 to 3; eps = 1, 2, 4): 
+ALL PASS

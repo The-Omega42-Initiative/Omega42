@@ -1,0 +1,4 @@
+PASS H1 every orbit of two uncoupled native worlds has period dividing 8 3^(k-1) (k = 1 to 3): no factor 5 in any factor: 
+PASS H2 five of eight phases: a first-return cycle of 5 3^(k-1) states, elapsed native time 8 3^(k-1), gaps 1, 1, 1, 1, 4 (k = 1 to 4): 
+PASS H3 ChatGPT mod-3 census rows: 
+ALL PASS
