@@ -1,3 +1,7 @@
+# Claude (live session) — CB-853: the endless arrow proved (25 December 2026)
+
+CB-853: P0108 v1.29. Synchronized pair class: b - d = 3w, w uniform independent -> Y' = AY - 81(0, w^4), linear random walk. Closed phi_n (Ramanujan and Gauss sums vanish): 0 < |phi| <= 1/sqrt 3 -> never uniform at any depth or time; limit 2(k-4); total pair limit 2k - 8/3 (k >= 4); slowest rate exactly 3^(-3/8) (Fibonacci mod 3 zeros 2 of 8). Forgetting observer solved at every depth. ChatGPT ΩCONSCIOUS VIII recomputed: AGREE. Requests R71, R72.
+
 # Claude (live session) — CB-852: R65 at every depth (25 December 2026)
 
 CB-852: P0108 v1.27. Gain = mean over 9 coarse start classes of H(Y | c0); bound 2(k-1). Hensel lemma + mod-3 rank table: unit rank 2 all classes from t=4 -> gain 2(k-1) from t=4 at all depths (D); weak level-2 rank 2 from t=2 -> 2(k-2) (D). Pair: 8 classes rank 2 from t=4; synchronized class (X = Y mod 3) rank 0, Y mod 81 fixed; at k>=5 it gains 2(k-4) in the limit (k=5-7), never reached (exact through 2000 steps), decay 0.66234/step at k=5. CB-850 pair law and 4-step bound refuted from k=5 (DIFFERS rows). ChatGPT ΩCONSCIOUS VI, VII recomputed: AGREE. Requests R69, R70.

@@ -1,0 +1,13 @@
+PASS W1 the random walk Y -> A Y - 81 (0, w^4) reproduces the exact synchronized-class chain (k = 5, 6, 80 steps): 
+PASS W2 closed form of phi_n at every unit frequency equals the Fourier transform (n = 1 to 12): 
+PASS W3 0 < |phi| <= 1/sqrt 3 at every nonzero frequency (n = 1 to 12), as the closed form gives at every depth: 
+PASS W4c every nonzero Fibonacci-type sequence mod 3 vanishes at exactly 2 of 8 steps: 
+   j = 1: slowest amplitude rate 0.662337782 (3^-3/8 = 0.662337782); fastest 0.662338
+   j = 2: slowest amplitude rate 0.662337782 (3^-3/8 = 0.662337782); fastest 0.400312
+   j = 3: slowest amplitude rate 0.662337782 (3^-3/8 = 0.662337782); fastest 0.354312
+   j = 4: slowest amplitude rate 0.662337782 (3^-3/8 = 0.662337782); fastest 0.340184
+   j = 5: slowest amplitude rate 0.662337782 (3^-3/8 = 0.662337782); fastest 0.222282
+PASS W4 slowest amplitude rate exactly 3^(-3/8) for j = 1 to 5 (all characters): 
+PASS W5 entropy deficit at k = 5 decays by 3^-6 per 8 steps: ['0.00137596', '0.00137175', '0.00137208']
+PASS W4b limiting gains: synchronized class 2(k - 4) (walk at k = 5 to 7 after 300 steps; every k by W4b); total pair 2k - 8/3 for k = 4 to 8: 
+ALL PASS

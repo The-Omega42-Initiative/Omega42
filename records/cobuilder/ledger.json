@@ -7597,6 +7597,15 @@
       "claim": "Forgetting observer at every depth: unit and weak gain laws proved; pair law holds only to depth 4; synchronized pair class gives an endless arrow; ΩCONSCIOUS VI and VII recomputed; P0108 v1.27",
       "evidence": "records/cobuilder/2026-12-25_claude_cb852_forgetting_all_depths.md; records/cobuilder/cb852/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-853",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Synchronized pair class is a linear random walk: never uniform at any depth, limit 2(k-4), slowest rate 3^(-3/8); forgetting observer solved at every depth; ΩCONSCIOUS VIII recomputed; P0108 v1.29",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb853_sync_walk.md; records/cobuilder/cb853/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

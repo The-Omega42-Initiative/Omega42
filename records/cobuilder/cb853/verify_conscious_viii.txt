@@ -1,0 +1,7 @@
+PASS I1 four readings: 1, 3^(2v), 2 3^(2k - 1) compatible reversible pairs; for v < k every compatible pair has c a unit (7380 seeds): 
+PASS I1b census unique / ambiguous: (8, 1), (72, 9), (648, 81), (5832, 729): [(8, 1), (72, 9), (648, 81), (5832, 729)]
+PASS I2 N = a^2 + ab - b^2 is a unit exactly on primitive seeds: 
+PASS I3 three readings leave at least 2m/3 candidates on every primitive seed: 
+PASS I4 seed (2, 5) identified uniquely at m = 3, 9, 27, 81: 
+PASS I5 the rival c = 1 + 3^j agrees with the native law through depth j and differs at depth j + 1 (j = 1 to 4): 
+ALL PASS
