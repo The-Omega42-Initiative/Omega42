@@ -1,0 +1,8 @@
+r=4: orbit classes (period, trace: points found) {(2, -1.0): 2, (6, -2.961484): 6, (8, -50.467836): 5, (8, 23.967887): 6}; elliptic: [(2, -1.0)]
+r=6: orbit classes (period, trace: points found) {(2, -3.0): 2, (4, -6.036898): 4, (6, -48.217354): 5, (6, 37.731674): 5, (8, -177.623325): 3, (8, -43.221094): 2, (8, 224.705299): 2}; elliptic: []
+r=10: orbit classes (period, trace: points found) {(2, -7.0): 2, (4, -35.644014): 4, (6, -137.488754): 4, (6, 292.168448): 3, (8, -390.743786): 4, (8, 937.712818): 2, (8, 1188.202048): 3}; elliptic: []
+r=12: orbit classes (period, trace: points found) {(2, -9.0): 2, (4, -48.476542): 4, (6, -172.41891): 6, (6, 493.818986): 2, (8, -490.426815): 5, (8, 1705.650242): 1, (8, 1870.165348): 2}; elliptic: []
+PASS Q1 periodic orbits found for every degree: 
+PASS Q2 the only elliptic orbit (period <= 8, r = 4, 6, 10, 12) is the period-2 vacuum of r = 4: elliptic r=4: [(2, -1.0)]; r=10: []
+PASS Q3 escape exponent of the r = 4 vacuum near 4/3: T = {0.001: 8583, 0.0003: 43981, 0.0001: 193767, 3e-05: 977881, 1e-05: 4266091}, exponent 1.348
+ALL PASS

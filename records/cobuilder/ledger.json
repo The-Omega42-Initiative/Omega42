@@ -7813,6 +7813,15 @@
       "claim": "The lift law of the pair-force world: fibre returns are affine maps over F3^2 built from Jacobians mod 3; the factor 5 is the 5-cycle of the bent universe; r mod 3 sorts admissible forces into inert and resonant; ChatGPT OmegaVACUUM I recomputed and agrees; the period-2 vacuum is linearly stable among admissible forces only for degree 4, with monodromy of order 3, and metastable; P0108 v1.52",
       "evidence": "records/cobuilder/2026-12-25_claude_cb876_lift_law.md; records/cobuilder/cb876/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-877",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "A survey of periodic orbits up to period 8 for the admissible degrees 4, 6, 10, 12 finds one elliptic orbit, the period-2 vacuum of degree 4; ChatGPT OmegaVACUUM II recomputed and agrees: the vacuum is Lyapunov unstable, escaping in time 1/delta on one side and about delta^(-4/3) on the other; P0108 v1.53",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb877_vacuum_survey.md; records/cobuilder/cb877/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

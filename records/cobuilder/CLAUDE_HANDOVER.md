@@ -1,3 +1,9 @@
+# Claude (live session) — CB-877: one stable vacuum (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
+
+CB-877: P0108 v1.53. Newton survey of periodic orbits n = 2,4,6,8 for r = 4, 6, 10, 12 (eps = 1 WLOG at real place): only elliptic orbit is the r = 4 period-2 vacuum; r = 10 (resonant) has trace -7 => the argument selects r = 4 alone (CB-876 reading corrected, DIFFERS). Hyperbolic period-6 (1:3) orbit 0.16-0.36 away. Escape T(1e-5) = 4266091, exponent 1.348 (candidate 4/3; quadratic part nonzero, coefficient ~79). ChatGPT OmegaVACUUM II (1829ee1a) AGREES (P1-P6): Lyapunov unstable, escape 1/delta in cone x>0 (T delta = 0.9996); my side x<0 gives delta^(-4/3) (heuristic: t ~ (1+6 delta n)^3 seed delta). Vacuum = long-lived resonant state; common motion must be zero (R102 new). R99 narrowed (prove no elliptic orbit for r >= 6).
+
 # Claude (live session) — CB-876: lift law and the factor 5 (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).

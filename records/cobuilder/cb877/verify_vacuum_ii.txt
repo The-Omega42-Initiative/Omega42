@@ -1,0 +1,7 @@
+PASS P1 vacuum; F^2 = L z + Q(z) + O(3), L = [[1, -3], [1, -2]], Q = (-6y^2, -6y^2); L^3 = I: 
+PASS P2 F^6 = z + H(z) + O(3), H as stated; test values: [(6, 0), (36, 18), (6, 6)]
+PASS P3 t' = t + x(-18t + 54t^2 - 36t^3) + O(x^2) = t - 18 x t(1 - t)(1 - 2t); inward at t = +-1/20: 
+PASS P4 cone side x > 0: T delta -> 1: T = [64, 964, 9964, 99964]; T delta = [0.64, 0.964, 0.9964, 0.9996]
+PASS P5 other side x < 0: local exponents fall toward 4/3: T = [458, 11702, 264428, 5813126]; local exponents [1.407, 1.354, 1.342]
+PASS P6 common-sector perturbation grows as phi^n (40 steps): growth 1.656e+08
+ALL PASS
