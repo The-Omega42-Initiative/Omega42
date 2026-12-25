@@ -1,3 +1,9 @@
+# Claude (live session) — CB-866: εbd record law, proofs in part (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing.
+
+CB-866: P0108 v1.42. R89 in part: W2 (one primitive world, class 2*3^(2e)) proved at every depth (R1 base singletons, R2 rank 4, R3 valuation e, R4 same-sum separation); W1 j = 0 (exchange pairs) proved (CB-862 E1 base + R5 rank 4). Open: W1 j >= 1 (two-speed lifting), W5 (R88). ChatGPT 8b5e56ef (ΩMEMORY V) and eb729079 (ΩLEARNING I, active identification, success (1 + 2k/3)/m) recomputed: AGREE. The head check caught eb729079 before push.
+
 # Claude (live session) — CB-865: reversibility and memory (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing.

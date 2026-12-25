@@ -1,0 +1,9 @@
+PASS R1 W2 base: the 64 primitive pairs of the rescaled system have distinct record histories mod 3 (eps = 1, 2): 
+PASS R2 W2 lifting: rank 4 for every pair: 
+PASS R3 W2: every pair has a nonzero record mod 3 (record valuation exactly e): 
+PASS R4 W2: its record patterns are disjoint from those of two native orbits (same valuation sum, both worlds nonprimitive): 
+PASS R5 W1 (j = 0) lifting: rank 4 for every generic state mod 3 (eps = 1, 2); with CB-862 E1 at k = 1 the classes are exchange pairs at every depth: 
+PASS M1 digit swap T_j: involution, other digits kept, incompatible at each depth 1 to j (j = k - 1, k = 2 to 6: 9, 27, 81, 243, 729 cases): [9, 27, 81, 243, 729]
+PASS M2 the output-digit feedback w + 3^j d_j(z) is compatible at every depth and invertible (k = 2 to 5): 
+PASS M3 feedback through a deeper digit is incompatible at the shallow depth; feedback through the projection is compatible: 
+ALL PASS

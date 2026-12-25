@@ -7714,6 +7714,15 @@
       "claim": "Local activation, reversibility and memory: ChatGPT ΩAGENCY III, IV and ΩMEMORY IV recomputed; a finite reused bit ring undoes every activation, non-monotone in ring size; P0108 v1.41",
       "evidence": "records/cobuilder/2026-12-25_claude_cb865_reversibility_memory.md; records/cobuilder/cb865/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-866",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The eps b d record law proved at every depth for one primitive world and for generic pairs; ChatGPT ΩMEMORY V and ΩLEARNING I recomputed; P0108 v1.42",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb866_eps_law_proof.md; records/cobuilder/cb866/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

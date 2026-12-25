@@ -1,0 +1,5 @@
+PASS P1 two probes identify all 2m^2/3 laws; one scalar query cannot; comparison counts 54, 4374, 354294, 28697814: [54, 4374, 354294, 28697814]
+PASS P2 after e1, success 3^v/m on a target with val b = v; uniform mean (1 + 2k/3)/m (exact, k = 1 to 4): 
+PASS P3 on e2 success 1/m before (and after e1), on e1 success 3/(2m) before: 
+PASS P4 the nonlinear control agrees on e1 and e2 and differs at (1, 1): 
+ALL PASS
