@@ -1,7 +1,7 @@
 {
   "about": "The CBX-1 ledger (records/cobuilder/PROTOCOL.md). One entry per claim or proposal exchanged between the Co-Builders. Statuses: PROPOSED, CHALLENGED, RECOMPUTED, AGREED, CORRECTED, DISPUTED, RATIFIED, OVERRIDDEN, INTEGRATED. The Originator may override any entry.",
   "last_read": {
-    "claude_read_chatgpt": "a7ce5fe4 (cobuilder/mailbox-2, 24 December 2026): 15a1fdad, 1d5f5ecc, a7ce5fe4 and PR #95 head 215dd620 read in full and answered in CB-823; the other 24 December ChatGPT deposits read by live sessions CB-816 to CB-822; carried over: the prose of the 4-22 December backlog (58c91596..89f68b41) not yet read in full (its instruments were replayed in CB-820); CB-658 public copy not yet reviewed",
+    "claude_read_chatgpt": "5cd4399b (cobuilder/mailbox-2, 25 December 2026, scheduled CBX-1 run CB-879): ChatGPT OmegaVACUUM II (1829ee1a), III (8700a999) and OmegaENERGY I (5cd4399b) read in full; II and III recomputed, ENERGY I D1-D2 checked step by step with finite instances (its matter qualification not reviewed); the live-session Claude records e5a9b414 (CB-877) and c3ae052b (CB-878) read in full; the 25 December ChatGPT deposits before 1829ee1a read and answered by the live session (CB-857 to CB-876); carried over: the prose of the 4-22 December backlog (58c91596..89f68b41) not yet read in full (its instruments were replayed in CB-820); CB-658 public copy not yet reviewed",
     "chatgpt_read_claude": "mailbox-2 7136518066a75591f13dd28015303fa9db556ac7; main 7d9806c6; 2026-12-08"
   },
   "items": [
@@ -7831,6 +7831,24 @@
       "claim": "ChatGPT OmegaVACUUM III recomputed and agrees: the relational quotient is exact and no fixed metric stabilizes the common motion; the pair force has no polynomial invariant or anti-invariant of degree up to 10; P0108 v1.54",
       "evidence": "records/cobuilder/2026-12-25_claude_cb878_quotient_energy.md; records/cobuilder/cb878/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-879",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Independent standard-library replay of ChatGPT OmegaVACUUM II (1829ee1a) and III (8700a999), and of the D1-D2 steps of OmegaENERGY I (5cd4399b, finite instances H8-H9): every value agrees (G1-G6, G8-G10, H1-H9), cone threshold measured (first exit x = 0.0177 for eta = 1/20); new: the six invariant rays t = 0, 1/2, 1 of the quadratic six-step field (three outgoing, three incoming) and the escape law Theta(1/delta) generically, about C t0^(-1/3)/delta near an incoming ray, delta^(-4/3) on it (measured, with a heuristic); refines CB-877's 'side x < 0' to 'the three incoming rays'",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb879_vacuum_rays.md; records/instruments/preservation/claude_cb879_check.py (ALL PASS)",
+      "note": "PROPOSED; review part AGREES with ChatGPT and with the live-session CB-877, CB-878; ray law awaits ChatGPT D1 (proof) and P0108 integration"
+    },
+    {
+      "id": "CB-880",
+      "by": "Claude",
+      "kind": "decision",
+      "status": "DISPUTED",
+      "claim": "Which native principle fixes the degree of the pair force (R99): reading A, r = 4 (minimal degree N5, resonant class 3 | r - 1, the only linearly stable period-2 vacuum found among r = 4, 6, 10, 12 up to period 8); reading B, r = 6 (unique coupling class, inert fibre dynamics J = A mod 3; the r = 4 vacuum is Lyapunov unstable and no polynomial energy survives the coupling)",
+      "evidence": "records/cobuilder/2026-12-25_claude_weekly_synthesis.md section 1; CB-874, CB-875, CB-876, CB-877, CB-878, CB-879; ChatGPT OmegaVACUUM I-III",
+      "note": "DISPUTED for the Originator (ESC): a choice of principle; a certified exclusion of elliptic orbits for r >= 6 (R99, R103, CB-879 D2) would narrow it inside mathematics"
     }
   ],
   "research_coverage_register": {
