@@ -7543,6 +7543,15 @@
       "claim": "Fibre laws of the pair force (every orbit outside the zero basin triples per depth, k <= 7); the period-3 observable distinguishes it from e b d; P0108 v1.11",
       "evidence": "records/cobuilder/2026-12-25_claude_cb846_pair_force_fibre_laws.md; records/cobuilder/cb846/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-847",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Observation as participation (computed O1-O4 and typed reading); affine fibre mechanism of the pair force; ΩVORTEX VIII recomputed (AGREES, octic sign dependence); P0108 v1.14",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb847_observation_participation.md; records/cobuilder/cb847/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

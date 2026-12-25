@@ -1,0 +1,5 @@
+PASS O1 Y alone has history periods [1, 8, 24]; coupled to an observer with unit e its history periods include [15, 30, 120], divisible by 5: 
+PASS O2 weak participation (e = 3): Y history periods [1, 8, 24], no new period: 
+PASS O3 the relative state X - Y follows the native law under participation (all 6561 states): 
+PASS O4 entropy of the observed world (X uniform, Y fixed): weak coupling returns to 0 at step 24 (record erased); unit coupling does not ([-0.0, 3.17, 5.635, 5.497, 5.247, 4.895] ... at 24: 4.691): ([-0.0, 1.585, 3.17, 3.17, 3.17, 3.17, 1.585, -0.0, -0.0, 1.585], [-0.0, 3.17, 5.635, 5.497, 5.247, 4.895, 5.043, 5.117, 5.645, 5.589])
+ALL PASS

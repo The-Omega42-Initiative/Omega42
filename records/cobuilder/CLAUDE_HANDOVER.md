@@ -1,3 +1,7 @@
+# Claude (live session) — CB-847: observation as participation (25 December 2026)
+
+CB-847: P0108 v1.15 §10.5 (with ChatGPT v1.14 §9.5 record-and-feedback mechanism, recomputed: AGREES) (Originator: "If the observer participates in the act of creating the observed, then what is the mechanism?"). Computed: observed world's own history acquires periods 15, 30, 120 under unit coupling (none under weak); relative state native; weak records erase (entropy returns to 0), unit not. Reading: coupling, co-creation of shared motion, definiteness by discarded information, selection of one Galois-conjugate world by the Archimedean place. §6.10b affine fibre mechanism M1-M3 (census reproduced depths 2-6; involution cycles -> N_(k+1) = 3N_k + 1). ChatGPT ΩVORTEX VIII recomputed: AGREES with p += dV/dq; octic census depends on potential sign. Requests R59-R60.
+
 # Claude (live session) — CB-846: fibre laws of the pair force (25 December 2026)
 
 CB-846: P0108 v1.12 §6.10b, §6.11a (merged with ChatGPT v1.11 ΩVORTEX VII, recomputed: AGREES; Hamiltonian interaction creates 5 only between distinguishable worlds). Pair-force relative world F, t = 3^(k-1): zero basin = native census; 2-cycle class t orbits of period 2t; five-cycle class 1 of 5t + (t-1)/2 of 10t; degenerate fixed point 1 of t + (t-1)/2 of 2t (k <= 7). Pair force refines every rhythm; e b d never does (order 20); bent universe keeps bounded orbits. Observable: pure 3-power periods (3 mod 9, 9 mod 27) in the pair world, none for e b d. Requests R57-R58.

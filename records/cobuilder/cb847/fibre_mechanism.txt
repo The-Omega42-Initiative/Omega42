@@ -1,0 +1,5 @@
+PASS M1 the affine fibre maps y -> M y + D predict the full census at every depth 2..6 exactly: 
+PASS M2 return derivatives are only I, nonzero unipotent, involutions with eigenvalues 1, -1, and the native A (the fixed point 0, where F = A to first order): {'native A (order 8)': 5, 'unipotent': 1, 'involution': 10, 'I': 294}: 
+PASS M2b every involution cycle lifts to exactly one cycle of length 3L and one of length 6L (so N_(k+1) = 3 N_k + 1): 
+PASS M3 on the zero basin, F(3y) = 3 F_54(y): the weak quartic F_54 (54 = 2 * 27) has the native drift, giving the native census: 
+ALL PASS

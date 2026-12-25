@@ -1,0 +1,4 @@
+PASS VIII-1 three-world symmetric quartic and octic pair-potential censuses as reported: {('4', 3): {1: 1, 8: 10, 24: 27}, ('4', 9): {1: 1, 8: 91, 24: 2430, 72: 6561}, ('8', 9): {1: 1, 8: 820, 24: 2187, 72: 6561}, ('0', 3): {1: 1, 8: 91}}
+PASS VIII-1b sign of the potential: quartic census unchanged under V -> -V; octic census changes to {1: 1, 8: 91, 24: 2430, 72: 6561}: 
+PASS VIII-2 at m = 3 every period of the symmetric quartic and octic forces divides 24; no prime other than 2, 3 at m = 9: 
+ALL PASS
