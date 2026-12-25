@@ -1,0 +1,13 @@
+PASS B1 pair kick (b - d)^4: censuses mod 3, 9, 27 as reported; common quartic identical; weak pair (e = 3) has the uncoupled census: 
+PASS B2 F_1 censuses mod 81 and 243 as reported: 
+PASS B3 v^4 = v^2 mod 3 for all v, so F_1 = G mod 3 (G = bent universe F_(1,2)); F_1 - G = 2 v^2 (v^2 - 1) is always divisible by 3: 
+    mod    3  F_1 {1: 2, 2: 1, 5: 1} | G {1: 2, 2: 1, 5: 1} | equal: True
+    mod    9  F_1 {1: 1, 3: 1, 6: 4, 8: 1, 15: 1, 30: 1} | G {1: 2, 2: 1, 4: 1, 8: 2, 12: 1, 15: 1, 30: 1} | equal: False
+    mod   27  F_1 {1: 1, 8: 1, 9: 1, 18: 13, 24: 3, 45: 1, 90: 4} | G {1: 2, 2: 1, 4: 1, 8: 2, 12: 13, 15: 3, 24: 6, 30: 12} | equal: False
+    mod   81  F_1 {1: 1, 8: 1, 24: 3, 27: 1, 54: 40, 72: 9, 135: 1, 270: 13} | G {1: 2, 2: 1, 4: 1, 8: 2, 12: 40, 15: 9, 24: 6, 30: 36, 36: 27, 72: 18, 90: 27} | equal: False
+    mod  243  F_1 204 orbits | G 736 orbits | equal: False
+    mod  729  F_1 609 orbits | G 2923 orbits | equal: False
+PASS B4 census of the pair force relative world F_1 compared with the bent universe G at moduli 3..729: {3: True, 9: False, 27: False, 81: False, 243: False, 729: False}: 
+PASS B5 why they differ: fixed points satisfy v(1 + 2v^3) = 0 for F_1 and v(1 + 2v) = 0 for G; -1/2 = 4 mod 9 is not a cube (cubes mod 9: [0, 1, 8]), and the root v = 1 mod 3 of 1 + 2v^3 is degenerate (derivative 6v^2 = 0 mod 3), so F_1 loses a fixed point at depth 2 while G keeps two at every depth: {3: (2, 2), 9: (1, 2), 27: (1, 2), 81: (1, 2)}: 
+PASS B6 (recompute) centered phase difference of V = e s^5/5: V(s + delta/2) - V(s - delta/2) = e[delta s^4 + delta^3 s^2/2 + delta^5/80]: 
+ALL PASS

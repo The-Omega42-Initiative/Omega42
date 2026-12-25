@@ -7525,6 +7525,15 @@
       "claim": "S0 + S2 exclude Hamiltonian couplings; quintic common and pair potentials are Hamiltonian, 3-integral and create the prime 5; §6.8 trilemma restricted to quadratic order; ChatGPT §6.8 supplement recomputed (AGREES); P0108 v1.8",
       "evidence": "records/cobuilder/2026-12-25_claude_cb844_hamiltonian_interactions_prime5.md; records/cobuilder/cb844/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-845",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Pair-force relative world equals the bent universe mod 3 and diverges from depth 2 (degenerate fixed point); ΩVORTEX VI recomputed (AGREES); P0108 v1.10",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb845_pair_force_bent_universe.md; records/cobuilder/cb845/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

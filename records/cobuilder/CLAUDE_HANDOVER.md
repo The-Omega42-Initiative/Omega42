@@ -1,3 +1,7 @@
+# Claude (live session) — CB-845: the pair force meets the bent universe (25 December 2026)
+
+CB-845: P0108 v1.10 §6.10a. Pair force relative world F(u,v) = (v, u+v+2v^4) = bent universe G = F_(1,2) mod 3 (v^4 = v^2): the same five-cycle as the synchronized sector of e b d. Censuses differ from mod 9 to 729: F has 1 fixed point from depth 2 (root of 1 + 2v^3 degenerate; -1/2 = 4 not a cube mod 9), G keeps 2. ChatGPT ΩVORTEX VI recomputed: AGREES. Requests R55-R56.
+
 # Claude (live session) — CB-844: Hamiltonian interactions that create the prime 5 (25 December 2026)
 
 CB-844: P0108 v1.8 §6.9 (ChatGPT's concurrent v1.7, ΩVORTEX V and §6.8 supplement, merged and recomputed: AGREES). S0 + S2 exclude every Hamiltonian coupling (common gradient kicks are g(b + d); vanishing on either axis forces g = 0). Third-law kicks g(b - d) (pair potential). Potential c x^(n+1)/(n+1) 3-integral iff 3 does not divide n+1. Mod 3 x^4 = x^2: the quintic potentials (b +- d)^5/5 are Hamiltonian, 3-integral, visible and create the prime 5; cubic (b+d)^3 = linear mod 3, no new prime. At 7 the quadratic trilemma disappears. Correction: §6.8 trilemma holds for quadratic polynomial couplings only; my guess "only e b d creates new primes" refuted. Requests R53-R54.
