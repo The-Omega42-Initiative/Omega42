@@ -1,3 +1,9 @@
+# Claude (live session) — CB-882: 3-adic matter, the valuation ladder (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching.
+
+CB-882: P0108 v1.56 §14 item 8. Level g (least valuation over chain) conserved (isometry); level-g relative world = coupling eps*3^((r-1)g) (27/level r=4); tails v >= g r^d forever (induction); mod 3^k compact radius ~ log_r k; g = 0 and real place spread. 3-adic matter passes M-a,b,c,d,f (I); M-e: 3-adic norm conserved with strict min. Two places split matter (3-adic) / radiation (real) (I). R104 recast (DIFFERS), R106 (two-place excitation), R107 (inter-core coupling). ChatGPT OmegaMATTER I (571ef04e) AGREES (fronts g r^t, recurrence). R105: no rigid light-like pulse over Z3/Z[phi]/Z (mod-3 automaton, 3 reachable states, none accepting); no light-like at level >= 1 (mod 3 sitewise A); level 0 width >= 6 (F3) / >= 4 (F9); real open (search to width 8 none). ChatGPT OmegaMATTER II (292e9ae3) AGREES (B1-B5): r = 4 vacuum = exact 3-adic bound pair (eps = 4, s = -1/2), isometric persistence, no attraction; best matter candidate (I).
+
 # Claude (live session) — CB-881: matter qualification (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).

@@ -1,0 +1,6 @@
+PASS B1 s = -1/2: fixed point (s, s) and 2-cycle (0, s) <-> (s, 0) mod 3^k, k = 1..8: 
+PASS B2 kick is a unit at v = s and zero at v = 0 (alternate steps on the cycle): 
+PASS B3 balls about the cycle points are exchanged with the distance kept exactly (mod 3^8): 
+PASS B4 S = 0, worlds = +-D/2 (exact at every depth): 
+PASS B5 for eps = 4 the cube condition holds (-1/(2 eps) = -1/8 is a cube mod 81): 
+ALL PASS

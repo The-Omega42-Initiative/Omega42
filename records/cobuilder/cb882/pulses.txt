@@ -1,0 +1,7 @@
+PASS P1 front valuations g r^t and |b_t| = |b_0|^(r^t) for c = 1 (exact integers): 
+PASS P2 telescoped traveling recurrence C_j + f(j) + f(j+1) = -e (f(j) - f(j+1))^r: 
+PASS P3 no accepting path for the rigid-pulse automaton mod 3 (F3 and F9): no rigid light-like pulse over Z_3, Z[phi], Z: F3 r=4 e=1: 3 states reachable; F3 r=4 e=2: 3 states reachable; F3 r=6 e=1: 3 states reachable; F3 r=6 e=2: 3 states reachable; F9 r=4 e=1: 3 states reachable; F9 r=4 e=2: 3 states reachable; F9 r=6 e=1: 3 states reachable; F9 r=6 e=2: 3 states reachable
+PASS P4 no light-like state (rigid or not) mod 3 in small windows: F3 widths 1-5: none; F9 widths 1-3, r = 4, 6: none
+PASS P5 level-1 states: (x / 3) mod 3 evolves sitewise by A, so its support cannot move: 
+PASS P6 real place, e = 1, r = 4: no rigid pulse up to width 8 (branch search, not exhaustive beyond |f| < 50): 
+ALL PASS

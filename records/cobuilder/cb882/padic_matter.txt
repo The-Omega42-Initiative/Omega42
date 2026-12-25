@@ -1,0 +1,6 @@
+PASS L1 the level (least valuation over the chain) is conserved, mod 3^6, 300 steps: 
+PASS L2 level-g relative world = coupling e 3^((r-1)g) (r = 4, 6; g = 1, 2; mod 3^8): 
+PASS L3 tail bound v >= g r^d at distance d, for all t (k = 6, 9; r = 4, 6; g = 1, 2; 300 steps): 
+PASS L4 at depth k the support stays within radius = (least d with g r^d >= k) - 1 of the core: k=6 r=4 g=1 radius<=1; k=6 r=4 g=2 radius<=0; k=6 r=6 g=1 radius<=0; k=6 r=6 g=2 radius<=0; k=9 r=4 g=1 radius<=1; k=9 r=4 g=2 radius<=1; k=9 r=6 g=1 radius<=1; k=9 r=6 g=2 radius<=0
+PASS L5 contrast: a primitive core reaches the ends with valuation 0; over the integers g = 1 data spread one site per side per step: integer supports [(10, 10), (9, 11), (8, 12), (7, 13)]
+ALL PASS

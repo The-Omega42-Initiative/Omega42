@@ -1,0 +1,6 @@
+PASS T1 triangle (1, 8, 8) fixed state, exact over Q and mod 3^k (k = 1..8): 
+PASS T2 zero exterior trees attached at Z: the state stays exactly fixed (mod 3^8, 50 steps, 10 trees): 
+PASS T3 twin boundary: h_X = (16w - sum c_j) q^4, h_Y = -h_X, h_Zj = 0; w = 1, c = (4, 4) fixed: 
+PASS T4 radial mode Dh b = -4b; eigenvalues (-3 +- sqrt 13)/2 in the full Jacobian: Jacobian eigenvalues [-3.3028+0.j -0.618 +0.j -0.0765+0.j  0.3028+0.j  1.618 +0.j 13.0765+0.j]
+PASS T5 over F_7: no nonzero fixed state on a padded path (all unit weights), the triangle has one: path solutions 0
+ALL PASS

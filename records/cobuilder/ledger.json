@@ -7858,6 +7858,15 @@
       "claim": "What would qualify as matter in the frame: criteria M-a to M-g; ChatGPT OmegaENERGY I recomputed and agrees; the erosion lemma shows that a compact excitation whose rear never retreats is light-like; P0108 v1.55",
       "evidence": "records/cobuilder/2026-12-25_claude_cb881_matter_qualification.md; records/cobuilder/cb881/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-882",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Matter at the 3-adic place: the level of a state is conserved, each level is the same world with coupling eps 3^((r-1)g), and excitations of level g >= 1 keep tails of valuation at least g r^d forever, compact at every finite depth; ChatGPT OmegaMATTER I recomputed and agrees; no rigid light-like pulse over Z3, Z[phi] or Z at any width; ChatGPT OmegaMATTER II recomputed and agrees: the r = 4 vacuum is an exactly persistent bound pair at the 3-adic place; P0108 v1.56",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb882_padic_matter.md; records/cobuilder/cb882/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
