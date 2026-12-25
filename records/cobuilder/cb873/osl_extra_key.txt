@@ -1,0 +1,1 @@
+PASS W8 extra GEOMETRY key accepted and dropped silently: {"status":"COMPUTED","state":[4,2]} {"status":"COMPUTED","state":[4,2]}

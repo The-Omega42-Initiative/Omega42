@@ -1,0 +1,8 @@
+PASS W1 units of C/3^k = 80 81^(k-1), each invertible (X^|G| = 1): k=1: 80 units, k=2: 6480 units
+PASS W2 O-units act freely; 10 9^(k-1) sectors: k=1: 10 sectors, orbits of 8, k=2: 90 sectors, orbits of 72
+PASS W3 sector group Z/10 x (Z/3^(k-1))^2: k=1: zeta order 5, s = z - 1/z order 2, <zeta, s> gives 10 sectors, cyclic True; k=2: 90 sectors, exponent 30, 9 of order dividing 3
+PASS W4 trace pair round trip, det -2 - phi, (-2 - phi)(-3 + phi) = 5: k=1: 81 of 81, k=2: 6561 of 6561, k=3: 531441 of 531441
+PASS W5 both embeddings respect z + 1/z = h and phi^2 = phi + 1: 
+PASS W6 every residue mod 3, mod 9 has a lift with internal image in the disk of radius 0.9; x + 3^k phi^(2t) keeps the residue, moves the internal image by 3^k phi^(-2t) and the physical image by 3^k phi^(2t), and enters the unit disk W: lifts found [81, 6561] of 81, 6561; entry time t at most 3
+PASS W7 rho(u, v) = (-v, u + (A - I) v) is multiplication by z on (Z9^2)^2; rho^5 = I; commutes with A (+) A and V: 6561 pairs of roots
+ALL PASS

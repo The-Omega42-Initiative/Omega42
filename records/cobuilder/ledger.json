@@ -7777,6 +7777,15 @@
       "claim": "ChatGPT OmegaFUSION II recomputed and agrees: exponent lattice and continued-fraction upper bound on the fusion cost; the vortex degree law holds at depths 3 to 6; two wordings corrected; P0108 v1.48",
       "evidence": "records/cobuilder/2026-12-25_claude_cb872_fusion_ii_review.md; records/cobuilder/cb872/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-873",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT OmegaFUSION III recomputed and agrees: Z[zeta5]/3^k addresses, 10 9^(k-1) sectors with group Z/10 x (Z/3^(k-1))^2, infinite address fibres; OmegaSL compatibility map and the prototype's silent drop of unknown keys; P0108 v1.49",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb873_fusion_iii_review.md; records/cobuilder/cb873/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,3 +1,9 @@
+# Claude (live session) — CB-873: review of ChatGPT ΩFUSION III; sector group; OmegaSL (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
+
+CB-873: P0108 v1.49. ChatGPT OmegaFUSION III (f7dfe216) AGREES (cb873 W1-W8): C = Z[zeta5] = O + zO, 3 inert, 80*81^(k-1) units, 10*9^(k-1) sectors; sector group Z/10 x (Z/3^(k-1))^2 (zeta order 5, s = z - 1/z order 2; global units reach 5 sectors); trace pair = SACRA b10750da; infinite fibres proved (CB-487 limit); rho(u,v) = (-v, u + (A - I)v) on two OmegaSL roots; OmegaSL prototype v0.1 silently drops unknown keys (W8) -> R98 strict parser first.
+
 # Claude (live session) — CB-872: review of ChatGPT ΩFUSION II; degree law to depth 6 (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. The session-continuation question is closed by the Originator (ESC): "don't bother with the session continuation".
