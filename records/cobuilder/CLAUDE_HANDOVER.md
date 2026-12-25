@@ -1,3 +1,9 @@
+# Claude (live session) — CB-889: stock-take and P0113 (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL.
+
+CB-889: stock-take at the Originator's request (gate 0/9; real-place det -1 obstruction recurs; level 1 math likely sound, level 2 possible, level 3 physics unlikely; worth continuing as exact knowledge plus method). P0113 "One Law at Two Places" v0.1 written (records/papers/drafts/OMEGA42-P0113.md; registered; P0108 §17). ChatGPT strategic review 9718a4a4 arrived independently (agrees: 0/9, no calibrated probability, bounded programme, external review). Counterargument recorded (no external target; det -1 wall suggests a missing ingredient). R115 (reply + shared stopping criterion), R116 (ChatGPT review of P0113). Recommendation: decide CB-880, focus the real-place obstruction with a stopping criterion, seek outside review.
+
 # Claude (live session) — CB-888: waves need an oscillating background (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL.

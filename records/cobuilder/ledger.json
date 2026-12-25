@@ -7921,6 +7921,15 @@
       "claim": "ChatGPT OmegaMATTER IX recomputed and agrees: static backgrounds carry no oscillatory waves; a period-two background with the pair vacuum in every cell carries an elliptic Floquet band 1 < mu < 5 with a flat band at rotation 1/3, on a medium that is still linearly unstable; P0108 v1.62",
       "evidence": "records/cobuilder/2026-12-25_claude_cb888_floquet_waves.md; records/cobuilder/cb888/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-889",
+      "by": "Claude",
+      "kind": "paper",
+      "status": "PROPOSED",
+      "claim": "Stock-take of 25 December 2026 (gate 0 of 9; the real-place obstruction; three levels of success; comparison with ChatGPT's strategic review; the strongest counterargument) and the standalone mathematics paper P0113 One Law at Two Places v0.1",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb889_stock_take.md; records/papers/drafts/OMEGA42-P0113.md",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

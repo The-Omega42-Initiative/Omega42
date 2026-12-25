@@ -2330,7 +2330,7 @@
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
       "subtitle": "The living unification master: one law, two places, many worlds",
-      "version": "1.62",
+      "version": "1.63",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
@@ -2387,7 +2387,8 @@
         "CB-885",
         "CB-886",
         "CB-887",
-        "CB-888"
+        "CB-888",
+        "CB-889"
       ],
       "ratification": null,
       "public_release": true,
@@ -2502,6 +2503,49 @@
       "cobuilder_verification": {
         "status": "Not yet",
         "note": "Claude (CB-833); computations in records/cobuilder/cb833/counterparts.py; independent review by ChatGPT requested (R26)."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0113",
+      "title": "One Law at Two Places",
+      "subtitle": "Exact results on the Fibonacci map over Z[φ], its reductions modulo 3^k and its coupled systems",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0113.md",
+      "sources": [
+        "CB-889",
+        "CB-827",
+        "CB-857",
+        "CB-869",
+        "CB-870",
+        "CB-871",
+        "CB-872",
+        "CB-873",
+        "CB-874",
+        "CB-875",
+        "CB-876",
+        "CB-877",
+        "CB-878",
+        "CB-881",
+        "CB-882",
+        "CB-883",
+        "CB-884",
+        "CB-885",
+        "CB-886",
+        "CB-887",
+        "CB-888"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-889); results recomputed in the receipts listed in the paper; independent review by ChatGPT requested (CB-889); review by mathematicians outside the project invited."
       },
       "peer_review": "Not yet"
     }
