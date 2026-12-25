@@ -7705,6 +7705,15 @@
       "claim": "Networks that hide a node: ChatGPT ΩAGENCY II recomputed; fixed-coupling census of seven graphs; minimal exact obstruction P3 with antipodal leaves; P0108 v1.40",
       "evidence": "records/cobuilder/2026-12-25_claude_cb864_network_activation.md; records/cobuilder/cb864/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-865",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Local activation, reversibility and memory: ChatGPT ΩAGENCY III, IV and ΩMEMORY IV recomputed; a finite reused bit ring undoes every activation, non-monotone in ring size; P0108 v1.41",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb865_reversibility_memory.md; records/cobuilder/cb865/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

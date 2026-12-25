@@ -1,0 +1,8 @@
+   E = 1: longest fully active stretch before deactivation 6 steps; longest return time 16
+   E = 2: longest fully active stretch before deactivation 16 steps; longest return time 80
+   E = 3: longest fully active stretch before deactivation 21 steps; longest return time 120
+   E = 4: longest fully active stretch before deactivation 15 steps; longest return time 184
+   E = 6: longest fully active stretch before deactivation 48 steps; longest return time 1488
+PASS D1 the bit-ring map is a bijection, and every start with one primitive node that activates is later deactivated (E = 1, 2, 3, 4, 6): 
+PASS D2 recorded: activation durations and return times by ring size: {1: (6, 16), 2: (16, 80), 3: (21, 120), 4: (15, 184), 6: (48, 1488)}
+ALL PASS

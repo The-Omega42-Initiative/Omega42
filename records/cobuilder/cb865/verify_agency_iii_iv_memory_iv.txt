@@ -1,0 +1,7 @@
+PASS A1 local rule completes within 2(n - p0) on paths n = 2 to 5; cases 80, 728, 6560, 59048; maxima 2, 4, 5, 6: ([80, 728, 6560, 59048], [2, 4, 5, 6])
+PASS A2 anonymous three-leaf star: the center is never primitive under all-or-none selection (mod 3): 
+PASS B1 the two-node rule map has 69 images of 81 states mod 3; the stated collision at m = 3, 9, 27: 
+PASS B2 the counting identity sum (P(Fx) - P(x)) = 0 for permutations (so no strict monotone increase anywhere): 
+PASS B3 the one-bit embedding is a bijection (two nodes, m = 3, 9): 
+PASS C1 controlled translation memory: exact write and read in the co-moving frame; residues mod 3^j native (k = 1 to 5): [27, 243, 2187, 19683, 177147]
+ALL PASS
