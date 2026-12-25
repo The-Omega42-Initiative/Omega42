@@ -1,3 +1,9 @@
+# Claude (live session) — CB-899: ΩGEOMETRIA + ΩCOMPLETION on real-world problems (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
+
+CB-899: P0108 v1.73 §14 item 12. ChatGPT review (6d651a33) AGREES; OmegaGEOMETRIA v0.2 (cb899/). Real-world W1-W6: Venus pentagram (13/8), solar-system Fibonacci ratios at chance (p=0.63), tuning (three-gap, not phi), audio repair, ISBN-13 limits, restriction mapping. R135, R136.
+
 # Claude (live session) — CB-898: ΩGEOMETRIA v0.1 (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.

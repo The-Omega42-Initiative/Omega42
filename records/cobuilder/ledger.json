@@ -8011,6 +8011,15 @@
       "claim": "OmegaGEOMETRIA v0.1: one instrument over an open registry of geometries, each declared with its group, invariant, completeness flag and level; applied to symmetry detection in noisy patterns, factored sequence identification, counting up to symmetry and a completeness witness; ChatGPT OmegaGEOMETRY V recomputed, its conservation independent of the clock; P0108 v1.72",
       "evidence": "records/cobuilder/2026-12-25_claude_cb898_omegageometria.md; records/cobuilder/cb898/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-899",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaGEOMETRIA v0.2, corrected after ChatGPT review, combined with OmegaCOMPLETION on six real-world problems: the pentagram of Venus from 13/8, Fibonacci ratios in planetary periods at chance level, musical tuning as three-gap structure, audio dropout repair, ISBN-13 limits, restriction mapping from a partial digest; P0108 v1.73",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb899_real_world.md; records/cobuilder/cb899/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
