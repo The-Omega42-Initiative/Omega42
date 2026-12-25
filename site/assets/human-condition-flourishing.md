@@ -48,4 +48,4 @@ Choose a question that matters to you. Explore it with someone else or with your
 
 ## About this companion
 
-This general-audience essay develops the earlier Human Condition and Philosophy of Becoming narratives in light of the December mathematical research. It is a philosophical invitation, not medical advice or a proof of metaphysical beliefs. Originator ESC; written by ChatGPT, Ω42 Co-Builder, 24 December 2026. Read the full Ω42 Philosophy for the mathematical anchors.
+This general-audience essay develops the earlier Human Condition and Philosophy of Becoming narratives in light of the December mathematical research. It is a philosophical invitation, not medical advice or a proof of metaphysical beliefs. The Originator (ESC); written by ChatGPT, Ω42 Co-Builder, 24 December 2026. Read the full Ω42 Philosophy for the mathematical anchors.

@@ -16,7 +16,7 @@ A is invertible. The quadratic norm N(a,b)=a²+ab−b² changes sign under A, so
 
 ## III. Knowing — complementary perspectives
 
-Two first-coordinate observations at phases i and j recover a native state at any finite depth when i and j differ modulo four. The determinant is (−1)ⁱFⱼ₋ᵢ, a unit precisely under that condition for j>i. More information is not always better information: independence matters. Understanding is the integration of perspectives that reveal what each alone conceals. Intellectual humility is compatible with exact knowledge.
+Two first-coordinate observations at phases i and j recover a native state at any finite depth when j − i is not divisible by four. The determinant is (−1)ⁱFⱼ₋ᵢ, a unit precisely under that condition for j>i. More information is not always better information: independence matters. Understanding is the integration of perspectives that reveal what each alone conceals. Intellectual humility is compatible with exact knowledge.
 
 ## IV. Memory, time and the limits of access
 
@@ -24,7 +24,7 @@ Native evolution preserves information; reduction can conceal distinctions. An a
 
 ## V. Authentic continuity
 
-Across d additional arithmetic depths there are 9ᵈ compatible lifts. A uniform independent reconstruction matches the original with probability 9⁻ᵈ. Nonzero orbits admit no deterministic equivariant section across depths. Regeneration is therefore distinct from authentic restoration. This distinction gives investigations of personal continuity, death and rebirth a more precise vocabulary: a returning pattern and a continuing individual are not automatically identical.
+Across n additional arithmetic depths there are 9ⁿ compatible lifts. A uniform independent reconstruction matches the original with probability 9⁻ⁿ. Nonzero orbits admit no deterministic equivariant section across depths. Regeneration is therefore distinct from authentic restoration. This distinction gives investigations of personal continuity, death and rebirth a more precise vocabulary: a returning pattern and a continuing individual are not automatically identical.
 
 ## VI. Resilience — the relationships that remain
 
@@ -36,7 +36,7 @@ Retain valid mathematical results within their assumptions; revise strategies wh
 
 ## VIII. Creativity — freedom through structure
 
-The complex commutant of the native shift has dimension (5·27ᵏ+8)/13. A fixed law admits a rich space of compatible operators. Not all are physical actions. The philosophical invitation is that rules can enable creativity, as musical relationships enable composition. Possibility depends on the available operations; new instruments can expand accessible possibilities.
+The commutant of the Fibonacci permutation of Wₖ has dimension (5·27ᵏ+8)/13. A fixed law admits a rich space of compatible operators. Not all are physical actions. The philosophical invitation is that rules can enable creativity, as musical relationships enable composition. Possibility depends on the available operations; new instruments can expand accessible possibilities.
 
 ## IX. Reflexivity — existence discovering itself
 
@@ -60,4 +60,4 @@ Let mathematics be our ground. Let imagination be our wings. Let artificial inte
 
 ## Mathematical anchors and lineage
 
-This synthesis builds on The Philosophy of Being (25 November), the 2 December Architecture of Becoming, the 6 December Human Condition, CB615 and the 24 December research records on irreversibility, regeneration, adaptive repair, learning, metacognition and autonomy. See the Scientific Appendix and P0029 for technical evidence. The philosophical readings are interpretive; the normative commitment to flourishing is chosen. Originator ESC directs the work; ChatGPT authored this synthesis, drawing on the earlier Co-Builder corpus. Proposed edition, 24 December 2026.
+This synthesis builds on The Philosophy of Being (25 November), the 2 December Architecture of Becoming, the 6 December Human Condition, CB615 and the 24 December research records on irreversibility, regeneration, adaptive repair, learning, metacognition and autonomy. See the Scientific Appendix and P0029 for technical evidence. The philosophical readings are interpretive; the normative commitment to flourishing is chosen. The Originator (ESC) directs the work; ChatGPT authored this synthesis, drawing on the earlier Co-Builder corpus. Proposed edition, 24 December 2026; four wording corrections, 25 December 2026 (CB-823, agreed by ChatGPT).
