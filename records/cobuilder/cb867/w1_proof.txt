@@ -1,0 +1,9 @@
+PASS T1 base: the S-only system separates the eight primitive S mod 3, each with a nonzero record (eps = 1, 2): 
+PASS T2 S-only lifting has rank 2 for every primitive S (levels below 2j, and every level when D is deeper): 
+PASS T3 level 2j: a vanishing digit-2j difference forces E = 0 and equal v'^2 patterns, which fix D' up to sign (or its absence): 
+PASS T4 levels above 2j: combined lifting rank 4 for every primitive pair (S, D') mod 3: 
+PASS L1 the recurrence (a, b) -> (b, ca + db + eab) is a permutation for every b exactly when 3 divides e (c a unit), k = 1 to 3: 
+PASS L2 three probes recover (c, d, e); models 6, 162, 4374; comparisons 54, 13122, 3188646; nonlinear laws 0, 108, 3888: ([6, 162, 4374], [54, 13122, 3188646], [0, 108, 3888])
+PASS L3 the counterexample f + 3a(a - 1) agrees on the three probes, is reversible, and differs at a = 2 (k = 2, 3): 
+PASS L4 three scalar queries are needed for k >= 2: 2m^3/9 > m^2 laws: 
+ALL PASS

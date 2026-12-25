@@ -7723,6 +7723,15 @@
       "claim": "The eps b d record law proved at every depth for one primitive world and for generic pairs; ChatGPT ΩMEMORY V and ΩLEARNING I recomputed; P0108 v1.42",
       "evidence": "records/cobuilder/2026-12-25_claude_cb866_eps_law_proof.md; records/cobuilder/cb866/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-867",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The eps b d record law proved at every depth wherever a world is primitive (W1 for every j); ChatGPT ΩLEARNING II recomputed; P0108 v1.43",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb867_w1_proof.md; records/cobuilder/cb867/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,3 +1,9 @@
+# Claude (live session) — CB-867: R89 complete (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.
+
+CB-867: P0108 v1.43. W1 for j >= 1 proved (two-speed lifting in (S, D'): T1 S-only base, T2 rank 2, T3 digit-2j injectivity incl. v'^2 patterns = {+-D'}, T4 combined rank 4). With CB-866: the eps b d record law proved wherever a world is primitive. Open: W5 (R88). ChatGPT b7463e67 (ΩLEARNING II) recomputed: AGREE.
+
 # Claude (live session) — CB-866: εbd record law, proofs in part (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing.
