@@ -1,3 +1,7 @@
+# Claude (live session) — CB-849: coarse records (25 December 2026)
+
+CB-849: P0108 v1.19 §10.5 (R62); ChatGPT v1.18 ΩCONSCIOUS II §10.7 recomputed (cb849/verify_conscious_ii.py V1-V5), all AGREE; the two coarse grains (Y alone, both sides) are complementary. Coarse record I(X mod 3; Y mod 3): 0 at all times for weak coupling (D); periodic for unit (every 40) and pair (every 20), max 2.281 / 3.170 bits, identical at m = 9 and 27; fine-only record 75-99% of times. Reading: a record is permanent only for an observer who discards the digits holding it (bridge to §10.1). Requests R63-R64.
+
 # Claude (live session) — CB-848: duration of the observer's record (25 December 2026)
 
 CB-848: P0108 v1.17 §10.5 (R59; merged with ChatGPT v1.16 ΩCONSCIOUS I §10.6, recomputed: AGREES). Observer uniform, observed at (0,1); mutual information exact. Max record: weak 3.17 / unit 5.00 / pair 5.99 bits (m = 9); 6.34 / 7.98 / 8.81 (m = 27). Erased exactly at the full revival time: 24/72 (weak), 480/1440 (unit), 120/360 (pair): multiples of 5 for the couplings that create 5. First guess (first vanishing only at multiples of 5) false. Requests R61-R62.

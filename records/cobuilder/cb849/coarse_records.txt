@@ -1,0 +1,11 @@
+   m  9 weak  max coarse record 0.000 bits | coarse record zero at t = [1, 2, 3, 4, 5, 6] ... | share of times with a fine-only record 0.75
+   m  9 unit  max coarse record 2.281 bits | coarse record zero at t = [39, 40, 79, 80, 119, 120] ... | share of times with a fine-only record 0.99
+   m  9 pair  max coarse record 3.170 bits | coarse record zero at t = [20, 40, 60, 80, 100, 120] ... | share of times with a fine-only record 0.99
+   m 27 weak  max coarse record 0.000 bits | coarse record zero at t = [1, 2, 3, 4, 5, 6] ... | share of times with a fine-only record 0.92
+   m 27 unit  max coarse record 2.281 bits | coarse record zero at t = [39, 40, 79, 80, 119, 120] ... | share of times with a fine-only record 0.99
+   m 27 pair  max coarse record 3.170 bits | coarse record zero at t = [20, 40, 60, 80, 100, 120] ... | share of times with a fine-only record 0.99
+PASS G1 weak coupling: the coarse record is 0 at every time (m = 9, 27): 
+PASS G2 unit and pair couplings leave coarse records (max 2.281 and 3.170 bits) that return to 0 periodically, at t = 39, 40 (mod 40) for e b d and every 20 steps for the pair force, long before the full revival (480, 120 at m = 9): 
+PASS G4 the coarse record depends only on depth 1: identical series at m = 9 and m = 27 (the coupling is well defined mod 3): 
+PASS G3 the observer holds a fine-only record most of the time for every coupling: 
+ALL PASS

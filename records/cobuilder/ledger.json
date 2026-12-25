@@ -7561,6 +7561,15 @@
       "claim": "Duration of the observer's record: erased at the full revival time, which carries the created prime 5 for unit and pair couplings; P0108 v1.16",
       "evidence": "records/cobuilder/2026-12-25_claude_cb848_record_duration.md; records/cobuilder/cb848/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-849",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Records at the coarse grain at two grains; ΩCONSCIOUS II recomputed, all values agree; P0108 v1.19",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb849_coarse_records.md; records/cobuilder/cb849/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

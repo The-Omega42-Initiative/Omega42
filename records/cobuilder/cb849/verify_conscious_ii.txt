@@ -1,0 +1,14 @@
+   m  9 weak coarse I(X;Ymod3): max 0.000000 first zero [1] | calibrated: max 0.000000 revival 24 first zero [1] | calibrated coarse max 0
+   m  9 unit coarse I(X;Ymod3): max 2.564406 first zero [39] | calibrated: max 3.169925 revival 96 first zero [31] | calibrated coarse max 0
+   m  9 pair coarse I(X;Ymod3): max 3.169925 first zero [40] | calibrated: max 3.169925 revival 120 first zero [13] | calibrated coarse max 0
+   m 27 weak coarse I(X;Ymod3): max 0.000000 first zero [1] | calibrated: max 3.169925 revival 72 first zero [7] | calibrated coarse max 0
+   m 27 unit coarse I(X;Ymod3): max 2.679124 first zero [39] | calibrated: max 6.339850 revival 288 first zero [95] | calibrated coarse max 0
+   m 27 pair coarse I(X;Ymod3): max 3.169925 first zero [40] | calibrated: max 6.339850 revival 360 first zero [59] | calibrated coarse max 0
+PASS V1 ChatGPT coarse values: weak 0; unit 2.564406 / 2.679124, first zero 39; pair 3.169925, first zero 40: 
+PASS V2 ChatGPT calibrated maxima, revivals and first zeros: 
+PASS V3 calibrated coarse record identically 0: 
+PASS V4 kick survival 1 for b a unit and 2/3 for b divisible by 3: 
+PASS V5 depth 1: unit-group orbits on R_k = 2 = k + 1 (invariant utility is a function of valuation): 
+PASS V5 depth 2: unit-group orbits on R_k = 3 = k + 1 (invariant utility is a function of valuation): 
+PASS V5 depth 3: unit-group orbits on R_k = 4 = k + 1 (invariant utility is a function of valuation): 
+ALL PASS
