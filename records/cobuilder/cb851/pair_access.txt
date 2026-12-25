@@ -1,0 +1,18 @@
+   k  1 J_pair direct 0.918295834 formula 0.918295834 per-depth slope (trits) -
+   k  2 J_pair direct 1.974937501 formula 1.974937501 per-depth slope (trits) 0.666667
+   k  3 J_pair direct 3.031579168 formula 3.031579168 per-depth slope (trits) 0.666667
+   k  4 J_pair direct 4.088220835 formula 4.088220835 per-depth slope (trits) 0.666667
+   k  5 J_pair direct 5.450961114 formula 5.450961114 per-depth slope (trits) 0.859793
+   k  6 J_pair direct 6.859816670 formula 6.859816670 per-depth slope (trits) 0.888889
+   k  7 J_pair direct 8.268672226 formula 8.268672226 per-depth slope (trits) 0.888889
+   k  8 J_pair direct 9.677527783 formula 9.677527783 per-depth slope (trits) 0.888889
+   k  9 J_pair direct 11.188416209 formula 11.188416209 per-depth slope (trits) 0.953264
+   k 10 J_pair direct 12.714676395 formula 12.714676395 per-depth slope (trits) 0.962963
+   k 11 J_pair direct 14.240936581 formula 14.240936581 per-depth slope (trits) 0.962963
+   k 12 J_pair direct 15.767196767 formula 15.767196767 per-depth slope (trits) 0.962963
+PASS P1 the closed formula equals the direct entropy for k = 1 to 12: 
+PASS P2 for k <= 4 the score is H(1/3, 2/3) + (2/3)(k - 1) log2 3; the line breaks at k = 5: 
+PASS P3 interior slopes 1 - 3^-j (k = 4j - 2 to 4j, j = 1, 2, 3): 
+   deficit J_unit - J_pair (bits) at k = 200, 400, 800: 2.584962500721, 2.584962500721, 2.584962500721
+PASS P4 the slope tends to 1 trit per depth and the deficit J_unit - J_pair tends to log2 6 = 1 bit + 1 trit: 2.584962501 bits
+ALL PASS

@@ -1,0 +1,9 @@
+   none J (bits) m = 3, 9, 27, 81: 0.000000000, 0.000000000, 0.000000000, 0.000000000
+   weak J (bits) m = 3, 9, 27, 81: 0.000000000, 1.056641667, 2.465497223, 3.991757409
+   unit J (bits) m = 3, 9, 27, 81: 1.056641667, 2.465497223, 3.991757409, 5.557152472
+   pair J (bits) m = 3, 9, 27, 81: 0.918295834, 1.974937501, 3.031579168, 4.088220835
+PASS J1 ChatGPT values at m = 3, 9, 27: 
+PASS J2 closed forms hold at k = 1 to 4: unit k - (1 - 3^-k)/2 trits, weak the same with k - 1: 
+PASS J3 J equals the conditional mutual information I(Y_t ; X_(t+1) | X_t) on the full uniform joint state (m = 3, 9): 
+PASS J4 the reverse score equals J (m = 3, 9): 
+ALL PASS

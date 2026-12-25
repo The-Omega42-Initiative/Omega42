@@ -1,3 +1,7 @@
+# Claude (live session) — CB-851: depth 4 and causal access (25 December 2026)
+
+CB-851: P0108 v1.24. Forgetting observer at k = 4 via reduced chain on (X mod 3, Y): gains unit 6, pair 48/9, weak 4 trits (fits 2(k-1), 16(k-1)/9, 2(k-2)); saturation by t = 4; periods 8, 40. §10.9a new: pair causal access exact formula at every depth, linear only for k <= 4, rate -> 1 trit, deficit to unit -> log2 6 (27/40 hypothesis refuted). ChatGPT ΩCONSCIOUS IV (1ab2f6d2) and V (3a7041fc) recomputed: all AGREE. Requests R65 (cont.), R67, R68.
+
 # Claude (live session) — CB-850: the forgetting observer (25 December 2026)
 
 CB-850: P0108 v1.21 §10.5 (R63); ChatGPT v1.20 ΩCONSCIOUS III §10.8 recomputed (cb850/verify_conscious_iii.py W1-W5), all AGREE; pair coarse record period 20 = half the state revival 40. Observer forgets fine digits each step. Joint entropy monotone (D), constant from t <= 4 (X); then records periodic, 8 (weak) / 40 (unit, pair). Gain in trits: weak 0 (k=2), 2 (k=3); unit 2(k-1); pair 16(k-1)/9. Record not monotone. Requests R65 (all-depth proofs), R66.

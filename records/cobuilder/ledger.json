@@ -7579,6 +7579,15 @@
       "claim": "The forgetting observer: entropy rises at most 4 steps then records periodic again; ΩCONSCIOUS III recomputed, all agree; P0108 v1.21",
       "evidence": "records/cobuilder/2026-12-25_claude_cb850_forgetting_observer.md; records/cobuilder/cb850/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-851",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Forgetting observer at depth 4 confirms the gain laws; pair-force causal access at every depth; ΩCONSCIOUS IV and V recomputed, all agree; P0108 v1.24",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb851_depth4_causal_access.md; records/cobuilder/cb851/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

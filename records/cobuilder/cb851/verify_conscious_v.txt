@@ -1,0 +1,12 @@
+PASS K1 T invertible with the stated inverse; the collective sum follows A (five graphs, m = 9, 200 random states each): 
+PASS K2 J = log2 of the image of L_SR mod 3^k equals the Smith-form count and the reverse score (105 cuts): 
+   path         B (trits) k = 1, 2, 3: [1.0, 2.0, 3.0] | masks 3, 5, 9 at k = 2: [2.0, 4.0, 4.0]
+   cycle        B (trits) k = 1, 2, 3: [1.0, 2.0, 3.0] | masks 3, 5, 9 at k = 2: [4.0, 2.0, 4.0]
+   complete     B (trits) k = 1, 2, 3: [1.0, 2.0, 3.0] | masks 3, 5, 9 at k = 2: [2.0, 2.0, 2.0]
+   weak bridge  B (trits) k = 1, 2, 3: [0.0, 1.0, 2.0] | masks 3, 5, 9 at k = 2: [1.0, 4.0, 4.0]
+   disconnected B (trits) k = 1, 2, 3: [0.0, 0.0, 0.0] | masks 3, 5, 9 at k = 2: [0.0, 4.0, 4.0]
+PASS K3 bottlenecks: path, cycle, complete k; weak bridge max(k - 1, 0); disconnected 0: 
+PASS K3b balanced cuts (masks 3, 5, 9) as stated: 
+PASS K4 J equals the conditional mutual information on the full uniform state (m = 3, path and weak bridge, all seven cuts): 
+PASS K5 every collective-sum value has m^(2(n - 1)) preimages: 
+ALL PASS

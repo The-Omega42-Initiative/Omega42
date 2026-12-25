@@ -1,0 +1,19 @@
+   m  9 none gain 0.000000 trits, constant from t = 0, late period 1, record max -0.000, coarse max -0.000
+   m  9 weak gain 0.000000 trits, constant from t = 0, late period 8, record max 3.170, coarse max -0.000
+   m  9 unit gain 2.000000 trits, constant from t = 4, late period 40, record max 2.281, coarse max 2.281
+   m  9 pair gain 1.777778 trits, constant from t = 4, late period 40, record max 3.170, coarse max 3.170
+   m 27 none gain -0.000000 trits, constant from t = 0, late period 1, record max 0.000, coarse max 0.000
+   m 27 weak gain 2.000000 trits, constant from t = 2, late period 8, record max 3.170, coarse max -0.000
+   m 27 unit gain 4.000000 trits, constant from t = 4, late period 40, record max 2.281, coarse max 2.281
+   m 27 pair gain 3.555556 trits, constant from t = 4, late period 40, record max 3.170, coarse max 3.170
+   m 81 none gain 0.000000 trits, constant from t = 0, late period 1, record max -0.000, coarse max -0.000
+   m 81 weak gain 4.000000 trits, constant from t = 2, late period 8, record max 3.170, coarse max 0.000
+   m 81 unit gain 6.000000 trits, constant from t = 4, late period 40, record max 2.281, coarse max 2.281
+   m 81 pair gain 5.333333 trits, constant from t = 4, late period 40, record max 3.170, coarse max 3.170
+PASS G0 the reduced chain reproduces CB-850 at m = 9, 27: 
+   k = 4 conjectures: unit 6, pair 5.333333; observed unit 6.000000, pair 5.333333, weak 4.000000
+PASS G1 unit gain at k = 4 is 2(k - 1) = 6 trits: 
+PASS G1b pair gain at k = 4 is 16(k - 1)/9 = 48/9 trits: 5.333333
+PASS G1c saturation by t = 4 at k = 4 (all couplings): [0, 2, 4, 4]
+PASS G2 late record periods at k = 4: 8 (weak), 40 (unit, pair): [1, 8, 40, 40]
+ALL PASS
