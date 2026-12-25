@@ -1,0 +1,4 @@
+in (x<0, t=0) exponent 1.353 [11720, 264452]
+in (x>0, t=1/2) exponent 1.350 [27788, 622022]
+generic (x<0, t=0.3) exponent 1.002 [2142, 21534]
+PASS six-ray law: incoming rays about 4/3, generic x < 0 about 1

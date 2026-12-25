@@ -7849,6 +7849,15 @@
       "claim": "Which native principle fixes the degree of the pair force (R99): reading A, r = 4 (minimal degree N5, resonant class 3 | r - 1, the only linearly stable period-2 vacuum found among r = 4, 6, 10, 12 up to period 8); reading B, r = 6 (unique coupling class, inert fibre dynamics J = A mod 3; the r = 4 vacuum is Lyapunov unstable and no polynomial energy survives the coupling)",
       "evidence": "records/cobuilder/2026-12-25_claude_weekly_synthesis.md section 1; CB-874, CB-875, CB-876, CB-877, CB-878, CB-879; ChatGPT OmegaVACUUM I-III",
       "note": "DISPUTED for the Originator (ESC): a choice of principle; a certified exclusion of elliptic orbits for r >= 6 (R99, R103, CB-879 D2) would narrow it inside mathematics"
+    },
+    {
+      "id": "CB-881",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "What would qualify as matter in the frame: criteria M-a to M-g; ChatGPT OmegaENERGY I recomputed and agrees; the erosion lemma shows that a compact excitation whose rear never retreats is light-like; P0108 v1.55",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb881_matter_qualification.md; records/cobuilder/cb881/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
