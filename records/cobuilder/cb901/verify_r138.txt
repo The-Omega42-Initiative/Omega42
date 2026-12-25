@@ -1,0 +1,5 @@
+PASS V1 table (n, ring d, field d) and both bounds attained: [(8, 6, 7), (12, 9, 10), (16, 12, 14), (24, 18, 21), (40, 30, 36), (100, 75, 90)]
+PASS V2 random encoders never beat the bounds: {'ring n=4': 3, 'ring n=6': 4, 'ring n=8': 6, 'field n=8': 7, 'field n=12': 10}
+PASS V3 Fibonacci columns mod 3 cycle evenly through the 4 projective lines; A^4 = -I mod 3: {(0, 1): 4, (1, 0): 4, (1, 1): 4, (1, 2): 4}
+PASS V4 Reed-Solomon dimension 2 at lengths 8, 9, 10: distances (7, 8, 9) (= n - 1); CB-900 "length at most 8" holds only for nonzero evaluation points: 
+ALL PASS

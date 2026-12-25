@@ -1,0 +1,9 @@
+LIN    cells 15  geometric mean vs best fixed 23.47  worst 486.67
+SPL    cells 15  geometric mean vs best fixed 16.77  worst 584.54
+VP     cells 15  geometric mean vs best fixed 2.00  worst 10.28
+REC    cells 10  geometric mean vs best fixed 5.53  worst 140.22
+OMP    cells 15  geometric mean vs best fixed 2.31  worst 30.55
+ADAPT  cells 15  geometric mean vs best fixed 1.14  worst 1.78
+ORACLE cells 15  geometric mean vs best fixed 0.93  worst 1.00
+ADAPT within 10 % of the best fixed method in 9 of 15 cells
+PASS the selector has a smaller worst case than every fixed method

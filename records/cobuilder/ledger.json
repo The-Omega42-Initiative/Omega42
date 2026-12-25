@@ -8029,6 +8029,15 @@
       "claim": "Performance report of OmegaGEOMETRIA with OmegaCOMPLETION on harder problems against conventional baselines: gains of 15 to 610 times with a correct and checked law, large gains on exact structure, losses to Reed-Solomon and bond-orientational order and under unchecked model mismatch; the residual self-check flags every mismatch with no false flags; ChatGPT R136 pilot reproduced; CB-899 W1 corrected; P0108 v1.74",
       "evidence": "records/cobuilder/2026-12-25_claude_cb900_performance.md; records/cobuilder/cb900/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-901",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Adaptive method selection for completion, measured on five signal types at three loss rates against interpolation, stationary sinusoids, recurrences and conventional compressed sensing: worst case 1.78 times the best fixed method, against 10 to 585 times for every fixed method; ChatGPT R138 optimality theorem for the native code verified; CB-900 Reed-Solomon length corrected; P0108 v1.75",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb901_adaptive_selection.md; records/cobuilder/cb901/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,0 +1,18 @@
+W check: p = 0.6, d = 4: formula 8.15, simulated mean 8.30
+S1 two tones     p = 0.2  LIN 0.1326  SPL 0.0196  VP 0.0011  REC 0.0124  OMP 0.0008  ADAPT 0.0009  ORACLE 0.0007  | picks {'OMP4': 6, 'VP2': 5, 'VP3': 3} | median regret 1.00
+S1 two tones     p = 0.6  LIN 0.4380  SPL 0.2770  VP 0.0015  REC 0.1262  OMP 0.0009  ADAPT 0.0015  ORACLE 0.0009  | picks {'OMP4': 6, 'VP2': 5, 'OMP7': 2} | median regret 1.00
+S1 two tones     p = 0.9  LIN 0.9522  SPL 1.5198  VP 0.0026  REC   -   (0)  OMP 0.0027  ADAPT 0.0027  ORACLE 0.0020  | picks {'OMP4': 7, 'VP2': 5, 'OMP5': 1} | median regret 1.00
+S2 three tones   p = 0.2  LIN 0.1539  SPL 0.0281  VP 0.0011  REC 0.0232  OMP 0.0336  ADAPT 0.0011  ORACLE 0.0011  | picks {'VP3': 12, 'VP4': 3} | median regret 1.00
+S2 three tones   p = 0.6  LIN 0.4518  SPL 0.3469  VP 0.0024  REC 0.2657  OMP 0.0336  ADAPT 0.0024  ORACLE 0.0019  | picks {'VP3': 12, 'VP4': 3} | median regret 1.00
+S2 three tones   p = 0.9  LIN 1.0504  SPL 1.6144  VP 0.0034  REC   -   (0)  OMP 0.0374  ADAPT 0.0034  ORACLE 0.0034  | picks {'VP3': 13, 'VP4': 2} | median regret 1.00
+S3 damped tones  p = 0.2  LIN 0.0674  SPL 0.0148  VP 0.0618  REC 0.0109  OMP 0.0415  ADAPT 0.0155  ORACLE 0.0103  | picks {'SPL': 13, 'OMP12': 2} | median regret 1.55
+S3 damped tones  p = 0.6  LIN 0.1995  SPL 0.1210  VP 0.0625  REC 0.0493  OMP 0.0414  ADAPT 0.0428  ORACLE 0.0398  | picks {'OMP12': 12, 'VP4': 2, 'OMP11': 1} | median regret 1.00
+S3 damped tones  p = 0.9  LIN 0.4369  SPL 0.6216  VP 0.0664  REC   -   (0)  OMP 0.0900  ADAPT 0.0672  ORACLE 0.0658  | picks {'VP4': 11, 'OMP8': 3, 'OMP9': 1} | median regret 1.00
+S4 vibrato       p = 0.2  LIN 0.1279  SPL 0.0220  VP 0.0242  REC 0.0128  OMP 0.0276  ADAPT 0.0228  ORACLE 0.0105  | picks {'VP4': 10, 'OMP12': 3, 'SPL': 2} | median regret 2.18
+S4 vibrato       p = 0.6  LIN 0.4091  SPL 0.2799  VP 0.0240  REC 0.1054  OMP 0.0240  ADAPT 0.0236  ORACLE 0.0236  | picks {'OMP12': 8, 'VP4': 7} | median regret 1.00
+S4 vibrato       p = 0.9  LIN 0.9546  SPL 1.5704  VP 0.0268  REC   -   (0)  OMP 0.0487  ADAPT 0.0275  ORACLE 0.0267  | picks {'VP4': 11, 'VP3': 2, 'OMP12': 1} | median regret 1.00
+S5 smooth        p = 0.2  LIN 0.0072  SPL 0.0122  VP 0.0610  REC 0.0062  OMP 0.0105  ADAPT 0.0072  ORACLE 0.0059  | picks {'LIN': 13, 'OMP12': 2} | median regret 1.26
+S5 smooth        p = 0.6  LIN 0.0075  SPL 0.0149  VP 0.0605  REC 0.0069  OMP 0.0094  ADAPT 0.0076  ORACLE 0.0069  | picks {'LIN': 14, 'OMP12': 1} | median regret 1.14
+S5 smooth        p = 0.9  LIN 0.0138  SPL 0.0224  VP 0.1419  REC   -   (0)  OMP 0.0177  ADAPT 0.0142  ORACLE 0.0128  | picks {'LIN': 6, 'SPL': 3, 'OMP12': 3} | median regret 1.19
+time 596 s
+PASS adaptive benchmark computed; window formula within 1.5 of simulation

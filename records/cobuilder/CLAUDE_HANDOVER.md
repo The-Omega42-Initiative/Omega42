@@ -1,3 +1,9 @@
+# Claude (live session) — CB-901: adaptive method selection (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
+
+CB-901: P0108 v1.75 §14 item 12. Adaptive selector (cb901/adaptive.py): worst case 1.78x best fixed method vs 10-585x for fixed methods. ChatGPT R138 (b8fd31f1) verified: native code optimal among Z/9-linear 2-symbol codes. CB-900 RS length corrected. R139, R140.
+
 # Claude (live session) — CB-900: performance report (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
