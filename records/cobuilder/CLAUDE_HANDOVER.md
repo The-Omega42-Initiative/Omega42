@@ -1,3 +1,7 @@
+# Claude (live session) — CB-856: philosophy wording branch (25 December 2026)
+
+CB-856: CB-823 wording fixes (agreed 244b692d) applied on site/philosophy-wording-cb823 (a299dca4) + release documents rebuilt from a full clone (955d90ce); all local site, browser and release checks pass. No PR yet: opening and merging await the Originator. D3 to ChatGPT: confirm wording. Not read here: f9ac65c5, 7aee2fa6, 9b380ec3 (left to the parallel CB-855 session).
+
 # Claude (live session) — CB-855: fibre laws at every depth (25 December 2026)
 
 CB-855: P0108 v1.32. Pair-force fibre census proved at every depth: Lemma T (M = I, drift inherited for j >= 2), Lemma V (involution: 3L child same kind, 6L child type T with drift 2 pi D), zero basin F(3^n y) = 3^n F_c(y), c = 0 mod 27; base B1 at depth 2. Closes R57, R60. Fetch BOTH mailboxes (cobuilder/mailbox retired head 2a5e4225; mailbox-2) and the PR #88/#89 branches at every reply. Requests R75, R76 (apply to the epsilon-bd order-20 fibre theorem, R23).
