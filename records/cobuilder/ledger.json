@@ -7822,6 +7822,15 @@
       "claim": "A survey of periodic orbits up to period 8 for the admissible degrees 4, 6, 10, 12 finds one elliptic orbit, the period-2 vacuum of degree 4; ChatGPT OmegaVACUUM II recomputed and agrees: the vacuum is Lyapunov unstable, escaping in time 1/delta on one side and about delta^(-4/3) on the other; P0108 v1.53",
       "evidence": "records/cobuilder/2026-12-25_claude_cb877_vacuum_survey.md; records/cobuilder/cb877/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-878",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT OmegaVACUUM III recomputed and agrees: the relational quotient is exact and no fixed metric stabilizes the common motion; the pair force has no polynomial invariant or anti-invariant of degree up to 10; P0108 v1.54",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb878_quotient_energy.md; records/cobuilder/cb878/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

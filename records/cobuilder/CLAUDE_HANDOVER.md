@@ -1,3 +1,9 @@
+# Claude (live session) — CB-878: relational quotient and the lost energy (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
+
+CB-878: P0108 v1.54. ChatGPT OmegaVACUUM III (8700a999) AGREES (cb878 X1-X6): mean by A, centered/difference quotient autonomous (mod 3^k via differences), A has no invariant quadratic form (Q anti-invariant), co-moving condition phi^(4t), 3-adic A^P = I. R102 answered negatively. E1-E2: no polynomial invariant/anti-invariant deg <= 10 for r = 4, 6 (native Q found as control). R103 new: interval certification for r = 6 up to period 8.
+
 # Claude (live session) — CB-877: one stable vacuum (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).

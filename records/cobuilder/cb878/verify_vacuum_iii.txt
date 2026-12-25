@@ -1,0 +1,7 @@
+PASS X1 mean evolves by A; centered states evolve autonomously (n = 3, 4): 
+PASS X2 differences d_i = x_i - x_n evolve autonomously mod 9 (all states) and mod 27 (sample), n = 3: 
+PASS X3 co-moving w = A^(-t) x: w' = w + A^(-t-1) e2 h: 
+PASS X4 no nonzero invariant quadratic form; Q anti-invariant, Q^2 invariant and zero on the eigenlines: [{a: 0, b: 0, c: 0}]
+PASS X5 condition number of the co-moving metric is phi^(4t): 
+PASS X6 A^P = I mod 3^k (k = 1..5): every common motion is periodic at the 3-adic place: 
+ALL PASS
