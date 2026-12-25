@@ -7732,6 +7732,15 @@
       "claim": "The eps b d record law proved at every depth wherever a world is primitive (W1 for every j); ChatGPT ΩLEARNING II recomputed; P0108 v1.43",
       "evidence": "records/cobuilder/2026-12-25_claude_cb867_w1_proof.md; records/cobuilder/cb867/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-868",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The residual eps b d record law in part: an exact scaling symmetry, generic classes are exact group orbits; ChatGPT ΩINVENTION I recomputed; P0108 v1.44",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb868_w5_residual.md; records/cobuilder/cb868/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

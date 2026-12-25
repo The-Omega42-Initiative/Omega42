@@ -1,0 +1,5 @@
+PASS I1 (s, E) for k = 1 to 4: [(3, 3), (6, 9), (9, 18), (9, 27)]
+PASS I2 the polynomial functions form a group of order 3^E, and the s probes keep the order 3^E (k = 1, 2, 3): [(3, 3), (9, 9), (18, 18)]
+PASS I3 bivariate count 3^(sum (k - v3(i!) - v3(j!))) (k = 1, 2): [(9, 9), (36, 36)]
+PASS I4 the k = 2 example (6 at x = 3) and the reversible subclass a + b + 3P(a, b) (m = 9, 27): 
+ALL PASS

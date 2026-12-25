@@ -1,0 +1,20 @@
+   (i, i', n) = (1, 1, 1): |Lambda| 2, exchange True, generic residual 4, all residual sizes [2, 4]
+   (i, i', n) = (1, 2, 1): |Lambda| 2, exchange True, generic residual 4, all residual sizes [2, 4]
+   (i, i', n) = (1, 1, 2): |Lambda| 3, exchange True, generic residual 6, all residual sizes [6, 9, 18]
+   (i, i', n) = (1, 2, 2): |Lambda| 3, exchange False, generic residual 3, all residual sizes [3, 9]
+   (i, i', n) = (2, 2, 2): |Lambda| 6, exchange True, generic residual 12, all residual sizes [12, 18]
+   (i, i', n) = (1, 3, 2): |Lambda| 3, exchange False, generic residual 3, all residual sizes [3, 9]
+   (i, i', n) = (3, 3, 2): |Lambda| 6, exchange True, generic residual 12, all residual sizes [12, 18]
+   (i, i', n) = (1, 1, 3): |Lambda| 3, exchange True, generic residual 6, all residual sizes [6, 18, 27, 54]
+   (i, i', n) = (1, 2, 3): |Lambda| 3, exchange False, generic residual 3, all residual sizes [3, 9]
+   (i, i', n) = (2, 2, 3): |Lambda| 9, exchange True, generic residual 18, all residual sizes [18, 27, 54, 108]
+   (i, i', n) = (1, 3, 3): |Lambda| 3, exchange False, generic residual 3, all residual sizes [3, 9]
+   (i, i', n) = (3, 3, 3): |Lambda| 18, exchange True, generic residual 36, all residual sizes [36, 54, 108]
+PASS V1 the rescaled residuals reproduce CB-863 W5 (k = 3 (1,1): 2, 4; k = 4 (1,1): 6, 9, 18; k = 4 (1,2): 2, 4 within orientation): 
+PASS V2 the scaling group Lambda (and exchange where the kicks agree) preserves every record history (all 12 cases): 
+PASS V3 generic pairs form exactly one group orbit: residual |Lambda| (times 2 with exchange) in all 12 cases: 
+   V4 (1, 1, 3) nongeneric classes by (val(X' - Y'), val(X' + Y')): {(0, 1): {18: 46656}, (0, 2): {18: 5184}, (0, 3): {18: 648}, (1, 0): {27: 11664, 54: 34992}, (2, 0): {27: 5184}, (3, 0): {27: 648}}
+   V4 (2, 2, 3) nongeneric classes by (val(X' - Y'), val(X' + Y')): {(0, 1): {54: 11664, 108: 34992}, (0, 2): {54: 5184}, (0, 3): {54: 648}, (1, 0): {27: 11664, 54: 34992}, (2, 0): {27: 5184}, (3, 0): {27: 648}}
+   V4 (3, 3, 3) nongeneric classes by (val(X' - Y'), val(X' + Y')): {(0, 1): {54: 11664, 108: 34992}, (0, 2): {54: 5184}, (0, 3): {54: 648}, (1, 0): {54: 11664, 108: 34992}, (2, 0): {54: 5184}, (3, 0): {54: 648}}
+PASS V4 recorded: the synchronized and antisynchronized pairs (X' = +-Y' mod 3) carry the larger classes: 
+ALL PASS

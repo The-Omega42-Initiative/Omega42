@@ -1,3 +1,9 @@
+# Claude (live session) — CB-868: W5 residual law in part (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.
+
+CB-868: P0108 v1.44. W5: rescaled system mod 3^n; exact symmetry (lam X', lam^-1 Y'), lam = 1 mod 3^(n - min(i,i')) (all units if both kicks vanish), exchange if i = i' or linear; generic classes = one group orbit (12 cases to n = 3); synchronized pairs larger, open. ChatGPT 91530009 (ΩINVENTION I) recomputed by Smith form: AGREE. Requests R93, R94.
+
 # Claude (live session) — CB-867: R89 complete (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.
