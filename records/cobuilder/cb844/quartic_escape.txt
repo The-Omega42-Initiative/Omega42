@@ -1,0 +1,11 @@
+   none                                 visible mod 9/27: False/False  primes mod 9: [2, 3]  mod 27: [2, 3]
+   common s^2/2 (non-integral V)        visible mod 9/27: True/True  primes mod 9: [2, 3, 5]  mod 27: [2, 3, 5]
+   common s^4 (V = s^5/5, integral)     visible mod 9/27: True/True  primes mod 9: [2, 3, 5]  mod 27: [2, 3, 5]
+   common s^3 (V = s^4/4, integral)     visible mod 9/27: True/True  primes mod 9: [2, 3]  mod 27: [2, 3]
+   e b d (non-Hamiltonian)              visible mod 9/27: True/True  primes mod 9: [2, 3, 5]  mod 27: [2, 3, 5]
+   opposite r^2/2 (non-integral V)      visible mod 9/27: True/True  primes mod 9: [2, 3, 5]  mod 27: [2, 3, 5]
+   opposite r^4 (V = r^5/5, integral)   visible mod 9/27: True/True  primes mod 9: [2, 3, 5]  mod 27: [2, 3, 5]
+PASS E1 mod 3, s^4 = s^2 as functions: the common kicks s^4 and s^2 have the same census mod 3: 
+PASS E2 h = s^4 is common, Hamiltonian with the 3-integral potential s^5/5, and visible mod 9 and 27: the trilemma of §6.8 holds for quadratic polynomial couplings only: 
+PASS E3 (a first guess, "only the non-Hamiltonian e b d creates a new prime", is FALSE): the integral Hamiltonian kicks s^4 (common) and r^4 (opposite, a pair potential r^5/5) also create the prime 5; the cubic s^3, equal to the linear s as a function mod 3, creates none: {'none': [], 'common s^2/2 (non-integral V)': [5], 'common s^4 (V = s^5/5, integral)': [5], 'common s^3 (V = s^4/4, integral)': [], 'e b d (non-Hamiltonian)': [5], 'opposite r^2/2 (non-integral V)': [5], 'opposite r^4 (V = r^5/5, integral)': [5]}
+ALL PASS

@@ -1,0 +1,12 @@
+PASS K1 common kick (g(b + d), g(b + d)) is a gradient for every g; g(b + d) = 0 at b = 0 forces g(d) = 0 for all d, so g = 0: 
+PASS K2 opposite kick (g(b - d), -g(b - d)) is a gradient for every g (pair potential G(b - d)); e b d = ((b + d)^2 - (b - d)^2)/4: 
+PASS K3 V = c x^(n+1)/(n+1) is 3-integral for unit c exactly when 3 does not divide n + 1: n = [1, 3, 4, 6, 7]; quadratic (n = 2) no, cubic (n = 3) yes: 
+   none                           mod 9: 3 orbit sizes, primes [2, 3] | mod 27 primes [2, 3]
+   common cubic s^3               mod 9: 4 orbit sizes, primes [2, 3] | mod 27 primes [2, 3]
+   opposite cubic r^3             mod 9: 4 orbit sizes, primes [2, 3] | mod 27 primes [2, 3]
+   opposite quadratic weak 3r^2   mod 9: 3 orbit sizes, primes [2, 3] | mod 27 primes [2, 3]
+   common quadratic weak 3/2 s^2  mod 9: 3 orbit sizes, primes [2, 3] | mod 27 primes [2, 3]
+   e b d (non-Hamiltonian)        mod 9: 10 orbit sizes, primes [2, 3, 5] | mod 27 primes [2, 3, 5]
+PASS K4 integral unit-strength cubic kicks (common s^3, opposite r^3) are visible mod 9 and 27; integral weak quadratic kicks are invisible: 
+PASS K5 (R52) at p = 7: V = (b + d)^3/6 is 7-integral, and the unit common quadratic kick (1/2)(b + d)^2 is visible mod 7 and 49: the quadratic trilemma belongs to the prime 3: ([2, 3, 23], [2, 3, 7, 23])
+ALL PASS

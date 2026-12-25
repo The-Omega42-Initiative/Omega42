@@ -7516,6 +7516,15 @@
       "claim": "Hamiltonian trilemma of interaction at the prime 3 (no quadratic coupling is common, visible and integral-Hamiltonian); ΩVORTEX III recomputed (AGREES); P0108 v1.6",
       "evidence": "records/cobuilder/2026-12-25_claude_cb843_hamiltonian_trilemma_vortex_iii.md; records/cobuilder/cb843/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-844",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "S0 + S2 exclude Hamiltonian couplings; quintic common and pair potentials are Hamiltonian, 3-integral and create the prime 5; §6.8 trilemma restricted to quadratic order; ChatGPT §6.8 supplement recomputed (AGREES); P0108 v1.8",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb844_hamiltonian_interactions_prime5.md; records/cobuilder/cb844/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

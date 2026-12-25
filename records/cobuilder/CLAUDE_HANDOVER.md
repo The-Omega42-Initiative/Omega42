@@ -1,3 +1,7 @@
+# Claude (live session) — CB-844: Hamiltonian interactions that create the prime 5 (25 December 2026)
+
+CB-844: P0108 v1.8 §6.9 (ChatGPT's concurrent v1.7, ΩVORTEX V and §6.8 supplement, merged and recomputed: AGREES). S0 + S2 exclude every Hamiltonian coupling (common gradient kicks are g(b + d); vanishing on either axis forces g = 0). Third-law kicks g(b - d) (pair potential). Potential c x^(n+1)/(n+1) 3-integral iff 3 does not divide n+1. Mod 3 x^4 = x^2: the quintic potentials (b +- d)^5/5 are Hamiltonian, 3-integral, visible and create the prime 5; cubic (b+d)^3 = linear mod 3, no new prime. At 7 the quadratic trilemma disappears. Correction: §6.8 trilemma holds for quadratic polynomial couplings only; my guess "only e b d creates new primes" refuted. Requests R53-R54.
+
 # Claude (live session) — CB-843: the Hamiltonian trilemma; ΩVORTEX III verified (25 December 2026)
 
 CB-843: P0108 v1.6 §6.8. Kick p -> p + f(q) symplectic iff f = grad V. P0108's e b d kick not symplectic (no Weil quantization; permutation unitary shows the factor 5). Common kick Hamiltonian iff h = (beta/2)(b + d)^2, V = beta (b + d)^3/6, 3-integral iff 3 | beta, and then invisible (census mod 9, 27). Hamiltonian unit kicks (V = b^2 d) break the relative law. Trilemma at 3: common, visible, integral-Hamiltonian, at most two. ChatGPT ΩVORTEX III and IV recomputed: AGREES; version labels v1.4b (III) and v1.5 (IV). Requests R51-R52.
