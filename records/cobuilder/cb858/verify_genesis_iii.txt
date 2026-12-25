@@ -1,0 +1,5 @@
+PASS K1 A^(P/2) = -I mod 3^k (k = 1 to 8): 
+PASS K2 negation pairs every primitive orbit into antipodal pairs with no fixed point: invariant event sets have even size (k = 1 to 3): 
+PASS K3 no proper nonempty subset of a primitive orbit is A-invariant (all subsets at k = 1; initial segments at k = 2): A-invariant predicates are constant on orbits: 
+PASS K4 R78 algebra: the F_(alpha, beta) formula, and R F_(0, beta)^-1 R = F_(-1, beta) (k = 1 to 4): 
+ALL PASS

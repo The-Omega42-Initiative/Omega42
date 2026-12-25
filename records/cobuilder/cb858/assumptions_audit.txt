@@ -1,0 +1,13 @@
+PASS U1 unit gain 2(k - g - v), weak gain 2(k - g - 1 - v) (k = 3, 4; g = 1, 2; v = valuation of Y0): 
+PASS U2 an observed world at rest receives nothing under eps b d (gain 0, every case): 
+PASS U3 the pair-force gain is the same for all six starts (16(k - g)/9 here): 
+   unit k = 2: forget both (np.float64(2.0), 4), only a (np.float64(2.0), 4), only b (np.float64(2.0), 5) (gain, saturation time)
+   unit k = 3: forget both (np.float64(4.0), 4), only a (np.float64(4.0), 4), only b (np.float64(4.0), 5) (gain, saturation time)
+   pair k = 2: forget both (np.float64(1.777778), 4), only a (np.float64(1.777778), 4), only b (np.float64(1.777778), 5) (gain, saturation time)
+   pair k = 3: forget both (np.float64(3.555556), 4), only a (np.float64(3.555556), 4), only b (np.float64(3.555556), 5) (gain, saturation time)
+   weak k = 2: forget both (np.float64(0.0), 0), only a (np.float64(0.0), 0), only b (np.float64(0.0), 0) (gain, saturation time)
+   weak k = 3: forget both (np.float64(2.0), 2), only a (np.float64(2.0), 2), only b (np.float64(2.0), 3) (gain, saturation time)
+PASS U4 forgetting only a or only b gives the same limit; only b saturates one step later: 
+PASS U5a E = 1: not monotone; exact return of the whole system at t = 120 (pair) and t = 4800 (unit): 120, 4800
+PASS U5b E = 2: reaches the fresh-bath limits (unit 2 by t = 6, pair 16/9) and then returns deeply (pair 2/3 trit at t = 599 and 600): pair max 1.7778
+ALL PASS
