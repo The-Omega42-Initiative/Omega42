@@ -1,0 +1,5 @@
+PASS U1 no a log phi + b log 2 = 0 with (a, b) != 0, |a|, |b| <= 30 (free rank 2, by the norm): 
+PASS U2 every address mod 9 meets every scale interval [x, 1.01x] (searched |b| <= 2400, |a| <= 20000): largest exponents needed: |a| 3457, |b| 2395
+PASS U3 the absolute norm of phi^a 2^b is (-1)^a 4^b (checked |a|, |b| <= 8 with the conjugate psi = -1/phi): 
+PASS U4 doubling orbits on primitive states are free of length 2 3^(k - 1); 4 3^(k - 1) representatives (k = 1 to 4): 
+ALL PASS

@@ -1,0 +1,4 @@
+PASS H1 joint census = product of the census of A and of the relative world (mod 9, r = 4, 7, all unit strengths): 
+PASS H2 mod 9, r = 7: F_1, F_7 and F_5, F_8 share cycle types but no affine map (or inverse) conjugates them (314928 maps): 
+PASS H3 mod 27 and 81, r = 2 to 8: predicted classes = classes of equal relative cycle type (identical within, distinct between): {(27, 2): 1, (27, 3): 2, (27, 4): 3, (27, 5): 2, (27, 6): 1, (27, 7): 6, (27, 8): 1, (81, 2): 1, (81, 3): 2, (81, 4): 3, (81, 5): 2, (81, 6): 1, (81, 7): 6, (81, 8): 1}
+ALL PASS

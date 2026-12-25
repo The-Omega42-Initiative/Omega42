@@ -7750,6 +7750,15 @@
       "claim": "Vortex mathematics derived from the native law: doubling = A^2 - A + I; every vortex pattern native; the degree law classifies coupling strengths by circuit, triads or mirror pairs; Penrose inflation is A at the real place; P0108 v1.45",
       "evidence": "records/cobuilder/2026-12-25_claude_cb869_vortex_native.md; records/cobuilder/cb869/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-870",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The vortex degree law is exact from depth 3: the degree-7 merging mod 9 is a coincidence of cycle types; classes equal cycle types at mod 27 and 81 for degrees 2 to 8; ChatGPT OmegaFUSION I recomputed and agrees; P0108 v1.46",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb870_degree_law_depth.md; records/cobuilder/cb870/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
