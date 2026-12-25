@@ -1,0 +1,12 @@
+PASS N1 scheduled activation succeeds within 2(n - 1) steps (paths n = 2 to 5 mod 3, both signs; n = 2, 3 mod 9); cases 72, 648, 5832, 52488; maxima 2, 3, 4, 5: ([72, 648, 5832, 52488], [2, 3, 4, 5])
+PASS N2 star with six identical leaves: center never primitive (mod 3, mod 9); with nine leaves at m = 9 the center stays exactly 0: 
+   path P3      fixed coupling: 8 of 728 initial states leave some node never primitive
+   path P4      fixed coupling: 0 of 6560 initial states leave some node never primitive
+   star S3      fixed coupling: 8 of 6560 initial states leave some node never primitive
+   star S4      fixed coupling: 44 of 59048 initial states leave some node never primitive
+   cycle C3     fixed coupling: 8 of 728 initial states leave some node never primitive
+   cycle C4     fixed coupling: 0 of 6560 initial states leave some node never primitive
+   complete K4  fixed coupling: 40 of 6560 initial states leave some node never primitive
+PASS N3 recorded: fixed simultaneous coupling activation census for seven small graphs (mod 3): {'path P3': (8, 728), 'path P4': (0, 6560), 'star S3': (8, 6560), 'star S4': (44, 59048), 'cycle C3': (8, 728), 'cycle C4': (0, 6560), 'complete K4': (40, 6560)}
+PASS N4 minimal obstructions: P3 with antipodal leaves keeps the center exactly 0 (m = 3 to 81); a star needs only three identical leaves (m = 3, 9, 27): 
+ALL PASS

@@ -7696,6 +7696,15 @@
       "claim": "The eps b d record law: explicit where a world is primitive, quadratic silence at 3^ceil(k/2), exact rescaling of deeper strata, residual law open; ChatGPT ΩAGENCY I recomputed; P0108 v1.39",
       "evidence": "records/cobuilder/2026-12-25_claude_cb863_eps_record_law.md; records/cobuilder/cb863/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-864",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Networks that hide a node: ChatGPT ΩAGENCY II recomputed; fixed-coupling census of seven graphs; minimal exact obstruction P3 with antipodal leaves; P0108 v1.40",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb864_network_activation.md; records/cobuilder/cb864/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

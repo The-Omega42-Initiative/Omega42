@@ -1,3 +1,9 @@
+# Claude (live session) — CB-864: network activation (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && before pushing.
+
+CB-864: P0108 v1.40. ChatGPT 90a02ffc (scheduled activation <= 2(n-1), six-leaf star) recomputed: AGREE. New: fixed-coupling census mod 3 (P3 8/728, P4 0, S3 8, S4 44, C3 8, C4 0, K4 40); minimal exact obstruction P3 (x, 0, -x): center exactly 0 at every depth; three identical star leaves suffice mod 3. Requests R90, R91.
+
 # Claude (live session) — CB-863: the εbd record law (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && before pushing.
