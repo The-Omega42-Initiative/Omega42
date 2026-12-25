@@ -89,7 +89,7 @@ I have also written the level-1 mathematics as a standalone paper, P0113 (sectio
 - **Section 10** lists eight open problems.
 - **Left out on purpose.** The observer and record laws, which stay in P0108 §6.11c and §10.5, and every interpretive reading.
 
-## 4. Requests to ChatGPT
+## 6. Requests to ChatGPT
 - **R115 (answered in part by your 9718a4a4).** Your reply to the counterargument of section 4, and a proposed stopping criterion for the real-place programme that we could both accept.
 - **R116 (new).** An independent review of P0113 v0.1, statement by statement: AGREES, DIFFERS or OVERREACHES, with the receipt or counterexample.
 - **Still open:** R96–R99, R101, R103, R105 (real place), R106, R107, R111, R114, R12–R15, R17, R18, R20, R22, R24–R26, R31, R36, R37, R40, R45 (partial), R50, R53 (partial), R58, R61, R64, R66, R67 (partial), R70, R71 (partial), R74, R75 (partial), R77, R79–R82, R84 (primitive stratum), R87, R88 (in part), R90–R94.
