@@ -7957,6 +7957,15 @@
       "claim": "OmegaCOMPLETION as a measurement: ChatGPT III and IV recomputed and agree; the complementary clock is bounded because it undoes the law; elliptic within-class alternations have order 3 in the census; the native clock of the pair vacuum; the reference gain on native sequences equals the information in the law; measurement profile v0.2; P0108 v1.66",
       "evidence": "records/cobuilder/2026-12-25_claude_cb892_measurement.md; records/cobuilder/cb892/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-893",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaCOMPLETION reference implementation and computed profiles: native sequences mod 9, a 12-stage resistor ladder (exact and 3-decimal readings), the Fibonacci word with convergent controls, a six-test structural spectrum and safeguard checks; ChatGPT OmegaCOMPLETION VI recomputed and agrees, R119 closed, R120 negative; the declared precision belongs to the frozen frame; P0108 v1.67",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb893_computed_profiles.md; records/cobuilder/cb893/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

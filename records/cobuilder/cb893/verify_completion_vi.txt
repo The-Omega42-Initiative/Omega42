@@ -1,0 +1,5 @@
+PASS V1 L1 distance of the Smith valuation spectrum to zero = log_3 |ker| (all 6561 matrices mod 9): spectrum counts {(0, 0): 3888, (0, 1): 1728, (0, 2): 864, (1, 1): 48, (1, 2): 32, (2, 2): 1}
+PASS V2 subgroup distance is a metric on all 23 subgroups of (Z/9)^2; key inequality; coordinate kernels distance 4, gain 2: (4.0, 2.0)
+PASS V3 R119: mod-5 trace identity (2000 random P in GL2(Z), c = 1); census residues in [-30, 30]: {2: 25, 3: 14, 4: 25}
+PASS V4 R120: antipodal sector invariant for non-uniform cells, cells follow the pair map; one-cell perturbation escapes: escape steps {0.01: 201, 0.001: 4577}
+ALL PASS
