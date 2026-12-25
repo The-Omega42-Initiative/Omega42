@@ -1,0 +1,5 @@
+PASS G1 activation within two steps; cases 8, 648, 52488; one step in 6, 486, 39366: ([8, 648, 52488], [6, 486, 39366])
+PASS G2 two nonprimitive worlds stay nonprimitive under both forces (m = 3, 9, 27): 
+PASS G3 under eps b d each world keeps its valuation (m = 3, 9, 27): 
+PASS G4 two primitive A-orbits share a phase with both second coordinates nonzero; blind counts 17, 225, 2673, 29889: 
+ALL PASS

@@ -1,0 +1,10 @@
+   k = 2 done in 0s; blind class 225 states
+   k = 3 done in 0s; blind class 2673 states
+   k = 4 done in 48s; blind class 29889 states
+PASS W1 both primitive: 2 3^(2j) for 2j < k, 3^(2(k - ceil(k/2))) for 2j >= k (k = 2, 3, 4): 
+PASS W2 one primitive, the other of valuation e: 2 3^(2e) (k = 2, 3, 4): 
+PASS W3 blind iff val X + val Y >= k: one class (k = 2, 3, 4): 
+PASS W4 the rescaled system reproduces the (1, 1) stratum at k = 4 (486: 314928, 729: 52488, 1458: 52488), and every class with e < k has size divisible by 3^(2e): {486: 314928, 729: 52488, 1458: 52488}
+   W5 residual class sizes (size / 3^(2e)) of the both-non-primitive strata: {(3, 1, 1): [2, 4], (4, 1, 1): [6, 9, 18], (4, 1, 2): [4, 8]}
+PASS W5 recorded residuals: k = 3 (1, 1): 2, 4; k = 4 (1, 1): 6, 9, 18; (1, 2): 4, 8: 
+ALL PASS

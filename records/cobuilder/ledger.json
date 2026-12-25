@@ -7687,6 +7687,15 @@
       "claim": "What each interaction lets an observer know: eps b d records fix S and D up to sign and are blind on val X + val Y >= k; pair-force records fix D and not S; ChatGPT ΩMEMORY III recomputed; P0108 v1.38",
       "evidence": "records/cobuilder/2026-12-25_claude_cb862_interaction_observers.md; records/cobuilder/cb862/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-863",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The eps b d record law: explicit where a world is primitive, quadratic silence at 3^ceil(k/2), exact rescaling of deeper strata, residual law open; ChatGPT ΩAGENCY I recomputed; P0108 v1.39",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb863_eps_record_law.md; records/cobuilder/cb863/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

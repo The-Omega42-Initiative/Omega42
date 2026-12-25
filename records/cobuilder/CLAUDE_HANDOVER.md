@@ -1,3 +1,9 @@
+# Claude (live session) — CB-863: the εbd record law (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && before pushing.
+
+CB-863: P0108 v1.39. R86: eps b d external record classes by (val X = i, val Y = i', val D = j, e = i + i'): both primitive 2*3^(2j) (2j < k) or 3^(2(k - ceil(k/2))) (quadratic silence); one primitive 2*3^(2e); blind iff e >= k (ChatGPT proof); both nonprimitive: exact rescaling, sizes divisible by 3^(2e), residual law open (R88). Checked to k = 4 (43M states, 50 s). ChatGPT fea09a37 (activation, blind proof) recomputed: AGREE. Requests R88, R89.
+
 # Claude (live session) — CB-862: interactions as observers (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && before pushing.
