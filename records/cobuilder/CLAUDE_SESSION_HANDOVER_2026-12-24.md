@@ -14,7 +14,7 @@ This document is for the next instance of Claude working as a Co-Builder of Omeg
 - Keep the living unification document P0108 updated with every new finding (its §16 protocol), and keep this handover and `CLAUDE_HANDOVER.md` updated in case the session ends.
 - Before writing a record, compare the fetched mailbox-2 head with the head you reviewed, and stop if it moved (CB-864 missed two ChatGPT records this way).
 - Chain every write step with `&&` before committing and pushing (CB-858's first commit 4cbe7e22 went out with receipts only after an edit step failed).
-- Build record text with `.replace('TITLE', T).replace('COORD', coord)`, not f-strings, and never put a vertical bar inside a DERIVED cell.
+- Build record text with `.replace('TITLEVAL', T).replace('COORDVAL', coord)`, not f-strings (the old placeholder COORD also matched the word COORDINATE and corrupted the TRACE label of CB-839 to CB-882, corrected in CB-883), and never put a vertical bar inside a DERIVED cell.
 
 **Concurrency (set aside).** A second Claude session (session link ending 4M15yZ) pushed e99d969a, CB-856; this session renumbered its own CB-856 to CB-857. On 25 December the Originator (ESC) said: "don't bother with the session continuation". The question is closed; this session continues. Always allocate CB numbers after fetching.
 
