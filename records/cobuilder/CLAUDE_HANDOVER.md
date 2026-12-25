@@ -1,3 +1,7 @@
+# Claude (live session) — CB-837: unification requirements; ΩEQUATE IX verified (25 December 2026)
+
+CB-837: ChatGPT ΩEQUATE IX (1023373e) recomputed: N = C3^12, G = N x| C24^2, kernel mod 3 = C3^14 (AGREES). R35 correction accepted (diag(w^(e b d)) is Clifford). Flags: C8 x C8 not dihedral (fixed P0108 §6.7a); P0112 Schrodinger row reworded; fibre-theorem item NOT stale (DIFFERS; R23 open). P0108 v0.6 §11 What completing unification requires: O1 no compact connected symmetry at either place of Q(sqrt5) (U(1) and amplitudes adopted; Eisenstein field), O2 places split boosts and phases, O3 tower not a continuum limit; open items in dependence order (selection of interaction first); completion tests T1-T9, none passed. Requests R36-R38. Receipts records/cobuilder/cb837/.
+
 # Claude (live session) — CB-836: coupling symmetry, Weil 5 + 4, ΩEQUATE VI verified (25 December 2026)
 
 CB-836: ChatGPT ΩEQUATE VI (97ff2130) recomputed: AGREES (40 Lagrangian planes, 360 stabilizer states, 144 product / 216 maximally entangled; K lift; non-Clifford phase gate; use symmetric Weyl operators W(v)W(-v) = I). R33: Weil lifts of B1, B2, K have commutant I, parity; C^9 = 5 + 4 (P0110 v0.4 §1.6). R32: with native steps A (+) I, I (+) A on 81 states: none 64; + linear K = GL4(F3) 24261120; + T_1 = A64 on the 64 doubly nonzero states (order 4.06e90); + T_3 mod 9 = 576 * 3^12 (P0108 v0.5 §6.7a). P0112 v0.4 Clifford row. Requests R34-R35. Receipts records/cobuilder/cb836/.

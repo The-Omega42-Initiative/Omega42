@@ -1,0 +1,3 @@
+PASS G1 N(phi^2) = N(1 + phi) = 1, and phi^(2n) = 6.85, 46.98, 322.0 for n = 2, 4, 6: the real norm-one group is unbounded (noncompact): [6.85, 46.98, 322.0]
+PASS G2 Eisenstein norm a^2 - ab + b^2 positive definite on the integer lattice; exactly 6 integral units (sixth roots of unity); 3 = -w^2 (1 - w)^2 ramifies: [(-1, -1), (-1, 0), (0, -1), (0, 1), (1, 0), (1, 1)]
+ALL PASS
