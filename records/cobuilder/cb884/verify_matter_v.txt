@@ -1,0 +1,5 @@
+PASS V1 rank of ker B = E - V + 1, and cycle currents add nothing to node updates: 
+PASS V2 the cycle sum of J changes (2 -> 0) on the unit triangle mod 3: J0 [1, 0, 1], b1 [0, 0, 0], J1 [0, 0, 0]
+PASS V3 winding 1 at P = 8; lifts at P = 24 give 0 and 1: 
+PASS V4 N^2 not additive: N(1)^2 = 1, N(2)^2 = 16: 
+ALL PASS

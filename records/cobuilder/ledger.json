@@ -7876,6 +7876,15 @@
       "claim": "ChatGPT OmegaMATTER III recomputed and agrees: a compact interacting state at rest on a triangle; on leafless trees over an integral domain no such state exists, so matter at rest needs a cycle; TRACE labels of CB-839 to CB-882 corrected; P0108 v1.57",
       "evidence": "records/cobuilder/2026-12-25_claude_cb883_matter_iii_cycle.md; records/cobuilder/cb882/verify_matter_iii.py",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-884",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Squares and dipoles host compact rest states, but no translation-invariant lattice of any dimension does; compact matter at rest needs a defect of the lattice and is always unstable at the real place; ChatGPT OmegaMATTER IV and V recomputed and agree; P0108 v1.58",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb884_rest_needs_defect.md; records/cobuilder/cb884/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

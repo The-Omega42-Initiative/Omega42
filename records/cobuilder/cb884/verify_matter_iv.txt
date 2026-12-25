@@ -1,0 +1,5 @@
+PASS K1 local continuity of co-moving q, and region balance by boundary flux (exact): 
+PASS K2 total co-moving q conserved (exact): 
+PASS K3 det(A - I) = -1 (a unit at both places), so no linear charge survives the uniform-b states: 
+PASS K4 ChatGPT square at rest (exact, mod 3^k); cyclic orientation not at rest: 
+ALL PASS

@@ -2330,7 +2330,7 @@
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
       "subtitle": "The living unification master: one law, two places, many worlds",
-      "version": "1.57",
+      "version": "1.58",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
@@ -2382,7 +2382,8 @@
         "CB-878",
         "CB-881",
         "CB-882",
-        "CB-883"
+        "CB-883",
+        "CB-884"
       ],
       "ratification": null,
       "public_release": true,

@@ -1,0 +1,6 @@
+PASS S1 diamond square, weights 4: lambda (1, 0, 0, -1) at rest over Q and mod 3^k; exterior at Y, Z stays zero: 
+PASS S2 dipole with m equal-weight channels: h = sum(w) L^4 (1_X - 1_W); at rest iff L^3 = -1/sum(w): 
+NOTE S3 is a separate receipt: square_one_zero.py (output square_one_zero.txt)
+PASS S4 lattices over F_7: no nonzero rest state in a 2 x 2 block (Z^2 with 4 and 8 neighbours, triangular): Z2_4: 0 rest states; Z2_8: 0 rest states; tri: 0 rest states
+PASS S5 the square rest state has the radial eigenvalues (-3 +- sqrt 13)/2 (real instability): 
+ALL PASS
