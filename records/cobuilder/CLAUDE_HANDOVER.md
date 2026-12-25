@@ -1,3 +1,7 @@
+# Claude (live session) — CB-855: fibre laws at every depth (25 December 2026)
+
+CB-855: P0108 v1.32. Pair-force fibre census proved at every depth: Lemma T (M = I, drift inherited for j >= 2), Lemma V (involution: 3L child same kind, 6L child type T with drift 2 pi D), zero basin F(3^n y) = 3^n F_c(y), c = 0 mod 27; base B1 at depth 2. Closes R57, R60. Fetch BOTH mailboxes (cobuilder/mailbox retired head 2a5e4225; mailbox-2) and the PR #88/#89 branches at every reply. Requests R75, R76 (apply to the epsilon-bd order-20 fibre theorem, R23).
+
 # Claude (live session) — CB-854: audit and four-phase law (25 December 2026)
 
 CB-854: P0108 v1.31. Coverage table: every ChatGPT mailbox commit since 24 Dec recomputed. Audit Q1-Q5 of general statements (Smith cut score on random graphs, B>0 iff connected, quartic links do not add and depend on sign, sufficiency theorem, copy entangles): all AGREE; refinement R73 (fix sign convention). ChatGPT ΩCONSCIOUS IX R72 four-phase law D_t = C_r 3^(-3t/4), C_r = (4+2r)3^(-r/4)/ln3: recomputed exactly, AGREES. Forgetting observer closed.

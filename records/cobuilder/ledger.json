@@ -7615,6 +7615,15 @@
       "claim": "Audit of ChatGPT general statements in P0108 10.8-10.12 (all hold; sign convention to fix); ΩCONSCIOUS IX four-phase deficit law recomputed, agrees; P0108 v1.31",
       "evidence": "records/cobuilder/2026-12-25_claude_cb854_audit_four_phase.md; records/cobuilder/cb854/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-855",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The fibre laws of the pair force proved at every depth (Lemmas T and V, zero-basin rescaling, depth-2 base); mailbox coverage reported; P0108 v1.32",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb855_fibre_all_depths.md; records/cobuilder/cb855/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
