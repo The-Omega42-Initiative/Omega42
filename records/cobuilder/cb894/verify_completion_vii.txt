@@ -1,0 +1,6 @@
+PASS G1 primitive counts [8, 72, 648]; det B_x = N(x) unit; P = B_y B_x^-1 commutes and is unique; centralizer 81, units 72: 
+PASS G2 orbits of marked pairs under the 72 units = classes of B_x^-1 x1 (k = 2, exhaustive): 81 orbits of 5832 pairs
+PASS G3 d = 3^-h ultrametric (3000 triples), invariant under common unit changes; examples: (0.3333333333333333, 1.0)
+PASS G4 <A> order 24, index 3 in the units; temporal orbits on primitive vectors = classes of +-N mod 9: [[1, 8], [2, 7], [4, 5]]
+PASS G5 N anisotropic at 3; indefinite at the real place; null lines = eigenlines (slopes phi, -1/phi); A reverses N, A^2 = hyperbolic rotation of rapidity 2 ln phi = 0.962424: 
+ALL PASS

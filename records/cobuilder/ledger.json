@@ -7966,6 +7966,15 @@
       "claim": "OmegaCOMPLETION reference implementation and computed profiles: native sequences mod 9, a 12-stage resistor ladder (exact and 3-decimal readings), the Fibonacci word with convergent controls, a six-test structural spectrum and safeguard checks; ChatGPT OmegaCOMPLETION VI recomputed and agrees, R119 closed, R120 negative; the declared precision belongs to the frozen frame; P0108 v1.67",
       "evidence": "records/cobuilder/2026-12-25_claude_cb893_computed_profiles.md; records/cobuilder/cb893/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-894",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaCOMPLETION relational geometry: ChatGPT VII recomputed and agrees; the complete marked invariant is a ratio in Z[phi]/3^k; temporal equivalence is the finer class of +-N; the norm form is anisotropic at 3 and indefinite at the real place, where A squared is a hyperbolic rotation; P0108 v1.68",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb894_relational_geometry.md; records/cobuilder/cb894/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
