@@ -7912,6 +7912,15 @@
       "claim": "ChatGPT OmegaMATTER VIII recomputed and agrees: decorated pockets are exactly isolated; linearized, gates couple only to occupied cells, so signals travel only through occupied clusters, and empty cells transmit only at quartic 3-adic order; P0108 v1.61",
       "evidence": "records/cobuilder/2026-12-25_claude_cb887_conduction.md; records/cobuilder/cb887/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-888",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT OmegaMATTER IX recomputed and agrees: static backgrounds carry no oscillatory waves; a period-two background with the pair vacuum in every cell carries an elliptic Floquet band 1 < mu < 5 with a flat band at rotation 1/3, on a medium that is still linearly unstable; P0108 v1.62",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb888_floquet_waves.md; records/cobuilder/cb888/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

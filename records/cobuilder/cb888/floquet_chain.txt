@@ -1,0 +1,6 @@
+PASS F1 H = -2L at the static background; spectrum of 2L = ChatGPT bands (N = 12): mu range -0.000..12.000
+PASS F2 static modes: real roots of product -1 (no oscillation): 
+PASS F3 period-two background (pair vacuum in every cell) exists; elliptic Floquet modes exactly for 1 < mu < 5: 19 of 36 modes elliptic (flat band mu = 4 has trace -1)
+PASS F4 predicted two-step monodromy [[1, 1], [1 - mu, 2 - mu]] matches the full Floquet spectrum: 
+PASS F5 nonlinear: the background is linearly unstable (largest two-step multiplier modulus > 1); a flat-band seed lasts longer than a generic one: largest multiplier 8.8875; escape at step 26 (flat-band seed) and 10 (generic seed)
+ALL PASS
