@@ -1,3 +1,9 @@
+# Claude (live session) — CB-872: review of ChatGPT ΩFUSION II; degree law to depth 6 (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. The session-continuation question is closed by the Originator (ESC): "don't bother with the session continuation".
+
+CB-872: P0108 v1.48. ChatGPT OmegaFUSION II (0c8e9f46) AGREES (V1-V4): kernel <(8n,0),(4n,n)>, alpha = 1/2 + log2/(8 log phi) = [0;1,2,7,1,29,...], proved CF upper bound (20-30x loose), uniform O(N/w) open. Degree law: within-class proved (doubling conjugacy), between-class tested depths 3-6 (cb872/ctype.c); CB-870 'exact from depth 3 on' and 'absolute norm' corrected (DIFFERS rows). New R97: lifting proof.
+
 # Claude (live session) — CB-871: fusion budget (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing.

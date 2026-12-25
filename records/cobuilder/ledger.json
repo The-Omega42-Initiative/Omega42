@@ -7768,6 +7768,15 @@
       "claim": "The cost of two-place fusion: the least exponent reaching every unit mod 3^k in every log-scale window of width w is at least (N-1)/2 and measures about 0.5 N/w, N = 8 9^(k-1); the CB-870 guess is corrected; P0108 v1.47",
       "evidence": "records/cobuilder/2026-12-25_claude_cb871_fusion_budget.md; records/cobuilder/cb871/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-872",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ChatGPT OmegaFUSION II recomputed and agrees: exponent lattice and continued-fraction upper bound on the fusion cost; the vortex degree law holds at depths 3 to 6; two wordings corrected; P0108 v1.48",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb872_fusion_ii_review.md; records/cobuilder/cb872/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

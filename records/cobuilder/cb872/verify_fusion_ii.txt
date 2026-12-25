@@ -1,0 +1,5 @@
+PASS V1 kernel <(8n,0),(4n,n)>, distinct representatives = all units: [(1, 8, 8), (2, 72, 72), (3, 648, 648), (4, 5832, 5832), (5, 52488, 52488), (6, 472392, 472392)]
+PASS V2 log scale = j lp + b l2 + H (p + q alpha): 
+PASS V3 max gap of {q alpha}, q < Q_l, <= 1/Q_l + 2/Q_(l+1), l = 1..13: alpha = [0,1,2,7,1,29,1,1,2,3,2,5], Q = [1, 1, 3, 22, 25, 747, 772, 1519, 3810, 12949, 29708, 161489], max gap * Q_l = 1.738
+PASS V4 construction bound covers the measured M of CB-871: k=2 w=0.01 Q=3810 bound=91500 M(CB-871)=3282; k=3 w=0.01 Q=12949 bound=932484 M(CB-871)=34539; k=2 w=0.04 Q=1519 bound=36516 M(CB-871)=1560; k=3 w=0.04 Q=3810 bound=274476 M(CB-871)=9845
+ALL PASS
