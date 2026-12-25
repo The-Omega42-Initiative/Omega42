@@ -1,0 +1,5 @@
+PASS P1 the m^2 characters of W_k are orthogonal (a complete set) and take exactly the values exp(2 pi i j/3^k), k = 1, 2: 
+PASS P2 a character of W_1 pulled back to W_2 is the character of W_2 with y = 3y' (direct system of roots of unity): 
+PASS P3 A is symmetric: F P_A = P_(A^-1) F, so on characters the native law acts as y -> A y read backwards: the dual world obeys the same law, with time reversed: 
+PASS P4 the 3^k-th roots of unity have angular gaps 2 pi/3^k -> 0 (dense in U(1) for the complex absolute value); 3-adically |w - 1|_3 = 3^(-1/(2*3^(k-1))) -> 1 for a primitive 3^k-th root, so they do not accumulate at 1: there is no 3-adic circle: [2.0944, 0.69813, 0.23271, 0.07757]
+ALL PASS

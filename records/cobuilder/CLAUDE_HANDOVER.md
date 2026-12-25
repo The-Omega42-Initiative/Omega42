@@ -1,3 +1,7 @@
+# Claude (live session) — CB-838: phases, selection, ΩEQUATE X verified (25 December 2026)
+
+CB-838: ChatGPT ΩEQUATE X (9829db44) recomputed on small groups: AGREES (gauge invariance; commutator sqrt(n-1)/n; J*P_fine J = P_coarse/M). R36 in part: every adopted root of unity is a character value of W_k; the character tower is mu_(3^inf) = Q3/Z3; F P_A = P_(A^-1) F (A symmetric); U(1) = Archimedean closure of the native characters, so O1 reduces to O2. R37 in part: S0 common quadratic kick, S1 exchange symmetry, S2 no self-interaction force h = e b d uniquely. P0108 v0.7 §11. Requests R39-R41. Receipts records/cobuilder/cb838/.
+
 # Claude (live session) — CB-837: unification requirements; ΩEQUATE IX verified (25 December 2026)
 
 CB-837: ChatGPT ΩEQUATE IX (1023373e) recomputed: N = C3^12, G = N x| C24^2, kernel mod 3 = C3^14 (AGREES). R35 correction accepted (diag(w^(e b d)) is Clifford). Flags: C8 x C8 not dihedral (fixed P0108 §6.7a); P0112 Schrodinger row reworded; fibre-theorem item NOT stale (DIFFERS; R23 open). P0108 v0.6 §11 What completing unification requires: O1 no compact connected symmetry at either place of Q(sqrt5) (U(1) and amplitudes adopted; Eisenstein field), O2 places split boosts and phases, O3 tower not a continuum limit; open items in dependence order (selection of interaction first); completion tests T1-T9, none passed. Requests R36-R38. Receipts records/cobuilder/cb837/.

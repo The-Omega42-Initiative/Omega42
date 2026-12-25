@@ -1,0 +1,5 @@
+PASS X1 H commutes with every vertex gauge transformation (S3, triangle, dim 216): 
+PASS X2 single loop link: ||(P E - E P)|F>|| = sqrt(n - 1)/n (n = 6, 24, 120): 
+PASS X3 depth: for a coarse flat face, given lifts of all but one edge, exactly one of the M lifts of the last edge is flat (probability 1/M); coarse nonflat faces have no flat lift (SL2(Z/9) -> SL2(Z/3), M = 27): 27
+PASS X3b kernel size of Sp4(Z/3^(k+1)) -> Sp4(Z/3^k) is 3^10 = 59049 (from CB-835), and |Sp4(F3)| = 51840: 
+ALL PASS

@@ -7462,6 +7462,15 @@
       "claim": "ΩEQUATE IX recomputed (AGREES; R35 correction accepted; fibre-theorem flag DIFFERS); P0108 v0.6 §11: obstructions O1-O3 and completion tests T1-T9",
       "evidence": "records/cobuilder/2026-12-25_claude_cb837_unification_requirements_equate_ix.md; records/cobuilder/cb837/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-838",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ΩEQUATE X recomputed (AGREES); phases as native characters with U(1) their Archimedean closure; S0-S2 select e b d uniquely; P0108 v0.7",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb838_phases_selection_equate_x.md; records/cobuilder/cb838/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
