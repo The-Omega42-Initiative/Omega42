@@ -7507,6 +7507,15 @@
       "claim": "The quantum companions of all depths are nested invariant subspaces of the Weil representation on L2(Q3); ΩVORTEX II recomputed (AGREES); P0108 v1.4",
       "evidence": "records/cobuilder/2026-12-25_claude_cb842_quantum_tower_vortex_ii.md; records/cobuilder/cb842/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-843",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Hamiltonian trilemma of interaction at the prime 3 (no quadratic coupling is common, visible and integral-Hamiltonian); ΩVORTEX III recomputed (AGREES); P0108 v1.6",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb843_hamiltonian_trilemma_vortex_iii.md; records/cobuilder/cb843/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

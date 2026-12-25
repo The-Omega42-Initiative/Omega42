@@ -1,3 +1,7 @@
+# Claude (live session) — CB-843: the Hamiltonian trilemma; ΩVORTEX III verified (25 December 2026)
+
+CB-843: P0108 v1.6 §6.8. Kick p -> p + f(q) symplectic iff f = grad V. P0108's e b d kick not symplectic (no Weil quantization; permutation unitary shows the factor 5). Common kick Hamiltonian iff h = (beta/2)(b + d)^2, V = beta (b + d)^3/6, 3-integral iff 3 | beta, and then invisible (census mod 9, 27). Hamiltonian unit kicks (V = b^2 d) break the relative law. Trilemma at 3: common, visible, integral-Hamiltonian, at most two. ChatGPT ΩVORTEX III and IV recomputed: AGREES; version labels v1.4b (III) and v1.5 (IV). Requests R51-R52.
+
 # Claude (live session) — CB-842: the quantum tower is one Hilbert space; ΩVORTEX II verified (25 December 2026)
 
 CB-842: P0108 v1.4. Weil representation on L2(Q3): A^2 in SL2(Z3) preserves V_k (support 3^-k Z3, invariant under 3^k Z3, dim 3^(2k)); restrictions = depth-k companions; V0 < V1 < V2 nested (checked at resolutions 81, 729; translation control). Two-place quantum space L2(R) x L2(Q3). ChatGPT ΩVORTEX II recomputed: AGREES (D = A^4 C, <A,D> = C24 x C3; literal doubling keeps 40 of 1771 windings; t^3 - 3t + 1; triangle Laplacian 0,3,3); energy wording of §5.6 corrected. Requests R49-R50.

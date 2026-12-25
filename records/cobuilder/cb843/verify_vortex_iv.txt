@@ -1,0 +1,2 @@
+PASS VORTEX IV: twist equilibrium and energy formula; Hessian spectrum matches 4[cos sin^2 + cos sin^2] (n = 8, p = 1, q = 2); stable counts [9, 121, 1225, 11449]; unit axial energies [18.745166, 19.626724, 19.726685, 19.737817]; A^2 eigenvalue phi^2 = 2.618034 > 1: 
+ALL PASS

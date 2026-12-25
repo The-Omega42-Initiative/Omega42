@@ -1,0 +1,2 @@
+PASS VORTEX III: twist is an equilibrium; E0, B and margins as reported for n = 8, 24, 72, 216; n = 8: E0 = 8 - 4 sqrt 2; 3E0 < 2 for n >= 72; random search on the boundary (n = 8) finds nothing below B: {8: (2.3431457505, 2.6932179247), 24: (0.8177801691, 2.2142232412), 72: (0.2739817374, 2.0694929171), 216: (0.0913787822, 2.02295216)}
+ALL PASS
