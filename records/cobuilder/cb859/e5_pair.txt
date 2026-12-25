@@ -1,0 +1,1 @@
+pair E 5 first dips [] count 0 min after t=10 1.5556 at 207

@@ -1,0 +1,8 @@
+PASS Q1 record counts, fibre sizes 3^(k - r) and 2 3^(3j), counts 3^(k - 4j - 1), H(h) and H(v | h) (k = 1 to 7): 
+PASS Q2 the increment direction (a + b, -b)/N(S) is primitive for primitive S: 
+   k = 1: 9 record classes; silent class of size 1; every other class a single state: True
+   k = 2: 73 record classes; silent class of size 9; every other class a single state: True
+   k = 3: 649 record classes; silent class of size 81; every other class a single state: True
+   k = 4: 5833 record classes; silent class of size 729; every other class a single state: True
+PASS Q3 consecutive records separate every relative state outside the permanently silent set (k = 1 to 4, 60 records): 
+ALL PASS

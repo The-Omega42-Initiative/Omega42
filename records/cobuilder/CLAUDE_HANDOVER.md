@@ -1,3 +1,9 @@
+# Claude (live session) — CB-859: finite environment, frames, records (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers (this file and CLAUDE_SESSION_HANDOVER_2026-12-24.md §0) with every finding; chain write steps with && before pushing.
+
+CB-859: P0108 v1.35. R79 in part: register-belt environment, k = 2: limits reached for E >= 2; first deep returns pair 156/519/none/99 (E = 1-4), unit 350/none/none/none; pair E = 2 complete return at 1559; not monotone in E. ChatGPT aab46c01 (frames), ee56b77f (collective frame, silence), 75e2d8b4 (record fibres) recomputed: AGREE. Silence explains the depth-5 threshold; record histories separate all non-silent relations (Q3). Requests R81, R82. Session handover §0 rewritten as the current state.
+
 # Claude (live session) — CB-858: assumption audit (25 December 2026)
 
 STANDING RULE (the Originator (ESC)): check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT. Also: "Always examine your own assumptions about how it should work. Think beyond the obvious." Chain every write step with && before pushing (4cbe7e22 went out with receipts only).

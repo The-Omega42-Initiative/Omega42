@@ -1,0 +1,7 @@
+PASS F1 det B_x = N(x), a unit; co-moving coordinates invariant ([72, 5832, 472392] cases): 
+PASS F2 exactly one commuting map c I + d A sends a primitive x to a primitive z, and it is invertible (m = 3, 9): 
+PASS F3 nonprimitive x: determinant divisible by 3: 
+PASS R1 S evolves by A, and z' = z + (2h/N(S))(a + b, -b), with v = b c + (a + b) d (m = 3, 9, 27; eps = 1, 2): 
+PASS R2 silent counts 24, 1944, 157464: [24, 1944, 157464]
+PASS R3 silent fraction 3^-ceil(k/4); two consecutive silent steps iff u, v divisible by 3^ceil(k/4), then silent forever (k = 1 to 5): 
+ALL PASS

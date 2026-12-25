@@ -1,0 +1,13 @@
+   pair E = 1: max 1.5556, first deep return 156, min after t = 10 0.2222
+   pair E = 2: max 1.7778, first deep return 519, min after t = 10 0.0000
+   pair E = 3: max 1.7778, first deep return None, min after t = 10 1.2222
+   pair E = 4: max 1.7778, first deep return 99, min after t = 10 0.6667
+   unit E = 1: max 2.0000, first deep return 350, min after t = 10 0.7778
+   unit E = 2: max 2.0000, first deep return None, min after t = 10 1.4444
+   unit E = 3: max 2.0000, first deep return None, min after t = 10 1.6667
+PASS V1 fresh-bath limits reached for E >= 2 (pair 16/9, unit 2); E = 1 pair reaches 14/9: 
+PASS V2 first deep returns: pair 156, 519, none, 99 (E = 1 to 4); unit 350, none, none (E = 1 to 3): 
+PASS V3 pair, E = 2: complete return g = 0 at t = 1559: 
+PASS V4 the arrow is not monotone in the environment size (pair: 99 at E = 4 < 156 at E = 1 < 519 at E = 2): 
+PASS V5 register belt at E = 1 never returns to g = 0 within 3000 steps (the native-world environment returns at 120, CB-858): 
+ALL PASS

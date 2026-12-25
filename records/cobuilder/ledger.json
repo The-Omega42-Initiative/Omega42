@@ -7651,6 +7651,15 @@
       "claim": "Assumption audit of the forgetting observer: eps b d needs a moving observed world, the pair force is relational, a finite environment recurs; ΩGENESIS III recomputed; P0108 v1.34",
       "evidence": "records/cobuilder/2026-12-25_claude_cb858_assumptions_audit.md; records/cobuilder/cb858/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-859",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The arrow in a finite environment is not monotone in its size; ChatGPT ΩGENESIS IV, ΩRELATION I and II recomputed; record histories separate every non-silent relation; P0108 v1.35",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb859_environment_records.md; records/cobuilder/cb859/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
