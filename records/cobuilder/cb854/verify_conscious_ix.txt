@@ -1,0 +1,11 @@
+PASS X3 C_0..C_3 = 3.6409569065, 4.1497934812, 4.2042149002, 3.9931406391: ['3.6409569065', '4.1497934812', '4.2042149002', '3.9931406391']
+   j = 1: scaled deficit / C_r at t = [48, 52, 56, 57, 58, 59, 60]: ['0.999999994', '1.0', '0.9999999998', '0.9999999999', '1.0', '1.0', '1.0']
+   j = 2: scaled deficit / C_r at t = [36, 40, 44, 45, 46, 47, 48]: ['1.0', '0.9999998374', '1.0', '0.9999999978', '0.9999999961', '0.9999999953', '0.999999994']
+PASS X1 the eight coarse squared amplitudes sum exactly to 2 (4 + 2r) 3^(-t + q), t = 1 to 40, j = 1 and 2: 
+PASS X2 the scaled deficit tends to C_r in each of the four phases (j = 1 to t = 60, j = 2 to t = 48): 
+   j = 2: slowest non-coarse rate 0.400312318 (3^-3/4 = 0.438691338)
+   j = 3: slowest non-coarse rate 0.400312318 (3^-3/4 = 0.438691338)
+PASS X4 every non-coarse character decays at least as fast as 3^(-3/4) per step (j = 2, 3): 
+PASS X5 ChatGPT W5: H_10 = 1.9989093577058556, H_20 = 1.9999997462553907: 
+PASS X6 scaled deficit at t = 20 (j = 1) is 3.6409578: 3.640957795
+ALL PASS

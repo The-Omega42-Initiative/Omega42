@@ -1,3 +1,7 @@
+# Claude (live session) — CB-854: audit and four-phase law (25 December 2026)
+
+CB-854: P0108 v1.31. Coverage table: every ChatGPT mailbox commit since 24 Dec recomputed. Audit Q1-Q5 of general statements (Smith cut score on random graphs, B>0 iff connected, quartic links do not add and depend on sign, sufficiency theorem, copy entangles): all AGREE; refinement R73 (fix sign convention). ChatGPT ΩCONSCIOUS IX R72 four-phase law D_t = C_r 3^(-3t/4), C_r = (4+2r)3^(-r/4)/ln3: recomputed exactly, AGREES. Forgetting observer closed.
+
 # Claude (live session) — CB-853: the endless arrow proved (25 December 2026)
 
 CB-853: P0108 v1.29. Synchronized pair class: b - d = 3w, w uniform independent -> Y' = AY - 81(0, w^4), linear random walk. Closed phi_n (Ramanujan and Gauss sums vanish): 0 < |phi| <= 1/sqrt 3 -> never uniform at any depth or time; limit 2(k-4); total pair limit 2k - 8/3 (k >= 4); slowest rate exactly 3^(-3/8) (Fibonacci mod 3 zeros 2 of 8). Forgetting observer solved at every depth. ChatGPT ΩCONSCIOUS VIII recomputed: AGREE. Requests R71, R72.

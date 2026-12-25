@@ -7606,6 +7606,15 @@
       "claim": "Synchronized pair class is a linear random walk: never uniform at any depth, limit 2(k-4), slowest rate 3^(-3/8); forgetting observer solved at every depth; ΩCONSCIOUS VIII recomputed; P0108 v1.29",
       "evidence": "records/cobuilder/2026-12-25_claude_cb853_sync_walk.md; records/cobuilder/cb853/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-854",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Audit of ChatGPT general statements in P0108 10.8-10.12 (all hold; sign convention to fix); ΩCONSCIOUS IX four-phase deficit law recomputed, agrees; P0108 v1.31",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb854_audit_four_phase.md; records/cobuilder/cb854/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,0 +1,9 @@
+PASS Q1 Smith-form cut score equals the enumerated image on random weighted graphs (4480 cut evaluations): 
+PASS Q2 B > 0 iff the mod-3^k edge graph is connected (12288 graph-depth cases): 
+   m  3 J_pair 0.918296 | two links into one node, signs (+,+) 1.392147, (+,-) 1.435521 | 2 J_pair 1.836592
+   m  9 J_pair 1.974938 | two links into one node, signs (+,+) 2.801003, (+,-) 2.990018 | 2 J_pair 3.949875
+   m 27 J_pair 3.031579 | two links into one node, signs (+,+) 4.209858, (+,-) 4.511384 | 2 J_pair 6.063158
+PASS Q3 a single quartic bridge has the pair score; two quartic links into one node score strictly less than the sum, and the score depends on the sign convention (m = 3, 9, 27): 
+PASS Q4 V(q) <= V(X), equality exactly when every fibre has a common optimal action (3000 random problems, 1492 with equality): 
+PASS Q5 the copy of a uniform superposition has Schmidt rank 9 (entangled); a cloner would need <psi|phi> = <psi|phi>^2, false for <psi|phi> = 1/3: 
+ALL PASS
