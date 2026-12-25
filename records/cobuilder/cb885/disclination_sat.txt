@@ -1,0 +1,9 @@
+control diamond with trees: satisfiable
+control path, S in {1, 2}: UNSAT
+pocket: square lattice with a diamond bubble at gates (3, 3), (3, 4): ['W', 'X']
+k=3: no admissible finite support up to radius 6
+k=4: no admissible finite support up to radius 6
+k=5: no admissible finite support up to radius 6
+k=6: no admissible finite support up to radius 6
+k=7: no admissible finite support up to radius 6
+k=8: no admissible finite support up to radius 6

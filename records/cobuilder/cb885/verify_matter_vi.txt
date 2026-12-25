@@ -1,0 +1,5 @@
+PASS G1 the winding of z^3 is three times the winding of z: 
+PASS G2 Z/(8 3^(k-1)) = Z/8 x Z/3^(k-1) (CRT, k = 1..6): 
+PASS G3 unit cubes = +-1 mod 9; cube roots mod 3^k form one class mod 3^(k-1) (unique root in Z_3): 
+PASS G4 2 eps = +-1 mod 9 exactly when eps = +-4 mod 9: 
+ALL PASS

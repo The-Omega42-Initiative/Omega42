@@ -7885,6 +7885,15 @@
       "claim": "Squares and dipoles host compact rest states, but no translation-invariant lattice of any dimension does; compact matter at rest needs a defect of the lattice and is always unstable at the real place; ChatGPT OmegaMATTER IV and V recomputed and agree; P0108 v1.58",
       "evidence": "records/cobuilder/2026-12-25_claude_cb884_rest_needs_defect.md; records/cobuilder/cb884/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-885",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Point disclinations of the square lattice do not host matter at rest; a doubly covered boundary is needed, which a pocket joined through cancelling gates supplies; the CB-884 curvature reading is withdrawn; ChatGPT OmegaMATTER VI recomputed and agrees; P0108 v1.59",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb885_disclination_pockets.md; records/cobuilder/cb885/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
