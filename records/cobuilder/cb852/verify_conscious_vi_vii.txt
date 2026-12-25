@@ -1,0 +1,11 @@
+   m  3 H(Z) 0.503258335 I(Z;a) 0.197159723 I(Z;b) 0.197159723 I(Z;N) 0.503258335 raw coordinate entropy 1.584963
+   m  9 H(Z) 1.912113891 I(Z;a) 0.296787721 I(Z;b) 0.296787721 I(Z;N) 1.912113891 raw coordinate entropy 3.169925
+   m 27 H(Z) 3.320969447 I(Z;a) 0.365447451 I(Z;b) 0.365447451 I(Z;N) 3.320969447 raw coordinate entropy 4.754888
+   m 81 H(Z) 4.729825003 I(Z;a) 0.424911042 I(Z;b) 0.424911042 I(Z;N) 4.729825003 raw coordinate entropy 6.339850
+PASS A1 H(Z) and I(Z; a) = I(Z; b) at m = 3, 9, 27, 81 (7380 states): 
+PASS A2 N carries the full target entropy; raw coordinate entropy exceeds H(Z): 
+PASS A3 Z = N^2 is A-invariant and N changes sign under A: 
+PASS A4 E[V] = 1/2 and J_pair(k) - (k - 3) log2 3 -> H(V) = log2(3/2) + (1/2) log2 3: 1.377443751 against 1.377443751
+PASS B1 optimal success 2/3, 2/3, 1, 5/9, 1 and 4/9 without observation, at every depth tested: 
+PASS B2 the mod-3 norm counts are (1, 4, 4): 
+ALL PASS

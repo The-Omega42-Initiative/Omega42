@@ -1,0 +1,47 @@
+   pair T = 1  ranks by c0 [1, 0, 1, 1, 0, 1, 1, 0, 1]  affine mod 3 True
+   pair T = 2  ranks by c0 [2, 0, 1, 2, 1, 2, 1, 1, 2]  affine mod 3 True
+   pair T = 3  ranks by c0 [2, 0, 2, 2, 1, 2, 2, 2, 2]  affine mod 3 True
+   pair T = 4  ranks by c0 [2, 0, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   pair T = 5  ranks by c0 [2, 0, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   pair T = 6  ranks by c0 [2, 0, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   pair T = 7  ranks by c0 [2, 0, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   unit T = 1  ranks by c0 [1, 1, 1, 1, 1, 1, 1, 1, 1]  affine mod 3 True
+   unit T = 2  ranks by c0 [2, 2, 1, 2, 2, 1, 2, 2, 1]  affine mod 3 True
+   unit T = 3  ranks by c0 [2, 2, 2, 2, 2, 1, 2, 2, 2]  affine mod 3 True
+   unit T = 4  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   unit T = 5  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   unit T = 6  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   unit T = 7  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   weak T = 1  ranks by c0 [1, 1, 1, 1, 1, 1, 1, 1, 1]  affine mod 3 True
+   weak T = 2  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   weak T = 3  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   weak T = 4  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   weak T = 5  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   weak T = 6  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+   weak T = 7  ranks by c0 [2, 2, 2, 2, 2, 2, 2, 2, 2]  affine mod 3 True
+PASS S2 all affine mod 3 (the lemma applies): 
+PASS S2 unit: rank 2 for every class exactly from T = 4: 
+PASS S2 weak (level 2): rank 2 for every class from T = 2: 
+PASS S2 pair: rank 2 for the eight non-synchronized classes from T = 4; rank 0 for c0 = (0, 1) at every T: 
+   weak k = 2  gain at t = 39: 0.000000 trits (x 9 = 0.0000)
+   weak k = 3  gain at t = 39: 2.000000 trits (x 9 = 18.0000)
+   weak k = 4  gain at t = 39: 4.000000 trits (x 9 = 36.0000)
+   weak k = 5  gain at t = 39: 6.000000 trits (x 9 = 54.0000)
+   unit k = 2  gain at t = 39: 2.000000 trits (x 9 = 18.0000)
+   unit k = 3  gain at t = 39: 4.000000 trits (x 9 = 36.0000)
+   unit k = 4  gain at t = 39: 6.000000 trits (x 9 = 54.0000)
+   unit k = 5  gain at t = 39: 8.000000 trits (x 9 = 72.0000)
+   pair k = 2  gain at t = 39: 1.777778 trits (x 9 = 16.0000)
+   pair k = 3  gain at t = 39: 3.555556 trits (x 9 = 32.0000)
+   pair k = 4  gain at t = 39: 5.333333 trits (x 9 = 48.0000)
+   pair k = 5  gain at t = 39: 7.333333 trits (x 9 = 66.0000)
+PASS S1 no class ever exceeds 2(k - 1) trits (k = 2 to 5, all couplings): 
+PASS S3 exact chain k = 2 to 5: unit 2(k - 1) in every class at t = 4; weak 2(k - 2) from t = 2; pair 2(k - 1) at t = 4 in the eight classes; synchronized class 0 for k <= 4: 
+   synchronized pair class k = 5: H(Y | c0) at t = 10, 20, 399: 1.99890936, 1.99999975, 2.00000000
+   synchronized pair class k = 6: H(Y | c0) at t = 10, 20, 399: 3.99890888, 3.99999975, 4.00000000
+   synchronized pair class k = 7: H(Y | c0) at t = 10, 20, 199: 5.99890851, 5.99999975, 6.00000000
+PASS S4 synchronized class: Y mod 81 determined (k = 5, 6); limiting gain 2(k - 4) at k = 5, 6, 7: 
+PASS S4b the synchronized class is never exactly uniform: through 2000 steps at k = 5 and k = 6 (exact integers): periods 216, 216
+   k = 5 one-period eigenvalue moduli: ['1.0', '2.2551652e-39', '2.2551652e-39', '2.2551652e-39', '2.2551652e-39', '2.2551652e-39', '2.2551652e-39', '2.2551652e-39', '2.2551652e-39']
+PASS S5 k = 5: eigenvalue 1 and eight of modulus 2.2552e-39 per period of 216; slowest decay 0.66234 per step: 0.6623377821
+ALL PASS

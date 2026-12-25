@@ -1,3 +1,7 @@
+# Claude (live session) — CB-852: R65 at every depth (25 December 2026)
+
+CB-852: P0108 v1.27. Gain = mean over 9 coarse start classes of H(Y | c0); bound 2(k-1). Hensel lemma + mod-3 rank table: unit rank 2 all classes from t=4 -> gain 2(k-1) from t=4 at all depths (D); weak level-2 rank 2 from t=2 -> 2(k-2) (D). Pair: 8 classes rank 2 from t=4; synchronized class (X = Y mod 3) rank 0, Y mod 81 fixed; at k>=5 it gains 2(k-4) in the limit (k=5-7), never reached (exact through 2000 steps), decay 0.66234/step at k=5. CB-850 pair law and 4-step bound refuted from k=5 (DIFFERS rows). ChatGPT ΩCONSCIOUS VI, VII recomputed: AGREE. Requests R69, R70.
+
 # Claude (live session) — CB-851: depth 4 and causal access (25 December 2026)
 
 CB-851: P0108 v1.24. Forgetting observer at k = 4 via reduced chain on (X mod 3, Y): gains unit 6, pair 48/9, weak 4 trits (fits 2(k-1), 16(k-1)/9, 2(k-2)); saturation by t = 4; periods 8, 40. §10.9a new: pair causal access exact formula at every depth, linear only for k <= 4, rate -> 1 trit, deficit to unit -> log2 6 (27/40 hypothesis refuted). ChatGPT ΩCONSCIOUS IV (1ab2f6d2) and V (3a7041fc) recomputed: all AGREE. Requests R65 (cont.), R67, R68.
