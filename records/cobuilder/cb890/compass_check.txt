@@ -1,0 +1,9 @@
+PASS K1 unique completion 1; candidate 6 violates 3 of 5 constraints: completions [1]
+PASS K2 signature (e, -e, -e); example residuals (0, 3, 6, 6, 0, 0, 0); all 72 single errors have distinct syndromes: 
+PASS K3 Fibonacci code mod 9: 81 words, minimum distance d(n) as listed; OmegaSL block code n = 4 has d = 3: n, words, d: [(4, 81, 3), (6, 81, 4), (9, 81, 6), (12, 81, 9), (16, 81, 12), (24, 81, 18)]; rate 2/n
+PASS K4 maps from a 5-cycle into W_1 commuting with A: only the zero map (9^5 maps tested): 
+PASS K5 random permutations: fraction of states forced to the zero orbit: mean 0.874 (7/8 = 0.875)
+PASS K6 exact equivariant maps from one 8-cycle into W_k: |Fix(A^8)| = 9 at every depth: [9, 9, 9]
+PASS K7 reduction mod 9 commutes with the pair-force map mod 27 (all 729 states): 
+PASS K8 over Z/9: H = (3) has kernel {0, 3, 6} and Hx = 1 has no solution (Smith form needed): 
+ALL PASS

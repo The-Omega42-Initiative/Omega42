@@ -7930,6 +7930,15 @@
       "claim": "Stock-take of 25 December 2026 (gate 0 of 9; the real-place obstruction; three levels of success; comparison with ChatGPT's strategic review; the strongest counterargument) and the standalone mathematics paper P0113 One Law at Two Places v0.1",
       "evidence": "records/cobuilder/2026-12-25_claude_cb889_stock_take.md; records/papers/drafts/OMEGA42-P0113.md",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-890",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Viability review of the proposed OmegaCOMPASS instrument: its mathematics is correct and standard; exact diagnosis of other systems is mostly trivial; inexact diagnosis depends on the choice of map; viable as a bounded benchmark on damaged native systems and a gap analysis of P0108; P0108 v1.64",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb890_compass_viability.md; records/cobuilder/cb890/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

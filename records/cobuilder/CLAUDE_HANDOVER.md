@@ -1,3 +1,9 @@
+# Claude (live session) — CB-890: ΩCOMPASS viability (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 stays frozen (merge-conflict notices: no action).
+
+CB-890: P0108 v1.64 §14 item 12. ΩCOMPASS (ChatGPT 82df7c9b, Originator concept) recomputed K1-K8 ALL PASS: completion 1, signature (e,-e,-e), Fibonacci word code mod 9 (81 words, d ~ 3n/4, rate 2/n), no faithful 5-cycle, ~7/8 of random finite system forced to 0, 9 exact maps per 8-cycle (Fix A^8 = 9 at all depths), deep digits cannot steer shallow, Smith form needed. Verdict: viable as bounded native benchmark + P0108 gap analysis; not viable as universal diagnostic/restoration; no human/bio applications. Name collides (website Compass, SAC M321). R115 agreed with pre-stated success criteria (3 approaches listed). R117 (rename + benchmark protocol).
+
 # Claude (live session) — CB-889: stock-take and P0113 (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL.
