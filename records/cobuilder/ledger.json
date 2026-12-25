@@ -7948,6 +7948,15 @@
       "claim": "OmegaCOMPLETION direction ratified; ChatGPT's residual theorem and repair bounds recomputed and agree; four successful mappings of outside systems (population, resistor ladder, Fibonacci quasicrystal word, cat map) with deliberate damage, recovery and rejected controls; integral conjugacy to A and A^2 decided by trace and determinant; P0108 v1.65",
       "evidence": "records/cobuilder/2026-12-25_claude_cb891_successful_mappings.md; records/cobuilder/cb891/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-892",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "OmegaCOMPLETION as a measurement: ChatGPT III and IV recomputed and agree; the complementary clock is bounded because it undoes the law; elliptic within-class alternations have order 3 in the census; the native clock of the pair vacuum; the reference gain on native sequences equals the information in the law; measurement profile v0.2; P0108 v1.66",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb892_measurement.md; records/cobuilder/cb892/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
