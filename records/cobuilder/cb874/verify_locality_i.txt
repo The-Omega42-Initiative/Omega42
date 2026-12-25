@@ -1,0 +1,4 @@
+PASS L1 phi^n s and 2^n s are unbounded in the physical embedding: 
+PASS L2 orbit sizes 8 3^(k-g-1) under phi and 8 9^(k-g-1) under <phi, 2>: k=1 g=0: 8, 8; k=2 g=0: 24, 72; k=2 g=1: 8, 8; k=3 g=0: 72, 648; k=3 g=1: 24, 72; k=3 g=2: 8, 8
+PASS L3 x -> phi x maps edges of G_j to edges of G_(j+1) on a 625-point patch: 
+ALL PASS

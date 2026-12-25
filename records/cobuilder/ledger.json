@@ -7786,6 +7786,15 @@
       "claim": "ChatGPT OmegaFUSION III recomputed and agrees: Z[zeta5]/3^k addresses, 10 9^(k-1) sectors with group Z/10 x (Z/3^(k-1))^2, infinite address fibres; OmegaSL compatibility map and the prototype's silent drop of unknown keys; P0108 v1.49",
       "evidence": "records/cobuilder/2026-12-25_claude_cb873_fusion_iii_review.md; records/cobuilder/cb873/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-874",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Five native principles select the pair force eps (b - d)^4 up to three coupling classes and exclude eps b d; ChatGPT OmegaLOCALITY I recomputed and agrees; the choice between minimal degree and a unique class remains; P0108 v1.50",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb874_native_selection.md; records/cobuilder/cb874/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

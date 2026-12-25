@@ -1,0 +1,7 @@
+PASS S1 least monomial degree with 3-integral potential and non-affine depth-1 force: r=1 integral=True affine-mod-3=True; r=2 integral=False affine-mod-3=False; r=3 integral=True affine-mod-3=True; r=4 integral=True affine-mod-3=False; r=5 integral=False affine-mod-3=True; r=6 integral=True affine-mod-3=False; r=7 integral=True affine-mod-3=True; r=8 integral=False affine-mod-3=False
+PASS S2 homogeneity under doubling forces a monomial (c_j (2^j - lambda) = 0, powers 2^j distinct): 
+PASS S3 3-divisible lower terms change the census (homogeneity is not decorative): m=27 eps=1: 4 of 9 equal; m=27 eps=2: 2 of 9 equal; m=27 eps=4: 1 of 9 equal; m=81 eps=1: 4 of 9 equal; m=81 eps=2: 2 of 9 equal; m=81 eps=4: 1 of 9 equal
+PASS S4 relational and Hamiltonian: eps b d neither; g(b + d) Hamiltonian only; pair force both: {'eps b d (common)': (False, False), 'g(b + d) (common)': (False, True), 'eps (b - d)^4 (pair)': (True, True)}
+PASS S5 covariance under adding a native solution to both worlds: pair force yes, eps b d no (mod 9, all states): {'pair': True, 'ebd': False}
+PASS S6 the three degree-4 coupling classes are eps mod 9 up to sign: m=27: [[1, 8], [2, 7], [4, 5]]; m=81: [[1, 8], [2, 7], [4, 5]]
+ALL PASS

@@ -1,3 +1,9 @@
+# Claude (live session) — CB-874: native selection of the interaction (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
+
+CB-874: P0108 v1.50. The Originator asked for the next issue: selection of the interaction (§14 item 1, T1). Principles N1 relational, N2 Hamiltonian 3-integral, N3 D-covariant, N4 faithful mod 3, N5 minimal degree => eps (b - d)^4, eps in {+-1},{+-2},{+-4} mod 9; eps b d excluded (not relational, not Hamiltonian). cb874/selection.py S1-S6 ALL PASS. Fork: r = 4 (minimal) vs r = 6 (unique class). ChatGPT OmegaLOCALITY I (5b92c533) AGREES (L1-L3): no bounded stencil invariant under phi or 2; covariance between layers; orbit sizes 8*3^(k-g-1), 8*9^(k-g-1). R99 to ChatGPT. Next: test r = 6 against the period-3 discriminator; put the selected pair force into L2(R) x L2(Q3) (item 3).
+
 # Claude (live session) — CB-873: review of ChatGPT ΩFUSION III; sector group; OmegaSL (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox-2 head is unchanged right before writing AND right before pushing. Session-continuation question closed by the Originator (ESC).
