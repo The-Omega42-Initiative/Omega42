@@ -1,0 +1,10 @@
+PASS M1 Bloch eigenvalues on the unit circle with sin theta = -q sin k (861 (q, k) pairs): 
+PASS M2 evanescent modes in the gap: cosh kappa = |sin theta / q0| solves the dispersion: 
+PASS M3 exact eigenstate F(v) = lambda v (sympy), vacuum p0 = -119/169, q0 = -120/169, E = 4, |Im lambda| = 12/13 > |q0|: 
+PASS M4 family t = a(s - 1): center phase lambda^2, gap iff a^2 > 3: 
+   noise 0e+00: core fraction at steps 10, 100, 1000, 3000, 20000: [1.0, 1.0, 1.0, 1.0, 1.0]; distance from lambda^n v: ['3.4e-15', '4.6e-14', '1.4e-12', '4.4e-12', '6.6e-11']; up to a global phase: ['3.2e-15', '1.9e-14', '1.3e-13', '1.2e-12', '3.0e-12']; |E drift| 1.2e-14
+   noise 1e-06: core fraction at steps 10, 100, 1000, 3000, 20000: [1.0, 1.0, 1.0, 1.0, 1.0]; distance from lambda^n v: ['2.4e-05', '7.3e-05', '6.3e-04', '1.9e-03', '1.2e-02']; up to a global phase: ['2.4e-05', '7.2e-05', '6.1e-04', '1.8e-03', '1.2e-02']; |E drift| 6.8e-14
+   noise 1e-04: core fraction at steps 10, 100, 1000, 3000, 20000: [1.0, 0.99999, 0.99996, 0.99995, 0.99998]; distance from lambda^n v: ['3.5e-03', '1.2e-02', '1.1e-01', '3.3e-01', '2.0e+00']; up to a global phase: ['3.4e-03', '1.0e-02', '7.2e-02', '2.1e-01', '1.4e+00']; |E drift| 2.4e-14
+   noise 1e-02: core fraction at steps 10, 100, 1000, 3000, 20000: [0.72428, 0.00179, 0.03362, 0.00525, 0.00845]; distance from lambda^n v: ['2.0e+00', '2.8e+00', '2.9e+00', '2.9e+00', '2.9e+00']; up to a global phase: ['1.4e+00', '2.8e+00', '2.7e+00', '2.8e+00', '2.8e+00']; |E drift| 1.4e-14
+PASS M5 stability test computed (one float step reproduces the eigenstate to 1.6e-16): 
+ALL PASS

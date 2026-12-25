@@ -1,0 +1,26 @@
+PASS S1 vacuum monodromy [[1, 1 - r], [1, 2 - r]], trace 3 - r: {2: 1, 3: 0, 4: -1, 5: -2, 6: -3, 7: -4, 8: -5}; elliptic orders {2: 6, 3: 4, 4: 3}: 
+   r = 2  delta 1e-01: escaped  0/16; largest excursion / delta among bounded 1.88
+   r = 2  delta 3e-02: escaped  0/16; largest excursion / delta among bounded 1.77
+   r = 2  delta 1e-02: escaped  0/16; largest excursion / delta among bounded 1.74
+   r = 2  delta 3e-03: escaped  0/16; largest excursion / delta among bounded 1.74
+   r = 2  delta 1e-03: escaped  0/16; largest excursion / delta among bounded 1.72
+   r = 3  delta 1e-01: escaped  0/16; largest excursion / delta among bounded 3.81
+   r = 3  delta 3e-02: escaped  0/16; largest excursion / delta among bounded 3.95
+   r = 3  delta 1e-02: escaped  0/16; largest excursion / delta among bounded 3.86
+   r = 3  delta 3e-03: escaped  0/16; largest excursion / delta among bounded 3.78
+   r = 3  delta 1e-03: escaped  0/16; largest excursion / delta among bounded 3.76
+   r = 4  delta 1e-01: escaped 16/16 (first at step 4); largest excursion / delta among bounded -
+   r = 4  delta 3e-02: escaped 16/16 (first at step 14); largest excursion / delta among bounded -
+   r = 4  delta 1e-02: escaped 16/16 (first at step 33); largest excursion / delta among bounded -
+   r = 4  delta 3e-03: escaped 16/16 (first at step 102); largest excursion / delta among bounded -
+   r = 4  delta 1e-03: escaped 16/16 (first at step 295); largest excursion / delta among bounded -
+PASS S2 long iteration (2e5 steps of F^2): r = 2 bounded from 1e-2 inward; r = 4 escapes: 
+PASS S3 r = 2 twist: rotation number of F^2 -> 1/6, with rho - 1/6 = -0.068 delta^2 (R^2 1.0000): the Birkhoff coefficient is nonzero: [(0.02, 0.166639), (0.014, 0.166653), (0.01, 0.16666), (0.007, 0.166663), (0.005, 0.166665)]
+   r = 4: 11 periodic orbits of period 1..8 found; elliptic 1 (strong-resonant 1); non-resonant elliptic tested: []
+PASS S4 r = 4 periodic-orbit census computed: by period: {1: 2, 2: 1, 3: 0, 4: 0, 5: 0, 6: 6, 7: 0, 8: 2}
+PASS S5 collective mode: S = X + Y follows A exactly (16 steps, exact rationals) while the relative motion stays near the vacuum; |S| grows by phi^2 = 2.6180 per two steps: 
+PASS S6 r = 2 island: directions bounded out of 16 at starting distance [(0.2, 16), (0.3, 10), (0.4, 8), (0.5, 0), (0.6, 0)]: 
+   N2 (3-integral potential): {2: False, 3: True, 4: True}; N4 (not affine mod 3): {2: True, 3: False, 4: True}; coupling classes mod 9: {2: 1, 3: 2, 4: 3}
+   3-adic unit vacuum exists for (modulus, couplings with a vacuum, unit couplings): {2: [(9, 6, 6), (27, 18, 18), (81, 54, 54)], 4: [(9, 2, 6), (27, 6, 18), (81, 18, 54)]}
+PASS S7 r = 2 fails only N2 (potential x^3/3), has one coupling class (unique up to native symmetry) and a unit vacuum for every unit coupling at the 3-adic place; r = 3 fails N4 (x^3 = x mod 3); r = 4 passes both: 
+ALL PASS

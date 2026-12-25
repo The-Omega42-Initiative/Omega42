@@ -1,0 +1,4 @@
+PASS V1 E-preserving integer matrices: 8; order 4: [(0, -1, 1, 0), (0, 1, -1, 0)]: 
+PASS V2 Cayley parameter t = q/(1 + p); t in 3Z_(3) gives p = 1, q = 0 mod 3: 
+PASS V3 t = 3s: 50/50 random states spread over at least 20 sites in 40 steps; tuned t = 3s(s - 1): unit pulse occupies sites [10] after 40 steps: 
+ALL PASS

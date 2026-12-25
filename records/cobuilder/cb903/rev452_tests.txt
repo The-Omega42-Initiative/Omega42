@@ -1,0 +1,19 @@
+   'in 2026.': [] -> ['two', 'thousand', 'twenty', 'six']
+   'pi is 3.14.': ['pi'] -> ['pi', 'three', 'point', 'one', 'four']
+   'error ±0.5.': ['error'] -> ['error', 'plus', 'minus', 'zero', 'point', 'five']
+   "CLAUDE'S PILOT": ["CLAUDE'S", 'PILOT'] -> ['CLAUDE', 'PILOT']
+   "THE PLAYERS' SCORES": ["PLAYERS'", 'SCORES'] -> ['PLAYERS', 'SCORES']
+   "IT'S DONE": ['DONE'] -> ['DONE']
+   'version v3.14.2 released': ['version', 'v3', 'released'] -> ['version', 'v3', 'released']
+   'host 192.168.1.1 down': ['host', 'down'] -> ['host', 'down']
+   'CB-612..624 reviewed': ['CB', 'reviewed'] -> ['CB', 'reviewed']
+   'In 2026. Then 2027.': [] -> ['two', 'thousand', 'twenty', 'six', 'two', 'thousand', 'twenty', 'seven']
+   'in 2026': ['two', 'thousand', 'twenty', 'six'] -> ['two', 'thousand', 'twenty', 'six']
+PASS T1 defect cases fixed; contractions and embedded forms unchanged: 
+PASS T2 built-in suite: Rev.451 67 PASS / 0 FAIL, Rev.452 67 PASS / 0 FAIL, same checks: 
+PASS T3 corpus of 1484 titles: trailing-period changes 0 (Rev.451: 66); upper-case changes 0 (Rev.451: 26): 
+   coordinate changes: 'Claude → ChatGPT · 27 November 2026 · Research record R-01: the Omega42 mathemat' (5, 19, 112, 34) -> (1, 20, 115, 35)
+   coordinate changes: 'Claude → ChatGPT · 27 November 2026 · Research record R-02: O-30 settled. Six na' (5, 28, 148, 41) -> (1, 29, 152, 42)
+   coordinate changes: 'ΩATLAS III — EXTEND; Originator ratified preceding development. Read ΩATLAS II, ' (4, 206, 1177, 390) -> (5, 208, 1188, 393)
+PASS T4 impact: 3 of 1484 titles change coordinate as written (3 change anchor): 
+ALL PASS

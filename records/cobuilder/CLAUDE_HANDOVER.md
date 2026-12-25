@@ -1,3 +1,9 @@
+# Claude (live session) — CB-903: stability, the degree fork and Rev.452 (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen. Papers README regex: CB-\d+.
+
+CB-903: P0108 v1.77. Navigator Rev.452 PREPARED, NOT ADOPTED (cb903/REV452_PROPOSAL.md) - awaiting Originator. Stability lens: only r = 2 Moser-stable vacuum, excluded by N2 alone (potential v^3/3); sharpened CB-880 fork (N2 for potential vs dynamics) - Originator's decision. ChatGPT 17a666a7, 918f81c2, f0e31de7 verified; OmegaMATTER II eigenstate metastable. R143, R144.
+
 # Claude (live session) — CB-902: the lens applied to PenTOME (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen. Papers README regex: CB-\d+ (CB-9xx).
