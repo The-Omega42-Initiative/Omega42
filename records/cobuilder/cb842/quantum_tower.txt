@@ -1,0 +1,6 @@
+PASS Q1 the kernel gives a unitary satisfying Egorov's relation for M = A^2 (N = 9, 81): 
+PASS Q2 U_81(A^2) preserves V_0 (dim 1), V_1 (dim 9) and V_2 (dim 81); restrictions are unitary: {0: 1, 1: 9, 2: 81}
+PASS Q3 the restriction to V_1 has the spectrum of the depth-1 companion U_9(A^2) up to a global phase: 
+PASS Q4 at resolution N = 729: V_1 (dim 9) inside V_2 (dim 81) inside C^729, each invariant, restrictions = the depth-1 and depth-2 companions up to phase: the quantum tower is one nested Hilbert space: 
+PASS Q5 control: the finest translation (x -> x + 3^-K) does not preserve V_1, so the invariance in Q2-Q4 is a property of the symplectic Weil action: 
+ALL PASS

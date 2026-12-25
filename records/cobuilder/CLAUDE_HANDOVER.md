@@ -1,3 +1,7 @@
+# Claude (live session) — CB-842: the quantum tower is one Hilbert space; ΩVORTEX II verified (25 December 2026)
+
+CB-842: P0108 v1.4. Weil representation on L2(Q3): A^2 in SL2(Z3) preserves V_k (support 3^-k Z3, invariant under 3^k Z3, dim 3^(2k)); restrictions = depth-k companions; V0 < V1 < V2 nested (checked at resolutions 81, 729; translation control). Two-place quantum space L2(R) x L2(Q3). ChatGPT ΩVORTEX II recomputed: AGREES (D = A^4 C, <A,D> = C24 x C3; literal doubling keeps 40 of 1771 windings; t^3 - 3t + 1; triangle Laplacian 0,3,3); energy wording of §5.6 corrected. Requests R49-R50.
+
 # Claude (live session) — CB-841: vortex doubling — scale, coupling, Galois (25 December 2026)
 
 CB-841: P0108 v1.2 §5.6. D = 2I: N(Dx) = 4N(x), commutes with A (mechanical similarity, not symplectic); T_e o D = D o T_(2e); 2 primitive root mod 3^k, so doubling orbits on couplings = valuation shells: circuit {1,2,4,8,7,5} = unit couplings (one census), 3-6 axis = weak (census of no coupling), 0 free: the vortex diagram is the phase diagram of the coupling. chi(Dx) = sigma_2(chi(x)); vortex circuit = Gal(Q(zeta_9)/Q); Galois conjugate unitaries keep rational observables, permute irrational ones in three mirror pairs {1,8},{2,7},{4,5} (example sums to 1/2). ChatGPT ΩVORTEX I census recomputed: AGREES. Requests R47-R48.
