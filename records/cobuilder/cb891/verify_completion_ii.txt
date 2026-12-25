@@ -1,0 +1,4 @@
+PASS Z1 one vector edit at any position repairs an infeasible array; repairs at a position number 3^(2(k-h)): 
+PASS Z2 ambiguity K of size 3^(2h); one scalar reading separates at most 3^h; two consecutive b readings separate all: 
+PASS Z3 image census of I - A^L (k = 1..4, five L): 20 of 20 match 3^(2(k-h)): 
+ALL PASS

@@ -7939,6 +7939,15 @@
       "claim": "Viability review of the proposed OmegaCOMPASS instrument: its mathematics is correct and standard; exact diagnosis of other systems is mostly trivial; inexact diagnosis depends on the choice of map; viable as a bounded benchmark on damaged native systems and a gap analysis of P0108; P0108 v1.64",
       "evidence": "records/cobuilder/2026-12-25_claude_cb890_compass_viability.md; records/cobuilder/cb890/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-891",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "OmegaCOMPLETION direction ratified; ChatGPT's residual theorem and repair bounds recomputed and agree; four successful mappings of outside systems (population, resistor ladder, Fibonacci quasicrystal word, cat map) with deliberate damage, recovery and rejected controls; integral conjugacy to A and A^2 decided by trace and determinant; P0108 v1.65",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb891_successful_mappings.md; records/cobuilder/cb891/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

@@ -1,0 +1,7 @@
+PASS R1 residual theorem: feasible fraction 1 if 8 does not divide L, 3^(-2h) if it does; |ker| maps per array: k=2 L=5: feasible 81/81, maps 1; k=2 L=7: feasible 81/81, maps 1; k=2 L=8: feasible 9/81, maps 9; k=2 L=16: feasible 9/81, maps 9; k=2 L=24: feasible 1/81, maps 81; k=2 L=40: feasible 9/81, maps 9; k=2 L=72: feasible 1/81, maps 81
+PASS R2 every integer matrix (entries in [-4, 4]) with trace 1, det -1 is conjugate to A, and with trace 3, det 1 to A^2, in GL_2(Z): 16 matrices
+PASS M1 population: total obeys the Fibonacci law; missing year completed uniquely; a cull is located and sized; fecundity 2 rejected: cull signatures (year, pairs, first nonzero residual, size): [(2, 1, [1, 2], -1), (2, 2, [1, 2], -2), (2, 3, [1, 2], -3)]
+PASS M2 unit ladder: residual zero; transfer conjugate to A^2; every single fault located, typed, shunt value recovered; Rs/Rp = 2 rejected; noise 1e-9: false alarms 0/200, a 10% shunt fault detected 200/200: false alarms 0/200, detections 200/200
+PASS M3 Fibonacci word: counts = A^n; balanced and mechanical; every interior flip localized to <= 2 positions; balance leaves 2 completions in some cases, the cut-and-project test selects the true one; random word rejected: localized to one position 179, to two 14 (of 193); balance alone ambiguous in 12; the mechanical test resolves 10 with 233 letters and the remaining 2 with 377; random word: 4482 unbalanced windows over 12 of 12 blocks
+PASS M4 cat map on 3^k-torsion points = A^2 on W_k (up to the coordinate swap); primitive periods 4 3^(k-1) (k = 1..5): 
+ALL PASS

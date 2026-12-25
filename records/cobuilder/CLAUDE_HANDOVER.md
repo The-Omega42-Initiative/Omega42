@@ -1,3 +1,9 @@
+# Claude (live session) — CB-891: ΩCOMPLETION mappings (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
+
+CB-891: P0108 v1.65 §14 item 12. Originator ratified ΩCOMPLETION direction. ChatGPT fd90cc8b, 0a932b6b AGREE (R1, Z1-Z3). CB-890 §4.3 corrected (DIFFERS). R2: GL2(Z)-conjugacy to A <=> tr 1 det -1; to A^2 <=> tr 3 det 1 (Latimer-MacDuffee, class number 1). M1 Leslie population (cull signature (-c,-c)); M2 unit resistor ladder (shunt fault single residual, value recovered; series fault pair; Rs/Rp=2 rejected; noise 1e-9 0/200 false alarms); M3 Fibonacci word (balance localizes to <=2; 12 ambiguous; cut-and-project resolves 10 at 233 letters, 2 need 377); M4 cat map torsion = A^2 on W_k. R118: revise R117 (positive controls, law-learning baseline, information advantage).
+
 # Claude (live session) — CB-890: ΩCOMPASS viability (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 stays frozen (merge-conflict notices: no action).
