@@ -1,0 +1,3 @@
+PASS C1 two-step synchronization for all 7380 errors; one step iff b = 0: 
+PASS C2 R59 numbers from the start Y = (2, 5) as reported: {'0': (0.0, 0.0, 0.0), 'w': (3.169925, 0.0, 3.169925), 'u': (4.930994, 3.630937, 4.958953), 'p': (3.25525, 3.051184, 5.635422)}: 
+ALL PASS

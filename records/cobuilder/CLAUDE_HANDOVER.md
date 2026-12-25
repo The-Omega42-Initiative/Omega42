@@ -1,3 +1,7 @@
+# Claude (live session) — CB-848: duration of the observer's record (25 December 2026)
+
+CB-848: P0108 v1.17 §10.5 (R59; merged with ChatGPT v1.16 ΩCONSCIOUS I §10.6, recomputed: AGREES). Observer uniform, observed at (0,1); mutual information exact. Max record: weak 3.17 / unit 5.00 / pair 5.99 bits (m = 9); 6.34 / 7.98 / 8.81 (m = 27). Erased exactly at the full revival time: 24/72 (weak), 480/1440 (unit), 120/360 (pair): multiples of 5 for the couplings that create 5. First guess (first vanishing only at multiples of 5) false. Requests R61-R62.
+
 # Claude (live session) — CB-847: observation as participation (25 December 2026)
 
 CB-847: P0108 v1.15 §10.5 (with ChatGPT v1.14 §9.5 record-and-feedback mechanism, recomputed: AGREES) (Originator: "If the observer participates in the act of creating the observed, then what is the mechanism?"). Computed: observed world's own history acquires periods 15, 30, 120 under unit coupling (none under weak); relative state native; weak records erase (entropy returns to 0), unit not. Reading: coupling, co-creation of shared motion, definiteness by discarded information, selection of one Galois-conjugate world by the Archimedean place. §6.10b affine fibre mechanism M1-M3 (census reproduced depths 2-6; involution cycles -> N_(k+1) = 3N_k + 1). ChatGPT ΩVORTEX VIII recomputed: AGREES with p += dV/dq; octic census depends on potential sign. Requests R59-R60.

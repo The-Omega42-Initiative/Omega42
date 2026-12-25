@@ -7552,6 +7552,15 @@
       "claim": "Observation as participation (computed O1-O4 and typed reading); affine fibre mechanism of the pair force; ΩVORTEX VIII recomputed (AGREES, octic sign dependence); P0108 v1.14",
       "evidence": "records/cobuilder/2026-12-25_claude_cb847_observation_participation.md; records/cobuilder/cb847/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-848",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Duration of the observer's record: erased at the full revival time, which carries the created prime 5 for unit and pair couplings; P0108 v1.16",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb848_record_duration.md; records/cobuilder/cb848/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

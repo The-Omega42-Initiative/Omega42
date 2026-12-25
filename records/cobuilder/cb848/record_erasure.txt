@@ -1,0 +1,13 @@
+   m  9 none  first product time     1 | full revival     24 | max I 0.000 | mean I over revival 0.0 bits
+   m  9 weak  first product time     7 | full revival     24 | max I 3.170 | mean I over revival 1.981 bits
+   m  9 unit  first product time   479 | full revival    480 | max I 4.997 | mean I over revival 3.869 bits
+   m  9 pair  first product time   120 | full revival    120 | max I 5.988 | mean I over revival 3.711 bits
+   m 27 none  first product time     1 | full revival     72 | max I 0.000 | mean I over revival 0.0 bits
+   m 27 weak  first product time    23 | full revival     72 | max I 6.340 | mean I over revival 4.519 bits
+   m 27 unit  first product time  1439 | full revival   1440 | max I 7.984 | mean I over revival 6.594 bits
+   m 27 pair  first product time   360 | full revival    360 | max I 8.805 | mean I over revival 6.262 bits
+PASS R1 with no coupling the record is always empty; every coupling writes a record (max I > 0) that is fully erased at the revival time T_rev: 
+PASS R2 the revival time carries the created rhythm: T_rev divides the native period (24, 72) for weak coupling and is a multiple of 5 for the unit coupling and the pair force: 
+PASS R3 stronger participation writes a larger record: max I increases from weak to unit to pair (mod 9 and 27); mean I is larger for unit and pair than for weak: 
+PASS R4 (correction of a first guess) the first time the record vanishes is not tied to the created prime: weak 7 and 23, unit none within 480 at m = 9 and 1439 at m = 27: 
+ALL PASS
