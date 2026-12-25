@@ -7642,6 +7642,15 @@
       "claim": "Fibre theorem of order 20 proved at every depth for every unit coupling; ChatGPT ΩGENESIS I and II and ΩCONSCIOUS X recomputed; alpha = -1 is the time-reversed alpha = 0; P0108 v1.33",
       "evidence": "records/cobuilder/2026-12-25_claude_cb857_fibre20_genesis.md; records/cobuilder/cb857/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-858",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Assumption audit of the forgetting observer: eps b d needs a moving observed world, the pair force is relational, a finite environment recurs; ΩGENESIS III recomputed; P0108 v1.34",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb858_assumptions_audit.md; records/cobuilder/cb858/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

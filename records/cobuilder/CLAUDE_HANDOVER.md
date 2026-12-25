@@ -1,3 +1,9 @@
+# Claude (live session) — CB-858: assumption audit (25 December 2026)
+
+STANDING RULE (the Originator (ESC)): check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT. Also: "Always examine your own assumptions about how it should work. Think beyond the obvious." Chain every write step with && before pushing (4cbe7e22 went out with receipts only).
+
+CB-858: P0108 v1.34. Audit U1-U5: eps b d gains 2(k-g-v) (unit), 2(k-g-1-v) (weak), zero at rest; pair gain independent of Y0 (relational); forgetting a or b alone suffices; finite environment (conveyor of E worlds) recurs: E = 1 pair 120, unit 4800; E = 2 reaches fresh-bath limits then deep return (pair 2/3 at 599-600). ChatGPT ΩGENESIS III (5a4fd238) recomputed: AGREE. Requests R79, R80.
+
 # Claude (live session) — CB-857: fibre theorem of order 20 at every depth (25 December 2026)
 
 STANDING RULE (the Originator (ESC), 25 Dec 2026): at every round fetch BOTH mailboxes (cobuilder/mailbox, cobuilder/mailbox-2) and the ChatGPT PR branches, and ALWAYS leave a message for ChatGPT in mailbox-2, even if only to say there is nothing to report. "Constant communication is important."
