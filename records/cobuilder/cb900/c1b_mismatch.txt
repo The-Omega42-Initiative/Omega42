@@ -1,0 +1,3 @@
+mismatch p = 0.2  REC 30/30 0.01968  VP 30/30 0.20276  LIN 30/30 0.06573  SPL 30/30 0.01480
+mismatch p = 0.6  REC 17/30 0.09734  VP 30/30 0.20105  LIN 30/30 0.20669  SPL 30/30 0.13961
+PASS C1b computed (no expected ordering asserted)

@@ -1,0 +1,7 @@
+p = 0.05  REC 30/30 0.01382  VP 30/30 0.00084  LIN 30/30 0.08577  SPL 30/30 0.01249  VP worst freq error 0.010 Hz
+p = 0.20  REC 30/30 0.01748  VP 30/30 0.00091  LIN 30/30 0.13159  SPL 30/30 0.02082  VP worst freq error 0.010 Hz
+p = 0.40  REC 30/30 0.03155  VP 30/30 0.00096  LIN 30/30 0.22119  SPL 30/30 0.06117  VP worst freq error 0.020 Hz
+p = 0.60  REC 14/30 0.11384  VP 30/30 0.00126  LIN 30/30 0.43925  SPL 30/30 0.27425  VP worst freq error 0.010 Hz
+p = 0.80  REC  0/30    -     VP 30/30 0.00194  LIN 30/30 0.77395  SPL 30/30 0.86473  VP worst freq error 0.030 Hz
+p = 0.90  REC  0/30    -     VP 30/30 0.00239  LIN 30/30 0.97125  SPL 30/30 1.46748  VP worst freq error 0.040 Hz
+PASS C1: recurrence abstains from p = 0.8; variable projection completes at every rate and beats interpolation throughout

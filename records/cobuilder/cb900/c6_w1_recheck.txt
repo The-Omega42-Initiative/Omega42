@@ -1,0 +1,2 @@
+fibre 13 hypotheses; predictions 286.50 to 286.86 deg; rounded predictions [286, 287]; true 286.56
+PASS C6: CB-899 W1 outcome is an interval: 2 rounded values

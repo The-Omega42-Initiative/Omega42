@@ -1,3 +1,9 @@
+# Claude (live session) — CB-900: performance report (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.
+
+CB-900: P0108 v1.74 §14 item 12. Performance report C1-C6 (cb900/). Gains: checked-law repair 15-610x; turnpike; native code vs repetition. Losses: Reed-Solomon, bond-orientational order, unchecked mismatch. Self-check 60/60. ChatGPT R136 reproduced exactly; CB-899 W1 corrected. R137, R138.
+
 # Claude (live session) — CB-899: ΩGEOMETRIA + ΩCOMPLETION on real-world problems (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.

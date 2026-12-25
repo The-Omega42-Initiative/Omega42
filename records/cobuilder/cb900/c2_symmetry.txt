@@ -1,0 +1,19 @@
+quasicrystal (10): 41 points
+   clean                      G-EXACT  100 %  G-ROBUST    0 %  BOO  100 %
+   noise 5 %                  G-EXACT   65 %  G-ROBUST   32 %  BOO  100 %
+   delete 20 %                G-EXACT    0 %  G-ROBUST    5 %  BOO  100 %
+   outliers 10 %              G-EXACT    0 %  G-ROBUST   88 %  BOO   95 %
+   delete 20 % + off-center   G-EXACT    2 %  G-ROBUST    2 %  BOO   98 %
+triangular (6): 73 points
+   clean                      G-EXACT  100 %  G-ROBUST  100 %  BOO  100 %
+   noise 5 %                  G-EXACT   68 %  G-ROBUST   80 %  BOO  100 %
+   delete 20 %                G-EXACT    0 %  G-ROBUST   40 %  BOO  100 %
+   outliers 10 %              G-EXACT    0 %  G-ROBUST   60 %  BOO  100 %
+   delete 20 % + off-center   G-EXACT    0 %  G-ROBUST   42 %  BOO  100 %
+square (4): 69 points
+   clean                      G-EXACT  100 %  G-ROBUST  100 %  BOO  100 %
+   noise 5 %                  G-EXACT   78 %  G-ROBUST  100 %  BOO  100 %
+   delete 20 %                G-EXACT    0 %  G-ROBUST   90 %  BOO  100 %
+   outliers 10 %              G-EXACT    0 %  G-ROBUST  100 %  BOO  100 %
+   delete 20 % + off-center   G-EXACT    0 %  G-ROBUST   95 %  BOO  100 %
+PASS C2: exact certification on clean patterns; robustness table computed

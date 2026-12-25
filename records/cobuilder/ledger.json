@@ -8020,6 +8020,15 @@
       "claim": "OmegaGEOMETRIA v0.2, corrected after ChatGPT review, combined with OmegaCOMPLETION on six real-world problems: the pentagram of Venus from 13/8, Fibonacci ratios in planetary periods at chance level, musical tuning as three-gap structure, audio dropout repair, ISBN-13 limits, restriction mapping from a partial digest; P0108 v1.73",
       "evidence": "records/cobuilder/2026-12-25_claude_cb899_real_world.md; records/cobuilder/cb899/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-900",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Performance report of OmegaGEOMETRIA with OmegaCOMPLETION on harder problems against conventional baselines: gains of 15 to 610 times with a correct and checked law, large gains on exact structure, losses to Reed-Solomon and bond-orientational order and under unchecked model mismatch; the residual self-check flags every mismatch with no false flags; ChatGPT R136 pilot reproduced; CB-899 W1 corrected; P0108 v1.74",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb900_performance.md; records/cobuilder/cb900/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

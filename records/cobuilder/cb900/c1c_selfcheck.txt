@@ -1,0 +1,4 @@
+p = 0.2 matched    median observed-sample residual 0.0100; flagged 0/30
+p = 0.2 mismatched median observed-sample residual 0.2007; flagged 30/30
+p = 0.6 matched    median observed-sample residual 0.0098; flagged 0/30
+p = 0.6 mismatched median observed-sample residual 0.2040; flagged 30/30

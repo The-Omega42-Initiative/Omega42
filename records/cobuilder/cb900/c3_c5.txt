@@ -1,0 +1,13 @@
+   n = 10 sites, L =  200: max time 0.000 s; solutions {1: 10}; altered length -> no map in 10/10; brute force would test 5.29e+13 placements
+   n = 20 sites, L =  400: max time 0.003 s; solutions {1: 10}; altered length -> no map in 10/10; brute force would test 6.95e+30 placements
+   n = 40 sites, L =  800: max time 0.107 s; solutions {1: 10}; altered length -> no map in 10/10; brute force would test 1.55e+65 placements
+   n = 80 sites, L = 1600: max time 0.284 s; solutions {1: 10}; altered length -> no map in 10/10; brute force would test 1.04e+134 placements
+PASS C3 turnpike at scale: every instance solved; every altered instance reported as a contradiction: 
+   Fibonacci mod 9      d = 6  block error at p = 0.1, 0.2, 0.3, 0.4: [0.0013, 0.0181, 0.0736, 0.1935]
+   repetition           d = 4  block error at p = 0.1, 0.2, 0.3, 0.4: [0.0118, 0.0652, 0.1641, 0.326]
+   Reed-Solomon GF(9)   d = 7  block error at p = 0.1, 0.2, 0.3, 0.4: [0.0011, 0.0149, 0.0674, 0.1788]
+PASS C4 codes: Fibonacci code d = 6 beats repetition (d = 4) and is beaten by Reed-Solomon (d = 7, MDS): 
+   pair ratios up to 6: 29; hits Fibonacci 3 (random mean 2.24, p = 0.3876), non-Fibonacci small 2 (random mean 1.34, p = 0.3920); by system {'Jupiter': (1, 1), 'Saturn': (2, 1), 'Uranus': (0, 0)}
+   Fibonacci ratios used: 28; non-Fibonacci small ratios used: [1.167, 1.2, 1.25, 1.333, 1.4, 1.75, 2.333, 3.5, 6.0]
+PASS C5 moons: Fibonacci and non-Fibonacci resonance counts against chance: 
+ALL PASS
