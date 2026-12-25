@@ -7471,6 +7471,15 @@
       "claim": "ΩEQUATE X recomputed (AGREES); phases as native characters with U(1) their Archimedean closure; S0-S2 select e b d uniquely; P0108 v0.7",
       "evidence": "records/cobuilder/2026-12-25_claude_cb838_phases_selection_equate_x.md; records/cobuilder/cb838/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-839",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "ΩEQUATE XI, XII, XIII recomputed (AGREES); the native law on the solenoid as one dynamics at both places (fixed points = 3-free part of det(A^n - I)); P0108 v0.9",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb839_solenoid_equate_xi_xii.md; records/cobuilder/cb839/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

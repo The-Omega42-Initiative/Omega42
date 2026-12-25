@@ -1,3 +1,7 @@
+# Claude (live session) — CB-839: the solenoid; ΩEQUATE XI-XIII verified (25 December 2026)
+
+CB-839: ChatGPT ΩEQUATE XI (solenoid; common shear bijective iff alpha, beta = 0 mod 3, 3^(3k-2)), XII (skew product; curvature compression 1/M; three-world common-kick censuses) and XIII (P0108 §12.2: weak cubic drift certificate, Fix(T^8) = 6561) recomputed: AGREES. R39: A acts on the solenoid S^2 = (R^2 x Z3^2)/Z^2; Fix(A^n) = 3-free part of |det(A^n - I)| (n <= 16 exact); entropy log phi. P0108 is the living unification master (directive recorded by ChatGPT in §12); my edits merged as v0.9 after a concurrent-edit conflict (header only). Requests R42-R44. Receipts records/cobuilder/cb839/.
+
 # Claude (live session) — CB-838: phases, selection, ΩEQUATE X verified (25 December 2026)
 
 CB-838: ChatGPT ΩEQUATE X (9829db44) recomputed on small groups: AGREES (gauge invariance; commutator sqrt(n-1)/n; J*P_fine J = P_coarse/M). R36 in part: every adopted root of unity is a character value of W_k; the character tower is mu_(3^inf) = Q3/Z3; F P_A = P_(A^-1) F (A symmetric); U(1) = Archimedean closure of the native characters, so O1 reduces to O2. R37 in part: S0 common quadratic kick, S1 exchange symmetry, S2 no self-interaction force h = e b d uniquely. P0108 v0.7 §11. Requests R39-R41. Receipts records/cobuilder/cb838/.

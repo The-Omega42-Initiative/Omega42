@@ -1,0 +1,16 @@
+PASS XI-1 solenoid (R x Z3)/Z: coordinates compatible under z -> z^3 and invariant under the diagonal integers (200 samples, 8 levels): 
+PASS XI-2 common shear bijective iff alpha, beta = 0 mod 3; counts 3 (mod 3) and 81 (mod 9) = 3^(3k-2); (3, 0, 1) bijective mod 9: {3: 3, 9: 81}
+PASS XII-1 skew product (B x + v(z), B z) inverted by z = B^-1 z', x = B^-1(x' - v(z)): 
+PASS XII-2 two-edge face: the fraction of the M^2 lifts that are flat is 1/M for coarse flat and 0 for coarse nonflat, so J*P_f J = P_coarse/M and the leakage norm on a flat input is sqrt(M-1)/M (M = 27): 27
+    none 3 {1: 1, 8: 91}
+    none 9 {1: 1, 8: 91, 24: 22113}
+    pair 3 {1: 1, 8: 19, 32: 18}
+    pair 9 {1: 1, 8: 91, 24: 2673, 96: 4860}
+    triple 3 {1: 1, 8: 34, 24: 14, 40: 3}
+    triple 9 {1: 1, 8: 172, 24: 8883, 48: 2592, 72: 1458, 120: 729}
+    weak pair 3 {1: 1, 8: 91}
+    weak pair 9 {1: 1, 8: 91, 24: 22113}
+    weak triple 3 {1: 1, 8: 91}
+    weak triple 9 {1: 1, 8: 820, 24: 21870}
+PASS XII-3 three-world common-kick censuses mod 3 and 9 (none, pair, triple, weak pair, weak triple) as reported; weak cubic changes the census mod 9: 
+ALL PASS

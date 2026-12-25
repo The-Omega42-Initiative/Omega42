@@ -1,0 +1,4 @@
+PASS XIII T^8 = x + 3D(x mod 3) with D a function of the residue; zero drift exactly on the 9 synchronized residues; 433 distinct drifts; Fix(T^8) = 6561; T^24 = I: (9, 433, 6561)
+PASS XIII census follows: C8 = (6561 - 1)/8 = 820 and C24 = (531441 - 6561)/24 = 21870: 
+PASS XIII two-coordinate certificate: (a,b) -> (b, a + b + 3b^3) mod 9 returns after 8 steps for a, b in 0..2: 
+ALL PASS
