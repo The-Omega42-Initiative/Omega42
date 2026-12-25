@@ -1,0 +1,10 @@
+truth: 91 points; 20 candidate lattice vectors, minimum separation of their images 0.727
+deleted 10 %, noise 0 %: CERTIFIED recall 0.879 precision 1.000 | CANDIDATE recall 1.000 precision 1.000 | BASELINE recall 0.055 precision 0.022 | lifted 100.0 %, abstained 0/20
+deleted 10 %, noise 2 %: CERTIFIED recall 0.893 precision 0.934 | CANDIDATE recall 1.000 precision 0.943 | BASELINE recall 0.056 precision 0.025 | lifted 100.0 %, abstained 0/20
+deleted 10 %, noise 5 %: CERTIFIED recall 0.735 precision 0.373 | CANDIDATE recall 0.915 precision 0.411 | BASELINE recall 0.105 precision 0.040 | lifted 88.3 %, abstained 0/20
+deleted 30 %, noise 0 %: CERTIFIED recall 0.728 precision 1.000 | CANDIDATE recall 0.988 precision 1.000 | BASELINE recall 0.064 precision 0.103 | lifted 95.7 %, abstained 0/20
+deleted 30 %, noise 2 %: CERTIFIED recall 0.788 precision 0.930 | CANDIDATE recall 0.990 precision 0.944 | BASELINE recall 0.054 precision 0.088 | lifted 95.5 %, abstained 0/20
+deleted 30 %, noise 5 %: CERTIFIED recall 0.651 precision 0.730 | CANDIDATE recall 0.941 precision 0.766 | BASELINE recall 0.077 precision 0.098 | lifted 66.3 %, abstained 0/20
+deleted 50 %, noise 0 %: CERTIFIED recall 0.659 precision 1.000 | CANDIDATE recall 0.980 precision 1.000 | BASELINE recall 0.017 precision 0.077 | lifted 56.9 %, abstained 1/20
+deleted 50 %, noise 2 %: CERTIFIED recall 0.602 precision 0.924 | CANDIDATE recall 0.939 precision 0.942 | BASELINE recall 0.022 precision 0.068 | lifted 52.5 %, abstained 2/20
+deleted 50 %, noise 5 %: CERTIFIED recall 0.477 precision 0.725 | CANDIDATE recall 0.765 precision 0.726 | BASELINE recall 0.024 precision 0.091 | lifted 40.1 %, abstained 2/20

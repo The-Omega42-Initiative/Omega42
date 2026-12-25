@@ -1,0 +1,23 @@
+PASS B1 1481 titles: anchors used {1: 127, 2: 158, 3: 247, 4: 154, 5: 115, 6: 135, 7: 185, 8: 209, 9: 151} (only 1..9 reachable); coordinate depends on counts mod 9 only; arms, CCD, PAB, Moebius are functions of the anchor: 
+   upper case                 n = 1481  anchor unchanged  99.86 %  counts unchanged  98.24 %
+   doubled spaces             n = 1481  anchor unchanged 100.00 %  counts unchanged 100.00 %
+   NFD                        n = 1481  anchor unchanged 100.00 %  counts unchanged 100.00 %
+   trailing period            n = 1481  anchor unchanged  95.61 %  counts unchanged  95.54 %
+   inserted stopword          n = 1481  anchor unchanged 100.00 %  counts unchanged 100.00 %
+   reversed word order        n = 1481  anchor unchanged 100.00 %  counts unchanged 100.00 %
+   one content word deleted   n = 1480  anchor unchanged  31.55 %  counts unchanged  29.93 %
+   one vowel replaced         n = 1481  anchor unchanged  83.05 %  counts unchanged  32.01 %
+PASS B2 invariant under spacing, NFD, stopwords and word order; two defects: 26 titles change under upper case (all contain a possessive), 66 under a trailing period (all end in a digit): [('in 2026', ['two', 'thousand', 'twenty', 'six']), ('in 2026.', []), ("Claude's pilot", ['Claude', 'pilot']), ("CLAUDE'S PILOT", ["CLAUDE'S", 'PILOT'])]
+PASS B3 resolution: anchor entropy 1.974 of 2 trits; count-triple entropy 6.18 trits over 1034 distinct triples; 722 titles share a triple; anchor chi-square 86.7 on 8 d.f.: 
+PASS B4 sensitivity: deleting one content word keeps the anchor in 31.6 % of titles (random relabeling: 11.1 %): 
+   profile (cumulative, first 400 titles):
+     400 0.006 0.000 0.353 0.001 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:517(navigate)
+     400 0.005 0.000 0.208 0.001 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:352(spnp)
+     400 0.001 0.000 0.087 0.000 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:437(compute_encodings)
+     400 0.021 0.000 0.082 0.000 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:339(typographic_fold)
+     400 0.001 0.000 0.065 0.000 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:315(spnp_contractions)
+     1200 0.001 0.000 0.064 0.000 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:316(expand_once)
+     4987 0.005 0.000 0.060 0.000 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:440(<genexpr>)
+     4587 0.029 0.000 0.055 0.000 /home/claude/omega42/records/cobuilder/cb902/../../../scripts/canonical_reference.py:400(count_syllables)
+PASS B5 cost: navigate 0.276 ms per title; coordinate-only path 0.258 ms (1.1x, identical on all 1481 titles); memoized repeat 0.0003 ms: 
+ALL PASS

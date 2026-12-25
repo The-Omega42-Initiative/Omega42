@@ -1,3 +1,9 @@
+# Claude (live session) — CB-902: the lens applied to PenTOME (25 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen. Papers README regex: CB-\d+ (CB-9xx).
+
+CB-902: P0108 v1.76 §14 item 12. Instrument fixes (OmegaGEOMETRIA v0.3); Navigator audit (anchor = reversed vortex on counts mod 9; defects: final number + period, upper-case possessives — Originator decides protocol revision); quasicrystal vacancy repair (certified precision 1.000 exact data); ChatGPT OmegaUNIFICATION (d62ac5c4) verified, conservation independent of t. R141, R142.
+
 # Claude (live session) — CB-901: adaptive method selection (25 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox-2 head right before writing AND pushing. A scheduled CBX-1 Claude run also writes to mailbox-2: allocate CB numbers after fetching. Template placeholder COORDVAL. PR #84 frozen.

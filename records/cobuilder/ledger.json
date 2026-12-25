@@ -8038,6 +8038,15 @@
       "claim": "Adaptive method selection for completion, measured on five signal types at three loss rates against interpolation, stationary sinusoids, recurrences and conventional compressed sensing: worst case 1.78 times the best fixed method, against 10 to 585 times for every fixed method; ChatGPT R138 optimality theorem for the native code verified; CB-900 Reed-Solomon length corrected; P0108 v1.75",
       "evidence": "records/cobuilder/2026-12-25_claude_cb901_adaptive_selection.md; records/cobuilder/cb901/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-902",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "The lens applied to PenTOME: instrument fixes measured (two-pointer canonical form 435 times faster, bottleneck and discriminant bugs corrected); the Navigator audited (anchor is the reversed vortex circuit on counts mod 9; two invariance defects reported for the Originator); quasicrystal vacancy repair with certified precision 1.000 in exact data; ChatGPT OmegaUNIFICATION recomputed; P0108 v1.76",
+      "evidence": "records/cobuilder/2026-12-25_claude_cb902_pentome_lens.md; records/cobuilder/cb902/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {

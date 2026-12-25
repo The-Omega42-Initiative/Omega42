@@ -1,0 +1,6 @@
+PASS U1 coin: unit determinant, s invariant, inverse, commutes with J, = I mod 3 (6642 modular states, k = 1, 2); example (1, 0), 0 -> (-4/5, 0), (-3/5, 0): 
+PASS U2 chain: summed E conserved exactly over 3 steps (8 random states, 12-site ring); support within one site per step: 
+PASS U3 flip-flop unit pulse: s = 1, coin identity, period 4: 
+PASS U4 no H with A^T H A = H except H = 0 (so no positive invariant form); N is indefinite and reversed by A: [{h0: 0, h1: 0, h2: 0}]
+PASS U5 control: the coin conserves E for any law t(s) (t = s, 7 s^2 + 1, 1/2), so conservation does not select t = 3s: 
+ALL PASS

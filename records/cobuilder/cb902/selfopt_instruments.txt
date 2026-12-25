@@ -1,0 +1,6 @@
+PASS A1 two-pointer canonical form equals v0.2 on 160593 words (binary to 16, ternary to 9), cyclic and dihedral: n = 1000: fast 0.0003 s, v0.2 0.0162 s (49x); n = 10000: fast 0.0029 s, v0.2 1.3385 s (458x); n = 100000: fast 0.0281 s, v0.2 not run (O(n^2) memory)
+PASS A2 exact bottleneck vs v0.2 min-sum maximum edge on 3300 rotation tests of noisy n-gons: v0.2 overstated the bottleneck in 122 tests; the symmetry verdict changed in 0
+PASS A3 square-free part of 37/9 (from x^2 - x/3 - 1): exact 37, v0.2 truncation 1: 
+PASS A4 turnpike input checks: ['rejected:empty input', 'rejected:nonpositive distance', 'rejected:size 4 is not triangular', 'ok']
+PASS A5 selector refitting only the winner: same choice in 12/12 trials; time 26.8 s -> 13.8 s (1.9x): 
+ALL PASS
