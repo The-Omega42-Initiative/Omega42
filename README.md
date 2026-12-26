@@ -126,7 +126,7 @@ python3 scripts/ground_challenge.py --test                 # Alternative Ground 
 python3 scripts/ground_challenge.py --m274 v1,...,v24      # Substrate Witness: check and repair a reported coordinate (Core Part 3.28; also --m275, --m276, --m277)
 ```
 
-SCRIPT SHA-256 (canonical_reference.py at Rev.451 as amended on 6 December 2026: typographic fold, contraction table, every modal a stopword, n3 named the vowel-group count; earlier `ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5` before the amendment): `3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404`
+SCRIPT SHA-256 (canonical_reference.py, reference script Rev.452, adopted 26 December 2026: a number before a sentence period is expanded and possessives match in either case): `ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db`. Rev.451 as amended on 6 December 2026 is preserved as scripts/canonical_reference_rev451.py, `3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404` (earlier `ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5` before that amendment), and a navigation is audited under the script it records
 
 ## Contributing directly
 

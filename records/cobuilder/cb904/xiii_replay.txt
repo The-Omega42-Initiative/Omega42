@@ -1,0 +1,18 @@
+PASS X1 Hermite conditions P(k) = k - 1, P'(k) = P''(k) = 0 at k = 0, 1, 2; denominator 8 a unit at 3: 
+   coin 1, eps 0.001: max distance 1.5315796768 (ChatGPT 1.5315796768)
+   coin 1, eps 0.010: max distance 2.82770549139 (ChatGPT 2.82770549139)
+   coin 1, eps 0.050: max distance 2.82866244308 (ChatGPT 2.82866244308)
+   coin 2, eps 0.001: max distance 0.00116057349721 (ChatGPT 0.00116057349721)
+   coin 2, eps 0.010: max distance 0.0660060902226 (ChatGPT 0.0660060902226)
+   coin 2, eps 0.050: max distance 1.63084750359 (ChatGPT 1.63084750359)
+   coin 3, eps 0.001: max distance 0.00100007240486 (ChatGPT 0.00100007240486)
+   coin 3, eps 0.010: max distance 0.0101509554419 (ChatGPT 0.0101509554419)
+   coin 3, eps 0.050: max distance 0.167442262817 (ChatGPT 0.167442262817)
+PASS X2 the nine maxima reproduce (largest relative deviation 0.0e+00): 
+   coin 1, eps 0.01, seeds 1-5: max distances ['2.828', '2.404', '2.281', '2.828', '2.828']
+   coin 2, eps 0.01, seeds 1-5: max distances ['0.05237', '0.02461', '0.03438', '0.08387', '0.01005']
+   coin 3, eps 0.01, seeds 1-5: max distances ['0.01', '0.01', '0.009991', '0.01', '0.01']
+PASS X3 multi-seed at eps = 0.01: the septic coin stays within 3 eps for every seed, the original leaves (> 1) for every seed: septic max 0.01; original min 2.281; quartic range 0.01005 to 0.08387
+   original coin, seed 42, distance modulo both phases: {0.001: '0.01026', 0.01: '2.816', 0.05: '2.82'}
+PASS X4 original coin: modulo both phase symmetries the distance stays 0.01026 at eps = 0.001 (against 1.532 modulo the global phase only); eps = 0.01: 2.816: 
+ALL PASS

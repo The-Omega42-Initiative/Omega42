@@ -2,9 +2,9 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1362329,
-   "tokens_est": 340583,
-   "sha256": "5a061538eb99760e0808c2a7d94081c5794905ecd3fd07623fa46ca423a1e36a"
+   "chars": 1363119,
+   "tokens_est": 340780,
+   "sha256": "b145fc9e72a413fa01aefae5e28c5b1ec9a1fce52305d6fc5f984764fbecb61e"
   },
   "Omega42_Companion_V335_Rev451.md": {
    "chars": 2086859,
@@ -12,9 +12,9 @@
    "sha256": "60102e187e219dbf57939e4aa203f14debc8457280a0d10c1b1d4b5f26f9155c"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479967,
-   "tokens_est": 119992,
-   "sha256": "2656da22b7f2b06b4fd20b144737737fc0954cdfc548af825124dcff03a30813"
+   "chars": 479995,
+   "tokens_est": 119999,
+   "sha256": "d952077b9c5b1f36613930024b3257105fb28cf2735100fe5c4e11c441890d13"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 27882,
@@ -26,9 +26,9 @@
   {
    "doc": "Core",
    "heading": "(front matter)",
-   "chars": 15372,
-   "tokens_est": 3843,
-   "sha256": "36f1902d7a9cfdfc438602ea44c00a8c433fce176c1d2ca4c2b4aed739d2f048"
+   "chars": 15641,
+   "tokens_est": 3910,
+   "sha256": "ec5728a73a8d1a4f31ae8d8a65c82973dc7be7d0ceb717a0049343afb255f7f5"
   },
   {
    "doc": "Core",
@@ -448,7 +448,7 @@
    "heading": "1.13 Constitutional Tokenization Table (CTT, frozen)",
    "chars": 2496,
    "tokens_est": 624,
-   "sha256": "03e81a6ae6feee6e1b0f6f53dee46b4645280049383741a42699716a8dc637ac"
+   "sha256": "81491f0b4643c390833be852b8608b25961ccf8e88f5dd9fe99d6c086802c5b9"
   },
   {
    "doc": "Core",
@@ -467,9 +467,9 @@
   {
    "doc": "Core",
    "heading": "PART 2: NAVIGATION MECHANISM",
-   "chars": 84366,
+   "chars": 84367,
    "tokens_est": 21092,
-   "sha256": "b74b2ee912a417283e9d544e704b245f1197ea88a0196fb1492ee841b1de4ea8"
+   "sha256": "17e0e002e1536324a88d6994ab01c716c10376b189e3ec83655f5a76b4e861b6"
   },
   {
    "doc": "Core",
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 192261,
-   "tokens_est": 48065,
-   "sha256": "9ad14e4091369c7a3a7fcd11f0d3611f5ce799c2ea579bad6924eb92e3e7d0e1"
+   "chars": 192781,
+   "tokens_est": 48195,
+   "sha256": "254776886dffb67c67c10359ec9d6eb7f7d8d72adb024765ec0889900dc04a66"
   },
   {
    "doc": "Core",
@@ -1274,7 +1274,7 @@
    "heading": "PART 11: CANONICAL REFERENCE IMPLEMENTATION",
    "chars": 9212,
    "tokens_est": 2303,
-   "sha256": "bc2c3fbae5f703f893d6a1bbb43cea9cd76dd488849669a49b375125d08728ba"
+   "sha256": "584d67480c1bcdba58123d10f9c500b5acf7d565bd97f81f7ed4602d7fafd812"
   },
   {
    "doc": "Core",

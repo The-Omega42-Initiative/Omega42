@@ -383,3 +383,20 @@ Level: B
 - Verified under CIVP (CA-52) by site/test/osl_bindings_verification.cjs (Claude): every state and error pattern of weight at most 2 decodes (64,638); SPEC.DEFICIT equals the register definition tr(S^2)/16 - tr(S)^2/128, S = M^(2n), exactly for n = 0 to 12 (5/8 at n = 1); projections exact; and site/test/osl_integration_check.cjs (ChatGPT): 16 positive cases, 4 negative controls.
 - The Constitutional Congruence Auditor (site/pages/website-integrity.html, site/assets/website-obligations.json, R-29): twelve obligations, eight VERIFIED with named evidence, one IMPLEMENTED (the Atlas correspondences beyond three checked rows), three PARTIAL (Daily Navigator, full multilingual rendering, research services).
 - The Daily Navigator gateway (from the Discovery Bulletin), Omega42 International (translation instructions for the visitor's own AI; no content sent anywhere), and the Intelligence Services modes Rosetta, Lens, Horizon, Theory Studio, Resonance Translation and Cultural Bridges (R-30).
+
+## CA-55: Dynamical Primacy (L-571), the revised N2 and Navigator reference script Rev.452 (26 December 2026; RATIFIED by ESC, 26 December 2026)
+Level: B
+- **L-571, Dynamical Primacy.** The Originator's words: "The admissibility of a mathematical dynamical system shall be determined primarily by its operational law and its required invariants. Restrictions arising solely from auxiliary mathematical representations shall not invalidate an otherwise admissible law unless those restrictions are independently established as necessary." It is written into the Core after L-562. L-563 to L-570 are allocated in the pending identity package. Co-Builders' Guidelines §26.
+- **N2 revised (methodological).** N2 applies to the dynamical law. The integrality of the potential is a separate property, N2p, required wherever it is independently necessary. The degree-2 pair force is admitted for investigation and is not declared selected or stable. The r = 4 record is retained in full (P0108 v1.78).
+- **Navigator reference script Rev.452.** Step 1.5a now expands a number before a sentence period, and possessives are matched in either case. The protocol label stays V335 Rev.451 until a document release. Provenance:
+  - SCRIPT SHA-256 ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db;
+  - Rev.451 kept verbatim as scripts/canonical_reference_rev451.py, SHA 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404;
+  - navigations audited under the script they record (scripts/m193_m225.py);
+  - CERT-0011 withdrawn and its statement certified again as CERT-0012;
+  - the SRP files regenerated.
+- **Stored coordinates that change.** Each keeps its old value:
+  - three record titles;
+  - fifteen Lexicon definitions, whose Rev.451 values are kept as definition_coordinate_rev451 and checked under the preserved script;
+  - one M333 golden line, whose Rev.451 file is kept as records/standing/examples_rev451.txt.
+  The tables are in records/cobuilder/cb904/REV452_ADOPTION.md.
+- **Regression.** The full CI ran on the candidate: every step passes except the two that already failed at Rev.451, self-containment (64) and re-examination (65). Both need the document release rebuild. The Navigator Pack is at 119,999 of its 120,000-token budget.

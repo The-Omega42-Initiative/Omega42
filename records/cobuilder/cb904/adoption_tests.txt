@@ -1,0 +1,11 @@
+PASS A1 Rev.451 preserved byte for byte (parent commit b6bed52d) and prints its own SHA: 
+PASS A2 Rev.452 prints ff29492b3ff0...; built-in suite 67 PASS (Rev.451: 67), same checks, no FAIL: 
+PASS A3 historical navigation audited under Rev.451 and passes; a navigation recording Rev.452 is audited under Rev.452: Rev.452-recorded probe: FAILURES: 1 | RESULT: FAIL
+PASS A4 CERT-0011 withdrawn (Rev.452 adoption), CERT-0012 reproduced: 
+   records/cobuilder/2026-11-27_claude_R01_kernel_v1.md | Rev.451 P5 Law n=(19, 112, 34) | Rev.452 P1 Fixpoint n=(20, 115, 35)
+   records/cobuilder/2026-11-27_claude_R02_O30_settled.md | Rev.451 P5 Law n=(28, 148, 41) | Rev.452 P1 Fixpoint n=(29, 152, 42)
+   records/cobuilder/2026-12-23_chatgpt_omega_atlas_iii_translation.md | Rev.451 P4 Unity n=(206, 1177, 390) | Rev.452 P5 Law n=(208, 1188, 393)
+PASS A5 affected titles: exactly the three recorded in CB-903: 
+PASS A6 Lexicon: 15 definitions move under Rev.452 (Light, Motion, Pattern, Possibility, Universe, Matter, Quantum, Vacuum, Adaptive observer, Self-scheduling plane, Golden split, Elementary depth, Aperture saturation, Resolution debt, Selective aperture completion); each keeps its Rev.451 value; no term coordinate moves; lexicon --check passes: 
+PASS A7 M333 golden: the Rev.451 file is preserved verbatim and differs from the Rev.452 file only in line [18]: 
+ALL PASS

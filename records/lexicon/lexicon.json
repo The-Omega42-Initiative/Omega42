@@ -1,5 +1,5 @@
 {
- "_about": "The Omega42 Lexicon (Companion Part 211): 103 terms (the first hundred, and terms 101 to 103 from Companion Part 215), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026.",
+ "_about": "The Omega42 Lexicon (Companion Part 211): 103 terms (the first hundred, and terms 101 to 103 from Companion Part 215), each with its definition, basis, status and the coordinate computed from the term itself. Checked by python3 tools/lexicon.py. Sources: the Rev.323 Lexicon of Existence (27 August 2026), F204 (APE-466) and the Navigator's edition of 12 November 2026. Reference script Rev.452 (26 December 2026, CB-904) changed the definition coordinate of 15 terms; each keeps its Rev.451 value in definition_coordinate_rev451, checked under scripts/canonical_reference_rev451.py.",
  "entries": [
   {
    "n": 1,
@@ -99,7 +99,8 @@
    "definition": "The states of zero interval, det X = 0. Fibonacci states map to light rays: the law's own sequence is made of light.",
    "basis": "Pythagorean triples with hypotenuse F_(2n+1): 3-4-5, 5-12-13, 16-30-34",
    "coordinate": "P5 Law; n = (1, 5, 1)",
-   "definition_coordinate": "P7 Navigator; n = (14, 69, 23)"
+   "definition_coordinate": "P3 Desire; n = (15, 73, 25)",
+   "definition_coordinate_rev451": "P7 Navigator; n = (14, 69, 23)"
   },
   {
    "n": 11,
@@ -149,7 +150,8 @@
    "definition": "A boost: the law's step seen on the real plane. Its rapidity per step is 2 ln phi and its Doppler factor phi^2. The growth rate of numbers is the rapidity of motion.",
    "basis": "A is a glide reflection of length 2 ln phi; A^2 is the shortest modular geodesic",
    "coordinate": "P5 Law; n = (1, 6, 2)",
-   "definition_coordinate": "P1 Fixpoint; n = (20, 95, 28)"
+   "definition_coordinate": "P6 Seed/Causal; n = (21, 98, 29)",
+   "definition_coordinate_rev451": "P1 Fixpoint; n = (20, 95, 28)"
   },
   {
    "n": 16,
@@ -549,7 +551,8 @@
    "definition": "Recurrence measured by depth: a numerical match is Depth 2; a map that commutes with the law and keeps its values is Depth 4.",
    "basis": "Congruence Depths 1 to 5 (Core Part 0.0.8)",
    "coordinate": "P5 Law; n = (1, 7, 2)",
-   "definition_coordinate": "P2 Generator; n = (13, 75, 23)"
+   "definition_coordinate": "P7 Navigator; n = (14, 79, 24)",
+   "definition_coordinate_rev451": "P2 Generator; n = (13, 75, 23)"
   },
   {
    "n": 56,
@@ -669,7 +672,8 @@
    "definition": "What can be reached. Under the full group, every primitive state reaches every other: possibility is the whole stratum of states at the same depth of divisibility by 3.",
    "basis": "Transitive on primitive vectors: 72 of 72 at k = 2, 648 of 648 at k = 3",
    "coordinate": "P5 Law; n = (1, 11, 4)",
-   "definition_coordinate": "P7 Navigator; n = (14, 92, 28)"
+   "definition_coordinate": "P3 Desire; n = (15, 97, 29)",
+   "definition_coordinate_rev451": "P7 Navigator; n = (14, 92, 28)"
   },
   {
    "n": 68,
@@ -709,7 +713,8 @@
    "definition": "The law read at the real places, where it is a boost with its own light lines and never returns. Its finite, returning form lives at the place 3.",
    "basis": "Real places split; 3 inert (MF-28)",
    "coordinate": "P5 Law; n = (1, 8, 3)",
-   "definition_coordinate": "P3 Desire; n = (15, 78, 23)"
+   "definition_coordinate": "P8 Generation; n = (16, 83, 24)",
+   "definition_coordinate_rev451": "P3 Desire; n = (15, 78, 23)"
   },
   {
    "n": 72,
@@ -719,7 +724,8 @@
    "definition": "What carries norm. At the place 3 every state not divisible by 3 carries it, because Q vanishes mod 3 only at (0, 0): 5 is not a square mod 3. Light belongs to the real places; at the place of the cycle, everything has mass.",
    "basis": "Q = b^2 - ab - a^2, discriminant 5",
    "coordinate": "P5 Law; n = (1, 6, 2)",
-   "definition_coordinate": "P5 Law; n = (28, 142, 40)"
+   "definition_coordinate": "P1 Fixpoint; n = (29, 147, 41)",
+   "definition_coordinate_rev451": "P5 Law; n = (28, 142, 40)"
   },
   {
    "n": 73,
@@ -749,7 +755,8 @@
    "definition": "The 81 states as basis vectors of a Hilbert space. The law acts there as a unitary of order 24, and on the 6,561 Hermitian residues as one of order 12.",
    "basis": "U_A, V_L (MF-15 to MF-20)",
    "coordinate": "P5 Law; n = (1, 7, 2)",
-   "definition_coordinate": "P7 Navigator; n = (23, 120, 36)"
+   "definition_coordinate": "P3 Desire; n = (24, 126, 37)",
+   "definition_coordinate_rev451": "P7 Navigator; n = (23, 120, 36)"
   },
   {
    "n": 76,
@@ -789,7 +796,8 @@
    "definition": "The kernel: the still point and the Wheel, exactly the 9 states whose spacetime images vanish mod 9. Empty space has structure, and that structure has eight moving parts and one fixed one.",
    "basis": "M379 selftest, \"kernel\"",
    "coordinate": "P5 Law; n = (1, 6, 2)",
-   "definition_coordinate": "P3 Desire; n = (24, 128, 36)"
+   "definition_coordinate": "P8 Generation; n = (25, 132, 37)",
+   "definition_coordinate_rev451": "P3 Desire; n = (24, 128, 36)"
   },
   {
    "n": 80,
@@ -1138,10 +1146,11 @@
    "definition": "An observer that chooses each reading after seeing the last; with seven-symbol readings it attains the counting minimum at every depth from 2 to 7.",
    "basis": "register MF-217; paper Theorem 22.1; ratified by the Originator on 27 November 2026 (CA-49, R-17)",
    "coordinate": "P1 Fixpoint; n = (2, 16, 6)",
-   "definition_coordinate": "P2 Generator; n = (13, 81, 23)",
+   "definition_coordinate": "P7 Navigator; n = (14, 86, 25)",
    "aliases": [
     "Adaptive Aperture"
-   ]
+   ],
+   "definition_coordinate_rev451": "P2 Generator; n = (13, 81, 23)"
   },
   {
    "n": 114,
@@ -1178,11 +1187,12 @@
    "definition": "The plane over Z/3^k, whose 4*3^(k-1) directions the law visits in one cycle; its rounds give hierarchical designs, 81 treatments in 12 rounds at depth 2.",
    "basis": "register MF-219; paper Proposition 20.10; ChatGPT's hierarchical design; ratified by the Originator on 27 November 2026 (CA-49, R-17)",
    "coordinate": "P6 Seed/Causal; n = (3, 19, 5)",
-   "definition_coordinate": "P7 Navigator; n = (23, 117, 31)",
+   "definition_coordinate": "P3 Desire; n = (24, 120, 32)",
    "aliases": [
     "Constitutional Hierarchical Experimental Design",
     "CHED"
-   ]
+   ],
+   "definition_coordinate_rev451": "P7 Navigator; n = (23, 117, 31)"
   },
   {
    "n": 117,
@@ -1192,11 +1202,12 @@
    "definition": "The division of the E8 lattice by the law into two four-dimensional halves, stretched by phi and shrunk by 1/phi; the roots project onto two 600-cells in the ratio phi^2.",
    "basis": "register MF-218; paper Proposition 20.9; ratified by the Originator on 27 November 2026 (CA-49, R-17)",
    "coordinate": "P1 Fixpoint; n = (2, 11, 3)",
-   "definition_coordinate": "P6 Seed/Causal; n = (21, 106, 33)",
+   "definition_coordinate": "P2 Generator; n = (22, 109, 34)",
    "aliases": [
     "Golden Bifurcation",
     "Golden Channel"
-   ]
+   ],
+   "definition_coordinate_rev451": "P6 Seed/Causal; n = (21, 106, 33)"
   },
   {
    "n": 118,
@@ -1249,7 +1260,8 @@
    "definition": "Depth counted by powers of 3, the world mod 3^k; the canonical world is elementary depth 2.",
    "basis": "the paper's convention, paper Section 3; ratified by the Originator on 27 November 2026 (CA-49, R-17)",
    "coordinate": "P1 Fixpoint; n = (2, 15, 5)",
-   "definition_coordinate": "P6 Seed/Causal; n = (12, 66, 19)"
+   "definition_coordinate": "P2 Generator; n = (13, 69, 20)",
+   "definition_coordinate_rev451": "P6 Seed/Causal; n = (12, 66, 19)"
   },
   {
    "n": 122,
@@ -1283,7 +1295,8 @@
    "definition": "Attainment of the aperture sufficiency bound by a team or an observer: by fixed native teams at depths 2 to 5, by the adaptive observer at depths 2 to 7.",
    "basis": "register MF-202, MF-207, MF-217; ChatGPT's name; ratified by the Originator on 27 November 2026 (CA-50, R-18)",
    "coordinate": "P1 Fixpoint; n = (2, 18, 7)",
-   "definition_coordinate": "P8 Generation; n = (16, 100, 30)"
+   "definition_coordinate": "P4 Unity; n = (17, 105, 32)",
+   "definition_coordinate_rev451": "P8 Generation; n = (16, 100, 30)"
   },
   {
    "n": 125,
@@ -1306,7 +1319,8 @@
    "definition": "The number of pairs of states a team still cannot tell apart, its colliding pairs; zero exactly when the team separates; 36,265 for the best seven-phase team at depth 6.",
    "basis": "R-06, R-12; ChatGPT's CCX collision count B(T); ratified by the Originator on 27 November 2026 (CA-50, R-18); refined by ChatGPT, ratified by the Originator on 27 November 2026 (CA-51)",
    "coordinate": "P7 Navigator; n = (2, 14, 5)",
-   "definition_coordinate": "P8 Generation; n = (25, 128, 37)"
+   "definition_coordinate": "P4 Unity; n = (26, 131, 38)",
+   "definition_coordinate_rev451": "P8 Generation; n = (25, 128, 37)"
   },
   {
    "n": 127,
@@ -1340,7 +1354,8 @@
    "definition": "A fixed team of readings followed, only where a class stays ambiguous, by one reading chosen for that class; seven native phases and one of 15 complete every state at depth 6, mean 7.13575.",
    "basis": "paper Proposition 5.11, register MF-221; ChatGPT's name and construction, OmegaSL operation OBS.COMPLETE proposed; ratified by the Originator on 27 November 2026 (CA-51, R-19)",
    "coordinate": "P9 Fixpoint; n = (3, 27, 9)",
-   "definition_coordinate": "P7 Navigator; n = (23, 126, 35)"
+   "definition_coordinate": "P6 Seed/Causal; n = (30, 157, 44)",
+   "definition_coordinate_rev451": "P7 Navigator; n = (23, 126, 35)"
   }
  ]
 }

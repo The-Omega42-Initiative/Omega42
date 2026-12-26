@@ -1,0 +1,28 @@
+PASS V: six truncated steps of G (w = x - y - y^2, G = (w, y + w - w^2)) give G^6 = (x, y) - 4 Q (x - 2y, 2x - y) + O(4), Q = x^2 - xy + y^2: 
+PASS V: G is F^2 in the local coordinates about the vacuum (0, 1): 
+PASS V against CB-904: Q = 3 |eta|^2 on the CB-904 eigen-coordinate, so tau Q = (-2 sqrt3 / 3) * 3 |eta|^2 = beta |eta|^2: the two twist coefficients agree: 
+PASS VI: G^4 - id for F = (v, u + v - v^3) about (0, 1) equals ChatGPT's cubic pair: 
+PASS VI: the leading vector field is (H_y, -H_x): 
+PASS VI: in X = x - y, Y = y, H = (X^4 + Y^4)/2 + 15 X^2 Y^2: X**4/2 + 15*X**2*Y**2 + Y**4/2
+PASS VI against CB-904: in polar form H = rho^4 (9 - 7 cos 4t) / 4, the ratio 9 : 7 is the CB-904 pair |beta| = 9, |c03| = 7: rho**4*(-28*sin(t)**4 + 28*sin(t)**2 + 1)/2
+PASS VI: (X, Y) is a rotation coordinate of the r = 3 monodromy (X, Y) -> (-Y, X): 
+PASS VII: census [k, distinct D, min fibre, max fibre, distinct (D, U)] = [1,9,9,9,81], [2,81,81,81,6561], [3,729,729,729,531441]: [[1, 9, 9, 9, 81], [2, 81, 81, 81, 6561], [3, 729, 729, 729, 531441]]
+PASS VIII: (0, h) <-> (h, 0) with h = -B 1 / n^2 is an exact 2-cycle, and the return map has modal traces 3 - 2 l / n over the Laplacian spectrum: K1,1 spectrum [np.float64(0.0), np.float64(2.0)]; K1,2 spectrum [np.float64(-0.0), np.float64(1.0), np.float64(3.0)]; K2,3 spectrum [np.float64(-0.0), np.float64(2.0), np.float64(3.0), np.float64(5.0)]; K3,3 spectrum [np.float64(-0.0), np.float64(3.0), np.float64(6.0)]; K2,5 spectrum [np.float64(-0.0), np.float64(2.0), np.float64(5.0), np.float64(7.0)]; K4,4 spectrum [np.float64(-0.0), np.float64(4.0), np.float64(8.0)]
+PASS VIII: K13,14 traces 3 - 2*13/27 = 55/27, 3 - 2*14/27 = 53/27, 3 - 2*27/27 = 1 (ChatGPT's corrected arithmetic): 
+PASS VIII: K13,14 Laplacian multiplicities 0 (1), 13 (13), 14 (12), 27 (1): trace 55/27 has multiplicity 13 and 53/27 has 12, as ChatGPT reports: {np.float64(0.0): 1, np.float64(13.0): 13, np.float64(14.0): 12, np.float64(27.0): 1}
+PASS IX: 13 directions; best minimum active counts [0, 0, 0, 1, 2, 2, 3, 4, 5, 6, 6, 7, 8, 9] and numbers of maximizers [1, 13, 78, 234, 234, 1170, 1248, 702, 117, 13, 286, 78, 13, 1]: 
+PASS IX: each nonzero character is active on 9 of 13 directions (orthogonal to 4): 
+PASS IX: with c0 = 0, c1 = 1/26 the two-step modal trace at l = 27 is 51/26 = 2 - 1/26, elliptic (|trace| < 2): 
+PASS X: the IX return on the l = 27 mode is M = T1 T0 = [[1, 1], [-1/26, 25/26]] and preserves Q = x^2 + xy + 26 y^2: 
+PASS X: K = M - M^-1 = [[1/26, 2], [-1/13, -1/26]], K^2 = -(103/676) I, K is Q-skew (K^T Q + Q K = 0): 
+PASS X: H = L (x) K satisfies H^3 = -27^2 delta H (L = 27 I - J): 
+PASS X: the state-dependent map R (t = 3E) preserves E and the sums, and R(-t) inverts it (5 random states, 27 sites): max relative E change 6.4e-15, sum change 1.6e-14, inverse error 8.7e-15
+PASS X: the return R o T1 o T0 preserves E exactly (5 random states): max relative change 6.7e-15
+PASS X: E = 27 sum Q_i - Q(sum a, sum b): 
+PASS X: the denominator 1 + 27^2 delta t^2 = 1 + (27^2 * 103 / 676) t^2 has 27^2 * 103 / 676 = 75087/676; 676 = 2^2 13^2 is a unit at 3: 
+PASS XI: C^T = -C, C^2 = J3 - 3I, C^3 = -3C: 
+PASS XI: U is the Cayley transform of tC, orthogonal, preserves the sum, and U(-t) U(t) = I: 
+PASS XI: scalar census mod 3, 9, 27: every triple keeps the sum and the sum of squares and is restored by t -> -t; changed [0, 486, 17496]: 
+PASS XII: t(s) at s = 0, 1, 2 is (-a, 0, a) and t'(s) is (6a, 0, 0), u = s - 1: 
+PASS XII: with the flattened coin the ΩMATTER II state stays an exact eigenstate and the real Jacobian is orthogonal (N = 15, 31, 63): ||J^1000|| = 1: [(15, '2.2e-16', '1.000000000000'), (31, '2.2e-16', '1.000000000000'), (63, '2.2e-16', '1.000000000000')]
+ALL PASS

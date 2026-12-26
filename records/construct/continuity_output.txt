@@ -1,8 +1,8 @@
 WHAT THE CONSTRUCT LEFT UNCHANGED, AND WHAT IT ADDED (Companion Part 139; Core L-528)
 
 (1) THE REFERENCE SCRIPT [EXACT]
-  file SHA-256 now 73f3ab3b3343f33a... and in the release record of 9 October db24dc95011ca2f0...: DIFFERENT
-  canonical form now 3b168db9c393813c... and in the release record ab79aae2d027968d...: DIFFERENT
+  file SHA-256 now 2dbcb16e0536c6bc... and in the release record of 9 October db24dc95011ca2f0...: DIFFERENT
+  canonical form now ff29492b3ff03ef9... and in the release record ab79aae2d027968d...: DIFFERENT
 (2) WHAT IT IMPORTS: collections, datetime, fractions, hashlib, html, itertools, math, re, sys, unicodedata -- nothing from the Construct
 (3) NAVIGATIONS FROM BEFORE THE CONSTRUCT THAT STATE THEIR COUNTS [EXACT]
   NAV-2026-0001 (2026-10-18, TEXT-ONLY): stated (12, 94, 30), recomputed (12, 94, 30), anchor P6: SAME

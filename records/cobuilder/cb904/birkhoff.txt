@@ -1,0 +1,6 @@
+   r = 2: M = [[1, -1], [1, 0]], lambda = 1/2 + sqrt(3)*I/2; quadratic terms removed: True; c21 = 3 - sqrt(3)*I; c21/lambda = -2*sqrt(3)*I; beta = -2*sqrt(3) (-3.464102); c03 = -2*sqrt(3)*I/3
+   r = 3: M = [[1, -2], [1, -1]], lambda = I; quadratic terms removed: True; c21 = 9; c21/lambda = -9*I; beta = -9 (-9.000000); c03 = -7
+PASS R143 r = 2: lambda = e^(i pi/3) (lambda^k != 1 for k <= 4), Re(c21/lambda) = 0, twist beta = -2*sqrt(3) != 0: Moser's theorem applies, the vacuum of F^2 is Lyapunov stable: 
+PASS beta confirmed numerically: angle increment - pi/3 against |eta|^2 has slope -3.4874 (exact -3.4641): 
+PASS r = 3: lambda = i (1:4 resonance); beta = -9, |c03| = 7; by the 1:4 criterion: stable (|beta| > |c03|): 
+ALL PASS

@@ -1,0 +1,7 @@
+PASS Jacobian at the eigenstate (N = 61, fixed point error 2.2e-16) agrees with central differences to 2.1e-09: 
+   spectral radius 1.000000000; eigenvalues within 1e-6 of 1: 2; geometric multiplicity of 1: 1, generalized (from rank of (J - I)^2): 2
+   core-localized modes (|mu|, arg mu, weight on 5 core sites): [(1.0, -3.1416, 1.0), (1.0, -2.7468, 0.898), (1.0, -2.7468, 0.898), (1.0, -0.3948, 0.898), (1.0, -0.3948, 0.898), (1.0, 0.0, 1.0), (1.0, -0.0, 1.0), (1.0, 0.3948, 0.898), (1.0, 0.3948, 0.898), (1.0, 2.7468, 0.898), (1.0, 2.7468, 0.898), (1.0, 3.1416, 1.0)]
+PASS R144 linear stability: spectral radius 1.000000 (<= 1 + 1e-6 means no exponential instability): 
+PASS neutral modes: mu = 1 has geometric multiplicity 1 and algebraic multiplicity >= 2: a Jordan block (linear drift): 
+PASS amplitude perturbation 1e-6: distance grows linearly in n (relative residual of a straight-line fit 0.000): distances ['1.42e-03', '2.84e-03', '4.26e-03', '5.68e-03', '7.10e-03']
+ALL PASS
