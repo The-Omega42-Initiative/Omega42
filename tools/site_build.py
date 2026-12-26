@@ -94,7 +94,7 @@ def build(out, repo):
     shutil.copytree(os.path.join(SITE, 'assets'), os.path.join(out, 'assets'))
     shutil.copy(os.path.join(ROOT, 'scripts', 'canonical_reference.py'), os.path.join(out, 'py'))
     shutil.copy(os.path.join(SITE, 'py', 'strike.py'), os.path.join(out, 'py'))
-    shutil.copy(os.path.join(SITE, 'py', 'verify_discoveries.py'), os.path.join(out, 'py')); shutil.copy(os.path.join(SITE, 'py', 'ai_challenges.py'), os.path.join(out, 'py')); [shutil.copy(os.path.join(SITE, 'py', n + '.py'), os.path.join(out, 'py', n + e)) for n in ('verify_discoveries', 'ai_challenges', 'three_six_nine') for e in ('.py', '.txt')]   # the homepage discoveries and the AI Discovery Ladder, reproducible (CB-824)
+    shutil.copy(os.path.join(SITE, 'py', 'verify_discoveries.py'), os.path.join(out, 'py')); shutil.copy(os.path.join(SITE, 'py', 'ai_challenges.py'), os.path.join(out, 'py')); [shutil.copy(os.path.join(SITE, 'py', n + '.py'), os.path.join(out, 'py', n + e)) for n in ('verify_discoveries', 'ai_challenges', 'three_six_nine', 'fibonacci_lineage') for e in ('.py', '.txt')]   # the homepage discoveries and the AI Discovery Ladder, reproducible (CB-824)
     shutil.copy(os.path.join(ROOT, 'tools', 'adaptor_rules.py'), os.path.join(out, 'py'))
     open(os.path.join(out, '.nojekyll'), 'w').close()
 

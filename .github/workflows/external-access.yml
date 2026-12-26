@@ -1,0 +1,30 @@
+name: external-access
+# The external accessibility qualification of the public release (CB-905; ChatGPT's website source audit, 26 December 2026):
+# after each deployment of the website, and weekly, fetch the public routes unauthenticated and check them against the
+# repository at the deployed commit. It reports; it does not block a merge, because it tests what is already deployed.
+on:
+  workflow_run:
+    workflows: [pages]
+    types: [completed]
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  access:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Wait for the deployment to settle
+        run: sleep 60
+      - name: Public routes, unauthenticated
+        run: python3 site/test/external_access_check.py | tee external_access.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: external-access-report
+          path: external_access.txt

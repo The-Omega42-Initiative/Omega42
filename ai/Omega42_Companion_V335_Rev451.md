@@ -4480,12 +4480,13 @@ N.2.6 tools/records.py — reads the open record of the Ω42 portal: accepted su
 N.2.7 tools/setup_repo.py — points the repository's own links at its GitHub name (SETUP.md).
 N.2.8 tools/site_build.py — builds the Ω42 portal (GitHub Pages) from site/ and the open record.
 N.3 The CI workflows.
-N.3.1 .github/workflows/intake.yml — a CI workflow (GitHub Actions).
-N.3.2 .github/workflows/newsletter.yml — a CI workflow (GitHub Actions).
-N.3.3 .github/workflows/omega42-ci.yml — a CI workflow (GitHub Actions).
-N.3.4 .github/workflows/pages.yml — a CI workflow (GitHub Actions).
-N.3.5 .github/workflows/setup-labels.yml — a CI workflow (GitHub Actions).
-N.3.6 .github/workflows/site-check.yml — a CI workflow (GitHub Actions).
+N.3.1 .github/workflows/external-access.yml — a CI workflow (GitHub Actions).
+N.3.2 .github/workflows/intake.yml — a CI workflow (GitHub Actions).
+N.3.3 .github/workflows/newsletter.yml — a CI workflow (GitHub Actions).
+N.3.4 .github/workflows/omega42-ci.yml — a CI workflow (GitHub Actions).
+N.3.5 .github/workflows/pages.yml — a CI workflow (GitHub Actions).
+N.3.6 .github/workflows/setup-labels.yml — a CI workflow (GitHub Actions).
+N.3.7 .github/workflows/site-check.yml — a CI workflow (GitHub Actions).
 
 ### APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]
 X.0 What this appendix is. Only the two documents are presented to a Navigator, so everything else the release holds is here, verbatim, between the markers of Core Appendix R: every submission, every example, every record and output, the website, the research areas, the forms, the metadata and the licences. With Core Appendix R and Appendices C and N it makes the two documents the whole release; tools/extract_embedded.py --extract writes the whole repository from them, and --verify fails in CI when any file is missing or differs. Five files cannot be inside and are named in Core Appendix R.4. Nothing here is needed to strike a question: a navigation needs Core Parts 0 to 12 only.
@@ -6679,22 +6680,24 @@ X.4.205 site/pages/website-integrity.html — a page of the website (website-int
 X.4.206 site/pages/workbench.html — a page of the website (workbench.html).
 X.4.207 site/pages/worlds.html — a page of the website (worlds.html).
 X.4.208 site/py/ai_challenges.py — Reference solutions to the Omega42 AI Discovery Ladder (site/assets/ai-challenges.md).
-X.4.209 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
-X.4.210 site/py/three_six_nine.py — The exact mathematics behind 3, 6 and 9 in Omega42 (three-six-nine.html).
-X.4.211 site/py/verify_discoveries.py — Reproduce the headline Omega42 discoveries listed on the homepage and in site/assets/discoveries.json.
-X.4.212 site/test/domains.json — the data of site/test.
-X.4.213 site/test/doorway_check.mjs — website code (doorway_check.mjs).
-X.4.214 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.215 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
-X.4.216 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.217 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.218 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.219 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
-X.4.220 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.221 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.222 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.223 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.224 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.209 site/py/fibonacci_lineage.py — The lineage from Fibonacci to Omega42, step by step (fibonacci.html, "The lineage, and what each step adds").
+X.4.210 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
+X.4.211 site/py/three_six_nine.py — The exact mathematics behind 3, 6 and 9 in Omega42 (three-six-nine.html).
+X.4.212 site/py/verify_discoveries.py — Reproduce the headline Omega42 discoveries listed on the homepage and in site/assets/discoveries.json.
+X.4.213 site/test/domains.json — the data of site/test.
+X.4.214 site/test/doorway_check.mjs — website code (doorway_check.mjs).
+X.4.215 site/test/external_access_check.py — external_access_check.py -- the external accessibility qualification of a public release (ChatGPT's website source audit of.
+X.4.216 site/test/generated_registers_check.py — import json, pathlib, sys.
+X.4.217 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
+X.4.218 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.219 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.220 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.221 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
+X.4.222 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.223 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.224 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.225 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.226 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.
