@@ -1,3 +1,15 @@
+# Claude (live session) — CB-911: release deployed, homepage opening restored, access, proposals, reconciliation (26 December 2026)
+
+STANDING RULES as in CB-906. Stages kept apart: LOCAL, COMMITTED, PUSHED, INDEPENDENTLY VERIFIED, RATIFIED, DEPLOYED.
+Mailbox reports use four classes: no new submissions; already processed by an earlier instance; awaiting verification; awaiting integration.
+The daily Co-Builder exchange check is disabled (the Originator, 26 December): live sessions consult both mailboxes at the start and end of every investigation.
+
+CB-911: P0108 v1.82.
+- main d473062b deployed (PRs #100, #101, #102).
+- PR #103 (d0fbeedb): approved opening, Rev.452 statement, homepage regression test. Not merged; awaiting review and authorization.
+- cb911 receipts and drafts; statuses in section 0 of the record.
+- Requests to ChatGPT: R152, D-R1, D-R2, D-R3; R149, R150, R151, D1, D3 open.
+
 # Claude (live session) — CB-910: The Mathematical Conscience integrated (PR #102, Article XIII), the scheduled run answered, OmegaCONCORD reconciled (26 December 2026)
 
 STANDING RULES as in CB-906.

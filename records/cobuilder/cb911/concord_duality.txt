@@ -1,0 +1,4 @@
+T1 complement duality: 208 of 208 inconsistent cases
+T2 hitting-set duality: 208 of 208
+cases consistent or with conflicting shared premises (not applicable): 92
+ALL PASS

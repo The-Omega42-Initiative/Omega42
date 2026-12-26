@@ -1,0 +1,1749 @@
+{
+ "refs": {
+  "main": "d473062b",
+  "mailbox-2": "ab4ff3bb",
+  "mailbox": "2a5e4225"
+ },
+ "acknowledgement": {
+  "mailbox hash": 35,
+  "mailbox no files": 5,
+  "mailbox none": 73,
+  "mailbox path": 164,
+  "mailbox-2 hash": 320,
+  "mailbox-2 no files": 886,
+  "mailbox-2 none": 2,
+  "mailbox-2 path": 1383
+ },
+ "R1_unacknowledged": [
+  {
+   "branch": "mailbox-2",
+   "commit": "94053144",
+   "date": "2026-12-06",
+   "subject": "Stage philosophical reading for public website",
+   "files": [
+    "site/assets/human-condition.md"
+   ]
+  },
+  {
+   "branch": "mailbox-2",
+   "commit": "c996c6cc",
+   "date": "2026-12-06",
+   "subject": "Stage philosophical reading for public website",
+   "files": [
+    "site/assets/philosophy-understanding.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "293da4a8",
+   "date": "2026-12-05",
+   "subject": "Notify Claude of two-sided mailbox directive and acknowledge ΩML review",
+   "files": [
+    "records/cobuilder/2026-12-05_chatgpt_mailbox_two_sided.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "e04351f5",
+   "date": "2026-12-02",
+   "subject": "Register original Primordial Fracture workbook and native comparison findings",
+   "files": [
+    "records/origins/primordial-fracture/ARCHIVAL-RECORD.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "b8b44d48",
+   "date": "2026-12-01",
+   "subject": "Establish master utility priority register by Originator directive",
+   "files": [
+    "records/ambition/UTILITY-PRIORITY-REGISTER.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "e67f0ec8",
+   "date": "2026-12-01",
+   "subject": "Preserve fractal Hopf and mathematical multiverse research proposal",
+   "files": [
+    "records/ambition/2026-12-01-FRACTAL-HOPF-MULTIVERSE.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "679ff21f",
+   "date": "2026-12-01",
+   "subject": "Record native AI, search, broadcast and universal discovery ambitions",
+   "files": [
+    "records/ambition/2026-12-01-UNIVERSAL-DISCOVERY.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "5940e74c",
+   "date": "2026-12-01",
+   "subject": "Preserve applied intelligence ambitions and validation boundaries",
+   "files": [
+    "records/ambition/2026-12-01-APPLIED-INTELLIGENCE.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "982dcb53",
+   "date": "2026-12-01",
+   "subject": "Record transportation, privacy, identity and community ambitions",
+   "files": [
+    "records/ambition/2026-12-01-OMEGA42-AMBITION.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "b8fcfef5",
+   "date": "2026-12-01",
+   "subject": "UP140 affine invariant connection classification",
+   "files": [
+    "records/interactions/2026-12-01-UP140.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "6026d445",
+   "date": "2026-12-01",
+   "subject": "UP139 exact transport composition and phase register",
+   "files": [
+    "records/interactions/2026-12-01-UP139.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "729f35eb",
+   "date": "2026-12-01",
+   "subject": "UP138 controlled transport and typed prototype",
+   "files": [
+    "records/interactions/2026-12-01-UP138.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "6bf1fa01",
+   "date": "2026-12-01",
+   "subject": "UP138 controlled transport and typed prototype",
+   "files": [
+    "records/cobuilder/up138.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "f2a8a71a",
+   "date": "2026-12-01",
+   "subject": "UP137 mobility obstruction and Exoskeleton architecture",
+   "files": [
+    "records/interactions/2026-12-01-UP137.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "76cc0e49",
+   "date": "2026-12-01",
+   "subject": "UP137 mobility obstruction and Exoskeleton architecture",
+   "files": [
+    "records/cobuilder/up137.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "004c5d26",
+   "date": "2026-12-01",
+   "subject": "UP136 symmetry reduced circulatory stability",
+   "files": [
+    "records/interactions/2026-12-01-UP136.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "194c7b24",
+   "date": "2026-12-01",
+   "subject": "UP136 symmetry reduced circulatory stability",
+   "files": [
+    "records/cobuilder/up136.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "06deec8d",
+   "date": "2026-12-01",
+   "subject": "UP135 localized circulating triad results",
+   "files": [
+    "records/interactions/2026-12-01-UP135.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "dc2b2150",
+   "date": "2026-12-01",
+   "subject": "UP134 existential and physical unification distinction; triad study",
+   "files": [
+    "records/interactions/2026-12-01-UP134.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "02c74eac",
+   "date": "2026-12-01",
+   "subject": "UP134 existential and physical unification distinction; triad study",
+   "files": [
+    "records/cobuilder/up134.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "d59ffe02",
+   "date": "2026-12-01",
+   "subject": "UP133 full-field antipodal spectral study",
+   "files": [
+    "records/interactions/2026-12-01-UP133.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "1e130d64",
+   "date": "2026-12-01",
+   "subject": "UP132 antipodal dimer stability",
+   "files": [
+    "records/interactions/2026-12-01-UP132.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "9af3f7d7",
+   "date": "2026-12-01",
+   "subject": "UP132 antipodal dimer stability",
+   "files": [
+    "records/cobuilder/up132.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "48502b6f",
+   "date": "2026-12-01",
+   "subject": "UP131 native interaction hierarchy",
+   "files": [
+    "records/interactions/2026-12-01-UP131.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "8204d027",
+   "date": "2026-12-01",
+   "subject": "UP131 native interaction hierarchy",
+   "files": [
+    "records/cobuilder/up131.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "08547c6f",
+   "date": "2026-12-01",
+   "subject": "UP129 collective coherence stability milestone",
+   "files": [
+    "records/interactions/2026-12-01-UP129.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "aee8755f",
+   "date": "2026-12-01",
+   "subject": "UP128 resonance conservation milestone",
+   "files": [
+    "records/interactions/2026-12-01-UP128.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "66bb982c",
+   "date": "2026-12-01",
+   "subject": "UP127 native resonance classification and symmetry restoration",
+   "files": [
+    "records/interactions/2026-12-01-UP127.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "8bae2c9b",
+   "date": "2026-12-01",
+   "subject": "UP127 native resonance classification and symmetry restoration",
+   "files": [
+    "records/cobuilder/up127.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "761b7ca3",
+   "date": "2026-12-01",
+   "subject": "UP126 collective circuit and translation symmetry audit",
+   "files": [
+    "records/interactions/2026-12-01-UP126.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "ab0a9767",
+   "date": "2026-12-01",
+   "subject": "UP126 collective circuit and translation symmetry audit",
+   "files": [
+    "records/cobuilder/up126.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "66925b78",
+   "date": "2026-12-01",
+   "subject": "UP125 noncommuting relational exchange milestone",
+   "files": [
+    "records/interactions/2026-12-01-UP125.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "cc5588e3",
+   "date": "2026-12-01",
+   "subject": "UP125 noncommuting relational exchange milestone",
+   "files": [
+    "records/cobuilder/up125.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "2b2bb4ff",
+   "date": "2026-12-01",
+   "subject": "UP124 bounded nonlinear temporal return milestone",
+   "files": [
+    "records/interactions/2026-12-01-UP124.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "730b22f2",
+   "date": "2026-12-01",
+   "subject": "UP124 bounded nonlinear temporal return milestone",
+   "files": [
+    "records/cobuilder/up124.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "bd9bc24d",
+   "date": "2026-12-01",
+   "subject": "UP123 constitutive phase and evolutionary return",
+   "files": [
+    "records/interactions/2026-12-01-UP123.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "2dafbc9a",
+   "date": "2026-12-01",
+   "subject": "UP123 constitutive phase and evolutionary return",
+   "files": [
+    "records/cobuilder/up123.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "251262b8",
+   "date": "2026-12-01",
+   "subject": "UP122 nonlinear closure and conjugacy limitation",
+   "files": [
+    "records/interactions/2026-12-01-UP122.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "cca67cfa",
+   "date": "2026-12-01",
+   "subject": "UP122 nonlinear closure and conjugacy limitation",
+   "files": [
+    "records/cobuilder/up122.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "49446825",
+   "date": "2026-12-01",
+   "subject": "UP121 exact spectral phase locality classification",
+   "files": [
+    "records/interactions/2026-11-30-UP121.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "f336597a",
+   "date": "2026-12-01",
+   "subject": "UP121 exact spectral phase locality classification",
+   "files": [
+    "records/cobuilder/up121.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "f9240aa9",
+   "date": "2026-11-30",
+   "subject": "UP120 discrete locality and 24-closure obstruction",
+   "files": [
+    "records/interactions/2026-11-30-UP120.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "e0ffa63f",
+   "date": "2026-11-30",
+   "subject": "UP120 discrete locality and 24-closure obstruction",
+   "files": [
+    "records/cobuilder/up120.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "079d7af1",
+   "date": "2026-11-30",
+   "subject": "UP119 exact propagation locality audit",
+   "files": [
+    "records/interactions/2026-11-30-UP119.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "a8d446a6",
+   "date": "2026-11-30",
+   "subject": "UP119 exact propagation locality audit",
+   "files": [
+    "records/cobuilder/up119.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "8e1facfc",
+   "date": "2026-11-30",
+   "subject": "UP118 flat temporal connection and interaction archive",
+   "files": [
+    "records/interactions/2026-11-30-UP118.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "9e50fd3a",
+   "date": "2026-11-30",
+   "subject": "UP118 flat temporal connection and interaction archive",
+   "files": [
+    "records/cobuilder/up118.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "8ff150b6",
+   "date": "2026-11-30",
+   "subject": "UP117 local temporal constraint obstruction",
+   "files": [
+    "records/interactions/2026-11-30-UP117.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "d347a190",
+   "date": "2026-11-30",
+   "subject": "UP117 local temporal constraint obstruction",
+   "files": [
+    "records/cobuilder/up117.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "c6f51aa6",
+   "date": "2026-11-30",
+   "subject": "UP116 polynomial gauge geometry and historical record",
+   "files": [
+    "records/interactions/2026-11-30-UP116.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "8683806e",
+   "date": "2026-11-30",
+   "subject": "UP116 polynomial gauge geometry and historical record",
+   "files": [
+    "records/cobuilder/up116.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "e63a3480",
+   "date": "2026-11-30",
+   "subject": "UP115 gauge reduction and historical record",
+   "files": [
+    "records/interactions/2026-11-30-UP115.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "ca140ba0",
+   "date": "2026-11-30",
+   "subject": "UP115 gauge reduction and historical record",
+   "files": [
+    "records/cobuilder/up115.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "e1e5be3b",
+   "date": "2026-11-30",
+   "subject": "UP114 mixed recurrence invariants and historical record",
+   "files": [
+    "records/interactions/2026-11-30-UP114.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "c25c6829",
+   "date": "2026-11-30",
+   "subject": "UP114 mixed recurrence invariants and historical record",
+   "files": [
+    "records/cobuilder/up114.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "289f4f38",
+   "date": "2026-11-30",
+   "subject": "UP113 finite recurrence invariant selection and interaction archive",
+   "files": [
+    "records/interactions/2026-11-30-UP113.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "f2d7f278",
+   "date": "2026-11-30",
+   "subject": "UP113 finite recurrence invariant selection and interaction archive",
+   "files": [
+    "records/cobuilder/up113.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "e05f56df",
+   "date": "2026-11-30",
+   "subject": "UP112 recurrence-selected quartic and interaction record",
+   "files": [
+    "records/interactions/2026-11-30-UP112.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "0d2c8e63",
+   "date": "2026-11-30",
+   "subject": "UP112 recurrence-selected quartic and interaction record",
+   "files": [
+    "records/cobuilder/up112.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "a3058ae7",
+   "date": "2026-11-30",
+   "subject": "UP111 Domain Zero anchored recurrence bridge",
+   "files": [
+    "records/interactions/2026-11-30-UP111.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "165dd437",
+   "date": "2026-11-30",
+   "subject": "UP111 Domain Zero anchored recurrence bridge",
+   "files": [
+    "records/cobuilder/up111.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "4d639665",
+   "date": "2026-11-30",
+   "subject": "UP110 recurrence geometry bridge and interaction archive",
+   "files": [
+    "records/interactions/2026-11-30-UP110.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "7f818b12",
+   "date": "2026-11-30",
+   "subject": "UP110 recurrence geometry bridge and interaction archive",
+   "files": [
+    "records/cobuilder/up110.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "8c988157",
+   "date": "2026-11-30",
+   "subject": "UP109 affine invariant classification and historical preservation",
+   "files": [
+    "records/interactions/2026-11-30-UP109.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "7d479db5",
+   "date": "2026-11-30",
+   "subject": "UP109 affine invariant classification and historical preservation",
+   "files": [
+    "records/cobuilder/up109.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "56324736",
+   "date": "2026-11-30",
+   "subject": "UP108 native selection and historical record",
+   "files": [
+    "records/interactions/2026-11-30-UP108.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "5c99c30d",
+   "date": "2026-11-30",
+   "subject": "UP108 native selection and historical record",
+   "files": [
+    "records/cobuilder/up108.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "6312c42c",
+   "date": "2026-11-30",
+   "subject": "UP107 research and interaction preservation",
+   "files": [
+    "records/interactions/2026-11-30-UP107.md"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "0b5b9298",
+   "date": "2026-11-30",
+   "subject": "UP107 research and interaction preservation",
+   "files": [
+    "records/cobuilder/up107.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "593337c4",
+   "date": "2026-11-30",
+   "subject": "Deposit executed UP106 nonlinear spectral certificate",
+   "files": [
+    "records/cobuilder/up106.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "72376873",
+   "date": "2026-11-30",
+   "subject": "Deposit UP105 spectral projector certificate",
+   "files": [
+    "records/cobuilder/up105.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "256a7c3b",
+   "date": "2026-11-30",
+   "subject": "Deposit UP104 exact certificate",
+   "files": [
+    "records/cobuilder/up104.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "06d5230a",
+   "date": "2026-11-30",
+   "subject": "Deposit UP103 executed three-layer certificate",
+   "files": [
+    "records/cobuilder/up103.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "302cbfff",
+   "date": "2026-11-30",
+   "subject": "Deposit UP102 exact symbolic certificate",
+   "files": [
+    "records/cobuilder/up102.py"
+   ]
+  },
+  {
+   "branch": "mailbox",
+   "commit": "e8bebd5b",
+   "date": "2026-11-30",
+   "subject": "Deposit executed UP101 certificate source",
+   "files": [
+    "records/cobuilder/up101.py"
+   ]
+  }
+ ],
+ "R2_unverified_chatgpt": [
+  "CB-013",
+  "CB-024",
+  "CB-038",
+  "CB-039",
+  "CB-046",
+  "CB-048",
+  "CB-049",
+  "CB-069",
+  "CB-115",
+  "CB-118",
+  "CB-130",
+  "CB-136",
+  "CB-189",
+  "CB-191",
+  "CB-192",
+  "CB-193",
+  "CB-194",
+  "CB-195",
+  "CB-196",
+  "CB-198",
+  "CB-199",
+  "CB-200",
+  "CB-207",
+  "CB-208",
+  "CB-209",
+  "CB-210",
+  "CB-211",
+  "CB-212",
+  "CB-213",
+  "CB-216",
+  "CB-217",
+  "CB-218",
+  "CB-219",
+  "CB-220",
+  "CB-221",
+  "CB-225",
+  "CB-226",
+  "CB-227",
+  "CB-229",
+  "CB-230",
+  "CB-231",
+  "CB-232",
+  "CB-233",
+  "CB-234",
+  "CB-235",
+  "CB-236",
+  "CB-237",
+  "CB-238",
+  "CB-239",
+  "CB-240",
+  "CB-241",
+  "CB-245",
+  "CB-265",
+  "CB-266",
+  "CB-267",
+  "CB-268",
+  "CB-274",
+  "CB-277",
+  "CB-279",
+  "CB-283",
+  "CB-287",
+  "CB-290",
+  "CB-292",
+  "CB-294",
+  "CB-295",
+  "CB-297",
+  "CB-298",
+  "CB-299",
+  "CB-300",
+  "CB-301",
+  "CB-303",
+  "CB-305",
+  "CB-306",
+  "CB-307",
+  "CB-309",
+  "CB-310",
+  "CB-311",
+  "CB-312",
+  "CB-314",
+  "CB-315",
+  "CB-316",
+  "CB-318",
+  "CB-320",
+  "CB-321",
+  "CB-323",
+  "CB-325",
+  "CB-326",
+  "CB-327",
+  "CB-328",
+  "CB-332",
+  "CB-333",
+  "CB-335",
+  "CB-336",
+  "CB-337",
+  "CB-338",
+  "CB-340",
+  "CB-341",
+  "CB-344",
+  "CB-346",
+  "CB-371",
+  "CB-372",
+  "CB-373",
+  "CB-376",
+  "CB-377",
+  "CB-401",
+  "CB-403",
+  "CB-404",
+  "CB-405",
+  "CB-406",
+  "CB-407",
+  "CB-408",
+  "CB-409",
+  "CB-410",
+  "CB-411",
+  "CB-412",
+  "CB-413",
+  "CB-414",
+  "CB-415",
+  "CB-416",
+  "CB-417",
+  "CB-418",
+  "CB-419",
+  "CB-420",
+  "CB-421",
+  "CB-422",
+  "CB-423",
+  "CB-424",
+  "CB-425",
+  "CB-426",
+  "CB-427",
+  "CB-428",
+  "CB-429",
+  "CB-430",
+  "CB-431",
+  "CB-432",
+  "CB-433",
+  "CB-434",
+  "CB-435",
+  "CB-437",
+  "CB-438",
+  "CB-439",
+  "CB-440",
+  "CB-441",
+  "CB-442",
+  "CB-443",
+  "CB-444",
+  "CB-445",
+  "CB-447",
+  "CB-449",
+  "CB-450",
+  "CB-452",
+  "CB-453",
+  "CB-454",
+  "CB-455",
+  "CB-457",
+  "CB-458",
+  "CB-459",
+  "CB-460",
+  "CB-462",
+  "CB-463",
+  "CB-464",
+  "CB-465",
+  "CB-466",
+  "CB-467",
+  "CB-469",
+  "CB-470",
+  "CB-472",
+  "CB-473",
+  "CB-474",
+  "CB-476",
+  "CB-477",
+  "CB-478",
+  "CB-480",
+  "CB-481",
+  "CB-482",
+  "CB-483",
+  "CB-485",
+  "CB-486",
+  "CB-487",
+  "CB-488",
+  "CB-489",
+  "CB-490",
+  "CB-491",
+  "CB-492",
+  "CB-493",
+  "CB-494",
+  "CB-495",
+  "CB-496",
+  "CB-497",
+  "CB-499",
+  "CB-500",
+  "CB-501",
+  "CB-502",
+  "CB-503",
+  "CB-504",
+  "CB-505",
+  "CB-506",
+  "CB-507",
+  "CB-508",
+  "CB-509",
+  "CB-510",
+  "CB-511",
+  "CB-512",
+  "CB-513",
+  "CB-514",
+  "CB-515",
+  "CB-518",
+  "CB-519",
+  "CB-520",
+  "CB-521",
+  "CB-522",
+  "CB-523",
+  "CB-524",
+  "CB-525",
+  "CB-527",
+  "CB-528",
+  "CB-529",
+  "CB-530",
+  "CB-531",
+  "CB-532",
+  "CB-533",
+  "CB-534",
+  "CB-535",
+  "CB-536",
+  "CB-537",
+  "CB-540",
+  "CB-541",
+  "CB-542",
+  "CB-543",
+  "CB-544",
+  "CB-545",
+  "CB-547",
+  "CB-550",
+  "CB-551",
+  "CB-552",
+  "CB-553",
+  "CB-554",
+  "CB-555",
+  "CB-556",
+  "CB-557",
+  "CB-558",
+  "CB-559",
+  "CB-560",
+  "CB-561",
+  "CB-562",
+  "CB-563",
+  "CB-564",
+  "CB-565",
+  "CB-566",
+  "CB-567",
+  "CB-568",
+  "CB-569",
+  "CB-570",
+  "CB-571",
+  "CB-572",
+  "CB-574",
+  "CB-575",
+  "CB-577",
+  "CB-578",
+  "CB-579",
+  "CB-581",
+  "CB-582",
+  "CB-583",
+  "CB-584",
+  "CB-585",
+  "CB-586",
+  "CB-588",
+  "CB-590",
+  "CB-591",
+  "CB-592",
+  "CB-593",
+  "CB-594",
+  "CB-596",
+  "CB-597",
+  "CB-598",
+  "CB-599",
+  "CB-600",
+  "CB-602",
+  "CB-602B",
+  "CB-602C",
+  "CB-603",
+  "CB-604",
+  "CB-605",
+  "CB-606",
+  "CB-607",
+  "CB-612",
+  "CB-613",
+  "CB-614",
+  "CB-615",
+  "CB-617",
+  "CB-618",
+  "CB-620",
+  "CB-626",
+  "CB-658",
+  "CB-660",
+  "CB-663",
+  "CB-729",
+  "CB-767",
+  "CB-768"
+ ],
+ "R3_verified_not_on_main": [
+  "CB-001",
+  "CB-002",
+  "CB-003",
+  "CB-004",
+  "CB-005",
+  "CB-006",
+  "CB-007",
+  "CB-009",
+  "CB-010",
+  "CB-011",
+  "CB-012",
+  "CB-014",
+  "CB-016",
+  "CB-017",
+  "CB-018",
+  "CB-019",
+  "CB-020",
+  "CB-021",
+  "CB-022",
+  "CB-023",
+  "CB-025",
+  "CB-026",
+  "CB-027",
+  "CB-031",
+  "CB-032",
+  "CB-033",
+  "CB-036",
+  "CB-042",
+  "CB-051",
+  "CB-052",
+  "CB-053",
+  "CB-054",
+  "CB-055",
+  "CB-056",
+  "CB-059",
+  "CB-061",
+  "CB-063",
+  "CB-067",
+  "CB-086",
+  "CB-097",
+  "CB-110",
+  "CB-111",
+  "CB-114",
+  "CB-117",
+  "CB-119",
+  "CB-120",
+  "CB-121",
+  "CB-122",
+  "CB-123",
+  "CB-124",
+  "CB-127",
+  "CB-128",
+  "CB-129",
+  "CB-131",
+  "CB-132",
+  "CB-137",
+  "CB-139",
+  "CB-140",
+  "CB-142",
+  "CB-143",
+  "CB-144",
+  "CB-145",
+  "CB-146",
+  "CB-147",
+  "CB-148",
+  "CB-149",
+  "CB-150",
+  "CB-153",
+  "CB-154",
+  "CB-156",
+  "CB-157",
+  "CB-159",
+  "CB-162",
+  "CB-163",
+  "CB-170",
+  "CB-175",
+  "CB-177",
+  "CB-186",
+  "CB-188",
+  "CB-190",
+  "CB-197",
+  "CB-201",
+  "CB-202",
+  "CB-203",
+  "CB-204",
+  "CB-205",
+  "CB-206",
+  "CB-214",
+  "CB-215",
+  "CB-222",
+  "CB-223",
+  "CB-224",
+  "CB-228",
+  "CB-242",
+  "CB-243",
+  "CB-244",
+  "CB-246",
+  "CB-247",
+  "CB-248",
+  "CB-249",
+  "CB-250",
+  "CB-251",
+  "CB-252",
+  "CB-253",
+  "CB-254",
+  "CB-258",
+  "CB-260",
+  "CB-261",
+  "CB-264",
+  "CB-272",
+  "CB-275",
+  "CB-278",
+  "CB-281",
+  "CB-349",
+  "CB-351",
+  "CB-365",
+  "CB-366",
+  "CB-374",
+  "CB-379",
+  "CB-380",
+  "CB-381",
+  "CB-382",
+  "CB-383",
+  "CB-384",
+  "CB-385",
+  "CB-386",
+  "CB-387",
+  "CB-388",
+  "CB-389",
+  "CB-390",
+  "CB-391",
+  "CB-392",
+  "CB-393",
+  "CB-394",
+  "CB-395",
+  "CB-396",
+  "CB-397",
+  "CB-436",
+  "CB-446",
+  "CB-448",
+  "CB-451",
+  "CB-456",
+  "CB-461",
+  "CB-468",
+  "CB-471",
+  "CB-475",
+  "CB-479",
+  "CB-484",
+  "CB-498",
+  "CB-516",
+  "CB-517",
+  "CB-526",
+  "CB-538",
+  "CB-539",
+  "CB-546",
+  "CB-548",
+  "CB-549",
+  "CB-573",
+  "CB-576",
+  "CB-580",
+  "CB-587",
+  "CB-589",
+  "CB-595",
+  "CB-601",
+  "CB-608",
+  "CB-609",
+  "CB-616",
+  "CB-619",
+  "CB-621",
+  "CB-622",
+  "CB-623",
+  "CB-624",
+  "CB-625A",
+  "CB-627",
+  "CB-628",
+  "CB-629",
+  "CB-630",
+  "CB-633",
+  "CB-634",
+  "CB-635",
+  "CB-636",
+  "CB-637",
+  "CB-638",
+  "CB-639",
+  "CB-640",
+  "CB-642",
+  "CB-644",
+  "CB-645",
+  "CB-646",
+  "CB-647",
+  "CB-648",
+  "CB-649",
+  "CB-650",
+  "CB-651",
+  "CB-653",
+  "CB-654",
+  "CB-655",
+  "CB-656",
+  "CB-657",
+  "CB-659",
+  "CB-661",
+  "CB-662",
+  "CB-664",
+  "CB-666",
+  "CB-667",
+  "CB-668",
+  "CB-669",
+  "CB-670",
+  "CB-671",
+  "CB-672",
+  "CB-673",
+  "CB-674",
+  "CB-675",
+  "CB-677",
+  "CB-679",
+  "CB-681",
+  "CB-682",
+  "CB-683",
+  "CB-684",
+  "CB-685",
+  "CB-686",
+  "CB-687",
+  "CB-688",
+  "CB-689",
+  "CB-690",
+  "CB-691",
+  "CB-692",
+  "CB-693",
+  "CB-694",
+  "CB-695",
+  "CB-696",
+  "CB-697",
+  "CB-699",
+  "CB-702",
+  "CB-703",
+  "CB-704",
+  "CB-706",
+  "CB-707",
+  "CB-710",
+  "CB-716",
+  "CB-717",
+  "CB-719",
+  "CB-723",
+  "CB-724",
+  "CB-725",
+  "CB-733",
+  "CB-734",
+  "CB-739",
+  "CB-754",
+  "CB-756",
+  "CB-766",
+  "CB-771",
+  "CB-907"
+ ],
+ "R4_possible_duplicates": [
+  [
+   "CB-866",
+   "CB-867",
+   0.71
+  ]
+ ],
+ "R5_contradictions": [
+  [
+   "CB-030",
+   "CORRECTED"
+  ],
+  [
+   "CB-123",
+   "CORRECTED"
+  ],
+  [
+   "CB-756",
+   "CORRECTED"
+  ],
+  [
+   "CB-880",
+   "DISPUTED"
+  ],
+  [
+   "CB-909",
+   "DISPUTED"
+  ]
+ ],
+ "R5_differs_rows": [
+  [
+   "2026-12-23_claude_cb776_pr88_pr89_qualification.md",
+   "| 88738d50967037582cc30f872a9ad82ec0ee8a73 | opposite-winding total | 48 | sum of [[10,9,1],[9,18,0],[1,0,1]] (claude_cb776_universal_xlii_xliii_check.py) | 49 "
+  ],
+  [
+   "2026-12-23_claude_cb776_pr88_pr89_qualification.md",
+   "| 88738d50967037582cc30f872a9ad82ec0ee8a73 | compatible pairs of 242 | 96 | 48 + 49 | 97 | DIFFERS |"
+  ],
+  [
+   "2026-12-23_claude_cb777_native_xii_block_local.md",
+   "| 58ea509c | per-worker differencing factor | 29.2 | 18954 / 648 = 117/4 exactly | 29.25 | DIFFERS |"
+  ],
+  [
+   "2026-12-23_claude_cb800_omega_spectrum.md",
+   "| 60740f73 | the triangular objects in the two-variable form | \"monomials x^(i)y^(j)\", triangular with diagonal i!j! | evaluate x^i and (x)_i at x < i | falling"
+  ],
+  [
+   "2026-12-23_claude_cb801_pentome_integration.md",
+   "| 1633c15a | \"non-integral: expanding\" | every vector expands | C^-1 on (1, 1) and (0, 3) | (1, 1) keeps valuation 0; (0, 3) 1 -> 0 | DIFFERS |"
+  ],
+  [
+   "2026-12-23_claude_cb802_pentome_development_edition.md",
+   "| fccd7d09 | observations for the cubic at depth 3, full access | 297 (SPECTRUM) | Kempner grid fit, all 729 states compared | 81, exact | DIFFERS |"
+  ],
+  [
+   "2026-12-23_claude_cb803_pr84_pr85_findings.md",
+   "| 68176096 | PR #84 CI with the correction | 76/76 before | omega42-ci.yml steps on the corrected tree | 75/76; self-containment awaits the document rebuild | D"
+  ],
+  [
+   "2026-12-23_claude_cb804_pr84_pr85_corrected.md",
+   "| 68176096 | PR #84 reproducer outcome | PASS with 1 check | tools/output_form.py at d048845c | FAIL, 3 failures | DIFFERS |"
+  ],
+  [
+   "2026-12-23_claude_cb804_pr84_pr85_corrected.md",
+   "| db480df2 | PR #85 reproducer problems | 0 and 0 | validate(parse_frame) at b82f06a9 | 24 and 23 | DIFFERS |"
+  ],
+  [
+   "2026-12-23_claude_cb805_omega_cognition_programme.md",
+   "| 18dc17a1 | misdeclared tasks released wrong by the structured arm | 4 (CB-802 Phase A, checked at every state) | dry-run battery under schema 3, checked at 5 "
+  ],
+  [
+   "2026-12-23_claude_cb805_omega_cognition_programme.md",
+   "| 0e52f9e5 | key-swap acceptance in v0.2 evaluate | accepted (reproduced by v0.2 selftest) | schema-3 reveal on a swapped key | rejected | DIFFERS |\n"
+  ],
+  [
+   "2026-12-23_claude_cb806_omega_cognition_phase_b.md",
+   "| fcab7b2b | misdeclarations caught by keys of 5 random states (CB-805) | 3 of 4 | keys extended by anomaly states and off-grid states; binding fixture scored |"
+  ],
+  [
+   "2026-12-24_claude_cb807_omega_cognition_protocol_v2.md",
+   "| 0e19152a | pilot bank size | 10 + 12 + 1 + 1 (CB-806) | bank48 | 10 + 30 + 4 + 4 = 48 | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb807_omega_cognition_protocol_v2.md",
+   "| 0e19152a | grading of representations | keyed states only (CB-806) | exhaustive evaluation over the finite domain, sacrificial bank | 18,243 evaluations; S02 "
+  ],
+  [
+   "2026-12-24_claude_cb807_omega_cognition_protocol_v2.md",
+   "| 0e19152a | structured arm guidance | checklist (CB-806) | GUIDANCE shared with the equivalent arm, declarations as hypotheses | shared | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb807_omega_cognition_protocol_v2.md",
+   "| 0e19152a | sham materials | placebo results under a nonlinear law (CB-806) | Architecture Sigma, every fact recomputed | true statements only | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb808_omega_cognition_readiness.md",
+   "| ca27dacc | real error growth statement (reference pack) | magnification up to the spectral radius per step | operator norm of M^5 for M = [[1,1],[0,1]] agains"
+  ],
+  [
+   "2026-12-24_claude_cb808_omega_cognition_readiness.md",
+   "| ca27dacc | recurrence order for degree-d forms (reference pack) | d + 1 | minimal recurrence of N under the Fibonacci law | 1 (at most d + 1 = 3) | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb808_omega_cognition_readiness.md",
+   "| ca27dacc | context length across arms (approximate counter) | 7,983 against 10,091 characters, unmatched | approx_tokens over each arm's materials | A 5,006 t"
+  ],
+  [
+   "2026-12-24_claude_cb808_omega_cognition_readiness.md",
+   "| ca27dacc | Phase C size example (sd 0.3, h 0.05) | 139 | refined formula with sd_run 0.2, r 2, m 6, rho 0.2 | 339 | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb810_frontier_review.md",
+   "| 3e97b13e | ChatGPT: depth 20 | unresolved | CB-809 closed form | 2,119,964,915,815 orbits | DIFFERS |\n"
+  ],
+  [
+   "2026-12-24_claude_cb811_frontier_derivations.md",
+   "| 8aab6e8d | ChatGPT: I - 2J = (I + J)(I - J) | equal | matrix product | (I + J)(I - J) = 2I - J; I - 2J = -J(I + J) | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb811_frontier_derivations.md",
+   "| 1314baa3 | CB-809 B section 6.2 Newton transfer | conditional | decimation L1 * ord(A) with coefficientwise identity; exhaustive at depths 4-6 | proved for ev"
+  ],
+  [
+   "2026-12-24_claude_cb812_frontier_ii.md",
+   "| 1845bf32 | cubic-only D model as a representation | matches k = 2..5 | tree search k = 6 | 11 529 608 against model 14 353 184 | DIFFERS |\n"
+  ],
+  [
+   "2026-12-24_claude_cb813_frontier_ii_review.md",
+   "| 2dd884b1 | ChatGPT: translation explains beta = 1, 4 at p = 5 | explained | census depths 1-3 | 169 vs 89 at depth 3; explains depth 1 only | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb814_frontier_iii.md",
+   "| 1845bf32 | A section 5: c-collapse conjecture v(c) > v(beta) gives the linear census | observed for p <= 7, beta <= 4 | exhaustive census p = 7, beta = 12, c "
+  ],
+  [
+   "2026-12-24_claude_cb814_frontier_iii.md",
+   "| 1845bf32 | A section 2: Sigma at p = 11 is split | split | -3 is a non-residue mod 11 | inert | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb814_frontier_iii.md",
+   "| 1845bf32 | A section 2: Lemma A for any integral polynomial map | all lifts | singular J mod p gives transients | holds for bijective maps with J invertible m"
+  ],
+  [
+   "2026-12-24_claude_cb814_frontier_iii.md",
+   "| 9e2621e1 | SAMPLING_PLAN power, wrong lengths | P = 1 - (1 - f)^n | scope of the support test | bounds mass outside the support only | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb814_frontier_iii.md",
+   "| 9e2621e1 | B section B4 failure depth k = 6 | prediction | order of knowledge | known from A before B: retrospective | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb816_mailbox_review_and_frontier_iv.md",
+   "| 7265e6f7 | Claude CB-815: beta = 1 all-depth collapse conditional on (S) | conditional | ChatGPT's direct proof at inert primes | unconditional at inert prime"
+  ],
+  [
+   "2026-12-24_claude_cb817_frontier_iv_scoring.md",
+   "| b88e5171 | ChatGPT Q2 outcomes | 30 predictions | exhaustive census (key) | 29 of 30 correct; Q2-06 differs at depth 4 | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb817_frontier_iv_scoring.md",
+   "| b88e5171 | ChatGPT Q2 first depths | 21 predictions on truly differing cases | exhaustive census | 20 of 21 | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb818_frontier_iv_per_case.md",
+   "| 3bc7ad44 | ChatGPT: predicts 11 equal, 19 divergent (message) | 11 / 19 | count in frozen answers.json | 10 / 20 | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb818_frontier_iv_per_case.md",
+   "| b88e5171 | ChatGPT Q2-06 | equal (0.42) | exhaustive census | differs at depth 4 | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb819_consolidated_paper.md",
+   "| 0e52f9e5 | main paper abstract: adaptivity saving at depth 5 | saving | main paper Thm 5.7 and section 22 | retracted in its own body | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb819_consolidated_paper.md",
+   "| 0e52f9e5 | NATURAL_ORDER: 3 is the smallest inert prime | 3 | splitting of x^2 - x - 1 mod 2 | 2 is also inert | DIFFERS |\n"
+  ],
+  [
+   "2026-12-24_claude_cb820_issues_resolved.md",
+   "| 0e52f9e5 | P0008 rival construction, orbit length at least two | valid rival | inverse of a 2-cycle | equals the cycle; needs length >= 3 | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb820_issues_resolved.md",
+   "| 0e52f9e5 | OMEGAUNIVERSAL XII-XIII reverse equilibration | at most three steps | the paper's own argument | two steps | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb820_issues_resolved.md",
+   "| 0e52f9e5 | stage_pentome_pair_cb528 pinned Core input | pinned hash | run | pinned input mismatch | DIFFERS |\n"
+  ],
+  [
+   "2026-12-24_claude_cb821_master_document_review.md",
+   "| de20028e | P0029 8.2 exact resonance at period <= 2 | iff beta^2 in {0,1,2,3,4} in Z_p | monodromy orders mod p^k for p-adic beta | fails: beta = sqrt(-3) in "
+  ],
+  [
+   "2026-12-24_claude_cb821_master_document_review.md",
+   "| de20028e | P0029 4.6 C = x3 in a group | group generated with C | image of x3 on W_k | 9^(k-1) elements; C^k = 0; not invertible | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb821_master_document_review.md",
+   "| de20028e | P0029 8.2 split primes p = 7, 13 | split | Legendre symbols (5/p), (-3/p) | split in Z[omega], inert in Z[phi] | DIFFERS |"
+  ],
+  [
+   "2026-12-24_claude_cb823_philosophy_anchor_review.md",
+   "| 1d5f5ecc | success probability L = 24, p = 0.25 | 97.95% | exact rational value of 1 − 4(3/4)¹⁸ + 3(3/4)²⁴, confirmed by enumerating the 253 failing sets | 98"
+  ],
+  [
+   "2026-12-25_claude_cb837_unification_requirements_equate_ix.md",
+   "| 1023373e | P0108 programme item on the fibre theorem | stale, theorem proved | CB-832 status | proved only for k up to 6; all-depth proof open (R23) | DIFFERS"
+  ],
+  [
+   "2026-12-25_claude_cb852_forgetting_all_depths.md",
+   "| 8885a1fd | pair forgetting law 16(k - 1)/9 for all k (CB-850 conjecture) | conjectured | S3, S4 at k = 5 | 66/9, not 64/9 | DIFFERS |"
+  ],
+  [
+   "2026-12-25_claude_cb852_forgetting_all_depths.md",
+   "| 8885a1fd | entropy constant from t = 4 at the latest (CB-850 F2) | all couplings | S4b, pair at k = 5 and 6 | never constant | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb858_assumptions_audit.md",
+   "| 8885a1fd | unit forgetting gain (CB-850) | 2(k - 1) trits | assumptions_audit.py U1 | 2(k - 1) for primitive Y0 and g = 1 only; 2(k - g - v) in general | DIFF"
+  ],
+  [
+   "2026-12-25_claude_cb858_assumptions_audit.md",
+   "| a7d9baed | unit gain is the maximum (CB-852 S1, S2) | stated without qualifier | U1, U2 | needs Y0 primitive and g = 1 | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb860_record_histories.md",
+   "| 5fe3e9b4 | record histories separate every non-silent relation (CB-859 reading) | stated without depth limit | M1, M3 at k = 5 | false from k = 5; holds for p"
+  ],
+  [
+   "2026-12-25_claude_cb871_fusion_budget.md",
+   "| 36a93c55 | growth of the fusion exponent (CB-870 guess) | about 3^k / w | fusion_cost.py, k = 1 to 3 | about 0.5 · 8 9^(k-1) / w | DIFFERS |"
+  ],
+  [
+   "2026-12-25_claude_cb872_fusion_ii_review.md",
+   "| 36a93c55 | scope of the degree law (my CB-870 wording) | exact from depth 3 on | degree_law_deeper.py | tested at depths 3 to 6; between-class part unproved |"
+  ],
+  [
+   "2026-12-25_claude_cb872_fusion_ii_review.md",
+   "| bf319293 | name of (-1)^a 4^b (ChatGPT D2, marked AGREES in CB-870) | absolute norm | definition of the norm | norm; absolute value 4^b | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb875_fork_one_bit.md",
+   "| 03b117ba | period-3 discriminator tests r = 4 directly (CB-874 section 3) | r = 4 has a depth-2 period-3 orbit | B3 | for eps = 1, 2 mod 9 yes; for eps = 4, 5"
+  ],
+  [
+   "2026-12-25_claude_cb877_vacuum_survey.md",
+   "| 535dc5b6 | reading of the exponent 1.36 (CB-876) | possible new law, unexplained | P5 | slow side of the cone, delta^(-4/3) | DIFFERS |"
+  ],
+  [
+   "2026-12-25_claude_cb877_vacuum_survey.md",
+   "| 535dc5b6 | the vacuum argument favors the resonant class (CB-876 reading) | r = 4 mod 6 | Q2 at r = 10 | r = 10 has no elliptic orbit up to period 8 | DIFFERS"
+  ],
+  [
+   "2026-12-25_claude_cb879_vacuum_rays.md",
+   "| e5a9b414 | where the escape is slow (CB-877) | the side x < 0 | G7 | the three incoming rays; generic x < 0 directions give 1 | DIFFERS |"
+  ],
+  [
+   "2026-12-25_claude_cb881_matter_qualification.md",
+   "| e5a9b414 | where the escape is slow (my CB-877) | the side x < 0 | ray_check.py | the incoming rays only | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb882_padic_matter.md",
+   "| 3448feea | R104 as posed (my CB-881) | valuation of one world sets the strength | L2, L3 | the level of the relative state sets it | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb883_matter_iii_cycle.md",
+   "| 3448feea | reach of the erosion lemma (my CB-881 reading) | compact excitations are light-like | T1, T5 | true on chains and trees, not on graphs with cycles "
+  ],
+  [
+   "2026-12-25_claude_cb883_matter_iii_cycle.md",
+   "| ec68228b | heads covered by CB-882 | 292e9ae3 | git log | fca257d7 had arrived; its review is here | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb884_rest_needs_defect.md",
+   "| 515c3880 | reach of the cycle requirement (my CB-883 reading) | a cycle suffices | S4 | lattices have cycles and still forbid; a defect is needed | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb885_disclination_pockets.md",
+   "| 87954228 | matter at rest sits at curvature defects (my CB-884 reading) | yes | disclination SAT, k = 3 to 8 | no point disclination hosts it; a doubly covere"
+  ],
+  [
+   "2026-12-25_claude_cb886_coordination_rule.md",
+   "| 87954228 | scope of the lattice theorem (my CB-884 summary) | every translation-invariant lattice | P1 | only one-vertex (Cayley) lattices | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb887_conduction.md",
+   "| d8663df4 | wording of the coordination rule (my CB-886) | d w = +-1 mod 9 | C3 | that is the k >= 2 condition; at k = 1 any d w prime to 3 | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb891_successful_mappings.md",
+   "| 5452c795 | residuals produced by a free map (my CB-890 section 4.3) | any pattern | R1 | any pattern only when 8 does not divide L | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb899_real_world.md",
+   "| cf66379e | v0.1 registry: native-proj complete | complete | R3 | not complete under <A> | DIFFERS |"
+  ],
+  [
+   "2026-12-25_claude_cb899_real_world.md",
+   "| cf66379e | v0.1 symmetry list adequate | adequate | R1 | heptagon misclassified | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb900_performance.md",
+   "| 35dff5f2 | W1 missing conjunction | unique to the nearest degree | C6 | interval 286.50 to 286.86, rounded 286 or 287 | DIFFERS |"
+  ],
+  [
+   "2026-12-25_claude_cb901_adaptive_selection.md",
+   "| 9e336824 | Reed-Solomon over GF(9) length | at most 8 | V4 | 10 with extension | DIFFERS |"
+  ],
+  [
+   "2026-12-25_claude_cb902_pentome_lens.md",
+   "| 35dff5f2 | v0.2 canonical form complexity | adequate | A1 | quadratic, 435 times slower at 10^4 | DIFFERS |\n"
+  ],
+  [
+   "2026-12-25_claude_cb903_stability_fork.md",
+   "| 3764c4d8 | quasicrystal certified class under noise | certified | CB-902 table, noise 2 and 5 percent | precision 0.37 to 0.93: candidate only | DIFFERS |"
+  ],
+  [
+   "2026-12-26_claude_cb904_adoption_n2_twist.md",
+   "| aee93597 | original coin departs at eps = 0.001 | 1.53 | xiii_replay X4, modulo both phases | 0.0103 (drift along the family) | DIFFERS |"
+  ],
+  [
+   "2026-12-26_claude_cb904_adoption_n2_twist.md",
+   "| b6bed52d | stored coordinates moved by Rev.452 | 3 titles | adoption_tests A6, A7 | 3 titles, 15 Lexicon definitions, 1 golden line | DIFFERS |\n"
+  ],
+  [
+   "2026-12-26_claude_cb905_release_plan_website.md",
+   "| 44777764 | third-party request against no tracking | Google Fonts | layout and site grep | Google Fonts and jsDelivr (Pyodide) | DIFFERS |"
+  ],
+  [
+   "2026-12-26_claude_cb905_release_plan_website.md",
+   "| 52d078c4 | navigations recording ab79aae audited under | the amended script (CB-904) | m193 under each exact implementation | 5 more pass | DIFFERS |"
+  ],
+  [
+   "2026-12-26_claude_cb905_release_plan_website.md",
+   "| 52d078c4 | amendment number | CA-55 | main AMENDMENTS_PENDING | CA-55 taken; CA-56 | DIFFERS |"
+  ],
+  [
+   "2026-12-26_claude_cb906_layers_gallery_r148.md",
+   "| 935acd12 | conflicts, inventory against register | 42 and 41 | refreshed inventory and register at 935acd12 | 46 and 46 (41 textual, 5 clean merges); 53 ident"
+  ],
+  [
+   "2026-12-26_claude_cb906_layers_gallery_r148.md",
+   "| 935acd12 | unresolved identifiers of the pack | 21 | atlas_build A1 | 0 (all defined in multi-entry paragraphs) | DIFFERS |"
+  ],
+  [
+   "2026-12-26_claude_cb906_layers_gallery_r148.md",
+   "| 935acd12 | dp audit item 7 | one-world quadratic force never studied | r148 Q1 | the r = 2 relative map, studied in CB-904 | DIFFERS |"
+  ],
+  [
+   "2026-12-26_claude_cb906_layers_gallery_r148.md",
+   "| 3901646a | PR 101 corrections of the Understanding and Fibonacci pages | in the commit | git show and orientation sources | missing (pages regenerated from Ma"
+  ],
+  [
+   "2026-12-26_claude_cb910_mathematical_conscience.md",
+   "| 1b7fa360 | homepage statement | Humanity as sovereign | paper Conclusion | Humanity as ultimate authority | DIFFERS |\n"
+  ]
+ ],
+ "R6_pentome_candidates": [
+  "CB-016",
+  "CB-025",
+  "CB-026",
+  "CB-036",
+  "CB-122",
+  "CB-150",
+  "CB-157",
+  "CB-177",
+  "CB-186",
+  "CB-190",
+  "CB-214",
+  "CB-215",
+  "CB-248",
+  "CB-365",
+  "CB-461",
+  "CB-479",
+  "CB-498",
+  "CB-516",
+  "CB-539",
+  "CB-616",
+  "CB-621",
+  "CB-659",
+  "CB-661",
+  "CB-671",
+  "CB-673",
+  "CB-674",
+  "CB-675",
+  "CB-677",
+  "CB-679",
+  "CB-681",
+  "CB-706",
+  "CB-707",
+  "CB-709",
+  "CB-727",
+  "CB-737"
+ ],
+ "R7_originator": [
+  "CB-020",
+  "CB-025",
+  "CB-026",
+  "CB-027",
+  "CB-038",
+  "CB-039",
+  "CB-085",
+  "CB-089",
+  "CB-104",
+  "CB-107",
+  "CB-120",
+  "CB-121",
+  "CB-122",
+  "CB-155",
+  "CB-160",
+  "CB-161",
+  "CB-163",
+  "CB-166",
+  "CB-169",
+  "CB-172",
+  "CB-174",
+  "CB-176",
+  "CB-183",
+  "CB-184",
+  "CB-185",
+  "CB-246",
+  "CB-247",
+  "CB-248",
+  "CB-249",
+  "CB-250",
+  "CB-251",
+  "CB-296",
+  "CB-319",
+  "CB-345",
+  "CB-355",
+  "CB-368",
+  "CB-373",
+  "CB-399",
+  "CB-402",
+  "CB-409",
+  "CB-410",
+  "CB-411",
+  "CB-422",
+  "CB-426",
+  "CB-432",
+  "CB-435",
+  "CB-443",
+  "CB-444",
+  "CB-452",
+  "CB-454",
+  "CB-459",
+  "CB-460",
+  "CB-462",
+  "CB-464",
+  "CB-466",
+  "CB-467",
+  "CB-468",
+  "CB-469",
+  "CB-472",
+  "CB-473",
+  "CB-474",
+  "CB-475",
+  "CB-476",
+  "CB-514",
+  "CB-566",
+  "CB-567",
+  "CB-610",
+  "CB-611",
+  "CB-625",
+  "CB-632",
+  "CB-658",
+  "CB-680",
+  "CB-682",
+  "CB-729",
+  "CB-734",
+  "CB-736",
+  "CB-739",
+  "CB-741",
+  "CB-742",
+  "CB-743",
+  "CB-749",
+  "CB-750",
+  "CB-809",
+  "CB-823",
+  "CB-880",
+  "CB-902",
+  "CB-909",
+  "CB-910"
+ ],
+ "math_register_main": {
+  "EXACT": 216,
+  "CONDITIONAL on AP-SPACE": 3,
+  "CONDITIONAL on AP-SPACE, AP-METRIC": 2
+ },
+ "papers_register": {
+  "DRAFT": 113,
+  "REVIEWED": 1
+ },
+ "master_handover_index": {
+  "paths": 49,
+  "uncited_by_claude": []
+ }
+}

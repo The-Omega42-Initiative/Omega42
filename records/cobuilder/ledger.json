@@ -8119,6 +8119,15 @@
       "claim": "The Mathematical Conscience (ChatGPT, Originator-ratified direction) integrated as Constitution Article XIII, L-572, CA-57 and paper P0114 with the homepage statement in PR 102, answering the scheduled run CB-907 to CB-909; K1-K4 replayed; OmegaCONCORD prototype finds minimal conflicts and returns conditional options without choosing; conscience benchmark designed with matched controls and held-out tasks",
       "evidence": "records/cobuilder/2026-12-26_claude_cb910_mathematical_conscience.md; records/cobuilder/cb910/",
       "note": "PROPOSED; the direction RATIFIED (philosophy, not mathematics)"
+    },
+    {
+      "id": "CB-911",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Release PRs 100 to 102 merged and deployed; the Originator-approved homepage opening of 23 December restored as the opening with a regression test (PR 103, not merged); M158 recovered from Rev.390 with three open points; the two OmegaCONCORD output forms coincide on 208 random cases (known duality); JavaScript dependency measured (the gallery's exhibits are script-only); reconciliation of ChatGPT's submissions with stated limits; administrative proposals for review, not ratified",
+      "evidence": "records/cobuilder/2026-12-26_claude_cb911_reconciliation_frontpage_access.md; records/cobuilder/cb911/",
+      "note": "PROPOSED; administrative texts NOT RATIFIED; access protocol a draft"
     }
   ],
   "research_coverage_register": {

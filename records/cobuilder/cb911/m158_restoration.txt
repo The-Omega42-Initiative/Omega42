@@ -1,0 +1,8 @@
+PASS S1 chi2_sf(15.507, 8) = 0.05001 (table 0.05)
+PASS S1 chi2_sf(20.090, 8) = 0.01000 (table 0.01)
+PASS S1 chi2_sf(2.733, 8) = 0.94998 (table 0.95)
+PASS S2 support of dr(5n): [1, 2, 3, 4, 5, 6, 7, 8, 9]
+INFO S3 "water" in 10 languages: positions [9, 7, 7, 9, 3, 8, 1, 6, 7, 6]; X2 = 8.000; asymptotic p = 0.433; Monte Carlo p = 0.540; expected per bin 1.11 (< 5: asymptotic p not valid)
+PASS S4 null samples (k = 90) rejected at 0.01: 1 of 200
+PASS S5 concentrated sample rejected: X2 = 331.0
+ALL PASS

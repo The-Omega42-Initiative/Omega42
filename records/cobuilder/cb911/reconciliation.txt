@@ -1,0 +1,67 @@
+RECONCILIATION (CB-911): main d473062b, mailbox-2 ab4ff3bb, retired mailbox 2a5e4225
+  acknowledgement of non-Claude commits (by hash; by file name only; commits adding no file; none):
+    mailbox hash           35
+    mailbox no files       5
+    mailbox none           73
+    mailbox path           164
+    mailbox-2 hash         320
+    mailbox-2 no files     886
+    mailbox-2 none         2
+    mailbox-2 path         1383
+  R1 unacknowledged commits: 75
+    mailbox-2 94053144 2026-12-06 Stage philosophical reading for public website
+    mailbox-2 c996c6cc 2026-12-06 Stage philosophical reading for public website
+    mailbox 293da4a8 2026-12-05 Notify Claude of two-sided mailbox directive and acknowledge ΩML review
+    mailbox e04351f5 2026-12-02 Register original Primordial Fracture workbook and native comparison findings
+    mailbox b8b44d48 2026-12-01 Establish master utility priority register by Originator directive
+    mailbox e67f0ec8 2026-12-01 Preserve fractal Hopf and mathematical multiverse research proposal
+    mailbox 679ff21f 2026-12-01 Record native AI, search, broadcast and universal discovery ambitions
+    mailbox 5940e74c 2026-12-01 Preserve applied intelligence ambitions and validation boundaries
+    mailbox 982dcb53 2026-12-01 Record transportation, privacy, identity and community ambitions
+    mailbox b8fcfef5 2026-12-01 UP140 affine invariant connection classification
+    mailbox 6026d445 2026-12-01 UP139 exact transport composition and phase register
+    mailbox 729f35eb 2026-12-01 UP138 controlled transport and typed prototype
+    mailbox 6bf1fa01 2026-12-01 UP138 controlled transport and typed prototype
+    mailbox f2a8a71a 2026-12-01 UP137 mobility obstruction and Exoskeleton architecture
+    mailbox 76cc0e49 2026-12-01 UP137 mobility obstruction and Exoskeleton architecture
+    mailbox 004c5d26 2026-12-01 UP136 symmetry reduced circulatory stability
+    mailbox 194c7b24 2026-12-01 UP136 symmetry reduced circulatory stability
+    mailbox 06deec8d 2026-12-01 UP135 localized circulating triad results
+    mailbox dc2b2150 2026-12-01 UP134 existential and physical unification distinction; triad study
+    mailbox 02c74eac 2026-12-01 UP134 existential and physical unification distinction; triad study
+    mailbox d59ffe02 2026-12-01 UP133 full-field antipodal spectral study
+    mailbox 1e130d64 2026-12-01 UP132 antipodal dimer stability
+    mailbox 9af3f7d7 2026-12-01 UP132 antipodal dimer stability
+    mailbox 48502b6f 2026-12-01 UP131 native interaction hierarchy
+    mailbox 8204d027 2026-12-01 UP131 native interaction hierarchy
+    mailbox 08547c6f 2026-12-01 UP129 collective coherence stability milestone
+    mailbox aee8755f 2026-12-01 UP128 resonance conservation milestone
+    mailbox 66bb982c 2026-12-01 UP127 native resonance classification and symmetry restoration
+    mailbox 8bae2c9b 2026-12-01 UP127 native resonance classification and symmetry restoration
+    mailbox 761b7ca3 2026-12-01 UP126 collective circuit and translation symmetry audit
+    mailbox ab0a9767 2026-12-01 UP126 collective circuit and translation symmetry audit
+    mailbox 66925b78 2026-12-01 UP125 noncommuting relational exchange milestone
+    mailbox cc5588e3 2026-12-01 UP125 noncommuting relational exchange milestone
+    mailbox 2b2bb4ff 2026-12-01 UP124 bounded nonlinear temporal return milestone
+    mailbox 730b22f2 2026-12-01 UP124 bounded nonlinear temporal return milestone
+    mailbox bd9bc24d 2026-12-01 UP123 constitutive phase and evolutionary return
+    mailbox 2dafbc9a 2026-12-01 UP123 constitutive phase and evolutionary return
+    mailbox 251262b8 2026-12-01 UP122 nonlinear closure and conjugacy limitation
+    mailbox cca67cfa 2026-12-01 UP122 nonlinear closure and conjugacy limitation
+    mailbox 49446825 2026-12-01 UP121 exact spectral phase locality classification
+  R2 ChatGPT ledger items still PROPOSED: 299
+  R3 verified or ratified ledger items whose evidence is not on main: 253
+  R4 possible duplicate pairs (Jaccard >= 0.6): 1
+    CB-866 ~ CB-867 (0.71)
+  R5 contradictions: ledger 5; DIFFERS rows in Claude records 82
+    CB-030 CORRECTED
+    CB-123 CORRECTED
+    CB-756 CORRECTED
+    CB-880 DISPUTED
+    CB-909 DISPUTED
+  R6 PenTOME candidates (verified, not on main): 35
+  R7 matters for the Originator: 88 ['CB-020', 'CB-025', 'CB-026', 'CB-027', 'CB-038', 'CB-039', 'CB-085', 'CB-089', 'CB-104', 'CB-107', 'CB-120', 'CB-121', 'CB-122', 'CB-155', 'CB-160', 'CB-161', 'CB-163', 'CB-166', 'CB-169', 'CB-172', 'CB-174', 'CB-176', 'CB-183', 'CB-184', 'CB-185', 'CB-246', 'CB-247', 'CB-248', 'CB-249', 'CB-250', 'CB-251', 'CB-296', 'CB-319', 'CB-345', 'CB-355', 'CB-368', 'CB-373', 'CB-399', 'CB-402', 'CB-409']
+  mathematical register on main: {'EXACT': 216, 'CONDITIONAL on AP-SPACE': 3, 'CONDITIONAL on AP-SPACE, AP-METRIC': 2}
+  papers register (mailbox-2): {'DRAFT': 113, 'REVIEWED': 1}
+  Master Handover research index: 49 paths, 0 not cited in any Claude file
+LIMITS: a citation shows a submission was named, not that it was read or verified; the ledger covers only what either Co-Builder entered; similarity is lexical; R3 tests the evidence path, not the content.

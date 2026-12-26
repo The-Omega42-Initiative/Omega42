@@ -1,0 +1,25 @@
+JS DEPENDENCY AUDIT: 378 pages; 17 under 120 words of text without scripts
+     24  404.html                                     (no page script)
+     17  ai.html                                      (no page script)
+    101  archive-report.html                          (no page script)
+     46  companion-part-105.html                      (no page script)
+     90  companion-part-25.html                       (no page script)
+    114  companion-part-7.html                        (no page script)
+     65  concordia.html                               (no page script)
+     77  imagination.html                             (no page script)
+     68  international.html                           assets/international.js
+     99  mathematical-atlas.html                      assets/atlas-data.js, assets/mathematical-atlas.js
+    107  record.html                                  (no page script)
+     89  research-integration.html                    assets/research-integration.js
+     40  research-suite.html                          assets/omega42-kernel.js, assets/research-suite-kernel.js, assets/research-suite-reference.js, assets/research-suite.js
+     44  search.html                                  assets/public-search.js
+     65  sentinel.html                                assets/omega42-kernel.js, assets/sentinel.js
+     41  website-integrity.html                       assets/website-integrity.js
+     67  worlds.html                                  (no page script)
+DISCOVERY GALLERY: 15 exhibits; 0 with their text in the static HTML (the rest are rendered by gallery.js)
+  key page index.html                 2297 words without scripts
+  key page for-ai.html                1887 words without scripts
+  key page tome.html                  1882 words without scripts
+  key page research-index.html       11182 words without scripts
+  key page gallery.html                493 words without scripts
+  key page mathematical-atlas.html      99 words without scripts
