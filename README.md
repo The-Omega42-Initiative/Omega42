@@ -177,6 +177,8 @@ Technical specifications, verification procedures, developer documentation, gove
 
 **Let humanity be our purpose.**
 
+Mathematics as common ground. Humanity as sovereign. Intelligence as partner. Flourishing as purpose. ([The Mathematical Conscience](records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md), the Originator's approved direction of 26 December 2026; a philosophical direction, not a theorem.)
+
 Existence. Looking at itself.
 
 **Explore fearlessly. Discover freely.**

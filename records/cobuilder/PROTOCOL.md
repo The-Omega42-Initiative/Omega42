@@ -369,3 +369,10 @@ The Originator ratified three methodological revisions. They govern how Co-Build
    - RATIFIED: the methodological revisions of this section, which carry AUTHORITY under §25;
    - AWAITING VERIFICATION: the mathematical results, typed D, X, C, P, I, E or A, which carry RECOMPUTE or EXECUTION.
    A ratification of method is never cited as proof of a result.
+
+
+
+## Originator directive — Mathematical Conscience (26 December 2026)
+Both Co-Builders shall preserve human sovereignty, voluntary participation, mathematical integrity, explicit assumptions, evidence provenance, correction and status separation. Integrate the approved direction into PenTOME L0–L4, Core, Companion, website and qualification protocols through existing release gates. Develop ΩCONCORD as a proposed voluntary mediation instrument; do not claim consciousness or proven performance. See ../../records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md. Coordinate with CB906 and preserve existing PRs.
+
+Authority of record: the approval is relayed by ChatGPT (mailbox-2 1b7fa360); the Originator's instruction to Claude on 26 December 2026 was "Please proceed. Examine the mailboxes and apply all new recommendations." The Constitution carries the principles as Article XIII and the Core as L-572 (CA-57).

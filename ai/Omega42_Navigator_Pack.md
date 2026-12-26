@@ -1679,6 +1679,7 @@ ESC
 - L-565 Extended Navigation.
 - L-566 Geometry First.
 - L-571 Dynamical Primacy.
+- L-572 The Mathematical Conscience.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION[Y/N] M270[Y
 - M267 Decoy-Coordinate Control — Companion-resident apparatus (Companion Part 32.4), not operative in this specification
 - M190 Context Transduction — Part 3.31
