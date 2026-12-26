@@ -24,5 +24,12 @@
   "humanitas-feature",
   "ai-portal-entrance",
   "navigator-download"
+ ],
+ "approvals": [
+  {
+   "content_sha256": "ef18a3abc4872a4283c77871eeeec6b4675efc281581fac5c4868fdb4a43f04c",
+   "date": "2026-12-26",
+   "authority": "The Originator (ESC): the opening applied verbatim on 23 December 2026 (CB-770, 3d13f9c0); restored as the opening on the priority directive of 26 December 2026; PR #103 authorized subject to ChatGPT's verification (directive of 26 December 2026, section 1)."
+  }
  ]
 }

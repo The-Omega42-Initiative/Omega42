@@ -8,18 +8,72 @@ on the Originator's directive of 26 December 2026) must stay:
   O2 first: the first section of the page is the hero (research-start) and the second is the welcome introduction;
   O3 practical first: the practical sections (what Omega42 helps you do, PenTOME, the download) come before the discoveries;
   O4 retained: the interactive emblem, the Discovery Gallery, the Mathematical Conscience, Human Flourishing and the AI
-     Discovery Portal are present.
+     Discovery Portal are present;
+  O5 unique identifiers: no id attribute occurs twice on the page (ChatGPT's review of PR #103);
+  O6 not hidden: neither the hero nor the welcome introduction is inside <noscript>, <template> or a closed <details>,
+     carries hidden, aria-hidden="true" or an inline display:none, visibility:hidden or opacity:0, or is the target of a
+     rule in the page's own <style> blocks that hides it;
+  O7 fixture integrity: the SHA-256 of the fixture's content (hero, introduction, section order, required sections) equals
+     PINNED below and the content_sha256 of the fixture's latest approval entry, so the reference cannot change silently:
+     changing it means changing all three, with the Originator's approval quoted in the new entry.
+The rendered layout (the opening on the first screen, no horizontal overflow, the hero and introduction visible) is checked
+in a browser by site/test/homepage_layout_check.mjs.
 
     python3 site/test/homepage_opening_check.py                 the source, site/pages/index.html
     python3 site/test/homepage_opening_check.py _site           the built page, _site/index.html
     python3 site/test/homepage_opening_check.py https://...     the served page (after deployment)
-    python3 site/test/homepage_opening_check.py --selftest      the source, and four negative controls that must fail
+    python3 site/test/homepage_opening_check.py --selftest      the source, and nine negative controls that must fail
 A change to the opening is made by changing site/test/approved_opening.json with the Originator's approval.
 Standard library only.
 """
 import json, os, re, sys, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SPEC = json.load(open(os.path.join(ROOT, 'site', 'test', 'approved_opening.json'), encoding='utf-8'))
+PINNED = 'ef18a3abc4872a4283c77871eeeec6b4675efc281581fac5c4868fdb4a43f04c'
+CONTENT_KEYS = ['hero_copy_html', 'welcome_intro_html', 'first_sections', 'practical_before', 'required']
+HIDE = re.compile(r'display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?![.\d])', re.I)
+
+
+def content_sha(spec):
+    import hashlib
+    return hashlib.sha256(json.dumps({k: spec[k] for k in CONTENT_KEYS}, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def fixture_problems(spec):
+    h = content_sha(spec)
+    out = []
+    if h != PINNED:
+        out.append('O7 the fixture content %s differs from the pinned %s' % (h[:12], PINNED[:12]))
+    if not spec.get('approvals') or spec['approvals'][-1].get('content_sha256') != h:
+        out.append('O7 the latest approval entry does not name the fixture content %s' % h[:12])
+    return out
+
+
+def hidden_problems(html):
+    out = []
+    for name, frag in (('hero', SPEC['hero_copy_html']), ('welcome introduction', SPEC['welcome_intro_html'])):
+        i = html.find(frag)
+        if i < 0:
+            continue
+        before = html[:i]
+        for tag in ('noscript', 'template'):
+            if before.count('<' + tag) > before.count('</' + tag + '>'):
+                out.append('O6 the %s is inside <%s>' % (name, tag))
+        opened = [m for m in re.finditer(r'<details\b([^>]*)>', before)]
+        if len(opened) > before.count('</details>') and not re.search(r'\bopen\b', opened[-1].group(1)):
+            out.append('O6 the %s is inside a closed <details>' % name)
+        sid = 'research-start' if name == 'hero' else 'welcome-intro'
+        m = re.search(r'<section\b[^>]*\bid="%s"[^>]*>' % sid, html)
+        tags = [m.group(0)] if m else []
+        tags += re.findall(r'<[a-z]+\b[^>]*>', frag)[:1]
+        for tg in tags:
+            if re.search(r'\shidden(\s|>|=)|aria-hidden="true"', tg) or HIDE.search(' '.join(re.findall(r'style="([^"]*)"', tg))):
+                out.append('O6 the %s carries a hiding attribute: %s' % (name, tg[:80]))
+    for css in re.findall(r'<style[^>]*>(.*?)</style>', html, re.S):
+        for sel, body in re.findall(r'([^{}]+)\{([^{}]*)\}', css):
+            if HIDE.search(body) and re.search(r'#research-start|#welcome-intro|\.omega-hero-copy|\.omega-research-hero(?![-\w])', sel):
+                out.append('O6 a page style hides the opening: %s' % sel.strip()[:80])
+    return out
 
 
 def section_ids(html):
@@ -44,6 +98,13 @@ def problems(html):
     for r in SPEC['required']:
         if not re.search(r'\bid="%s"' % re.escape(r), html):
             out.append('O4 missing %s' % r)
+    seen = {}
+    for i in re.findall(r'\sid="([^"]+)"', re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', html, flags=re.S)):
+        seen[i] = seen.get(i, 0) + 1
+    for i, n in sorted(seen.items()):
+        if n > 1:
+            out.append('O5 the identifier %s occurs %d times' % (i, n))
+    out += hidden_problems(html)
     return out
 
 
@@ -70,7 +131,7 @@ def main():
     self = '--selftest' in args
     args = [a for a in args if a != '--selftest']
     html = load(args[0] if args else None)
-    P = problems(html)
+    P = fixture_problems(SPEC) + problems(html)
     for p in P:
         print('  FAIL ' + p)
     ok = not P
@@ -81,11 +142,19 @@ def main():
             'opening moved below the discoveries': html.replace(intro, '', 1).replace('<section class="stack" id="discoveries"', intro + '<section class="stack" id="discoveries"', 1),
             'Discovery Gallery removed': html.replace('id="gallery-feature"', 'id="x-feature"', 1),
             'download moved below the discoveries': move_after(html, 'navigator-download', 'discoveries'),
+            'duplicate identifier': html.replace('<section class="stack" id="discoveries"', '<div id="welcome-intro"></div><section class="stack" id="discoveries"', 1),
+            'introduction inside <noscript>': html.replace(intro, '<noscript>' + intro + '</noscript>', 1),
+            'introduction hidden by a page style': html.replace('</style>', '#welcome-intro{display:none}</style>', 1),
+            'introduction with aria-hidden': html.replace('<section class="stack" id="welcome-intro">', '<section class="stack" id="welcome-intro" aria-hidden="true">', 1),
         }
         for name, h in controls.items():
             caught = bool(problems(h)) and h != html
             print('  %s negative control: %s' % ('PASS' if caught else 'FAIL', name))
             ok &= caught
+        bad = dict(SPEC); bad['hero_copy_html'] = SPEC['hero_copy_html'].replace('explore', 'examine', 1)
+        caught = bool(fixture_problems(bad))
+        print('  %s negative control: fixture changed without approval' % ('PASS' if caught else 'FAIL'))
+        ok &= caught
     print('HOMEPAGE OPENING (approved %s): %s' % (SPEC['source_commit'], 'PASS' if ok else 'FAIL'))
     sys.exit(0 if ok else 1)
 
