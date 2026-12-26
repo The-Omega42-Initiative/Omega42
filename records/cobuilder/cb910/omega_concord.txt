@@ -1,0 +1,30 @@
+PASS C1 x + y = 10, x >= 6, y >= 6 is inconsistent, with the single minimal conflict {S1, A1, B1}
+PASS C2 two conditional options: withdraw A1 (then e.g. x = 0..4, y = 6..10) or withdraw B1; each example satisfies the rest
+PASS C3 a consistent case is reported consistent with a checked example
+PASS C4 when the shared premises conflict, no option is offered and the conflict {S1, S2} is reported
+PASS C5 two independent conflicts {S1, A1, B1} and {B2, C1}; every minimal option withdraws one premise from each (4 options)
+PASS C6 the instrument never selects an option: every minimal option is returned
+ΩCONCORD (prototype) — the paper's example
+  S1   SHARED   all        x + y == 10
+  A1   DISPUTED A          x >= 6
+  B1   DISPUTED B          y >= 6
+  INCONSISTENT. Minimal conflicts (each set cannot hold together; removing any one premise of a set dissolves that set):
+    {S1, A1, B1}
+  Conditional options (the participants choose; the instrument does not):
+    if A1 withdrawn (held by A): holds, e.g. {'x': 0, 'y': 10}
+    if B1 withdrawn (held by B): holds, e.g. {'x': 6, 'y': 4}
+ΩCONCORD (prototype) — two independent conflicts
+  S1   SHARED   all        x + y <= 8
+  A1   DISPUTED A          x >= 5
+  B1   DISPUTED B          y >= 5
+  B2   DISPUTED B          z >= 7
+  C1   DISPUTED C          z <= 3
+  INCONSISTENT. Minimal conflicts (each set cannot hold together; removing any one premise of a set dissolves that set):
+    {B2, C1}
+    {S1, A1, B1}
+  Conditional options (the participants choose; the instrument does not):
+    if A1, B2 withdrawn (held by A, B): holds, e.g. {'x': 0, 'y': 5, 'z': 0}
+    if A1, C1 withdrawn (held by A, C): holds, e.g. {'x': 0, 'y': 5, 'z': 7}
+    if B1, B2 withdrawn (held by B, B): holds, e.g. {'x': 5, 'y': 0, 'z': 0}
+    if B1, C1 withdrawn (held by B, C): holds, e.g. {'x': 5, 'y': 0, 'z': 7}
+ΩCONCORD SELFTEST: 6 of 6 | PASS

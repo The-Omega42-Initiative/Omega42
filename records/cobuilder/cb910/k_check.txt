@@ -1,0 +1,5 @@
+K1 |GL2(Z/9)| = 3888 | class size = 54 | trace 1 det -1 count = 54 | equal: True
+K4 census invariant for all observer changes: True | N preserved up to a unit by 144
+K2/K3 s=0.5 fixed point 0.809017 (phi*s 0.809017) multiplier -0.381966 (-phi^-2 -0.381966, psi/phi -0.381966)
+K2/K3 s=2.0 fixed point 3.236068 (phi*s 3.236068) multiplier -0.381966 (-phi^-2 -0.381966, psi/phi -0.381966)
+K2/K3 s=3.7 fixed point 5.986726 (phi*s 5.986726) multiplier -0.381966 (-phi^-2 -0.381966, psi/phi -0.381966)

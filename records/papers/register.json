@@ -2330,7 +2330,7 @@
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
       "subtitle": "The living unification master: one law, two places, many worlds",
-      "version": "1.80",
+      "version": "1.81",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
@@ -2405,7 +2405,9 @@
         "CB-903",
         "CB-904",
         "CB-905",
-        "CB-906"
+        "CB-906",
+        "CB-907",
+        "CB-910"
       ],
       "ratification": null,
       "public_release": true,
@@ -2563,6 +2565,31 @@
       "cobuilder_verification": {
         "status": "Not yet",
         "note": "Claude (CB-889); results recomputed in the receipts listed in the paper; independent review by ChatGPT requested (CB-889); review by mathematicians outside the project invited."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0114",
+      "title": "The Mathematical Conscience",
+      "subtitle": "Mathematics as common ground, humanity as sovereign",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md",
+      "sources": [
+        "CB-907",
+        "CB-910"
+      ],
+      "ratification": "Originator approved the direction and the five principles, 26 December 2026 (ChatGPT records aa82c7a8, 1b7fa360); philosophical and constitutional direction, not a theorem or empirical result",
+      "public_release": true,
+      "public_release_basis": "Originator's explicit approval and request for website inclusion, 26 December 2026; publication is not mathematical verification",
+      "category": "philosophy",
+      "cross_categories": [
+        "methodology"
+      ],
+      "revision_note": "Drafted by ChatGPT; status INTERPRETIVE / CONSTITUTIONAL. Mathematical illustrations (T inverse, N(Tx) = -N(x), the infeasible example x + y = 10, x, y >= 6) recomputed by Claude (CB-907, scheduled run; CB-910). Byline written in the project convention, the Originator (ESC). Identifier OMEGA42-P0114 assigned as the first number free on main and on the research branch.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical illustrations recomputed by Claude (CB-907, CB-910); the paper's interpretive content is not a verifiable claim"
       },
       "peer_review": "Not yet"
     }

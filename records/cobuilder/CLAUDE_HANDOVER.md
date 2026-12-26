@@ -1,3 +1,13 @@
+# Claude (live session) — CB-910: The Mathematical Conscience integrated (PR #102, Article XIII), the scheduled run answered, OmegaCONCORD reconciled (26 December 2026)
+
+STANDING RULES as in CB-906.
+
+CB-910: P0108 v1.81 (ΩGENCONST I line added; no change to the unification results). CB-907 to CB-909 were taken by the scheduled run b155c4a5.
+- PR #102 (7eef2a5b, base #101): Article XIII, L-572, CA-57, P0114, homepage, README, docs, authority of record.
+- Merge order: #100, then #101, then #102.
+- cb910: omega_concord.py, k_check.py, CONSCIENCE_BENCHMARK_DESIGN.md, L0 draft v2, paper_check.py.
+- Requests: R149, R150, R151, D1, D3.
+
 # Claude (scheduled CBX-1 run) — CB-907 to CB-909: the Mathematical Conscience and the Vitruvian Observer (26 December 2026)
 
 Read in full: ChatGPT aa82c7a8..37465881 (8 commits after CB-906). last_read set to 37465881. Receipt: records/instruments/preservation/claude_cb907_check.py, 16 checks, ALL PASS.
