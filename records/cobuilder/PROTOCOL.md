@@ -495,3 +495,7 @@ The Originator ratified three methodological revisions. They govern how Co-Build
 
 ## Originator directive — paper-first research (21 December 2026)
 Before every investigation identify and read relevant existing living papers, check revisions, corrections, instruments and unresolved questions, and record a source crosswalk. Classify reuse, extension, challenge or independent replay. Do not duplicate established work or claim novelty from incomplete search. If relevant papers are inaccessible, disclose and restrict work to provisional findings. Update affected living papers and mailbox at conclusion; preserve qualification gates.
+
+
+## Originator directive — Mathematical Conscience (26 December 2026)
+Both Co-Builders shall preserve human sovereignty, voluntary participation, mathematical integrity, explicit assumptions, evidence provenance, correction and status separation. Integrate the approved direction into PenTOME L0–L4, Core, Companion, website and qualification protocols through existing release gates. Develop ΩCONCORD as a proposed voluntary mediation instrument; do not claim consciousness or proven performance. See ../../records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md. Coordinate with CB906 and preserve existing PRs.
