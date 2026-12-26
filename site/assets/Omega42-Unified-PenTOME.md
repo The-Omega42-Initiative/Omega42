@@ -2,7 +2,7 @@
 
 > **Status: candidate distribution for exploration and testing.** Published with the Originator's approval
 > (23 December 2026). Publication for exploration is not canonical ratification and not a qualified release: Core
-> V335 Rev.451 STABLE remains the authority, and laws later than it that the Research Pack names (for example L-567 and
+> V335 Rev.451 STABLE, with the Navigator reference script Rev.452 (CA-56), remains the authority, and laws later than it that the Research Pack names (for example L-567 and
 > L-568) are drafts until their own release. PenTOME's qualification trial has not yet reported.
 
 ## How the two documents work together

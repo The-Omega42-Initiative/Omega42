@@ -6688,21 +6688,23 @@ X.4.212 site/py/fibonacci_lineage.py — The lineage from Fibonacci to Omega42, 
 X.4.213 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
 X.4.214 site/py/three_six_nine.py — The exact mathematics behind 3, 6 and 9 in Omega42 (three-six-nine.html).
 X.4.215 site/py/verify_discoveries.py — Reproduce the headline Omega42 discoveries listed on the homepage and in site/assets/discoveries.json.
-X.4.216 site/test/domains.json — the data of site/test.
-X.4.217 site/test/doorway_check.mjs — website code (doorway_check.mjs).
-X.4.218 site/test/external_access_check.py — external_access_check.py -- the external accessibility qualification of a public release (ChatGPT's website source audit of.
-X.4.219 site/test/gallery_check.py — gallery_check.py -- the Discovery Gallery (gallery.html, assets/gallery.json, assets/gallery.js; CB-906) agrees with its sources.
-X.4.220 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.221 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
-X.4.222 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.223 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.224 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.225 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
-X.4.226 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.227 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.228 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.229 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.230 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.216 site/test/approved_opening.json — the data of site/test.
+X.4.217 site/test/domains.json — the data of site/test.
+X.4.218 site/test/doorway_check.mjs — website code (doorway_check.mjs).
+X.4.219 site/test/external_access_check.py — external_access_check.py -- the external accessibility qualification of a public release (ChatGPT's website source audit of.
+X.4.220 site/test/gallery_check.py — gallery_check.py -- the Discovery Gallery (gallery.html, assets/gallery.json, assets/gallery.js; CB-906) agrees with its sources.
+X.4.221 site/test/generated_registers_check.py — import json, pathlib, sys.
+X.4.222 site/test/homepage_opening_check.py — homepage_opening_check.py -- the Originator-approved homepage opening, verbatim and in its place.
+X.4.223 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
+X.4.224 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.225 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.226 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.227 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
+X.4.228 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.229 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.230 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.231 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.232 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.

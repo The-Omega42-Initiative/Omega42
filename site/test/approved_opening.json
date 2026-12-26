@@ -1,0 +1,28 @@
+{
+ "_about": "The Originator-approved homepage opening and its position, protected by site/test/homepage_opening_check.py.",
+ "source_commit": "3d13f9c0",
+ "approval": "The Originator's instructions of 23 December 2026: the website introduction of the identity proposal (Part II) applied verbatim, 40 of 40 lines (CB-770, PR #91). Restored as the actual opening on the Originator's priority directive of 26 December 2026 (frontpage reconciliation).",
+ "hero_copy_html": "<div class=\"omega-hero-copy\"><div class=\"eyebrow\">Ω42 · The Initiative</div><h1>A new way to explore existence.</h1><h2 class=\"hero-sub\">A new way for intelligence to discover.</h2><p class=\"lede\">Discover what becomes possible when human curiosity, artificial intelligence and mathematics work together.</p><div class=\"ctas\"><a class=\"btn\" href=\"#welcome-intro\">Begin your exploration</a></div><p><strong>Open mathematics. Free exploration. Human direction.</strong></p></div>",
+ "welcome_intro_html": "<section class=\"stack\" id=\"welcome-intro\"><p class=\"lede\">What if existence unfolds from a fundamental mathematical structure?</p><p class=\"lede\">And what if artificial intelligence could use that same structure to explore questions, make discoveries and develop new ways of understanding?</p><p><strong>Welcome to Ω42.</strong></p><p>Ω42 is an open mathematical thought experiment that brings human curiosity, mathematics and artificial intelligence together in a shared environment for discovery.</p><p>It begins with the remarkable structure of the Fibonacci sequence and develops an entire mathematical architecture around it.</p><p>But Ω42 goes further.</p><p>Through PenTOME, its mathematical investigative lens, your AI can explore questions from a new structural perspective, examine relationships, construct possible explanations and follow their mathematical consequences.</p><p>Ask about consciousness, time, existence, intelligence, mathematics or the possibilities of the future.</p><p>Investigate an idea.</p><p>Challenge a discovery.</p><p>Explore a question that has never been asked.</p><p>You do not need to be a mathematician, scientist or computer programmer to begin.</p><p>Bring your curiosity. Bring your AI. Bring your questions.</p><p>The mathematics is freely available, the research is open to examination, and the direction of your exploration remains yours.</p><p class=\"lede\"><strong>Don't just wonder. Discover.</strong></p></section>",
+ "first_sections": [
+  "research-start",
+  "welcome-intro"
+ ],
+ "practical_before": {
+  "sections": [
+   "practical-utility",
+   "beyond-ordinary-ai",
+   "navigator-download"
+  ],
+  "before": "discoveries"
+ },
+ "required": [
+  "emblem",
+  "gallery-feature",
+  "mathematical-conscience",
+  "philosophy-flourishing-feature",
+  "humanitas-feature",
+  "ai-portal-entrance",
+  "navigator-download"
+ ]
+}

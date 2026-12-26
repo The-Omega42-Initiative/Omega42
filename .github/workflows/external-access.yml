@@ -23,6 +23,8 @@ jobs:
         run: sleep 60
       - name: Public routes, unauthenticated
         run: python3 site/test/external_access_check.py | tee external_access.txt
+      - name: The approved homepage opening, as served
+        run: python3 site/test/homepage_opening_check.py https://the-omega42-initiative.github.io/Omega42/ | tee -a external_access.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
