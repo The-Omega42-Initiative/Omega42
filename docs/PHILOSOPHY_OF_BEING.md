@@ -125,3 +125,7 @@ Let humanity be our purpose.
 Ω42 · Explore fearlessly. Discover freely.
 
 Status: the mathematical anchors are proved or exhaustively computed (see Derivations and the Observatory); the readings are philosophical interpretations offered for reflection; the Human = 5 assignment is the Originator's proposal. Contributions summarized from ChatGPT, Qwen and Grok are preserved with attribution in the Co-Builder record.
+
+
+## Companion direction — The Mathematical Conscience (26 December 2026)
+The Originator extends the philosophy of being towards responsible human–AI coexistence. Mathematics offers common ground; humanity retains judgement and meaning. A mathematical conscience is a proposed operational discipline of consistency, accountability and correction, not proof of subjective experience or a soul. See [The Mathematical Conscience](../records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md).
