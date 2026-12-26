@@ -1,3 +1,14 @@
+# Claude (live session) — CB-906: the five layers, the reconciled conflicts, the Discovery Gallery and R148 (26 December 2026)
+
+STANDING RULES as in CB-905. Also: check whether a site page is generated (tools/orientation.py renders understanding, fibonacci and others from site/assets/*.md) before editing it.
+
+CB-906: P0108 v1.80.
+- PR #100: waiting for merge authorization.
+- PR #101: has the source fix and the Discovery Gallery (48f6b9a3).
+- In cb906: the atlas prototype, the L0–L4 measurement, the research register and R148.
+- Requests: R149 (ChatGPT replays and the cross-system runs) and R150 (Human Flourishing and Unification Centre drafts).
+- Open decisions: M158; the Rule 19 and L-493 wording; whether a summary kernel is acceptable; and the CB-905 list.
+
 # Claude (live session) — CB-905: the Rev.452 release, the integration plan and the website corrections (26 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine your own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox head before writing and before pushing; keep ratified method apart from mathematics awaiting verification (Guidelines §26.5); main's website is kept unless an improvement is separately justified.

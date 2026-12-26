@@ -1,0 +1,21 @@
+FIVE-LAYER ARCHITECTURE (CB-906, investigation) on the current pack (~119176 tokens)
+   L0 bootstrap ~777 | L1 kernel ~83392 | L2 MATH ~15682, BUILD ~6230, FORMAT ~7125 | L3 index lines ~6748, atlas ~52307 | L4 Core ~342655, Companion ~545671
+PASS F1 nothing lost: every line of the current pack is in L1, an L2 module or the index (moved to L3): 
+PASS F2 every identifier the kernel cites resolves in the kernel or the atlas (216 cited): unresolved []
+PASS F3 initial burden L0 + L1 = ~84169 tokens, 29.9 % headroom (three-layer kernel of CB-905: ~90290, 24.8 %): 
+PASS F4 L0 names every module and the atlas with SHA-256 and states the rule for an unavailable module: 
+   L3 compact atlas index (id, name, section only): ~6968 tokens, against the one-line index ~6748
+   context   32000 tokens (75 % = 24000 for the package): the kernel does not fit (L0 + L1 ~84169); a reduced kernel is needed
+   context   64000 tokens (75 % = 48000 for the package): the kernel does not fit (L0 + L1 ~84169); a reduced kernel is needed
+   context  128000 tokens (75 % = 96000 for the package): loads L0 + L1 + FORMAT (~91294)
+   context  200000 tokens (75 % = 150000 for the package): loads L0 + L1 + MATH + FORMAT + compact atlas + BUILD (~120174)
+   the largest sections of L1 (candidates for a reduced kernel, each to be tested before it moves):
+     ~ 21109  # PART 2: NAVIGATION MECHANISM
+     ~  9012  ### 1.14 The Mathematical Constitution and MATH-GATE (CDT-A unless marked)
+     ~  7883  # PART 0: INTRODUCTION TO OMEGA42 (IN)
+     ~  6556  ## PART 0.0.0: THE FOUNDATIONAL REGISTER
+     ~  6056  ### 8.0 Canonical Output Skeleton and Execution Status
+     ~  4951  ### 1.8.9 Frequency and the norm form [CDT-A; records/standing_waves/compute.py]
+     ~  4393  ### 1.8.6 Recorded properties.
+     ~  2584  ### 8.2 Full Navigation Sequence
+ALL PASS

@@ -1,18 +1,18 @@
-RESEARCH INVENTORY (Phase II, first pass): main f43de906, mailbox-2 52d078c4, merge base 7d9806c6
-paths differing (mailbox side): 3423 | by change: {'M': 127, 'A': 2958, 'R': 338}
+RESEARCH INVENTORY (Phase II, first pass): main f43de906, mailbox-2 935acd12, merge base 7d9806c6
+paths differing (mailbox side): 3449 | by change: {'M': 129, 'A': 2982, 'R': 338}
   CORE          0
   PENTOME      90
   COMPANION     0
-  LIBRARY     495
-  ARCHIVE    1394
-  QUALIFY    1389
-  CONFLICT     42
-  PHASE-I      13
+  LIBRARY     511
+  ARCHIVE    1398
+  QUALIFY    1388
+  CONFLICT     46
+  PHASE-I      16
 by top area and class:
-  records/cobuilder                        ARCHIVE    1318
+  records/cobuilder                        ARCHIVE    1322
   records/frontier                         QUALIFY     592
   records/instruments                      QUALIFY     541
-  records/cobuilder                        LIBRARY     384
+  records/cobuilder                        LIBRARY     400
   records/papers                           LIBRARY     111
   records/instrument_library               QUALIFY     110
   records/instruments                      PENTOME      90
@@ -34,8 +34,8 @@ by top area and class:
   records/certificates                     PHASE-I       2
   records/introduction                     ARCHIVE       2
   records/linguistics                      ARCHIVE       2
-  records/srp                              PHASE-I       2
+  records/resonance                        PHASE-I       2
+  records/srp                              CONFLICT      2
   records/standing                         PHASE-I       2
   research/philosophy                      ARCHIVE       2
   .github/workflows                        CONFLICT      1
-  AI_ACCESS.md                             ARCHIVE       1

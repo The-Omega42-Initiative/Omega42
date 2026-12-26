@@ -1,5 +1,5 @@
-CONFLICT REGISTER (Phase III): main f43de906, mailbox-2 52d078c4, base 7d9806c6: 41 conflicting paths
-proposals: {'KEEP MAIN': 8, 'KEEP MAIN + PROPOSALS': 1, 'REBUILD': 12, 'UNION': 9, 'KEEP BOTH': 4, 'REVIEW': 6, 'MERGE CODE': 1}
+CONFLICT REGISTER (Phase III): main f43de906, mailbox-2 935acd12, base 7d9806c6: 46 paths changed on both sides and still different = 41 textual conflicts + 5 merged by git without conflict (semantic review); 53 further paths changed identically on both sides (no conflict)
+proposals: {'KEEP MAIN': 8, 'KEEP MAIN + PROPOSALS': 1, 'REBUILD': 12, 'UNION': 9, 'KEEP BOTH': 4, 'REVIEW': 6, 'MERGE CODE': 1, 'AUTO-MERGED': 5}
 PRIVACY.md                                                 KEEP MAIN              hunks 1   main +4/-0 | mailbox +4/-0
 README.md                                                  KEEP MAIN + PROPOSALS  hunks 1   main +141/-94 | mailbox +1/-1
 SHA256SUMS                                                 REBUILD                hunks 8   main +727/-101 | mailbox +22/-19
@@ -26,7 +26,7 @@ records/papers/drafts/OMEGA42-P0013.md                     REVIEW               
 records/papers/drafts/OMEGA42-P0014.md                     REVIEW                 hunks 2   main +51/-0 | mailbox +106/-0
 records/papers/drafts/OMEGA42-P0020.md                     REVIEW                 hunks 2   main +72/-0 | mailbox +82/-0
 records/papers/drafts/OMEGA42-P0021.md                     REVIEW                 hunks 1   main +48/-0 | mailbox +51/-0
-records/papers/register.json                               UNION                  hunks 9   main +626/-0 | mailbox +2568/-0
+records/papers/register.json                               UNION                  hunks 9   main +626/-0 | mailbox +2569/-0
 records/reexamination/REEXAMINATION.md                     UNION                  hunks 1   main +13/-0 | mailbox +50/-0
 records/release_documents_SHA256.txt                       REBUILD                hunks 1   main +2/-2 | mailbox +2/-2
 records/releases/manifest.json                             REBUILD                hunks 1   main +11/-2 | mailbox +10/-1
@@ -41,3 +41,8 @@ site/pages/submit.html                                     KEEP MAIN            
 site/pages/tome.html                                       KEEP MAIN              hunks 1   main +11/-8 | mailbox +1/-1
 tools/paper_catalogue.py                                   UNION                  hunks 3   main +122/-0 | mailbox +29/-0
 tools/site_build.py                                        MERGE CODE             hunks 1   main +83/-12 | mailbox +2/-0
+.github/workflows/omega42-ci.yml                           AUTO-MERGED            hunks 0   main +21/-0 | mailbox +4/-1
+docs/OMEGA42_MATHEMATICAL_PAPER.md                         AUTO-MERGED            hunks 0   main +1/-1 | mailbox +1/-1
+docs/PHILOSOPHY_OF_BEING.md                                AUTO-MERGED            hunks 0   main +2/-0 | mailbox +13/-1
+docs/VISION.md                                             AUTO-MERGED            hunks 0   main +2/-0 | mailbox +17/-0
+tools/consistency_check.py                                 AUTO-MERGED            hunks 0   main +1/-1 | mailbox +2/-0

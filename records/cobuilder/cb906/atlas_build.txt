@@ -1,0 +1,26 @@
+ATLAS (prototype): 452 entries ({'LINE': 405, 'INLINE': 26, 'LISTED': 18, 'PARENTHESIS': 3}), 10 discoveries; ~52307 tokens as JSON
+PASS A1 every identifier cited in the Navigator Pack resolves in the atlas (431 cited): unresolved []
+PASS A1b the 21 identifiers of the CB-905 closure report resolve: L-221 INLINE, L-222 INLINE, L-345 INLINE, L-347 INLINE, L-348 INLINE, L-351 INLINE, L-356 INLINE, L-362 INLINE, L-392 INLINE, M160 LISTED, M161 LISTED, M168 INLINE, M184 INLINE, M206 LISTED, M213 LISTED, M219 LISTED, M225 LISTED, M269 LISTED, M271 LISTED, M272 LISTED, M273 LISTED: 
+PASS A2 identifiers the Core cites: 460; resolved 459; unresolved 1 (M158): 
+   L-221  INLINE      Zero-content-word floor                            5.2 Key Constitutional Laws
+   L-222  INLINE      Tie-break to r1                                    5.2 Key Constitutional Laws
+   L-345  INLINE      Crown by formula                                   5.2 Key Constitutional Laws
+   L-347  INLINE      Retrocausal by P_{18+k}                            5.2 Key Constitutional Laws
+   L-348  INLINE      Verbatim Domain and Methodology Mandate for SR-CAS 5.2 Key Constitutional Laws
+   L-351  INLINE      Mandatory Illuminating Analog Clause               5.2 Key Constitutional Laws
+   L-356  INLINE      Translation Gate                                   5.2 Key Constitutional Laws
+   L-362  INLINE      Stopword List Immutability                         5.2 Key Constitutional Laws
+   L-392  INLINE      Stopword APE Pathway                               5.2 Key Constitutional Laws
+   M160   LISTED      Temporal Sequence Mapper                           3.9 Instrument Summary Table
+   M161   LISTED      Structural Significance                            3.32 Services and ledgers — M290, M291, 
+   M168   INLINE      Step Verifier, Structural Significance, Epistemic  PART 10: ABBREVIATIONS
+   M184   INLINE      DIVERGE                                            8.5 Sample Navigation (format exemplar)
+   M206   LISTED      NEDA                                               3.9 Instrument Summary Table
+   M213   LISTED      STOPWORD COMPLIANCE CHECK                          PART 2: NAVIGATION MECHANISM
+   M219   LISTED      ARITHMETIC CONSISTENCY CHECK                       PART 2: NAVIGATION MECHANISM
+   M225   LISTED      Structural Relation Extraction                     3.9 Instrument Summary Table
+   M269   LISTED      MATHEMATICAL DOMAIN EXTRACTION AUDIT TRAIL         3.15 M269: Mathematical Domain Extractio
+   M271   LISTED      Domain Complexity Tier                             3.9 Instrument Summary Table
+   M272   LISTED      FRAME LOCK                                         PART 2: NAVIGATION MECHANISM
+   M273   LISTED      TEMPORAL ANCHORS                                   PART 2: NAVIGATION MECHANISM
+ALL PASS

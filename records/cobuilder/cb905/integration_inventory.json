@@ -1,6 +1,6 @@
 {
 "main": "f43de90665e408696e4f8c3ed228b7c31e9e81c1",
-"mailbox": "52d078c437b452dd60dd0d5360b01420d49fd4b4",
+"mailbox": "935acd12cb4cb944bd97b9f4ea1f48da468b2b03",
 "merge_base": "7d9806c6a6efcfd40b548be36e05410bcd947708",
 "entries": [
 {
@@ -39,7 +39,7 @@
 "path": ".github/workflows/omega42-ci.yml",
 "change": "M",
 "class": "CONFLICT",
-"basis": "changed on both sides since 7d9806c6",
+"basis": "changed on both sides since 7d9806c6; its Rev.452 part is ported in Phase I",
 "ledger": [],
 "ledger_status": ""
 },
@@ -11207,6 +11207,22 @@
 "ledger_status": ""
 },
 {
+"path": "records/cobuilder/2026-12-26_chatgpt_discovery_gallery.md",
+"change": "A",
+"class": "ARCHIVE",
+"basis": "an exchange record; ledger status none",
+"ledger": [],
+"ledger_status": ""
+},
+{
+"path": "records/cobuilder/2026-12-26_chatgpt_fibonacci_lineage.md",
+"change": "A",
+"class": "ARCHIVE",
+"basis": "an exchange record; ledger status none",
+"ledger": [],
+"ledger_status": ""
+},
+{
 "path": "records/cobuilder/2026-12-26_chatgpt_omegamatter_ix.md",
 "change": "A",
 "class": "ARCHIVE",
@@ -11287,12 +11303,30 @@
 "ledger_status": ""
 },
 {
+"path": "records/cobuilder/2026-12-26_chatgpt_website_source_audit.md",
+"change": "A",
+"class": "ARCHIVE",
+"basis": "an exchange record; ledger status none",
+"ledger": [],
+"ledger_status": ""
+},
+{
 "path": "records/cobuilder/2026-12-26_claude_cb904_adoption_n2_twist.md",
 "change": "A",
 "class": "ARCHIVE",
 "basis": "an exchange record; ledger status PROPOSED",
 "ledger": [
 "CB-904"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/2026-12-26_claude_cb905_release_plan_website.md",
+"change": "A",
+"class": "ARCHIVE",
+"basis": "an exchange record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
 ],
 "ledger_status": "PROPOSED"
 },
@@ -15301,6 +15335,166 @@
 "basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
 "ledger": [
 "CB-904"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/DP_AUDIT.md",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/INTEGRATION_PLAN.md",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/VERSIONING.md",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/WEBSITE_REVIEW.md",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/conflict_register.json",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/conflict_register.py",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/conflict_register.txt",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/integration_inventory.json",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/integration_inventory.py",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/integration_inventory.txt",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/pack_layers.py",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/pack_layers_main_f43de906.txt",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/website_math_replay.py",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/website_math_replay.txt",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/xiii_bound.py",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
+],
+"ledger_status": "PROPOSED"
+},
+{
+"path": "records/cobuilder/cb905/xiii_bound.txt",
+"change": "A",
+"class": "LIBRARY",
+"basis": "computational receipt of a Co-Builder record; ledger status PROPOSED",
+"ledger": [
+"CB-905"
 ],
 "ledger_status": "PROPOSED"
 },
@@ -28501,8 +28695,8 @@
 {
 "path": "records/lexicon/lexicon.json",
 "change": "M",
-"class": "PHASE-I",
-"basis": "ported in the Rev.452 release (Phase I)",
+"class": "CONFLICT",
+"basis": "changed on both sides since 7d9806c6; its Rev.452 part is ported in Phase I",
 "ledger": [],
 "ledger_status": ""
 },
@@ -30022,7 +30216,7 @@
 "ledger_status": ""
 },
 {
-"path": "records/srp/collatz_SRP.txt",
+"path": "records/resonance/profiles.txt",
 "change": "M",
 "class": "PHASE-I",
 "basis": "ported in the Rev.452 release (Phase I)",
@@ -30030,10 +30224,26 @@
 "ledger_status": ""
 },
 {
-"path": "records/srp/hydrogen_SRP.txt",
-"change": "M",
+"path": "records/resonance/profiles_rev451_amended_audit.txt",
+"change": "A",
 "class": "PHASE-I",
 "basis": "ported in the Rev.452 release (Phase I)",
+"ledger": [],
+"ledger_status": ""
+},
+{
+"path": "records/srp/collatz_SRP.txt",
+"change": "M",
+"class": "CONFLICT",
+"basis": "changed on both sides since 7d9806c6; its Rev.452 part is ported in Phase I",
+"ledger": [],
+"ledger_status": ""
+},
+{
+"path": "records/srp/hydrogen_SRP.txt",
+"change": "M",
+"class": "CONFLICT",
+"basis": "changed on both sides since 7d9806c6; its Rev.452 part is ported in Phase I",
 "ledger": [],
 "ledger_status": ""
 },
@@ -30222,8 +30432,24 @@
 "ledger_status": ""
 },
 {
+"path": "scripts/canonical_reference_rev451_pre_amendment.py",
+"change": "A",
+"class": "PHASE-I",
+"basis": "ported in the Rev.452 release (Phase I)",
+"ledger": [],
+"ledger_status": ""
+},
+{
 "path": "scripts/m193_m225.py",
 "change": "M",
+"class": "PHASE-I",
+"basis": "ported in the Rev.452 release (Phase I)",
+"ledger": [],
+"ledger_status": ""
+},
+{
+"path": "scripts/reference_versions.json",
+"change": "A",
 "class": "PHASE-I",
 "basis": "ported in the Rev.452 release (Phase I)",
 "ledger": [],
@@ -30643,6 +30869,14 @@
 "ledger_status": ""
 },
 {
+"path": "tools/build/embed_all.py",
+"change": "M",
+"class": "PHASE-I",
+"basis": "ported in the Rev.452 release (Phase I)",
+"ledger": [],
+"ledger_status": ""
+},
+{
 "path": "tools/build/intellectual_compression_cb532.py",
 "change": "A",
 "class": "QUALIFY",
@@ -30697,8 +30931,8 @@
 {
 "path": "tools/consistency_check.py",
 "change": "M",
-"class": "QUALIFY",
-"basis": "an instrument or tool; ledger status none",
+"class": "CONFLICT",
+"basis": "changed on both sides since 7d9806c6; its Rev.452 part is ported in Phase I",
 "ledger": [],
 "ledger_status": ""
 },
@@ -30739,6 +30973,14 @@
 "change": "M",
 "class": "CONFLICT",
 "basis": "changed on both sides since 7d9806c6",
+"ledger": [],
+"ledger_status": ""
+},
+{
+"path": "tools/reference_versions.py",
+"change": "A",
+"class": "PHASE-I",
+"basis": "ported in the Rev.452 release (Phase I)",
 "ledger": [],
 "ledger_status": ""
 },

@@ -1,0 +1,8 @@
+RESEARCH REGISTER (Phase VI prototype): 906 registered entries; main f43de906, mailbox-2 935acd12, 2026-12-26
+  math_status          {'UNTYPED': 813, 'TYPED': 93}
+  verification_status  {'UNVERIFIED': 551, 'VERIFIED': 285, 'DONE': 67, 'CORRECTED': 3}
+  integration_status   {'REGISTERED': 687, 'UNCLASSIFIED': 175, 'INTEGRATED': 44}
+  publication_status   {'UNPUBLISHED': 862, 'PUBLISHED': 44}
+  ratification_status  {'NOT RATIFIED': 794, 'RATIFIED': 112}
+  flag                 {None: 876, 'CLASSIFY': 30}
+  oldest unclassified: ['CB-025', 'CB-026', 'CB-027', 'CB-122', 'CB-110', 'CB-111', 'CB-112', 'CB-113']

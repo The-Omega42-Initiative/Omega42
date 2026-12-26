@@ -20,6 +20,13 @@ g('fetch', '-q', R, '+refs/remotes/origin/*:refs/remotes/src/*', cwd=wd)
 g('checkout', '-q', '--detach', main_sha, cwd=wd); g('reset', '-q', '--hard', main_sha, cwd=wd)
 g('-c', 'user.name=x', '-c', 'user.email=x@x.invalid', 'merge', '--no-commit', '--no-ff', mb_sha, cwd=wd)
 conf = [p for p in g('diff', '--name-only', '--diff-filter=U', cwd=wd).split('\n') if p]
+# CB-905 refresh: a path changed on both sides that git merged without a textual conflict still needs a semantic review;
+# it is registered too, as AUTO-MERGED, so that this register and the inventory's CONFLICT class list the same paths
+both = set(g('diff', '--name-only', base, main_sha).split()) & set(g('diff', '--name-only', base, mb_sha).split())
+blob = lambda ref, p: g('rev-parse', '%s:%s' % (ref, p)).strip()
+cand = sorted(p for p in both if p not in conf)
+identical = [p for p in cand if blob(main_sha, p) == blob(mb_sha, p)]        # the same change made on both sides: not a conflict
+auto = [p for p in cand if p not in identical and blob(main_sha, p).isalnum() and blob(mb_sha, p).isalnum()]   # both present, different
 def numstat(a, b, p):
     s = g('diff', '--numstat', a, b, '--', p).split()
     return (s[0], s[1]) if len(s) >= 2 else ('0', '0')
@@ -44,13 +51,14 @@ def propose(p):
     if p.startswith('tools/'): return ('MERGE CODE', 'code merged hunk by hunk and checked by the CI step that runs it', 'none')
     return ('REVIEW', 'reviewed by hand', 'to be recorded at review')
 rows = []
-for p in conf:
+for p in conf + auto:
     a = numstat(base, main_sha, p); b = numstat(base, mb_sha, p); res, why, hist = propose(p)
+    if p in auto: res, why, hist = 'AUTO-MERGED', 'changed on both sides; git merged the text without a conflict, and the result is reviewed for meaning (a merged text can still combine incompatible statements)', 'none if the review accepts the merge'
     rows.append({'path': p, 'main': {'last': last(main_sha, p), 'added': a[0], 'removed': a[1]}, 'mailbox': {'last': last(mb_sha, p), 'added': b[0], 'removed': b[1]},
-                 'hunks': hunks(p), 'proposal': res, 'reason': why, 'history': hist})
+                 'hunks': hunks(p) if p in conf else 0, 'textual_conflict': p in conf, 'proposal': res, 'reason': why, 'history': hist})
 g('merge', '--abort', cwd=wd)
 json.dump({'main': main_sha, 'mailbox': mb_sha, 'merge_base': base, 'conflicts': rows}, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'conflict_register.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-print('CONFLICT REGISTER (Phase III): main %s, mailbox-2 %s, base %s: %d conflicting paths' % (main_sha[:8], mb_sha[:8], base[:8], len(rows)))
+print('CONFLICT REGISTER (Phase III): main %s, mailbox-2 %s, base %s: %d paths changed on both sides and still different = %d textual conflicts + %d merged by git without conflict (semantic review); %d further paths changed identically on both sides (no conflict)' % (main_sha[:8], mb_sha[:8], base[:8], len(rows), len(conf), len(auto), len(identical)))
 from collections import Counter
 print('proposals: %s' % dict(Counter(r['proposal'] for r in rows)))
 for r in rows:

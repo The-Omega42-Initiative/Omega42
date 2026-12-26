@@ -1,0 +1,4 @@
+PASS Q1 G_c = F with eps = c/2, over Z and mod 3, 9, 27 for every unit c: 
+PASS Q2 G_c is a bijection mod 3^k (k = 1..4, c = 1, 2, 4, 5); its vacuum (0, -1/c) has period 2 and monodromy trace 1: 
+PASS Q3 the census mod 9 of G_c differs from the uncoupled law (24, 24, 24, 8, 1): {1: {1: 2, 2: 1, 4: 1, 8: 2, 12: 1, 15: 1, 30: 1}, 2: {1: 2, 2: 1, 4: 1, 8: 2, 12: 1, 15: 1, 30: 1}, 4: {1: 2, 2: 1, 4: 1, 8: 2, 12: 1, 15: 1, 30: 1}}: 
+ALL PASS

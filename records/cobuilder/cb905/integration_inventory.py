@@ -45,8 +45,10 @@ for row in ns:
     code = row[0]; p = row[-1]
     if code == 'D': continue   # a file on main only: not part of the mailbox research
     es = ledger_of(p); st = best_status(es)
-    if p in PHASE1: cls, basis = 'PHASE-I', 'ported in the Rev.452 release (Phase I)'
-    elif p in main_changed and p in mb_changed and code.startswith('M'): cls, basis = 'CONFLICT', 'changed on both sides since %s' % base[:8]
+    both = p in main_changed and p in mb_changed and code.startswith('M')
+    if both: cls, basis = 'CONFLICT', ('changed on both sides since %s' % base[:8]) + ('; its Rev.452 part is ported in Phase I' if p in PHASE1 else '')
+    elif p in PHASE1: cls, basis = 'PHASE-I', 'ported in the Rev.452 release (Phase I)'
+    elif False: cls, basis = 'CONFLICT', 'changed on both sides since %s' % base[:8]
     elif p == 'records/papers/drafts/OMEGA42-P0108.md': cls, basis = 'LIBRARY', 'the living unification master (priority 1 of Phase V)'
     elif re.match(r'records/findings/PROVISIONAL-', p): cls, basis = 'QUALIFY', 'a provisional finding; ledger status %s' % (st or 'none')
     elif p.startswith('site/'): cls, basis = 'QUALIFY', 'a website change on the research branch: main\'s website is kept unless an improvement is separately justified'

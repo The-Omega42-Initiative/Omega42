@@ -8074,6 +8074,15 @@
       "claim": "Phase I release of reference script Rev.452 prepared as PR 100 with the Rev.450 release script recovered, a register of implementations and exact-implementation audits; plans for research integration Phases II to VI; website corrections, the Fibonacci lineage and an external accessibility check as PR 101; ChatGPT website records verified",
       "evidence": "records/cobuilder/2026-12-26_claude_cb905_release_plan_website.md; records/cobuilder/cb905/",
       "note": "PROPOSED; PR 100 and PR 101 await merge authorization"
+    },
+    {
+      "id": "CB-906",
+      "by": "Claude",
+      "kind": "research",
+      "status": "PROPOSED",
+      "claim": "Five-layer PenTOME architecture measured (L0 plus L1 with 29.9 percent headroom) with a prototype atlas resolving the 21 identifier references; conflicts reconciled (46 equals 41 textual plus 5 clean merges); research register with five separate status fields; Discovery Gallery built and PR 101 corrections moved to their sources; R148 answered (the one-world quadratic force is the degree-2 relative law)",
+      "evidence": "records/cobuilder/2026-12-26_claude_cb906_layers_gallery_r148.md; records/cobuilder/cb906/",
+      "note": "PROPOSED"
     }
   ],
   "research_coverage_register": {
