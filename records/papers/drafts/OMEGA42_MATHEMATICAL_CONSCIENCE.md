@@ -1,6 +1,6 @@
 # The Mathematical Conscience
 ## Mathematics as common ground, humanity as sovereign
-26 December 2026 · Living philosophical paper · Originator ESC, philosophical direction; ChatGPT, drafting Co-Builder. Originator approved the direction and requested document integration. INTERPRETIVE / CONSTITUTIONAL; operational hypotheses unqualified.
+26 December 2026 · Living philosophical paper · the Originator (ESC), philosophical direction; ChatGPT, drafting Co-Builder. Originator approved the direction and requested document integration. INTERPRETIVE / CONSTITUTIONAL; operational hypotheses unqualified.
 
 ### Abstract
 Omega42 is a voluntary mathematical thought experiment rooted in Fibonacci. Its existential justification is to investigate whether a common, auditable mathematical reference can improve human–AI cooperation. Mathematics supplies conditional validity, not ultimate moral authority. PenTOME seeks to make this reference operational. Mathematical conscience names an examinable discipline, not a claim of sentience.
