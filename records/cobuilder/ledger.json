@@ -8128,6 +8128,15 @@
       "claim": "Release PRs 100 to 102 merged and deployed; the Originator-approved homepage opening of 23 December restored as the opening with a regression test (PR 103, not merged); M158 recovered from Rev.390 with three open points; the two OmegaCONCORD output forms coincide on 208 random cases (known duality); JavaScript dependency measured (the gallery's exhibits are script-only); reconciliation of ChatGPT's submissions with stated limits; administrative proposals for review, not ratified",
       "evidence": "records/cobuilder/2026-12-26_claude_cb911_reconciliation_frontpage_access.md; records/cobuilder/cb911/",
       "note": "PROPOSED; administrative texts NOT RATIFIED; access protocol a draft"
+    },
+    {
+      "id": "CB-912",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "Reconciliation programme established: six classes with exact overlaps (595 distinct ledger items and 75 commits), five separate status fields per item, a first triage of the 35 PenTOME candidates; Originator decision register for the 88 matters (30 already decided, 31 verification work, 27 decisions in five groups); M158 reference procedure v2 with an exact null distribution and the historical renumbering from M162; Discovery Gallery rendered in HTML and homepage safeguards O5 to O7 in PR 103",
+      "evidence": "records/cobuilder/2026-12-26_claude_cb912_reconciliation_programme.md; records/cobuilder/cb912/",
+      "note": "PROPOSED; the register and the architecture are proposals, not ratified"
     }
   ],
   "research_coverage_register": {

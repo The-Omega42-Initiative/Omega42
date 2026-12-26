@@ -1,0 +1,229 @@
+{
+ "_about": "CB-912 manifest prototype (summary and samples; the full manifest is regenerated, not stored)",
+ "ref": "d473062b",
+ "manifest_sha256": "01791b655d6a1212d741232562ec1effc463e5442891d6163a9b512736fe0a90",
+ "rules": [
+  [
+   "CORE",
+   "^(docs/Omega42_Core_Specification_[^/]*\\.docx|ai/Omega42_Core_[^/]*|scripts/canonical_reference[^/]*\\.py|scripts/reference_versions\\.json|records/math/results\\.json|docs/CONSTITUTION\\.md|docs/AMENDMENTS_PENDING\\.md|GOVERNANCE\\.md|LICENSE[^/]*)$"
+  ],
+  [
+   "PENTOME",
+   "^(site/assets/Omega42-(Unified-PenTOME|PenTOME-[^/]*|Unified-Core)\\.md|docs/Omega42_Companion_Document_[^/]*\\.docx|ai/Omega42_Companion_[^/]*|tools/[^/]*\\.py|scripts/[^/]*|records/instrument_library/.*|records/instruments/.*)$"
+  ],
+  [
+   "CORE",
+   "^(docs/[^/]*\\.md|governance/.*)$"
+  ],
+  [
+   "PENTOME",
+   "^ai/.*"
+  ],
+  [
+   "ARCHIVE",
+   "^(records/|research/|papers/|proposals/|examples/|submissions/|archive/|library/|community/).*"
+  ],
+  [
+   "SITE",
+   "^site/.*"
+  ],
+  [
+   "BUILD",
+   "^(\\.github/|tools/|ci/|agents/).*"
+  ],
+  [
+   "OTHER",
+   ".*"
+  ]
+ ],
+ "layers": {
+  "ARCHIVE": {
+   "files": 1979,
+   "bytes": 20800315
+  },
+  "BUILD": {
+   "files": 47,
+   "bytes": 201531
+  },
+  "CORE": {
+   "files": 34,
+   "bytes": 3839830
+  },
+  "OTHER": {
+   "files": 36,
+   "bytes": 1231289
+  },
+  "PENTOME": {
+   "files": 584,
+   "bytes": 19616374
+  },
+  "SITE": {
+   "files": 225,
+   "bytes": 7350997
+  }
+ },
+ "samples": {
+  "ARCHIVE": [
+   {
+    "path": "archive/2025-10/Omega Truth Ethics Engines V3.pdf",
+    "size": 31670,
+    "sha256": "e5063bfa2fb27f1ab7a547ceef2092cecc86c25ca5d94d91bb8f639153c578e4"
+   },
+   {
+    "path": "archive/2025-10/Omega42 Core Construct.pdf",
+    "size": 20156,
+    "sha256": "989a9c847df4ce2e06211fbedefa94215a2a5eaa793b18fdd9b1c0bda815c46c"
+   },
+   {
+    "path": "archive/2025-10/Omega42 Problem Index V4.pdf",
+    "size": 153436,
+    "sha256": "f20aa1857c69e1eeaf50e6f42959d1812968a5ef3ba822a713b4ea96ae3433f6"
+   },
+   {
+    "path": "archive/2025-10/Omega42 Toe Complete (For Academics).pdf",
+    "size": 76100,
+    "sha256": "37afaf7d7d5267a4e1445ac7a0706486e545531c77a5f1035a15f0efbac9475d"
+   },
+   {
+    "path": "archive/2025-10/Omega42_Functionalities_v3.pdf",
+    "size": 3566,
+    "sha256": "e39eb48e8e5aff3a3c87d30499ec0518817bc203e63088a06947ecbf754d961c"
+   }
+  ],
+  "BUILD": [
+   {
+    "path": ".github/CODEOWNERS",
+    "size": 601,
+    "sha256": "cdadd65263ea397066e36a064e81581445e087fdaa578ef50ad71c42a45e9288"
+   },
+   {
+    "path": ".github/DISCUSSION_TEMPLATE/debate.yml",
+    "size": 513,
+    "sha256": "9e09ba340d30af2f2599b49b2bf05f898bdd83561f9a1c1c1ca098103748311a"
+   },
+   {
+    "path": ".github/DISCUSSION_TEMPLATE/ideas.yml",
+    "size": 358,
+    "sha256": "dc46bdae2b4fe71dd3c1cca4a189c5212db65d1b4a19eb244bff422c8f64ba1c"
+   },
+   {
+    "path": ".github/DISCUSSION_TEMPLATE/professional-opinions.yml",
+    "size": 803,
+    "sha256": "fbd95ed8baae45153be7721438b70a901f136406db7d09317cac4979cd0d3e78"
+   },
+   {
+    "path": ".github/DISCUSSION_TEMPLATE/protocol-revisions.yml",
+    "size": 649,
+    "sha256": "6f9649fc2319f076588e5eb9b2a34a5df70e4fc2f1292a82209c3456c19c88c6"
+   }
+  ],
+  "CORE": [
+   {
+    "path": "GOVERNANCE.md",
+    "size": 7533,
+    "sha256": "59876c2fbc3815f1a74b04b137d3c8e6ed2fdc141ee9d524f2fe8cb58bbace71"
+   },
+   {
+    "path": "LICENSE",
+    "size": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   },
+   {
+    "path": "LICENSE-CC-BY-4.0.md",
+    "size": 14612,
+    "sha256": "28362884cf1511c473d5b272b6f6b6239749f3db0bde0cab1ab30c3d0c6be2a0"
+   },
+   {
+    "path": "LICENSES.md",
+    "size": 1479,
+    "sha256": "0044625c690b3aca9a54b4010a2e9962be62b1aebdeb34082e7f77efac0865b0"
+   },
+   {
+    "path": "ai/Omega42_Core_V335_Rev451.md",
+    "size": 1381050,
+    "sha256": "36af18bd73b70109a2fd7e407fa0a472785a640ddddb99c0d8c3e3af01737c11"
+   }
+  ],
+  "OTHER": [
+   {
+    "path": ".gitignore",
+    "size": 36,
+    "sha256": "f809c7d7236f0730db8925aa442b94ad58d1f99753057fc8c3b1197545d63c75"
+   },
+   {
+    "path": ".nojekyll",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   {
+    "path": ".zenodo.json",
+    "size": 606,
+    "sha256": "00240650e4627245aba6a5f155270ff73952471728c11a4a4948908f8947d6c0"
+   },
+   {
+    "path": "AI_ACCESS.md",
+    "size": 4164,
+    "sha256": "0f729b7d9105d4a18d585e9d6cbfd5f6cd8d86b8eace46b1997d6857c1995bcf"
+   },
+   {
+    "path": "BUILDER_STATE.md",
+    "size": 1301,
+    "sha256": "7dda1515cd0ec6741ff125451a299052db19fddbc28a7a4591cc3657e2ee8d88"
+   }
+  ],
+  "PENTOME": [
+   {
+    "path": "ai/Omega42_Companion_Compact.md",
+    "size": 93714,
+    "sha256": "396176577db3385ff875d808a3ac94cb462567ea596da49d3d91ab82d58a66b9"
+   },
+   {
+    "path": "ai/Omega42_Companion_V335_Rev451.md",
+    "size": 2195812,
+    "sha256": "c12e58a46324bcf968ce88210eee770db008a96b5ed6b2da57c5a6aa37786f26"
+   },
+   {
+    "path": "ai/Omega42_Existential_Framework.md",
+    "size": 29133,
+    "sha256": "e1d21d4b58116dda55ea7bf9c304f1c5ecfba1285f0b52995977d5266d35d563"
+   },
+   {
+    "path": "ai/Omega42_Navigator_Pack.md",
+    "size": 481659,
+    "sha256": "8b06b99da52d99ebb101c87914db48269f09274a385fa186cbe865cb162832f2"
+   },
+   {
+    "path": "ai/Omega42_TOME_Discovery_Extension.md",
+    "size": 71403,
+    "sha256": "a1526465aebbc3195e3720e6b0b384b3063f5d3edea692ae2dbe21d0cfeafd21"
+   }
+  ],
+  "SITE": [
+   {
+    "path": "site/assets/Beyond-Prompt-Engineering.md",
+    "size": 6143,
+    "sha256": "bda5279c7fe903d6191cbf10404ef8fa0fa515dfab5b8bb9b94449397e8b5518"
+   },
+   {
+    "path": "site/assets/Beyond-the-Mystery-of-3-6-and-9.md",
+    "size": 19181,
+    "sha256": "75e85ef52b83b85ba9ee4859866155ce01d1b339fd8af57389453599ff64895b"
+   },
+   {
+    "path": "site/assets/From-Fibonacci-to-Omega42.md",
+    "size": 13975,
+    "sha256": "56de8ef7e8bfb168bb0c9163b657a65c6e8e7ced06a252a84ddf219c54b8bc49"
+   },
+   {
+    "path": "site/assets/Omega42-Complete-Navigator.md",
+    "size": 1478778,
+    "sha256": "3a44e44795ff6e6bd48e48d11f6bac7bcbe5756ef3a426e29c2130468d024e3e"
+   },
+   {
+    "path": "site/assets/Omega42-Core-Navigator-Set.md",
+    "size": 1399818,
+    "sha256": "3870fd9d6025d9e23634ca0a8c62a63e8b241eea8224d82bdda2283acdcefe89"
+   }
+  ]
+ }
+}

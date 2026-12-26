@@ -1,0 +1,12 @@
+MANIFEST PROTOTYPE (CB-912): d473062b, 2905 files, manifest SHA-256 01791b655d6a1212
+  ARCHIVE   1979 files     20800315 bytes
+  BUILD       47 files       201531 bytes
+  CORE        34 files      3839830 bytes
+  OTHER       36 files      1231289 bytes
+  PENTOME    584 files     19616374 bytes
+  SITE       225 files      7350997 bytes
+  PASS V1 every file in exactly one layer
+  PASS V2 SHA-256 recomputed (first 400 files)
+  PASS V3 a changed byte is detected
+  PASS V4 a removed file is detected
+ALL PASS

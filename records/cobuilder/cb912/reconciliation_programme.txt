@@ -1,0 +1,24 @@
+RECONCILIATION PROGRAMME (CB-912): sources main d473062b, mailbox-2 ab4ff3bb
+  class sizes: P1 35, P3 5, P4 253, P5 299, P6 88, P2 75 commits (47 distinct subjects)
+  distinct ledger items in P1, P3, P4, P5, P6: 595
+  pairwise overlaps (ledger items):
+    P1 & P3: 0
+    P1 & P4: 32
+    P1 & P5: 0
+    P1 & P6: 4
+    P3 & P4: 2
+    P3 & P5: 0
+    P3 & P6: 2
+    P4 & P5: 0
+    P4 & P6: 19
+    P5 & P6: 30
+  items by number of classes: {2: 77, 3: 4, 1: 514}
+  acknowledgement  {'AUTHOR-CLAUDE': 79, 'ACKNOWLEDGED': 516}
+  verification     {'VERIFIED': 257, 'CORRECTED': 3, 'DISPUTED': 2, 'UNVERIFIED': 321, 'DONE': 12}
+  ratification     {'NOT RATIFIED': 442, 'RATIFIED': 134, 'DIRECTION APPROVED': 19}
+  integration      {'MAILBOX ONLY': 576, 'ON MAIN': 19}
+  publication      {'NOT SERVED': 585, 'SERVED': 10}
+  P4 disposition candidates: {'INTEGRATE': 167, 'ARCHIVE': 37, 'SUPERSEDED?': 49}
+  P6 by ratification field: {'RATIFIED': 34, 'NOT RATIFIED': 35, 'DIRECTION APPROVED': 19}
+  P2 commits with a same-subject twin: 56
+LIMITS: each field is a mechanical reading of the ledger and the file tree; every item is to be confirmed by reading its record before its fields are relied on.

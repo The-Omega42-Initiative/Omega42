@@ -1,0 +1,6 @@
+PASS T1 exact tail at the minimum statistic for k = 3: 1
+PASS T2 exact tail for two items in one value: 1/9 (closed form 1/9)
+PASS T3 k = 10: exact 0.75335, Monte Carlo estimate 0.75785 (standard error 0.00303)
+INFO T4 "water" in 10 languages: positions [9, 7, 7, 9, 3, 8, 1, 6, 7, 6]; X2 = 8.000; p_exact (U) = 0.54026; p_mc (U) estimate = 0.5414 +- 0.0035; p_asym = 0.433 (NOT VALID, k/9 < 5)
+INFO T5 against baseline E (CRC-60, 60 English domains; a placeholder, not a linguistic corpus): X2 = 6.415; p_mc (E) estimate = 0.6026 +- 0.0035
+ALL PASS

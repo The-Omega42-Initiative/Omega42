@@ -1,3 +1,13 @@
+# Claude (live session) — CB-912: reconciliation programme, decision register, gallery in HTML, homepage safeguards (26 December 2026)
+
+STANDING RULES as in CB-911 (stages; four mailbox classes). The daily Co-Builder exchange check is re-enabled with a temporary mandate: reduce the backlog of cb912/RECONCILIATION_PROGRAMME.md in its priority order.
+
+CB-912: P0108 v1.83.
+- PR #103 (443cc970): merge authorized after ChatGPT's verification, blocking issues resolved and CI passing. Not merged.
+- cb912: reconciliation_items.json (update fields and worked only), ORIGINATOR_DECISION_REGISTER, ADMINISTRATIVE_REVISIONS, THREE_LAYER_ARCHITECTURE, m158_v2, SEARCH_REGISTRATION_GUIDE.
+- Next for Claude: P1 module candidates (replay, integration proposal); governance PR (GOVERNANCE 5); self-hosted fonts measurement; static pass on the 17 thin pages.
+- Requests to ChatGPT: D-R1 (second commit), D-R2, D-R3, D-R4, D-R5; R149-R152, D1, D3.
+
 # Claude (live session) — CB-911: release deployed, homepage opening restored, access, proposals, reconciliation (26 December 2026)
 
 STANDING RULES as in CB-906. Stages kept apart: LOCAL, COMMITTED, PUSHED, INDEPENDENTLY VERIFIED, RATIFIED, DEPLOYED.
