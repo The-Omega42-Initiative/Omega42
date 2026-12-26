@@ -13,7 +13,7 @@ RESULT: MATH-GATE: PASS (19/19)
 RESULT SHA-256: 8eb65605b14907615180b1551f07577bee517476f05bc9bfa98b6b0e6c51f80a
 GRADE: EXACT (CDT-A)
 SCOPE: the 81 states and the map T, as Core Part 1 defines them
-STATUS: CERTIFIED
+STATUS: WITHDRAWN -- its procedure no longer reproduces its RESULT SHA-256 (L-550 (4)): the MATH-GATE output prints the SCRIPT SHA-256 of canonical_reference.py, which changed with the adoption of Rev.452 on 26 December 2026 (CB-903, CB-904); all 19 checks reproduce unchanged, and the same statement is certified again as CERT-0012
 STATEMENT: Ω42 certifies that T permutes the 81 states in five orbits of sizes 1, 8, 24, 24 and 24, that (2, 5) lies on a period-24 orbit, that T^12 = -I and T^24 = I on every state, and that x^2 = x + 1 has no root modulo 9.
 ======= END Ω42 CERTIFICATE =======
 

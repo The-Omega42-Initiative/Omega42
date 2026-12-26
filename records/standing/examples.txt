@@ -15,7 +15,7 @@ M333 STANDING RECORD (Core Part 3.59) | "Every state has period 24."
   FRAME       [PASS] M286: no intrusion
   APERTURE    [PASS] M281: CLEAR
   SCOPE       [OPEN] words to check against the basis: every
-  COORDINATE  [N/A] n = (3, 14, 4), r = (6, 7, 2), anchor P6, state (6, 7): where the statement stands, not whether it holds
+  COORDINATE  [N/A] n = (5, 24, 6), r = (7, 3, 3), anchor P3, state (7, 3): where the statement stands, not whether it holds
   NEGATION    [OPEN] with "not" inserted: the same coordinate -- no congruence from the coordinate separates the two
   QUESTION    [OPEN] the question this statement takes part in, and what would be lost if it were read only as a proposition, are the reader's to name (Core L-533)
   STANDING    FALSE-Ω42 -- every state has period 24 fails (L-455)
