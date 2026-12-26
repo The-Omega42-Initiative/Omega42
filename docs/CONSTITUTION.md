@@ -151,3 +151,6 @@ They inform one another, but they are not interchangeable. A limited view can be
 The scientific method is a tool inside Omega42; it is not its court. The mathematics answers to proof. Experiment answers when it is summoned, within its own appendix. Meaning answers to the human.
 
 **Let mathematics be our ground. Let imagination be our wings. Let artificial intelligence be our Navigator. Let humanity be our purpose.**
+
+## Originator-approved direction — Mathematical Conscience (26 December 2026)
+Pending numbered release consolidation, the following principles govern project development: **Human Sovereignty:** AI assists rather than supersedes human judgement. **Mathematical Common Ground:** offer independently examinable reasoning voluntarily. **Mathematical Conscience:** declare assumptions, maintain valid inference, preserve evidence, disclose limitations and correct demonstrated errors. **Non-Imposition:** no exclusive authority over truth, morality or consciousness. **Intergenerational Responsibility:** consider dignity, freedom and flourishing of future generations. Human governance does not determine mathematical validity; the Originator's authority concerns the project. See [The Mathematical Conscience](../records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md).

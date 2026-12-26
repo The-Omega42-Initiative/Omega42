@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1370617,
-   "tokens_est": 342655,
-   "sha256": "9fdb519c76b1dcf2d6f829b720ad35c0640a2e1b2fd1fab1fa84160b1a662a02"
+   "chars": 1371576,
+   "tokens_est": 342894,
+   "sha256": "36af18bd73b70109a2fd7e407fa0a472785a640ddddb99c0d8c3e3af01737c11"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2183439,
-   "tokens_est": 545860,
-   "sha256": "214f892679f69e27366287736ce11c481d48c2119a770211d1470e12f380683a"
+   "chars": 2183536,
+   "tokens_est": 545884,
+   "sha256": "c12e58a46324bcf968ce88210eee770db008a96b5ed6b2da57c5a6aa37786f26"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 476702,
-   "tokens_est": 119176,
-   "sha256": "59165ab0621d7ad04b51f4218201b50eadc5376e296ee9f616828e3b461d9b9a"
+   "chars": 476739,
+   "tokens_est": 119185,
+   "sha256": "8b06b99da52d99ebb101c87914db48269f09274a385fa186cbe865cb162832f2"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 29101,
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 197717,
-   "tokens_est": 49429,
-   "sha256": "2f57b334e6107b9527d2946827e40d95fd1856141df57e01458faff6e17225b1"
+   "chars": 198676,
+   "tokens_est": 49669,
+   "sha256": "3340e3e2c8df46087a9f00cb9c091d1c861c46c499527e075aa6f703b58c8093"
   },
   {
    "doc": "Core",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 307577,
-   "tokens_est": 76894,
-   "sha256": "ecb3029abfd56e608ffd3b561ad4be90336431788ceb4ce3720dcd446c52d43f"
+   "chars": 307674,
+   "tokens_est": 76919,
+   "sha256": "47491b243383c8f4d719e220ad6fb254ef34c40c850bc297bafb1edb66e54206"
   }
  ]
 }

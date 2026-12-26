@@ -621,6 +621,30 @@
         "receipt": "records/cobuilder/2026-12-17_claude_cb643_multigeometric_review.md",
         "receipt_commit": "a31a41c0953664effe295ab0e810ef12456e507b"
       }
+    },
+    {
+      "id": "OMEGA42-P0114",
+      "title": "The Mathematical Conscience",
+      "subtitle": "Mathematics as common ground, humanity as sovereign",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md",
+      "sources": [
+        "CB-907"
+      ],
+      "ratification": "Originator approved the direction and the five principles, 26 December 2026 (ChatGPT records aa82c7a8, 1b7fa360); philosophical and constitutional direction, not a theorem or empirical result",
+      "public_release": true,
+      "public_release_basis": "Originator's explicit approval and request for website inclusion, 26 December 2026; publication is not mathematical verification",
+      "category": "philosophy",
+      "cross_categories": [
+        "methodology"
+      ],
+      "revision_note": "Drafted by ChatGPT; mathematical illustrations (T inverse, N(Tx) = -N(x), the infeasible example x + y = 10, x, y >= 6) recomputed by Claude (CB-907); identifier OMEGA42-P0114 assigned as the first number free on main and on the research branch.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Mathematical illustrations recomputed by Claude (CB-907); the paper's interpretive content is not a verifiable claim"
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

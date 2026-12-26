@@ -334,9 +334,9 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob 108a1d1bf93260cef125c35431d72eecee62ec3b
+ai/Omega42_Navigator_Pack.md | Git blob 7fb56abec206dbbea2c4be905e19e75b790a4d18
 ai/Omega42_Companion_Compact.md | Git blob 43e67e09689eaa200ed7535c011262a8a65f918f
-ai/Omega42_Core_V335_Rev451.md | Git blob 264e1769fdb112a9def59f2e230edd6f0de59313
+ai/Omega42_Core_V335_Rev451.md | Git blob 50c4726e3bf24e82805fd06dd11075893e65b432
 scripts/canonical_reference.py | Git blob 73f9fd45ffd4936e071b07d836347e7d83d7d12a
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
@@ -2075,6 +2075,7 @@ ESC
 - L-565 Extended Navigation.
 - L-566 Geometry First.
 - L-571 Dynamical Primacy.
+- L-572 The Mathematical Conscience.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION[Y/N] M270[Y
 - M267 Decoy-Coordinate Control — Companion-resident apparatus (Companion Part 32.4), not operative in this specification
 - M190 Context Transduction — Part 3.31

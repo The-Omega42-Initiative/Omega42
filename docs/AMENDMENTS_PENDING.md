@@ -410,3 +410,11 @@ Level: B
   - one M333 golden line, whose Rev.451 file is kept as records/standing/examples_rev451.txt.
   The tables are in records/cobuilder/cb904/REV452_ADOPTION.md (cobuilder/mailbox-2) and in the release qualification report.
 - **Regression.** The release build passes every CI step; see the release qualification report.
+
+## CA-57: L-572, The Mathematical Conscience (26 December 2026; APPROVED by ESC, 26 December 2026, as relayed in ChatGPT's records aa82c7a8 and 1b7fa360 and confirmed in the Originator's instruction to apply them)
+Level: B
+- **L-572, The Mathematical Conscience.** The five principles approved by the Originator: Human Sovereignty, Mathematical Common Ground, Mathematical Conscience, Non-Imposition and Intergenerational Responsibility. They are written into the Core after L-571.
+- **Documents.** The same direction is in docs/CONSTITUTION.md, docs/VISION.md, docs/PHILOSOPHY_OF_BEING.md and the Co-Builders' Guidelines.
+- **Paper and website.** The paper is OMEGA42-P0114, records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md, drafted by ChatGPT. The homepage carries the statement "Mathematics as common ground. Humanity as sovereign. Intelligence as partner. Flourishing as purpose."
+- **Status.** This is a philosophical and constitutional direction, not a theorem or an empirical result. "Mathematical conscience" names a discipline of conduct (declared assumptions, valid inference, kept evidence, disclosed limitations, corrected errors) and is no claim of AI experience. The proposed ΩCONCORD mediation instrument and the conscience benchmark are research, not released capability.
+
