@@ -340,3 +340,32 @@ The Originator stipulates: “Within the frame of the thought experiments there 
 
 ## 22. Retrospective research enrichment (Originator ratification, 16 December 2026; CB627)
 Every substantial mathematical or operational development triggers an impact examination of relevant existing papers, instruments, foundational documents, philosophy, Academy, Lexicon and public material. Reuse §20's reviewed-source index and §17's preservation rules. Identify affected claims, distinguish correction, verification, extension and interpretation, and preserve original versions and provenance. Re-examine affected claims through the current PenTOME lens only where the mathematical representation is justified; derive extensions and seek rival explanations or counterexamples. Record independent review and unresolved gaps. Assimilate qualified findings into existing capabilities rather than multiplying instruments without need. Update paper registers, revision status, and release artefacts consistently. This duty does not waive canonical release gates, privacy, independent verification or human authority; the Originator's approval of a research direction is not evidence that a proposed theorem is true.
+
+## 26. Dynamical Primacy, the revised N2 and Navigator Rev.452 (Originator ratification, 26 December 2026; Core L-571; CA-56; CB-904, CB-905)
+
+Sections 23 to 25 of the Guidelines (principle before proof, the universal trace, structural fidelity) are carried by the release pull requests #84 and #85 and by the research branch cobuilder/mailbox-2; this section keeps its number so that the two lines of the Guidelines agree.
+
+The Originator ratified three methodological revisions. They govern how Co-Builders admit or exclude a law. They are not mathematical results, and no result below is ratified by them.
+
+> "The admissibility of a mathematical dynamical system shall be determined primarily by its operational law and its required invariants. Restrictions arising solely from auxiliary mathematical representations shall not invalidate an otherwise admissible law unless those restrictions are independently established as necessary."
+
+1. **Dynamical Primacy (L-571).** Before a law is excluded, the record names the property that excludes it and classes that property as one of two kinds:
+   - OPERATIONAL: a property of the law's action, such as determinant −1, a conserved quantity, or faithfulness modulo 3 (N4);
+   - REPRESENTATIONAL: a property of an auxiliary description of the law, such as the 3-integrality of a potential, a choice of coordinates or a generating function.
+   A representational property excludes a law only where a separate argument shows it is necessary, and the record cites that argument.
+2. **N2 revised.** N2 applies to the dynamical law: the pair kick is a gradient force, so the two-world step has determinant −1 and its square is area-preserving. The 3-integrality of the potential is recorded as its own property, **N2p**. It is required wherever it is independently necessary. The one place established so far is phase quantization on Z/3^k (CB-904 C3, on cobuilder/mailbox-2). Under the revised N2 the degree-2 interaction is admitted for investigation. It is not declared uniquely selected or stable until the exact proofs and selection audits are complete. Every r = 4 investigation is retained, its negative findings included.
+3. **Re-examination.** Each earlier exclusion that rested on N2p alone is listed in the unification master P0108 §14 item 1 (cobuilder/mailbox-2, to be published in the research integration of Phase II) with the reason it was made. Each is reopened as a question, and its text is not changed. The CB-904 list covers:
+   - the §6.8 trilemma, third row;
+   - the motivation of the §6.9 quartic escape;
+   - the CB-876 statement "r ≡ 2 mod 3 is excluded by N2";
+   - the CB-874 result r = 4;
+   - the CB-876 and CB-903 vacuum statements that N2 excludes r = 2.
+4. **Navigator Rev.452 (reference script).** It was adopted within protocol V335 Rev.451:
+   - the previous script is kept verbatim as `scripts/canonical_reference_rev451.py`, SCRIPT SHA-256 3b168db9…;
+   - every navigation is audited under the script whose SHA it records (M224-A, M270, `scripts/m193_m225.py`);
+   - a stored coordinate that Rev.452 changes keeps its Rev.451 value beside the new one.
+   The register of implementations is `scripts/reference_versions.json`, checked by `tools/reference_versions.py`. An implementation that cannot be recovered is listed UNRECOVERED, and an audit of a record that cites it declares the limitation; no implementation is substituted silently. The adoption record is `records/cobuilder/cb904/REV452_ADOPTION.md` on cobuilder/mailbox-2.
+5. **Two labels in every report.** A report on this work keeps two things apart:
+   - RATIFIED: the methodological revisions of this section, which carry AUTHORITY under §25;
+   - AWAITING VERIFICATION: the mathematical results, typed D, X, C, P, I, E or A, which carry RECOMPUTE or EXECUTION.
+   A ratification of method is never cited as proof of a result.

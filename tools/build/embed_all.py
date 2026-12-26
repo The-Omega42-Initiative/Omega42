@@ -85,13 +85,14 @@ DATA_CAP = {
 sys.path.insert(0, REPO + '/tools')
 import importlib; _ee = importlib.import_module('extract_embedded'); importlib.reload(_ee)
 LISTED = set(nav_tools) | set(DATA) | set(REGS) | set(RECPY) | set(GOLD) | set(POL) | set(INFRA) | set(WF)
-XALL = [r for r in _ee.required(REPO) if r not in LISTED and not r.startswith('scripts/')]
+XALL = [r for r in _ee.required(REPO) if r not in LISTED and r not in LEGACY]   # CB-905: the preserved reference implementations and their register (scripts/, not legacy) are embedded in X.7
 XGROUPS = [('X.1', 'Submissions: every peer exploration (APE) as frozen with the receiving Navigator\'s notes, and every navigation submitted to the record with its intake record.', lambda r: r.startswith('submissions/')),
            ('X.2', 'Examples: the model opening, the worked and contaminated navigations, the navigations of the corpus by five architectures, and the blank skeletons.', lambda r: r.startswith('examples/')),
            ('X.3', 'The record: the freezes, timestamps, ledgers and outputs of the evidence runs, pilots and blind tests; every computation output that CI reproduces; the SRP packages; the inventories; the prior-art ledger; the curation report; the release record.', lambda r: r.startswith('records/')),
            ('X.4', 'The website: its configuration, layout, pages, styles, the in-browser Strike app and its tests.', lambda r: r.startswith('site/')),
            ('X.5', 'The research areas: the page of each open area of the network.', lambda r: r.startswith('research/')),
-           ('X.6', 'Community and governance data, the repository forms and metadata, and the licence texts.', lambda r: True)]
+           ('X.6', 'Community and governance data, the repository forms and metadata, and the licence texts.', lambda r: not r.startswith('scripts/')),
+           ('X.7', 'The preserved reference implementations: every earlier canonical_reference.py that a record cites and that is recovered, byte for byte, with their register scripts/reference_versions.json (L-417, M270; Core Part 11).', lambda r: r.startswith('scripts/'))]
 
 def caption_x(path):
     full = os.path.join(REPO, path); txt = open(full, encoding='utf-8').read()

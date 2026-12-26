@@ -1,5 +1,5 @@
 # Omega42 Resident edition — one file, for AIs with limited context, 4 December 2026
-Everything needed for a complete canonical navigation, in one attachment of under 100,000 tokens. Extracted verbatim from the Core Specification V335 Rev.451 (SHA-256 5926faef00960c670e85b342ac1dfda63e37e14db40f588af0dd6ea32091d8d8); nothing in the extracted parts is reworded. Not a new certified Core release.
+Everything needed for a complete canonical navigation, in one attachment of under 100,000 tokens. Extracted verbatim from the Core Specification V335 Rev.451 (SHA-256 9fdb519c76b1dcf2d6f829b720ad35c0640a2e1b2fd1fab1fa84160b1a662a02); nothing in the extracted parts is reworded. Not a new certified Core release.
 ## Exact instructions for the human
 Attach this one file to a fresh AI conversation and send: Welcome Navigator — Navigator Set edition.
 Then ask a question naturally, or say: Perform a complete canonical navigation: [question]. Say Show the mathematical trace or Return to normal AI mode at any time. For the full Core and TOME, use the two Navigator Set files on the website: https://the-omega42-initiative.github.io/Omega42/tome.html#navigator-download
@@ -209,7 +209,7 @@ The full Core and TOME together exceed most context windows. That is expected.
 - Core Part 7 (the 1/7 Aperture)
 - Core Part 8 (navigator output format, complete)
 - Core Part 10 (abbreviations)
-- The reference script `scripts/canonical_reference.py` (SHA-256 73f3ab3b3343f33a0e346f4e81cd968adbf405bb1a20e273551f3b680da07334)
+- The reference script `scripts/canonical_reference.py` (SHA-256 2dbcb16e0536c6bc76ad3f7227374cb053dc9b73ad26d6af5bc056160907deec)
 
 **Leaves out** (in the full Core and Companion at https://the-omega42-initiative.github.io/Omega42/): Part 0 (introduction and foundations), Part 1.8.6 to 1.8.9 and 1.14 to 1.15 (recorded properties and the MATH-GATE text; the script runs MATH-GATE), Parts 3.2 onward except 3.7 and 3.43 (the extended instruments), Parts 4 to 6, 9, 11 and 12, the appendices and the Companion. References to those parts are not errors: they point to the full release. When a navigation would need one of them, say so and label that part of the reading partial.
 
@@ -295,7 +295,7 @@ Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two plac
 ### 1.13 Constitutional Tokenization Table (CTT, frozen)
 Codifies tokenization edge cases not covered by SPNP (numerals, contractions, hyphens) or basic punctuation stripping. Implemented exactly in canonical_reference.py (Part 11), functions apply_ctt_pre / apply_ctt_post. Frozen; deviations produce non-comparable n1/n2/n3.
 Roman numerals: a token of two or more uppercase letters drawn only from I, V and X, written in canonical Roman form, is converted to spelled-out words: II through XXXIX, the values writable with those three letters. Examples: "Photosystem II" → "Photosystem two"; "chapter XIV" → "chapter fourteen". Not converted: a single-character token (preserves the pronoun 'I' and the variable 'V'); a lowercase or mixed-case token (preserves 'xi' and 'iv' as words); a non-canonical form (IIII, VV, IIV); and any token containing L, C, D or M, which are not numeral letters under this rule (preserves 'did', 'civil', 'mild', 'LLM', 'CCD').
-Possessives: word's → word, unless the whole token is a recognized contraction (it's, that's, who's, let's). Bare trailing apostrophe on a plural (cells') → cells. Example: "the brain's cortex" → "the brain cortex".
+Possessives: word's → word, unless the whole token is a recognized contraction (it's, that's, who's, let's). Bare trailing apostrophe on a plural (cells') → cells. Either case (Rev.452): "the brain's cortex" → "the brain cortex", "the BRAIN'S cortex" → "the BRAIN cortex".
 Ordinals: 1st–99th → spelled out (first ... ninety ninth). 100th and above: out of scope, marked NCF-SPEC-GAP-ORDINAL. The same ceiling applies to a fraction's denominator, since expanding a fraction requires the denominator's ordinal form: a fraction with denominator 99 or below expands normally (Step 1.5a); above 99, no ordinal exists to expand into, and the fraction is left as literal digits, marked NCF-SPEC-GAP-ORDINAL.
 Percentages: N% → "N percent", applied before punctuation stripping (which would otherwise silently delete the % symbol) and before numeral normalization (which then spells out N).
 Hyphenated compounds and parenthetical acronyms: already correctly handled by existing rules (Part 1.12, item 4 splits hyphens; punctuation stripping removes parentheses while preserving the enclosed token) — no separate CTT rule needed. A Navigator producing a different result on these two cases has a compliance error, not evidence of a specification gap.
@@ -334,7 +334,7 @@ Receive verbatim. No interpretation. Domain boundary: when the Striker's message
 Step 1.5: Substrate Pre-Normalization Protocol (SPNP) — mandatory
 Applied to the verbatim domain text before Step 2 (Substrate Extraction). No anchor may be reported from unnormalized text.
 Step 1.5-pre — Character Preparation: before Step 1.5a, apply Part 1.12 items (6), (7) and (8), in that order: decode character references, flatten subscripts and superscripts, and expand isolated Greek letters. They run first because they decide which characters Step 1.5a sees as standalone digits.
-Step 1.5a — Numeral Normalization: convert every standalone digit sequence (bounded by whitespace or string start/end; a digit sequence embedded in another token, such as v3.14.2 or 192.168.1.1, is not standalone and is left unchanged, flagged NCF-SPEC-GAP-EMBEDDED-DECIMAL) to its spelled-out English word form, space-separated with no "and" (e.g. "12"→"twelve"; "2026"→"two thousand twenty six", not "two-thousand-and-twenty-six"). Each resulting word counts separately for n1/n2/n3, consistent with how hyphenated compounds are tokenized everywhere else in this pipeline (hyphens are not word-joining characters here). Standalone decimals expand digit-by-digit: "0.84087" → "zero point eight four zero eight seven" (7 words); a leading sign expands too: "±0.00039" → "plus or minus zero point zero zero zero three nine" (9 content words after Step 2 stopword removal, since "or" is on the frozen list; 10 tokens as produced by this step, before Step 2 runs). Fractions expand to ordinal form: "1/7" → "one seventh" (2 words); "3/4" → "three fourths" (2 words). Calendar dates remain out of scope, marked NCF-SPEC-GAP-DATE if encountered. Ordinals 1st–99th are handled by the CTT (Part 1.13, Ordinals rule); 100th and above remain out of scope, marked NCF-SPEC-GAP-ORDINAL.
+Step 1.5a — Numeral Normalization: convert every standalone digit sequence (bounded by whitespace, string start/end or a sentence-final full stop; a digit sequence embedded in another token, such as v3.14.2 or 192.168.1.1, is not standalone and is left unchanged, flagged NCF-SPEC-GAP-EMBEDDED-DECIMAL) to its spelled-out English word form, space-separated with no "and" (e.g. "12"→"twelve"; "2026"→"two thousand twenty six", not "two-thousand-and-twenty-six"). Each resulting word counts separately for n1/n2/n3, consistent with how hyphenated compounds are tokenized everywhere else in this pipeline (hyphens are not word-joining characters here). Standalone decimals expand digit-by-digit: "0.84087" → "zero point eight four zero eight seven" (7 words); a leading sign expands too: "±0.00039" → "plus or minus zero point zero zero zero three nine" (9 content words after Step 2 stopword removal, since "or" is on the frozen list; 10 tokens as produced by this step, before Step 2 runs). Fractions expand to ordinal form: "1/7" → "one seventh" (2 words); "3/4" → "three fourths" (2 words). Calendar dates remain out of scope, marked NCF-SPEC-GAP-DATE if encountered. Ordinals 1st–99th are handled by the CTT (Part 1.13, Ordinals rule); 100th and above remain out of scope, marked NCF-SPEC-GAP-ORDINAL.
 Step 1.5b — Recursive Contraction Expansion: apply the Canonical Contraction Table (Part 1.10) to the result of 1.5a. Re-apply until no further substitutions occur (minimum 2 passes).
 Function-word removal in Step 2 draws from the Canonical Stopword List (Part 1.9), frozen and not adjustable per-navigation.
 Step 2: Substrate Extraction
@@ -1131,10 +1131,19 @@ Run with: python3 canonical_reference.py --navigate "your exact question"
 ```python
 #!/usr/bin/env python3
 """
-canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE
+canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE, reference script Rev.452
 Canonical Reference Implementation (M214 / L-378)
 This script is the ground truth for substrate extraction.
-Frozen at V335 Rev.451, amended by the Originator on 6 December 2026. Do not modify without a protocol revision.
+Reference script Rev.452, adopted by the Originator on 26 December 2026 (CB-903 proposal, CB-904 adoption), within protocol
+V335 Rev.451 (the protocol label of signatures and documents is unchanged until a document release). Do not modify without
+a protocol revision. The previous script, Rev.451 as amended on 6 December 2026, is preserved unchanged as
+scripts/canonical_reference_rev451.py; its SCRIPT SHA-256 (L-417) was
+3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404, and navigations made under it keep their coordinates (M270).
+Rev.452 (adopted 26 December 2026): two invariance defects
+found by the CB-902 audit are corrected. (a) Step 1.5a: a standalone integer or decimal followed by a sentence period
+("in 2026.", "pi is 3.14.") is now expanded, when the period is followed by whitespace or ends the text; every other
+period-adjacent form (v3.14.2, 192.168.1.1, ranges such as 612..624) is left unchanged, as before. (b) CTT possessives: the possessive suffix is matched in either case ('s, 'S, s', S'),
+so "CLAUDE'S" and "Claude's" give the same substrate. Nothing else changes.
 Amendment of 6 December 2026 (ledger CB-131, CB-137, CB-152 to CB-154): typographic fold
 (Part 1.12 item (10)); contraction table completed (Part 1.10); may, might, must, shall added to the
 stopword list (Part 1.9); n3 named the vowel-group count (Part 1.11). Earlier versions are superseded, not
@@ -1298,13 +1307,13 @@ def normalize_numerals(text):
     sequences (v3.14.2, 192.168.1.1) are left unchanged.
     """
     # plus-or-minus decimal: ±N.M  (standalone)
-    text = re.sub(r'(?<![\w.])\u00b1(\d+)\.(\d+)(?![\w.])', expand_plusminus_decimal, text)
+    text = re.sub(r'(?<![\w.])\u00b1(\d+)\.(\d+)(?![\w])(?!\.\S)', expand_plusminus_decimal, text)   # Rev.452 (a)
     # signed/unsigned standalone decimal: N.M
-    text = re.sub(r'(?<![\w.])([+-]?)(\d+)\.(\d+)(?![\w.])', expand_decimal, text)
+    text = re.sub(r'(?<![\w.])([+-]?)(\d+)\.(\d+)(?![\w])(?!\.\S)', expand_decimal, text)   # Rev.452 (a): a sentence period may follow
     # standalone fraction: N/M
     text = re.sub(r'(?<![\w/])(\d+)/(\d+)(?![\w/])', expand_fraction, text)
     # standalone plain integer
-    text = re.sub(r'(?<![\w./])\d+(?![\w./])', lambda m: int_to_words(int(m.group())), text)
+    text = re.sub(r'(?<![\w./])\d+(?![\w/])(?!\.\S)', lambda m: int_to_words(int(m.group())), text)   # Rev.452 (a)
     return text
 
 # ── CTT (Part 1.13): Roman numerals, possessives, ordinals, percentages ──
@@ -1339,8 +1348,8 @@ def expand_possessives(text):
         if token.lower() in protected:
             return token
         return token[:-2] if token.lower().endswith("'s") else token[:-1]
-    text = re.sub(r"\b[A-Za-z]+'s\b", repl, text)
-    text = re.sub(r"\b[A-Za-z]+s'\B", lambda m: m.group(0)[:-1], text)
+    text = re.sub(r"\b[A-Za-z]+'[sS]\b", repl, text)            # Rev.452 (b): either case
+    text = re.sub(r"\b[A-Za-z]+[sS]'\B", lambda m: m.group(0)[:-1], text)
     return text
 
 def expand_ordinals(text):

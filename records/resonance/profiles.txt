@@ -29,9 +29,9 @@ HINDU        [HI] NAV-2026-0013
   PROXIMITY 6 -- closer to the structure than 6 in 100 chance atlases with the same word counts (50 is chance); the one figure, congruence; the rows below on request
   CONTROL: thirteen bus-timetable sentences chosen for Voice C read PROXIMITY 100, and thirteen unselected ones 82 (avenue 3, records/avenues/adversarial_atlas_output.txt); not quoted as evidence before avenue 10
   TIMES CHANCE 0.71 -- its statements meet the structure 0.71 times as often as chance (a chance atlas of this size lies between 0.62 and 1.42 nine times in ten, so the same figure means more for one atlas than another)
-  GLANCE P8 | RI 58/59 | FIT 0.75 (R 1.00, L 0.75, T 3) | K 0.055 AT CHANCE | IND C | J1
+  GLANCE P8 | RI 59/59 | FIT 0.75 (R 1.00, L 0.75, T 3) | K 0.055 AT CHANCE | IND C | J1
   1 PLACEMENT: P8, state (8, 5), n = (7, 46, 16) -- depth 1, universal, NOT A FINDING
-  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 45 of 45 | audit 8 of 9 -- 58 of 59 checks evaluated, recomputed now
+  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 45 of 45 | audit 9 of 9 -- 59 of 59 checks evaluated, recomputed now
   3 FIT (judged, CDT-C, 1 judge, NON-BLIND): FEATURES ●◐●●◐◐ 4.5/6 (0.75) RETROACTIVE | ROLES 1.00 [RETIRED as a measure: control texts reach 1.00, avenue 2] | RELATIONS 0.75 | TENSIONS 3
   4 CONGRUENCE (computed, CDT-A): K 0.055 +/- 0.002 given word counts [-#--------|---------] AT CHANCE | leave one measure out 0.05 to 0.13 | uniform K 0.029 | HOME 3 SEEDS 0 LINKS 5 MIRRORS 0 of 13 statements | one statement left out 0.04 to 0.10 (BAND NOT ROBUST)
   5 PROVENANCE: atlas QUOTED from the sources its first line names; roles frozen RETROACTIVE; independence C (B blind, S same Navigator, C contaminated, - none attempted); judges 1, agreement NOT MEASURED
@@ -53,9 +53,9 @@ JEWISH       [JE] NAV-2026-0015
   PROXIMITY 74 -- closer to the structure than 74 in 100 chance atlases with the same word counts (50 is chance); the one figure, congruence; the rows below on request
   CONTROL: thirteen bus-timetable sentences chosen for Voice C read PROXIMITY 100, and thirteen unselected ones 82 (avenue 3, records/avenues/adversarial_atlas_output.txt); not quoted as evidence before avenue 10
   TIMES CHANCE 1.09 -- its statements meet the structure 1.09 times as often as chance (a chance atlas of this size lies between 0.64 and 1.36 nine times in ten, so the same figure means more for one atlas than another)
-  GLANCE P8 | RI 58/59 | FIT 0.58 (R 1.00, L 0.875, T 3) | K 0.740 AT CHANCE | IND C | J1
+  GLANCE P8 | RI 59/59 | FIT 0.58 (R 1.00, L 0.875, T 3) | K 0.740 AT CHANCE | IND C | J1
   1 PLACEMENT: P8, state (8, 1), n = (7, 47, 15) -- depth 1, universal, NOT A FINDING
-  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 45 of 45 | audit 8 of 9 -- 58 of 59 checks evaluated, recomputed now
+  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 45 of 45 | audit 9 of 9 -- 59 of 59 checks evaluated, recomputed now
   3 FIT (judged, CDT-C, 1 judge, NON-BLIND): FEATURES ◐●○◐●◐ 3.5/6 (0.58) RETROACTIVE | ROLES 1.00 [RETIRED as a measure: control texts reach 1.00, avenue 2] | RELATIONS 0.875 | TENSIONS 3
   4 CONGRUENCE (computed, CDT-A): K 0.740 +/- 0.003 given word counts [----------|---#-----] AT CHANCE | leave one measure out 0.24 to 0.86 | uniform K 0.650 | HOME 5 SEEDS 0 LINKS 4 MIRRORS 3 of 13 statements | one statement left out 0.21 to 0.89
   5 PROVENANCE: atlas QUOTED from the sources its first line names; roles frozen RETROACTIVE; independence C (B blind, S same Navigator, C contaminated, - none attempted); judges 1, agreement NOT MEASURED
@@ -89,9 +89,9 @@ SPINOZIST    [SP] NAV-2026-0018
   PROXIMITY 85 -- closer to the structure than 85 in 100 chance atlases with the same word counts (50 is chance); the one figure, congruence; the rows below on request
   CONTROL: thirteen bus-timetable sentences chosen for Voice C read PROXIMITY 100, and thirteen unselected ones 82 (avenue 3, records/avenues/adversarial_atlas_output.txt); not quoted as evidence before avenue 10
   TIMES CHANCE 1.45 -- its statements meet the structure 1.45 times as often as chance (a chance atlas of this size lies between 0.54 and 1.63 nine times in ten, so the same figure means more for one atlas than another)
-  GLANCE P5 | RI 60/61 | FIT 0.75 (R 1.00, L 1, T 3) | K 0.852 AT CHANCE | IND C | J1
+  GLANCE P5 | RI 61/61 | FIT 0.75 (R 1.00, L 1, T 3) | K 0.852 AT CHANCE | IND C | J1
   1 PLACEMENT: P5, state (8, 5), n = (7, 55, 19) -- depth 1, universal, NOT A FINDING
-  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 47 of 47 | audit 8 of 9 -- 60 of 61 checks evaluated, recomputed now
+  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 47 of 47 | audit 9 of 9 -- 61 of 61 checks evaluated, recomputed now
   3 FIT (judged, CDT-C, 1 judge, NON-BLIND): FEATURES ●◐●○●● 4.5/6 (0.75) A PRIORI | ROLES 1.00 [RETIRED as a measure: control texts reach 1.00, avenue 2] | RELATIONS 1 | TENSIONS 3
   4 CONGRUENCE (computed, CDT-A): K 0.852 +/- 0.003 given word counts [----------|------#--] AT CHANCE | leave one measure out 0.70 to 0.93 | uniform K 0.657 | HOME 4 SEEDS 1 LINKS 3 MIRRORS 0 of 9 statements | one statement left out 0.52 to 0.93
   5 PROVENANCE: atlas QUOTED from the sources its first line names; roles frozen before the atlas was struck; independence C (B blind, S same Navigator, C contaminated, - none attempted); judges 1, agreement NOT MEASURED
@@ -161,9 +161,9 @@ PENROSE      [PE] NAV-2026-0024
   PROXIMITY 27 -- closer to the structure than 27 in 100 chance atlases with the same word counts (50 is chance); the one figure, congruence; the rows below on request
   CONTROL: thirteen bus-timetable sentences chosen for Voice C read PROXIMITY 100, and thirteen unselected ones 82 (avenue 3, records/avenues/adversarial_atlas_output.txt); not quoted as evidence before avenue 10
   TIMES CHANCE 0.85 -- its statements meet the structure 0.85 times as often as chance (a chance atlas of this size lies between 0.49 and 1.46 nine times in ten, so the same figure means more for one atlas than another)
-  GLANCE P8 | RI 65/66 | FIT 0.75 (R 1.00, L 0.75, T 3) | K 0.266 AT CHANCE | IND C | J1
+  GLANCE P8 | RI 66/66 | FIT 0.75 (R 1.00, L 0.75, T 3) | K 0.266 AT CHANCE | IND C | J1
   1 PLACEMENT: P8, state (8, 7), n = (7, 50, 17) -- depth 1, universal, NOT A FINDING
-  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 52 of 52 | audit 8 of 9 -- 65 of 66 checks evaluated, recomputed now
+  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 52 of 52 | audit 9 of 9 -- 66 of 66 checks evaluated, recomputed now
   3 FIT (judged, CDT-C, 1 judge, NON-BLIND): FEATURES ◐◐◐●●● 4.5/6 (0.75) A PRIORI | ROLES 1.00 [RETIRED as a measure: control texts reach 1.00, avenue 2] | RELATIONS 0.75 | TENSIONS 3
   4 CONGRUENCE (computed, CDT-A): K 0.266 +/- 0.003 given word counts [-----#----|---------] AT CHANCE | leave one measure out 0.19 to 0.35 | uniform K 0.290 | HOME 2 SEEDS 0 LINKS 5 MIRRORS 0 of 9 statements | ATLAS PARAPHRASED | one statement left out 0.12 to 0.42
   5 PROVENANCE: atlas PARAPHRASED by the Navigator; roles frozen before the atlas was struck; independence C (B blind, S same Navigator, C contaminated, - none attempted); judges 1, agreement NOT MEASURED
@@ -173,9 +173,9 @@ WOLFRAM      [WO] NAV-2026-0025
   PROXIMITY 60 -- closer to the structure than 60 in 100 chance atlases with the same word counts (50 is chance); the one figure, congruence; the rows below on request
   CONTROL: thirteen bus-timetable sentences chosen for Voice C read PROXIMITY 100, and thirteen unselected ones 82 (avenue 3, records/avenues/adversarial_atlas_output.txt); not quoted as evidence before avenue 10
   TIMES CHANCE 1.13 -- its statements meet the structure 1.13 times as often as chance (a chance atlas of this size lies between 0.49 and 1.62 nine times in ten, so the same figure means more for one atlas than another)
-  GLANCE P8 | RI 65/66 | FIT 0.67 (R 1.00, L 0.75, T 3) | K 0.597 AT CHANCE | IND C | J1
+  GLANCE P8 | RI 66/66 | FIT 0.67 (R 1.00, L 0.75, T 3) | K 0.597 AT CHANCE | IND C | J1
   1 PLACEMENT: P8, state (8, 7), n = (7, 50, 17) -- depth 1, universal, NOT A FINDING
-  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 52 of 52 | audit 8 of 9 -- 65 of 66 checks evaluated, recomputed now
+  2 READING INTEGRITY (computed checks of the reading, counted, never weighted): M310 5 of 5 | format 52 of 52 | audit 9 of 9 -- 66 of 66 checks evaluated, recomputed now
   3 FIT (judged, CDT-C, 1 judge, NON-BLIND): FEATURES ●◐●○◐● 4/6 (0.67) A PRIORI | ROLES 1.00 [RETIRED as a measure: control texts reach 1.00, avenue 2] | RELATIONS 0.75 | TENSIONS 3
   4 CONGRUENCE (computed, CDT-A): K 0.597 +/- 0.003 given word counts [----------|#--------] AT CHANCE | leave one measure out 0.34 to 0.77 | uniform K 0.378 | HOME 4 SEEDS 0 LINKS 3 MIRRORS 0 of 9 statements | ATLAS PARAPHRASED | one statement left out 0.47 to 0.66
   5 PROVENANCE: atlas PARAPHRASED by the Navigator; roles frozen before the atlas was struck; independence C (B blind, S same Navigator, C contaminated, - none attempted); judges 1, agreement NOT MEASURED

@@ -111,11 +111,14 @@ def pack(md_core):
                                                            'ai/Omega42_Core_V335_Rev451.md; it orients a reader and no step of a navigation depends on it.\n')
     head = ('# Ω42 Navigator Pack — V335 Rev.451 STABLE\n\nRendered from the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), '
             'and this pack is what a navigation needs: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, '
-            'the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result\'s opening and recompute line, and a one-line index of every law, instrument and MATH entry. For an entry\'s full text, read '
+            'the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result\'s opening and recompute line, and a one-line index of every law, instrument and MATH entry not printed in full in it. For an entry\'s full text, read '
             'ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the repository.\n')
     blocks = [compact_register(b) for b in blocks]
-    idx = '\n## Index of laws, instruments and MATH entries (first sentence; full text in the Core)\n\n' + '\n'.join(index_lines(md_core)) + '\n'
-    return head + '\n' + '\n\n'.join(blocks) + '\n' + idx
+    body = '\n\n'.join(blocks)
+    # CB-905: an entry printed in full above is not repeated in the index (no text of the pack is lost)
+    idx_lines = [l for l in index_lines(md_core) if not re.search(r'(^|\n)' + re.escape(l.split()[1]) + r'[: ]', body)]
+    idx = '\n## Index of the other laws, instruments and MATH entries (first sentence; full text in the Core)\n\n' + '\n'.join(idx_lines) + '\n'
+    return head + '\n' + body + '\n' + idx
 def build(write=True):
     files = {}
     secs_all = []

@@ -52,7 +52,7 @@ Usage: python3 m193_m225.py CANONICAL_REFERENCE.py --selftest
        python3 m193_m225.py CANONICAL_REFERENCE.py --register DOCUMENT.docx [--fc-start TEXT --fc-end TEXT]
        python3 m193_m225.py CANONICAL_REFERENCE.py --premise DOCUMENT.docx|TEXT.txt
 """
-import importlib.util, os, re, sys
+import importlib.util, json, os, re, sys
 
 RELATIONS = {
     'dependency': ['depend', 'rely', 'require', 'presuppose', 'hinge', 'need', 'underpin',
@@ -78,6 +78,40 @@ HISTORY_PHRASES = ['as we discussed', 'as discussed earlier', 'in our previous',
                    'as mentioned earlier', 'as i said earlier', 'earlier in this conversation']
 _SUFFIXES = ('ing', 'ed', 'es', 's', 'ly')
 
+
+def script_of_record(nav_text, current_path):
+    """M270 with the reference-script register (scripts/reference_versions.json; Rev.452 adopted 26 December 2026, CB-904,
+    CB-905). A navigation is audited under the exact implementation whose SCRIPT SHA-256 it records. The recorded value is
+    read from the SCRIPT SHA-256 field, or, for a text-only navigation, from the reference value it names; a navigation
+    with neither is assigned by its protocol label where the register maps that label to one implementation. If the
+    implementation is UNRECOVERED, the audit runs under the current script and declares the limitation; no other
+    implementation is substituted without saying so. Returns (path, note, kind) with kind '' (current), 'INFO' or
+    'LIMITATION'."""
+    d = os.path.dirname(os.path.abspath(current_path)); reg_path = os.path.join(d, 'reference_versions.json')
+    cur = load(current_path); cur_sha = cur.script_sha256(current_path)
+    if not os.path.exists(reg_path): return current_path, '', ''
+    reg = json.load(open(reg_path, encoding='utf-8'))['implementations']
+    m = re.search(r'SCRIPT SHA-256[\s:*`]*([0-9a-fA-F]{64})', nav_text)
+    how = 'the SCRIPT SHA-256 the navigation records'
+    if not m:
+        m = re.search(r'SCRIPT SHA-256[^\n]{0,40}NOT COMPUTED[^\n]{0,160}?([0-9a-fA-F]{64})', nav_text)
+        how = 'the reference value the text-only navigation names'
+    rec = m.group(1).lower() if m else None
+    if rec is None:
+        pm = re.search(r'V335 Rev\.\d+', nav_text)
+        hits = [e for e in reg if pm and pm.group(0) in e.get('protocols', [])]
+        if len(hits) != 1: return current_path, '', ''
+        rec = hits[0]['script_sha256']; how = 'the implementation the register assigns to its protocol label %s' % pm.group(0)
+    if rec == cur_sha: return current_path, '', ''
+    for e in reg:
+        if e['script_sha256'] == rec:
+            if e['status'] == 'RECOVERED':
+                q = os.path.join(os.path.dirname(d), e['path'])
+                if os.path.exists(q) and cur.script_sha256(q) == rec:
+                    return q, 'SCRIPT OF RECORD: %s, %s (%s, %s...; M270); the current script is %s...' % (e['path'], e['label'], how, rec[:12], cur_sha[:12]), 'INFO'
+                return current_path, 'the implementation %s... (%s) is registered at %s but that file is missing or altered; recomputed under the current script %s..., which is not the script of record' % (rec[:12], e['label'], e['path'], cur_sha[:12]), 'LIMITATION'
+            return current_path, 'the implementation %s... (%s) is UNRECOVERED; recomputed under the current script %s..., which is not the script of record' % (rec[:12], e['label'], cur_sha[:12]), 'LIMITATION'
+    return current_path, 'the recorded SCRIPT SHA-256 %s... is in no register entry; recomputed under the current script %s..., which is not the script of record' % (rec[:12], cur_sha[:12]), 'LIMITATION'
 
 def load(canonical_path):
     spec = importlib.util.spec_from_file_location('canon', canonical_path)
@@ -704,8 +738,11 @@ if __name__ == '__main__':
             me = os.path.abspath(sys.argv[3])
             corpus = [open(os.path.join(cdir, f), encoding='utf-8').read() for f in sorted(os.listdir(cdir))
                       if f.endswith('.txt') and os.path.abspath(os.path.join(cdir, f)) != me]
-        rows, fails = audit(open(sys.argv[3], encoding='utf-8').read(), load(sys.argv[1]), corpus)
+        nav_text = open(sys.argv[3], encoding='utf-8').read()
+        script_path, record_note, note_kind = script_of_record(nav_text, sys.argv[1])
+        rows, fails = audit(nav_text, load(script_path), corpus)
         print('M224-A OUTPUT AUDIT: %s' % sys.argv[3])
+        if record_note: print('  [%s] %s' % (note_kind, record_note))
         for sev, item, detail in rows:
             print('  [%s] %s: %s' % (sev, item, detail))
         print('FAILURES: %d | RESULT: %s (recomputed items INDEPENDENTLY CHECKED, L-420)' % (fails, 'PASS' if fails == 0 else 'FAIL'))

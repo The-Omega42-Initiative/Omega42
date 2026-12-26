@@ -392,3 +392,21 @@ Level: B
 - (c) Part 8: a research-form output carries the minimal frame of CBG-36 §2 so that it can be verified; a text-only Navigator's script-defined values are NOT COMPUTED unless reconstructed with their working (L-456).
 - Evidence: records/srcas/Levinthal_Collective_Navigation_2026-12-11.md, sections 3 and 8.
 
+## CA-56: Dynamical Primacy (L-571), the revised N2 and Navigator reference script Rev.452 (26 December 2026; RATIFIED by ESC, 26 December 2026)
+Level: B
+- **L-571, Dynamical Primacy.** The Originator's words: "The admissibility of a mathematical dynamical system shall be determined primarily by its operational law and its required invariants. Restrictions arising solely from auxiliary mathematical representations shall not invalidate an otherwise admissible law unless those restrictions are independently established as necessary." It is written into the Core after L-562. L-563 to L-570 are allocated in the pending identity package. Co-Builders' Guidelines §26. Numbered CA-56 because CA-55 is the collective-navigation amendment of 11 December 2026 (open PR #16 also proposes a "CA-55"; its number is to be reassigned when it is taken up).
+- **N2 revised (methodological).** N2 applies to the dynamical law. The integrality of the potential is a separate property, N2p, required wherever it is independently necessary. The degree-2 pair force is admitted for investigation and is not declared selected or stable. The r = 4 record is retained in full (P0108 v1.78 on cobuilder/mailbox-2).
+- **Navigator reference script Rev.452.** Step 1.5a now expands a number before a sentence period, and possessives are matched in either case. The protocol label stays V335 Rev.451 until a document release. Provenance:
+  - SCRIPT SHA-256 ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db;
+  - Rev.451 kept verbatim as scripts/canonical_reference_rev451.py, SHA 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404;
+  - the script of the Rev.450 release (SCRIPT SHA-256 ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5), in force until the 6 December amendment, recovered byte for byte from git history as scripts/canonical_reference_rev451_pre_amendment.py; its file SHA-256 equals the entry in records/release_record_Rev450.txt;
+  - the register scripts/reference_versions.json and tools/reference_versions.py: every implementation cited by a record, with two older ones (Rev.448, Rev.449, cited only by six corpus examples) declared UNRECOVERED;
+  - navigations audited under the exact implementation they record (scripts/m193_m225.py): five navigations that failed one audit item under the amended script pass under the script they record (NAV-2026-0013, 0015, 0018, 0024, 0025), and the earlier resonance profiles are kept as records/resonance/profiles_rev451_amended_audit.txt;
+  - CERT-0011 withdrawn and its statement certified again as CERT-0012;
+  - the SRP files regenerated.
+- **Stored coordinates that change.** Each keeps its old value:
+  - the titles of two records on main (records/cobuilder/2026-11-27_claude_R01_kernel_v1.md and 2026-11-27_claude_R02_O30_settled.md; the third affected title, a ChatGPT record of 23 December, is on cobuilder/mailbox-2);
+  - fifteen Lexicon definitions of 133, whose Rev.451 values are kept as definition_coordinate_rev451 and checked under the preserved script;
+  - one M333 golden line, whose Rev.451 file is kept as records/standing/examples_rev451.txt.
+  The tables are in records/cobuilder/cb904/REV452_ADOPTION.md (cobuilder/mailbox-2) and in the release qualification report.
+- **Regression.** The release build passes every CI step; see the release qualification report.

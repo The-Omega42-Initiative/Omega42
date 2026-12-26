@@ -1,0 +1,59 @@
+{
+ "_about": "The register of reference-script implementations (L-417, M270, CB-905). A navigation, certificate or golden output records the SCRIPT SHA-256 of the script that computed it (the SHA-256 of the script's canonical form, printed by --version). scripts/m193_m225.py audits a navigation under the implementation whose SCRIPT SHA-256 it records. An implementation listed RECOVERED is kept byte for byte at its path and is checked by CI. An implementation listed UNRECOVERED is cited by records but is not held in this repository or its history: an audit of such a record declares the limitation and names the substitute it used. The protocol label of the documents (V335 Rev.451) and the script revision are separate versions; see records/cobuilder/cb905/VERSIONING.md on mailbox-2.",
+ "current": "ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db",
+ "implementations": [
+  {
+   "script_sha256": "ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db",
+   "file_sha256": "2dbcb16e0536c6bc76ad3f7227374cb053dc9b73ad26d6af5bc056160907deec",
+   "path": "scripts/canonical_reference.py",
+   "label": "reference script Rev.452",
+   "status": "CURRENT",
+   "in_force": "from 26 December 2026 (adopted by the Originator, CB-903 proposal, CB-904 adoption), within protocol V335 Rev.451",
+   "change": "Step 1.5a expands a number before a sentence period; possessives are matched in either case"
+  },
+  {
+   "script_sha256": "3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404",
+   "file_sha256": "73f3ab3b3343f33a0e346f4e81cd968adbf405bb1a20e273551f3b680da07334",
+   "path": "scripts/canonical_reference_rev451.py",
+   "label": "reference script Rev.451 as amended on 6 December 2026",
+   "status": "RECOVERED",
+   "in_force": "6 December 2026 to 26 December 2026",
+   "provenance": "byte-identical to scripts/canonical_reference.py on main at f43de906 (git blob 26d1729a1d16)",
+   "change": "typographic fold, contraction table, every modal a stopword, n3 named the vowel-group count"
+  },
+  {
+   "script_sha256": "ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5",
+   "file_sha256": "db24dc95011ca2f08397c3219dd8df7a3e586f1144b7ce244d3e50c3e8e1bf40",
+   "path": "scripts/canonical_reference_rev451_pre_amendment.py",
+   "label": "reference script labelled V335 Rev.449 in its header: the script of the Rev.450 release (9 October 2026), in force at Rev.451 until the 6 December amendment",
+   "status": "RECOVERED",
+   "in_force": "9 October 2026 to 6 December 2026 (protocol V335 Rev.450 and Rev.451)",
+   "provenance": "git blob b7e05260be8a (the earliest commit of scripts/canonical_reference.py); its file SHA-256 equals the entry for scripts/canonical_reference.py in records/release_record_Rev450.txt",
+   "protocols": [
+    "V335 Rev.450"
+   ]
+  },
+  {
+   "script_sha256": "bc4a7cad568f9506658f7d811e5131c5c04f2fa18fc162b05bb77d662da054e8",
+   "label": "reference script of protocol V335 Rev.449",
+   "status": "UNRECOVERED",
+   "cited_by": [
+    "examples/corpus/claude-opus-4-6_human_condition.txt",
+    "examples/corpus/claude-opus-5-5_human_condition.txt",
+    "examples/corpus/claude_text-only_human_soul.txt",
+    "examples/corpus/qwen3-7_human_condition.txt",
+    "examples/corpus/qwen3-7_human_soul.txt"
+   ],
+   "limitation": "no copy is held in this repository, its history (from 20 June 2025) or any embedded block of the 135 historical Core documents; a record citing it is audited under the current script, and the audit says so"
+  },
+  {
+   "script_sha256": "71f144c1c0d36d57b4582649eb4ddb7ffae130fd187bb35c263b79fb1ae6e472",
+   "label": "reference script cited by a ChatGPT corpus record of protocol V335 Rev.448",
+   "status": "UNRECOVERED",
+   "cited_by": [
+    "examples/corpus/chatgpt_human_condition.txt"
+   ],
+   "limitation": "as above; the record states a text-only simulation, so the value may never have named an executed script"
+  }
+ ]
+}

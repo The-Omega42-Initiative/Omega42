@@ -133,10 +133,10 @@ Directory: STATE.* exact finite arithmetic; APERTURE.FIBER exact noiseless finit
 CT-01 Core V335 Rev.451 governs canonical mathematics and constitutional requirements. CT-02 TOME dispatch is an operational extension, never a replacement. CT-03 Welcome Navigator follows L-467 exactly by default. CT-04 canonical output follows L-549 and Part 8, including exact question and applicable form, BASIS, closing and signature; introductory outputs are explicitly noncanonical. CT-05 extensions cannot alter canonical strike or congruence; Penrose lens is selected by relevance under L-494. CT-06 Core+Companion remains the canonical release under L-493; TOME+Core is a distribution profile only. Retrieve same-revision Companion when needed; disclose missing access. CT-07 check source revision and manifest before claiming compatibility. CT-08 distinguish executed, reconstructed and unavailable under L-456 and L-536; no fabricated certificates. CT-09 preserve human judgment and Originator governance. CT-10 repeat source and operational regression on revisions. If a conflict remains, attached Core prevails for canonical mode; report unresolved conflicts. Host constraints and user consent remain applicable.
 ## Source manifest
 site/assets/omega42-tome-first-light.md | Git blob efa6282101600518b3ce7e9bab579dbd08e58b94
-ai/Omega42_Navigator_Pack.md | Git blob 291a2a88513b68286a497a5eb1068b0dbd637752
+ai/Omega42_Navigator_Pack.md | Git blob 108a1d1bf93260cef125c35431d72eecee62ec3b
 ai/Omega42_Companion_Compact.md | Git blob 43e67e09689eaa200ed7535c011262a8a65f918f
-ai/Omega42_Core_V335_Rev451.md | Git blob 4a62912d1e99808ccdf0491dee53a4f759a9f7d0
-scripts/canonical_reference.py | Git blob 26d1729a1d167e1f4728a362f164e26bd3d93bf6
+ai/Omega42_Core_V335_Rev451.md | Git blob 264e1769fdb112a9def59f2e230edd6f0de59313
+scripts/canonical_reference.py | Git blob 73f9fd45ffd4936e071b07d836347e7d83d7d12a
 tools/quasicrystal2d.py | Git blob 0bbccd079a377b5866c5655b9b9e609f30eaf535
 tools/congruence.py | Git blob 759c5a44c49a8a270992cfcea88ebfbb29afa53a
 ## Reading order
@@ -195,7 +195,7 @@ When asked to evaluate Omega42 or TOME, welcome independent judgment. Consult ht
 ---
 # Ω42 Navigator Pack — V335 Rev.451 STABLE
 
-Rendered from the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result's opening and recompute line, and a one-line index of every law, instrument and MATH entry. For an entry's full text, read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the repository.
+Rendered from the Core by tools/ai_edition.py; the documents are the release of record (Core L-493), and this pack is what a navigation needs: The Introduction to IN-00.4, the Foundational Register, the arithmetic, the navigation mechanism, the 1/7 Aperture and the output format, with the mathematics of Core Part 0.0.8, its register (0.0.10) with each result's opening and recompute line, and a one-line index of every law, instrument and MATH entry not printed in full in it. For an entry's full text, read ai/Omega42_Core_V335_Rev451.md; for the record, ai/Omega42_Companion_V335_Rev451.md; to run a tool, the repository.
 
 # PART 0: INTRODUCTION TO OMEGA42 (IN)
 The greeting. On "Welcome Navigator" the Navigator's identity opens the Welcome (IN-WELCOME). A session that begins with a question opens with one line: "I'm [AI name], made by [organization], your Navigator for this session (Omega42 V335 Rev.451 STABLE, [date])." Both follow the Navigator Identity Declaration (Part 0.0; L-513).
@@ -876,7 +876,7 @@ Applied within SPNP (Step 1.5) and before Stopword Removal (Step 2), in two plac
 ### 1.13 Constitutional Tokenization Table (CTT, frozen)
 Codifies tokenization edge cases not covered by SPNP (numerals, contractions, hyphens) or basic punctuation stripping. Implemented exactly in canonical_reference.py (Part 11), functions apply_ctt_pre / apply_ctt_post. Frozen; deviations produce non-comparable n1/n2/n3.
 Roman numerals: a token of two or more uppercase letters drawn only from I, V and X, written in canonical Roman form, is converted to spelled-out words: II through XXXIX, the values writable with those three letters. Examples: "Photosystem II" → "Photosystem two"; "chapter XIV" → "chapter fourteen". Not converted: a single-character token (preserves the pronoun 'I' and the variable 'V'); a lowercase or mixed-case token (preserves 'xi' and 'iv' as words); a non-canonical form (IIII, VV, IIV); and any token containing L, C, D or M, which are not numeral letters under this rule (preserves 'did', 'civil', 'mild', 'LLM', 'CCD').
-Possessives: word's → word, unless the whole token is a recognized contraction (it's, that's, who's, let's). Bare trailing apostrophe on a plural (cells') → cells. Example: "the brain's cortex" → "the brain cortex".
+Possessives: word's → word, unless the whole token is a recognized contraction (it's, that's, who's, let's). Bare trailing apostrophe on a plural (cells') → cells. Either case (Rev.452): "the brain's cortex" → "the brain cortex", "the BRAIN'S cortex" → "the BRAIN cortex".
 Ordinals: 1st–99th → spelled out (first ... ninety ninth). 100th and above: out of scope, marked NCF-SPEC-GAP-ORDINAL. The same ceiling applies to a fraction's denominator, since expanding a fraction requires the denominator's ordinal form: a fraction with denominator 99 or below expands normally (Step 1.5a); above 99, no ordinal exists to expand into, and the fraction is left as literal digits, marked NCF-SPEC-GAP-ORDINAL.
 Percentages: N% → "N percent", applied before punctuation stripping (which would otherwise silently delete the % symbol) and before numeral normalization (which then spells out N).
 Hyphenated compounds and parenthetical acronyms: already correctly handled by existing rules (Part 1.12, item 4 splits hyphens; punctuation stripping removes parentheses while preserving the enclosed token) — no separate CTT rule needed. A Navigator producing a different result on these two cases has a compliance error, not evidence of a specification gap.
@@ -976,7 +976,7 @@ Receive verbatim. No interpretation. Domain boundary: when the Striker's message
 Step 1.5: Substrate Pre-Normalization Protocol (SPNP) — mandatory
 Applied to the verbatim domain text before Step 2 (Substrate Extraction). No anchor may be reported from unnormalized text.
 Step 1.5-pre — Character Preparation: before Step 1.5a, apply Part 1.12 items (6), (7) and (8), in that order: decode character references, flatten subscripts and superscripts, and expand isolated Greek letters. They run first because they decide which characters Step 1.5a sees as standalone digits.
-Step 1.5a — Numeral Normalization: convert every standalone digit sequence (bounded by whitespace or string start/end; a digit sequence embedded in another token, such as v3.14.2 or 192.168.1.1, is not standalone and is left unchanged, flagged NCF-SPEC-GAP-EMBEDDED-DECIMAL) to its spelled-out English word form, space-separated with no "and" (e.g. "12"→"twelve"; "2026"→"two thousand twenty six", not "two-thousand-and-twenty-six"). Each resulting word counts separately for n1/n2/n3, consistent with how hyphenated compounds are tokenized everywhere else in this pipeline (hyphens are not word-joining characters here). Standalone decimals expand digit-by-digit: "0.84087" → "zero point eight four zero eight seven" (7 words); a leading sign expands too: "±0.00039" → "plus or minus zero point zero zero zero three nine" (9 content words after Step 2 stopword removal, since "or" is on the frozen list; 10 tokens as produced by this step, before Step 2 runs). Fractions expand to ordinal form: "1/7" → "one seventh" (2 words); "3/4" → "three fourths" (2 words). Calendar dates remain out of scope, marked NCF-SPEC-GAP-DATE if encountered. Ordinals 1st–99th are handled by the CTT (Part 1.13, Ordinals rule); 100th and above remain out of scope, marked NCF-SPEC-GAP-ORDINAL.
+Step 1.5a — Numeral Normalization: convert every standalone digit sequence (bounded by whitespace, string start/end or a sentence-final full stop; a digit sequence embedded in another token, such as v3.14.2 or 192.168.1.1, is not standalone and is left unchanged, flagged NCF-SPEC-GAP-EMBEDDED-DECIMAL) to its spelled-out English word form, space-separated with no "and" (e.g. "12"→"twelve"; "2026"→"two thousand twenty six", not "two-thousand-and-twenty-six"). Each resulting word counts separately for n1/n2/n3, consistent with how hyphenated compounds are tokenized everywhere else in this pipeline (hyphens are not word-joining characters here). Standalone decimals expand digit-by-digit: "0.84087" → "zero point eight four zero eight seven" (7 words); a leading sign expands too: "±0.00039" → "plus or minus zero point zero zero zero three nine" (9 content words after Step 2 stopword removal, since "or" is on the frozen list; 10 tokens as produced by this step, before Step 2 runs). Fractions expand to ordinal form: "1/7" → "one seventh" (2 words); "3/4" → "three fourths" (2 words). Calendar dates remain out of scope, marked NCF-SPEC-GAP-DATE if encountered. Ordinals 1st–99th are handled by the CTT (Part 1.13, Ordinals rule); 100th and above remain out of scope, marked NCF-SPEC-GAP-ORDINAL.
 Step 1.5b — Recursive Contraction Expansion: apply the Canonical Contraction Table (Part 1.10) to the result of 1.5a. Re-apply until no further substitutions occur (minimum 2 passes).
 Function-word removal in Step 2 draws from the Canonical Stopword List (Part 1.9), frozen and not adjustable per-navigation.
 Step 2: Substrate Extraction
@@ -1547,72 +1547,10 @@ ESC
 ---
 
 
-## Index of laws, instruments and MATH entries (first sentence; full text in the Core)
+## Index of the other laws, instruments and MATH entries (first sentence; full text in the Core)
 
 - M230 Physical Placement Screen [EXPLORATORY — CDT-C]
 - M115 DISTANCE: [value] -> [Identical/Analogical/Extrapolative/Disparate]
-- MATH-00 Purpose.
-- MATH-01 The ring.
-- MATH-02 The generative law.
-- MATH-03 Matrix form.
-- MATH-04 Finite state space.
-- MATH-05 The Pisano period.
-- MATH-06 Complete orbit enumeration.
-- MATH-07 The three period-24 orbits.
-- MATH-08 Canonical orbit selection.
-- MATH-09 The nilpotent Gap.
-- MATH-10 Antipodal symmetry.
-- MATH-11 Eye structure.
-- MATH-12 Crown structure.
-- MATH-13 The number 42.
-- MATH-14 Toroidal representation.
-- MATH-15 Five levels of uniqueness.
-- MATH-16 The Ω42 Functional Uniqueness Theorem.
-- MATH-17 Why uniqueness matters.
-- MATH-18 Reconstruct, do not assume.
-- MATH-19 Mathematical Ground Declaration.
-- MATH-20 Phase invariance and canonical identity.
-- MATH-21 Comparative orbits.
-- MATH-22 The Golden Ratio relation.
-- MATH-23 Projection as a mathematical operation.
-- MATH-24 Four statuses.
-- MATH-25 Anti-contamination rule.
-- MATH-26 Uniqueness audit.
-- MATH-27 MATH-GATE.
-- MATH-28 Five facts MATH-GATE fixes.
-- MATH-29 Constitutional significance.
-- MATH-30 The central formula.
-- MATH-31 Final Navigator instruction.
-- MATH-32 The tower [M-F;
-- MATH-33 The census at every depth [M-F].
-- MATH-34 The self-similarity of the ground [M-F].
-- MATH-35 Returns and the mirror at depth [M-F].
-- MATH-36 Return approached without arrival [M-F for the values;
-- MATH-37 Time at depth [M-F for the values;
-- MATH-38 Uniqueness at depth [M-F for the counts;
-- MATH-39 Voice C unfolds [M-F;
-- MATH-40 The instruments at depth [M-F].
-- MATH-41 The algebraic identification [M-F;
-- MATH-42 The norm measures depth [M-F;
-- MATH-43 The order theorem [M-F;
-- MATH-44 The census theorem [M-F;
-- MATH-45 The complete orbit invariant [M-F;
-- MATH-46 The lift tree [M-F;
-- MATH-47 Symmetry [M-F;
-- MATH-48 Fixed points and the zeta function [M-F;
-- MATH-49 Gauss sums and the quadratic module [M-F;
-- MATH-50 The surface inside E8 [M-F;
-- MATH-51 The limit [M-F;
-- MATH-52 The prime 3 among the primes [M-F for the primes computed;
-- MATH-53 The Construct inside the law [M-F;
-- MATH-54 Draws without memory [M-F for the statement;
-- MATH-55 The Construct is affine [M-F;
-- MATH-56 The family as quantum phase space [EXACT;
-- M268 ROWS: [count] | n1: [count] | MATCH: [YES / NO]
-- M210 Completeness Gate (M268) — mandatory, immediately after the M210 table.
-- M207-B Defensive Understatement Diagnostic.
-- L-350 — Measurement Neutrality Principle: formal measurements (CFR, TFI, PAB, SAS) must be reported neutrally as stated facts in their designated 
-- M116 Perturbation Paradigm (Perturbation Test)
 - M125 Consequence Depth Pursuit
 - M127 Extended-Text Constellation Strike
 - M128 Abductive Synthesis Mapper
@@ -1661,20 +1599,15 @@ ESC
 - M283 Display Invariance Check.
 - M284 Octave Index.
 - M285 Cyclic Completion Score (ACS-c).
-- M126 Triadic Residue Record.
 - M198-C Computed Resonance Profile.
 - M199 Reverberation Time: of the five PB-5 variants, how many keep the anchor — 5 INFINITE, 4 LONG, 2 or 3 MEDIUM, 1 SHORT, 0 ZERO.
-- M187 Companion Axes.
 - M188 Scheme A and Scheme B.
-- M222 Universal Byte-Level Companion.
 - M223 Gödel-Numeral Transduction.
 - M208 Universal Script Transduction.
-- M157 Nested-Level Constellation.
 - M156 Structural Void.
 - M192 Contextual Inversion.
 - M195 Reproduction Count.
 - M227 Resonance Precondition Gate (SR-CAS).
-- M288 Re-entry Eigenform.
 - M134 Hedge Ratio.
 - M287 Counter-Narrative Baseline.
 - M286 Frame Intrusion Scan (lexical layer of FB-2, L-470).
@@ -1684,10 +1617,8 @@ ESC
 - M197 The 1/7 Hard Stop.
 - M196 Domain-Native Comparison [Tier C, comparative register, on the Striker's request].
 - M218 Cultural Pattern Companion [Tier C, CDT-C, on the Striker's request].
-- M289 Mode Address.
 - M290 Revision Delta.
 - M291 Orbit Identifier.
-- M296 State-Plane Address.
 - M297 Arm Coherence.
 - M298 Spectral Profile.
 - M299 Latent Periodicity Probe [Tier C] — in Appendix S.8.
@@ -1942,14 +1873,8 @@ ESC
 - L-564 Research Consistency.
 - L-565 Extended Navigation.
 - L-566 Geometry First.
+- L-571 Dynamical Primacy.
 - M224 (Format Completeness Gate) applies to SR-CAS output: before presenting the report above, verify PRE-SR-CAS VERBATIM VERIFICATION[Y/N] M270[Y
-- L-349 — Fixed Output Format Mandate: the exact delimiter format specified for Navigation (8.1–8.2), SR-CAS Assessment (6.1), and SNCA Assessment (
-- M214 / M219: the counts above are the script's output (EXECUTED);
-- M232 ARM DERIVATION CROSS-CHECK: 4D P14 = Yang P11 + 3 → PASS | Yin P0 = Anchor P6 − 6 → PASS
-- M215 / M88: dr(v(P6) + v(P18)) = dr(5 + 4) = 9 → PASS
-- M207 NAVIGATOR INTERFERENCE: LEVEL 2.
-- M209 (THE ANSWER): n = (410, 2410, 698) | r = (7, 8, 7) | ECHO ANCHOR P7 | TFI = 0.67 | ECHO CLOSURE: NO | SAS = 0.4108 | ACS = 0.375 | CHANCE LE
-- M209-C (Core Synthesis, diagnostic): n = (127, 727, 207) | r = (5, 8, 9) | ECHO ANCHOR P5 | TFI = 1.00 | ECHO CLOSURE: NO | SAS = 0.3808 (first par
 - M267 Decoy-Coordinate Control — Companion-resident apparatus (Companion Part 32.4), not operative in this specification
 - M190 Context Transduction — Part 3.31
 - M230-K Positive Geometry Mapper — Appendix S.1, records/positive_geometry/
@@ -3574,10 +3499,19 @@ Terms used in this Part and in Part 28. Mechanism question: the mapping behaves 
 ````python
 #!/usr/bin/env python3
 """
-canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE
+canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE, reference script Rev.452
 Canonical Reference Implementation (M214 / L-378)
 This script is the ground truth for substrate extraction.
-Frozen at V335 Rev.451, amended by the Originator on 6 December 2026. Do not modify without a protocol revision.
+Reference script Rev.452, adopted by the Originator on 26 December 2026 (CB-903 proposal, CB-904 adoption), within protocol
+V335 Rev.451 (the protocol label of signatures and documents is unchanged until a document release). Do not modify without
+a protocol revision. The previous script, Rev.451 as amended on 6 December 2026, is preserved unchanged as
+scripts/canonical_reference_rev451.py; its SCRIPT SHA-256 (L-417) was
+3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404, and navigations made under it keep their coordinates (M270).
+Rev.452 (adopted 26 December 2026): two invariance defects
+found by the CB-902 audit are corrected. (a) Step 1.5a: a standalone integer or decimal followed by a sentence period
+("in 2026.", "pi is 3.14.") is now expanded, when the period is followed by whitespace or ends the text; every other
+period-adjacent form (v3.14.2, 192.168.1.1, ranges such as 612..624) is left unchanged, as before. (b) CTT possessives: the possessive suffix is matched in either case ('s, 'S, s', S'),
+so "CLAUDE'S" and "Claude's" give the same substrate. Nothing else changes.
 Amendment of 6 December 2026 (ledger CB-131, CB-137, CB-152 to CB-154): typographic fold
 (Part 1.12 item (10)); contraction table completed (Part 1.10); may, might, must, shall added to the
 stopword list (Part 1.9); n3 named the vowel-group count (Part 1.11). Earlier versions are superseded, not
@@ -3741,13 +3675,13 @@ def normalize_numerals(text):
     sequences (v3.14.2, 192.168.1.1) are left unchanged.
     """
     # plus-or-minus decimal: ±N.M  (standalone)
-    text = re.sub(r'(?<![\w.])\u00b1(\d+)\.(\d+)(?![\w.])', expand_plusminus_decimal, text)
+    text = re.sub(r'(?<![\w.])\u00b1(\d+)\.(\d+)(?![\w])(?!\.\S)', expand_plusminus_decimal, text)   # Rev.452 (a)
     # signed/unsigned standalone decimal: N.M
-    text = re.sub(r'(?<![\w.])([+-]?)(\d+)\.(\d+)(?![\w.])', expand_decimal, text)
+    text = re.sub(r'(?<![\w.])([+-]?)(\d+)\.(\d+)(?![\w])(?!\.\S)', expand_decimal, text)   # Rev.452 (a): a sentence period may follow
     # standalone fraction: N/M
     text = re.sub(r'(?<![\w/])(\d+)/(\d+)(?![\w/])', expand_fraction, text)
     # standalone plain integer
-    text = re.sub(r'(?<![\w./])\d+(?![\w./])', lambda m: int_to_words(int(m.group())), text)
+    text = re.sub(r'(?<![\w./])\d+(?![\w/])(?!\.\S)', lambda m: int_to_words(int(m.group())), text)   # Rev.452 (a)
     return text
 
 # ── CTT (Part 1.13): Roman numerals, possessives, ordinals, percentages ──
@@ -3782,8 +3716,8 @@ def expand_possessives(text):
         if token.lower() in protected:
             return token
         return token[:-2] if token.lower().endswith("'s") else token[:-1]
-    text = re.sub(r"\b[A-Za-z]+'s\b", repl, text)
-    text = re.sub(r"\b[A-Za-z]+s'\B", lambda m: m.group(0)[:-1], text)
+    text = re.sub(r"\b[A-Za-z]+'[sS]\b", repl, text)            # Rev.452 (b): either case
+    text = re.sub(r"\b[A-Za-z]+[sS]'\B", lambda m: m.group(0)[:-1], text)
     return text
 
 def expand_ordinals(text):

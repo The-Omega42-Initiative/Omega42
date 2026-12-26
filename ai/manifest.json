@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1369708,
-   "tokens_est": 342427,
-   "sha256": "5926faef00960c670e85b342ac1dfda63e37e14db40f588af0dd6ea32091d8d8"
+   "chars": 1370617,
+   "tokens_est": 342655,
+   "sha256": "9fdb519c76b1dcf2d6f829b720ad35c0640a2e1b2fd1fab1fa84160b1a662a02"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2181753,
-   "tokens_est": 545439,
-   "sha256": "45a9159ec5ad0fe53c922cdcbee8c4f99fe6d321ea2ec6e9da56af042e210fd8"
+   "chars": 2182683,
+   "tokens_est": 545671,
+   "sha256": "f06fc5b1f94aea50ea16f20b6c0aaf404afe32bebce16ccbf625e72676c81590"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 479989,
-   "tokens_est": 119998,
-   "sha256": "45c40d895d470873649301efce26c0c7a4a7f09f831b56671f06c7b9be1ccba3"
+   "chars": 476702,
+   "tokens_est": 119176,
+   "sha256": "59165ab0621d7ad04b51f4218201b50eadc5376e296ee9f616828e3b461d9b9a"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 29101,
@@ -26,9 +26,9 @@
   {
    "doc": "Core",
    "heading": "(front matter)",
-   "chars": 15372,
-   "tokens_est": 3843,
-   "sha256": "36f1902d7a9cfdfc438602ea44c00a8c433fce176c1d2ca4c2b4aed739d2f048"
+   "chars": 15412,
+   "tokens_est": 3853,
+   "sha256": "bbc4d2981424b9cbea63abd21a6a63598f637a5ccb0b2e4f487d82d55d4e70a2"
   },
   {
    "doc": "Core",
@@ -446,9 +446,9 @@
   {
    "doc": "Core",
    "heading": "1.13 Constitutional Tokenization Table (CTT, frozen)",
-   "chars": 2496,
-   "tokens_est": 624,
-   "sha256": "03e81a6ae6feee6e1b0f6f53dee46b4645280049383741a42699716a8dc637ac"
+   "chars": 2553,
+   "tokens_est": 638,
+   "sha256": "15e29d82be061ae129b7048211081c0fb9b309dcd2cba86e71564df14c06eb7f"
   },
   {
    "doc": "Core",
@@ -467,9 +467,9 @@
   {
    "doc": "Core",
    "heading": "PART 2: NAVIGATION MECHANISM",
-   "chars": 84373,
-   "tokens_est": 21093,
-   "sha256": "79f0be2819f65409077840f99bd3c5e615d885bf2acf24d6021fce0c4750a78e"
+   "chars": 84401,
+   "tokens_est": 21100,
+   "sha256": "466edf4a833de4f6e71cc71666dca8d7a0dfbf4aa11a78ee6f2fd15c57533f77"
   },
   {
    "doc": "Core",
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 197197,
-   "tokens_est": 49299,
-   "sha256": "33fe1f60d87966df9a00f4c374258206f4c81eb6cc702ad44dc0f0b4abed711c"
+   "chars": 197717,
+   "tokens_est": 49429,
+   "sha256": "2f57b334e6107b9527d2946827e40d95fd1856141df57e01458faff6e17225b1"
   },
   {
    "doc": "Core",
@@ -1272,9 +1272,9 @@
   {
    "doc": "Core",
    "heading": "PART 11: CANONICAL REFERENCE IMPLEMENTATION",
-   "chars": 9212,
-   "tokens_est": 2303,
-   "sha256": "bc2c3fbae5f703f893d6a1bbb43cea9cd76dd488849669a49b375125d08728ba"
+   "chars": 9341,
+   "tokens_est": 2335,
+   "sha256": "7d95b764591c73f22033ea20c5438f6707aa1c6870f8870deebf68ac0584ac8b"
   },
   {
    "doc": "Core",
@@ -1321,9 +1321,9 @@
   {
    "doc": "Core",
    "heading": "APPENDIX R: REFERENCE TOOLS, DATA AND REGISTERS [REFERENCE — L-493]",
-   "chars": 35477,
-   "tokens_est": 8869,
-   "sha256": "fc44c6855f0656516115f9f57990d376ef57d3f3ee117420954bfa3fb0436a37"
+   "chars": 35612,
+   "tokens_est": 8903,
+   "sha256": "fcb0524bd45223f3feeee17d5bb6effa90339172700377fdbec911f9a63c546a"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 305969,
-   "tokens_est": 76492,
-   "sha256": "e93b42780f0a85f0be284e982658a90f3d720d270b2932244d43bb65d743e337"
+   "chars": 306899,
+   "tokens_est": 76725,
+   "sha256": "84b0aaaab41a498e3d1b3bc679e57d72cdb19d5428c6d48709fab4698af01c3c"
   }
  ]
 }

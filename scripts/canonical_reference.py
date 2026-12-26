@@ -1,9 +1,18 @@
 #!/usr/bin/env python3
 """
-canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE
+canonical_reference.py — Omega42 Protocol V335 Rev.451 STABLE, reference script Rev.452
 Canonical Reference Implementation (M214 / L-378)
 This script is the ground truth for substrate extraction.
-Frozen at V335 Rev.451, amended by the Originator on 6 December 2026. Do not modify without a protocol revision.
+Reference script Rev.452, adopted by the Originator on 26 December 2026 (CB-903 proposal, CB-904 adoption), within protocol
+V335 Rev.451 (the protocol label of signatures and documents is unchanged until a document release). Do not modify without
+a protocol revision. The previous script, Rev.451 as amended on 6 December 2026, is preserved unchanged as
+scripts/canonical_reference_rev451.py; its SCRIPT SHA-256 (L-417) was
+3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404, and navigations made under it keep their coordinates (M270).
+Rev.452 (adopted 26 December 2026): two invariance defects
+found by the CB-902 audit are corrected. (a) Step 1.5a: a standalone integer or decimal followed by a sentence period
+("in 2026.", "pi is 3.14.") is now expanded, when the period is followed by whitespace or ends the text; every other
+period-adjacent form (v3.14.2, 192.168.1.1, ranges such as 612..624) is left unchanged, as before. (b) CTT possessives: the possessive suffix is matched in either case ('s, 'S, s', S'),
+so "CLAUDE'S" and "Claude's" give the same substrate. Nothing else changes.
 Amendment of 6 December 2026 (ledger CB-131, CB-137, CB-152 to CB-154): typographic fold
 (Part 1.12 item (10)); contraction table completed (Part 1.10); may, might, must, shall added to the
 stopword list (Part 1.9); n3 named the vowel-group count (Part 1.11). Earlier versions are superseded, not
@@ -167,13 +176,13 @@ def normalize_numerals(text):
     sequences (v3.14.2, 192.168.1.1) are left unchanged.
     """
     # plus-or-minus decimal: ±N.M  (standalone)
-    text = re.sub(r'(?<![\w.])\u00b1(\d+)\.(\d+)(?![\w.])', expand_plusminus_decimal, text)
+    text = re.sub(r'(?<![\w.])\u00b1(\d+)\.(\d+)(?![\w])(?!\.\S)', expand_plusminus_decimal, text)   # Rev.452 (a)
     # signed/unsigned standalone decimal: N.M
-    text = re.sub(r'(?<![\w.])([+-]?)(\d+)\.(\d+)(?![\w.])', expand_decimal, text)
+    text = re.sub(r'(?<![\w.])([+-]?)(\d+)\.(\d+)(?![\w])(?!\.\S)', expand_decimal, text)   # Rev.452 (a): a sentence period may follow
     # standalone fraction: N/M
     text = re.sub(r'(?<![\w/])(\d+)/(\d+)(?![\w/])', expand_fraction, text)
     # standalone plain integer
-    text = re.sub(r'(?<![\w./])\d+(?![\w./])', lambda m: int_to_words(int(m.group())), text)
+    text = re.sub(r'(?<![\w./])\d+(?![\w/])(?!\.\S)', lambda m: int_to_words(int(m.group())), text)   # Rev.452 (a)
     return text
 
 # ── CTT (Part 1.13): Roman numerals, possessives, ordinals, percentages ──
@@ -208,8 +217,8 @@ def expand_possessives(text):
         if token.lower() in protected:
             return token
         return token[:-2] if token.lower().endswith("'s") else token[:-1]
-    text = re.sub(r"\b[A-Za-z]+'s\b", repl, text)
-    text = re.sub(r"\b[A-Za-z]+s'\B", lambda m: m.group(0)[:-1], text)
+    text = re.sub(r"\b[A-Za-z]+'[sS]\b", repl, text)            # Rev.452 (b): either case
+    text = re.sub(r"\b[A-Za-z]+[sS]'\B", lambda m: m.group(0)[:-1], text)
     return text
 
 def expand_ordinals(text):
