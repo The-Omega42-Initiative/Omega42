@@ -1,0 +1,17 @@
+PASS M1 T bijective on 81 states, inverse (b-a,a)
+PASS M2 five orbits, sizes 1+8+24+24+24  [[1, 8, 24, 24, 24]]
+PASS M3 N(Tx)=-N(x) over Z (degree-2 identity, 1681 points) and N^2 invariant mod 9
+PASS M4 x+y=10, x>=6, y>=6 infeasible (certificate 6+6=12>10)
+PASS V1 1<=L2/Linf<=sqrt2 with both equality cases (3720 integer points; scale-invariant)
+PASS V2 fixed point phi unique positive; q(r')=-phi^-2 q(r) exact in Q(sqrt5); convergence
+PASS V3 diagonal observer scaling: off-diagonals s,1/s, product 1, trace 1, det -1
+PASS V4 A^T G A = G forces G=0 (linear det 2 != 0); co-moving metric preserves length
+PASS V5 N mod 9 census equals {0:9, 1,2,4,5,7,8:12 each}; N flips sign under T  [{0: 9, 1: 12, 2: 12, 4: 12, 5: 12, 7: 12, 8: 12}]
+PASS K1 over Z/9: conjugacy class of A = all matrices with trace 1, det -1 (|GL2(Z/9)|=3888, class 54)
+PASS K2 limit ratio read by observer scaling s is phi/s; multiplier phi invariant
+PASS K3 multiplier at the fixed ratio is -phi^-2 = psi/phi for every scaling observer
+PASS K4 level-set census of N is observer-independent; N itself fixed up to a unit by 144 of 3888
+PASS C1 example infeasible; one minimal conflict = all three requirements  [[('total=10 (shared)', 'x>=6 (party X)', 'y>=6 (party Y)')]]
+PASS C2 three maximal compatible pairs returned (no choice made)  [[('total=10 (shared)', 'x>=6 (party X)'), ('total=10 (shared)', 'y>=6 (party Y)'), ('x>=6 (party X)', 'y>=6 (party Y)')]]
+PASS C3 negative control: with x>=4, y>=4 feasible, options (4,6),(5,5),(6,4), no conflict  [[(4, 6), (5, 5), (6, 4)]]
+ALL PASS (16 checks)
