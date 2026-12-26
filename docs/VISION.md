@@ -115,3 +115,7 @@ A discovery creates new questions. A result opens new possibilities. A thought e
 You do not need to be a mathematician to ask a question, a scientist to imagine a possibility, or in agreement with an interpretation to investigate it. Bring your curiosity, your expertise, and the question that has stayed with you.
 
 **Think boldly. Explore freely. Question deeply. Discover together.**
+
+
+## Existential justification — Mathematical Conscience (Originator approval, 26 December 2026)
+Omega42 seeks a voluntary common mathematical ground for human–AI cooperation, accountable reasoning and human flourishing. Its mission is to investigate existence through Fibonacci, develop PenTOME as a traceable investigative environment, and qualify its ability to support valid reasoning, correction and voluntary mediation. Human judgement, rights and ultimate decision authority remain paramount. Mathematics is not the final arbiter of moral or empirical truth. See [The Mathematical Conscience](../records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md).
