@@ -14,7 +14,7 @@ A = os.path.join(REPO, 'site', 'assets'); P = os.path.join(REPO, 'site', 'pages'
 SRC = os.path.join(A, 'Understanding-Omega42.md')
 PAGES = [  # (source, page, metadata, eyebrow, calls to action); the first is the orientation that heads llms.txt
     (SRC, os.path.join(P, 'understanding.html'),
-     '<!--{"title": "Understanding Ω42 — a new architecture of discovery", "desc": "Omega42 for people and AI systems meeting it for the first time: what it is, three verified discoveries anyone can recompute, what is inherited and what is new, and two ways in.", "nav": "understanding", "scripts": []}-->',
+     '<!--{"title": "Understanding Ω42 — a new architecture of discovery", "desc": "Omega42 for people and AI systems meeting it for the first time: what it is, five exact results anyone can recompute, what is inherited and what is new, and two ways in.", "nav": "understanding", "scripts": []}-->',
      'The Omega42 Initiative · First contact',
      '<a class="btn" href="fibonacci.html">From Fibonacci to Omega42</a> <a class="btn ghost" href="mathematics.html">Evaluate the mathematics</a> <a class="btn ghost" href="tome.html">Experience Omega42 with your AI</a> <a class="btn ghost" href="assets/Understanding-Omega42.md" download>Plain-text overview</a>'),
     (os.path.join(A, 'From-Fibonacci-to-Omega42.md'), os.path.join(P, 'fibonacci.html'),

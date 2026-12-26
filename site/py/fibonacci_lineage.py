@@ -65,5 +65,16 @@ check('L12', 'the 24 first coordinates of a state mod 9 form a code with weights
 f = lambda v: 3 * v * v + 1   # any function: the interaction law T_f(u, v) = (v, u + v + f(v)) is reversible
 Tf = lambda u, v: (v, u + v + f(v)); Tf_inv = lambda u, v: (v - u - f(u), u)
 check('L13', 'T_f(u, v) = (v, u + v + f(v)) is reversible for every f, with inverse (u, v) -> (v - u - f(u), u): the choice of f is the added structure', all(Tf_inv(*Tf(u, v)) == (u, v) for u in range(-10, 11) for v in range(-10, 11)))
-print('FIBONACCI LINEAGE: %d of 12 | %s' % (12 - len(bad), 'PASS' if not bad else 'FAIL ' + ' '.join(bad)))
+ok14 = True; tot = good = best = nbest = 0
+for mask in range(1, 511):
+    if mask > (511 ^ mask): continue
+    S = {d for d in range(9) if mask >> d & 1}; tot += 1
+    ws = [tuple(int(c in S) for c in w) for w in W]
+    if len(set(ws)) < 81: continue
+    good += 1; k = next(k for k in range(1, 25) if len({w[:k] for w in ws}) == 81)
+    if best == 0 or k < best: best, nbest = k, 1
+    elif k == best: nbest += 1
+odd = [tuple(int(c in (1, 3, 5, 7)) for c in w[:9]) for w in W]
+check('L14', 'nine answers to one yes-or-no question about the first number identify any of the 81 states: of the 255 questions (up to complement) 120 identify every state, 24 in nine steps, the fewest; "is it odd?" (1, 3, 5, 7) is one of them', (tot, good, best, nbest) == (255, 120, 9, 24) and len(set(odd)) == 81, (tot, good, best, nbest))
+print('FIBONACCI LINEAGE: %d of 13 | %s' % (13 - len(bad), 'PASS' if not bad else 'FAIL ' + ' '.join(bad)))
 sys.exit(1 if bad else 0)

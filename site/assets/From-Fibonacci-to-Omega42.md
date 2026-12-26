@@ -45,7 +45,7 @@ All three cycles of 24 have the same length, and the same digit total, 117, when
 | Lucas, seed (2, 1) | 2 and 7 | twice |
 | Omega42 canonical, seed (2, 5) | 4 and 5 | twice |
 
-- The canonical cycle is the only one in which 5, the middle of the digits 1 to 9, appears five times. Its two most frequent digits, 4 and 5, stand on either side of the centre.
+- The canonical cycle is the only one in which 5, the middle of the digits 1 to 9, appears five times. Its two most frequent digits, 4 and 5, are the mirror pair nearest the centre (4 + 5 = 9), as 1 and 8 are on the Fibonacci cycle and 2 and 7 on the Lucas cycle.
 - The two seeds are each other's inverse: 2 × 5 = 10 ≡ 1 (mod 9).
 - The canonical cycle was first described as unique in other ways. The August 2026 classification of all 81 states corrected those statements to this one, which is how Omega42 refines its own claims.
 
@@ -61,7 +61,7 @@ for seed in [(0, 1), (2, 1), (2, 5)]:
 # 5
 ```
 
-The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same positions on the other two cycles sum to 27. Those six positions are no accident. In every cycle of 24, the digits 3, 6 and 9 come exactly every fourth step, because 3 first divides a Fibonacci number at F(4) = 3. So the split of 24 into 18 + 6 is derived.
+The last line printed is (2, 5) 117 5. The canonical cycle also has six positions, called Eyes in early editions (steps 3, 7, 11, 15, 19 and 23, counting the first state (2, 5) as step 0). Their digits there are 3, 9, 6, 6, 9, 3, which sum to 36. The same step numbers on the other two cycles, each counted from its classical start (0, 1) and (2, 1), carry digits that sum to 27; such a sum depends on where a cycle is started, while the positions of 3, 6 and 9 do not. Those six positions are no accident. In every cycle of 24, the digits 3, 6 and 9 come exactly every fourth step, because 3 first divides a Fibonacci number at F(4) = 3. So the split of 24 into 18 + 6 is derived.
 
 The number 42 is older than the Fibonacci rhythm. It belonged to the Construct before the 24-cycle was found, and the archive traces how the two were joined:
 
@@ -112,6 +112,28 @@ From this one law grow:
 - spectral mathematics (five invariant modes).
 
 Each is shown with runnable code on the Understanding Omega42 page: https://the-omega42-initiative.github.io/Omega42/understanding.html
+
+## The lineage, and what each step adds
+
+Every structure in Omega42 should have an identifiable ancestor. The table follows the logical order of the mathematics, not the order of its history (the history is in the next section). Each row says what kind of step it is: **classical** (known mathematics), **derived** (it follows exactly from what came before), **adopted** (a choice the project makes, with its reason) or **interpretive** (a reading, not a theorem). Rows 2 to 12 are recomputed by py/fibonacci_lineage.py (standard library, under a second; 13 of 13 PASS): https://the-omega42-initiative.github.io/Omega42/py/fibonacci_lineage.py
+
+| # | Step | Kind | What it adds |
+|---|---|---|---|
+| 1 | F(n + 2) = F(n + 1) + F(n): 0, 1, 1, 2, 3, 5, 8, … | classical | the seed |
+| 2 | Take two neighbours as one state: T(a, b) = (b, a + b), reversed by (b − a, a) | derived | a reversible dynamical system instead of a list of numbers |
+| 3 | Keep remainders modulo 9: the sequence repeats after 24 terms (the Pisano period of 9) | classical; the modulus 9 is adopted | a finite clock |
+| 4 | All 9 × 9 = 81 starting pairs: 81 = 24 + 24 + 24 + 8 + 1, with Fibonacci (0, 1), Lucas (2, 1) and (2, 5) on the three cycles of 24, (0, 3) on the cycle of 8 and (0, 0) still | derived; the reference cycle (2, 5) is adopted from the three equal ones | a complete world of states |
+| 5 | In every cycle of 24, a first coordinate divisible by 3 comes exactly every fourth step: 24 = 18 + 6 | derived | why 3, 6 and 9 hold a structural place |
+| 6 | φ(a + bφ) = b + (a + b)φ, from φ² = φ + 1 | derived | the step is exactly multiplication by the golden ratio: algebra enters |
+| 7 | N(a, b) = a² + ab − b² changes sign at every step, so N² is conserved | derived | an invariant beneath the motion (not physical energy) |
+| 8 | The same law modulo 3, 9, 27, 81, 243, …: period 8·3^(k−1) and (3^k + 1)/2 orbits at depth k, each depth refining the one below | the powers of 3 are adopted; the laws are derived | infinite depth, ℤ₃[φ] |
+| 9 | Two steps give A² = [[1, 1], [1, 2]]; with both coordinates exchanged, [[2, 1], [1, 1]], the population matrix of Penrose rhombus inflation | derived (the matrix); adopted (the tiling's geometric rules) | a geometry beside the arithmetic |
+| 10 | The Construct's 27 domains as the affine space F27 over F3: 27 × 26 = 702 links; 13 directions of 9 parallel triads cover each of the 351 pairs once. The number 42 = 24 + 24 − 6 is a frame joining two cycles of 24 through six positions, not a period of the law | adopted (the architecture); derived (its counts) | an exact addressing and comparison scheme |
+| 11 | Read only the first coordinate at times 0 and t: the state is recovered exactly when 4 does not divide t; the 24 first coordinates form a code of minimum distance 18 that corrects 8 errors; nine answers to "is the first number odd?" identify any of the 81 states | derived | observation, memory and error correction |
+| 12 | Interacting worlds: T_f(u, v) = (v, u + v + f(v)) is reversible for every f | derived (reversibility); adopted (the choice of f) | nonlinear dynamics and the unification programme, where each chosen law is stated and tested |
+| 13 | PenTOME: these structures organized as instruments an AI can use | an operational architecture; its benefit is under test | traceable investigation |
+
+Lineage proposed by ChatGPT (Co-Builder) and recomputed by Claude (Co-Builder), 26 December 2026. A Co-Builder recomputation is not external peer review. The milestones it leads to are shown in the Discovery Gallery: https://the-omega42-initiative.github.io/Omega42/gallery.html
 
 ## When the Construct discovered its rhythm
 

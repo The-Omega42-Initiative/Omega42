@@ -1,0 +1,119 @@
+{
+ "_about": "The Discovery Gallery (gallery.html; CB-906, from ChatGPT's proposal bd939748). Each exhibit refers either to a headline discovery (assets/discoveries.json, whose title, statement and status the page reads from there and never repeats) or to a step of the Fibonacci lineage (py/fibonacci_lineage.py, which recomputes it; its status, from the vocabulary of assets/discoveries.json, is given here). The kind says what sort of knowledge it is: inherited (known mathematics), project result (derived within Omega42), adopted extension (a structure the project chose, with its counts derived), investigation (open or under test), interpretation (a reading, not a theorem). Checked by site/test/gallery_check.py.",
+ "kinds": {
+  "inherited": "known mathematics, presented in Omega42's terms",
+  "project result": "derived within Omega42 and recomputed",
+  "adopted extension": "a structure Omega42 chose; once chosen, its counts are derived",
+  "investigation": "open, registered in advance or under test",
+  "interpretation": "a reading of the mathematics, not a theorem"
+ },
+ "exhibits": [
+  {
+   "ref": "D1",
+   "kind": "inherited",
+   "value": "The starting point every later result refers back to.",
+   "see": "discovery-edition.html"
+  },
+  {
+   "ref": "D3",
+   "kind": "project result",
+   "value": "The same law at finer and finer resolutions, without changing the law.",
+   "see": "fibonacci.html"
+  },
+  {
+   "ref": "L6",
+   "title": "The rule is multiplication by the golden ratio",
+   "statement": "Write the pair (a, b) as a + b phi. Then phi (a + b phi) = b + (a + b) phi, because phi^2 = phi + 1: one Fibonacci step is exactly multiplication by phi.",
+   "kind": "inherited",
+   "value": "Algebra enters: states can be multiplied, and invariants can be found.",
+   "see": "fibonacci.html",
+   "status": "Proved"
+  },
+  {
+   "ref": "D2",
+   "kind": "inherited",
+   "value": "Something stays unchanged while everything moves: the root of the work on conservation and identity.",
+   "see": "discovery-edition.html"
+  },
+  {
+   "ref": "D4",
+   "kind": "project result",
+   "value": "Minimal observation: how much an observer must see to know everything.",
+   "see": "understanding.html"
+  },
+  {
+   "ref": "L12",
+   "title": "Information that repairs itself",
+   "statement": "The 24 first coordinates of a state modulo 9 form a code whose words differ in at least 18 places (weights 1 + 8z^18 + 72z^22), so any 8 wrong symbols are corrected.",
+   "kind": "project result",
+   "value": "Recovering a message even when a third of it is corrupted.",
+   "see": "fibonacci.html",
+   "demo": null,
+   "status": "Exhaustive computation"
+  },
+  {
+   "ref": "L14",
+   "title": "Nine yes-or-no questions identify any state",
+   "statement": "Ask nine times, one step apart, a single yes-or-no question about the first number, \"is it odd?\" (in 1, 3, 5, 7 among 0 to 8). The nine answers identify which of the 81 states you started from. Of the 255 such questions, 120 identify every state, and 24 do it in nine steps, the fewest possible.",
+   "kind": "project result",
+   "value": "Minimal sensing: a whole state recovered from one bit at a time.",
+   "see": "gallery.html#observe",
+   "demo": "observe",
+   "status": "Exhaustive computation"
+  },
+  {
+   "ref": "L9",
+   "title": "Arithmetic meets geometry",
+   "statement": "Two Fibonacci steps give the matrix [[1, 1], [1, 2]]; with both coordinates exchanged it is [[2, 1], [1, 1]], the matrix by which the numbers of thick and thin rhombi grow under Penrose inflation. The tiling's geometric rules are added structure (an adopted extension).",
+   "kind": "inherited",
+   "value": "One algebra behind a sequence and a tiling.",
+   "see": "fibonacci.html",
+   "status": "Proved"
+  },
+  {
+   "ref": "D5",
+   "kind": "project result",
+   "value": "The exact size of the symmetry of the law at every depth.",
+   "see": "discovery-edition.html"
+  },
+  {
+   "ref": "D6",
+   "kind": "project result",
+   "value": "A refuted conjecture, kept: a small change in the rule can change the whole structure.",
+   "see": "discovery-edition.html"
+  },
+  {
+   "ref": "D7",
+   "kind": "investigation",
+   "value": "A rule that predicted in advance, on cases never tested, where a bent law differs from a straight one. Not yet proved.",
+   "see": "discovery-edition.html"
+  },
+  {
+   "ref": "D8",
+   "kind": "investigation",
+   "value": "Counting a world far too large to list, by understanding its families. Independent replay pending.",
+   "see": "discovery-edition.html"
+  },
+  {
+   "ref": "D9",
+   "kind": "project result",
+   "value": "What the law cannot do alone: each of interaction, time's arrow, secrecy and gravity needs added structure. A negative result, kept.",
+   "see": "discovery-edition.html"
+  },
+  {
+   "ref": "L13",
+   "title": "From one world to interacting worlds",
+   "statement": "Adding a force f, T_f(u, v) = (v, u + v + f(v)) stays reversible for every f. Which f to choose is added structure, and the unification programme states and tests each choice.",
+   "kind": "adopted extension",
+   "value": "Interaction, waves and localized patterns become questions that can be computed.",
+   "see": "fibonacci.html",
+   "status": "Proved"
+  },
+  {
+   "ref": "D10",
+   "kind": "investigation",
+   "value": "Whether PenTOME helps an AI is measured, not assumed: the one controlled test so far was a tie, kept as a negative result.",
+   "see": "tome.html"
+  }
+ ]
+}
