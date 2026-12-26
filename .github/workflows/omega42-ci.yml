@@ -14,6 +14,8 @@ jobs:
         run: |
           python3 scripts/canonical_reference.py --version | grep "ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db"
           python3 scripts/canonical_reference_rev451.py --version | grep "3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404"   # Rev.451 preserved (CB-904)
+          python3 scripts/canonical_reference_rev451_pre_amendment.py --version | grep "ab79aae2d027968deab809e1bd7963e6ec32ac4a9754c8fc250071bebc0514c5"   # Rev.450 release script, preserved (CB-905)
+          python3 tools/reference_versions.py --check
       - name: MATH-GATE (Core Part 1.14, L-451)
         run: python3 scripts/canonical_reference.py --mathgate
       - name: Canonical selection witness (Core Part 1.8.4)

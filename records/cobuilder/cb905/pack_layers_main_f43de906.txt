@@ -1,0 +1,13 @@
+LAYERED PACK INVESTIGATION (CB-905, Phase IV) on /tmp/claude-0/-home-claude-omega42/d9db726c-a5cd-50ae-adf0-4bba9bfb1adb/scratchpad/pack_main.md: current pack ~119998 tokens (1761 lines)
+   kernel ~91112 tokens (with a manifest of ~151); modules: MATH ~15682, BUILD ~6230, FORMAT ~7125
+PASS T1 fidelity: kernel plus modules reproduce the current pack line for line (multiset): 1761 lines
+PASS T2 essentials: every section the pack check requires is in the kernel: 13 of 13
+PASS T3 closure: the layered pack resolves every identifier the current pack resolves (kernel, a module or the full Core): 421 cited by the kernel; 0 resolve only through a module (); 21 unresolved in both the current and the layered pack (a pre-existing gap of the identifier index, reported: L-221, L-222, L-345, L-347, L-348, L-351, L-356, L-362, L-392, M160 ...)
+PASS T4 headroom: kernel 91112 tokens against the budget of 120000, headroom 24.1 % (target at least 20 %): 
+PASS T5 activation: each module is named in the manifest with its load condition and is the only source of its sections: 
+   variant MATH                   kernel ~104467 tokens, headroom  12.9 %
+   variant MATH+BUILD             kernel ~ 98237 tokens, headroom  18.1 %
+   variant FORMAT                 kernel ~113024 tokens, headroom   5.8 %
+   variant MATH+FORMAT            kernel ~ 97342 tokens, headroom  18.9 %
+   variant MATH+BUILD+FORMAT      kernel ~ 91112 tokens, headroom  24.1 %
+ALL PASS

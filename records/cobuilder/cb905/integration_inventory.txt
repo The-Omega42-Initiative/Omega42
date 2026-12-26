@@ -1,0 +1,41 @@
+RESEARCH INVENTORY (Phase II, first pass): main f43de906, mailbox-2 52d078c4, merge base 7d9806c6
+paths differing (mailbox side): 3423 | by change: {'M': 127, 'A': 2958, 'R': 338}
+  CORE          0
+  PENTOME      90
+  COMPANION     0
+  LIBRARY     495
+  ARCHIVE    1394
+  QUALIFY    1389
+  CONFLICT     42
+  PHASE-I      13
+by top area and class:
+  records/cobuilder                        ARCHIVE    1318
+  records/frontier                         QUALIFY     592
+  records/instruments                      QUALIFY     541
+  records/cobuilder                        LIBRARY     384
+  records/papers                           LIBRARY     111
+  records/instrument_library               QUALIFY     110
+  records/instruments                      PENTOME      90
+  records/findings                         QUALIFY      65
+  site/pages                               QUALIFY      35
+  records/omegaweb                         ARCHIVE      26
+  .github/workflows                        QUALIFY      12
+  records/osl                              QUALIFY      11
+  records/output-registry                  ARCHIVE       9
+  records/papers                           CONFLICT      9
+  research/papers                          ARCHIVE       7
+  site/pages                               CONFLICT      7
+  site/assets                              QUALIFY       6
+  records/findings                         CONFLICT      5
+  records/trial_v3                         ARCHIVE       5
+  tools/build                              QUALIFY       5
+  records/omegaweb                         QUALIFY       3
+  .github/ISSUE_TEMPLATE                   ARCHIVE       2
+  records/certificates                     PHASE-I       2
+  records/introduction                     ARCHIVE       2
+  records/linguistics                      ARCHIVE       2
+  records/srp                              PHASE-I       2
+  records/standing                         PHASE-I       2
+  research/philosophy                      ARCHIVE       2
+  .github/workflows                        CONFLICT      1
+  AI_ACCESS.md                             ARCHIVE       1

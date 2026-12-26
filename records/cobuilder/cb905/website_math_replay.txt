@@ -1,0 +1,10 @@
+PASS W1 orbit census mod 3, 9, 27, 81, 243 equals the record; total orbits [2, 5, 14, 41, 122] = (3^k + 1)/2; 66429 states: 
+PASS W2 maximal period 8*3^(k-1) and the named seeds mod 9: (0,1), (2,1), (2,5) on 24-cycles, (0,3) on the 8-cycle: 
+PASS W2b the three 24-cycles mod 9 are distinct: (0,1), (2,1), (2,5) lie on different orbits: 
+PASS W3 N(T(a, b)) = -N(a, b) for |a|, |b| <= 30 and for all 81 states mod 9: 
+PASS W4 phi(a + b phi) = b + (a + b) phi; A^2 = [[1,1],[1,2]] and with both coordinates exchanged [[2,1],[1,1]]: 
+PASS W5 the 24-symbol code: weights {0: 1, 18: 8, 22: 72} (1 + 8 z^18 + 72 z^22), pairwise minimum distance 18, corrects 8: 
+PASS W6 binary apertures: 255 rules up to complement, 120 identify all 81 states, least observations 9, reached by 24 rules: 
+PASS W7 readings x0 = 2 and x1 = 5 (first coordinate at t = 0 and t = 1) reconstruct (2, 5): the state is (x0, x1): 
+PASS W8 every great cycle: the first coordinate is divisible by 3 on 6 of 24 phases, exactly every fourth step: 
+ALL PASS

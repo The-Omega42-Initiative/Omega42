@@ -113,6 +113,8 @@ def main():
                     continue    # a frozen record embedded verbatim keeps the revision it was made under (Companion Appendix X)
                 if r == '450' and code and t.startswith('# ===== tools/opal.py'):
                     continue    # the key-separation label of opal.py is frozen with the keys derived from it (Companion 236.6)
+                if int(r) < int(cur) and re.match(r'^(?:# ===== |[A-Z]\.\d+(?:\.\d+)* )scripts/(?:canonical_reference_rev\d+\w*\.py|reference_versions\.json)\b', t):
+                    continue    # a preserved reference implementation keeps its own label, and the register names the revisions it served (L-417, M270; CB-905)
                 if int(r) < int(cur) and re.match(r'^[A-Z]\.\d+(?:\.\d+)* (?:submissions|records)/\S+ — ', t):
                     continue    # an appendix listing gives a dated record's own title, with the revision it was made under
                 conflict('VERSION', doc, i, 'names Rev.%s (current Rev.%s)' % (r, cur))

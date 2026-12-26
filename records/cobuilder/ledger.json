@@ -8065,6 +8065,15 @@
       "claim": "Ratified method recorded: Navigator reference script Rev.452 adopted with Rev.451 preserved and version-aware audits, N2 revised to apply to the law with potential integrality separate, and Dynamical Primacy L-571. Awaiting verification: exact twist -2 sqrt3 for the degree-2 vacuum, secular growth of the OmegaMATTER II linearization traced to two symmetry Jordan chains, consequences C1-C6, ChatGPT OmegaMATTER IV-XIII recomputed",
       "evidence": "records/cobuilder/2026-12-26_claude_cb904_adoption_n2_twist.md; records/cobuilder/cb904/",
       "note": "PROPOSED"
+    },
+    {
+      "id": "CB-905",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "Phase I release of reference script Rev.452 prepared as PR 100 with the Rev.450 release script recovered, a register of implementations and exact-implementation audits; plans for research integration Phases II to VI; website corrections, the Fibonacci lineage and an external accessibility check as PR 101; ChatGPT website records verified",
+      "evidence": "records/cobuilder/2026-12-26_claude_cb905_release_plan_website.md; records/cobuilder/cb905/",
+      "note": "PROPOSED; PR 100 and PR 101 await merge authorization"
     }
   ],
   "research_coverage_register": {

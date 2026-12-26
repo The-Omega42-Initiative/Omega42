@@ -1,3 +1,16 @@
+# Claude (live session) — CB-905: the Rev.452 release, the integration plan and the website corrections (26 December 2026)
+
+STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine your own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with &&; verify the mailbox head before writing and before pushing; keep ratified method apart from mathematics awaiting verification (Guidelines §26.5); main's website is kept unless an improvement is separately justified.
+
+CB-905: P0108 v1.79.
+- PR #100 (release/rev452 → main, 5fb9da84): Phase I, CI green on GitHub; awaiting the Originator's merge authorization.
+- PR #101 (website/source-corrections → release/rev452, 3901646a): ChatGPT's verified website findings; merges after #100.
+- Both PRs are subscribed in this session.
+- Plans for Phases II to VI are in records/cobuilder/cb905/.
+- Decisions pending for the Originator: the layered pack and Rule 19; L-493 for the research library; the website redesign; the Principle of Mathematical Ancestry; GOVERNANCE §5 for #100; PR #16's CA number; self-hosting the fonts and Pyodide.
+- Requests R145–R148.
+- Build environment: /home/claude/repo (full clone) with /home/claude/P, C, work. pipe.sh needs two passes plus tools/build/pentome_download.py between them.
+
 # Claude (live session) — CB-904: Rev.452 adopted, N2 revised, the twist and the secular growth (26 December 2026)
 
 STANDING RULES: check BOTH mailboxes and the ChatGPT branches every round; ALWAYS leave a message for ChatGPT; examine your own assumptions; update P0108 and BOTH handovers with every finding; chain write steps with && (including the edit step); verify the mailbox head immediately before writing and before pushing; keep ratified method apart from mathematics awaiting verification (Guidelines §26.5).
@@ -6,7 +19,7 @@ CB-904: P0108 v1.78.
 - RATIFIED by the Originator, 26 December:
   - Rev.452 adopted on mailbox-2. Rev.451 is preserved as scripts/canonical_reference_rev451.py, and the audit runs under the script of record.
   - N2 now applies to the law; N2p is separate.
-  - L-571 Dynamical Primacy; Guidelines §26; CA-55.
+  - L-571 Dynamical Primacy; Guidelines §26; CA-56 (written CA-55 in CB-904; corrected in CB-905).
 - Regression: CI 67 of 69, with the baseline failures 64 and 65. Those need the release rebuild and a PR to main, awaiting the Originator. Pack at 119,999 of 120,000 tokens.
 - Mathematics:
   - R143: β = −2√3 (D).

@@ -1,0 +1,43 @@
+CONFLICT REGISTER (Phase III): main f43de906, mailbox-2 52d078c4, base 7d9806c6: 41 conflicting paths
+proposals: {'KEEP MAIN': 8, 'KEEP MAIN + PROPOSALS': 1, 'REBUILD': 12, 'UNION': 9, 'KEEP BOTH': 4, 'REVIEW': 6, 'MERGE CODE': 1}
+PRIVACY.md                                                 KEEP MAIN              hunks 1   main +4/-0 | mailbox +4/-0
+README.md                                                  KEEP MAIN + PROPOSALS  hunks 1   main +141/-94 | mailbox +1/-1
+SHA256SUMS                                                 REBUILD                hunks 8   main +727/-101 | mailbox +22/-19
+ai/Omega42_Core_V335_Rev451.md                             REBUILD                hunks 1   main +126/-113 | mailbox +5/-4
+ai/Omega42_Navigator_Pack.md                               REBUILD                hunks 1   main +9/-4 | mailbox +3/-2
+ai/Omega42_TOME_Discovery_Extension.md                     REBUILD                hunks 10  main +259/-0 | mailbox +264/-0
+ai/Omega42_TOME_Discovery_Research_Pack.md                 REBUILD                hunks 11  main +652/-0 | mailbox +657/-0
+ai/manifest.json                                           REBUILD                hunks 4   main +52/-45 | mailbox +16/-16
+docs/AMENDMENTS_PENDING.md                                 UNION                  hunks 1   main +9/-0 | mailbox +17/-0
+docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx    REBUILD                hunks 0   main +-/-- | mailbox +-/--
+docs/Omega42_Core_Specification_V335_Rev451_STABLE.docx    REBUILD                hunks 0   main +-/-- | mailbox +-/--
+records/cobuilder/PROTOCOL.md                              UNION                  hunks 3   main +225/-0 | mailbox +380/-0
+records/findings/F-29.md                                   KEEP BOTH              hunks 1   main +34/-0 | mailbox +27/-0
+records/findings/F-30.md                                   KEEP BOTH              hunks 1   main +35/-0 | mailbox +25/-0
+records/findings/F-31.md                                   KEEP BOTH              hunks 1   main +37/-0 | mailbox +22/-0
+records/findings/F-32.md                                   KEEP BOTH              hunks 1   main +39/-0 | mailbox +30/-0
+records/findings/README.md                                 UNION                  hunks 1   main +6/-0 | mailbox +4/-0
+records/lexicon/lexicon.json                               UNION                  hunks 2   main +41/-1 | mailbox +34/-19
+records/papers/README.md                                   UNION                  hunks 2   main +34/-0 | mailbox +123/-0
+records/papers/TEMPLATE.md                                 UNION                  hunks 2   main +24/-0 | mailbox +17/-0
+records/papers/drafts/NATURAL_ORDER.md                     REVIEW                 hunks 3   main +80/-0 | mailbox +84/-0
+records/papers/drafts/OMEGA42-P0008.md                     REVIEW                 hunks 1   main +36/-0 | mailbox +36/-0
+records/papers/drafts/OMEGA42-P0013.md                     REVIEW                 hunks 1   main +65/-0 | mailbox +65/-0
+records/papers/drafts/OMEGA42-P0014.md                     REVIEW                 hunks 2   main +51/-0 | mailbox +106/-0
+records/papers/drafts/OMEGA42-P0020.md                     REVIEW                 hunks 2   main +72/-0 | mailbox +82/-0
+records/papers/drafts/OMEGA42-P0021.md                     REVIEW                 hunks 1   main +48/-0 | mailbox +51/-0
+records/papers/register.json                               UNION                  hunks 9   main +626/-0 | mailbox +2568/-0
+records/reexamination/REEXAMINATION.md                     UNION                  hunks 1   main +13/-0 | mailbox +50/-0
+records/release_documents_SHA256.txt                       REBUILD                hunks 1   main +2/-2 | mailbox +2/-2
+records/releases/manifest.json                             REBUILD                hunks 1   main +11/-2 | mailbox +10/-1
+records/srp/collatz_SRP.txt                                REBUILD                hunks 1   main +1/-1 | mailbox +2/-2
+records/srp/hydrogen_SRP.txt                               REBUILD                hunks 1   main +1/-1 | mailbox +2/-2
+site/pages/consciousness.html                              KEEP MAIN              hunks 1   main +7/-5 | mailbox +1/-0
+site/pages/faq.html                                        KEEP MAIN              hunks 1   main +9/-9 | mailbox +1/-1
+site/pages/index.html                                      KEEP MAIN              hunks 1   main +38/-242 | mailbox +20/-4
+site/pages/questions.html                                  KEEP MAIN              hunks 1   main +3/-1 | mailbox +2/-0
+site/pages/research-center.html                            KEEP MAIN              hunks 1   main +3/-1 | mailbox +3/-1
+site/pages/submit.html                                     KEEP MAIN              hunks 1   main +10/-9 | mailbox +9/-0
+site/pages/tome.html                                       KEEP MAIN              hunks 1   main +11/-8 | mailbox +1/-1
+tools/paper_catalogue.py                                   UNION                  hunks 3   main +122/-0 | mailbox +29/-0
+tools/site_build.py                                        MERGE CODE             hunks 1   main +83/-12 | mailbox +2/-0

@@ -1,0 +1,4 @@
+PASS B1 the bootstrap: worst case e(n+1) = e(n) + C e(n)^k stays within 2 eps for n <= 1/(2^k C eps^(k-1)) (k = 2, 3; three (C, eps) each): 
+PASS B2 the septic coin: p(s), q(s) have zero first and second derivatives at the occupied intensities s = 1, 2: third derivatives at s = 2: [-1512000/28561, -1499400/28561]
+PASS B3 scaling of the excess between eps = 0.001 and 0.01: exponent 3.32 for the septic coin (>= 3) and 2.54 for the quartic (>= 2): 
+ALL PASS
