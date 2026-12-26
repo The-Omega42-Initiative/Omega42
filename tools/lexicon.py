@@ -109,7 +109,14 @@ def problems(entries):
         for key, text in (('coordinate', e['term']), ('definition_coordinate', e['definition'])):
             r = cr.navigate(text)
             if e.get(key, '').split(';')[0] != 'P%d %s' % (r['anchor'], cr.POSITION_NAMES[r['anchor'] % 24]): P.append('%s: %s is not the computed one' % (e['term'], key))
+        if e.get('definition_coordinate_rev451'):   # Rev.452 adoption (CB-904): the Rev.451 value is kept and checked under the preserved script
+            r = rev451().navigate(e['definition'])
+            if e['definition_coordinate_rev451'] != 'P%d %s; n = (%d, %d, %d)' % (r['anchor'], cr.POSITION_NAMES[r['anchor'] % 24], r['n1'], r['n2'], r['n3']): P.append('%s: definition_coordinate_rev451 is not the Rev.451 one' % e['term'])
     return P
+def rev451():
+    import importlib.util
+    s = importlib.util.spec_from_file_location('canonical_reference_rev451', os.path.join(REPO, 'scripts', 'canonical_reference_rev451.py'))
+    m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 def selftest():
     cs = checks()
     for n, ok in cs: print('%-104s %s' % (n, 'PASS' if ok else 'FAIL'))
