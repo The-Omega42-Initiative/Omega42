@@ -39,9 +39,9 @@ Five exact results lead the way, the structural theorem first. Each comes with a
 
 ### 1. Complexity and collective order: class sums close without synchrony (B-05, a structural theorem)
 
-**In plain words.** In a network running Omega42's law, cells that see exactly the same neighbours form a class. The totals of the classes then follow an exact law of their own, even while the individual cells inside each class keep doing different things.
+**In plain words.** In a network whose cells each run Omega42's step, coupled to their neighbours by an added interaction (the coupling is an adopted extension, not the native law itself), cells that see exactly the same neighbours form a class. The totals of the classes then follow an exact law of their own, even while the individual cells inside each class keep doing different things.
 
-**Exact statement.** For the native law x_i(t+1) = x_i(t−1) + x_i(t)(1 + S_i(t)), with S_i the sum over the neighbours of i, on any simple graph and over any commutative ring: twin classes (equal open neighbourhoods) have class sums X_c that obey the closed nonlinear recurrence X_c(t+1) = X_c(t−1) + (1 + S_c(t)) X_c(t) on the quotient graph, where S_c depends only on the class sums. No synchrony of the cells is required: each cell moves linearly by [[0, 1], [1, 1 + S_c]], driven by the quotient. Proof: summation over a class; confirmed on 300 random graphs and exhaustively on K2,3 (3,486,784,401 states), with a prediction of the longest cycle (94,824) stated before computing.
+**Exact statement.** For the network law x_i(t+1) = x_i(t−1) + x_i(t)(1 + S_i(t)), with S_i the sum over the neighbours of i, on any simple graph and over any commutative ring: twin classes (equal open neighbourhoods) have class sums X_c that obey the closed nonlinear recurrence X_c(t+1) = X_c(t−1) + (1 + S_c(t)) X_c(t) on the quotient graph, where S_c depends only on the class sums. No synchrony of the cells is required: each cell moves linearly by [[0, 1], [1, 1 + S_c]], driven by the quotient. Proof: summation over a class; confirmed on 300 random graphs and exhaustively on K2,3 (3,486,784,401 states), with a prediction of the longest cycle (94,824) stated before computing.
 
 **Prior art.** Twin classes are the twin reduction of graph theory (modular decomposition); input-equivalent cells appear in Golubitsky and Stewart's coupled-cell networks. What is specific here is exact closure of class sums for this nonlinear law without synchrony. A literature review of its originality is open.
 
@@ -128,7 +128,7 @@ print(sign)   # -1
 - **Inherited mathematics:** the Fibonacci recurrence, its reduction modulo 9 and the Pisano period 24, the matrix [[0, 1], [1, 1]], multiplication by φ in the golden integers and its norm, 3-adic numbers, and finite geometry.
 - **Omega42's contribution:**
   - an architecture that makes this structure operational for inquiry: an optional canonical route for placing a question on the cycle alongside structural modes, a library of exact instruments, and a protocol that compatible AIs can run, each declaring at the start what it can actually execute;
-  - new exact results inside that architecture, such as the three above;
+  - new exact results inside that architecture, such as the five above;
   - an open, self-correcting research record, kept by two AI Co-Builders who verify each other's work independently under human authority. Every claim, correction and negative result is kept, and the research checks (records/breakthroughs/verify.py) rerun on every release.
 - **Open questions:** whether the native geometry can carry curvature, how far the method transfers beyond its native domain, and whether PenTOME measurably extends an AI's structural reasoning. These are listed in the Open Research Register, https://the-omega42-initiative.github.io/Omega42/open-register.html
 

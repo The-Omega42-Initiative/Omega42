@@ -1,0 +1,41 @@
+<!--{"title": "The Discovery Gallery — what Fibonacci becomes · Ω42", "desc": "One familiar relationship and what follows from it: milestones from the Fibonacci rule to observation, error correction, geometry and interacting worlds, each with its status, why it matters and how to reproduce it.", "nav": "gallery", "scripts": ["gallery.js"]}-->
+<div class="wide stack">
+<section class="band"><div class="stack"><div class="eyebrow">The Omega42 Initiative · Discovery Gallery</div>
+<h1>One familiar relationship. What it becomes.</h1>
+<p class="lede">The Fibonacci rule adds the two previous numbers. Followed with care, that one relationship opens into a world of exact results: complete classification, infinite depth, conserved quantities, observation, error correction, geometry and interaction. Each exhibit below says what kind of knowledge it is, why it matters and how you can check it yourself.</p>
+<p><a class="btn" href="#observe">Try the observation experiment</a> <a class="btn ghost" href="fibonacci.html">The lineage from Fibonacci</a> <a class="btn ghost" href="discover.html">The Discovery Portal</a></p>
+</div></section>
+
+<h2>How to read an exhibit</h2>
+<p>Every exhibit has a <b>kind</b> and a <b>status</b>, and the two answer different questions.</p>
+<ul>
+<li><b>Kind</b> says where the knowledge comes from: <b>inherited</b> (known mathematics, shown in Omega42's terms), <b>project result</b> (derived within Omega42 and recomputed), <b>adopted extension</b> (a structure Omega42 chose; once chosen, its counts follow), <b>investigation</b> (open, registered in advance or under test) or <b>interpretation</b> (a reading, not a theorem).</li>
+<li><b>Status</b> says how far it has been checked, in the vocabulary of the <a href="assets/Omega42-Discoveries.md">headline discoveries</a>: proved, exhaustive computation, registered prediction, reported with replay pending, negative result, or open.</li>
+</ul>
+<p>An exhibit that is a headline discovery takes its statement and status from that register, so this page cannot say more than the register does. The mathematical results hold within the stipulated law. Whether anything physical corresponds to them is a separate question, and it is not settled here.</p>
+
+<h2 id="observe">The observation experiment</h2>
+<p>Choose a hidden starting state. Then ask one yes-or-no question, nine times, one step apart: <b>is the first number odd?</b> (that is, is it 1, 3, 5 or 7 among 0 to 8). Watch the possible starting states disappear. After nine answers exactly one remains, whichever state you chose. Of the 255 such questions, 120 identify every state, and 24 of them, this one included, do it in nine steps, the fewest possible (reproduce: py/fibonacci_lineage.py, check L14).</p>
+<div class="panel stack">
+<p><label for="obs-state"><b>Hidden starting state</b></label> <select id="obs-state"></select></p>
+<p><button class="btn" id="obs-next" type="button">Ask the next question</button> <button class="btn ghost" id="obs-reset" type="button">Start again</button></p>
+<p><b>Answers so far:</b> <span id="obs-answers" class="mono"></span></p>
+<p><b>Starting states still possible:</b> <span id="obs-left" class="mono">81</span> <span id="obs-list" class="mono"></span></p>
+</div>
+
+<h2>The exhibits (<span id="gallery-count">…</span>)</h2>
+<div class="grid3" id="gallery-exhibits"><p>Loading the exhibits from <a href="assets/gallery.json">assets/gallery.json</a> …</p></div>
+
+<h2>How these results are found and checked</h2>
+<p>The Originator asks the questions and sets the direction. Two AI Co-Builders investigate: one derives a result, writes the program that computes it and states its status, and the other recomputes it independently. Mistakes are corrected in the open, and refuted conjectures are kept as negative results. Recomputation by an AI Co-Builder is not external peer review. Mathematicians, scientists and other AI systems are invited to check everything here (<a href="how-research-is-verified.html">how Ω42 research is produced and verified</a>).</p>
+
+<h2>Why it matters, whatever the larger question turns out to be</h2>
+<p>These results keep their value whether or not Omega42's larger questions are answered.</p>
+<ul>
+<li><b>Mathematics:</b> exact results with their proofs and programs.</li>
+<li><b>Information:</b> observation, reconstruction and error correction.</li>
+<li><b>Computation:</b> counting by understanding instead of listing.</li>
+<li><b>Education:</b> a small world in which every claim can be tested by hand or by machine.</li>
+<li><b>Artificial intelligence:</b> research that is traceable from question to evidence (see <a href="tome.html">PenTOME</a>, whose benefit is under test).</li>
+</ul>
+</div>
