@@ -15,21 +15,24 @@ on the Originator's directive of 26 December 2026) must stay:
      rule in the page's own <style> blocks that hides it;
   O7 fixture integrity: the SHA-256 of the fixture's content (hero, introduction, section order, required sections) equals
      PINNED below and the content_sha256 of the fixture's latest approval entry, so the reference cannot change silently:
-     changing it means changing all three, with the Originator's approval quoted in the new entry.
+     changing it means changing all three, with the Originator's approval quoted in the new entry;
+  O8 authorization (kept apart from integrity): the latest approval entry names a preserved historical approval receipt
+     (site/test/approval_receipts/), whose SHA-256 equals the entry's receipt_sha256, which names the same content hash
+     and quotes the approved headline. O7 says the fixture is unchanged; O8 says that content is the approved content.
 The rendered layout (the opening on the first screen, no horizontal overflow, the hero and introduction visible) is checked
 in a browser by site/test/homepage_layout_check.mjs.
 
     python3 site/test/homepage_opening_check.py                 the source, site/pages/index.html
     python3 site/test/homepage_opening_check.py _site           the built page, _site/index.html
     python3 site/test/homepage_opening_check.py https://...     the served page (after deployment)
-    python3 site/test/homepage_opening_check.py --selftest      the source, and nine negative controls that must fail
+    python3 site/test/homepage_opening_check.py --selftest      the source, and twelve negative controls that must fail
 A change to the opening is made by changing site/test/approved_opening.json with the Originator's approval.
 Standard library only.
 """
 import json, os, re, sys, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SPEC = json.load(open(os.path.join(ROOT, 'site', 'test', 'approved_opening.json'), encoding='utf-8'))
-PINNED = 'ef18a3abc4872a4283c77871eeeec6b4675efc281581fac5c4868fdb4a43f04c'
+PINNED = '83405c03cd058764247c4b89cbf3fe7754f91bd7d7fe610582fbeb6ae65938bd'
 CONTENT_KEYS = ['hero_copy_html', 'welcome_intro_html', 'first_sections', 'practical_before', 'required']
 HIDE = re.compile(r'display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?![.\d])', re.I)
 
@@ -46,6 +49,27 @@ def fixture_problems(spec):
         out.append('O7 the fixture content %s differs from the pinned %s' % (h[:12], PINNED[:12]))
     if not spec.get('approvals') or spec['approvals'][-1].get('content_sha256') != h:
         out.append('O7 the latest approval entry does not name the fixture content %s' % h[:12])
+    return out + receipt_problems(spec, h)
+
+
+def receipt_problems(spec, h, read=None):
+    import hashlib
+    a = (spec.get('approvals') or [{}])[-1]
+    path = a.get('receipt')
+    if not path:
+        return ['O8 the latest approval entry names no approval receipt']
+    try:
+        raw = read(path) if read else open(os.path.join(ROOT, path), 'rb').read()
+    except OSError:
+        return ['O8 the approval receipt %s is missing' % path]
+    out = []
+    if hashlib.sha256(raw).hexdigest() != a.get('receipt_sha256'):
+        out.append('O8 the approval receipt differs from the SHA-256 the approval entry records')
+    text = raw.decode('utf-8')
+    if h not in text:
+        out.append('O8 the approval receipt does not name the content hash %s' % h[:12])
+    if 'A new way to explore existence.' not in text or 'A new way for intelligence to discover.' not in text:
+        out.append('O8 the approval receipt does not quote the approved headline')
     return out
 
 
@@ -154,6 +178,17 @@ def main():
         bad = dict(SPEC); bad['hero_copy_html'] = SPEC['hero_copy_html'].replace('explore', 'examine', 1)
         caught = bool(fixture_problems(bad))
         print('  %s negative control: fixture changed without approval' % ('PASS' if caught else 'FAIL'))
+        ok &= caught
+        h = content_sha(SPEC); rp = SPEC['approvals'][-1]['receipt']
+        real = open(os.path.join(ROOT, rp), 'rb').read()
+        for name, read in (('approval receipt edited', lambda p: real.replace(b'verbatim', b'loosely', 1)),
+                           ('approval receipt removed', lambda p: (_ for _ in ()).throw(OSError(p)))):
+            caught = bool(receipt_problems(SPEC, h, read))
+            print('  %s negative control: %s' % ('PASS' if caught else 'FAIL', name))
+            ok &= caught
+        nore = dict(SPEC); nore['approvals'] = [dict(SPEC['approvals'][-1], receipt=None)]
+        caught = bool(receipt_problems(nore, h))
+        print('  %s negative control: approval without a receipt' % ('PASS' if caught else 'FAIL'))
         ok &= caught
     print('HOMEPAGE OPENING (approved %s): %s' % (SPEC['source_commit'], 'PASS' if ok else 'FAIL'))
     sys.exit(0 if ok else 1)

@@ -14,11 +14,18 @@ permissions:
 jobs:
   access:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash   # bash --noprofile --norc -eo pipefail: a failed check before "| tee" fails its step (ChatGPT's review of PR #103)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Negative control, a failed check fails its step through tee
+        run: |
+          if python3 -c 'raise SystemExit(1)' | tee /dev/null; then echo 'pipefail is not in force'; exit 1; fi
+          echo 'pipefail in force: a failing check piped through tee fails'
       - name: Wait for the deployment to settle
         run: sleep 60
       - name: Public routes, unauthenticated

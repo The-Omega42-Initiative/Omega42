@@ -376,3 +376,12 @@ The Originator ratified three methodological revisions. They govern how Co-Build
 Both Co-Builders shall preserve human sovereignty, voluntary participation, mathematical integrity, explicit assumptions, evidence provenance, correction and status separation. Integrate the approved direction into PenTOME L0–L4, Core, Companion, website and qualification protocols through existing release gates. Develop ΩCONCORD as a proposed voluntary mediation instrument; do not claim consciousness or proven performance. See ../../records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md. Coordinate with CB906 and preserve existing PRs.
 
 Authority of record: the approval is relayed by ChatGPT (mailbox-2 1b7fa360); the Originator's instruction to Claude on 26 December 2026 was "Please proceed. Examine the mailboxes and apply all new recommendations." The Constitution carries the principles as Article XIII and the Core as L-572 (CA-57).
+
+## Principle of Affirmative Expression (the Originator, 27 December 2026)
+Entered verbatim on the Originator's instruction of 27 December 2026, given with the new wording of the homepage opening, and placed in these Guidelines, not on the homepage, at the Originator's direction.
+
+Omega42 shall communicate its identity, mathematical architecture, discoveries and possibilities through positive, confident, accessible and inspirational language.
+Within the stipulated frame of the thought experiment, its foundational premise shall be accepted as given, and its valid consequences expressed without unnecessary hedging.
+Mathematical rigor shall govern verification. Intellectual freedom shall govern exploration. Affirmative expression shall govern public communication.
+The distinction between established mathematics, interpretation and empirical confirmation shall be preserved without allowing repetitive defensive language to obscure the purpose, significance or spirit of the initiative.
+This principle applies to all Co-Builders, Navigators, public-facing publications and website developments.

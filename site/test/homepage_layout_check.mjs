@@ -2,15 +2,14 @@
 //   node site/test/homepage_layout_check.mjs http://127.0.0.1:8000
 // At 390x844 (phone) and 1280x800 (desktop): no horizontal overflow; the hero heading starts on the first screen; the hero
 // copy and the welcome introduction are rendered (non-zero size, visible, not transparent); the introduction comes before
-// the discoveries. At 360x640 (a short phone) the same, except that the heading's position is reported, not required:
-// there the emblem, which the doorway check requires to fill the first screen of a phone, comes first (an open design
-// decision, CB-912).
+// the discoveries. The same at 360x640 and 320x568 (short phones): the approved opening takes precedence over the earlier
+// full-screen emblem rule (the Originator, 27 December 2026), and the emblem's size follows the screen height.
 import {chromium} from 'playwright';
 const base = (process.argv[2] || 'http://127.0.0.1:8000') + '/index.html';
 const browser = await chromium.launch();
 const fails = [];
 try {
-  for (const [w, h, strict] of [[390, 844, true], [1280, 800, true], [360, 640, false]]) {
+  for (const [w, h, strict] of [[390, 844, true], [1280, 800, true], [360, 640, true], [320, 568, true]]) {
     const page = await browser.newPage({viewport: {width: w, height: h}});
     await page.goto(base, {waitUntil: 'domcontentloaded'});
     await page.waitForTimeout(500);

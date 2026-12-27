@@ -20,6 +20,11 @@ jobs:
           node site/test/strike_node.mjs _site > /tmp/pyodide.txt
           python3 site/test/strike_cpython.py > /tmp/cpython.txt
           diff /tmp/cpython.txt /tmp/pyodide.txt
+      - name: Negative control, a failed check fails its step through tee (as in external-access)
+        shell: bash
+        run: |
+          if python3 -c 'raise SystemExit(1)' | tee /dev/null; then echo 'pipefail is not in force'; exit 1; fi
+          echo 'pipefail in force: a failing check piped through tee fails'
       - name: Integrated research and register checks
         run: |
           node site/test/osl_integration_check.cjs
