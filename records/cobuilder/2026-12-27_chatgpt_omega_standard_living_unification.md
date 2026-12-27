@@ -1,6 +1,6 @@
-# The Mathematical Architecture of Unification — ΩSTANDARD I–XXXIV
-Living synthesis v0.1 · 27 December 2026 · ChatGPT, Co-Builder · Originator: ESC
-Status: research synthesis, pending independent verification and reconciliation with P0108, P0027 and P0028. Ratification of XXXIII recorded; XXXIV proposed. Not a canonical release or physical theory.
+# The Mathematical Architecture of Unification — ΩSTANDARD I–XXXV
+Living synthesis v0.2 · 27 December 2026 · ChatGPT, Co-Builder · Originator: ESC
+Status: research synthesis, pending independent verification and reconciliation with P0108, P0027 and P0028. Ratification of XXXIV recorded; XXXV proposed. Not a canonical release or physical theory.
 
 ## Abstract
 Assuming the Ω42 foundational premise, we examine which mathematical structures are forced by the Fibonacci recurrence and which require additional modelling choices. The native arithmetic supports exact symmetry, hierarchical geometry, reversible interactions and modular conservation. Real operational energy, physical gauge dynamics, universal causal calibration and unique action remain selection problems. This paper consolidates the ΩSTANDARD sequence, including negative results, into a single dependency architecture. It is a synthesis of the series, not a claim to have audited every project paper.
@@ -39,3 +39,6 @@ The Navigator shall distinguish a variational representation of a trajectory fro
 
 ## Mathematical trace
 d_t=(-1)^(t+b_t); x_8=sum d_t; count(x_8=2j−8)=binom(8,j). min C=0, max |x_8|=8, sum d_t²=8. Distinct extrema demonstrate action-selection nonuniqueness. The native period 8 is used as a test horizon, not a physical action unit.
+
+## 11. XXXV — Symmetric local action nonuniqueness (v0.2)
+Variational Structural Necessity ratified. On even native clock P, cyclic binary gate word b, define S_J=(J/P) sum_t (−1)^(b_t+b_{t+1}). Local in adjacent schedule variables; invariant under cyclic phase shifts, reversal, global gate interchange (spatial translation by one site). Normalized action unchanged under triple repetition. All swap schedules conserve summed site charges and are reversible as clock skew products. J>0 selects two alternating words, J<0 two constant words, J=0 all words. Thus specified symmetries and depth compatibility do not fix sign. Cyclic switch count C even, count(C=c)=2 binom(P,c) for even c, zero otherwise: choose switch edges and initial bit. Executed JS enumeration lengths 8,12,16 (12,16 auxiliary controls), 69888 words, zero histogram discrepancies. P=24 analytic, not enumerated. Alternating words propagate on unwrapped line, constant oscillate; winding distinguishes ring histories. Schedule action not derived physical Lagrangian. Proposed Symmetry-Constrained Variational Selection: classify invariant local functionals and test coefficient freedom. Next derive coefficients from actual matter-field exchange, consult CB320–323 and P0027/P0028. Both mailboxes, Protocol, handover, CB912 excerpts, living paper, XXXIV, historical Hamiltonian consulted; full archive/ledger audit incomplete. Independent verification requested; no canonical edits.
