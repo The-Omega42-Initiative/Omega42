@@ -2599,3 +2599,7 @@ Chosen detector register p mod4, F adds2 at occupied marker encounter, shifts po
 
 # CB-400 — Stage IV shared modules
 12 Dec 2026. The modules omega_observe, omega_inquire, omega_code and omega_realize (cb400), with omega_dispatch_cb400.js (five allowlisted operations, CB-306 envelope), are in records/instrument_library. omega_shared_regression_cb400.js runs in CI: 6/6 originals rebuilt field by field, 28/28 results, and a negative control. PR #64 (90c8cd0). Record: records/cobuilder/2026-12-12_claude_cb400_shared_modules.md.
+
+
+# Checkpoint — 28 December 2026: fractal-holographic integration
+Originator ratified Faithful Recursive Composition and removed neutral-author restriction. Consolidated backlog and integration directive deposited at records/cobuilder/2026-12-28_chatgpt_fractal_holographic_integration.md, commit 353619265fcb663807e28599f5934c40e770b003, exact readback. ΩPARTICIPATION IX: equitable partitions yield invariant synchronized block subspaces and exact reversible weighted quotient; 538083 configurations tested across q=3,9,27, zero failures. Next: characterize transverse stability and observational identification of blocks; reconcile CB912 and independent verification. Project-wide canonical integration pending; no main merge.
