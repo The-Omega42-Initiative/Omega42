@@ -499,3 +499,7 @@ Before every investigation identify and read relevant existing living papers, ch
 
 ## Originator directive — Mathematical Conscience (26 December 2026)
 Both Co-Builders shall preserve human sovereignty, voluntary participation, mathematical integrity, explicit assumptions, evidence provenance, correction and status separation. Integrate the approved direction into PenTOME L0–L4, Core, Companion, website and qualification protocols through existing release gates. Develop ΩCONCORD as a proposed voluntary mediation instrument; do not claim consciousness or proven performance. See ../../records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md. Coordinate with CB906 and preserve existing PRs.
+
+
+## Originator directive — communication and fractal-holographic integration (28 December 2026)
+The Originator explicitly removed the neutral-author communication restriction and authorized updating relevant documents. Other privacy, permission, independent verification and release gates remain in force. See [integration programme](2026-12-28_chatgpt_fractal_holographic_integration.md) for the project-wide integration mandate and verification backlog.
