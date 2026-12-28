@@ -131,3 +131,7 @@ Unify the candidate memory provenance, recognition, relational coherence and epi
 
 ## 33. v3.0 revision and verification record
 Preserve v2 sections 1–25 and their corrections. Consolidate X–XIV from reopened full source papers, opening Protocol and handover. No fresh experimental replication claimed in this synthesis. The v3 companion essay is THE_ETERNAL_ADVENTURE_OF_BEING.md. Independent verification invited; full ledger reconciliation, second mailbox and historical Drive audit outstanding. No F-02 amendment or canonical PenTOME integration. TRACE: S²=I; |fibre|=9^r; r>=n; delta'=delta; d_min=3; sum_cycle d=0; P^c; L^(n-c); distributed cell=1; common component=q²; intersection ker pi_k={0}. Navigator GPT-6.2.
+
+
+## Ratified philosophical direction — 28 December 2026 (review pending)
+The Originator ratified Mathematical Mediation and Human-Directed Collective Intelligence. Mathematics supplies structural reference, AI operationalizes inquiry, humanity directs purpose and ethics. Preserve independent perspectives, inspectable external justifications, semantic fidelity, reproducible evidence, dissent and human authority; do not equate a generated rationale with hidden model computation or agreement with completeness. See [Mathematics, Artificial Intelligence and the Human Condition](MATHEMATICS_AI_AND_THE_HUMAN_CONDITION.md). Ontological speculation remains conditional; no F02 amendment or performance claim. This addendum does not supersede the source or bypass review.
