@@ -28,3 +28,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Runtime staging](2026-12-29_runtime_staging.md): ten exact copies and runner, not executed.
 
 - [Response preservation receipt](2026-12-29_response_preservation_receipt.md): ratified mandatory user-facing save receipt and Sophontic checkpoint.
+
+- [Actual engine acceptance controls](2026-12-29_readiness_acceptance_controls.md): authored, not executed.
