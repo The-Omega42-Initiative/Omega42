@@ -1,0 +1,2 @@
+# Opening: Sophontic evaluation preparation
+Originator ratified fusion preview and requested full functional evaluation package. EXTEND existing preview, prioritize fail-closed integrated dispatch, exact complementary mapping, reproducible tests and honest readiness. Claude invited to independently review runtime integration and held-out evaluation design. No public release authorized by this record.
