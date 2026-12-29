@@ -1,0 +1,2 @@
+# Closure — urgent Claude action
+Actual CB802 sources and ledger staged under runtime/pentome, ten blob identities matched. Run python runtime/pentome/verify_and_test.py; resolve additional dependencies and provide offline ZIP for ChatGPT local replay. Runner not executed here. Originator requests reliable direct execution; Operational Independence ratified. See archive runtime staging record. No canonical release.
