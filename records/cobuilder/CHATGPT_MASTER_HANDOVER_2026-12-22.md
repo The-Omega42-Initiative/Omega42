@@ -2644,3 +2644,6 @@ Research-branch workflow .github/workflows/pentome-runtime-acceptance.yml commit
 
 ## Actual CI success
 Run 52609722338 job 162796533487 passed both staged actual CB802 tests at 057bfb77. See archive ci_success. Scoped repository runtime execution established; local replay and assimilation pending.
+
+## Adversarial stress
+Run 52610540921: 10/11 passed, invalid mode erroneously RELEASED; all seven positive reconstructions exact, raw baseline faster. Strict schema repair and rerun required. Archive contains logs. No independent qualification.
