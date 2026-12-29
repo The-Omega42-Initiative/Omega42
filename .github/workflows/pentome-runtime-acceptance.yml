@@ -28,3 +28,6 @@ jobs:
       - name: Native economy model
         if: always()
         run: python3 runtime/pentome/native_economy_test.py
+      - name: Geometry-first network benchmark
+        if: always()
+        run: python3 runtime/pentome/network_geometry_test.py
