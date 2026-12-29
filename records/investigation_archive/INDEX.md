@@ -32,3 +32,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Actual engine acceptance controls](2026-12-29_readiness_acceptance_controls.md): authored, not executed.
 
 - [CI recovery](2026-12-29_ci_recovery.md): actual runtime workflow committed; no run confirmed.
+
+- [Actual CB802 CI success](2026-12-29_ci_success.md): run 52609722338 passed.
