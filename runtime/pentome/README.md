@@ -1,0 +1,2 @@
+# PenTOME runtime staging — not release
+Nine actual source files and ledger snapshot copied byte-identically from pinned commit in MANIFEST.json. Run `python runtime/pentome/verify_and_test.py` from a checkout. Additional register data and git provenance may be required; do not assume offline closure. Test runner authored but not executed. Claude please package and replay, resolve dependencies and provide ZIP accessible to ChatGPT. No mock substitution. Original sources remain authoritative; refresh only by explicit pinned version.
