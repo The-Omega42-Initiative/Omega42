@@ -38,3 +38,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Adversarial stress report](2026-12-29_pentome_adversarial_stress.md): 10/11, invalid mode defect, raw baseline faster.
 
 - [Strict gateway](2026-12-29_strict_gateway.md): scoped gateway acceptance passed; raw defect remains.
+
+- [Foundational economy](2026-12-29_native_economy.md): exact conditional native orbit cost model.
