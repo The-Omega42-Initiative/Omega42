@@ -2620,3 +2620,6 @@ records/cobuilder/2026-12-28_chatgpt_omega_participation_xi.md — collective su
 
 ## Archive inventory checkpoint — 29 December 2026
 1,712 historical source paths indexed in records/investigation_archive/HISTORICAL_INVENTORY_2026-12-29.md. Metadata only; actual CB802 integration still outstanding. Review original blob identifiers, reconcile later snapshot and classify content before claiming complete preservation.
+
+## ΩWEB archive retrieval checkpoint
+Existing query.py and register_consult.py consulted. Archive retrieval crosswalk deposited; filename-only counts PenTOME41 geometry77 mapping5 assimilation5 unification21 consciousness2 verification13. No semantic integration or CB802 execution. Next actual engine dependency closure; do not create another mock preview.
