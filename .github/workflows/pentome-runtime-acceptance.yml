@@ -20,3 +20,5 @@ jobs:
         run: python3 runtime/pentome/verify_and_test.py
       - name: Actual acceptance controls
         run: python3 runtime/pentome/actual_engine_test.py
+      - name: Adversarial developer stress suite
+        run: python3 runtime/pentome/stress_test.py
