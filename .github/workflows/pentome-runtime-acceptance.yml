@@ -34,3 +34,6 @@ jobs:
       - name: Bounded-noise network benchmark
         if: always()
         run: python3 runtime/pentome/network_noise_test.py
+      - name: Distributed excitation benchmark
+        if: always()
+        run: python3 runtime/pentome/network_excitation_test.py
