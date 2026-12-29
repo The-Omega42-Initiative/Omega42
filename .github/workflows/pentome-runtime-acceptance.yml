@@ -1,0 +1,22 @@
+name: PenTOME runtime acceptance
+on:
+  push:
+    branches: [cobuilder/mailbox-2]
+    paths:
+      - 'runtime/pentome/**'
+      - '.github/workflows/pentome-runtime-acceptance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Actual CB802 selftest
+        run: python3 runtime/pentome/verify_and_test.py
+      - name: Actual acceptance controls
+        run: python3 runtime/pentome/actual_engine_test.py
