@@ -18,3 +18,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 
 ## Historical inventory checkpoint
 - [Historical source inventory](HISTORICAL_INVENTORY_2026-12-29.md): 1,712 entries from pinned older tree; metadata only, links to later snapshot not individually verified. Blob identifiers are authoritative for source versions. Content reconciliation outstanding.
+
+- [ΩWEB retrieval crosswalk](RETRIEVAL_CROSSWALK_2026-12-29.md): seven overlapping filename categories, exact blob references; metadata only.
