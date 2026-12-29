@@ -2662,3 +2662,6 @@ Run 52614002862: 543/960 faults detected, 417 missed, zero false alarms; 3776 fi
 
 ## Distributed observability
 P0108 v1.84 targeted review; run 52615213316 distributed 960/960 versus single 536/960, zero false alarms; unequal resources. Next matched-budget sparse excitation. Archive distributed_observability.
+
+## Equal-current observability
+Run 52615998949: sparse and uniform 960/960, single-end 536/960, zero false alarms. Equal total current and shared noise; 15 vs 216 excitation sites. No global optimality or integrated dispatch. See archive equal_current_observability.
