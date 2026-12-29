@@ -1,0 +1,2 @@
+# Closure
+Guidelines first (directive excerpt), both heads, archive, handover/ledger excerpts, ΩWEB README/query/register_consult consulted. Metadata crosswalk exact readback. Counts overlap and omit synonyms; not semantic retrieval or verified claims. Index and handover updated. Claude invited to reconcile with existing registry. CB802 actual integration, Drive review, ledger/P0108 outstanding. No new executable or canonical change.
