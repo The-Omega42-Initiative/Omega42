@@ -33,7 +33,7 @@ function extended(request,legacy){
  if(!["penrose_trace","penrose_reconstruct","authenticate"].includes(op))return legacy(request);
  const k=p.depth;if(!Number.isInteger(k)||k<1||k>6)throw Error("depth 1..6");const q=3**k,m=x=>(x%q+q)%q;
  const valid=(x,n)=>Array.isArray(x)&&x.length===n&&x.every(t=>Number.isInteger(t)&&t>=0&&t<q);
- if(op==="authenticate"){if(!valid(p.readings,4))throw Error("four canonical readings required");let z=p.readings;const candidates=[[z[0],z[1]],[m(2*z[1]-z[2]),m(z[2]-z[1])],[m(2*z[2]-z[3]),m(z[3]-z[2])]];for(let [a,b] of candidates){let code=[a,b,m(a+b),m(a+2*b)],e=z.map((x,i)=>m(x-code[i]));if(e.filter(Boolean).length<=1)return {state:[a,b],code,error:e,scope:"at most one scalar fault; no common-mode provenance guarantee"}}return {state:null,scope:"outside correctable domain"}}
+ if(op==="authenticate"){if(!valid(p.readings,4))throw Error("four canonical readings required");let z=p.readings;const candidates=[[z[0],z[1]],[m(z[2]-z[1]),z[1]],[m(2*z[2]-z[3]),m(z[3]-z[2])]];for(let [a,b] of candidates){let code=[a,b,m(a+b),m(a+2*b)],e=z.map((x,i)=>m(x-code[i]));if(e.filter(Boolean).length<=1)return {state:[a,b],code,error:e,scope:"at most one scalar fault; no common-mode provenance guarantee"}}return {state:null,scope:"outside correctable domain"}}
  const add=(a,b)=>[m(a[0]+b[0]),m(a[1]+b[1])],neg=a=>a.map(x=>m(-x)),mul=(a,b)=>[m(a[0]*b[0]+a[1]*b[1]),m(a[0]*b[1]+a[1]*b[0]+a[1]*b[1])],h=[q-1,1],two=[2%q,0],j=add(mul(h,h),neg(two));
  if(!valid(p.values,4))throw Error("four canonical coefficients required");let u=p.values.slice(0,2),v=p.values.slice(2);
  if(op==="penrose_trace")return {values:[...add(mul(two,u),mul(h,v)),...add(mul(h,u),mul(j,v))],scope:"adopted cyclotomic extension, relative trace"};
