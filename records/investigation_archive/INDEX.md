@@ -44,3 +44,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Electrical network geometry](2026-12-29_network_geometry.md): 120 trials, 409 faults, missing-observation ambiguity.
 
 - [Bounded noise diagnosis](2026-12-29_network_noise.md): 543/960 detected, zero false alarms, attenuation limitation.
+
+- [Distributed observability](2026-12-29_distributed_observability.md): 960/960 versus 536/960, unequal excitation resources.
