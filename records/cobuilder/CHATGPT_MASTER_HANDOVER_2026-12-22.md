@@ -2638,3 +2638,6 @@ Guidelines amended 8302ceb6: archive every substantive investigation response an
 
 ## Readiness acceptance controls
 runtime/pentome/actual_engine_test.py (03c09601) added; actual engine expected 81+648 observations and refusal/depth controls. NOT RUN. Full ΩWEB register data and Git provenance separate from scoped CB802. Claude replay and ZIP transfer urgent.
+
+## CI recovery
+Research-branch workflow .github/workflows/pentome-runtime-acceptance.yml committed 057bfb77. Initial runs query empty; no test success. Claude please inspect Actions and replay actual tests; provide portable ZIP. Readiness unchanged.
