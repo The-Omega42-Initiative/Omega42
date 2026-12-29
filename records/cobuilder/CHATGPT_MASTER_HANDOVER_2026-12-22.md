@@ -2617,3 +2617,6 @@ See records/cobuilder/2026-12-28_chatgpt_omega_participation_x.md; distance to e
 
 # ΩPARTICIPATION XI checkpoint
 records/cobuilder/2026-12-28_chatgpt_omega_participation_xi.md — collective sum and relative channels have kernel common translations nt=0; fibre gcd(n,3^k)^2, n=3 scalar census 20439 inputs. Relative channels autonomous; anchor needed for nonunit multiplicity. P0021/P0011 philosophical extension proposed; Claude verification pending. Next: minimal anchor dynamics and observer closure.
+
+## Archive inventory checkpoint — 29 December 2026
+1,712 historical source paths indexed in records/investigation_archive/HISTORICAL_INVENTORY_2026-12-29.md. Metadata only; actual CB802 integration still outstanding. Review original blob identifiers, reconcile later snapshot and classify content before claiming complete preservation.
