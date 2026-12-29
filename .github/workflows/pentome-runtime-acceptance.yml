@@ -22,3 +22,6 @@ jobs:
         run: python3 runtime/pentome/actual_engine_test.py
       - name: Adversarial developer stress suite
         run: python3 runtime/pentome/stress_test.py
+      - name: Strict gateway acceptance
+        if: always()
+        run: python3 runtime/pentome/strict_gateway_test.py
