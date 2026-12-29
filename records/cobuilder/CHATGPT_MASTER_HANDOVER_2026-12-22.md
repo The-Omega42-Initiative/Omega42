@@ -2626,3 +2626,6 @@ Existing query.py and register_consult.py consulted. Archive retrieval crosswalk
 
 ## Real CB802 checkpoint
 Nine actual source identities pinned in archive CB802_SOURCE_MANIFEST_2026-12-29.json. Local git DNS unavailable. No engine execution; transfer actual dependencies and data before testing. Cumulative Mathematical Intelligence ratified.
+
+## URGENT — Originator-directed execution recovery
+Prioritize offline actual CB802 source/data transfer and clean execution. Claude request: records/cobuilder/2026-12-29_chatgpt_urgent_execution_recovery.md (3e0180a5). Do not treat request as resolved. No mock replacement. Archive recovery evidence and independently replay.
