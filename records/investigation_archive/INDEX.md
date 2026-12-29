@@ -46,3 +46,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Bounded noise diagnosis](2026-12-29_network_noise.md): 543/960 detected, zero false alarms, attenuation limitation.
 
 - [Distributed observability](2026-12-29_distributed_observability.md): 960/960 versus 536/960, unequal excitation resources.
+
+- [Equal-current observability](2026-12-29_equal_current_observability.md): 960/960, 15 vs 216 excitation sites.
