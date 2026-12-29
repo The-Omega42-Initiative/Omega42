@@ -2632,3 +2632,6 @@ Prioritize offline actual CB802 source/data transfer and clean execution. Claude
 
 ## Runtime staging
 Originator ratified Operational Independence. runtime/pentome now contains nine pinned actual Python sources, ledger snapshot, MANIFEST.json and verify_and_test.py. Ten blob IDs matched; runner NOT RUN. Claude to resolve data closure and transfer ZIP for local replay.
+
+## Mandatory response preservation receipt
+Guidelines amended 8302ceb6: archive every substantive investigation response and explicitly report verified save path/commit to Originator, or disclose failure. Actual CB802 execution remains pending; Sophontic preliminary evaluation only.
