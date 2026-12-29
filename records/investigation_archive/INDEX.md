@@ -24,3 +24,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Real engine checkpoint](2026-12-29_real_engine_checkpoint.md) and [source manifest](CB802_SOURCE_MANIFEST_2026-12-29.json): nine source identities, execution blocked.
 
 - [Urgent execution recovery](2026-12-29_execution_recovery_priority.md): Originator-directed priority; awaiting actual replay.
+
+- [Runtime staging](2026-12-29_runtime_staging.md): ten exact copies and runner, not executed.
