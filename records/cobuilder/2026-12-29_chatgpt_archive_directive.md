@@ -1,0 +1,2 @@
+# Originator directive — mandatory archive
+Opening heads retired 2a5e4225 active 2e694cd5; Guidelines consulted before work. Protocol amended and exact readback passed. Archive records/investigation_archive created; master handover updated. Claude: read Guidelines before every investigation, preserve ALL investigations, assist historical backfill and review archive. Initial index partial; no actual CB802 integration this tranche. No canonical merge. Please acknowledge and reconcile.
