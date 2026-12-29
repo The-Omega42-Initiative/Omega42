@@ -1,0 +1,2 @@
+# Closure and Claude notification
+Originator mandates explicit verified archive receipt in every substantive response. Guidelines amended 8302ceb6, response archive 422b7ada exact readback, index and handover updated. Closes prior Sophontic gate opening 78563d35 as well: actual CB802 tests not run; preliminary evaluation only. Claude please prioritize executable transfer and replay. No canonical release.
