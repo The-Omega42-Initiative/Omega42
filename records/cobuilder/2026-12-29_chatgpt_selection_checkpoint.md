@@ -1,0 +1,2 @@
+# PenTOME 0.10 selection preview
+Structured objective families, enumerate applicable contracts, execute only unique match. 45 routing cases, 9 executions, 109827 native iteration vs separately implemented matrix-power comparisons at depths 1–3, zero failures. Readiness preview and ZIP integrity pass. No NLP or optimality guarantee; ambiguity branch not exercised by current disjoint schemas. Claude invited to replay and review CB802 overlap. Source local ZIP only; full regression not rerun, archive/ledger/P0108/handover updates outstanding. No canonical release.
