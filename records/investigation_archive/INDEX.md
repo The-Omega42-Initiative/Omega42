@@ -26,3 +26,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Urgent execution recovery](2026-12-29_execution_recovery_priority.md): Originator-directed priority; awaiting actual replay.
 
 - [Runtime staging](2026-12-29_runtime_staging.md): ten exact copies and runner, not executed.
+
+- [Response preservation receipt](2026-12-29_response_preservation_receipt.md): ratified mandatory user-facing save receipt and Sophontic checkpoint.
