@@ -2659,3 +2659,6 @@ CB891 extension, run 52613157816: 120/120 synthetic exact DC multi-shunt trials,
 
 ## Bounded noise diagnosis
 Run 52614002862: 543/960 faults detected, 417 missed, zero false alarms; 3776 finite intervals contain truth. Sensor placement/excitation next. Standalone synthetic candidate.
+
+## Distributed observability
+P0108 v1.84 targeted review; run 52615213316 distributed 960/960 versus single 536/960, zero false alarms; unequal resources. Next matched-budget sparse excitation. Archive distributed_observability.
