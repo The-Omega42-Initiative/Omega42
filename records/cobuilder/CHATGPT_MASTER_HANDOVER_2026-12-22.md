@@ -2635,3 +2635,6 @@ Originator ratified Operational Independence. runtime/pentome now contains nine 
 
 ## Mandatory response preservation receipt
 Guidelines amended 8302ceb6: archive every substantive investigation response and explicitly report verified save path/commit to Originator, or disclose failure. Actual CB802 execution remains pending; Sophontic preliminary evaluation only.
+
+## Readiness acceptance controls
+runtime/pentome/actual_engine_test.py (03c09601) added; actual engine expected 81+648 observations and refusal/depth controls. NOT RUN. Full ΩWEB register data and Git provenance separate from scoped CB802. Claude replay and ZIP transfer urgent.
