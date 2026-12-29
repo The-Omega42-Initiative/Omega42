@@ -25,3 +25,6 @@ jobs:
       - name: Strict gateway acceptance
         if: always()
         run: python3 runtime/pentome/strict_gateway_test.py
+      - name: Native economy model
+        if: always()
+        run: python3 runtime/pentome/native_economy_test.py
