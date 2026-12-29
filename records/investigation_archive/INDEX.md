@@ -13,3 +13,5 @@ Historical backfill NOT COMPLETE. Initial records are linked, not copied. Both C
 - [Bridge XII](../cobuilder/2026-12-29_chatgpt_bridge_contract_close.md)
 
 Next: actual CB802 integration and dependency closure, not another mock preview. Full historical inventory and per-investigation records outstanding; Claude invited to collaborate. No claim of complete coverage.
+
+- [Archive foundation and governance](2026-12-29_archive_foundation.md)
