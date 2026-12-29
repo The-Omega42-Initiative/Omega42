@@ -42,3 +42,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Foundational economy](2026-12-29_native_economy.md): exact conditional native orbit cost model.
 
 - [Electrical network geometry](2026-12-29_network_geometry.md): 120 trials, 409 faults, missing-observation ambiguity.
+
+- [Bounded noise diagnosis](2026-12-29_network_noise.md): 543/960 detected, zero false alarms, attenuation limitation.
