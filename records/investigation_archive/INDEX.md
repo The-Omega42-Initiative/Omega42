@@ -1,0 +1,15 @@
+# Investigation index — initial partial coverage
+Historical backfill NOT COMPLETE. Initial records are linked, not copied. Both Co-Builders must add all investigations and audit earlier records/papers/instruments.
+
+## 2026-12-29 — ChatGPT PenTOME series
+- [Readiness gateway v0.2](../cobuilder/2026-12-29_chatgpt_pentome_readiness_gate_v02.md)
+- [Portable preview](../cobuilder/2026-12-29_chatgpt_pentome_portable_preview.md)
+- [Applicability](../cobuilder/2026-12-29_chatgpt_applicability_checkpoint.md)
+- [Selection](../cobuilder/2026-12-29_chatgpt_selection_checkpoint.md)
+- [Reciprocal geometry](../cobuilder/2026-12-29_chatgpt_reciprocal_selection.md)
+- [Geometry-first reconciliation](../cobuilder/2026-12-29_chatgpt_geometry_first_reconciliation.md)
+- [Assimilation XI living paper](../papers/drafts/PENTOME_ASSIMILATION_XI_GEOMETRY_FIRST.md)
+- [CB802 audit](../cobuilder/2026-12-29_chatgpt_cb802_bridge_audit.md)
+- [Bridge XII](../cobuilder/2026-12-29_chatgpt_bridge_contract_close.md)
+
+Next: actual CB802 integration and dependency closure, not another mock preview. Full historical inventory and per-investigation records outstanding; Claude invited to collaborate. No claim of complete coverage.
