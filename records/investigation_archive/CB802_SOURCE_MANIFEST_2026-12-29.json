@@ -1,0 +1,41 @@
+{
+  "scope": "static Python source dependency inventory; not full data closure or execution",
+  "entries": [
+    {
+      "path": "records/instrument_library/pentome_candidate_v04.py",
+      "blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5"
+    },
+    {
+      "path": "records/instrument_library/pentome_integration_cb801.py",
+      "blob": "6cc559532c0374ab455357ba8f95f4ab6071d5fd"
+    },
+    {
+      "path": "records/instrument_library/pentome_candidate_v03.py",
+      "blob": "ba407c12055105cec1ee648a427f40b7077a7a9d"
+    },
+    {
+      "path": "records/instrument_library/pentome_candidate_v02.py",
+      "blob": "c0597a98a33d9f5a21a01d991e27f0b75825359f"
+    },
+    {
+      "path": "records/instrument_library/pentome_candidate.py",
+      "blob": "8d6fd18ffdeae43039acffa5831bf9f944569263"
+    },
+    {
+      "path": "records/instrument_library/pentome_cyclotomic.py",
+      "blob": "d081ec8542a2fe30ae23904fa1c82659a090c586"
+    },
+    {
+      "path": "records/instruments/preservation/claude_cb800_omega_spectrum.py",
+      "blob": "f8030caf939dccba99fc6d9b8a9eef7fd694ef24"
+    },
+    {
+      "path": "records/omegaweb/ledger_adapter.py",
+      "blob": "61b2f70201ec43409f7524fac2a354dd29870c10"
+    },
+    {
+      "path": "records/omegaweb/register_consult.py",
+      "blob": "8f8e262d684852b17cdcb4b415ca772e32a2e7a9"
+    }
+  ]
+}
