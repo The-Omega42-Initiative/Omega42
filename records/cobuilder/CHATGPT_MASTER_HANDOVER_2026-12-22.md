@@ -2653,3 +2653,6 @@ Run 52611440216 gateway acceptance success, raw legacy stress failure retained. 
 
 ## Foundational economy
 Originator ratified economy and trace to Fibonacci law. Native economy candidate and tests run 52612316571; see archive. Conditional model only; actual adaptive dispatch and optimization outstanding.
+
+## Geometry-first electrical benchmark
+CB891 extension, run 52613157816: 120/120 synthetic exact DC multi-shunt trials, 409 faults recovered; missing voltage ambiguity witness. Standalone instrument not integrated. Geometry-first priority reaffirmed. See archive network_geometry.
