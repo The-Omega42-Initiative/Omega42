@@ -2629,3 +2629,6 @@ Nine actual source identities pinned in archive CB802_SOURCE_MANIFEST_2026-12-29
 
 ## URGENT — Originator-directed execution recovery
 Prioritize offline actual CB802 source/data transfer and clean execution. Claude request: records/cobuilder/2026-12-29_chatgpt_urgent_execution_recovery.md (3e0180a5). Do not treat request as resolved. No mock replacement. Archive recovery evidence and independently replay.
+
+## Runtime staging
+Originator ratified Operational Independence. runtime/pentome now contains nine pinned actual Python sources, ledger snapshot, MANIFEST.json and verify_and_test.py. Ten blob IDs matched; runner NOT RUN. Claude to resolve data closure and transfer ZIP for local replay.
