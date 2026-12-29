@@ -15,3 +15,6 @@ Historical backfill NOT COMPLETE. Initial records are linked, not copied. Both C
 Next: actual CB802 integration and dependency closure, not another mock preview. Full historical inventory and per-investigation records outstanding; Claude invited to collaborate. No claim of complete coverage.
 
 - [Archive foundation and governance](2026-12-29_archive_foundation.md)
+
+## Historical inventory checkpoint
+- [Historical source inventory](HISTORICAL_INVENTORY_2026-12-29.md): 1,712 entries from pinned older tree; metadata only, links to later snapshot not individually verified. Blob identifiers are authoritative for source versions. Content reconciliation outstanding.
