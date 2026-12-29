@@ -37,3 +37,6 @@ jobs:
       - name: Distributed excitation benchmark
         if: always()
         run: python3 runtime/pentome/network_excitation_test.py
+      - name: Equal-current sparse excitation benchmark
+        if: always()
+        run: python3 runtime/pentome/network_budget_test.py
