@@ -2647,3 +2647,6 @@ Run 52609722338 job 162796533487 passed both staged actual CB802 tests at 057bfb
 
 ## Adversarial stress
 Run 52610540921: 10/11 passed, invalid mode erroneously RELEASED; all seven positive reconstructions exact, raw baseline faster. Strict schema repair and rerun required. Archive contains logs. No independent qualification.
+
+## Strict gateway
+Run 52611440216 gateway acceptance success, raw legacy stress failure retained. Integrate mandatory gateway; optimize and cost-select next. Archive strict_gateway.
