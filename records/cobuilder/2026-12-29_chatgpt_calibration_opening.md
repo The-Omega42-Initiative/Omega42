@@ -1,0 +1,2 @@
+# Opening — calibration extension
+Both mailbox heads checked: retired 2a5e4225, active 6374037f. Protocol directives, master and Claude handover openings, ledger tail consulted. Originator ratified 0.6 calibration and requested Guidelines familiarity. EXTEND portable preview; prior 0.6 local receipt reports 819 seeds, not independently qualified. Claude invited to review composition of A and doubling, scope of reversible encodings, and CB802 integration overlap. No canon or release change. Historical archive and complete ledger audit outstanding.
