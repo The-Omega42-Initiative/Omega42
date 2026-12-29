@@ -2656,3 +2656,6 @@ Originator ratified economy and trace to Fibonacci law. Native economy candidate
 
 ## Geometry-first electrical benchmark
 CB891 extension, run 52613157816: 120/120 synthetic exact DC multi-shunt trials, 409 faults recovered; missing voltage ambiguity witness. Standalone instrument not integrated. Geometry-first priority reaffirmed. See archive network_geometry.
+
+## Bounded noise diagnosis
+Run 52614002862: 543/960 faults detected, 417 missed, zero false alarms; 3776 finite intervals contain truth. Sensor placement/excitation next. Standalone synthetic candidate.
