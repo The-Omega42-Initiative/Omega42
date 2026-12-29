@@ -22,3 +22,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [ΩWEB retrieval crosswalk](RETRIEVAL_CROSSWALK_2026-12-29.md): seven overlapping filename categories, exact blob references; metadata only.
 
 - [Real engine checkpoint](2026-12-29_real_engine_checkpoint.md) and [source manifest](CB802_SOURCE_MANIFEST_2026-12-29.json): nine source identities, execution blocked.
+
+- [Urgent execution recovery](2026-12-29_execution_recovery_priority.md): Originator-directed priority; awaiting actual replay.
