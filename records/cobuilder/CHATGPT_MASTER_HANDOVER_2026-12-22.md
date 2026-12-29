@@ -2641,3 +2641,6 @@ runtime/pentome/actual_engine_test.py (03c09601) added; actual engine expected 8
 
 ## CI recovery
 Research-branch workflow .github/workflows/pentome-runtime-acceptance.yml committed 057bfb77. Initial runs query empty; no test success. Claude please inspect Actions and replay actual tests; provide portable ZIP. Readiness unchanged.
+
+## Actual CI success
+Run 52609722338 job 162796533487 passed both staged actual CB802 tests at 057bfb77. See archive ci_success. Scoped repository runtime execution established; local replay and assimilation pending.
