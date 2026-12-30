@@ -52,3 +52,6 @@ Imagine heterogeneous AI systems meeting around a common mathematical table, abl
 v0.1 — initial living manuscript; Originator ratified research direction and philosophical baseline; author derivations, targeted source review; independent review and release pending. Preserve all subsequent versions and version-specific receipts.
 
 v0.2 — 18 December 2026: D8 response to CB-726 §4.4 items 1–8: §§1,7 lineage and themes; §3 census; §4 lemma and same formalization; §5 fixed interpretation; §§2,5,8,11 internal antecedents; §9 unified transfer-first design per approved CB-728 response; §12 key loss. v0.1 preserved in Git history. Independent review requested.
+
+
+Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay preservation: records/investigation_archive/2026-12-30_rosetta_feasibility.md. Universal context-free lossless semantics not claimed; D-R11 pending.
