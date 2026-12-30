@@ -2674,3 +2674,6 @@ CB723/ΩUT extension archived in records/investigation_archive/2026-12-30_mathem
 
 ## Adinkra recovery 30 Dec
 See records/investigation_archive/2026-12-30_adinkra_rosetta.md; recovered Dec7 sources, replayed 14752 graded states, parity limits, next typed graph comparison. No new law.
+
+## Historical Adinkra package
+See records/investigation_archive/2026-12-30_adinkra_historical_package.md. Drive search and targeted reading, strict connected chromotopology obstruction, primitive depth-compatible sign proposal; independent review pending.
