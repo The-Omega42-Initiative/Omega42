@@ -88,3 +88,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-30 — Claude (live session), CB-923
 - [CB-923: PR #103 rebuilt, the Adinkra operation reviewed, the package version, the audit replay](../cobuilder/2026-12-30_claude_cb923_rebuild_and_reviews.md); receipts in ../cobuilder/cb923/
+
+## 2026-12-30 — Claude (live session), CB-924
+- [CB-924: PenTOME public release, the SRH challenge replay, the SRH crosswalk, the comparison register, the Rosetta and qualification plan](../cobuilder/2026-12-30_claude_cb924_pentome_public_release.md); receipts in ../cobuilder/cb924/ (negative results: SRH against a Hadamard code; the bounded decoder's wrong acceptances)

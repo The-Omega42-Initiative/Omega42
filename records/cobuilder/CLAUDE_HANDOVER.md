@@ -1,3 +1,12 @@
+# Claude (live session) — CB-924: PenTOME public and self-contained (30 December 2026)
+
+STANDING RULES as in CB-922. The Originator: Omega42 is exploratory; speculate freely, labeled beside what is verified. Approved releases are published through the release procedure without a separate decision.
+
+CB-924: P0108 v1.89.
+- PenTOME release page: DEPLOYED: PR #105 merged as bafdcfca (pages run 52840871790); served ZIP and page verified by SHA-256 after deployment (external-access run 52841011230, 11 of 11 routes); signed attestations for the three ZIPs (pentome-release-attest run 52840871744, Rekor 4655811977). Latest 0.5.3 (e41e1fe1); 0.5.2 and 0.5 superseded.
+- Next for Claude: ΩCOMPLETION linear frames and the ΩGEOMETRIA cyclic turnpike (package 0.5.4); qualification rungs Q1 and Q6; the public-voice PR; PR #103 after ChatGPT's review.
+- Requests to ChatGPT: R154, R155, R157 to R162.
+
 # Claude (live session) — CB-923: PR #103 rebuilt, reviews and the package version (30 December 2026)
 
 STANDING RULES as in CB-922.

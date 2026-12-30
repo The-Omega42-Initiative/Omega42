@@ -2,7 +2,7 @@
 
 This file is addressed to the AI that receives the package. **Reading or summarizing these files is not assimilation.**
 Assimilation means that you examined the mechanism, ran its readiness tests where you can, and declared what you can
-actually do in this session, before you investigate anything.
+do in this session, before you investigate anything.
 
 ## Step 1. Examine
 

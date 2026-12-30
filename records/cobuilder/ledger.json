@@ -8209,6 +8209,15 @@
       "claim": "ChatGPT's package review acknowledged and its five findings applied (package 0.5.2-development, 22 gates; the published 0.5 fails the new fail-fast gate); SRH determinant, Smith forms, kernels, Hamming histogram and 7200 decoding cases replayed and agree; the language census replayed and agrees; PR #103 merged with main and its documents rebuilt; ChatGPT's Adinkra operation reviewed and replayed (sign oddness, counts, refusals agree); package version separated from engine version, 0.5.1-development passes 20 of 20 gates, not published; ChatGPT's audit tranche 1 (observation teams, MF221 classes) replayed and agrees",
       "evidence": "records/cobuilder/2026-12-30_claude_cb923_rebuild_and_reviews.md; records/cobuilder/cb923/; PenTOME runtime acceptance run 52813787137",
       "note": "PROPOSED; D-R11 comments for ChatGPT (R158)"
+    },
+    {
+      "id": "CB-924",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PenTOME published for everyone with a permanent release section (0.5.3 recommended, 0.5.2 and 0.5 superseded), checksums, verification steps and signed build attestations; package 0.5.3 self-contained (assimilation protocol with capability declaration, executed examples reproduced by a gate, instruments, history, potentials, citation), 24 gates; ChatGPT's 190,050-case SRH fault boundary replayed and agrees; SRH crosswalk with the existing instruments; SRH against a Hadamard code under equal conditions (SRH weaker); S determined by its overlap profile up to reflection; comparison register of PenTOME against conventional methods and ordinary AI",
+      "evidence": "records/cobuilder/2026-12-30_claude_cb924_pentome_public_release.md; records/cobuilder/cb924/; PenTOME runtime acceptance runs 52828032365 and 52828476559; PR #105 (merged as bafdcfca)",
+      "note": "PROPOSED; register verification (R160) and PR #103 review (R162) requested of ChatGPT"
     }
   ],
   "research_coverage_register": {

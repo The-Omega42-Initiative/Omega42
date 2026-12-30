@@ -1,0 +1,6 @@
+minimum distance: SRH 6 | Hadamard (Paley, 24 rows) 12
+fraction decoded correctly and uniquely, by number of flips k:
+  SRH      {1: 1.0, 2: 1.0, 3: 0.9713, 4: 0.833, 5: 0.5962, 6: 0.3561}
+  Hadamard {1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0, 5: 1.0, 6: 0.844}
+weight-5 rotation codes by minimum distance (number of patterns): {2: 1656, 4: 8808, 6: 31752, 8: 288}
+native pattern {0, 5, 8, 12, 18}: 6

@@ -1,0 +1,2 @@
+pentome-release-attest run 52840871744: 3 subjects (0.5, 0.5.2, 0.5.3 ZIPs), checksums OK; signed with the Public Good Sigstore instance; Rekor log index 4655811977; attestation https://github.com/The-Omega42-Initiative/Omega42/attestations/89103663
+Attestations API for sha256:e41e1fe181977e931389c1e501ada5a85531cf0ef09400a7f1152c37e33ab989: 1

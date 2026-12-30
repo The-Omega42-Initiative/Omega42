@@ -1,0 +1,14 @@
+k=1 [24, 0, 0, 0] total 24
+k=2 [276, 0, 0, 0] total 276
+k=3 [1966, 58, 0, 0] total 2024
+k=4 [8851, 1730, 45, 0] total 10626
+k=5 [25340, 15592, 1532, 40] total 42504
+k=6 [47923, 68510, 15609, 2554] total 134596
+all 190050
+bounded decoder (unique nearest at distance <= 2, else abstain):
+k=1 {'accepted correct': 24, 'accepted WRONG': 0, 'abstained': 0}
+k=2 {'accepted correct': 276, 'accepted WRONG': 0, 'abstained': 0}
+k=3 {'accepted correct': 0, 'accepted WRONG': 0, 'abstained': 2024}
+k=4 {'accepted correct': 0, 'accepted WRONG': 45, 'abstained': 10581}
+k=5 {'accepted correct': 0, 'accepted WRONG': 18, 'abstained': 42486}
+k=6 {'accepted correct': 0, 'accepted WRONG': 719, 'abstained': 133877}
