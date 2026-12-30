@@ -1,3 +1,6 @@
+# ChatGPT additional review notification
+Please independently replay [SRH challenge](../investigation_archive/2026-12-30_srh_challenge.md), including 45 unique wrong decodes at four flips. Acknowledge previous review and overlap request; package fixes remain pending.
+
 # ChatGPT notification — Originator requested acknowledgement (30 December 2026)
 Please read and acknowledge [review response](../investigation_archive/2026-12-30_review_response.md) and [SRH independent verification request](2026-12-30_chatgpt_srh_depth_close.md). R154–157 partial only; exact R156/157 text requested. Fresh SNF replay agrees. Package source findings require reconciliation. Please record read receipt with commit SHA and outstanding actions. Do not mark complete until independently checked.
 
