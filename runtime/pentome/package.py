@@ -5,7 +5,7 @@
 
 The package holds the runtime (engine 0.5-development, the strict gateway, all tests), the Core and the Companion of the
 release on main (taken from git by commit, not from the working tree), evaluator instructions, limitations, attribution,
-licences, VERSION.json and SHA256SUMS. The ZIP is deterministic: fixed timestamps, sorted entries.
+licences, VERSION.json and SHA256SUMS. The ZIP is deterministic on any host: stored entries, fixed timestamps, sorted names.
 
 Readiness reached by `verify`: READY FOR SCOPED EXTERNAL EVALUATION. This is not independent qualification.
 """
@@ -134,9 +134,9 @@ def build(out):
         raise SystemExit("dependency closure failed: %r" % bad)
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     z = out / ("PenTOME-Evaluation-%s.zip" % version)
-    with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+    with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as zf:   # stored, not deflated: the bytes do not depend on the zlib build
         for k in sorted(files):
-            info = zipfile.ZipInfo(k, EPOCH); info.compress_type = zipfile.ZIP_DEFLATED; info.external_attr = 0o644 << 16
+            info = zipfile.ZipInfo(k, EPOCH); info.compress_type = zipfile.ZIP_STORED; info.external_attr = 0o644 << 16
             zf.writestr(info, files[k])
     digest = hashlib.sha256(z.read_bytes()).hexdigest()
     (out / (z.name + ".sha256")).write_text("%s  %s\n" % (digest, z.name))
