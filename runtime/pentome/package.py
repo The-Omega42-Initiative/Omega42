@@ -30,6 +30,10 @@ DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
         "navigator/Omega42-PenTOME-Runtime.md": "site/assets/Omega42-PenTOME-Runtime.md"}
 LICENCES = ["LICENSE", "LICENSE-CC-BY-4.0.md", "LICENSES.md"]
 EPOCH = (2026, 12, 30, 0, 0, 0)
+# The package version changes whenever the package contents change; the engine version only when the engine does.
+# 0.5-development: published on the website (PR #104, SHA-256 4b81416f...). 0.5.1-development: adds the optional
+# Adinkra graded-geometry operation (ChatGPT, 04f79b7e), not yet published (CB-923).
+PACKAGE_VERSION = "0.5.1-development"
 STATE = "READY FOR SCOPED EXTERNAL EVALUATION"
 NOT_STATE = "NOT INDEPENDENTLY QUALIFIED"
 
@@ -102,7 +106,7 @@ def contents():
     m = json.loads((HERE / "MANIFEST.json").read_text(encoding="utf-8"))
     version = m["engine"]["version"]
     files["VERSION.json"] = (json.dumps({
-        "package": "PenTOME evaluation package", "engine_version": version,
+        "package": "PenTOME evaluation package", "package_version": PACKAGE_VERSION, "engine_version": version,
         "engine": m["engine"]["path"], "runtime_source_commit": git("rev-parse", "HEAD").decode().strip(),
         "documents_commit": doc_commit, "documents": {k: hashlib.sha256(files[k]).hexdigest() for k in DOCS},
         "state": STATE, "not": NOT_STATE, "built_by": "runtime/pentome/package.py (CB-914)"}, indent=2) + "\n").encode()
@@ -143,7 +147,7 @@ def build(out):
     if bad:
         raise SystemExit("dependency closure failed: %r" % bad)
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
-    z = out / ("PenTOME-Evaluation-%s.zip" % version)
+    z = out / ("PenTOME-Evaluation-%s.zip" % PACKAGE_VERSION)
     with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as zf:   # stored, not deflated: the bytes do not depend on the zlib build
         for k in sorted(files):
             info = zipfile.ZipInfo(k, EPOCH); info.compress_type = zipfile.ZIP_STORED; info.external_attr = 0o644 << 16
@@ -173,7 +177,7 @@ def verify(zpath):
             return subprocess.run([sys.executable, "-I"] + args, cwd=cwd, env=env, input=stdin, capture_output=True, text=True)
         r = run([str(root / "pentome/evaluate.py"), "selftest"])
         gate("G3 host assimilation: evaluate.py selftest", r.returncode == 0 and "READY_SCOPED_EXTERNAL_EVALUATION" in r.stdout)
-        for t in TESTS:
+        for t in [t for t in TESTS if "pentome/" + t in files]:   # a verifier also checks earlier packages (CB-923)
             r = run([str(root / "pentome" / t)])
             extra = r.stdout.strip().splitlines()[-1][:120] if r.stdout.strip() else ""
             gate("G4 " + t, r.returncode == 0, extra)
@@ -189,7 +193,8 @@ def verify(zpath):
             r = run([str(root / "pentome/evaluate.py"), "investigate"], bad)
             gate("G6 gateway refuses " + bad[:48], '"NOT COMPUTED"' in r.stdout)
         v = json.loads(files["VERSION.json"])
-        gate("G7 version and state declared", v["engine_version"] == "0.5-development" and v["state"] == STATE and v["not"] == NOT_STATE)
+        gate("G7 version and state declared", v["engine_version"] == "0.5-development" and v["state"] == STATE and v["not"] == NOT_STATE
+             and v.get("package_version", v["engine_version"]) in Path(zpath).name, v.get("package_version", v["engine_version"]))
         gate("G8 attribution follows the privacy rule", not any(private_name(files[k]) for k in files if not k.startswith(("documents/", "navigator/"))))
     passed = sum(g["ok"] for g in gates)
     print(json.dumps({"passed": passed, "total": len(gates), "state": STATE if passed == len(gates) else "NOT READY", "not": NOT_STATE}))

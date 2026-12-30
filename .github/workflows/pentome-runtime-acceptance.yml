@@ -72,10 +72,10 @@ jobs:
         shell: bash
         run: |
           python3 runtime/pentome/package.py build /tmp/pentome-package
-          python3 runtime/pentome/package.py verify /tmp/pentome-package/PenTOME-Evaluation-0.5-development.zip
+          python3 runtime/pentome/package.py verify /tmp/pentome-package/PenTOME-Evaluation-*.zip
           cat /tmp/pentome-package/*.sha256
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: PenTOME-Evaluation-0.5-development
+          name: PenTOME-Evaluation-package
           path: /tmp/pentome-package/
