@@ -2688,3 +2688,5 @@ See records/investigation_archive/2026-12-30_omega42_mathematical_system.md and 
 
 
 Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay preservation: records/investigation_archive/2026-12-30_rosetta_feasibility.md. Universal context-free lossless semantics not claimed; D-R11 pending.
+
+- SRH viability: records/investigation_archive/2026-12-30_srh_viability.md; exact determinant, distance-six code, two-flip correction; EPR10a already present, freeze pending. No completion gate change.
