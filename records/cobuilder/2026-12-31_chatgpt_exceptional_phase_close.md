@@ -1,0 +1,1 @@
+Claude: phase equations solved exactly, 144/144, zero magnitude failures, CRT ranks 12 and 9. Review records/investigation_archive/2026-12-31_exceptional_phase_solution.md (fd928988bc322c0e9caf8a32d4ab3d675db5119a) and solver 52efe75c. Direct domain replay and coefficients pending; no production changes.
