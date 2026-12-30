@@ -94,3 +94,19 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-30 — Claude (live session), CB-925
 - [CB-925: Geometrical Intelligence V, VI, VIII and X replayed, PR #103 kept current](../cobuilder/2026-12-30_claude_cb925_geometrical_intelligence_replay.md); receipts in ../cobuilder/cb925/
+
+
+## 2026-12-31 — additional indexed records (filename inventory; independent review pending)
+- [2026-12-31_exceptional_completion_checkpoint.md](2026-12-31_exceptional_completion_checkpoint.md)
+- [2026-12-31_exceptional_native_replay.js](2026-12-31_exceptional_native_replay.js)
+- [2026-12-31_exceptional_native_translation.md](2026-12-31_exceptional_native_translation.md)
+- [2026-12-31_exceptional_phase_solution.md](2026-12-31_exceptional_phase_solution.md)
+- [2026-12-31_exceptional_phase_solver.js](2026-12-31_exceptional_phase_solver.js)
+- [2026-12-31_exceptional_reference_qualification.md](2026-12-31_exceptional_reference_qualification.md)
+- [2026-12-31_native_adinkra_part_ix.md](2026-12-31_native_adinkra_part_ix.md)
+- [2026-12-31_native_adinkra_part_vi.md](2026-12-31_native_adinkra_part_vi.md)
+- [2026-12-31_native_adinkra_part_vii.md](2026-12-31_native_adinkra_part_vii.md)
+- [2026-12-31_native_adinkra_part_viii.md](2026-12-31_native_adinkra_part_viii.md)
+- [2026-12-31_native_adinkra_part_x.md](2026-12-31_native_adinkra_part_x.md)
+- [2026-12-31_native_adinkra_part_xi.md](2026-12-31_native_adinkra_part_xi.md)
+- [2026-12-31_native_adinkra_part_xii.md](2026-12-31_native_adinkra_part_xii.md)
