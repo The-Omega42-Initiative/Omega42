@@ -35,6 +35,8 @@ LEGACY = {'m193_m225.py': 'scripts/m193_m225.py', 'canonical_reference_av.py': '
 OUTSIDE = {'docs/Omega42_Core_Specification_V335_Rev451_STABLE.docx': 'the Core Specification itself',
            'docs/Omega42_Companion_Document_V335_Rev451_STABLE.docx': 'the Companion Document itself',
            'SHA256SUMS': 'the hash of every file, the two documents included',
+           'site/assets/PenTOME-Evaluation-0.5.2-development.zip': 'the PenTOME evaluation package 0.5.2, a binary ZIP built by runtime/pentome/package.py; its SHA-256 is embedded (site/assets/PenTOME-Evaluation-0.5.2-development.zip.sha256)',
+           'site/assets/PenTOME-Evaluation-0.5.3-development.zip': 'the PenTOME evaluation package 0.5.3, a binary ZIP built by runtime/pentome/package.py; its SHA-256 is embedded (site/assets/PenTOME-Evaluation-0.5.3-development.zip.sha256)',
            'site/assets/PenTOME-Evaluation-0.5-development.zip': 'the PenTOME evaluation package, a binary ZIP that embeds the two documents and is built by runtime/pentome/package.py; its SHA-256 is embedded (site/assets/PenTOME-Evaluation-0.5-development.zip.sha256)',
            'records/release_documents_SHA256.txt': 'the hash of the two documents',
            'records/blind_test_02/key.txt': 'the sealed key of blind test 02, lost (records/blind_test_02/KEY_LOST.txt); its hash is embedded (records/blind_test_02/SEALED_SHA256.txt)',
