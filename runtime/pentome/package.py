@@ -17,10 +17,14 @@ REPO = HERE.parent.parent
 RUNTIME_FILES = ["MANIFEST.json", "README.md", "EVALUATION.md", "evaluate.py", "strict_gateway.py", "strict_gateway_test.py",
                  "verify_and_test.py", "actual_engine_test.py", "stress_test.py", "native_economy.py", "native_economy_test.py",
                  "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
-                 "network_graph_test.py", "adinkra_geometry.py", "adinkra_geometry_test.py", "package.py"]
+                 "network_graph_test.py", "adinkra_geometry.py", "adinkra_geometry_test.py", "package.py", "examples.py",
+                 "instruments/omegacompletion.py", "instruments/omegageometria.py", "instruments/instruments_selftest.py"]
+TOP_DOCS = {"ASSIMILATION.md": "docs/ASSIMILATION.md", "CHANGELOG.md": "docs/CHANGELOG.md", "POTENTIALS.md": "docs/POTENTIALS.md"}
+# instruments that need more than the standard library, with what they need (G2 checks they import nothing else)
+OPTIONAL_DEPS = {"pentome/instruments/omegageometria.py": ["numpy", "scipy", "sympy"]}
 TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
          "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
-         "network_graph_test.py", "adinkra_geometry_test.py"]
+         "network_graph_test.py", "adinkra_geometry_test.py", "instruments/instruments_selftest.py"]
 DOC_COMMIT_REF = "d473062b1f7ba398cd565ea60f3d96f78f31457b"   # main at the Rev.452 release (PR #100 to #102); documents are taken from this commit
 DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
         "documents/Omega42_Companion.md": "ai/Omega42_Companion_V335_Rev451.md",
@@ -28,12 +32,12 @@ DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
         "navigator/Omega42-Unified-Core.md": "site/assets/Omega42-Unified-Core.md",
         "navigator/Omega42-Unified-PenTOME.md": "site/assets/Omega42-Unified-PenTOME.md",
         "navigator/Omega42-PenTOME-Runtime.md": "site/assets/Omega42-PenTOME-Runtime.md"}
-LICENCES = ["LICENSE", "LICENSE-CC-BY-4.0.md", "LICENSES.md"]
+LICENCES = ["LICENSE", "LICENSE-CC-BY-4.0.md", "LICENSES.md", "CITATION.cff"]
 EPOCH = (2026, 12, 30, 0, 0, 0)
 # The package version changes whenever the package contents change; the engine version only when the engine does.
 # 0.5-development: published on the website (PR #104, SHA-256 4b81416f...). 0.5.1-development: adds the optional
 # Adinkra graded-geometry operation (ChatGPT, 04f79b7e), not yet published (CB-923).
-PACKAGE_VERSION = "0.5.2-development"   # 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923)
+PACKAGE_VERSION = "0.5.3-development"   # 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923); 0.5.3: self-contained release (CB-924)
 LEGACY_TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
                 "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
                 "network_graph_test.py"]   # the required tests of a package whose VERSION.json lists none (0.5, the published ZIP)
@@ -42,7 +46,12 @@ NOT_STATE = "NOT INDEPENDENTLY QUALIFIED"
 
 INSTRUCTIONS = """# PenTOME evaluation package: instructions for the evaluator
 
-Requirements: Python 3.9 or later, standard library only. No network access is needed or used.
+Start here: README order is EVALUATOR_INSTRUCTIONS.md (this file), ASSIMILATION.md (for an AI), EXAMPLES.md (executed
+examples), LIMITATIONS.md, POTENTIALS.md (speculative directions), CHANGELOG.md, ATTRIBUTION.md and CITATION.cff.
+
+Requirements: Python 3.9 or later. The engine, the gateway, the tests and ΩCOMPLETION use the standard library only.
+ΩGEOMETRIA (geometry selection) also needs numpy, scipy and sympy; without them its tests are reported SKIPPED and
+everything else runs. No network access is needed or used.
 
 1. Check the archive: compare the SHA-256 of the ZIP with the published value, then `sha256sum -c SHA256SUMS` inside it
    (or `python3 pentome/package.py verify <zip>`, which does every step below in a fresh directory).
@@ -80,7 +89,8 @@ LIMITATIONS = """# Limitations
 - Full register data closure and the unification capabilities of the Navigator Set are not included and not claimed.
 - The ledger snapshot in records/ is a copy at the pinned commit; it is not the live ledger.
 - `verify` runs the package with the proxy variables pointed at a closed port. That stops HTTP fetches; it is not a
-  network sandbox. The dependency-closure gate (G2) is the check that nothing outside the standard library is imported.
+  network sandbox. The dependency-closure gate (G2) is the check that nothing outside the standard library is imported,
+  apart from the declared dependencies of ΩGEOMETRIA (numpy, scipy, sympy).
 - The SHA-256 of the ZIP is published in the repository and on the website. Neither is a signature: the digest shows
   that the file is the one published, not who published it (the signed-manifest model of CB-913 is a proposal).
 """ % (STATE, NOT_STATE)
@@ -112,6 +122,10 @@ def contents():
     files["EVALUATOR_INSTRUCTIONS.md"] = INSTRUCTIONS.encode()
     files["LIMITATIONS.md"] = LIMITATIONS.encode()
     files["ATTRIBUTION.md"] = ATTRIBUTION.encode()
+    for dst, src in TOP_DOCS.items():
+        files[dst] = (HERE / src).read_bytes()
+    ex = subprocess.run([sys.executable, "-I", str(HERE / "examples.py")], check=True, capture_output=True, env={"PATH": os.environ.get("PATH", "")})
+    files["EXAMPLES.md"] = ex.stdout
     m = json.loads((HERE / "MANIFEST.json").read_text(encoding="utf-8"))
     version = m["engine"]["version"]
     files["VERSION.json"] = (json.dumps({
@@ -156,12 +170,13 @@ def stdlib_closure(files):
     for k, data in files.items():
         if not k.endswith(".py"):
             continue
+        allowed = set(OPTIONAL_DEPS.get(k, ()))
         for node in ast.walk(ast.parse(data.decode("utf-8"))):
             names = [a.name for a in node.names] if isinstance(node, ast.Import) else \
                     [node.module] if isinstance(node, ast.ImportFrom) and node.module and node.level == 0 else []
             for n in names:
                 top = n.split(".")[0]
-                if top not in std and top not in local:
+                if top not in std and top not in local and top not in allowed:
                     bad.append((k, n))
     return bad
 
@@ -194,7 +209,7 @@ def verify(zpath):
         lines = files["SHA256SUMS"].decode().splitlines()
         ok = all(hashlib.sha256((root / l[66:]).read_bytes()).hexdigest() == l[:64] for l in lines)
         gate("G1 checksums", ok and len(lines) == len(files) - 1, "%d files" % len(lines))
-        gate("G2 dependency closure (standard library only)", not stdlib_closure(files))
+        gate("G2 dependency closure (standard library, plus the declared optional dependencies of ΩGEOMETRIA)", not stdlib_closure(files))
         # The proxy variables point at a closed port, so an attempted HTTP fetch fails. This is not a network sandbox:
         # a test opening a raw socket would not be stopped. G2 is the check that no network module is imported.
         env = {"PATH": os.environ.get("PATH", ""), "PYTHONDONTWRITEBYTECODE": "1", "no_proxy": "*",
@@ -227,6 +242,9 @@ def verify(zpath):
         gate("G7 version and state declared", v["engine_version"] == "0.5-development" and v["state"] == STATE and v["not"] == NOT_STATE
              and v.get("package_version", v["engine_version"]) in Path(zpath).name, v.get("package_version", v["engine_version"]))
         gate("G8 attribution follows the privacy rule", not any(private_name(files[k]) for k in files if not k.startswith(("documents/", "navigator/"))))
+        if "pentome/examples.py" in files and "EXAMPLES.md" in files:
+            r = run([str(root / "pentome/examples.py")])
+            gate("G11 the worked examples reproduce exactly", r.returncode == 0 and r.stdout.encode() == files["EXAMPLES.md"])
         eng = root / "pentome/records/instrument_library/pentome_candidate_v05.py"
         if eng.exists():
             eng.write_bytes(eng.read_bytes() + b"\n# tampered\n")
