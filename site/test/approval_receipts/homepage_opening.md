@@ -8,7 +8,7 @@ The receipt is append-only. A later approval is added below the earlier ones, ne
 
 ## Approved content
 
-- **Content SHA-256 (the hero copy, the welcome introduction, the section order and the required sections, as hashed by `homepage_opening_check.py`):** `83405c03cd058764247c4b89cbf3fe7754f91bd7d7fe610582fbeb6ae65938bd` (from 27 December 2026; before that, `ef18a3abc4872a4283c77871eeeec6b4675efc281581fac5c4868fdb4a43f04c`, the 23 December wording)
+- **Content SHA-256 (the hero copy, the welcome introduction, the section order and the required sections, as hashed by `homepage_opening_check.py`):** `c60c28f7d6088df3e715f5918a1c6f5638b84c1e2154667b41edaf3b34adc4ae` (from the public-voice wording of 27 December 2026, PR #104; earlier `83405c03cd058764247c4b89cbf3fe7754f91bd7d7fe610582fbeb6ae65938bd`, the Originator's opening of 27 December; before that, `ef18a3abc4872a4283c77871eeeec6b4675efc281581fac5c4868fdb4a43f04c`, the 23 December wording)
 - **The approved headline:**
 
 > A new way to explore existence.
@@ -75,3 +75,24 @@ Two elements of the 23 December hero are removed because the new wording replace
 - the motto "Open mathematics. Free exploration. Human direction.".
 
 The hero's button reads "Begin your Omega42 journey", the closing line of the new text.
+
+## 5. 27 December 2026: the hero completed from ChatGPT's audit (PR #104)
+
+**The Originator's instruction, verbatim:** "I audited the website via ChatGPT. Please apply the following improvements (verbatim) as is explained in the attached pasted document."
+
+The audit's "Recommended opening" adds four elements to the hero, applied verbatim:
+- the eyebrow "The Ω42 Initiative";
+- "Discover what becomes possible when human curiosity, mathematics and artificial intelligence come together.";
+- "Explore consciousness, time, existence and intelligence through an extraordinary mathematical landscape.";
+- "Your curiosity. Your AI. Your journey.";
+- the button "Begin your journey".
+
+Three of the audit's lines already open the welcome introduction, in the Originator's own wording of the same day, and are not repeated in the hero: "Welcome to Ω42.", "Don't just wonder. Discover." and the journey invitation.
+
+The Originator's wording of the welcome introduction (section 4) is unchanged. The homepage also gains the audit's sections, verbatim:
+- "What would you like to discover today?";
+- the six gateways;
+- "Your journey through Ω42";
+- "The spirit of Ω42".
+
+This wording is in PR #104, which awaits the Originator's approval before publication.

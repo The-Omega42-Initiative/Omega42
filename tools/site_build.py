@@ -219,9 +219,9 @@ def build(out, repo):
         h = _by.get(e['ref'])
         title, st, status = (h['title'], h['statement'], h['status']) if h else (e['title'], e['statement'], e['status'])
         check = ('py/verify_discoveries.py, check %s%s' % (h.get('check') or '-', ' (expects %s)' % h['expected'] if h.get('expected') else '')) if h else 'py/fibonacci_lineage.py, check ' + e['ref']
-        return ('<div class="card stack"><div class="eyebrow">Exhibit %d · %s</div><h3>%s</h3><p>%s</p><p><b>Why it matters.</b> %s</p>'
+        return ('<div class="card stack"><div class="eyebrow">Exhibit %d · %s</div><h3>%s</h3><p><b>Why it matters.</b> %s</p><p>%s</p>'
                 '<p class="note"><b>Status:</b> %s · <b>Reproduce:</b> <span class="mono">%s</span>%s · <a href="%s">read more</a></p></div>') % (
-            i + 1, html.escape(e['kind']), html.escape(title), html.escape(st), html.escape(e['value']), html.escape(status), html.escape(check),
+            i + 1, html.escape(e['kind']), html.escape(title), html.escape(e['value']), html.escape(st), html.escape(status), html.escape(check),
             (' · <b>Source:</b> ' + html.escape(h['source'])) if h and h.get('source') else '', html.escape(e['see'], quote=True))
     subs['{{GALLERY_EXHIBITS}}'] = ''.join(_exhibit(i, e) for i, e in enumerate(gal['exhibits']))
     subs['{{GALLERY_COUNT}}'] = str(len(gal['exhibits']))

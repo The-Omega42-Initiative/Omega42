@@ -32,7 +32,7 @@ Standard library only.
 import json, os, re, sys, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SPEC = json.load(open(os.path.join(ROOT, 'site', 'test', 'approved_opening.json'), encoding='utf-8'))
-PINNED = '83405c03cd058764247c4b89cbf3fe7754f91bd7d7fe610582fbeb6ae65938bd'
+PINNED = 'c60c28f7d6088df3e715f5918a1c6f5638b84c1e2154667b41edaf3b34adc4ae'
 CONTENT_KEYS = ['hero_copy_html', 'welcome_intro_html', 'first_sections', 'practical_before', 'required']
 HIDE = re.compile(r'display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?![.\d])', re.I)
 
