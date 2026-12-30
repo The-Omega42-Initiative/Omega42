@@ -2668,3 +2668,6 @@ Run 52615998949: sparse and uniform 960/960, single-end 536/960, zero false alar
 
 ## 30 December irregular graph recovery
 Run 52665592363 graph step passed, all arms 144/144; sparse 86 vs uniform 864 sites, single 36. Previous omitted closure recovered. Old stress failure persists. See archive irregular_graph. Independent review pending.
+
+## 30 December language transduction
+CB723/ΩUT extension archived in records/investigation_archive/2026-12-30_mathematics_living_language.md; scope counts 7/0/2/7; no new law. Independent review and pipeline pending; release priority unchanged.
