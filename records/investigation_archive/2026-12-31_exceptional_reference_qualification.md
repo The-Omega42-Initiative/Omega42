@@ -1,0 +1,14 @@
+# Exceptional reference qualification — 31 December 2026
+Originator ratified consolidation. Both heads 3de0693d and 2a5e4225, protocol, XII, handover, ledger/index excerpts checked; opening 0bf6f095. Historical reconciliation incomplete. Implement standard H3(O) with Part VI signed table, real diagonal and cyclic offdiagonal coordinates. Exact dyadic arithmetic on small integers. 27 unit,729 commutativity,256 each Jordan, adjoint and norm trace checks pass. Finite tests not universal proof; standard Albert construction supplies algebraic justification. No affine intertwiner obtained, no native cubic coefficients or phase qualification. Reference implementation only, no production changes. Trace Fibonacci periodic blocks -> Clifford -> Part VI octonion table -> H3(O) -> executable identities. Reproduction JS (replace text with console.log):
+```js
+const T=["+0 +1 +2 +3 +4 +5 +6 +7","+1 -0 +3 -2 +5 -4 +7 -6","+2 -3 -0 +1 +6 -7 -4 +5","+3 +2 -1 -0 -7 -6 +5 +4","+4 -5 -6 +7 -0 +1 +2 -3","+5 +4 +7 +6 -1 -0 -3 -2","+6 -7 +4 -5 -2 +3 -0 +1","+7 +6 -5 -4 +3 +2 -1 -0"].map(r=>r.split(" "));
+const z=()=>Array(8).fill(0),o=a=>[a,0,0,0,0,0,0,0],con=a=>a.map((v,i)=>i?-v:v),mul=(a,b)=>{let c=z();for(let i=0;i<8;i++)for(let j=0;j<8;j++){let t=T[i][j];c[+t[1]]+=(t[0]==="-"?-1:1)*a[i]*b[j]}return c},add=(a,b)=>a.map((v,i)=>v+b[i]),scale=(a,s)=>a.map(v=>v*s),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+function mat(x){let a=x.slice(3,11),b=x.slice(11,19),c=x.slice(19,27);return [[o(x[0]),a,con(c)],[con(a),o(x[1]),b],[c,con(b),o(x[2])]]}
+function prod(x,y){let A=mat(x),B=mat(y),C=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>{let v=z();for(let k=0;k<3;k++)v=add(v,add(mul(A[i][k],B[k][j]),mul(B[i][k],A[k][j])));return scale(v,.5)}));return [C[0][0][0],C[1][1][0],C[2][2][0],...C[0][1],...C[1][2],...C[2][0]]}
+const tr=x=>x[0]+x[1]+x[2],unit=[1,1,1,...Array(24).fill(0)],norm=x=>{let a=x.slice(3,11),b=x.slice(11,19),c=x.slice(19,27);return x[0]*x[1]*x[2]-x[0]*dot(b,b)-x[1]*dot(c,c)-x[2]*dot(a,a)+2*mul(mul(a,b),c)[0]},sharp=x=>{let xx=prod(x,x),t=tr(x),s=(t*t-tr(xx))/2;return add(add(xx,scale(x,-t)),scale(unit,s))},eq=(a,b)=>a.every((v,i)=>v===b[i]),basis=Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>+(i===j)));
+let counts={unit:0,commute:0,jordan:0,adjoint:0,norm:0};function check(k,b){if(!b)throw Error(k);counts[k]++}
+for(let x of basis){check("unit",eq(prod(x,unit),x));for(let y of basis)check("commute",eq(prod(x,y),prod(y,x)))}
+let seed=42;function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed>>>16)%5-2}
+for(let i=0;i<256;i++){let x=Array.from({length:27},rand),y=Array.from({length:27},rand),xx=prod(x,x),s=sharp(x);check("jordan",eq(prod(xx,prod(x,y)),prod(x,prod(xx,y))));check("adjoint",eq(sharp(s),scale(x,norm(x))));check("norm",tr(prod(x,s))===3*norm(x))}
+text(counts);
+```
