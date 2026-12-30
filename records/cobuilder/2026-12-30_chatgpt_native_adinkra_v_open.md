@@ -1,0 +1,1 @@
+Originator ratified Part V. Both heads and Rules/handover/ledger/index excerpts checked; Construct X source consulted. Investigate directed-edge reversal, grading obstruction and octonion distinction.
