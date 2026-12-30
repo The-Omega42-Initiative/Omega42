@@ -1,0 +1,1 @@
+Originator ratified IX. Both heads and Rules, handover, VIII, ledger/index excerpts consulted. Investigate translation-fixed algebra and exceptional cubic constraints.
