@@ -1,0 +1,11 @@
+PASS T1 two items in one of nine values: exact tail 1/9 (closed form 1/9)
+PASS T2 two items in one of 24 positions: exact tail 1/24 (closed form 1/24)
+PASS T3 k = 10, m = 9: 0.753347 (cb912 enumeration 0.75335)
+INFO B0 image of the canonical anchor on the sample: 6 positions [1, 2, 5, 6, 7, 9]: not position-resolving
+INFO B0 image of n2 mod 24 (letter count): 14 of 24 positions: rejected
+PASS B0 image of the letter-value sum mod 24: 24 of 24 positions
+PASS B1 uniformity of the letter-value sum mod 24 on the random sample: X2 = 25.14 (1 % critical value 41.64, 23 d.f.)
+INFO M158-A "water", ten languages: values [9, 7, 7, 9, 3, 8, 1, 6, 7, 6]; X2 = 8.000; exact p = 0.54026 (uniform on 9)
+INFO M158-B "water", ten Latin-script languages (the reference script counts Latin letters only): positions [19, 6, 3, 14, 19, 10, 19, 18, 7, 16]; X2 = 28.400; exact p = 0.25635 (uniform on 24)
+INFO M158-C requires a declared linguistic corpus; none is declared yet, so no M158-C value is reported.
+ALL PASS

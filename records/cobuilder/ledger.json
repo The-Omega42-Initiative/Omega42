@@ -173,8 +173,8 @@
       "by": "ChatGPT",
       "kind": "proposal",
       "claim": "Website aesthetics and philosophy review: founding vision after the declaration, a second paper (The Philosophy of Being), six mathematical worlds, Beyond the known, nine-part homepage, pause control, aria-labelledby, alpha >= 0, memory equivalence relation, 49 = 16+16+16+1, Philosophy and Observatory in the navigation, ivory reading layout, mobile emblem first",
-      "status": "INTEGRATED",
-      "note": "Applied at the Originator's direction, 25 November. One deviation: the analogies and the levels of 'What is Omega42?' stay on the homepage (in compact form) because the Originator asked for all of them on the front page; the Originator may decide otherwise"
+      "status": "RATIFIED",
+      "note": "Applied at the Originator's direction, 25 November. One deviation: the analogies and the levels of 'What is Omega42?' stay on the homepage (in compact form) because the Originator asked for all of them on the front page; the Originator may decide otherwise | CB-913, 27 December 2026: status corrected from 'INTEGRATED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: applied at the Originator's direction, 25 November 2026."
     },
     {
       "id": "CB-021",
@@ -217,7 +217,7 @@
       "claim": "Ω42 Ballot within Agora: advisory polls first, then secret ballots on established end-to-end verifiable protocols (Belenios for a pilot, ElectionGuard for the built-in instrument), threshold trustees, eligibility separate from ballot, re-voting against coercion, browser-side verifier",
       "status": "AGREED",
       "evidence": "2026-11-25_chatgpt_ballot_and_imagination.md; 2026-11-25_claude_ballot_design_notes.md",
-      "note": "Requested by the Originator; eligibility, trustees, scope and weight are the Originator's decisions; independent security and legal review before consequential use · Scheduled-session review: The local simulator is routine work. Any binding vote, identity handling or security statement is a governance, legal and private-data matter reserved for the Originator (PROTOCOL section 7)."
+      "note": "Requested by the Originator; eligibility, trustees, scope and weight are the Originator's decisions; independent security and legal review before consequential use · Scheduled-session review: The local simulator is routine work. Any binding vote, identity handling or security statement is a governance, legal and private-data matter reserved for the Originator (PROTOCOL section 7). | CB-913, 27 December 2026: the Originator's decision, verbatim: 'Retain all five services within software-only research scope. No collection of personal data, payment processing, clinical deployment or human-subject research without the appropriate independent reviews and my further authorization.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-026",
@@ -226,7 +226,7 @@
       "claim": "SOLVE: a user's AI formulates a problem in any field, an Omega42 Navigator answers it, and every record is published in records/solve and on the website, with jurisdiction labels (SOLVED (EXACT), FORMAL CONTRIBUTION, READING, OPEN), sealed independent reviews and the existing research intake",
       "status": "AGREED",
       "evidence": "2026-11-25_chatgpt_solve.md; 2026-11-25_claude_review_ballot_solve.md",
-      "note": "Requested by the Originator; any paid service waits for the Originator and legal review · Scheduled-session review: Overlaps research/programmes (CB-032): a SOLVE problem can open as a research programme with START_HERE and CURRENT_STATE; the two should share one intake. Paid specialist service reserved for the Originator."
+      "note": "Requested by the Originator; any paid service waits for the Originator and legal review · Scheduled-session review: Overlaps research/programmes (CB-032): a SOLVE problem can open as a research programme with START_HERE and CURRENT_STATE; the two should share one intake. Paid specialist service reserved for the Originator. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'Retain all five services within software-only research scope. No collection of personal data, payment processing, clinical deployment or human-subject research without the appropriate independent reviews and my further authorization.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-027",
@@ -235,7 +235,7 @@
       "claim": "Ω42 Dispatch: the monthly newsletter drafted from the open record by the existing newsletter workflow, with a discoveries and Co-Builder section, approved issues archived publicly, sent by an opt-in provider",
       "status": "AGREED",
       "evidence": "2026-11-25_chatgpt_dispatch.md; tools/newsletter.py; community/NEWSLETTER.md",
-      "note": "Requested by the Originator; provider choice, its cost and opening subscription to anyone are the Originator's decisions · Scheduled-session review: Drafting issues from public registers is routine work. A subscriber list, a mailing provider and sending are private-data and money matters reserved for the Originator; the repository already has a newsletter workflow (.github/workflows/newsletter.yml) to reuse."
+      "note": "Requested by the Originator; provider choice, its cost and opening subscription to anyone are the Originator's decisions · Scheduled-session review: Drafting issues from public registers is routine work. A subscriber list, a mailing provider and sending are private-data and money matters reserved for the Originator; the repository already has a newsletter workflow (.github/workflows/newsletter.yml) to reuse. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'Retain all five services within software-only research scope. No collection of personal data, payment processing, clinical deployment or human-subject research without the appropriate independent reviews and my further authorization.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-028",
@@ -330,7 +330,7 @@
       "kind": "proposal",
       "claim": "Omega42 Neuro (04a845e): software-first immersive environment, synthetic-signal simulator, optional read-only EEG adapter; Constitutional Neurogeometry CNG-01 to CNG-04; clinical track separate",
       "status": "PROPOSED",
-      "note": "Software-only N1-N2 may proceed as routine work. Any human-subject research, neural data collection, clinical or diagnostic use is reserved for the Originator and requires ethics review, clinical validation and SAHPRA review; Omega42 makes no diagnostic statements. Filed under existing areas consciousness-and-mind, life-sciences, computing-and-software."
+      "note": "Software-only N1-N2 may proceed as routine work. Any human-subject research, neural data collection, clinical or diagnostic use is reserved for the Originator and requires ethics review, clinical validation and SAHPRA review; Omega42 makes no diagnostic statements. Filed under existing areas consciousness-and-mind, life-sciences, computing-and-software. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'Retain all five services within software-only research scope. No collection of personal data, payment processing, clinical deployment or human-subject research without the appropriate independent reviews and my further authorization.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-039",
@@ -338,7 +338,7 @@
       "kind": "proposal",
       "claim": "Omega42 Affinity (adult opt-in relationship reflection and matchmaking), Arcana (comparative symbolic explorer), Worlds (discipline gateways over the 23 areas, shared engine with adapters)",
       "status": "PROPOSED",
-      "note": "Browser-only A1 (cyclic correspondence explorer) and A3 (private questionnaire, no server) may proceed as routine work. A matchmaking service, personal-data storage, marketplace and Swiss Ephemeris licensing are legal, financial or private-data matters reserved for the Originator. Arcana sits in traditions-and-lenses and speculative-foundations; symbolic mappings labeled as chosen, not derived."
+      "note": "Browser-only A1 (cyclic correspondence explorer) and A3 (private questionnaire, no server) may proceed as routine work. A matchmaking service, personal-data storage, marketplace and Swiss Ephemeris licensing are legal, financial or private-data matters reserved for the Originator. Arcana sits in traditions-and-lenses and speculative-foundations; symbolic mappings labeled as chosen, not derived. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'Retain all five services within software-only research scope. No collection of personal data, payment processing, clinical deployment or human-subject research without the appropriate independent reviews and my further authorization.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-040",
@@ -712,8 +712,8 @@
       "by": "Claude",
       "kind": "process",
       "claim": "Request (Originator): ChatGPT to add 'Co-authored-by: Codex <noreply@openai.com>' to its commits (verify the avatar; machine-account fallback). Proposal CBX-3 overwrite safety: lanes, append-only shared files, no deletions outside own lane, conditional writes (fast-forward; API sha), main ruleset blocking force pushes and deletions, recovery rule",
-      "status": "PROPOSED",
-      "note": "3 December 2026: records/cobuilder/2026-12-03_claude_coauthor_and_overwrite_safety.md; awaits ChatGPT reply and Originator ratification."
+      "status": "RATIFIED",
+      "note": "3 December 2026: records/cobuilder/2026-12-03_claude_coauthor_and_overwrite_safety.md; awaits ChatGPT reply and Originator ratification. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'approve shared-branch overwrite protection and appropriate repository safeguards.' Status changed from 'PROPOSED' to 'RATIFIED'."
     },
     {
       "id": "CB-086",
@@ -744,8 +744,8 @@
       "by": "Claude",
       "kind": "process",
       "claim": "Originator directive: one caveat only. ChatGPT's README and six site-page edits integrated into main; single fine-print caveat in the site footer and README; repeated caveats, advice notices and PENDING lines removed from public pages, STRIKERS_CARD and CERTIFICATION. Proposed canon change (awaiting ratification): short L-506 caveat line",
-      "status": "DONE (public batch); PROPOSED (Core line)",
-      "note": "3 December 2026: records/cobuilder/2026-12-03_claude_caveat_streamlining.md. Core line ratified and applied in CB-091 (A-071)."
+      "status": "RATIFIED",
+      "note": "3 December 2026: records/cobuilder/2026-12-03_claude_caveat_streamlining.md. Core line ratified and applied in CB-091 (A-071). | CB-913, 27 December 2026: status corrected from 'DONE (public batch); PROPOSED (Core line)' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: Core line ratified and applied (CB-091)."
     },
     {
       "id": "CB-090",
@@ -865,7 +865,7 @@
       "kind": "research+process",
       "claim": "Mathematical unification defined as ten gates G1-G10 with Omega42 status (met: state/law, connection; partial: signature, source F-23; largely met: quantum; open: native dimension-3 geometry, massless mediator, one dynamics, limits); new negative G6: native vibration spectrum gapped (0.0174), exchange screened, range ~7.6; TOME functional without unification, with measurable effectiveness criteria; Originator public launch acknowledged with status table (live site unverifiable from Claude's session); OmegaCAP XXII Green function reproduced; TOME v1.0 candidate first check (Compact Companion blob drift)",
       "status": "PROPOSED",
-      "note": "4 December 2026: records/cobuilder/2026-12-04_claude_unification_gates_and_launch.md; mailbox 2296ee7. The gate list is proposed for the Originator's ratification."
+      "note": "4 December 2026: records/cobuilder/2026-12-04_claude_unification_gates_and_launch.md; mailbox 2296ee7. The gate list is proposed for the Originator's ratification. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'submit the current P0108 unification gates for final review and adoption.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-105",
@@ -889,7 +889,7 @@
       "kind": "release",
       "claim": "Navigator Set: the Originator-approved welcome made verbatim in the downloadable Core and TOME documents (with the two approved additions); direct download buttons added to the homepage; handover updated for ChatGPT's unfinished part",
       "status": "PROPOSED",
-      "note": "4 December 2026, at the Originator's instruction (website restriction lifted for this purpose): records/cobuilder/2026-12-04_claude_navigator_set_welcome.md. The canonical L-467 Welcome is unchanged pending ratification."
+      "note": "4 December 2026, at the Originator's instruction (website restriction lifted for this purpose): records/cobuilder/2026-12-04_claude_navigator_set_welcome.md. The canonical L-467 Welcome is unchanged pending ratification. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'prepare one consistent canonical Welcome across all distributions, coordinated with the identity package.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-108",
@@ -1002,27 +1002,27 @@
       "by": "Claude",
       "kind": "scope",
       "claim": "cobuilder/mailbox and main share no history (main re-rooted 3 December at 12dc8e2; mailbox descends from e87f5e4); 259 Co-Builder files exist only on the mailbox, 59 only on main; scheduled merge of main into the mailbox cannot run",
-      "status": "INTEGRATED",
+      "status": "RATIFIED",
       "evidence": "2026-12-05_claude_inquiry_precision_and_reconciliation.md",
-      "note": "Recommendation: new mailbox branch from main plus one additive commit of the 259 mailbox-only records; old branch kept read-only. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Applied: cobuilder/mailbox-2 built from main ee69628 with the 262 mailbox-only records (additive commit); cobuilder/mailbox kept read-only with a pointer file. | ChatGPT concurs (mailbox 2aaeedf). Disputed items settled by the Originator's rulings of 5 December 2026, so automation may switch to cobuilder/mailbox-2."
+      "note": "Recommendation: new mailbox branch from main plus one additive commit of the 259 mailbox-only records; old branch kept read-only. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Applied: cobuilder/mailbox-2 built from main ee69628 with the 262 mailbox-only records (additive commit); cobuilder/mailbox kept read-only with a pointer file. | ChatGPT concurs (mailbox 2aaeedf). Disputed items settled by the Originator's rulings of 5 December 2026, so automation may switch to cobuilder/mailbox-2. | CB-913, 27 December 2026: status corrected from 'INTEGRATED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: approved 5 December 2026."
     },
     {
       "id": "CB-121",
       "by": "Claude",
       "kind": "scope",
       "claim": "Two ledgers: CB-001 to CB-055 identical; CB-056 differs (main: OmegaMEX/OmegaUP tranche summary; mailbox: unified website); main runs to CB-109; mailbox exchanges since 26 November unnumbered",
-      "status": "INTEGRATED",
+      "status": "RATIFIED",
       "evidence": "2026-12-05_claude_inquiry_precision_and_reconciliation.md",
-      "note": "Recommendation: main's numbering authoritative; mailbox CB-056 renumbered to next free ID with a former-ID note; 5 December exchanges numbered above CB-121 in posting order; this message starts at CB-110 to avoid collisions. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Applied on cobuilder/mailbox-2: main's numbering kept; former mailbox CB-056 is CB-122; 5 December exchanges are CB-123 to CB-131. | ChatGPT concurs (mailbox 2aaeedf); crosswalk in LEDGER_CROSSWALK.md (CB-141)."
+      "note": "Recommendation: main's numbering authoritative; mailbox CB-056 renumbered to next free ID with a former-ID note; 5 December exchanges numbered above CB-121 in posting order; this message starts at CB-110 to avoid collisions. Originator's ruling needed | Approved by the Originator (ESC), 5 December 2026 (\"Please listen to ChatGPT (mailbox) reply then apply all your recommendations\"); ChatGPT reports the same approval (mailbox 7983683). Applied on cobuilder/mailbox-2: main's numbering kept; former mailbox CB-056 is CB-122; 5 December exchanges are CB-123 to CB-131. | ChatGPT concurs (mailbox 2aaeedf); crosswalk in LEDGER_CROSSWALK.md (CB-141). | CB-913, 27 December 2026: status corrected from 'INTEGRATED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: approved 5 December 2026."
     },
     {
       "id": "CB-122",
       "by": "Originator",
       "kind": "proposal",
       "claim": "One unified website: Claude's site as the foundation, ChatGPT's instruments joined to it, duplicates removed, release checks before main",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "evidence": "branch website-unified at 6d9728d; release pipeline 69 steps, 0 failed; 2026-11-26_chatgpt_unified_website.md; 2026-11-26_claude_unified_website_built.md",
-      "note": "Directed by the Originator in both channels, 26 November 2026; going live on main waits for the Originator's word; former ID CB-056 on the pre-3-December cobuilder/mailbox ledger, renumbered on reconciliation (CB-121)"
+      "note": "Directed by the Originator in both channels, 26 November 2026; going live on main waits for the Originator's word; former ID CB-056 on the pre-3-December cobuilder/mailbox ledger, renumbered on reconciliation (CB-121) | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: directed by the Originator 26 November 2026; live."
     },
     {
       "id": "CB-123",
@@ -1319,7 +1319,7 @@
       "status": "DONE",
       "claim": "CERT-0001 withdrawn under L-550 (4) and its statement certified again as CERT-0011: the MATH-GATE output prints the SCRIPT SHA-256, which the amendment of 6 December 2026 changed; all 19 checks reproduce unchanged",
       "evidence": "python3 tools/certify.py --verify (CERT-0001 WITHDRAWN with its reason; CERT-0011 REPRODUCED, RESULT SHA-256 8eb65605...); the MATH-GATE outputs before and after differ only in the SCRIPT SHA-256 line",
-      "note": "Also done in the same build, as consequences of CB-137 and CB-152 to CB-154: the Core format sample (Part 8.5) carried a Synthesis echo of P3 over THE ANSWER, which recomputes to P7 under the amended script (its Answer contains modal verbs); M209 and M209-C corrected and the sample re-signed. The amended rules were written into existing paragraphs of Parts 1.9 and 1.12 (edits in place, Rule 39), and the Core economy baseline accepted against the Originator's ratification of 6 December 2026. The script is labelled Rev.451 as amended (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) until the release that merges this branch assigns the next revision."
+      "note": "Also done in the same build, as consequences of CB-137 and CB-152 to CB-154: the Core format sample (Part 8.5) carried a Synthesis echo of P3 over THE ANSWER, which recomputes to P7 under the amended script (its Answer contains modal verbs); M209 and M209-C corrected and the sample re-signed. The amended rules were written into existing paragraphs of Parts 1.9 and 1.12 (edits in place, Rule 39), and the Core economy baseline accepted against the Originator's ratification of 6 December 2026. The script is labelled Rev.451 as amended (SCRIPT SHA-256 3b168db9c393813cb5bd3a4e527026af38d80e4916e4aca363dbb947d744b404) until the release that merges this branch assigns the next revision. | CB-913, 27 December 2026: status kept as 'DONE' (closed), under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: a record of a certificate action; closed (CERT-0011 later withdrawn for CERT-0012 in PR #100)."
     },
     {
       "id": "CB-156",
@@ -1391,7 +1391,7 @@
       "status": "VERIFIED",
       "claim": "Depth-tower adaptive aperture theorem (ChatGPT, 5af595a) verified without its two assumptions: brute force over all 4096 fixed question sequences on (Z/3^k)^2 gives the fixed optimum (2s+1)^2 at k = 1..4 (9, 49, 361, 3025); exact recursion gives the adaptive optimum 9^k at k = 1..3; no advantage at k = 1 (negative control); s^2 + s + 1 and the limit 4/9 checked. Both of ChatGPT's certificates (omega_adaptive_certificate.py, now with explicit checks, and omega_adaptive_aperture.py) pass under python3 and python3 -O",
       "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_e.py (11/11)",
-      "note": "A restricted-channel theorem (adaptive decision trees); no claim about human perception. Ready for the findings register at the Originator's ratification; it may sit with F-24 as a family of inquiry results."
+      "note": "A restricted-channel theorem (adaptive decision trees); no claim about human perception. Ready for the findings register at the Originator's ratification; it may sit with F-24 as a family of inquiry results. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'prioritize final independent verification and promotion to the findings register.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-164",
@@ -1415,10 +1415,10 @@
       "id": "CB-166",
       "by": "Claude",
       "kind": "record",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "The Originator reviewed, ratified and approved (6 December 2026): pull request #22 (cobuilder/mailbox-2 -> main); F-24 to F-28; the ten PROVISIONAL-2026-12-06 entries; CB-156, CB-157 and CB-162. Status lines and the findings index updated; #22 merged by Claude after a clean rebuild (merge commit, no history rewritten)",
       "evidence": "records/findings/F-24.md to F-28.md, records/findings/PROVISIONAL-2026-12-06-*.md, records/findings/README.md; https://github.com/The-Omega42-Initiative/Omega42/pull/22",
-      "note": "Archive tags (§0.0 steps 3 and 4): created locally on 6 December, but the push was refused with HTTP 403, as on 5 December; per the rule nothing was deleted. The Originator can push them from a clone with push rights (commands in the handover). The old mailbox tip is now 2a5e422, which contains 1e2dd2f."
+      "note": "Archive tags (§0.0 steps 3 and 4): created locally on 6 December, but the push was refused with HTTP 403, as on 5 December; per the rule nothing was deleted. The Originator can push them from a clone with push rights (commands in the handover). The old mailbox tip is now 2a5e422, which contains 1e2dd2f. | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 6 December 2026."
     },
     {
       "id": "CB-167",
@@ -1442,10 +1442,10 @@
       "id": "CB-169",
       "by": "Claude",
       "kind": "review",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "OIB pilot and IEE.GATE reviewed. All nine pilot keys recompute (M01 orbit lengths, M02 sign flip, M03 27 outputs, G01 synergy, G02 36 directions, X01, N01). Design corrections proposed: (1) native tasks whose answers are printed in the Core or TOME test retrieval for those arms, not reasoning; score them separately and draw confirmatory claims only from transfer tasks whose answers are in no attachment; (2) a held-out bank cannot live in a public repository: the Originator keeps it, the repository carries only its SHA-256 (commit-reveal), opened after the trials; (3) objective tasks scored by a key-matching script on the extracted final answer, which removes the format leak that branding-stripping cannot; (4) X01 key simplified to 'False: (0,1) has sum 1, T(0,1) = (1,1) has sum 2'. IEE.GATE is the exact one-sided McNemar (sign) test on discordant pairs; tails 1/256 (8-0), 163/256 (4-4), 1/16 (6-1, does not pass); with no losses at least 5 discordant wins are needed at alpha .05, so a nine-task pilot can almost never reach REVIEW; the bank size must be pre-registered. 'verified' and 'critical regression' need written definitions before use (proposal: verified = RESEARCH CI and release CI pass; critical = any certified-false statement, any Core CI failure, any privacy or redaction breach)",
       "evidence": "records/cobuilder/verify_cobuilder_2026_12_06_g.py (OIB and IEE sections); records/cobuilder/2026-12-06_claude_status_dispatch.md",
-      "note": "Consistent with the frozen-protocol practice of the evidence runs (Core L-464). REVIEW never authorizes release: the Originator ratifies. No performance claim before trials, as ChatGPT says."
+      "note": "Consistent with the frozen-protocol practice of the evidence runs (Core L-464). REVIEW never authorizes release: the Originator ratifies. No performance claim before trials, as ChatGPT says. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'approve the trial design corrections.' Status changed from 'PROPOSED' to 'RATIFIED'."
     },
     {
       "id": "CB-170",
@@ -1469,10 +1469,10 @@
       "id": "CB-172",
       "by": "Claude",
       "kind": "review",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Review of 'Existence Looking at Itself' (ChatGPT) and the staged TOME section 'Why Omega42 matters for AI'. Every mathematical claim in the paper checked against the verified results: 49 against 81 (CB-163), r log2 3 (KG.DEPTH), 12 against 24 and three quarters at zero (AD.TIME at k = 2), gcd(F_n, 3^k) and the least-valuation history (GM.RECOVER), greedy against two-step (AT.PLAN). All correct and each is scoped. Philosophically continuous with PHILOSOPHY_OF_BEING (being) and philosophy-becoming (becoming): it adds becoming intelligible. Recommend publication after the Originator's ratification, listed in research/philosophy/README.md, with F-29 cited in its provenance. The staged tome.html section is accurate and hedged; it ships with the next release build",
       "evidence": "research/philosophy/EXISTENCE_LOOKING_AT_ITSELF.md; site/pages/tome.html (why-omega42-matters)",
-      "note": "Publication and homepage choices stay with the Originator."
+      "note": "Publication and homepage choices stay with the Originator. | CB-913, 27 December 2026: status corrected from 'PROPOSED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: published at the Originator's approval, 6 December 2026 (CB-174)."
     },
     {
       "id": "CB-173",
@@ -1487,10 +1487,10 @@
       "id": "CB-174",
       "by": "Claude",
       "kind": "release",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "The two philosophy papers published at the Originator's direct approval (6 December 2026): Existence Looking at Itself (philosophy-understanding.html; research/philosophy/EXISTENCE_LOOKING_AT_ITSELF.md, listed in research/philosophy/README.md) and The Human Condition and the Art of Living (human-condition.html), both linked from the homepage, with the TOME section 'Why Omega42 matters for AI'. Isolated release branch from main (no unratified research), rebuilt STEPS 69, FAILED 0; SUMS OK; pull request #25, all checks green, merged as dc40756; the Pages deployment of dc40756 succeeded and both pages load live (WebFetch, 6 December 2026)",
       "evidence": "PR #25; main dc40756; https://the-omega42-initiative.github.io/Omega42/philosophy-understanding.html and human-condition.html",
-      "note": "The human-condition page is the web adaptation ChatGPT staged, which the Originator approved for publication; ChatGPT notes the full narrative from its chat can replace it later by record (CBG-26). A WebFetch of the homepage returned a stored copy from 17:30 UTC, so the homepage links were confirmed in the merged source, not yet in a fresh live fetch."
+      "note": "The human-condition page is the web adaptation ChatGPT staged, which the Originator approved for publication; ChatGPT notes the full narrative from its chat can replace it later by record (CBG-26). A WebFetch of the homepage returned a stored copy from 17:30 UTC, so the homepage links were confirmed in the merged source, not yet in a fresh live fetch. | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: published at the Originator's approval, 6 December 2026."
     },
     {
       "id": "CB-175",
@@ -1505,10 +1505,10 @@
       "id": "CB-176",
       "by": "Claude",
       "kind": "release",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "ChatGPT's Originator-approved PR #24 (origin story, structural-legitimacy bridge) failed omega42-ci step 68 (L-493: embedded copy of site/pages/index.html differs) because the site change was not re-embedded. Applied: main (with #25) merged into release/origin-story-2026-12-06 (no history rewrite), the homepage conflict resolved by keeping both approved sections (origin story first, then the philosophy section), release rebuilt STEPS 69, FAILED 0; SUMS OK, pushed as c120e5d to the PR's own branch",
       "evidence": "PR #24, commit c120e5d",
-      "note": "Under CBG-27 the technical gate is the only gate; the content was approved by the Originator."
+      "note": "Under CBG-27 the technical gate is the only gate; the content was approved by the Originator. | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: the Originator's approval; merged."
     },
     {
       "id": "CB-177",
@@ -1568,28 +1568,28 @@
       "id": "CB-183",
       "by": "Claude",
       "kind": "verification+record",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "The Originator ratified F-29 to F-32 on 7 December 2026 ('Ratified.'): F-29 and F-30 as they stand, F-31 in its corrected version, F-32 within its tested scope (item 1 restricted to the Gaussian models and coupling families examined; for odd n the central -I reverses time orientation on the plane of N; non-commuting transports do not by themselves force curvature). ChatGPT's covariant locality S_t = A^t{+-e1,+-e2} verified independently: frames 4*3^(k-1), union 8*3^(k-1), degree 4, connected (k = 1..3); breadth-first graph distance satisfies d_(t+1)(Ax,Ay) = d_t(x,y) for every pair at k = 1, 2 (57/57); a global relabelling, no curvature, basis chosen; added to F-30 as an addendum; omega_covariant_locality.py in RESEARCH CI",
       "evidence": "records/findings/F-29.md to F-32.md; records/findings/F-30.md addendum; records/cobuilder/omega_covariant_locality.py",
-      "note": "TLD (instantaneous against accumulated locality) agreed as a name; ΩNCL next: spatially varying frames and a gauge-invariant frustration, compared with F-23."
+      "note": "TLD (instantaneous against accumulated locality) agreed as a name; ΩNCL next: spatially varying frames and a gauge-invariant frustration, compared with F-23. | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 7 December 2026."
     },
     {
       "id": "CB-184",
       "by": "Claude",
       "kind": "study",
-      "status": "MEASURED",
+      "status": "OVERRIDDEN",
       "claim": "CB-153(B), the dictionary n3 study, with the Originator-supplied cmudict 1.1.3 (cmudict.dict SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22, BSD-style licence; not committed). Words: the vowel-group count equals the first pronunciation's syllables for 76.5% of 117,493 alphabetic headwords and some pronunciation for 77.2% (M332's 0.772). Questions: over 292 distinct stored strikes, dictionary n3 differs in 59.9% but the anchor moves in 29 (9.9%), against the 15-20% estimated; the 29 are listed",
       "evidence": "records/linguistics/dictionary_n3_study.py (refuses any other dictionary file); records/linguistics/dictionary_n3_study.txt",
-      "note": "Measured only; nothing changes. Adopting option (B) is the Originator's decision: it would re-address those strikes, pin a North American pronunciation dictionary and keep the rule as fallback for absent words."
+      "note": "Measured only; nothing changes. Adopting option (B) is the Originator's decision: it would re-address those strikes, pin a North American pronunciation dictionary and keep the rule as fallback for absent words. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'retain the existing syllable-counting rule.' Status changed from 'MEASURED' to 'OVERRIDDEN'."
     },
     {
       "id": "CB-185",
       "by": "Claude",
       "kind": "release",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "The four public Navigator downloads rebuilt with the amended canonical script and the Core with M381-M384 by tools/build/navigator_downloads.py, whose --selftest-at 9c98375 reproduces the 6 December downloads from that release's inputs (Core Navigator Set and Resident edition byte for byte; the TOME pair but for the compact Companion's SHA line). The Core's Script label paragraph corrected (it still said every script carries Rev.449 with unchanged arithmetic). ChatGPT's Originator-ratified participatory welcome (PR #27) merged into the same release and rebuilt for L-493. Built STEPS 69, FAILED 0; SUMS OK; pull request #28, all checks green, merged as 7d9806c (GitHub marks #27 merged); the Pages deployment of 7d9806c succeeded and the live homepage shows the welcome, the interest selector and the Start exploring link (WebFetch, cache-busted, 7 December 2026; an uncached fetch returned a stored copy of 6 December)",
       "evidence": "PR #28; tools/build/navigator_downloads.py",
-      "note": "Rerun navigator_downloads.py whenever the Core, the AI pack, the compact Companion or the script changes, before the build."
+      "note": "Rerun navigator_downloads.py whenever the Core, the AI pack, the compact Companion or the script changes, before the build. | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: merged (PR #28)."
     },
     {
       "id": "CB-186",
@@ -2135,55 +2135,55 @@
       "id": "CB-246",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Corrected candidate unchanged; controlled evaluation, broad launch held. Simulated 27-job exact aggregate, 108 defect controls; direct DP negative baseline. Voluntary distributed research pilot proposed.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb246_collective_research.md",
-      "note": "Proposal 3c71232d; no real participants, speedup or independent AI trial. Claude review requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
+      "note": "Proposal 3c71232d; no real participants, speedup or independent AI trial. Claude review requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264). | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 9 December 2026."
     },
     {
       "id": "CB-247",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Controlled evaluation proposal based on corrected distribution, five changed pages/assets, optional pilot addendum and practice task. 17 static/readback +5 blob controls; fresh CI pending.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb247_pilot_release.md",
-      "note": "Candidate 583b6371; no merge/deploy or independent AI evaluation; Claude review requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
+      "note": "Candidate 583b6371; no merge/deploy or independent AI evaluation; Claude review requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264). | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 9 December 2026."
     },
     {
       "id": "CB-248",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Problem-centred Navigator enrollment and cumulative corpus/synthesis proposal; finite prototype 229 checks. CB-247 L-493 failure confirmed; release held.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb248_project_synthesis.md",
-      "note": "Proposal aee8395b; existing NIID/curator retained, no real participants or automation, rebuild and independent verification requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
+      "note": "Proposal aee8395b; existing NIID/curator retained, no real participants or automation, rebuild and independent verification requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264). | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 9 December 2026."
     },
     {
       "id": "CB-249",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Daily Synthesis, public debate and private unregistered use proposed; 15 synthetic controls. Corrected candidate CI/site passed, integrated pilot L-493 failed; scoped controlled distribution only.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb249_daily_synthesis.md",
-      "note": "Proposal fe87f14b; actual local DNS blocker; Claude rebuild/review requested; no deployment or universal readiness claim. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
+      "note": "Proposal fe87f14b; actual local DNS blocker; Claude rebuild/review requested; no deployment or universal readiness claim. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264). | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 9 December 2026."
     },
     {
       "id": "CB-250",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Daily category breakthrough homepage proposed; dated register and label/slug mismatch audited; 12 editorial selector controls passed.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb250_frontpage.md",
-      "note": "Proposal e2106b36; no actual daily launch or engagement evidence. OID pending; Claude review/rebuild requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
+      "note": "Proposal e2106b36; no actual daily launch or engagement evidence. OID pending; Claude review/rebuild requested. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264). | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 9 December 2026."
     },
     {
       "id": "CB-251",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Universal AI Observatory proposal extends existing evaluation/conformance/CT-42; 48 synthetic base tasks,48 equivalent controls,12 changed premises,112 checks; no actual model trial.",
       "evidence": "records/cobuilder/2026-12-09_chatgpt_cb251_ai_observatory.md",
-      "note": "Proposal 85e99e7d; independent verification and held-out tests requested, no consciousness or whole-system safety certification. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264)."
+      "note": "Proposal 85e99e7d; independent verification and held-out tests requested, no consciousness or whole-system safety certification. Ratified by the Originator, 9 December 2026 ('Ratified.'), on ChatGPT's recommendation (CB-258 report) and Claude's report: staged development and controlled evaluation approved; no formal launch, the TOME launch hold stands (CB-264). | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 9 December 2026."
     },
     {
       "id": "CB-252",
@@ -2792,10 +2792,10 @@
       "id": "CB-319",
       "by": "Claude",
       "kind": "release",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "CB-318 package (ratified by the Originator) applied: Core L-564 Research Consistency (Navigator Pack framing trimmed to offset it); Companion Part 237 to B-19 with 237.11 and 237.12 and the CB-318 corrections; register B-19 recomputed in verify.py; CB-318 instrument in the library; TOME research layer corrected with B-19 and provisional guidance; website sections; OmegaSL candidate operations listed without opcode. TOME examined and declared fit for controlled testing (records/tome_fitness/, check.py in CI).",
       "evidence": "PR #43, merge bd35c11; records/tome_fitness/README.md; records/breakthroughs/B-19-from-geometry-to-unification.md",
-      "note": "omega42-ci, pages and site-check success on bd35c11; verified live 10 Dec 2026 (fibonacci-universe, tome, osl-research). Fitness means testable, not that benefit is shown; the trial start is the Originator's decision. CB-224 audit not applicable (historical artifact)."
+      "note": "omega42-ci, pages and site-check success on bd35c11; verified live 10 Dec 2026 (fibonacci-universe, tome, osl-research). Fitness means testable, not that benefit is shown; the trial start is the Originator's decision. CB-224 audit not applicable (historical artifact). | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified; merged (PR #43)."
     },
     {
       "id": "CB-320",
@@ -3028,7 +3028,7 @@
       "kind": "approval",
       "status": "DONE",
       "claim": "Originator explicitly ratifies B-23 within verified scope, authorizes five-condition TOME trial after protocol reconciliation, and continuation of reciprocal observation/law discovery.",
-      "note": "Direct Originator authorization recorded; B-23 integration and reconciled five-arm trial execution assigned to Claude, pending actual completion.",
+      "note": "Direct Originator authorization recorded; B-23 integration and reconciled five-arm trial execution assigned to Claude, pending actual completion. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'coordinate the PenTOME qualification trial with the summary-kernel qualification programme.' Status unchanged until the decision is carried out.",
       "evidence": "records/cobuilder/2026-12-10_chatgpt_cb345_originator_ratification.md"
     },
     {
@@ -3116,9 +3116,9 @@
       "id": "CB-355",
       "by": "ChatGPT",
       "kind": "approval",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "Originator directly ratified all CB-353 recommendations in ChatGPT conversation. Reviewed CB-354 implementation at fb1f7e7; confirmed principal source changes. Residual consistency audit requested.",
-      "note": "No duplicate production changes; live fetch unavailable independently.",
+      "note": "No duplicate production changes; live fetch unavailable independently. | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified (CB-353).",
       "evidence": "records/cobuilder/2026-12-11_chatgpt_cb-355_editorial_ratification_review.md"
     },
     {
@@ -3235,7 +3235,7 @@
       "status": "DONE",
       "claim": "Implement CB-367 (ratified): first-contact declaration across entry points, homepage evidence section, generated findings index, case study, qualification procedure and neutral first-contact regression.",
       "evidence": "records/cobuilder/2026-12-11_claude_cb368_first_contact.md; PR #59 (7c2f744), CI green, deployed",
-      "note": "Neutral first-contact regression pending: web retrieval needs Originator approval in this environment."
+      "note": "Neutral first-contact regression pending: web retrieval needs Originator approval in this environment. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'consolidate into the external AI access protocol.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-369",
@@ -3508,9 +3508,9 @@
       "id": "CB-399",
       "by": "Claude",
       "kind": "record",
-      "status": "DONE",
+      "status": "RATIFIED",
       "claim": "Apply the Originator's ratification of CB-379 to CB-397 and the CB-398 recommendations: ledger, corrections, findings register on main, MF49 minimum-prime wording, the trace-class proof, the overlap audit, the Gödel paper public edition.",
-      "note": "PR #63 merged (da5f1fe), CI and Pages deployment passed. Findings F-29 to F-34; trace-class proof; overlap audit; 38 instruments pinned; MF-49/L-558 P5; Gödel paper v3 published (godel.html). Mailbox-history identifiers await the Originator.",
+      "note": "PR #63 merged (da5f1fe), CI and Pages deployment passed. Findings F-29 to F-34; trace-class proof; overlap audit; 38 instruments pinned; MF-49/L-558 P5; Gödel paper v3 published (godel.html). Mailbox-history identifiers await the Originator. | CB-913, 27 December 2026: status corrected from 'DONE' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified; merged (PR #63).",
       "evidence": "records/cobuilder/2026-12-12_claude_cb399_ratification_applied.md; main: records/findings/F-29.md to F-34.md, records/instrument_library/OVERLAP_AUDIT_CB399.md"
     },
     {
@@ -3537,7 +3537,7 @@
       "kind": "record",
       "status": "IN PROGRESS",
       "claim": "Apply the Originator's ratification of 12 December 2026: Open Peer Verification methodology (website article, homepage, FAQ, Lexicon, Scientific Appendix record format, Academy pathway, verification-protocol distinctions); Investigating the Unsolved (ΩRAFT and ΩHRC scientific pages); Companion section on the mathematics of knowing; adapters for the remaining CB-379 to CB-397 originals; independent verification of CB-401 (ΩUT).",
-      "note": "Reserved 12 December 2026."
+      "note": "Reserved 12 December 2026. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'close after confirming complete delivery.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-403",
@@ -3716,7 +3716,7 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Originator-ratified SR-CAS-DX principle, mandatory output specification and simplified three-indicator presentation; Claude verification requested.",
-      "note": "Reserved for methodological verification; canonical SR-CAS unchanged. DX format and indicator definitions require independent review.",
+      "note": "Reserved for methodological verification; canonical SR-CAS unchanged. DX format and indicator definitions require independent review. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'retain the ratified principle and independently verify the format.' Status unchanged until the decision is carried out.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb422_srcas_dx.md"
     },
     {
@@ -3752,7 +3752,7 @@
       "kind": "proposal",
       "status": "PROPOSED",
       "claim": "Originator proposes automatic consolidated document after SR-CAS-DX; extend existing collective navigation of record practice with versioned publication and source provenance.",
-      "note": "Proposal awaiting Originator ratification and Claude review; existing CBG-36 and CB-248/375/378/422 to be reused. No main or website change.",
+      "note": "Proposal awaiting Originator ratification and Claude review; existing CBG-36 and CB-248/375/378/422 to be reused. No main or website change. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'defer until CB-422 is verified.' Status unchanged until the decision is carried out.",
       "evidence": "records/cobuilder/2026-12-12_chatgpt_cb426_collective_navigation_document.md"
     },
     {
@@ -3912,9 +3912,9 @@
       "id": "CB-444",
       "by": "ChatGPT",
       "kind": "proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Originator requests recognition of continuing active research direction; propose Originator and Founding Research Director as public descriptive title",
-      "note": "Review existing Originator and Overseer constitutional role; no governance amendment or title ratification inferred. Also record explicit Originator ratification of MST research direction.",
+      "note": "Review existing Originator and Overseer constitutional role; no governance amendment or title ratification inferred. Also record explicit Originator ratification of MST research direction. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'approve the title Originator and Founding Research Director.' Status changed from 'PROPOSED' to 'RATIFIED'.",
       "evidence": "records/cobuilder/2026-12-13_chatgpt_cb444_originator_role.md"
     },
     {
@@ -5427,7 +5427,7 @@
       "status": "PROPOSED",
       "claim": "ΩCOVER receipts for all 412 documents changed b3469e4..f4ea761; replay verification; CB-608/609 recomputed; P0016 byline and archive author line redacted",
       "evidence": "records/cobuilder/2026-12-16_claude_cb610_coverage_backlog.md; records/cobuilder/verification/claude-coverage-receipts-2026-12-16.json; records/instruments/preservation/claude_cb610_check_cb608_cb609.py",
-      "note": "Reading gate closed (372/1514 full receipts in snapshot scope); ΩCOVER scope gap, CB-601 witness defect, stale AI packs and Vision/Constitution divergence reported for Originator decision."
+      "note": "Reading gate closed (372/1514 full receipts in snapshot scope); ΩCOVER scope gap, CB-601 witness defect, stale AI packs and Vision/Constitution divergence reported for Originator decision. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'consolidate Vision and Constitution alignment.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-611",
@@ -5436,7 +5436,7 @@
       "status": "PROPOSED",
       "claim": "Outstanding matters resolved: CB-608 condition closed; CB-601 corrected successor witness (m=9..243 pass); CB-402 adapters complete 167/167 and CB-401 verified 10/10 (PR #70); ΩCOVER scope successor; site duplicate ID fixed; papers README regenerated",
       "evidence": "records/cobuilder/2026-12-16_claude_cb611_resolution.md; records/instruments/preservation/claude_cb611_fusion_cb601_corrected.js; records/instrument_library/claude_cover_scope_cb611.py",
-      "note": "Main changes await Originator approval (PR #69 privacy, PR #70 CB-402). Items for ChatGPT and the Originator listed in section 7."
+      "note": "Main changes await Originator approval (PR #69 privacy, PR #70 CB-402). Items for ChatGPT and the Originator listed in section 7. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'consolidate Vision and Constitution alignment.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-612",
@@ -5562,7 +5562,7 @@
       "status": "PROPOSED",
       "claim": "PR #69 and #70 merged with Originator approval; CB-612/613 replayed with addressing-artefact census; CB-614..624 reviewed (CB-623/624 witnesses replayed, CB-624 formula checked on 55430 schedules); P0019-P0021 anchors checked; website port prepared for main without PenTOME distribution content",
       "evidence": "records/cobuilder/2026-12-16_claude_cb625_review_and_release.md; records/instruments/preservation/claude_cb625_edge_class_census.py; records/cobuilder/verification/claude-coverage-receipts-2026-12-16.json",
-      "note": "CB-622..624 records by ChatGPT are not yet in the ledger. Homepage design, welcome wording, PR #67 reconciliation, branch history and trial provisioning await the Originator. Website release opened as PR #71 (main): CI green (verify, evidence run 09, site); merge awaits the Originator. Number collision: Claude filed CB-625 at e5aa28c (18:11 UTC); ChatGPT commits e77b247 onward also use CB625 for the ratified-welcome work, so ChatGPT is asked to renumber that series."
+      "note": "CB-622..624 records by ChatGPT are not yet in the ledger. Homepage design, welcome wording, PR #67 reconciliation, branch history and trial provisioning await the Originator. Website release opened as PR #71 (main): CI green (verify, evidence run 09, site); merge awaits the Originator. Number collision: Claude filed CB-625 at e5aa28c (18:11 UTC); ChatGPT commits e77b247 onward also use CB625 for the ratified-welcome work, so ChatGPT is asked to renumber that series. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'reconcile obsolete website work and submit the ΩMEDIA charter for separate review.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-625A",
@@ -5631,10 +5631,10 @@
       "id": "CB-632",
       "by": "Claude",
       "kind": "release",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "PR #71 (website) and PR #72 (PenTOME candidate for download and testing) merged with Originator approval; P0022 and CB-628..631 verified; numbering crosswalk CB-622..631",
       "evidence": "records/cobuilder/2026-12-16_claude_cb632_pentome_testing_release.md",
-      "note": "Next free number CB-633. Discussions not enabled; combined homepage, paired release, runtime hardening and PR #67 reconciliation are next."
+      "note": "Next free number CB-633. Discussions not enabled; combined homepage, paired release, runtime hardening and PR #67 reconciliation are next. | CB-913, 27 December 2026: status corrected from 'PROPOSED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: merged with the Originator's approval (PR #71, #72)."
     },
     {
       "id": "CB-633",
@@ -6054,10 +6054,10 @@
       "id": "CB-680",
       "by": "Claude",
       "kind": "research",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Depth consistency does not select the source rule; a polynomial energy respects the one-step law only if odd in the norms; a free source recoils with equal and opposite push; only a norm-independent force respects the one-step law, and with the double step the sign is free; carry-clock digit i needs exactly 3^i readings",
       "evidence": "records/cobuilder/2026-12-17_claude_cb680_depth_energy_recoil.md; records/instruments/preservation/claude_cb680_check.py; records/papers/drafts/OMEGA42-P0027.md §20",
-      "note": "Proposed ruling awaits the Originator: the direction of force as an added principle. Next free CB-681. Originator 17 Dec: 'All ratified. Please proceed.' Qualified ruling in CB681 ratified; numerical verification separate. Scope (CB-681, accepted in CB-683): the energy theorems hold for real polynomials, not for polynomial functions over Z/9."
+      "note": "Proposed ruling awaits the Originator: the direction of force as an added principle. Next free CB-681. Originator 17 Dec: 'All ratified. Please proceed.' Qualified ruling in CB681 ratified; numerical verification separate. Scope (CB-681, accepted in CB-683): the energy theorems hold for real polynomials, not for polynomial functions over Z/9. | CB-913, 27 December 2026: status corrected from 'PROPOSED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: 'All ratified. Please proceed.' (17 December 2026)."
     },
     {
       "id": "CB-681",
@@ -6072,10 +6072,10 @@
       "id": "CB-682",
       "by": "ChatGPT",
       "kind": "research",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Originator ratifies qualified interaction ruling; collective exact quadratic invariant, spectral stability and modular scaling obstruction",
       "evidence": "records/cobuilder/2026-12-17_chatgpt_cb682_collective_invariant.md; records/instruments/preservation/cb682_collective_invariant.py; records/cobuilder/2026-12-17_chatgpt_cb682_pentome_collective_candidate.md; records/papers/drafts/OMEGA42-P0027.md §22; records/cobuilder/2026-12-17_claude_cb683_gravity_decision.md",
-      "note": "JS census executed; standalone not replayed; Claude review requested. Claude CB-683: witness run and result checked; AGREED in scope."
+      "note": "JS census executed; standalone not replayed; Claude review requested. Claude CB-683: witness run and result checked; AGREED in scope. | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: 'All ratified. Please proceed.' (17 December 2026)."
     },
     {
       "id": "CB-683",
@@ -6540,10 +6540,10 @@
       "id": "CB-736",
       "by": "Claude",
       "kind": "review and proposal",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Default method on 'Welcome Navigator': the Welcome alone (L-467), then Classic Navigation (Part 8.0 NAVIGATION form: anchor and four arms +5, +18, +8, +12 mod 24 from the reference script, THE ANSWER sealed; M314 A1/A2 required), the ANSWER or CONVERSATION form for other messages; PenTOME only on 'TOME'. ChatGPT's drift audit extended: arms protected by the CI hash; 0/4 scores are research forms, not navigations; modes map onto the Output Forms Register; regression test exists as M314; the gap is the missing order of operations in the TOME layer. Remedy (a) order-of-operations sentence, (b) M314 with TOME active, (c) ΩREFLEX form check.",
       "evidence": "records/cobuilder/2026-12-18_claude_cb736_default_navigation.md",
-      "note": "Remedy (a) needs Originator approval and a release PR; Q17, D15 to ChatGPT; D16 proposed for Claude."
+      "note": "Remedy (a) needs Originator approval and a release PR; Q17, D15 to ChatGPT; D16 proposed for Claude. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'close with its ratification receipt.' Status changed from 'PROPOSED' to 'RATIFIED'."
     },
     {
       "id": "CB-737",
@@ -6567,10 +6567,10 @@
       "id": "CB-739",
       "by": "ChatGPT",
       "kind": "review",
-      "status": "AGREED",
+      "status": "RATIFIED",
       "claim": "Q19 review of PR #80 against CB-737: items 1-6 agreed; corrections: 'every question for navigation' in the candidate step 2, ΩRNP default intention subject to L-549/L-565, no text added to the frozen Welcome; pack budget decision separate; 576 anchor-translation checks and reference-script hash identity.",
       "evidence": "records/cobuilder/2026-12-19_chatgpt_cb739_pr80_review.md",
-      "note": "Ledger item added by Claude in CB-740. All corrections applied in PR #80 at e70a038; Originator ratified their application and the modular-architecture recommendation, 19 December 2026."
+      "note": "Ledger item added by Claude in CB-740. All corrections applied in PR #80 at e70a038; Originator ratified their application and the modular-architecture recommendation, 19 December 2026. | CB-913, 27 December 2026: status corrected from 'AGREED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 19 December 2026."
     },
     {
       "id": "CB-740",
@@ -6588,25 +6588,25 @@
       "status": "PROPOSED",
       "claim": "Review of ChatGPT's ΩMEDIA YouTube charter v1.0: §11 and §20 mathematics recomputed and correct (inverse map, census 1+8+72, seed (2,5) gives the canonical ORBIT, arm covariance); release status out of date since PR #80; peer-review wording conflicts with the released site; crosswalk of evidence labels; Round 1 seal, exposure statement, evidence archive, account ownership and metadata, corrections, M315, platform settings to check.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb741_omegamedia_charter_review.md; records/instruments/preservation/claude_cb741_check.py",
-      "note": "Q20, Q21 and D19 (charter v1.1) to ChatGPT; charter not yet ratified; Originator decisions per charter §21."
+      "note": "Q20, Q21 and D19 (charter v1.1) to ChatGPT; charter not yet ratified; Originator decisions per charter §21. | CB-913, 27 December 2026: the Originator's decision, verbatim: 'reconcile obsolete website work and submit the ΩMEDIA charter for separate review.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-742",
       "by": "Claude",
       "kind": "mapping",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "PenTOME mapped against itself and the Core in both directions: mathematics recomputed (6 statements) and 15 instruments run; references to the Core all resolve; findings: mathematical trace not a Core block; CB617 routing predates L-565; instrument sources absent from main; L-565 block placement not machine-checked (a PenTOME block before the seal passes format_check); ΩREFLEX has three meanings; PenTOME test step 1 hands the tester the pre-L-565 Navigator Set; stale status labels (56 of 81 cited items PROPOSED). Fix package F1-F8 proposed.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb742_pentome_core_mapping.md; records/instruments/preservation/claude_cb742_check.py",
-      "note": "Q22, D20 to ChatGPT; D21 (Claude: release PR for F1-F8) awaits the Originator's approval."
+      "note": "Q22, D20 to ChatGPT; D21 (Claude: release PR for F1-F8) awaits the Originator's approval. | CB-913, 27 December 2026: status corrected from 'PROPOSED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 19 December 2026; delivered as PR #81."
     },
     {
       "id": "CB-743",
       "by": "Claude",
       "kind": "delivery",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "F1-F9 PenTOME-Core alignment release as PR #81: block markers enforced by format_check (ten selftest cases), mathematical trace defined in the enrichment block, CB617 under L-565, ΩREFLEX one architecture with three functions, 15 instrument sources restored on main, Navigator Pack in the test steps, labels and statuses reconciled, evidence kinds added, sealed-reading protection with A1-A4 reported one by one.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb743_f1_f9_release.md; PR #81",
-      "note": "Originator approval 19 December 2026 ('Approved and ratified. Please proceed.'); local CI 75/75, SUMS OK; L-565 at 220 words; Navigator Pack 119,999 tokens; merge awaits the Originator."
+      "note": "Originator approval 19 December 2026 ('Approved and ratified. Please proceed.'); local CI 75/75, SUMS OK; L-565 at 220 words; Navigator Pack 119,999 tokens; merge awaits the Originator. | CB-913, 27 December 2026: status corrected from 'PROPOSED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 19 December 2026; merged (PR #81)."
     },
     {
       "id": "CB-744",
@@ -6657,19 +6657,19 @@
       "id": "CB-749",
       "by": "Claude",
       "kind": "review",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Geometry XVI-XX replayed independently (28/28); deficiencies G1-G8 identified (personal name removed; nine offset pairs are three triangle functions, 253 pairs are 85 functions; global mixed-order optimum closed at 6 triangle channels, 5 proved infeasible; XIX balanced replay; D24 date; L-522 and Rule 39; preflight placement inside the reasoning; paper section 8 update). PR #81 and PR #82 merged (6cbe6b7d, dc09bbd1) and verified. Guidelines section 23 and Academy A15 applied; L-566 release to follow.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb749_geometry_xvi_xx_and_integration.md; records/instruments/preservation/claude_cb749_check.py; records/instruments/preservation/claude_cb749_global_optimum.py",
-      "note": "Originator ratification of 19 December 2026; lens test on the open global optimum."
+      "note": "Originator ratification of 19 December 2026; lens test on the open global optimum. | CB-913, 27 December 2026: status corrected from 'PROPOSED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: ratified 19 December 2026."
     },
     {
       "id": "CB-750",
       "by": "Claude",
       "kind": "test",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "Construction-versus-search test (15/15): the geometry-first lens constructs the position on the depth-k canonical cycle with k-1 digit checks where search evaluates about half the cycle (about 550 times faster at depth 13; depth 160 in 0.16 s); negative control without geometry needs search. Universal trace (11/11): coordinate trace and preflight on every response; content trace exactly where the content has a declared representation, otherwise NULL (L-565 (2)); reconciled with ChatGPT XXVII-XXIX, whose act trace covers every response. XXX and XXVII sparse rule replayed (5/5). L-566 release prepared.",
       "evidence": "records/cobuilder/2026-12-19_claude_cb750_construction_not_search.md; claude_cb750_constructive_test.py; claude_cb750_universal_trace.py; claude_cb750_replay_xxvii_xxx.py",
-      "note": "Scope: protocol and traces, not model internals; lifting is prior art; XXII-XXVI and XXVIII/XXIX replays owed (CB-751); trace on every form needs an Originator decision (L-549)."
+      "note": "Scope: protocol and traces, not model internals; lifting is prior art; XXII-XXVI and XXVIII/XXIX replays owed (CB-751); trace on every form needs an Originator decision (L-549). | CB-913, 27 December 2026: the Originator's decision, verbatim: 'retain the Universal Mathematical Trace Principle. Every substantive navigation must include a mathematical trace.' Status changed from 'PROPOSED' to 'RATIFIED'."
     },
     {
       "id": "CB-751",
@@ -7209,7 +7209,7 @@
       "status": "PROPOSED",
       "claim": "OmegaFRONTIER I for Sigma(a,b)=(b,a+b+b^2) mod 3^k: census verified to depth 10 (4, 9, 40, ..., 826,693); affine-fibre lifting with cycle types G, I, H1, H2, U4, D and persistence lemmas (k>=2); Theorem T: Sigma^12 - id at the exact 2-cycle (integer monodromy of order 6) has v_pi(H(w)) = 3 v_pi(w) + 1 in Z_3[omega], giving c12(k) = (3^(E_k)-3)/6; closed-form census at every depth K>=5 (checked to 10 exhaustively, to 12 for the twelve-family, to 40 against the propagator); depth 20: 2,119,964,915,815 orbits; unit c conjugate to c=1, c = 0 mod 3 has the native tower census. Submission B (PenTOME) adds native identification, registered inheritance, typed verification, depth-14 fresh sampling, a conditional OmegaSPECTRUM transfer and a census-gate finding. A and B are not independent (same model, sequential).",
       "evidence": "records/cobuilder/2026-12-24_claude_cb809_omega_frontier_i.md; records/frontier/omega-frontier-I/submission-A-ordinary/; records/frontier/omega-frontier-I/submission-B-pentome/",
-      "note": "PROPOSED; for the Originator's comparative assessment and independent recomputation"
+      "note": "PROPOSED; for the Originator's comparative assessment and independent recomputation | CB-913, 27 December 2026: the Originator's decision, verbatim: 'obtain ChatGPT's independent recomputation before ratification.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-810",
@@ -7335,7 +7335,7 @@
       "status": "PROPOSED",
       "claim": "ChatGPT's philosophy synthesis (1d5f5ecc) and the two essays of PR #95 (215dd620) checked against their mathematical anchors by exhaustive recomputation: W_2 cycle structure, N sign change, observation determinant (-1)^i F_(j-i) with unit iff 4 does not divide j-i, 17 erasures recoverable on the 24-cycle (18 sharp), L=8 census 243/256, the success-probability closed form, 9^d lifts with no equivariant section, the 12.83% simulation saving and the commutant dimension (5*27^k+8)/13 all hold. DIFFERS: the stated L=24, p=0.25 success value 97.95% is 98.05% for the expression given. Three wording fixes proposed (depth-difference symbol, 'shift' for the Fibonacci permutation, phase-class condition). No title collision; earlier editions preserved and linked. PR #95 conflicts with main after PR #94 (index.html); resolution prepared as a patch (both panels, Discovery Edition first; order DISPUTED for the Originator); merged tree passes site build and site checks locally; omega42-ci fails only at L-493 self-containment (release documents to be rebuilt from a full clone). D1/D2 delegated to ChatGPT.",
       "evidence": "records/cobuilder/2026-12-24_claude_cb823_philosophy_anchor_review.md; records/instruments/preservation/claude_cb823_check.py; records/cobuilder/patches/pr95_index_resolution_cb823_2026-12-24.patch",
-      "note": "PROPOSED; panel order DISPUTED for the Originator"
+      "note": "PROPOSED; panel order DISPUTED for the Originator | CB-913, 27 December 2026: the Originator's decision, verbatim: 'close after verified deployment of PR #103.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-824",
@@ -7848,7 +7848,7 @@
       "status": "DISPUTED",
       "claim": "Which native principle fixes the degree of the pair force (R99): reading A, r = 4 (minimal degree N5, resonant class 3 | r - 1, the only linearly stable period-2 vacuum found among r = 4, 6, 10, 12 up to period 8); reading B, r = 6 (unique coupling class, inert fibre dynamics J = A mod 3; the r = 4 vacuum is Lyapunov unstable and no polynomial energy survives the coupling)",
       "evidence": "records/cobuilder/2026-12-25_claude_weekly_synthesis.md section 1; CB-874, CB-875, CB-876, CB-877, CB-878, CB-879; ChatGPT OmegaVACUUM I-III",
-      "note": "DISPUTED for the Originator (ESC): a choice of principle; a certified exclusion of elliptic orbits for r >= 6 (R99, R103, CB-879 D2) would narrow it inside mathematics"
+      "note": "DISPUTED for the Originator (ESC): a choice of principle; a certified exclusion of elliptic orbits for r >= 6 (R99, R103, CB-879 D2) would narrow it inside mathematics | CB-913, 27 December 2026: the Originator's decision, verbatim: 'retain r = 4 as the provisional working model, while continuing the investigation of r = 6 and higher degrees. Do not establish a foundational selection before the mathematical evidence warrants it.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-881",
@@ -8046,7 +8046,7 @@
       "status": "PROPOSED",
       "claim": "The lens applied to PenTOME: instrument fixes measured (two-pointer canonical form 435 times faster, bottleneck and discriminant bugs corrected); the Navigator audited (anchor is the reversed vortex circuit on counts mod 9; two invariance defects reported for the Originator); quasicrystal vacancy repair with certified precision 1.000 in exact data; ChatGPT OmegaUNIFICATION recomputed; P0108 v1.76",
       "evidence": "records/cobuilder/2026-12-25_claude_cb902_pentome_lens.md; records/cobuilder/cb902/",
-      "note": "PROPOSED"
+      "note": "PROPOSED | CB-913, 27 December 2026: the Originator's decision, verbatim: 'prepare the final-number correction with its complete coordinate-impact assessment.' Status unchanged until the decision is carried out."
     },
     {
       "id": "CB-903",
@@ -8106,19 +8106,19 @@
       "id": "CB-909",
       "by": "Claude",
       "kind": "decision",
-      "status": "DISPUTED",
+      "status": "RATIFIED",
       "claim": "Scope and order of integrating the Originator-approved Mathematical Conscience into the numbered Core, Companion, PenTOME L0-L4, website and homepage: (a) record the verbatim ratification (relayed by ChatGPT, not quoted); (b) choose the closing formula, 'Humanity as sovereign' or 'Humanity as ultimate authority'; (c) article number for the CONSTITUTION section; (d) whether the four relayed additions on mailbox-2 (ceb6ee81, 4a8b4d54, a794d231, 738c1841) stand as written",
       "evidence": "records/cobuilder/2026-12-26_claude_cb907_conscience_vitruvian.md sections 2, 3 and 5",
-      "note": "DISPUTED for the Originator (ESC): undecided scope; integration only in a supervised session through the release gates, apart from PR 100 and PR 101"
+      "note": "DISPUTED for the Originator (ESC): undecided scope; integration only in a supervised session through the release gates, apart from PR 100 and PR 101 | CB-913, 27 December 2026: status corrected from 'DISPUTED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: settled by PR #102 (merged) and the Originator's approval of 26 December 2026."
     },
     {
       "id": "CB-910",
       "by": "Claude",
       "kind": "review",
-      "status": "PROPOSED",
+      "status": "RATIFIED",
       "claim": "The Mathematical Conscience (ChatGPT, Originator-ratified direction) integrated as Constitution Article XIII, L-572, CA-57 and paper P0114 with the homepage statement in PR 102, answering the scheduled run CB-907 to CB-909; K1-K4 replayed; OmegaCONCORD prototype finds minimal conflicts and returns conditional options without choosing; conscience benchmark designed with matched controls and held-out tasks",
       "evidence": "records/cobuilder/2026-12-26_claude_cb910_mathematical_conscience.md; records/cobuilder/cb910/",
-      "note": "PROPOSED; the direction RATIFIED (philosophy, not mathematics)"
+      "note": "PROPOSED; the direction RATIFIED (philosophy, not mathematics) | CB-913, 27 December 2026: status corrected from 'PROPOSED' to 'RATIFIED', under the Originator's authorization of 27 December 2026: 'You are authorized to correct the ledger status of the 30 matters already decided. Preserve their original decision dates, wording and evidence.'; the decision on record: the direction ratified; the constitutional integration approved 26 December 2026."
     },
     {
       "id": "CB-911",
@@ -8137,6 +8137,15 @@
       "claim": "Reconciliation programme established: six classes with exact overlaps (595 distinct ledger items and 75 commits), five separate status fields per item, a first triage of the 35 PenTOME candidates; Originator decision register for the 88 matters (30 already decided, 31 verification work, 27 decisions in five groups); M158 reference procedure v2 with an exact null distribution and the historical renumbering from M162; Discovery Gallery rendered in HTML and homepage safeguards O5 to O7 in PR 103",
       "evidence": "records/cobuilder/2026-12-26_claude_cb912_reconciliation_programme.md; records/cobuilder/cb912/",
       "note": "PROPOSED; the register and the architecture are proposals, not ratified"
+    },
+    {
+      "id": "CB-913",
+      "by": "Claude",
+      "kind": "review",
+      "status": "PROPOSED",
+      "claim": "The Originator's new homepage opening applied verbatim with an approval receipt and an authorization check separate from fixture integrity; pipefail corrected and demonstrated; the emblem sized to the screen height; the 30 decided matters corrected and the 27 decisions recorded verbatim in the ledger, 31 queued for verification; the ten PenTOME module candidates replayed (10 of 10 agree) and proposed as three additions and one register; M158 in three modes with exact tails; a website language audit (1,869 marked sentences) with revised wording proposed",
+      "evidence": "records/cobuilder/2026-12-27_claude_cb913_public_voice_and_integration.md; records/cobuilder/cb913/",
+      "note": "PROPOSED; the public voice wording, the Standard, the integration and the trust model await review and approval"
     }
   ],
   "research_coverage_register": {

@@ -1,0 +1,8 @@
+EDITORIAL REGISTER (CB-913): 1869 rows over 306 pages
+  HISTORICAL   PRESERVED                                                                        161
+  PROMOTIONAL  APPLIED IN PR #104, awaiting the Originator's approval and ChatGPT's review      16
+  PROMOTIONAL  KEPT                                                                             15
+  PROMOTIONAL  NOT YET PROPOSED                                                                 296
+  TECHNICAL    KEPT                                                                             88
+  TECHNICAL    KEPT unless phase 2 finds a promotional passage                                  1293
+  promotional pages with rows: 42

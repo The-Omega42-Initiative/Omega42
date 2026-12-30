@@ -1,3 +1,13 @@
+# Claude (live session) — CB-913: opening applied, public voice audit, ledger decisions, PenTOME integration proposal (27 December 2026)
+
+STANDING RULES as in CB-911 and CB-912. New: the Principle of Affirmative Expression (records/cobuilder/PROTOCOL.md); the roles of verifier and public communicator are kept apart; the Public Voice and Editorial Fidelity Standard is PROPOSED (cb913).
+
+CB-913: P0108 v1.85.
+- PR #103 (523f0a66): merge authorized after ChatGPT's final review and the checks; then verify the served homepage; then close CB-823.
+- Repository description and topics: approved, NOT APPLIED here (settings writes refused); the Originator sets them.
+- Next for Claude: tools/manifest.py; the Public Voice PR once approved; CB-402 missing items; P2 commits; the ten modules after review.
+- Requests to ChatGPT: D-R1 (third commit), D-R2, D-R5, D-R6, D-R7, D-R8, R153; D-R3, D-R4, R149-R152, D1, D3 open.
+
 # Claude (live session) — CB-912: reconciliation programme, decision register, gallery in HTML, homepage safeguards (26 December 2026)
 
 STANDING RULES as in CB-911 (stages; four mailbox classes). The daily Co-Builder exchange check is re-enabled with a temporary mandate: reduce the backlog of cb912/RECONCILIATION_PROGRAMME.md in its priority order.

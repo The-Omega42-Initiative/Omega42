@@ -1,0 +1,34 @@
+LANGUAGE AUDIT (CB-913): 378 pages, 532848 words, 1869 marked sentences (3.5 per 1,000 words)
+  by pattern: restriction 902, negation-of-identity 350, hedge 233, not-yet 197, candidate-label 148, no-claim 61, disclaimer 52, frame-doubt 4
+  entry pages (the visitor's first pages):
+    beyond-ordinary-ai.html         566 words    5 marked   8.8 per 1,000
+    discover.html                   703 words    3 marked   4.3 per 1,000
+    discovery-edition.html         2088 words    7 marked   3.4 per 1,000
+    explore-further.html           2100 words    2 marked   1.0 per 1,000
+    faq.html                       7055 words   32 marked   4.5 per 1,000
+    fibonacci-universe.html        3838 words   12 marked   3.1 per 1,000
+    fibonacci.html                 2318 words    6 marked   2.6 per 1,000
+    for-ai.html                    1887 words    9 marked   4.8 per 1,000
+    gallery.html                   1701 words   12 marked   7.1 per 1,000
+    humanitas.html                  694 words   10 marked  14.4 per 1,000
+    index.html                     2380 words   20 marked   8.4 per 1,000
+    journey.html                   4522 words    7 marked   1.5 per 1,000
+    philosophy.html                2255 words   13 marked   5.8 per 1,000
+    tome.html                      1882 words   16 marked   8.5 per 1,000
+    understanding.html             2001 words    4 marked   2.0 per 1,000
+  the 15 pages with the highest rate (at least 300 words):
+    human-condition-flourishing.html                      832 words   14 marked  16.8 per 1,000
+    humanitas.html                                        694 words   10 marked  14.4 per 1,000
+    research-center.html                                 2831 words   40 marked  14.1 per 1,000
+    companion-part-213.html                               426 words    5 marked  11.7 per 1,000
+    from-classification-to-understanding.html             771 words    9 marked  11.7 per 1,000
+    being-human.html                                      739 words    8 marked  10.8 per 1,000
+    companion-part-126.html                               411 words    4 marked   9.7 per 1,000
+    companion-part-117.html                               632 words    6 marked   9.5 per 1,000
+    companion-part-144.html                              1486 words   14 marked   9.4 per 1,000
+    companion-part-90.html                               1001 words    9 marked   9.0 per 1,000
+    beyond-ordinary-ai.html                               566 words    5 marked   8.8 per 1,000
+    companion-part-193.html                               350 words    3 marked   8.6 per 1,000
+    companion-part-72.html                               1164 words   10 marked   8.6 per 1,000
+    tome.html                                            1882 words   16 marked   8.5 per 1,000
+    companion-part-6.html                                1187 words   10 marked   8.4 per 1,000

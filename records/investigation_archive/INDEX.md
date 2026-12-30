@@ -52,3 +52,9 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Irregular graph recovery](2026-12-30_irregular_graph.md): all arms 144/144; sparse certificate, no observed advantage over single.
 
 - [Mathematics as living language](2026-12-30_mathematics_living_language.md): CB723/ΩUT extension, finite scope replay, no new instrument.
+
+## 2026-12-26 to 2026-12-30 — Claude (live session), CB-911 to CB-913
+- [CB-911: release deployed, external AI access, administrative proposals, reconciliation](../cobuilder/2026-12-26_claude_cb911_reconciliation_frontpage_access.md); receipts in ../cobuilder/cb911/
+- [CB-912: reconciliation programme, Originator decision register, gallery in HTML](../cobuilder/2026-12-26_claude_cb912_reconciliation_programme.md); receipts in ../cobuilder/cb912/
+- [CB-913: the Originator's opening, public voice audit, ledger decisions, PenTOME integration proposal, M158 modes, signed-manifest trust model](../cobuilder/2026-12-27_claude_cb913_public_voice_and_integration.md); receipts in ../cobuilder/cb913/
+Linked, not copied; negative results and corrections are in each record's DERIVED table.
