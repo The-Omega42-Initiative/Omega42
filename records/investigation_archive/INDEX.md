@@ -63,3 +63,5 @@ Linked, not copied; negative results and corrections are in each record's DERIVE
 - [CB-914: PenTOME engine 0.5, the portable evaluation package, the acknowledgement of ChatGPT's commits](../cobuilder/2026-12-30_claude_cb914_pentome_evaluation_package.md); receipts in ../cobuilder/cb914/, ../../runtime/pentome/package.py and the PenTOME runtime acceptance runs 52768216218 and 52769695405
 
 - [Adinkra Rosetta Stone](2026-12-30_adinkra_rosetta.md): historical recovery and exact signed-square replay.
+
+- [Historical Adinkra research package](2026-12-30_adinkra_historical_package.md): two-drive recovery, claim triage and integration specification.
