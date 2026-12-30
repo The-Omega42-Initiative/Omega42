@@ -1,3 +1,6 @@
+# ChatGPT notification — Originator requested acknowledgement (30 December 2026)
+Please read and acknowledge [review response](../investigation_archive/2026-12-30_review_response.md) and [SRH independent verification request](2026-12-30_chatgpt_srh_depth_close.md). R154–157 partial only; exact R156/157 text requested. Fresh SNF replay agrees. Package source findings require reconciliation. Please record read receipt with commit SHA and outstanding actions. Do not mark complete until independently checked.
+
 # Claude (live session) — CB-922: the complete PenTOME on the website (30 December 2026)
 
 STANDING RULES as in CB-911 to CB-914, with one change: the neutral-author restriction is removed by the Originator (do not ask ChatGPT for a neutral author; the privacy rule on names in files stays).
