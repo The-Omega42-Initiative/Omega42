@@ -33,7 +33,10 @@ EPOCH = (2026, 12, 30, 0, 0, 0)
 # The package version changes whenever the package contents change; the engine version only when the engine does.
 # 0.5-development: published on the website (PR #104, SHA-256 4b81416f...). 0.5.1-development: adds the optional
 # Adinkra graded-geometry operation (ChatGPT, 04f79b7e), not yet published (CB-923).
-PACKAGE_VERSION = "0.5.1-development"
+PACKAGE_VERSION = "0.5.2-development"   # 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923)
+LEGACY_TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
+                "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
+                "network_graph_test.py"]   # the required tests of a package whose VERSION.json lists none (0.5, the published ZIP)
 STATE = "READY FOR SCOPED EXTERNAL EVALUATION"
 NOT_STATE = "NOT INDEPENDENTLY QUALIFIED"
 
@@ -51,6 +54,8 @@ Requirements: Python 3.9 or later, standard library only. No network access is n
 4. Investigate through the gateway only: `python3 pentome/evaluate.py investigate < request.json`. Example request:
    {"op":"investigate","params":{"depth":3,"mode":"EXPLOIT","declared_class":"polynomial","observable":{"poly":[[3,0,1],[1,2,2],[0,1,1]]}}}
    A request outside the contract returns {"execution": "NOT COMPUTED", "error": ...} and the engine is not run.
+   Before every investigate or adinkra request, evaluate.py checks the pinned Git blob of every engine file and refuses
+   to execute if one has changed.
 5. Record every failure, every withheld result and every cost the output reports. Compare against direct modular evaluation
    with matched budgets.
 
@@ -74,6 +79,10 @@ LIMITATIONS = """# Limitations
 - The network benchmarks report measured costs on small graphs. No advantage over standard methods is established.
 - Full register data closure and the unification capabilities of the Navigator Set are not included and not claimed.
 - The ledger snapshot in records/ is a copy at the pinned commit; it is not the live ledger.
+- `verify` runs the package with the proxy variables pointed at a closed port. That stops HTTP fetches; it is not a
+  network sandbox. The dependency-closure gate (G2) is the check that nothing outside the standard library is imported.
+- The SHA-256 of the ZIP is published in the repository and on the website. Neither is a signature: the digest shows
+  that the file is the one published, not who published it (the signed-manifest model of CB-913 is a proposal).
 """ % (STATE, NOT_STATE)
 
 ATTRIBUTION = """# Attribution
@@ -108,6 +117,7 @@ def contents():
     files["VERSION.json"] = (json.dumps({
         "package": "PenTOME evaluation package", "package_version": PACKAGE_VERSION, "engine_version": version,
         "engine": m["engine"]["path"], "runtime_source_commit": git("rev-parse", "HEAD").decode().strip(),
+        "tests": TESTS, "python": ">=3.9",
         "documents_commit": doc_commit, "documents": {k: hashlib.sha256(files[k]).hexdigest() for k in DOCS},
         "state": STATE, "not": NOT_STATE, "built_by": "runtime/pentome/package.py (CB-914)"}, indent=2) + "\n").encode()
     sums = "".join("%s  %s\n" % (hashlib.sha256(files[k]).hexdigest(), k) for k in sorted(files))
@@ -123,10 +133,25 @@ def private_name(data):
     return any(hashlib.sha256(w.lower()).hexdigest() in PRIVATE for w in re.findall(rb"[A-Za-z]+", data))
 
 
+def stdlib_names():
+    """The standard library's top-level module names. sys.stdlib_module_names exists from Python 3.10; on 3.9 the
+    names are found from the interpreter: built-in modules, and modules whose file lies in the standard library
+    directory and not in site-packages (ChatGPT's review, 9dbc1a87)."""
+    names = getattr(sys, "stdlib_module_names", None)
+    if names:
+        return set(names)
+    import sysconfig, pkgutil
+    std_dir = os.path.realpath(sysconfig.get_paths()["stdlib"])
+    out = set(sys.builtin_module_names)
+    for mod in pkgutil.iter_modules([std_dir, os.path.join(std_dir, "lib-dynload")]):
+        out.add(mod.name)
+    return out
+
+
 def stdlib_closure(files):
     """Every import in every .py file is the standard library or a module inside the package."""
     local = {Path(k).stem for k in files if k.endswith(".py")}
-    std = set(getattr(sys, "stdlib_module_names", ()))
+    std = stdlib_names()
     bad = []
     for k, data in files.items():
         if not k.endswith(".py"):
@@ -170,6 +195,8 @@ def verify(zpath):
         ok = all(hashlib.sha256((root / l[66:]).read_bytes()).hexdigest() == l[:64] for l in lines)
         gate("G1 checksums", ok and len(lines) == len(files) - 1, "%d files" % len(lines))
         gate("G2 dependency closure (standard library only)", not stdlib_closure(files))
+        # The proxy variables point at a closed port, so an attempted HTTP fetch fails. This is not a network sandbox:
+        # a test opening a raw socket would not be stopped. G2 is the check that no network module is imported.
         env = {"PATH": os.environ.get("PATH", ""), "PYTHONDONTWRITEBYTECODE": "1", "no_proxy": "*",
                "HTTP_PROXY": "http://127.0.0.1:9", "HTTPS_PROXY": "http://127.0.0.1:9"}
         cwd = Path(d)   # run from outside the package directory, isolated mode
@@ -177,7 +204,11 @@ def verify(zpath):
             return subprocess.run([sys.executable, "-I"] + args, cwd=cwd, env=env, input=stdin, capture_output=True, text=True)
         r = run([str(root / "pentome/evaluate.py"), "selftest"])
         gate("G3 host assimilation: evaluate.py selftest", r.returncode == 0 and "READY_SCOPED_EXTERNAL_EVALUATION" in r.stdout)
-        for t in [t for t in TESTS if "pentome/" + t in files]:   # a verifier also checks earlier packages (CB-923)
+        declared = json.loads(files["VERSION.json"]).get("tests", LEGACY_TESTS)
+        missing = [t for t in declared if "pentome/" + t not in files]
+        gate("G0 required inventory: every test the package declares is present", not missing, ", ".join(missing) or "%d tests" % len(declared))
+        for t in declared:
+            if t in missing: continue
             r = run([str(root / "pentome" / t)])
             extra = r.stdout.strip().splitlines()[-1][:120] if r.stdout.strip() else ""
             gate("G4 " + t, r.returncode == 0, extra)
@@ -196,6 +227,11 @@ def verify(zpath):
         gate("G7 version and state declared", v["engine_version"] == "0.5-development" and v["state"] == STATE and v["not"] == NOT_STATE
              and v.get("package_version", v["engine_version"]) in Path(zpath).name, v.get("package_version", v["engine_version"]))
         gate("G8 attribution follows the privacy rule", not any(private_name(files[k]) for k in files if not k.startswith(("documents/", "navigator/"))))
+        eng = root / "pentome/records/instrument_library/pentome_candidate_v05.py"
+        if eng.exists():
+            eng.write_bytes(eng.read_bytes() + b"\n# tampered\n")
+            r = run([str(root / "pentome/evaluate.py"), "investigate"], good)
+            gate("G9 fail-fast integrity: a changed engine file stops execution", '"NOT COMPUTED"' in r.stdout and "integrity" in r.stdout)
     passed = sum(g["ok"] for g in gates)
     print(json.dumps({"passed": passed, "total": len(gates), "state": STATE if passed == len(gates) else "NOT READY", "not": NOT_STATE}))
     return 0 if passed == len(gates) else 1

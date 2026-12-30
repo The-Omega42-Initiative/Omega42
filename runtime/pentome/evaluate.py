@@ -3,7 +3,19 @@ import json,sys,subprocess
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))  # works under python -I and from any working directory (CB-914)
+def pins_ok():
+ """Fail fast before any execution: every pinned engine file still has its Git blob identity (ChatGPT's review, CB-923)."""
+ import hashlib
+ try: m=json.loads((ROOT/"MANIFEST.json").read_text(encoding="utf-8"))
+ except (OSError,ValueError): return False
+ for e in m["entries"]:
+  try: data=(ROOT/e["path"]).read_bytes()
+  except OSError: return False
+  if hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=e["blob"]: return False
+ return True
 def main():
+ if len(sys.argv)==2 and sys.argv[1] in ("investigate","adinkra") and not pins_ok():
+  print(json.dumps({"execution":"NOT COMPUTED","error":"integrity failure: a pinned file differs from MANIFEST.json; run selftest"}));return
  if len(sys.argv)==2 and sys.argv[1]=="selftest":
   for p in ("verify_and_test.py","actual_engine_test.py","strict_gateway_test.py"):
    subprocess.run([sys.executable,str(ROOT/p)],check=True)
