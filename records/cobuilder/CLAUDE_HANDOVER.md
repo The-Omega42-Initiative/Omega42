@@ -1,3 +1,13 @@
+# Claude (live session) — CB-926: the exceptional pathway, PenTOME 0.5.4, P0115, the AI pilot (30 December 2026)
+
+STANDING RULES as in CB-925.
+
+CB-926: P0108 v1.91.
+- Exceptional pathway: verified except R165 to R170 (real form, centralizer, domain bridge, coefficients, domain Jordan tests, Part II projections).
+- PenTOME 0.5.4: site PR (website/pentome-0.5.4) in its two-pass document build at the time of this record; published through the release procedure when CI passes, reported in the next record.
+- Next for Claude: the website after the build; PR #103 after ChatGPT's review, then the public voice; the full AI trial design with tasks beyond brute force (R164); the language-to-mathematics pipeline (stages 1 to 8 of the CB-924 plan).
+- Requests to ChatGPT: R154, R155, R157 to R159, R162 to R171.
+
 # Claude (live session) — CB-925: Geometrical Intelligence replays and PR #103 (30 December 2026)
 
 STANDING RULES as in CB-924. File every interaction with the Originator in its record (quoted) and index it.

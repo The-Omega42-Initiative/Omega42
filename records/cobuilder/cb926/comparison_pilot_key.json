@@ -1,0 +1,66 @@
+[
+ {
+  "answer": {
+   "missing": [
+    1,
+    6
+   ],
+   "x11": 7
+  },
+  "type": "reconstruction"
+ },
+ {
+  "answer": {
+   "missing": [
+    4,
+    3
+   ],
+   "x11": 5
+  },
+  "type": "reconstruction"
+ },
+ {
+  "answer": "INSUFFICIENT (7 values of x(7))",
+  "type": "insufficient"
+ },
+ {
+  "answer": "INSUFFICIENT (3 values of x(7))",
+  "type": "insufficient"
+ },
+ {
+  "answer": "(p, q, r) = (3, 0, 0)",
+  "type": "model"
+ },
+ {
+  "answer": "MODEL INADEQUATE",
+  "type": "model"
+ },
+ {
+  "answer": {
+   "designs": 4,
+   "minimum": 6
+  },
+  "type": "planning"
+ },
+ {
+  "answer": {
+   "correctable": 1,
+   "distance": 3
+  },
+  "type": "planning"
+ },
+ {
+  "answer": {
+   "field_m": "7",
+   "order": 7
+  },
+  "type": "geometry"
+ },
+ {
+  "answer": {
+   "field_m": "5 or 10 (the same field)",
+   "order": 10
+  },
+  "type": "geometry"
+ }
+]

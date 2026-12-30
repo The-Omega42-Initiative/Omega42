@@ -1,0 +1,4 @@
+nonzero polarized coefficients: 144 | nonzero off zero-sum triples (E-invariance violations): 0
+ChatGPT's h (dual H^-T): solvable True | equations 144 | {'rank_mod2': 13, 'rank_mod3': 10, 'exponents': [4, 0, 2, 0, 4, 2, 0, 4, 4, 0, 4, 0, 0]}
+ChatGPT's basis-correction exponents: triples checked 144 | satisfied 144
+GL3(F3) census (determinant, solvable): count {'(1, True)': 5616, '(2, False)': 5616}
