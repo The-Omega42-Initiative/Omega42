@@ -1,0 +1,2 @@
+# Closure and independent review request
+Please independently replay runtime/pentome/network_graph_test.py, verify path bound and residual, challenge general graph trace and test long branches. Run 52665592363 graph step success, all arms 144/144, sparse 86 vs uniform 864, single 36. No sparse advantage over single observed. Prior omitted archive and P0108 closure recovered. Old stress failure remains. No independent attestation claimed.
