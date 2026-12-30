@@ -390,7 +390,7 @@ def build(out, repo):
     llms = [discoveries, '', '---', '', orient, '', '---', '', 'Version: %s' % version, '',
             '## Files, smallest first',
             '- [Reproducible discoveries with evidence status (JSON)](%sassets/discoveries.json); checks: %spy/verify_discoveries.py' % (site_url, site_url),
-            '- [PenTOME, the executable reasoning mechanism: free download, releases, checksums and verification](%spentome.html); latest package: %sassets/PenTOME-Evaluation-0.5.3-development.zip (read ASSIMILATION.md first)' % (site_url, site_url),
+            '- [PenTOME, the executable reasoning mechanism: free download, releases, checksums and verification](%spentome.html); latest package: %sassets/PenTOME-Evaluation-0.5.4-development.zip (read ASSIMILATION.md first)' % (site_url, site_url),
             '- [Reproducible challenges with solutions](%sassets/ai-challenges.md); [independent evaluation protocol](%sassets/ai-evaluation.md)' % (site_url, site_url),
             '- [The Discovery Edition, the public introduction](%sdiscovery-edition.html)' % site_url,
             '- [Understanding Omega42, this overview](%sassets/Understanding-Omega42.md)' % site_url,
