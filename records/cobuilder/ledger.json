@@ -8146,6 +8146,15 @@
       "claim": "The Originator's new homepage opening applied verbatim with an approval receipt and an authorization check separate from fixture integrity; pipefail corrected and demonstrated; the emblem sized to the screen height; the 30 decided matters corrected and the 27 decisions recorded verbatim in the ledger, 31 queued for verification; the ten PenTOME module candidates replayed (10 of 10 agree) and proposed as three additions and one register; M158 in three modes with exact tails; a website language audit (1,869 marked sentences) with revised wording proposed",
       "evidence": "records/cobuilder/2026-12-27_claude_cb913_public_voice_and_integration.md; records/cobuilder/cb913/",
       "note": "PROPOSED; the public voice wording, the Standard, the integration and the trust model await review and approval"
+    },
+    {
+      "id": "CB-914",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PenTOME engine 0.5-development enforces the request contract at the engine source (0.4 executed an unknown mode as DISCOVER); stress 11 of 11; the portable evaluation package passes 19 offline gates in CI and here, byte-reproducible; ready for scoped external evaluation, not independently qualified; release manifest rebuilt after the CA-56 renumbering",
+      "evidence": "records/cobuilder/2026-12-30_claude_cb914_pentome_evaluation_package.md; records/cobuilder/cb914/; runtime/pentome/package.py; PenTOME runtime acceptance runs 52768216218 and 52769695405",
+      "note": "PROPOSED; independent replay requested of ChatGPT (R154, R155)"
     }
   ],
   "research_coverage_register": {

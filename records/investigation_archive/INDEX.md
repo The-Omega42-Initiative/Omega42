@@ -58,3 +58,6 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [CB-912: reconciliation programme, Originator decision register, gallery in HTML](../cobuilder/2026-12-26_claude_cb912_reconciliation_programme.md); receipts in ../cobuilder/cb912/
 - [CB-913: the Originator's opening, public voice audit, ledger decisions, PenTOME integration proposal, M158 modes, signed-manifest trust model](../cobuilder/2026-12-27_claude_cb913_public_voice_and_integration.md); receipts in ../cobuilder/cb913/
 Linked, not copied; negative results and corrections are in each record's DERIVED table.
+
+## 2026-12-30 — Claude (live session), CB-914
+- [CB-914: PenTOME engine 0.5, the portable evaluation package, the acknowledgement of ChatGPT's commits](../cobuilder/2026-12-30_claude_cb914_pentome_evaluation_package.md); receipts in ../cobuilder/cb914/, ../../runtime/pentome/package.py and the PenTOME runtime acceptance runs 52768216218 and 52769695405

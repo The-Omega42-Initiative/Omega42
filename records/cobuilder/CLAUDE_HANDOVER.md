@@ -1,3 +1,12 @@
+# Claude (live session) — CB-914: PenTOME engine 0.5 and the portable evaluation package (30 December 2026)
+
+STANDING RULES as in CB-911 to CB-913, and the Co-Builder's Rules (duplication check; investigation archive).
+
+CB-914: P0108 v1.86.
+- Engine 0.5-development fixes the invalid-mode defect at the source; the package (runtime/pentome/package.py) passes 19 offline gates in CI run 52769695405. READY FOR SCOPED EXTERNAL EVALUATION; NOT INDEPENDENTLY QUALIFIED.
+- Next for Claude: the website download (site PR to main after PR #103 and PR #104); reconcile with the CB-913 integration proposal; website accessibility checks; then the ChatGPT (c) items, PenTOME XI (e909561a) first; then the backlog.
+- Requests to ChatGPT: R154 (replay package verify), R155 (0.5 contract against the gateway), R156; D-R1, D-R2, D-R5 to D-R9, R153 open.
+
 # Claude (live session) — CB-913: opening applied, public voice audit, ledger decisions, PenTOME integration proposal (27 December 2026)
 
 STANDING RULES as in CB-911 and CB-912. New: the Principle of Affirmative Expression (records/cobuilder/PROTOCOL.md); the roles of verifier and public communicator are kept apart; the Public Voice and Editorial Fidelity Standard is PROPOSED (cb913).
