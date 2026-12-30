@@ -49,7 +49,7 @@ jobs:
           python3 - <<'PY'
           import json,zipfile,pathlib
           root=pathlib.Path("runtime/pentome")
-          files=["MANIFEST.json","verify_and_test.py","actual_engine_test.py","strict_gateway.py","strict_gateway_test.py","evaluate.py","EVALUATION.md"]
+          files=["MANIFEST.json","verify_and_test.py","actual_engine_test.py","strict_gateway.py","strict_gateway_test.py","evaluate.py","EVALUATION.md","stress_test.py"]
           with zipfile.ZipFile("/tmp/PenTOME-scoped-evaluation.zip","w",zipfile.ZIP_DEFLATED) as z:
               for p in files: z.write(root/p,p)
               for p in (root/"records").rglob("*"):
@@ -58,6 +58,9 @@ jobs:
           PY
           cd /tmp/pentome-clean
           python3 evaluate.py selftest
+          python3 stress_test.py
+          cd /
+          echo '{"op":"investigate","params":{"depth":3,"mode":"TYPO","declared_class":"polynomial","observable":{"poly":[[3,0,1],[1,2,2],[0,1,1]]}}}' | python3 -I /tmp/pentome-clean/evaluate.py investigate | grep -q '"NOT COMPUTED"'
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -10,4 +10,5 @@ for e in m["entries"]:
     if digest!=e["blob"]: raise SystemExit("Integrity failure: "+e["path"])
 print("Pinned files verified:",len(m["entries"]),flush=True)
 subprocess.run([sys.executable,str(root/"records/instrument_library/pentome_candidate_v04.py"),"selftest"],cwd=root,check=True)
+subprocess.run([sys.executable,str(root/"records/instrument_library/pentome_candidate_v05.py"),"selftest"],cwd=root,check=True)
 print("CB802 selftest exited successfully; not full qualification")

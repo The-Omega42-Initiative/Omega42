@@ -2,6 +2,7 @@
 import json,sys,subprocess
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT))  # works under python -I and from any working directory (CB-914)
 def main():
  if len(sys.argv)==2 and sys.argv[1]=="selftest":
   for p in ("verify_and_test.py","actual_engine_test.py","strict_gateway_test.py"):

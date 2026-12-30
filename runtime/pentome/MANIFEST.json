@@ -2,6 +2,10 @@
   "scope": "staged source and ledger snapshot; not complete runtime closure",
   "entries": [
     {
+      "path": "records/instrument_library/pentome_candidate_v05.py",
+      "blob": "c4bd608f368f2194e54b606821fd9798011e8d91"
+    },
+    {
       "path": "records/instrument_library/pentome_candidate_v04.py",
       "blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5"
     },
@@ -42,5 +46,11 @@
       "blob": "32063a7f94308b1bf3b9570e69f4d55b244d5a36"
     }
   ],
-  "source_commit": "64d93bc41382a38c66751b49c7eb6a1043bfecce"
+  "source_commit": "64d93bc41382a38c66751b49c7eb6a1043bfecce",
+  "engine": {
+    "version": "0.5-development",
+    "path": "records/instrument_library/pentome_candidate_v05.py",
+    "supersedes": "records/instrument_library/pentome_candidate_v04.py",
+    "reason": "0.4 executed requests whose mode was outside EXPLOIT/DISCOVER (stress invalid_mode); 0.5 rejects them before the engine runs (CB-914)"
+  }
 }

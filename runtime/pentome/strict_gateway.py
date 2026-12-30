@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent/"records/instrument_library"))
-import pentome_candidate_v04 as E
+import pentome_candidate_v05 as E   # 0.5: the 0.4 engine with its contract enforced at the source (CB-914)
 def execute(request, executor=E.execute):
     def require(ok,msg):
         if not ok: raise ValueError(msg)

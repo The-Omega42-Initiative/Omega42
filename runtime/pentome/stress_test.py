@@ -3,7 +3,7 @@ import json,random,time,sys
 from pathlib import Path
 root=Path(__file__).resolve().parent
 sys.path.insert(0,str(root/"records/instrument_library"))
-import pentome_candidate_v04 as E
+import pentome_candidate_v05 as E   # 0.5: the 0.4 engine with its contract enforced at the source (CB-914)
 ledger={x["id"]:x for x in json.loads((root/"records/cobuilder/ledger.json").read_text())["items"]}
 rng=random.Random(42029)
 results=[]
