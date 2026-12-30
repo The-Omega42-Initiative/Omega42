@@ -72,3 +72,5 @@ Linked, not copied; negative results and corrections are in each record's DERIVE
 - [Ratified Adinkra integration](2026-12-30_adinkra_runtime_integration.md): candidate runtime and depth compatibility; acceptance run 52778196575.
 
 - [Mathematical system synthesis](2026-12-30_omega42_mathematical_system.md) and [registered inventory](2026-12-30_math_harvest_inventory.md).
+
+- Mathematical audit tranche 1: records/investigation_archive/2026-12-30_math_audit_replay.md; MF202/207/208/221 replay, separate proof/novelty overlay; full audit pending.
