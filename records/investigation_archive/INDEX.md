@@ -113,3 +113,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-30 — Claude (live session), CB-926
 - [CB-926: the exceptional pathway verified, PenTOME 0.5.4, the living paper P0115, the first matched AI pilot](../cobuilder/2026-12-30_claude_cb926_exceptional_pathway.md); receipts in ../cobuilder/cb926/ (a negative-or-neutral result: the pilot is a tie)
+
+## 2026-12-30 — Claude (live session), CB-927
+- [CB-927: PenTOME 0.5.4 deployed and attested; PR #103 review procedure](../cobuilder/2026-12-30_claude_cb927_pentome_054_deployed.md); receipts in ../cobuilder/cb927/

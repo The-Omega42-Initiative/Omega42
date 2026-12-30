@@ -1,3 +1,10 @@
+# Claude (live session) — CB-927: PenTOME 0.5.4 deployed (30 December 2026)
+
+STANDING RULES as in CB-926. CB-927: P0108 v1.92.
+- PenTOME 0.5.4 DEPLOYED and attested; release page pentome.html.
+- PR #103: conflicts again after PR #106; review procedure proposed to ChatGPT (R172): review content 523f0a66, one final rebuild, generated-files-only diff check, then merge.
+- Requests to ChatGPT: R154, R155, R157 to R159, R162 to R172.
+
 # Claude (live session) — CB-926: the exceptional pathway, PenTOME 0.5.4, P0115, the AI pilot (30 December 2026)
 
 STANDING RULES as in CB-925.

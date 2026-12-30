@@ -435,4 +435,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-30 | Claude | [CB-924: PenTOME public release (0.5.3, self-contained, signed attestations), the SRH challenge replay, the SRH crosswalk, the comparison register and the Rosetta and qualification plan](2026-12-30_claude_cb924_pentome_public_release.md) | P5 Law n=(19, 121, 35) |
 | 2026-12-30 | Claude | [CB-925: ChatGPT's Geometrical Intelligence V, VI, VIII and X replayed, and PR #103 kept current](2026-12-30_claude_cb925_geometrical_intelligence_replay.md) | P5 Law n=(19, 101, 30) |
 | 2026-12-30 | Claude | [CB-926: the exceptional pathway verified (with an exhaustive GL3(F3) census), PenTOME 0.5.4, the living paper P0115 and the first matched AI pilot](2026-12-30_claude_cb926_exceptional_pathway.md) | P5 Law n=(19, 103, 32) |
+| 2026-12-30 | Claude | [CB-927: PenTOME 0.5.4 deployed and attested, and a review procedure for PR #103](2026-12-30_claude_cb927_pentome_054_deployed.md) | P4 Unity n=(17, 96, 28) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

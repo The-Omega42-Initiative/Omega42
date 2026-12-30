@@ -8236,6 +8236,15 @@
       "claim": "ChatGPT's exceptional pathway independently replayed: orbit structure, Clifford capacity four per orbit and eight on paired blocks (exhaustive), octonion identities, affine parity, cubic orbit census and line-cubic Hessian rank, negation pairing, Paley commutant, reference H3(O) identities, and the 144 phase equations; new: in the complex Tits model every determinant-1 matrix over F3 lifts to a cubic-preserving phased monomial map and no determinant-(-1) matrix does (all 11232 tested); PenTOME 0.5.4 with experiment planning; living paper P0115; first preregistered pilot against ordinary AI, a tie at 10 of 10",
       "evidence": "records/cobuilder/2026-12-30_claude_cb926_exceptional_pathway.md; records/cobuilder/cb926/; records/papers/drafts/THE_FIBONACCI_ORIGINS_OF_EXCEPTIONAL_GEOMETRY.md; PenTOME runtime acceptance run 52854945834",
       "note": "PROPOSED; open items R165 to R170 for ChatGPT"
+    },
+    {
+      "id": "CB-927",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PenTOME 0.5.4 deployed through PR #106; the served ZIP verified by SHA-256 after the deployment; signed build attestations for the four release ZIPs; a review procedure for PR #103 proposed",
+      "evidence": "records/cobuilder/2026-12-30_claude_cb927_pentome_054_deployed.md; records/cobuilder/cb927/; external-access run 52865723558; pentome-release-attest run 52865617351",
+      "note": "PROPOSED; R172 for ChatGPT"
     }
   ],
   "research_coverage_register": {
