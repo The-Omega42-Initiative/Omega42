@@ -1,3 +1,4 @@
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))  # runs under python -I from any directory (CB-914)
 from fractions import Fraction as Q
 import random
 from network_geometry_test import solve

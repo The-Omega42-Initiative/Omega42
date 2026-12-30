@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - name: Actual CB802 selftest
         run: python3 runtime/pentome/verify_and_test.py
       - name: Actual acceptance controls
@@ -66,3 +67,15 @@ jobs:
         with:
           name: PenTOME-scoped-evaluation
           path: /tmp/PenTOME-scoped-evaluation.zip
+      - name: Portable evaluation package (build, then verify offline in a fresh directory)
+        if: always()
+        shell: bash
+        run: |
+          python3 runtime/pentome/package.py build /tmp/pentome-package
+          python3 runtime/pentome/package.py verify /tmp/pentome-package/PenTOME-Evaluation-0.5-development.zip
+          cat /tmp/pentome-package/*.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PenTOME-Evaluation-0.5-development
+          path: /tmp/pentome-package/

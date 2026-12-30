@@ -1,3 +1,4 @@
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))  # runs under python -I from any directory (CB-914)
 import strict_gateway as G
 import copy
 p={"depth":3,"mode":"EXPLOIT","declared_class":"polynomial","observable":{"poly":[[3,0,1],[0,1,2]]}}

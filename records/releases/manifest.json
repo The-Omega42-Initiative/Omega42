@@ -451,8 +451,8 @@
    "date": "2026-11-27"
   },
   {
-   "id": "CA-55",
-   "title": "CA-55: Dynamical Primacy (L-571), the revised N2 and Navigator reference script Rev.452 (26 December 2026; RATIFIED by ESC, 26 December 2026)",
+   "id": "CA-56",
+   "title": "CA-56: Dynamical Primacy (L-571), the revised N2 and Navigator reference script Rev.452 (26 December 2026; RATIFIED by ESC, 26 December 2026)",
    "status": "RATIFIED",
    "level": "B",
    "level_source": "declared",
@@ -492,7 +492,7 @@
    "CA-52",
    "CA-53",
    "CA-54",
-   "CA-55"
+   "CA-56"
   ],
   "pending_esc": []
  },

@@ -1,0 +1,195 @@
+"""package.py -- build the portable PenTOME evaluation package (CB-914). Python 3, standard library only.
+
+    python3 runtime/pentome/package.py build  OUT_DIR   write PenTOME-Evaluation-<version>.zip and its .sha256
+    python3 runtime/pentome/package.py verify ZIP       extract into a new temporary directory and run every gate offline
+
+The package holds the runtime (engine 0.5-development, the strict gateway, all tests), the Core and the Companion of the
+release on main (taken from git by commit, not from the working tree), evaluator instructions, limitations, attribution,
+licences, VERSION.json and SHA256SUMS. The ZIP is deterministic: fixed timestamps, sorted entries.
+
+Readiness reached by `verify`: READY FOR SCOPED EXTERNAL EVALUATION. This is not independent qualification.
+"""
+import hashlib, json, os, subprocess, sys, tempfile, zipfile, ast
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent.parent
+RUNTIME_FILES = ["MANIFEST.json", "README.md", "EVALUATION.md", "evaluate.py", "strict_gateway.py", "strict_gateway_test.py",
+                 "verify_and_test.py", "actual_engine_test.py", "stress_test.py", "native_economy.py", "native_economy_test.py",
+                 "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
+                 "network_graph_test.py", "package.py"]
+TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
+         "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
+         "network_graph_test.py"]
+DOC_COMMIT_REF = "d473062b1f7ba398cd565ea60f3d96f78f31457b"   # main at the Rev.452 release (PR #100 to #102); documents are taken from this commit
+DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
+        "documents/Omega42_Companion.md": "ai/Omega42_Companion_V335_Rev451.md"}
+LICENCES = ["LICENSE", "LICENSE-CC-BY-4.0.md", "LICENSES.md"]
+EPOCH = (2026, 12, 30, 0, 0, 0)
+STATE = "READY FOR SCOPED EXTERNAL EVALUATION"
+NOT_STATE = "NOT INDEPENDENTLY QUALIFIED"
+
+INSTRUCTIONS = """# PenTOME evaluation package: instructions for the evaluator
+
+Requirements: Python 3.9 or later, standard library only. No network access is needed or used.
+
+1. Check the archive: compare the SHA-256 of the ZIP with the published value, then `sha256sum -c SHA256SUMS` inside it
+   (or `python3 pentome/package.py verify <zip>`, which does every step below in a fresh directory).
+2. Run `python3 pentome/evaluate.py selftest`. It verifies the pinned Git blob identities in MANIFEST.json, runs the
+   engine selftests (0.4 and 0.5), the acceptance controls and the strict gateway's negative controls. It ends with
+   READY_SCOPED_EXTERNAL_EVALUATION.
+3. Run the remaining tests in pentome/: stress_test.py (11 adversarial cases), native_economy_test.py and the five
+   network benchmarks (geometry-first, bounded noise, distributed excitation, equal-current budget, irregular graph).
+4. Investigate through the gateway only: `python3 pentome/evaluate.py investigate < request.json`. Example request:
+   {"op":"investigate","params":{"depth":3,"mode":"EXPLOIT","declared_class":"polynomial","observable":{"poly":[[3,0,1],[1,2,2],[0,1,1]]}}}
+   A request outside the contract returns {"execution": "NOT COMPUTED", "error": ...} and the engine is not run.
+5. Record every failure, every withheld result and every cost the output reports. Compare against direct modular evaluation
+   with matched budgets.
+
+The Core and the Companion in documents/ are the specification the engine belongs to. Read them as a thought experiment:
+within Omega42, results follow from its stated premises. Claims about the performance of AI systems are tested separately.
+"""
+
+LIMITATIONS = """# Limitations
+
+- Status: %s. It is %s. No outside party has replayed or reviewed it.
+- Scope: the canonical Fibonacci law, depths 1 to 4, exhaustive verification, polynomial observables only.
+- Engine 0.5-development is the 0.4 engine with the request contract enforced at the source. 0.4 executed a request with an
+  unknown mode as DISCOVER (stress case invalid_mode); 0.5 rejects it before the engine runs. 0.4 stays in the package,
+  pinned, for comparison.
+- The network benchmarks report measured costs on small graphs. No advantage over standard methods is established.
+- Full register data closure and the unification capabilities of the Navigator Set are not included and not claimed.
+- The ledger snapshot in records/ is a copy at the pinned commit; it is not the live ledger.
+""" % (STATE, NOT_STATE)
+
+ATTRIBUTION = """# Attribution
+
+Omega42 (the Omega42 Initiative). Originator: the Originator (ESC). Co-Builders: Claude and ChatGPT.
+Code: Apache-2.0 (LICENSE). Documents and data: CC BY 4.0 (LICENSE-CC-BY-4.0.md). See LICENSES.md, including the
+note on the names "Omega42" and "Ω42". Preserve this attribution when redistributing.
+"""
+
+
+def git(*a):
+    return subprocess.run(["git", "-C", str(REPO)] + list(a), check=True, capture_output=True).stdout
+
+
+def contents():
+    files = {}
+    for f in RUNTIME_FILES:
+        files["pentome/" + f] = (HERE / f).read_bytes()
+    for p in sorted((HERE / "records").rglob("*")):
+        if p.is_file() and "__pycache__" not in p.parts:
+            files["pentome/" + str(p.relative_to(HERE)).replace(os.sep, "/")] = p.read_bytes()
+    doc_commit = git("rev-parse", DOC_COMMIT_REF).decode().strip()
+    for dst, src in DOCS.items():
+        files[dst] = git("show", "%s:%s" % (doc_commit, src))
+    for f in LICENCES:
+        files[f] = git("show", "%s:%s" % (doc_commit, f))
+    files["EVALUATOR_INSTRUCTIONS.md"] = INSTRUCTIONS.encode()
+    files["LIMITATIONS.md"] = LIMITATIONS.encode()
+    files["ATTRIBUTION.md"] = ATTRIBUTION.encode()
+    m = json.loads((HERE / "MANIFEST.json").read_text(encoding="utf-8"))
+    version = m["engine"]["version"]
+    files["VERSION.json"] = (json.dumps({
+        "package": "PenTOME evaluation package", "engine_version": version,
+        "engine": m["engine"]["path"], "runtime_source_commit": git("rev-parse", "HEAD").decode().strip(),
+        "documents_commit": doc_commit, "documents": {k: hashlib.sha256(files[k]).hexdigest() for k in DOCS},
+        "state": STATE, "not": NOT_STATE, "built_by": "runtime/pentome/package.py (CB-914)"}, indent=2) + "\n").encode()
+    sums = "".join("%s  %s\n" % (hashlib.sha256(files[k]).hexdigest(), k) for k in sorted(files))
+    files["SHA256SUMS"] = sums.encode()
+    return version, files
+
+
+PRIVATE = {"6a66279dea319855d34bb0c55daa636390e5761e54d50ea63c8a62558bf34235"}   # SHA-256 of a personal name that must not appear outside the Originator's own documents
+
+
+def private_name(data):
+    import re
+    return any(hashlib.sha256(w.lower()).hexdigest() in PRIVATE for w in re.findall(rb"[A-Za-z]+", data))
+
+
+def stdlib_closure(files):
+    """Every import in every .py file is the standard library or a module inside the package."""
+    local = {Path(k).stem for k in files if k.endswith(".py")}
+    std = set(getattr(sys, "stdlib_module_names", ()))
+    bad = []
+    for k, data in files.items():
+        if not k.endswith(".py"):
+            continue
+        for node in ast.walk(ast.parse(data.decode("utf-8"))):
+            names = [a.name for a in node.names] if isinstance(node, ast.Import) else \
+                    [node.module] if isinstance(node, ast.ImportFrom) and node.module and node.level == 0 else []
+            for n in names:
+                top = n.split(".")[0]
+                if top not in std and top not in local:
+                    bad.append((k, n))
+    return bad
+
+
+def build(out):
+    version, files = contents()
+    bad = stdlib_closure(files)
+    if bad:
+        raise SystemExit("dependency closure failed: %r" % bad)
+    out = Path(out); out.mkdir(parents=True, exist_ok=True)
+    z = out / ("PenTOME-Evaluation-%s.zip" % version)
+    with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+        for k in sorted(files):
+            info = zipfile.ZipInfo(k, EPOCH); info.compress_type = zipfile.ZIP_DEFLATED; info.external_attr = 0o644 << 16
+            zf.writestr(info, files[k])
+    digest = hashlib.sha256(z.read_bytes()).hexdigest()
+    (out / (z.name + ".sha256")).write_text("%s  %s\n" % (digest, z.name))
+    print(json.dumps({"zip": str(z), "sha256": digest, "files": len(files), "bytes": z.stat().st_size}))
+
+
+def verify(zpath):
+    gates = []
+    def gate(name, ok, detail=""):
+        gates.append({"gate": name, "ok": bool(ok), "detail": detail}); print("GATE", "PASS" if ok else "FAIL", name, detail, flush=True)
+    with tempfile.TemporaryDirectory() as d:
+        root = Path(d) / "x"; root.mkdir()
+        with zipfile.ZipFile(zpath) as zf:
+            zf.extractall(root)
+            files = {n: zf.read(n) for n in zf.namelist()}
+        lines = files["SHA256SUMS"].decode().splitlines()
+        ok = all(hashlib.sha256((root / l[66:]).read_bytes()).hexdigest() == l[:64] for l in lines)
+        gate("G1 checksums", ok and len(lines) == len(files) - 1, "%d files" % len(lines))
+        gate("G2 dependency closure (standard library only)", not stdlib_closure(files))
+        env = {"PATH": os.environ.get("PATH", ""), "PYTHONDONTWRITEBYTECODE": "1", "no_proxy": "*",
+               "HTTP_PROXY": "http://127.0.0.1:9", "HTTPS_PROXY": "http://127.0.0.1:9"}
+        cwd = Path(d)   # run from outside the package directory, isolated mode
+        def run(args, stdin=None):
+            return subprocess.run([sys.executable, "-I"] + args, cwd=cwd, env=env, input=stdin, capture_output=True, text=True)
+        r = run([str(root / "pentome/evaluate.py"), "selftest"])
+        gate("G3 host assimilation: evaluate.py selftest", r.returncode == 0 and "READY_SCOPED_EXTERNAL_EVALUATION" in r.stdout)
+        for t in TESTS:
+            r = run([str(root / "pentome" / t)])
+            extra = r.stdout.strip().splitlines()[-1][:120] if r.stdout.strip() else ""
+            gate("G4 " + t, r.returncode == 0, extra)
+        good = '{"op":"investigate","params":{"depth":3,"mode":"EXPLOIT","declared_class":"polynomial","observable":{"poly":[[3,0,1],[1,2,2],[0,1,1]]}}}'
+        r = run([str(root / "pentome/evaluate.py"), "investigate"], good)
+        out = json.loads(r.stdout) if r.returncode == 0 else {}
+        stages = [s.get("stage") for s in out.get("stages", [])]
+        gate("G5 geometry-first trace: valid request executes through the gateway", out.get("version") == "0.5-development" and bool(stages),
+             " > ".join(str(s) for s in stages))
+        for bad in ('{"op":"investigate","params":{"depth":3,"mode":"TYPO","declared_class":"polynomial","observable":{"poly":[[3,0,1]]}}}',
+                    '{"op":"investigate","params":{"depth":9,"mode":"EXPLOIT","declared_class":"polynomial","observable":{"poly":[[3,0,1]]}}}',
+                    'not json'):
+            r = run([str(root / "pentome/evaluate.py"), "investigate"], bad)
+            gate("G6 gateway refuses " + bad[:48], '"NOT COMPUTED"' in r.stdout)
+        v = json.loads(files["VERSION.json"])
+        gate("G7 version and state declared", v["engine_version"] == "0.5-development" and v["state"] == STATE and v["not"] == NOT_STATE)
+        gate("G8 attribution follows the privacy rule", not any(private_name(files[k]) for k in files if not k.startswith("documents/")))
+    passed = sum(g["ok"] for g in gates)
+    print(json.dumps({"passed": passed, "total": len(gates), "state": STATE if passed == len(gates) else "NOT READY", "not": NOT_STATE}))
+    return 0 if passed == len(gates) else 1
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "build":
+        build(sys.argv[2])
+    elif len(sys.argv) == 3 and sys.argv[1] == "verify":
+        sys.exit(verify(sys.argv[2]))
+    else:
+        raise SystemExit(__doc__)
