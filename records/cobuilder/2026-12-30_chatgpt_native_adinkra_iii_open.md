@@ -1,0 +1,1 @@
+Originator ratified continuation. Both heads checked; Rules, handover, Part II, ledger/index excerpts consulted. Investigating orbitwise graded real Clifford upper bound using elementary quaternionic argument; no new instrument.
