@@ -18,7 +18,8 @@ RUNTIME_FILES = ["MANIFEST.json", "README.md", "EVALUATION.md", "evaluate.py", "
                  "verify_and_test.py", "actual_engine_test.py", "stress_test.py", "native_economy.py", "native_economy_test.py",
                  "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
                  "network_graph_test.py", "adinkra_geometry.py", "adinkra_geometry_test.py", "package.py", "examples.py",
-                 "instruments/omegacompletion.py", "instruments/omegageometria.py", "instruments/instruments_selftest.py"]
+                 "instruments/omegacompletion.py", "instruments/omegageometria.py", "instruments/instruments_selftest.py",
+                 "instruments/omegacompletion_ext.py", "instruments/omegageometria_ext.py"]
 TOP_DOCS = {"ASSIMILATION.md": "docs/ASSIMILATION.md", "CHANGELOG.md": "docs/CHANGELOG.md", "POTENTIALS.md": "docs/POTENTIALS.md"}
 # instruments that need more than the standard library, with what they need (G2 checks they import nothing else)
 OPTIONAL_DEPS = {"pentome/instruments/omegageometria.py": ["numpy", "scipy", "sympy"]}
@@ -37,7 +38,7 @@ EPOCH = (2026, 12, 30, 0, 0, 0)
 # The package version changes whenever the package contents change; the engine version only when the engine does.
 # 0.5-development: published on the website (PR #104, SHA-256 4b81416f...). 0.5.1-development: adds the optional
 # Adinkra graded-geometry operation (ChatGPT, 04f79b7e), not yet published (CB-923).
-PACKAGE_VERSION = "0.5.3-development"   # 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923); 0.5.3: self-contained release (CB-924)
+PACKAGE_VERSION = "0.5.4-development"   # 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923); 0.5.3: self-contained release (CB-924); 0.5.4: instrument extensions (CB-926)
 LEGACY_TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
                 "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
                 "network_graph_test.py"]   # the required tests of a package whose VERSION.json lists none (0.5, the published ZIP)

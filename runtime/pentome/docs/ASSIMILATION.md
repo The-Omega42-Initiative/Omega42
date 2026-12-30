@@ -42,8 +42,22 @@ Before the first investigation, state in your reply, truthfully, one line per it
 Then proceed. What you could not execute, mark as not executed. Coordinates, receipts and results are never invented;
 an investigation you cannot complete is reported as incomplete.
 
-## Step 4. Navigate
+## Step 4. Navigate, and keep the trace and structural fidelity throughout
 
-Answer the person's question in ordinary language first. Use the mathematics where it helps, and end every substantive
-answer with its trace: each statement, its class (derived, executed, conditional, interpretive or unresolved), its
+Answer the person's question in ordinary language first. Execute the mechanisms you declared available. Do not
+describe a mechanism you did not run as if you had run it.
+
+During the investigation, adapt the mechanisms to your own capabilities. If you can run code, run the engine and the
+instruments and cite their outputs. If you cannot, follow the same steps by hand where they are small, and mark each
+result with how it was obtained. Use the mathematics where it helps, keep each mapping between the question and the
+mathematics explicit (what is preserved, what is lost: structural fidelity), and end every substantive answer with its trace: each statement, its class (derived, executed, conditional, interpretive or unresolved), its
 evidence and its limits. Exploration and speculation are welcome; label them as such, beside what is verified.
+
+## What assimilation is, and what it is not
+
+- **It is** an operational procedure in this session: the mechanisms are examined, tested, declared and then used,
+  and their outputs shape the reasoning.
+- **It is not** adopting the vocabulary of Ω42 without running anything, and it is not a change to the AI model:
+  no weights are modified. Never state that the underlying model has been altered.
+- An AI that cannot execute code can still assimilate the documented procedures, with the readiness tests reported
+  as not run; its declaration says so.

@@ -60,6 +60,18 @@ w("- laws left: %d; the erased term in every one of them: %s; the 12th term pred
 w("- information resolution: %.3f trits (log3 of %d / %d)\n" % (C.trits(len(H), len(fib)), len(H), len(fib)))
 w("Reading: when the law is known to be of this form, four surviving terms determine it, the erased term and the future. When the form is wrong, the fibre comes back empty or ambiguous instead of inventing a repair.\n")
 
-w("## 5. With an AI\n")
+w("## 5. Plan an experiment before taking data (ΩCOMPLETION v0.3)\n")
+import omegacompletion_ext as X
+GRID = [(a, b) for a in range(3) for b in range(3) if (a, b) != (0, 0)]
+basis = [lambda x: x[1], lambda x: x[0], lambda x: x[0] * x[1]]
+w("Declared model: f(a, b) = p·b + q·a + r·a·b mod 9 (the Fibonacci step is p = q = 1, r = 0). Candidate observations: the 8 nonzero points of {0, 1, 2}².\n")
+w("- information needed: %d coefficients; all 8 points give distance %d (one error corrected, three detected)" % (len(basis), X.design_distance(basis, GRID, 9)))
+pl = X.plan(basis, GRID, 3, errors=1)
+w("- smallest design that still corrects one error: %d observations; %d optimal designs, for example %s" % (pl["minimum_observations"], len(pl["optimal_designs"]), list(pl["optimal_designs"][0])))
+wa = X.wrong_acceptance(basis, pl["optimal_designs"][0], 9, lambda x: x[0] * x[0])
+w("- risk if the model is wrong (the truth has an extra a² term): %d of %d received words are wrongly accepted (%.1f %%); clean words wrongly accepted: %d\n" % (wa["accepted"], wa["accepted"] + wa["rejected"], 100 * wa["rate"], wa["accepted_clean"]))
+w("Reading: the plan states, before any data, how many observations are needed, which ones, how many errors they survive, and how often a wrong model would slip through. The last number is the one most plans omit. These are standard coding-theory results (ChatGPT's Geometrical Intelligence V, VI and VIII), packaged as one declared procedure.\n")
+
+w("## 6. With an AI\n")
 w("Attach `navigator/Omega42-Unified-Core.md` and `navigator/Omega42-Unified-PenTOME.md` to a fresh conversation, type **Welcome Navigator**, and ask in ordinary language. Before investigating, the AI should follow ASSIMILATION.md: run the readiness tests if it can execute code, and declare what it can and cannot do in that session. Every substantive answer ends with its mathematical trace.\n")
 print("\n".join(out))

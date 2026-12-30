@@ -56,6 +56,14 @@
     {
       "path": "instruments/omegageometria.py",
       "blob": "5bfcbf78d7e8446cba583f40bb110cd3d6138400"
+    },
+    {
+      "path": "instruments/omegacompletion_ext.py",
+      "blob": "9152451728aa544ae4f2ef25d5167b1eb50d6c0a"
+    },
+    {
+      "path": "instruments/omegageometria_ext.py",
+      "blob": "c3e2e913459cb6fd250bfda67315328f941807fc"
     }
   ],
   "source_commit": "64d93bc41382a38c66751b49c7eb6a1043bfecce",

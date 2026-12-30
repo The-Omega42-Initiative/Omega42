@@ -1,7 +1,10 @@
-"""instruments_selftest.py -- readiness tests of the mathematical instruments in the PenTOME package (CB-924).
+"""instruments_selftest.py -- readiness tests of the mathematical instruments in the PenTOME package (CB-924; extended CB-926).
 
 omegacompletion  (standard library)          ΩCOMPLETION measurement profile v0.2 (CB-893): information resolution in
                                               trits, frozen frames and fibres, coverage, the structural spectrum of a law.
+omegacompletion_ext (standard library)       ΩCOMPLETION v0.3: linear frames (fibres from the Smith form) and experiment
+                                              planning (minimum designs, error correction, wrong-acceptance risk).
+omegageometria_ext  (standard library)       ΩGEOMETRIA v0.4: the cyclic turnpike (sets with the same overlap profile).
 omegageometria   (needs numpy, scipy, sympy)  ΩGEOMETRIA v0.3 (CB-902): geometry selection. It detects a rotational
                                               symmetry and names the number field it needs, identifies the least
                                               recurrence of a sequence and its level (derived, contained, related,
@@ -40,6 +43,24 @@ def seq(h, n):
 F = C.Frame("laws mod 9", H, lambda h, i: seq(h, i), lambda h: seq(h, 12))
 fib = F.fibre([(i, seq((1, 1), i)) for i in range(4)])
 check("omegacompletion", "four Fibonacci terms mod 9 leave the Fibonacci law and predict its 12th term", (1, 1) in fib and len({seq(h, 12) for h in fib}) == 1, "fibre %d" % len(fib))
+
+# ΩCOMPLETION v0.3 extensions and the ΩGEOMETRIA cyclic turnpike: standard library only (CB-926)
+import omegacompletion_ext as X, omegageometria_ext as GX
+M24 = [[int((i - j) % 24 in (0, 5, 8, 12, 18)) for j in range(24)] for i in range(24)]
+check("omegacompletion_ext", "Smith form of the SRH matrix ends 5, 15, 15, 105 (det 118125)", X.smith_invariants(M24)[-4:] == [5, 15, 15, 105])
+r = X.linear_frame_resolution(M24, 27)
+check("omegacompletion_ext", "SRH frame mod 27: fibre 27, 3 trits unresolved", r["fibre"] == 27 and abs(r["unresolved_trits"] - 3) < 1e-9, r["fibre"])
+aug = M24 + [[int(j == i) for j in range(24)] for i in range(3)]
+check("omegacompletion_ext", "three coordinate readings complete the SRH frame", X.linear_frame_resolution(aug, 27)["complete"])
+GRID = [(a, b) for a in range(3) for b in range(3) if (a, b) != (0, 0)]
+basis = [lambda x: x[1], lambda x: x[0], lambda x: x[0] * x[1]]
+check("omegacompletion_ext", "bilinear model on the 8-point grid mod 9: distance 4", X.design_distance(basis, GRID, 9) == 4)
+p = X.plan(basis, GRID, 3, errors=1)
+check("omegacompletion_ext", "one-error designs: 6 observations minimum, 4 optimal designs", p["minimum_observations"] == 6 and len(p["optimal_designs"]) == 4, p["minimum_observations"])
+wa = X.wrong_acceptance(basis, p["optimal_designs"][0], 3, lambda x: x[0] * x[0])
+check("omegacompletion_ext", "a wrong model (an a^2 term) is wrongly accepted at a measured rate, never on clean words", wa["accepted"] > 0 and wa["accepted_clean"] == 0, "%.4f" % wa["rate"])
+t = GX.cyclic_turnpike((0, 5, 8, 12, 18), 24)
+check("omegageometria_ext", "the native set S is the only 5-set with its overlap profile, up to rotation and reflection", t["sets"] == 48 and len(t["classes_up_to_rotation"]) == 2 and len(t["classes_up_to_rotation_and_reflection"]) == 1, t["sets"])
 
 # ΩGEOMETRIA: numpy, scipy, sympy
 need = missing(["numpy", "scipy", "sympy"])
