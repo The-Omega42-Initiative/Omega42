@@ -1,0 +1,1554 @@
+{
+  "schema": "omega42.audit/0.1",
+  "source_register_blob": "5db44e140940ffb935a1ded423c9c4f7f69a528f",
+  "entries": [
+    {
+      "id": "MF-01",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/space_prob.py"
+    },
+    {
+      "id": "MF-02",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/space_prob.py"
+    },
+    {
+      "id": "MF-03",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/space_prob.py"
+    },
+    {
+      "id": "MF-04",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-05",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-06",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-07",
+      "original_status": "CONDITIONAL on AP-SPACE",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-08",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-09",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cosmology.py"
+    },
+    {
+      "id": "MF-10",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-11",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-12",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-13",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-14",
+      "original_status": "CONDITIONAL on AP-SPACE, AP-METRIC",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations.py"
+    },
+    {
+      "id": "MF-15",
+      "original_status": "CONDITIONAL on AP-SPACE",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-16",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-17",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-18",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-19",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-20",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-21",
+      "original_status": "CONDITIONAL on AP-SPACE",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-22",
+      "original_status": "CONDITIONAL on AP-SPACE, AP-METRIC",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-23",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-24",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometric.py"
+    },
+    {
+      "id": "MF-25",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-26",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-27",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-28",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-29",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-30",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-31",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-32",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-33",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-34",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-35",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/beyond.py"
+    },
+    {
+      "id": "MF-36",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/esoteric.py"
+    },
+    {
+      "id": "MF-37",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/esoteric.py"
+    },
+    {
+      "id": "MF-38",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/esoteric.py"
+    },
+    {
+      "id": "MF-39",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-40",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-41",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-42",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-43",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-44",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-45",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-46",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-47",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-48",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fsg.py"
+    },
+    {
+      "id": "MF-49",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/omega_kit.py"
+    },
+    {
+      "id": "MF-50",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/omega_kit.py"
+    },
+    {
+      "id": "MF-51",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/omega_kit.py"
+    },
+    {
+      "id": "MF-52",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/navcert.py"
+    },
+    {
+      "id": "MF-53",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations_check.py"
+    },
+    {
+      "id": "MF-54",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations_check.py"
+    },
+    {
+      "id": "MF-55",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations_check.py"
+    },
+    {
+      "id": "MF-56",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/foundations_check.py"
+    },
+    {
+      "id": "MF-57",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/handshake.py"
+    },
+    {
+      "id": "MF-58",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/handshake.py"
+    },
+    {
+      "id": "MF-59",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/einstein.py"
+    },
+    {
+      "id": "MF-60",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/einstein.py"
+    },
+    {
+      "id": "MF-61",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/einstein.py"
+    },
+    {
+      "id": "MF-62",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/einstein.py"
+    },
+    {
+      "id": "MF-63",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/einstein.py"
+    },
+    {
+      "id": "MF-64",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/einstein.py"
+    },
+    {
+      "id": "MF-65",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/resgrade.py"
+    },
+    {
+      "id": "MF-66",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/resgrade.py"
+    },
+    {
+      "id": "MF-67",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/hurwitz.py"
+    },
+    {
+      "id": "MF-68",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/hurwitz.py"
+    },
+    {
+      "id": "MF-69",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/hurwitz.py"
+    },
+    {
+      "id": "MF-70",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/hurwitz.py"
+    },
+    {
+      "id": "MF-71",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/hurwitz.py"
+    },
+    {
+      "id": "MF-72",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/hurwitz.py"
+    },
+    {
+      "id": "MF-73",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-74",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-75",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-76",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-77",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-78",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-79",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-80",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/bridges.py"
+    },
+    {
+      "id": "MF-81",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-82",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-83",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-84",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-85",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-86",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-87",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-88",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-89",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-90",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-91",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-92",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-93",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-94",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-95",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-96",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-97",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-98",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-99",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/geometry_physics.py"
+    },
+    {
+      "id": "MF-100",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/constructions.py"
+    },
+    {
+      "id": "MF-101",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/constructions.py"
+    },
+    {
+      "id": "MF-102",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/constructions.py"
+    },
+    {
+      "id": "MF-103",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/constructions.py"
+    },
+    {
+      "id": "MF-104",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/constructions.py"
+    },
+    {
+      "id": "MF-105",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/constructions.py"
+    },
+    {
+      "id": "MF-106",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-107",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-108",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-109",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-110",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-111",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-112",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-113",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-114",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-115",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-116",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-117",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-118",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-119",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-120",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-121",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-122",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-123",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fields.py"
+    },
+    {
+      "id": "MF-124",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/structures.py"
+    },
+    {
+      "id": "MF-125",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/structures.py"
+    },
+    {
+      "id": "MF-126",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/structures.py"
+    },
+    {
+      "id": "MF-127",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fibonacci_hamiltonian.py"
+    },
+    {
+      "id": "MF-128",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fibonacci_hamiltonian.py"
+    },
+    {
+      "id": "MF-129",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fibonacci_hamiltonian.py"
+    },
+    {
+      "id": "MF-130",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fibonacci_hamiltonian.py"
+    },
+    {
+      "id": "MF-131",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fibonacci_hamiltonian.py"
+    },
+    {
+      "id": "MF-132",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fibonacci_hamiltonian.py"
+    },
+    {
+      "id": "MF-133",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/fibonacci_hamiltonian.py"
+    },
+    {
+      "id": "MF-134",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/structures.py"
+    },
+    {
+      "id": "MF-135",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-136",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-137",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-138",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-139",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-140",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-141",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-142",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-143",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-144",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-145",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/optics.py"
+    },
+    {
+      "id": "MF-146",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/optics.py"
+    },
+    {
+      "id": "MF-147",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/optics.py"
+    },
+    {
+      "id": "MF-148",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/optics.py"
+    },
+    {
+      "id": "MF-149",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-150",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/relativity.py"
+    },
+    {
+      "id": "MF-151",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/waves.py"
+    },
+    {
+      "id": "MF-152",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/waves.py"
+    },
+    {
+      "id": "MF-153",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/waves.py"
+    },
+    {
+      "id": "MF-154",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/waves.py"
+    },
+    {
+      "id": "MF-155",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/waves.py"
+    },
+    {
+      "id": "MF-156",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/waves.py"
+    },
+    {
+      "id": "MF-157",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/spectra.py"
+    },
+    {
+      "id": "MF-158",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/spectra.py"
+    },
+    {
+      "id": "MF-159",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/spectra.py"
+    },
+    {
+      "id": "MF-160",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quasicrystal2d.py"
+    },
+    {
+      "id": "MF-161",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quasicrystal2d.py"
+    },
+    {
+      "id": "MF-162",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quasicrystal2d.py"
+    },
+    {
+      "id": "MF-163",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-164",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-165",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-166",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-167",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-168",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-169",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-170",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/validation.py"
+    },
+    {
+      "id": "MF-171",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/wave_atlas.py"
+    },
+    {
+      "id": "MF-172",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/wave_atlas.py"
+    },
+    {
+      "id": "MF-173",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/wave_atlas.py"
+    },
+    {
+      "id": "MF-174",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/wave_atlas.py"
+    },
+    {
+      "id": "MF-175",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/wave_atlas.py"
+    },
+    {
+      "id": "MF-176",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/wave_atlas.py"
+    },
+    {
+      "id": "MF-177",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum.py"
+    },
+    {
+      "id": "MF-178",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum.py"
+    },
+    {
+      "id": "MF-179",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum.py"
+    },
+    {
+      "id": "MF-180",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum.py"
+    },
+    {
+      "id": "MF-181",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum.py"
+    },
+    {
+      "id": "MF-182",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum.py"
+    },
+    {
+      "id": "MF-183",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum.py"
+    },
+    {
+      "id": "MF-184",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-185",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-186",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-187",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-188",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-189",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-190",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-191",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-192",
+      "original_status": "EXACT",
+      "proof_grade": "FINITE_NUMERICAL_FIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/quantum_foundations.py"
+    },
+    {
+      "id": "MF-193",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-194",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-195",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-196",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-197",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-198",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-199",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-200",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-201",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-202",
+      "original_status": "EXACT",
+      "proof_grade": "FINITE_REPLAY_PARTIAL_OR_FULL",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-203",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-204",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-205",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-206",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/cobuilder_math.py"
+    },
+    {
+      "id": "MF-207",
+      "original_status": "EXACT",
+      "proof_grade": "FINITE_REPLAY_PARTIAL_OR_FULL",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-208",
+      "original_status": "EXACT",
+      "proof_grade": "FINITE_REPLAY_PARTIAL_OR_FULL",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-209",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-210",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-211",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-212",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-213",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-214",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-215",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_numeric.py"
+    },
+    {
+      "id": "MF-216",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-217",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_numeric.py"
+    },
+    {
+      "id": "MF-218",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-219",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-220",
+      "original_status": "EXACT",
+      "proof_grade": "PENDING_SOURCE_AUDIT",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_math.py"
+    },
+    {
+      "id": "MF-221",
+      "original_status": "EXACT",
+      "proof_grade": "FINITE_REPLAY_PARTIAL_OR_FULL",
+      "novelty": "UNASSESSED",
+      "source": "tools/tower_numeric.py"
+    }
+  ],
+  "note": "Preserve original status. Replay MF202 depths2–4, MF207,208,221; MF202 depth5 older certificate not replayed. No novelty certified."
+}
