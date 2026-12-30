@@ -43,3 +43,23 @@ jobs:
       - name: Irregular graph benchmark
         if: always()
         run: python3 runtime/pentome/network_graph_test.py
+      - name: Clean scoped external package replay
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json,zipfile,pathlib
+          root=pathlib.Path("runtime/pentome")
+          files=["MANIFEST.json","verify_and_test.py","actual_engine_test.py","strict_gateway.py","strict_gateway_test.py","evaluate.py","EVALUATION.md"]
+          with zipfile.ZipFile("/tmp/PenTOME-scoped-evaluation.zip","w",zipfile.ZIP_DEFLATED) as z:
+              for p in files: z.write(root/p,p)
+              for p in (root/"records").rglob("*"):
+                  if p.is_file() and "__pycache__" not in p.parts: z.write(p,p.relative_to(root))
+          with zipfile.ZipFile("/tmp/PenTOME-scoped-evaluation.zip") as z: z.extractall("/tmp/pentome-clean")
+          PY
+          cd /tmp/pentome-clean
+          python3 evaluate.py selftest
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PenTOME-scoped-evaluation
+          path: /tmp/PenTOME-scoped-evaluation.zip
