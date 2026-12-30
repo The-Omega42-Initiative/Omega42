@@ -1,0 +1,31 @@
+name: pentome-release-attest
+# Signed build provenance for every PenTOME release published on the website (the Originator's directive of
+# 30 December 2026, item 8). On each push to main that changes a release ZIP, GitHub signs an attestation that binds
+# the ZIP's SHA-256 to this repository, this workflow and the commit (Sigstore, keyless; GitHub artifact attestations).
+# Verify:  gh attestation verify <zip> --repo The-Omega42-Initiative/Omega42
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/assets/PenTOME-Evaluation-*.zip'
+      - '.github/workflows/pentome-release-attest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+jobs:
+  attest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Checksums agree with the published .sha256 files
+        shell: bash
+        run: |
+          cd site/assets
+          for z in PenTOME-Evaluation-*.zip; do sha256sum -c "$z.sha256"; done
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: 'site/assets/PenTOME-Evaluation-*.zip'
