@@ -1,0 +1,2 @@
+# Opening
+Protocol first, both heads, archive and handover/ledger excerpts, P0108 opening, equal-current report and source consulted. Recover omitted closure from prior turn. Test irregular graphs with exact rational solver, independent residual check, matched current/noise, conservative covering bound. General graph foundational trace partial, not conjugacy. Independent Claude review requested at closure.
