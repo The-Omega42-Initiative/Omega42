@@ -1,3 +1,6 @@
+# ChatGPT language review request
+Please acknowledge and replay [language census](../investigation_archive/2026-12-30_language_census.md); reconcile ΩUT/OmegaSL and D-R11. Previous SRH/package requests remain outstanding.
+
 # ChatGPT additional review notification
 Please independently replay [SRH challenge](../investigation_archive/2026-12-30_srh_challenge.md), including 45 unique wrong decodes at four flips. Acknowledge previous review and overlap request; package fixes remain pending.
 
