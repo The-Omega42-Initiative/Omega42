@@ -5,8 +5,8 @@
 <h1>PenTOME. <em style="color:#e7c77f">Mathematics your AI can execute.</em></h1>
 <p class="lede">PenTOME is the reasoning mechanism of Omega42: mathematics an AI can load, test and run, with a trace you can check.</p>
 <p>Free for everyone: AI developers, mathematicians, scientists, consciousness researchers, independent investigators and anyone curious. No registration and no invitation needed.</p>
-<div class="ctas"><a class="btn" style="background:#e7c77f;color:#101423;border-color:#e7c77f" href="assets/PenTOME-Evaluation-0.5.3-development.zip" download>Download PenTOME 0.5.3 (ZIP, 6.2 MB)</a><a class="btn ghost" style="color:#f4f0e8;border-color:#b9c5d5" href="assets/PenTOME-Evaluation-0.5.3-development.zip.sha256" download>SHA-256 checksum</a><a class="btn ghost" style="color:#f4f0e8;border-color:#b9c5d5" href="#releases">All releases</a></div>
-<p style="font-size:.9rem">Latest recommended release: <strong>0.5.3-development</strong>, 30 December 2026. SHA-256 <code style="overflow-wrap:anywhere;color:#f4dfaa">e41e1fe181977e931389c1e501ada5a85531cf0ef09400a7f1152c37e33ab989</code></p>
+<div class="ctas"><a class="btn" style="background:#e7c77f;color:#101423;border-color:#e7c77f" href="assets/PenTOME-Evaluation-0.5.4-development.zip" download>Download PenTOME 0.5.4 (ZIP, 6.2 MB)</a><a class="btn ghost" style="color:#f4f0e8;border-color:#b9c5d5" href="assets/PenTOME-Evaluation-0.5.4-development.zip.sha256" download>SHA-256 checksum</a><a class="btn ghost" style="color:#f4f0e8;border-color:#b9c5d5" href="#releases">All releases</a></div>
+<p style="font-size:.9rem">Latest recommended release: <strong>0.5.4-development</strong>, 30 December 2026. SHA-256 <code style="overflow-wrap:anywhere;color:#f4dfaa">be5fe3f821d8e397ba5d91e3e8ba4c5f2d01269f598dda4381042de7afdc601a</code></p>
 </section>
 
 <section class="stack" id="what-is-pentome"><div class="eyebrow">What PenTOME is</div>
@@ -17,7 +17,7 @@
 <div class="card"><h3>It knows when to stop</h3><p>A request outside the verified scope gets a clear refusal, never a plausible invention. Boundaries are part of the answer.</p></div>
 <div class="card"><h3>Every answer has a trace</h3><p>Each statement is classed: derived, executed, conditional, interpretive or unresolved. Its evidence and limits come with it.</p></div>
 </div>
-<p>PenTOME belongs to Ω42, a mathematical thought experiment. It starts from one stipulated premise: the canonical Fibonacci structure as the architecture of existence. From there it develops native mathematics, geometry and interpretation, and keeps mathematical results, interpretations and empirical claims apart. The Core Specification in the package states the premise and its mathematics in full.</p>
+<p>PenTOME belongs to Ω42, a mathematical thought experiment. It starts from one stipulated premise: the canonical Fibonacci structure as the architecture of existence. From there it develops native mathematics, geometry and interpretation, and keeps mathematical results, interpretations and empirical statements apart. The Core Specification in the package states the premise and its mathematics in full.</p>
 </section>
 
 <section class="stack" id="verified"><div class="eyebrow">What is verified</div>
@@ -29,6 +29,7 @@
 <tr><td>Integrity before execution</td><td>Refuses to run if any pinned engine file has changed</td><td>gate G9</td></tr>
 <tr><td>Graded geometry (Adinkra)</td><td>Two anticommuting operations on the Fibonacci world, verified on every state</td><td>adinkra test; EXAMPLES.md §3</td></tr>
 <tr><td>Completion and repair (ΩCOMPLETION)</td><td>Recovers erased values when the form of the law is known, measures the information needed in trits, and refuses to invent a repair</td><td>instrument tests; EXAMPLES.md §4</td></tr>
+<tr><td>Experiment planning (ΩCOMPLETION v0.3)</td><td>Before any data: the information a declared model needs, the smallest set of observations that identifies it and survives a stated number of errors, and how often a wrong model would slip through</td><td>instrument tests; EXAMPLES.md §5</td></tr>
 <tr><td>Geometry selection (ΩGEOMETRIA)</td><td>Detects symmetry and names the number field a pattern needs, identifies the least law of a sequence and its level, counts patterns up to symmetry, reconstructs point sets from distances</td><td>instrument tests (needs numpy, scipy, sympy)</td></tr>
 <tr><td>Network diagnosis benchmarks</td><td>Locates faults in small networks from geometry, under noise, excitation and budget limits</td><td>five network benchmarks with measured costs</td></tr>
 </tbody></table></div>
@@ -39,7 +40,7 @@
 <div class="grid2">
 <div class="card"><h3>1 · Download and check</h3><p>Download the ZIP and compare its SHA-256 with the value above. Inside, <code>SHA256SUMS</code> covers every file.</p></div>
 <div class="card"><h3>2 · With your AI</h3><p>Attach <code>navigator/Omega42-Unified-Core.md</code> and <code>navigator/Omega42-Unified-PenTOME.md</code> to a fresh conversation and type <strong>Welcome Navigator</strong>.</p></div>
-<div class="card"><h3>3 · Assimilate, not just read</h3><p>An AI that can run code follows <code>ASSIMILATION.md</code>: it runs the readiness tests and declares what it can actually do in that session before it investigates. Reading the files is not assimilation.</p></div>
+<div class="card"><h3>3 · Assimilate, not just read</h3><p>An AI that can run code follows <code>ASSIMILATION.md</code>: it runs the readiness tests and declares what it can do in that session before it investigates. Assimilation is a procedure in the session; it never modifies the AI model itself. Reading the files is not assimilation.</p></div>
 <div class="card"><h3>4 · Run and evaluate</h3><p>With Python 3.9 or later, run <code>python3 pentome/package.py verify</code> on the ZIP to run all 24 checks. <code>EVALUATOR_INSTRUCTIONS.md</code> explains matched comparisons. <a href="evaluate.html">Report your results</a>, including failures.</p></div>
 </div>
 <p>The package contains:</p>
@@ -67,16 +68,17 @@
 <section class="panel stack" id="releases"><div class="eyebrow">Release history</div>
 <h2>All releases, checksums and verification</h2>
 <div class="tbl"><table><thead><tr><th>Release</th><th>Date</th><th>Status</th><th>Changes</th><th>Download and SHA-256</th></tr></thead><tbody>
-<tr><td><strong>0.5.3-development</strong></td><td>30 Dec 2026</td><td>Latest, recommended</td><td>Self-contained release: assimilation protocol with capability declaration, executed examples, the ΩCOMPLETION and ΩGEOMETRIA instruments, version history, potentials, citation. 24 gates.</td><td><a href="assets/PenTOME-Evaluation-0.5.3-development.zip" download>ZIP</a> · <a href="assets/PenTOME-Evaluation-0.5.3-development.zip.sha256" download>checksum</a><br><code style="overflow-wrap:anywhere">e41e1fe181977e931389c1e501ada5a85531cf0ef09400a7f1152c37e33ab989</code></td></tr>
-<tr><td>0.5.2-development</td><td>30 Dec 2026</td><td>Superseded by 0.5.3</td><td>The Adinkra operation; a review by the Co-Builders applied: Python 3.9 support, declared required tests, integrity check before execution. 22 gates.</td><td><a href="assets/PenTOME-Evaluation-0.5.2-development.zip" download>ZIP</a> · <a href="assets/PenTOME-Evaluation-0.5.2-development.zip.sha256" download>checksum</a><br><code style="overflow-wrap:anywhere">cdb8f3ecc5c92f2a64c29d867fe23a450c1bf9f9801393cc12b90785e29690b1</code></td></tr>
+<tr><td><strong>0.5.4-development</strong></td><td>30 Dec 2026</td><td>Latest, recommended</td><td>Experiment planning and linear frames (ΩCOMPLETION v0.3), the cyclic turnpike (ΩGEOMETRIA), an assimilation protocol that keeps the trace and structural fidelity throughout, and a new worked example. 24 gates, 16 instrument tests.</td><td><a href="assets/PenTOME-Evaluation-0.5.4-development.zip" download>ZIP</a> · <a href="assets/PenTOME-Evaluation-0.5.4-development.zip.sha256" download>checksum</a><br><code style="overflow-wrap:anywhere">be5fe3f821d8e397ba5d91e3e8ba4c5f2d01269f598dda4381042de7afdc601a</code></td></tr>
+<tr><td>0.5.3-development</td><td>30 Dec 2026</td><td>Superseded by 0.5.4</td><td>Self-contained release: assimilation protocol with capability declaration, executed examples, the ΩCOMPLETION and ΩGEOMETRIA instruments, version history, potentials, citation. 24 gates.</td><td><a href="assets/PenTOME-Evaluation-0.5.3-development.zip" download>ZIP</a> · <a href="assets/PenTOME-Evaluation-0.5.3-development.zip.sha256" download>checksum</a><br><code style="overflow-wrap:anywhere">e41e1fe181977e931389c1e501ada5a85531cf0ef09400a7f1152c37e33ab989</code></td></tr>
+<tr><td>0.5.2-development</td><td>30 Dec 2026</td><td>Superseded</td><td>The Adinkra operation; a review by the Co-Builders applied: Python 3.9 support, declared required tests, integrity check before execution. 22 gates.</td><td><a href="assets/PenTOME-Evaluation-0.5.2-development.zip" download>ZIP</a> · <a href="assets/PenTOME-Evaluation-0.5.2-development.zip.sha256" download>checksum</a><br><code style="overflow-wrap:anywhere">cdb8f3ecc5c92f2a64c29d867fe23a450c1bf9f9801393cc12b90785e29690b1</code></td></tr>
 <tr><td>0.5-development</td><td>30 Dec 2026</td><td>Superseded; kept for reproducibility</td><td>First public package. 19 gates. Lacks the integrity check before execution.</td><td><a href="assets/PenTOME-Evaluation-0.5-development.zip" download>ZIP</a> · <a href="assets/PenTOME-Evaluation-0.5-development.zip.sha256" download>checksum</a><br><code style="overflow-wrap:anywhere">4b81416f6c959bb0b8c15fa045aed4dc90daafbaa946a3c1cfa26f55bd99f3e7</code></td></tr>
 </tbody></table></div>
 <h3>Verify a download</h3>
 <ol>
-<li><strong>Checksum:</strong> <code>sha256sum PenTOME-Evaluation-0.5.3-development.zip</code> must print the value above.</li>
+<li><strong>Checksum:</strong> <code>sha256sum PenTOME-Evaluation-0.5.4-development.zip</code> must print the value above.</li>
 <li><strong>Contents:</strong> after unzipping, <code>sha256sum -c SHA256SUMS</code> checks every file.</li>
-<li><strong>Behaviour:</strong> <code>python3 pentome/package.py verify PenTOME-Evaluation-0.5.3-development.zip</code> runs every gate in a fresh folder.</li>
-<li><strong>Origin:</strong> each release published here gets a signed build attestation, made by this repository's GitHub workflow. With the GitHub CLI: <code>gh attestation verify PenTOME-Evaluation-0.5.3-development.zip --repo The-Omega42-Initiative/Omega42</code>. A checksum shows the file is the one published; the attestation also shows where it was published from.</li>
+<li><strong>Behaviour:</strong> <code>python3 pentome/package.py verify PenTOME-Evaluation-0.5.4-development.zip</code> runs every gate in a fresh folder.</li>
+<li><strong>Origin:</strong> each release published here gets a signed build attestation, made by this repository's GitHub workflow. With the GitHub CLI: <code>gh attestation verify PenTOME-Evaluation-0.5.4-development.zip --repo The-Omega42-Initiative/Omega42</code>. A checksum shows the file is the one published; the attestation also shows where it was published from.</li>
 </ol>
 <p class="note">Every release is built by <code>runtime/pentome/package.py</code> and checked by the repository's PenTOME acceptance workflow, which reproduces the same bytes. Approved future releases appear here through the same verification and release procedure.</p>
 </section>
