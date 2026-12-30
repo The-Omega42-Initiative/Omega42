@@ -1,0 +1,1 @@
+Originator ratified Part IV. Investigating collective signed Clifford construction and projection obstruction. Both heads and relevant excerpts checked; full historical reconciliation pending.
