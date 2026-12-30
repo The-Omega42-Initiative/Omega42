@@ -2665,3 +2665,6 @@ P0108 v1.84 targeted review; run 52615213316 distributed 960/960 versus single 5
 
 ## Equal-current observability
 Run 52615998949: sparse and uniform 960/960, single-end 536/960, zero false alarms. Equal total current and shared noise; 15 vs 216 excitation sites. No global optimality or integrated dispatch. See archive equal_current_observability.
+
+## 30 December irregular graph recovery
+Run 52665592363 graph step passed, all arms 144/144; sparse 86 vs uniform 864 sites, single 36. Previous omitted closure recovered. Old stress failure persists. See archive irregular_graph. Independent review pending.
