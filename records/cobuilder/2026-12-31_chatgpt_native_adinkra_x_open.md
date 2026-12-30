@@ -1,0 +1,1 @@
+Originator ratified X. Both heads and Rules, handover, IX, ledger/index excerpts consulted. Test compact F4 elementary abelian subgroup normalizer and permutation representation.
