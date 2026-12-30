@@ -81,3 +81,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - SRH viability: records/investigation_archive/2026-12-30_srh_viability.md; exact determinant, distance-six code, two-flip correction; EPR10a already present, freeze pending. No completion gate change.
 
 - SRH depth: records/investigation_archive/2026-12-30_srh_depth.md; exact SNF, 27-fold finite ambiguity, optimal three supplementary linear coordinates. Independent review pending.
+
+- SRH challenge: records/investigation_archive/2026-12-30_srh_challenge.md; 190050 exhaustive corruption cases, unique wrong recovery at four errors. Independent verification pending.
