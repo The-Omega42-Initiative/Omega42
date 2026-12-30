@@ -48,3 +48,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Distributed observability](2026-12-29_distributed_observability.md): 960/960 versus 536/960, unequal excitation resources.
 
 - [Equal-current observability](2026-12-29_equal_current_observability.md): 960/960, 15 vs 216 excitation sites.
+
+- [Irregular graph recovery](2026-12-30_irregular_graph.md): all arms 144/144; sparse certificate, no observed advantage over single.
