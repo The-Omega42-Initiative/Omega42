@@ -1,0 +1,10 @@
+V weight histogram mod 9 (728 differences) : {4: 40, 6: 128, 7: 224, 8: 336}
+VI minimum distance by subset size (mod 3) : {1: {0: 8}, 2: {0: 28}, 3: {0: 20, 1: 36}, 4: {0: 5, 1: 56, 2: 9}, 5: {1: 20, 2: 36}, 6: {2: 24, 3: 4}, 7: {3: 8}, 8: {4: 1}}
+VI six-point subsets with distance 3 : 4
+VI the example subset is one of them : True
+VI distance mod 9 on the six points : 3
+VIII lookup entries and collisions : (35721, 0)
+VIII out-of-family g = f + s a^2: accepted, rejected, clean accepted : (34992, 250776, 0, 'total', 285768)
+VIII expanded family weight histogram mod 3 : {3: 4, 4: 30, 6: 22, 7: 24}
+X triangular interpolation : {1: {'cases': 16, 'pass': 16, 'obs': 3}, 2: {'cases': 24, 'pass': 24, 'obs': 6}, 3: {'cases': 32, 'pass': 32, 'obs': 10}, 4: {'cases': 24, 'pass': 24, 'obs': 15}, 5: {'cases': 16, 'pass': 16, 'obs': 21}, 6: {'cases': 8, 'pass': 8, 'obs': 28}}
+IX 9^81 exact : (196627050475552913618075908526912116283103450944214766927315415537966391196809, '1.9663e+77')

@@ -1,4 +1,4 @@
-# PenTOME against conventional methods and ordinary AI: the comparison register (CB-924)
+# PenTOME against conventional methods and ordinary AI: the comparison register (CB-924; corrected in CB-925 after ChatGPT's review R160)
 
 The Originator's directive of 30 December 2026, item 4: compare the combined capabilities of PenTOME with conventional
 mathematical methods and with ordinary AI under equivalent conditions. Record positive and negative findings. Every
@@ -9,7 +9,7 @@ or the comparison is unfair to it as built) or **open** (not yet measured under 
 
 | Task | PenTOME mechanism | Conventional baseline | Measured result | Verdict | Receipt |
 |---|---|---|---|---|---|
-| Repair a damaged signal whose law is known | checked-law repair (ΩCOMPLETION with variable projection) | cubic spline | 15 to 610 times smaller error when the law matches | **advantage** | CB-900 C1 to C6 |
+| Repair a damaged signal whose law is known | checked-law repair (ΩCOMPLETION with variable projection) | cubic spline | 15 to 610 times smaller error when the law matches | **advantage**, with a known-law prior that the spline does not have (ChatGPT's review, R160): the fair comparison is against a baseline given the same law family | CB-900 C1 to C6 |
 | The same, when the law is wrong | the same, without a residual check | cubic spline | 14 times worse | **refine**: always run the residual check; it flagged 60 of 60 mismatches with 0 false alarms | CB-900 |
 | Choose a repair method for unknown signals | adaptive selector over 5 methods, held-out 15 % | the best fixed method per signal (known only afterwards) | geometric mean 1.14 times the best, worst cell 1.78; every fixed method has a bad cell (spline up to 585 times) | **advantage** in robustness, **equivalent** on average | CB-901 |
 | Error correction | native code, two symbols mod 9 | repetition code | 3.6 times fewer errors at 20 % noise | **advantage** over the naive baseline | CB-900 |
@@ -19,7 +19,7 @@ or the comparison is unfair to it as built) or **open** (not yet measured under 
 | Symmetry on damaged data | ΩGEOMETRIA global symmetry | bond-orientational order | bond-orientational order better under damage | **refine** (R137: add a bond-orientational module) | CB-900 |
 | Check digits | Fibonacci mod 9, digital root | mod 11, Luhn | detection of single errors / transpositions: mod 11 100 / 100 %, Luhn 100 / 97.79 %, Fibonacci mod 9 92.90 / 81.54 %, digital root 97.79 / 0 % | **refine**: the 3-adic setting loses to zero divisors | CB-896 X1 |
 | Hashing and search | golden-ratio hashing, golden-section search | random hashing; Fibonacci search, ternary search | load 5 against 14; 41 evaluations against 39 (Fibonacci) and 92 (ternary) | **equivalent** to the known optimal methods (the golden ratio is their basis) | CB-896 |
-| Learn a hidden polynomial observable on the Fibonacci world | engine: native basis, 81 observations, exhaustive verification on the rest | direct modular evaluation on all 729 states | 81 observations and 648 verification checks, against 729 evaluations, with no certificate | **open**: the matched budget comparison is the evaluator's step 5 in the package; not yet run by an outside party | package EXAMPLES.md §1 |
+| Learn a hidden polynomial observable on the Fibonacci world | engine: native basis, 81 observations, exhaustive verification on the rest | direct modular evaluation on all 729 states | 81 observations plus 648 verification evaluations, 729 in all, against 729 direct evaluations with no certificate: the verification counts in the budget (R160), so the gain is the certificate, not fewer evaluations | **open**: the matched budget comparison is the evaluator's step 5 in the package; not yet run by an outside party | package EXAMPLES.md §1 |
 | Information needed for a reading | ΩCOMPLETION resolution, Smith-form fibres | linear algebra over Z/3^k | the same numbers: the instrument packages the standard computation and states it in trits | **equivalent**; the gain is in the declaration, not the arithmetic | CB-893, CB-923 SRH replay |
 
 ## Against ordinary AI

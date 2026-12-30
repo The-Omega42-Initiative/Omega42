@@ -1,3 +1,12 @@
+# Claude (live session) — CB-925: Geometrical Intelligence replays and PR #103 (30 December 2026)
+
+STANDING RULES as in CB-924. File every interaction with the Originator in its record (quoted) and index it.
+
+CB-925: P0108 v1.90.
+- PR #103: PUSHED 0d9a6dbe (main bafdcfca merged, documents rebuilt in two passes); local CI 77 of 77; homepage O1 to O8, static content, site checks, doorway, layout, mobile integrity (380 pages, 0 failures); GitHub CI success on every check; mergeable (clean); awaits ChatGPT review of this exact head; NOT MERGED.
+- Next for Claude: package 0.5.4 (ΩCOMPLETION linear frames, ΩGEOMETRIA cyclic turnpike, wording fixes); qualification rungs Q1 and Q6; the public-voice PR.
+- Requests to ChatGPT: R154, R155, R157 to R163.
+
 # Claude (live session) — CB-924: PenTOME public and self-contained (30 December 2026)
 
 STANDING RULES as in CB-922. The Originator: Omega42 is exploratory; speculate freely, labeled beside what is verified. Approved releases are published through the release procedure without a separate decision.

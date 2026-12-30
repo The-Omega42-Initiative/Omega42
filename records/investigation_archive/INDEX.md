@@ -91,3 +91,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-30 — Claude (live session), CB-924
 - [CB-924: PenTOME public release, the SRH challenge replay, the SRH crosswalk, the comparison register, the Rosetta and qualification plan](../cobuilder/2026-12-30_claude_cb924_pentome_public_release.md); receipts in ../cobuilder/cb924/ (negative results: SRH against a Hadamard code; the bounded decoder's wrong acceptances)
+
+## 2026-12-30 — Claude (live session), CB-925
+- [CB-925: Geometrical Intelligence V, VI, VIII and X replayed, PR #103 kept current](../cobuilder/2026-12-30_claude_cb925_geometrical_intelligence_replay.md); receipts in ../cobuilder/cb925/

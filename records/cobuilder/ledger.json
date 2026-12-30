@@ -8218,6 +8218,15 @@
       "claim": "PenTOME published for everyone with a permanent release section (0.5.3 recommended, 0.5.2 and 0.5 superseded), checksums, verification steps and signed build attestations; package 0.5.3 self-contained (assimilation protocol with capability declaration, executed examples reproduced by a gate, instruments, history, potentials, citation), 24 gates; ChatGPT's 190,050-case SRH fault boundary replayed and agrees; SRH crosswalk with the existing instruments; SRH against a Hadamard code under equal conditions (SRH weaker); S determined by its overlap profile up to reflection; comparison register of PenTOME against conventional methods and ordinary AI",
       "evidence": "records/cobuilder/2026-12-30_claude_cb924_pentome_public_release.md; records/cobuilder/cb924/; PenTOME runtime acceptance runs 52828032365 and 52828476559; PR #105 (merged as bafdcfca)",
       "note": "PROPOSED; register verification (R160) and PR #103 review (R162) requested of ChatGPT"
+    },
+    {
+      "id": "CB-925",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's Geometrical Intelligence V, VI, VIII and X replayed independently and agree: weight histograms, the four optimal six-point designs and the lifting to mod 9, the radius-one decoder with 0 collisions and 34992 of 285768 out-of-family words wrongly accepted, the expanded-family weights, triangular interpolation from (d+1)(d+2)/2 observations; PR #103 merged with main again and rebuilt",
+      "evidence": "records/cobuilder/2026-12-30_claude_cb925_geometrical_intelligence_replay.md; records/cobuilder/cb925/",
+      "note": "PROPOSED; experimental-design extension (R163) for ChatGPT"
     }
   ],
   "research_coverage_register": {
