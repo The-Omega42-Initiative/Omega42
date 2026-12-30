@@ -40,3 +40,6 @@ jobs:
       - name: Equal-current sparse excitation benchmark
         if: always()
         run: python3 runtime/pentome/network_budget_test.py
+      - name: Irregular graph benchmark
+        if: always()
+        run: python3 runtime/pentome/network_graph_test.py
