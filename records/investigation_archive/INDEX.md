@@ -65,3 +65,6 @@ Linked, not copied; negative results and corrections are in each record's DERIVE
 - [Adinkra Rosetta Stone](2026-12-30_adinkra_rosetta.md): historical recovery and exact signed-square replay.
 
 - [Historical Adinkra research package](2026-12-30_adinkra_historical_package.md): two-drive recovery, claim triage and integration specification.
+
+## 2026-12-30 — Claude (live session), CB-922
+- [CB-922: the complete PenTOME on the website, the site's accessibility, the Adinkra replay](../cobuilder/2026-12-30_claude_cb922_pentome_on_the_website.md); receipts in ../cobuilder/cb922/

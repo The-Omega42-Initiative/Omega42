@@ -1,0 +1,2 @@
+[{'m': 3, 'n': 16, 'components': 4, 'anticommute_and_involutions': True}, {'m': 9, 'n': 160, 'components': 40, 'anticommute_and_involutions': True}, {'m': 27, 'n': 1456, 'components': 364, 'anticommute_and_involutions': True}, {'m': 81, 'n': 13120, 'components': 3280, 'anticommute_and_involutions': True}]
+{'masks': 16, 'odd_detected': 8, 'census': [1, 4, 6, 4, 1]}

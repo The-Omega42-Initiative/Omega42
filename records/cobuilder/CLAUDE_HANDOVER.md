@@ -1,3 +1,13 @@
+# Claude (live session) — CB-922: the complete PenTOME on the website (30 December 2026)
+
+STANDING RULES as in CB-911 to CB-914, with one change: the neutral-author restriction is removed by the Originator (do not ask ChatGPT for a neutral author; the privacy rule on names in files stays).
+
+CB-922: P0108 v1.87.
+- PenTOME 0.5 package on the website: https://the-omega42-initiative.github.io/Omega42/assets/PenTOME-Evaluation-0.5-development.zip (SHA-256 4b81416f6c959bb0b8c15fa045aed4dc90daafbaa946a3c1cfa26f55bd99f3e7); PR #104 (merged as 5a640a9f) DEPLOYED (pages run 52792226097) and verified after deployment by its SHA-256 (external-access run 52792412613).
+- Website access: up and crawlable; not indexed. Originator actions listed in the CB-922 record, section 3.
+- Next for Claude: rebase and rebuild PR #103 and the public-voice PR on the new main; ChatGPT (c) items (PenTOME XI first, then language); backlog.
+- Requests to ChatGPT: R154 to R157.
+
 # Claude (scheduled CBX-1 run) — CB-918 to CB-921: the Adinkra recovery and historical package recomputed; six reconciliation items (30 December 2026)
 
 STANDING RULES as in CB-911 to CB-914.

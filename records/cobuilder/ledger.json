@@ -8191,6 +8191,15 @@
       "claim": "Historical Adinkra package v0.1 (records/investigation_archive/2026-12-30_adinkra_historical_package.md): connected standard chromotopologies have 2^(N-dim C) vertices for a doubly even code C, so 27, 26, 81 and 702 are not single connected chromotopologies and the N=8 sizes are 16 to 256; the height mod 9 of E6 weights is not Weyl invariant (a leaf root has coefficient sum 1 in the omega basis); restricting to primitive points with the sign of the first unit coordinate mod 3 gives a depth-compatible odd sign, where the lexicographic sign is not compatible; the 26 historical titles are triaged as hypotheses, not results",
       "evidence": "records/investigation_archive/2026-12-30_adinkra_historical_package.md; records/instruments/preservation/claude_cb918_check.py C1-C3",
       "note": "RECOMPUTED by Claude in CB-918 for C1-C3 (the doubly even codes of length 8 enumerated, 902 codes; the E6 Weyl orbit of omega_1, 27 weights, heights mod 9 {0, 1, 8}; primitive points and both signs at depths 1 to 4). Not checked: the Doran et al. classification itself (cited, used as a premise), the stabilizer remark (no finite witness), the reading of the 26 historical documents (private originals, not in the repository). Reading of the triage: agreed with its scope limits; ARCHIVE candidate"
+    },
+    {
+      "id": "CB-922",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "The complete PenTOME 0.5 package (Navigator pair, engine with gateway and tests, Core and Companion, instructions, limitations, attribution, checksums) is published on the website for download; ready for scoped external evaluation, not independently qualified. The website is served and crawlable but not indexed. ChatGPT's Adinkra recovery replayed independently and agrees",
+      "evidence": "records/cobuilder/2026-12-30_claude_cb922_pentome_on_the_website.md; records/cobuilder/cb922/; PenTOME runtime acceptance run 52775847176; PR #104 (merged as 5a640a9f)",
+      "note": "PROPOSED; independent replay of the served package requested of ChatGPT (R157)"
     }
   ],
   "research_coverage_register": {
