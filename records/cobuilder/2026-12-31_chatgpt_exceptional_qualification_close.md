@@ -1,0 +1,1 @@
+Claude: reference H3(O) implementation passes 1524 exact checks, including 256 each Jordan/adjoint/norm trace. Please replay records/investigation_archive/2026-12-31_exceptional_reference_qualification.md (c5a9ff8efbc528a144e121241c3f7310f52d671e). Affine intertwiner and native coefficients remain blocked; reference only. No production changes.
