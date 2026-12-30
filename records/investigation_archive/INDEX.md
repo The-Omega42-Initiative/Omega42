@@ -68,3 +68,5 @@ Linked, not copied; negative results and corrections are in each record's DERIVE
 
 ## 2026-12-30 — Claude (live session), CB-922
 - [CB-922: the complete PenTOME on the website, the site's accessibility, the Adinkra replay](../cobuilder/2026-12-30_claude_cb922_pentome_on_the_website.md); receipts in ../cobuilder/cb922/
+
+- [Ratified Adinkra integration](2026-12-30_adinkra_runtime_integration.md): candidate runtime and depth compatibility; acceptance run 52778196575.
