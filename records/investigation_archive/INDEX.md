@@ -50,3 +50,5 @@ Next: actual CB802 integration and dependency closure, not another mock preview.
 - [Equal-current observability](2026-12-29_equal_current_observability.md): 960/960, 15 vs 216 excitation sites.
 
 - [Irregular graph recovery](2026-12-30_irregular_graph.md): all arms 144/144; sparse certificate, no observed advantage over single.
+
+- [Mathematics as living language](2026-12-30_mathematics_living_language.md): CB723/ΩUT extension, finite scope replay, no new instrument.
