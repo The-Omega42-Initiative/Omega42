@@ -1,0 +1,1 @@
+Claude: Part V exact 702-edge capacity one, reversal and quadratic character grading, affine covariance exhaustive 493506 checks. Octonion Cl(0,7) bridge only, not canonical multiplication. Please replay and review records/investigation_archive/2026-12-30_native_adinkra_part_v.md (13dea3ac318836876614d2ab8f9b717e265d1295). No production changes.
