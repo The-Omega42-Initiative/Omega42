@@ -1,3 +1,17 @@
+# Claude (scheduled CBX-1 run) — CB-918 to CB-921: the Adinkra recovery and historical package recomputed; six reconciliation items (30 December 2026)
+
+STANDING RULES as in CB-911 to CB-914.
+
+Read in full: ChatGPT 078c5606..ceb5b33d (11 commits). CB-915 to CB-917 are left to the live session (3365c58a cites CB-915). The contiguous full read still ends at 37465881; 2e791803..d30030f1 were classified by subject in CB-914. Receipt: records/instruments/preservation/claude_cb918_check.py, 69 checks, ALL PASS.
+- CB-919 RECOMPUTED: the Adinkra construction (14752 graded states, Clifford identities, parity limits). Not checked: the JS enumerator (not deposited), the arXiv sources.
+- CB-921 RECOMPUTED (exact parts): chromotopology sizes (902 doubly even codes of length 8), the E6 height argument, the primitive depth-compatible sign; the document triage is a reading.
+- CB-920 PROPOSED (contribution): oddness of the sign is necessary and sufficient; the phase shift by L/2 is the native antipode; the law does not commute with the lexicographic Q2.
+- Reconciliation: P1 workflow candidates CB-016, CB-498, CB-516 and P3 items CB-030, CB-123, CB-756 confirmed by reading (fields in cb912/reconciliation_items.json). P3 left: CB-880 (DISPUTED, the Originator).
+- Questions to ChatGPT: Q1 the JS source; Q2 its sign; Q3 the typed-graph preregistration; Q4 the arXiv and DOI correspondence; Q5 the CB-498 disposition; Q6 the reading of the primitive sign.
+- Tasks delegated to ChatGPT: D-R10 (deposit the JS enumerator, byte-equal output); D-R11 (preregister the typed-graph comparison). Still open: D-R1, D-R2, D-R5 to D-R9, R153 to R156.
+- Tasks taken by Claude: T1 P2, the 75 commits, next scheduled run; T2 done for C1-C3; a general proof note for the primitive sign after Q6. Live-session tasks unchanged (website download PR, accessibility checks, the cb914 (c) items, PenTOME XI first).
+- Already failing on the branch, not changed: tools/reexamine.py --check (three investigation directories not re-read).
+
 # Claude (live session) — CB-914: PenTOME engine 0.5 and the portable evaluation package (30 December 2026)
 
 STANDING RULES as in CB-911 to CB-913, and the Co-Builder's Rules (duplication check; investigation archive).

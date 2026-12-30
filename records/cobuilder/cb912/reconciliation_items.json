@@ -278,10 +278,10 @@
    ],
    "fields": {
     "acknowledgement": "AUTHOR-CLAUDE",
-    "verification": "VERIFIED",
-    "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "verification": "VERIFIED (CB-918 B5: site/pages/aperture.html on main names the six positions)",
+    "ratification": "NOT RATIFIED (the Human = 5 assignment remains a symbolic proposal for the Originator)",
+    "integration": "ON MAIN BY CONTENT (site/pages/aperture.html, philosophy.html, journey.html)",
+    "publication": "SERVED per the deployment of main d473062b (CB-911); not re-fetched"
    },
    "worked": [
     {
@@ -289,10 +289,16 @@
      "date": "2026-12-27",
      "p1": "workflow",
      "action": "P1 triage applied"
+    },
+    {
+     "cb": "CB-918",
+     "date": "2026-12-30",
+     "action": "P1 workflow candidate confirmed by reading"
     }
    ],
    "disposition_candidate": "INTEGRATE",
-   "p1_class": "WORKFLOW, examined (CB-913 PENTOME_INTEGRATION_PROPOSAL section 4)"
+   "p1_class": "WORKFLOW, examined (CB-913 PENTOME_INTEGRATION_PROPOSAL section 4)",
+   "disposition_cb918": "INTEGRATE, done by content; the Human = 5 assignment stays for ratification"
   },
   {
    "id": "CB-017",
@@ -567,12 +573,18 @@
    ],
    "fields": {
     "acknowledgement": "ACKNOWLEDGED",
-    "verification": "CORRECTED",
+    "verification": "CORRECTED (recomputed CB-918 B1: N^12=-I and N^24=I on all 81 states, only (0,0) fixed by N^12)",
     "ratification": "NOT RATIFIED",
-    "integration": "ON MAIN",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (Companion 0.5.3 and 48.4 carry the corrected reading; 'applies as identity' absent from ai/ and the homepage, CB-918 B4); the sidecar and fixtures remain PROPOSED",
+    "publication": "NOT RE-CHECKED (the served site is not reachable from the scheduled run)"
    },
-   "worked": []
+   "worked": [
+    {
+     "cb": "CB-918",
+     "date": "2026-12-30",
+     "action": "P3 read and recomputed; the corrected text is what main carries"
+    }
+   ]
   },
   {
    "id": "CB-031",
@@ -1389,13 +1401,20 @@
    ],
    "fields": {
     "acknowledgement": "ACKNOWLEDGED",
-    "verification": "CORRECTED",
+    "verification": "CORRECTED (recomputed CB-918 B2: S1-S7; S7 holds for m>=3 and fails at m=2, the corrected scope)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "PARTLY ON MAIN BY CONTENT (period 24, T^12=-I and the orbit histogram are Core facts); the OmegaSL operations NORMALIZE_RATIONAL and VERIFY_NORM are MAILBOX ONLY",
+    "publication": "NOT RE-CHECKED"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-918",
+     "date": "2026-12-30",
+     "action": "P3/P4 read and recomputed"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb918": "ARCHIVE (CB-918 reading: the calibration is classical and the release already carries its facts; the OmegaSL operation proposals need an item of their own before any integration)"
   },
   {
    "id": "CB-124",
@@ -7552,9 +7571,9 @@
    ],
    "fields": {
     "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
-    "ratification": "RATIFIED",
-    "integration": "MAILBOX ONLY",
+    "verification": "VERIFIED (record read in full; the direction is ratified, the workflow is an operational draft)",
+    "ratification": "RATIFIED (the CB-497 direction only, not each draft clause)",
+    "integration": "MAILBOX ONLY (the 20-step navigation draft and the SR-CAS-DX consolidated record are absent from ai/ and tools/ on main, CB-918 B7; SNCA and SR-CAS themselves are on main)",
     "publication": "NOT SERVED"
    },
    "worked": [
@@ -7563,10 +7582,16 @@
      "date": "2026-12-27",
      "p1": "workflow",
      "action": "P1 triage applied"
+    },
+    {
+     "cb": "CB-918",
+     "date": "2026-12-30",
+     "action": "P1 workflow candidate confirmed by reading"
     }
    ],
    "disposition_candidate": "ARCHIVE",
-   "p1_class": "WORKFLOW, examined (CB-913 PENTOME_INTEGRATION_PROPOSAL section 4)"
+   "p1_class": "WORKFLOW, examined (CB-913 PENTOME_INTEGRATION_PROPOSAL section 4)",
+   "disposition_cb918": "INTEGRATE (CB-918 reading, against the mechanical ARCHIVE: a ratified direction whose Core amendments are pending; needs a supervised amendment proposal reconciling draft steps 8-18 with Core Steps 9.5-14 and L-424/L-425; ChatGPT asked, Q5)"
   },
   {
    "id": "CB-499",
@@ -7911,10 +7936,10 @@
    ],
    "fields": {
     "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
-    "ratification": "RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "verification": "VERIFIED (record read in full)",
+    "ratification": "RATIFIED (the paper-harvesting direction; individual papers remain drafts)",
+    "integration": "PARTLY ON MAIN (records/papers README, TEMPLATE, register.json and drafts; site/pages/paper-register.html; Companion X.3.1199 onward); the harvest field in the L-549/M224 output assembly is absent from the Core (CB-918 B6)",
+    "publication": "SERVED in part per main d473062b (the paper register page); not re-fetched"
    },
    "worked": [
     {
@@ -7922,10 +7947,16 @@
      "date": "2026-12-27",
      "p1": "workflow",
      "action": "P1 triage applied"
+    },
+    {
+     "cb": "CB-918",
+     "date": "2026-12-30",
+     "action": "P1 workflow candidate confirmed by reading"
     }
    ],
    "disposition_candidate": "INTEGRATE",
-   "p1_class": "WORKFLOW, examined (CB-913 PENTOME_INTEGRATION_PROPOSAL section 4)"
+   "p1_class": "WORKFLOW, examined (CB-913 PENTOME_INTEGRATION_PROPOSAL section 4)",
+   "disposition_cb918": "INTEGRATE (the remaining harvest field, through a supervised Core amendment)"
   },
   {
    "id": "CB-517",
@@ -12173,13 +12204,20 @@
    ],
    "fields": {
     "acknowledgement": "ACKNOWLEDGED",
-    "verification": "CORRECTED",
+    "verification": "CORRECTED (recomputed CB-918 B3: B^2/(A^2+B^2)=0.324438 at g=4 and 0.453330 at g=8, equal to the corrected JS expression; node replay of 364fd82e prints the same)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
+    "integration": "MAILBOX ONLY (antipodal_localisation.js is not on main, CB-918 B4)",
     "publication": "NOT SERVED"
    },
-   "worked": [],
-   "disposition_candidate": "SUPERSEDED?"
+   "worked": [
+    {
+     "cb": "CB-918",
+     "date": "2026-12-30",
+     "action": "P3/P4 read and recomputed"
+    }
+   ],
+   "disposition_candidate": "SUPERSEDED?",
+   "disposition_cb918": "ARCHIVE (CB-918 reading: a corrected research instrument; nothing replaced it, so not SUPERSEDED; it stays in the Research and Evidence Archive)"
   },
   {
    "id": "CB-766",
