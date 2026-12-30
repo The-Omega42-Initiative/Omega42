@@ -23,7 +23,11 @@ TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "stric
          "network_graph_test.py"]
 DOC_COMMIT_REF = "d473062b1f7ba398cd565ea60f3d96f78f31457b"   # main at the Rev.452 release (PR #100 to #102); documents are taken from this commit
 DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
-        "documents/Omega42_Companion.md": "ai/Omega42_Companion_V335_Rev451.md"}
+        "documents/Omega42_Companion.md": "ai/Omega42_Companion_V335_Rev451.md",
+        # the Navigator pair as published on the website: attach both to an AI and type "Welcome Navigator" (CB-915)
+        "navigator/Omega42-Unified-Core.md": "site/assets/Omega42-Unified-Core.md",
+        "navigator/Omega42-Unified-PenTOME.md": "site/assets/Omega42-Unified-PenTOME.md",
+        "navigator/Omega42-PenTOME-Runtime.md": "site/assets/Omega42-PenTOME-Runtime.md"}
 LICENCES = ["LICENSE", "LICENSE-CC-BY-4.0.md", "LICENSES.md"]
 EPOCH = (2026, 12, 30, 0, 0, 0)
 STATE = "READY FOR SCOPED EXTERNAL EVALUATION"
@@ -45,6 +49,12 @@ Requirements: Python 3.9 or later, standard library only. No network access is n
    A request outside the contract returns {"execution": "NOT COMPUTED", "error": ...} and the engine is not run.
 5. Record every failure, every withheld result and every cost the output reports. Compare against direct modular evaluation
    with matched budgets.
+
+Two ways to use the package:
+- With an AI (the Navigator): attach navigator/Omega42-Unified-Core.md and navigator/Omega42-Unified-PenTOME.md to a
+  fresh conversation with a capable AI and type **Welcome Navigator**, then ask a question. An AI that can run code can
+  also be given navigator/Omega42-PenTOME-Runtime.md (the website's executable operations, each source with its SHA-256).
+- As software (the engine): steps 1 to 5 above, in pentome/.
 
 The Core and the Companion in documents/ are the specification the engine belongs to. Read them as a thought experiment:
 within Omega42, results follow from its stated premises. Claims about the performance of AI systems are tested separately.
@@ -180,7 +190,7 @@ def verify(zpath):
             gate("G6 gateway refuses " + bad[:48], '"NOT COMPUTED"' in r.stdout)
         v = json.loads(files["VERSION.json"])
         gate("G7 version and state declared", v["engine_version"] == "0.5-development" and v["state"] == STATE and v["not"] == NOT_STATE)
-        gate("G8 attribution follows the privacy rule", not any(private_name(files[k]) for k in files if not k.startswith("documents/")))
+        gate("G8 attribution follows the privacy rule", not any(private_name(files[k]) for k in files if not k.startswith(("documents/", "navigator/"))))
     passed = sum(g["ok"] for g in gates)
     print(json.dumps({"passed": passed, "total": len(gates), "state": STATE if passed == len(gates) else "NOT READY", "not": NOT_STATE}))
     return 0 if passed == len(gates) else 1
