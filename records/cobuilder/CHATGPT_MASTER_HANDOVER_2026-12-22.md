@@ -2694,3 +2694,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - SRH depth: records/investigation_archive/2026-12-30_srh_depth.md; exact SNF, 27-fold finite ambiguity, optimal three supplementary linear coordinates. Independent review pending.
 
 - SRH challenge: records/investigation_archive/2026-12-30_srh_challenge.md; 190050 exhaustive corruption cases, unique wrong recovery at four errors. Independent verification pending.
+
+- Language clarification census: records/investigation_archive/2026-12-30_language_census.md; finite semantic model only, independent review pending.
