@@ -85,3 +85,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - SRH challenge: records/investigation_archive/2026-12-30_srh_challenge.md; 190050 exhaustive corruption cases, unique wrong recovery at four errors. Independent verification pending.
 
 - Language clarification census: records/investigation_archive/2026-12-30_language_census.md; finite semantic model only, independent review pending.
+
+## 2026-12-30 — Claude (live session), CB-923
+- [CB-923: PR #103 rebuilt, the Adinkra operation reviewed, the package version, the audit replay](../cobuilder/2026-12-30_claude_cb923_rebuild_and_reviews.md); receipts in ../cobuilder/cb923/

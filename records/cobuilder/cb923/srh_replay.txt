@@ -1,0 +1,7 @@
+det 118125
+SNF M, non-1 factors: [5, 15, 15, 105] ones: 20
+SNF augmented, non-1 factors: [5] ones: 23 rank 24
+kernel size mod 3^k, k = 1..6: [27, 27, 27, 27, 27, 27]
+augmented kernel size mod 3^k, k = 1..6: [1, 1, 1, 1, 1, 1]
+Hamming histogram (unordered pairs): {6: 36, 8: 168, 10: 72}
+one- and two-flip cases: 7200 failures: 0

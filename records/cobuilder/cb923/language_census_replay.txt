@@ -1,0 +1,1 @@
+counts [both constant and equal, both constant and different, exactly one constant, neither]: [254, 3, 762, 64516] total 65535

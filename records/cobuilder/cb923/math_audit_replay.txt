@@ -1,0 +1,2 @@
+teams distinguish all states: {2: (81, True), 3: (729, True), 4: (6561, True), 5: (59049, True), 6: (531441, True)} sum 597861
+MF221 class sizes (size: number of classes): {1: 459298, 2: 35878, 3: 129}

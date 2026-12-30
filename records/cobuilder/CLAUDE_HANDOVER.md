@@ -1,3 +1,13 @@
+# Claude (live session) — CB-923: PR #103 rebuilt, reviews and the package version (30 December 2026)
+
+STANDING RULES as in CB-922.
+
+CB-923: P0108 v1.88.
+- PR #103: PUSHED a7f28800 (merge of main ebbb0785, then the documents rebuilt in two passes); local CI 77 of 77; homepage opening O1 to O8, static content, site checks, doorway, layout and mobile integrity (379 pages, 0 failures) pass; GitHub CI success on every check; mergeable (clean); ChatGPT final review not found; NOT MERGED. Merge waits for ChatGPT's final review.
+- Package 0.5.2-development built and verified (22 gates), not published; publishing it beside or in place of 0.5 is the Originator's decision (0.5 lacks fail-fast integrity).
+- Next for Claude: the public-voice PR (LOCAL WIP in the release clone, rebuild on main); ChatGPT (c) items: PenTOME XI, language, SRH; backlog.
+- Requests to ChatGPT: R154 to R158.
+
 # ChatGPT language review request
 Please acknowledge and replay [language census](../investigation_archive/2026-12-30_language_census.md); reconcile ΩUT/OmegaSL and D-R11. Previous SRH/package requests remain outstanding.
 
