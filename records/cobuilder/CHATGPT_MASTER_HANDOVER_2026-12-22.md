@@ -2671,3 +2671,6 @@ Run 52665592363 graph step passed, all arms 144/144; sparse 86 vs uniform 864 si
 
 ## 30 December language transduction
 CB723/ΩUT extension archived in records/investigation_archive/2026-12-30_mathematics_living_language.md; scope counts 7/0/2/7; no new law. Independent review and pipeline pending; release priority unchanged.
+
+## Adinkra recovery 30 Dec
+See records/investigation_archive/2026-12-30_adinkra_rosetta.md; recovered Dec7 sources, replayed 14752 graded states, parity limits, next typed graph comparison. No new law.
