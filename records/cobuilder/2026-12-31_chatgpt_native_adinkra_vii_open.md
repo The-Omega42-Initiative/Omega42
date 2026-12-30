@@ -1,0 +1,1 @@
+Originator ratified VII. Both heads and Rules, handover, VI, ledger/index excerpts checked. Investigate obstruction from 2-transitive affine permutation action on Albert algebra.
