@@ -17,10 +17,10 @@ REPO = HERE.parent.parent
 RUNTIME_FILES = ["MANIFEST.json", "README.md", "EVALUATION.md", "evaluate.py", "strict_gateway.py", "strict_gateway_test.py",
                  "verify_and_test.py", "actual_engine_test.py", "stress_test.py", "native_economy.py", "native_economy_test.py",
                  "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
-                 "network_graph_test.py", "package.py"]
+                 "network_graph_test.py", "adinkra_geometry.py", "adinkra_geometry_test.py", "package.py"]
 TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
          "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
-         "network_graph_test.py"]
+         "network_graph_test.py", "adinkra_geometry_test.py"]
 DOC_COMMIT_REF = "d473062b1f7ba398cd565ea60f3d96f78f31457b"   # main at the Rev.452 release (PR #100 to #102); documents are taken from this commit
 DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
         "documents/Omega42_Companion.md": "ai/Omega42_Companion_V335_Rev451.md",
@@ -50,7 +50,7 @@ Requirements: Python 3.9 or later, standard library only. No network access is n
 5. Record every failure, every withheld result and every cost the output reports. Compare against direct modular evaluation
    with matched budgets.
 
-Two ways to use the package:
+Optional finite graded geometry: python3 pentome/evaluate.py adinkra < request.json, with {"op":"adinkra","depth":3}.\nThis is a separate mathematical operation, not an extension of the polynomial gateway or a semantic translation claim.\n\nTwo ways to use the package:
 - With an AI (the Navigator): attach navigator/Omega42-Unified-Core.md and navigator/Omega42-Unified-PenTOME.md to a
   fresh conversation with a capable AI and type **Welcome Navigator**, then ask a question. An AI that can run code can
   also be given navigator/Omega42-PenTOME-Runtime.md (the website's executable operations, each source with its SHA-256).
