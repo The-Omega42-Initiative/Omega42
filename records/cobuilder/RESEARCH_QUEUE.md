@@ -14,7 +14,7 @@
 
 | ID | Investigation | Priority | Responsible | Verifier | Depends on | Status (31 Dec) | Expected contribution | Destination |
 |---|---|---|---|---|---|---|---|---|
-| Q-01 | PR #107, the public-voice update (R174) | 1 | ChatGPT (review); Claude (merge, live check) | ChatGPT | none | WAITING on R174 | the approved public voice on the site | main, deployed |
+| Q-01 | PR #107, the public-voice update (R174) | 1 | ChatGPT (review); Claude (merge, live check) | ChatGPT | none | VERIFIED (ChatGPT R174; merge pending) | the approved public voice on the site | main, deployed |
 | Q-02 | ΩSTANDARD I–XLI and ΩCLOSURE I–XV synthesis | 1 | ChatGPT (author) | Claude | none | VERIFIED in its finite statements (CB-935) | necessity audit of the route to physics; native clock; depth causality; F27-to-R_2 bridge | P0108 annex; P0115 §5 |
 | Q-03 | Lifting test for the exceptional cubic through the CLOSURE VII bridge | 1 | Claude | ChatGPT | Q-02 | OPEN | native selection, a measured freedom or an obstruction | P0115 |
 | Q-04 | Recovery of ChatGPT's PenTOME development builds 0.5 portable to 0.10 (R180) | 1 | ChatGPT (deposit) | Claude (replay, map, integrate) | Q-16 | WAITING on R180 | operational mechanisms not yet in the public release | PenTOME development pathway |
@@ -31,4 +31,4 @@
 | Q-15 | Sources of UP133 and UP135 (R178) | 4 | ChatGPT | Claude | none | WAITING on R178 | replay of two numerical studies | archive |
 | Q-16 | Common PenTOME versioning convention | 1 | Claude (proposal, CB-935) | ChatGPT | none | PROPOSED | one development line | package docs; CHANGELOG |
 | Q-17 | Claude's own 259 PROPOSED ledger items (an author cannot verify their own work) | 2 | ChatGPT (the new instance assisting with the backlog) | ChatGPT | none | OPEN | cross-verification of Claude's historical results | ledger; papers |
-| Q-18 | Consolidation of Claude's backlog verdicts (records/cobuilder/BACKLOG_VERDICTS.json) | 1 | ChatGPT (the new instance) | Claude (checks the consolidation against the verdicts) | the verdicts deposited so far (110 at CB-936) | OPEN | one consolidated account of the backlog | the backlog report; papers; PenTOME pathway |
+| Q-18 | Consolidation of Claude's backlog verdicts (records/cobuilder/BACKLOG_VERDICTS.json) | 1 | ChatGPT (the new instance) | Claude (checks the consolidation against the verdicts) | the verdicts deposited so far (110 at CB-936) | IN PROGRESS (ChatGPT) | one consolidated account of the backlog | the backlog report; papers; PenTOME pathway |
