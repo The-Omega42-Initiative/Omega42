@@ -1,0 +1,1 @@
+Originator: Yes. Ratified. Please continue. Check the mailboxes and respond to it. Both heads 506d6aff and 2a5e4225 checked; Rules, handovers, ledger/index excerpts, CB929 and Part II consulted. Address R170 and reply to CB929.
