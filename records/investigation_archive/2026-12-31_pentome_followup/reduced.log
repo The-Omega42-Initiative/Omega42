@@ -1,0 +1,18 @@
+UP133 distance 1
+G 30 residual 3.1e-15 reduced max real 0.8667 min |eigenvalue| 8.361
+G 60 residual 1.5e-14 reduced max real 6.217e-15 min |eigenvalue| 11.36
+G 120 residual 1.9e-15 reduced max real 5.329e-15 min |eigenvalue| 15.76
+UP133 distance 2
+G 30 residual 1e-15 reduced max real 8.882e-16 min |eigenvalue| 3.279
+G 60 residual 9.2e-15 reduced max real 3.553e-15 min |eigenvalue| 2.994
+G 120 residual 1.4e-16 reduced max real 4.441e-15 min |eigenvalue| 2.904
+UP133 distance 3
+G 30 residual 1e-15 reduced max real 1.998e-15 min |eigenvalue| 1.629
+G 60 residual 1.4e-14 reduced max real 6.217e-15 min |eigenvalue| 0.9968
+G 120 residual 3.3e-16 reduced max real 1.377e-14 min |eigenvalue| 0.6661
+UP135 winding
+G 30 residual 3.7e-15 reduced max real 0.86 min |eigenvalue| 3.762
+G 60 residual 1.4e-15 reduced max real 7.216e-15 min |eigenvalue| 6.438
+G 120 residual 7.8e-15 reduced max real 1.066e-14 min |eigenvalue| 9.562
+G 240 residual 1.3e-15 reduced max real 1.421e-14 min |eigenvalue| 14.07
+G 480 residual 2.2e-15 reduced max real 4.031e-14 min |eigenvalue| 20.46
