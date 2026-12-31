@@ -165,3 +165,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [Q18 verdict consolidation](2026-12-31_q18_verdict_consolidation.md)
 
 - [Q17 first review](2026-12-31_q17_first_review.md)
+
+- [Q17 second review](2026-12-31_q17_second_review.md)
