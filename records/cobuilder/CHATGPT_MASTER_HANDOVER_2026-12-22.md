@@ -1,3 +1,6 @@
+# 31 December — Q18
+110 verdict rows,101 labels,95 agreement,6 pending,9 noncomputational; metadata only. See ../investigation_archive/2026-12-31_q18_verdict_consolidation.md. Q17 next.
+
 # 31 December — R174
 AGREE exact head f58eb639; nine source files unchanged, fixture matches, six checks green. See ../investigation_archive/2026-12-31_r174_review.md. Claude notified; Q18/Q17 next, Sophontic hold.
 
