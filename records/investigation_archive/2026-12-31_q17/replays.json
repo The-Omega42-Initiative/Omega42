@@ -1,0 +1,3499 @@
+{
+ "records/multiverse/everett.py": [
+  [
+   "logs",
+   0,
+   [],
+   "87c994468e493f6e3ad9e9038d7c8b712e8ab1c8f330b848080e6404b63a1f94",
+   "  (10) orbits [1, 8, 24, 24, 24]; the tasks (a, b) -> (c, d) the law alone performs, in one orbit: 1793 of 6561"
+  ]
+ ],
+ "records/instrument_library/pentome_candidate_v05.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ]
+ ],
+ "records/instrument_library/pentome_candidate_v04.py": [
+  [
+   "logs",
+   1,
+   [],
+   "7f9bf85737d9b5e12d15d750035305ef4d5ed82a8f27f6dfa0407f4993f44dbe",
+   "ModuleNotFoundError: No module named 'pentome_candidate_v03'"
+  ],
+  [
+   "retry",
+   0,
+   [
+    "selftest"
+   ],
+   "01310d94a1df5fdd1fce2129e1c225042540e57ff6c20883b5adef34148f7693",
+   "PenTOME 0.4 selftest 10/10"
+  ]
+ ],
+ "records/instrument_library/pentome_integration_cb801.py": [
+  [
+   "logs",
+   1,
+   [],
+   "dff470381b6dacd071b392c9af70bd33df51e327ebf4b3c1ad3bf5b8340e7640",
+   "ModuleNotFoundError: No module named 'pentome_candidate_v03'"
+  ],
+  [
+   "retry",
+   0,
+   [
+    "demo"
+   ],
+   "ef8cab447a9197c465eb7962e3d6d6cfdad8ef05c875e76dfe42d65d99c36987",
+   "PenTOME integration demonstration (CB-801): 23/23"
+  ]
+ ],
+ "records/instrument_library/omega_cognition_schema4_cb807.py": [
+  [
+   "logs",
+   1,
+   [],
+   "48a0a74029f72e67fcd07737a7978792ad7ff3b61094e0e8a82ed82b68939c0b",
+   "ModuleNotFoundError: No module named 'pentome_candidate_v03'"
+  ],
+  [
+   "retry",
+   0,
+   [
+    "selftest"
+   ],
+   "111bd5cbeb50d2bd619597efd3574c835d26ebf483c01892443b52f30fe74d36",
+   "SCHEMA-4 PIPELINE QUALIFICATION (sacrificial bank, stand-in arms; not AI performance) 18/18"
+  ]
+ ],
+ "records/instrument_library/test_pentome_v03.py": [
+  [
+   "logs",
+   0,
+   [],
+   "416841bcb4347a0930b748ddabddbd2f3617470c7229304a01cb089b956bd77c",
+   "invalid 8"
+  ]
+ ],
+ "records/theory/theory_foundations.py": [
+  [
+   "logs",
+   1,
+   [],
+   "df64c5ee28608c0534ab0e3d049ffd6d9f2ec7a85d8e9d998ba849b692cdcb57",
+   "FileNotFoundError: [Errno 2] No such file or directory: '/repo/records/theory/foundations.json'"
+  ]
+ ],
+ "records/omegaweb/register_consult.py": [
+  [
+   "logs",
+   2,
+   [],
+   "fca644094255c324554eccc9ed8581ffcc3fb78957e236b5a4569c3fc3cbf803",
+   "usage: register_consult.py consult \"TEXT\" | itemization FILE [--all] | selftest"
+  ],
+  [
+   "retry",
+   0,
+   [
+    "selftest"
+   ],
+   "496c8abab98aeb04a9c289f2e157d9ef9e0b86249ddcc5941609265cae2d5744",
+   "register_consult selftest 12/12"
+  ]
+ ],
+ "records/osl/r10_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6ffd9c035ae2e10929cd79fb4d3f76abd25a0f10a36fb1348d7c833742054eac",
+   "4 of 4 checks passed"
+  ]
+ ],
+ "records/osl/archive_m01_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e4ec31783bf9582f98614a4c49afe7eeb9258026faa4146689e27188e2eed19b",
+   "8 of 8 checks passed"
+  ]
+ ],
+ "records/osl/r12_check.py": [
+  [
+   "logs",
+   124,
+   [],
+   "5f2def9211175ff376f74145cfea5ad9573bda51e191e98310d599ed6d138fb9",
+   "PASS no lift: no single phase added to the depth-4 team separates W_5"
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "972ca51e24f41ae13d6852431e2565eb8a2f7299d2572a81ea4f9c097e237a8d",
+   "7 of 7 checks passed"
+  ]
+ ],
+ "records/osl/r07_depgraph_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1635a451d50ec87399425f976ad358f7ce705035d1f57be072ce7f8b7988717c",
+   "4 of 4 checks passed"
+  ]
+ ],
+ "records/osl/o35_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d0b8c96e78d8386ce897435786d6173a1d6ac53167ad25e4c004c9c872584250",
+   "still point survives as 3^j s, injectively; after k lifts the class depends on it alone: PASS 465 checks"
+  ]
+ ],
+ "records/osl/tier3_ext.py": [
+  [
+   "logs",
+   1,
+   [],
+   "a71e0aa8d9e6c50e0f620fd37353db97fe26b027d9b4d28647dc5f809dfd2a25",
+   "ModuleNotFoundError: No module named 'osl'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "6e6c513fb36601caaf6817f0ea68d5bd87e8329c663054a07d84c5b27dcc07a7",
+   "TIER III EXTENSION SELFTEST: 10 checks, 0 failed"
+  ]
+ ],
+ "records/osl/omega_orientation_depth.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6ad71896548d6336a781f75f78b5c81bee96730f0e20ab098061f1614be80ce6",
+   "PASS"
+  ]
+ ],
+ "records/osl/r06_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "870c81567080b8fd55ccf4ef2f649da14e0ee86e966d90601283433bae7aa15d",
+   "14 of 14 checks passed"
+  ]
+ ],
+ "records/osl/r05_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1d447ea899602c20d036a52e0500eac201aa80530f66d45cc21b1d81bc05d3fd",
+   "23 of 23 checks passed"
+  ]
+ ],
+ "records/osl/adaptive_observer.py": [
+  [
+   "logs",
+   1,
+   [],
+   "0531ae6bb6875cfb9fc27520c52137a3843fcf8401dff635a527510e7093418b",
+   "IndexError: list index out of range"
+  ],
+  [
+   "last",
+   0,
+   [
+    "2"
+   ],
+   "6fb362c011de340a5ec08db53f4c2960a8e3c9cb2b4ca7a99d34d21cde5f74e3",
+   "k 2 bound 3 readings used 3 candidates 24 separated"
+  ]
+ ],
+ "records/osl/umip_check.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "dd6a0f2ceda998984e76b0ed1c7972b7aff7df66195376094c63e90eee7fa1df",
+   "8 of 8 checks passed"
+  ]
+ ],
+ "records/osl/correspondence_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "9f2fe13c807b510e0cf1048ed96fab6dafa89b5a21c2be4f948feb5321f624e4",
+   "13 of 13 checks passed"
+  ]
+ ],
+ "records/osl/r13_check.py": [
+  [
+   "logs",
+   1,
+   [],
+   "9ccc6a97fdfcd27810c0835763ac2df9a3d1d9751e6c4200ce42f231a774f9a8",
+   "ModuleNotFoundError: No module named 'bridges'"
+  ],
+  [
+   "last",
+   1,
+   [],
+   "9ccc6a97fdfcd27810c0835763ac2df9a3d1d9751e6c4200ce42f231a774f9a8",
+   "ModuleNotFoundError: No module named 'bridges'"
+  ]
+ ],
+ "records/osl/reach_theorem_check.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "2584ca92147c6db2e56873712c4b8f5f5b7456ebc2e92264ae720461491cd95d",
+   "19 of 19 checks PASS"
+  ]
+ ],
+ "records/cobuilder/omega_inquiry.py": [
+  [
+   "logs",
+   0,
+   [
+    "--selftest"
+   ],
+   "327722024adfb0f73e390c3cb0f87b6cd2df0f99bca10fc2ab9b39eff17b9920",
+   "23/23 PASS"
+  ]
+ ],
+ "records/cobuilder/omega_gravity_derivation.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d0d9a50d40048c960a2a4f4bc9e1c9943e93ff6d259e02a0ef852c95f1b615d1",
+   "8/8 PASS"
+  ]
+ ],
+ "records/cobuilder/omega_adinkra.py": [
+  [
+   "logs",
+   0,
+   [],
+   "da2b5df722862026beb8fd21b96072fe13fe3d4692ae5b44313fb9bd3ff789ae",
+   "81 13120 basis states 3280 four-vertex components"
+  ]
+ ],
+ "records/cobuilder/integration_native.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e045dbbba64fe06ef0e260bfd8055c80e89482a189e8563611b6e2ea97585199",
+   "native integration checks passed"
+  ]
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_05_c.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c0cbf40d65f9b1128bdd28e730987519601bba0a48920eeb52aed450b824d9a0",
+   "20/20 PASS"
+  ]
+ ],
+ "records/cobuilder/omega_qi.py": [
+  [
+   "logs",
+   0,
+   [
+    "--selftest"
+   ],
+   "3dfe1718b34047d74f2d246700791f8cbd6df03b474e84604c42b9e10d3d52ee",
+   "11/11 PASS"
+  ]
+ ],
+ "records/cobuilder/paper_part3_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6faf364b4ca5b3a5c098d70c4220475f1c88026014ae65bfee77ef20958bb59b",
+   "30 checks, 0 failed"
+  ]
+ ],
+ "records/cobuilder/omega_meaning_signature.py": [
+  [
+   "logs",
+   1,
+   [
+    "--selftest"
+   ],
+   "44488b9c1095b4d42caccdf39434267a8a67670a7e5aaa4b0ae7e1f1375faa0c",
+   "ModuleNotFoundError: No module named 'canonical_reference'"
+  ],
+  [
+   "last",
+   0,
+   [
+    "--selftest"
+   ],
+   "79d4a821279de9c1aea1e59bd9c848421e1d0490f09adcf0c29202de14dcf565",
+   "MEANING SIGNATURE SELFTEST: PASS (14/14)"
+  ]
+ ],
+ "records/cobuilder/academy_curriculum_cb281.py": [
+  [
+   "logs",
+   1,
+   [
+    "--selftest"
+   ],
+   "4b6b4f40b5331db79dc9ba029d2653137c054f966aef2e4751974a70e0584cac",
+   "FileNotFoundError: [Errno 2] No such file or directory: '/repo/records/records/glossary/glossary.json'"
+  ]
+ ],
+ "records/cobuilder/verify_cobuilder_2026_11_25.py": [
+  [
+   "logs",
+   0,
+   [],
+   "7376cfae15aeb81d5065db02f2e7789858b2bec302a43f79116cc3aca79ec451",
+   "49 checks, 0 failed"
+  ]
+ ],
+ "records/cobuilder/v336_requirements_check.py": [
+  [
+   "logs",
+   1,
+   [],
+   "b1f3a3aefd67bf1c5661777603cbbac9aaae58d44573630990dfeb8eb467efca",
+   "FileNotFoundError: [Errno 2] No such file or directory: 'docs/proposed/OMEGA42_CORE_V336_SIX_LAYER_PROPOSED.md'"
+  ]
+ ],
+ "records/cobuilder/presentation_check.py": [
+  [
+   "logs",
+   0,
+   [
+    "--selftest"
+   ],
+   "8a2ef4edfa33013ecc9f155dbb763e96b5563bbf960c9c534cf5b39100bcd98f",
+   "5 of 5 selftests PASS"
+  ]
+ ],
+ "records/cobuilder/omega_horizon_holonomy.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6e057160352ed4701903d3cfab427d2765a44227503cdfd8cdee57b390357f49",
+   "6/6 PASS"
+  ]
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_09_g.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b7e5d424356b8672205ba2f0b3ce09f357a67af0952cad4c5fdc5a5f22c712cf",
+   "VERIFY COBUILDER 2026-12-09 G: 19 checks PASS"
+  ]
+ ],
+ "records/cobuilder/cg_batch_2026_11_26_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f51ab70648d9ddbbea13e63aad510b54915673f74b3557bdc38ef01e134edb7f",
+   "31 checks, 0 failed"
+  ]
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_05.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e46d832bf6381d166600653f42cf7d94e2dd2eccfa7f1ed4ca005504fabc4877",
+   "TOTAL 15/15 PASS"
+  ]
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_05_d.py": [
+  [
+   "logs",
+   0,
+   [],
+   "70391b4cc2e98984857f164bef135136437086185c69e6f66ff3732e60c217b9",
+   "13/13 PASS"
+  ]
+ ],
+ "records/necessity/nine.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c3d69b04ad7367ea4a4bcc66799917643849d267b012d28e8b690a9766f5fe5c",
+   "  Every element of the grammar -- three classes, the Crown, two worlds, two coupled levels, the sign, three voices, the depth -- is a part of Z/9."
+  ]
+ ],
+ "records/instruments/preservation/claude_cb700_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c930f87439faffeb27ff8f0f91939927702c10f09c767a04b76ca12c56116e0c",
+   "rule of ChatGPT's CB-699, modulo 3: lengths without error / with one error: ([5], [5, 6]) | same rule counting the errors still possible: ([4], [6])"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb765_native_walk.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b584132ef91dc54a6f88ba96cd7bf0ef69ad867de37e584cff0523a263e5e255",
+   "5/5 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb745_geometry_angles.py": [
+  [
+   "logs",
+   0,
+   [],
+   "5cd16639b1c2be9d58614984444fad32b17dafc550733e6132e2e9d9dc7dc7dd",
+   "failures: 0"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb758_tetramer_thresholds.py": [
+  [
+   "logs",
+   0,
+   [],
+   "64d6fd6c1e35efdc8145a5f6531f6f6cb55a12a73af091ed994c4ab4a5a9224a",
+   "13/13 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb879_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e99efc31d4bf4e74a3d3f2cc3eb083c271df657a0e10b679afb263a99f0e7adf",
+   "ALL PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb690_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "338ee9f989d5318134006feb331db4dcab44689c8e46cca384cf734d7e969ac8",
+   "6. lattice (5, 5), smallest |eigenvalue| 0.62: 75 independent tensor components; all of them removable by the larger family: True (ranks 325, 325)"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb763_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3f21392cb3ab1ba63d0298e753dae35e9dfbc0f89d16093d59ddf2cb7c6141d5",
+   "12/12 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb726_item_bank.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a7ed1bd1cd2b9a8642c1de9389ad98452eb7b46c76662d184cde30ae0e0b92bf",
+   "bank SHA-256: 0bbfc02c879ca3ff81dbc9603e69d5fc6a8d6b810e62d06a7d5f526bc556ca7e"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb907_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "242453511b69dd3d753ac2ae153f56cadb4960749c99061eb4019c88e9639890",
+   "ALL PASS (16 checks)"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb764_d29_sixth_order.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d7254ffaa9d161add6c30fd3f2b13c7f4e9bf9734a53641d7083cbeeebd6b635",
+   "5/5 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb758_mediator_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "59a4779b5d165c1dd7032a1e22bc37d81bfe95e45afb7df20c50dd1b9b5f718e",
+   "5/5 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb710_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "44f1361c75926668bce50b182887b81a3f5d42452d5df46606dddbb04704ac03",
+   "43 of 43 checks pass"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb698_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "2807e208435e13a219912057f8d9b13aa642b9abad07be030bb93fe7cde30f73",
+   "CB-697: the six readings are the masks (1,1,0) and (1,2,1) under the clock; distance 3 modulo 3; five readings cannot do it"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb765_generator_survey.py": [
+  [
+   "logs",
+   0,
+   [],
+   "9784798cd044b630a89811b189df155b246af0ad7866beff4aba571a755cde19",
+   "15/15 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb823_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "0586ab4f43be3dcf03d7fc66aa2f51240137619eab8fa60cd6986a003f161747",
+   "FAILURES: 0"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb755_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "787241f7ca4d99537769fdbbae8c08a7d1b19032c0cb4c8b284fd73e67c85c7a",
+   "CB-755 check: 37/37 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb761_act_extension.py": [
+  [
+   "logs",
+   1,
+   [],
+   "b5eaddab8dcd405b88235383fffb27aa6432444556d3ad0678d8d10b2cb1ce06",
+   "AttributeError: 'NoneType' object has no attribute 'loader'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "fdb694f233d35bc2efdf1065a35b756890654d2f4f3f265bee1d9eb3a0f4dfd0",
+   "7/7 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb686_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "4d0400f7e961f34179ab973516dea376f92cb15f35244f1a1723d94aae19d37a",
+   "6. CB-684 field on C3^3 modulo 9: 20 random states, symmetric tensor exactly conserved, 20 nonzero"
+  ]
+ ],
+ "records/instruments/preservation/claude_conservation_cb304.py": [
+  [
+   "logs",
+   0,
+   [],
+   "54996a6fd108f9d7d01289cc8060808cce9afbb2045d926c03a8b4e427e052cf",
+   "(4, 5) twins in both  conserved in 50 / 50 runs of 5000 steps"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb687_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "0f1dd7c671dbdd08b64ed71a76822529813643c20ce9267c9a0f3f7b53e3d1e2",
+   "4. boost parameter: energy ratio on the walk / for a true boost (approximate): {0.5: '1.095 / 1.1', 2.0: '1.027 / 3.9', 4.0: '1.086 / 28.4', 8.0: '1.233 / 1549.5'} |"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb741_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "939e1a50666191018fb92c8366ed5aef75c5213feca6efccaf464fbbf043fa11",
+   "failures: 0"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb777_native_xii_blocks.py": [
+  [
+   "logs",
+   0,
+   [],
+   "7983a7f31dd5d19ab01bea98ca7bcd1b190a198999957567167dbc2f8ee71d52",
+   "6/6 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb726_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e5600ae6f85b94f6344a225df3f9c651f0441bfb772ecee175737f2ab9c9d962",
+   "failures: 0"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb751_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1cdc132f1d84b7f4b0bf96fc153955e33305aa50f6323c091f05674d25f914ed",
+   "25/25 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb757_d26_trimer_bound.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1ee8695a2e2aec7d9e694f9cff55f134ee12e84edd7146ec46025c0e569fb621",
+   "7/7 PASS"
+  ]
+ ],
+ "records/instruments/preservation/omega_sign_lift.py": [
+  [
+   "logs",
+   0,
+   [],
+   "db325e0d5c6e0cbdf355125271288ee6e9225b50e12b8333bfb855a36e35a10f",
+   "SIGN LIFT PASS 160 graphs 144480 quotient assignments 5734 spurious assignments"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb701_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f5ca468ff6feecd4780262487e044ce42041cfecd44ed0b38c37540fecc01470",
+   "21 of 21 checks pass"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb752_fidelity_frame.py": [
+  [
+   "logs",
+   1,
+   [],
+   "6349c2ce56b705ed072fbe8b35b78b2f8339282e18997a847c39af2e7dd3e843",
+   "ModuleNotFoundError: No module named 'osl'"
+  ],
+  [
+   "retry",
+   1,
+   [],
+   "fd5ad7e54e3e2b3f1161a93e0c00a366feafa379f10595c38e9325ca384b70bc",
+   "AttributeError: module 'osl' has no attribute 'encode'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "50bf1b47b1975b2bd5f3b44e8c00216035ea2bcf73f4604e61b1a37804d63bb3",
+   "18/18 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb757_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d2dbd4e4b05be65b3d693ae91140cb23d503ed5182c2d01b7c7e04deefb94be7",
+   "19/19 PASS"
+  ]
+ ],
+ "records/instruments/preservation/chatgpt_cb716_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "40633f55267d6155b32466b1140aebfa707ae527a842ee20df14fe4631321c9c",
+   "8 35 35612003 39088168"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb800_omega_spectrum.py": [
+  [
+   "logs",
+   0,
+   [],
+   "82ec38ee27cbd245fe2baf7f4ab1a558596dd5376b4b9c6edfb602c0c59315b4",
+   "CB-800 OmegaSPECTRUM / Kempner / perturbation / ANCHOR: 41/41"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb783_omega_basis.py": [
+  [
+   "logs",
+   0,
+   [],
+   "22824b00b5b7f76ff3fc342afb80b25ed3521f4f56d22e0cc59be39bb663d7b4",
+   "9/9 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb744_geometry_arms.py": [
+  [
+   "logs",
+   0,
+   [],
+   "dc4ca9adfc69331e30f76f01a6fde819cc151b52ba76e8293ade7cf4a5bfdc57",
+   "failures: 0"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb745_orientation_prototype.py": [
+  [
+   "logs",
+   1,
+   [],
+   "032c9ce000400d729bf3b5d94e98f52e4c2f962a58d118e2e46dae35d2292d72",
+   "ModuleNotFoundError: No module named 'canonical_reference'"
+  ],
+  [
+   "retry",
+   0,
+   [],
+   "b262ee0d80d87da7da9a0c80c5c1497cb8ba3182afb16b1931509f89122918b9",
+   "======= END GEOMETRIC ORIENTATION ======="
+  ]
+ ],
+ "records/instruments/preservation/claude_cb771_check.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "e5144e3630e8e1db03df647e9d26d49f23526100e93619a0ccd57425b2795807",
+   "54/54 checks pass"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb785_registration_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d357b6091b53d38ff9ffa84ec3b4dee65d31953eeabbdf4394b554d5774f5f3c",
+   "6/6 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb735_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ac4d2341b21111a432ca39396283f69153db3ca2c1b356ca55bf559b5119e025",
+   "failures: 0"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb759_d28_mediator.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c7cc72bb957140eee10b27df5d5ec7f4588f58cb23d253bf4ee294d998b4d542",
+   "14/14 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb680_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "00d56bbf7783c6877aea54e6207ac3589265a071ccfe479607b7add621b10aa5",
+   "5. carry clock with 3 to 5 digits: digit i separates 3^(i+1) classes and needs exactly 3^i readings"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb781_orbit_sparsity.py": [
+  [
+   "logs",
+   0,
+   [],
+   "79cdcc25d8e8cd0c79bfa8ab8cd69ac15e4d826e94b9f130b300e7ea8acaad9f",
+   "6/6 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb683_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c5ad1a0f4812a0e9d6a274a06e1a4b3c5ee5354b265798825772be81f9d64299",
+   "   light bending in units of the Newtonian value, 1 + gamma: one component 0, tensor 2"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb672_unification_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6272edf844ae396d7c947c86033783291e616efe5001ac04a0ff8f0097ac148b",
+   "4. equal couplings  change of separation after time 3: -0.1614  relative to free: +0.0216  (Gauss error 3e-16)"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb776_molecular_x_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d1d7be795b1aed2ef6f1c1e3baaa83819be4e61f59013e679b147c4553c0a5fd",
+   "9/9 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb610_check_cb608_cb609.py": [
+  [
+   "logs",
+   0,
+   [],
+   "595e27362288efe958d9b78622aa0b235b1bc649b9993cb78ccf4896361082b2",
+   "PASS: 28 directions in 7 bundles of 4; intersection numbers 31/12/16 for all 728 targets; SRG(729,104,31,12) spectrum {104:1, 23:104, -4:624}; H spans K; witness his"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb759_source_inertia.py": [
+  [
+   "logs",
+   0,
+   [],
+   "23fbb36a61dd55c3a6c712477421c56415da93c6741b0a500b8ed12c833fd9e8",
+   "6/6 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb728_heldout_bank.py": [
+  [
+   "logs",
+   0,
+   [
+    "--selftest"
+   ],
+   "9940d9eb5b9581c9f91002d79405b762c1c92f3c317cb6577d51c5f3f2634011",
+   "SELFTEST: PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb692_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "cf28947250871337be5d32f1af66f5e56715efedbf9a7e3b9f06d4511e1e1115",
+   "4. check, mid, xi 0.25, m^2 = 0.025: measured 1/6 - xi (exact -0.0833): shear -0.1019, trace -0.0991; label waves (exact 0) +0.0214, +0.0005"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb746_resonance_geometry.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e0729c94432d963c400f1c05edd9fa5e2695f866c7af3ce63fac762b7130e03e",
+   "failures: 0"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb676_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "766cc9bf6b00aa2e03f970a87082eb6ac9263a02dac344cfd59940b9d382f579",
+   "5. CB-673: 9 6 4 1; CB-674: 27 units, cyclic; displacement orders {3: 54, 9: 162, 27: 486}"
+  ]
+ ],
+ "records/instruments/preservation/claude_interaction_cb293.py": [
+  [
+   "logs",
+   0,
+   [],
+   "541d9215b898d312d7235881f2ffe4a0aca6e7c10e358ddba972ee0f43987847",
+   "CB-293 INTERACTION: PASS (18 checks)"
+  ]
+ ],
+ "records/instruments/preservation/omega_pbc.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b76c2318f8c8ebc2705eacabd471c34fd580088330b9b06fc8a3d00b8e6eb548",
+   "Controls: inconsistent join; hidden multiplicity; invalid overlap; native seed loops 12 -> 0, 24 -> 2"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb778_native_hierarchy.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1de3a9e30d2755c108e0ae26ef9e0b56b73cb3665aab279b14c595aa093d8957",
+   "6/6 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb776_universal_xlii_xliii_check.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "ba1db055f838740c92561e486aa5998d09e8941b90bebd9cf97be8735da28c6e",
+   "11/11 PASS"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb678_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "212c0265f4d7f62beff8d7979817343a2a90886d351c3f9b18be9b69ac10d6ae",
+   "7. CB-677 apertures: second digit separates [3, 6, 9] of 9 in 1, 2, 3 readings; third digit [21, 24, 27] of 27 in 7, 8, 9"
+  ]
+ ],
+ "records/instruments/preservation/claude_cb784_omega_basis_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "56a5959cc0a0ef33993dcc9ad87d4982d271fbf94a857272e93c182b5840bcca",
+   "11/11 PASS"
+  ]
+ ],
+ "records/instruments/claude/cb714_collision_depths.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d99f243ef0ef3f3c2b69d24a51ae3db22c9c9979de2405faa47592ca9999ad4f",
+   "k=8  n_k=35  (count 35612003 vs 39088168)  lower 34  upper 36  n_k - lower = 1"
+  ]
+ ],
+ "records/instruments/claude/cb705_metzinger_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "17d6635893fcdf120eea1854a6cbadaae5106aa6797677f4ae816fab77af9091",
+   "11 of 11 checks pass"
+  ]
+ ],
+ "records/instruments/claude/cb706_reciprocal_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "5015ec060805cabb4c4b8feb75168ba2af4a70e603d0f1a096d303b77db21041",
+   "29 of 29 checks pass"
+  ]
+ ],
+ "records/instruments/claude/cb721_shortest_multiple.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6f28033b76ba0926712a75d6ec2c38894c965bc0cd051193db0777a1933f5904",
+   "k=15  n_k=67  Theorem A bound=67  CB-708 norm bound=66  minimal gamma=[(2178309, 3524578)]  as +-phi^j: [(1, 33)]"
+  ]
+ ],
+ "records/instruments/claude/cb722_exact_collision_search.py": [
+  [
+   "logs",
+   124,
+   [],
+   "7432ee18a96ada679b7b1ace8dff09497479ea5d4bd527bdd48ae3b1ce2f6bc5",
+   "k= 9  n_k=39  lower 39  gap 0  multiplier u + v phi = 2584 + 4181 phi  (15.9s)"
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "305f976058e9feac0e955a1fbac6dac14d74527b6396e73bedb895e33063c081",
+   "k=10  n_k=43  lower 43  gap 0  multiplier u + v phi = 6765 + 10946 phi  (39.6s)"
+  ]
+ ],
+ "records/frontier/omega-frontier-III/claude/verify_chatgpt_iii.py": [
+  [
+   "logs",
+   1,
+   [],
+   "dcf74021f642c53efdb244043f242264fc8c4802b612b117e0a077d1722c0d76",
+   "ModuleNotFoundError: No module named 'predict3'"
+  ],
+  [
+   "last",
+   1,
+   [],
+   "04f4b7e1e8f58b0b2aa62c92631964b00b6c0a07d0a39dcd3e11da2ecdb6aee0",
+   "ModuleNotFoundError: No module named 'predict2'"
+  ]
+ ],
+ "records/frontier/omega-frontier-I/review-chatgpt-2/verify_discoveries.py": [
+  [
+   "logs",
+   1,
+   [],
+   "c182eaf8209af775acc14f88113aeb32f54aac986c30c714f7134c3f5362f6a9",
+   "ModuleNotFoundError: No module named 'taylor'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "c272d0491b1904008f63050f041c83fa628336759fd9e12a022930c3adcdabea",
+   "VERIFY DISCOVERIES: PASS"
+  ]
+ ],
+ "records/frontier/omega-frontier-I/review-chatgpt/replay_lifting_theorem.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3397c25f3e8015af9b532959ed53d25d5583e8a5a479d65d1acb9c902c486d3b",
+   "REPLAY OF THE LIFTING THEOREM: PASS"
+  ]
+ ],
+ "records/frontier/omega-frontier-IV/scoring/per_case.py": [
+  [
+   "logs",
+   1,
+   [],
+   "597083ca2894e5b3e0865f2b743c5cb3dcd64be06c910661885cfddd0b6bd5f3",
+   "FileNotFoundError: [Errno 2] No such file or directory: 'key.json'"
+  ]
+ ],
+ "records/papers/consolidation-p0029/verify_p0029_v02_chatgpt.py": [
+  [
+   "logs",
+   0,
+   [],
+   "93bee175e76a55ec3a11a3d13a6e8c50cb4683db03e1f5b28e17ae5dd0ce1f52",
+   "§4.8 joint orbits on W_2: sizes 1, 8, 72                                                             True"
+  ]
+ ],
+ "records/papers/consolidation-p0029/verify_p0029_v04_cb821.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "e03406a44c6e900d30209922ede860b9b7fee052bbab255b63483088a96fefeb",
+   "rapid: meta minus best expert per run = 54.72 acquisitions; Hedge bound 67.9518; within bound: True"
+  ]
+ ],
+ "records/osl/mex/tranche13.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "091f225774ce8c45e1ca028afc30a541de3c486774ed6bf946ddcfa0fe414848",
+   "TRANCHE 13: 6 of 6 ACCEPT, DECLINED 0"
+  ]
+ ],
+ "records/osl/mex/tranche1.py": [
+  [
+   "logs",
+   0,
+   [],
+   "5f879d739c981a99c5bf1d39b09af939fce25981a5f9a74c2dd3c6150b03db0c",
+   "TRANCHE 1: 16 of 16 PASS; failures: []"
+  ]
+ ],
+ "records/osl/mex/tranche12.py": [
+  [
+   "logs",
+   0,
+   [],
+   "0a6812bfb4683d8ff9d2c7e6aa56041d1d674039c45fbf06e526a8166b2e6d1c",
+   "TRANCHE 12: 7 of 7 ACCEPT, DECLINED 0"
+  ]
+ ],
+ "records/osl/mex/tranche16.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "63ce9ae6684bc9f8b14f55160b64c4358cf6a957288cc3a15b4bfb888f7dae83",
+   "TRANCHE 16: 3 of 3 ACCEPT, DECLINED 0"
+  ]
+ ],
+ "records/osl/mex/tranche18.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "a92bb83a3b5593a8b28da3f94df6ff05001b7c9037f3b628c469fe08cef4d882",
+   "TRANCHE 18: 4 of 4 ACCEPT, DECLINED 0"
+  ]
+ ],
+ "records/osl/mex/tranche14.py": [
+  [
+   "logs",
+   0,
+   [],
+   "7979b6e2346bb79c7af6b2e2f6eb7bcbc4ae56e4b07acec8354bcad94d929c7a",
+   "TRANCHE 14: 2 of 2 ACCEPT, DECLINED 0"
+  ]
+ ],
+ "records/osl/mex/tranche9.py": [
+  [
+   "logs",
+   0,
+   [],
+   "51a162151e17b2ce9209b41b0dfe2188e3cd872bb32d66fa7e704b02205f6b77",
+   "TRANCHE 9: 6 entries; ACCEPTED 6, DECLINED 0"
+  ]
+ ],
+ "records/osl/mex/tranche7.py": [
+  [
+   "logs",
+   0,
+   [],
+   "022bf8ad26346018126dd17a0dd3b0f66030837b7b92d277c5da7cb8f07bc24b",
+   "TRANCHE 7: 8 entries; ACCEPTED 8, DECLINED 0"
+  ]
+ ],
+ "records/osl/instruments/omega_edge_geometry.py": [
+  [
+   "logs",
+   0,
+   [
+    "--selftest"
+   ],
+   "10dabadad716ae83c9a87fa504fe98edb9fbc23cd3092fc172da9d96ceb9152e",
+   "EDGE GEOMETRY SELFTEST: PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_21_selfrev.py": [
+  [
+   "logs",
+   0,
+   [],
+   "5c9cb9c50aecb9868d68456c26c67089ffc28137b4d81344d449cf3b85fb187a",
+   "RESULT: 15 of 15 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_22_srb_power.py": [
+  [
+   "logs",
+   0,
+   [],
+   "cb555c27db5d96b66e3446abf1d55efcb54ad47831da603307ffdd286502574b",
+   "RESULT: 7 of 7 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_07.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "42c9e3eef89b57e0569098a3719173e2e416e3fdb21f8c5150ee32f2f9b2889b",
+   "UP-C07 summary | grid-phase saddle: True | lowest below grid phase: True | lowest symmetry: 1 | unique lowest level hit by >1 start: False"
+  ]
+ ],
+ "records/osl/up/up_claude_14.py": [
+  [
+   "logs",
+   124,
+   [],
+   "f219ea5ec0db1b2c0feaebcb5eb70920c4aab93dfcb7aadb8003d55c83e9fe4d",
+   "equilibrium gradient 2.9e-10; |chi| = 2.4194e-03; |dD/deps| predicted = 4.7612e-03"
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "8c5daa49889c6615792bcb911a8a0d1fdb77bd6fec9cb37121ec6c93cb0ad998",
+   "UP-C14 summary | XL reproduced: True | susceptibility law verified (symmetric error ~ eps^2; 1.9e-05 at eps 1e-3): True | one-sided error ~ eps with quadratic/linear"
+  ]
+ ],
+ "records/osl/up/up_claude_04.py": [
+  [
+   "logs",
+   0,
+   [],
+   "93b6855ee92667abde776add651640f2e7e2c47ae19c96f632b94a5675732e8e",
+   "UP-C04: 6 of 6 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_16.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "79aa5459dcc681d59a0413b153b7e48a24b6e6756ae0c8bad4e4a249132d1fb1",
+   "UP-C16 summary | U symmetry of K: True | families [4, 10, 12, 12, 12, 12, 12] | selection rule exact (< 1e-6): True | dominant-mode omega rises with source frequency"
+  ]
+ ],
+ "records/osl/up/up_claude_27_tranche.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "87d5a879ade0ad2501a62919c232138357dc91e541f7cfb410ca9b7348138ad2",
+   "RESULT: 4 of 4 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_26_tranche.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d286de2818a8d89b6eebde85b60d782f3086a5f80fca5985b285c870687a5475",
+   "RESULT: 8 of 8 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_18_unify.py": [
+  [
+   "logs",
+   0,
+   [],
+   "cac5bfa6343953a4032a228f9d9d630771dda8fe2b6cae736c7bd5bea67cad6d",
+   "RESULT: 25 of 25 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_25_tranche.py": [
+  [
+   "logs",
+   0,
+   [],
+   "457708dfdd282a5d373cd78341426f5f1fd4cb21df76af14339207b853e67b56",
+   "RESULT: 14 of 14 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_05.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ff5ffee1b0a2d0ac102b599c7781a819814febc41bb0b776b4e3909ec3c01a12",
+   "UP-C05: 2 of 2 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_29_green.py": [
+  [
+   "logs",
+   0,
+   [],
+   "7288911b84a82ef64d327264f917f7d418bc9acd4eb42c0bbe456244b56761ab",
+   "RESULT: 3 of 3 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_11.py": [
+  [
+   "logs",
+   124,
+   [
+    "--selftest"
+   ],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [
+    "--selftest"
+   ],
+   "bf301aeb953be469339e0b748300049c7b70723332c06b0920b324ed2ef3dbfb",
+   "RGD SELFTEST: PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_12.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "c8a7eef3759ab70aabfc2b8b4180fab6fd2864e9b1aff3b8c07593cdd4fb3d27",
+   "UP-C12 summary | lambda_s class 1 = 0.004409, class 2 = 0.026646 | share at lambda 0.3 for N = 30, 60, 120: [0.333, 0.267, 0.242] | projector check: True"
+  ]
+ ],
+ "records/osl/up/up_claude_06.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3a6b01eacd64ef89e80c38858d7a1ed3a47ada5284de0e088c46b1f6fe0e09b1",
+   "400 small random perturbations: value change min -1.154e-03, max 1.108e-03 (grid is a local minimum among nearby configurations: False)"
+  ]
+ ],
+ "records/osl/up/up_claude_20_srcas.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b70e1b271cccb4a55c75a342f2a69fd20faaeb9983ee9753bf09daf8acb17791",
+   "RESULT: 8 of 8 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_09.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ]
+ ],
+ "records/osl/up/up_claude_28_tranche.py": [
+  [
+   "logs",
+   0,
+   [],
+   "2d063cfd3db452f25a74c5fc28590d0bc5411f9e17a9b2dc6e1f5bd854552a04",
+   "RESULT: 5 of 5 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_19_f18_lemma.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "94e103eaf2d8899ec4ae86904bb11913d10be7afae865c32410025baaf2e9d74",
+   "LEMMA: PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_08.py": [
+  [
+   "logs",
+   0,
+   [],
+   "af2bff2a638be3d118e86e7ded343447ed7bae60b365d7147634697c1ee3bd66",
+   "UP-C08 summary | sector minimum stable in full space: False | sector minimum is global: False"
+  ]
+ ],
+ "records/osl/up/up_claude_23_tranche.py": [
+  [
+   "logs",
+   0,
+   [],
+   "62c2ec937fe861e280e9211c2b50f02b604d640fe3eaa0fdcbd002f049903203",
+   "RESULT: 26 of 26 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_03.py": [
+  [
+   "logs",
+   0,
+   [],
+   "228da74f7b3a8c1e48fada2b17b11352127d1604d242696db8ab7de7d0252f5d",
+   "UP-C03: 6 of 6 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_02.py": [
+  [
+   "logs",
+   0,
+   [],
+   "dc4134592c0889d9c6f613e4ded2f2f8592eb3a7390fabafdf50072c2cc7afb3",
+   "UP-C02: 5 of 5 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_01.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ec5eff02f467053b8c20438490d44e06c0a8ffa0568c6603674576ac8c0128fa",
+   "UP-C01: 3 of 3 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_10.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ]
+ ],
+ "records/osl/up/up_claude_24_tranche.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "86a9b590e9d0c5dc972e1af00f4d1f6e7c7fd33dfb0e94b0c3669d377edeae76",
+   "RESULT: 23 of 23 PASS"
+  ]
+ ],
+ "records/osl/up/up_claude_15.py": [
+  [
+   "logs",
+   0,
+   [],
+   "711913dd3d5145e48dc33eb43911e48574e42aa097f6e86655878a541d0de589",
+   "UP-C15 summary | XLV singular values reproduced: True | G block-diagonal in the harmonic basis: True | pairing within 1e-6: True | negative control commutator > 1e-3"
+  ]
+ ],
+ "records/osl/chatgpt/verify_f18_independent.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3244ad3e5ff5eb2ffbce204f35ec39eb31294691ea64a9cdced3647079bbe5e8",
+   "PASS 8520 1.2612133559741778e-13"
+  ]
+ ],
+ "records/osl/nav/transplanckian_chatgpt_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a1c88c024741b8c1fe0d39895537bf7e1e60caac2227be3c82417b1c8a7992be",
+   "RESULT: 21 of 21 PASS"
+  ]
+ ],
+ "records/cobuilder/cb902/selfopt_instruments.py": [
+  [
+   "logs",
+   1,
+   [],
+   "cbdac92d3ba216c48d78c87ada221acd80a3041fb62b116f1b150b38469b707a",
+   "ModuleNotFoundError: No module named 'adaptive'"
+  ],
+  [
+   "retry",
+   124,
+   [],
+   "8026d8f2edce261036fc82e03173ce0edafc4856c2bb2334f64becd327753cde",
+   "PASS A4 turnpike input checks: ['rejected:empty input', 'rejected:nonpositive distance', 'rejected:size 4 is not triangular', 'ok']"
+  ]
+ ],
+ "records/cobuilder/cb902/navigator_audit.py": [
+  [
+   "logs",
+   1,
+   [],
+   "356505de1478a2e05a2f94408f897b7ed51308d03210dc60fb83fe93dca13fb3",
+   "ModuleNotFoundError: No module named 'canonical_reference'"
+  ],
+  [
+   "retry",
+   1,
+   [],
+   "ecfc9ce289bfb0aa4d6c26f1ac29b59bb75dacd2c4a2acfa6e0b4275d1fd5193",
+   "ZeroDivisionError: division by zero"
+  ]
+ ],
+ "records/cobuilder/cb902/quasicrystal_repair.py": [
+  [
+   "logs",
+   124,
+   [],
+   "32b886afa864072ca479d35133bafbf71b0e636d11880099a8c2a5f78f5929c4",
+   "deleted 30 %, noise 2 %: CERTIFIED recall 0.788 precision 0.930 | CANDIDATE recall 0.990 precision 0.944 | BASELINE recall 0.054 precision 0.088 | lifted 95.5 %, abs"
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "a998346904d88ffd7907f71502cecb9239bc0cb6afb18637cac234c3c035a1e3",
+   "deleted 50 %, noise 5 %: CERTIFIED recall 0.477 precision 0.725 | CANDIDATE recall 0.765 precision 0.726 | BASELINE recall 0.024 precision 0.091 | lifted 40.1 %, abs"
+  ]
+ ],
+ "records/cobuilder/cb902/verify_unification.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6047eb4df3c09c52e0b32455245c077e159591549828e6f8911d76c2fc3e113e",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb835/weak_forcing.py": [
+  [
+   "logs",
+   0,
+   [],
+   "eee81312b4a6a713ae0c3233cfa8fadf3277ef4fd5260989bbb6d3b35b35557a",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb835/verify_equate_iii_v.py": [
+  [
+   "logs",
+   0,
+   [],
+   "4c9fb1dba1bc7763901a834c92561ba0d320dd3198fbcbab4234424bf33acfba",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb935/standard_closure_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "fae0cdb84eef535c17ed2ba797ea8a32336addc2ff68cb8e74b18251caecdcc4",
+   "S32 CLOSURE XV divergence 27x81: unit invariant factors 26 | remaining block nonzero: False (26 units and a zero block means image = zero-sum fields over any commuta"
+  ]
+ ],
+ "records/cobuilder/cb913/language_audit.py": [
+  [
+   "logs",
+   1,
+   [],
+   "6b2f3e4bcd1d46fc3f81f2308082abdf85d10fc415ae83e9406442f8aa57de25",
+   "IndexError: list index out of range"
+  ]
+ ],
+ "records/cobuilder/cb913/m158_modes.py": [
+  [
+   "logs",
+   1,
+   [],
+   "a7063169c7398187165c93c389f97711084eb5dfb3f645bf3139fab925910486",
+   "ModuleNotFoundError: No module named 'restored_instruments'"
+  ]
+ ],
+ "records/cobuilder/cb913/editorial_register.py": [
+  [
+   "logs",
+   1,
+   [],
+   "0ff59f4105cd7259ef55bf5fef596d97237c06ca6b30a2581530fd8370b34de9",
+   "FileNotFoundError: [Errno 2] No such file or directory: '/repo/records/cobuilder/cb913/language_audit.json'"
+  ],
+  [
+   "retry",
+   1,
+   [],
+   "90d488ba906eebfa114ab44d47bd0ce7603b08e07dfbd284f8ad869de9f88095",
+   "OSError: [Errno 30] Read-only file system: '/repo/records/cobuilder/cb913/editorial_register.json'"
+  ]
+ ],
+ "records/cobuilder/cb913/ledger_corrections.py": [
+  [
+   "logs",
+   1,
+   [],
+   "15c23d15b0db81097077f9ab66b347e751d0e22a5b0f85262a34b44855eb1a21",
+   "OSError: [Errno 30] Read-only file system: '/repo/records/cobuilder/cb913/../ledger.json'"
+  ]
+ ],
+ "records/cobuilder/cb843/hamiltonian_trilemma.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d5a4996af612f1d7fb921c553d7bc8aa2dfe2ee737cd24334b18291b0af44326",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb843/verify_vortex_iii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a0eade2acc9cda4df26484d962219cc05824b225cdaf5285f413089837e193bc",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb843/verify_vortex_iv.py": [
+  [
+   "logs",
+   0,
+   [],
+   "790422ffbcbabcd4a762cdd3ec3544ad1deecf27080440959cfa1d9547d14bfb",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb884/square_one_zero.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "0ea6b7a1680fcbeca2c6ff4a41abe48aa8be29ff7bd4985c595111ba5ce80b1e",
+   "[]"
+  ]
+ ],
+ "records/cobuilder/cb884/verify_matter_iv.py": [
+  [
+   "logs",
+   0,
+   [],
+   "987432c8f2550b2b04c7fb0e83268ba51fcff45b64d684e2d8e73e9f87fb65d7",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb884/rest_matter.py": [
+  [
+   "logs",
+   0,
+   [],
+   "73881abe221b9793b770f41a8213eb326542702d2ac080df6909363e25f5a870",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb884/verify_matter_v.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1ea70350109b1f49dd7ca1db35feadf1a4653a294a8cd1d93534ae12821f8288",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb836/r32_group.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e8ad809d52340f8b1dc3ff81c7b4080f3e34447ff614fd5d42744d1d8382eab3",
+   "m 9 quadratic e=3 order 306110016 orbit sizes [1, 8, 8, 24, 24, 24, '...']"
+  ]
+ ],
+ "records/cobuilder/cb836/verify_equate_vii_viii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c2df798aa0fd028d442e843d1b3c4969c66d4567e395ab6feb6deda0c07b0a10",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb836/verify_equate_vi.py": [
+  [
+   "logs",
+   0,
+   [],
+   "fe1df17393995015e3f0b0b034355d65a7822616feeb0869346af2161d49da56",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb899/realworld.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d355802b38c5e34f6fe1c922974034cf0aa30fcfd6439fc61b8d4f86e5a25d16",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb899/omegacompletion.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ]
+ ],
+ "records/cobuilder/cb922/adinkra_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "baecc9fccb2cd9823c184fa0fc863a1cb0e199a4e5da5917402ce77c75f7b175",
+   "{'masks': 16, 'odd_detected': 8, 'census': [1, 4, 6, 4, 1]}"
+  ]
+ ],
+ "records/cobuilder/cb887/conduction.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ea6f4617e93b9d65f03ebebdf947759c258eb6f358f81141f995785d278ecd20",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb837/completion_checks.py": [
+  [
+   "logs",
+   0,
+   [],
+   "15de08242a5c89c5f962646649d27b401832eb5d7433fed1f87bbb269f18a612",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb837/verify_equate_ix.py": [
+  [
+   "logs",
+   0,
+   [],
+   "2d233d09d7c557f7f02ca07212349c350afe8583c1cbe18a514d27c2c0933530",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb926/exceptional_phase_replay.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "0fb816b616442aa2ce7cc337c86028b4a11b84efb4c872548e79ceb80ab4acff",
+   "GL3(F3) census (determinant, solvable): count {'(1, True)': 5616, '(2, False)': 5616}"
+  ]
+ ],
+ "records/cobuilder/cb926/adinkra_pathway_replay.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "64fcba69244e840ebd5e5f4555aebb4ff6307e72edb378366cfe53a2f85a622a",
+   "reference H3(O): unit, commutativity on basis; Jordan, adjoint, norm-trace on 48 random integer pairs : (True, True, (48, 48, 48))"
+  ]
+ ],
+ "records/cobuilder/cb858/assumptions_audit.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ]
+ ],
+ "records/cobuilder/cb858/verify_genesis_iii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a032ab3dff88ebf70110f0eae35d356240087841ba2fa0a414eb3dd41e703bd3",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb936/backlog_verdicts.py": [
+  [
+   "logs",
+   1,
+   [],
+   "f0502f0653f1527a305ba4ceefd084bb2e31bc66c267602ffed181c1bf59bff2",
+   "FileNotFoundError: [Errno 2] No such file or directory: 'records/cobuilder/cb912/reconciliation_items.json'"
+  ],
+  [
+   "retry",
+   1,
+   [],
+   "c76538445d31676befa4d25bf2ec2e28d1dd694dc264b64123186364a172cb02",
+   "FileNotFoundError: [Errno 2] No such file or directory: 'records/cobuilder/cb935/OMEGASTANDARD_CLOSURE_REVIEW.md'"
+  ]
+ ],
+ "records/cobuilder/cb827/verify_cb827.py": [
+  [
+   "logs",
+   1,
+   [],
+   "4432d4dd2b5511cc7b3340f0a60514b97798b10c94a29d28f6b7df1b91d5d6a0",
+   "FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/omega42/records/cobuilder/cb826/coupled_census_81.txt'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "a2a9db7abb2ddac45d3938ebc736dbc6ae927ac6d4741292c1877fd14a5f0c7c",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb827/verify_f2.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a5e596f7baa711ada7d009cdd8facd43a53d73f838d684337e9b04259dbc64e9",
+   "PASS F2: orders [3, 8, 20, 16, 10, 28, 36, 18, 48, 14, 30, 32, 44]; depth-2 orders = p*N; antipode primes [3, 5, 7, 13, 17, 23, 47, 89]; inert N | 2(p+1), N does not"
+  ]
+ ],
+ "records/cobuilder/cb827/unification_v02.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a7712f10f984499cdbb1fb2291b91ef261ef672a51eeba3bea02b0ce3f76a2ae",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb894/verify_completion_vii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "253ad318bb2d68654cec4e8b618a442bab8e538fee52d07cb21d37df36430d37",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb875/fork_one_bit.py": [
+  [
+   "logs",
+   0,
+   [],
+   "50a83832356b70ccea8c538c9a5024b3e340c6d3b10568dcf47e816f2c45a458",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb838/selection.py": [
+  [
+   "logs",
+   0,
+   [],
+   "94aa7e65816058271e3137a414e7cb18fe5e17b9aa3e8ea076239a09e1d2acb3",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb838/phases.py": [
+  [
+   "logs",
+   0,
+   [],
+   "fce68e7d1e9a6319837bfe33f3a14d55de4694b61414fcc389883d1868ccd67d",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb838/verify_equate_x.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e09a0f9c261843c7e9167c5d5461ad75d72597c5a99cb5189581d31c1afa3d95",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb886/pocket_lattice.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e49d915a1a7ca51d1502d3112c3636d73dfed39b6f997e1b7daa78f698e60487",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb872/verify_fusion_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6b3cf64650b6e89e63dbe9ba2fd64b2c45fa5a52db0bf24373220a24e8a58014",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb893/profiles.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e2f3d279718676e86e9a560015ea5ffc7dca808cf449266c77a2657dc11feb2c",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb893/verify_completion_vi.py": [
+  [
+   "logs",
+   0,
+   [],
+   "0949812b61fe2e9ea3dceb415c5c85815e21eef4f9fe4ef3edb9a860fa20ddad",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb893/omegacompletion.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ]
+ ],
+ "records/cobuilder/cb861/stratum_law.py": [
+  [
+   "logs",
+   0,
+   [],
+   "4489e752f41d862240ab13aedd22acd2792007fd0077422ec28e1e20e55a2f8b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb832/fibre_map.py": [
+  [
+   "logs",
+   124,
+   [],
+   "fde61e9a50f36b8fe65b72d76008584f0c3e2d9d566fbd834f09b8ae3bea585f",
+   "k 4 delta (0, 40) L 216 multipliers (cycle length: count) {1: 4, 4: 728, 5: 729}"
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "486d773aa3ba874124edffe6f5789119c99be8e24bc2ef7ebfe35f477c83bc4e",
+   "k 5 delta (0, 121) L 648 multipliers (cycle length: count) {1: 4, 4: 6560, 5: 6561}"
+  ]
+ ],
+ "records/cobuilder/cb832/verify_iiif.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b38e21ba24d7417b6e230fa64b0b8431abe9622375cae5b1e6a34f2579314890",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb832/many_worlds.py": [
+  [
+   "logs",
+   0,
+   [],
+   "0906b133fb01498ceb30a2b93eace0664b1f39376ee4bfaf9fedf0c5b004f68d",
+   "m 9 triangle orbits 3459 periods [1, 2, 4, 5, 8, 10, 12, 15, 20, 24, 26, 27, 30, 36, 40, 54, 60, 72, 84, 96, 120, 123, 168, 216, 246, 2460] primes [2, 3, 5, 7, 13, 4"
+  ]
+ ],
+ "records/cobuilder/cb832/fibre_order.py": [
+  [
+   "logs",
+   124,
+   [],
+   "22ae34bc5059578ad3ff325a082e26437fb2ab365e99222d3b8b5d2408011fd5",
+   "k 5 L 648 primitive deltas tested 3 last: fixed 4 four-cycles 6560 five-cycles 6561 F^4 or F^5 = id everywhere True"
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "ba1b494f9b0522bb3ee9ae796b4efc1003056b55f043bebab54df2dcf1a7cafa",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb832/fibre_primes.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3d4dbb7fae78d2227161ccf19bc0175587e8f287271bd420fde5c12df4111540",
+   "p 2 k 3 classes 1 [(12, {1: 4, 3: 20}, 4)]"
+  ]
+ ],
+ "records/cobuilder/cb901/adaptive.py": [
+  [
+   "logs",
+   124,
+   [],
+   "014a1c70ad2dc51f82d658eb175f3345e7964ace86289c8d019010d07b651adc",
+   "W check: p = 0.6, d = 4: formula 8.15, simulated mean 8.30"
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "370257f2f720a38ea0274cd520f0d97902955dd8d7d405193bac5782efef36cb",
+   "S1 two tones     p = 0.9  LIN 0.9522  SPL 1.5198  VP 0.0026  REC   -   (0)  OMP 0.0027  ADAPT 0.0027  ORACLE 0.0020  | picks {'OMP4': 8, 'VP2': 4, 'OMP5': 1} | media"
+  ]
+ ],
+ "records/cobuilder/cb901/verify_r138.py": [
+  [
+   "logs",
+   0,
+   [],
+   "584f0284b91fd108a131b2ec9eb240fbc2fa60432476fb7db56155955cb1af9e",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb901/summarize.py": [
+  [
+   "logs",
+   1,
+   [],
+   "3b46a398712deb95c9825d6fefb6239ebd668bb554d567898d417c293f744425",
+   "FileNotFoundError: [Errno 2] No such file or directory: 'adaptive.txt'"
+  ]
+ ],
+ "records/cobuilder/cb841/vortex.py": [
+  [
+   "logs",
+   0,
+   [],
+   "cff23f8b3192bf9dbe4ab91e0670c72ea6c6a82bd51d9a0a177dc6d549b59b4b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb912/m158_v2.py": [
+  [
+   "logs",
+   1,
+   [],
+   "376aea7860519e8459f91fd237ecaae338c9aed30525d393fbac25b607eaccac",
+   "ModuleNotFoundError: No module named 'restored_instruments'"
+  ]
+ ],
+ "records/cobuilder/cb890/compass_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ab53e49717f3dedb56f321b999ec28a5b88fc88fe90b97a5892f8198eb80337c",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb830/census27.py": [
+  [
+   "logs",
+   0,
+   [],
+   "902a38ca91510ef1b4c319bc8d962ad33fac7bcca90e5b92d6c21e295b7636af",
+   "depends only on e mod 3: True"
+  ]
+ ],
+ "records/cobuilder/cb830/omega_tc.py": [
+  [
+   "logs",
+   0,
+   [],
+   "2122095f7c6d2319cf6e26edb9ff72f6f60b3e075291c94f8cdff2fc076f15c3",
+   "TC5 PASS contrast (err 0, int 0.02, int 0.05, free 0.02, free 0.05) by number of 9-level sites: {2: (1.0, 0.707, 0.213, -0.071, 0.001), 3: (1.0, 0.915, 0.272, -0.03,"
+  ]
+ ],
+ "records/cobuilder/cb830/time_crystals.py": [
+  [
+   "logs",
+   0,
+   [],
+   "439f1093e42b8700c873964ba89b1a28bbb3364a688f17fc9feea729e64f3db3",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb830/verify_iiic.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e9bef4440dce94ea3c072be1dc2d48f07af20fae48a6defeeba8d1b8610847dc",
+   "PASS"
+  ]
+ ],
+ "records/cobuilder/cb830/verify_iiid.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f10be29de67cbcad39786712a637ac99d792196bf7feee421550fa8b04d33ebe",
+   "PASS"
+  ]
+ ],
+ "records/cobuilder/cb873/verify_fusion_iii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f59acb1bd32c5db8d0527d22c58e36ca2ed5eb5f266d384a596384ba298c8c6e",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb855/fibre_all_depths.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f677373dbdcac30d3c967145de1132fb57f81f6765b9882530b3c48a6fe77c5d",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb904/xiii_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c03e52593234b05818f2cb87ea3622d51843d77e3bab6f332821bfe3d55a61b0",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb904/floquet_matter.py": [
+  [
+   "logs",
+   0,
+   [],
+   "33ac1760c4cbf8d0f5c08d218f11cd52b03f6da12e2b3fa8bb29f132e4199459",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb904/consequences.py": [
+  [
+   "logs",
+   0,
+   [],
+   "8b1138efd0fcbe396b783db845bfec49cd6cd475e6a24787e20a0de30aee0b20",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb904/birkhoff.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3a3b88ad1ac2ab446dedf1771dd02035a3d913abfc21a42d6a4640fa3525aa0e",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb871/fusion_cost.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c3a69c503f01d656c116093ef314dc8e77cd6e3e073755865efcb749726f04af",
+   "k=3 w=0.01 units=648  M=34539  M*w/units=0.533"
+  ]
+ ],
+ "records/cobuilder/cb929/native_jordan_replay.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "251eeed56e436dc84a190d58469772580b868fb1c098b7f60301152933a98844",
+   "every coefficient constant on its orbit: True | orbits: 12"
+  ]
+ ],
+ "records/cobuilder/cb844/verify_vortex_v_suppl.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e203bda62bd6b69bb81339b27ff7044ae83db5a89fa86567ca2c73006b6a8424",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb844/interaction_forms.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f6699756b9e2217a23d64076632d00a7cab99945e0305ef8b30102cfa5c6257f",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb844/quartic_escape.py": [
+  [
+   "logs",
+   0,
+   [],
+   "545a6ac821eefb337ca7da9843fb8b5a3e588553ebef072bd03a9ef9332de53b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb897/merges.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c35ea7ff80f5ebb069ad997b47abbfff1a8f777ffc1512df8b07f4553ae4223d",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb924/srh_fault_boundary_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "26fbe52a07f1f8d5eb2a4a5b1e93041d114ab6150a83824c2b518f23edb27709",
+   "k=6 {'accepted correct': 0, 'accepted WRONG': 719, 'abstained': 133877}"
+  ]
+ ],
+ "records/cobuilder/cb853/sync_walk.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1541f8777d3aae18f0bbc8bacf46f2e277fb32511877bad409659155ae3267ad",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb853/verify_conscious_viii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "66521924902c9bdedb6c86408e76a5de6a9693ae3e21db9a6e4f54b0e60ca18a",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb846/verify_vortex_vii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e05921ea2feefea2bfe3557e2d8869f24217b0803cf881337d96b8519df69a37",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb846/fibre_pair.py": [
+  [
+   "logs",
+   0,
+   [],
+   "773323213cd6f3bd516b4d8721591e50ca1e0bf0d96bb408945b613fd2a4e512",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb876/verify_vacuum_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "7cd2dbef80d33788a98305c753414ba0b3c0c27603bea4a0166b67fa1be79abc",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb876/lift_law.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d4fd05660ab50e5a7baf4f623f317f7db3e6b64c117db276764f6bf0c5997f2a",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb850/verify_conscious_iii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3fc20111d27236873da24a4ce6d5af542aae73d6cab9ba5b2555e3e2353ee47b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb850/forgetting_observer.py": [
+  [
+   "logs",
+   0,
+   [],
+   "463de23fccaa572ebb29b26d8f9f744a1efa1d172c775c636bf41680ba62ebf1",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb828/verify_physics_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1ec3034e3aac1472814f47724433ccae2452191de7fc9713461510a85ec41bbe",
+   "   L =  1944: basic 8.705341613e-07, improved 1.212527275e-12"
+  ]
+ ],
+ "records/cobuilder/cb828/quantum_companion.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6ff851e5cf8f7b8bcd0ea4a6c289f7b914171ad52d7509e1a86ae0e863b9cb88",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/backlog-replay-cb820/verify_chatgpt_dec24b.py": [
+  [
+   "logs",
+   0,
+   [],
+   "39f2236467ef622a0b467d4f4ba380149503f4235f0af79dffbf84b51e4e5f65",
+   "7 metacognition: 2 (ln 4 / 0.05 + 0.05 * 1000 / 8) = 67.9518                                                                                           True"
+  ]
+ ],
+ "records/cobuilder/cb898/apply.py": [
+  [
+   "logs",
+   0,
+   [],
+   "879eeec3d3b83ca62282518a241a61f5db2a2f1b02150bc3bb52cb9deed42722",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb831/verify_iiie.py": [
+  [
+   "logs",
+   0,
+   [],
+   "76d6069fdb52d24f8ee5fb945e88d7c70da16e316569eb216e57d6659de555f3",
+   "PASS"
+  ]
+ ],
+ "records/cobuilder/cb831/locking.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3bea8e6368597c5e7488453b4b1244d47a7473a934142c16ea4c07ee7268d1f",
+   "n 5 median life interacting, free, run length: (160, 0, 1024) 14s"
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "1b4a6e6cbbc64fc829c74c066ab4c3e3c604ecbcdf4018184a0c33c5a93b9f85",
+   "PASS (locking)"
+  ]
+ ],
+ "records/cobuilder/cb831/weil_spectrum.py": [
+  [
+   "logs",
+   0,
+   [],
+   "fe59d7fd1178f242f8a60522848a92afb5b47c2345bc1d3dbc76c04863a8e1b6",
+   "PASS"
+  ]
+ ],
+ "records/cobuilder/cb923/language_census_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "131133c5ed4ab7e67b98b735382fc8205c78a31fd1658a7a94c1e0ae2059a29a",
+   "counts [both constant and equal, both constant and different, exactly one constant, neither]: [254, 3, 762, 64516] total 65535"
+  ]
+ ],
+ "records/cobuilder/cb923/math_audit_replay.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "21b145c3757e6cfb3a993727915d7ecd45cfc3e1d2de2f6ea617ac0d8fb5d58f",
+   "MF221 class sizes (size: number of classes): {1: 459298, 2: 35878, 3: 129}"
+  ]
+ ],
+ "records/cobuilder/cb923/srh_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "320bcc36f902e6aa88eebd8ee11d55247346201b5bd4b2d7c155d1dd5afb31a5",
+   "one- and two-flip cases: 7200 failures: 0"
+  ]
+ ],
+ "records/cobuilder/cb910/omega_concord.py": [
+  [
+   "logs",
+   0,
+   [
+    "--selftest"
+   ],
+   "d4efe4c00195fc1bf6f73f14f56d8a22ed63009588996a01c10d25cf10c0061b",
+   "ΩCONCORD SELFTEST: 6 of 6 | PASS"
+  ]
+ ],
+ "records/cobuilder/cb910/k_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "96de2bbae94ed7d72d5ef45ccf4a37586569def1cc9b84a3fc3b0175cd5811fa",
+   "K2/K3 s=3.7 fixed point 5.986726 (phi*s 5.986726) multiplier -0.381966 (-phi^-2 -0.381966, psi/phi -0.381966)"
+  ]
+ ],
+ "records/cobuilder/cb905/xiii_bound.py": [
+  [
+   "logs",
+   1,
+   [],
+   "4471258bc3b00bca807b20a74b7904a0005d3254bda6108888ec10a8992ee949",
+   "FileNotFoundError: [Errno 2] No such file or directory: '/repo/records/cobuilder/cb905/../cb904/xiii_replay.txt'"
+  ],
+  [
+   "retry",
+   0,
+   [],
+   "67aeca46db0b2412b0c8e8b5c7b7b0684551a732f28dc3ced75aafa526a7df2f",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb905/website_math_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "156151e0785b3109435784adfad0514de7bb1b7ce859d6c43cdc1408b778d7ac",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb905/pack_layers.py": [
+  [
+   "logs",
+   1,
+   [],
+   "079347d56959d9b52633cab7d3b1bfb6847946b2c748503b0098d1f88aeb45bd",
+   "IndexError: list index out of range"
+  ]
+ ],
+ "records/cobuilder/cb903/verify_matter.py": [
+  [
+   "logs",
+   0,
+   [],
+   "69d243dacc05202e073eb89e5d136a68a8eefff1719c2c66abf60dcfc537d2d9",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb903/canonical_reference_rev452_proposed.py": [
+  [
+   "logs",
+   0,
+   [],
+   "4ac761768ce7aad287332dff2f083f56f05ef6a5d150e94459c08af5d6b27415",
+   "  python3 canonical_reference.py --test"
+  ]
+ ],
+ "records/cobuilder/cb903/verify_selection.py": [
+  [
+   "logs",
+   0,
+   [],
+   "536752e8c5160e20a306de2c69e4fa0061157e53b9a3fb7d11f45a18de264ed0",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb903/stability.py": [
+  [
+   "logs",
+   124,
+   [],
+   "637c1a788e87d44508a5ca74e7dd704e4de63ee2661b6d3418d614f9ebae87f3",
+   "   r = 2  delta 1e-03: escaped  0/16; largest excursion / delta among bounded 1.72"
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "f6a8c31dfaa4ac23d79d1c57b048a3d5184d3ed9f9350b56a52482ea7fde9334",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb854/audit_sweep.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c8f4c4a86b87c988b2590b620998fe8d6640c0e19a4f505db5b39d452ecf7bbb",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb854/verify_conscious_ix.py": [
+  [
+   "logs",
+   0,
+   [],
+   "afd58ac7716de3dca2f6c5287e6899d7be742b3855240928fc1196eafc4959d2",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb852/r65_all_depths.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "5ca48c4a3beb303b5df4217736aa941f0e418c95e12bacef95e51a2bb4ab9348",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb852/verify_conscious_vi_vii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f3c7846719ae84a39e28f416f1be9cf47ddde2e088b4cc18710fd1f216397460",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb882/verify_matter_iii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "fd37e47e7482d633e090ce652bce3fd2ee7dda2f4fedc2dfb2b66122dc4c9e16",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb882/verify_matter_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "cd513835672e3e861d807e44f4e720bf74612f9a12f1514636cdad580387311a",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb882/pulses.py": [
+  [
+   "logs",
+   0,
+   [],
+   "94b43906f7c36179910590e12071acf5db38b8e763e73724f37e981ca5d5a388",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb882/padic_matter.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1e7e70839244a2264605ff9c3b3516413a36f3ef5a827c67a938097e6fc169ad",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb932/phase_tower_and_recovery_replay.py": [
+  [
+   "logs",
+   1,
+   [],
+   "6458e8172b6f6a6980ce4b813ed4a8d2f8d920d392bbb1841f28b70223d85a81",
+   "ModuleNotFoundError: No module named 'omegacompletion_ext'"
+  ],
+  [
+   "retry",
+   0,
+   [],
+   "14ef41fb00ea84be65f4a5e4e4909bbaa52ccb9df03efa20dfd284fe5aac3941",
+   "example L=24, j=(3,8), t=5: y = (15, 16) | Bezout recovery 3*y1 - y2 mod 24 = 5"
+  ]
+ ],
+ "records/cobuilder/cb826/verify_cb826.py": [
+  [
+   "logs",
+   0,
+   [],
+   "392ad34a9b0b56d7d216d7d08a9701da5cf29aa1cf5632f735080c43f123a795",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb863/eps_record_law.py": [
+  [
+   "logs",
+   124,
+   [],
+   "96c3c7bac9179b872ba9d8fa3c8c9eae9ca2028a879ed15733f06600936f2a4e",
+   "   k = 3 done in 0s; blind class 2673 states"
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "dfe811e8e770677dcb22cfc16191275d30a50086021a41a5991d7d39237e34d7",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb863/verify_agency_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1de2a490578c1c4ec601c12e45ddba8bb32f1c7ecb50ee33a299e7a7aa4b3df7",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb833/counterparts.py": [
+  [
+   "logs",
+   0,
+   [],
+   "974abaa923b40aba2cc18efcea9edb08210b2159ec2ef6f9a3fe60225367a5e2",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb833/verify_iiig_iiih.py": [
+  [
+   "logs",
+   0,
+   [],
+   "279988e99d22f973206d3988ef5df78b0fb5744108c9b0a8f38c0cabc32bc00d",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb833/verify_iiii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "acd574fab3e96d69d03a44a0b178e6106fbe8310a2fc005497e650468b4df8e1",
+   "PASS"
+  ]
+ ],
+ "records/cobuilder/cb862/eps_records.py": [
+  [
+   "logs",
+   0,
+   [],
+   "aef5b2d806214e9eb8cd52432db91e09cea7db28ee0c09f1bc5198b4c1210110",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb885/verify_matter_vi.py": [
+  [
+   "logs",
+   0,
+   [],
+   "9f3a149cf91e70db7caa0207ff4803a2ccb1144bea6ab419cf8bfb4fa357d638",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb885/disclination_sat.py": [
+  [
+   "logs",
+   1,
+   [],
+   "e8ebb617f4dad5cf45a275cca9c10d4bc3d2e1ea38c1241cf16f1f20772f363c",
+   "ModuleNotFoundError: No module named 'pysat'"
+  ],
+  [
+   "retry",
+   1,
+   [],
+   "e8ebb617f4dad5cf45a275cca9c10d4bc3d2e1ea38c1241cf16f1f20772f363c",
+   "ModuleNotFoundError: No module named 'pysat'"
+  ]
+ ],
+ "records/cobuilder/cb868/verify_invention_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e80265a01e696f026e622fd538f972c67472e6f0b1c1acc0be0f61145c74ec32",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb868/w5_residual.py": [
+  [
+   "logs",
+   0,
+   [],
+   "11b575ba32aaf66a9b241329e3dfbc5c9e197eb33e68fe92023f0a4c04df9e94",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb851/verify_conscious_v.py": [
+  [
+   "logs",
+   0,
+   [],
+   "cd98d51c4e8f2b0014afebc986b7f614c65c0b6dc3b3f9bca2b1cb2b00c7ae36",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb851/forgetting_depth4.py": [
+  [
+   "logs",
+   124,
+   [],
+   "b912c73361cee7e3d75251ed4aaea925af076fce35c9aa7c7bfef2905e2a7454",
+   "   m 27 pair gain 3.555556 trits, constant from t = 4, late period 40, record max 3.170, coarse max 3.170"
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "4c84b70601e89481d1f2a634ff9102fcb8fbea0500a13acd8bfca42cc0adced9",
+   "   m 81 weak gain 4.000000 trits, constant from t = 2, late period 8, record max 3.170, coarse max 0.000"
+  ]
+ ],
+ "records/cobuilder/cb851/verify_conscious_iv.py": [
+  [
+   "logs",
+   0,
+   [],
+   "449b282a907ebbc248fb3463082f14e1a7d18f7e54f79b0c4095f661bb45ab24",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb851/pair_access.py": [
+  [
+   "logs",
+   0,
+   [],
+   "319deccdec21b2ca97ee3b84bb75b09730d7afb084e1602748a2f5f188941640",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb900/c1b_mismatch.py": [
+  [
+   "logs",
+   0,
+   [],
+   "670decc0b023684d81f0d32e887d15ce72bac76504e1cb032bbc9b384fb1b674",
+   "PASS C1b computed (no expected ordering asserted)"
+  ]
+ ],
+ "records/cobuilder/cb900/c1c_selfcheck.py": [
+  [
+   "logs",
+   0,
+   [],
+   "1d2fd0fd7c3b938b7f7e4775b35a7aca81e0dc2864b9c2d670ed4c46d9d1a61e",
+   "p = 0.6 mismatched median observed-sample residual 0.2040; flagged 30/30"
+  ]
+ ],
+ "records/cobuilder/cb900/c3_c5.py": [
+  [
+   "logs",
+   1,
+   [],
+   "84aa2d52031e678d2c2fd726091d20f92bddfc11f6e7dfc52f5f21743d642f4f",
+   "ModuleNotFoundError: No module named 'omegageometria'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "11b7fe40caa43bd42007d025acbb17dddfbd8233ef51b02be5918b6999949694",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb900/c6_w1_recheck.py": [
+  [
+   "logs",
+   1,
+   [],
+   "b9085403e3c647411f6bbc65d721ba8c3d171b97a587f38c1a101cd5dca2b585",
+   "ModuleNotFoundError: No module named 'omegacompletion'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "47fdcbb07dc767131583d76cf52d42b991de79de486cd3b3290e86e5f92d8c12",
+   "PASS C6: CB-899 W1 outcome is an interval: 2 rounded values"
+  ]
+ ],
+ "records/cobuilder/cb900/c1_audio.py": [
+  [
+   "logs",
+   0,
+   [],
+   "4132f36e63ee0e238a20f8a572d84cd587d4945d1638a02f1e7da5d397593989",
+   "PASS C1: recurrence abstains from p = 0.8; variable projection completes at every rate and beats interpolation throughout"
+  ]
+ ],
+ "records/cobuilder/cb900/c2_symmetry.py": [
+  [
+   "logs",
+   1,
+   [],
+   "8462c52516124737eb1266a69ce17f0b84491ee6aed3858216a7b472c542a72a",
+   "ModuleNotFoundError: No module named 'omegageometria'"
+  ],
+  [
+   "last",
+   0,
+   [],
+   "b2224054ef27d9e7dd66339da0a6350e8d6b42276ea5ef86d866aae062f1f212",
+   "PASS C2: exact certification on clean patterns; robustness table computed"
+  ]
+ ],
+ "records/cobuilder/cb845/pair_bent.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ed277cb60a74419f81eb01bcbfd86d7d698bd97c71e260a18455891b2acf632e",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb869/vortex_native.py": [
+  [
+   "logs",
+   0,
+   [],
+   "2e39bca822201d8afe4b3398b953fc112f7bddff5f5df659ea381c9fc4e827a6",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb895/verify_geometry_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "257ecf3aa1a9fc84a1776dcb78276e4d96920b8efebbee3aa2cf48db7ee51b41",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb925/geometrical_intelligence_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b9aad5869425a6a68144320344b49cc35bbe0f2ea3a8d478f966684eda99dc6c",
+   "IX 9^81 exact : (196627050475552913618075908526912116283103450944214766927315415537966391196809, '1.9663e+77')"
+  ]
+ ],
+ "records/cobuilder/cb906/atlas_build.py": [
+  [
+   "logs",
+   1,
+   [],
+   "532619f26381c49b3ad6159fea3190868e2c10a796070cf3c6ac65aca122c3e3",
+   "ValueError: not enough values to unpack (expected 4, got 0)"
+  ]
+ ],
+ "records/cobuilder/cb906/layers_l0_l4.py": [
+  [
+   "logs",
+   1,
+   [],
+   "eee9ee8f430a043d3734dfda560534085e7bad492065b6cf1067fc97d0e072b1",
+   "ValueError: not enough values to unpack (expected 3, got 0)"
+  ]
+ ],
+ "records/cobuilder/cb906/r148.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a52f034ce4b9c94d4ced7ffe70fda48d5c996a8a123d8197c19a0d8e23c713c8",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb860/memory_strata.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ad12a2e3288388eba5608e41a96bf0c37588f0ec20e74b44ad7596511109a095",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb860/verify_memory_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "01b7d40471fac3acce88abbd91039843afa2db447a0b075a381aa0349dab2ecd",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb896/verify_geometry_iii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "717f92e2c738b465db63e5965da57b8f5eced6f2b83395bd8d20dddeca938ad9",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb896/practical.py": [
+  [
+   "logs",
+   0,
+   [],
+   "ddfc49244460f55371f26074fc6788842edddebd28cb73e75aefac5889c84438",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb874/verify_locality_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "976eddf8393a85ff0437146447db741d36a0762278818aaf71dfc5dff710c374",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb847/verify_participation_95.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f2c94f8f4abb78c251e30c4a0ad176a5d02649ad25f762668406d48d8329b682",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb847/observer.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a9030b3457bf963a1e62c58fb58f759584f89f192c037831e9143827ca001002",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb847/fibre_mechanism.py": [
+  [
+   "logs",
+   0,
+   [],
+   "71784cfbc1dc56981ee28eaeee2c0ff4c4b414473f6795afca400ba529bc5f6e",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb847/verify_vortex_viii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "3b8893c392b3c11db43734d057bcd615b27a3d34de0ff1359b1d91a6486820c1",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb857/verify_genesis_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "601410b6637875dba0d86636c364987f39244f40816f670db846436ba8679179",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb857/verify_genesis_conscious_x.py": [
+  [
+   "logs",
+   0,
+   [],
+   "30a7fe183a6e04818d8a0be9fedb8d60fdde12d8fd201abde07c390784f27dee",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb857/fibre20_all_depths.py": [
+  [
+   "logs",
+   0,
+   [],
+   "4cd70f694cdf37665185254427e642a08c97d71f2ed052567d9e68dcc2f12231",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb839/verify_equate_xi_xii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "5e461a842e1dc307cfd511a281a573bc466892dafa970536bde7524b2710a8e7",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb839/solenoid.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "d03848347bbe97f773306c29a4514b80e1bd317d38e3e6722b1baf875865ba35",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb839/verify_equate_xiii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b5b3fbcefe9ec3fd2f7cfa313b8fe99bb0e1d14a03f84f87aa52bfe79b270c83",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb878/verify_vacuum_iii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "7c24f6d941bb7848002395fbbc705d3e21dc26db8c76ced784e2bbac16712ed1",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb878/energy_search.py": [
+  [
+   "logs",
+   0,
+   [],
+   "88e26898e67c23f11f803063cc49f3c4911c98e1ffbf7b7bb8097ccad2973813",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb842/quantum_tower.py": [
+  [
+   "logs",
+   0,
+   [],
+   "9fce97f0b5e701cf9479b9e74ed6b7841d6ba01d4b60c82e0ea215b9606a228b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb842/verify_vortex_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "dd6b4c98e4548aff4ce2ee4876d50c122e44e070f3afed6c3105de994abf2958",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb867/w1_proof.py": [
+  [
+   "logs",
+   0,
+   [],
+   "97a5d4b69084b4008047cc598dc5bf120c20e2a4ef895f0272ecef1214df88dd",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb866/verify_learning_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "5a66e7a4f4f47277eb3fb556e3f9bfc16e7ea9babdb9dd96b2018ba21f051cce",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb866/eps_law_proof.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a4ef716fc6223218cbb74ece9289a91f0f1c9e3bfbe647198b6ec1d690f64ece",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb891/verify_completion_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "dd905ef9e5b71b63c47f4f9bd3e3d81dae386acb35a6dbc38030bdaa20c5da42",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb891/mappings.py": [
+  [
+   "logs",
+   0,
+   [],
+   "15d34225b5b7ab0566ff613f8beb06588a978919dc43a1b414083838abf360a9",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb881/matter_checks.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a893c0f60000a53cc100a3182379253795d52d9a3e5a4854da9ae64d389d7408",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb881/ray_check.py": [
+  [
+   "logs",
+   0,
+   [],
+   "7eb3c45fab5029ef1d138f7884a1f8d8bd9536c21a8a1e370f5d838ad81009b1",
+   "PASS six-ray law: incoming rays about 4/3, generic x < 0 about 1"
+  ]
+ ],
+ "records/cobuilder/cb892/measurement.py": [
+  [
+   "logs",
+   0,
+   [],
+   "b883fa702ade8fd4217f8afaefd4d1aef2577f11576f9048ab18694bf4ce32be",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb829/verify_cb829.py": [
+  [
+   "logs",
+   0,
+   [],
+   "d36582d0754137de386251277050fcb5d209ce8d0bc26b1a1565d9d8b57b8f67",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb877/vacuum_survey.py": [
+  [
+   "logs",
+   0,
+   [],
+   "a3432822227418be54e2249d5c3f59e5a469f870510954a85a94611083a71f60",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb877/verify_vacuum_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "4aa1f882e17c7bde49c7f18c9299b64cbdf47ab79b786cfbdcf46737e8b5a0e6",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb848/verify_conscious_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "04794f03eeea350bb7687c9bbde9ed7633a8307bad2b2507e65c5c637a583226",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb848/record_erasure.py": [
+  [
+   "logs",
+   0,
+   [],
+   "36a08209a726cb3223f420eb608e7bcdd71de15f175579794d6c944c7fd29b16",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb870/verify_fusion_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "8b73cc5aa3b93eeaf8c445ff532a7724879bf1630d46d401472957a8fc721a7a",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb870/degree_law_depth.py": [
+  [
+   "logs",
+   0,
+   [],
+   "923218decc9f4cbf39a9048c6ae9df4467d47b7d24a5453d2a6a65261883f6e7",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb911/m158_restoration.py": [
+  [
+   "logs",
+   1,
+   [],
+   "b001837db96dd2d461f1709b8dded9a4fa6c36337905efa602345f74a9a250b0",
+   "ModuleNotFoundError: No module named 'restored_instruments'"
+  ]
+ ],
+ "records/cobuilder/cb911/js_dependency_audit.py": [
+  [
+   "logs",
+   1,
+   [],
+   "0c92502a43f596886b3dceca8682156ced051a4114a424a518488d1a58c28923",
+   "IndexError: list index out of range"
+  ]
+ ],
+ "records/cobuilder/cb911/concord_duality.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e0970291db71decd096efe8499e15e65927b79b9cff3d6b833c7f1a0c1994599",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb864/verify_agency_ii.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ]
+ ],
+ "records/cobuilder/cb930/r166_r170_replay.py": [
+  [
+   "logs",
+   124,
+   [],
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   ""
+  ],
+  [
+   "longer",
+   0,
+   [],
+   "6b8951e141b285f3733230890f1c59879627c5e0a3eb52a555a9294e52ed984c",
+   "R166: equations 144 | rank 26 of 26 unknowns | invariant factors not 1: [3, 3, 3] | order of the diagonal stabilizer: 27"
+  ]
+ ],
+ "records/cobuilder/cb930/optimal_living_replay.py": [
+  [
+   "logs",
+   0,
+   [],
+   "aa8157361024108621da9cfe47d11958131677747fc7017f13d2d92dd1c5a70c",
+   "CB-252 model: allocations 91 | nondominated 91 | maximin 24 at [(5, 4, 3), (6, 2, 4), (6, 3, 3)]"
+  ]
+ ],
+ "records/cobuilder/cb840/verify_equate_xv.py": [
+  [
+   "logs",
+   0,
+   [],
+   "91739dc713fe14677390068828d0f5c324135b3b35359a26acbbb5ad62313081",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb840/verify_equate_xiv.py": [
+  [
+   "logs",
+   0,
+   [],
+   "34cd71f351301365b102e66e88988f4c9a59a468bd0b47c6a628eef4db0c7f65",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb888/floquet_chain.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e772db6acb6fd2e483e95be3fe7d4e869721e28c9fe7c81792955c5a9b062139",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb849/coarse_records.py": [
+  [
+   "logs",
+   0,
+   [],
+   "13990254ec93998387333c7f6300bcda6e6c8d800cd20b4cde134b59713c606b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb849/verify_conscious_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "eefa7c0a77c001bbb21eb249e04be81b74066dcb6e985c2af77348c9f198658b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb933/up_series_recompute.py": [
+  [
+   "logs",
+   0,
+   [],
+   "6bf5b46bf73e9420128ea6d3f61cd00f39e8b30023c7465b19e9ccbe1c4815b2",
+   "UP140 flat 27 multiplier-invariant constants [0, 12] pairs 650 histogram {1: 234, 3: 91, 21: 91, 23: 234}"
+  ]
+ ],
+ "records/cobuilder/cb865/bit_ring.py": [
+  [
+   "logs",
+   0,
+   [],
+   "5e10a05af9b052f628fba67484e7aaa888b803f8ff611b026389bd5861f18986",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb865/verify_agency_iii_iv_memory_iv.py": [
+  [
+   "logs",
+   0,
+   [],
+   "e39b1b0b36752788531333d7770657717a3a42e0965a2aa5efe09e621671e61c",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb859/verify_relation_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "8bcb5a3690412bd54605bcce2114c1cfa290c57273e8e06f2ac67b5a3159e9d0",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb859/verify_genesis_iv_relation_i.py": [
+  [
+   "logs",
+   0,
+   [],
+   "fa603728a4dcd9ea4b5b560a53cb3fe5572a41a8a31b8a6672a443ee32e2f4b1",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb859/finite_environment.py": [
+  [
+   "logs",
+   0,
+   [],
+   "f6036c1499e318ee0a2d8d17f4dc9d938079d9d6cd5177ea2347deb6bd496868",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb834/anharmonic.py": [
+  [
+   "logs",
+   0,
+   [],
+   "c57bdb0babbec3e8de14d2b76801af5adf7259bbd2593aee9245079ca908973b",
+   "ALL PASS"
+  ]
+ ],
+ "records/cobuilder/cb834/verify_equate_ii.py": [
+  [
+   "logs",
+   0,
+   [],
+   "62a87b001d0de89c21c97bf8d60135ecd6ed58876b7aa8e6c25b29000f704d9a",
+   "ALL PASS"
+  ]
+ ]
+}
