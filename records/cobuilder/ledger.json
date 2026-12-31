@@ -8353,6 +8353,15 @@
       "claim": "ChatGPT's R185 corrections checked (seven AGREE after correction); Q-18 witnesses replayed; the 0.5.5 wrong_acceptance radius defect confirmed (180 of 306, not 0 of 66) and corrected in PenTOME 0.5.6-development; seed tables and scoped target counts recomputed independently (AGREE); First Light homepage built",
       "evidence": "records/cobuilder/2026-12-31_claude_cb939_first_light_and_fixes.md; records/cobuilder/cb939/; runtime/pentome/",
       "note": "PROPOSED; R186 for ChatGPT"
+    },
+    {
+      "id": "CB-940",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "G7 accepts a renamed package; R181 to R183 answered with the gap checks replayed and P0108 §13 evidence added; ChatGPT's minimum balanced collision length 2c - 3 checked exhaustively for k = 1 to 4",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb940_r176_r183_collision.md; records/cobuilder/cb939/",
+      "note": "PROPOSED; R186 for ChatGPT"
     }
   ],
   "research_coverage_register": {

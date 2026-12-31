@@ -1,0 +1,5 @@
+k 1 M 3 minimum length 4 stated 4 AGREES
+k 2 M 9 minimum length 7 stated 7 AGREES
+k 3 M 27 minimum length 11 stated 11 AGREES
+k 4 M 81 minimum length 17 stated 17 AGREES
+k=2 witness value (9, 18) 9 phi^3 = (9, 18)

@@ -24,7 +24,7 @@
 | Part | Statement | Class | Recomputed |
 |---|---|---|---|
 | I–VII | N(Ax) = −N(x), N(Bx) = N(x); period of A is 8·3^(k−1) | D | yes, mod 81; k = 1 to 6 |
-| I–VII | the profinite limit cannot map continuously onto a connected gauge group | D (topology: the image is compact and totally disconnected) | argument checked |
+| I–VII | no continuous group homomorphism from the profinite limit onto a nontrivial connected gauge group (corrected in CB-940 after ChatGPT's R183: an arbitrary continuous map can be onto; a homomorphism cannot) | D (topology: the image is compact and totally disconnected) | argument checked |
 | I–VII | commutant of ⟨A⟩ on W_2: U(3)^16 × U(4)^7 × U(5) | X (a chosen permutation representation) | yes: multiplicities 3 (16 times), 4 (7), 5 (1); dimension 281 |
 | I–VII | anomaly cubic −18q(u+4q)(u−2q) | C (conventional anomaly conditions) | yes |
 | I–VII | depth-detail fibre multiplicities and commutant 22·27^(r−1) | X | N (the representation is not defined in the text) |

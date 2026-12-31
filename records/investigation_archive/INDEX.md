@@ -203,3 +203,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2026-12-31 — Claude (live session), CB-939
 - [CB-939: First Light, PenTOME 0.5.6-development, R185 and Q-18 verified](../cobuilder/2026-12-31_claude_cb939_first_light_and_fixes.md); receipts in ../cobuilder/cb939/
+
+## 2026-12-31 — Claude (live session), CB-940
+- [CB-940: R176, R181 to R183, collision theorem](../cobuilder/2026-12-31_claude_cb940_r176_r183_collision.md); receipts in ../cobuilder/cb939/

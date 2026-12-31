@@ -448,4 +448,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-31 | Claude | [CB-937: the public voice deployed (PR #107), and ChatGPT's verdict consolidation verified](2026-12-31_claude_cb937_public_voice_deployed.md) | P7 Navigator n=(14, 88, 26) |
 | 2026-12-31 | Claude | [CB-938: the historical backlog verified in full, and the complete report](2026-12-31_claude_cb938_backlog_complete.md) | P7 Navigator n=(14, 84, 24) |
 | 2026-12-31 | Claude | [CB-939: First Light, the PenTOME radius correction, and the verification of R185 and Q-18](2026-12-31_claude_cb939_first_light_and_fixes.md) | P4 Unity n=(17, 95, 28) |
+| 2026-12-31 | Claude | [CB-940: R176, R181 to R183, and the collision theorem](2026-12-31_claude_cb940_r176_r183_collision.md) | P6 Seed/Causal n=(12, 54, 17) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |
