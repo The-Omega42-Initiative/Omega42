@@ -7,9 +7,9 @@
    "sha256": "36af18bd73b70109a2fd7e407fa0a472785a640ddddb99c0d8c3e3af01737c11"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2184096,
-   "tokens_est": 546024,
-   "sha256": "c55a197c954209d626e90b9b603e18b97a42fdab966df10cf8a1c9c0d2106c37"
+   "chars": 2184727,
+   "tokens_est": 546182,
+   "sha256": "75a9e74cf765071162e5249ec215f33779c29ab74444b65cc98b3669ca373101"
   },
   "Omega42_Navigator_Pack.md": {
    "chars": 476739,
@@ -5528,16 +5528,16 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX N: THE OPEN KNOWLEDGE NETWORK — PORTAL, GOVERNANCE AND INFRASTRUCTURE [REFERENCE — Core L-493]",
-   "chars": 5594,
-   "tokens_est": 1399,
-   "sha256": "978c8d3cf1be3376931bc9e5c03dc8463a481b6501f144dfab62fa51d30e88b6"
+   "chars": 5679,
+   "tokens_est": 1420,
+   "sha256": "64f19fd9d48c58049bb8425f154dd5ae2ff6f56c812e1af744a205f05852e2d9"
   },
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 308234,
-   "tokens_est": 77059,
-   "sha256": "def782922f05d5de7e9b4cc6841536ec219578ec022edbc15a937af2da012784"
+   "chars": 308780,
+   "tokens_est": 77195,
+   "sha256": "4d42745b340d278255c3f9272ab75a937680e56254fb283c6f3a734bc698dea8"
   }
  ]
 }
