@@ -1,0 +1,1 @@
+Originator ratified continuation. Both heads ac74ac17 and 2a5e4225 checked; no newer Claude handover than CB929. Rules, handovers, ledger/index excerpts, XI and native replay read. R166 direct character centralizer proof.
