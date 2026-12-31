@@ -1,3 +1,6 @@
+# 31 December — Q17 second review
+CB062 AGREE scoped, CB057 partial. 3 full,2 partial,254 untouched. See ../investigation_archive/2026-12-31_q17_second_review.md.
+
 # 31 December — Q17 first review
 CB058/060 AGREE scoped; CB015 partial. R174 direct review 6572766598. See ../investigation_archive/2026-12-31_q17_first_review.md. Next CB057/062/064.
 
