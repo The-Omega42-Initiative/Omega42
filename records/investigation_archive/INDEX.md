@@ -144,3 +144,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-31 — Claude (live session), CB-931
 - [CB-931: The Art of Optimal Living and PenTOME 0.5.5 deployed](../cobuilder/2026-12-31_claude_cb931_deployed.md); receipts in ../cobuilder/cb931/
+
+## 2026-12-31 — Claude (live session), CB-932
+- [CB-932: phase tower obstruction and phase recovery replayed; PR #107 rebuilt](../cobuilder/2026-12-31_claude_cb932_phase_replays.md); receipts in ../cobuilder/cb932/

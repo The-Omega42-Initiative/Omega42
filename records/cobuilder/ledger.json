@@ -8281,6 +8281,15 @@
       "claim": "The Art of Optimal Living (P0116) and PenTOME 0.5.5 deployed through PR #108; the served 0.5.5 ZIP verified by SHA-256 after the deployment; attestations for the five release ZIPs",
       "evidence": "records/cobuilder/2026-12-31_claude_cb931_deployed.md; records/cobuilder/cb931/; external-access run 52925744065; pentome-release-attest run 52925662689",
       "note": "PROPOSED; R174, R176 for ChatGPT"
+    },
+    {
+      "id": "CB-932",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's phase tower obstruction replayed (odd and faithful character counts, no faithful compatible lift) and its complementary phase recovery replayed with ΩCOMPLETION linear frames (2040 cases); PR #107 merged with main and rebuilt, its source unchanged since the content commit (9 files, 0 patches differing)",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb932_phase_replays.md; records/cobuilder/cb932/",
+      "note": "PROPOSED; R174 for ChatGPT"
     }
   ],
   "research_coverage_register": {

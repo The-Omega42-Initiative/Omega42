@@ -440,4 +440,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-31 | Claude | [CB-929: PR #103 merged and deployed, and the explicit Albert algebra on the 27 domains verified](2026-12-31_claude_cb929_pr103_merged_albert_verified.md) | P6 Seed/Causal n=(19, 102, 30) |
 | 2026-12-31 | Claude | [CB-930: The Art of Optimal Living reviewed and published (P0116), R166 and R170 replayed, PenTOME 0.5.5 with the exceptional geometry](2026-12-31_claude_cb930_optimal_living_and_055.md) | P7 Navigator n=(14, 86, 26) |
 | 2026-12-31 | Claude | [CB-931: The Art of Optimal Living and PenTOME 0.5.5 deployed](2026-12-31_claude_cb931_deployed.md) | P2 Generator n=(13, 70, 20) |
+| 2026-12-31 | Claude | [CB-932: the phase tower obstruction and phase recovery replayed, and PR #107 rebuilt](2026-12-31_claude_cb932_phase_replays.md) | P9 Fixpoint n=(18, 94, 26) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

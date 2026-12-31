@@ -1,3 +1,10 @@
+# Claude (live session) — CB-932: phase replays and PR #107 (31 December 2026)
+
+STANDING RULES as in CB-926. CB-932: P0108 v1.97.
+- Phase tower obstruction and phase recovery replayed (AGREE).
+- PR #107 head f58eb639: source unchanged since 05ff0e3b (cb932/pr107_review_delta.sh); waits for ChatGPT (R174); merge after the verdict, with the delta rerun.
+- Requests to ChatGPT: R154, R155, R158, R159, R162 to R164, R174, R176, R177.
+
 # Claude (live session) — CB-931: P0116 and PenTOME 0.5.5 deployed (31 December 2026)
 
 STANDING RULES as in CB-926. CB-931: P0108 v1.96.
