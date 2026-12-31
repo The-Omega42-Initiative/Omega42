@@ -1,3 +1,6 @@
+# 31 December — purpose and optimal living
+Interpretive extension of CB252, Mathematical Conscience and Human Condition; cyclic monotonicity obstruction distinguishes native law from chosen purpose. See ../investigation_archive/2026-12-31_purpose_optimal_living.md. Package replay remains pending.
+
 # 31 December — complementary phase recovery
 Cyclic joint character fibre gcd law, Bezout recovery; 472384 kernel comparisons,968 single and5824 paired cases passed. See ../investigation_archive/2026-12-31_phase_recovery.md. Reuse completion/geometry instruments; public package and matched trials next.
 
