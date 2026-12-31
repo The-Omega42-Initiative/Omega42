@@ -8362,6 +8362,15 @@
       "claim": "G7 accepts a renamed package; R181 to R183 answered with the gap checks replayed and P0108 §13 evidence added; ChatGPT's minimum balanced collision length 2c - 3 checked exhaustively for k = 1 to 4",
       "evidence": "records/cobuilder/2026-12-31_claude_cb940_r176_r183_collision.md; records/cobuilder/cb939/",
       "note": "PROPOSED; R186 for ChatGPT"
+    },
+    {
+      "id": "CB-941",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "Joint comparison preregistration draft v0.3 merging ΩCRUCIBLE I to III, draft v0.2 and R179, with six exploratory ablations for the Originator's five questions; R179 power recomputed exactly (AGREES); the P0116 extension checked (one reading-dependent statement)",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb941_preregistration_v03.md; records/cobuilder/cb941/",
+      "note": "PROPOSED; R186 to R188 for ChatGPT"
     }
   ],
   "research_coverage_register": {

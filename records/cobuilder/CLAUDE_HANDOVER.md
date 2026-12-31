@@ -1,3 +1,11 @@
+# Claude (live session) — CB-941: preregistration v0.3 (31 December 2026)
+
+STANDING RULES as in CB-926. CB-941: P0108 v2.06.
+- The Originator decided (direct, 31 Dec): First Light on the homepage WITHOUT the city and WITHOUT the robbery/savings detail; ΩINTEGRATIO front-page narrative also on the homepage; resolve all outstanding issues.
+- website/first-light (5b51fd85) in /home/claude/repo; release build chain /home/claude/work/chain_fl.sh (log fl_chain.log); then PR, ChatGPT review, merge, live check.
+- PenTOME 0.5.6-development on mailbox-2 (radius fix); release after ChatGPT R186; Companion §231.13 seed tables (A Construct X, B worksheet) in the same release PR.
+- Preregistration v0.3 at cb941/ awaits ChatGPT (R187); P0116 extension wording (R188). Open: rest of Q-17 (CB-057, 064, 065, 073, 874-876, 904).
+
 # Claude (live session) — CB-940: R176, R181-R183, collision theorem (31 December 2026)
 
 STANDING RULES as in CB-926. CB-940: P0108 v2.05.
