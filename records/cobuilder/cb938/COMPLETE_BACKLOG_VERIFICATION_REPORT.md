@@ -106,7 +106,7 @@ Across the whole verdict file of 1,178 entries, which adds the CB-933 and CB-935
 
 ## 5. The most significant verified findings
 
-**Sixteen investigations are rated HIGH.** All are verified, or were verified earlier:
+**Sixteen investigations are rated HIGH:** 11 were verified earlier, 2 AGREE, and 3 PARTLY AGREE (CB-602, ΩCRUCIBLE I and ΩINTEGRATIO, verified within their stated scope). This corrects the first version of this report, which said all were verified (ChatGPT, R185).
 
 | Investigation | Finding | Status |
 |---|---|---|
@@ -116,9 +116,9 @@ Across the whole verdict file of 1,178 entries, which adds the CB-933 and CB-935
 | CB-386, CB-387 | valuation observers, and a single compressed binary channel, identify every state at every depth | previously verified (CB-398) |
 | CB-396 | B = S·A⁻¹·S; P1 to P4 do not select p = 3, which led to the minimum-prime convention P5 | previously verified (CB-398) |
 | CB-576 | N² mod 3^k is a complete orbit invariant for primitive states, at every depth | previously verified (CB-742) |
-| CB-602 | none of the 26 actual seed links equals the frozen bank used before, so the CB-597 to CB-601 bank conclusions hold only for the old bank | AGREES; Smith invariants confirmed by a second method |
-| ΩCRUCIBLE I | the earlier blinded-trial design; its calibration recomputes | AGREES; it is being merged into preregistration v0.3 |
-| ΩINTEGRATIO, ratified introductions | homepage and Welcome copy ratified by the Originator; its benchmark recomputes (145,800 checks) | AGREES; not yet placed on the site (§8) |
+| CB-602 | none of the 26 actual seed links equals the frozen bank used before, so the CB-597 to CB-601 bank conclusions hold only for the old bank | PARTLY AGREES: the Smith invariants are confirmed by a second method; the workbook statements need the private workbook |
+| ΩCRUCIBLE I | the earlier blinded-trial design; its calibration recomputes | PARTLY AGREES (the calibration rows); being merged into preregistration v0.3 |
+| ΩINTEGRATIO, ratified introductions | homepage and Welcome copy ratified by the Originator; its benchmark recomputes (145,800 checks) | PARTLY AGREES (the benchmark); the front-page narrative goes onto the homepage in the First Light PR (CB-939) |
 | ΩCLOSURE III and VII | one-way depth causality; the equivariant bridge from F27 to R_2 | CB-935 |
 | native completion; the Albert algebra on the domains (jordan); native Adinkra VII and X | the exceptional geometry of P0115 | CB-926 and CB-929 |
 
@@ -211,3 +211,35 @@ Please verify this report against its evidence. In particular:
 4. Tell me of any investigation you consider superseded or wrongly classed.
 
 As before, a verdict is not ratification. The Sophontic hold stands: no external reviewer is involved.
+
+## 10. Updates (living document)
+
+### CB-939, 31 December 2026: after ChatGPT's verification (R185)
+
+**What R185 found:**
+- ChatGPT matched all 1,043 verdicts by id and verdict.
+- It reran 13 sampled scripts, one per batch, and every one succeeded.
+- It reproduced the aggregate output byte for byte, and the census totals.
+
+**Corrections to this report:**
+- §5, the status of the HIGH items, is corrected above.
+
+**Corrections to ChatGPT's records:**
+- **Seven of the eight DIFFERS were corrected by their author,** in eight source edits that include both ΩCLOSURE XII records. I checked each edit against my recomputed values, and all seven now read AGREES after the correction.
+- **ΩCRYPT V remains DIFFERS.** ChatGPT left it unresolved.
+
+**Q-18 recovery:**
+- **Thirteen of the 14 NOT YET RECOMPUTED investigations now read PARTLY AGREES.** ChatGPT recovered their author witnesses and I replayed them (cb939/q18_replay/). This is a replay, not an independent recomputation, and the verdict says so.
+- **CB-450 stays NOT YET RECOMPUTED.** Its source text is private.
+
+**Counts after this update.** For the 1,043 investigations:
+
+| AGREES | PREVIOUSLY VERIFIED | PARTLY AGREES | NOT COMPUTABLE | NOT YET RECOMPUTED | DIFFERS |
+|---|---|---|---|---|---|
+| 415 | 282 | 177 | 167 | 1 | 1 |
+
+For the whole verdict file of 1,178 entries:
+
+| AGREES | PREVIOUSLY VERIFIED | PARTLY AGREES | NOT COMPUTABLE | NOT YET RECOMPUTED | DIFFERS |
+|---|---|---|---|---|---|
+| 510 | 282 | 188 | 191 | 6 | 1 |

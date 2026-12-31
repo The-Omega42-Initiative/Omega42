@@ -1,0 +1,5 @@
+Counter({('shallow', 'DETERMINED'): 37584, ('norm_squared', 'DETERMINED'): 35856, ('state', 'DETERMINED'): 34992, ('state', 'INCONSISTENT'): 8640, ('shallow', 'INCONSISTENT'): 8640, ('norm_squared', 'INCONSISTENT'): 8640, ('state', 'AMBIGUOUS'): 3024, ('norm_squared', 'AMBIGUOUS'): 2160, ('shallow', 'AMBIGUOUS'): 432}) 139968
+state {'status': 'AMBIGUOUS', 'count': 3, 'witness': ((2, 2), (2, 5)), 'next_cost_phase': (2, 5)}
+shallow {'status': 'DETERMINED', 'count': 3, 'value': (2, 2)}
+norm_squared {'status': 'AMBIGUOUS', 'count': 3, 'witness': ((2, 2), (2, 5)), 'next_cost_phase': (2, 5)}
+inconsistent {'status': 'INCONSISTENT', 'count': 0}

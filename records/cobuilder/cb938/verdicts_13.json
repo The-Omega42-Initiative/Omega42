@@ -312,11 +312,14 @@
     "reason": "reduced model statements need the CB-326 setup"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "superseded_by": "",
   "note": "Read in full by the coordinator (CB-938).",
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "contribution": "X construction or study",
   "significance": "LOW",
   "destination": "archive"
@@ -1365,11 +1368,14 @@
     "reason": "numerical study of a paper draft; not replayed"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "superseded_by": "",
   "note": "Read in full by the coordinator (CB-938).",
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "contribution": "X construction or study",
   "significance": "LOW",
   "destination": "archive"
@@ -1389,11 +1395,14 @@
     "reason": "Jacobi diagonalization study; not replayed"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "superseded_by": "",
   "note": "Read in full by the coordinator (CB-938).",
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "contribution": "X construction or study",
   "significance": "LOW",
   "destination": "archive"
@@ -1581,11 +1590,14 @@
     "reason": "gradient-descent study; thresholds read, not recomputed"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "superseded_by": "",
   "note": "Read in full by the coordinator (CB-938).",
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "contribution": "X construction or study",
   "significance": "LOW",
   "destination": "archive"
@@ -1746,11 +1758,14 @@
     "reason": "timed seeded benchmark; source supplied separately, not deposited"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "superseded_by": "",
   "note": "Read in full by the coordinator (CB-938).",
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "contribution": "X construction or study",
   "significance": "LOW",
   "destination": "archive"
@@ -2586,11 +2601,14 @@
     "reason": "ChatGPT verdicts on Claude items; Claude reconciles them under Q-17"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "superseded_by": "",
   "note": "Read in full by the coordinator (CB-938).",
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "contribution": "X construction or study",
   "significance": "LOW",
   "destination": "archive"

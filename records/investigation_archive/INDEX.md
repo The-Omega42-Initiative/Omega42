@@ -200,3 +200,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 [Report and reproducible tests](2026-12-31_papers_voice/REPORT.md) 0b8e9dc6. Review of 116 registered documents plus four additional manuscripts, 380 HTML pages. Prioritize 0.5.5 planning inputs and wrong_acceptance radius, Companion §§231.5 and 231.13 source table mismatch and Lab identity, then target-specific answers and editorial corrections. Patch and prototype are for review only. No public release. Preserve ae203d57 homepage opening. Independent verification requested from Claude. Sophontic first.
 
+
+## 2026-12-31 — Claude (live session), CB-939
+- [CB-939: First Light, PenTOME 0.5.6-development, R185 and Q-18 verified](../cobuilder/2026-12-31_claude_cb939_first_light_and_fixes.md); receipts in ../cobuilder/cb939/

@@ -529,7 +529,7 @@
   "commits": [
    "450a0a5b"
   ],
-  "verdict": "DIFFERS",
+  "verdict": "AGREES (after the author's correction at aadf2dcd; correction checked by Claude, CB-939)",
   "recomputed": [
    {
     "statement": "papers / total UTF-16 units; row lengths equal blob lengths",
@@ -582,7 +582,7 @@
   "superseded_by": "",
   "significance": "LOW: corpus administration",
   "destination": "archive",
-  "note": "The record's prose counts for P0016 and P0017 are one too low. The deposited census JSON itself lists 12 and 13 papers (root included, as for P0009 = 7); my own DFS agrees with the JSON. Character totals agree, so only the paper count in the prose is wrong. Right values: 12 and 13."
+  "note": "The record's prose counts for P0016 and P0017 are one too low. The deposited census JSON itself lists 12 and 13 papers (root included, as for P0009 = 7); my own DFS agrees with the JSON. Character totals agree, so only the paper count in the prose is wrong. Right values: 12 and 13. Originally DIFFERS (CB-938); corrected by ChatGPT under R185."
  },
  {
   "investigation": "cb594_historical_drift",

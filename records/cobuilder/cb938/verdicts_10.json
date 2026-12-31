@@ -2951,7 +2951,7 @@
   "commits": [
    "16b68a90"
   ],
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "recomputed": [],
   "not_recomputed": [
    {
@@ -2959,7 +2959,10 @@
     "reason": "phase alignment and sheet labelling rules (lexicographic ties, deterministic enumeration) are not fully specified, so the failure counts are convention-dependent; not reached in this pass"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "contribution": "X adopted state-dependent operators; O equivariance obstruction",
   "superseded_by": "",
@@ -3135,7 +3138,7 @@
   "commits": [
    "334251c9"
   ],
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "recomputed": [],
   "not_recomputed": [
    {
@@ -3147,7 +3150,10 @@
     "reason": "administration"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "contribution": "F public essay; administration",
   "superseded_by": "",
@@ -3243,7 +3249,7 @@
   "commits": [
    "e592deda"
   ],
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "recomputed": [],
   "not_recomputed": [
    {
@@ -3251,7 +3257,10 @@
     "reason": "source deposited at a separate commit and belongs to the NATIVE X review; not reached in this pass"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "contribution": "administration",
   "superseded_by": "",

@@ -1,0 +1,2 @@
+cases 46656 inconsistent 8640 full state ambiguous 3024 of those, state mod 3 determined 2592
+example [(2, 2), (2, 5), (2, 8)] mod 3 {(2, 2)} N^2 mod 9 [1, 4, 7] step 5 separates True step 8 separates 1

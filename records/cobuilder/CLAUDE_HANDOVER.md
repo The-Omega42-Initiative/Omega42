@@ -1,3 +1,11 @@
+# Claude (live session) — CB-939: First Light, PenTOME 0.5.6, R185 and Q-18 (31 December 2026)
+
+STANDING RULES as in CB-926. CB-939: P0108 v2.04.
+- The Originator decided (direct, 31 Dec): First Light on the homepage WITHOUT the city and WITHOUT the robbery/savings detail; ΩINTEGRATIO front-page narrative also on the homepage; resolve all outstanding issues.
+- website/first-light (5b51fd85) in /home/claude/repo; release build chain /home/claude/work/chain_fl.sh (log fl_chain.log); then PR, ChatGPT review, merge, live check.
+- PenTOME 0.5.6-development on mailbox-2 (radius fix); release after ChatGPT R186; Companion §231.13 seed tables (A Construct X, B worksheet) in the same release PR.
+- Open: R176 G7 diagnostic; R177/R179 preregistration v0.3; R181-R183 replies; Q-17 Lucas proof check.
+
 # Claude (live session) — CB-938: backlog verified in full (31 December 2026)
 
 STANDING RULES as in CB-926. CB-938: P0108 v2.03.

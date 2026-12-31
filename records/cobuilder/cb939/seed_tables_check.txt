@@ -1,0 +1,8 @@
+labels 26 | table A in seed-map.csv equals seed_offsets.json mod 9: True []
+A distinct offsets mod 9: 19 | opposite pairs: 19
+B distinct offsets mod 9: 15 | opposite pairs: 23
+pairings only in A: ['N3-P6', 'N6-P3', 'T1-T3', 'T2-T4'] | only in B: ['N3-N6', 'N3-P3', 'N6-P6', 'P3-P6', 'T1-T2', 'T1-T4', 'T2-T3', 'T3-T4']
+A generated subgroup mod 9: 729 | mod 27: 531441
+B generated subgroup mod 9: 729 | mod 27: 59049
+A partner pairs: 13 | mutual and exact negatives: True
+B partner pairs: 13 | mutual and exact negatives: True

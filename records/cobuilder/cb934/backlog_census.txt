@@ -3,14 +3,14 @@
   "total": 519,
   "states": {
    "independently verified": 166,
-   "independently verified (CB-938 verdict)": 149,
-   "partially verified": 85,
+   "independently verified (CB-938 verdict)": 151,
+   "partially verified": 86,
    "examined (nothing to compute)": 56,
    "integrated into PenTOME or the canon": 21,
    "integrated into a living paper": 20,
    "examined (administrative, nothing to verify)": 10,
-   "returned for correction": 5,
-   "examined, not yet recomputed": 3,
+   "returned for correction": 3,
+   "examined, not yet recomputed": 2,
    "examined, not yet verified": 2,
    "superseded": 1,
    "not yet examined": 1
@@ -27,18 +27,18 @@
   "CORRECTED": 3
  },
  "B_mailbox2_chatgpt": {
-  "files": 1350,
-  "investigations": 1296,
-  "series": 963,
+  "files": 1356,
+  "investigations": 1300,
+  "series": 967,
   "states": {
-   "independently verified (verdict recorded)": 690,
-   "independently verified (a DERIVED row names its commit)": 246,
+   "independently verified (verdict recorded)": 694,
+   "independently verified (a DERIVED row names its commit)": 250,
+   "partially verified (verdict recorded)": 177,
    "examined, nothing to compute (verdict recorded)": 167,
-   "partially verified (verdict recorded)": 164,
-   "examined, not yet recomputed (verdict recorded)": 14,
-   "returned for correction (verdict DIFFERS)": 8,
-   "not yet examined": 3,
-   "examined (a Claude record cites its file or commit)": 3,
+   "examined (a Claude record cites its file or commit)": 5,
+   "not yet examined": 4,
+   "examined, not yet recomputed (verdict recorded)": 1,
+   "returned for correction (verdict DIFFERS)": 1,
    "series examined, this item not cited (partially examined)": 1
   }
  },

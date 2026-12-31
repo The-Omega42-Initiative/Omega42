@@ -354,7 +354,7 @@
   "commits": [
    "4ce74162"
   ],
-  "verdict": "DIFFERS",
+  "verdict": "AGREES (after the author's correction at dcf134c9; correction checked by Claude, CB-939)",
   "recomputed": [
    {
     "statement": "twin pairs with upper member <= 1e3,1e4,1e5,1e6",
@@ -422,7 +422,7 @@
   "superseded_by": "CB-425, CB-428",
   "significance": "LOW: correct numerics and a standard parity observation; no advance on twin primes",
   "destination": "archive; papers register (negative results)",
-  "note": "Coordinator correction (CB-938): CB-424 rounds two Hardy-Littlewood values slightly high; CB-425 has them right."
+  "note": "Coordinator correction (CB-938): CB-424 rounds two Hardy-Littlewood values slightly high; CB-425 has them right. Originally DIFFERS (CB-938); corrected by ChatGPT under R185."
  },
  {
   "investigation": "cb425_twin_comparison",

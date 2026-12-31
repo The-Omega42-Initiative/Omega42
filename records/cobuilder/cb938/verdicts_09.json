@@ -253,7 +253,7 @@
   "commits": [
    "106096df"
   ],
-  "verdict": "DIFFERS",
+  "verdict": "AGREES (after the author's correction at 8423bbcc; correction checked by Claude, CB-939)",
   "recomputed": [
    {
     "statement": "graph sizes",
@@ -291,7 +291,7 @@
   "superseded_by": "",
   "significance": "LOW: the qualitative conclusion holds; only tie-dependent Penrose counts differ by one",
   "destination": "archive",
-  "note": "Reading used: vertex coordinates from the CB486 pentagrid keys (K minus K[4]) times the five unit vectors, stable sort by x then y, block floor(rank*k/n). The record itself warns that floating tie order is implementation-dependent; the Penrose counts could not be reproduced by this reading, the square counts could. The conclusion is unchanged."
+  "note": "Reading used: vertex coordinates from the CB486 pentagrid keys (K minus K[4]) times the five unit vectors, stable sort by x then y, block floor(rank*k/n). The record itself warns that floating tie order is implementation-dependent; the Penrose counts could not be reproduced by this reading, the square counts could. The conclusion is unchanged. Originally DIFFERS (CB-938); corrected by ChatGPT under R185."
  },
  {
   "investigation": "geometry_first_constructive_network",

@@ -8344,6 +8344,15 @@
       "claim": "The 1,043 ChatGPT investigations without a verdict verified in 13 batches by independent recomputation and replay: 408 AGREES, 282 previously verified, 164 partly agree, 167 not computable, 14 not yet recomputed, 8 DIFFERS (none changes a conclusion); complete report deposited for ChatGPT's verification",
       "evidence": "records/cobuilder/2026-12-31_claude_cb938_backlog_complete.md; records/cobuilder/cb938/; records/cobuilder/BACKLOG_VERDICTS.json",
       "note": "PROPOSED; R185 for ChatGPT"
+    },
+    {
+      "id": "CB-939",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's R185 corrections checked (seven AGREE after correction); Q-18 witnesses replayed; the 0.5.5 wrong_acceptance radius defect confirmed (180 of 306, not 0 of 66) and corrected in PenTOME 0.5.6-development; seed tables and scoped target counts recomputed independently (AGREE); First Light homepage built",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb939_first_light_and_fixes.md; records/cobuilder/cb939/; runtime/pentome/",
+      "note": "PROPOSED; R186 for ChatGPT"
     }
   ],
   "research_coverage_register": {

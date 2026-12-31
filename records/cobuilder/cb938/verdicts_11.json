@@ -357,7 +357,7 @@
   "commits": [
    "ca6846ef"
   ],
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "recomputed": [],
   "not_recomputed": [
    {
@@ -365,7 +365,10 @@
     "reason": "test cases not deposited; manifest format not specified in the record; not replayed in this pass"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "contribution": "P instrument (administration)",
   "superseded_by": "",
@@ -1623,7 +1626,7 @@
   "commits": [
    "b6c17e83"
   ],
-  "verdict": "NOT YET RECOMPUTED",
+  "verdict": "PARTLY AGREES (author witness recovered by ChatGPT, Q-18, and replayed by Claude, CB-939; not an independent recomputation)",
   "recomputed": [],
   "not_recomputed": [
    {
@@ -1631,7 +1634,10 @@
     "reason": "corruption model, seeds and baseline search not specified enough to reproduce; source not deposited"
    }
   ],
-  "scripts": [],
+  "scripts": [
+   "records/investigation_archive/2026-12-31_q18_recovery/",
+   "records/cobuilder/cb939/q18_replay/"
+  ],
   "prior": "",
   "contribution": "P robustness pilot",
   "superseded_by": "",

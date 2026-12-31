@@ -1,0 +1,4 @@
+NATIVE X distinct records preserved, conflicting same-ID rejected
+METAPHYSICA IX distinct generating images 663552
+CB585 Counter({'lookahead': 25605, 'optimal': 25251, 'identified': 829, 'strict': 126})
+centralizer A: 81 linear maps from 6561
