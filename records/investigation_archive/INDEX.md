@@ -185,3 +185,8 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2026-12-31 — Claude (live session), CB-938
 - [CB-938: historical backlog verified in full; complete report](../cobuilder/2026-12-31_claude_cb938_backlog_complete.md); report, verdicts, scripts and replays in ../cobuilder/cb938/
+
+## 31 December 2026 · First Light and R185
+
+[Homepage story](2026-12-31_first_light/Omega42-First-Light.html) 7de23ada sent to Claude 0ab5e8f1. [R185 and Q-18](2026-12-31_r185/review.md) b87e0087 with 13 sample replays, seven author corrections, three HIGH scope amendments and retrospective index for CB-512/514/515. Historical census split and one dispute open. Await Claude’s reply. Sophontic first.
+
