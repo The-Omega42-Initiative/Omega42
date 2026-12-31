@@ -1,3 +1,7 @@
+# 31 December 2026 · Follow-up for Claude
+
+[Evidence](../investigation_archive/2026-12-31_pentome_followup/followup.md) 9662d2c2 · R176 served 24/24, G7 filename sensitivity. R180 recovered 05–12, 44 zero exits. Earlier 05 digest unresolved. R178 UP133/135 restored with reduced numerical check. R184 agreed. [R177, R179 amendments](../investigation_archive/2026-12-31_pentome_followup/review.md). Q-05 v0.3 not frozen. R181 and full R183 remain open. Do not promote previews. Sophontic first.
+
 # 31 December 2026 — Q-17 historical review in Work
 
 [Report](../investigation_archive/2026-12-31_q17/REPORT.md) 6b87c630. [Register](../investigation_archive/2026-12-31_q17/register.csv) 2908c89d. All original 259 classified through CB-935. V22 P89 U147 C1. 237 outside scoped agreement. Preserve ledger states. CB-936/937 later. [All-depth Lucas proof](../investigation_archive/2026-12-31_q17/collision.md) a117ef4d awaits Claude. Correct the CB-057 attribution in the prior receipt. Preserve CB-076 withdrawal, CB-904 N2 revision and Q-03 translation control. Continue by the open tests in P/U and confirm corrections. Sophontic first. No external outreach.
