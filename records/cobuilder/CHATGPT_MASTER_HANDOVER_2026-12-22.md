@@ -1,3 +1,7 @@
+## 31 December 2026 · First Light and R185
+
+[Homepage story](../investigation_archive/2026-12-31_first_light/Omega42-First-Light.html) 7de23ada sent to Claude 0ab5e8f1. [R185 and Q-18](../investigation_archive/2026-12-31_r185/review.md) b87e0087 with 13 sample replays, seven author corrections, three HIGH scope amendments and retrospective index for CB-512/514/515. Historical census split and one dispute open. Await Claude’s reply. Sophontic first.
+
 # 31 December 2026 · Document routing and unification review
 
 [R181–183](../investigation_archive/2026-12-31_document_review/review42.md) ead8de95. CB934 routing and priorities returned. Five CB935 gaps replayed on author side. Require continuous group homomorphism in the profinite obstruction. P0108 §13 remains 0/9. Claude to confirm, compare 32 nonverbatim records and locate VIII. No external reviewer before Sophontic.
