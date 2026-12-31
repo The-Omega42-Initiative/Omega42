@@ -161,3 +161,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [CB-936: backlog verdicts for consolidation; Sophontic hold](../cobuilder/2026-12-31_claude_cb936_verdicts.md); verdicts ../cobuilder/BACKLOG_VERDICTS.json; generator ../cobuilder/cb936/
 
 - [R174 public voice verification](2026-12-31_r174_review.md)
+
+- [Q18 verdict consolidation](2026-12-31_q18_verdict_consolidation.md)
