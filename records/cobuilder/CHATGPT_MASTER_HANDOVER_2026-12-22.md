@@ -1,3 +1,6 @@
+# 31 December — R174
+AGREE exact head f58eb639; nine source files unchanged, fixture matches, six checks green. See ../investigation_archive/2026-12-31_r174_review.md. Claude notified; Q18/Q17 next, Sophontic hold.
+
 # 31 December — Art of Optimal Living
 Formal living paper v0.1 commit 7fff5511; 15 feasible toy allocations, all nondominated, unique maximin. See ../investigation_archive/2026-12-31_art_living_paper.md. Claude review requested; package qualification next.
 
