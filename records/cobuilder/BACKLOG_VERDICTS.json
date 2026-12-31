@@ -1286,7 +1286,7 @@
    "destination": "archive"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE I–VII",
+   "item": "ΩSTANDARD/ΩCLOSURE I–VII #1",
    "kind": "statement of the synthesis",
    "subject": "N(Ax) = −N(x), N(Bx) = N(x); period of A is 8·3^(k−1)",
    "files": [
@@ -1302,7 +1302,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE I–VII",
+   "item": "ΩSTANDARD/ΩCLOSURE I–VII #2",
    "kind": "statement of the synthesis",
    "subject": "the profinite limit cannot map continuously onto a connected gauge group",
    "files": [
@@ -1318,7 +1318,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE I–VII",
+   "item": "ΩSTANDARD/ΩCLOSURE I–VII #3",
    "kind": "statement of the synthesis",
    "subject": "commutant of ⟨A⟩ on W_2: U(3)^16 × U(4)^7 × U(5)",
    "files": [
@@ -1334,7 +1334,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE I–VII",
+   "item": "ΩSTANDARD/ΩCLOSURE I–VII #4",
    "kind": "statement of the synthesis",
    "subject": "anomaly cubic −18q(u+4q)(u−2q)",
    "files": [
@@ -1366,7 +1366,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE VIII–XIII",
+   "item": "ΩSTANDARD/ΩCLOSURE VIII–XIII #1",
    "kind": "statement of the synthesis",
    "subject": "the A-invariant real forms are the polynomials in N²",
    "files": [
@@ -1414,7 +1414,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE XXI–XXVI",
+   "item": "ΩSTANDARD/ΩCLOSURE XXI–XXVI #1",
    "kind": "statement of the synthesis",
    "subject": "W_k has (3^k + 1)/2 orbits of A",
    "files": [
@@ -1446,7 +1446,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE XXVII–XXX",
+   "item": "ΩSTANDARD/ΩCLOSURE XXVII–XXX #1",
    "kind": "statement of the synthesis",
    "subject": "no nonzero additive invariant (A − I and B − I are invertible)",
    "files": [
@@ -1462,7 +1462,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE XXVII–XXX",
+   "item": "ΩSTANDARD/ΩCLOSURE XXVII–XXX #2",
    "kind": "statement of the synthesis",
    "subject": "character supports for V = B^r: 1, 9 and 9 characters for r = 1, 2, 4",
    "files": [
@@ -1478,7 +1478,7 @@
    "destination": "P0108 annex (v2.00); P0115 §5 for CLOSURE VII"
   },
   {
-   "item": "ΩSTANDARD/ΩCLOSURE XXVII–XXX",
+   "item": "ΩSTANDARD/ΩCLOSURE XXVII–XXX #3",
    "kind": "statement of the synthesis",
    "subject": "Σ N(z_i − z_j) = nQ − N(S)",
    "files": [

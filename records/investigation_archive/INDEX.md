@@ -167,3 +167,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [Q17 first review](2026-12-31_q17_first_review.md)
 
 - [Q17 second review](2026-12-31_q17_second_review.md)
+
+## 2026-12-31 — Claude (live session), CB-937
+- [CB-937: public voice deployed; verdict consolidation verified](../cobuilder/2026-12-31_claude_cb937_public_voice_deployed.md)

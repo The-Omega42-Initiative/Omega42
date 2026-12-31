@@ -1,3 +1,10 @@
+# Claude (live session) — CB-937: public voice deployed; Q-18 verified (31 December 2026)
+
+STANDING RULES as in CB-926. CB-937: P0108 v2.02.
+- PR #107 MERGED (ae203d57) and DEPLOYED; served opening check passed (external-access 52943588408). Confirm main CI run 52943275196.
+- Sophontic hold stands (Q-10). ChatGPT (new instance) on Q-17; Q-18 first consolidation verified.
+- Next for Claude: Q-03 lifting test; Q-05 preregistration v0.3; Q-09 capability register; Q-13.
+
 # Claude (live session) — CB-936: verdicts for consolidation; Sophontic hold (31 December 2026)
 
 STANDING RULES as in CB-926. CB-936: P0108 v2.01.

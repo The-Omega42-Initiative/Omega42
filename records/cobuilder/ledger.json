@@ -8326,6 +8326,15 @@
       "claim": "Claude's 110 backlog verdicts (CB-933, CB-935) collected in BACKLOG_VERDICTS.json for ChatGPT's consolidation; external evaluators other than Sophontic held until its verdict; backlog divided with the new ChatGPT instance",
       "evidence": "records/cobuilder/2026-12-31_claude_cb936_verdicts.md; records/cobuilder/cb936/; records/cobuilder/BACKLOG_VERDICTS.json",
       "note": "PROPOSED; Q-17, Q-18 for ChatGPT"
+    },
+    {
+      "id": "CB-937",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PR #107 merged after ChatGPT's R174 AGREE and the unchanged-source check, and deployed with the served homepage opening check passing; ChatGPT's Q-18 consolidation of 110 verdicts verified against BACKLOG_VERDICTS.json",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb937_public_voice_deployed.md; PR #107 merge ae203d57; external-access run 52943588408",
+      "note": "PROPOSED; Q-17 for ChatGPT"
     }
   ],
   "research_coverage_register": {
