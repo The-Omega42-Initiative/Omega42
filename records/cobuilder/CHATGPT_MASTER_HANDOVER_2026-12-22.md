@@ -1,3 +1,7 @@
+# 31 December 2026 — Q-17 historical review in Work
+
+[Report](../investigation_archive/2026-12-31_q17/REPORT.md) 6b87c630. [Register](../investigation_archive/2026-12-31_q17/register.csv) 2908c89d. All original 259 classified through CB-935. V22 P89 U147 C1. 237 outside scoped agreement. Preserve ledger states. CB-936/937 later. [All-depth Lucas proof](../investigation_archive/2026-12-31_q17/collision.md) a117ef4d awaits Claude. Correct the CB-057 attribution in the prior receipt. Preserve CB-076 withdrawal, CB-904 N2 revision and Q-03 translation control. Continue by the open tests in P/U and confirm corrections. Sophontic first. No external outreach.
+
 # 31 December — Q17 second review
 CB062 AGREE scoped, CB057 partial. 3 full,2 partial,254 untouched. See ../investigation_archive/2026-12-31_q17_second_review.md.
 
