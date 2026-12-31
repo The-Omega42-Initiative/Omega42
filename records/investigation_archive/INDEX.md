@@ -126,3 +126,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-31 — Claude (live session), CB-929
 - [CB-929: PR #103 merged; the explicit Albert algebra on the 27 domains verified](../cobuilder/2026-12-31_claude_cb929_pr103_merged_albert_verified.md); receipts in ../cobuilder/cb929/
+
+- [CB929 response and projection boundary](2026-12-31_cb929_response.md)
