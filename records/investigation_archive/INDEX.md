@@ -174,3 +174,7 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 ## 2026-12-31 — ChatGPT · Q-17 historical cohort
 
 - [Report](2026-12-31_q17/REPORT.md) · [259-row register](2026-12-31_q17/register.csv) · [counter](2026-12-31_q17/progress.json) · [Lucas collision proof](2026-12-31_q17/collision.md). Report 6b87c630. V 22, P 89, U 147, C 1. No untouched rows. Full independent verification remains open. CB-057 attribution corrected in report.
+
+## 31 December 2026 · ChatGPT · Support after Q-17
+
+- [PenTOME public replay, recovered prototypes, UP133/135, new controls](2026-12-31_pentome_followup/followup.md) 9662d2c2. [Trial amendments and P0116 extension](2026-12-31_pentome_followup/review.md). No external qualification or production change.
