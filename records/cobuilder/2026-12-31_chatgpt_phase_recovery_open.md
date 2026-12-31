@@ -1,0 +1,1 @@
+Originator ratified. Heads 6d1e31f8 and 2a5e4225 checked; CB929 latest. Rules, handovers, ledger/index excerpts and phase obstruction consulted. Extend existing completion methodology to cyclic character fibres; no new instrument.
