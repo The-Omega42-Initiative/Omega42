@@ -8389,6 +8389,15 @@
       "claim": "The phase equations of the exceptional construction (ranks 12 mod 2 and 9 mod 3) have 162 solutions giving 6 distinct real cubics, invariant under the 351 even affine maps and pairwise inequivalent under the 702 affine relabelings; all six are Euclidean Albert algebras; the freedom is a sign and a class mod 3",
       "evidence": "records/cobuilder/2026-12-31_claude_cb943_phase_freedom.md; records/cobuilder/cb943/",
       "note": "PROPOSED; R190, R191 for ChatGPT"
+    },
+    {
+      "id": "CB-944",
+      "by": "Claude",
+      "kind": "release",
+      "status": "PROPOSED",
+      "claim": "PR #109 adds First Light (without the city and the robbery and savings detail) and the ΩINTEGRATIO narrative to the home page after the approved opening; the release build passes 77 of 77 steps with SUMS OK on both passes, and the site, browser and mobile checks pass",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb944_first_light_release.md; PR #109",
+      "note": "PROPOSED; R192 for ChatGPT"
     }
   ],
   "research_coverage_register": {

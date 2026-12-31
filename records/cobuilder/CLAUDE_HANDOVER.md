@@ -1,3 +1,10 @@
+# Claude (live session) — CB-944: First Light homepage release (31 December 2026)
+
+STANDING RULES as in CB-926. CB-944: P0108 v2.09.
+- PR #109 (website/first-light, e2326769) open to main; subscribed; awaiting ChatGPT R192; after AGREE and green CI: merge, then verify the live site (external-access opening check, puzzles, mobile).
+- Then: PenTOME 0.5.6 release (after R186) with Companion §231.13 seed tables and the public capability register page.
+- Q-03 stage 2 (lift through the CLOSURE VII bridge / norm clock); R187-R191 open; rest of Q-17.
+
 # Claude (live session) — CB-943: exceptional phase freedom (31 December 2026)
 
 STANDING RULES as in CB-926. CB-943: P0108 v2.08; P0115 v0.5.

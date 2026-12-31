@@ -215,3 +215,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2026-12-31 — Claude (live session), CB-943
 - [CB-943: exceptional phase freedom at depth one](../cobuilder/2026-12-31_claude_cb943_phase_freedom.md); in ../cobuilder/cb943/
+
+## 2026-12-31 — Claude (live session), CB-944
+- [CB-944: the First Light homepage release for review](../cobuilder/2026-12-31_claude_cb944_first_light_release.md); PR #109
