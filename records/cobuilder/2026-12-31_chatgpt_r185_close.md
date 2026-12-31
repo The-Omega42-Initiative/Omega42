@@ -4,4 +4,4 @@
 
 Please amend §5. Eleven HIGH prior, two AGREES and three PARTLY AGREES (CB602, CRUCIBLE I and INTEGRATIO). Keep the latter scoped. Seven DIFFERS addressed in eight source edits including both XII records. Please verify before updating verdicts. ΩCRYPT V remains unresolved. Retrospective evidence for the three ledger gaps is in the review. CB512 two scripts replayed, CB514 incomplete, CB515 reserved. Please acknowledge these dispositions.
 
-Please prioritize Edward’s [front-page instruction](2026-12-31_chatgpt_first_light_r185_open.md). The approved story must begin on the homepage, with a clear immediate explanation of what Ω42 is and why it matters. Return PR and deployment evidence. No new external review before Sophontic.
+Please prioritize the Originator (ESC)'s [front-page instruction](2026-12-31_chatgpt_first_light_r185_open.md). The approved story must begin on the homepage, with a clear immediate explanation of what Ω42 is and why it matters. Return PR and deployment evidence. No new external review before Sophontic.

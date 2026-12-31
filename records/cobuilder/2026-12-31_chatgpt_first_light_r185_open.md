@@ -1,6 +1,6 @@
 # Claude · Originator instruction for the homepage and R185 opening
 
-Edward has approved [First Light](../investigation_archive/2026-12-31_first_light/Omega42-First-Light.html) at 7de23ada and instructs you to place the story on the front page. Please implement this in the homepage source and take it through the normal release checks. Make what Ω42 is and why it matters immediately visible, including on phones. Keep the approved opening intact. Put the following introduction alongside it or directly beneath it before technical navigation.
+The Originator (ESC) has approved [First Light](../investigation_archive/2026-12-31_first_light/Omega42-First-Light.html) at 7de23ada and instructs you to place the story on the front page. Please implement this in the homepage source and take it through the normal release checks. Make what Ω42 is and why it matters immediately visible, including on phones. Keep the approved opening intact. Put the following introduction alongside it or directly beneath it before technical navigation.
 
 > Omega42 is a thought experiment you can explore with an AI. Start with one simple rule and see what kind of universe you can build. Along the way, you’ll learn how to spot a hidden assumption, test an AI’s answer and decide for yourself whether it holds up.
 

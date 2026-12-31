@@ -61,6 +61,13 @@ p = X.plan(basis, GRID, 3, errors=1)
 check("omegacompletion_ext", "one-error designs: 6 observations minimum, 4 optimal designs", p["minimum_observations"] == 6 and len(p["optimal_designs"]) == 4, p["minimum_observations"])
 wa = X.wrong_acceptance(basis, p["optimal_designs"][0], 3, lambda x: x[0] * x[0])
 check("omegacompletion_ext", "a wrong model (an a^2 term) is wrongly accepted at a measured rate, never on clean words", wa["accepted"] > 0 and wa["accepted_clean"] == 0, "%.4f" % wa["rate"])
+w2 = X.wrong_acceptance([lambda x: 1], list(range(5)), 3, lambda x: x, radius=2)
+check("omegacompletion_ext", "radius 2 counts the full Hamming ball: 180 of 306 words accepted (0.5.5 counted radius 1 only; CB-939)", (w2["accepted"], w2["accepted"] + w2["rejected"]) == (180, 306), "%d/%d" % (w2["accepted"], w2["accepted"] + w2["rejected"]))
+try:
+    X.plan(basis, GRID, 3, errors=-1); _bad = False
+except ValueError:
+    _bad = True
+check("omegacompletion_ext", "plan refuses a negative error count and honors max_size=0 (CB-939)", _bad and X.plan([lambda x: 1], [0, 1, 2], 9, max_size=0)["minimum_observations"] is None)
 t = GX.cyclic_turnpike((0, 5, 8, 12, 18), 24)
 check("omegageometria_ext", "the native set S is the only 5-set with its overlap profile, up to rotation and reflection", t["sets"] == 48 and len(t["classes_up_to_rotation"]) == 2 and len(t["classes_up_to_rotation_and_reflection"]) == 1, t["sets"])
 

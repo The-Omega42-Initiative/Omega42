@@ -63,7 +63,7 @@ def smith_invariants(A):
 
 
 def linear_fibre_size(W, m):
-    """Number of hypotheses c in (Z/m)^n with W c = 0 mod m: the fibre of every observation outcome."""
+    """Number of hypotheses c in (Z/m)^n with W c = 0 mod m: the fibre of every attainable observation outcome."""
     n = len(W[0])
     d = smith_invariants(W)
     size = m ** (n - len(d))
@@ -103,8 +103,12 @@ def design_distance(basis, points, m):
 def plan(basis, candidates, m, errors=0, max_size=None):
     """The smallest designs that identify the declared model and correct `errors` arbitrary errors.
     Returns the minimum size, the optimal designs, and the information needed (the number of coefficients)."""
+    if type(errors) is not int or errors < 0:
+        raise ValueError("errors must be a nonnegative integer")
+    if max_size is not None and (type(max_size) is not int or max_size < 0):
+        raise ValueError("max_size must be a nonnegative integer or None")
     need = 2 * errors + 1
-    for size in range(len(basis), (max_size or len(candidates)) + 1):
+    for size in range(len(basis), (len(candidates) if max_size is None else min(max_size, len(candidates))) + 1):
         best = [S for S in combinations(candidates, size) if design_distance(basis, S, m) >= need]
         if best:
             return {"model_coefficients": len(basis), "errors_corrected": errors, "minimum_observations": size,
@@ -114,13 +118,21 @@ def plan(basis, candidates, m, errors=0, max_size=None):
 
 def wrong_acceptance(basis, design, m, alternative, radius=1):
     """Risk of a wrong model: for every declared law and every alternative perturbation s * alternative(x), count the
-    received words (clean and with up to `radius` errors) that a bounded-distance decoder for the declared model
-    accepts. Returns accepted, rejected, and accepted clean words. Exhaustive over (Z/m)^len(basis) and s in 1..m-1."""
+    received words (clean and with up to `radius` errors, any radius >= 0) that a bounded-distance decoder for the
+    declared model accepts. Returns accepted, rejected, and accepted clean words. Exhaustive over (Z/m)^len(basis) and
+    s in 1..m-1. (0.5.6: the full Hamming ball of the given radius; 0.5.5 and earlier treated every radius >= 1 as 1.)"""
+    if type(radius) is not int or radius < 0:
+        raise ValueError("radius must be a nonnegative integer")
     table = set()
     def words(y):
         out = [y]
-        if radius >= 1:
-            out += [y[:i] + (v,) + y[i + 1:] for i in range(len(y)) for v in range(m) if v != y[i]]
+        for r in range(1, min(radius, len(y)) + 1):
+            for pos in combinations(range(len(y)), r):
+                for shifts in product(range(1, m), repeat=r):
+                    w = list(y)
+                    for i, t in zip(pos, shifts):
+                        w[i] = (w[i] + t) % m
+                    out.append(tuple(w))
         return out
     for c in product(range(m), repeat=len(basis)):
         y = tuple(sum(ci * f(x) for ci, f in zip(c, basis)) % m for x in design)
