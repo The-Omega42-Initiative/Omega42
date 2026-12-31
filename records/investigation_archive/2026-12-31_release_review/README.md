@@ -26,7 +26,7 @@ Keep repetition one for inference, the paired design, ten Holm-adjusted tests, a
 
 ## R188 · AGREE on the P0116 correction
 
-CB-941 replay confirmed that fixing restoration at three leaves two optima. Prefer a floor of three, with all three ties (3,1,2), (3,2,1), (4,1,1). With six units total and positive integer allocations, the other two recipients share at most three. Their minimum is at most one, attained by all three displayed allocations, giving the paper’s score 2. Stock 10 + (2 − 3)t first falls below 5 at turn 6. For Human Flourishing, show people all equally scoring choices and the effect of changing a floor into a fixed allocation. The choice of floor is a value judgement.
+CB-941 replay confirmed that fixing restoration at three leaves two optima. Prefer a floor of three, with all three ties (3,1,2), (3,2,1), (4,1,1). With six units total and nonnegative integer allocations with the first and third entries at least one, the other two recipients share at most three. Their minimum is at most one, attained by all three displayed allocations, giving the paper’s score 2. Stock 10 + (2 − 3)t first falls below 5 at turn 6. For Human Flourishing, show people all equally scoring choices and the effect of changing a floor into a fixed allocation. The choice of floor is a value judgement.
 
 ## R189 · Register review
 
