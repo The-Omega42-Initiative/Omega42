@@ -1,0 +1,4 @@
+380 Counter({('ae203d57b0db562d87975721ee40a56c323187b7',): 379, (): 1}) Counter({'normal': 51215, 'question hash': 54, 'lab route': 8}) missing H1 ['library-lib-01-bk-a.html', 'library-lib-01-bk-b.html', 'library-lib-01-pf-a.html', 'library-lib-01-pf-b.html', 'library-lib-01-pf-c.html', 'library-lib-01-pf-d.html'] duplicate IDs []
+frozen 26 matching lab vectors; 13 pairs; 19 residue vectors
+linked 0 matching lab vectors; 13 pairs; 15 residue vectors
+only frozen [('N3', 'P6'), ('N6', 'P3'), ('T1', 'T3'), ('T2', 'T4')] only linked [('N3', 'P3'), ('N6', 'P6'), ('T1', 'T2'), ('T3', 'T4')]
