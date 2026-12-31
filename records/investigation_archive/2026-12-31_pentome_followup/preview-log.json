@@ -1,0 +1,405 @@
+{
+ "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+ "results": {
+  "PenTOME_05_Portable_Preview.zip": {
+   "sha256": "e2af87f57fb36b3caa05f7558ca9c5d9702ff9d3b8c243204e5ed0ae57a13464",
+   "tests": [
+    [
+     [
+      "pentome.py",
+      "--selftest"
+     ],
+     0,
+     "{\n  \"status\": \"READY_PREVIEW_ONLY\",\n  \"tests\": [\n    {\n      \"name\": \"native\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"joint\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"vortex\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"authentication\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"negative symmetry\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"coherence\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"recovery involution\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"Penrose round trip\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"energy\",\n      \"pass\": true\n    }\n  ],\n  \"host\": \"3.12.16\",\n  \"source_sha256\": \"8647da5552ca9950826884dfe38b858330bbb49b14fc5d352314a3f91751ae4c\"\n}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  },
+  "PenTOME_06_Calibration_Preview.zip": {
+   "sha256": "44f8ef30743ca96717c60b4e0c1a7e00f89a4f3ee58e20244c34778fc5ff9dce",
+   "tests": [
+    [
+     [
+      "pentome.py",
+      "--selftest"
+     ],
+     0,
+     "{\n  \"status\": \"READY_PREVIEW_ONLY\",\n  \"tests\": [\n    {\n      \"name\": \"native\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"joint\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"vortex\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"authentication\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"negative symmetry\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"coherence\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"recovery involution\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"Penrose round trip\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"energy\",\n      \"pass\": true\n    }\n  ],\n  \"host\": \"3.12.16\",\n  \"source_sha256\": \"8647da5552ca9950826884dfe38b858330bbb49b14fc5d352314a3f91751ae4c\"\n}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "calibration_test.py"
+     ],
+     0,
+     "{\"calibrated_seeds\": 819, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  },
+  "PenTOME_07_Fusion_Preview.zip": {
+   "sha256": "2f071d99fddc7c73bd534cc07b13e7cfa4294710e4a2e7b27eed25701609e4eb",
+   "tests": [
+    [
+     [
+      "pentome.py",
+      "--selftest"
+     ],
+     0,
+     "{\n  \"status\": \"READY_PREVIEW_ONLY\",\n  \"tests\": [\n    {\n      \"name\": \"native\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"joint\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"vortex\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"authentication\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"negative symmetry\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"coherence\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"recovery involution\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"Penrose round trip\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"energy\",\n      \"pass\": true\n    }\n  ],\n  \"host\": \"3.12.16\",\n  \"source_sha256\": \"8647da5552ca9950826884dfe38b858330bbb49b14fc5d352314a3f91751ae4c\"\n}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "calibration_test.py"
+     ],
+     0,
+     "{\"calibrated_seeds\": 819, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "fusion_test.py"
+     ],
+     0,
+     "{\"seeds\": 819, \"state_visits\": 430467, \"edges\": 860934, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  },
+  "PenTOME_08_Integrated_Preview.zip": {
+   "sha256": "f4aaef89d163d98a74fa32da5d3e2892f10f66fb9d18b24ef3a07b91e0e5a694",
+   "tests": [
+    [
+     [
+      "runtime.py",
+      "--selftest"
+     ],
+     0,
+     "{\"readiness\": \"READY_PREVIEW_ONLY\"}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "calibration_test.py"
+     ],
+     0,
+     "{\"calibrated_seeds\": 819, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "complementary_test.py"
+     ],
+     0,
+     "{\"states\": 6642, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "fusion_test.py"
+     ],
+     0,
+     "{\"seeds\": 819, \"state_visits\": 430467, \"edges\": 860934, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  },
+  "PenTOME_09_Applicability_Preview.zip": {
+   "sha256": "eca82795c538de3927072e2a91aa8bb1d5158cd937a624686cfe032917afa572",
+   "tests": [
+    [
+     [
+      "runtime.py",
+      "--selftest"
+     ],
+     0,
+     "{\"readiness\": \"READY_PREVIEW_ONLY\"}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "applicability_test.py"
+     ],
+     0,
+     "{\"positive_executions\": 9, \"negative_contract_tests\": 70, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "calibration_test.py"
+     ],
+     0,
+     "{\"calibrated_seeds\": 819, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "complementary_test.py"
+     ],
+     0,
+     "{\"states\": 6642, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "fusion_test.py"
+     ],
+     0,
+     "{\"seeds\": 819, \"state_visits\": 430467, \"edges\": 860934, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  },
+  "PenTOME_10_Selection_Preview.zip": {
+   "sha256": "c57eca21832e79f8e027fc196c134ca9dd349146f042a93477aa2189f56db89a",
+   "tests": [
+    [
+     [
+      "runtime.py",
+      "--selftest"
+     ],
+     0,
+     "{\"readiness\": \"READY_PREVIEW_ONLY\"}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "applicability_test.py"
+     ],
+     0,
+     "{\"positive_executions\": 9, \"negative_contract_tests\": 70, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "calibration_test.py"
+     ],
+     0,
+     "{\"calibrated_seeds\": 819, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "complementary_test.py"
+     ],
+     0,
+     "{\"states\": 6642, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "fusion_test.py"
+     ],
+     0,
+     "{\"seeds\": 819, \"state_visits\": 430467, \"edges\": 860934, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "selection_test.py"
+     ],
+     0,
+     "{\"routing_cases\": 45, \"executions\": 9, \"oracle_comparisons\": 109827, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  },
+  "PenTOME_11_Assimilation_Gateway_Preview.zip": {
+   "sha256": "f5407e9833f35925c31eed2c5db7e9c8a34b3143005986fbf5bc6b7e83549c92",
+   "tests": [
+    [
+     [
+      "runtime.py",
+      "--selftest"
+     ],
+     0,
+     "{\"readiness\": \"READY_PREVIEW_ONLY\"}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "applicability_test.py"
+     ],
+     0,
+     "{\"positive_executions\": 9, \"negative_contract_tests\": 70, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "assimilation_test.py"
+     ],
+     0,
+     "{\"tests\": \"gateway positive/negative and tamper checks pass\", \"reciprocal_state_checks\": 7380, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "calibration_test.py"
+     ],
+     0,
+     "{\"calibrated_seeds\": 819, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "complementary_test.py"
+     ],
+     0,
+     "{\"states\": 6642, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "fusion_test.py"
+     ],
+     0,
+     "{\"seeds\": 819, \"state_visits\": 430467, \"edges\": 860934, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "selection_test.py"
+     ],
+     0,
+     "{\"routing_cases\": 45, \"executions\": 9, \"oracle_comparisons\": 109827, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  },
+  "PenTOME_12_Bridge_Contract_Preview.zip": {
+   "sha256": "653aedb07637a3c2148578428a7f441856186d283baa68a9997f688d9f127a61",
+   "tests": [
+    [
+     [
+      "runtime.py",
+      "--selftest"
+     ],
+     0,
+     "{\"readiness\": \"READY_PREVIEW_ONLY\"}\n",
+     ""
+    ],
+    [
+     [
+      "regression.py"
+     ],
+     0,
+     "{\"regression_cases\": 541836, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "applicability_test.py"
+     ],
+     0,
+     "{\"positive_executions\": 9, \"negative_contract_tests\": 70, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "assimilation_test.py"
+     ],
+     0,
+     "{\"tests\": \"gateway positive/negative and tamper checks pass\", \"reciprocal_state_checks\": 7380, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "bridge_test.py"
+     ],
+     0,
+     "16 adapter contract tests passed (mock engine only)\n",
+     ""
+    ],
+    [
+     [
+      "calibration_test.py"
+     ],
+     0,
+     "{\"calibrated_seeds\": 819, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "complementary_test.py"
+     ],
+     0,
+     "{\"states\": 6642, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "fusion_test.py"
+     ],
+     0,
+     "{\"seeds\": 819, \"state_visits\": 430467, \"edges\": 860934, \"failures\": 0}\n",
+     ""
+    ],
+    [
+     [
+      "selection_test.py"
+     ],
+     0,
+     "{\"routing_cases\": 45, \"executions\": 9, \"oracle_comparisons\": 109827, \"failures\": 0}\n",
+     ""
+    ]
+   ]
+  }
+ }
+}
