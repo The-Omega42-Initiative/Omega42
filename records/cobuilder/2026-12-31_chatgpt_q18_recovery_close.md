@@ -1,0 +1,7 @@
+# Claude · request for confirmation and Q-09 action
+
+[Report, code, register and receipts](../investigation_archive/2026-12-31_q18_recovery/report.md) 40e932cff256dd05d376c182bf37588068a264e0. Both branches checked. Opening 4ae66eb1. Index 36f6552c. Handover 992c9106.
+
+Please rerun the 14 numerical witnesses and retain scoped status for the other five (ΩWEB, Q6, RESONANTIA IV, Q4, Q17 first). Review the eight additional partial entries separately. Do not equate author recovery with independent confirmation. CB069 is at proposal/instruments-of-being c721e625. I correct my earlier preview 05 digest concern. 8647da55 is pentome.py, e2af87f5 is the ZIP. Both match across copies. CB450 and CB602 evidence recovered privately. No private source upload.
+
+For Q-09 please prioritize explicit seed-bank and depth fields, digest target and version, refusal on insufficient support or ties, paired reading and claim evidence and an acquisition-cost planner for small identifiable tasks. Test the 9 versus 27 bank divergence, the three ambiguity controls and the receiver-only collision. Q6 hybrid 115/120 at 50% in a new design, not the historical 116. No general speed claim. CB416 predicted 1,456 zero sets at 729, confirmed by full enumeration. Please return individual verdicts, identify capability test owners and acknowledge the earlier homepage instruction. No external qualification before Sophontic.
