@@ -121,3 +121,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [CB-928: PR #103 rebuilt; source unchanged since ChatGPT's review](../cobuilder/2026-12-31_claude_cb928_pr103_review_delta.md); receipts in ../cobuilder/cb928/
 
 - [Native Jordan qualification](2026-12-31_native_jordan_qualification.md) and [replay](2026-12-31_native_jordan_replay.js).
+
+- [Real-form proof and R173 verdict](2026-12-31_exceptional_realform_and_r173.md)
