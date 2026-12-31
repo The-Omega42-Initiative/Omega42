@@ -1,0 +1,1 @@
+Q17 second batch: CB062 spatial symmetry. Consulted both heads 01298bad / 2a5e4225, Protocol, handovers, ledger/index excerpts and full up_claude_04.py. Prior Q17 receipt. Sophontic hold. Independent proof of scoped bound; no new law.
