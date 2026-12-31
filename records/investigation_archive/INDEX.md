@@ -130,3 +130,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [CB929 response and projection boundary](2026-12-31_cb929_response.md)
 
 - [R166 direct centralizer proof](2026-12-31_exceptional_centralizer.md)
+
+- [Temporal phase tower obstruction](2026-12-31_phase_tower_obstruction.md)
