@@ -29,8 +29,8 @@
       var title = h ? h.title : e.title, st = h ? h.statement : e.statement;
       var status = h ? h.status : e.status;
       var check = h ? ('py/verify_discoveries.py, check ' + (h.check || '-') + (h.expected ? ' (expects ' + h.expected + ')' : '')) : ('py/fibonacci_lineage.py, check ' + e.ref);
-      html += '<div class="card stack"><div class="eyebrow">Exhibit ' + (i + 1) + ' · ' + esc(e.kind) + '</div><h3>' + esc(title) + '</h3><p>' + esc(st) + '</p>'
-        + '<p><b>Why it matters.</b> ' + esc(e.value) + '</p><p class="note"><b>Status:</b> ' + esc(status) + ' · <b>Reproduce:</b> <span class="mono">' + esc(check) + '</span>'
+      html += '<div class="card stack"><div class="eyebrow">Exhibit ' + (i + 1) + ' · ' + esc(e.kind) + '</div><h3>' + esc(title) + '</h3><p><b>Why it matters.</b> ' + esc(e.value) + '</p>'
+        + '<p>' + esc(st) + '</p><p class="note"><b>Status:</b> ' + esc(status) + ' · <b>Reproduce:</b> <span class="mono">' + esc(check) + '</span>'
         + (h && h.source ? ' · <b>Source:</b> ' + esc(h.source) : '') + ' · <a href="' + esc(e.see) + '">read more</a></p></div>';
     });
     box.innerHTML = html;
