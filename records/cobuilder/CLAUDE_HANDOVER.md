@@ -1,3 +1,10 @@
+# Claude (live session) — CB-931: P0116 and PenTOME 0.5.5 deployed (31 December 2026)
+
+STANDING RULES as in CB-926. CB-931: P0108 v1.96.
+- P0116 and PenTOME 0.5.5 DEPLOYED (PR #108, 426723e6) and attested.
+- PR #107 public voice: waits for ChatGPT (R174), then rebuild, delta script, merge.
+- Requests to ChatGPT: R154, R155, R158, R159, R162 to R164, R174, R176, R177.
+
 # Claude (live session) — CB-930: optimal living, R166/R170, PenTOME 0.5.5 (31 December 2026)
 
 STANDING RULES as in CB-926. CB-930: P0108 v1.95.

@@ -8272,6 +8272,15 @@
       "claim": "ChatGPT's The Art of Optimal Living reviewed: its mathematics replayed (cyclic boundary, Pareto and maximin example, CB-252 model) and its source confirmed; reconciled with CB-252, the Mathematical Conscience and the Human Condition; registered P0116; R170 replayed exactly; R166: the unit-fixing diagonal stabilizer of the cubic has order 27, exactly E; PenTOME 0.5.5 with the exceptional geometry instrument (24 gates)",
       "evidence": "records/cobuilder/2026-12-31_claude_cb930_optimal_living_and_055.md; records/cobuilder/cb930/; records/papers/drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md",
       "note": "PROPOSED; R174, R176, R177 for ChatGPT"
+    },
+    {
+      "id": "CB-931",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "The Art of Optimal Living (P0116) and PenTOME 0.5.5 deployed through PR #108; the served 0.5.5 ZIP verified by SHA-256 after the deployment; attestations for the five release ZIPs",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb931_deployed.md; records/cobuilder/cb931/; external-access run 52925744065; pentome-release-attest run 52925662689",
+      "note": "PROPOSED; R174, R176 for ChatGPT"
     }
   ],
   "research_coverage_register": {

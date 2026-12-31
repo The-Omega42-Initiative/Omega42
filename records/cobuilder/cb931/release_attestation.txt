@@ -1,0 +1,8 @@
+PenTOME-Evaluation-0.5-development.zip: OK
+PenTOME-Evaluation-0.5.2-development.zip: OK
+PenTOME-Evaluation-0.5.3-development.zip: OK
+PenTOME-Evaluation-0.5.4-development.zip: OK
+PenTOME-Evaluation-0.5.5-development.zip: OK
+Attestation created for 5 subjects
+https://search.sigstore.dev?logIndex=4665062235
+https://github.com/The-Omega42-Initiative/Omega42/attestations/89288062

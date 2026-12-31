@@ -1,0 +1,14 @@
+EXTERNAL ACCESS (release qualification, CB-905): https://the-omega42-initiative.github.io/Omega42/ at 2026-12-31 07:45:59 UTC
+  PASS DIRECT     homepage                           HTTP 200, 50701 bytes
+  PASS DIRECT     AI Discovery Portal                HTTP 200, 30353 bytes
+  PASS DIRECT     llms.txt (plain text)              HTTP 200, 24221 bytes
+  PASS DIRECT     discovery index (JSON)             HTTP 200, 4716 bytes
+  PASS DIRECT     PenTOME download (SHA-256)         HTTP 200, 181593 bytes
+  PASS DIRECT     PenTOME 0.5 package (SHA-256)      HTTP 200, 6111076 bytes
+  PASS DIRECT     PenTOME release page               HTTP 200, 26424 bytes
+  PASS DIRECT     PenTOME 0.5.5 package (SHA-256)    HTTP 200, 6189811 bytes
+  PASS DIRECT     Omega42_Companion_Document_V335_Rev451_STABLE.docx (SHA-256) HTTP 200, 10921398 bytes
+  PASS DIRECT     Omega42_Core_Specification_V335_Rev451_STABLE.docx (SHA-256) HTTP 200, 1693400 bytes
+  PASS REPOSITORY llms.txt from the repository       HTTP 200, 20445 bytes
+EXTERNAL ACCESS: PASS
+HOMEPAGE OPENING (approved 3d13f9c0 (wording of 27 December 2026)): PASS
