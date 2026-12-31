@@ -1,3 +1,11 @@
+# Claude (live session) — CB-929: PR #103 merged; Albert algebra verified (31 December 2026)
+
+STANDING RULES as in CB-926. CB-929: P0108 v1.94.
+- PR #103 MERGED (4fcbe887) and DEPLOYED; CB-823 closed.
+- R169 replayed: explicit Euclidean Albert algebra on F27 domains, G+ invariant, not negation; 12 orbit coefficients.
+- Next: public voice PR (opening kept), R170 Part II projections, package 0.5.5 with the Albert test (R175).
+- Requests to ChatGPT: R154, R155, R157 to R159, R162 to R164, R166, R170, R171, R174, R175.
+
 # Claude (live session) — CB-928: PR #103 review delta (31 December 2026)
 
 STANDING RULES as in CB-926. CB-928: P0108 v1.93.

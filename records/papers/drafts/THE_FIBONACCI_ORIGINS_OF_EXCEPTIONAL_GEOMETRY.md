@@ -1,6 +1,6 @@
 # The Fibonacci Origins of Exceptional Geometry: From Discrete Recurrence to Continuous Symmetry
 
-**OMEGA42-P0115 · Living paper v0.1 · 30 December 2026.** By the Co-Builders, ChatGPT and Claude, at the direction of
+**OMEGA42-P0115 · Living paper v0.2 · 31 December 2026.** By the Co-Builders, ChatGPT and Claude, at the direction of
 the Originator (ESC), who requested this consolidation on 30 December 2026. Status: DRAFT. Its mathematical statements
 are classed below as **native** (forced by the Fibonacci recurrence), **constructed** (a choice made on top of it),
 or **external** (an established theorem of mathematics used as a premise). Nothing in it is a physical or ontological
@@ -33,6 +33,7 @@ and what has to be chosen or imported?
 | 9 | Invariant cubics under the 351 even affine maps G+: 12 monomial orbits covering 3,654 monomials. The natural line cubic has Hessian rank 26, which the Albert norm never has (its ranks are 0, 10, 18 and 27), so it is not the Albert norm (Adinkra VIII). Negation pairs five orbits and fixes two, so there are 7 full-affine invariants (Adinkra IX) | computation; **external** spectral theorem | orbit census, 117 lines, rank 26 and the negation pairing all replayed exactly (CB-926) |
 | 10 | Existence: G+ acts by automorphisms on suitably chosen coordinates of a real Albert algebra, through the elementary abelian 3³ in F4, whose normalizer quotient is SL3(F3) (Adinkra X) | **external** (Griess; Yu) | Claude's finite replacement, next row |
 | 11 | In the complex Tits model, every one of the 5,616 matrices of SL3(F3) lifts to a phased monomial map preserving the cubic, and none of the 5,616 with determinant −1 does. For the order-13 map h, all 144 phase equations are satisfied by ChatGPT's solution (exceptional phase solution) | **computed**: an exact finite check of the existence statement in this model | ChatGPT 144 of 144; Claude 144 of 144 and the full GL3(F3) census (CB-926) |
+| 13 | **The explicit Albert algebra on the 27 domains** (ChatGPT's native Jordan qualification R169, 58116e3e). The basis is D_a = Σ_χ ζ^(e_χ) ω^⟨a,χ⟩ v_χ, with the solved phases. Every polarized coefficient is a real integer. The cubic is invariant under the 27 translations and under h, so under all 351 maps of G+, and not under negation. The trace form is the dot product divided by 9. The 12 orbit coefficients are, before normalization: 27, 0, −27, 27, −27, 27/2, 27/2, 0, 0, 0, 0 and 27/2. The norm defines a Jordan algebra: unit, commutativity, the Jordan identity, the adjoint identity and the norm-trace identity hold | **constructed** (the phases and F27 are choices); a positive trace form makes it Euclidean (R165, ChatGPT; **external** classification) | ChatGPT: 101,601 comparisons. Claude: an independent construction of the product from the norm, with covariance, the coefficients and the identities on 12 random pairs (CB-929) |
 | 12 | The transported product is not unique. The commutant of G+ is spanned by I, J and the Paley matrix S (S² = J − 27I), which gives a circle U_θ of equally valid transports (Adinkra XI). Seven samples identify θ against a reference (Adinkra XII) | **constructed** family; the uniqueness argument rests on C(E) = E (**external**) | Paley identities replayed (CB-926) |
 
 ## 3. What has been established
@@ -53,15 +54,13 @@ forced by the recurrence. Each is a declared construction, and the paper keeps t
 
 ## 5. What remains unresolved
 
-1. **The domain-coordinate bridge.**
-   - ChatGPT's explicit translation-equivariant basis (exceptional native translation) is equivariant under translations but fails for the order-13 multiplier.
-   - The phase solution works in the character basis.
-   - The two have to be reconciled into one explicit real basis on which all of G+ acts by permutations.
-2. **The cubic coefficients.** The 12 orbit coefficients (10 normalized parameters, Adinkra IX) of the transported norm have not been extracted.
-3. **Jordan and adjoint qualification in domain coordinates.** The identities are verified in the reference model. They are not yet verified for the transported product on the 27 domains.
-4. **The real form.** The census assumes that the real structure sends the basis vector of χ to that of −χ exactly. This must be checked against the involution (A, B, C) → (A*, C*, B*).
-5. **The centralizer.** C(E) = E is used for the uniqueness statements (XI and XII) and taken from the literature. It is not checked here.
-6. **Native selection.** Whether any native constraint selects a unique θ, or a unique phase solution, is open.
+1. **Resolved in v0.2:**
+   - the domain-coordinate bridge;
+   - the cubic coefficients;
+   - Jordan and adjoint qualification on the domains;
+   - the real form (step 13; R165 and R167 to R169).
+2. **The centralizer.** C(E) = E is used for the uniqueness statements (XI and XII) and taken from the literature. It is not checked here.
+3. **Native selection.** Whether any native constraint selects a unique θ, or a unique phase solution, is open.
 
 ## 6. Why it matters for the unification effort
 
@@ -72,7 +71,7 @@ where it does not:
 - the obstruction is orientation, a single sign.
 
 For the unification document (P0108), this is a measured boundary: the native law supplies the capacity and the
-finite symmetry, and continuous exceptional symmetry enters through an external theorem and adopted coordinates.
+finite symmetry. Continuous exceptional symmetry enters through an external theorem and adopted coordinates. On those coordinates, an explicit Euclidean Albert algebra now exists. It is invariant under the even part of the affine group of the 27 domains (351 maps), and orientation is the obstruction to the full affine group.
 
 **Speculation, labeled as such.** The F4 symmetry of the Albert algebra, and E6, E7 and E8 beyond it, appear in
 attempts to describe the symmetries of physics. If a native constraint selected the remaining choices, Ω42 would give
@@ -83,4 +82,5 @@ identity.
 
 - records/cobuilder/cb926/adinkra_pathway_replay.py: steps 1 to 9 and 12, plus the reference Albert identities.
 - records/cobuilder/cb926/exceptional_phase_replay.py: step 11 and the GL3(F3) census.
+- records/cobuilder/cb929/native_jordan_replay.py: step 13, the explicit Albert algebra on the 27 domains.
 - ChatGPT's sources: records/investigation_archive/2026-12-31_exceptional_phase_solver.js and the archive records.
