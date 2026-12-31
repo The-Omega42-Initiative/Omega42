@@ -1,0 +1,234 @@
+{
+  "checks": 1158,
+  "results": [
+    {
+      "kind": "P",
+      "d": 5,
+      "cut": 3,
+      "mode": "repeat",
+      "n": 89,
+      "edges": 121,
+      "regions": 13,
+      "boundary": 54,
+      "hits": 7,
+      "classes": 6,
+      "baseWork": 53703,
+      "cacheWork": 26730,
+      "entries": 1170,
+      "signatureBytes": 1530,
+      "tableChecks": 891,
+      "reduced": {
+        "status": "EXACT",
+        "energy": 147,
+        "work": 24312,
+        "width": 6
+      },
+      "plain": {
+        "status": "EXACT",
+        "energy": 147,
+        "work": 9273,
+        "width": 5
+      }
+    },
+    {
+      "kind": "P",
+      "d": 5,
+      "cut": 3,
+      "mode": "unique",
+      "n": 89,
+      "edges": 121,
+      "regions": 13,
+      "boundary": 54,
+      "hits": 0,
+      "classes": 13,
+      "baseWork": 53703,
+      "cacheWork": 53703,
+      "entries": 2061,
+      "signatureBytes": 3804,
+      "tableChecks": 0,
+      "reduced": {
+        "status": "EXACT",
+        "energy": 1260,
+        "work": 24312,
+        "width": 6
+      },
+      "plain": {
+        "status": "EXACT",
+        "energy": 1260,
+        "work": 9273,
+        "width": 5
+      }
+    },
+    {
+      "kind": "T",
+      "d": 3,
+      "cut": 2,
+      "mode": "repeat",
+      "n": 64,
+      "edges": 84,
+      "regions": 16,
+      "boundary": 45,
+      "hits": 12,
+      "classes": 4,
+      "baseWork": 1296,
+      "cacheWork": 324,
+      "entries": 54,
+      "signatureBytes": 494,
+      "tableChecks": 324,
+      "reduced": {
+        "status": "EXACT",
+        "energy": 0,
+        "work": 12675,
+        "width": 6
+      },
+      "plain": {
+        "status": "EXACT",
+        "energy": 0,
+        "work": 11406,
+        "width": 6
+      }
+    },
+    {
+      "kind": "T",
+      "d": 3,
+      "cut": 2,
+      "mode": "unique",
+      "n": 64,
+      "edges": 84,
+      "regions": 16,
+      "boundary": 45,
+      "hits": 0,
+      "classes": 16,
+      "baseWork": 1296,
+      "cacheWork": 1296,
+      "entries": 378,
+      "signatureBytes": 2288,
+      "tableChecks": 0,
+      "reduced": {
+        "status": "EXACT",
+        "energy": 843,
+        "work": 12675,
+        "width": 6
+      },
+      "plain": {
+        "status": "EXACT",
+        "energy": 843,
+        "work": 11406,
+        "width": 6
+      }
+    },
+    {
+      "kind": "P",
+      "d": 6,
+      "cut": 4,
+      "mode": "repeat",
+      "n": 233,
+      "edges": 330,
+      "regions": 34,
+      "boundary": 156,
+      "hits": 26,
+      "classes": 8,
+      "baseWork": 140940,
+      "cacheWork": 33534,
+      "entries": 1440,
+      "signatureBytes": 2006,
+      "tableChecks": 8478,
+      "reduced": {
+        "status": "EXACT",
+        "energy": 402,
+        "work": 1243848,
+        "width": 10
+      },
+      "plain": {
+        "status": "EXACT",
+        "energy": 402,
+        "work": 425829,
+        "width": 9
+      }
+    },
+    {
+      "kind": "P",
+      "d": 6,
+      "cut": 4,
+      "mode": "unique",
+      "n": 233,
+      "edges": 330,
+      "regions": 34,
+      "boundary": 156,
+      "hits": 0,
+      "classes": 34,
+      "baseWork": 140940,
+      "cacheWork": 140940,
+      "entries": 9918,
+      "signatureBytes": 9978,
+      "tableChecks": 0,
+      "reduced": {
+        "status": "EXACT",
+        "energy": 3458,
+        "work": 1243848,
+        "width": 10
+      },
+      "plain": {
+        "status": "EXACT",
+        "energy": 3458,
+        "work": 425829,
+        "width": 9
+      }
+    },
+    {
+      "kind": "T",
+      "d": 4,
+      "cut": 3,
+      "mode": "repeat",
+      "n": 256,
+      "edges": 360,
+      "regions": 64,
+      "boundary": 189,
+      "hits": 60,
+      "classes": 4,
+      "baseWork": 5184,
+      "cacheWork": 324,
+      "entries": 54,
+      "signatureBytes": 494,
+      "tableChecks": 1620,
+      "reduced": {
+        "status": "WIDTH_LIMIT",
+        "width": 11,
+        "work": 1349055
+      },
+      "plain": {
+        "status": "WIDTH_LIMIT",
+        "width": 13,
+        "work": 1718766
+      }
+    },
+    {
+      "kind": "T",
+      "d": 4,
+      "cut": 3,
+      "mode": "unique",
+      "n": 256,
+      "edges": 360,
+      "regions": 64,
+      "boundary": 189,
+      "hits": 0,
+      "classes": 64,
+      "baseWork": 5184,
+      "cacheWork": 5184,
+      "entries": 1674,
+      "signatureBytes": 9190,
+      "tableChecks": 0,
+      "reduced": {
+        "status": "WIDTH_LIMIT",
+        "width": 11,
+        "work": 1349055
+      },
+      "plain": {
+        "status": "WIDTH_LIMIT",
+        "width": 13,
+        "work": 1718766
+      }
+    }
+  ]
+}
+exit 0

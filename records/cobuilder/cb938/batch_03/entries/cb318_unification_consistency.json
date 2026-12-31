@@ -1,0 +1,65 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "norm-one rotations at m=3,9,27",
+   "stated": "4, 12, 36",
+   "recomputed": "4, 12, 36"
+  },
+  {
+   "statement": "donor gate states; involution and E conservation",
+   "stated": "162, 13122, 1062882, all checked",
+   "recomputed": "same counts; involution and E=2g+e0+e1 hold on all"
+  },
+  {
+   "statement": "reflection failures (conjugation of one donor)",
+   "stated": "32, 2592, 209952",
+   "recomputed": "32, 2592, 209952 (equal to the number of active gate states)"
+  },
+  {
+   "statement": "local norm-one rotations commute with the gate",
+   "stated": "equivariant",
+   "recomputed": "all 1296 (m=3) and 314928 (m=9) checks hold"
+  },
+  {
+   "statement": "G8 example outputs and Schmidt rank",
+   "stated": "(prism,1,1,1,1,1,1) and (K33,phi,1,phi,1,1,1); rank 2, 1 bit",
+   "recomputed": "same outputs, both E=2; orthogonal graph and field branches give rank 2, 1 bit"
+  },
+  {
+   "statement": "3-torus control: n, diameter, ball volume (4r^3+6r^2+8r+3)/3, gap 4 sin^2(pi/m), m^2 gap",
+   "stated": "m3 27/3/3/27; m9 729/12/0.46791111376204386/37.90080021472555; m27 19683/39/0.053910258840352325/39.300578694616846; m81 531441/120/0.00601411766441587/39.45862599623252",
+   "recomputed": "identical (ball formula exact for every r<=floor(m/2); gap evaluated in closed form)"
+  },
+  {
+   "statement": "g cycles all 26 nonzero vectors of F27",
+   "stated": "order 26",
+   "recomputed": "order of g in F3[g]/(g^3-g+1) is 26"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "2206929 checks",
+   "recomputed": "2206929"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "rotationPairs 36/972/26244",
+   "reason": "count definition not stated in the record"
+  },
+  {
+   "statement": "diameter bound max(2,q-1) for q twin classes; ten-gate audit",
+   "reason": "proof-level and governance statements"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb318_unification.py",
+  "records/cobuilder/cb938/batch_03/replay/unification_bridge_cb318/omega_unification_bridge_cb318.js"
+ ],
+ "note": "Reflection failures read as local conjugation of the first donor only, matching the record's witness [1,4,1] versus [1,1,1].",
+ "contribution": "O obstruction (reflection non-covariance) plus G connection (permutation-unitary lift; 3-torus control) plus X construction",
+ "superseded_by": "CB-320 (orientation repair), CB-322",
+ "significance": "MEDIUM: precise gate-level obstruction guiding the gauge repair",
+ "destination": "P0108 unification paper",
+ "prior": ""
+}

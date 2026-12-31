@@ -1,0 +1,2 @@
+PASS: orbit census, 81 transported and invariant stencil checks, fixed-stencil counterexample, 729 projection checks
+exit 0

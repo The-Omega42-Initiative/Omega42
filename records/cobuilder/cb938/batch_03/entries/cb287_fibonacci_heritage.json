@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-288)",
+ "prior": "CB-288",
+ "note": "Claude CB-288 ran the instrument under Node (12 assertions) and recomputed in Python the orbit census 24+24+24+8+1, digit sum 117, the five-times digits (1/8, 2/7, 4/5), canonical median 5, Eyes [3,9,6,6,9,3] sum 36, A^12=-I. CB-289 then traced Eye 36 to 42.",
+ "contribution": "C conventional mathematics plus I heritage history",
+ "superseded_by": "CB-289 (Eye 36 to 42 route)",
+ "significance": "LOW: historical reconciliation of known orbit facts",
+ "destination": "archive",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

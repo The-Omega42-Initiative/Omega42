@@ -1,0 +1,2 @@
+function audit(){const m=x=>(x%9+9)%9,S=Array.from({length:81},(_,i)=>[i/9|0,i%9]),key=([a,b])=>9*m(a)+m(b),A=([a,b])=>[b,m(a+b)];let x=[1,0],P=[];for(let i=0;i<12;i++){P.push([x,x.map(v=>m(-v))]);x=A(x)}let hist={},examples={},n=0;for(let mask=1;mask<4096;mask++){let D=P.flatMap((p,i)=>mask>>i&1?p:[]),d=D.length;let v=1/d-1/24;hist[d]=(hist[d]||0)+1;n++;if(!examples[d])examples[d]={mask,variance:v}}return {n,hist,examples}}
+if(typeof require!=='undefined'&&require.main===module)console.log(JSON.stringify(audit()));

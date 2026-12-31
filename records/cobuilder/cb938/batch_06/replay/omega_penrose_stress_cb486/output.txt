@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Penrose",
+    "n": 302,
+    "M": 567,
+    "missingReconstructed": 266,
+    "components": 29,
+    "activeQueries": 28,
+    "faults": 4536,
+    "detected": 4536,
+    "unique": 4424,
+    "ambiguous": 112,
+    "undetected": 0,
+    "corrections": 4424,
+    "baselineChecks": 13,
+    "scanCount": 2982638,
+    "syndromeEntries": 4480,
+    "syndromeCells": 150822
+  },
+  {
+    "name": "square",
+    "n": 302,
+    "M": 569,
+    "missingReconstructed": 268,
+    "components": 29,
+    "activeQueries": 28,
+    "faults": 4552,
+    "detected": 4552,
+    "unique": 4472,
+    "ambiguous": 80,
+    "undetected": 0,
+    "corrections": 4472,
+    "baselineChecks": 13,
+    "scanCount": 4437537,
+    "syndromeEntries": 4512,
+    "syndromeCells": 152492
+  },
+  {
+    "name": "random",
+    "n": 302,
+    "M": 567,
+    "missingReconstructed": 266,
+    "components": 29,
+    "activeQueries": 28,
+    "faults": 4536,
+    "detected": 4296,
+    "unique": 3336,
+    "ambiguous": 960,
+    "undetected": 240,
+    "corrections": 3336,
+    "baselineChecks": 13,
+    "scanCount": 4178582,
+    "syndromeEntries": 3801,
+    "syndromeCells": 150822
+  }
+]
+exit 0

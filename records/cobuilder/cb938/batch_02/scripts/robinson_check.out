@@ -1,0 +1,10 @@
+depth 1 leaves 2 types (acute,obtuse) (1, 1) dual edges 1 boundary 4 max owners 2 area err 0.0
+depth 2 leaves 5 types (acute,obtuse) (2, 3) dual edges 5 boundary 5 max owners 2 area err 0.0
+depth 3 leaves 13 types (acute,obtuse) (5, 8) dual edges 15 boundary 9 max owners 2 area err 5.551115123125783e-17
+depth 4 leaves 34 types (acute,obtuse) (13, 21) dual edges 43 boundary 16 max owners 2 area err 5.551115123125783e-17
+depth 5 leaves 89 types (acute,obtuse) (34, 55) dual edges 121 boundary 25 max owners 2 area err 5.551115123125783e-17
+depth 6 leaves 233 types (acute,obtuse) (89, 144) dual edges 330 boundary 39 max owners 2 area err 0.0
+triangular depth 1 leaves 4 dual edges 3
+triangular depth 2 leaves 16 dual edges 18
+triangular depth 3 leaves 64 dual edges 84
+triangular depth 4 leaves 256 dual edges 360

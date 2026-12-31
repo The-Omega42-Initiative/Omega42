@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "P=[[2,1],[1,1]] cycle census mod 3^k, k=1..4 (cycle counts by length)",
+   "stated": "k1 {1:1,4:2}; k2 +{12:6}; k3 +{36:18}; k4 +{108:54}",
+   "recomputed": "same (states 1,8,72,648,5832 on lengths 1,4,12,36,108)"
+  },
+  {
+   "statement": "order of P mod 3^k",
+   "stated": "4*3^(k-1)",
+   "recomputed": "4,12,36,108"
+  },
+  {
+   "statement": "P^n(1,0)=(F_(2n+1),F_(2n)) with a^2-ab-b^2=1",
+   "stated": "true",
+   "recomputed": "true for n=1..14"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "290 checks",
+   "recomputed": "290 checks, same census"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb294_cb333_orbits.py",
+  "records/cobuilder/cb938/batch_03/replay/geometry_cb294/omega_geometry_cb294.js"
+ ],
+ "note": "Claude CB-296 had replayed the instrument and checked the order; histogram recomputed here. Penrose and tiling statements are cited conventional mathematics.",
+ "contribution": "C conventional mathematics (Penrose substitution matrix) with G link to tiling geometry",
+ "superseded_by": "CB-296",
+ "significance": "LOW: established mathematics",
+ "destination": "P0115 exceptional geometry",
+ "not_recomputed": [],
+ "prior": ""
+}

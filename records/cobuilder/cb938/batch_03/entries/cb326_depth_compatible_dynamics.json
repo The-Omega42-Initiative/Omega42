@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-329)",
+ "prior": "CB-329",
+ "note": "Claude CB-329 replayed 646,066 checks, re-implemented the CRT/balanced-ternary coordinates at depths 1..8, confirmed minimum loop cost 8/3^(k-1), and extended causal invisibility to all ring laws.",
+ "contribution": "X construction plus O theorem (causal invisibility under factor maps)",
+ "superseded_by": "CB-329 (native law never carries depth downward)",
+ "significance": "MEDIUM: clean factor-map theorem; standard in substance",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

@@ -1,0 +1,75 @@
+CB587 main ledger entries
+   stated: 167
+   recomputed: 167
+CB587 legacy ledger entries
+   stated: 68
+   recomputed: 68
+CB587 active ledger entries
+   stated: 574
+   recomputed: 574
+CB588 ledger entries
+   stated: 587
+   recomputed: 587
+CB588 status census
+   stated: PROPOSED337 RATIFIED90 DONE65 AGREED45 INTEGRATED22 VERIFIED20 other8
+   recomputed: PROPOSED337 RATIFIED90 DONE65 AGREED45 INTEGRATED22 VERIFIED20 other8
+CB588 handover characters (code points / UTF-16)
+   stated: 235376
+   recomputed: 235370 / 235376
+CB588 handover headings (lines starting #)
+   stated: 219
+   recomputed: 219
+CB588 recovery index sources / ledger IDs
+   stated: 17 / 587
+   recomputed: 17 / 587 (rows 587; same as ledger IDs: True)
+CB592 id occurrences old/new
+   stated: 66 / 67 (added practical-utility)
+   recomputed: 66 / 67, added {'practical-utility': 1}, removed {}
+CB592 first seven section ids
+   stated: research-start, practical-utility, welcome, paper-journey, common-architecture, operational-thought-experiment, origin-story
+   recomputed: research-start, practical-utility, welcome, paper-journey, common-architecture, operational-thought-experiment, origin-story
+CB592 duplicate ids retained
+   stated: duplicate welcome
+   recomputed: {'welcome': 2}
+CB593 papers / total UTF-16 units (blob lengths match rows)
+   stated: 17 / 149535
+   recomputed: 17 / 149535 (True)
+CB593 directed reference edges
+   stated: 37
+   recomputed: 37
+CB593 aggregate closure vs full corpus
+   stated: 843896 vs 2542095, 66.8031%
+   recomputed: 843896 vs 2542095, 66.8031%
+CB593 closure P0009
+   stated: 7/50514
+   recomputed: 7/50514
+CB593 closure P0016
+   stated: 11/108477
+   recomputed: 12/108477
+CB593 closure P0017
+   stated: 12/121703
+   recomputed: 13/121703
+CB593 mutual cycles
+   stated: P0010/P0011
+   recomputed: [('P0010', 'P0011')]
+CB594 ledger entries / candidates
+   stated: 593 / 232
+   recomputed: 593 / rows 232; own regex on claim+note 232; row IDs equal own hits: True
+CB595 open/agenda/avenues/held
+   stated: 33/44/29/2
+   recomputed: 33/44/29/2
+CB595 agenda statuses
+   stated: 22 OPEN,7 STARTED,4 READY,10 HELD,1 DONE
+   recomputed: {'STARTED': 7, 'OPEN': 22, 'HELD': 10, 'READY': 4, 'DONE': 1}
+CB595 avenue ids sequential 1..29
+   stated: 1-29
+   recomputed: [1, 2, 3, '...']
+CB633 index chars / section / h1-h3 / href
+   stated: 75864 / 37 / 44 / 170
+   recomputed: 75864 (UTF-16 75864) / 37 / 44 / 170
+CB633 submit.html line 121 sends title query
+   stated: first 80 chars of question in title parameter
+   recomputed: var go = function () { window.open('https://github.com/{{REPO}}/issues/new?template=1-navigation.yml&title=' + encodeURIComponent('[Navigation] ' + ($('sn-q').value.trim() || 'Navigator output').slice
+CB633 duplicate ids in nine pages
+   stated: 0
+   recomputed: {}

@@ -1,0 +1,170 @@
+{
+  q: 3,
+  m: 1,
+  n: 27,
+  guess: 9,
+  report: 27,
+  feedback: 9,
+  internalChange: 0,
+  leakChange: 0,
+  causalChange: 27,
+  bypassChange: 0
+}
+{
+  q: 3,
+  m: 3,
+  n: 27,
+  guess: 27,
+  report: 27,
+  feedback: 27,
+  internalChange: 27,
+  leakChange: 0,
+  causalChange: 27,
+  bypassChange: 0
+}
+{
+  q: 9,
+  m: 1,
+  n: 729,
+  guess: 81,
+  report: 729,
+  feedback: 81,
+  internalChange: 0,
+  leakChange: 0,
+  causalChange: 729,
+  bypassChange: 0
+}
+{
+  q: 9,
+  m: 3,
+  n: 729,
+  guess: 243,
+  report: 729,
+  feedback: 243,
+  internalChange: 729,
+  leakChange: 0,
+  causalChange: 729,
+  bypassChange: 0
+}
+{
+  q: 9,
+  m: 9,
+  n: 729,
+  guess: 729,
+  report: 729,
+  feedback: 729,
+  internalChange: 729,
+  leakChange: 0,
+  causalChange: 729,
+  bypassChange: 0
+}
+{
+  q: 27,
+  m: 1,
+  n: 19683,
+  guess: 729,
+  report: 19683,
+  feedback: 729,
+  internalChange: 0,
+  leakChange: 0,
+  causalChange: 19683,
+  bypassChange: 0
+}
+{
+  q: 27,
+  m: 3,
+  n: 19683,
+  guess: 2187,
+  report: 19683,
+  feedback: 2187,
+  internalChange: 19683,
+  leakChange: 0,
+  causalChange: 19683,
+  bypassChange: 0
+}
+{
+  q: 27,
+  m: 9,
+  n: 19683,
+  guess: 6561,
+  report: 19683,
+  feedback: 6561,
+  internalChange: 19683,
+  leakChange: 0,
+  causalChange: 19683,
+  bypassChange: 0
+}
+{
+  q: 27,
+  m: 27,
+  n: 19683,
+  guess: 19683,
+  report: 19683,
+  feedback: 19683,
+  internalChange: 19683,
+  leakChange: 0,
+  causalChange: 19683,
+  bypassChange: 0
+}
+{
+  q: 81,
+  m: 1,
+  n: 531441,
+  guess: 6561,
+  report: 531441,
+  feedback: 6561,
+  internalChange: 0,
+  leakChange: 0,
+  causalChange: 531441,
+  bypassChange: 0
+}
+{
+  q: 81,
+  m: 3,
+  n: 531441,
+  guess: 19683,
+  report: 531441,
+  feedback: 19683,
+  internalChange: 531441,
+  leakChange: 0,
+  causalChange: 531441,
+  bypassChange: 0
+}
+{
+  q: 81,
+  m: 9,
+  n: 531441,
+  guess: 59049,
+  report: 531441,
+  feedback: 59049,
+  internalChange: 531441,
+  leakChange: 0,
+  causalChange: 531441,
+  bypassChange: 0
+}
+{
+  q: 81,
+  m: 27,
+  n: 531441,
+  guess: 177147,
+  report: 531441,
+  feedback: 177147,
+  internalChange: 531441,
+  leakChange: 0,
+  causalChange: 531441,
+  bypassChange: 0
+}
+{
+  q: 81,
+  m: 81,
+  n: 531441,
+  guess: 531441,
+  report: 531441,
+  feedback: 531441,
+  internalChange: 531441,
+  leakChange: 0,
+  causalChange: 531441,
+  bypassChange: 0
+}
+{ total: 2738178 }
+exit 0

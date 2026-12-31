@@ -1,0 +1,24 @@
+k=6 groups=531441 N=531441 last_first_diff=1289 L=1290 2P/3-6=1290
+  vmax first-diff by valuation: {0: 1170, 1: 1187, 2: 1091, 3: 1139, 4: 1012, 5: 1289}
+  v 0 witness (371, 253) (263, 344) |D|,maxgap (22, 1171)
+  v 1 witness (4, 85) (64, 322) |D|,maxgap (22, 1188)
+  v 2 witness (317, 578) (506, 587) |D|,maxgap (20, 1092)
+  v 3 witness (646, 655) (241, 277) |D|,maxgap (18, 1140)
+  v 4 witness (641, 401) (560, 563) |D|,maxgap (8, 1013)
+  v 5 witness (123, 124) (123, 367) |D|,maxgap (4, 1290)
+  example ((641, 401), (560, 563)) (8, 1013)
+  example ((0, 1), (0, 28)) (24, 318)
+witness k=3 first_diff=41 2P/3-7=41 hits_s_of_1=[8, 12, 41, 64]
+witness k=4 first_diff=137 2P/3-7=137 hits_s_of_1=see
+witness k=5 first_diff=425 2P/3-7=425 hits_s_of_1=see
+witness k=6 first_diff=1289 2P/3-7=1289 hits_s_of_1=see
+witness k=7 first_diff=3881 2P/3-7=3881 hits_s_of_1=see
+witness k=8 first_diff=11657 2P/3-7=11657 hits_s_of_1=see
+witness k=9 first_diff=34985 2P/3-7=34985 hits_s_of_1=see
+witness k=10 first_diff=104969 2P/3-7=104969 hits_s_of_1=see
+witness k=11 first_diff=314921 2P/3-7=314921 hits_s_of_1=see
+witness k=12 first_diff=944777 2P/3-7=944777 hits_s_of_1=see
+k4 example (0,1),(0,28): (16, 39)
+((0, 0), (0, 27)) (81, 5)
+((1, 0), (1, 27)) (26, 28)
+((15, 16), (15, 43)) (4, 138)

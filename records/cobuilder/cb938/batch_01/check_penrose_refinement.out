@@ -1,0 +1,5 @@
+penrose reuse: patch vertex counts                             stated=[503, 1821, 3994] recomputed=[503, 1821, 3994] OK
+penrose reuse: directed edges (largest patch)                  stated=15700 recomputed=15700 OK
+penrose reuse: refinement class counts depths 1..8             stated=[6, 82, 318, 532, 741, 986, 1208, 1459] recomputed=[6, 82, 318, 532, 741, 986, 1208, 1459] OK
+penrose reuse: walk counts constant on classes (exact recurrence) stated=True recomputed=True OK
+penrose reuse: class summands per step                         stated=[27, 317, 1159, 1985, 2803, 3709, 4651, 5608] recomputed=[27, 317, 1159, 1985, 2803, 3709, 4651, 5608] OK

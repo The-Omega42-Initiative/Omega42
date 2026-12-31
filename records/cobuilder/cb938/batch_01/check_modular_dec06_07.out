@@ -1,0 +1,50 @@
+locality: seed (0,1) orbit lengths k=1..5                  stated=[8, 24, 72, 216, 648] recomputed=[8, 24, 72, 216, 648] OK
+locality: Singer orbit of g on F27*, distinct elements     stated=26 recomputed=26 OK
+locality: translations+g transitive on nonzero differences => K27 degree stated=26 recomputed=26 OK
+shear m=3: I(a;b+a) uniform inputs                         stated=0.0 recomputed=0.0 OK
+shear m=3: I(a;b+a) with b=0, equals log2 m                stated=1.584962500721 recomputed=1.584962500721 OK
+shear m=9: I(a;b+a) uniform inputs                         stated=0.0 recomputed=0.0 OK
+shear m=9: I(a;b+a) with b=0, equals log2 m                stated=3.169925001442 recomputed=3.169925001442 OK
+extension c=1 mod 9 orbit histogram                        stated={8: 1, 24: 3} recomputed={8: 1, 24: 3} OK
+extension c=1 eligible (all nonzero antipodal)             stated=True recomputed=True OK
+extension c=2 mod 9 orbit histogram                        stated={8: 1, 24: 3} recomputed={8: 1, 24: 3} OK
+extension c=2 eligible (all nonzero antipodal)             stated=True recomputed=True OK
+extension c=3 mod 9 orbit histogram                        stated={1: 2, 2: 3, 3: 2, 6: 11} recomputed={1: 2, 2: 3, 3: 2, 6: 11} OK
+extension c=3 eligible (all nonzero antipodal)             stated=False recomputed=False OK
+extension c=4 mod 9 orbit histogram                        stated={8: 10} recomputed={8: 10} OK
+extension c=4 eligible (all nonzero antipodal)             stated=True recomputed=True OK
+extension c=5 mod 9 orbit histogram                        stated={8: 10} recomputed={8: 10} OK
+extension c=5 eligible (all nonzero antipodal)             stated=True recomputed=True OK
+extension c=7 mod 9 orbit histogram                        stated={8: 1, 24: 3} recomputed={8: 1, 24: 3} OK
+extension c=7 eligible (all nonzero antipodal)             stated=True recomputed=True OK
+extension c=10 mod 9 orbit histogram                       stated={8: 1, 24: 3} recomputed={8: 1, 24: 3} OK
+extension c=10 eligible (all nonzero antipodal)            stated=True recomputed=True OK
+extension: trace A_c^2 = c^2+2 (c=1..10)                   stated=True recomputed=True OK
+fertility: 48 systems match stated histograms and eligible counts stated=0 recomputed=0 OK
+fertility: nonzero states                                  stated=88512 recomputed=88512 OK
+graded: commutation and R^L=-I on all orbits m=3..81       stated=True recomputed=True OK
+graded: basis states                                       stated=14752 recomputed=14752 OK
+graded: product of commuting real sign lifts L=8,24        stated=[{-1}, {-1}] recomputed=[{-1}, {-1}] OK
+positivity: integer pairs audited                          stated=40401 recomputed=40401 OK
+positivity: cone u,v>0 <=> a>0,N>0                         stated=True recomputed=True OK
+preservation: pairs in cone                                stated=10100 recomputed=10100 OK
+positivity: A^2 preserves cone and N                       stated=True recomputed=True OK
+preservation: N(1,0)=1, N(1,9)=-71, equal mod 9            stated=(1, -71, True) recomputed=(1, -71, True) OK
+navigation: states                                         stated=7380 recomputed=7380 OK
+navigation: N(A^2x)=N(x) mod m                             stated=True recomputed=True OK
+navigation: zero counts of N mod 3,9,27,81                 stated=[1, 9, 9, 81] recomputed=[1, 9, 9, 81] OK
+penrose integrity: A^2 orbits on (Z/3^k)^2, k=1..4 (=3^k)  stated=[3, 9, 27, 81] recomputed=[3, 9, 27, 81] OK
+penrose integrity: swap conjugates A^2 to [[2,1],[1,1]]    stated=[[2, 1], [1, 1]] recomputed=[[2, 1], [1, 1]] OK
+positive geometry n=8: all fan sums equal                  stated=1 recomputed=1 OK
+positive geometry n=24: all fan sums equal                 stated=1 recomputed=1 OK
+positive geometry n=72: all fan sums equal                 stated=1 recomputed=1 OK
+positive geometry: ordered minors positive                 stated=(61720, True) recomputed=(61720, True) OK
+positive geometry: fans                                    stated=104 recomputed=104 OK
+readiness: det(A^24-I)                                     stated=-103680 recomputed=-103680 OK
+readiness: A^P - I nonsingular over Q for P=8,24,72        stated=[True, True, True] recomputed=[True, True, True] OK
+selective: 13 direction pairs, 54 directed edges each      stated=(13, 54) recomputed=(13, 54) OK
+selective: triples -> shells (basis 1,6,12,8 ; dependent 1,6,2) stated=(234, 52) recomputed=(234, 52) OK
+tome qualification: digits of 9^1000                       stated=955 recomputed=955 OK
+tome qualification: Fix(J) mod 9                           stated=9 recomputed=9 OK
+tome qualification: A^24 = I mod 9                         stated=True recomputed=True OK
+gravity consolidation: Y=a fibre size 3^k, k=1..6          stated=[True, True, True, True, True, True] recomputed=[True, True, True, True, True, True] OK

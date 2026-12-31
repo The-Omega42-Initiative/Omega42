@@ -1,0 +1,10 @@
+observed consistent: False
+single-edge repairs: [(8, (1, 5), 5, 2)]
+anchored enumeration size 9^5+9^2 = 59130
+n 32 Lambda 0 numeric -5953.2051226175645 formula -5953.2051226175645
+n 3 Lambda 1 numeric 21.407653918917944 formula 21.40765391891794
+n 5 Lambda -1 numeric -219.07266775582923 formula -219.07266775582926
+N 8 nonzero (negative) Laplacian modes 7
+N 16 nonzero (negative) Laplacian modes 15
+N 32 nonzero (negative) Laplacian modes 31
+Q(A^2x)=Q(x) on 81 states: True

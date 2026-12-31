@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+ "prior": "CB-177",
+ "contribution": "O finite observation cannot identify a lift (rival 1+3^j)",
+ "significance": "LOW: elementary but a useful countermodel",
+ "destination": "archive",
+ "note": "TU.TRANSFER agreement fractions reproduced (verify_cobuilder_2026_12_06_h.py).",
+ "investigation": "understanding",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

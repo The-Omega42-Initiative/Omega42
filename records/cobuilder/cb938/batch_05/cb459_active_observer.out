@@ -1,0 +1,5 @@
+CB459 m=3 trials=6561 errors=0
+CB459 m=9 trials=19683 errors=0
+CB459 m=27 trials=1594323 errors=0
+CB459 total trials 1620567
+CB459 constant example decoded True

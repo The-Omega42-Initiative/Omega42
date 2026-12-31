@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I omega_ard_v03.py
+exit 0
+--- stdout
+ARD V03 PASS 159 controls; phase12 false lifts=80; phase24 false lifts=0
+
+--- stderr
+

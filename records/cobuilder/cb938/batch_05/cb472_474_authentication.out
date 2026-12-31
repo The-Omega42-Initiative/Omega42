@@ -1,0 +1,17 @@
+CB472 m=3 unique after 3=18 after 4=24 ambiguous=3 h3={1: 18, 3: 9} h4={1: 24, 3: 3} formulas match: True True
+CB472 m=9 unique after 3=486 after 4=648 ambiguous=81 h3={1: 486, 3: 162, 9: 81} h4={1: 648, 3: 72, 9: 9} formulas match: True True
+CB472 m=27 unique after 3=13122 after 4=17496 ambiguous=2187 h3={1: 13122, 3: 4374, 9: 1458, 27: 729} h4={1: 17496, 3: 1944, 9: 216, 27: 27} formulas match: True True
+CB472 m=81 unique after 3=354294 after 4=472392 ambiguous=59049 h3={1: 354294, 3: 118098, 9: 39366, 27: 13122, 81: 6561} h4={1: 472392, 3: 52488, 9: 5832, 27: 648, 81: 81} formulas match: True True
+CB472 totals unique 490560 ambiguous 61320 all 551880
+CB472 brute m=27: 4-reading candidates = gcd(b,c,m) and identical over 8m steps, failures 0
+CB473 m=3 {'err': 0, 'pulse': 3, 4: 9, 'tot': 27, 'fixed_ok': 24, 3: 18}
+CB473 m=9 {'err': 0, 'pulse': 81, 4: 243, 'tot': 729, 'fixed_ok': 648, 3: 486}
+CB473 m=27 {'err': 0, 'pulse': 2187, 4: 6561, 'tot': 19683, 'fixed_ok': 17496, 3: 13122}
+CB473 m=81 {'err': 0, 'pulse': 59049, 4: 177147, 'tot': 531441, 'fixed_ok': 472392, 3: 354294}
+CB473 totals {'err': 0, 'pulse': 61320, 4: 183960, 'tot': 551880, 'fixed_ok': 490560, 3: 367920} mean readings 3.3333333333333335
+CB474 m=3 {'tot': 54, 'pulse': 14, 'nonprim': 6, 'err': 0, 'maxreads': 5, 'pass': 40, 'primblind': 8}
+CB474 m=9 {'tot': 4374, 'pulse': 1134, 'nonprim': 486, 'err': 0, 'maxreads': 5, 'pass': 3240, 'primblind': 648}
+CB474 m=27 {'tot': 354294, 'pulse': 91854, 'nonprim': 39366, 'err': 0, 'maxreads': 5, 'pass': 262440, 'primblind': 52488}
+CB474 aggregate m=3..27 {'tot': 358722, 'pulse': 93002, 'nonprim': 39858, 'err': 0, 'pass': 265720, 'primblind': 53144}
+CB474 passive census m=3 {'nonprim_blind': 6, 'passive_unique': 40, 'prim_blind': 8}
+CB474 passive census m=9 {'nonprim_blind': 486, 'passive_unique': 3240, 'prim_blind': 648}

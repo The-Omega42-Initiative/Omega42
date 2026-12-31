@@ -1,0 +1,7 @@
+{
+  count: 6561,
+  commutes: 81,
+  affine: 729,
+  nonlinearFailures: 60,
+  first: [ 1, 1 ]
+}

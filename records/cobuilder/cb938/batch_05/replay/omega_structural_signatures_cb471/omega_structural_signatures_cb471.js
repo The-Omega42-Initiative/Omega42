@@ -1,0 +1,4 @@
+"use strict";
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+function run(){let results=[];for(const m of [3,9,27,81,243]){let n=0,ds=[];for(let d=0;d<m;d++){let a=1,b=0,L=0,h={};do{if(L){const g=gcd(b,m);h[g]=(h[g]||0)+1}[a,b]=[b,(a+d*b)%m];L++;if(L>m*m)throw Error("period")}while(a!==1||b!==0);const E=8*m/3;let ok=L===E&&h[1]===3*E/4&&h[m]===1;for(let j=1;j<Math.round(Math.log(m)/Math.log(3));j++)ok=ok&&h[3**j]===E/(2*3**j);const expected=d%3!==0&&(m===3||(d*d+2)%9!==0);if(ok!==expected)throw Error("classification");if(ok){n++;ds.push(d)}}if(n!==(m===3?2:4*m/9))throw Error("count");results.push({m,n,residues:[...new Set(ds.map(d=>d%9))]})}return results}
+console.log(JSON.stringify(run(),null,2));

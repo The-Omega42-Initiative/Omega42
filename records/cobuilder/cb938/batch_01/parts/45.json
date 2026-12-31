@@ -1,0 +1,13 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "prior": "",
+ "contribution": "I philosophical orientation proposal; P four-arm test design (not run)",
+ "significance": "LOW: design only",
+ "destination": "PenTOME pathway",
+ "note": "The 24/48 closure example is a known census (CB-178).",
+ "investigation": "philosophical_orientation",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

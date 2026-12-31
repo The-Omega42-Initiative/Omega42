@@ -1,0 +1,34 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "three-phase sets containing phase 0 that distinguish all 81 states (h = a mod 7)",
+   "stated": "24 of 253",
+   "recomputed": "24 of 253"
+  },
+  {
+   "statement": "states solved in 2 / 3 observations",
+   "stated": "25 / 56",
+   "recomputed": "25 / 56"
+  },
+  {
+   "statement": "mean observations",
+   "stated": "218/81 = 2.691358",
+   "recomputed": "218/81 = 2.691358"
+  },
+  {
+   "statement": "first expected remaining candidates; first entropy",
+   "stated": "13; 2.72548 bits",
+   "recomputed": "13 (phase 0); 2.72548 bits"
+  },
+  {
+   "statement": "Arcana states by period",
+   "stated": "1/8/72",
+   "recomputed": "1/8/72"
+  }
+ ],
+ "note": "Reading used: observation h = (first coordinate at phase t) mod 7, phases 0..23, greedy minimizes sum n_i^2/|C| with lowest-phase ties, final guess excluded.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_small_native.py"
+ ]
+}

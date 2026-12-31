@@ -1,0 +1,179 @@
+{
+  "initial": {
+    "unique": 3160,
+    "ambiguous": 864,
+    "invisible": 56
+  },
+  "history": [
+    {
+      "edge": 130,
+      "unique": 3200,
+      "ambiguous": 832,
+      "invisible": 48
+    },
+    {
+      "edge": 560,
+      "unique": 3240,
+      "ambiguous": 800,
+      "invisible": 40
+    },
+    {
+      "edge": 110,
+      "unique": 3272,
+      "ambiguous": 768,
+      "invisible": 40
+    },
+    {
+      "edge": 120,
+      "unique": 3304,
+      "ambiguous": 736,
+      "invisible": 40
+    },
+    {
+      "edge": 240,
+      "unique": 3336,
+      "ambiguous": 704,
+      "invisible": 40
+    },
+    {
+      "edge": 330,
+      "unique": 3368,
+      "ambiguous": 672,
+      "invisible": 40
+    },
+    {
+      "edge": 390,
+      "unique": 3400,
+      "ambiguous": 640,
+      "invisible": 40
+    },
+    {
+      "edge": 530,
+      "unique": 3432,
+      "ambiguous": 608,
+      "invisible": 40
+    },
+    {
+      "edge": 0,
+      "unique": 3448,
+      "ambiguous": 592,
+      "invisible": 40
+    },
+    {
+      "edge": 10,
+      "unique": 3464,
+      "ambiguous": 576,
+      "invisible": 40
+    },
+    {
+      "edge": 30,
+      "unique": 3480,
+      "ambiguous": 560,
+      "invisible": 40
+    },
+    {
+      "edge": 50,
+      "unique": 3496,
+      "ambiguous": 544,
+      "invisible": 40
+    },
+    {
+      "edge": 60,
+      "unique": 3512,
+      "ambiguous": 528,
+      "invisible": 40
+    },
+    {
+      "edge": 70,
+      "unique": 3528,
+      "ambiguous": 512,
+      "invisible": 40
+    },
+    {
+      "edge": 80,
+      "unique": 3544,
+      "ambiguous": 496,
+      "invisible": 40
+    }
+  ],
+  "control": [
+    {
+      "unique": 3176,
+      "ambiguous": 848,
+      "invisible": 56
+    },
+    {
+      "unique": 3192,
+      "ambiguous": 832,
+      "invisible": 56
+    },
+    {
+      "unique": 3200,
+      "ambiguous": 832,
+      "invisible": 48
+    },
+    {
+      "unique": 3216,
+      "ambiguous": 816,
+      "invisible": 48
+    },
+    {
+      "unique": 3216,
+      "ambiguous": 816,
+      "invisible": 48
+    },
+    {
+      "unique": 3232,
+      "ambiguous": 800,
+      "invisible": 48
+    },
+    {
+      "unique": 3248,
+      "ambiguous": 784,
+      "invisible": 48
+    },
+    {
+      "unique": 3264,
+      "ambiguous": 768,
+      "invisible": 48
+    },
+    {
+      "unique": 3280,
+      "ambiguous": 752,
+      "invisible": 48
+    },
+    {
+      "unique": 3296,
+      "ambiguous": 736,
+      "invisible": 48
+    },
+    {
+      "unique": 3296,
+      "ambiguous": 736,
+      "invisible": 48
+    },
+    {
+      "unique": 3328,
+      "ambiguous": 704,
+      "invisible": 48
+    },
+    {
+      "unique": 3360,
+      "ambiguous": 672,
+      "invisible": 48
+    },
+    {
+      "unique": 3400,
+      "ambiguous": 640,
+      "invisible": 40
+    },
+    {
+      "unique": 3416,
+      "ambiguous": 624,
+      "invisible": 40
+    }
+  ],
+  "totalFaults": 4080,
+  "missing": 57
+}
+exit 0

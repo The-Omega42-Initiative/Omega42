@@ -1,0 +1,2055 @@
+[
+ {
+  "investigation": "consolidated_dispatch",
+  "series": "consolidated_dispatch",
+  "date": "2026-12-06",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_consolidated_dispatch.md"
+  ],
+  "commits": [
+   "2cc79f8c"
+  ],
+  "cited": false,
+  "bytes": 1273,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "human_condition_narrative",
+  "series": "human_condition_narrative",
+  "date": "2026-12-06",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_human_condition_narrative.md"
+  ],
+  "commits": [
+   "52a05f3b"
+  ],
+  "cited": false,
+  "bytes": 980,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "intelligence_benchmark",
+  "series": "intelligence_benchmark",
+  "date": "2026-12-06",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_intelligence_benchmark.md"
+  ],
+  "commits": [
+   "913adbca"
+  ],
+  "cited": false,
+  "bytes": 769,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "philosophy_and_unification_pack",
+  "series": "philosophy_and_unification_pack",
+  "date": "2026-12-06",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_philosophy_and_unification_pack.md"
+  ],
+  "commits": [
+   "04d78925"
+  ],
+  "cited": true,
+  "bytes": 635,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "structural_legitimacy",
+  "series": "structural_legitimacy",
+  "date": "2026-12-06",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_structural_legitimacy.md"
+  ],
+  "commits": [
+   "385a2099"
+  ],
+  "cited": false,
+  "bytes": 1098,
+  "type": "INTERPRETIVE",
+  "evidence": [
+   "executed",
+   "python"
+  ]
+ },
+ {
+  "investigation": "CB187_coordination",
+  "series": "CB187_coordination",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_CB187_coordination.md"
+  ],
+  "commits": [
+   "effa5604"
+  ],
+  "cited": false,
+  "bytes": 1112,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "anticipation",
+  "series": "anticipation",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_anticipation.md"
+  ],
+  "commits": [
+   "7fa8675b"
+  ],
+  "cited": false,
+  "bytes": 999,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "directed_time",
+  "series": "directed_time",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_directed_time.md"
+  ],
+  "commits": [
+   "4bf35660"
+  ],
+  "cited": false,
+  "bytes": 1287,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "extended_geometry",
+  "series": "extended_geometry",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_extended_geometry.md"
+  ],
+  "commits": [
+   "c3555255"
+  ],
+  "cited": false,
+  "bytes": 1049,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "heritage_phase2",
+  "series": "heritage_phase2",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_heritage_phase2.md"
+  ],
+  "commits": [
+   "d57c98ac"
+  ],
+  "cited": true,
+  "bytes": 930,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "heritage_release_blockers",
+  "series": "heritage_release_blockers",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_heritage_release_blockers.md"
+  ],
+  "commits": [
+   "97fe8c88"
+  ],
+  "cited": false,
+  "bytes": 825,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "participatory_welcome",
+  "series": "participatory_welcome",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_participatory_welcome.md"
+  ],
+  "commits": [
+   "a3e6478b"
+  ],
+  "cited": false,
+  "bytes": 2188,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "reciprocal",
+  "series": "reciprocal",
+  "date": "2026-12-07",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_reciprocal.md"
+  ],
+  "commits": [
+   "1eb238b2"
+  ],
+  "cited": false,
+  "bytes": 832,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb215_ci_diagnosis",
+  "series": "ci_diagnosis",
+  "date": "2026-12-08",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md"
+  ],
+  "commits": [
+   "90b04b10"
+  ],
+  "cited": true,
+  "bytes": 1723,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb328_low_cost_influence",
+  "series": "low_cost_influence",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb328_low_cost_influence.md"
+  ],
+  "commits": [
+   "af17fd1c"
+  ],
+  "cited": true,
+  "bytes": 5705,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb345_originator_ratification",
+  "series": "originator_ratification",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb345_originator_ratification.md"
+  ],
+  "commits": [
+   "6d6850f7"
+  ],
+  "cited": false,
+  "bytes": 1853,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "archive_batch003",
+  "series": "archive_batch003",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_archive_batch003.md"
+  ],
+  "commits": [
+   "9e2129d5"
+  ],
+  "cited": true,
+  "bytes": 477,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb426_collective_navigation_document",
+  "series": "collective_navigation_document",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb426_collective_navigation_document.md"
+  ],
+  "commits": [
+   "13624663"
+  ],
+  "cited": true,
+  "bytes": 3633,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb435_living_domain_theories",
+  "series": "living_domain_theories",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb435_living_domain_theories.md"
+  ],
+  "commits": [
+   "b702f479"
+  ],
+  "cited": true,
+  "bytes": 3550,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb436_ratification",
+  "series": "ratification",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb436_ratification.md"
+  ],
+  "commits": [
+   "987cc9ba"
+  ],
+  "cited": true,
+  "bytes": 1126,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb437_historical_resonance",
+  "series": "historical_resonance",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb437_historical_resonance.md"
+  ],
+  "commits": [
+   "c0a74b54"
+  ],
+  "cited": true,
+  "bytes": 3357,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "knowledge_batch005",
+  "series": "knowledge_batch005",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch005.md"
+  ],
+  "commits": [
+   "5aec7b58"
+  ],
+  "cited": true,
+  "bytes": 480,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "knowledge_batch006",
+  "series": "knowledge_batch006",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch006.md"
+  ],
+  "commits": [
+   "594fdb24"
+  ],
+  "cited": true,
+  "bytes": 348,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "knowledge_batch007",
+  "series": "knowledge_batch007",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch007.md"
+  ],
+  "commits": [
+   "040453f6"
+  ],
+  "cited": true,
+  "bytes": 474,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "knowledge_batch008",
+  "series": "knowledge_batch008",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch008.md"
+  ],
+  "commits": [
+   "f20c8dd0"
+  ],
+  "cited": true,
+  "bytes": 542,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "exhaustiv",
+   "pass"
+  ]
+ },
+ {
+  "investigation": "knowledge_library",
+  "series": "knowledge_library",
+  "date": "2026-12-12",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_library.md"
+  ],
+  "commits": [
+   "e517fc91"
+  ],
+  "cited": true,
+  "bytes": 479,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb442_freedom_to_explore",
+  "series": "freedom_to_explore",
+  "date": "2026-12-13",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb442_freedom_to_explore.md"
+  ],
+  "commits": [
+   "378643de"
+  ],
+  "cited": true,
+  "bytes": 2702,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb443_living_adventure",
+  "series": "living_adventure",
+  "date": "2026-12-13",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb443_living_adventure.md"
+  ],
+  "commits": [
+   "ff0a050a"
+  ],
+  "cited": true,
+  "bytes": 2458,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb444_originator_role",
+  "series": "originator_role",
+  "date": "2026-12-13",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb444_originator_role.md"
+  ],
+  "commits": [
+   "062f9b03"
+  ],
+  "cited": true,
+  "bytes": 2271,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb445_primacy_of_exploration",
+  "series": "primacy_of_exploration",
+  "date": "2026-12-13",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb445_primacy_of_exploration.md"
+  ],
+  "commits": [
+   "2874b951"
+  ],
+  "cited": true,
+  "bytes": 2048,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb448_constitutional_alignment",
+  "series": "constitutional_alignment",
+  "date": "2026-12-13",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb448_constitutional_alignment.md"
+  ],
+  "commits": [
+   "8fcb97ff"
+  ],
+  "cited": true,
+  "bytes": 2228,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb455_research_consolidation",
+  "series": "research_consolidation",
+  "date": "2026-12-13",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb455_research_consolidation.md"
+  ],
+  "commits": [
+   "d7e890c3"
+  ],
+  "cited": true,
+  "bytes": 2566,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb525_trace_assimilation",
+  "series": "trace_assimilation",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb525_trace_assimilation.md"
+  ],
+  "commits": [
+   "c6da7398"
+  ],
+  "cited": true,
+  "bytes": 596,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "pass"
+  ]
+ },
+ {
+  "investigation": "cb534_budget_findings",
+  "series": "budget_findings",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb534_budget_findings.md"
+  ],
+  "commits": [
+   "f5e1d5c0"
+  ],
+  "cited": true,
+  "bytes": 781,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb535_homepage",
+  "series": "homepage",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb535_homepage.md"
+  ],
+  "commits": [
+   "5e139250"
+  ],
+  "cited": true,
+  "bytes": 807,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb536_hero",
+  "series": "hero",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb536_hero.md"
+  ],
+  "commits": [
+   "7adf5c22"
+  ],
+  "cited": true,
+  "bytes": 565,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb537_library",
+  "series": "library",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb537_library.md"
+  ],
+  "commits": [
+   "bfc9b6b2"
+  ],
+  "cited": true,
+  "bytes": 540,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb538_open_publication",
+  "series": "open_publication",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb538_open_publication.md"
+  ],
+  "commits": [
+   "165f8972"
+  ],
+  "cited": true,
+  "bytes": 567,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb539_publication_assimilation",
+  "series": "publication_assimilation",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb539_publication_assimilation.md"
+  ],
+  "commits": [
+   "16e233e6"
+  ],
+  "cited": true,
+  "bytes": 611,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb540_catalogue",
+  "series": "catalogue",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb540_catalogue.md"
+  ],
+  "commits": [
+   "d91ad6b7"
+  ],
+  "cited": true,
+  "bytes": 652,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb541_pribram_paper",
+  "series": "pribram_paper",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb541_pribram_paper.md"
+  ],
+  "commits": [
+   "f89e164f"
+  ],
+  "cited": true,
+  "bytes": 362,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb542_bohm_paper",
+  "series": "bohm_paper",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb542_bohm_paper.md"
+  ],
+  "commits": [
+   "75ad93cf"
+  ],
+  "cited": true,
+  "bytes": 408,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "executed"
+  ]
+ },
+ {
+  "investigation": "cb546_confidentiality",
+  "series": "confidentiality",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb546_confidentiality.md"
+  ],
+  "commits": [
+   "e7f9920a"
+  ],
+  "cited": true,
+  "bytes": 1513,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb549_architecture_integration",
+  "series": "architecture_integration",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb549_architecture_integration.md"
+  ],
+  "commits": [
+   "dbdb40dc"
+  ],
+  "cited": true,
+  "bytes": 1223,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb567_comparative_metaphysics",
+  "series": "comparative_metaphysics",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb567_comparative_metaphysics.md"
+  ],
+  "commits": [
+   "c14880e2"
+  ],
+  "cited": true,
+  "bytes": 855,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb586_consciousness_paper_website",
+  "series": "consciousness_paper_website",
+  "date": "2026-12-15",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb586_consciousness_paper_website.md"
+  ],
+  "commits": [
+   "28e9c197"
+  ],
+  "cited": true,
+  "bytes": 2165,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb614_opening_frame",
+  "series": "opening_frame",
+  "date": "2026-12-16",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb614_opening_frame.md"
+  ],
+  "commits": [
+   "7a90f329"
+  ],
+  "cited": true,
+  "bytes": 1372,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb625_participation_privacy",
+  "series": "participation_privacy",
+  "date": "2026-12-16",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb625_participation_privacy.md"
+  ],
+  "commits": [
+   "7b37f575"
+  ],
+  "cited": false,
+  "bytes": 2245,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb627_ratified_enrichment",
+  "series": "ratified_enrichment",
+  "date": "2026-12-16",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb627_ratified_enrichment.md"
+  ],
+  "commits": [
+   "dedb7aa0"
+  ],
+  "cited": false,
+  "bytes": 2568,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb671_pentome_candidate",
+  "series": "pentome_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb671_pentome_candidate.md"
+  ],
+  "commits": [
+   "3aac1584"
+  ],
+  "cited": true,
+  "bytes": 1230,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb673_pentome_selection_candidate",
+  "series": "pentome_selection_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb673_pentome_selection_candidate.md"
+  ],
+  "commits": [
+   "6b9fa03f"
+  ],
+  "cited": true,
+  "bytes": 773,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb674_pentome_structure_candidate",
+  "series": "pentome_structure_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb674_pentome_structure_candidate.md"
+  ],
+  "commits": [
+   "b36429bc"
+  ],
+  "cited": false,
+  "bytes": 470,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb675_pentome_transport_candidate",
+  "series": "pentome_transport_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb675_pentome_transport_candidate.md"
+  ],
+  "commits": [
+   "b074163f"
+  ],
+  "cited": true,
+  "bytes": 306,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb677_pentome_metric_candidate",
+  "series": "pentome_metric_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb677_pentome_metric_candidate.md"
+  ],
+  "commits": [
+   "6d07037b"
+  ],
+  "cited": true,
+  "bytes": 395,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb679_pentome_compatibility_candidate",
+  "series": "pentome_compatibility_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb679_pentome_compatibility_candidate.md"
+  ],
+  "commits": [
+   "b0734990"
+  ],
+  "cited": true,
+  "bytes": 335,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb681_pentome_recoil_candidate",
+  "series": "pentome_recoil_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb681_pentome_recoil_candidate.md"
+  ],
+  "commits": [
+   "0fc703e4"
+  ],
+  "cited": false,
+  "bytes": 325,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb682_pentome_collective_candidate",
+  "series": "pentome_collective_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb682_pentome_collective_candidate.md"
+  ],
+  "commits": [
+   "43b5807d"
+  ],
+  "cited": true,
+  "bytes": 335,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb684_pentome_cayley_candidate",
+  "series": "pentome_cayley_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb684_pentome_cayley_candidate.md"
+  ],
+  "commits": [
+   "3b165494"
+  ],
+  "cited": false,
+  "bytes": 285,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb685_pentome_local_candidate",
+  "series": "pentome_local_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb685_pentome_local_candidate.md"
+  ],
+  "commits": [
+   "49af3783"
+  ],
+  "cited": true,
+  "bytes": 347,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb688_pentome_closure_candidate",
+  "series": "pentome_closure_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb688_pentome_closure_candidate.md"
+  ],
+  "commits": [
+   "cd0ac21c"
+  ],
+  "cited": false,
+  "bytes": 299,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb689_pentome_decoupling_candidate",
+  "series": "pentome_decoupling_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb689_pentome_decoupling_candidate.md"
+  ],
+  "commits": [
+   "4db09a43"
+  ],
+  "cited": true,
+  "bytes": 298,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb691_pentome_hierarchy_candidate",
+  "series": "pentome_hierarchy_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb691_pentome_hierarchy_candidate.md"
+  ],
+  "commits": [
+   "1077312b"
+  ],
+  "cited": true,
+  "bytes": 328,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb693_pentome_autonomy_candidate",
+  "series": "pentome_autonomy_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb693_pentome_autonomy_candidate.md"
+  ],
+  "commits": [
+   "b7f676c5"
+  ],
+  "cited": false,
+  "bytes": 332,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb694_pentome_tomography_candidate",
+  "series": "pentome_tomography_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb694_pentome_tomography_candidate.md"
+  ],
+  "commits": [
+   "aa1a94b3"
+  ],
+  "cited": true,
+  "bytes": 329,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb696_pentome_observer_candidate",
+  "series": "pentome_observer_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb696_pentome_observer_candidate.md"
+  ],
+  "commits": [
+   "9d2a8305"
+  ],
+  "cited": false,
+  "bytes": 306,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb697_pentome_correction_candidate",
+  "series": "pentome_correction_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb697_pentome_correction_candidate.md"
+  ],
+  "commits": [
+   "693bfd35"
+  ],
+  "cited": true,
+  "bytes": 256,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb699_pentome_adaptive_candidate",
+  "series": "pentome_adaptive_candidate",
+  "date": "2026-12-17",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb699_pentome_adaptive_candidate.md"
+  ],
+  "commits": [
+   "f104ba96"
+  ],
+  "cited": true,
+  "bytes": 340,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "automatic_continuation",
+  "series": "automatic_continuation",
+  "date": "2026-12-18",
+  "files": [
+   "records/cobuilder/2026-12-18_chatgpt_automatic_continuation.md"
+  ],
+  "commits": [
+   "d26eec7b"
+  ],
+  "cited": true,
+  "bytes": 1282,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "antipodal_dispersion",
+  "series": "antipodal_dispersion",
+  "date": "2026-12-19",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_antipodal_dispersion.md"
+  ],
+  "commits": [
+   "78176829"
+  ],
+  "cited": false,
+  "bytes": 893,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "projected_dirac_scaling",
+  "series": "projected_dirac_scaling",
+  "date": "2026-12-19",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_projected_dirac_scaling.md"
+  ],
+  "commits": [
+   "3fba0a07"
+  ],
+  "cited": false,
+  "bytes": 2011,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "reciprocal_ratification_and_d19",
+  "series": "reciprocal_ratification_and_d19",
+  "date": "2026-12-19",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_reciprocal_ratification_and_d19.md"
+  ],
+  "commits": [
+   "f2802f30"
+  ],
+  "cited": true,
+  "bytes": 811,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "release_reviews_cb760_cb761",
+  "series": "release_reviews_cb760_cb761",
+  "date": "2026-12-19",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_release_reviews_cb760_cb761.md"
+  ],
+  "commits": [
+   "06b143f2"
+  ],
+  "cited": true,
+  "bytes": 718,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "intelligentia_ii_recursive",
+  "series": "intelligentia",
+  "date": "2026-12-20",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_intelligentia_ii_recursive.md"
+  ],
+  "commits": [
+   "33df50d9"
+  ],
+  "cited": false,
+  "bytes": 469,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "census",
+   "enumerat",
+   "executed",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "noesis_consolidation",
+  "series": "noesis_consolidation",
+  "date": "2026-12-20",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_noesis_consolidation.md"
+  ],
+  "commits": [
+   "91aef88c"
+  ],
+  "cited": false,
+  "bytes": 442,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "omegahuman_review",
+  "series": "omegahuman_review",
+  "date": "2026-12-20",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_omegahuman_review.md"
+  ],
+  "commits": [
+   "c42d9f28"
+  ],
+  "cited": false,
+  "bytes": 468,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "census"
+  ]
+ },
+ {
+  "investigation": "omegalegacy",
+  "series": "omegalegacy",
+  "date": "2026-12-20",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_omegalegacy.md"
+  ],
+  "commits": [
+   "062401d7"
+  ],
+  "cited": false,
+  "bytes": 635,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "radix_i_standard_model",
+  "series": "radix",
+  "date": "2026-12-20",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_radix_i_standard_model.md"
+  ],
+  "commits": [
+   "935f670c"
+  ],
+  "cited": false,
+  "bytes": 2417,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "radix_vii_constants",
+  "series": "radix",
+  "date": "2026-12-20",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_radix_vii_constants.md"
+  ],
+  "commits": [
+   "28e0a320"
+  ],
+  "cited": false,
+  "bytes": 1801,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "resonantia_iv_binding",
+  "series": "resonantia",
+  "date": "2026-12-20",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_resonantia_iv_binding.md"
+  ],
+  "commits": [
+   "1bf6802d"
+  ],
+  "cited": false,
+  "bytes": 3062,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "seed_maturity",
+  "series": "seed_maturity",
+  "date": "2026-12-21",
+  "files": [
+   "records/cobuilder/2026-12-21_chatgpt_seed_maturity.md"
+  ],
+  "commits": [
+   "d9090c64"
+  ],
+  "cited": true,
+  "bytes": 1215,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "mathematics_commentator_review",
+  "series": "mathematics_commentator_review",
+  "date": "2026-12-23",
+  "files": [
+   "records/cobuilder/2026-12-23_chatgpt_mathematics_commentator_review.md"
+  ],
+  "commits": [
+   "5f9c4034"
+  ],
+  "cited": false,
+  "bytes": 388,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "omega_lingua_iii",
+  "series": "omega_lingua",
+  "date": "2026-12-23",
+  "files": [
+   "records/cobuilder/2026-12-23_chatgpt_omega_lingua_iii.md"
+  ],
+  "commits": [
+   "a1d10e5b"
+  ],
+  "cited": false,
+  "bytes": 1128,
+  "type": "INTERPRETIVE",
+  "evidence": [
+   "executed",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "omegaweb_xiii",
+  "series": "omegaweb",
+  "date": "2026-12-23",
+  "files": [
+   "records/cobuilder/2026-12-23_chatgpt_omegaweb_xiii.md"
+  ],
+  "commits": [
+   "315e44c9"
+  ],
+  "cited": false,
+  "bytes": 563,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "census",
+   "executed",
+   "exhaustiv",
+   "js"
+  ]
+ },
+ {
+  "investigation": "autonomy_integration",
+  "series": "autonomy_integration",
+  "date": "2026-12-24",
+  "files": [
+   "records/cobuilder/2026-12-24_chatgpt_autonomy_integration.md"
+  ],
+  "commits": [
+   "184de07d"
+  ],
+  "cited": true,
+  "bytes": 1725,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "discovery_edition_website",
+  "series": "discovery_edition_website",
+  "date": "2026-12-24",
+  "files": [
+   "records/cobuilder/2026-12-24_chatgpt_discovery_edition_website.md"
+  ],
+  "commits": [
+   "15a1fdad"
+  ],
+  "cited": true,
+  "bytes": 825,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "philosophy_publication",
+  "series": "philosophy_publication",
+  "date": "2026-12-24",
+  "files": [
+   "records/cobuilder/2026-12-24_chatgpt_philosophy_publication.md"
+  ],
+  "commits": [
+   "a7ce5fe4"
+  ],
+  "cited": true,
+  "bytes": 766,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "geometria_q4_projection",
+  "series": "geometria",
+  "date": "2026-12-27",
+  "files": [
+   "records/cobuilder/2026-12-27_chatgpt_geometria_q4_projection.md"
+  ],
+  "commits": [
+   "0706b3ee"
+  ],
+  "cited": false,
+  "bytes": 1178,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "string_branes",
+  "series": "string_branes",
+  "date": "2026-12-27",
+  "files": [
+   "records/cobuilder/2026-12-27_chatgpt_string_branes.md"
+  ],
+  "commits": [
+   "99eddcf6"
+  ],
+  "cited": false,
+  "bytes": 1611,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "mathematical_mediation",
+  "series": "mathematical_mediation",
+  "date": "2026-12-28",
+  "files": [
+   "records/cobuilder/2026-12-28_chatgpt_mathematical_mediation.md"
+  ],
+  "commits": [
+   "14f48a13"
+  ],
+  "cited": false,
+  "bytes": 870,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "applicability",
+  "series": "applicability",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_applicability_open.md"
+  ],
+  "commits": [
+   "82114995"
+  ],
+  "cited": false,
+  "bytes": 334,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "archive_directive",
+  "series": "archive_directive",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_archive_directive.md"
+  ],
+  "commits": [
+   "31e3e690"
+  ],
+  "cited": false,
+  "bytes": 488,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "passed"
+  ]
+ },
+ {
+  "investigation": "archive_inventory",
+  "series": "archive_inventory",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_archive_inventory_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_archive_inventory_open.md"
+  ],
+  "commits": [
+   "5b73e4c3",
+   "2e2f209a"
+  ],
+  "cited": false,
+  "bytes": 678,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "archive_retrieval",
+  "series": "archive_retrieval",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_archive_retrieval_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_archive_retrieval_open.md"
+  ],
+  "commits": [
+   "1cc10342",
+   "0d3c4def"
+  ],
+  "cited": false,
+  "bytes": 630,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "assimilation_integration",
+  "series": "assimilation_integration",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_assimilation_integration_open.md"
+  ],
+  "commits": [
+   "342ff949"
+  ],
+  "cited": false,
+  "bytes": 629,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "budget",
+  "series": "budget",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_budget_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_budget_open.md"
+  ],
+  "commits": [
+   "e6ac8b01",
+   "009f841b"
+  ],
+  "cited": false,
+  "bytes": 530,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb802_bridge",
+  "series": "bridge",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_cb802_bridge_open.md"
+  ],
+  "commits": [
+   "2b3ef6ba"
+  ],
+  "cited": false,
+  "bytes": 276,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "cb802_bridge_audit",
+  "series": "bridge_audit",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_cb802_bridge_audit.md"
+  ],
+  "commits": [
+   "9755e28e"
+  ],
+  "cited": false,
+  "bytes": 1069,
+  "type": "INTERPRETIVE",
+  "evidence": [
+   "executed",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "ci_recovery",
+  "series": "ci_recovery",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_ci_recovery_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_ci_recovery_open.md"
+  ],
+  "commits": [
+   "533c252b",
+   "af9363d8"
+  ],
+  "cited": false,
+  "bytes": 471,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "execution_recovery",
+  "series": "execution_recovery",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_execution_recovery_close.md"
+  ],
+  "commits": [
+   "64d93bc4"
+  ],
+  "cited": true,
+  "bytes": 226,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "external_evaluation",
+  "series": "external_evaluation",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_external_evaluation_open.md"
+  ],
+  "commits": [
+   "9ce7d889"
+  ],
+  "cited": false,
+  "bytes": 404,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "geometry_first",
+  "series": "geometry_first",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_geometry_first_open.md"
+  ],
+  "commits": [
+   "e05f86ee"
+  ],
+  "cited": false,
+  "bytes": 261,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "network",
+  "series": "network",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_network_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_network_open.md"
+  ],
+  "commits": [
+   "eddb3610",
+   "ab803fa2"
+  ],
+  "cited": false,
+  "bytes": 638,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "noise",
+  "series": "noise",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_noise_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_noise_open.md"
+  ],
+  "commits": [
+   "cf9d7e43",
+   "e5892e40"
+  ],
+  "cited": false,
+  "bytes": 490,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "observability",
+  "series": "observability",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_observability_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_observability_open.md"
+  ],
+  "commits": [
+   "a6a9ee6c",
+   "72f321db"
+  ],
+  "cited": false,
+  "bytes": 636,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "pentome_release_readiness",
+  "series": "pentome_release_readiness",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_pentome_release_readiness.md"
+  ],
+  "commits": [
+   "fbfab244"
+  ],
+  "cited": false,
+  "bytes": 1833,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "readiness_data",
+  "series": "readiness_data",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_readiness_data_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_readiness_data_open.md"
+  ],
+  "commits": [
+   "10df0afe",
+   "8ea4d41e"
+  ],
+  "cited": false,
+  "bytes": 498,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "real_engine",
+  "series": "real_engine",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_real_engine_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_real_engine_open.md"
+  ],
+  "commits": [
+   "eb12ac01",
+   "50658642"
+  ],
+  "cited": false,
+  "bytes": 535,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "reciprocal_selection",
+  "series": "reciprocal_selection",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_reciprocal_selection.md"
+  ],
+  "commits": [
+   "61f2b7e5"
+  ],
+  "cited": false,
+  "bytes": 1388,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "response",
+  "series": "response",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_response_receipt_close.md"
+  ],
+  "commits": [
+   "1cf29c30"
+  ],
+  "cited": false,
+  "bytes": 408,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "runtime_copy",
+  "series": "runtime_copy",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_runtime_copy_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_runtime_copy_open.md"
+  ],
+  "commits": [
+   "512213c6",
+   "d27ca5b5"
+  ],
+  "cited": false,
+  "bytes": 702,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "executed",
+   "python"
+  ]
+ },
+ {
+  "investigation": "selection",
+  "series": "selection",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_selection_open.md"
+  ],
+  "commits": [
+   "06980865"
+  ],
+  "cited": false,
+  "bytes": 302,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "sophontic_gate",
+  "series": "sophontic_gate",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_sophontic_gate_open.md"
+  ],
+  "commits": [
+   "78563d35"
+  ],
+  "cited": false,
+  "bytes": 210,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "urgent_execution_recovery",
+  "series": "urgent_execution_recovery",
+  "date": "2026-12-29",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_urgent_execution_recovery.md"
+  ],
+  "commits": [
+   "3e0180a5"
+  ],
+  "cited": true,
+  "bytes": 1554,
+  "type": "INTERPRETIVE",
+  "evidence": [
+   "python"
+  ]
+ },
+ {
+  "investigation": "cb924_review",
+  "series": "review",
+  "date": "2026-12-30",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_cb924_review_close.md"
+  ],
+  "commits": [
+   "17b8e79a"
+  ],
+  "cited": true,
+  "bytes": 567,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "external",
+  "series": "external",
+  "date": "2026-12-30",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_external_open.md"
+  ],
+  "commits": [
+   "6e377943"
+  ],
+  "cited": false,
+  "bytes": 304,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "geometrical_intelligence_vi",
+  "series": "geometrical_intelligence",
+  "date": "2026-12-30",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_geometrical_intelligence_vi_close.md"
+  ],
+  "commits": [
+   "902bb587"
+  ],
+  "cited": false,
+  "bytes": 401,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "graph",
+  "series": "graph",
+  "date": "2026-12-30",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_graph_close.md",
+   "records/cobuilder/2026-12-30_chatgpt_graph_open.md"
+  ],
+  "commits": [
+   "bb854b18",
+   "63716c3d"
+  ],
+  "cited": false,
+  "bytes": 853,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "math_system",
+  "series": "math_system",
+  "date": "2026-12-30",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_math_system_close.md",
+   "records/cobuilder/2026-12-30_chatgpt_math_system_open.md"
+  ],
+  "commits": [
+   "30e86896",
+   "20470d76"
+  ],
+  "cited": false,
+  "bytes": 723,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "rosetta_scope",
+  "series": "rosetta_scope",
+  "date": "2026-12-30",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_rosetta_scope_close.md",
+   "records/cobuilder/2026-12-30_chatgpt_rosetta_scope_open.md"
+  ],
+  "commits": [
+   "2282c529",
+   "3c8898c6"
+  ],
+  "cited": true,
+  "bytes": 530,
+  "type": "ADMINISTRATIVE",
+  "evidence": [
+   "python"
+  ]
+ },
+ {
+  "investigation": "rules_directive",
+  "series": "rules_directive",
+  "date": "2026-12-30",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_rules_directive.md"
+  ],
+  "commits": [
+   "3672cf2d"
+  ],
+  "cited": true,
+  "bytes": 714,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "art_living",
+  "series": "art_living",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_art_living_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_art_living_open.md"
+  ],
+  "commits": [
+   "2784ad87",
+   "cc3d1546"
+  ],
+  "cited": true,
+  "bytes": 880,
+  "type": "ADMINISTRATIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "exceptional_native",
+  "series": "exceptional_native",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_native_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_native_open.md"
+  ],
+  "commits": [
+   "bad3f7cb",
+   "fb5d4bf4"
+  ],
+  "cited": false,
+  "bytes": 635,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "exceptional_phase",
+  "series": "exceptional_phase",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_phase_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_phase_open.md"
+  ],
+  "commits": [
+   "1a03c456",
+   "f7524499"
+  ],
+  "cited": false,
+  "bytes": 499,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "native_adinkra_ix",
+  "series": "native_adinkra",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_ix_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_ix_open.md"
+  ],
+  "commits": [
+   "d8376196",
+   "c10553de"
+  ],
+  "cited": false,
+  "bytes": 571,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "native_adinkra_xii",
+  "series": "native_adinkra",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_xii_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_xii_open.md"
+  ],
+  "commits": [
+   "3de0693d",
+   "7bde1bd4"
+  ],
+  "cited": false,
+  "bytes": 674,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "optimal_living",
+  "series": "optimal_living",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_optimal_living_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_optimal_living_open.md"
+  ],
+  "commits": [
+   "be9f46e0",
+   "e3a226db"
+  ],
+  "cited": false,
+  "bytes": 910,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "phase_tower",
+  "series": "phase_tower",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_phase_tower_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_phase_tower_open.md"
+  ],
+  "commits": [
+   "6d1e31f8",
+   "7cb4a948"
+  ],
+  "cited": true,
+  "bytes": 782,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "q17_first",
+  "series": "q17_first",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_q17_first_close.md"
+  ],
+  "commits": [
+   "986b7564"
+  ],
+  "cited": false,
+  "bytes": 331,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "q18",
+  "series": "q18",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_q18_close.md"
+  ],
+  "commits": [
+   "bd0c6210"
+  ],
+  "cited": true,
+  "bytes": 343,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "r174",
+  "series": "r174",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_r174_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_r174_open.md"
+  ],
+  "commits": [
+   "2c0e7f82",
+   "e6278247"
+  ],
+  "cited": true,
+  "bytes": 807,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ },
+ {
+  "investigation": "ratified_completion_directive",
+  "series": "ratified_completion_directive",
+  "date": "2026-12-31",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_ratified_completion_directive.md"
+  ],
+  "commits": [
+   "0ea1ab07"
+  ],
+  "cited": false,
+  "bytes": 849,
+  "type": "INTERPRETIVE",
+  "evidence": []
+ }
+]

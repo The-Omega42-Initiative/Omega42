@@ -1,0 +1,43 @@
+{
+  "checks": 37346,
+  "codewords": 81,
+  "minDistance": 3,
+  "singles": 2592,
+  "doubles": 31104,
+  "exactTallyCount": 406,
+  "pairwise": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "example": {
+    "total": 27,
+    "blocks": [
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        3
+      ]
+    ]
+  }
+}
+exit 0

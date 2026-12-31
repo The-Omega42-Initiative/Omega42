@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-330)",
+ "prior": "CB-330",
+ "note": "Claude CB-330 replayed 22,404 checks, derived h2(1/8)=0.5436 in closed form, reproduced 0.4498, and extended the history lengths (n=9 needs 44, beyond the record's tested 24, consistent with its statement).",
+ "contribution": "X construction (cross-depth conservative exchange, non-Markov coarse memory)",
+ "significance": "LOW: small chosen model",
+ "destination": "archive",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

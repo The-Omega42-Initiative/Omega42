@@ -1,0 +1,75 @@
+[
+  {
+    "N": 2,
+    "V": 150,
+    "E": 275,
+    "F": 126,
+    "kinds": [
+      77,
+      49
+    ],
+    "margin": 0.00366891015028159,
+    "euler": 1,
+    "cycleRank": 126,
+    "detected": 275,
+    "dualPath": 2,
+    "hiddenLocalPass": 125,
+    "hiddenGlobalPass": false,
+    "missingFace": 0
+  },
+  {
+    "N": 3,
+    "V": 302,
+    "E": 567,
+    "F": 266,
+    "kinds": [
+      165,
+      101
+    ],
+    "margin": 0.0014013989757382106,
+    "euler": 1,
+    "cycleRank": 266,
+    "detected": 567,
+    "dualPath": 3,
+    "hiddenLocalPass": 265,
+    "hiddenGlobalPass": false,
+    "missingFace": 0
+  },
+  {
+    "N": 4,
+    "V": 503,
+    "E": 959,
+    "F": 457,
+    "kinds": [
+      285,
+      172
+    ],
+    "margin": 0.0014013989757382106,
+    "euler": 1,
+    "cycleRank": 457,
+    "detected": 959,
+    "dualPath": 2,
+    "hiddenLocalPass": 456,
+    "hiddenGlobalPass": false,
+    "missingFace": 0
+  },
+  {
+    "N": 5,
+    "V": 779,
+    "E": 1501,
+    "F": 723,
+    "kinds": [
+      445,
+      278
+    ],
+    "margin": 0.0014013989757373224,
+    "euler": 1,
+    "cycleRank": 723,
+    "detected": 1501,
+    "dualPath": 2,
+    "hiddenLocalPass": 722,
+    "hiddenGlobalPass": false,
+    "missingFace": 0
+  }
+]
+exit 0

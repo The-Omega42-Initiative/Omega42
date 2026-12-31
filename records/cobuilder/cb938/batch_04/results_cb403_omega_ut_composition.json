@@ -1,0 +1,50 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "consistent ordered pairs; empty intersections",
+   "stated": "58,975; 6,561 (3^8)",
+   "recomputed": "58975; 6561"
+  },
+  {
+   "statement": "consistent pairs entailing a mask neither source entails",
+   "stated": "46,620",
+   "recomputed": "46620"
+  },
+  {
+   "statement": "ordered pair/conclusion instances",
+   "stated": "1,832,292 (as corrected, CB-415)",
+   "recomputed": "1832292"
+  },
+  {
+   "statement": "A=>B and B=>C worlds each; jointly",
+   "stated": "6, 6; 4",
+   "recomputed": "6, 6; 4"
+  },
+  {
+   "statement": "joint entails A=>C, neither alone",
+   "stated": "yes",
+   "recomputed": "True, True"
+  },
+  {
+   "statement": "world 3",
+   "stated": "A=1,B=1,C=0",
+   "recomputed": "A=1,B=1,C=0 (bit order A,B,C)"
+  },
+  {
+   "statement": "inclusion-minimal inconsistent cores of {A=>B,B=>C,A,notC}",
+   "stated": "unique, four sources",
+   "recomputed": "[('A=>B', 'B=>C', 'A', 'notC')]"
+  },
+  {
+   "statement": "256 masks round-trip through two native first-coordinate reads in (Z/27)^2; 81<256<=729",
+   "stated": "yes",
+   "recomputed": "True; True"
+  }
+ ],
+ "note": "World index a+2b+4c. The no-explosion policy is a convention (entailment only from nonempty model sets); checked as part of the counts. Instrument replayed under Node (exit 0); its output equals the stated values.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb403_cb412_ut_check.py",
+  "records/cobuilder/cb938/batch_04/replay/cb403/omega_ut_composition_cb403.js"
+ ]
+}

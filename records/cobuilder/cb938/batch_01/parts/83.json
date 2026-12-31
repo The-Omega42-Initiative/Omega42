@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "four equilibria",
+   "stated": "near/far/R/R0 values",
+   "recomputed": "identical except far value 3.17698945e-17 vs 3.17699526e-17 (rounding at 1e-17)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "cut bound 1-24t^2 and Hessian proof",
+   "reason": "analytic"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/localized_response/"
+ ],
+ "contribution": "X chosen localized model",
+ "significance": "LOW: constructed model",
+ "destination": "archive",
+ "note": "Replay only.",
+ "investigation": "localized_response",
+ "superseded_by": "",
+ "prior": ""
+}

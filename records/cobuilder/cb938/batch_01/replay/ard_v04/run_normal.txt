@@ -1,0 +1,8 @@
+$ /usr/local/bin/python3 -I omega_ard_v04.py
+exit 0
+--- stdout
+ARD V04 PASS 21 controls; GRID 14/20 exact dual and residual; clock=[1.09150970499e-18,1.09150970499e-18] width<=1e-50
+GRID evidence 164aa9418ddb0d777d260d0d0913c5e3feff3bdd7710f395d97b5781e6fc82ff CLOCK evidence d0b3f3968ea57ebccf130297aa5a85e6955baaa1652aac1f3a387e583baa1b2d
+
+--- stderr
+

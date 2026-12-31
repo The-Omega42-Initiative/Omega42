@@ -1,0 +1,7 @@
+pairs 276 positive 36
+hierarchy (36, 0, 0, 1.0)
+orbit (10, 51, 26, 0.20618556701030927)
+union (36, 51, 0, 0.5853658536585366)
+intersection (10, 0, 26, 0.43478260869565216)
+permuted orbit mean F1 0.163340206185567
+exit=0

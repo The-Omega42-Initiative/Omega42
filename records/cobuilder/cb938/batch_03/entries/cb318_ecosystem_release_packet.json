@@ -1,0 +1,57 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "CB-312 distinct-tag lifts and switches",
+   "stated": "60,480 of 531,441; 24,192 switch",
+   "recomputed": "60480; 24192 (cb312_hidden_depth.py)"
+  },
+  {
+   "statement": "CB-314 symmetry-permitted lifts and three-value subset",
+   "stated": "254,016; 3,024",
+   "recomputed": "(9*8*7)^2=254016; 504*6=3024"
+  },
+  {
+   "statement": "F9 complete bipartite ceiling",
+   "stated": "1,320 for m+n>=3; K1,1 maximum 440",
+   "recomputed": "1320 for all 65 splits N=3..12; K(1,1) 440 (kmn_quotient.py)"
+  },
+  {
+   "statement": "cubic triangle cost",
+   "stated": "T=(total augmented Forman+18)/9",
+   "recomputed": "holds on all 70 cubic graphs"
+  },
+  {
+   "statement": "CB-314 four-class full state count",
+   "stated": "564,859,072,962",
+   "recomputed": "86093442*81^2 = 564859072962"
+  },
+  {
+   "statement": "CB-315/316 values",
+   "stated": "9.4978217257 bits, 2,701 classes, blind iff >=3, adaptive mean 4.2726549137, max 6; any 9 suffice, no 8; majority misses 1/3",
+   "recomputed": "all identical (cb315_cb316_observation.py)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "CB-314 1,141,895,593 cycles, max 15,107,340, 217 periods",
+   "reason": "86M-state quotient not rerun in Python; confirmed by Claude CB-317 replay and simulation"
+  },
+  {
+   "statement": "document, TOME, OSL and website insertion texts",
+   "reason": "release administration"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb312_hidden_depth.py",
+  "records/cobuilder/cb938/batch_03/kmn_quotient.py",
+  "records/cobuilder/cb938/batch_03/cubic_graphs.py",
+  "records/cobuilder/cb938/batch_03/cb315_cb316_observation.py"
+ ],
+ "note": "Release change set; the shared correction text is accurate on every number checked.",
+ "contribution": "P PenTOME/ecosystem release consistency",
+ "superseded_by": "CB-319 (release qualification by Claude)",
+ "significance": "LOW: administrative packet restating verified numbers",
+ "destination": "archive",
+ "prior": ""
+}

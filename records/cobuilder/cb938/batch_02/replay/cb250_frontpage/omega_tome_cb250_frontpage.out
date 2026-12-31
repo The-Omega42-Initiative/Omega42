@@ -1,0 +1,191 @@
+{
+  "checks": 12,
+  "synthetic": [
+    {
+      "area": "math",
+      "state": "REVIEWED_PROGRESS_TODAY",
+      "id": "m1",
+      "emerged": "2026-12-09",
+      "reviewed": "2026-12-09",
+      "status": "DERIVED"
+    },
+    {
+      "area": "physics",
+      "state": "REVIEWED_PROGRESS_TODAY",
+      "id": "m6",
+      "emerged": "2026-12-09",
+      "reviewed": "2026-12-09",
+      "status": "CORRECTION"
+    },
+    {
+      "area": "arts",
+      "state": "NO_NEW_REVIEWED_PROGRESS",
+      "archive": "a1",
+      "archiveDate": "2026-12-08"
+    },
+    {
+      "area": "life",
+      "state": "NO_REVIEWED_ITEM"
+    }
+  ],
+  "withdrawal": [
+    {
+      "area": "math",
+      "state": "REVIEWED_PROGRESS_TODAY",
+      "id": "m4",
+      "emerged": "2026-12-01",
+      "reviewed": "2026-12-09",
+      "status": "DERIVED"
+    },
+    {
+      "area": "physics",
+      "state": "EXPLORATION_TODAY",
+      "id": "p1",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "area": "arts",
+      "state": "NO_NEW_REVIEWED_PROGRESS",
+      "archive": "a1",
+      "archiveDate": "2026-12-08"
+    },
+    {
+      "area": "life",
+      "state": "NO_REVIEWED_ITEM"
+    }
+  ],
+  "register": {
+    "entries": 5,
+    "areas": 23,
+    "datedToday": 0,
+    "covered": 0,
+    "dates": [
+      "2026-11-20"
+    ],
+    "unmapped": [
+      "Mathematics",
+      "Human existence",
+      "Consciousness",
+      "Speculation",
+      "Symbolism"
+    ],
+    "mapped": [
+      {
+        "area": "coherence-and-congruence",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "mathematics",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "cross-architecture",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "language-and-extraction",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "consciousness-and-mind",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "philosophy",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "traditions-and-lenses",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "ai-safety-and-sovereignty",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "physics",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "chemistry-and-materials",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "life-sciences",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "cognitive-science-and-psychology",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "computing-and-software",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "engineering-and-inventions",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "economics-and-society",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "law-and-governance",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "history",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "arts-music-and-literature",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "education",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "personal-practice",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "media-navigation",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "time-and-cycles",
+        "archived": [],
+        "datedToday": []
+      },
+      {
+        "area": "open",
+        "archived": [],
+        "datedToday": []
+      }
+    ]
+  }
+}
+exit 0

@@ -1,0 +1,61 @@
+{
+  "checks": 11,
+  "flatPlane": {
+    "min": 24,
+    "deg": 2,
+    "total": 59049
+  },
+  "flat3D": 72,
+  "flatWitness": {
+    "t": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "hx": 0,
+    "hy": 0
+  },
+  "preferredEnergy": 36,
+  "preferredFlux": 12,
+  "mobile": [
+    {
+      "seed": 1,
+      "initial": 224,
+      "final": 104,
+      "flux": 18,
+      "swaps": 15,
+      "links": 6
+    },
+    {
+      "seed": 2,
+      "initial": 212,
+      "final": 72,
+      "flux": 6,
+      "swaps": 25,
+      "links": 6
+    },
+    {
+      "seed": 3,
+      "initial": 227,
+      "final": 87,
+      "flux": 12,
+      "swaps": 21,
+      "links": 6
+    },
+    {
+      "seed": 4,
+      "initial": 219,
+      "final": 68,
+      "flux": 12,
+      "swaps": 22,
+      "links": 8
+    }
+  ]
+}
+exit 0

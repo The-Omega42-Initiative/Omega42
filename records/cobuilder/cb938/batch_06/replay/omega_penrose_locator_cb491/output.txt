@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "d": 0,
+      "leaves": 1,
+      "queries": 8,
+      "unique": 7,
+      "multi": 0,
+      "outside": 1,
+      "maxTests": 1,
+      "maxMultiplicity": 1
+    },
+    {
+      "d": 1,
+      "leaves": 2,
+      "queries": 12,
+      "unique": 8,
+      "multi": 3,
+      "outside": 1,
+      "maxTests": 3,
+      "maxMultiplicity": 2
+    },
+    {
+      "d": 2,
+      "leaves": 5,
+      "queries": 22,
+      "unique": 11,
+      "multi": 10,
+      "outside": 1,
+      "maxTests": 8,
+      "maxMultiplicity": 4
+    },
+    {
+      "d": 3,
+      "leaves": 13,
+      "queries": 50,
+      "unique": 23,
+      "multi": 26,
+      "outside": 1,
+      "maxTests": 18,
+      "maxMultiplicity": 6
+    },
+    {
+      "d": 4,
+      "leaves": 34,
+      "queries": 120,
+      "unique": 51,
+      "multi": 68,
+      "outside": 1,
+      "maxTests": 32,
+      "maxMultiplicity": 10
+    },
+    {
+      "d": 5,
+      "leaves": 89,
+      "queries": 294,
+      "unique": 115,
+      "multi": 178,
+      "outside": 1,
+      "maxTests": 58,
+      "maxMultiplicity": 10
+    }
+  ],
+  "total": 506,
+  "deep": [
+    {
+      "d": 20,
+      "index": "0",
+      "tests": 41
+    },
+    {
+      "d": 20,
+      "index": "82790070",
+      "tests": 54
+    },
+    {
+      "d": 20,
+      "index": "165580140",
+      "tests": 51
+    },
+    {
+      "d": 50,
+      "index": "0",
+      "tests": 101
+    },
+    {
+      "d": 50,
+      "index": "286573922006908542050",
+      "tests": 134
+    },
+    {
+      "d": 50,
+      "index": "573147844013817084100",
+      "tests": 126
+    },
+    {
+      "d": 100,
+      "index": "0",
+      "tests": 201
+    },
+    {
+      "d": 100,
+      "index": "226986847082653976598648484848705309616913",
+      "tests": 268
+    },
+    {
+      "d": 100,
+      "index": "453973694165307953197296969697410619233825",
+      "tests": 251
+    }
+  ]
+}
+exit 0

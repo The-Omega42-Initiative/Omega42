@@ -1,0 +1,8 @@
+$ /usr/local/bin/python3 -I -O omega_apl_holonomy.py
+exit 0
+--- stdout
+240 exact projections; 58320 assignments; 164 nontrivial holonomy; 51 nontrivial yet satisfiable
+commutator (2, 0, 1)
+
+--- stderr
+

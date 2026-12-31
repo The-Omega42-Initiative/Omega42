@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-224, Claude review of 2026-12-09)",
+ "prior": "CB-224",
+ "contribution": "P artifact preservation and CI",
+ "significance": "LOW: administrative release step",
+ "destination": "PenTOME pathway",
+ "note": "Integrated through PR #31. The artifact audit instrument needs the external ZIP and was not replayed.",
+ "investigation": "cb224_preservation",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

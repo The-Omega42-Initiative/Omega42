@@ -1,0 +1,53 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-188..254 review (angular part)",
+ "recomputed": [
+  {
+   "statement": "distinct union words mod 9",
+   "stated": "161",
+   "recomputed": "161"
+  },
+  {
+   "statement": "cross-distance counts",
+   "stated": "0:1,6:8,10:72,12:96,16:288,18:320,20:1296,22:2880,24:1600",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "base mod-3 block distances",
+   "stated": "0:1,2:8,4:24,6:32,8:16",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "witness cross distance 2*3^(k-1), k=1..6",
+   "stated": "true",
+   "recomputed": "true"
+  },
+  {
+   "statement": "orbit fibers mod 9",
+   "stated": "1,8,24,24,24",
+   "recomputed": "1,8,24,24,24"
+  },
+  {
+   "statement": "node replays",
+   "stated": "8667+12606+9733 checks; patch V/E/F and counts",
+   "recomputed": "identical"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "angular moments on patches",
+   "reason": "replay only; harmonic-sum part verified earlier by Claude"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/cb230_timing_angular/",
+  "records/cobuilder/cb938/batch_01/replay/cb230_depth_patch/"
+ ],
+ "contribution": "D orientation (forward/reverse) code with union distance 2*3^(k-1); C roots-of-unity quadrature",
+ "significance": "MEDIUM: exact native orientation-decoding bound; quadrature is known",
+ "destination": "P0108 unification paper",
+ "note": "",
+ "investigation": "cb230_timing_angular",
+ "superseded_by": ""
+}

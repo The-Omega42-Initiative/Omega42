@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-282)",
+ "prior": "CB-282",
+ "note": "Claude CB-282 compared the candidate generator line by line with tools/curriculum.py and checked every new computed answer (I05 351/702, I07 5/81, I08 rank 5 and 1/24, I09 (5,7) and nine states, I10 A^2 and (13,8), A03, A04 diameter 26, A05 nine lifts, A06). Not redone here.",
+ "contribution": "P PenTOME capability (Academy curriculum lessons)",
+ "significance": "LOW: teaching material built on known results",
+ "destination": "PenTOME pathway",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

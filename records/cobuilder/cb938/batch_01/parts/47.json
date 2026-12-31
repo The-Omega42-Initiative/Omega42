@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-184)",
+ "prior": "CB-184",
+ "contribution": "P release architecture, phonetic aperture study, manifest design",
+ "significance": "MEDIUM: led to the ratified detached release manifest (CB-186, CB-263)",
+ "destination": "PenTOME pathway",
+ "note": "Dictionary statistics 76.5%/77.2%, n3 change 59.9%, anchor 29/292 measured by Claude in CB-184; the hash-cycle diagnosis was implemented in PR #32. Token budget is illustrative.",
+ "investigation": "postrelease_architecture",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

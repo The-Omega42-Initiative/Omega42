@@ -1,0 +1,5 @@
+brute optimum -17 minimizers [[0, 1, 0, 2], [0, 2, 2, 2]] packet energy -17 witness [0, 1, 0, 2] witness energy -17
+optimum under big-endian index reading -21
+sha256 model 51c9d50a01ed88486f6a4cb8652255eabca666087acce6adce18f55b05c6ee90
+sha256 packet 0d32200fe85a50fe48fbbc5706892e29c043661990248f8083f70eb4719c6867
+expected model equals packet model True

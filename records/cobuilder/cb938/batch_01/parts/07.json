@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+ "prior": "CB-177",
+ "contribution": "D sign-reversing quadratic forms are exactly the multiples of N",
+ "significance": "MEDIUM: native uniqueness of the norm up to scalar, no earlier classification found by Claude",
+ "destination": "P0108 unification paper",
+ "note": "Checked exhaustively m=2,3,9,27 with an A-invariant negative control (verify_cobuilder_2026_12_06_h.py). CI/PR24 status items administrative. The total 551888 corrected in the next record is arithmetic and correct.",
+ "investigation": "law_form",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

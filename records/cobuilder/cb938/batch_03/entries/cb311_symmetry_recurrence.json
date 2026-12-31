@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-313)",
+ "prior": "CB-313",
+ "note": "Claude CB-313 replayed 1,648,394 checks, reproduced automorphism counts 72 and 12 and invariant cubic graphs 1 and 2, and showed the shared recurrence solver reproduces Claude's brute-force K2,3 (35,299,487 / 1,320) and diamond (23,331 / 94,824) censuses.",
+ "contribution": "O obstruction (equivariant deterministic maps) plus P instrument (recurrence core)",
+ "significance": "MEDIUM: symmetry obstruction to deterministic first distinction; reusable solver",
+ "destination": "PenTOME pathway",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

@@ -1,0 +1,27 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "graph sizes and class counts",
+   "stated": "Penrose 3994/15700/1459; torus 3969/15876/1; random 3994/15700/3887",
+   "recomputed": "identical (replay); Penrose 3994/15700/1459 also by own refinement"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "timing figures (ms, break-even)",
+   "reason": "environment-dependent; replay timings differ in absolute value, structure counts identical"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_penrose_refinement.py",
+  "records/cobuilder/cb938/batch_01/replay/penrose_benchmark/"
+ ],
+ "contribution": "P benchmark (negative control: periodic torus caches better)",
+ "significance": "LOW: no token or end-to-end gain measured",
+ "destination": "archive",
+ "note": "Replay needed python3 -E -s instead of -I (the script imports a sibling module, which -I does not allow). Break-even here 3,2,6 (record 3,2,5): timing only.",
+ "investigation": "penrose_benchmark",
+ "superseded_by": "",
+ "prior": ""
+}

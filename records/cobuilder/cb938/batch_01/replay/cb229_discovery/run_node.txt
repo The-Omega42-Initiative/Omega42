@@ -1,0 +1,162 @@
+$ node omega_tome_cb229_discovery.js
+exit 0
+--- stdout
+{
+  "coding": {
+    "tests": 11715,
+    "d24": 18,
+    "weights": {
+      "18": 8,
+      "22": 72
+    },
+    "balanced8": 6,
+    "balanced12": 9,
+    "tie": {
+      "min": 9,
+      "sol": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "geometry": {
+    "penrose": {
+      "V": 779,
+      "E": 1501,
+      "F": 723,
+      "holeEuler": 0,
+      "dualPath": 2,
+      "minMargin": 0.0006067977499782801,
+      "classes": [
+        {
+          "h": 0,
+          "remainingFaceCurl": 0,
+          "outer": 0,
+          "residual": 0
+        },
+        {
+          "h": 1,
+          "remainingFaceCurl": 0,
+          "outer": 1,
+          "residual": 4
+        },
+        {
+          "h": 2,
+          "remainingFaceCurl": 0,
+          "outer": 2,
+          "residual": 4
+        },
+        {
+          "h": 3,
+          "remainingFaceCurl": 0,
+          "outer": 3,
+          "residual": 4
+        },
+        {
+          "h": 4,
+          "remainingFaceCurl": 0,
+          "outer": 4,
+          "residual": 4
+        },
+        {
+          "h": 5,
+          "remainingFaceCurl": 0,
+          "outer": 5,
+          "residual": 4
+        },
+        {
+          "h": 6,
+          "remainingFaceCurl": 0,
+          "outer": 6,
+          "residual": 4
+        },
+        {
+          "h": 7,
+          "remainingFaceCurl": 0,
+          "outer": 7,
+          "residual": 4
+        },
+        {
+          "h": 8,
+          "remainingFaceCurl": 0,
+          "outer": 8,
+          "residual": 4
+        }
+      ]
+    },
+    "square": {
+      "V": 121,
+      "E": 220,
+      "F": 100,
+      "holeEuler": 0,
+      "dualPath": 2,
+      "minMargin": null,
+      "classes": [
+        {
+          "h": 0,
+          "remainingFaceCurl": 0,
+          "outer": 0,
+          "residual": 0
+        },
+        {
+          "h": 1,
+          "remainingFaceCurl": 0,
+          "outer": 1,
+          "residual": 9
+        },
+        {
+          "h": 2,
+          "remainingFaceCurl": 0,
+          "outer": 2,
+          "residual": 9
+        },
+        {
+          "h": 3,
+          "remainingFaceCurl": 0,
+          "outer": 3,
+          "residual": 9
+        },
+        {
+          "h": 4,
+          "remainingFaceCurl": 0,
+          "outer": 4,
+          "residual": 9
+        },
+        {
+          "h": 5,
+          "remainingFaceCurl": 0,
+          "outer": 5,
+          "residual": 9
+        },
+        {
+          "h": 6,
+          "remainingFaceCurl": 0,
+          "outer": 6,
+          "residual": 9
+        },
+        {
+          "h": 7,
+          "remainingFaceCurl": 0,
+          "outer": 7,
+          "residual": 9
+        },
+        {
+          "h": 8,
+          "remainingFaceCurl": 0,
+          "outer": 8,
+          "residual": 9
+        }
+      ]
+    },
+    "tests": 2609
+  }
+}
+
+--- stderr
+

@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_tome_qualification_cb222.py
+exit 0
+--- stdout
+CB222 KNOWN ANSWER PASS 90 networks; 30 clock roots; 120 corrupted witnesses
+
+--- stderr
+

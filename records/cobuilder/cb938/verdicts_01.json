@@ -1,0 +1,2784 @@
+[
+ {
+  "investigation": "advanced_tome_unification_trial",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_advanced_tome_unification_trial.md"
+  ],
+  "commits": [
+   "42bb1086"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "C conventional mathematics (spectral gap of the cubic periodic lattice); P packaging recommendations",
+  "significance": "LOW: standard lattice spectrum, control only",
+  "destination": "archive",
+  "note": "Claude reproduced UP.SHARED gap 4 sin^2(pi/n) on the full (Z/n)^3 spectrum and the 27252 count (verify_cobuilder_2026_12_06_g.py, 2026-12-06_claude_status_dispatch.md); in-script tests noted as near-tautological.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "ai_limitations_knowledge_distance",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_ai_limitations_knowledge_distance.md"
+  ],
+  "commits": [
+   "e3a66476"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "C chordal 3-adic metric on P^1(Z/3^k), new to the record only; I NIST-based AI limitations text",
+  "significance": "LOW: standard ultrametric",
+  "destination": "archive",
+  "note": "KG.DISTANCE reproduced (ultrametric on all ordered triples k=1..3) in verify_cobuilder_2026_12_06_g.py; registered in F-29. AI-limitations section is website text, not computable.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "discovery_projective",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_discovery_projective.md"
+  ],
+  "commits": [
+   "6a11e00f"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "D native result (single projective cycle of length 4*3^(k-1)), but a reproduction of MF-219 Prop. 20.10(a)",
+  "significance": "MEDIUM: native transitivity on directions, already in the mathematical paper",
+  "destination": "P0108 unification paper",
+  "note": "Rank of apparition = |P^1(Z/3^k)| checked k=1..10 and orbit k=1..4 by Claude; flagged as not new.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "homepage_philosophy_learning",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_homepage_philosophy_learning.md"
+  ],
+  "commits": [
+   "f4a28bdd"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+  "prior": "CB-177",
+  "contribution": "C pedagogical reuse of KG.LINEAR; website staging",
+  "significance": "LOW: pedagogical lens",
+  "destination": "website",
+  "note": "Learning lens (six pairs of four F3 directions separate nine states) reproduced in verify_cobuilder_2026_12_06_h.py. Homepage release items are administrative and were published (PR #25).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "intelligence_evolution",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_intelligence_evolution.md"
+  ],
+  "commits": [
+   "adc65cc2"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "P governance gate (exact one-sided sign test)",
+  "significance": "LOW: standard test; Claude showed the nine-task pilot can rarely reach REVIEW",
+  "destination": "PenTOME pathway",
+  "note": "Claude recomputed exact tails and that 5 wins with no losses are needed at alpha .05.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "knowledge_depth",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_knowledge_depth.md"
+  ],
+  "commits": [
+   "1080e1b6"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "C local-ring linear algebra applied to the domains",
+  "significance": "LOW: standard; part of F-29",
+  "destination": "archive",
+  "note": "KG.DEPTH spectrum by brute force and by class counting, joint image sizes 3^(2k-v), k=1..4 (verify_cobuilder_2026_12_06_g.py).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "knowledge_geometry",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_knowledge_geometry.md"
+  ],
+  "commits": [
+   "af6dd250"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "C subspace lattice of F3^2 inducing partitions of W_k",
+  "significance": "LOW: standard linear algebra, part of F-29",
+  "destination": "archive",
+  "note": "KG.LINEAR six partitions reproduced in verify_cobuilder_2026_12_06_g.py.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "law_form",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_law_form.md"
+  ],
+  "commits": [
+   "8465639a"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+  "prior": "CB-177",
+  "contribution": "D sign-reversing quadratic forms are exactly the multiples of N",
+  "significance": "MEDIUM: native uniqueness of the norm up to scalar, no earlier classification found by Claude",
+  "destination": "P0108 unification paper",
+  "note": "Checked exhaustively m=2,3,9,27 with an A-invariant negative control (verify_cobuilder_2026_12_06_h.py). CI/PR24 status items administrative. The total 551888 corrected in the next record is arithmetic and correct.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "locality_obstruction",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_locality_obstruction.md"
+  ],
+  "commits": [
+   "181053e2"
+  ],
+  "verdict": "AGREES",
+  "prior": "CB-178 (orbit lengths)",
+  "recomputed": [
+   {
+    "statement": "seed orbit lengths k=1..5",
+    "stated": "8,24,72,216,648",
+    "recomputed": "8,24,72,216,648"
+   },
+   {
+    "statement": "Singer orbit of g on F27*",
+    "stated": "26 distinct",
+    "recomputed": "26"
+   },
+   {
+    "statement": "translation+Singer invariant graph",
+    "stated": "K27, degree 26",
+    "recomputed": "26 nonzero differences in one orbit"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py"
+  ],
+  "contribution": "O native locality obstruction (F-30): no bounded-degree connected Cayley family invariant under translations and A",
+  "significance": "HIGH: exact negative boundary for gate G2, ratified as F-30",
+  "destination": "P0108 unification paper",
+  "note": "Orbit part already verified in CB-178; F27 part recomputed here. Correction note 551888 is right.",
+  "not_recomputed": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "memory_geometry",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_memory_geometry.md"
+  ],
+  "commits": [
+   "9ff0557d"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "D fibre size gcd(F_n,3^k) for two-time readouts and the least-valuation history law",
+  "significance": "MEDIUM: native observability law, part of F-29",
+  "destination": "P0108 unification paper",
+  "note": "Fibre law every state and lag k=1..3, all 2048 histories at k=2 (verify_cobuilder_2026_12_06_g.py); omega_memory.py PASS 27252 rerun by Claude.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "observation_time",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_observation_time.md"
+  ],
+  "commits": [
+   "7e2645a3"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+  "prior": "CB-168",
+  "contribution": "D valuation spectrum of projective lags, v3(F_n) law",
+  "significance": "MEDIUM: native, part of F-29",
+  "destination": "P0108 unification paper",
+  "note": "v3(F_n) law checked n<=8748 on exact integers; spectrum and corrected mean (3/8)(1-3^-k) log2 3 reproduced.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "origin_story_publication",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_origin_story_publication.md"
+  ],
+  "commits": [
+   "25b7ecd3"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "P publication administration",
+  "significance": "LOW: release record",
+  "destination": "archive",
+  "note": "Origin story release branch; PR24 later merged (CB-174/176).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "structural_necessity",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_structural_necessity.md"
+  ],
+  "commits": [
+   "3d5349bd"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+  "prior": "CB-177",
+  "contribution": "D within T_c only c=1 reverses N (conditional uniqueness)",
+  "significance": "LOW: conditional within the stated family; does not select N",
+  "destination": "archive",
+  "note": "m=3,9,27,81 reproduced (verify_cobuilder_2026_12_06_h.py).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "understanding",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_understanding.md"
+  ],
+  "commits": [
+   "b38fee81"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+  "prior": "CB-177",
+  "contribution": "O finite observation cannot identify a lift (rival 1+3^j)",
+  "significance": "LOW: elementary but a useful countermodel",
+  "destination": "archive",
+  "note": "TU.TRANSFER agreement fractions reproduced (verify_cobuilder_2026_12_06_h.py).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "urgent_philosophy_publication",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_urgent_philosophy_publication.md"
+  ],
+  "commits": [
+   "c814f6b4"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "P publication administration",
+  "significance": "LOW: release request",
+  "destination": "archive",
+  "note": "Request to publish the philosophy papers; done in PR #25 (CB-174).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "apl_boundary",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_apl_boundary.md"
+  ],
+  "commits": [
+   "aac5affa"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "potential projection equals exact existential projection",
+    "stated": "proof; 120 seeded cases",
+    "recomputed": "150 own random cases, all equal to brute force"
+   },
+   {
+    "statement": "10000-edge chain compresses to one relation mod 9",
+    "stated": "one relation",
+    "recomputed": "9 boundary pairs, all satisfying x_end-x_0=sum d"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "273440 full assignments per mode",
+    "reason": "seed-dependent count; reproduced only by replay (PASS)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_apl_parity.py",
+   "records/cobuilder/cb938/batch_01/replay/apl_boundary/"
+  ],
+  "contribution": "C standard graph potential method; P instrument",
+  "significance": "LOW: standard, useful solver component",
+  "destination": "PenTOME pathway",
+  "note": "Replay of omega_apl_boundary.py passes in both modes with identical output.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "apl_compose",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_apl_compose.md"
+  ],
+  "commits": [
+   "1f68acfe"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "join/project with shared variables retained is exact",
+    "stated": "120/120 seeded cases",
+    "recomputed": "150 own cases equal to brute force (cases with kept variables outside both scopes skipped)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "hash join, witness reconstruction",
+    "reason": "not implemented in the record"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_apl_parity.py",
+   "records/cobuilder/cb938/batch_01/replay/apl_compose/"
+  ],
+  "contribution": "C standard variable elimination",
+  "significance": "LOW: standard",
+  "destination": "PenTOME pathway",
+  "note": "Replay passes, both modes identical.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "apl_holonomy",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_apl_holonomy.md"
+  ],
+  "commits": [
+   "41ae2e30"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "solutions = forest transport with root in common fixed set of loop holonomies",
+    "stated": "240 seeded graphs",
+    "recomputed": "200 own random S3 graphs equal to brute force"
+   },
+   {
+    "statement": "commutator of (01),(12) in tuple convention",
+    "stated": "(2,0,1)",
+    "recomputed": "(2,0,1)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "164 nontrivial / 51 satisfiable counts, 58320 assignments",
+    "reason": "seed-dependent; replay only (PASS, identical output)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+   "records/cobuilder/cb938/batch_01/replay/apl_holonomy/"
+  ],
+  "contribution": "C standard group synchronization and holonomy",
+  "significance": "LOW: standard",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "apl_native",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_apl_native.md"
+  ],
+  "commits": [
+   "00c960d7"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "|<A,J>| = 2P, m=3..81",
+    "stated": "16,48,144,432",
+    "recomputed": "16,48,144,432"
+   },
+   {
+    "statement": "fixed-count histograms m=3,9,27,81",
+    "stated": "{1:11,3:4,9:1}; {1:33,9:14,81:1}; {1:99,9:6,27:36,81:2,729:1}; {1:297,9:18,81:114,729:2,6561:1}",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "primitive fixed counts m=9",
+    "stated": "{0:35,6:12,72:1}",
+    "recomputed": "{0:35,6:12,72:1}"
+   },
+   {
+    "statement": "JAJ=-A^-1, J^2=I",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+   "records/cobuilder/cb938/batch_01/replay/apl_native/"
+  ],
+  "contribution": "D fixed-sector census of the group generated by A and the reversal J",
+  "significance": "MEDIUM: exact census of primitive-compatible holonomy elements (P/2 even conjugation elements)",
+  "destination": "P0108 unification paper",
+  "note": "At m=81 the primitive fixed histogram is {0:323,54:108,5832:1} (not stated in the record, matches the replay).",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "apl_optimize",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_apl_optimize.md"
+  ],
+  "commits": [
+   "4f5eafcb"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "star of eight leaves q=3: center-first peak rows, minimum-degree peak, factor",
+    "stated": "19683, 9, 2187",
+    "recomputed": "19683, 9, 2187"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "240 solver comparisons",
+    "reason": "seed-dependent; replay only (PASS)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+   "records/cobuilder/cb938/batch_01/replay/apl_optimize/"
+  ],
+  "contribution": "C established variable elimination; P dispatcher proposal",
+  "significance": "LOW: standard",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "archive_visual_ratification",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_archive_visual_ratification.md"
+  ],
+  "commits": [
+   "d1798340"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "P archive workflow and ratification record",
+  "significance": "LOW: administrative",
+  "destination": "archive",
+  "note": "Archive and website workflow; no finite statement.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "arrow",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_arrow.md"
+  ],
+  "commits": [
+   "9903cae7"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "D exact image census of the memory lift (1, 9, 81)",
+  "significance": "LOW: finite permutation census; Claude lists it among the Omega42-specific items",
+  "destination": "archive",
+  "note": "Arrow images over 25 phases and bijectivity on 6561 states reproduced (verify_cobuilder_2026_12_07.py).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "becoming",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_becoming.md"
+  ],
+  "commits": [
+   "d15af798"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "C inverse limit of seed orbits (Z/8 x Z_3); resolution capacity",
+  "significance": "LOW: standard 3-adic tower",
+  "destination": "archive",
+  "note": "Periods 8*3^(k-1) and three-to-one covering reproduced; 26240 = sum over depths and 17496 = P_8 confirmed.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "covariant_locality",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_covariant_locality.md"
+  ],
+  "commits": [
+   "331bc4e1"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-183)",
+  "prior": "CB-183",
+  "contribution": "X chosen co-moving frame (global relabelling); addendum to F-30",
+  "significance": "MEDIUM: defines the precise open problem (covariant, not static, locality)",
+  "destination": "P0108 unification paper",
+  "note": "Frames, union, degree 4, connectivity and 57/57 distance-covariance checks reproduced (2026-12-07_claude_ratification_dictionary_downloads.md). Dictionary checksum also verified there.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "energy",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_energy.md"
+  ],
+  "commits": [
+   "8f4802de"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "X chosen energy and reservoir bookkeeping",
+  "significance": "LOW: imposed model",
+  "destination": "archive",
+  "note": "Collision cycles (counted as cycles, not states) and exact energy-change histogram reproduced.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "existence_self_observation",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_existence_self_observation.md"
+  ],
+  "commits": [
+   "a3502239"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "shear on Z_m^2, uniform independent inputs",
+    "stated": "I=0",
+    "recomputed": "0 (m=3,9)"
+   },
+   {
+    "statement": "initialized b=0",
+    "stated": "I=log2 m",
+    "recomputed": "log2 3, log2 9"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/self_observation/"
+  ],
+  "contribution": "C reversible interaction does not by itself acquire information; I philosophical programme ΩRSO",
+  "significance": "LOW: elementary information theory; interpretation not empirical",
+  "destination": "P0116 optimal living",
+  "note": "Replay prints 8 information checks passed in both modes. External literature references not assessed.",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "extension_impact",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_extension_impact.md"
+  ],
+  "commits": [
+   "6dea9f2e"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "companion census mod 9, c=1,2,3,4,5,7,10",
+    "stated": "hist as stated (e.g. c=3 {1:2,2:3,3:2,6:11}, c=4,5 {8:10})",
+    "recomputed": "identical for all seven"
+   },
+   {
+    "statement": "eligibility (antipodal on every orbit)",
+    "stated": "true except c=3",
+    "recomputed": "true except c=3"
+   },
+   {
+    "statement": "trace of A_c^2",
+    "stated": "c^2+2",
+    "recomputed": "c^2+2"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/extension_selection/"
+  ],
+  "contribution": "O antipodal lift and positive polygon do not select Fibonacci or the prime 3 (decoys c=7,10)",
+  "significance": "MEDIUM: exact decoy controls against overcounting native selection",
+  "destination": "archive",
+  "note": "lambda values are the standard (c+sqrt(c^2+4))/2, not separately printed.",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "fertility",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_fertility.md"
+  ],
+  "commits": [
+   "eb5376ac"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "48 systems c=1..12, m=3..81: histograms and eligible counts",
+    "stated": "as listed",
+    "recomputed": "all 48 identical"
+   },
+   {
+    "statement": "nonzero states",
+    "stated": "88512",
+    "recomputed": "88512"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/fertility/"
+  ],
+  "contribution": "O/P fertility profile; decoy discrimination census",
+  "significance": "MEDIUM: shows c=0 mod 3 systems are not antipodal and many c share the Fibonacci census",
+  "destination": "archive",
+  "note": "Eligible = number of states whose orbit contains its antipode (reading used).",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "graded_recurrence",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_graded_recurrence.md"
+  ],
+  "commits": [
+   "99a54319"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "R commutes with Q1,Q2; R^L=-I on every orbit, m=3..81",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "basis states",
+    "stated": "16+160+1456+13120=14752",
+    "recomputed": "14752"
+   },
+   {
+    "statement": "any real sign lift commuting with Q2 has product -1 (doubled closure forced)",
+    "stated": "proof",
+    "recomputed": "exhaustive for L=8 and L=24: product always -1"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/graded_recurrence/"
+  ],
+  "contribution": "X auxiliary grading/sign lift; D forced doubled closure within the real signed class",
+  "significance": "LOW: auxiliary construction; complex phase removes it",
+  "destination": "archive",
+  "note": "Also audited in instrument_preservation (CB-190).",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "gravity_consolidation",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_gravity_consolidation.md"
+  ],
+  "commits": [
+   "cb0e4b1e"
+  ],
+  "verdict": "PARTLY AGREES",
+  "prior": "CB-180 (deposited scripts rerun)",
+  "recomputed": [
+   {
+    "statement": "Y=a on W_k: hidden multiplicity 3^k, k=1..6",
+    "stated": "fibres pass",
+    "recomputed": "all fibres size 3^k"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "F31 symbolic invariant dimension and chord checks",
+    "reason": "covered by CB-180/F-31 refinement, not redone"
+   },
+   {
+    "statement": "wording recommendations",
+    "reason": "not computable"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/horizon_control/"
+  ],
+  "contribution": "O multiplicity is not entropy; area law not derived; G gravity-thermodynamics gate analysis",
+  "significance": "MEDIUM: correct critique adopted into F-31/F-32",
+  "destination": "P0108 unification paper",
+  "note": "omega_horizon_control.py now runs without sympy here (both modes identical).",
+  "superseded_by": ""
+ },
+ {
+  "investigation": "hamiltonian",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_hamiltonian.md"
+  ],
+  "commits": [
+   "b15a5ffd"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "O symmetric nearest-neighbour Hamiltonians cannot generate the directed shift",
+  "significance": "LOW: standard circulant argument",
+  "destination": "archive",
+  "note": "Also: CB-180. Analytic core and nearest-neighbour impossibility n=8,24 checked in CB-178; deposited script rerun in CB-180.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "identity",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_identity.md"
+  ],
+  "commits": [
+   "8377db84"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "D orbit labels and additive census on (Z/9)^2",
+  "significance": "LOW: orbit census already in the Core",
+  "destination": "archive",
+  "note": "Five orbits, seed (2,5) in C, A+A and A+B censuses reproduced.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "information_geometry",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_information_geometry.md"
+  ],
+  "commits": [
+   "a895cfea"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "response peaks n=3,5, mu=0,0.5",
+    "stated": ".5739781896, .5437030368, .6596517870, .6149440915",
+    "recomputed": ".5739781896, .5437030368, .6596517870, .6149440915"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "F27 constant-response argument",
+    "reason": "2-transitivity argument read, standard; not separately enumerated"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+   "records/cobuilder/cb938/batch_01/replay/information_geometry/"
+  ],
+  "contribution": "X chosen graph and coupling; positive control",
+  "significance": "LOW: control only",
+  "destination": "archive",
+  "note": "Reading used: source = erasure deficit log2 9 at one site, centered (the stated values need this factor).",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "informational_curvature",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_informational_curvature.md"
+  ],
+  "commits": [
+   "422de571"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "X chosen weights; standard Forman curvature",
+  "significance": "LOW: compact-support control",
+  "destination": "archive",
+  "note": "Forman source/neighbour formulas reproduced from the standard formula. Tower gcd/lcm phase remark not separately recomputed.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "internal_identity",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_internal_identity.md"
+  ],
+  "commits": [
+   "cc7ee01a"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-180)",
+  "prior": "CB-180",
+  "contribution": "C spectrum 4 sin^2(pi j/n) on orbits 1,8,24,24,24; X chosen coupling H",
+  "significance": "LOW: standard cycle spectrum",
+  "destination": "archive",
+  "note": "Spectrum and five zero modes re-derived independently by Claude (2026-12-07_claude_resolution.md); script passes both modes.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "mass",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_mass.md"
+  ],
+  "commits": [
+   "f9854ad0"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "O only a constant additive charge is conserved under the collision",
+  "significance": "MEDIUM: exact negative constraint on mass-like charges in the chosen collision",
+  "destination": "archive",
+  "note": "Charge constraint rank 4 reproduced (verify_cobuilder_2026_12_07.py).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "native_positivity",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_native_positivity.md"
+  ],
+  "commits": [
+   "85cb10fd"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "integer pairs [-100,100]^2",
+    "stated": "40401",
+    "recomputed": "40401"
+   },
+   {
+    "statement": "cone u,v>0 iff a>0,N>0",
+    "stated": "true",
+    "recomputed": "true (exact sign arithmetic)"
+   },
+   {
+    "statement": "A^2 preserves cone and N",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/native_positive_cone/"
+  ],
+  "contribution": "C real positive cone of the indefinite norm; D A^2-invariance",
+  "significance": "LOW: standard real quadratic form geometry",
+  "destination": "archive",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "navigation_integration",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_navigation_integration.md"
+  ],
+  "commits": [
+   "2f862d4a"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "states",
+    "stated": "7380",
+    "recomputed": "7380"
+   },
+   {
+    "statement": "N(A^2x)=N(x) mod m",
+    "stated": "all",
+    "recomputed": "all"
+   },
+   {
+    "statement": "zero counts of N mod 3,9,27,81",
+    "stated": "1,9,9,81",
+    "recomputed": "1,9,9,81"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py"
+  ],
+  "contribution": "D invariant residue N under A^2; P navigation process",
+  "significance": "LOW: elementary",
+  "destination": "archive",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "nri_operational",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_nri_operational.md"
+  ],
+  "commits": [
+   "1fd0c042"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "omega_nri.py selftest normal/-O",
+    "stated": "PASS 1000 challenges",
+    "recomputed": "PASS 1000 challenges, identical (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "arithmetic challenge content",
+    "reason": "generic arithmetic of A and N already verified elsewhere; replay only"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/nri/"
+  ],
+  "contribution": "P readiness challenge instrument",
+  "significance": "LOW: arithmetic only, as the record says",
+  "destination": "PenTOME pathway",
+  "note": "Replay only; no independent statement beyond the arithmetic.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "penrose_benchmark",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_penrose_benchmark.md"
+  ],
+  "commits": [
+   "934475d3"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "graph sizes and class counts",
+    "stated": "Penrose 3994/15700/1459; torus 3969/15876/1; random 3994/15700/3887",
+    "recomputed": "identical (replay); Penrose 3994/15700/1459 also by own refinement"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "timing figures (ms, break-even)",
+    "reason": "environment-dependent; replay timings differ in absolute value, structure counts identical"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_penrose_refinement.py",
+   "records/cobuilder/cb938/batch_01/replay/penrose_benchmark/"
+  ],
+  "contribution": "P benchmark (negative control: periodic torus caches better)",
+  "significance": "LOW: no token or end-to-end gain measured",
+  "destination": "archive",
+  "note": "Replay needed python3 -E -s instead of -I (the script imports a sibling module, which -I does not allow). Break-even here 3,2,6 (record 3,2,5): timing only.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "penrose_concept_geometry",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_penrose_concept_geometry.md"
+  ],
+  "commits": [
+   "8489f676"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "pentagrid vertices, steps, final classes, class vs vertex evaluations, means",
+    "stated": "1821, 6, 832, 2481 vs 10926, .4790541864/.5194947831/.0356769834",
+    "recomputed": "identical (replay, both modes)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "semantic labels and trust metrics",
+    "reason": "illustrative choices, not computable statements"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/pcg/"
+  ],
+  "contribution": "I semantic labels on a Penrose graph; P instrument",
+  "significance": "LOW: illustrative",
+  "destination": "archive",
+  "note": "Replay with python3 -E -s (sibling import).",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "penrose_integrity",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_penrose_integrity.md"
+  ],
+  "commits": [
+   "36abd270"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "A^2 orbits on (Z/3^k)^2 total 3^k",
+    "stated": "3^k",
+    "recomputed": "3,9,27,81 for k=1..4"
+   },
+   {
+    "statement": "swap conjugates A^2 to P=[[2,1],[1,1]]",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/psi/"
+  ],
+  "contribution": "G population substitution link to Penrose/Fibonacci tiling matrix",
+  "significance": "LOW: known conjugacy, orbit count elementary",
+  "destination": "P0115 exceptional geometry",
+  "note": "omega_psi.py replay passes (7380 states).",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "penrose_optimization",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_penrose_optimization.md"
+  ],
+  "commits": [
+   "975cd84c"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "XOR cycle propagation exact (satisfiable iff even defect, 2 solutions)",
+    "stated": "120/120",
+    "recomputed": "120 own cases"
+   },
+   {
+    "statement": "brute candidates vs edge inspections",
+    "stated": "1853132 vs 2700",
+    "recomputed": "identical (replay)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_apl_parity.py",
+   "records/cobuilder/cb938/batch_01/replay/penrose_lens/"
+  ],
+  "contribution": "C standard XOR graph propagation; P dispatcher design",
+  "significance": "LOW: standard",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "penrose_reuse",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_penrose_reuse.md"
+  ],
+  "commits": [
+   "0f1f5823"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "patch sizes",
+    "stated": "503, 1821, 3994",
+    "recomputed": "503, 1821, 3994"
+   },
+   {
+    "statement": "class counts depths 1..8",
+    "stated": "6,82,318,532,741,986,1208,1459",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "class summands",
+    "stated": "27,317,1159,1985,2803,3709,4651,5608",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "class-based walk counts exact",
+    "stated": "all vertices",
+    "recomputed": "constant on classes at every depth"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "float rounding 3994 vs 3995 vertices",
+    "reason": "canonical quasicrystal2d.py replacement not rerun"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_penrose_refinement.py",
+   "records/cobuilder/cb938/batch_01/replay/penrose_reuse/"
+  ],
+  "contribution": "C standard color refinement on a Penrose patch",
+  "significance": "LOW: not Penrose-specific",
+  "destination": "P0115 exceptional geometry",
+  "note": "The patch graph itself is taken as input from ChatGPT generator; refinement and walk counts are own code.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "persistent_structures",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_persistent_structures.md"
+  ],
+  "commits": [
+   "c1a1ee54"
+  ],
+  "verdict": "AGREES",
+  "prior": "CB-180 (script rerun only)",
+  "recomputed": [
+   {
+    "statement": "Gaussian trial energy 3/(4R^2) - g^2/(4 pi sqrt(2pi) R)",
+    "stated": "formula",
+    "recomputed": "kinetic 0.75 and pair constant 0.031747 at R=1 by quadrature"
+   },
+   {
+    "statement": "optimum R=6 pi sqrt(2pi)/g^2 with E<0",
+    "stated": "stated",
+    "recomputed": "stationary and negative"
+   },
+   {
+    "statement": "lattice quadratic coefficient lambda1/2 - 2g^2/(N lambda1)",
+    "stated": "stated",
+    "recomputed": "ratio 1.000 at n=3,9 for g=gc/2, 2gc"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+   "records/cobuilder/cb938/batch_01/replay/persistent/"
+  ],
+  "contribution": "C attractive Hartree/Choquard control",
+  "significance": "LOW: standard",
+  "destination": "archive",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "philosophical_orientation",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_philosophical_orientation.md"
+  ],
+  "commits": [
+   "33d67ebe"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "I philosophical orientation proposal; P four-arm test design (not run)",
+  "significance": "LOW: design only",
+  "destination": "PenTOME pathway",
+  "note": "The 24/48 closure example is a known census (CB-178).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "positive_geometry",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_positive_geometry.md"
+  ],
+  "commits": [
+   "1175f4cb"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "ordered minors positive n=8,24,72",
+    "stated": "61720",
+    "recomputed": "61720 all positive"
+   },
+   {
+    "statement": "fan sums agree in each polygon",
+    "stated": "104",
+    "recomputed": "104 fans, one value per polygon (exact Fractions)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/positive_geometry/"
+  ],
+  "contribution": "C convex polygon as k=1,m=2 amplituhedron; X artificial phase cut",
+  "significance": "LOW: standard positive geometry",
+  "destination": "P0115 exceptional geometry",
+  "note": "Sample point: centroid plus a small rational shift.",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "postrelease_architecture",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_postrelease_architecture.md"
+  ],
+  "commits": [
+   "dc05b3d2"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-184)",
+  "prior": "CB-184",
+  "contribution": "P release architecture, phonetic aperture study, manifest design",
+  "significance": "MEDIUM: led to the ratified detached release manifest (CB-186, CB-263)",
+  "destination": "PenTOME pathway",
+  "note": "Dictionary statistics 76.5%/77.2%, n3 change 59.9%, anchor 29/292 measured by Claude in CB-184; the hash-cycle diagnosis was implemented in PR #32. Token budget is illustrative.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "propagation",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_propagation.md"
+  ],
+  "commits": [
+   "98c854a2"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "n=81 normalized differences r=1..7",
+    "stated": ".542542,.771204,.820414,.841433,.85856,.8732,.885129",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "stability iff a > g^2/lambda1",
+    "stated": "stated",
+    "recomputed": "confirmed on a sample mode"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+   "records/cobuilder/cb938/batch_01/replay/propagation/"
+  ],
+  "contribution": "C lattice Green function positive control",
+  "significance": "LOW: standard",
+  "destination": "archive",
+  "note": "Reading: normalized difference = 4 pi r^2 (u_r - u_{r+1}).",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "readiness_discovery_intake",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_readiness_discovery_intake.md"
+  ],
+  "commits": [
+   "9371c1e2"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "det(A^24-I) over Z",
+    "stated": "-103680",
+    "recomputed": "-103680"
+   },
+   {
+    "statement": "A^P-I nonsingular, so equivariant f into R^2 vanishes",
+    "stated": "proof",
+    "recomputed": "det nonzero for P=8,24,72"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "live issue #30 intake test",
+    "reason": "external GitHub event"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/navigator_readiness/"
+  ],
+  "contribution": "O finite-to-real equivariance obstruction",
+  "significance": "MEDIUM: exact obstruction to identifying the finite recurrence with a real boost by direct embedding",
+  "destination": "P0108 unification paper",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "relational_economy",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_relational_economy.md"
+  ],
+  "commits": [
+   "99431c66"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "C linear matroid reverse deletion on 13 directions of F3^3",
+  "significance": "LOW: standard matroid",
+  "destination": "archive",
+  "note": "8035 spanning subsets, 234 bases reproduced.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "searchable_heritage",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_searchable_heritage.md"
+  ],
+  "commits": [
+   "301fffe9"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "P website search feature",
+  "significance": "LOW: administrative",
+  "destination": "website",
+  "note": "Metadata-only search; PR29 later merged (0d17681).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "selective_relationships",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_selective_relationships.md"
+  ],
+  "commits": [
+   "1977465c"
+  ],
+  "verdict": "AGREES",
+  "prior": "CB-178 (234 bases, 52 dependent)",
+  "recomputed": [
+   {
+    "statement": "13 direction pairs, 54 directed edges each",
+    "stated": "13,54",
+    "recomputed": "13,54"
+   },
+   {
+    "statement": "bases -> shells 1,6,12,8; dependent -> 1,6,2",
+    "stated": "234 / 52",
+    "recomputed": "234 / 52"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/"
+  ],
+  "contribution": "X conditional selection by edge minimization; C Hamming H(3,3)",
+  "significance": "LOW: imposed selection",
+  "destination": "archive",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "sync",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_sync.md"
+  ],
+  "commits": [
+   "d1a71b9d"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+  "prior": "CB-178",
+  "contribution": "D commuting R and C give C24 x C9; D=RC order 72",
+  "significance": "LOW: finite group census",
+  "destination": "archive",
+  "note": "D census 1,10,27,81 cycles and group structure reproduced.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "tome_qualification",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_tome_qualification.md"
+  ],
+  "commits": [
+   "6aaea844"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "digits of 9^1000",
+    "stated": "955",
+    "recomputed": "955"
+   },
+   {
+    "statement": "Fix(J) mod 9",
+    "stated": "9",
+    "recomputed": "9"
+   },
+   {
+    "statement": "A^24=I mod 9",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "work counters 6099000 / 8019000",
+    "reason": "implementation-dependent; replay only (PASS)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+   "records/cobuilder/cb938/batch_01/replay/tome_qualification/"
+  ],
+  "contribution": "P qualification instrument",
+  "significance": "LOW: structured challenge, no comparative trial",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "tome_readiness_unification_review",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_tome_readiness_unification_review.md"
+  ],
+  "commits": [
+   "f7838fa3"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "P review of gates and qualification targets",
+  "significance": "LOW: assessment; targets are not results",
+  "destination": "PenTOME pathway",
+  "note": "Cites 57 covariance checks already verified in CB-183.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "welcome_release",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_welcome_release.md"
+  ],
+  "commits": [
+   "49817f15"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "P website welcome release",
+  "significance": "LOW: administrative",
+  "destination": "website",
+  "note": "Shipped in PR #28 (CB-185).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "ais",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_ais.md"
+  ],
+  "commits": [
+   "ac74a88e"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "AIS EXACT 558 brute cases; BENCH 81 queries",
+    "stated": "PASS both modes",
+    "recomputed": "PASS both modes (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "timing figures (ms, break-even)",
+    "reason": "environment-dependent; replay timings differ in absolute value, structure counts identical"
+   },
+   {
+    "statement": "break-even estimate 19 / 11",
+    "reason": "derived from single-run medians; not reproducible as a number"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/ais/"
+  ],
+  "contribution": "P adaptive parity dispatch with cache identity",
+  "significance": "LOW: engineering prototype; heuristic 3 not justified, as the record says",
+  "destination": "PenTOME pathway",
+  "note": "Normal/-O stdout differ only in timings.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "antipodal_45",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_antipodal_45.md"
+  ],
+  "commits": [
+   "a1760158"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "orders of 4 and 5 mod 9",
+    "stated": "3, 6",
+    "recomputed": "3, 6"
+   },
+   {
+    "statement": "A^12=-I on 81 states",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "S5=-S4, S5^3=-I",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "N(ux)=u^2N(x), factor 7",
+    "stated": "both units",
+    "recomputed": "true, 7"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py"
+  ],
+  "contribution": "D scalar unit actions commute with A and scale N by 7",
+  "significance": "LOW: elementary",
+  "destination": "archive",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "antipodal_quotient",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_antipodal_quotient.md"
+  ],
+  "commits": [
+   "dece8979"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "joint group size",
+    "stated": "72",
+    "recomputed": "72"
+   },
+   {
+    "statement": "A census / joint census",
+    "stated": "1+8+3*24 / 1+8+72",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "antipodal classes; quotient censuses",
+    "stated": "41; 1+4+3*12; 1+4+36",
+    "recomputed": "identical"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py"
+  ],
+  "contribution": "D antipodal quotient and joint scalar action census",
+  "significance": "LOW: finite census",
+  "destination": "archive",
+  "note": "The record JS was not needed; own Python enumeration.",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "ard_v01",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_ard_v01.md"
+  ],
+  "commits": [
+   "21e851f9"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "ARD v0.1 selftest",
+    "stated": "11 dispatch, 4 invalid graph controls",
+    "recomputed": "PASS, identical both modes (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "dispatch semantics",
+    "reason": "operational design, no finite statement beyond the selftest"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/ard_v01/"
+  ],
+  "contribution": "P deterministic research dispatch",
+  "significance": "LOW: operational prototype",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "ard_v02",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_ard_v02.md"
+  ],
+  "commits": [
+   "30ffa153"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "clock shift for g=9.81, h=1 cm",
+    "stated": "1.0915097049885996813670855374737478476948428028697E-18",
+    "recomputed": "1.09150970499E-18 (80-digit Decimal, own)"
+   },
+   {
+    "statement": "lbf*s conversion",
+    "stated": "4.4482216152605",
+    "recomputed": "4.4482216152605"
+   },
+   {
+    "statement": "closure 12 source / 12 quotient / 24 source",
+    "stated": "1, 41, 81",
+    "recomputed": "1, 41, 81"
+   },
+   {
+    "statement": "selftest",
+    "stated": "24 controls PASS",
+    "recomputed": "PASS both modes (replay)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/ard_v02/"
+  ],
+  "contribution": "P pinned replay; C standard unit and weak-field arithmetic",
+  "significance": "LOW: operational",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "ard_v03",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_ard_v03.md"
+  ],
+  "commits": [
+   "66df849c"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "phase 12: native fixed, quotient fixed, false lifts",
+    "stated": "1, 41, 80",
+    "recomputed": "1, 41, 80"
+   },
+   {
+    "statement": "phase 24",
+    "stated": "81, 41, 0",
+    "recomputed": "81, 41, 0"
+   },
+   {
+    "statement": "selftest",
+    "stated": "159 controls",
+    "recomputed": "PASS both modes (replay)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/ard_v03/"
+  ],
+  "contribution": "D false lifts of quotient closure (sharpens CB-214); P route selection",
+  "significance": "LOW: finite census",
+  "destination": "archive",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "ard_v04",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_ard_v04.md"
+  ],
+  "commits": [
+   "025e33fc"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "clock interval",
+    "stated": "1.09150970499e-18",
+    "recomputed": "agrees (own Decimal)"
+   },
+   {
+    "statement": "selftest and evidence digests",
+    "stated": "21 controls; GRID 164aa941...; CLOCK d0b3f396...",
+    "recomputed": "identical (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "14-bus DC flows (259 MW demand, 219 slack, 40 bus2)",
+    "reason": "frozen CB-214 data reused; flows not independently re-solved"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/ard_v04/"
+  ],
+  "contribution": "C standard DC power flow; P dual-route orchestration",
+  "significance": "LOW: not Omega42-specific",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "ard_v05",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_ard_v05.md"
+  ],
+  "commits": [
+   "850a55bc"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "selftest 27 controls",
+    "stated": "PASS",
+    "recomputed": "PASS both modes (replay)"
+   },
+   {
+    "statement": "grid and clock certificates verify with request pins",
+    "stated": "MATHEMATICAL_PASS, SHA256 02349a8a... / 0b885a55...",
+    "recomputed": "MATHEMATICAL_PASS, identical hashes (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "uniqueness proof by convexity",
+    "reason": "read, standard; not separately computed"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/ard_v05/",
+   "records/cobuilder/cb938/batch_01/replay/ard_v05_verify_grid/",
+   "records/cobuilder/cb938/batch_01/replay/ard_v05_verify_clock/"
+  ],
+  "contribution": "P certificate engine (witness checking)",
+  "significance": "LOW: standard certificate technique",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "ard_v06",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_ard_v06.md"
+  ],
+  "commits": [
+   "7cd749e3"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "selftest 13 controls",
+    "stated": "PASS",
+    "recomputed": "PASS both modes (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "revocation semantics",
+    "reason": "synthetic workflow; no finite statement beyond selftest"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/ard_v06/"
+  ],
+  "contribution": "P certificate-bound review and revocation",
+  "significance": "LOW: operational",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "cb215_distribution",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb215_distribution.md"
+  ],
+  "commits": [
+   "2daeff80"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-215)",
+  "prior": "CB-215",
+  "contribution": "P distribution integrity of the TOME candidate",
+  "significance": "MEDIUM: release blocker resolved through PR #31",
+  "destination": "PenTOME pathway",
+  "note": "Also: Claude review of 2026-12-09. Claude checked out bb762f0d: manifest 7/7, adaptor fix, downloads CURRENT (2026-12-09_claude_review_cb188_cb254.md). Replay here: omega_tome_distribution_regression.py --selftest prints ADAPTOR PASS 729 oracle comparisons; 3 boundary; 7 rejection, SHA256 c218361c..., both modes.",
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/tome_distribution_regression/"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "cb215_original_recovery",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb215_original_recovery.md"
+  ],
+  "commits": [
+   "70b2ef67"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "release patch --selftest",
+    "stated": "7 mutations; 3 malformed; 81 fibers; 4 invalid; idempotence",
+    "recomputed": "identical, both modes (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "original regression against the pinned checkout",
+    "reason": "needs candidate checkout; superseded by the CB-222 workflow run and PR #31"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/tome_release_patch/"
+  ],
+  "contribution": "P historical recovery",
+  "significance": "LOW: archival",
+  "destination": "archive",
+  "note": "Preserve as historical only, as the record says.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "cb222_qualification",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb222_qualification.md"
+  ],
+  "commits": [
+   "f937719c"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-222)",
+  "prior": "CB-222",
+  "contribution": "P qualification evidence (pinned regression) and known-answer fixtures",
+  "significance": "LOW: test infrastructure",
+  "destination": "PenTOME pathway",
+  "note": "Also: Claude review of 2026-12-09. Pinned regressions confirmed by Claude through PR #31. Replay here of omega_tome_qualification_cb222.py: CB222 KNOWN ANSWER PASS 90 networks; 30 clock roots; 120 corrupted witnesses, both modes, matching the record.",
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/tome_qualification_cb222/"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "cb223_rebuild",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb223_rebuild.md"
+  ],
+  "commits": [
+   "3ef6be90"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-223)",
+  "prior": "CB-223",
+  "contribution": "P release reconstruction workflow; comparative protocol",
+  "significance": "LOW: administrative release step",
+  "destination": "PenTOME pathway",
+  "note": "Also: Claude review of 2026-12-09. Integrated through PR #31; Claude rebuilt and confirmed checks. Artifact hashes and remote run logs not reachable here.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "cb224_preservation",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb224_preservation.md"
+  ],
+  "commits": [
+   "ffcffea4"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-224)",
+  "prior": "CB-224",
+  "contribution": "P artifact preservation and CI",
+  "significance": "LOW: administrative release step",
+  "destination": "PenTOME pathway",
+  "note": "Also: Claude review of 2026-12-09. Integrated through PR #31. The artifact audit instrument needs the external ZIP and was not replayed.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "cb225_trial_audit",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb225_trial_audit.md"
+  ],
+  "commits": [
+   "d0af6917"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "selftest",
+    "stated": "16 controls; 144 synthetic records",
+    "recomputed": "identical, both modes (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "trial outcomes",
+    "reason": "no model trials exist"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/cb225_trial_audit/"
+  ],
+  "contribution": "P trial audit instrument",
+  "significance": "LOW: infrastructure; trials not run",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "cb226_router",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb226_router.md"
+  ],
+  "commits": [
+   "4a797a70"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "mod3 observations [[0,1],[1,2]] candidates",
+    "stated": "9",
+    "recomputed": "9"
+   },
+   {
+    "statement": "identity contradiction [[0,1],[0,2]]",
+    "stated": "0",
+    "recomputed": "0"
+   },
+   {
+    "statement": "population (2,3) after two rounds",
+    "stated": "(19,12)",
+    "recomputed": "(19,12)"
+   },
+   {
+    "statement": "router selftest",
+    "stated": "339 controls",
+    "recomputed": "PASS both modes (replay)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/cb226_router/"
+  ],
+  "contribution": "P bounded English routing",
+  "significance": "LOW: restricted grammar; later relaxed by CB-227",
+  "destination": "PenTOME pathway",
+  "superseded_by": "CB-227 (open navigation)",
+  "note": "Reading: channel label applied to the first coordinate of T^t x.",
+  "not_recomputed": [],
+  "prior": ""
+ },
+ {
+  "investigation": "cb227_open_navigation",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb227_open_navigation.md"
+  ],
+  "commits": [
+   "da7b6cc1"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "node selftest",
+    "stated": "307 controls",
+    "recomputed": "CB227 PASS 307 controls (node replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "semantic coverage",
+    "reason": "marked UNVERIFIED by design"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/cb227_open_navigation/"
+  ],
+  "contribution": "P nonexclusive navigation policy",
+  "significance": "MEDIUM: records the Originator directive against artificial constraint",
+  "destination": "PenTOME pathway",
+  "note": "Node now run, which the record could not do.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "cb228_readiness_audit",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb228_readiness_audit.md"
+  ],
+  "commits": [
+   "878244bf"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-228)",
+  "prior": "CB-228",
+  "contribution": "P readiness assessment",
+  "significance": "MEDIUM: identified status-wording inconsistency and the iterator defect fixed in PR #31",
+  "destination": "website",
+  "note": "Also: Claude review of 2026-12-09. Iterator defect independently confirmed by Claude (main returns all 81, candidate [(2,5)]). Byte sizes from a directory listing not rechecked.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "cb229_discovery",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb229_discovery.md"
+  ],
+  "commits": [
+   "f2767936"
+  ],
+  "verdict": "AGREES",
+  "prior": "CB-258 (depth-2 weights)",
+  "recomputed": [
+   {
+    "statement": "weight distribution k=1..4: L-2*3^j with multiplicity 8*9^(k-j-1); minimum 6*3^(k-1)",
+    "stated": "formula",
+    "recomputed": "exhaustive k=1..4 identical"
+   },
+   {
+    "statement": "k=2 weights",
+    "stated": "18:8, 22:72",
+    "recomputed": "18:8, 22:72"
+   },
+   {
+    "statement": "punctured schedules d(S)=|S|-max n_i",
+    "stated": "4095 subsets at k=2",
+    "recomputed": "0 exceptions"
+   },
+   {
+    "statement": "square control V,E,F, Euler; H^1 of the annulus with Z9",
+    "stated": "121,220,100,1; Z9",
+    "recomputed": "121,220,100,1; 9 classes"
+   },
+   {
+    "statement": "node replays",
+    "stated": "11715+2609+7386 checks; Penrose V779 E1501 F723, residual 4; square residual 9",
+    "recomputed": "identical"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "Penrose patch cohomology independently",
+    "reason": "patch geometry is floating and generated by the instrument; replay only"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/check_cochain_square.py",
+   "records/cobuilder/cb938/batch_01/replay/cb229_discovery/",
+   "records/cobuilder/cb938/batch_01/replay/cb229_tower/"
+  ],
+  "contribution": "D observation code of the recurrence with exact distance at every depth; C cellular cohomology on a Penrose patch",
+  "significance": "HIGH: exact all-depth code theorem (d=6*3^(k-1), punctured schedule formula) native to the Fibonacci law; reused later (CB-253, CB-258)",
+  "destination": "P0108 unification paper",
+  "note": "Ordinary linear code theory applied to the native recurrence; no AI performance gain shown.",
+  "superseded_by": ""
+ },
+ {
+  "investigation": "cb230_timing_angular",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb230_timing_angular.md"
+  ],
+  "commits": [
+   "ad264333"
+  ],
+  "verdict": "AGREES",
+  "prior": "CB-188..254 review (angular part)",
+  "recomputed": [
+   {
+    "statement": "distinct union words mod 9",
+    "stated": "161",
+    "recomputed": "161"
+   },
+   {
+    "statement": "cross-distance counts",
+    "stated": "0:1,6:8,10:72,12:96,16:288,18:320,20:1296,22:2880,24:1600",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "base mod-3 block distances",
+    "stated": "0:1,2:8,4:24,6:32,8:16",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "witness cross distance 2*3^(k-1), k=1..6",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "orbit fibers mod 9",
+    "stated": "1,8,24,24,24",
+    "recomputed": "1,8,24,24,24"
+   },
+   {
+    "statement": "node replays",
+    "stated": "8667+12606+9733 checks; patch V/E/F and counts",
+    "recomputed": "identical"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "angular moments on patches",
+    "reason": "replay only; harmonic-sum part verified earlier by Claude"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/cb230_timing_angular/",
+   "records/cobuilder/cb938/batch_01/replay/cb230_depth_patch/"
+  ],
+  "contribution": "D orientation (forward/reverse) code with union distance 2*3^(k-1); C roots-of-unity quadrature",
+  "significance": "MEDIUM: exact native orientation-decoding bound; quadrature is known",
+  "destination": "P0108 unification paper",
+  "note": "",
+  "superseded_by": ""
+ },
+ {
+  "investigation": "dnp_benchmark",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_dnp_benchmark.md"
+  ],
+  "commits": [
+   "d5295d4a"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "table counts/roots/anchors/arms for 5 questions",
+    "stated": "as tabulated",
+    "recomputed": "identical with --reference scripts/canonical_reference.py (replay, both modes): DNP REFERENCE MATCH 5 cases"
+   },
+   {
+    "statement": "12-step fixed 1/41; 24-step 81/41",
+    "stated": "stated",
+    "recomputed": "identical (own)"
+   },
+   {
+    "statement": "triangle parity 3/3 individually, 0/8 jointly",
+    "stated": "stated",
+    "recomputed": "identical (own)"
+   },
+   {
+    "statement": "N^2 mod 9 fibres",
+    "stated": "0:9,1:24,4:24,7:24",
+    "recomputed": "identical (own)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "vowel-group and anchor arithmetic independently",
+    "reason": "depends on the canonical script rules; checked only by running that script"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/dnp_benchmark/",
+   "records/cobuilder/cb938/batch_01/replay/dnp_benchmark_local/"
+  ],
+  "contribution": "P benchmark plan; D native facts reproduced",
+  "significance": "MEDIUM: the requested canonical replay (--repository-reference) is now executed and matches",
+  "destination": "PenTOME pathway",
+  "note": "This answers the record request to run the canonical reference.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "green_scaling",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_green_scaling.md"
+  ],
+  "commits": [
+   "83f1c9e6"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "fixed q=243 D2 at r=4,8,16,32",
+    "stated": ".111199352, .1109237943, .1121123513, .117072994",
+    "recomputed": "identical (own FFT and own transverse-mode sum)"
+   },
+   {
+    "statement": "D3 and 8 pi r D3",
+    "stated": ".01030108488/1.035578003 ... .001259816789/1.013204780",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "script",
+    "stated": "GREEN SCALING PASS",
+    "recomputed": "PASS, identical both modes"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "q=27,81 windows and 2D/3D ratio rows",
+    "reason": "replay only (identical)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_green_scaling.py",
+   "records/cobuilder/cb938/batch_01/replay/green_scaling/"
+  ],
+  "contribution": "C lattice Green function asymptotics on chosen tori",
+  "significance": "LOW: standard; no physical gravity",
+  "destination": "archive",
+  "note": "Model read from records/findings/PROVISIONAL-2026-12-08-green-scaling.md.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "iip",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_iip.md"
+  ],
+  "commits": [
+   "7d1d4aff"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "quotient classes (9^k+1)/2 and failing lifts (9^k-1)/2",
+    "stated": "m=9: 41, 40; m=3: 5, 4",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "single A edge native / target assignments",
+    "stated": "81 / 41",
+    "recomputed": "81 / 41"
+   },
+   {
+    "statement": "IIP selftest",
+    "stated": "11 cases",
+    "recomputed": "PASS both modes (replay)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/iip/"
+  ],
+  "contribution": "O quotient solutions need not lift (antipodal obstruction)",
+  "significance": "MEDIUM: exact guard against solving on quotients",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "instrument_preservation",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_instrument_preservation.md"
+  ],
+  "commits": [
+   "ec63c5c7"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "graded basis states",
+    "stated": "14752",
+    "recomputed": "14752"
+   },
+   {
+    "statement": "cone pairs",
+    "stated": "10100 of 40401",
+    "recomputed": "10100 of 40401"
+   },
+   {
+    "statement": "N(1,0)=1, N(1,9)=-71 equal mod 9",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py"
+  ],
+  "contribution": "P instrument preservation folder; audit",
+  "significance": "LOW: administrative plus small audit",
+  "destination": "archive",
+  "note": "Directive and folder ratified (CB-190).",
+  "not_recomputed": [],
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "joint_response",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_joint_response.md"
+  ],
+  "commits": [
+   "cb076965"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "six equilibria and controls",
+    "stated": "values as listed",
+    "recomputed": "identical to printed digits except susceptibility_err 6.54e-11 vs 5.94e-11 at q=27 t=0.25 and 6.12e-11 vs 6.18e-11 (floating noise)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "Schur complement bound 1-8t^2 and contraction proof",
+    "reason": "analytic, not independently proved here"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/joint_response/"
+  ],
+  "contribution": "X chosen conductance model and probe",
+  "significance": "LOW: constructed model, not gravity (CB-683)",
+  "destination": "archive",
+  "note": "Replay only.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "local_polar",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_local_polar.md"
+  ],
+  "commits": [
+   "e30d67b7"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-269)",
+  "prior": "CB-269",
+  "contribution": "X chosen graph and selectors; O static covariance obstruction (even number of negative faces)",
+  "significance": "MEDIUM: exact obstruction for static sign holonomy",
+  "destination": "P0108 unification paper",
+  "note": "Checked over every elementary square depths 2-4; p(z)=(256z)^-1; selector census (2026-12-09_claude_academy_lexicon_verification.md, verify_cobuilder_2026_12_09_e.py).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "localized_response",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_localized_response.md"
+  ],
+  "commits": [
+   "ad5e1090"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "four equilibria",
+    "stated": "near/far/R/R0 values",
+    "recomputed": "identical except far value 3.17698945e-17 vs 3.17699526e-17 (rounding at 1e-17)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "cut bound 1-24t^2 and Hessian proof",
+    "reason": "analytic"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/localized_response/"
+  ],
+  "contribution": "X chosen localized model",
+  "significance": "LOW: constructed model",
+  "destination": "archive",
+  "note": "Replay only.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "metric_response",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_metric_response.md"
+  ],
+  "commits": [
+   "8e54365d"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "63 scaling ratios, FFT controls",
+    "stated": "as listed",
+    "recomputed": "PASS both modes (replay); uniform-metric axial ratios equal the CB-209 3D ratios, which were recomputed independently"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "weighted and diagonal metrics",
+    "reason": "replay only"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/metric_response/",
+   "records/cobuilder/cb938/batch_01/check_green_scaling.py"
+  ],
+  "contribution": "C anisotropic elliptic Green function",
+  "significance": "LOW: standard",
+  "destination": "archive",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "native_ray_holonomy",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_native_ray_holonomy.md"
+  ],
+  "commits": [
+   "94fd5fac"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-201)",
+  "prior": "CB-201",
+  "contribution": "D B(x,Ax)=N(x); normalized step T gives a C8 cover with T^4=-I; C4 ray holonomy -1",
+  "significance": "MEDIUM: native sign holonomy at the base level",
+  "destination": "P0108 unification paper",
+  "note": "Also: Claude record 2026-12-09. Verified over F3 including all 16 representative choices (2026-12-09_claude_review_cb258_cb201.md, verify_cobuilder_2026_12_09_b.py); depth counts checked as formulas.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "orientation_depth_holonomy",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_orientation_depth_holonomy.md"
+  ],
+  "commits": [
+   "3cfa8e53"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "depth-normalized readout classes k=1..5",
+    "stated": "5,41,365,3281,29525",
+    "recomputed": "identical (exhaustive)"
+   },
+   {
+    "statement": "phi^8 = 13+21phi; (phi^8-1)/3 = 4+7phi",
+    "stated": "stated",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "pure-gauge signs give trivial square holonomy",
+    "stated": "16 assignments",
+    "recomputed": "all trivial"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "general joint orbit theorem proof",
+    "reason": "checked as orbit census k=1..4 in orientation_tower"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/orientation_depth/"
+  ],
+  "contribution": "D <A,S4> is the full unit group; depth-normalized readout separates antipodal classes",
+  "significance": "MEDIUM: exact native observer statement",
+  "destination": "P0108 unification paper",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "orientation_tower",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_orientation_tower.md"
+  ],
+  "commits": [
+   "f4640968"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "joint A,S4 orbit sizes k=1..4",
+    "stated": "1 and 8*9^j",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "Q=(a^2,ab,b^2) separates primitive states up to sign",
+    "stated": "depths 1-4",
+    "recomputed": "all fibres size 2"
+   },
+   {
+    "statement": "Q(0,0)=Q(3,0) mod 9",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "depth 5 orbit census",
+    "reason": "not run (k=1..4 exhaustive)"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/orientation/"
+  ],
+  "contribution": "D joint orbits on valuation layers; sign-blind quadratic readout",
+  "significance": "MEDIUM: native",
+  "destination": "P0108 unification paper",
+  "superseded_by": "orientation_depth_holonomy (same day) proves the orbit theorem",
+  "note": "",
+  "prior": ""
+ },
+ {
+  "investigation": "pbc",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_pbc.md"
+  ],
+  "commits": [
+   "7d0330a4"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "native seed (2,5): quotient loop 12 has no lifts, 24 has two",
+    "stated": "12 -> 0, 24 -> 2",
+    "recomputed": "12 -> 0, 24 -> 2 (own)"
+   },
+   {
+    "statement": "PBC selftest",
+    "stated": "400 graphs, 102400 / 21009 assignments",
+    "recomputed": "identical (replay)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "400 seeded graphs",
+    "reason": "seed-dependent; replay only"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+   "records/cobuilder/cb938/batch_01/replay/pbc/"
+  ],
+  "contribution": "C weighted parity boundary composition",
+  "significance": "LOW: standard",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "pbc_penrose",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_pbc_penrose.md"
+  ],
+  "commits": [
+   "89f5289f"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "graph structure",
+    "stated": "Penrose V3994 E7850 regions 17 cross 1592 roots 28; periodic 3969/7938/13/1560/13; random 3994/7850/98/855/125",
+    "recomputed": "identical (replay)"
+   },
+   {
+    "statement": "baseline counts",
+    "stated": "regional fixed 6258 variable 1592; all-variable 7850",
+    "recomputed": "identical"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "timing figures (ms, break-even)",
+    "reason": "environment-dependent; replay timings differ in absolute value, structure counts identical"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/pbc_penrose/",
+   "records/cobuilder/cb938/batch_01/replay/pbc_baseline/"
+  ],
+  "contribution": "P cached regional contraction with a clear negative control",
+  "significance": "LOW: conditional advantage only",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "reasoning_trial",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_reasoning_trial.md"
+  ],
+  "commits": [
+   "c4973ebe"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "selftest",
+    "stated": "20 synthetic records; 225 paired deltas; 4 rejection controls",
+    "recomputed": "identical, both modes (replay of omega_trial.py, blob 023b8028 matches the record)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "trial results",
+    "reason": "synthetic scores only; no trial run"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/trial/"
+  ],
+  "contribution": "P preregistered evaluation instrument",
+  "significance": "LOW: infrastructure",
+  "destination": "PenTOME pathway",
+  "note": "",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "research_continuity",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_research_continuity.md"
+  ],
+  "commits": [
+   "f467a22f"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "prior": "",
+  "contribution": "P research continuity protocol",
+  "significance": "LOW: governance",
+  "destination": "archive",
+  "note": "No mathematical statement.",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ },
+ {
+  "investigation": "responsive_metric",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_responsive_metric.md"
+  ],
+  "commits": [
+   "d87bc852"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "four depths, curvature errors, probe ratios, flat control",
+    "stated": "as listed (probe R/R0 1.116952844 at q243)",
+    "recomputed": "identical (replay, both modes)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "analytic warped curvature and volume-metric interpretation",
+    "reason": "analytic; constructed model"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_01/replay/responsive_metric/"
+  ],
+  "contribution": "X chosen norm-dependent conductivity",
+  "significance": "LOW: constructed model, not gravity (CB-683)",
+  "destination": "archive",
+  "note": "Replay only.",
+  "superseded_by": "",
+  "prior": ""
+ },
+ {
+  "investigation": "selector_energy",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_selector_energy.md"
+  ],
+  "commits": [
+   "d80120b5"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-269)",
+  "prior": "CB-269",
+  "contribution": "X chosen selector energy; threshold lambda=2J and degeneracies",
+  "significance": "LOW: model-level selection with explicit non-uniqueness",
+  "destination": "archive",
+  "note": "E_min and degeneracy (2^M,3^M,1) checked by exhaustive minimization (verify_cobuilder_2026_12_09_f.py).",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "superseded_by": ""
+ }
+]

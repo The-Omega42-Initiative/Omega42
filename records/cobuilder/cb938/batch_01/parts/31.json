@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "D orbit labels and additive census on (Z/9)^2",
+ "significance": "LOW: orbit census already in the Core",
+ "destination": "archive",
+ "note": "Five orbits, seed (2,5) in C, A+A and A+B censuses reproduced.",
+ "investigation": "identity",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

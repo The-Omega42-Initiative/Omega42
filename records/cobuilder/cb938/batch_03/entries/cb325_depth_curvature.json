@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-329)",
+ "prior": "CB-329",
+ "note": "Claude CB-329 replayed 317,196 checks and proved 'cheap means hidden' for every depth, consistent with the visibility-gap tradeoff and the projection obstruction witness.",
+ "contribution": "O obstruction (angular cost not depth-compatible; projection non-commutation)",
+ "superseded_by": "CB-326, CB-329",
+ "significance": "MEDIUM: precise negative on depth-cheap flux",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

@@ -1,0 +1,27 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "63 scaling ratios, FFT controls",
+   "stated": "as listed",
+   "recomputed": "PASS both modes (replay); uniform-metric axial ratios equal the CB-209 3D ratios, which were recomputed independently"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "weighted and diagonal metrics",
+   "reason": "replay only"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/metric_response/",
+  "records/cobuilder/cb938/batch_01/check_green_scaling.py"
+ ],
+ "contribution": "C anisotropic elliptic Green function",
+ "significance": "LOW: standard",
+ "destination": "archive",
+ "note": "",
+ "investigation": "metric_response",
+ "superseded_by": "",
+ "prior": ""
+}

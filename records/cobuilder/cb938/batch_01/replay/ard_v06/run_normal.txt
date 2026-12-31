@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I omega_ard_v06.py
+exit 0
+--- stdout
+ARD V06 PASS 13 controls; certificate-bound review and revocation
+
+--- stderr
+

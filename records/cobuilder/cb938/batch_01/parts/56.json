@@ -1,0 +1,13 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "prior": "",
+ "contribution": "P website welcome release",
+ "significance": "LOW: administrative",
+ "destination": "website",
+ "note": "Shipped in PR #28 (CB-185).",
+ "investigation": "welcome_release",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

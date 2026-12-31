@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-201, Claude record 2026-12-09)",
+ "prior": "CB-201",
+ "contribution": "D B(x,Ax)=N(x); normalized step T gives a C8 cover with T^4=-I; C4 ray holonomy -1",
+ "significance": "MEDIUM: native sign holonomy at the base level",
+ "destination": "P0108 unification paper",
+ "note": "Verified over F3 including all 16 representative choices (2026-12-09_claude_review_cb258_cb201.md, verify_cobuilder_2026_12_09_b.py); depth counts checked as formulas.",
+ "investigation": "native_ray_holonomy",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

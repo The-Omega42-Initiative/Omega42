@@ -1,0 +1,2 @@
+{"rows":[{"d":0,"exact":100,"early":0,"checks":8400,"queries":1700},{"d":1,"exact":100,"early":0,"checks":8400,"queries":1700},{"d":2,"exact":100,"early":0,"checks":8400,"queries":1700},{"d":4,"exact":100,"early":1,"checks":8400,"queries":1700},{"d":8,"exact":100,"early":4,"checks":8400,"queries":1700},{"d":16,"exact":100,"early":2,"checks":8400,"queries":1700}],"trapTraining":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"trapHoldout":80}
+exit=0

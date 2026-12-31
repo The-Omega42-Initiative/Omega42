@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "selftest",
+   "stated": "20 synthetic records; 225 paired deltas; 4 rejection controls",
+   "recomputed": "identical, both modes (replay of omega_trial.py, blob 023b8028 matches the record)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "trial results",
+   "reason": "synthetic scores only; no trial run"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/trial/"
+ ],
+ "contribution": "P preregistered evaluation instrument",
+ "significance": "LOW: infrastructure",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "reasoning_trial",
+ "superseded_by": "",
+ "prior": ""
+}

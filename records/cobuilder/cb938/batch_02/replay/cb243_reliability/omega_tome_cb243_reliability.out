@@ -1,0 +1,183 @@
+{
+  "checks": 482,
+  "valid": 24,
+  "mutations": 264,
+  "rejected": 264,
+  "unavailable": 24,
+  "framing": 72,
+  "publication": 96,
+  "unique": 6,
+  "fixedTarget": 6,
+  "ambiguous": 6,
+  "inconsistent": 6,
+  "acceptWithoutChecking": 264,
+  "examples": [
+    {
+      "model": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "rhs": [
+          0,
+          2,
+          1
+        ],
+        "target": [
+          1,
+          0,
+          0
+        ]
+      },
+      "claim": {
+        "status": "DETERMINED",
+        "value": 0
+      },
+      "count": 1,
+      "values": [
+        0
+      ],
+      "witnesses": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "model": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "rhs": [
+          0
+        ],
+        "target": [
+          1,
+          0,
+          0
+        ]
+      },
+      "claim": {
+        "status": "DETERMINED",
+        "value": 0
+      },
+      "count": 9,
+      "values": [
+        0
+      ],
+      "witnesses": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "model": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "rhs": [
+          0
+        ],
+        "target": [
+          0,
+          1,
+          1
+        ]
+      },
+      "claim": {
+        "status": "UNDERDETERMINED",
+        "value": null
+      },
+      "count": 9,
+      "values": [
+        0,
+        1,
+        2
+      ],
+      "witnesses": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "model": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "rhs": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          0,
+          0
+        ]
+      },
+      "claim": {
+        "status": "INCONSISTENT",
+        "value": null
+      },
+      "count": 0,
+      "values": [],
+      "witnesses": []
+    }
+  ],
+  "classes": {
+    "wrong target value": 24,
+    "false certainty": 24,
+    "wrong solution count": 24,
+    "wrong value set": 24,
+    "irrelevant model": 24,
+    "changed target": 24,
+    "unsupported empirical claim": 24,
+    "malformed evidence": 24,
+    "forged verification field": 24,
+    "missing witness or spurious witness": 24,
+    "wrong version": 24
+  }
+}
+exit 0

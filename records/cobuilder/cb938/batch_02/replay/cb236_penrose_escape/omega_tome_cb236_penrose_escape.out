@@ -1,0 +1,438 @@
+{
+  "checks": 50560,
+  "groups": [
+    {
+      "name": "Penrose",
+      "n": 302,
+      "e": 567,
+      "margin": 0.000606797749978627,
+      "runs": [
+        {
+          "seed": 1,
+          "single": {
+            "energy": 288,
+            "evaluations": 604,
+            "work": 1738,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 180,
+            "evaluations": 10854,
+            "work": 145467,
+            "moves": 8
+          },
+          "random": {
+            "energy": 288,
+            "evaluations": 1206,
+            "work": 16183,
+            "moves": 0
+          },
+          "global": {
+            "energy": 166,
+            "scans": 52547
+          }
+        },
+        {
+          "seed": 2,
+          "single": {
+            "energy": 336,
+            "evaluations": 604,
+            "work": 1738,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 268,
+            "evaluations": 2412,
+            "work": 32326,
+            "moves": 1
+          },
+          "random": {
+            "energy": 268,
+            "evaluations": 2412,
+            "work": 32366,
+            "moves": 1
+          },
+          "global": {
+            "energy": 214,
+            "scans": 68327
+          }
+        },
+        {
+          "seed": 3,
+          "single": {
+            "energy": 308,
+            "evaluations": 604,
+            "work": 1738,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 169,
+            "evaluations": 10854,
+            "work": 145467,
+            "moves": 8
+          },
+          "random": {
+            "energy": 296,
+            "evaluations": 2412,
+            "work": 32366,
+            "moves": 1
+          },
+          "global": {
+            "energy": 155,
+            "scans": 47100
+          }
+        },
+        {
+          "seed": 4,
+          "single": {
+            "energy": 342,
+            "evaluations": 604,
+            "work": 1738,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 262,
+            "evaluations": 2412,
+            "work": 32326,
+            "moves": 1
+          },
+          "random": {
+            "energy": 262,
+            "evaluations": 2412,
+            "work": 32366,
+            "moves": 1
+          },
+          "global": {
+            "energy": 207,
+            "scans": 68184
+          }
+        }
+      ]
+    },
+    {
+      "name": "square",
+      "n": 302,
+      "e": 569,
+      "margin": null,
+      "runs": [
+        {
+          "seed": 1,
+          "single": {
+            "energy": 320,
+            "evaluations": 604,
+            "work": 1742,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 139,
+            "evaluations": 19296,
+            "work": 259232,
+            "moves": 15
+          },
+          "random": {
+            "energy": 284,
+            "evaluations": 2412,
+            "work": 32422,
+            "moves": 1
+          },
+          "global": {
+            "energy": 139,
+            "scans": 36727
+          }
+        },
+        {
+          "seed": 2,
+          "single": {
+            "energy": 282,
+            "evaluations": 604,
+            "work": 1742,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 282,
+            "evaluations": 1206,
+            "work": 16202,
+            "moves": 0
+          },
+          "random": {
+            "energy": 282,
+            "evaluations": 1206,
+            "work": 16211,
+            "moves": 0
+          },
+          "global": {
+            "energy": 230,
+            "scans": 58637
+          }
+        },
+        {
+          "seed": 3,
+          "single": {
+            "energy": 324,
+            "evaluations": 604,
+            "work": 1742,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 126,
+            "evaluations": 13266,
+            "work": 178222,
+            "moves": 10
+          },
+          "random": {
+            "energy": 280,
+            "evaluations": 2412,
+            "work": 32422,
+            "moves": 1
+          },
+          "global": {
+            "energy": 119,
+            "scans": 30532
+          }
+        },
+        {
+          "seed": 4,
+          "single": {
+            "energy": 252,
+            "evaluations": 604,
+            "work": 1742,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 252,
+            "evaluations": 1206,
+            "work": 16202,
+            "moves": 0
+          },
+          "random": {
+            "energy": 252,
+            "evaluations": 1206,
+            "work": 16211,
+            "moves": 0
+          },
+          "global": {
+            "energy": 220,
+            "scans": 61981
+          }
+        }
+      ]
+    },
+    {
+      "name": "Penrose",
+      "n": 779,
+      "e": 1501,
+      "margin": 0.0006067977499782801,
+      "runs": [
+        {
+          "seed": 1,
+          "single": {
+            "energy": 780,
+            "evaluations": 1558,
+            "work": 4560,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 358,
+            "evaluations": 34254,
+            "work": 535458,
+            "moves": 10
+          },
+          "random": {
+            "energy": 778,
+            "evaluations": 6228,
+            "work": 97454,
+            "moves": 1
+          },
+          "global": {
+            "energy": 334,
+            "scans": 151740
+          }
+        },
+        {
+          "seed": 2,
+          "single": {
+            "energy": 916,
+            "evaluations": 1558,
+            "work": 4560,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 642,
+            "evaluations": 6228,
+            "work": 97356,
+            "moves": 1
+          },
+          "random": {
+            "energy": 642,
+            "evaluations": 6228,
+            "work": 97454,
+            "moves": 1
+          },
+          "global": {
+            "energy": 483,
+            "scans": 195311
+          }
+        },
+        {
+          "seed": 3,
+          "single": {
+            "energy": 818,
+            "evaluations": 1558,
+            "work": 4560,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 376,
+            "evaluations": 34254,
+            "work": 535458,
+            "moves": 10
+          },
+          "random": {
+            "energy": 740,
+            "evaluations": 6228,
+            "work": 97454,
+            "moves": 1
+          },
+          "global": {
+            "energy": 354,
+            "scans": 123923
+          }
+        },
+        {
+          "seed": 4,
+          "single": {
+            "energy": 924,
+            "evaluations": 1558,
+            "work": 4560,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 634,
+            "evaluations": 6228,
+            "work": 97356,
+            "moves": 1
+          },
+          "random": {
+            "energy": 634,
+            "evaluations": 6228,
+            "work": 97454,
+            "moves": 1
+          },
+          "global": {
+            "energy": 469,
+            "scans": 210344
+          }
+        }
+      ]
+    },
+    {
+      "name": "square",
+      "n": 779,
+      "e": 1502,
+      "margin": null,
+      "runs": [
+        {
+          "seed": 1,
+          "single": {
+            "energy": 888,
+            "evaluations": 1558,
+            "work": 4562,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 317,
+            "evaluations": 62280,
+            "work": 974940,
+            "moves": 19
+          },
+          "random": {
+            "energy": 670,
+            "evaluations": 6228,
+            "work": 97508,
+            "moves": 1
+          },
+          "global": {
+            "energy": 304,
+            "scans": 110551
+          }
+        },
+        {
+          "seed": 2,
+          "single": {
+            "energy": 688,
+            "evaluations": 1558,
+            "work": 4562,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 688,
+            "evaluations": 3114,
+            "work": 48747,
+            "moves": 0
+          },
+          "random": {
+            "energy": 688,
+            "evaluations": 3114,
+            "work": 48754,
+            "moves": 0
+          },
+          "global": {
+            "energy": 458,
+            "scans": 175563
+          }
+        },
+        {
+          "seed": 3,
+          "single": {
+            "energy": 858,
+            "evaluations": 1558,
+            "work": 4562,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 361,
+            "evaluations": 24912,
+            "work": 389976,
+            "moves": 7
+          },
+          "random": {
+            "energy": 700,
+            "evaluations": 6228,
+            "work": 97508,
+            "moves": 1
+          },
+          "global": {
+            "energy": 313,
+            "scans": 140214
+          }
+        },
+        {
+          "seed": 4,
+          "single": {
+            "energy": 676,
+            "evaluations": 1558,
+            "work": 4562,
+            "moves": 0
+          },
+          "spatial": {
+            "energy": 676,
+            "evaluations": 3114,
+            "work": 48747,
+            "moves": 0
+          },
+          "random": {
+            "energy": 676,
+            "evaluations": 3114,
+            "work": 48754,
+            "moves": 0
+          },
+          "global": {
+            "energy": 444,
+            "scans": 163825
+          }
+        }
+      ]
+    }
+  ]
+}
+exit 0

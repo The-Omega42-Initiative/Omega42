@@ -1,0 +1,84 @@
+{
+  "checks": 10746939,
+  "rank": 14,
+  "norms": [
+    0,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "hist": [
+    {
+      "states": 15625,
+      "cycles": 3907,
+      "longest": 4,
+      "switchSteps": 0,
+      "switchCycles": 0
+    },
+    {
+      "states": 90625,
+      "cycles": 12361,
+      "longest": 20,
+      "switchSteps": 25000,
+      "switchCycles": 4862
+    },
+    {
+      "states": 225000,
+      "cycles": 18882,
+      "longest": 60,
+      "switchSteps": 100000,
+      "switchCycles": 7868
+    },
+    {
+      "states": 310000,
+      "cycles": 19996,
+      "longest": 124,
+      "switchSteps": 160000,
+      "switchCycles": 10640
+    },
+    {
+      "states": 256000,
+      "cycles": 15872,
+      "longest": 60,
+      "switchSteps": 128000,
+      "switchCycles": 10176
+    },
+    {
+      "states": 126720,
+      "cycles": 6080,
+      "longest": 84,
+      "switchSteps": 51200,
+      "switchCycles": 3072
+    },
+    {
+      "states": 34816,
+      "cycles": 2560,
+      "longest": 28,
+      "switchSteps": 8192,
+      "switchCycles": 1024
+    },
+    {
+      "states": 4096,
+      "cycles": 1024,
+      "longest": 4,
+      "switchSteps": 0,
+      "switchCycles": 0
+    }
+  ],
+  "N": 1062882,
+  "expected": [
+    15625,
+    90625,
+    225000,
+    310000,
+    256000,
+    126720,
+    34816,
+    4096
+  ]
+}

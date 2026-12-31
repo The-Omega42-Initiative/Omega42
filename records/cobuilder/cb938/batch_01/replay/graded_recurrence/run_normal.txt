@@ -1,0 +1,10 @@
+$ /usr/local/bin/python3 -I omega_graded_recurrence.py
+exit 0
+--- stdout
+3 8 nonzero states verified
+9 80 nonzero states verified
+27 728 nonzero states verified
+81 6560 nonzero states verified
+
+--- stderr
+

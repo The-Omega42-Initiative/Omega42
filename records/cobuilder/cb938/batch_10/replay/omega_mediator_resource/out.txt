@@ -1,0 +1,7 @@
+{
+  n: 2197,
+  ok: 455,
+  infeasible: 1742,
+  threeConstraintMinimalCores: 364
+}
+exit=0

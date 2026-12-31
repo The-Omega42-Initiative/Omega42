@@ -1,0 +1,212 @@
+{
+  "checks": 20627,
+  "layers": [
+    {
+      "h": 1,
+      "q": 3,
+      "realRank": 2,
+      "complexRank": 1,
+      "maxError": 5.551115123125783e-17
+    },
+    {
+      "h": 2,
+      "q": 9,
+      "realRank": 6,
+      "complexRank": 3,
+      "maxError": 5.551115123125783e-17
+    },
+    {
+      "h": 3,
+      "q": 27,
+      "realRank": 18,
+      "complexRank": 9,
+      "maxError": 5.551115123125783e-17
+    },
+    {
+      "h": 4,
+      "q": 81,
+      "realRank": 54,
+      "complexRank": 27,
+      "maxError": 5.551115123125783e-17
+    }
+  ],
+  "orbit": [
+    1,
+    4,
+    5,
+    6,
+    2,
+    8,
+    7,
+    3
+  ],
+  "example": {
+    "vs": [
+      [
+        -2,
+        0,
+        2
+      ],
+      [
+        -2,
+        1,
+        1
+      ],
+      [
+        -2,
+        2,
+        0
+      ],
+      [
+        -1,
+        -1,
+        2
+      ]
+    ],
+    "bs": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "flux": 1
+  },
+  "edgeCosts": [
+    [
+      1,
+      13,
+      7
+    ],
+    [
+      1,
+      13,
+      7
+    ],
+    [
+      7,
+      1,
+      13
+    ],
+    [
+      1,
+      13,
+      7
+    ]
+  ],
+  "results": [
+    {
+      "penalty": 0,
+      "min": 4,
+      "fluxes": [
+        1
+      ],
+      "degeneracy": 1
+    },
+    {
+      "penalty": 1,
+      "min": 5,
+      "fluxes": [
+        1
+      ],
+      "degeneracy": 1
+    },
+    {
+      "penalty": 2,
+      "min": 6,
+      "fluxes": [
+        1
+      ],
+      "degeneracy": 1
+    },
+    {
+      "penalty": 3,
+      "min": 7,
+      "fluxes": [
+        1
+      ],
+      "degeneracy": 1
+    },
+    {
+      "penalty": 4,
+      "min": 8,
+      "fluxes": [
+        1
+      ],
+      "degeneracy": 1
+    },
+    {
+      "penalty": 5,
+      "min": 9,
+      "fluxes": [
+        1
+      ],
+      "degeneracy": 1
+    },
+    {
+      "penalty": 6,
+      "min": 10,
+      "fluxes": [
+        0,
+        1
+      ],
+      "degeneracy": 5
+    },
+    {
+      "penalty": 7,
+      "min": 10,
+      "fluxes": [
+        0
+      ],
+      "degeneracy": 4
+    },
+    {
+      "penalty": 8,
+      "min": 10,
+      "fluxes": [
+        0
+      ],
+      "degeneracy": 4
+    },
+    {
+      "penalty": 9,
+      "min": 10,
+      "fluxes": [
+        0
+      ],
+      "degeneracy": 4
+    },
+    {
+      "penalty": 10,
+      "min": 10,
+      "fluxes": [
+        0
+      ],
+      "degeneracy": 4
+    }
+  ],
+  "minimizers": [
+    [
+      [
+        -2,
+        0,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        -2,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        -2
+      ]
+    ]
+  ],
+  "candidatesBeforeWitness": 149
+}
+exit 0

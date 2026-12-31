@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "R commutes with Q1,Q2; R^L=-I on every orbit, m=3..81",
+   "stated": "true",
+   "recomputed": "true"
+  },
+  {
+   "statement": "basis states",
+   "stated": "16+160+1456+13120=14752",
+   "recomputed": "14752"
+  },
+  {
+   "statement": "any real sign lift commuting with Q2 has product -1 (doubled closure forced)",
+   "stated": "proof",
+   "recomputed": "exhaustive for L=8 and L=24: product always -1"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/graded_recurrence/"
+ ],
+ "contribution": "X auxiliary grading/sign lift; D forced doubled closure within the real signed class",
+ "significance": "LOW: auxiliary construction; complex phase removes it",
+ "destination": "archive",
+ "note": "Also audited in instrument_preservation (CB-190).",
+ "investigation": "graded_recurrence",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

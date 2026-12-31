@@ -1,0 +1,32 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "potential projection equals exact existential projection",
+   "stated": "proof; 120 seeded cases",
+   "recomputed": "150 own random cases, all equal to brute force"
+  },
+  {
+   "statement": "10000-edge chain compresses to one relation mod 9",
+   "stated": "one relation",
+   "recomputed": "9 boundary pairs, all satisfying x_end-x_0=sum d"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "273440 full assignments per mode",
+   "reason": "seed-dependent count; reproduced only by replay (PASS)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_apl_parity.py",
+  "records/cobuilder/cb938/batch_01/replay/apl_boundary/"
+ ],
+ "contribution": "C standard graph potential method; P instrument",
+ "significance": "LOW: standard, useful solver component",
+ "destination": "PenTOME pathway",
+ "note": "Replay of omega_apl_boundary.py passes in both modes with identical output.",
+ "investigation": "apl_boundary",
+ "superseded_by": "",
+ "prior": ""
+}

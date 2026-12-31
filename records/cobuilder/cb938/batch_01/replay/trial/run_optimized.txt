@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_trial.py
+exit 0
+--- stdout
+TRIAL PASS 20 synthetic records; 225 paired deltas; 4 rejection controls
+
+--- stderr
+

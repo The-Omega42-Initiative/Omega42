@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "depth": 0,
+      "leaves": 1,
+      "checked": 1,
+      "stepsPerQuery": 0
+    },
+    {
+      "depth": 1,
+      "leaves": 2,
+      "checked": 2,
+      "stepsPerQuery": 1
+    },
+    {
+      "depth": 2,
+      "leaves": 5,
+      "checked": 5,
+      "stepsPerQuery": 2
+    },
+    {
+      "depth": 3,
+      "leaves": 13,
+      "checked": 13,
+      "stepsPerQuery": 3
+    },
+    {
+      "depth": 4,
+      "leaves": 34,
+      "checked": 34,
+      "stepsPerQuery": 4
+    },
+    {
+      "depth": 5,
+      "leaves": 89,
+      "checked": 89,
+      "stepsPerQuery": 5
+    },
+    {
+      "depth": 6,
+      "leaves": 233,
+      "checked": 233,
+      "stepsPerQuery": 6
+    },
+    {
+      "depth": 7,
+      "leaves": 610,
+      "checked": 610,
+      "stepsPerQuery": 7
+    },
+    {
+      "depth": 8,
+      "leaves": 1597,
+      "checked": 1597,
+      "stepsPerQuery": 8
+    },
+    {
+      "depth": 9,
+      "leaves": 4181,
+      "checked": 4181,
+      "stepsPerQuery": 9
+    }
+  ],
+  "deep": [
+    {
+      "depth": 20,
+      "leaves": "165580141",
+      "queries": 3,
+      "steps": [
+        20,
+        20,
+        20
+      ],
+      "maxCoefficientDigits": 5
+    },
+    {
+      "depth": 50,
+      "leaves": "573147844013817084101",
+      "queries": 3,
+      "steps": [
+        50,
+        50,
+        50
+      ],
+      "maxCoefficientDigits": 11
+    },
+    {
+      "depth": 100,
+      "leaves": "453973694165307953197296969697410619233826",
+      "queries": 3,
+      "steps": [
+        100,
+        100,
+        100
+      ],
+      "maxCoefficientDigits": 21
+    }
+  ],
+  "total": 6765
+}
+exit 0

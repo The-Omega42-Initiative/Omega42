@@ -1,0 +1,7 @@
+3 Counter({(6, 267): 8})
+9 Counter({(2, 229): 72})
+nontrivial binary splits up to complement 255 optimal root splits 126
+coordinate balanced tree worst 4
+coordinate-wise Counter({6: 49, 7: 28, 8: 4}) 6.444444444444445 8
+arbitrary state membership Counter({6: 47, 7: 34}) 6.419753086419753
+exit=0

@@ -1,0 +1,13 @@
+connected by k [0, 0, 0, 0, 0, 0, 0, 0, 0, 54349, 186948, 338508, 417581, 384954, 276553, 157756, 71790, 25895, 7272, 1538, 231, 22, 1]
+component sums by k [10, 198, 1848, 10796, 44222, 134918, 318319, 596563, 908242, 1147501, 1226876, 1125803, 893595, 614280, 363738, 183412, 77440, 26773, 7358, 1542, 231, 22, 1]
+totals = C(22,k) True 1923398 connected total
+degrees [3, 4, 4, 4, 4, 8, 5, 5, 4, 3]
+spanning trees 54349
+min cut 3 count 2 ['0b1', '0b111111111']
+2-edge removals connected True 3-edge removals connected 1538 of 1540
+automorphisms [(0, 1, 2, 3, 4, 5, 6, 7, 8, 9), (0, 2, 1, 4, 3, 5, 7, 6, 8, 9)]
+P1(F9) size 10 orbits [[0, 9, 1, 2], [3], [4, 6, 8, 5], [7]] P1(Z/9) size 12
+hierarchy d 1 leaves 10 internal 1 relative degrees 9
+hierarchy d 2 leaves 100 internal 11 relative degrees 99
+hierarchy d 3 leaves 1000 internal 111 relative degrees 999
+hierarchy d 4 leaves 10000 internal 1111 relative degrees 9999

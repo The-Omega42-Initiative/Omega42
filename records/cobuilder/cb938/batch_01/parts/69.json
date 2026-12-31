@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-223, Claude review of 2026-12-09)",
+ "prior": "CB-223",
+ "contribution": "P release reconstruction workflow; comparative protocol",
+ "significance": "LOW: administrative release step",
+ "destination": "PenTOME pathway",
+ "note": "Integrated through PR #31; Claude rebuilt and confirmed checks. Artifact hashes and remote run logs not reachable here.",
+ "investigation": "cb223_rebuild",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

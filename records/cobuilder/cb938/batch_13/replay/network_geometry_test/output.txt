@@ -1,0 +1,12 @@
+### network_geometry_test 
+NETWORK 12 40 exact multi-fault trials
+NETWORK 32 40 exact multi-fault trials
+NETWORK 64 40 exact multi-fault trials
+NETWORK ambiguity witness [5, 6, 7] missing node 6
+NETWORK total 120 faults 409 zero errors; ambiguity witnessed
+### network_geometry_test -O
+NETWORK 12 40 exact multi-fault trials
+NETWORK 32 40 exact multi-fault trials
+NETWORK 64 40 exact multi-fault trials
+NETWORK ambiguity witness [5, 6, 7] missing node 6
+NETWORK total 120 faults 409 zero errors; ambiguity witnessed

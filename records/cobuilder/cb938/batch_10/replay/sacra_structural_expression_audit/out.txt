@@ -1,0 +1,2 @@
+{"states":81,"roundTrip":81,"antipodes":81,"firstPitch":9,"twoPitches":81}
+exit=0

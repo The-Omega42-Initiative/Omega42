@@ -1,0 +1,4 @@
+k=6 prefix=1289 final pair: (123,124) (123,367)
+k=6 N=531441 prefix=1290
+k=7 prefix=3881 final pair: (366,367) (366,1096)
+k=7 N=4782969 prefix=3882

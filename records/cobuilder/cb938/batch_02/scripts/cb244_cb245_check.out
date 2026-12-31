@@ -1,0 +1,7 @@
+CB-244 pairs 276 fibre sizes {1: 216, 3: 48, 9: 12} fibres 18900 ambiguous 1404 target value-set sizes {1: 17829, 3: 990, 9: 81} next phase separates True
+example c0=2,c4=1 states [(2, 2), (2, 5), (2, 8)] phase5 values [7, 4, 1]
+at most one error among phases 0,4: states 15 b values [0, 1, 2, 3, 4, 5, 6, 7, 8]
+CB-245 consistent=False target=b candidates=18 fixed=1 adaptive=1 : 54 transcripts
+CB-245 consistent=False target=state candidates=18 fixed=2 adaptive=2 : 54 transcripts
+CB-245 consistent=True target=b candidates=15 fixed=3 adaptive=3 : 27 transcripts
+CB-245 consistent=True target=state candidates=15 fixed=3 adaptive=3 : 27 transcripts

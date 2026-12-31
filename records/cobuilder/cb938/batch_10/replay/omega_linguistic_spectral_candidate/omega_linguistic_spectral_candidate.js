@@ -1,0 +1,3 @@
+function nativeSpectrum(s){if(!Array.isArray(s)||s.length!==24||s.some(x=>!Number.isFinite(x)))throw Error("24 finite samples required");return Array.from({length:24},(_,k)=>{let re=0,im=0;for(let j=0;j<24;j++){re+=s[j]*Math.cos(2*Math.PI*k*j/24);im-=s[j]*Math.sin(2*Math.PI*k*j/24)}return {re:re/Math.sqrt(24),im:im/Math.sqrt(24),power:(re*re+im*im)/24}})}
+function audit(a,b){let A=nativeSpectrum(a),B=nativeSpectrum(b);return {powerDistance:Math.sqrt(A.reduce((s,x,i)=>s+(x.power-B[i].power)**2,0)),phaseAwareDistance:Math.sqrt(A.reduce((s,x,i)=>s+(x.re-B[i].re)**2+(x.im-B[i].im)**2,0))}}
+module.exports={nativeSpectrum,audit};

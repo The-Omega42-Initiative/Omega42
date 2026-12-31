@@ -1,0 +1,32 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "native seed (2,5): quotient loop 12 has no lifts, 24 has two",
+   "stated": "12 -> 0, 24 -> 2",
+   "recomputed": "12 -> 0, 24 -> 2 (own)"
+  },
+  {
+   "statement": "PBC selftest",
+   "stated": "400 graphs, 102400 / 21009 assignments",
+   "recomputed": "identical (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "400 seeded graphs",
+   "reason": "seed-dependent; replay only"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/pbc/"
+ ],
+ "contribution": "C weighted parity boundary composition",
+ "significance": "LOW: standard",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "pbc",
+ "superseded_by": "",
+ "prior": ""
+}

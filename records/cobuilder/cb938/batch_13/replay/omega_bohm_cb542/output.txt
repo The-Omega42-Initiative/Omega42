@@ -1,0 +1,4 @@
+### omega_bohm_cb542 
+PASS: orbit census, 81 transported and invariant stencil checks, fixed-stencil counterexample, 729 projection checks
+### omega_bohm_cb542 -O
+PASS: orbit census, 81 transported and invariant stencil checks, fixed-stencil counterexample, 729 projection checks

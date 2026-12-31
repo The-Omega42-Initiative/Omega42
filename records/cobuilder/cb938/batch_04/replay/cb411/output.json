@@ -1,0 +1,112 @@
+{
+  "distinctNonzeroSupportMasks": 16,
+  "rows": [
+    {
+      "n": 2,
+      "best": 1,
+      "count": 216,
+      "examined": 276,
+      "example": [
+        0,
+        1
+      ],
+      "consecutive": 1,
+      "bound": 1
+    },
+    {
+      "n": 3,
+      "best": 2,
+      "count": 864,
+      "examined": 2024,
+      "example": [
+        0,
+        1,
+        2
+      ],
+      "consecutive": 2,
+      "bound": 2
+    },
+    {
+      "n": 4,
+      "best": 3,
+      "count": 1296,
+      "examined": 10626,
+      "example": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "consecutive": 3,
+      "bound": 3
+    },
+    {
+      "n": 5,
+      "best": 3,
+      "count": 29160,
+      "examined": 42504,
+      "example": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "consecutive": 3,
+      "bound": 3
+    },
+    {
+      "n": 6,
+      "best": 4,
+      "count": 62100,
+      "examined": 134596,
+      "example": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "consecutive": 4,
+      "bound": 4
+    },
+    {
+      "n": 7,
+      "best": 5,
+      "count": 81000,
+      "examined": 346104,
+      "example": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "consecutive": 5,
+      "bound": 5
+    },
+    {
+      "n": 8,
+      "best": 6,
+      "count": 50625,
+      "examined": 735471,
+      "example": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "consecutive": 6,
+      "bound": 6
+    }
+  ],
+  "total": 1271601,
+  "residueFormulaMismatches": 0
+}

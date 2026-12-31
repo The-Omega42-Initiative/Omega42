@@ -1,0 +1,2 @@
+[{"regime":"matched","mean":[100,74.36,80.261,68.815],"wins":3462},{"regime":"reversed","mean":[100,73.888,100.039,68.402],"wins":987},{"regime":"uninformative","mean":[100,74.424,90.429,68.871],"wins":2194}]
+exit=0

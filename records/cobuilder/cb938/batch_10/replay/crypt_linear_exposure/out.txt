@@ -1,0 +1,2 @@
+[{"k":1,"m":3,"p":8,"distinct":8,"collisions":0,"closure":true},{"k":2,"m":9,"p":24,"distinct":24,"collisions":0,"closure":true},{"k":3,"m":27,"p":72,"distinct":72,"collisions":0,"closure":true},{"k":4,"m":81,"p":216,"distinct":216,"collisions":0,"closure":true},{"k":5,"m":243,"p":648,"distinct":648,"collisions":0,"closure":true},{"k":6,"m":729,"p":1944,"distinct":1944,"collisions":0,"closure":true},{"k":7,"m":2187,"p":5832,"distinct":5832,"collisions":0,"closure":true}]
+exit=0

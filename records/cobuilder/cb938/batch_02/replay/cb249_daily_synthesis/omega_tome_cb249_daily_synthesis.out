@@ -1,0 +1,118 @@
+{
+  "checks": 15,
+  "initial": {
+    "day": "2026-12-09",
+    "problems": [
+      {
+        "id": "OBS-001",
+        "version": 1,
+        "title": "Observation and uncertainty",
+        "status": "UNCHANGED",
+        "synthesis": "S2",
+        "reviewDate": "2026-12-08",
+        "evidence": "FINITE_VERIFIED",
+        "answer": "The three states have distinct phase-five predictions.",
+        "speculation": "A similar observation design might help other models.",
+        "sources": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "id": "UNI-001",
+        "version": 1,
+        "title": "Mathematical bridges for unification",
+        "status": "UNCHANGED",
+        "synthesis": "S4",
+        "reviewDate": "2026-12-08",
+        "evidence": "OPEN",
+        "answer": "No demonstrated physical unification.",
+        "speculation": "Explore native gauge models.",
+        "sources": [
+          "E4"
+        ]
+      },
+      {
+        "id": "NEW-001",
+        "version": 1,
+        "title": "New research question",
+        "status": "NO_REVIEWED_SYNTHESIS"
+      }
+    ]
+  },
+  "withdrawal": {
+    "day": "2026-12-09",
+    "problems": [
+      {
+        "id": "OBS-001",
+        "version": 1,
+        "title": "Observation and uncertainty",
+        "status": "REVIEW_REQUIRED",
+        "lastReviewed": "S2",
+        "reviewDate": "2026-12-08"
+      },
+      {
+        "id": "UNI-001",
+        "version": 1,
+        "title": "Mathematical bridges for unification",
+        "status": "UNCHANGED",
+        "synthesis": "S4",
+        "reviewDate": "2026-12-08",
+        "evidence": "OPEN",
+        "answer": "No demonstrated physical unification.",
+        "speculation": "Explore native gauge models.",
+        "sources": [
+          "E4"
+        ]
+      },
+      {
+        "id": "NEW-001",
+        "version": 1,
+        "title": "New research question",
+        "status": "NO_REVIEWED_SYNTHESIS"
+      }
+    ]
+  },
+  "repair": {
+    "day": "2026-12-09",
+    "problems": [
+      {
+        "id": "OBS-001",
+        "version": 1,
+        "title": "Observation and uncertainty",
+        "status": "UPDATED",
+        "synthesis": "S5",
+        "reviewDate": "2026-12-09",
+        "evidence": "FINITE_VERIFIED",
+        "answer": "Rechecked from replacement evidence.",
+        "speculation": "A similar observation design might help other models.",
+        "sources": [
+          "E1",
+          "E5"
+        ]
+      },
+      {
+        "id": "UNI-001",
+        "version": 1,
+        "title": "Mathematical bridges for unification",
+        "status": "UNCHANGED",
+        "synthesis": "S4",
+        "reviewDate": "2026-12-08",
+        "evidence": "OPEN",
+        "answer": "No demonstrated physical unification.",
+        "speculation": "Explore native gauge models.",
+        "sources": [
+          "E4"
+        ]
+      },
+      {
+        "id": "NEW-001",
+        "version": 1,
+        "title": "New research question",
+        "status": "NO_REVIEWED_SYNTHESIS"
+      }
+    ]
+  },
+  "commentCount": 100
+}
+exit 0

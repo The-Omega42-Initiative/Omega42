@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "integer pairs [-100,100]^2",
+   "stated": "40401",
+   "recomputed": "40401"
+  },
+  {
+   "statement": "cone u,v>0 iff a>0,N>0",
+   "stated": "true",
+   "recomputed": "true (exact sign arithmetic)"
+  },
+  {
+   "statement": "A^2 preserves cone and N",
+   "stated": "true",
+   "recomputed": "true"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/native_positive_cone/"
+ ],
+ "contribution": "C real positive cone of the indefinite norm; D A^2-invariance",
+ "significance": "LOW: standard real quadratic form geometry",
+ "destination": "archive",
+ "note": "",
+ "investigation": "native_positivity",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

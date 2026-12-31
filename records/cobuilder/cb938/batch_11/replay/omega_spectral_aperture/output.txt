@@ -1,0 +1,7 @@
+{ trips: 819, ok: 819 }
+{
+  distinct: 1,
+  maxAmbiguity: 81,
+  identifiable: false,
+  candidates: null
+} { distinct: 9, maxAmbiguity: 9, identifiable: false, candidates: null } { rank: 2, nullity: 79, identifiable: false }

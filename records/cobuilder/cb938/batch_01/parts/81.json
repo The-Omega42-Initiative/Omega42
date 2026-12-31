@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "six equilibria and controls",
+   "stated": "values as listed",
+   "recomputed": "identical to printed digits except susceptibility_err 6.54e-11 vs 5.94e-11 at q=27 t=0.25 and 6.12e-11 vs 6.18e-11 (floating noise)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "Schur complement bound 1-8t^2 and contraction proof",
+   "reason": "analytic, not independently proved here"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/joint_response/"
+ ],
+ "contribution": "X chosen conductance model and probe",
+ "significance": "LOW: constructed model, not gravity (CB-683)",
+ "destination": "archive",
+ "note": "Replay only.",
+ "investigation": "joint_response",
+ "superseded_by": "",
+ "prior": ""
+}

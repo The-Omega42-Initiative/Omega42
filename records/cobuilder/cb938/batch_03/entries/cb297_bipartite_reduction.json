@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-302)",
+ "prior": "CB-302",
+ "note": "Claude CB-302 replayed 571,331 checks and confirmed by exhaustive brute force over 3,486,784,401 states that K2,3 has 35,299,487 cycles and longest 1,320, and K2,2 and K1,3 match (CB-296 C census); CB-313 confirmed K3,3 2,819,533,709 cycles with the shared solver. Claude generalized the reduction to the twin-quotient theorem (B-05/B-06).",
+ "contribution": "D native result for a chosen coupling (exact twin-quotient reduction and uniform 1320 ceiling)",
+ "superseded_by": "CB-302 twin-quotient theorem (B-05, B-06)",
+ "significance": "HIGH: exact reduction explaining order versus complexity in the network law, uniform bound for all K(m,n)",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

@@ -1,0 +1,5 @@
+cycle 12 quotient 41 source 1
+cycle 24 quotient 41 source 81
+isolated 30 count digits 58 root trials 1230
+DUAL PARITY PASS 120 graphs; 0 false existence cases; 4 controls
+exit 0

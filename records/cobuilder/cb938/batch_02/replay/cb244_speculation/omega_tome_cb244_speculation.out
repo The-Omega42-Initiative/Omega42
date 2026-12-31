@@ -1,0 +1,106 @@
+{
+  "checks": 21472,
+  "pairCount": 276,
+  "hist": {
+    "1": 216,
+    "3": 48,
+    "9": 12
+  },
+  "fibers": 18900,
+  "splitCount": 1404,
+  "targets": {
+    "1": 17829,
+    "3": 990,
+    "9": 81
+  },
+  "cases": 81,
+  "rejections": 729,
+  "example": {
+    "packet": {
+      "model": {
+        "observations": [
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "target": 1
+      },
+      "count": 3,
+      "values": [
+        2,
+        5,
+        8
+      ],
+      "verified": "UNDERDETERMINED",
+      "speculation": {
+        "status": "CONDITIONAL_UNVERIFIED",
+        "scope": "FINITE_MODEL",
+        "assumptions": [
+          {
+            "type": "ADDITIONAL_OBSERVATION",
+            "phase": 1,
+            "value": 5
+          }
+        ],
+        "predicted_values": [
+          5
+        ]
+      }
+    },
+    "witnesses": [
+      {
+        "state": [
+          2,
+          2
+        ],
+        "target": 2
+      },
+      {
+        "state": [
+          2,
+          5
+        ],
+        "target": 5
+      },
+      {
+        "state": [
+          2,
+          8
+        ],
+        "target": 8
+      }
+    ],
+    "priorScenarios": [
+      {
+        "weights": [
+          1,
+          1,
+          1
+        ],
+        "denominator": 3
+      },
+      {
+        "weights": [
+          1,
+          8,
+          1
+        ],
+        "denominator": 10
+      },
+      {
+        "weights": [
+          8,
+          1,
+          1
+        ],
+        "denominator": 10
+      }
+    ]
+  }
+}
+exit 0

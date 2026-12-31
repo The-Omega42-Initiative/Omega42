@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "node selftest",
+   "stated": "307 controls",
+   "recomputed": "CB227 PASS 307 controls (node replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "semantic coverage",
+   "reason": "marked UNVERIFIED by design"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/cb227_open_navigation/"
+ ],
+ "contribution": "P nonexclusive navigation policy",
+ "significance": "MEDIUM: records the Originator directive against artificial constraint",
+ "destination": "PenTOME pathway",
+ "note": "Node now run, which the record could not do.",
+ "investigation": "cb227_open_navigation",
+ "superseded_by": "",
+ "prior": ""
+}

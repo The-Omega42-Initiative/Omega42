@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "shear on Z_m^2, uniform independent inputs",
+   "stated": "I=0",
+   "recomputed": "0 (m=3,9)"
+  },
+  {
+   "statement": "initialized b=0",
+   "stated": "I=log2 m",
+   "recomputed": "log2 3, log2 9"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/self_observation/"
+ ],
+ "contribution": "C reversible interaction does not by itself acquire information; I philosophical programme ΩRSO",
+ "significance": "LOW: elementary information theory; interpretation not empirical",
+ "destination": "P0116 optimal living",
+ "note": "Replay prints 8 information checks passed in both modes. External literature references not assessed.",
+ "investigation": "existence_self_observation",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "selftest 13 controls",
+   "stated": "PASS",
+   "recomputed": "PASS both modes (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "revocation semantics",
+   "reason": "synthetic workflow; no finite statement beyond selftest"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/ard_v06/"
+ ],
+ "contribution": "P certificate-bound review and revocation",
+ "significance": "LOW: operational",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "ard_v06",
+ "superseded_by": "",
+ "prior": ""
+}

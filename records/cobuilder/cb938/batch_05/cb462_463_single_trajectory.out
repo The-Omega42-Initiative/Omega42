@@ -1,0 +1,13 @@
+CB462 mod3 stage histogram {1: 3510, 2: 3039, 3: 12}
+CB462 example stages 3 actions ['00', '10', '00']
+CB462 mod9 sample (big-endian digits) {1: 34, 2: 47} failures 0
+CB462 mod9 sample (little-endian digits) {1: 38, 2: 43} failures 0
+CB462 zero law/state m=9 actions ['10', '01']
+CB463 m=9 big-endian sample 243: blocks {1: 122, 2: 121}, failures(unique law+state at full depth) 0
+CB463 m=9 little-endian sample 243: blocks {1: 133, 2: 110}, failures(unique law+state at full depth) 0
+CB463 m=27 big-endian sample 243: blocks {1: 121, 2: 122}, failures(unique law+state at full depth) 0
+CB463 m=27 little-endian sample 243: blocks {1: 123, 2: 120}, failures(unique law+state at full depth) 0
+CB463 m=81 big-endian sample 243: blocks {1: 147, 2: 96}, failures(unique law+state at full depth) 0
+CB463 m=81 little-endian sample 243: blocks {1: 139, 2: 104}, failures(unique law+state at full depth) 0
+CB463 m=243 big-endian sample 243: blocks {1: 98, 2: 145}, failures(unique law+state at full depth) 0
+CB463 m=243 little-endian sample 243: blocks {1: 126, 2: 117}, failures(unique law+state at full depth) 0

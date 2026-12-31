@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "C inverse limit of seed orbits (Z/8 x Z_3); resolution capacity",
+ "significance": "LOW: standard 3-adic tower",
+ "destination": "archive",
+ "note": "Periods 8*3^(k-1) and three-to-one covering reproduced; 26240 = sum over depths and 17496 = P_8 confirmed.",
+ "investigation": "becoming",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

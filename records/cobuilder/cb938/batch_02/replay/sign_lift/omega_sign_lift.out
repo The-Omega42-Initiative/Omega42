@@ -1,0 +1,4 @@
+cycle 12 quotient roots 41 liftable 1 source solutions 1
+cycle 24 quotient roots 41 liftable 41 source solutions 81
+SIGN LIFT PASS 160 graphs 144480 quotient assignments 5734 spurious assignments
+exit 0

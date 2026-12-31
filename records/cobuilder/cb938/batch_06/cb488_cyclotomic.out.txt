@@ -1,0 +1,7 @@
+k 1 ord phi 8 ord z 5 ord phi*z 40 expected 8 5 40
+k 2 ord phi 24 ord z 5 ord phi*z 120 expected 24 5 120
+k 3 ord phi 72 ord z 5 ord phi*z 360 expected 72 5 360
+k 4 ord phi 216 ord z 5 ord phi*z 1080 expected 216 5 1080
+k 1 orbit lengths {1: 1, 40: 2} orbits 3 formula 3
+k 2 orbit lengths {1: 1, 120: 54, 40: 2} orbits 57 formula 57
+F81 order hist {1: 1, 2: 1, 4: 2, 5: 4, 8: 4, 10: 4, 16: 8, 20: 8, 40: 16, 80: 32} primitive 32 ord(2+z) 80

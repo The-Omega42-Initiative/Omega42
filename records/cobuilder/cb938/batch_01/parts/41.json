@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "A^2 orbits on (Z/3^k)^2 total 3^k",
+   "stated": "3^k",
+   "recomputed": "3,9,27,81 for k=1..4"
+  },
+  {
+   "statement": "swap conjugates A^2 to P=[[2,1],[1,1]]",
+   "stated": "true",
+   "recomputed": "true"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/psi/"
+ ],
+ "contribution": "G population substitution link to Penrose/Fibonacci tiling matrix",
+ "significance": "LOW: known conjugacy, orbit count elementary",
+ "destination": "P0115 exceptional geometry",
+ "note": "omega_psi.py replay passes (7380 states).",
+ "investigation": "penrose_integrity",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

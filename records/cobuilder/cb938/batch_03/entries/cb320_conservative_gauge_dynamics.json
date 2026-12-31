@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-322)",
+ "prior": "CB-322",
+ "note": "Claude CB-322 replayed 4,699,991 checks, proved the norm group is dihedral of order 8/24/72 by enumerating all linear maps, re-implemented the depth-1 gate on all 331,776 states (16,384 holonomy changes) with 708,608 covariance checks.",
+ "contribution": "X construction (gauge-covariant holonomy exchange) with G connection to lattice gauge geometry",
+ "superseded_by": "CB-321/CB-322",
+ "significance": "MEDIUM: exact conservative gauge model; chosen construction",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

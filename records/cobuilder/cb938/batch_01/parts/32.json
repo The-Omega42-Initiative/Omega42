@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "response peaks n=3,5, mu=0,0.5",
+   "stated": ".5739781896, .5437030368, .6596517870, .6149440915",
+   "recomputed": ".5739781896, .5437030368, .6596517870, .6149440915"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "F27 constant-response argument",
+   "reason": "2-transitivity argument read, standard; not separately enumerated"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+  "records/cobuilder/cb938/batch_01/replay/information_geometry/"
+ ],
+ "contribution": "X chosen graph and coupling; positive control",
+ "significance": "LOW: control only",
+ "destination": "archive",
+ "note": "Reading used: source = erasure deficit log2 9 at one site, centered (the stated values need this factor).",
+ "investigation": "information_geometry",
+ "superseded_by": "",
+ "prior": ""
+}

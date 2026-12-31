@@ -1,0 +1,56 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-317 (partial)",
+ "recomputed": [
+  {
+   "statement": "single probe outcomes and information",
+   "stated": "19 outcomes, 2.9917236910702028 bits",
+   "recomputed": "19, 2.991723691070204"
+  },
+  {
+   "statement": "all ten probes",
+   "stated": "2701 classes, 9.497821725743282 bits, residual 9.52172828291059, largest 100521, no singletons",
+   "recomputed": "2701 (weighted and direct over 531441 states), 9.497821725743066, 9.521728282910807, largest 100521"
+  },
+  {
+   "statement": "blind iff a value occurs >=3 times",
+   "stated": "100521 blind",
+   "recomputed": "100521 by predicate and by outcome"
+  },
+  {
+   "statement": "weak orders",
+   "stated": "4683, 12.166424438048926 bits; 181 classes with several weak orders; blind class 993",
+   "recomputed": "4683, 12.166424438048557; 181; 993"
+  },
+  {
+   "statement": "fixed lexicographic cumulative classes",
+   "stated": "19,199,727,1501,2015,2293,2497,2633,2701,2701",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "nonadaptive greedy order and classes",
+   "stated": "probes 0,1,5,2,6,3,4,7,8,9; 19,199,745,1423,2021,2293,2497,2633,2701,2701",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "branch-adaptive stop counts and mean",
+   "stated": "[0,0,3024,57960,284481,163044,22932,0,0,0,0], mean 4.272654913715727",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "1587663 checks",
+   "recomputed": "1587663"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb315_cb316_observation.py",
+  "records/cobuilder/cb938/batch_03/replay/adaptive_observation_cb315/omega_adaptive_observation_cb315.js"
+ ],
+ "note": "Entropies agree to about 1e-12 (floating summation order). Ties in greedy choice broken by lowest probe index.",
+ "contribution": "P PenTOME capability (adaptive inquiry benchmark) with X chosen observation model",
+ "superseded_by": "CB-316, CB-317 (perspective law, B-18)",
+ "significance": "MEDIUM: exact observational ceiling and blind-spot criterion",
+ "destination": "PenTOME pathway",
+ "not_recomputed": []
+}

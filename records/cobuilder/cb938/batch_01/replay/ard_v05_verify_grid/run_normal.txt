@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I omega_ard_v05.py --verify ard_v05_grid.json --request-pin 1bd3f89f3be4ecd86c18073a4a71da35af9309c0db80dbef4033f80696e6d221
+exit 0
+--- stdout
+{"certificate_sha256": "02349a8a85515df151bc4c7b6a68b288d234630f4864b9cb95f72a791126cdfa", "request_sha256": "1bd3f89f3be4ecd86c18073a4a71da35af9309c0db80dbef4033f80696e6d221", "status": "MATHEMATICAL_PASS"}
+
+--- stderr
+

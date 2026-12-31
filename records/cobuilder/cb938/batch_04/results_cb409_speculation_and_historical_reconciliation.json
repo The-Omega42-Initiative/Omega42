@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "seven fixtures (open, open, entailed, open, excluded, inconsistent, open)",
+   "stated": "all as annotated",
+   "recomputed": "7/7 by own set-based checker"
+  },
+  {
+   "statement": "inconsistent / entailed / excluded / open over 65,536 ordered pairs",
+   "stated": "256 / 6305 / 6305 / 52670",
+   "recomputed": "256 / 6305 / 6305 / 52670"
+  },
+  {
+   "statement": "closed form 3^8-2^8",
+   "stated": "6305",
+   "recomputed": "6305"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "historical source list and policy proposals",
+   "reason": "not computable"
+  }
+ ],
+ "note": "Fixture formulas read from the instrument's comments and names (the record describes them in words only). Instrument replayed under Node (exit 0); its output equals the stated values.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb403_cb412_ut_check.py",
+  "records/cobuilder/cb938/batch_04/replay/cb409/omega_ip_speculation_cb409.js"
+ ]
+}

@@ -1,0 +1,2 @@
+[{"m":3,"counts":[8,8],"bad":0,"checks":162},{"m":9,"counts":[24,24],"bad":0,"checks":13122},{"m":27,"counts":[72,72],"bad":0,"checks":1062882}]
+exit=0

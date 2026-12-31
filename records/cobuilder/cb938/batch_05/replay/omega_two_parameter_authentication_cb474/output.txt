@@ -1,0 +1,35 @@
+[
+  {
+    "m": 3,
+    "total": 54,
+    "pass": 40,
+    "pulse": 14,
+    "nonprim": 6,
+    "primitiveBlind": 8
+  },
+  {
+    "m": 9,
+    "total": 4374,
+    "pass": 3240,
+    "pulse": 1134,
+    "nonprim": 486,
+    "primitiveBlind": 648
+  },
+  {
+    "m": 27,
+    "total": 354294,
+    "pass": 262440,
+    "pulse": 91854,
+    "nonprim": 39366,
+    "primitiveBlind": 52488
+  },
+  {
+    "m": 81,
+    "total": 28697814,
+    "pass": 21257640,
+    "pulse": 7440174,
+    "nonprim": 3188646,
+    "primitiveBlind": 4251528
+  }
+]
+exit=0

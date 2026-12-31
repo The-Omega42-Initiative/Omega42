@@ -1,0 +1,47 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-313 (partial)",
+ "recomputed": [
+  {
+   "statement": "reduced/full components with all six donor pairs",
+   "stated": "2945 reduced, 264071 full, largest full 5040",
+   "recomputed": "2945, 264071, largest reduced 1260, largest full 5040"
+  },
+  {
+   "statement": "per-sector table (7 fields x 9 sectors)",
+   "stated": "as printed",
+   "recomputed": "all 63 cells identical"
+  },
+  {
+   "statement": "component classification by support and E",
+   "stated": "all 383 groups match formula",
+   "recomputed": "383 groups (including support 0), 0 mismatches"
+  },
+  {
+   "statement": "old trapped state 4060/[2,0,0,2,0,0]",
+   "stated": "70-state reduced component",
+   "recomputed": "70"
+  },
+  {
+   "statement": "independent per-cell A^2: largest full component",
+   "stated": "5160960",
+   "recomputed": "5160960 (L*4^k maximum)"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "2191392 assertions",
+   "recomputed": "2191392"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cubic_graphs.py",
+  "records/cobuilder/cb938/batch_03/compare_cubic.py",
+  "records/cobuilder/cb938/batch_03/replay/covariant_accessibility_cb310/omega_covariant_accessibility_cb310.js"
+ ],
+ "note": "Claude CB-313 had reproduced the component-size formula 10C(k,E)+60C(k,E-2).",
+ "contribution": "D/X exact classification theorem for S6-covariant move set",
+ "significance": "MEDIUM: clean exact classification separating conservation from gate choice",
+ "destination": "P0108 unification paper",
+ "not_recomputed": [],
+ "superseded_by": ""
+}

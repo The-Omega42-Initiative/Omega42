@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+ "prior": "CB-168",
+ "contribution": "P governance gate (exact one-sided sign test)",
+ "significance": "LOW: standard test; Claude showed the nine-task pilot can rarely reach REVIEW",
+ "destination": "PenTOME pathway",
+ "note": "Claude recomputed exact tails and that 5 wins with no losses are needed at alpha .05.",
+ "investigation": "intelligence_evolution",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

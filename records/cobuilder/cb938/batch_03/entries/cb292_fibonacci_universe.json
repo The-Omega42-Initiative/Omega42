@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-293)",
+ "prior": "CB-293",
+ "note": "Claude CB-293 replayed 6,565 checks and confirmed the product census {1:1,8:80,24:6480} and the general W^n formula (1, 9^n-1, 81^n-9^n). Homepage copy is editorial.",
+ "contribution": "C conventional mathematics (product of independent copies) plus website copy",
+ "significance": "LOW: known product orbit census (already CB-229)",
+ "destination": "website",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

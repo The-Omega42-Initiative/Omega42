@@ -1,0 +1,2 @@
+[{"L":8,"cycles":[4,4],"bad":0,"image":8},{"L":24,"cycles":[12,12],"bad":0,"image":24}]
+exit=0

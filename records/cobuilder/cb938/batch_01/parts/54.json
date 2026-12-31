@@ -1,0 +1,37 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "digits of 9^1000",
+   "stated": "955",
+   "recomputed": "955"
+  },
+  {
+   "statement": "Fix(J) mod 9",
+   "stated": "9",
+   "recomputed": "9"
+  },
+  {
+   "statement": "A^24=I mod 9",
+   "stated": "true",
+   "recomputed": "true"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "work counters 6099000 / 8019000",
+   "reason": "implementation-dependent; replay only (PASS)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/tome_qualification/"
+ ],
+ "contribution": "P qualification instrument",
+ "significance": "LOW: structured challenge, no comparative trial",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "tome_qualification",
+ "superseded_by": "",
+ "prior": ""
+}

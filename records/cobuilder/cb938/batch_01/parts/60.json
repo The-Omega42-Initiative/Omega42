@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "ARD v0.1 selftest",
+   "stated": "11 dispatch, 4 invalid graph controls",
+   "recomputed": "PASS, identical both modes (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "dispatch semantics",
+   "reason": "operational design, no finite statement beyond the selftest"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/ard_v01/"
+ ],
+ "contribution": "P deterministic research dispatch",
+ "significance": "LOW: operational prototype",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "ard_v01",
+ "superseded_by": "",
+ "prior": ""
+}

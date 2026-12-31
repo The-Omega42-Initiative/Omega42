@@ -1,0 +1,2 @@
+[{"k":1,"m":3,"min":18,"pairs":216,"correct":450,"tieDistance":9,"tieCount":2,"wrongDistance":8,"wrongUnique":true},{"k":2,"m":9,"min":18,"pairs":216,"correct":450,"tieDistance":9,"tieCount":2,"wrongDistance":8,"wrongUnique":true},{"k":3,"m":27,"min":18,"pairs":216,"correct":450,"tieDistance":9,"tieCount":2,"wrongDistance":8,"wrongUnique":true},{"k":4,"m":81,"min":18,"pairs":216,"correct":450,"tieDistance":9,"tieCount":2,"wrongDistance":8,"wrongUnique":true}]
+exit=0

@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "omega_nri.py selftest normal/-O",
+   "stated": "PASS 1000 challenges",
+   "recomputed": "PASS 1000 challenges, identical (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "arithmetic challenge content",
+   "reason": "generic arithmetic of A and N already verified elsewhere; replay only"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/nri/"
+ ],
+ "contribution": "P readiness challenge instrument",
+ "significance": "LOW: arithmetic only, as the record says",
+ "destination": "PenTOME pathway",
+ "note": "Replay only; no independent statement beyond the arithmetic.",
+ "investigation": "nri_operational",
+ "superseded_by": "",
+ "prior": ""
+}

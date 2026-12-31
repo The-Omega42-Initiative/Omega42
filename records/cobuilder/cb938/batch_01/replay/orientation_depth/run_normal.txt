@@ -1,0 +1,12 @@
+$ /usr/local/bin/python3 -I omega_orientation_depth.py
+exit 0
+--- stdout
+1 3 5
+2 9 41
+3 27 365
+4 81 3281
+5 243 29525
+PASS
+
+--- stderr
+

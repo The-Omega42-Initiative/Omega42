@@ -1,0 +1,30 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "invalid triples with 6 / 18 fully distinguishing phases",
+   "stated": "162 / 486",
+   "recomputed": "162 / 486 (other 0)"
+  },
+  {
+   "statement": "phase pairs (of 276) distinguishing all three repairs, by group",
+   "stated": "231 and 273",
+   "recomputed": "{'18 phases': 273, '6 phases': 231}"
+  },
+  {
+   "statement": "adaptive equality queries of depth two suffice for all 648",
+   "stated": "yes",
+   "recomputed": "True"
+  },
+  {
+   "statement": "minimum fixed relation bits excluding the strong reading at witnesses 6, 9",
+   "stated": "two",
+   "recomputed": "{6: 2, 9: 2}"
+  }
+ ],
+ "note": "Repairs of (a,b,c): (a,b), (c-b,b), (a,c-a) as seeds; phases 0..23 with phase 0 counted. Instrument replayed under Node (exit 0); its output equals the stated values.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb403_cb412_ut_check.py",
+  "records/cobuilder/cb938/batch_04/replay/cb406/omega_check_inquiry_cb406.js"
+ ]
+}

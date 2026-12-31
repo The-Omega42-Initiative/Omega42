@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "seed x phase x candidate tests; matches; mismatches",
+   "stated": "157464; 1944; 155520",
+   "recomputed": "157464; 1944; 155520"
+  },
+  {
+   "statement": "(2,5) at phase 12",
+   "stated": "(7,4)",
+   "recomputed": "(7, 4)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "four malformed-input controls and prose-frame invariance",
+   "reason": "instrument behavior, checked only by replay (see note)"
+  }
+ ],
+ "note": "Replay of the instrument under Node exits 0. Instrument replayed under Node (exit 0); its output equals the stated values.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb403_cb412_ut_check.py",
+  "records/cobuilder/cb938/batch_04/replay/cb410/omega_geometric_ai_cb410.js"
+ ]
+}

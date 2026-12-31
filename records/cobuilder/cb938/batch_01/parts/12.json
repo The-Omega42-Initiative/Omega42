@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+ "prior": "CB-177",
+ "contribution": "D within T_c only c=1 reverses N (conditional uniqueness)",
+ "significance": "LOW: conditional within the stated family; does not select N",
+ "destination": "archive",
+ "note": "m=3,9,27,81 reproduced (verify_cobuilder_2026_12_06_h.py).",
+ "investigation": "structural_necessity",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

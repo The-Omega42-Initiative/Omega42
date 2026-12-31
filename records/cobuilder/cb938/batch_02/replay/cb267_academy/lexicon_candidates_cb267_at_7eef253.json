@@ -1,0 +1,48 @@
+{
+  "status": "CANDIDATE",
+  "notes": "Deduplicate against canonical glossary, lexicon and Core Words Explained; compute coordinates with canonical reference before adoption; do not overwrite adopted definitions.",
+  "entries": [
+    {
+      "term": "ΩCHI",
+      "definition": "Collective Human Intention: Aggregate declared human preferences and their allocation geometry; not truth or agreement.",
+      "basis": "CB-254,258",
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "term": "ΩARD",
+      "definition": "Adaptive Research Dispatch: Research orchestration using explicit tasks, dependencies and review status.",
+      "basis": "CB-221,260,261",
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "term": "Research allocation balance",
+      "definition": "Persistent difference between target cumulative effort and actual allocated effort.",
+      "basis": "CB-260,261",
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "term": "Proportional closure",
+      "definition": "Exact recovery of a fixed rational allocation after its denominator number of equal-cost assignments under the CB-260 rule.",
+      "basis": "CB-261",
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "term": "Option-splitting bias",
+      "definition": "Change in allocation when one programme is subdivided without changing its total support.",
+      "basis": "CB-258",
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "term": "ΩTQ",
+      "definition": "TOME qualification: Proposed operational and comparative evaluation programme; not certification.",
+      "basis": "CB-265,266",
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "term": "Soundness and coverage",
+      "definition": "Distinct checks that supplied solutions are valid and that all required solutions have been supplied.",
+      "basis": "CB-266",
+      "lifecycle": "PROPOSED"
+    }
+  ]
+}

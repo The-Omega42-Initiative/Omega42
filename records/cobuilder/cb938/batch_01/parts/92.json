@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "four depths, curvature errors, probe ratios, flat control",
+   "stated": "as listed (probe R/R0 1.116952844 at q243)",
+   "recomputed": "identical (replay, both modes)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "analytic warped curvature and volume-metric interpretation",
+   "reason": "analytic; constructed model"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/responsive_metric/"
+ ],
+ "contribution": "X chosen norm-dependent conductivity",
+ "significance": "LOW: constructed model, not gravity (CB-683)",
+ "destination": "archive",
+ "note": "Replay only.",
+ "investigation": "responsive_metric",
+ "superseded_by": "",
+ "prior": ""
+}

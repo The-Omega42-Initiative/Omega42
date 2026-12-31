@@ -1,0 +1,4 @@
+### omega_structural_legitimacy 
+6/6 PASS
+### omega_structural_legitimacy -O
+6/6 PASS

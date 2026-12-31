@@ -1,0 +1,114 @@
+{
+  "checks": 869,
+  "runs": [
+    {
+      "K": 0,
+      "initial": 108,
+      "final": 36,
+      "moves": 4,
+      "evals": 275
+    },
+    {
+      "K": 1,
+      "initial": 108,
+      "final": 48,
+      "moves": 4,
+      "evals": 275
+    },
+    {
+      "K": 2,
+      "initial": 108,
+      "final": 60,
+      "moves": 4,
+      "evals": 275
+    },
+    {
+      "K": 3,
+      "initial": 108,
+      "final": 108,
+      "moves": 0,
+      "evals": 55
+    },
+    {
+      "K": 4,
+      "initial": 108,
+      "final": 108,
+      "moves": 0,
+      "evals": 55
+    },
+    {
+      "K": 8,
+      "initial": 108,
+      "final": 108,
+      "moves": 0,
+      "evals": 55
+    }
+  ],
+  "trials": [
+    {
+      "seed": 1,
+      "K": 2,
+      "initial": 144,
+      "final": 120,
+      "moves": 2,
+      "evals": 165
+    },
+    {
+      "seed": 2,
+      "K": 3,
+      "initial": 102,
+      "final": 102,
+      "moves": 0,
+      "evals": 55
+    },
+    {
+      "seed": 3,
+      "K": 4,
+      "initial": 120,
+      "final": 120,
+      "moves": 0,
+      "evals": 55
+    },
+    {
+      "seed": 4,
+      "K": 5,
+      "initial": 102,
+      "final": 102,
+      "moves": 0,
+      "evals": 55
+    },
+    {
+      "seed": 5,
+      "K": 1,
+      "initial": 108,
+      "final": 96,
+      "moves": 1,
+      "evals": 110
+    },
+    {
+      "seed": 6,
+      "K": 2,
+      "initial": 114,
+      "final": 90,
+      "moves": 2,
+      "evals": 165
+    },
+    {
+      "seed": 7,
+      "K": 3,
+      "initial": 105,
+      "final": 105,
+      "moves": 0,
+      "evals": 55
+    },
+    {
+      "seed": 8,
+      "K": 4,
+      "initial": 138,
+      "final": 138,
+      "moves": 0,
+      "evals": 55
+    }
+  ]
+}
+exit 0

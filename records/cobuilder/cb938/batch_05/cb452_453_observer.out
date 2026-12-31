@@ -1,0 +1,13 @@
+CB452 m=3 e=0 bijective=True I1=0.000000 I2=1.584963 I2cal=3.169925 I3=3.169925 classes3=27 Pdist=0/27
+CB452 m=3 e=1 bijective=True I1=0.000000 I2=1.584963 I2cal=3.169925 I3=3.169925 classes3=27 Pdist=18/27
+CB452 m=3 e=3 bijective=True I1=0.000000 I2=1.584963 I2cal=3.169925 I3=3.169925 classes3=27 Pdist=0/27
+CB452 m=9 e=0 bijective=True I1=0.000000 I2=3.169925 I2cal=6.339850 I3=6.339850 classes3=729 Pdist=0/729
+CB452 m=9 e=1 bijective=True I1=0.000000 I2=3.169925 I2cal=6.339850 I3=6.339850 classes3=729 Pdist=648/729
+CB452 m=9 e=3 bijective=True I1=0.000000 I2=3.169925 I2cal=6.339850 I3=6.339850 classes3=729 Pdist=486/729
+CB452 m=27 e=0 bijective=True I1=0.000000 I2=4.754888 I2cal=9.509775 I3=9.509775 classes3=19683 Pdist=0/19683
+CB452 m=27 e=1 bijective=True I1=0.000000 I2=4.754888 I2cal=9.509775 I3=9.509775 classes3=19683 Pdist=18954/19683
+CB452 m=27 e=3 bijective=True I1=0.000000 I2=4.754888 I2cal=9.509775 I3=9.509775 classes3=19683 Pdist=17496/19683
+CB453 m=3 unique-e after 1..6: ['0/81', '0/81', '0/81', '54/81', '72/81', '78/81'] classes=[3, 9, 27, 63, 75, 79] final hist={1: 78, 3: 1} state recovered=True residual bits=0.05870231484
+CB453 m=9 unique-e after 1..6: ['0/6561', '0/6561', '0/6561', '4374/6561', '5832/6561', '6318/6561'] classes=[9, 81, 729, 4941, 6057, 6397] final hist={1: 6318, 3: 78, 9: 1} state recovered=True residual bits=0.06087647465
+CB453 m=27 unique-e after 1..6: ['0/531441', '0/531441', '0/531441', '354294/531441', '472392/531441', '511758/531441'] classes=[27, 729, 19683, 398763, 490563, 518155] final hist={1: 511758, 3: 6318, 9: 78, 27: 1} state recovered=True residual bits=0.06095699909
+CB453 limit log2(3)/26 = 0.06096009618158293  formula m=9: 0.060876474650469636

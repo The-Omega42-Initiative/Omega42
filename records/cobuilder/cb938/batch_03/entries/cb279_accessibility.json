@@ -1,0 +1,12 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "note": "Retrieval diagnosis and recommendations (robots location, search-console steps, probes). No finite mathematical statement. Claude CB-280 diagnosed the host-root failure; CB-283 controls later withdrew the GitHub-wide hypothesis.",
+ "contribution": "P PenTOME/website infrastructure (retrieval and discoverability)",
+ "superseded_by": "CB-283 (retrieval controls), CB-280/CB-286 (Claude diagnosis)",
+ "significance": "LOW: operational website access issue, no mathematics",
+ "destination": "archive",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": ""
+}

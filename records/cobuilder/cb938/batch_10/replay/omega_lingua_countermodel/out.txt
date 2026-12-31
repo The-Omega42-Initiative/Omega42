@@ -1,0 +1,41 @@
+[
+  {
+    "status": "COUNTERMODEL",
+    "n": 2,
+    "model": {
+      "R": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    "A": true,
+    "B": false,
+    "tested": 9
+  },
+  {
+    "status": "COUNTERMODEL",
+    "n": 2,
+    "model": {
+      "P": [
+        true,
+        false
+      ]
+    },
+    "A": false,
+    "B": true,
+    "tested": 4
+  },
+  {
+    "status": "NO_COUNTERMODEL_WITHIN_BOUND",
+    "tested": 14,
+    "completedThrough": 3
+  },
+  {
+    "status": "NO_COUNTERMODEL_WITHIN_BOUND",
+    "tested": 530,
+    "completedThrough": 3
+  }
+]
+exit=0

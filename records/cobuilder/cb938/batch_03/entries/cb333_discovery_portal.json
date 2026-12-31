@@ -1,0 +1,41 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "81 states mod 9 by cycle",
+   "stated": "1 fixed, 8 in one 8-cycle, 72 in three 24-cycles",
+   "recomputed": "same"
+  },
+  {
+   "statement": "A^12=-I on all states",
+   "stated": "true",
+   "recomputed": "true"
+  },
+  {
+   "statement": "first-coordinate observation candidates; two consecutive",
+   "stated": "9; 1",
+   "recomputed": "9; 1"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "2037 assertions",
+   "recomputed": "2037 checks, same counts"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb294_cb333_orbits.py",
+  "records/cobuilder/cb938/batch_03/replay/discovery_doorway_cb333/omega_discovery_doorway_cb333.js"
+ ],
+ "not_recomputed": [
+  {
+   "statement": "portal design, share line, A/B test proposal",
+   "reason": "design proposal, not finite mathematics"
+  }
+ ],
+ "note": "Portal built by Claude in CB-334.",
+ "contribution": "P PenTOME/website (discovery-first visitor experience)",
+ "superseded_by": "CB-334",
+ "significance": "LOW: known facts, outreach design",
+ "destination": "website",
+ "prior": ""
+}

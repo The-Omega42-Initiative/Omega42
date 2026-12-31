@@ -1,0 +1,14 @@
+n 5 edges 5 seed 1 energy 13 own min-degree width 2
+n 5 edges 5 seed 2 energy 14 own min-degree width 2
+n 5 edges 5 seed 1 energy 14 own min-degree width 2
+n 5 edges 5 seed 2 energy 15 own min-degree width 2
+n 13 edges 15 seed 1 energy 40 own min-degree width 2
+n 13 edges 15 seed 2 energy 35 own min-degree width 2
+n 13 edges 18 seed 1 energy 49 own min-degree width 3
+n 13 edges 18 seed 2 energy 48 own min-degree width 3
+n 34 edges 43 seed 1 energy 92 own min-degree width 3
+n 34 edges 43 seed 2 energy 115 own min-degree width 3
+n 34 edges 56 seed 1 energy 134 own min-degree width 5
+n 34 edges 56 seed 2 energy 148 own min-degree width 5
+n 89 edges 121 seed 1 energy 272 own min-degree width 5
+n 89 edges 121 seed 2 energy 302 own min-degree width 5

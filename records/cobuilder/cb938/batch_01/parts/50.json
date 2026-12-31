@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "C linear matroid reverse deletion on 13 directions of F3^3",
+ "significance": "LOW: standard matroid",
+ "destination": "archive",
+ "note": "8035 spanning subsets, 234 bases reproduced.",
+ "investigation": "relational_economy",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

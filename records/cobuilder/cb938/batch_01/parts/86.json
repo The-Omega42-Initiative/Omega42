@@ -1,0 +1,37 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "depth-normalized readout classes k=1..5",
+   "stated": "5,41,365,3281,29525",
+   "recomputed": "identical (exhaustive)"
+  },
+  {
+   "statement": "phi^8 = 13+21phi; (phi^8-1)/3 = 4+7phi",
+   "stated": "stated",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "pure-gauge signs give trivial square holonomy",
+   "stated": "16 assignments",
+   "recomputed": "all trivial"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "general joint orbit theorem proof",
+   "reason": "checked as orbit census k=1..4 in orientation_tower"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/orientation_depth/"
+ ],
+ "contribution": "D <A,S4> is the full unit group; depth-normalized readout separates antipodal classes",
+ "significance": "MEDIUM: exact native observer statement",
+ "destination": "P0108 unification paper",
+ "note": "",
+ "investigation": "orientation_depth_holonomy",
+ "superseded_by": "",
+ "prior": ""
+}

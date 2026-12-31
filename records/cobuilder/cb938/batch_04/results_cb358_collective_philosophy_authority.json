@@ -1,0 +1,35 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "first-coordinate projection classes (any number of repeats)",
+   "stated": "9",
+   "recomputed": "9"
+  },
+  {
+   "statement": "two coordinates distinguish",
+   "stated": "81",
+   "recomputed": "81"
+  },
+  {
+   "statement": "mixture .4p+.6P(n) limit",
+   "stated": "tends to .88",
+   "recomputed": "n=1001: 0.880000000000; limit .4*.7+.6*1 = .88"
+  },
+  {
+   "statement": "independent majority P(n), p=.7",
+   "stated": "(values not listed)",
+   "recomputed": "{\"1\": 0.7, \"3\": 0.784, \"5\": 0.83692, \"11\": 0.921775209, \"101\": 0.9999870574, \"1001\": 1.0}"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "19 JS checks of the instrument",
+   "reason": "the record lists no further values; CB-362 reran the instrument"
+  }
+ ],
+ "note": "Exact rational binomial sums; P(1001) is 1 to 10 digits.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_small_native.py"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+ "prior": "CB-168",
+ "contribution": "C chordal 3-adic metric on P^1(Z/3^k), new to the record only; I NIST-based AI limitations text",
+ "significance": "LOW: standard ultrametric",
+ "destination": "archive",
+ "note": "KG.DISTANCE reproduced (ultrametric on all ordered triples k=1..3) in verify_cobuilder_2026_12_06_g.py; registered in F-29. AI-limitations section is website text, not computable.",
+ "investigation": "ai_limitations_knowledge_distance",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

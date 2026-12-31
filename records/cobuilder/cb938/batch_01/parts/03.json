@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-177)",
+ "prior": "CB-177",
+ "contribution": "C pedagogical reuse of KG.LINEAR; website staging",
+ "significance": "LOW: pedagogical lens",
+ "destination": "website",
+ "note": "Learning lens (six pairs of four F3 directions separate nine states) reproduced in verify_cobuilder_2026_12_06_h.py. Homepage release items are administrative and were published (PR #25).",
+ "investigation": "homepage_philosophy_learning",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

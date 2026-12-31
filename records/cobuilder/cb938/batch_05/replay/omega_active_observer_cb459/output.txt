@@ -1,0 +1,18 @@
+[
+  {
+    "m": 3,
+    "couplings": 81,
+    "tests": 6561
+  },
+  {
+    "m": 9,
+    "couplings": 6561,
+    "tests": 19683
+  },
+  {
+    "m": 27,
+    "couplings": 531441,
+    "tests": 1594323
+  }
+]
+exit=0

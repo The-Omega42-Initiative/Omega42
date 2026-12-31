@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+ "prior": "CB-168",
+ "contribution": "C local-ring linear algebra applied to the domains",
+ "significance": "LOW: standard; part of F-29",
+ "destination": "archive",
+ "note": "KG.DEPTH spectrum by brute force and by class counting, joint image sizes 3^(2k-v), k=1..4 (verify_cobuilder_2026_12_06_g.py).",
+ "investigation": "knowledge_depth",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

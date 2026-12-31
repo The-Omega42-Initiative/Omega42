@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-228, Claude review of 2026-12-09)",
+ "prior": "CB-228",
+ "contribution": "P readiness assessment",
+ "significance": "MEDIUM: identified status-wording inconsistency and the iterator defect fixed in PR #31",
+ "destination": "website",
+ "note": "Iterator defect independently confirmed by Claude (main returns all 81, candidate [(2,5)]). Byte sizes from a directory listing not rechecked.",
+ "investigation": "cb228_readiness_audit",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

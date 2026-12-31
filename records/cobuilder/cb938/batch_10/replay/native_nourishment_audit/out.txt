@@ -1,0 +1,2 @@
+[{"m":3,"states":9,"orbits":[1,8],"normErrors":0,"chargeChanges":4},{"m":9,"states":81,"orbits":[1,8,24,24,24],"normErrors":0,"chargeChanges":16},{"m":27,"states":729,"orbits":[1,8,24,24,24,72,72,72,72,72,72,72,72,72],"normErrors":0,"chargeChanges":52},{"m":81,"states":6561,"orbits":[1,8,24,24,24,72,72,72,72,72,72,72,72,72,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216,216],"normErrors":0,"chargeChanges":160}]
+exit=0

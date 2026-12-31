@@ -1,0 +1,12 @@
+$ /usr/local/bin/python3 -I omega_localized_response.py
+exit 0
+--- stdout
+TOME manual kernel calibration PASS: step, antipode, closure, norm2
+q=3 t=0.1 vertices=1404 iter=4 near=0.000156642437 far=4.71327004e-14 R/R0=1.000096652 bound=0.760
+q=3 t=0.2 vertices=1404 iter=4 near=0.000626980183 far=1.88562345e-13 R/R0=1.000386976 bound=0.040
+q=9 t=0.1 vertices=37908 iter=4 near=0.000150253381 far=3.17698945e-17 R/R0=1.000091786 bound=0.760
+q=9 t=0.2 vertices=37908 iter=4 near=0.00060138495 far=1.27095282e-16 R/R0=1.000367477 bound=0.040
+LOCALIZED RESPONSE PASS 4 equilibria; 4 covariance controls; 2 zero controls
+
+--- stderr
+

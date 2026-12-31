@@ -1,0 +1,13 @@
+$ /usr/local/bin/python3 -I -O omega_responsive_metric.py
+exit 0
+--- stdout
+norm coordinate checks 29520
+q 9 eps 0.4 amplitude 0.270266756 R min/max -1.333311831 0.817045667 curvature error 0.0590907397 probe R/R0 1.082484735
+q 27 eps 0.4 amplitude 0.267067688 R min/max -1.441108773 0.839306778 curvature error 0.00657014412 probe R/R0 1.112964185
+q 81 eps 0.4 amplitude 0.266711237 R min/max -1.453053472 0.841794149 curvature error 0.000730552973 probe R/R0 1.116551704
+q 243 eps 0.4 amplitude 0.266671619 R min/max -1.454379692 0.842070693 curvature error 8.11721792e-05 probe R/R0 1.116952844
+q 27 eps 0.0 amplitude 0.000000000 R min/max -0.000000000 -0.000000000 curvature error 0 probe R/R0 1.000000000
+RESPONSIVE METRIC PASS 4 depths; 4 curvature refinements; flat and linear controls
+
+--- stderr
+

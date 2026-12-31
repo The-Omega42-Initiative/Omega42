@@ -1,0 +1,46 @@
+{
+ "verdict": "PARTLY AGREES",
+ "prior": "CB-308 (partial)",
+ "recomputed": [
+  {
+   "statement": "cubic six-vertex labeled graphs",
+   "stated": "70: 10 K3,3 (T=0), 60 prisms (T=2)",
+   "recomputed": "70: 10 T=0, 60 T=2"
+  },
+  {
+   "statement": "directed valid proposals by triangle delta",
+   "stated": "{0:540, 2:180, -2:180}",
+   "recomputed": "{0:540, 2:180, -2:180}"
+  },
+  {
+   "statement": "acceptance counts over 70*45*81 cases",
+   "stated": "{0:43740, 2:2880, -2:2880}",
+   "recomputed": "{0:43740, 2:2880, -2:2880}"
+  },
+  {
+   "statement": "sector table from (10+60z^2)(5+4z)^6",
+   "stated": "e0 156250 ... e8 245760, total 37200870",
+   "recomputed": "all nine rows identical, total 37200870"
+  },
+  {
+   "statement": "instrument replay (with universal core module)",
+   "stated": "570742 assertions",
+   "recomputed": "570742 checks"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "16 seeded 1000-sweep trajectories",
+   "reason": "seeds not specified"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cubic_graphs.py",
+  "records/cobuilder/cb938/batch_03/replay/triangle_exchange_cb307/omega_triangle_exchange_cb307.js"
+ ],
+ "note": "Prism fractions follow from the table (e.g. e=3: 4500000/6100000 = 0.7377).",
+ "contribution": "X construction (charge-curvature exchange with intrinsic triangle cost) plus P instrument (universal core)",
+ "superseded_by": "CB-308 (T=(Forman+18)/9, B-13)",
+ "significance": "MEDIUM: exact conserved charge-geometry exchange in a chosen model",
+ "destination": "P0108 unification paper"
+}

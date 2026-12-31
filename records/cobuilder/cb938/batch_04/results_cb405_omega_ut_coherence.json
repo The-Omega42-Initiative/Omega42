@@ -1,0 +1,45 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "weak forall-exists mask (worlds)",
+   "stated": "61152 (9)",
+   "recomputed": "61152 (9)"
+  },
+  {
+   "statement": "strong exists-forall mask (worlds)",
+   "stated": "60576 (7)",
+   "recomputed": "60576 (7)"
+  },
+  {
+   "statement": "strong entails weak strictly; distinguishing worlds",
+   "stated": "yes; 6 and 9",
+   "recomputed": "True; [6, 9]"
+  },
+  {
+   "statement": "valid / invalid triples c=a+b mod 9",
+   "stated": "81 / 648",
+   "recomputed": "81 / 648"
+  },
+  {
+   "statement": "single-symbol substitutions detected",
+   "stated": "1944 all",
+   "recomputed": "1944 of 1944"
+  },
+  {
+   "statement": "one-symbol repairs per corrupted triple (count, distinct positions)",
+   "stated": "exactly three, one per position",
+   "recomputed": "[(3, 3)]"
+  },
+  {
+   "statement": "2+5 versus 16 mod 9",
+   "stated": "same residue",
+   "recomputed": "True"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb403_cb412_ut_check.py",
+  "records/cobuilder/cb938/batch_04/replay/cb405/omega_ut_coherence_cb405.js"
+ ],
+ "note": "Instrument replayed under Node (exit 0); its output equals the stated values."
+}

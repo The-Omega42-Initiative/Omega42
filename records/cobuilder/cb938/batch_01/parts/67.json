@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "release patch --selftest",
+   "stated": "7 mutations; 3 malformed; 81 fibers; 4 invalid; idempotence",
+   "recomputed": "identical, both modes (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "original regression against the pinned checkout",
+   "reason": "needs candidate checkout; superseded by the CB-222 workflow run and PR #31"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/tome_release_patch/"
+ ],
+ "contribution": "P historical recovery",
+ "significance": "LOW: archival",
+ "destination": "archive",
+ "note": "Preserve as historical only, as the record says.",
+ "investigation": "cb215_original_recovery",
+ "superseded_by": "",
+ "prior": ""
+}

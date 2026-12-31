@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+ "prior": "CB-168",
+ "contribution": "C subspace lattice of F3^2 inducing partitions of W_k",
+ "significance": "LOW: standard linear algebra, part of F-29",
+ "destination": "archive",
+ "note": "KG.LINEAR six partitions reproduced in verify_cobuilder_2026_12_06_g.py.",
+ "investigation": "knowledge_geometry",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

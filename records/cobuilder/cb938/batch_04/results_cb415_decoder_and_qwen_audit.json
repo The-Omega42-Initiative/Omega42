@@ -1,0 +1,44 @@
+{
+ "verdict": "PARTLY AGREES",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb407_cb415_codes.py",
+  "records/cobuilder/cb938/batch_04/replay/cb415/omega_decoder_cb415.js",
+  "records/cobuilder/cb938/batch_04/check_cb415_k6.py"
+ ],
+ "recomputed": [
+  {
+   "statement": "phase pairs from distinct mod-4 classes; all with unit determinant mod 9",
+   "stated": "216",
+   "recomputed": "216 pairs, 216 unit; same-class pairs 60, unit 0"
+  },
+  {
+   "statement": "compressed sensor first full separation, k=1..5",
+   "stated": "5,17,46,138,426",
+   "recomputed": "5,17,46,138,426"
+  },
+  {
+   "statement": "ratio 1290/1944; conjecture 2P/3-6 at k=4,5,6",
+   "stated": ".6635802469; 138, 426, 1290",
+   "recomputed": "0.6635802469; 138, 426, 1290"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "k=6 prefix 1290 by exhaustive refinement (531,441 states)",
+   "reason": "own refinement (check_cb415_k6.py) did not finish within the 300 s limit; replay of the instrument reproduces 1290"
+  },
+  {
+   "statement": "729 decoder tests with deterministic faults",
+   "reason": "replay only (all recovered); not independently re-implemented"
+  },
+  {
+   "statement": "conjecture 2P/3-6 for all k>=4",
+   "reason": "open; consistent with k=4,5 recomputed and k=6 replayed"
+  },
+  {
+   "statement": "RAFT and delivery-gate discussion",
+   "reason": "methodology, no finite statement"
+  }
+ ],
+ "note": "Refinement over all states, prefix counted from phase 0; 11 s. Instrument replayed under Node (exit 0)."
+}

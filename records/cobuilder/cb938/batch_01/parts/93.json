@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-269)",
+ "prior": "CB-269",
+ "contribution": "X chosen selector energy; threshold lambda=2J and degeneracies",
+ "significance": "LOW: model-level selection with explicit non-uniqueness",
+ "destination": "archive",
+ "note": "E_min and degeneracy (2^M,3^M,1) checked by exhaustive minimization (verify_cobuilder_2026_12_09_f.py).",
+ "investigation": "selector_energy",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

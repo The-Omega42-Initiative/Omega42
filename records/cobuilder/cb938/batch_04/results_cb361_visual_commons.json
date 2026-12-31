@@ -1,0 +1,24 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "orbit lengths of T mod 9 covering 81 states",
+   "stated": "24,24,24,8,1",
+   "recomputed": "24,24,24,8,1 (cover 81)"
+  },
+  {
+   "statement": "seed (2,5) closes and has antipode at half period",
+   "stated": "seed closure and antipode",
+   "recomputed": "period 24; T^12 = -x on the orbit: True"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "SVG layouts, radii, colors",
+   "reason": "artistic choices, no finite statement"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_small_native.py"
+ ]
+}

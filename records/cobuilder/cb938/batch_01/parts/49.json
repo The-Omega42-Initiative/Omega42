@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "det(A^24-I) over Z",
+   "stated": "-103680",
+   "recomputed": "-103680"
+  },
+  {
+   "statement": "A^P-I nonsingular, so equivariant f into R^2 vanishes",
+   "stated": "proof",
+   "recomputed": "det nonzero for P=8,24,72"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "live issue #30 intake test",
+   "reason": "external GitHub event"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/navigator_readiness/"
+ ],
+ "contribution": "O finite-to-real equivariance obstruction",
+ "significance": "MEDIUM: exact obstruction to identifying the finite recurrence with a real boost by direct embedding",
+ "destination": "P0108 unification paper",
+ "note": "",
+ "investigation": "readiness_discovery_intake",
+ "superseded_by": "",
+ "prior": ""
+}

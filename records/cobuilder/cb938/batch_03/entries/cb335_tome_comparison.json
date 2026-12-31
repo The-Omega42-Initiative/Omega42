@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-339)",
+ "prior": "CB-339",
+ "note": "Claude CB-339 replayed 4,012 checks and derived the full Fano distance census d(S)=|S|-max_L|S cap L| over all 127 subsets, confirming injective 28/35/21/7/1 and one-error-correcting 7/1. Pilot I repeats F-21 (checked here under cb277).",
+ "contribution": "P PenTOME capability (pilot comparison) with C standard coding theory",
+ "significance": "LOW: unblinded self-comparison; standard Fano/simplex code",
+ "destination": "PenTOME pathway",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

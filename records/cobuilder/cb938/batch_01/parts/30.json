@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178, CB-180)",
+ "prior": "CB-178",
+ "contribution": "O symmetric nearest-neighbour Hamiltonians cannot generate the directed shift",
+ "significance": "LOW: standard circulant argument",
+ "destination": "archive",
+ "note": "Analytic core and nearest-neighbour impossibility n=8,24 checked in CB-178; deposited script rerun in CB-180.",
+ "investigation": "hamiltonian",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

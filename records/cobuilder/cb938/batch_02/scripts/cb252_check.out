@@ -1,0 +1,7 @@
+allocations 91 nondominated 91
+max H [((12, 0, 0), (48, 24, 12))]
+max R [((0, 12, 0), (12, 48, 24))]
+max E [((0, 0, 12), (0, 12, 48))]
+equal-weight max 84 count 13 all e=0 True
+threshold each>=20 25 robust (c=3) 20
+maximin 24 [((5, 4, 3), (24, 29, 25)), ((6, 2, 4), (26, 24, 26)), ((6, 3, 3), (27, 27, 24))]

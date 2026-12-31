@@ -1,0 +1,166 @@
+{
+  "checks": 570742,
+  "graphCounts": {
+    "0": 10,
+    "2": 60
+  },
+  "proposals": 45,
+  "types": {
+    "0": 540,
+    "2": 180,
+    "-2": 180
+  },
+  "accept": {
+    "0": 43740,
+    "2": 2880,
+    "-2": 2880
+  },
+  "sector": [
+    {
+      "e": 0,
+      "bipartite": 156250,
+      "prism": 0,
+      "total": 156250,
+      "prismFraction": 0
+    },
+    {
+      "e": 1,
+      "bipartite": 750000,
+      "prism": 0,
+      "total": 750000,
+      "prismFraction": 0
+    },
+    {
+      "e": 2,
+      "bipartite": 1500000,
+      "prism": 937500,
+      "total": 2437500,
+      "prismFraction": 0.38461538461538464
+    },
+    {
+      "e": 3,
+      "bipartite": 1600000,
+      "prism": 4500000,
+      "total": 6100000,
+      "prismFraction": 0.7377049180327869
+    },
+    {
+      "e": 4,
+      "bipartite": 960000,
+      "prism": 9000000,
+      "total": 9960000,
+      "prismFraction": 0.9036144578313253
+    },
+    {
+      "e": 5,
+      "bipartite": 307200,
+      "prism": 9600000,
+      "total": 9907200,
+      "prismFraction": 0.9689922480620154
+    },
+    {
+      "e": 6,
+      "bipartite": 40960,
+      "prism": 5760000,
+      "total": 5800960,
+      "prismFraction": 0.9929390997352162
+    },
+    {
+      "e": 7,
+      "bipartite": 0,
+      "prism": 1843200,
+      "total": 1843200,
+      "prismFraction": 1
+    },
+    {
+      "e": 8,
+      "bipartite": 0,
+      "prism": 245760,
+      "total": 245760,
+      "prismFraction": 1
+    }
+  ],
+  "trials": [
+    {
+      "e": 6,
+      "changes": 1000,
+      "triangleChanges": 52
+    },
+    {
+      "e": 6,
+      "changes": 1000,
+      "triangleChanges": 0
+    },
+    {
+      "e": 2,
+      "changes": 0,
+      "triangleChanges": 0
+    },
+    {
+      "e": 4,
+      "changes": 1000,
+      "triangleChanges": 116
+    },
+    {
+      "e": 3,
+      "changes": 1000,
+      "triangleChanges": 407
+    },
+    {
+      "e": 3,
+      "changes": 1000,
+      "triangleChanges": 128
+    },
+    {
+      "e": 5,
+      "changes": 1000,
+      "triangleChanges": 0
+    },
+    {
+      "e": 3,
+      "changes": 974,
+      "triangleChanges": 430
+    },
+    {
+      "e": 5,
+      "changes": 1000,
+      "triangleChanges": 0
+    },
+    {
+      "e": 2,
+      "changes": 1000,
+      "triangleChanges": 1000
+    },
+    {
+      "e": 5,
+      "changes": 1000,
+      "triangleChanges": 52
+    },
+    {
+      "e": 5,
+      "changes": 1000,
+      "triangleChanges": 0
+    },
+    {
+      "e": 2,
+      "changes": 0,
+      "triangleChanges": 0
+    },
+    {
+      "e": 5,
+      "changes": 1000,
+      "triangleChanges": 100
+    },
+    {
+      "e": 6,
+      "changes": 1000,
+      "triangleChanges": 0
+    },
+    {
+      "e": 5,
+      "changes": 1000,
+      "triangleChanges": 0
+    }
+  ],
+  "total": 37200870
+}

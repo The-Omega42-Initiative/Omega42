@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "companion census mod 9, c=1,2,3,4,5,7,10",
+   "stated": "hist as stated (e.g. c=3 {1:2,2:3,3:2,6:11}, c=4,5 {8:10})",
+   "recomputed": "identical for all seven"
+  },
+  {
+   "statement": "eligibility (antipodal on every orbit)",
+   "stated": "true except c=3",
+   "recomputed": "true except c=3"
+  },
+  {
+   "statement": "trace of A_c^2",
+   "stated": "c^2+2",
+   "recomputed": "c^2+2"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/extension_selection/"
+ ],
+ "contribution": "O antipodal lift and positive polygon do not select Fibonacci or the prime 3 (decoys c=7,10)",
+ "significance": "MEDIUM: exact decoy controls against overcounting native selection",
+ "destination": "archive",
+ "note": "lambda values are the standard (c+sqrt(c^2+4))/2, not separately printed.",
+ "investigation": "extension_impact",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

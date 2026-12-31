@@ -1,0 +1,788 @@
+[
+ {
+  "investigation": "cb275_website_audit",
+  "series": "website_audit",
+  "date": "2026-12-09",
+  "files": [
+   "records/cobuilder/2026-12-09_chatgpt_cb275_website_audit.md"
+  ],
+  "commits": [
+   "589ff5fa"
+  ],
+  "cited": true,
+  "bytes": 4942,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "450 and earlier) has",
+   "48367808278 and omeg",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb277_first_contact",
+  "series": "first_contact",
+  "date": "2026-12-09",
+  "files": [
+   "records/cobuilder/2026-12-09_chatgpt_cb277_first_contact.md"
+  ],
+  "commits": [
+   "d1d184d3"
+  ],
+  "cited": false,
+  "bytes": 2770,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "277 proposed — first",
+   "census",
+   "enumerat",
+   "js"
+  ]
+ },
+ {
+  "investigation": "cb279_accessibility",
+  "series": "accessibility",
+  "date": "2026-12-09",
+  "files": [
+   "records/cobuilder/2026-12-09_chatgpt_cb279_accessibility.md"
+  ],
+  "commits": [
+   "dc768e3b"
+  ],
+  "cited": true,
+  "bytes": 3459,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "executed"
+  ]
+ },
+ {
+  "investigation": "cb281_academy",
+  "series": "academy",
+  "date": "2026-12-09",
+  "files": [
+   "records/cobuilder/2026-12-09_chatgpt_cb281_academy.md"
+  ],
+  "commits": [
+   "ba5d34cc"
+  ],
+  "cited": true,
+  "bytes": 1732,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "281 — academy comple",
+   "python"
+  ]
+ },
+ {
+  "investigation": "cb283_readiness",
+  "series": "readiness",
+  "date": "2026-12-09",
+  "files": [
+   "records/cobuilder/2026-12-09_chatgpt_cb283_readiness.md"
+  ],
+  "commits": [
+   "b12e57fa"
+  ],
+  "cited": true,
+  "bytes": 3313,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "census",
+   "pass",
+   "passed"
+  ]
+ },
+ {
+  "investigation": "cb284_fibonacci_directive",
+  "series": "fibonacci_directive",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb284_fibonacci_directive.md"
+  ],
+  "commits": [
+   "84fe9bfe"
+  ],
+  "cited": false,
+  "bytes": 2644,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb287_fibonacci_heritage",
+  "series": "fibonacci_heritage",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb287_fibonacci_heritage.md"
+  ],
+  "commits": [
+   "f7a2f492"
+  ],
+  "cited": true,
+  "bytes": 4461,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "2026-04-09; onedrive",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb290_fibonacci_universe",
+  "series": "fibonacci_universe",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb290_fibonacci_universe.md"
+  ],
+  "commits": [
+   "2456db4c"
+  ],
+  "cited": false,
+  "bytes": 2691,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "census",
+   "executed",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb292_fibonacci_universe",
+  "series": "fibonacci_universe",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb292_fibonacci_universe.md"
+  ],
+  "commits": [
+   "c80d3164"
+  ],
+  "cited": true,
+  "bytes": 3215,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "6561 states. each pa",
+   "census",
+   "executed",
+   "js"
+  ]
+ },
+ {
+  "investigation": "cb294_geometry",
+  "series": "geometry",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb294_geometry.md"
+  ],
+  "commits": [
+   "8f1a5b82"
+  ],
+  "cited": false,
+  "bytes": 2562,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "2026 sast. opening m",
+   "census",
+   "exact js",
+   "executed"
+  ]
+ },
+ {
+  "investigation": "cb295_geometry_interaction",
+  "series": "geometry_interaction",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb295_geometry_interaction.md"
+  ],
+  "commits": [
+   "1fec6a3e"
+  ],
+  "cited": true,
+  "bytes": 2912,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "293 independently re",
+   "531441 previous/curr",
+   "census",
+   "js"
+  ]
+ },
+ {
+  "investigation": "cb297_bipartite_reduction",
+  "series": "bipartite_reduction",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb297_bipartite_reduction.md"
+  ],
+  "commits": [
+   "a52c9bc8"
+  ],
+  "cited": true,
+  "bytes": 5288,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "149 quotient cycles;",
+   "6561-state quotient,",
+   "census",
+   "enumerat",
+   "executed",
+   "js",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb298_persistent_relations",
+  "series": "persistent_relations",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb298_persistent_relations.md"
+  ],
+  "commits": [
+   "8087b093"
+  ],
+  "cited": true,
+  "bytes": 4843,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "800, rank2=5760 (of ",
+   "census",
+   "executed",
+   "js",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb299_digital_roots_observation",
+  "series": "digital_roots_observation",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb299_digital_roots_observation.md"
+  ],
+  "commits": [
+   "0399f830"
+  ],
+  "cited": true,
+  "bytes": 5543,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "149 quotient cycles.",
+   "6561 indistinguishab",
+   "census",
+   "js",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb300_obliquity_dynamic_geometry",
+  "series": "obliquity_dynamic_geometry",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb300_obliquity_dynamic_geometry.md"
+  ],
+  "commits": [
+   "c24035ad"
+  ],
+  "cited": true,
+  "bytes": 4704,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "census",
+   "executed",
+   "js"
+  ]
+ },
+ {
+  "investigation": "cb301_intrinsic_curvature",
+  "series": "intrinsic_curvature",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb301_intrinsic_curvature.md"
+  ],
+  "commits": [
+   "571d8b91"
+  ],
+  "cited": true,
+  "bytes": 3284,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "enumerat",
+   "js",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb303_conservative_geometry",
+  "series": "conservative_geometry",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb303_conservative_geometry.md"
+  ],
+  "commits": [
+   "88131ec6"
+  ],
+  "cited": true,
+  "bytes": 5139,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "15625,\"cycles\":3907,",
+   "6561 states",
+   "census",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb305_conservation_selection_depth",
+  "series": "conservation_selection_depth",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb305_conservation_selection_depth.md"
+  ],
+  "commits": [
+   "3d017722"
+  ],
+  "cited": true,
+  "bytes": 4691,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "2000},{\"m\":9,\"states",
+   "32768 labeled simple",
+   "census",
+   "exhaustiv",
+   "js",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb306_dynamic_quotient",
+  "series": "dynamic_quotient",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb306_dynamic_quotient.md"
+  ],
+  "commits": [
+   "9d39e5d1"
+  ],
+  "cited": true,
+  "bytes": 4829,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "1062882 quotient sta",
+   "census",
+   "enumerat",
+   "exhaustiv",
+   "js",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb307_triangle_exchange",
+  "series": "triangle_exchange",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb307_triangle_exchange.md"
+  ],
+  "commits": [
+   "79e0739f"
+  ],
+  "cited": true,
+  "bytes": 5963,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "37200870. count of p",
+   "540,\"2\":180,\"-2\":180",
+   "census",
+   "enumerat",
+   "executed",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb309_accessible_geometry",
+  "series": "accessible_geometry",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb309_accessible_geometry.md"
+  ],
+  "commits": [
+   "1302b326"
+  ],
+  "cited": true,
+  "bytes": 5879,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "51030 reduced states",
+   "census",
+   "js",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb310_covariant_accessibility",
+  "series": "covariant_accessibility",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb310_covariant_accessibility.md"
+  ],
+  "commits": [
+   "d7329574"
+  ],
+  "cited": true,
+  "bytes": 5919,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "150 graph-pair cases",
+   "2191392 js assertion",
+   "2945, full 264071, l",
+   "51030 reduced states",
+   "census",
+   "exhaustiv",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb311_symmetry_recurrence",
+  "series": "symmetry_recurrence",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb311_symmetry_recurrence.md"
+  ],
+  "commits": [
+   "5aa9bd9e"
+  ],
+  "cited": true,
+  "bytes": 3974,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "062,882), matrix ret",
+   "3486784401\",\"cycles\"",
+   "720 relabelings and ",
+   "census",
+   "exhaustiv",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb312_hidden_depth",
+  "series": "hidden_depth",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb312_hidden_depth.md"
+  ],
+  "commits": [
+   "3cf5a8bf"
+  ],
+  "cited": true,
+  "bytes": 3923,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "2124094 js checks",
+   "32768 six-vertex lab",
+   "531441 lifts. on cub",
+   "executed",
+   "js"
+  ]
+ },
+ {
+  "investigation": "cb314_relational_depth_four_class",
+  "series": "relational_depth_four_class",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb314_relational_depth_four_class.md"
+  ],
+  "commits": [
+   "85f185bb"
+  ],
+  "cited": true,
+  "bytes": 5033,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "203 equality pattern",
+   "254016 symmetry-perm",
+   "86093442 quotient st",
+   "census",
+   "exhaustiv",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb315_adaptive_observation",
+  "series": "adaptive_observation",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb315_adaptive_observation.md"
+  ],
+  "commits": [
+   "25ca7e75"
+  ],
+  "cited": true,
+  "bytes": 7648,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "1587663 js checks",
+   "9917236910702028. al",
+   "exhaustiv"
+  ]
+ },
+ {
+  "investigation": "cb316_collective_observation",
+  "series": "collective_observation",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb316_collective_observation.md"
+  ],
+  "commits": [
+   "c26e569e"
+  ],
+  "cited": true,
+  "bytes": 7535,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "100521},{\"n\":1,\"w\":0",
+   "17667 executed js ch",
+   "4683 such weak order",
+   "enumerat"
+  ]
+ },
+ {
+  "investigation": "cb318_ecosystem_release_packet",
+  "series": "ecosystem_release_packet",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb318_ecosystem_release_packet.md"
+  ],
+  "commits": [
+   "fd3dc6c1"
+  ],
+  "cited": true,
+  "bytes": 6144,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "564,859,072,962 stat",
+   "census",
+   "executed",
+   "js",
+   "pass",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb318_unification_consistency",
+  "series": "unification_consistency",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb318_unification_consistency.md"
+  ],
+  "commits": [
+   "fd3dc6c1"
+  ],
+  "cited": true,
+  "bytes": 7234,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "162,\"rotationpairs\":",
+   "2206929 executed js ",
+   "census",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb320_conservative_gauge_dynamics",
+  "series": "conservative_gauge_dynamics",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb320_conservative_gauge_dynamics.md"
+  ],
+  "commits": [
+   "3c5459b0"
+  ],
+  "cited": true,
+  "bytes": 6477,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "1024},{\"m\":9,\"motion",
+   "331776 raw triangle ",
+   "4699991 checks",
+   "enumerat",
+   "executed",
+   "exhaustiv",
+   "js"
+  ]
+ },
+ {
+  "investigation": "cb321_conservative_propagation",
+  "series": "conservative_propagation",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb321_conservative_propagation.md"
+  ],
+  "commits": [
+   "a9150709"
+  ],
+  "cited": true,
+  "bytes": 6653,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "0550321382902310 . f",
+   "3000 seeded samples ",
+   "671722 js assertions",
+   "census",
+   "enumerat",
+   "exhaustiv",
+   "passed",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb323_closed_flux",
+  "series": "closed_flux",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb323_closed_flux.md"
+  ],
+  "commits": [
+   "4a47e932"
+  ],
+  "cited": true,
+  "bytes": 6224,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "2681 assertions; n5 ",
+   "census",
+   "enumerat",
+   "exhaustiv",
+   "js",
+   "passed",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb325_depth_curvature",
+  "series": "depth_curvature",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb325_depth_curvature.md"
+  ],
+  "commits": [
+   "e99444b2"
+  ],
+  "cited": true,
+  "bytes": 8119,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "256 donor sign patte",
+   "js"
+  ]
+ },
+ {
+  "investigation": "cb326_depth_compatible_dynamics",
+  "series": "depth_compatible_dynamics",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb326_depth_compatible_dynamics.md"
+  ],
+  "commits": [
+   "167b6754"
+  ],
+  "cited": true,
+  "bytes": 6541,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "256 representative d",
+   "proof",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb327_cross_depth_memory",
+  "series": "cross_depth_memory",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb327_cross_depth_memory.md"
+  ],
+  "commits": [
+   "de5a22f0"
+  ],
+  "cited": true,
+  "bytes": 2891,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "111)<->(1;000) on se",
+   "5435644432 bits. n3 ",
+   "enumerat"
+  ]
+ },
+ {
+  "investigation": "cb332_native_trigger",
+  "series": "native_trigger",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb332_native_trigger.md"
+  ],
+  "commits": [
+   "26b3fb6a"
+  ],
+  "cited": false,
+  "bytes": 3326,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "332.json. exact sour",
+   "43233. with epsilon=",
+   "census",
+   "exhaustiv",
+   "js",
+   "theorem"
+  ]
+ },
+ {
+  "investigation": "cb333_discovery_portal",
+  "series": "discovery_portal",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb333_discovery_portal.md"
+  ],
+  "commits": [
+   "ea4b6d96"
+  ],
+  "cited": false,
+  "bytes": 3416,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "2037 assertions, all",
+   "census",
+   "exact js",
+   "executed",
+   "js",
+   "proof"
+  ]
+ },
+ {
+  "investigation": "cb335_tome_comparison",
+  "series": "tome_comparison",
+  "date": "2026-12-10",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb335_tome_comparison.md"
+  ],
+  "commits": [
+   "67329ebb"
+  ],
+  "cited": false,
+  "bytes": 4043,
+  "type": "COMPUTATIONAL",
+  "evidence": [
+   "127-subset census: n",
+   "proof"
+  ]
+ }
+]

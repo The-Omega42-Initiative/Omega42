@@ -1,0 +1,43 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "table counts/roots/anchors/arms for 5 questions",
+   "stated": "as tabulated",
+   "recomputed": "identical with --reference scripts/canonical_reference.py (replay, both modes): DNP REFERENCE MATCH 5 cases"
+  },
+  {
+   "statement": "12-step fixed 1/41; 24-step 81/41",
+   "stated": "stated",
+   "recomputed": "identical (own)"
+  },
+  {
+   "statement": "triangle parity 3/3 individually, 0/8 jointly",
+   "stated": "stated",
+   "recomputed": "identical (own)"
+  },
+  {
+   "statement": "N^2 mod 9 fibres",
+   "stated": "0:9,1:24,4:24,7:24",
+   "recomputed": "identical (own)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "vowel-group and anchor arithmetic independently",
+   "reason": "depends on the canonical script rules; checked only by running that script"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/dnp_benchmark/",
+  "records/cobuilder/cb938/batch_01/replay/dnp_benchmark_local/"
+ ],
+ "contribution": "P benchmark plan; D native facts reproduced",
+ "significance": "MEDIUM: the requested canonical replay (--repository-reference) is now executed and matches",
+ "destination": "PenTOME pathway",
+ "note": "This answers the record request to run the canonical reference.",
+ "investigation": "dnp_benchmark",
+ "superseded_by": "",
+ "prior": ""
+}

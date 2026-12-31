@@ -1,0 +1,434 @@
+{
+  "checks": 501,
+  "results": [
+    {
+      "d": 2,
+      "name": "Penrose",
+      "n": 5,
+      "e": 5,
+      "boundary": 5,
+      "types": [
+        2,
+        3
+      ],
+      "metrics": {
+        "median": {
+          "width": 2,
+          "entries": 75
+        },
+        "minfill": {
+          "width": 2,
+          "entries": 75
+        },
+        "inflation": {
+          "width": 2,
+          "entries": 75
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "EXACT",
+            "energy": 13,
+            "work": 75
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 13,
+            "work": 75
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 13,
+            "work": 75
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "EXACT",
+            "energy": 14,
+            "work": 75
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 14,
+            "work": 75
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 14,
+            "work": 75
+          }
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "name": "square",
+      "n": 5,
+      "e": 5,
+      "boundary": null,
+      "types": null,
+      "metrics": {
+        "median": {
+          "width": 2,
+          "entries": 75
+        },
+        "minfill": {
+          "width": 2,
+          "entries": 75
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "EXACT",
+            "energy": 14,
+            "work": 75
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 14,
+            "work": 75
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "EXACT",
+            "energy": 15,
+            "work": 75
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 15,
+            "work": 75
+          }
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "name": "Penrose",
+      "n": 13,
+      "e": 15,
+      "boundary": 9,
+      "types": [
+        5,
+        8
+      ],
+      "metrics": {
+        "median": {
+          "width": 2,
+          "entries": 255
+        },
+        "minfill": {
+          "width": 2,
+          "entries": 255
+        },
+        "inflation": {
+          "width": 3,
+          "entries": 363
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "EXACT",
+            "energy": 40,
+            "work": 255
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 40,
+            "work": 255
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 40,
+            "work": 363
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "EXACT",
+            "energy": 35,
+            "work": 255
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 35,
+            "work": 255
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 35,
+            "work": 363
+          }
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "name": "square",
+      "n": 13,
+      "e": 18,
+      "boundary": null,
+      "types": null,
+      "metrics": {
+        "median": {
+          "width": 4,
+          "entries": 831
+        },
+        "minfill": {
+          "width": 3,
+          "entries": 561
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "EXACT",
+            "energy": 49,
+            "work": 831
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 49,
+            "work": 561
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "EXACT",
+            "energy": 48,
+            "work": 831
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 48,
+            "work": 561
+          }
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "name": "Penrose",
+      "n": 34,
+      "e": 43,
+      "boundary": 16,
+      "types": [
+        13,
+        21
+      ],
+      "metrics": {
+        "median": {
+          "width": 4,
+          "entries": 1938
+        },
+        "minfill": {
+          "width": 3,
+          "entries": 1254
+        },
+        "inflation": {
+          "width": 4,
+          "entries": 2244
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "EXACT",
+            "energy": 92,
+            "work": 1938
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 92,
+            "work": 1254
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 92,
+            "work": 2244
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "EXACT",
+            "energy": 115,
+            "work": 1938
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 115,
+            "work": 1254
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 115,
+            "work": 2244
+          }
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "name": "square",
+      "n": 34,
+      "e": 56,
+      "boundary": null,
+      "types": null,
+      "metrics": {
+        "median": {
+          "width": 9,
+          "entries": 106554
+        },
+        "minfill": {
+          "width": 5,
+          "entries": 7950
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "EXACT",
+            "energy": 134,
+            "work": 106554
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 134,
+            "work": 7950
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "EXACT",
+            "energy": 148,
+            "work": 106554
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 148,
+            "work": 7950
+          }
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "name": "Penrose",
+      "n": 89,
+      "e": 121,
+      "boundary": 25,
+      "types": [
+        34,
+        55
+      ],
+      "metrics": {
+        "median": {
+          "width": 10,
+          "entries": 524919
+        },
+        "minfill": {
+          "width": 5,
+          "entries": 9273
+        },
+        "inflation": {
+          "width": 10,
+          "entries": 523029
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "EXACT",
+            "energy": 272,
+            "work": 524919
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 272,
+            "work": 9273
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 272,
+            "work": 523029
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "EXACT",
+            "energy": 302,
+            "work": 524919
+          },
+          "minfill": {
+            "status": "EXACT",
+            "energy": 302,
+            "work": 9273
+          },
+          "inflation": {
+            "status": "EXACT",
+            "energy": 302,
+            "work": 523029
+          }
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "name": "square",
+      "n": 89,
+      "e": 159,
+      "boundary": null,
+      "types": null,
+      "metrics": {
+        "median": {
+          "width": 16,
+          "entries": 239475297
+        },
+        "minfill": {
+          "width": 12,
+          "entries": 3521325
+        }
+      },
+      "trials": [
+        {
+          "seed": 1,
+          "median": {
+            "status": "WIDTH_LIMIT"
+          },
+          "minfill": {
+            "status": "WIDTH_LIMIT"
+          }
+        },
+        {
+          "seed": 2,
+          "median": {
+            "status": "WIDTH_LIMIT"
+          },
+          "minfill": {
+            "status": "WIDTH_LIMIT"
+          }
+        }
+      ]
+    }
+  ]
+}
+exit 0

@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I omega_nri.py selftest
+exit 0
+--- stdout
+PASS: 1000 challenges, independent matrix calculation, norm and corrupted-answer rejection
+
+--- stderr
+

@@ -1,0 +1,174 @@
+{
+  "checks": 2206929,
+  "gauge": [
+    {
+      "m": 3,
+      "unitNormRotations": 4,
+      "gateStates": 162,
+      "rotationPairs": 36,
+      "reflectionFailures": 32,
+      "witness": {
+        "g": 0,
+        "x": 3,
+        "y": 3,
+        "out": [
+          1,
+          1,
+          1
+        ],
+        "reflectedFirst": [
+          1,
+          4,
+          1
+        ],
+        "reflectAfter": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "m": 9,
+      "unitNormRotations": 12,
+      "gateStates": 13122,
+      "rotationPairs": 972,
+      "reflectionFailures": 2592,
+      "witness": {
+        "g": 0,
+        "x": 9,
+        "y": 9,
+        "out": [
+          1,
+          1,
+          1
+        ],
+        "reflectedFirst": [
+          1,
+          16,
+          1
+        ],
+        "reflectAfter": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "m": 27,
+      "unitNormRotations": 36,
+      "gateStates": 1062882,
+      "rotationPairs": 26244,
+      "reflectionFailures": 209952,
+      "witness": {
+        "g": 0,
+        "x": 27,
+        "y": 27,
+        "out": [
+          1,
+          1,
+          1
+        ],
+        "reflectedFirst": [
+          1,
+          52,
+          1
+        ],
+        "reflectAfter": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "quantum": {
+    "initial": {
+      "graph": "K33",
+      "fieldSuperposition": [
+        [
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          3,
+          1,
+          1,
+          1
+        ]
+      ],
+      "purityGraph": 1
+    },
+    "final": {
+      "branches": [
+        {
+          "graph": "prism",
+          "field": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "graph": "K33",
+          "field": [
+            3,
+            1,
+            3,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "graphReducedEigenvalues": [
+        0.5,
+        0.5
+      ],
+      "purityGraph": 0.5,
+      "entanglementBits": 1,
+      "negativeControl": "incoherent 50/50 input mixture yields separable classical mixture with same output probabilities"
+    }
+  },
+  "singerOrder": 26,
+  "torus": [
+    {
+      "m": 3,
+      "n": 27,
+      "diameter": 3,
+      "gap": 2.9999999999999996,
+      "scaledGap": 26.999999999999996
+    },
+    {
+      "m": 9,
+      "n": 729,
+      "diameter": 12,
+      "gap": 0.46791111376204386,
+      "scaledGap": 37.90080021472555
+    },
+    {
+      "m": 27,
+      "n": 19683,
+      "diameter": 39,
+      "gap": 0.053910258840352325,
+      "scaledGap": 39.300578694616846
+    },
+    {
+      "m": 81,
+      "n": 531441,
+      "diameter": 120,
+      "gap": 0.00601411766441587,
+      "scaledGap": 39.45862599623252
+    }
+  ]
+}

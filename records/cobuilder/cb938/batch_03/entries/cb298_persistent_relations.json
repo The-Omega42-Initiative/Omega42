@@ -1,0 +1,46 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-302 (partial)",
+ "recomputed": [
+  {
+   "statement": "two-column configurations over F9 by rank",
+   "stated": "rank0 1, rank1 800, rank2 5760",
+   "recomputed": "1, 800, 5760"
+  },
+  {
+   "statement": "nonzero determinant sign classes",
+   "stated": "four classes of 1440",
+   "recomputed": "four classes of 1440"
+  },
+  {
+   "statement": "rank-2 state/coefficient cases reconstructing a_t",
+   "stated": "51840",
+   "recomputed": "51840"
+  },
+  {
+   "statement": "zero-current-row cases with all 9 coefficients indistinguishable",
+   "stated": "729",
+   "recomputed": "729"
+  },
+  {
+   "statement": "witness start [2,4,2,3,5,0,4,0,2,5,6,4]: K3,3 return; prism return",
+   "stated": "K33 1320 steps; prism none within 100000",
+   "recomputed": "K33 returns at step 1320; prism (K33 minus 03,14 plus 01,34) none within 1,000,000"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "187461 assertions",
+   "recomputed": "187461 checks"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb298_persistent_relations.py",
+  "records/cobuilder/cb938/batch_03/replay/persistent_relations_cb298/omega_persistent_relations_cb298.js"
+ ],
+ "note": "Prism reading: the CB-300 2-switch prism; K3,3 bipartition {0,1,2}|{3,4,5}. Casoratian D(t+1)=-D(t) and 5760=|GL2(F9)| were confirmed by Claude in CB-302.",
+ "contribution": "D native result for the network law (signed Casoratian invariant, internal observation) with C standard algebra",
+ "superseded_by": "CB-302 (B-07)",
+ "significance": "MEDIUM: exact persistence and observability statements; standard Abel/Casoratian identity",
+ "destination": "P0108 unification paper",
+ "not_recomputed": []
+}

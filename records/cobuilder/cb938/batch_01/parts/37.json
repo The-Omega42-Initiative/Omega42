@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "states",
+   "stated": "7380",
+   "recomputed": "7380"
+  },
+  {
+   "statement": "N(A^2x)=N(x) mod m",
+   "stated": "all",
+   "recomputed": "all"
+  },
+  {
+   "statement": "zero counts of N mod 3,9,27,81",
+   "stated": "1,9,9,81",
+   "recomputed": "1,9,9,81"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py"
+ ],
+ "contribution": "D invariant residue N under A^2; P navigation process",
+ "significance": "LOW: elementary",
+ "destination": "archive",
+ "note": "",
+ "investigation": "navigation_integration",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

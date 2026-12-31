@@ -1,0 +1,108 @@
+{
+ "2": {
+  "V": 150,
+  "E": 275,
+  "F": 126,
+  "thick_thin": [
+   77,
+   49
+  ],
+  "components": 1,
+  "euler": 1,
+  "cycle_rank": 126,
+  "max_faces_per_edge": 2,
+  "edges_without_face": 0,
+  "margin": 0.0036689101502833665,
+  "faults": 2200,
+  "unique": 2104,
+  "ambiguous": 96,
+  "invisible": 0
+ },
+ "3": {
+  "V": 302,
+  "E": 567,
+  "F": 266,
+  "thick_thin": [
+   165,
+   101
+  ],
+  "components": 1,
+  "euler": 1,
+  "cycle_rank": 266,
+  "max_faces_per_edge": 2,
+  "edges_without_face": 0,
+  "margin": 0.0014013989757382106,
+  "faults": 4536,
+  "unique": 4424,
+  "ambiguous": 112,
+  "invisible": 0
+ },
+ "4": {
+  "V": 503,
+  "E": 959,
+  "F": 457,
+  "thick_thin": [
+   285,
+   172
+  ],
+  "components": 1,
+  "euler": 1,
+  "cycle_rank": 457,
+  "max_faces_per_edge": 2,
+  "edges_without_face": 0,
+  "margin": 0.0014013989757382106,
+  "faults": 7672,
+  "unique": 7512,
+  "ambiguous": 160,
+  "invisible": 0
+ },
+ "5": {
+  "V": 779,
+  "E": 1501,
+  "F": 723,
+  "thick_thin": [
+   445,
+   278
+  ],
+  "components": 1,
+  "euler": 1,
+  "cycle_rank": 723,
+  "max_faces_per_edge": 2,
+  "edges_without_face": 0,
+  "margin": 0.0014013989757373224,
+  "faults": 12008,
+  "unique": 11816,
+  "ambiguous": 192,
+  "invisible": 0
+ },
+ "8": {
+  "V": 1844,
+  "E": 3601,
+  "F": 1758,
+  "thick_thin": [
+   1090,
+   668
+  ],
+  "components": 1,
+  "euler": 1,
+  "cycle_rank": 1758,
+  "max_faces_per_edge": 2,
+  "edges_without_face": 0,
+  "margin": 0.0014013989757364342,
+  "faults": 28808,
+  "unique": 28472,
+  "ambiguous": 336,
+  "invisible": 0
+ },
+ "square": {
+  "V": 302,
+  "E": 569,
+  "F": 268,
+  "cycle_rank": 268,
+  "components": 1,
+  "faults": 4552,
+  "unique": 4472,
+  "ambiguous": 80,
+  "invisible": 0
+ }
+}

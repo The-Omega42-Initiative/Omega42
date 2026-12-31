@@ -1,0 +1,15 @@
+$ /usr/local/bin/python3 -I omega_iip.py --engine omega_tome_qualification.py
+exit 0
+--- stdout
+3 2 (0, 1) {'source_count': 9, 'target_count': 5, 'lifted_rows': 5, 'target_rows': 5, 'spurious_rows': 0, 'fibers': {1: 1, 2: 4}}
+3 1 (0,) {'source_count': 1, 'target_count': 5, 'lifted_rows': 1, 'target_rows': 5, 'spurious_rows': 4, 'fibers': {1: 1, 2: 4}}
+3 2 (0, 1) {'source_count': 1, 'target_count': 5, 'lifted_rows': 1, 'target_rows': 5, 'spurious_rows': 4, 'fibers': {1: 1, 2: 4}}
+3 2 () {'source_count': 9, 'target_count': 5, 'lifted_rows': 1, 'target_rows': 1, 'spurious_rows': 0, 'fibers': {1: 1, 2: 4}}
+9 2 (0, 1) {'source_count': 81, 'target_count': 41, 'lifted_rows': 41, 'target_rows': 41, 'spurious_rows': 0, 'fibers': {1: 1, 2: 40}}
+9 1 (0,) {'source_count': 1, 'target_count': 41, 'lifted_rows': 1, 'target_rows': 41, 'spurious_rows': 40, 'fibers': {1: 1, 2: 40}}
+9 2 (0, 1) {'source_count': 1, 'target_count': 41, 'lifted_rows': 1, 'target_rows': 41, 'spurious_rows': 40, 'fibers': {1: 1, 2: 40}}
+9 2 () {'source_count': 81, 'target_count': 41, 'lifted_rows': 1, 'target_rows': 1, 'spurious_rows': 0, 'fibers': {1: 1, 2: 40}}
+IIP PASS 11 cases
+
+--- stderr
+

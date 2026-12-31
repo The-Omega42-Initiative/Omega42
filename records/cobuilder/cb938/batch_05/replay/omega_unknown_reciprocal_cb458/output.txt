@@ -1,0 +1,15 @@
+{
+  rows: [
+    { records: 1, classes: 9, unique: 0, stateKnown: 0 },
+    { records: 2, classes: 81, unique: 0, stateKnown: 243 },
+    { records: 3, classes: 669, unique: 0, stateKnown: 459 },
+    { records: 4, classes: 4465, unique: 3888, stateKnown: 4347 },
+    { records: 5, classes: 5905, unique: 5724, stateKnown: 5937 },
+    { records: 6, classes: 6249, unique: 6204, stateKnown: 6417 },
+    { records: 7, classes: 6249, unique: 6204, stateKnown: 6417 },
+    { records: 8, classes: 6249, unique: 6204, stateKnown: 6417 }
+  ],
+  hist: { '81/1': 1, '9/1': 8, '9/3': 16, '1/1': 6204, '3/1': 20 }
+}
+PASS all candidate fibers
+exit=0

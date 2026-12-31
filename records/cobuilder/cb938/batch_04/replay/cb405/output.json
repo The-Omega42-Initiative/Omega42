@@ -1,0 +1,16 @@
+{
+  "weakMask": 61152,
+  "strongMask": 60576,
+  "weakWorlds": 9,
+  "strongWorlds": 7,
+  "distinguishingWorlds": 2,
+  "witnesses": [
+    6,
+    9
+  ],
+  "good": 81,
+  "bad": 648,
+  "detected": 1944,
+  "ambiguous": 1944,
+  "checks": 9
+}

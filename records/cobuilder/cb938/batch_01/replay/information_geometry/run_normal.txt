@@ -1,0 +1,11 @@
+$ /usr/local/bin/python3 -I omega_information_geometry.py
+exit 0
+--- stdout
+3 0.0 residual 8.881784197001252e-16 peak 0.5739781895615708
+3 0.5 residual 3.1086244689504383e-15 peak 0.5437030368224202
+5 0.0 residual 4.884981308350689e-15 peak 0.6596517869668072
+5 0.5 residual 5.329070518200751e-15 peak 0.6149440915085405
+16/16 checks passed
+
+--- stderr
+

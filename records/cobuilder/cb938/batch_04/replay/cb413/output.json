@@ -1,0 +1,49 @@
+{
+  "base": 0.0572,
+  "rank": [
+    {
+      "contact": "1-4",
+      "r2": 0.3298,
+      "gain": 0.2726,
+      "remainingVarianceFraction": 0.289139
+    },
+    {
+      "contact": "2-13",
+      "r2": 0.2451,
+      "gain": 0.1879,
+      "remainingVarianceFraction": 0.1993
+    },
+    {
+      "contact": "6-9",
+      "r2": 0.2443,
+      "gain": 0.1871,
+      "remainingVarianceFraction": 0.198451
+    },
+    {
+      "contact": "0-13",
+      "r2": 0.1999,
+      "gain": 0.1427,
+      "remainingVarianceFraction": 0.151358
+    },
+    {
+      "contact": "0-11",
+      "r2": 0.1182,
+      "gain": 0.061,
+      "remainingVarianceFraction": 0.064701
+    },
+    {
+      "contact": "0-9",
+      "r2": 0.0851,
+      "gain": 0.0279,
+      "remainingVarianceFraction": 0.029593
+    },
+    {
+      "contact": "1-6",
+      "r2": 0.0838,
+      "gain": 0.0266,
+      "remainingVarianceFraction": 0.028214
+    }
+  ],
+  "signatureIncrement": 0.0085,
+  "signatureRemainingFraction": 0.065739
+}

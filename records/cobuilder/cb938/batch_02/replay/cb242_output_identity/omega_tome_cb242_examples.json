@@ -1,0 +1,169 @@
+[
+  {
+    "record": {
+      "schema": "omega42.output/1",
+      "issuer": "fixture-navigator-a",
+      "sequence": 1,
+      "question": "Bereken 2 + 3.",
+      "formal_problem": {
+        "operation": "add",
+        "operands": [
+          2,
+          3
+        ]
+      },
+      "body": "Answer: 5\nΩ42 — resultaat.",
+      "navigator": "Synthetic A",
+      "protocol": "test",
+      "kind": "NAVIGATION",
+      "language": "af",
+      "topics": [
+        "arithmetic",
+        "identity"
+      ],
+      "parents": [],
+      "supersedes": null,
+      "status": "PROVISIONAL"
+    },
+    "ids": {
+      "output": "O42-O1-34acd98a60bdc57730dd4ecc921870c43c93d9af8c993fa1b81e9a65a89c3d80",
+      "content": "O42-C1-6657758cf87794e10b431d68c4dc43a147dacf132f31d99159a2b71758b6ed8f",
+      "question": "O42-Q1-ce35bbb2fdd5ef59c2098c25a3898579c996902fdb07f30135845387689397a5",
+      "formal": "O42-F1-492c2a7a1344d3dd8cb45f950722c298e0a464e7042f1d1aeb84b141cd270def"
+    }
+  },
+  {
+    "record": {
+      "schema": "omega42.output/1",
+      "issuer": "fixture-navigator-b",
+      "sequence": 1,
+      "question": "Bereken 2 + 3.",
+      "formal_problem": {
+        "operation": "add",
+        "operands": [
+          2,
+          3
+        ]
+      },
+      "body": "Answer: 5\nΩ42 — resultaat.",
+      "navigator": "Synthetic B",
+      "protocol": "test",
+      "kind": "NAVIGATION",
+      "language": "af",
+      "topics": [
+        "arithmetic",
+        "identity"
+      ],
+      "parents": [],
+      "supersedes": null,
+      "status": "PROVISIONAL"
+    },
+    "ids": {
+      "output": "O42-O1-cc17c2fd30d41104a3ad3d6c79c776a0c430468af818f5e5cd12a6bc67c2ca69",
+      "content": "O42-C1-6657758cf87794e10b431d68c4dc43a147dacf132f31d99159a2b71758b6ed8f",
+      "question": "O42-Q1-ce35bbb2fdd5ef59c2098c25a3898579c996902fdb07f30135845387689397a5",
+      "formal": "O42-F1-492c2a7a1344d3dd8cb45f950722c298e0a464e7042f1d1aeb84b141cd270def"
+    }
+  },
+  {
+    "record": {
+      "schema": "omega42.output/1",
+      "issuer": "fixture-navigator-a",
+      "sequence": 2,
+      "question": "Calculate 2 + 3.",
+      "formal_problem": {
+        "operation": "add",
+        "operands": [
+          2,
+          3
+        ]
+      },
+      "body": "Answer: 5",
+      "navigator": "Synthetic A",
+      "protocol": "test",
+      "kind": "NAVIGATION",
+      "language": "en",
+      "topics": [
+        "arithmetic",
+        "identity"
+      ],
+      "parents": [
+        "O42-O1-34acd98a60bdc57730dd4ecc921870c43c93d9af8c993fa1b81e9a65a89c3d80"
+      ],
+      "supersedes": null,
+      "status": "PROVISIONAL"
+    },
+    "ids": {
+      "output": "O42-O1-493e0827cb7c85dacf1b212940a583050a619fed816eb5414ea1371d5a7a7072",
+      "content": "O42-C1-0cd525d88e26cfa02f34efb775ae718dcc4f76e643324b09c9bf0d3939ddf7f8",
+      "question": "O42-Q1-b14c930ef7797012e3bd78e40ac3f37be3f56dcac24efabc801552f53c7215df",
+      "formal": "O42-F1-492c2a7a1344d3dd8cb45f950722c298e0a464e7042f1d1aeb84b141cd270def"
+    }
+  },
+  {
+    "record": {
+      "schema": "omega42.output/1",
+      "issuer": "fixture-navigator-a",
+      "sequence": 3,
+      "question": "Bereken 2 + 3.",
+      "formal_problem": {
+        "operation": "add",
+        "operands": [
+          2,
+          3
+        ]
+      },
+      "body": "Answer: 5\nRevised explanation.",
+      "navigator": "Synthetic A",
+      "protocol": "test",
+      "kind": "NAVIGATION",
+      "language": "af",
+      "topics": [
+        "arithmetic",
+        "identity"
+      ],
+      "parents": [],
+      "supersedes": "O42-O1-34acd98a60bdc57730dd4ecc921870c43c93d9af8c993fa1b81e9a65a89c3d80",
+      "status": "PROVISIONAL"
+    },
+    "ids": {
+      "output": "O42-O1-9c3584b1b0b3ae53aebb5e49fa5f544d12074d1a5a835681bbb9a04fa1a6e2fb",
+      "content": "O42-C1-84287dab2c5cc39eb26f98a34bb925e39d3e3531a1dd2f1359a6a0398f8feb58",
+      "question": "O42-Q1-ce35bbb2fdd5ef59c2098c25a3898579c996902fdb07f30135845387689397a5",
+      "formal": "O42-F1-492c2a7a1344d3dd8cb45f950722c298e0a464e7042f1d1aeb84b141cd270def"
+    }
+  },
+  {
+    "record": {
+      "schema": "omega42.output/1",
+      "issuer": "fixture-navigator-a",
+      "sequence": 4,
+      "question": "Bereken 2 + 3.",
+      "formal_problem": {
+        "operation": "add",
+        "operands": [
+          2,
+          3
+        ]
+      },
+      "body": "Answer: 5\nΩ42 — resultaat.",
+      "navigator": "Synthetic A",
+      "protocol": "test",
+      "kind": "NAVIGATION",
+      "language": "af",
+      "topics": [
+        "arithmetic",
+        "identity"
+      ],
+      "parents": [],
+      "supersedes": null,
+      "status": "PROVISIONAL"
+    },
+    "ids": {
+      "output": "O42-O1-202df72fe40368831f46d6427709eaa4fdbae43fd04fe8ba75ca87f3c02e39f9",
+      "content": "O42-C1-6657758cf87794e10b431d68c4dc43a147dacf132f31d99159a2b71758b6ed8f",
+      "question": "O42-Q1-ce35bbb2fdd5ef59c2098c25a3898579c996902fdb07f30135845387689397a5",
+      "formal": "O42-F1-492c2a7a1344d3dd8cb45f950722c298e0a464e7042f1d1aeb84b141cd270def"
+    }
+  }
+]

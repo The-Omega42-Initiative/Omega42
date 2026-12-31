@@ -1,0 +1,11 @@
+CB550 k 1 |G| 16 16*27^(k-1) 16  
+CB550 k 2 |G| 432 16*27^(k-1) 432 dets mod 9 {1: 216, 8: 216}
+CB550 k 3 |G| 11664 16*27^(k-1) 11664  
+CB550 k 4 |G| 314928 16*27^(k-1) 314928  
+AP != PA True P = J A^2 J with J=[[0,1],[1,0]] True
+CB550 words [(1, 2, 1), (2, 4, 1), (4, 16, 1), (8, 92, 5), (12, 164, 57), (16, 216, 731), (20, 216, 10312), (24, 216, 150429)] min-entropy t=24 6.801276806133373
+CB550 (U-I)/3,(V-I)/3,(W-I)/3 mod 3 [(1, 1, 1, 2), (2, 1, 1, 1), (0, 1, 2, 0)] span size 27 all trace 0 True
+CB552 cases 192 connected 123 disconnected 69 distributions 3012 all pass True
+CB553 q 3 fibers 76608 all pass True {'zeroI': 213, 'posI_zeroH': 2521, 'posI_posH': 1298} individually concealed (406, 193)
+CB553 q 9 fibers 1845648 all pass True {'zeroI': 213, 'posI_zeroH': 2521, 'posI_posH': 1298}  
+CB554 synergy hist {-3: 54872, -2: 90205, -1: 77172, 0: 34191, 1: 1608} total 258048 submodularity failures 0 coalitions target 01 {'inaccessible': 1114, 1: 258048, 2: 2970, 3: 12}

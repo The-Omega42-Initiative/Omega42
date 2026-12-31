@@ -1,0 +1,3 @@
+function audit(){const mod=x=>(x%9+9)%9,d=c=>[mod(c*(1-c)),mod((1-c)*(2+c))],classify=(a,b)=>{let C=Array.from({length:9},(_,i)=>i).filter(i=>(a===null||d(i)[0]===a)&&(b===null||d(i)[1]===b));return !C.length?"INCONSISTENT":C.every(i=>i===1)?"TRUE":C.every(i=>i!==1)?"FALSE":"UNRESOLVED"};let counts={},omission={},witness=[];for(let a=0;a<9;a++)for(let b=0;b<9;b++){let v=classify(a,b);counts[v]=(counts[v]||0)+1;for(let m=0;m<3;m++){let w=classify(m===1?a:null,m===2?b:null),k=v+"->"+w;omission[k]=(omission[k]||0)+1;if(v==="INCONSISTENT"&&w==="TRUE")witness.push([a,b,m])}}return {counts,omission,witness}}
+module.exports={audit};
+if(require.main===module)console.log(JSON.stringify(audit()));

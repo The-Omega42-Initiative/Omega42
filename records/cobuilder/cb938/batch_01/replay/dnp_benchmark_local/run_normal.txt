@@ -1,0 +1,193 @@
+$ /usr/local/bin/python3 -I omega_dnp_benchmark.py
+exit 0
+--- stdout
+{
+  "full_navigation": "NOT_RUN",
+  "independence": "SAME_AGENT",
+  "reference_sha256": null,
+  "resonance": "NOT_COMPUTED",
+  "rows": [
+    {
+      "anchor": 2,
+      "arms": [
+        7,
+        20,
+        10,
+        14
+      ],
+      "canonical_arithmetic_block": null,
+      "core_status": "RESTRICTED_FIXTURE_ONLY",
+      "counts": [
+        4,
+        39,
+        13
+      ],
+      "id": "closure",
+      "question": "Can an observation conceal incomplete orientation?",
+      "roots": [
+        2,
+        6,
+        2
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": {
+        "12": [
+          1,
+          41
+        ],
+        "24": [
+          81,
+          41
+        ]
+      },
+      "words": [
+        "observation",
+        "conceal",
+        "incomplete",
+        "orientation"
+      ]
+    },
+    {
+      "anchor": 3,
+      "arms": [
+        8,
+        21,
+        11,
+        15
+      ],
+      "canonical_arithmetic_block": null,
+      "core_status": "RESTRICTED_FIXTURE_ONLY",
+      "counts": [
+        6,
+        42,
+        13
+      ],
+      "id": "global",
+      "question": "Does local coherence guarantee global coherence?",
+      "roots": [
+        3,
+        3,
+        2
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": {
+        "individual_edges_satisfiable": 3,
+        "joint_solutions": 0
+      },
+      "words": [
+        "Does",
+        "local",
+        "coherence",
+        "guarantee",
+        "global",
+        "coherence"
+      ]
+    },
+    {
+      "anchor": 7,
+      "arms": [
+        12,
+        1,
+        15,
+        19
+      ],
+      "canonical_arithmetic_block": null,
+      "core_status": "RESTRICTED_FIXTURE_ONLY",
+      "counts": [
+        5,
+        37,
+        11
+      ],
+      "id": "invariant",
+      "question": "Does an invariant determine the underlying state?",
+      "roots": [
+        7,
+        5,
+        1
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": {
+        "N_squared_fibers": {
+          "0": 9,
+          "1": 24,
+          "4": 24,
+          "7": 24
+        }
+      },
+      "words": [
+        "Does",
+        "invariant",
+        "determine",
+        "underlying",
+        "state"
+      ]
+    },
+    {
+      "anchor": 7,
+      "arms": [
+        12,
+        1,
+        15,
+        19
+      ],
+      "canonical_arithmetic_block": null,
+      "core_status": "RESTRICTED_FIXTURE_ONLY",
+      "counts": [
+        5,
+        45,
+        13
+      ],
+      "id": "consciousness",
+      "question": "What is the relationship between consciousness and existence?",
+      "roots": [
+        7,
+        9,
+        2
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": "INTERPRETIVE; no typed semantic or physical bridge",
+      "words": [
+        "What",
+        "relationship",
+        "between",
+        "consciousness",
+        "existence"
+      ]
+    },
+    {
+      "anchor": 2,
+      "arms": [
+        7,
+        20,
+        10,
+        14
+      ],
+      "canonical_arithmetic_block": null,
+      "core_status": "RESTRICTED_FIXTURE_ONLY",
+      "counts": [
+        4,
+        32,
+        10
+      ],
+      "id": "paraphrase",
+      "question": "How are consciousness and existence related?",
+      "roots": [
+        2,
+        7,
+        5
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": "INTERPRETIVE; semantic equivalence not established",
+      "words": [
+        "How",
+        "consciousness",
+        "existence",
+        "related"
+      ]
+    }
+  ]
+}
+DNP BENCH PASS 5 fixtures; 3 typed mathematics cases; 1 rejection control
+
+--- stderr
+

@@ -1,0 +1,10 @@
+CB476 edges 702 lines 117 direction classes 13 lines per class {9}
+CB476 reversal is involution True
+CB476 m 3 function counts by total degree [3, 27, 729, 6561, 19683, 19683, 19683] m^6 729 m^10/9 6561
+CB476 m 9 function counts by total degree [9, 729, 531441, 387420489, 282429536481] m^6 531441 m^10/9 387420489
+CB476 m 27 function counts by total degree [27, 19683, 387420489, 22876792454961] m^6 387420489 m^10/9 22876792454961
+CB476 depth3/4 properly quadratic (nonzero quadratic part) 387400806 282429005040 282429005040
+CB477 m 3 doubling orbit lengths {1: 1, 2: 1} Fibonacci period 8 ratio 4
+CB477 m 9 doubling orbit lengths {1: 1, 2: 1, 6: 1} Fibonacci period 24 ratio 4
+CB477 m 27 doubling orbit lengths {1: 1, 2: 1, 6: 1, 18: 1} Fibonacci period 72 ratio 4
+CB477 m 81 doubling orbit lengths {1: 1, 2: 1, 6: 1, 18: 1, 54: 1} Fibonacci period 216 ratio 4

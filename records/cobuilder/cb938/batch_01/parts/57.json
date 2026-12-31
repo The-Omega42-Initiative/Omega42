@@ -1,0 +1,30 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "AIS EXACT 558 brute cases; BENCH 81 queries",
+   "stated": "PASS both modes",
+   "recomputed": "PASS both modes (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "timing figures (ms, break-even)",
+   "reason": "environment-dependent; replay timings differ in absolute value, structure counts identical"
+  },
+  {
+   "statement": "break-even estimate 19 / 11",
+   "reason": "derived from single-run medians; not reproducible as a number"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/ais/"
+ ],
+ "contribution": "P adaptive parity dispatch with cache identity",
+ "significance": "LOW: engineering prototype; heuristic 3 not justified, as the record says",
+ "destination": "PenTOME pathway",
+ "note": "Normal/-O stdout differ only in timings.",
+ "investigation": "ais",
+ "superseded_by": "",
+ "prior": ""
+}

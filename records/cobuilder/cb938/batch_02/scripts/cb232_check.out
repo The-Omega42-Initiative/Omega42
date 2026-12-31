@@ -1,0 +1,5 @@
+k 1 layers (h, lines, rank) [(1, 4, {2})] total sectors 4 =2(3^k-1) 4 dims 8 A cycle length on top lines 4 of 4
+k 2 layers (h, lines, rank) [(1, 4, {2}), (2, 12, {6})] total sectors 16 =2(3^k-1) 16 dims 80 A cycle length on top lines 12 of 12
+k 3 layers (h, lines, rank) [(1, 4, {2}), (2, 12, {6}), (3, 36, {18})] total sectors 52 =2(3^k-1) 52 dims 728 A cycle length on top lines 36 of 36
+k 4 layers (h, lines, rank) [(1, 4, {2}), (2, 12, {6}), (3, 36, {18}), (4, 108, {54})] total sectors 160 =2(3^k-1) 160 dims 6560 A cycle length on top lines 108 of 108
+H0 1.0400000000000005 current on link 0.16000000000000003 forward edges 81

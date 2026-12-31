@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_ard_v02.py
+exit 0
+--- stdout
+ARD V02 PASS 24 controls; clock=1.0915097049885996813670855374737478476948428028697E-18; closure=1,41,81
+
+--- stderr
+

@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb407_cb415_codes.py",
+  "records/cobuilder/cb938/batch_04/replay/cb413/omega_genesis_raft_cb413.js"
+ ],
+ "recomputed": [
+  {
+   "statement": "transition-region classes; Q baseline R^2 (archived JSON on main)",
+   "stated": "29499; .0572",
+   "recomputed": "29499; 0.0572"
+  },
+  {
+   "statement": "ranking by R^2 with Q",
+   "stated": "1-4 .3298, 2-13 .2451, 6-9 .2443, 0-13 .1999, 0-11 .1182, 0-9 .0851, 1-6 .0838",
+   "recomputed": "1-4 0.3298, 2-13 0.2451, 6-9 0.2443, 0-13 0.1999, 0-11 0.1182, 0-9 0.0851, 1-6 0.0838"
+  },
+  {
+   "statement": "top gain; fraction of unexplained variance removed",
+   "stated": ".2726; .289139",
+   "recomputed": "0.2726; 0.289139"
+  },
+  {
+   "statement": "signature; plus nonnative HH; increment; fraction of remaining",
+   "stated": ".8707; .8792; .0085; .065739",
+   "recomputed": "0.8707; 0.8792; 0.0085; 0.065739"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "conditional mutual information I(Y;contact|Q)",
+   "reason": "proposed, not computed in the record; raw arrays not deposited"
+  }
+ ],
+ "note": "Values read from main:records/srcas/levinthal_2026-12-11/compute/outputs/raft_coordinates.json (copied into replay/cb413); identical to the instrument's embedded data. Rounded archived R^2 values; the ranking is arithmetic, not a new fit."
+}

@@ -1,0 +1,8 @@
+### network_graph_test 
+GRAPH 12 [[48, 0], [48, 0], [48, 0]] sites 12 uniform 144
+GRAPH 24 [[48, 0], [48, 0], [48, 0]] sites 19 uniform 288
+GRAPH 36 [[48, 0], [48, 0], [48, 0]] sites 55 uniform 432
+### network_graph_test -O
+GRAPH 12 [[48, 0], [48, 0], [48, 0]] sites 12 uniform 144
+GRAPH 24 [[48, 0], [48, 0], [48, 0]] sites 19 uniform 288
+GRAPH 36 [[48, 0], [48, 0], [48, 0]] sites 55 uniform 432

@@ -1,0 +1,64 @@
+[
+  {
+    "N": 2,
+    "V": 150,
+    "E": 275,
+    "F": 126,
+    "tests": 750,
+    "mismatch": 0,
+    "ties": 0
+  },
+  {
+    "N": 3,
+    "V": 302,
+    "E": 567,
+    "F": 266,
+    "tests": 1470,
+    "mismatch": 0,
+    "ties": 0,
+    "intact": {
+      "M": 567,
+      "components": 1,
+      "unique": 4424,
+      "ambiguous": 112,
+      "invisible": 0,
+      "erased": 0
+    },
+    "erasure": {
+      "M": 510,
+      "components": 1,
+      "unique": 3160,
+      "ambiguous": 864,
+      "invisible": 56,
+      "erased": 57
+    }
+  },
+  {
+    "N": 4,
+    "V": 503,
+    "E": 959,
+    "F": 457,
+    "tests": 2430,
+    "mismatch": 0,
+    "ties": 0
+  },
+  {
+    "N": 5,
+    "V": 779,
+    "E": 1501,
+    "F": 723,
+    "tests": 3630,
+    "mismatch": 0,
+    "ties": 0
+  },
+  {
+    "N": 8,
+    "V": 1844,
+    "E": 3601,
+    "F": 1758,
+    "tests": 8670,
+    "mismatch": 0,
+    "ties": 0
+  }
+]
+exit 0

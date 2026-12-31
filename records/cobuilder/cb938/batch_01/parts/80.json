@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "graded basis states",
+   "stated": "14752",
+   "recomputed": "14752"
+  },
+  {
+   "statement": "cone pairs",
+   "stated": "10100 of 40401",
+   "recomputed": "10100 of 40401"
+  },
+  {
+   "statement": "N(1,0)=1, N(1,9)=-71 equal mod 9",
+   "stated": "true",
+   "recomputed": "true"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py"
+ ],
+ "contribution": "P instrument preservation folder; audit",
+ "significance": "LOW: administrative plus small audit",
+ "destination": "archive",
+ "note": "Directive and folder ratified (CB-190).",
+ "investigation": "instrument_preservation",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

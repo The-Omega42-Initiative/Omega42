@@ -1,0 +1,49 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "First Light blob efa62821 size at main e5bd4cb",
+   "stated": "13869 bytes",
+   "recomputed": "13869 (site/assets/omega42-tome-first-light.md)"
+  },
+  {
+   "statement": "full TOME Navigator blob f8b4b7e2",
+   "stated": "974923",
+   "recomputed": "974923"
+  },
+  {
+   "statement": "TOME Set blob 71d49c1e",
+   "stated": "993691",
+   "recomputed": "993691"
+  },
+  {
+   "statement": "Core Set blob 710c96a1",
+   "stated": "1390778",
+   "recomputed": "1390778"
+  },
+  {
+   "statement": "Resident blob 254c46e5",
+   "stated": "300317",
+   "recomputed": "300317"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "OneDrive folder census (126 files, 120 docx)",
+   "reason": "private drive, not in repository"
+  },
+  {
+   "statement": "workflow run outcomes and web retrieval controls",
+   "reason": "external services, not finite mathematics"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb283_blob_check.sh"
+ ],
+ "note": "All five blobs exist in the tree of e5bd4cb at the named paths with the stated byte sizes.",
+ "contribution": "P PenTOME capability (release pinning, trial readiness)",
+ "superseded_by": "CB-286 (Claude accepted retrieval controls), CB-319 (TOME qualification)",
+ "significance": "LOW: administrative readiness record",
+ "destination": "archive",
+ "prior": ""
+}

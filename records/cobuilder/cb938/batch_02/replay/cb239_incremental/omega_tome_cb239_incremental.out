@@ -1,0 +1,544 @@
+{
+  "checks": 0,
+  "results": [
+    {
+      "kind": "P",
+      "d": 5,
+      "n": 89,
+      "edges": 121,
+      "factors": 210,
+      "width": 5,
+      "cells": 3091,
+      "fullWork": 9273,
+      "initial": 561,
+      "summary": {
+        "single": {
+          "n": 12,
+          "work": 13410,
+          "fresh": 111276,
+          "buckets": 72
+        },
+        "five": {
+          "n": 6,
+          "work": 13908,
+          "fresh": 55638,
+          "buckets": 94
+        },
+        "no_change": {
+          "n": 1,
+          "work": 0,
+          "fresh": 9273,
+          "buckets": 0
+        },
+        "all_changed": {
+          "n": 1,
+          "work": 9273,
+          "fresh": 9273,
+          "buckets": 89
+        }
+      },
+      "rows": [
+        {
+          "mode": "single",
+          "work": 243,
+          "fresh": 9273,
+          "buckets": 1,
+          "energy": 561
+        },
+        {
+          "mode": "single",
+          "work": 1242,
+          "fresh": 9273,
+          "buckets": 6,
+          "energy": 561
+        },
+        {
+          "mode": "single",
+          "work": 243,
+          "fresh": 9273,
+          "buckets": 1,
+          "energy": 561
+        },
+        {
+          "mode": "single",
+          "work": 27,
+          "fresh": 9273,
+          "buckets": 1,
+          "energy": 561
+        },
+        {
+          "mode": "single",
+          "work": 2550,
+          "fresh": 9273,
+          "buckets": 10,
+          "energy": 561
+        },
+        {
+          "mode": "single",
+          "work": 2388,
+          "fresh": 9273,
+          "buckets": 20,
+          "energy": 562
+        },
+        {
+          "mode": "single",
+          "work": 3114,
+          "fresh": 9273,
+          "buckets": 12,
+          "energy": 562
+        },
+        {
+          "mode": "single",
+          "work": 27,
+          "fresh": 9273,
+          "buckets": 1,
+          "energy": 562
+        },
+        {
+          "mode": "single",
+          "work": 1728,
+          "fresh": 9273,
+          "buckets": 10,
+          "energy": 562
+        },
+        {
+          "mode": "single",
+          "work": 27,
+          "fresh": 9273,
+          "buckets": 1,
+          "energy": 562
+        },
+        {
+          "mode": "single",
+          "work": 243,
+          "fresh": 9273,
+          "buckets": 1,
+          "energy": 562
+        },
+        {
+          "mode": "single",
+          "work": 1578,
+          "fresh": 9273,
+          "buckets": 8,
+          "energy": 565
+        },
+        {
+          "mode": "five",
+          "work": 3855,
+          "fresh": 9273,
+          "buckets": 23,
+          "energy": 569
+        },
+        {
+          "mode": "five",
+          "work": 3279,
+          "fresh": 9273,
+          "buckets": 15,
+          "energy": 573
+        },
+        {
+          "mode": "five",
+          "work": 459,
+          "fresh": 9273,
+          "buckets": 5,
+          "energy": 573
+        },
+        {
+          "mode": "five",
+          "work": 2820,
+          "fresh": 9273,
+          "buckets": 16,
+          "energy": 575
+        },
+        {
+          "mode": "five",
+          "work": 945,
+          "fresh": 9273,
+          "buckets": 11,
+          "energy": 575
+        },
+        {
+          "mode": "five",
+          "work": 2550,
+          "fresh": 9273,
+          "buckets": 24,
+          "energy": 577
+        },
+        {
+          "mode": "no_change",
+          "work": 0,
+          "fresh": 9273,
+          "buckets": 0,
+          "energy": 577
+        },
+        {
+          "mode": "all_changed",
+          "work": 9273,
+          "fresh": 9273,
+          "buckets": 89,
+          "energy": 787
+        }
+      ]
+    },
+    {
+      "kind": "P",
+      "d": 6,
+      "n": 233,
+      "edges": 330,
+      "factors": 563,
+      "width": 9,
+      "cells": 141943,
+      "fullWork": 425829,
+      "initial": 1553,
+      "summary": {
+        "single": {
+          "n": 12,
+          "work": 545952,
+          "fresh": 5109948,
+          "buckets": 58
+        },
+        "five": {
+          "n": 6,
+          "work": 781698,
+          "fresh": 2554974,
+          "buckets": 154
+        },
+        "no_change": {
+          "n": 1,
+          "work": 0,
+          "fresh": 425829,
+          "buckets": 0
+        },
+        "all_changed": {
+          "n": 1,
+          "work": 425829,
+          "fresh": 425829,
+          "buckets": 233
+        }
+      },
+      "rows": [
+        {
+          "mode": "single",
+          "work": 81,
+          "fresh": 425829,
+          "buckets": 1,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 729,
+          "fresh": 425829,
+          "buckets": 1,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 97767,
+          "fresh": 425829,
+          "buckets": 9,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 108,
+          "fresh": 425829,
+          "buckets": 2,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 108,
+          "fresh": 425829,
+          "buckets": 2,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 1053,
+          "fresh": 425829,
+          "buckets": 3,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 197883,
+          "fresh": 425829,
+          "buckets": 11,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 81,
+          "fresh": 425829,
+          "buckets": 1,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 181764,
+          "fresh": 425829,
+          "buckets": 10,
+          "energy": 1553
+        },
+        {
+          "mode": "single",
+          "work": 66216,
+          "fresh": 425829,
+          "buckets": 16,
+          "energy": 1557
+        },
+        {
+          "mode": "single",
+          "work": 81,
+          "fresh": 425829,
+          "buckets": 1,
+          "energy": 1557
+        },
+        {
+          "mode": "single",
+          "work": 81,
+          "fresh": 425829,
+          "buckets": 1,
+          "energy": 1557
+        },
+        {
+          "mode": "five",
+          "work": 211476,
+          "fresh": 425829,
+          "buckets": 28,
+          "energy": 1563
+        },
+        {
+          "mode": "five",
+          "work": 261210,
+          "fresh": 425829,
+          "buckets": 38,
+          "energy": 1567
+        },
+        {
+          "mode": "five",
+          "work": 88356,
+          "fresh": 425829,
+          "buckets": 28,
+          "energy": 1569
+        },
+        {
+          "mode": "five",
+          "work": 2673,
+          "fresh": 425829,
+          "buckets": 13,
+          "energy": 1569
+        },
+        {
+          "mode": "five",
+          "work": 212853,
+          "fresh": 425829,
+          "buckets": 33,
+          "energy": 1571
+        },
+        {
+          "mode": "five",
+          "work": 5130,
+          "fresh": 425829,
+          "buckets": 14,
+          "energy": 1571
+        },
+        {
+          "mode": "no_change",
+          "work": 0,
+          "fresh": 425829,
+          "buckets": 0,
+          "energy": 1571
+        },
+        {
+          "mode": "all_changed",
+          "work": 425829,
+          "fresh": 425829,
+          "buckets": 233,
+          "energy": 2134
+        }
+      ]
+    },
+    {
+      "kind": "T",
+      "d": 3,
+      "n": 64,
+      "edges": 84,
+      "factors": 148,
+      "width": 6,
+      "cells": 3802,
+      "fullWork": 11406,
+      "initial": 392,
+      "summary": {
+        "single": {
+          "n": 12,
+          "work": 20778,
+          "fresh": 136872,
+          "buckets": 60
+        },
+        "five": {
+          "n": 6,
+          "work": 27888,
+          "fresh": 68436,
+          "buckets": 76
+        },
+        "no_change": {
+          "n": 1,
+          "work": 0,
+          "fresh": 11406,
+          "buckets": 0
+        },
+        "all_changed": {
+          "n": 1,
+          "work": 11406,
+          "fresh": 11406,
+          "buckets": 64
+        }
+      },
+      "rows": [
+        {
+          "mode": "single",
+          "work": 27,
+          "fresh": 11406,
+          "buckets": 1,
+          "energy": 392
+        },
+        {
+          "mode": "single",
+          "work": 324,
+          "fresh": 11406,
+          "buckets": 2,
+          "energy": 392
+        },
+        {
+          "mode": "single",
+          "work": 243,
+          "fresh": 11406,
+          "buckets": 1,
+          "energy": 392
+        },
+        {
+          "mode": "single",
+          "work": 9,
+          "fresh": 11406,
+          "buckets": 1,
+          "energy": 392
+        },
+        {
+          "mode": "single",
+          "work": 729,
+          "fresh": 11406,
+          "buckets": 1,
+          "energy": 392
+        },
+        {
+          "mode": "single",
+          "work": 2874,
+          "fresh": 11406,
+          "buckets": 10,
+          "energy": 393
+        },
+        {
+          "mode": "single",
+          "work": 2793,
+          "fresh": 11406,
+          "buckets": 9,
+          "energy": 394
+        },
+        {
+          "mode": "single",
+          "work": 2874,
+          "fresh": 11406,
+          "buckets": 10,
+          "energy": 395
+        },
+        {
+          "mode": "single",
+          "work": 5088,
+          "fresh": 11406,
+          "buckets": 12,
+          "energy": 397
+        },
+        {
+          "mode": "single",
+          "work": 5061,
+          "fresh": 11406,
+          "buckets": 11,
+          "energy": 398
+        },
+        {
+          "mode": "single",
+          "work": 729,
+          "fresh": 11406,
+          "buckets": 1,
+          "energy": 398
+        },
+        {
+          "mode": "single",
+          "work": 27,
+          "fresh": 11406,
+          "buckets": 1,
+          "energy": 398
+        },
+        {
+          "mode": "five",
+          "work": 4860,
+          "fresh": 11406,
+          "buckets": 10,
+          "energy": 398
+        },
+        {
+          "mode": "five",
+          "work": 1998,
+          "fresh": 11406,
+          "buckets": 8,
+          "energy": 398
+        },
+        {
+          "mode": "five",
+          "work": 5493,
+          "fresh": 11406,
+          "buckets": 17,
+          "energy": 400
+        },
+        {
+          "mode": "five",
+          "work": 7005,
+          "fresh": 11406,
+          "buckets": 17,
+          "energy": 402
+        },
+        {
+          "mode": "five",
+          "work": 7074,
+          "fresh": 11406,
+          "buckets": 16,
+          "energy": 402
+        },
+        {
+          "mode": "five",
+          "work": 1458,
+          "fresh": 11406,
+          "buckets": 8,
+          "energy": 402
+        },
+        {
+          "mode": "no_change",
+          "work": 0,
+          "fresh": 11406,
+          "buckets": 0,
+          "energy": 402
+        },
+        {
+          "mode": "all_changed",
+          "work": 11406,
+          "fresh": 11406,
+          "buckets": 64,
+          "energy": 550
+        }
+      ]
+    }
+  ],
+  "actualChecks": 1273
+}
+exit 0

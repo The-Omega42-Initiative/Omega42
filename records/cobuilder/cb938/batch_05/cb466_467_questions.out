@@ -1,0 +1,10 @@
+CB466 single H {3.169925001}
+CB466 pair conditional gains {3.169925: 216, 1.584963: 48, 0.0: 12} log2 9,3 3.169925 1.584963
+CB466 T=a mod3: determining singles 6 independent singles 18 pairs 153 jointly determine 144 remain independent 9
+CB466 distinct predicates 108 yes-set sizes {9}
+CB466 greedy minimax (own tie rule: smallest bitmask, bit = 9a+b) worst 12 mean 666 /81 hist {3: 1, 4: 5, 5: 9, 6: 9, 7: 9, 8: 9, 9: 9, 10: 10, 11: 12, 12: 8}
+CB466 lower bound: after 8 'no' answers >= 9 remain, need >= 4 more -> 12
+CB467 primitive targets mod 3 8 (singles,pairs) per target {(6, 267): 8}
+CB467 primitive targets mod 9 72 (singles,pairs) per target {(2, 229): 72}
+CB467 nontrivial splits of 9 values up to complement 255 balanced 4/5 126
+CB467 coordinate worst 4 coordinatewise hist {6: 49, 7: 28, 8: 4} mean 522 /81; arbitrary balanced hist {6: 47, 7: 34} mean 520 /81

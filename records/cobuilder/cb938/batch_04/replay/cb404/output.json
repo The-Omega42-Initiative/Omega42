@@ -1,0 +1,135 @@
+{
+  "rows": 20,
+  "correct": 20,
+  "same": 30,
+  "different": 160,
+  "correctSame": 30,
+  "correctDifferent": 160,
+  "lexSame": 0,
+  "lexDifferent": 160,
+  "abstentions": 6,
+  "unknown": 6,
+  "semanticClasses": 5,
+  "examples": [
+    {
+      "k": "all",
+      "s": "All A are B",
+      "m": 62769,
+      "expected": 62769
+    },
+    {
+      "k": "all",
+      "s": "Every A is B",
+      "m": 62769,
+      "expected": 62769
+    },
+    {
+      "k": "all",
+      "s": "Alle A is B",
+      "m": 62769,
+      "expected": 62769
+    },
+    {
+      "k": "all",
+      "s": "Tous les A sont B",
+      "m": 62769,
+      "expected": 62769
+    },
+    {
+      "k": "some",
+      "s": "Some A are B",
+      "m": 60576,
+      "expected": 60576
+    },
+    {
+      "k": "some",
+      "s": "At least one A is B",
+      "m": 60576,
+      "expected": 60576
+    },
+    {
+      "k": "some",
+      "s": "Sommige A is B",
+      "m": 60576,
+      "expected": 60576
+    },
+    {
+      "k": "some",
+      "s": "Certains A sont B",
+      "m": 60576,
+      "expected": 60576
+    },
+    {
+      "k": "none",
+      "s": "No A are B",
+      "m": 4959,
+      "expected": 4959
+    },
+    {
+      "k": "none",
+      "s": "Every A is not B",
+      "m": 4959,
+      "expected": 4959
+    },
+    {
+      "k": "none",
+      "s": "Geen A is B",
+      "m": 4959,
+      "expected": 4959
+    },
+    {
+      "k": "none",
+      "s": "Aucun A n’est B",
+      "m": 4959,
+      "expected": 4959
+    },
+    {
+      "k": "notall",
+      "s": "Not all A are B",
+      "m": 2766,
+      "expected": 2766
+    },
+    {
+      "k": "notall",
+      "s": "At least one A is not B",
+      "m": 2766,
+      "expected": 2766
+    },
+    {
+      "k": "notall",
+      "s": "Nie alle A is B nie",
+      "m": 2766,
+      "expected": 2766
+    },
+    {
+      "k": "notall",
+      "s": "Au moins un A n’est pas B",
+      "m": 2766,
+      "expected": 2766
+    },
+    {
+      "k": "reverse",
+      "s": "All B are A",
+      "m": 36015,
+      "expected": 36015
+    },
+    {
+      "k": "reverse",
+      "s": "Every B is A",
+      "m": 36015,
+      "expected": 36015
+    },
+    {
+      "k": "reverse",
+      "s": "Alle B is A",
+      "m": 36015,
+      "expected": 36015
+    },
+    {
+      "k": "reverse",
+      "s": "Tous les B sont A",
+      "m": 36015,
+      "expected": 36015
+    }
+  ]
+}

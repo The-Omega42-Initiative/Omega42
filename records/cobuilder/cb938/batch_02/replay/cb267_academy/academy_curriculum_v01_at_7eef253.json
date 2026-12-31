@@ -1,0 +1,333 @@
+{
+  "version": "0.1-proposed",
+  "title": "Omega42 Academy",
+  "levels": [
+    {
+      "name": "Beginner",
+      "lessons": [
+        {
+          "id": "B01",
+          "title": "What is Omega42?",
+          "prerequisite": null,
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B02",
+          "title": "Numbers, digital roots and residues",
+          "prerequisite": "B01",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B03",
+          "title": "The Fibonacci rule",
+          "prerequisite": "B02",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B04",
+          "title": "State pairs and the Still Point",
+          "prerequisite": "B03",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B05",
+          "title": "Generate the canonical 24-cycle",
+          "prerequisite": "B04",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B06",
+          "title": "The antipode and reversal",
+          "prerequisite": "B05",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B07",
+          "title": "The 81-state surface and five orbits",
+          "prerequisite": "B06",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B08",
+          "title": "The Construct and Domain Zero",
+          "prerequisite": "B07",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B09",
+          "title": "The Human Aperture: observation and interpretation",
+          "prerequisite": "B08",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B10",
+          "title": "Coherence, congruence and resonance",
+          "prerequisite": "B09",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B11",
+          "title": "Human Striker and AI Navigator",
+          "prerequisite": "B10",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B12",
+          "title": "Your first TOME navigation",
+          "prerequisite": "B11",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B13",
+          "title": "Reading the Lexicon and checking a claim",
+          "prerequisite": "B12",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        },
+        {
+          "id": "B14",
+          "title": "Beginner capstone: reproduce a cycle and explain its meaning",
+          "prerequisite": "B13",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "manual.html"
+        }
+      ]
+    },
+    {
+      "name": "Intermediate",
+      "lessons": [
+        {
+          "id": "I01",
+          "title": "Matrices and invertibility",
+          "prerequisite": "B14",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I02",
+          "title": "Golden ratio and quadratic norm",
+          "prerequisite": "I01",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I03",
+          "title": "Modular arithmetic and other primes",
+          "prerequisite": "I02",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I04",
+          "title": "The 3-adic depth tower",
+          "prerequisite": "I03",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I05",
+          "title": "Construct X and 27-domain geometry",
+          "prerequisite": "I04",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I06",
+          "title": "Aperture fibres and observability",
+          "prerequisite": "I05",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I07",
+          "title": "Spectral architecture",
+          "prerequisite": "I06",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I08",
+          "title": "Coherence calculus and invariant fields",
+          "prerequisite": "I07",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I09",
+          "title": "Reversible memory and structural information",
+          "prerequisite": "I08",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I10",
+          "title": "Penrose geometry and structural analogies",
+          "prerequisite": "I09",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I11",
+          "title": "OmegaSL and executable instruments",
+          "prerequisite": "I10",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I12",
+          "title": "Question reframing and semantic limitations",
+          "prerequisite": "I11",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I13",
+          "title": "Evidence classes and independent verification",
+          "prerequisite": "I12",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        },
+        {
+          "id": "I14",
+          "title": "Intermediate capstone: reconstruct a state and verify a theorem",
+          "prerequisite": "I13",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "mathematics.html"
+        }
+      ]
+    },
+    {
+      "name": "Advanced",
+      "lessons": [
+        {
+          "id": "A01",
+          "title": "Finite fields and native symmetries",
+          "prerequisite": "I14",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A02",
+          "title": "Holonomy and relational geometry",
+          "prerequisite": "A01",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A03",
+          "title": "Native dynamics and response spectra",
+          "prerequisite": "A02",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A04",
+          "title": "Unification programme: verified results and open bridges",
+          "prerequisite": "A03",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A05",
+          "title": "Consciousness and existence: philosophy versus evidence",
+          "prerequisite": "A04",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A06",
+          "title": "Structural reasoning beyond the native domain",
+          "prerequisite": "A05",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A07",
+          "title": "Adaptive inquiry and error-control codes",
+          "prerequisite": "A06",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A08",
+          "title": "ΩCHI and collective human intention",
+          "prerequisite": "A07",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A09",
+          "title": "ΩARD and research continuity",
+          "prerequisite": "A08",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A10",
+          "title": "TOME qualification and controlled benchmarks",
+          "prerequisite": "A09",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A11",
+          "title": "Speculation, counterexamples and research design",
+          "prerequisite": "A10",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A12",
+          "title": "Research ethics, human governance and provenance",
+          "prerequisite": "A11",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A13",
+          "title": "Independent reproduction and contribution",
+          "prerequisite": "A12",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        },
+        {
+          "id": "A14",
+          "title": "Advanced capstone: prepare a reproducible research submission",
+          "prerequisite": "A13",
+          "mode": "teach, demonstrate, practise, check, reflect",
+          "resource": "research-suite.html"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    "manual.html",
+    "mathematics.html",
+    "derivations.html",
+    "playground.html",
+    "lexicon.html",
+    "tome.html",
+    "observatory.html",
+    "construct-x.html",
+    "aperture.html",
+    "research-suite.html",
+    "omegasl.html",
+    "submit.html",
+    "consciousness.html",
+    "governance.html",
+    "evaluate.html"
+  ],
+  "notes": "Outline only; individual lesson bodies and keys require authoring and review. Level placement flexible. Separate proof, model, interpretation and empirical claim."
+}

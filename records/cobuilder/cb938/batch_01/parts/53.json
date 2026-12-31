@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "D commuting R and C give C24 x C9; D=RC order 72",
+ "significance": "LOW: finite group census",
+ "destination": "archive",
+ "note": "D census 1,10,27,81 cycles and group structure reproduced.",
+ "investigation": "sync",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

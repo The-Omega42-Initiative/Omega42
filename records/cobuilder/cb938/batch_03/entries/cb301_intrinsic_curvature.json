@@ -1,0 +1,45 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "K3,3 and prism distance matrices: distSum, histogram, changed pairs",
+   "stated": "21 each; nine 1, six 2; four pairs change (two 1->2, two 2->1)",
+   "recomputed": "21 each; nine 1 and six 2; changed (0,1) 2->1, (3,4) 2->1, (0,3) 1->2, (1,4) 1->2"
+  },
+  {
+   "statement": "augmented Forman per edge",
+   "stated": "K33 all -2; prism [1,-2,1,-2,1,1,1,-2,1]",
+   "recomputed": "identical (lexicographic edge order)"
+  },
+  {
+   "statement": "Ollivier numerators (3 kappa)",
+   "stated": "K33 all 0; prism [1,0,1,0,1,1,1,0,1]",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "unaugmented Forman",
+   "stated": "-2 on all edges in both",
+   "recomputed": "-2"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "240027 assertions",
+   "recomputed": "240027 checks"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "feedback vs open-loop schedules, 72 perturbations within 15 steps",
+   "reason": "seeded initial states not specified in the record"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cubic_graphs.py",
+  "records/cobuilder/cb938/batch_03/replay/intrinsic_curvature_cb301/omega_intrinsic_curvature_cb301.js"
+ ],
+ "contribution": "C conventional discrete curvature applied to the chosen graph pair",
+ "superseded_by": "CB-308 (triangle cost equals curvature, B-13)",
+ "significance": "LOW: standard curvature values; measure choice matters",
+ "destination": "P0115 exceptional geometry",
+ "prior": ""
+}

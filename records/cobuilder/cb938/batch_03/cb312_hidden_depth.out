@@ -1,0 +1,1 @@
+{"lifts": 531441, "allDistinct": 60480, "changes": 24192, "pctAll": 4.552151602906061, "fracDistinct": 0.4, "involution_ok": 531441, "example": {"y": [69, 42, 4, 15, 12, 1], "h": 18390}, "unchanged_example": [[9, 9, 9, 9, 9, 9], 4060]}

@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "phase 12: native fixed, quotient fixed, false lifts",
+   "stated": "1, 41, 80",
+   "recomputed": "1, 41, 80"
+  },
+  {
+   "statement": "phase 24",
+   "stated": "81, 41, 0",
+   "recomputed": "81, 41, 0"
+  },
+  {
+   "statement": "selftest",
+   "stated": "159 controls",
+   "recomputed": "PASS both modes (replay)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/ard_v03/"
+ ],
+ "contribution": "D false lifts of quotient closure (sharpens CB-214); P route selection",
+ "significance": "LOW: finite census",
+ "destination": "archive",
+ "note": "",
+ "investigation": "ard_v03",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

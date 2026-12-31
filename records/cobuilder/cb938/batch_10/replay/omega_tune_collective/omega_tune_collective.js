@@ -1,0 +1,3 @@
+function audit(){let mod=x=>(x%9+9)%9,T=([a,b])=>[b,mod(a+b)],inv=([a,b])=>[mod(b-a),a],transport=(x,j)=>{for(let i=0;i<j;i++)x=inv(x);return x.join(",")},forward=(x,j)=>{for(let i=0;i<j;i++)x=T(x);return x},ph=[0,5,12],pass=0;for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let f=0;f<3;f++)for(let c=0;c<9;c++)for(let d=0;d<9;d++){if(a===c&&b===d)continue;let v=ph.map((j,i)=>transport(forward(i===f?[c,d]:[a,b],j),j)),winner=v.find(x=>v.filter(y=>y===x).length>=2);if(winner!==[a,b].join(","))throw Error("failure");pass++}return {pass,sharedFaultExample:[1,1,0],twoSourceAmbiguity:true}}
+module.exports={audit};
+if(require.main===module)console.log(audit());

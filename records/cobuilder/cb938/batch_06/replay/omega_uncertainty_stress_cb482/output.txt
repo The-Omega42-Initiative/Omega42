@@ -1,0 +1,91 @@
+{
+  "old": {
+    "n": 7,
+    "cleanAndSingle": 41553,
+    "distance": 3,
+    "hist": {
+      "correct": 0,
+      "wrong": 42,
+      "reject": 1302
+    },
+    "witness": {
+      "word": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wrong": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "predicted": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    "weight3": 14
+  },
+  "extra": [],
+  "found": [
+    [
+      1,
+      5
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      7,
+      5
+    ]
+  ],
+  "attempts": 217,
+  "improved": {
+    "n": 8,
+    "cleanAndSingle": 47385,
+    "distance": 4,
+    "hist": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 1792
+    },
+    "witness": null,
+    "weight3": 0
+  },
+  "allOldDouble": 979776,
+  "allOldWrong": 30618,
+  "allNewDouble": 1306368
+}
+exit 0

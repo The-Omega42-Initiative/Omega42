@@ -1,0 +1,4 @@
+area slugs 23
+register entries 5 [('DF-001', '2026-11-20', ['Mathematics', 'Human existence']), ('DF-002', '2026-11-20', ['Mathematics']), ('DF-003', '2026-11-20', ['Consciousness', 'Speculation']), ('DF-004', '2026-11-20', ['Mathematics', 'Speculation']), ('DF-005', '2026-11-20', ['Mathematics', 'Symbolism'])]
+labels ['Consciousness', 'Human existence', 'Mathematics', 'Speculation', 'Symbolism']
+exact area/slug matches 0 entries dated 2026-12-09 0

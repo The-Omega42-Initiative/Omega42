@@ -1,0 +1,3 @@
+function profile(edges){if(!Array.isArray(edges)||edges.some(e=>!Array.isArray(e)||e.length!==3||e.some(v=>typeof v!=="string"||!v)))throw Error("typed triples required");let nodes=[...new Set(edges.flatMap(([s,r,t])=>[s,t]))].sort(),relations=[...new Set(edges.map(e=>e[1]))].sort();let key=e=>JSON.stringify(e);let triples=[...new Set(edges.map(key))].sort();let channels=relations.map(r=>({relation:r,matrix:nodes.map(s=>nodes.map(t=>Number(triples.includes(key([s,r,t])))))}));return {nodes,triples,channels}}
+function compare(a,b){let A=profile(a),B=profile(b),x=new Set(A.triples),y=new Set(B.triples);return {equal:A.triples.join("\n")===B.triples.join("\n"),removed:[...x].filter(t=>!y.has(t)),added:[...y].filter(t=>!x.has(t))}}
+module.exports={profile,compare};

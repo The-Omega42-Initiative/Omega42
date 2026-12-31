@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-178 (orbit lengths)",
+ "recomputed": [
+  {
+   "statement": "seed orbit lengths k=1..5",
+   "stated": "8,24,72,216,648",
+   "recomputed": "8,24,72,216,648"
+  },
+  {
+   "statement": "Singer orbit of g on F27*",
+   "stated": "26 distinct",
+   "recomputed": "26"
+  },
+  {
+   "statement": "translation+Singer invariant graph",
+   "stated": "K27, degree 26",
+   "recomputed": "26 nonzero differences in one orbit"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py"
+ ],
+ "contribution": "O native locality obstruction (F-30): no bounded-degree connected Cayley family invariant under translations and A",
+ "significance": "HIGH: exact negative boundary for gate G2, ratified as F-30",
+ "destination": "P0108 unification paper",
+ "note": "Orbit part already verified in CB-178; F27 part recomputed here. Correction note 551888 is right.",
+ "investigation": "locality_obstruction",
+ "not_recomputed": [],
+ "superseded_by": ""
+}

@@ -1,0 +1,58 @@
+{
+  "checks": 229,
+  "received": 106,
+  "verifiedClaims": 4,
+  "rejected": 100,
+  "hypotheses": 1,
+  "firstStatus": "FINITE_OBLIGATIONS_MET",
+  "afterWithdrawal": "PROVISIONAL_INCOMPLETE",
+  "afterRepair": "FINITE_OBLIGATIONS_MET",
+  "truth": {
+    "exact": {
+      "support": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "prediction": [
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "oneError": {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "count": 15
+    }
+  },
+  "sourceCountAfterRepair": 106
+}
+exit 0

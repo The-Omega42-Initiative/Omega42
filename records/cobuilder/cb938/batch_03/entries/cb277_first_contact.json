@@ -1,0 +1,36 @@
+{
+ "verdict": "PARTLY AGREES",
+ "prior": "",
+ "recomputed": [
+  {
+   "statement": "F-21 binary census over 255 masks (digit 8 fixed out)",
+   "stated": "{9:24,10:30,11:12,14:42,17:12}",
+   "recomputed": "{9:24,10:30,11:12,14:42,17:12}; 120 successful masks"
+  },
+  {
+   "statement": "best mask and length",
+   "stated": "mask 29, n=9",
+   "recomputed": "mask 29 = digits {0,2,3,4}, n=9"
+  },
+  {
+   "statement": "instrument replay (node)",
+   "stated": "checks 256",
+   "recomputed": "checks 256, same census"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "llms.txt divergence, 39 homepage headings, retrieval failures",
+   "reason": "website/administrative observations, not mathematics"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb277_f21_census.py",
+  "records/cobuilder/cb938/batch_03/replay/cb277/omega_first_contact_cb277.js"
+ ],
+ "note": "Reading used: observe [first coordinate of T^t(a,b) in S] at t=0..n-1. Claude CB-278 had only referenced the verified F-21 finding; first-contact proposals applied in CB-280.",
+ "contribution": "P PenTOME/website (first-contact gateway) with C reproduction of F-21",
+ "superseded_by": "CB-278, CB-280",
+ "significance": "LOW: reproduction of a known finding plus website proposals",
+ "destination": "website"
+}

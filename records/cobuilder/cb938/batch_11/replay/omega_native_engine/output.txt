@@ -1,0 +1,8 @@
+{
+  results: [
+    { k: 1, fixtures: 3, queries: 9 },
+    { k: 2, fixtures: 9, queries: 81 },
+    { k: 3, fixtures: 27, queries: 729 }
+  ],
+  budget: 'PASS'
+}

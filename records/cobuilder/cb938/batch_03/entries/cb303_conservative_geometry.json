@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-304 and CB-308 (partial)",
+ "recomputed": [
+  {
+   "statement": "cycle census per sector E=0..7 of the norm-exchange model (states, cycles, longest, switchSteps, switchCycles)",
+   "stated": "[15625,3907,4,0,0] [90625,12361,20,25000,4862] [225000,18882,60,100000,7868] [310000,19996,124,160000,10640] [256000,15872,60,128000,10176] [126720,6080,84,51200,3072] [34816,2560,28,8192,1024] [4096,1024,4,0,0]",
+   "recomputed": "all 40 numbers identical; bijection on 1,062,882 states; E conserved on every step"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "10746939 assertions",
+   "recomputed": "10746939 checks"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "rank 14 of the 14 degree<=2 monomial differences",
+   "reason": "already recomputed by Claude CB-304 (own Gaussian elimination), not redone"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb303_norm_exchange.py",
+  "records/cobuilder/cb938/batch_03/replay/conservative_geometry_cb303/omega_conservative_geometry_cb303.js"
+ ],
+ "note": "Model read as: A^2 on every cell; current-geometry edges in lexicographic order, pair gate on nonzero opposite-norm pairs (A on +, A^-1 on -); then vertex-0 gate flipping g. K3,3 = {0,1,2}|{3,4,5}, prism = K3,3 minus 03,14 plus 01,34. Sector populations (1+z)(5+4z)^6 were checked by Claude CB-308.",
+ "contribution": "O obstruction (no conserved quadratic) plus X construction (native norm exchange)",
+ "superseded_by": "CB-304 (B-10, B-12), CB-308 (curvature charge, B-13)",
+ "significance": "MEDIUM: exact obstruction and exact conserved exchange; chosen charge and gates",
+ "destination": "P0108 unification paper"
+}

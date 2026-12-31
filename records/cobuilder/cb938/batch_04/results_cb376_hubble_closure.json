@@ -1,0 +1,101 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "Gaussian discrepancy",
+   "stated": "5.00879 sigma",
+   "recomputed": "5.00879"
+  },
+  {
+   "statement": "s = 67.4/73",
+   "stated": ".9232876712",
+   "recomputed": "0.9232876712"
+  },
+  {
+   "statement": "target r*, rdrag",
+   "stated": "133.35044, 135.80638 Mpc",
+   "recomputed": "133.35044, 135.80638"
+  },
+  {
+   "statement": "extra fraction f = 1 - s^2",
+   "stated": ".1475398761",
+   "recomputed": "0.1475398761"
+  },
+  {
+   "statement": "diffusion/sound ratio increase 1/sqrt(s)-1",
+   "stated": "4.0714%",
+   "recomputed": "4.0714%"
+  },
+  {
+   "statement": "proxy r*, rdrag",
+   "stated": "144.336886, 147.023824",
+   "recomputed": "144.336886, 147.023824"
+  },
+  {
+   "statement": "three-bin acoustic weights p",
+   "stated": "(.1690324515,.2527766282,.5781909203)",
+   "recomputed": "(0.1690324515,0.2527766282,0.5781909203)"
+  },
+  {
+   "statement": "three-bin diffusion weights q",
+   "stated": "(.0025342703,.0446261144,.9528396153)",
+   "recomputed": "(0.0025342703,0.0446261144,0.9528396153)"
+  },
+  {
+   "statement": "required q.u/p.u = 1+s; max q_i/p_i",
+   "stated": "1.923287671; 1.647967102",
+   "recomputed": "1.923287671; 1.647967102"
+  },
+  {
+   "statement": "best rD/rs ratio at caps f = .2, .3",
+   "stated": "1.0250167, 1.0004673",
+   "recomputed": "1.0250167, 1.0004673"
+  },
+  {
+   "statement": "minimum cap for exact two-ruler match; start redshift",
+   "stated": ".3022598096712; z = 2604.059",
+   "recomputed": "0.3022598096712; z = 2604.059"
+  },
+  {
+   "statement": "Omega_m at fixed omega_m",
+   "stated": ".314787 -> .268343",
+   "recomputed": "0.314787 -> 0.268343"
+  },
+  {
+   "statement": "BAO z = .57 transverse, radial ratio (rdrag scaled by s)",
+   "stated": "1.018358, .964342",
+   "recomputed": "1.018358, 0.964342"
+  },
+  {
+   "statement": "S8 at sigma8 .811",
+   "stated": ".830746 -> .767018",
+   "recomputed": "0.830746 -> 0.767018"
+  },
+  {
+   "statement": "radiation-only Delta Neff",
+   "stated": "1.289274",
+   "recomputed": "1.289274"
+  },
+  {
+   "statement": "calibration-only magnitude shift",
+   "stated": ".173315",
+   "recomputed": "0.173315"
+  },
+  {
+   "statement": "F-21 one-bit distinct prefixes k=1..9",
+   "stated": "[2,4,8,16,31,54,70,79,81]",
+   "recomputed": "[2, 4, 8, 16, 31, 54, 70, 79, 81]"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb376_hubble.py",
+  "records/cobuilder/cb938/batch_04/replay/cb376/omega_horizon_closure_cb376.js"
+ ],
+ "not_recomputed": [
+  {
+   "statement": "physical adequacy (realistic recombination, CMB spectra, BBN, growth)",
+   "reason": "outside the stated proxy; the record itself excludes it"
+  }
+ ],
+ "note": "Own Gauss-Legendre quadrature in Python. BAO: flat model with radiation; transverse = (D_M/r_d) new/old, radial = (H r_d) new/old (equivalently (D_H/r_d) old/new); without radiation the transverse value is 1.018352 and the radial reading D_H/r_d gives 1.036966, so the stated values need this reading. Three-bin edges a = 1/10001 and 1/3501 taken from the instrument because the record does not state them. Instrument replayed under Node: 8 checks pass."
+}

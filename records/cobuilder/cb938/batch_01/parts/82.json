@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-269)",
+ "prior": "CB-269",
+ "contribution": "X chosen graph and selectors; O static covariance obstruction (even number of negative faces)",
+ "significance": "MEDIUM: exact obstruction for static sign holonomy",
+ "destination": "P0108 unification paper",
+ "note": "Checked over every elementary square depths 2-4; p(z)=(256z)^-1; selector census (2026-12-09_claude_academy_lexicon_verification.md, verify_cobuilder_2026_12_09_e.py).",
+ "investigation": "local_polar",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

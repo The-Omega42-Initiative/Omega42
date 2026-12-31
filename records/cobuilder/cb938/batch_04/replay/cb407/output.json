@@ -1,0 +1,228 @@
+{
+  "profile": [
+    {
+      "n": 2,
+      "min": 1,
+      "correct": 0
+    },
+    {
+      "n": 3,
+      "min": 2,
+      "correct": 0
+    },
+    {
+      "n": 4,
+      "min": 3,
+      "correct": 1
+    },
+    {
+      "n": 5,
+      "min": 3,
+      "correct": 1
+    },
+    {
+      "n": 6,
+      "min": 4,
+      "correct": 1
+    },
+    {
+      "n": 7,
+      "min": 5,
+      "correct": 2
+    },
+    {
+      "n": 8,
+      "min": 6,
+      "correct": 2
+    },
+    {
+      "n": 9,
+      "min": 6,
+      "correct": 2
+    },
+    {
+      "n": 10,
+      "min": 7,
+      "correct": 3
+    },
+    {
+      "n": 11,
+      "min": 8,
+      "correct": 3
+    },
+    {
+      "n": 12,
+      "min": 9,
+      "correct": 4
+    },
+    {
+      "n": 13,
+      "min": 9,
+      "correct": 4
+    },
+    {
+      "n": 14,
+      "min": 10,
+      "correct": 4
+    },
+    {
+      "n": 15,
+      "min": 11,
+      "correct": 5
+    },
+    {
+      "n": 16,
+      "min": 12,
+      "correct": 5
+    },
+    {
+      "n": 17,
+      "min": 12,
+      "correct": 5
+    },
+    {
+      "n": 18,
+      "min": 13,
+      "correct": 6
+    },
+    {
+      "n": 19,
+      "min": 14,
+      "correct": 6
+    },
+    {
+      "n": 20,
+      "min": 15,
+      "correct": 7
+    },
+    {
+      "n": 21,
+      "min": 15,
+      "correct": 7
+    },
+    {
+      "n": 22,
+      "min": 16,
+      "correct": 7
+    },
+    {
+      "n": 23,
+      "min": 17,
+      "correct": 8
+    },
+    {
+      "n": 24,
+      "min": 18,
+      "correct": 8
+    }
+  ],
+  "hist": {
+    "18": 324,
+    "22": 2916
+  },
+  "cross": [
+    {
+      "law": [
+        1,
+        2
+      ],
+      "min": 0,
+      "zero": 1,
+      "canonical": 14,
+      "canonicalZero": 0
+    },
+    {
+      "law": [
+        2,
+        1
+      ],
+      "min": 0,
+      "zero": 1,
+      "canonical": 18,
+      "canonicalZero": 0
+    },
+    {
+      "law": [
+        8,
+        1
+      ],
+      "min": 0,
+      "zero": 1,
+      "canonical": 18,
+      "canonicalZero": 0
+    },
+    {
+      "law": [
+        1,
+        8
+      ],
+      "min": 0,
+      "zero": 1,
+      "canonical": 10,
+      "canonicalZero": 0
+    },
+    {
+      "law": [
+        8,
+        8
+      ],
+      "min": 0,
+      "zero": 1,
+      "canonical": 18,
+      "canonicalZero": 0
+    }
+  ],
+  "bestSingleProbe": 6,
+  "bestProbes": [
+    [
+      2,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "distinguishingProbePairs": 2442,
+  "totalProbePairs": 3240
+}

@@ -1,0 +1,41 @@
+3 {
+  n: 27,
+  recovered: 27,
+  corrected: 27,
+  blindZero: 9,
+  disabled: 9,
+  offsetCorrect: 0,
+  mimicMatch: 27,
+  interventionSeparates: 27
+}
+9 {
+  n: 729,
+  recovered: 729,
+  corrected: 729,
+  blindZero: 81,
+  disabled: 81,
+  offsetCorrect: 0,
+  mimicMatch: 729,
+  interventionSeparates: 729
+}
+27 {
+  n: 19683,
+  recovered: 19683,
+  corrected: 19683,
+  blindZero: 729,
+  disabled: 729,
+  offsetCorrect: 0,
+  mimicMatch: 19683,
+  interventionSeparates: 19683
+}
+81 {
+  n: 531441,
+  recovered: 531441,
+  corrected: 531441,
+  blindZero: 6561,
+  disabled: 6561,
+  offsetCorrect: 0,
+  mimicMatch: 531441,
+  interventionSeparates: 531441
+}
+exit 0

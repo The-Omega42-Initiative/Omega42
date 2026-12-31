@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_native_positive_cone.py
+exit 0
+--- stdout
+40401 10100
+
+--- stderr
+

@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_tome_release_patch.py --selftest
+exit 0
+--- stdout
+TOME RELEASE PATCH PASS: 7 source mutations; 3 malformed layers; 81 list/iterator fibers; 4 invalid observation controls; idempotence
+
+--- stderr
+

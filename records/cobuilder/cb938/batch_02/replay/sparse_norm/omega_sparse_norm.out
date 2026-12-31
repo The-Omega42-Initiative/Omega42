@@ -1,0 +1,7 @@
+depth 1 primitive 8 T cycles 1 period 8 quotient 4 degree 2 diameter 2
+depth 2 primitive 72 T cycles 3 period 24 quotient 36 degree 4 diameter 7
+depth 3 primitive 648 T cycles 9 period 72 quotient 324 degree 4 diameter 22
+depth 4 primitive 5832 T cycles 27 period 216 quotient 2916 degree 4 diameter 67
+depth 5 primitive 52488 T cycles 81 period 648 quotient 26244 degree 4 diameter 202
+SPARSE NORM PASS depths 1-5
+exit 0

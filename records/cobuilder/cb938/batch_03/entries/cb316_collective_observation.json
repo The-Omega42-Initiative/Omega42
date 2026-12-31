@@ -1,0 +1,56 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-317 (partial)",
+ "recomputed": [
+  {
+   "statement": "weighted weak-order compression",
+   "stated": "4683 representatives, weight sum 531441",
+   "recomputed": "4683, 531441"
+  },
+  {
+   "statement": "subsets reaching the full ceiling",
+   "stated": "any 9 suffice (10 subsets), no 8; full set 1",
+   "recomputed": "k=9: 10, k=10: 1, k<=8: 0"
+  },
+  {
+   "statement": "mean bits by subset size",
+   "stated": "k3 6.990783142648386, k4 8.085180371966397, k5 8.72836579925717, k6 9.097544790719942",
+   "recomputed": "6.990783142648364, 8.08518037196633, 8.72836579925707, 9.097544790719828"
+  },
+  {
+   "statement": "balanced pair masks 173/850",
+   "stated": "8.875050041689896 each, joint 9.497821725743282, shared 8.25227835763651, gain 0.6227716840533866",
+   "recomputed": "8.875050041689828, 9.497821725743066, 8.252278357636591, 0.6227716840532374"
+  },
+  {
+   "statement": "least-overlap pair 94/929",
+   "stated": "8.725806755274764 / 8.613577449293357, shared 7.841562478824837, gains 0.772 / 0.884",
+   "recomputed": "8.725806755274652 / 8.61357744929328, shared 7.841562478824866, gains 0.772 / 0.884"
+  },
+  {
+   "statement": "positive-report distribution",
+   "stated": "{0:100521, 4:143640, 6:226800, 10:60480}",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "strict majority (>=6) misses",
+   "stated": "143640 of 430920",
+   "recomputed": "143640 of 430920"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "17667 checks",
+   "recomputed": "17667"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb315_cb316_observation.py",
+  "records/cobuilder/cb938/batch_03/replay/collective_observation_cb316/omega_collective_observation_cb316.js"
+ ],
+ "note": "Entropy values agree to about 1e-12. Claude CB-317 had recounted the majority miss and derived the perspective law (10/6/4/0).",
+ "contribution": "P PenTOME capability (pooling versus voting benchmark)",
+ "superseded_by": "CB-317 (perspective law, B-18)",
+ "significance": "MEDIUM: exact counterexample to majority as evidence aggregation in this model",
+ "destination": "PenTOME pathway",
+ "not_recomputed": []
+}

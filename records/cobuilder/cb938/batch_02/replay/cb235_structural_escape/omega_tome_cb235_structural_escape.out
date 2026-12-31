@@ -1,0 +1,162 @@
+{
+  "checks": 80,
+  "runs": [
+    {
+      "K": 0,
+      "one": 36,
+      "pair": 36,
+      "exact": 36,
+      "flux": 12,
+      "oneEval": 2106,
+      "pairEval": 91854,
+      "exactEval": 78732
+    },
+    {
+      "K": 1,
+      "one": 48,
+      "pair": 48,
+      "exact": 48,
+      "flux": 12,
+      "oneEval": 2106,
+      "pairEval": 91854,
+      "exactEval": 78732
+    },
+    {
+      "K": 2,
+      "one": 108,
+      "pair": 108,
+      "exact": 60,
+      "flux": 12,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "K": 3,
+      "one": 108,
+      "pair": 108,
+      "exact": 72,
+      "flux": 12,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "K": 4,
+      "one": 108,
+      "pair": 108,
+      "exact": 72,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "K": 8,
+      "one": 108,
+      "pair": 108,
+      "exact": 72,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    }
+  ],
+  "trials": [
+    {
+      "seed": 1,
+      "K": 2,
+      "one": 144,
+      "pair": 144,
+      "exact": 120,
+      "flux": 6,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "seed": 2,
+      "K": 3,
+      "one": 102,
+      "pair": 102,
+      "exact": 102,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "seed": 3,
+      "K": 4,
+      "one": 120,
+      "pair": 120,
+      "exact": 102,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "seed": 4,
+      "K": 5,
+      "one": 102,
+      "pair": 102,
+      "exact": 84,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "seed": 5,
+      "K": 1,
+      "one": 96,
+      "pair": 96,
+      "exact": 96,
+      "flux": 6,
+      "oneEval": 648,
+      "pairEval": 39366,
+      "exactEval": 78732
+    },
+    {
+      "seed": 6,
+      "K": 2,
+      "one": 114,
+      "pair": 114,
+      "exact": 78,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "seed": 7,
+      "K": 3,
+      "one": 105,
+      "pair": 105,
+      "exact": 69,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    },
+    {
+      "seed": 8,
+      "K": 4,
+      "one": 138,
+      "pair": 138,
+      "exact": 84,
+      "flux": 0,
+      "oneEval": 162,
+      "pairEval": 13122,
+      "exactEval": 78732
+    }
+  ],
+  "summary": {
+    "singleExact": 2,
+    "pairExact": 2,
+    "trialCount": 8
+  },
+  "unsupported": "non-repeated profiles"
+}
+exit 0

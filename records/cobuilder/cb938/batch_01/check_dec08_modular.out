@@ -1,0 +1,43 @@
+antipodal_45: orders of 4 and 5 mod 9                            stated=(3, 6) recomputed=(3, 6) OK
+antipodal_45: A^12 = -I on 81 states                             stated=True recomputed=True OK
+antipodal_45: S5^3 = -I and S5 = -S4                             stated=(True, True) recomputed=(True, True) OK
+antipodal_45: N(ux) = u^2 N(x), u^2 = 7 mod 9 for u=4,5          stated=(True, 7, 7) recomputed=(True, 7, 7) OK
+antipodal_quotient: joint group size                             stated=72 recomputed=72 OK
+antipodal_quotient: A census / joint census                      stated=({1: 1, 8: 1, 24: 3}, {1: 1, 8: 1, 72: 1}) recomputed=({1: 1, 8: 1, 24: 3}, {1: 1, 8: 1, 72: 1}) OK
+antipodal_quotient: classes; A quotient census; joint quotient census stated=(41, {1: 1, 4: 1, 12: 3}, {1: 1, 4: 1, 36: 1}) recomputed=(41, {1: 1, 4: 1, 12: 3}, {1: 1, 4: 1, 36: 1}) OK
+ARD: phase 12 native fixed / quotient fixed / false lifts        stated=(1, 41, 80) recomputed=(1, 41, 80) OK
+ARD: phase 24 native fixed / quotient fixed / false lifts        stated=(81, 41, 0) recomputed=(81, 41, 0) OK
+ARD v02/v04: clock shift z (first 12 significant digits)         stated=1.09150970499E-18 recomputed=1.09150970499E-18 OK
+ARD v02: unit lbf*s conversion                                   stated=4.4482216152605 recomputed=4.4482216152605 OK
+IIP m=3: quotient classes; classes failing to lift for x=-x      stated=(5, 4) recomputed=(5, 4) OK
+IIP m=9: quotient classes; classes failing to lift for x=-x      stated=(41, 40) recomputed=(41, 40) OK
+IIP m=9: single A edge native / target assignments               stated=(81, 41) recomputed=(81, 41) OK
+CB-226: mod3 [[0,1],[1,2]] candidates; identity [[0,1],[0,2]]    stated=(9, 0) recomputed=(9, 0) OK
+CB-226: population (2,3) after two rounds                        stated=(19, 12) recomputed=(19, 12) OK
+CB-228: identity observations [(0,4),(1,7)] give [(4,7)]         stated=[(4, 7)] recomputed=[(4, 7)] OK
+CB-229 k=1: weight distribution; min 6*3^(k-1)                   stated=({6: 8}, 6) recomputed=({6: 8}, 6) OK
+CB-229 k=2: weight distribution; min 6*3^(k-1)                   stated=({18: 8, 22: 72}, 18) recomputed=({18: 8, 22: 72}, 18) OK
+CB-229 k=3: weight distribution; min 6*3^(k-1)                   stated=({54: 8, 66: 72, 70: 648}, 54) recomputed=({54: 8, 66: 72, 70: 648}, 54) OK
+CB-229 k=4: weight distribution; min 6*3^(k-1)                   stated=({162: 8, 198: 72, 210: 648, 214: 5832}, 162) recomputed=({162: 8, 198: 72, 210: 648, 214: 5832}, 162) OK
+CB-229 k=2: d(S)=|S|-max n_i over all 4095 subsets of first 12 phases stated=0 recomputed=0 OK
+CB-230: distinct union words mod 9                               stated=161 recomputed=161 OK
+CB-230: forward/reverse cross-distance counts                    stated={0: 1, 6: 8, 10: 72, 12: 96, 16: 288, 18: 320, 20: 1296, 22: 2880, 24: 1600} recomputed={0: 1, 6: 8, 10: 72, 12: 96, 16: 288, 18: 320, 20: 1296, 22: 2880, 24: 1600} OK
+CB-230: mod-3 base block distances                               stated={0: 1, 2: 8, 4: 24, 6: 32, 8: 16} recomputed={0: 1, 2: 8, 4: 24, 6: 32, 8: 16} OK
+CB-230: witness (0,3^(k-1)) cross distance 2*3^(k-1), k=1..6     stated=[True, True, True, True, True, True] recomputed=[True, True, True, True, True, True] OK
+CB-230: orbit lengths mod 9 (unknown origin fibers)              stated=[1, 8, 24, 24, 24] recomputed=[1, 8, 24, 24, 24] OK
+DNP: 12-step fixed source/quotient; 24-step                      stated=((1, 41), (81, 41)) recomputed=((1, 41), (81, 41)) OK
+DNP: triangle parity individually 3/3, jointly 0/8               stated=(3, 0) recomputed=(3, 0) OK
+DNP: N^2 mod 9 fibres                                            stated={0: 9, 1: 24, 4: 24, 7: 24} recomputed={0: 9, 1: 24, 4: 24, 7: 24} OK
+orientation tower k=1: joint <A,S4> orbit sizes                  stated={1: 1, 8: 1} recomputed={1: 1, 8: 1} OK
+orientation tower k=1: Q=(a^2,ab,b^2) fibres on primitive states all size 2 stated={2} recomputed={2} OK
+orientation tower k=2: joint <A,S4> orbit sizes                  stated={1: 1, 8: 1, 72: 1} recomputed={1: 1, 8: 1, 72: 1} OK
+orientation tower k=2: Q=(a^2,ab,b^2) fibres on primitive states all size 2 stated={2} recomputed={2} OK
+orientation tower k=3: joint <A,S4> orbit sizes                  stated={1: 1, 8: 1, 72: 1, 648: 1} recomputed={1: 1, 8: 1, 72: 1, 648: 1} OK
+orientation tower k=3: Q=(a^2,ab,b^2) fibres on primitive states all size 2 stated={2} recomputed={2} OK
+orientation tower k=4: joint <A,S4> orbit sizes                  stated={1: 1, 8: 1, 72: 1, 648: 1, 5832: 1} recomputed={1: 1, 8: 1, 72: 1, 648: 1, 5832: 1} OK
+orientation tower k=4: Q=(a^2,ab,b^2) fibres on primitive states all size 2 stated={2} recomputed={2} OK
+orientation tower: Q(0,0)=Q(3,0) mod 9                           stated=True recomputed=True OK
+orientation depth: classes of depth-normalized readout, k=1..5   stated=[5, 41, 365, 3281, 29525] recomputed=[5, 41, 365, 3281, 29525] OK
+orientation depth: phi^8 = 13 + 21 phi; (phi^8-1)/3 = 4 + 7 phi  stated=((13, 21), (4, 7)) recomputed=((13, 21), (4, 7)) OK
+orientation depth: pure-gauge square holonomy trivial (16 sign assignments) stated=True recomputed=True OK
+PBC: quotient loop length of (2,5); lifts after 12 and 24 steps  stated=(12, 0, 2) recomputed=(12, 0, 2) OK

@@ -1,0 +1,4 @@
+"use strict";
+function audit(){let T=([a,b])=>[b,(a+b)%9],J=([a,b])=>(a*a+a*b-b*b)**2%9,eq=(x,y)=>x[0]===y[0]&&x[1]===y[1],orbit=x=>{let z=x,s=[];do{s.push(z);z=T(z)}while(!eq(z,x));return s},out={strict:0,preserve:0,reachable:0,falseAccept:0,reversals:Array(24).fill(0),cumulativeNegative:Array(24).fill(0),fullCycleNonzero:0,example:null};for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let c=a+1;c<9;c++){let x=[a,b],y=[c,b];out.strict++;if(J(x)!==J(y))continue;out.preserve++;if(!orbit(x).some(z=>eq(z,y))){out.falseAccept++;continue}out.reachable++;let u=x,v=y,s=0,d=[];for(let t=0;t<24;t++){let g=v[0]-u[0];d.push(g);s+=g;if(g<0)out.reversals[t]++;if(s<0)out.cumulativeNegative[t]++;u=T(u);v=T(v)}if(s!==0)out.fullCycleNonzero++;if(!out.example&&d[2]<0)out.example={x,y,d}}return out}
+if(require.main===module)console.log(JSON.stringify(audit()));
+module.exports={audit};

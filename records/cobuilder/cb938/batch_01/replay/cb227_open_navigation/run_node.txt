@@ -1,0 +1,7 @@
+$ node omega_tome_cb227_open_navigation.js
+exit 0
+--- stdout
+CB227 PASS 307 controls
+
+--- stderr
+

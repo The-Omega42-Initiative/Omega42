@@ -1,0 +1,4 @@
+GRID PASS buses=14 edges=20 cycles=7 load_MW=259.0 slack_MW=219.0 dual_error=1.44e-15 balance_error=3.37e-15
+CLOCK GR-QM PASS z=1.0915097e-18 phase_rad=0.0294214967 published_deviation_sigma=0.577778 125 loop triples; cancellation and inconsistency controls
+APPLIED BENCHMARK PASS 2 cases; numerical and negative controls
+exit 0

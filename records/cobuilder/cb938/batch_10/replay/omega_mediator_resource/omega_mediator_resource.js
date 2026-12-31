@@ -1,0 +1,2 @@
+function audit(){let n=0,ok=0,cores=0;for(let R=0;R<=12;R++)for(let a=0;a<=12;a++)for(let b=0;b<=12;b++){let count=0;for(let x=a;x<=R;x++)for(let y=b;y<=R-x;y++)count++;let s=R-a-b;if(count!==(s<0?0:(s+1)*(s+2)/2))throw Error("count");n++;if(s>=0)ok++;else if(a<=R&&b<=R)cores++}return {n,ok,infeasible:n-ok,threeConstraintMinimalCores:cores}}
+module.exports={audit};if(require.main===module)console.log(audit());

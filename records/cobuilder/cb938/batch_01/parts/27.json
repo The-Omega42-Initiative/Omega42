@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "48 systems c=1..12, m=3..81: histograms and eligible counts",
+   "stated": "as listed",
+   "recomputed": "all 48 identical"
+  },
+  {
+   "statement": "nonzero states",
+   "stated": "88512",
+   "recomputed": "88512"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/fertility/"
+ ],
+ "contribution": "O/P fertility profile; decoy discrimination census",
+ "significance": "MEDIUM: shows c=0 mod 3 systems are not antipodal and many c share the Fibonacci census",
+ "destination": "archive",
+ "note": "Eligible = number of states whose orbit contains its antipode (reading used).",
+ "investigation": "fertility",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

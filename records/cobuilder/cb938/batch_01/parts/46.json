@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "ordered minors positive n=8,24,72",
+   "stated": "61720",
+   "recomputed": "61720 all positive"
+  },
+  {
+   "statement": "fan sums agree in each polygon",
+   "stated": "104",
+   "recomputed": "104 fans, one value per polygon (exact Fractions)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/positive_geometry/"
+ ],
+ "contribution": "C convex polygon as k=1,m=2 amplituhedron; X artificial phase cut",
+ "significance": "LOW: standard positive geometry",
+ "destination": "P0115 exceptional geometry",
+ "note": "Sample point: centroid plus a small rational shift.",
+ "investigation": "positive_geometry",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

@@ -1,0 +1,2 @@
+[{"k":8,"min":0,"median":1,"max":4,"never":0,"fail":0},{"k":12,"min":4,"median":5,"max":10,"never":0,"fail":0},{"k":16,"min":8,"median":9,"max":13,"never":0,"fail":0},{"k":20,"min":12,"median":13,"max":16,"never":0,"fail":0},{"k":24,"min":16,"median":17,"max":20,"never":0,"fail":0}]
+exit=0

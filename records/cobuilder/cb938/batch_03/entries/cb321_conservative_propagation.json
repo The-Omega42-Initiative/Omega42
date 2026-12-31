@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-322)",
+ "prior": "CB-322",
+ "note": "Claude CB-322 replayed 671,722 checks, reproduced the cube census (1,0,45,120,315,360,183 in closed form), generalized it to every finite group, and corrected the ladder scope to P_links = ord(h) * P_holonomy.",
+ "contribution": "X construction plus O obstruction (no isolated flux, Bianchi)",
+ "superseded_by": "CB-322 group-universal closure (B-20)",
+ "significance": "MEDIUM: exact ballistic transport and cube obstruction in a chosen model",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

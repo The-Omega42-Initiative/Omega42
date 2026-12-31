@@ -1,0 +1,6 @@
+### omega_directed_time 
+8 shift error 9.49752263090408e-16 antipode coefficient 0.3926990816987241 range 4
+24 shift error 5.405880300823937e-15 antipode coefficient 0.1308996938995748 range 12
+### omega_directed_time -O
+8 shift error 9.49752263090408e-16 antipode coefficient 0.3926990816987241 range 4
+24 shift error 5.405880300823937e-15 antipode coefficient 0.1308996938995748 range 12

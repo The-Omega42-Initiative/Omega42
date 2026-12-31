@@ -1,0 +1,40 @@
+{
+ "verdict": "PARTLY AGREES",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb407_cb415_codes.py",
+  "records/cobuilder/cb938/batch_04/replay/cb408/omega_tower_distance_cb408.js"
+ ],
+ "recomputed": [
+  {
+   "statement": "distance spectra k=1..4",
+   "stated": "k1 6:8; k2 18:8,22:72; k3 54:8,66:72,70:648; k4 162:8,198:72,210:648,214:5832",
+   "recomputed": "{1: {6: 8}, 2: {18: 8, 22: 72}, 3: {54: 8, 66: 72, 70: 648}, 4: {162: 8, 198: 72, 210: 648, 214: 5832}}"
+  },
+  {
+   "statement": "zero readings = 2*3^v for every nonzero difference, k=1..4",
+   "stated": "yes",
+   "recomputed": "True"
+  },
+  {
+   "statement": "minimum distance 6*3^(k-1); correction radius 3^k-1",
+   "stated": "6,18,54,162; 2,8,26,80",
+   "recomputed": "k1 d=6 r=2; k2 d=18 r=8; k3 d=54 r=26; k4 d=162 r=80"
+  },
+  {
+   "statement": "differences of valuation v number 8*9^(k-v-1) (pair multiplicity q^2*8*9^(k-v-1)/2)",
+   "stated": "yes",
+   "recomputed": "True"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "all-depth proof (rank of apparition 4*3^(j-1))",
+   "reason": "symbolic; checked only for k<=4"
+  },
+  {
+   "statement": "RLHF provenance methodology and proposed study",
+   "reason": "not computable; no experiment run"
+  }
+ ],
+ "note": "Instrument replayed under Node (exit 0)."
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "interpretation": {
+      "alternatives": [],
+      "assumptions": [
+        "Type-zero golden root"
+      ],
+      "limitations": [
+        "Population recurrence, not physical space"
+      ],
+      "subproblem": "Determine exact search space"
+    },
+    "request": {
+      "input": {
+        "depth": 100
+      },
+      "operation": "pentome.population"
+    },
+    "response": {
+      "execution": "EXECUTED",
+      "native_response": {
+        "execution": "EXECUTED",
+        "operation": "population",
+        "result": {
+          "counts": [
+            453973694165307953197296969697410619233826,
+            734544867157818093234908902110449296423351
+          ],
+          "digital_roots": [
+            7,
+            1
+          ]
+        },
+        "trace": {
+          "contract": "depth 0..100; type-0/type-1 counts",
+          "request_sha256": "3e6b3054a2ea71a6b306ad65566203e430e7be09448faa6ae34cb40e81fa80fa",
+          "response_sha256": "9d1517e2c77607a83653af27587cc1ee85fd74078ff373781013fd4173f4de13",
+          "scope": "execution receipt, not independent proof"
+        },
+        "version": "0.3-candidate"
+      },
+      "operation": "pentome.population",
+      "receipt": {
+        "request_sha256": "d69bdec635b3d5858ca17dbe273f44f6c3e2060b8a756875953c94ed90c01b27",
+        "response_sha256": "1bce3811ffdd6ee82d8755a4e6caf0378c5887128e21aafc82e23bfc4072ba4f",
+        "scope": "integrity only; not proof or independent verification"
+      },
+      "version": "0.1-candidate"
+    },
+    "schema": "omega42.pentome.trace/0.1",
+    "sources": {
+      "omega_code_cb400.js": "afb60bb294885bf38d7261c6c457a53d7cdd583259c8bb99688cc6348098c04d",
+      "omega_dispatch_cb400.js": "81939c1cb33228f81a262d8a78c3c661419bdbc944268466f39136baf015cf91",
+      "omega_inquire_cb400.js": "22ab694038969ce6afe9706e337d9ec84dce6747a56bb16b26431eca77e20d4f",
+      "omega_observe_cb400.js": "a1e39505a21c295d020ee6edcab34b81aad7a9c4e57f1f169b0e381d711d4576",
+      "omega_realize_cb400.js": "288745d8942c140fd7eeb265cf0869a76e8563cced8d839a2fd11f8dfbfad229",
+      "pentome_candidate.py": "ae48c021d63acaf1bb72ce875ac404816a6a10bfb8f859876523d458c55377c0",
+      "pentome_candidate_v02.py": "3c47749a649e920acfdcc75636787d3eaa7a60b669c6c3f9466e7adbda1049d8",
+      "pentome_candidate_v03.py": "273e3b558e42f4fe70551cd288eaa883ad4111a669a9411adea95c299665e361",
+      "pentome_cyclotomic.py": "e4a108ecfb27fa51cc2950ea6e21bc221b2c9d55e56d8c0426d210de0ecae6d8",
+      "pentome_trace_cb509.py": "9c5bb567f11691573ce0527bfb08327d84ca92d79bb5dd7ba295b9929b7bfc7c",
+      "pentome_unified_cb508.py": "7aecf29097d514ee2c1417de49b1406047c1171a0ebf02875e2d3f682b7f213b"
+    },
+    "trace_sha256": "e86f72c812b96f16714e4581ca5e2bf2fcf0775b88d18453c9b4b9aa3c561840"
+  },
+  {
+    "interpretation": {
+      "alternatives": [
+        "Balanced binary partition"
+      ],
+      "assumptions": [
+        "Known baseline",
+        "Exact squared interval-sum and signed leaf oracle"
+      ],
+      "limitations": [
+        "Synthetic oracle; no real sensor; generator receives truth internally"
+      ],
+      "subproblem": "Locate four sparse anomalies"
+    },
+    "request": {
+      "input": {
+        "depth": 100,
+        "values": [
+          [
+            0,
+            7
+          ],
+          [
+            64853384880758279028185281385344374176260,
+            -11
+          ],
+          [
+            226986847082653976598648484848705309629258,
+            13
+          ],
+          [
+            453973694165307953197296969697410619233825,
+            -17
+          ]
+        ]
+      },
+      "operation": "pentome.residual"
+    },
+    "response": {
+      "execution": "EXECUTED",
+      "native_response": {
+        "execution": "EXECUTED",
+        "operation": "residual",
+        "result": {
+          "binary": {
+            "found": {
+              "0": 7,
+              "226986847082653976598648484848705309629258": 13,
+              "453973694165307953197296969697410619233825": -17,
+              "64853384880758279028185281385344374176260": -11
+            },
+            "oracle": "synthetic exact squared interval sums and signed leaf reads",
+            "reads": 552
+          },
+          "hierarchy": {
+            "found": {
+              "0": 7,
+              "226986847082653976598648484848705309629258": 13,
+              "453973694165307953197296969697410619233825": -17,
+              "64853384880758279028185281385344374176260": -11
+            },
+            "oracle": "synthetic exact squared interval sums and signed leaf reads",
+            "reads": 542
+          }
+        },
+        "trace": {
+          "contract": "known baseline; synthetic exact squared sums and signed leaf reads",
+          "request_sha256": "7ab4b63baf5f57ba80580bc93dd6a00aa9704746761f12d9328c68f7ca34921c",
+          "response_sha256": "4563df1a90a21296cf25ce9fb5390b271831c40d389007fa27eb7deb3d253dfd",
+          "scope": "execution receipt, not independent proof"
+        },
+        "version": "0.3-candidate"
+      },
+      "operation": "pentome.residual",
+      "receipt": {
+        "request_sha256": "f0e2b28223641843ea830a90e2709432e7e62f4403b6aa802d7ee87233ad8037",
+        "response_sha256": "92f33868363def7877a81760df67c6a6dc5af97d9be64b893ad0407a0d8f69c3",
+        "scope": "integrity only; not proof or independent verification"
+      },
+      "version": "0.1-candidate"
+    },
+    "schema": "omega42.pentome.trace/0.1",
+    "sources": {
+      "omega_code_cb400.js": "afb60bb294885bf38d7261c6c457a53d7cdd583259c8bb99688cc6348098c04d",
+      "omega_dispatch_cb400.js": "81939c1cb33228f81a262d8a78c3c661419bdbc944268466f39136baf015cf91",
+      "omega_inquire_cb400.js": "22ab694038969ce6afe9706e337d9ec84dce6747a56bb16b26431eca77e20d4f",
+      "omega_observe_cb400.js": "a1e39505a21c295d020ee6edcab34b81aad7a9c4e57f1f169b0e381d711d4576",
+      "omega_realize_cb400.js": "288745d8942c140fd7eeb265cf0869a76e8563cced8d839a2fd11f8dfbfad229",
+      "pentome_candidate.py": "ae48c021d63acaf1bb72ce875ac404816a6a10bfb8f859876523d458c55377c0",
+      "pentome_candidate_v02.py": "3c47749a649e920acfdcc75636787d3eaa7a60b669c6c3f9466e7adbda1049d8",
+      "pentome_candidate_v03.py": "273e3b558e42f4fe70551cd288eaa883ad4111a669a9411adea95c299665e361",
+      "pentome_cyclotomic.py": "e4a108ecfb27fa51cc2950ea6e21bc221b2c9d55e56d8c0426d210de0ecae6d8",
+      "pentome_trace_cb509.py": "9c5bb567f11691573ce0527bfb08327d84ca92d79bb5dd7ba295b9929b7bfc7c",
+      "pentome_unified_cb508.py": "7aecf29097d514ee2c1417de49b1406047c1171a0ebf02875e2d3f682b7f213b"
+    },
+    "trace_sha256": "15b4c64c4205c1041e447ddc0cceb2df5a64194c2d9e1aff5924b113d3454d1b"
+  },
+  {
+    "interpretation": {
+      "alternatives": [],
+      "assumptions": [
+        "Known golden subdivision"
+      ],
+      "limitations": [
+        "Affine geometry only"
+      ],
+      "subproblem": "Find exact geometric address"
+    },
+    "request": {
+      "input": {
+        "depth": 100,
+        "index": 226986847082653976598648484848705309629258
+      },
+      "operation": "pentome.retrieve"
+    },
+    "response": {
+      "execution": "EXECUTED",
+      "native_response": {
+        "execution": "EXECUTED",
+        "operation": "retrieve",
+        "result": {
+          "centroid": [
+            [
+              "116564156508602312223",
+              "-156387226615895591870/3"
+            ],
+            [
+              "1790786285572155152663/6",
+              "-266954657847579319583/2"
+            ]
+          ],
+          "kind": 0,
+          "vertices": [
+            [
+              [
+                "132280266575736760445/2",
+                "-59157533629028145897/2"
+              ],
+              [
+                "430476187570087900965",
+                "-192514803620333312304"
+              ]
+            ],
+            [
+              [
+                "462175553212054506786",
+                "-206691190904145030486"
+              ],
+              [
+                "430476187570087900965",
+                "-192514803620333312304"
+              ]
+            ],
+            [
+              [
+                "-357246433948231900679/2",
+                "159765462205527023129/2"
+              ],
+              [
+                "68881535291803548803/2",
+                "-30804759061404709533/2"
+              ]
+            ]
+          ]
+        },
+        "trace": {
+          "contract": "depth 0..100; zero-based valid index",
+          "request_sha256": "0ae288ec72884e2a38383f663939543db27459fe2a681852c87efd01f3fd2843",
+          "response_sha256": "71085f16e6ea7285812217d5f6f78604c7fca431d36569ca7e31ac33d61a303a",
+          "scope": "execution receipt, not independent proof"
+        },
+        "version": "0.3-candidate"
+      },
+      "operation": "pentome.retrieve",
+      "receipt": {
+        "request_sha256": "ebcd1afce8a0d24a9d3e0047da967631b4f71d1ee0d49b1ac97c5df6fcb76a9e",
+        "response_sha256": "b0631d663f5c572413fd6b82a122ac874f14034671040733a0f9b2b0eb112459",
+        "scope": "integrity only; not proof or independent verification"
+      },
+      "version": "0.1-candidate"
+    },
+    "schema": "omega42.pentome.trace/0.1",
+    "sources": {
+      "omega_code_cb400.js": "afb60bb294885bf38d7261c6c457a53d7cdd583259c8bb99688cc6348098c04d",
+      "omega_dispatch_cb400.js": "81939c1cb33228f81a262d8a78c3c661419bdbc944268466f39136baf015cf91",
+      "omega_inquire_cb400.js": "22ab694038969ce6afe9706e337d9ec84dce6747a56bb16b26431eca77e20d4f",
+      "omega_observe_cb400.js": "a1e39505a21c295d020ee6edcab34b81aad7a9c4e57f1f169b0e381d711d4576",
+      "omega_realize_cb400.js": "288745d8942c140fd7eeb265cf0869a76e8563cced8d839a2fd11f8dfbfad229",
+      "pentome_candidate.py": "ae48c021d63acaf1bb72ce875ac404816a6a10bfb8f859876523d458c55377c0",
+      "pentome_candidate_v02.py": "3c47749a649e920acfdcc75636787d3eaa7a60b669c6c3f9466e7adbda1049d8",
+      "pentome_candidate_v03.py": "273e3b558e42f4fe70551cd288eaa883ad4111a669a9411adea95c299665e361",
+      "pentome_cyclotomic.py": "e4a108ecfb27fa51cc2950ea6e21bc221b2c9d55e56d8c0426d210de0ecae6d8",
+      "pentome_trace_cb509.py": "9c5bb567f11691573ce0527bfb08327d84ca92d79bb5dd7ba295b9929b7bfc7c",
+      "pentome_unified_cb508.py": "7aecf29097d514ee2c1417de49b1406047c1171a0ebf02875e2d3f682b7f213b"
+    },
+    "trace_sha256": "2ce825329cd850c18a687b5a81c4f01fe5a0ef40a2037c53dadcba5fdaa3014b"
+  },
+  {
+    "interpretation": {
+      "alternatives": [
+        "Affine representation"
+      ],
+      "assumptions": [
+        "Same ordered subdivision"
+      ],
+      "limitations": [
+        "Same underlying topology"
+      ],
+      "subproblem": "Cross-representation check"
+    },
+    "request": {
+      "input": {
+        "depth": 100,
+        "index": 226986847082653976598648484848705309629258
+      },
+      "operation": "pentome.cyclotomic_retrieve"
+    },
+    "response": {
+      "execution": "EXECUTED",
+      "native_response": {
+        "execution": "EXECUTED",
+        "operation": "cyclotomic_retrieve",
+        "result": {
+          "basis": "1,z,z^2,z^3; z=exp(2*pi*i/5)",
+          "centroid_denominator": 3,
+          "centroid_numerator": [
+            -294784277401035430210,
+            -800863973542737958749,
+            312774453231791183740,
+            -983050676325655371966
+          ],
+          "kind": 0,
+          "vertices": [
+            [
+              -289310707138284171437,
+              -385029607240666624608,
+              59157533629028145897,
+              -563833457561393067372
+            ],
+            [
+              283837136875532912664,
+              -385029607240666624608,
+              413382381808290060972,
+              -209608609382131152297
+            ],
+            [
+              -289310707138284171437,
+              -30804759061404709533,
+              -159765462205527023129,
+              -209608609382131152297
+            ]
+          ]
+        },
+        "trace": {
+          "contract": "depth 0..100; integer coefficients in fifth-root ring",
+          "request_sha256": "412cf3f05016227fed2292c46da7f6dde62e59cab3bb9a9a9b036b26bc3f8c20",
+          "response_sha256": "6d4d15be7b030e3e9da0735056613dc532ad8b4ee0b36ce39fa228876fdab79b",
+          "scope": "execution receipt, not independent proof"
+        },
+        "version": "0.3-candidate"
+      },
+      "operation": "pentome.cyclotomic_retrieve",
+      "receipt": {
+        "request_sha256": "e4f745f3c65c7aec5107eeb2223816d5308be912aee2ca927bb7b6143e858713",
+        "response_sha256": "4e4fb1e318cbe69d0d2095a40656840a05c844706882a44d2cede3f3bec26da6",
+        "scope": "integrity only; not proof or independent verification"
+      },
+      "version": "0.1-candidate"
+    },
+    "schema": "omega42.pentome.trace/0.1",
+    "sources": {
+      "omega_code_cb400.js": "afb60bb294885bf38d7261c6c457a53d7cdd583259c8bb99688cc6348098c04d",
+      "omega_dispatch_cb400.js": "81939c1cb33228f81a262d8a78c3c661419bdbc944268466f39136baf015cf91",
+      "omega_inquire_cb400.js": "22ab694038969ce6afe9706e337d9ec84dce6747a56bb16b26431eca77e20d4f",
+      "omega_observe_cb400.js": "a1e39505a21c295d020ee6edcab34b81aad7a9c4e57f1f169b0e381d711d4576",
+      "omega_realize_cb400.js": "288745d8942c140fd7eeb265cf0869a76e8563cced8d839a2fd11f8dfbfad229",
+      "pentome_candidate.py": "ae48c021d63acaf1bb72ce875ac404816a6a10bfb8f859876523d458c55377c0",
+      "pentome_candidate_v02.py": "3c47749a649e920acfdcc75636787d3eaa7a60b669c6c3f9466e7adbda1049d8",
+      "pentome_candidate_v03.py": "273e3b558e42f4fe70551cd288eaa883ad4111a669a9411adea95c299665e361",
+      "pentome_cyclotomic.py": "e4a108ecfb27fa51cc2950ea6e21bc221b2c9d55e56d8c0426d210de0ecae6d8",
+      "pentome_trace_cb509.py": "9c5bb567f11691573ce0527bfb08327d84ca92d79bb5dd7ba295b9929b7bfc7c",
+      "pentome_unified_cb508.py": "7aecf29097d514ee2c1417de49b1406047c1171a0ebf02875e2d3f682b7f213b"
+    },
+    "trace_sha256": "21da5bb38e66b6c122bb768c58f0316c452829e662bd0672fa69b476158ae493"
+  },
+  {
+    "interpretation": {
+      "alternatives": [
+        "Other compatible repairs"
+      ],
+      "assumptions": [
+        "Connected complete graph",
+        "At most one changed observed edge"
+      ],
+      "limitations": [
+        "Only additive modular model"
+      ],
+      "subproblem": "Identify one inconsistent edge"
+    },
+    "request": {
+      "input": {
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            8
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "modulus": 9,
+        "repair": true,
+        "vertices": 6
+      },
+      "operation": "pentome.graph"
+    },
+    "response": {
+      "execution": "EXECUTED",
+      "native_response": {
+        "execution": "EXECUTED",
+        "operation": "graph",
+        "result": {
+          "component_count": 1,
+          "components": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "consistent": false,
+          "potential": [
+            0,
+            2,
+            5,
+            1,
+            7,
+            4
+          ],
+          "repair_scope": "one changed observed edge; only enumerated for inconsistent graph when requested; consistent does not imply fault-free",
+          "single_edge_repairs": [
+            {
+              "edge": 8,
+              "replacement": 2
+            }
+          ],
+          "solution_count": "0",
+          "violations": [
+            {
+              "edge": 8,
+              "residual": 6
+            }
+          ]
+        },
+        "trace": {
+          "contract": "modular differences; optional single-edge repair",
+          "request_sha256": "284b53e771a27b69fab7f1815dffb23d14466aa2a195b76c5cd7596e523eccbc",
+          "response_sha256": "7e9d7314e7c1a96242cff19ad2a987b0390d6423b3b91e75532f427e9fdc4019",
+          "scope": "execution receipt, not independent proof"
+        },
+        "version": "0.3-candidate"
+      },
+      "operation": "pentome.graph",
+      "receipt": {
+        "request_sha256": "00bad32aaaef2b29d0c89085fcfe59db751aed13fe221547c961a06eb2639471",
+        "response_sha256": "fea4d0df59ff7638bf179f4f2fd45124a7d02db4f3060893e25104b6e1c9a891",
+        "scope": "integrity only; not proof or independent verification"
+      },
+      "version": "0.1-candidate"
+    },
+    "schema": "omega42.pentome.trace/0.1",
+    "sources": {
+      "omega_code_cb400.js": "afb60bb294885bf38d7261c6c457a53d7cdd583259c8bb99688cc6348098c04d",
+      "omega_dispatch_cb400.js": "81939c1cb33228f81a262d8a78c3c661419bdbc944268466f39136baf015cf91",
+      "omega_inquire_cb400.js": "22ab694038969ce6afe9706e337d9ec84dce6747a56bb16b26431eca77e20d4f",
+      "omega_observe_cb400.js": "a1e39505a21c295d020ee6edcab34b81aad7a9c4e57f1f169b0e381d711d4576",
+      "omega_realize_cb400.js": "288745d8942c140fd7eeb265cf0869a76e8563cced8d839a2fd11f8dfbfad229",
+      "pentome_candidate.py": "ae48c021d63acaf1bb72ce875ac404816a6a10bfb8f859876523d458c55377c0",
+      "pentome_candidate_v02.py": "3c47749a649e920acfdcc75636787d3eaa7a60b669c6c3f9466e7adbda1049d8",
+      "pentome_candidate_v03.py": "273e3b558e42f4fe70551cd288eaa883ad4111a669a9411adea95c299665e361",
+      "pentome_cyclotomic.py": "e4a108ecfb27fa51cc2950ea6e21bc221b2c9d55e56d8c0426d210de0ecae6d8",
+      "pentome_trace_cb509.py": "9c5bb567f11691573ce0527bfb08327d84ca92d79bb5dd7ba295b9929b7bfc7c",
+      "pentome_unified_cb508.py": "7aecf29097d514ee2c1417de49b1406047c1171a0ebf02875e2d3f682b7f213b"
+    },
+    "trace_sha256": "f7488ae9800ed4247d6128ca15a7045e0e1e460ea771ab0f88e09e947857e54e"
+  },
+  {
+    "interpretation": {
+      "alternatives": [
+        "All three edges"
+      ],
+      "assumptions": [
+        "At most one changed observed edge"
+      ],
+      "limitations": [
+        "No independent anchor"
+      ],
+      "subproblem": "Challenge uniqueness under reduced evidence"
+    },
+    "request": {
+      "input": {
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ],
+        "modulus": 9,
+        "repair": true,
+        "vertices": 3
+      },
+      "operation": "pentome.graph"
+    },
+    "response": {
+      "execution": "EXECUTED",
+      "native_response": {
+        "execution": "EXECUTED",
+        "operation": "graph",
+        "result": {
+          "component_count": 1,
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "consistent": false,
+          "potential": [
+            0,
+            2,
+            8
+          ],
+          "repair_scope": "one changed observed edge; only enumerated for inconsistent graph when requested; consistent does not imply fault-free",
+          "single_edge_repairs": [
+            {
+              "edge": 0,
+              "replacement": 5
+            },
+            {
+              "edge": 1,
+              "replacement": 6
+            },
+            {
+              "edge": 2,
+              "replacement": 5
+            }
+          ],
+          "solution_count": "0",
+          "violations": [
+            {
+              "edge": 1,
+              "residual": 3
+            }
+          ]
+        },
+        "trace": {
+          "contract": "modular differences; optional single-edge repair",
+          "request_sha256": "65389f83073d38fd45e2454debd00e83b742356075a6e088ee94e78adde02e4c",
+          "response_sha256": "831a3efb013b0e7c1cb23c890a5e4726e233d1fe79a9565b00e5022a88ae1a2e",
+          "scope": "execution receipt, not independent proof"
+        },
+        "version": "0.3-candidate"
+      },
+      "operation": "pentome.graph",
+      "receipt": {
+        "request_sha256": "0489e43f14db5d960e14681a621ca6b58127581a93cdf2338c624d8b192a18c6",
+        "response_sha256": "0ee324d61f7239764d78163a3d271fd24678fd0514fad871b41d22772e4e6193",
+        "scope": "integrity only; not proof or independent verification"
+      },
+      "version": "0.1-candidate"
+    },
+    "schema": "omega42.pentome.trace/0.1",
+    "sources": {
+      "omega_code_cb400.js": "afb60bb294885bf38d7261c6c457a53d7cdd583259c8bb99688cc6348098c04d",
+      "omega_dispatch_cb400.js": "81939c1cb33228f81a262d8a78c3c661419bdbc944268466f39136baf015cf91",
+      "omega_inquire_cb400.js": "22ab694038969ce6afe9706e337d9ec84dce6747a56bb16b26431eca77e20d4f",
+      "omega_observe_cb400.js": "a1e39505a21c295d020ee6edcab34b81aad7a9c4e57f1f169b0e381d711d4576",
+      "omega_realize_cb400.js": "288745d8942c140fd7eeb265cf0869a76e8563cced8d839a2fd11f8dfbfad229",
+      "pentome_candidate.py": "ae48c021d63acaf1bb72ce875ac404816a6a10bfb8f859876523d458c55377c0",
+      "pentome_candidate_v02.py": "3c47749a649e920acfdcc75636787d3eaa7a60b669c6c3f9466e7adbda1049d8",
+      "pentome_candidate_v03.py": "273e3b558e42f4fe70551cd288eaa883ad4111a669a9411adea95c299665e361",
+      "pentome_cyclotomic.py": "e4a108ecfb27fa51cc2950ea6e21bc221b2c9d55e56d8c0426d210de0ecae6d8",
+      "pentome_trace_cb509.py": "9c5bb567f11691573ce0527bfb08327d84ca92d79bb5dd7ba295b9929b7bfc7c",
+      "pentome_unified_cb508.py": "7aecf29097d514ee2c1417de49b1406047c1171a0ebf02875e2d3f682b7f213b"
+    },
+    "trace_sha256": "6c85b0db6ca83ffbe455295b646111b126c5c4e4921c768b669e0d60f81cbd6c"
+  }
+]

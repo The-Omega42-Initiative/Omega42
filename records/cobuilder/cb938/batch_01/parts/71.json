@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "selftest",
+   "stated": "16 controls; 144 synthetic records",
+   "recomputed": "identical, both modes (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "trial outcomes",
+   "reason": "no model trials exist"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/cb225_trial_audit/"
+ ],
+ "contribution": "P trial audit instrument",
+ "significance": "LOW: infrastructure; trials not run",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "cb225_trial_audit",
+ "superseded_by": "",
+ "prior": ""
+}

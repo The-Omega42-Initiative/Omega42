@@ -1,0 +1,26 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "pentagrid vertices, steps, final classes, class vs vertex evaluations, means",
+   "stated": "1821, 6, 832, 2481 vs 10926, .4790541864/.5194947831/.0356769834",
+   "recomputed": "identical (replay, both modes)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "semantic labels and trust metrics",
+   "reason": "illustrative choices, not computable statements"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/pcg/"
+ ],
+ "contribution": "I semantic labels on a Penrose graph; P instrument",
+ "significance": "LOW: illustrative",
+ "destination": "archive",
+ "note": "Replay with python3 -E -s (sibling import).",
+ "investigation": "penrose_concept_geometry",
+ "superseded_by": "",
+ "prior": ""
+}

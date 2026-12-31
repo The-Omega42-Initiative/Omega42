@@ -1,0 +1,215 @@
+{
+  "orientation": {
+    "checks": 225,
+    "results": [
+      {
+        "k": 1,
+        "q": 3,
+        "nonzeroCycles": 1,
+        "plusMultiplicity": 1,
+        "minusMultiplicity": 1,
+        "minExtraRealDimensions": 2,
+        "hist": {
+          "1": 1,
+          "8": 1
+        }
+      },
+      {
+        "k": 2,
+        "q": 9,
+        "nonzeroCycles": 4,
+        "plusMultiplicity": 4,
+        "minusMultiplicity": 4,
+        "minExtraRealDimensions": 0,
+        "hist": {
+          "1": 1,
+          "8": 1,
+          "24": 3
+        }
+      },
+      {
+        "k": 3,
+        "q": 27,
+        "nonzeroCycles": 13,
+        "plusMultiplicity": 13,
+        "minusMultiplicity": 13,
+        "minExtraRealDimensions": 2,
+        "hist": {
+          "1": 1,
+          "8": 1,
+          "24": 3,
+          "72": 9
+        }
+      },
+      {
+        "k": 4,
+        "q": 81,
+        "nonzeroCycles": 40,
+        "plusMultiplicity": 40,
+        "minusMultiplicity": 40,
+        "minExtraRealDimensions": 0,
+        "hist": {
+          "1": 1,
+          "8": 1,
+          "24": 3,
+          "72": 9,
+          "216": 27
+        }
+      },
+      {
+        "k": 5,
+        "q": 243,
+        "nonzeroCycles": 121,
+        "plusMultiplicity": 121,
+        "minusMultiplicity": 121,
+        "minExtraRealDimensions": 2,
+        "hist": {
+          "1": 1,
+          "8": 1,
+          "24": 3,
+          "72": 9,
+          "216": 27,
+          "648": 81
+        }
+      }
+    ],
+    "covers": [
+      {
+        "h": 1,
+        "projective": 4,
+        "oriented": 8
+      },
+      {
+        "h": 2,
+        "projective": 12,
+        "oriented": 24
+      },
+      {
+        "h": 3,
+        "projective": 36,
+        "oriented": 72
+      },
+      {
+        "h": 4,
+        "projective": 108,
+        "oriented": 216
+      }
+    ]
+  },
+  "geometry": {
+    "checks": 79,
+    "minGap": 6,
+    "curved": 12,
+    "counts": [
+      3,
+      6,
+      12,
+      6
+    ],
+    "preferredEdgeEnergy": 36,
+    "fixed": [
+      {
+        "K": 0,
+        "initial": 108,
+        "final": 36,
+        "flux": 12,
+        "preferredEnergy": 36,
+        "updates": 12,
+        "certified": true
+      },
+      {
+        "K": 0.5,
+        "initial": 108,
+        "final": 42,
+        "flux": 12,
+        "preferredEnergy": 42,
+        "updates": 12,
+        "certified": true
+      },
+      {
+        "K": 1,
+        "initial": 108,
+        "final": 48,
+        "flux": 12,
+        "preferredEnergy": 48,
+        "updates": 12,
+        "certified": true
+      },
+      {
+        "K": 2,
+        "initial": 108,
+        "final": 108,
+        "flux": 0,
+        "preferredEnergy": 60,
+        "updates": 0,
+        "certified": false
+      },
+      {
+        "K": 4,
+        "initial": 108,
+        "final": 108,
+        "flux": 0,
+        "preferredEnergy": 84,
+        "updates": 0,
+        "certified": false
+      },
+      {
+        "K": 8,
+        "initial": 108,
+        "final": 108,
+        "flux": 0,
+        "preferredEnergy": 132,
+        "updates": 0,
+        "certified": false
+      }
+    ],
+    "mobile": [
+      {
+        "K": 0,
+        "initial": 36,
+        "final": 36,
+        "flux": 12,
+        "swaps": 0,
+        "links": 0,
+        "localMinimum": true
+      },
+      {
+        "K": 0.5,
+        "initial": 42,
+        "final": 42,
+        "flux": 12,
+        "swaps": 0,
+        "links": 0,
+        "localMinimum": true
+      },
+      {
+        "K": 1,
+        "initial": 48,
+        "final": 48,
+        "flux": 12,
+        "swaps": 0,
+        "links": 0,
+        "localMinimum": true
+      },
+      {
+        "K": 2,
+        "initial": 60,
+        "final": 60,
+        "flux": 12,
+        "swaps": 0,
+        "links": 0,
+        "localMinimum": true
+      },
+      {
+        "K": 4,
+        "initial": 84,
+        "final": 84,
+        "flux": 12,
+        "swaps": 0,
+        "links": 0,
+        "localMinimum": true
+      }
+    ]
+  }
+}
+exit 0

@@ -1,0 +1,10 @@
+{"m":3,"e":0,"N":27,"I2":1.5849625007211534,"Ik":3.169925001442315,"threeRecordClasses":27,"disturbed":0,"disturbance":0}
+{"m":3,"e":1,"N":27,"I2":1.5849625007211534,"Ik":3.169925001442315,"threeRecordClasses":27,"disturbed":18,"disturbance":0.6666666666666666}
+{"m":3,"e":3,"N":27,"I2":1.5849625007211534,"Ik":3.169925001442315,"threeRecordClasses":27,"disturbed":0,"disturbance":0}
+{"m":9,"e":0,"N":729,"I2":3.169925001442323,"Ik":6.339850002884603,"threeRecordClasses":729,"disturbed":0,"disturbance":0}
+{"m":9,"e":1,"N":729,"I2":3.169925001442323,"Ik":6.339850002884603,"threeRecordClasses":729,"disturbed":648,"disturbance":0.8888888888888888}
+{"m":9,"e":3,"N":729,"I2":3.169925001442323,"Ik":6.339850002884603,"threeRecordClasses":729,"disturbed":486,"disturbance":0.6666666666666666}
+{"m":27,"e":0,"N":19683,"I2":4.754887502166099,"Ik":9.509775004324284,"threeRecordClasses":19683,"disturbed":0,"disturbance":0}
+{"m":27,"e":1,"N":19683,"I2":4.754887502166099,"Ik":9.509775004324284,"threeRecordClasses":19683,"disturbed":18954,"disturbance":0.9629629629629629}
+{"m":27,"e":3,"N":19683,"I2":4.754887502166099,"Ik":9.509775004324284,"threeRecordClasses":19683,"disturbed":17496,"disturbance":0.8888888888888888}
+exit=0

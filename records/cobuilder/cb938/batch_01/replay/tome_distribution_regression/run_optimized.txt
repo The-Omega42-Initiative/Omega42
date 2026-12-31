@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_tome_distribution_regression.py --selftest
+exit 0
+--- stdout
+ADAPTOR PASS 729 oracle comparisons; 3 boundary controls; 7 rejection controls; built-in selftest; SHA256 c218361cc8a76743ff3246f8ad95e6d2fa77fbffa5f560ff10e2c9620f5a3647
+
+--- stderr
+

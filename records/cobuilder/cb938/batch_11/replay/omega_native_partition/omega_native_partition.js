@@ -1,0 +1,2 @@
+function audit(){let out=[];for(let k=1;k<=4;k++){let n=3**k,N=n*n;for(let m of [1,2,3,6,9,27]){let loads=Array(m).fill(0),seen=new Set();for(let a=0;a<n;a++)for(let b=0;b<n;b++){let i=a*n+b,j=i%m;loads[j]++;seen.add(i)}if(seen.size!==N||Math.max(...loads)!==Math.ceil(N/m))throw Error("partition");out.push({k,m,N,max:Math.max(...loads),duplicateBaseline:m*N})}}return out}
+module.exports={audit};if(require.main===module)console.log(audit());

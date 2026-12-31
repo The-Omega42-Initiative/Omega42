@@ -1,0 +1,5 @@
+#include <cstdio>
+#include <vector>
+#include <algorithm>
+#include <cstdlib>
+int main(int argc,char**argv){int k=argc>1?atoi(argv[1]):7,q=1;for(int j=0;j<k;j++)q*=3;int N=q*q,P=8*q/3;std::vector<int> label(N,0),size(N,0),hitcount(N,0),newlabel(N,-1),hits,touched;size[0]=N;int g=1;int a=1,b=0,c=0,d=1;for(int t=0;t<P;t++){hits.clear();touched.clear();for(int v=1;v<q;v*=3){int x=a*v%q,y=c*v%q;for(int w=0;w<q;w++){int id=x*q+y,j=label[id];if(size[j]>1){hits.push_back(id);if(hitcount[j]++==0)touched.push_back(j);}x+=b;if(x>=q)x-=q;y+=d;if(y>=q)y-=q;}}for(int j:touched){if(hitcount[j]<size[j]){newlabel[j]=g;size[g++]=hitcount[j];size[j]-=hitcount[j];}else newlabel[j]=j;}for(int id:hits)label[id]=newlabel[label[id]];for(int j:touched){hitcount[j]=0;newlabel[j]=-1;}if(g==N){printf("k=%d N=%d prefix=%d\n",k,N,t+1);return 0;}if(g==N-1){int pair=-1;for(int j=0;j<g;j++)if(size[j]==2){pair=j;break;}printf("k=%d prefix=%d final pair:",k,t+1);for(int id=0;id<N;id++)if(label[id]==pair)printf(" (%d,%d)",id/q,id%q);puts("");}int aa=(b-a+q)%q,bb=a,cc=(d-c+q)%q,dd=c;a=aa;b=bb;c=cc;d=dd;}return 1;}

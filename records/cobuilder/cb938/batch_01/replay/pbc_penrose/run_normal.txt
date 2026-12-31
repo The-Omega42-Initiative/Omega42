@@ -1,0 +1,13 @@
+$ /usr/local/bin/python3 -I omega_pbc_penrose.py
+exit 0
+--- stdout
+Penrose V 3994 E 7850 regions 17 cross 1592 roots 28 sat 20
+ms setup/direct/cached/witness 2.8206 3.1012 0.3776 0.472
+periodic V 3969 E 7938 regions 13 cross 1560 roots 13 sat 20
+ms setup/direct/cached/witness 2.8052 2.9332 0.3592 0.4532
+random V 3994 E 7850 regions 98 cross 855 roots 125 sat 21
+ms setup/direct/cached/witness 3.5824 3.4721 0.2161 0.3721
+PBC PENROSE PASS 120 queries; 3 controls
+
+--- stderr
+

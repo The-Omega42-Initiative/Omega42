@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I omega_self_observation.py
+exit 0
+--- stdout
+8 information checks passed
+
+--- stderr
+

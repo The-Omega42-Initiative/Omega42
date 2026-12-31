@@ -1,0 +1,13 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "prior": "",
+ "contribution": "P publication administration",
+ "significance": "LOW: release request",
+ "destination": "archive",
+ "note": "Request to publish the philosophy papers; done in PR #25 (CB-174).",
+ "investigation": "urgent_philosophy_publication",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

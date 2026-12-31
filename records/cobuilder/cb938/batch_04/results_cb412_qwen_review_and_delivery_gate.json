@@ -1,0 +1,42 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "distinct reachable ordered source-target pairs; repeats; share of 6561",
+   "stated": "1793; 151; 27.328151%",
+   "recomputed": "1793; 151; 27.328151%"
+  },
+  {
+   "statement": "states by orbit length 1/8/24",
+   "stated": "1/8/72",
+   "recomputed": "1/8/72"
+  },
+  {
+   "statement": "binary equal-prior information gain .5/.5, .9/.1, .8/.6, 1/0",
+   "stated": "0, .5310044064, .0348515546, 1",
+   "recomputed": "0.0000000000, 0.5310044064, 0.0348515546, 1.0000000000"
+  },
+  {
+   "statement": "acceptance rate",
+   "stated": "1/81",
+   "recomputed": "1944/157464"
+  },
+  {
+   "statement": "delivery gate selftest (canonical_reference.py main blob 26d1729a)",
+   "stated": "32 checks, not executed by the author",
+   "recomputed": "PASS, fields 13, checks 32 (replay, python3 -I)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "Qwen hash failures (M209, M187, M190, Levinthal)",
+   "reason": "external, not reproduced"
+  }
+ ],
+ "note": "Coverage selector replayed under Node; delivery gate selftest replayed with the main-branch canonical_reference.py (blob hash matches the record). CB-610 also ran the selftest.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb403_cb412_ut_check.py",
+  "records/cobuilder/cb938/batch_04/replay/cb412/omega_cb412_coverage_selector.js",
+  "records/cobuilder/cb938/batch_04/replay/cb412_gate/omega_delivery_gate_cb412.py"
+ ]
+}

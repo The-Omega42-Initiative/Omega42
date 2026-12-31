@@ -1,0 +1,21 @@
+CB423 exact coeff -0.1 ordinary coeff 0.8
+CB423 formula check True
+CB423 SNR 2e-11 threshold 2.5e+41 Soai mean gain 125.78176719435496
+CB423 rt 6.5535876212602675 49.600647468715884
+CB424 twins upper<= 1000 35
+CB424 twins upper<= 10000 205
+CB424 twins upper<= 100000 1224
+CB424 twins upper<= 1000000 8169
+CB425 HL [13.53549, 45.7955, 214.21095, 1248.70882, 8248.03025, 58753.82048]
+CB424 lower mod 9 {5: 2788, 2: 2651, 8: 2729} plus (3,5)
+CB424 z 5 sectors(--,-+,+-,++) [25372, 25048, 25083, 24496] S 99999 L,R,C -841 -911 -263 (S-L-R+C)/4 25372 H 1.999883825315865
+CB424 z 101 sectors(--,-+,+-,++) [8160, 4193, 4234, 2315] S 18902 L,R,C -5804 -5886 2048 (S-L-R+C)/4 8160 H 1.8596105927728324
+CB424 Chen p+2<=1e6: twins 8169 semiprimes 21780 total 29949 signed 13611  (excluding p=2: 29948 )
+CB424 CRT witness 0 0 1667 1061 (5, 7) 11669
+CB424 mod18 examples [(5, 5, -1, -1), (23, 5, -1, 1), (77, 5, 1, -1), (185, 5, 1, 1)]
+CB425/428 coord classes [9, 24, 24, 24] maxfiber [5, 1, 1, 1] H(phase|obs) [1.550803373, 0.0, 0.0, 0.0]
+CB425/428 sqcoord classes [4, 11, 12, 12] maxfiber [10, 4, 2, 2] H(phase|obs) [2.697043998, 1.166666667, 1.0, 1.0]
+CB425/428 norm classes [2, 2, 2, 2] maxfiber [12, 12, 12, 12] H(phase|obs) [3.584962501, 3.584962501, 3.584962501, 3.584962501]
+CB428 weighted twin sum 19.39267358228622
+CB428 log2 7 2.807354922057604
+CB427 SNCA base .30*T1.5+.40*T2+.30*T3 0.4575

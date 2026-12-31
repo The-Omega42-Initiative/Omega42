@@ -1,0 +1,37 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "fixed q=243 D2 at r=4,8,16,32",
+   "stated": ".111199352, .1109237943, .1121123513, .117072994",
+   "recomputed": "identical (own FFT and own transverse-mode sum)"
+  },
+  {
+   "statement": "D3 and 8 pi r D3",
+   "stated": ".01030108488/1.035578003 ... .001259816789/1.013204780",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "script",
+   "stated": "GREEN SCALING PASS",
+   "recomputed": "PASS, identical both modes"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "q=27,81 windows and 2D/3D ratio rows",
+   "reason": "replay only (identical)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_green_scaling.py",
+  "records/cobuilder/cb938/batch_01/replay/green_scaling/"
+ ],
+ "contribution": "C lattice Green function asymptotics on chosen tori",
+ "significance": "LOW: standard; no physical gravity",
+ "destination": "archive",
+ "note": "Model read from records/findings/PROVISIONAL-2026-12-08-green-scaling.md.",
+ "investigation": "green_scaling",
+ "superseded_by": "",
+ "prior": ""
+}

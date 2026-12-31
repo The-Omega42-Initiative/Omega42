@@ -1,0 +1,10 @@
+{
+  thresholdChecks: 300,
+  periodic: [
+    { p: 8, minMargin: -1.007843137254902, failing: 2 },
+    { p: 24, minMargin: -1.0000001192092967, failing: 2 },
+    { p: 72, minMargin: -1, failing: 1 },
+    { p: 216, minMargin: -1, failing: 1 }
+  ]
+}
+exit=0

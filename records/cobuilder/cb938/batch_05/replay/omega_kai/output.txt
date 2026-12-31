@@ -1,0 +1,13 @@
+1 9 roundtrip and projection checks passed
+2 81 roundtrip and projection checks passed
+3 729 roundtrip and projection checks passed
+4 6561 roundtrip and projection checks passed
+resonance (0, 0, 0) (0, 0, 3)
+resonant response (0, 0, 0) (0, 0, 3)
+oscillation (0, 0, 1) (9, 0, 3)
+vibration (0, 0, 2) (18, 0, 3)
+frequency (0, 1, 0) (3, 0, 3)
+financial bank (1, 0, 0) (1, 0, 3)
+river bank (2, 0, 0) (2, 0, 3)
+Curated fixture only; no semantic benchmark or independent annotation.
+exit=0

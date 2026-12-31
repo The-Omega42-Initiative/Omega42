@@ -1,0 +1,63 @@
+[
+  {
+    "depth": 1,
+    "d": 3,
+    "operator_dimension": 9,
+    "period": 4,
+    "settings": 2,
+    "rank": 5,
+    "kernel": 4,
+    "horizontal_nonzero_visible": 0
+  },
+  {
+    "depth": 2,
+    "d": 9,
+    "operator_dimension": 81,
+    "period": 12,
+    "settings": 6,
+    "rank": 41,
+    "kernel": 40,
+    "horizontal_nonzero_visible": 0
+  },
+  {
+    "depth": 3,
+    "d": 27,
+    "operator_dimension": 729,
+    "period": 36,
+    "settings": 18,
+    "rank": 365,
+    "kernel": 364,
+    "horizontal_nonzero_visible": 0
+  },
+  {
+    "depth": 4,
+    "d": 81,
+    "operator_dimension": 6561,
+    "period": 108,
+    "settings": 54,
+    "rank": 3281,
+    "kernel": 3280,
+    "horizontal_nonzero_visible": 0
+  },
+  {
+    "depth": 5,
+    "d": 243,
+    "operator_dimension": 59049,
+    "period": 324,
+    "settings": 162,
+    "rank": 29525,
+    "kernel": 29524,
+    "horizontal_nonzero_visible": 0
+  },
+  {
+    "depth": 6,
+    "d": 729,
+    "operator_dimension": 531441,
+    "period": 972,
+    "settings": 486,
+    "rank": 265721,
+    "kernel": 265720,
+    "horizontal_nonzero_visible": 0
+  }
+]
+exit 0

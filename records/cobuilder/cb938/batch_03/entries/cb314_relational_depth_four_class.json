@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-317)",
+ "prior": "CB-317",
+ "note": "Claude CB-317 replayed both instruments (2,662,528 and 86,124,086 checks), recounted (9*8*7)^2=254,016 with distribution {3:3024,4:54432,5:136080,6:60480}, 19 outcomes and 2.9917 of 19.0196 bits, and confirmed the four-class maximum 15,107,340 by direct simulation of two reciprocal seeds.",
+ "contribution": "D/X result for chosen gates (symmetry criterion for first distinction; exact four-class census)",
+ "significance": "MEDIUM: exact four-class recurrence ceiling; rule-specific",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

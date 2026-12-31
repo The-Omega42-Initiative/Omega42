@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+ "prior": "CB-168",
+ "contribution": "C conventional mathematics (spectral gap of the cubic periodic lattice); P packaging recommendations",
+ "significance": "LOW: standard lattice spectrum, control only",
+ "destination": "archive",
+ "note": "Claude reproduced UP.SHARED gap 4 sin^2(pi/n) on the full (Z/n)^3 spectrum and the 27252 count (verify_cobuilder_2026_12_06_g.py, 2026-12-06_claude_status_dispatch.md); in-script tests noted as near-tautological.",
+ "investigation": "advanced_tome_unification_trial",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

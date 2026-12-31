@@ -1,0 +1,24 @@
+apl_native m=3: |<A,J>| (=2P)                                stated=(16, 16) recomputed=(16, 16) OK
+apl_native m=3: fixed-count histogram                        stated={1: 11, 3: 4, 9: 1} recomputed={1: 11, 3: 4, 9: 1} OK
+apl_native m=3: JAJ = -A^-1, J^2 = I                         stated=True recomputed=True OK
+apl_native m=9: |<A,J>| (=2P)                                stated=(48, 48) recomputed=(48, 48) OK
+apl_native m=9: fixed-count histogram                        stated={1: 33, 9: 14, 81: 1} recomputed={1: 33, 9: 14, 81: 1} OK
+apl_native m=9: primitive fixed histogram                    stated={0: 35, 6: 12, 72: 1} recomputed={0: 35, 6: 12, 72: 1} OK
+apl_native m=9: JAJ = -A^-1, J^2 = I                         stated=True recomputed=True OK
+apl_native m=27: |<A,J>| (=2P)                               stated=(144, 144) recomputed=(144, 144) OK
+apl_native m=27: fixed-count histogram                       stated={1: 99, 9: 6, 27: 36, 81: 2, 729: 1} recomputed={1: 99, 9: 6, 27: 36, 81: 2, 729: 1} OK
+apl_native m=27: JAJ = -A^-1, J^2 = I                        stated=True recomputed=True OK
+apl_native m=81: |<A,J>| (=2P)                               stated=(432, 432) recomputed=(432, 432) OK
+apl_native m=81: fixed-count histogram                       stated={1: 297, 9: 18, 81: 114, 729: 2, 6561: 1} recomputed={1: 297, 9: 18, 81: 114, 729: 2, 6561: 1} OK
+apl_native m=81: JAJ = -A^-1, J^2 = I                        stated=True recomputed=True OK
+   apl_native m=81 primitive fixed histogram (for reference): {0: 323, 54: 108, 5832: 1}
+apl_holonomy: commutator [(01),(12)] = 3-cycle (2,0,1)       stated=(2, 0, 1) recomputed=(2, 0, 1) OK
+apl_holonomy: transport/fixed-set count = brute force (200 own graphs) stated=200 recomputed=200 OK
+apl_optimize: center-first peak rows (q^9) / leaf-first (q^2) / factor stated=(19683, 9, 2187) recomputed=(19683, 9, 2187) OK
+information_geometry: peaks (n3 mu0, n3 mu.5, n5 mu0, n5 mu.5) stated=[0.5739781896, 0.5437030368, 0.659651787, 0.6149440915] recomputed=[0.5739781896, 0.5437030368, 0.659651787, 0.6149440915] OK
+propagation n=81: 4 pi r^2 (u_r - u_{r+1}), r=1..7           stated=[0.542542, 0.771204, 0.820414, 0.841433, 0.85856, 0.8732, 0.885129] recomputed=[0.542542, 0.771204, 0.820414, 0.841433, 0.85856, 0.8732, 0.885129] OK
+propagation: stability iff a > g^2/lambda1 (n=9 sample)      stated=(True, False) recomputed=(True, False) OK
+persistent: dE/dR = 0 at R=6 pi sqrt(2pi)/g^2, E<0           stated=(True, True) recomputed=(True, True) OK
+persistent: kinetic 3/(4R^2) and pair term g^2/(4 pi sqrt(2pi) R) at R=1 stated=(0.75, 0.031747) recomputed=(0.75, 0.031747) OK
+persistent n=3: E quadratic coeff / formula at g=gc/2, 2gc   stated=[1.0, 1.0] recomputed=[1.0, 1.0] OK
+persistent n=9: E quadratic coeff / formula at g=gc/2, 2gc   stated=[1.0, 1.0] recomputed=[1.0, 1.0] OK

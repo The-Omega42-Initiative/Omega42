@@ -1,0 +1,713 @@
+{
+ "adinkra": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "81 13120 basis states 3280 four-vertex components",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "81 13120 basis states 3280 four-vertex components",
+   "stderr_tail": ""
+  }
+ },
+ "ais": {
+  "identical_stdout": false,
+  "normal": {
+   "exit": 0,
+   "last": "AIS BENCH PASS 81 queries",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "AIS BENCH PASS 81 queries",
+   "stderr_tail": ""
+  }
+ },
+ "apl_boundary": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS 10000 edges compressed to one boundary relation",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS 10000 edges compressed to one boundary relation",
+   "stderr_tail": ""
+  }
+ },
+ "apl_compose": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS incompatible cycle control",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS incompatible cycle control",
+   "stderr_tail": ""
+  }
+ },
+ "apl_holonomy": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "commutator (2, 0, 1)",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "commutator (2, 0, 1)",
+   "stderr_tail": ""
+  }
+ },
+ "apl_native": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "81 432 [(1, 297), (9, 18), (81, 114), (729, 2), (6561, 1)] primitive [(0, 323), (54, 108), (5832, 1)]",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "81 432 [(1, 297), (9, 18), (81, 114), (729, 2), (6561, 1)] primitive [(0, 323), (54, 108), (5832, 1)]",
+   "stderr_tail": ""
+  }
+ },
+ "apl_optimize": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS 240 solver comparisons; star peak rows 19683 9 orders [0, 1, 2, 3, 4, 5, 6, 7, 8] [1, 2, 3, 4, 5, 6, 7, 0, 8]",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS 240 solver comparisons; star peak rows 19683 9 orders [0, 1, 2, 3, 4, 5, 6, 7, 8] [1, 2, 3, 4, 5, 6, 7, 0, 8]",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v01": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "ARD PASS 11 dispatch controls; 4 invalid graph controls",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "ARD PASS 11 dispatch controls; 4 invalid graph controls",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v02": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "ARD V02 PASS 24 controls; clock=1.0915097049885996813670855374737478476948428028697E-18; closure=1,41,81",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "ARD V02 PASS 24 controls; clock=1.0915097049885996813670855374737478476948428028697E-18; closure=1,41,81",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v03": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "ARD V03 PASS 159 controls; phase12 false lifts=80; phase24 false lifts=0",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "ARD V03 PASS 159 controls; phase12 false lifts=80; phase24 false lifts=0",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v04": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "GRID evidence 164aa9418ddb0d777d260d0d0913c5e3feff3bdd7710f395d97b5781e6fc82ff CLOCK evidence d0b3f3968ea57ebccf130297aa5a85e6955baaa1652aac1f3a387e583baa1b2d",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "GRID evidence 164aa9418ddb0d777d260d0d0913c5e3feff3bdd7710f395d97b5781e6fc82ff CLOCK evidence d0b3f3968ea57ebccf130297aa5a85e6955baaa1652aac1f3a387e583baa1b2d",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v05": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "ARD V05 PASS 27 controls; independent witness checker",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "ARD V05 PASS 27 controls; independent witness checker",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v05_verify_clock": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "{\"certificate_sha256\": \"0b885a559d10a102ba92bfa455083f7f017c1494ba41c29f427a7e2e5148ab85\", \"request_sha256\": \"951217727cbf77f02e7cc58a5990e836ecf108c95793ff0ff85ab229e2de5537\", \"status\": \"MATHEMATICAL_PASS\"}",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "{\"certificate_sha256\": \"0b885a559d10a102ba92bfa455083f7f017c1494ba41c29f427a7e2e5148ab85\", \"request_sha256\": \"951217727cbf77f02e7cc58a5990e836ecf108c95793ff0ff85ab229e2de5537\", \"status\": \"MATHEMATICAL_PASS\"}",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v05_verify_grid": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "{\"certificate_sha256\": \"02349a8a85515df151bc4c7b6a68b288d234630f4864b9cb95f72a791126cdfa\", \"request_sha256\": \"1bd3f89f3be4ecd86c18073a4a71da35af9309c0db80dbef4033f80696e6d221\", \"status\": \"MATHEMATICAL_PASS\"}",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "{\"certificate_sha256\": \"02349a8a85515df151bc4c7b6a68b288d234630f4864b9cb95f72a791126cdfa\", \"request_sha256\": \"1bd3f89f3be4ecd86c18073a4a71da35af9309c0db80dbef4033f80696e6d221\", \"status\": \"MATHEMATICAL_PASS\"}",
+   "stderr_tail": ""
+  }
+ },
+ "ard_v06": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "ARD V06 PASS 13 controls; certificate-bound review and revocation",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "ARD V06 PASS 13 controls; certificate-bound review and revocation",
+   "stderr_tail": ""
+  }
+ },
+ "cb225_trial_audit": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "CB225 TRIAL AUDIT PASS 16 controls; 144 synthetic records; no model trials",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "CB225 TRIAL AUDIT PASS 16 controls; 144 synthetic records; no model trials",
+   "stderr_tail": ""
+  }
+ },
+ "cb226_router": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "CB226 ROUTER PASS 339 controls; bounded English only",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "CB226 ROUTER PASS 339 controls; bounded English only",
+   "stderr_tail": ""
+  }
+ },
+ "cb227_open_navigation": {
+  "node": {
+   "exit": 0,
+   "last": "CB227 PASS 307 controls",
+   "stderr_tail": ""
+  }
+ },
+ "cb229_discovery": {
+  "node": {
+   "exit": 0,
+   "last": "}",
+   "stderr_tail": ""
+  }
+ },
+ "cb229_tower": {
+  "node": {
+   "exit": 0,
+   "last": "}",
+   "stderr_tail": ""
+  }
+ },
+ "cb230_depth_patch": {
+  "node": {
+   "exit": 0,
+   "last": "}",
+   "stderr_tail": ""
+  }
+ },
+ "cb230_timing_angular": {
+  "node": {
+   "exit": 0,
+   "last": "}",
+   "stderr_tail": ""
+  }
+ },
+ "dnp_benchmark": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "DNP REFERENCE MATCH 5 cases; math gate and calibration passed",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "DNP REFERENCE MATCH 5 cases; math gate and calibration passed",
+   "stderr_tail": ""
+  }
+ },
+ "dnp_benchmark_local": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "DNP BENCH PASS 5 fixtures; 3 typed mathematics cases; 1 rejection control",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "DNP BENCH PASS 5 fixtures; 3 typed mathematics cases; 1 rejection control",
+   "stderr_tail": ""
+  }
+ },
+ "extension_selection": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "10 ({24: 3, 8: 1}, True)",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "10 ({24: 3, 8: 1}, True)",
+   "stderr_tail": ""
+  }
+ },
+ "fertility": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "12 [({2: 3, 1: 2}, 2), ({6: 11, 2: 3, 3: 2, 1: 2}, 8), ({18: 35, 6: 11, 2: 3, 9: 2, 3: 2, 1: 2}, 26), ({54: 107, 18: 35, 6: 11, 2: 3, 27: 2, 9: 2, 3: 2, 1: 2}, 80)]",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "12 [({2: 3, 1: 2}, 2), ({6: 11, 2: 3, 3: 2, 1: 2}, 8), ({18: 35, 6: 11, 2: 3, 9: 2, 3: 2, 1: 2}, 26), ({54: 107, 18: 35, 6: 11, 2: 3, 27: 2, 9: 2, 3: 2, 1: 2}, 80)]",
+   "stderr_tail": ""
+  }
+ },
+ "graded_recurrence": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "81 6560 nonzero states verified",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "81 6560 nonzero states verified",
+   "stderr_tail": ""
+  }
+ },
+ "green_scaling": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "GREEN SCALING PASS 21 FFT differences; 3 scaling windows; 4 fixed-depth comparisons",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "GREEN SCALING PASS 21 FFT differences; 3 scaling windows; 4 fixed-depth comparisons",
+   "stderr_tail": ""
+  }
+ },
+ "horizon_control": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "6 729 531441 6.591673732008658 1.2403397050676666e-05 4.394449154672439",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "6 729 531441 6.591673732008658 1.2403397050676666e-05 4.394449154672439",
+   "stderr_tail": ""
+  }
+ },
+ "iip": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "IIP PASS 11 cases",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "IIP PASS 11 cases",
+   "stderr_tail": ""
+  }
+ },
+ "information_geometry": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "16/16 checks passed",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "16/16 checks passed",
+   "stderr_tail": ""
+  }
+ },
+ "joint_response": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "JOINT RESPONSE PASS 6 coupled equilibria; 3 zero-probe controls",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "JOINT RESPONSE PASS 6 coupled equilibria; 3 zero-probe controls",
+   "stderr_tail": ""
+  }
+ },
+ "localized_response": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "LOCALIZED RESPONSE PASS 4 equilibria; 4 covariance controls; 2 zero controls",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "LOCALIZED RESPONSE PASS 4 equilibria; 4 covariance controls; 2 zero controls",
+   "stderr_tail": ""
+  }
+ },
+ "metric_response": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "METRIC RESPONSE PASS 42 FFT differences; 63 scaling comparisons",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "METRIC RESPONSE PASS 42 FFT differences; 63 scaling comparisons",
+   "stderr_tail": ""
+  }
+ },
+ "native_positive_cone": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "40401 10100",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "40401 10100",
+   "stderr_tail": ""
+  }
+ },
+ "navigator_readiness": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS: antipode, closure, 81 norm checks; det(A^24-I) = -103680",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS: antipode, closure, 81 norm checks; det(A^24-I) = -103680",
+   "stderr_tail": ""
+  }
+ },
+ "nri": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS: 1000 challenges, independent matrix calculation, norm and corrupted-answer rejection",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS: 1000 challenges, independent matrix calculation, norm and corrupted-answer rejection",
+   "stderr_tail": ""
+  }
+ },
+ "orientation": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS; nonprimitive collision confirmed",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS; nonprimitive collision confirmed",
+   "stderr_tail": ""
+  }
+ },
+ "orientation_depth": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS",
+   "stderr_tail": ""
+  }
+ },
+ "pbc": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "Controls: inconsistent join; hidden multiplicity; invalid overlap; native seed loops 12 -> 0, 24 -> 2",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "Controls: inconsistent join; hidden multiplicity; invalid overlap; native seed loops 12 -> 0, 24 -> 2",
+   "stderr_tail": ""
+  }
+ },
+ "pbc_baseline": {
+  "identical_stdout": false,
+  "normal": {
+   "exit": 0,
+   "last": "PBC BASELINE PASS 80 queries",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PBC BASELINE PASS 80 queries",
+   "stderr_tail": ""
+  }
+ },
+ "pbc_penrose": {
+  "identical_stdout": false,
+  "normal": {
+   "exit": 0,
+   "last": "PBC PENROSE PASS 120 queries; 3 controls",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PBC PENROSE PASS 120 queries; 3 controls",
+   "stderr_tail": ""
+  }
+ },
+ "pcg": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 1,
+   "last": "",
+   "stderr_tail": "ModuleNotFoundError: No module named 'omega_penrose_reuse'"
+  },
+  "optimized": {
+   "exit": 1,
+   "last": "",
+   "stderr_tail": "ModuleNotFoundError: No module named 'omega_penrose_reuse'"
+  }
+ },
+ "penrose_benchmark": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 1,
+   "last": "",
+   "stderr_tail": "ModuleNotFoundError: No module named 'omega_penrose_reuse'"
+  },
+  "optimized": {
+   "exit": 1,
+   "last": "",
+   "stderr_tail": "ModuleNotFoundError: No module named 'omega_penrose_reuse'"
+  }
+ },
+ "penrose_lens": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS 120 cases; candidate assignments vs directed edge inspections [1853132, 2700]",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS 120 cases; candidate assignments vs directed edge inspections [1853132, 2700]",
+   "stderr_tail": ""
+  }
+ },
+ "penrose_reuse": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "8 3994 1459 15700 5608",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "8 3994 1459 15700 5608",
+   "stderr_tail": ""
+  }
+ },
+ "persistent": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "27 2 7.563399896215036 -0.08086538825910843 -0.08086538826052848",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "27 2 7.563399896215036 -0.08086538825910843 -0.08086538826052848",
+   "stderr_tail": ""
+  }
+ },
+ "positive_geometry": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "72 70 72 equal forms",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "72 70 72 equal forms",
+   "stderr_tail": ""
+  }
+ },
+ "propagation": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "81 2.220446049250313e-16 3.469446951953614e-17 [(1, 0.542542), (2, 0.771204), (3, 0.820414), (4, 0.841433), (5, 0.85856), (6, 0.8732), (7, 0.885129)]",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "81 2.220446049250313e-16 3.469446951953614e-17 [(1, 0.542542), (2, 0.771204), (3, 0.820414), (4, 0.841433), (5, 0.85856), (6, 0.8732), (7, 0.885129)]",
+   "stderr_tail": ""
+  }
+ },
+ "psi": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS population noninjectivity control",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS population noninjectivity control",
+   "stderr_tail": ""
+  }
+ },
+ "responsive_metric": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "RESPONSIVE METRIC PASS 4 depths; 4 curvature refinements; flat and linear controls",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "RESPONSIVE METRIC PASS 4 depths; 4 curvature refinements; flat and linear controls",
+   "stderr_tail": ""
+  }
+ },
+ "self_observation": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "8 information checks passed",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "8 information checks passed",
+   "stderr_tail": ""
+  }
+ },
+ "tome_distribution_regression": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "ADAPTOR PASS 729 oracle comparisons; 3 boundary controls; 7 rejection controls; built-in selftest; SHA256 c218361cc8a76743ff3246f8ad95e6d2fa77fbffa5f560ff10e2c9620f5a3647",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "ADAPTOR PASS 729 oracle comparisons; 3 boundary controls; 7 rejection controls; built-in selftest; SHA256 c218361cc8a76743ff3246f8ad95e6d2fa77fbffa5f560ff10e2c9620f5a3647",
+   "stderr_tail": ""
+  }
+ },
+ "tome_qualification": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "PASS contradictory loop control",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "PASS contradictory loop control",
+   "stderr_tail": ""
+  }
+ },
+ "tome_qualification_cb222": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "CB222 KNOWN ANSWER PASS 90 networks; 30 clock roots; 120 corrupted witnesses",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "CB222 KNOWN ANSWER PASS 90 networks; 30 clock roots; 120 corrupted witnesses",
+   "stderr_tail": ""
+  }
+ },
+ "tome_release_patch": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "TOME RELEASE PATCH PASS: 7 source mutations; 3 malformed layers; 81 list/iterator fibers; 4 invalid observation controls; idempotence",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "TOME RELEASE PATCH PASS: 7 source mutations; 3 malformed layers; 81 list/iterator fibers; 4 invalid observation controls; idempotence",
+   "stderr_tail": ""
+  }
+ },
+ "trial": {
+  "identical_stdout": true,
+  "normal": {
+   "exit": 0,
+   "last": "TRIAL PASS 20 synthetic records; 225 paired deltas; 4 rejection controls",
+   "stderr_tail": ""
+  },
+  "optimized": {
+   "exit": 0,
+   "last": "TRIAL PASS 20 synthetic records; 225 paired deltas; 4 rejection controls",
+   "stderr_tail": ""
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "directCorrect": 729,
+  "directWrong": 18954,
+  "auditCorrect": 729,
+  "auditReject": 18954,
+  "counts": {
+    "7": 13122,
+    "8": 4374,
+    "9": 2187
+  },
+  "trials": 767637,
+  "fail": 0,
+  "queryHist": {
+    "11": 78732,
+    "12": 78732,
+    "13": 78732,
+    "14": 78732,
+    "15": 78732,
+    "16": 78732,
+    "17": 78732,
+    "18": 137781,
+    "19": 78732
+  },
+  "directNoisyWrong": 354294,
+  "negative": {
+    "status": "UNRESOLVED",
+    "n": 3
+  },
+  "outOfBudget": {
+    "status": "IDENTIFIED",
+    "v": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "n": 18
+  }
+}
+exit 0

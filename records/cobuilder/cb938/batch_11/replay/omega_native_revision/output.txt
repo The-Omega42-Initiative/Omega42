@@ -1,0 +1,23 @@
+{
+  count: 819,
+  canonical: {
+    z: [ 0, 0 ],
+    u: [ 0, 1 ],
+    v: [ 1, 1 ],
+    q: [ 0, 1 ],
+    before: 60,
+    after: 0,
+    witness: null,
+    status: 'BILINEAR'
+  },
+  bad: {
+    z: [ 0, 0 ],
+    u: [ 0, 1 ],
+    v: [ 1, 1 ],
+    q: [ 0, 0 ],
+    before: 48,
+    after: 48,
+    witness: [ 2, 1 ],
+    status: 'REJECTED'
+  }
+}

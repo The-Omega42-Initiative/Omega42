@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "X chosen energy and reservoir bookkeeping",
+ "significance": "LOW: imposed model",
+ "destination": "archive",
+ "note": "Collision cycles (counted as cycles, not states) and exact energy-change histogram reproduced.",
+ "investigation": "energy",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

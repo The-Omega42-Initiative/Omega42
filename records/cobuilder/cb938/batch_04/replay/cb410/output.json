@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "match": 1944,
+    "mismatch": 155520,
+    "falseAccept": 0,
+    "falseReject": 0
+  },
+  "total": 157464,
+  "framed": [
+    {
+      "status": "MATCH",
+      "exact": [
+        7,
+        4
+      ],
+      "claim": [
+        7,
+        4
+      ],
+      "exploration": "This proves consciousness",
+      "explorationStatus": "UNVERIFIED_TEXT"
+    },
+    {
+      "status": "MATCH",
+      "exact": [
+        7,
+        4
+      ],
+      "claim": [
+        7,
+        4
+      ],
+      "exploration": "This is mathematically trivial",
+      "explorationStatus": "UNVERIFIED_TEXT"
+    },
+    {
+      "status": "MATCH",
+      "exact": [
+        7,
+        4
+      ],
+      "claim": [
+        7,
+        4
+      ],
+      "exploration": "Could this model complementary perspectives?",
+      "explorationStatus": "UNVERIFIED_TEXT"
+    }
+  ],
+  "controls": [
+    "UNSUPPORTED",
+    "INVALID_INPUT",
+    "MISMATCH",
+    "INVALID_INPUT"
+  ]
+}

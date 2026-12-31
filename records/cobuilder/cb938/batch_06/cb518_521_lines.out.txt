@@ -1,0 +1,15 @@
+k 1 |S| 5 (d^2+1)/2 5 orbit labels == S True lines in orbit 2 2*3^(k-1) 2 P1 size 4
+k 2 |S| 41 (d^2+1)/2 41 orbit labels == S True lines in orbit 6 2*3^(k-1) 6 P1 size 12
+k 3 |S| 365 (d^2+1)/2 365 orbit labels == S True lines in orbit 18 2*3^(k-1) 18 P1 size 36
+k 4 |S| 3281 (d^2+1)/2 3281 orbit labels == S True lines in orbit 54 2*3^(k-1) 54 P1 size 108
+k 5 |S| 29525 (d^2+1)/2 29525 orbit labels == S True lines in orbit 162 2*3^(k-1) 162 P1 size 324
+k 6 |S| 265721 (d^2+1)/2 265721 orbit labels == S True lines in orbit 486 2*3^(k-1) 486 P1 size 972
+CB520 orbit sizes [1, 8, 24, 24, 24] crossing hist {0: 1, 60: 72, 56: 8} N^2 mod 9 hist {0: 9, 1: 24, 4: 24, 7: 24} coupled distinct 6561 fibers {9: 9} 9
+CB520 depth 1 {1: 1, 8: 1}
+CB520 depth 2 {1: 1, 8: 1, 24: 3}
+CB520 depth 3 {1: 1, 8: 1, 24: 3, 72: 9}
+CB520 depth 4 {1: 1, 8: 1, 24: 3, 72: 9, 216: 27}
+CB521 k 1 period 8 cum ranks (first 12) [3, 5, 7, 9, 9, 9, 9, 9] full at step 4
+CB521 k 2 period 24 cum ranks (first 12) [9, 17, 25, 33, 39, 45, 51, 57, 63, 69, 75, 81] full at step 12
+CB521 k 3 period 72 cum ranks (first 12) [27, 53, 79, 105, 129, 153, 177, 201, 225, 249, 273, 297] full at step 36
+CB521 k 4 period 216 cum ranks (first 12) [81, 161, 241, 321, 399, 477, 555, 633, 711, 789, 867, 945] full at step 108

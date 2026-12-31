@@ -1,0 +1,33 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "selftest 27 controls",
+   "stated": "PASS",
+   "recomputed": "PASS both modes (replay)"
+  },
+  {
+   "statement": "grid and clock certificates verify with request pins",
+   "stated": "MATHEMATICAL_PASS, SHA256 02349a8a... / 0b885a55...",
+   "recomputed": "MATHEMATICAL_PASS, identical hashes (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "uniqueness proof by convexity",
+   "reason": "read, standard; not separately computed"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/ard_v05/",
+  "records/cobuilder/cb938/batch_01/replay/ard_v05_verify_grid/",
+  "records/cobuilder/cb938/batch_01/replay/ard_v05_verify_clock/"
+ ],
+ "contribution": "P certificate engine (witness checking)",
+ "significance": "LOW: standard certificate technique",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "ard_v05",
+ "superseded_by": "",
+ "prior": ""
+}

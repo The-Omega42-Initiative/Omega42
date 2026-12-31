@@ -1,0 +1,4 @@
+"use strict";
+function audit(){let W=Array.from({length:81},(_,i)=>[Math.floor(i/9),i%9]),T=([a,b])=>[b,(a+b)%9],g=([a,b])=>a%3, key=x=>x.join(","), rows=[];for(let n of [1,2,3,4,8,24]){let m=new Map();for(let x of W){let y=x,s=[];for(let i=0;i<n;i++){s.push(g(y));y=T(y)}let k=s.join("");if(!m.has(k))m.set(k,new Set());m.get(k).add(g(y))}rows.push({n,histories:m.size,ambiguous:[...m.values()].filter(s=>s.size>1).length})}let factors=[];for(let q of [1,2,3,4,6,8,12,24]){let count=0;for(let L of [1,8,24,24,24])if(L%q===0)count+=q;factors.push({q,eligibleOrbits:[1,8,24,24,24].filter(L=>L%q===0).length,phaseChoicesOnEligible:count,global:[1,8,24,24,24].every(L=>L%q===0),primitive:24%q===0})}return {rows,factors,distinctPairs:new Set(W.map(x=>[g(x),g(T(x))].join(","))).size}}
+if(require.main===module)console.log(JSON.stringify(audit()));
+module.exports={audit};

@@ -1,0 +1,10 @@
+depth 1 units 1 max negative 0
+depth 2 units 3 max negative 2 changed signs 1 changed faces 2 strict pullback negative 0
+depth 3 units 9 max negative 8 changed signs 1 changed faces 2 strict pullback negative 6
+depth 4 units 27 max negative 26 changed signs 1 changed faces 2 strict pullback negative 24
+depth 5 units 81 max negative 80 changed signs 1 changed faces 2 strict pullback negative 78
+depth 6 units 243 max negative 242 changed signs 1 changed faces 2 strict pullback negative 240
+depth 7 units 729 max negative 728 changed signs 1 changed faces 2 strict pullback negative 726
+depth 8 units 2187 max negative 2186 changed signs 1 changed faces 2 strict pullback negative 2184
+SELECTOR TOWER PASS depths 1-8
+exit 0

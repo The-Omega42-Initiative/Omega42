@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-276)",
+ "prior": "CB-276",
+ "note": "Claude CB-276 applied the ratified audit, confirmed the approved master equals the historical 4fa825f welcome, confirmed Rev.450 retained byte for byte at e87f5e4 and f27b6c6, and recomputed the inventory absences 193 = 169+9+13+8 with a corrected gate. The identifier counts 471/472/476, 181 headings and code-unit lengths 7267/7237 were not recomputed here.",
+ "contribution": "P PenTOME/website integrity (preservation gate, tone rule)",
+ "superseded_by": "CB-276",
+ "significance": "MEDIUM: exposed a vacuous preservation gate, which was then made real",
+ "destination": "archive",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

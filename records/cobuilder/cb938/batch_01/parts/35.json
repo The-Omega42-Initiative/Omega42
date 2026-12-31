@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "O only a constant additive charge is conserved under the collision",
+ "significance": "MEDIUM: exact negative constraint on mass-like charges in the chosen collision",
+ "destination": "archive",
+ "note": "Charge constraint rank 4 reproduced (verify_cobuilder_2026_12_07.py).",
+ "investigation": "mass",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

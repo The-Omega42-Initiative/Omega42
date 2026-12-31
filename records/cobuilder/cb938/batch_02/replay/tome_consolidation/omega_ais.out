@@ -1,0 +1,11 @@
+AIS EXACT PASS 558 brute cases; cache and validation controls
+stable regional fixed 6258 variable 1592 setup direct/ais ms 1.775 8.228
+sat 20 direct/ais ms 1.888 0.655
+unsat 20 direct/ais ms 0.588 0.403
+all-variable direct fixed 0 variable 7850 setup direct/ais ms 2.221 4.247
+sat 20 direct/ais ms 1.868 2.337
+unsat 20 direct/ais ms 0.56 0.991
+one-shot direct fixed 6258 variable 1592 setup direct/ais ms 2.719 4.875
+sat 1 direct/ais ms 2.332 2.192
+AIS BENCH PASS 81 queries
+exit 0

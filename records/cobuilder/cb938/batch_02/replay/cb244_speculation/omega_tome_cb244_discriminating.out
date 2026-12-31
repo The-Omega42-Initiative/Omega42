@@ -1,0 +1,33 @@
+{
+  "checks": 138,
+  "branches": 81,
+  "contradictions": 54,
+  "examples": [
+    {
+      "target": 2,
+      "phase5": 7
+    },
+    {
+      "target": 5,
+      "phase5": 4
+    },
+    {
+      "target": 8,
+      "phase5": 1
+    }
+  ],
+  "exactSize": 3,
+  "atMostOneErrorSize": 15,
+  "atMostOneErrorTarget": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}
+exit 0

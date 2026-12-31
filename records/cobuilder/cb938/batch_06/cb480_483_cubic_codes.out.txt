@@ -1,0 +1,139 @@
+{
+ "cb480": {
+  "3": {
+   "functions": 9,
+   "distinct": 9,
+   "zero_transcripts": 1
+  },
+  "9": {
+   "functions": 729,
+   "distinct": 729,
+   "zero_transcripts": 1
+  },
+  "27": {
+   "functions": 59049,
+   "distinct": 59049,
+   "zero_transcripts": 1
+  },
+  "min_fixed_m3": 2,
+  "min_fixed_m9": 4,
+  "total_transcripts": 59787
+ },
+ "cb481": {
+  "weight_hist": {
+   "18": 6,
+   "27": 2,
+   "45": 18,
+   "48": 126,
+   "54": 126,
+   "57": 90,
+   "60": 270,
+   "63": 90
+  },
+  "nonzero": 728,
+  "min_weight": 18,
+  "min_weight_coefs": [
+   [
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    0,
+    6,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    6,
+    0
+   ],
+   [
+    0,
+    6,
+    0,
+    0
+   ],
+   [
+    0,
+    6,
+    3,
+    0
+   ]
+  ],
+  "sched7_distance": 3,
+  "ball_words": 41553,
+  "ball_collisions": 0,
+  "uncovered": 4741416,
+  "reject_control_in_balls": false,
+  "hamming_n6": 1053,
+  "hamming_3pow6": 729,
+  "hamming_n7": 1215,
+  "hamming_3pow7": 2187
+ },
+ "cb482": {
+  "two_error_vectors": 1344,
+  "wrong": 42,
+  "reject": 1302,
+  "correct": 0,
+  "witness_decoded": [
+   [
+    0,
+    0,
+    6,
+    0
+   ]
+  ],
+  "weight3_codewords": 14,
+  "unused_points": 74,
+  "extensions_with_d4": 0,
+  "sched8_distance": 4,
+  "balls8_words": 47385,
+  "balls8_collisions": 0,
+  "double8_total": 1792,
+  "double8_rejected": 1792,
+  "all_laws_old": 979776,
+  "all_laws_wrong": 30618,
+  "all_laws_new": 1306368
+ },
+ "cb483": {
+  "functions": 19683,
+  "quadratic": 729,
+  "direct_correct": 729,
+  "direct_wrong": 18954,
+  "audit_accept": 729,
+  "audit_reject": 18954,
+  "false_accept": 0,
+  "false_reject": 0,
+  "query_hist": {
+   "7": 13122,
+   "8": 4374,
+   "9": 2187
+  },
+  "mean_num": 146529,
+  "mean_den": 19683,
+  "B_scenarios": 767637,
+  "B_wrong_or_unresolved": 0,
+  "B_hist": {
+   "11": 78732,
+   "12": 78732,
+   "13": 78732,
+   "14": 78732,
+   "15": 78732,
+   "16": 78732,
+   "17": 78732,
+   "18": 137781,
+   "19": 78732
+  },
+  "singlepass_scenarios": 354294
+ }
+}

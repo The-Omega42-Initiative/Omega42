@@ -1,0 +1,13 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "prior": "",
+ "contribution": "P publication administration",
+ "significance": "LOW: release record",
+ "destination": "archive",
+ "note": "Origin story release branch; PR24 later merged (CB-174/176).",
+ "investigation": "origin_story_publication",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

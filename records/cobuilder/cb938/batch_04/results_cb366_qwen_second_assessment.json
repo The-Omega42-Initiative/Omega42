@@ -1,0 +1,38 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "A^6 over Z; reduced mod 9",
+   "stated": "[[5,8],[8,13]]; [[5,8],[8,4]]",
+   "recomputed": "[[5, 8], [8, 13]]; [[5, 8], [8, 4]]"
+  },
+  {
+   "statement": "square of the reduced matrix over Z; mod 9",
+   "stated": "[[89,72],[72,80]]; -I",
+   "recomputed": "[[89, 72], [72, 80]]; [[8, 0], [0, 8]]"
+  },
+  {
+   "statement": "unreduced square A^12",
+   "stated": "[[89,144],[144,233]]",
+   "recomputed": "[[89, 144], [144, 233]]"
+  },
+  {
+   "statement": "weight histogram of 24-phase first-coordinate histories",
+   "stated": "{0:1,18:8,22:72}",
+   "recomputed": "{\"0\": 1, \"18\": 8, \"22\": 72}"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "illustrative K2,1 mod 9 trajectory with twins distinct at all 24 steps",
+   "reason": "initial state and ring weights not given in the record (CB-368 reports 20 of 24 for its own K2,1 check, so the two depend on the chosen trajectory)"
+  },
+  {
+   "statement": "27 instrument checks",
+   "reason": "not replayed here"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_small_native.py"
+ ]
+}

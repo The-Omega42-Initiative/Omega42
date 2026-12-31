@@ -1,0 +1,6 @@
+{ q: 3, states: 9, taskA: 3, taskB: 9, fixedMismatch: 8 }
+{ q: 9, states: 81, taskA: 9, taskB: 81, fixedMismatch: 78 }
+{ q: 27, states: 729, taskA: 27, taskB: 729, fixedMismatch: 720 }
+{ q: 81, states: 6561, taskA: 81, taskB: 6561, fixedMismatch: 6534 }
+{ n: 7380, joint: 7380 }
+exit 0

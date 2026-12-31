@@ -1,0 +1,8 @@
+$ /usr/local/bin/python3 -I -O omega_pbc.py
+exit 0
+--- stdout
+PBC PASS 400 graphs 102400 source assignments 21009 boundary assignments
+Controls: inconsistent join; hidden multiplicity; invalid overlap; native seed loops 12 -> 0, 24 -> 2
+
+--- stderr
+

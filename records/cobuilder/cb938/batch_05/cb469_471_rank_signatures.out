@@ -1,0 +1,22 @@
+CB469 m 3 s 1 [(0, 1), (1, 0), (1, 1)] [27, 9, 3, 1]
+CB469 m 3 s -1 [(0, 1), (1, 0)] [27, 9, 3]
+CB469 m 9 s 1 [(0, 1), (1, 0), (1, 1)] [729, 81, 9, 1]
+CB469 m 9 s -1 [(0, 1), (1, 0)] [729, 81, 9]
+CB469 m 27 s 1 [(0, 1), (1, 0), (1, 1)] [19683, 729, 27, 1]
+CB469 m 27 s -1 [(0, 1), (1, 0)] [19683, 729, 27]
+CB469 random baseline s 1 budget 3 total 729 hist {1: 192, 3: 432, 9: 104, 27: 1}
+CB469 random baseline s -1 budget 2 total 81 hist {3: 32, 9: 48, 27: 1}
+CB470 rank selection s 1 [(0, 1), (1, 0), (1, 1)]
+CB470 rank selection s -1 [(0, 1), (1, 0)]
+CB470 k 1 dr H,L,pairs,invertible,threshold 9 8 1 6 3 v3 3 0 0 1 1
+CB470 k 2 dr H,L,pairs,invertible,threshold 9 6 6 9 7 v3 6 1 1 3 0
+CB470 k 3 dr H,L,pairs,invertible,threshold 9 9 9 9 1 v3 9 2 2 5 0
+CB470 k 4 dr H,L,pairs,invertible,threshold 9 9 9 9 1 v3 12 3 3 7 0
+CB470 k 10 dr H,L,pairs,invertible,threshold 9 9 9 9 1 v3 30 9 9 19 0
+CB470 counterexamples 4 8 7 displayed 8 9 5
+CB471 m 3 Fibonacci order 8 matching d count 2 residues mod 9 [1, 2]
+CB471 m 9 Fibonacci order 24 matching d count 4 residues mod 9 [1, 2, 7, 8]
+CB471 m 27 Fibonacci order 72 matching d count 12 residues mod 9 [1, 2, 7, 8]
+CB471 m 81 Fibonacci order 216 matching d count 36 residues mod 9 [1, 2, 7, 8]
+CB471 m 243 Fibonacci order 648 matching d count 108 residues mod 9 [1, 2, 7, 8]
+CB471 A^4 identity True

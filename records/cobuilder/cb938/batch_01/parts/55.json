@@ -1,0 +1,13 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "prior": "",
+ "contribution": "P review of gates and qualification targets",
+ "significance": "LOW: assessment; targets are not results",
+ "destination": "PenTOME pathway",
+ "note": "Cites 57 covariance checks already verified in CB-183.",
+ "investigation": "tome_readiness_unification_review",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

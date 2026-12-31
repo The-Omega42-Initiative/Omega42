@@ -1,0 +1,8 @@
+pair cases 13200 parameter interaction signs {-1: 189, 0: 296, 1: 340}
+full selector cases 48 assignments 12480
+face only E00 E01 E10 E11 [0, 0, 0, -1] interaction -1 paired/separated -1 0
+edit only E00 E01 E10 E11 [0, -1, -1, -1] interaction 1 paired/separated -1 -2
+mixed E00 E01 E10 E11 [0, -1, -1, -3] interaction -1 paired/separated -3 -2
+uncoupled E00 E01 E10 E11 [0, 0, 0, 0] interaction 0 paired/separated 0 0
+SELECTOR MATTER PASS
+exit 0

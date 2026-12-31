@@ -1,0 +1,45 @@
+{
+  "net": 0.5,
+  "reflection": 0.88,
+  "reflRange": [
+    0.4900000000000001,
+    1.27
+  ],
+  "extraWatts": 255032235954894.12,
+  "extraZJPerYear": 8.048205289370166,
+  "predictions": [
+    {
+      "s": 0.02,
+      "r": 0.88,
+      "l": 0.4,
+      "net": 0.5,
+      "asr": 0.9
+    },
+    {
+      "s": 0.5,
+      "r": 0,
+      "l": 0,
+      "net": 0.5,
+      "asr": 0.5
+    },
+    {
+      "s": 0,
+      "r": 0.5,
+      "l": 0,
+      "net": 0.5,
+      "asr": 0.5
+    },
+    {
+      "s": 0,
+      "r": 0,
+      "l": -0.5,
+      "net": 0.5,
+      "asr": 0
+    }
+  ],
+  "partitions": 89,
+  "rankNet": 1,
+  "rankResolved": 3,
+  "determinant": -1
+}
+exit 0

@@ -1,0 +1,27 @@
+A^8 [[13, 21], [21, 34]] (A^8-I)/3 [[4, 7], [7, 11]] divisible True
+(-A^4-I)/3 [[-1, -1], [-1, -2]]
+A^2 = A+I True det A -1
+k 1 ord 8 8*3^(k-1) 8 A^(ord/2) = -I True
+k 2 ord 24 8*3^(k-1) 24 A^(ord/2) = -I True
+k 3 ord 72 8*3^(k-1) 72 A^(ord/2) = -I True
+k 4 ord 216 8*3^(k-1) 216 A^(ord/2) = -I True
+k 5 ord 648 8*3^(k-1) 648 A^(ord/2) = -I True
+mod 9: A^12=-I True A^24=I True
+k 1 census {1: 1, 8: 1} primitive orbits {8: 1} N(Tx)=-N(x) True
+k 2 census {1: 1, 8: 1, 24: 3} primitive orbits {24: 3} N(Tx)=-N(x) True
+k 3 census {1: 1, 8: 1, 24: 3, 72: 9} primitive orbits {72: 9} N(Tx)=-N(x) True
+k 4 census {1: 1, 8: 1, 24: 3, 72: 9, 216: 27} primitive orbits {216: 27} N(Tx)=-N(x) True
+CB543 k 1 j 1 histories 9 fiber sizes {1}
+CB543 k 2 j 1 histories 9 fiber sizes {9}
+CB543 k 2 j 2 histories 81 fiber sizes {1}
+CB543 k 3 j 1 histories 9 fiber sizes {81}
+CB543 k 3 j 2 histories 81 fiber sizes {9}
+CB543 k 3 j 3 histories 729 fiber sizes {1}
+CB543 k 4 j 1 histories 9 fiber sizes {729}
+CB543 k 4 j 2 histories 81 fiber sizes {81}
+CB543 k 4 j 3 histories 729 fiber sizes {9}
+CB543 k 4 j 4 histories 6561 fiber sizes {1}
+CB544 k 1 seeds by common valuation {0: 8, 1: 1} solutions = 9^v for all seeds
+CB544 k 2 seeds by common valuation {0: 72, 1: 8, 2: 1} solutions = 9^v for all seeds
+CB544 k 3 seeds by common valuation {0: 648, 1: 72, 2: 8, 3: 1} solutions = 9^v for all seeds
+CB544 seed/coefficient combinations 538083 = 81+6561+531441 538083 57! = 40526919504877216755680601905432322134980384796226602145184481280000000000000

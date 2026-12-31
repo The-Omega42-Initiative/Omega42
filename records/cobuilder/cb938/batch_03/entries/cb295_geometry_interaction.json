@@ -1,0 +1,46 @@
+{
+ "verdict": "PARTLY AGREES",
+ "prior": "",
+ "recomputed": [
+  {
+   "statement": "quad3/quad9/quad27 (x,y)->(y,x+y^2) over Z[phi]/3^k",
+   "stated": "9/18; 291/54 with 27 42-cycles; 8805/126",
+   "recomputed": "9/18; 291/54, 27 42-cycles; 8805/126"
+  },
+  {
+   "statement": "linear9, cube9",
+   "stated": "281/24; 855/8",
+   "recomputed": "281/24; 855/8"
+  },
+  {
+   "statement": "uncoupled2, ring2 (6561 states)",
+   "stated": "821/8; 33/2096",
+   "recomputed": "821/8; 33/2096"
+  },
+  {
+   "statement": "triangle, path, directed (3 cells over F9, 531441 states)",
+   "stated": "411/13722; 257/40136; 43/500862 with one 42-cycle",
+   "recomputed": "411/13722; 257/40136; 43/500862 with one 42-cycle"
+  },
+  {
+   "statement": "class counterexample x=y=(1,0), z=(2,0)",
+   "stated": "before 1, after 7",
+   "recomputed": "N^2 class 1 before, 7 after (read in Z[phi]/9)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "null1-null3 (149/60548 etc.)",
+   "reason": "seeded random lookup tables, generator not specified in the record"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb295_geometry_interaction.py",
+  "records/cobuilder/cb938/batch_03/replay/cb295/omega_geometry_interaction_cb295.js"
+ ],
+ "note": "Instrument replay under node reproduces the table including null3 149/60548. Claude CB-296 had matched quad, ring2 and triangle; path and directed rows recomputed here for the first time by Claude.",
+ "contribution": "X chosen interaction graphs; O counterexample to class conservation under additive coupling",
+ "superseded_by": "CB-296 (six geometries), CB-302 (twin quotient)",
+ "significance": "MEDIUM: shows geometry changes exact cycle spectra; topology confound noted",
+ "destination": "P0108 unification paper"
+}

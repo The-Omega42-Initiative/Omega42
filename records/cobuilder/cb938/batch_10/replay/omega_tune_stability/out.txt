@@ -1,0 +1,2 @@
+{ passed: 1920, shiftUndetected: true, anchorMismatch: true }
+exit=0

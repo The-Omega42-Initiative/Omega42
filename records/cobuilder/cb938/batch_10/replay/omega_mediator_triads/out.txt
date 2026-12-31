@@ -1,0 +1,2 @@
+{ lines: 117, pairs: 351, rounds: 13, triadsPerRound: 9 }
+exit=0

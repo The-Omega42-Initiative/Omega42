@@ -1,0 +1,2 @@
+{"maxMeanDifference":4.440892098500626e-16,"maxVarianceDifference":0.09375000000000017,"meanVariance4":0.20833333333333337,"meanVariance6":0.12500000000000003,"example":{"h":[1,0],"four":{"mean":0.8084888892202556,"variance":0.31993206094196386},"six":{"mean":0.8084888892202556,"variance":0.24844412388574777}}}
+exit=0

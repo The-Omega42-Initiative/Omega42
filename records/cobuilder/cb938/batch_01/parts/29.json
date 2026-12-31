@@ -1,0 +1,31 @@
+{
+ "verdict": "PARTLY AGREES",
+ "prior": "CB-180 (deposited scripts rerun)",
+ "recomputed": [
+  {
+   "statement": "Y=a on W_k: hidden multiplicity 3^k, k=1..6",
+   "stated": "fibres pass",
+   "recomputed": "all fibres size 3^k"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "F31 symbolic invariant dimension and chord checks",
+   "reason": "covered by CB-180/F-31 refinement, not redone"
+  },
+  {
+   "statement": "wording recommendations",
+   "reason": "not computable"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/horizon_control/"
+ ],
+ "contribution": "O multiplicity is not entropy; area law not derived; G gravity-thermodynamics gate analysis",
+ "significance": "MEDIUM: correct critique adopted into F-31/F-32",
+ "destination": "P0108 unification paper",
+ "note": "omega_horizon_control.py now runs without sympy here (both modes identical).",
+ "investigation": "gravity_consolidation",
+ "superseded_by": ""
+}

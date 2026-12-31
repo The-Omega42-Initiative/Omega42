@@ -1,0 +1,2 @@
+[{"L":1,"name":"native","image":1,"recurrent":1,"maxTransient":0},{"L":1,"name":"feedback","image":1,"recurrent":1,"maxTransient":0},{"L":8,"name":"native","image":8,"recurrent":8,"maxTransient":0},{"L":8,"name":"feedback","image":4,"recurrent":4,"maxTransient":1},{"L":24,"name":"native","image":24,"recurrent":24,"maxTransient":0},{"L":24,"name":"feedback","image":12,"recurrent":12,"maxTransient":1}]
+exit=0

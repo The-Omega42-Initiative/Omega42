@@ -1,0 +1,4 @@
+PASS 300 count/projection/cache cases; 4 invalid inputs; budget control
+challenge 1000 6099000 work units; digits 955 count=9^1000
+PASS contradictory loop control
+exit 0

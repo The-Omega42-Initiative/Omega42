@@ -1,0 +1,37 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "mod3 observations [[0,1],[1,2]] candidates",
+   "stated": "9",
+   "recomputed": "9"
+  },
+  {
+   "statement": "identity contradiction [[0,1],[0,2]]",
+   "stated": "0",
+   "recomputed": "0"
+  },
+  {
+   "statement": "population (2,3) after two rounds",
+   "stated": "(19,12)",
+   "recomputed": "(19,12)"
+  },
+  {
+   "statement": "router selftest",
+   "stated": "339 controls",
+   "recomputed": "PASS both modes (replay)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/cb226_router/"
+ ],
+ "contribution": "P bounded English routing",
+ "significance": "LOW: restricted grammar; later relaxed by CB-227",
+ "destination": "PenTOME pathway",
+ "superseded_by": "CB-227 (open navigation)",
+ "note": "Reading: channel label applied to the first coordinate of T^t x.",
+ "investigation": "cb226_router",
+ "not_recomputed": [],
+ "prior": ""
+}

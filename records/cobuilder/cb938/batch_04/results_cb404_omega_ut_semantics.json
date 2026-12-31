@@ -1,0 +1,36 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "fixtures giving the intended mask",
+   "stated": "20/20",
+   "recomputed": "20/20 under own labels; instrument masks equal own masks for 20/20"
+  },
+  {
+   "statement": "classes; unordered pairs same/different",
+   "stated": "5; 30/30 same, 160/160 different",
+   "recomputed": "5; 30/30 same, 160/160 different"
+  },
+  {
+   "statement": "masks all/some/none/notall/reverse",
+   "stated": "62769/60576/4959/2766/36015 (match CB-401)",
+   "recomputed": "62769/60576/4959/2766/36015"
+  },
+  {
+   "statement": "six unsupported fixtures abstain",
+   "stated": "6/6",
+   "recomputed": "6/6 (instrument replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "regex over-acceptance and general translation quality",
+   "reason": "no held-out corpus; noted: the grammar accepts ungrammatical forms such as 'every a are b', and 'Every A is not B' is scope-ambiguous in English (can mean not-all), the grammar fixes the 'none' reading"
+  }
+ ],
+ "note": "Labels are my own reading of the English, Afrikaans and French sentences; the replayed instrument agrees on all 20. Instrument replayed under Node (exit 0); its output equals the stated values.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb403_cb412_ut_check.py",
+  "records/cobuilder/cb938/batch_04/replay/cb404/omega_ut_semantics_cb404.js"
+ ]
+}

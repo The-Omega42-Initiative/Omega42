@@ -1,0 +1,7 @@
+depth 0 queries 8 {'single': 7, 'empty': 1} max multiplicity 1 max calls 1
+depth 1 queries 12 {'single': 8, 'multi': 3, 'empty': 1} max multiplicity 2 max calls 3
+depth 2 queries 22 {'single': 11, 'multi': 10, 'empty': 1} max multiplicity 4 max calls 8
+depth 3 queries 50 {'single': 23, 'multi': 26, 'empty': 1} max multiplicity 6 max calls 18
+depth 4 queries 120 {'single': 51, 'multi': 68, 'empty': 1} max multiplicity 10 max calls 32
+depth 5 queries 294 {'single': 115, 'multi': 178, 'empty': 1} max multiplicity 10 max calls 58
+total queries 506

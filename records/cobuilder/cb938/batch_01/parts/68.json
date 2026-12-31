@@ -1,0 +1,15 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-222, Claude review of 2026-12-09)",
+ "prior": "CB-222",
+ "contribution": "P qualification evidence (pinned regression) and known-answer fixtures",
+ "significance": "LOW: test infrastructure",
+ "destination": "PenTOME pathway",
+ "note": "Pinned regressions confirmed by Claude through PR #31. Replay here of omega_tome_qualification_cb222.py: CB222 KNOWN ANSWER PASS 90 networks; 30 clock roots; 120 corrupted witnesses, both modes, matching the record.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/tome_qualification_cb222/"
+ ],
+ "investigation": "cb222_qualification",
+ "recomputed": [],
+ "not_recomputed": [],
+ "superseded_by": ""
+}

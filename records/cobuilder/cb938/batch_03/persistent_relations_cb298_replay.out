@@ -1,0 +1,317 @@
+{
+  "checks": 187461,
+  "out": {
+    "3": {
+      "samples": 2000
+    },
+    "9": {
+      "samples": 2000
+    },
+    "27": {
+      "samples": 2000
+    }
+  },
+  "rank": [
+    1,
+    800,
+    5760
+  ],
+  "success": 51840,
+  "ambiguous": 729,
+  "signClasses": {
+    "1": 1440,
+    "3": 1440,
+    "4": 1440,
+    "5": 1440
+  },
+  "tests": [
+    {
+      "start": [
+        2,
+        4,
+        2,
+        3,
+        5,
+        0,
+        4,
+        0,
+        2,
+        5,
+        6,
+        4
+      ],
+      "K33": {
+        "steps": 1320,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        7,
+        7,
+        1,
+        7,
+        8,
+        6,
+        0,
+        4,
+        0,
+        4,
+        1,
+        8
+      ],
+      "K33": {
+        "steps": 1320,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        7,
+        1,
+        1,
+        0,
+        8,
+        2,
+        8,
+        5,
+        6,
+        1,
+        6,
+        7
+      ],
+      "K33": {
+        "steps": 168,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        3,
+        3,
+        4,
+        5,
+        0,
+        3,
+        1,
+        8,
+        3,
+        1,
+        0,
+        1
+      ],
+      "K33": {
+        "steps": 24,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        0,
+        2,
+        8,
+        4,
+        5,
+        6,
+        3,
+        1,
+        3,
+        5,
+        6,
+        0
+      ],
+      "K33": {
+        "steps": 216,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        4,
+        7,
+        8,
+        5,
+        6,
+        6,
+        3,
+        3,
+        5,
+        6,
+        2,
+        7
+      ],
+      "K33": {
+        "steps": 192,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        0,
+        1,
+        8,
+        5,
+        2,
+        0,
+        2,
+        7,
+        7,
+        3,
+        2,
+        8
+      ],
+      "K33": {
+        "steps": 192,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        7,
+        4,
+        4,
+        8,
+        1,
+        2,
+        2,
+        1,
+        5,
+        2,
+        6,
+        2
+      ],
+      "K33": {
+        "steps": 1320,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        7,
+        8,
+        7,
+        8,
+        6,
+        1,
+        2,
+        6,
+        6,
+        5,
+        1,
+        7
+      ],
+      "K33": {
+        "steps": 192,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        5,
+        5,
+        2,
+        0,
+        5,
+        8,
+        0,
+        3,
+        0,
+        1,
+        0,
+        1
+      ],
+      "K33": {
+        "steps": 24,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        1,
+        8,
+        4,
+        3,
+        4,
+        5,
+        7,
+        3,
+        0,
+        3,
+        3,
+        7
+      ],
+      "K33": {
+        "steps": 200,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    },
+    {
+      "start": [
+        3,
+        6,
+        7,
+        5,
+        7,
+        2,
+        2,
+        8,
+        5,
+        8,
+        7,
+        0
+      ],
+      "K33": {
+        "steps": 600,
+        "closed": true
+      },
+      "prism": {
+        "steps": 100000,
+        "closed": false
+      }
+    }
+  ]
+}

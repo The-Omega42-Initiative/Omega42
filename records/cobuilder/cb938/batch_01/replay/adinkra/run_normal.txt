@@ -1,0 +1,10 @@
+$ /usr/local/bin/python3 -I omega_adinkra.py
+exit 0
+--- stdout
+3 16 basis states 4 four-vertex components
+9 160 basis states 40 four-vertex components
+27 1456 basis states 364 four-vertex components
+81 13120 basis states 3280 four-vertex components
+
+--- stderr
+

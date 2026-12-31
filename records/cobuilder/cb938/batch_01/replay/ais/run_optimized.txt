@@ -1,0 +1,16 @@
+$ /usr/local/bin/python3 -I -O omega_ais.py
+exit 0
+--- stdout
+AIS EXACT PASS 558 brute cases; cache and validation controls
+stable regional fixed 6258 variable 1592 setup direct/ais ms 1.413 6.029
+sat 20 direct/ais ms 1.939 0.685
+unsat 20 direct/ais ms 0.669 0.413
+all-variable direct fixed 0 variable 7850 setup direct/ais ms 2.345 5.279
+sat 20 direct/ais ms 1.991 2.399
+unsat 20 direct/ais ms 0.616 1.025
+one-shot direct fixed 6258 variable 1592 setup direct/ais ms 2.134 4.658
+sat 1 direct/ais ms 2.496 2.209
+AIS BENCH PASS 81 queries
+
+--- stderr
+

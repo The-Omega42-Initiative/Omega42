@@ -1,0 +1,111 @@
+[
+  {
+    "depth": 0,
+    "types": [
+      1,
+      0
+    ],
+    "leaves": 1,
+    "vertices": 3,
+    "shared": 0,
+    "boundary": 3,
+    "areaChecks": 0
+  },
+  {
+    "depth": 1,
+    "types": [
+      1,
+      1
+    ],
+    "leaves": 2,
+    "vertices": 4,
+    "shared": 1,
+    "boundary": 4,
+    "areaChecks": 1
+  },
+  {
+    "depth": 2,
+    "types": [
+      2,
+      3
+    ],
+    "leaves": 5,
+    "vertices": 6,
+    "shared": 5,
+    "boundary": 5,
+    "areaChecks": 3
+  },
+  {
+    "depth": 3,
+    "types": [
+      5,
+      8
+    ],
+    "leaves": 13,
+    "vertices": 12,
+    "shared": 15,
+    "boundary": 9,
+    "areaChecks": 8
+  },
+  {
+    "depth": 4,
+    "types": [
+      13,
+      21
+    ],
+    "leaves": 34,
+    "vertices": 26,
+    "shared": 43,
+    "boundary": 16,
+    "areaChecks": 21
+  },
+  {
+    "depth": 5,
+    "types": [
+      34,
+      55
+    ],
+    "leaves": 89,
+    "vertices": 58,
+    "shared": 121,
+    "boundary": 25,
+    "areaChecks": 55
+  },
+  {
+    "depth": 6,
+    "types": [
+      89,
+      144
+    ],
+    "leaves": 233,
+    "vertices": 137,
+    "shared": 330,
+    "boundary": 39,
+    "areaChecks": 144
+  },
+  {
+    "depth": 7,
+    "types": [
+      233,
+      377
+    ],
+    "leaves": 610,
+    "vertices": 338,
+    "shared": 883,
+    "boundary": 64,
+    "areaChecks": 377
+  },
+  {
+    "depth": 8,
+    "types": [
+      610,
+      987
+    ],
+    "leaves": 1597,
+    "vertices": 852,
+    "shared": 2343,
+    "boundary": 105,
+    "areaChecks": 987
+  }
+]
+exit 0

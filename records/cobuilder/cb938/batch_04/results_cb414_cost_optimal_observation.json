@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb407_cb415_codes.py",
+  "records/cobuilder/cb938/batch_04/replay/cb414/omega_genesis_cost_cb414.js"
+ ],
+ "recomputed": [
+  {
+   "statement": "distinct zero sets of nonzero differences mod 3, 9, 27, 81 over the full period",
+   "stated": "4, 16, 52, 160",
+   "recomputed": "4, 16, 52, 160"
+  },
+  {
+   "statement": "Z(e) = 2(3^e - 1)",
+   "stated": "4, 16, 52, 160",
+   "recomputed": "4, 16, 52, 160"
+  },
+  {
+   "statement": "minimum costs for D=1,3,5,9,17 with occupancy (classes t mod 4)",
+   "stated": "8,30,55,114,265; (1,1,0,0),(2,2,0,1),(3,3,0,2),(5,5,0,4),(6,6,5,6)",
+   "recomputed": "D=1 cost 8 occ (1, 1, 0, 0); D=3 cost 30 occ (2, 2, 0, 1); D=5 cost 55 occ (3, 3, 0, 2); D=9 cost 114 occ (5, 5, 0, 4); D=17 cost 265 occ (6, 6, 5, 6)"
+  },
+  {
+   "statement": "2401 occupancy vectors",
+   "stated": "2401",
+   "recomputed": "2401"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "general rank-two projective-occupancy statement over F_p and prior-art overlap",
+   "reason": "symbolic and literature statements; not checked"
+  }
+ ],
+ "note": "Cost minima by an exact dynamic program over the 24 phases (state = mod-4 occupancy), distance by d=|S|-max occupancy, which CB-411's check confirms from the definition for n<=8. Instrument replayed under Node (exit 0)."
+}

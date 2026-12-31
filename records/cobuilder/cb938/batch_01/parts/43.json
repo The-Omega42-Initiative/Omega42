@@ -1,0 +1,42 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "patch sizes",
+   "stated": "503, 1821, 3994",
+   "recomputed": "503, 1821, 3994"
+  },
+  {
+   "statement": "class counts depths 1..8",
+   "stated": "6,82,318,532,741,986,1208,1459",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "class summands",
+   "stated": "27,317,1159,1985,2803,3709,4651,5608",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "class-based walk counts exact",
+   "stated": "all vertices",
+   "recomputed": "constant on classes at every depth"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "float rounding 3994 vs 3995 vertices",
+   "reason": "canonical quasicrystal2d.py replacement not rerun"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_penrose_refinement.py",
+  "records/cobuilder/cb938/batch_01/replay/penrose_reuse/"
+ ],
+ "contribution": "C standard color refinement on a Penrose patch",
+ "significance": "LOW: not Penrose-specific",
+ "destination": "P0115 exceptional geometry",
+ "note": "The patch graph itself is taken as input from ChatGPT generator; refinement and walk counts are own code.",
+ "investigation": "penrose_reuse",
+ "superseded_by": "",
+ "prior": ""
+}

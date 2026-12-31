@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-178 (234 bases, 52 dependent)",
+ "recomputed": [
+  {
+   "statement": "13 direction pairs, 54 directed edges each",
+   "stated": "13,54",
+   "recomputed": "13,54"
+  },
+  {
+   "statement": "bases -> shells 1,6,12,8; dependent -> 1,6,2",
+   "stated": "234 / 52",
+   "recomputed": "234 / 52"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_modular_dec06_07.py",
+  "records/cobuilder/cb938/batch_01/replay/"
+ ],
+ "contribution": "X conditional selection by edge minimization; C Hamming H(3,3)",
+ "significance": "LOW: imposed selection",
+ "destination": "archive",
+ "note": "",
+ "investigation": "selective_relationships",
+ "not_recomputed": [],
+ "superseded_by": ""
+}

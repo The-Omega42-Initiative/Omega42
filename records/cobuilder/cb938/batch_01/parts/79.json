@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "quotient classes (9^k+1)/2 and failing lifts (9^k-1)/2",
+   "stated": "m=9: 41, 40; m=3: 5, 4",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "single A edge native / target assignments",
+   "stated": "81 / 41",
+   "recomputed": "81 / 41"
+  },
+  {
+   "statement": "IIP selftest",
+   "stated": "11 cases",
+   "recomputed": "PASS both modes (replay)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/iip/"
+ ],
+ "contribution": "O quotient solutions need not lift (antipodal obstruction)",
+ "significance": "MEDIUM: exact guard against solving on quotients",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "iip",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

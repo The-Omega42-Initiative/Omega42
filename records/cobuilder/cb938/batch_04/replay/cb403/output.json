@@ -1,0 +1,26 @@
+{
+  "checks": 9,
+  "worlds": 8,
+  "sourceWorldCounts": [
+    6,
+    6
+  ],
+  "combinedWorldCount": 4,
+  "targetMask": 245,
+  "contextCounterexamples": [
+    3
+  ],
+  "minimalCores": [
+    [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
+  ],
+  "consistent": 58975,
+  "inconsistent": 6561,
+  "novelPairs": 46620,
+  "novelClaims": 1832292,
+  "nativeRoundtrips": 256
+}

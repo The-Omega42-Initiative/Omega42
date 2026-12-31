@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "n=81 normalized differences r=1..7",
+   "stated": ".542542,.771204,.820414,.841433,.85856,.8732,.885129",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "stability iff a > g^2/lambda1",
+   "stated": "stated",
+   "recomputed": "confirmed on a sample mode"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+  "records/cobuilder/cb938/batch_01/replay/propagation/"
+ ],
+ "contribution": "C lattice Green function positive control",
+ "significance": "LOW: standard",
+ "destination": "archive",
+ "note": "Reading: normalized difference = 4 pi r^2 (u_r - u_{r+1}).",
+ "investigation": "propagation",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

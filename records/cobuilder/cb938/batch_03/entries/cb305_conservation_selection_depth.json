@@ -1,0 +1,36 @@
+{
+ "verdict": "PARTLY AGREES",
+ "prior": "CB-308 (partial)",
+ "recomputed": [
+  {
+   "statement": "twin census over 32768 labeled six-vertex graphs",
+   "stated": "pairs 491520, twins 15360, nonTwins 476160, witness 476160",
+   "recomputed": "491520, 15360, 476160, 476160 (each witness gives D=0, D'^2 != 0)"
+  },
+  {
+   "statement": "charge counts on Z[phi]/3^k, k=1..4",
+   "stated": "[5,4] units 8; [45,36] 72; [405,324] 648; [3645,2916] 5832",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "4567023 checks",
+   "recomputed": "4567023"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "50 x 5000-step reciprocal runs, per-pair conserved counts",
+   "reason": "seeded LCG not specified in the record"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb305_conservation_selection.py",
+  "records/cobuilder/cb938/batch_03/replay/conservation_selection_cb305/omega_conservation_selection_cb305.js"
+ ],
+ "note": "Claude CB-308 had independently proved the twin converse; the exhaustive witness census is recomputed here.",
+ "contribution": "D native result (twins iff universal one-step squared-Casoratian preservation) plus X depth-compatible exchange",
+ "superseded_by": "CB-308 (B-10 converse)",
+ "significance": "MEDIUM: exact iff with scope correction",
+ "destination": "P0108 unification paper"
+}

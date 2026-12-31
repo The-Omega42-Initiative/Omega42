@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_tome_cb226_router.py
+exit 0
+--- stdout
+CB226 ROUTER PASS 339 controls; bounded English only
+
+--- stderr
+

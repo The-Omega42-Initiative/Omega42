@@ -1,0 +1,13 @@
+$ /usr/local/bin/python3 -I -O omega_joint_response.py
+exit 0
+--- stdout
+q=9 t=0.125 iter=6 minH=0.996532548 max_deform=0.001857236 R/R0=1.001745993 susceptibility_err=6.25e-11
+q=9 t=0.250 iter=8 minH=0.985899309 max_deform=0.007512603 R/R0=1.007097415 susceptibility_err=5.59e-11
+q=27 t=0.125 iter=7 minH=0.996077043 max_deform=0.002128385 R/R0=1.001970118 susceptibility_err=4.83e-11
+q=27 t=0.250 iter=9 minH=0.983993428 max_deform=0.008631599 R/R0=1.008028750 susceptibility_err=6.54e-11
+q=81 t=0.125 iter=7 minH=0.995924355 max_deform=0.002279320 R/R0=1.002057806 susceptibility_err=6.25e-11
+q=81 t=0.250 iter=9 minH=0.983344558 max_deform=0.009255006 R/R0=1.008394998 susceptibility_err=6.12e-11
+JOINT RESPONSE PASS 6 coupled equilibria; 3 zero-probe controls
+
+--- stderr
+

@@ -1,0 +1,18 @@
+q 3 mu 0.25 G0 0.4624293213 G along 4q-axis d=1,2,4 [0.226243469, 0.1281735173, 0.0511742749] G along q-axis d=1 0.2564188388 cycle G0 G1 1.5384615385 1.2307692308 rowsum*mu 1.0
+q 3 mu 1.0 G0 0.2669252044 G along 4q-axis d=1,2,4 [0.0771645022, 0.0252284752, 0.0033429533] G along q-axis d=1 0.0901485089 cycle G0 G1 0.5 0.25 rowsum*mu 1.0
+q 3 mu 4.0 G0 0.1348992828 G along 4q-axis d=1,2,4 [0.0186584249, 0.0026964548, 6.32855e-05] G along q-axis d=1 0.0209387064 cycle G0 G1 0.1785714286 0.0357142857 rowsum*mu 1.0
+q 9 mu 0.25 G0 0.3789850455 G along 4q-axis d=1,2,4 [0.152468762, 0.0712174688, 0.0198457104] G along q-axis d=1 0.1528744597 cycle G0 G1 0.9929682506 0.6170892819 rowsum*mu 1.0
+q 9 mu 1.0 G0 0.2540716174 G along 4q-axis d=1,2,4 [0.0675825408, 0.0197532732, 0.0020421333] G along q-axis d=1 0.0675965027 cycle G0 G1 0.4473684211 0.1710526316 rowsum*mu 1.0
+q 9 mu 4.0 G0 0.1341477615 G along 4q-axis d=1,2,4 [0.0182955103, 0.0025786713, 5.57997e-05] G along q-axis d=1 0.0182955356 cycle G0 G1 0.1767767408 0.0303302225 rowsum*mu 1.0
+T3^13 mod 9 [[4, 0, 0], [0, 4, 0], [0, 0, 4]]
+orbit depth 1 length 13
+orbit depth 2 length 39
+orbit depth 3 length 117
+orbit depth 4 length 351
+orbit depth 5 length 1053
+orbit depth 6 length 3159
+orbit depth 7 length 9477
+orbit depth 8 length 28431
+q 3 vertices 1404 =52q^3 1404 diameter 26 =9q-1 26
+q 9 vertices 37908 =52q^3 37908 diameter 80 =9q-1 80
+q 27 vertices 1023516 =52q^3 1023516 diameter 242 =9q-1 242

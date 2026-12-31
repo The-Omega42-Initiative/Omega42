@@ -1,0 +1,194 @@
+$ /usr/local/bin/python3 -I omega_dnp_benchmark.py --reference canonical_reference.py
+exit 0
+--- stdout
+{
+  "full_navigation": "NOT_RUN",
+  "independence": "SAME_AGENT",
+  "reference_sha256": "2dbcb16e0536c6bc76ad3f7227374cb053dc9b73ad26d6af5bc056160907deec",
+  "resonance": "NOT_COMPUTED",
+  "rows": [
+    {
+      "anchor": 2,
+      "arms": [
+        7,
+        20,
+        10,
+        14
+      ],
+      "canonical_arithmetic_block": "EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db\nSESSION NAVIGATION: 1\n[1] MATH-GATE: PASS (FULL, 19/19 checks)\n[2] M211 CALIBRATION: PASS | expected P3 | actual P3\n[3] M272 FRAME LOCK: written by the Navigator (Step 0.5)\n[4] SUBSTRATE LOCK\n    DOMAIN VERBATIM: Can an observation conceal incomplete orientation?\n    DOMAIN SHA-256: 065c3fed066be6865330c127be42a90cfff8ef5e7cb49515070a074568c6875b\n    FUNCTION WORDS REMOVED: Can, an\n    LOCKED SUBSTRATE: observation * conceal * incomplete * orientation\n    SUBSTRATE SHA-256: 9bacc46a3e0884144a4272800cfc3caf4406c8d28245c3896ae7c0cdfecd904a\n    CANONICAL SUBSTRATE: Voice C read from (2, 5), canonically unique under K (Part 1.8.4)\n    SELECTION SHA-256: ba66020c2bc22f951f2c008efdddfdf7d75c9c27af8fbbe3fc7b5d713178d4ed\n    GAPS: none\n    EXPOSED DOMAIN: NO\n[5] M210 EXTRACTION TABLE\n    # | Word | Letters | Syllables\n    ---------------------------------------------\n    1   | observation    |      11 |         4\n    2   | conceal        |       7 |         2\n    3   | incomplete     |      10 |         3\n    4   | orientation    |      11 |         4\n    ---------------------------------------------\n    TOTALS: n1=4 words, n2=39 letters, n3=13 syllables\n    M268 ROWS: 4 | n1: 4 | MATCH: YES\n[6] ENCODING AND ANCHOR\n    n = (4, 39, 13) | r = (2, 6, 2) | ANCHOR P2 (Generator), v = 7 | TFI = 0.67\n[7] ARMS\n    Yang     P7  Navigator      v = 9 | CROWN\n    Yin      P20 Reckoning      v = 4\n    4D       P10 Unity          v = 1\n    Antipode P14 Observer       v = 2\n    M88 CHECKSUM: dr(7 + 2) = 9 -> PASS\n[8] CCD = 0.25 -> PAB ACTIVE | MOBIUS ACTIVE | RPI INACTIVE | CRS = 0.20\n[9] M116 ALTERNATIVE PHRASING: NOT COMPUTED (no alternative supplied; rerun with --alt)\n    STABILITY: majority anchor\n[10..] SYNTHESIS SECTIONS: written by the Navigator; M209 echo by --echo",
+      "core_status": "REFERENCE_NAVIGATE_MATCH",
+      "counts": [
+        4,
+        39,
+        13
+      ],
+      "id": "closure",
+      "question": "Can an observation conceal incomplete orientation?",
+      "roots": [
+        2,
+        6,
+        2
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": {
+        "12": [
+          1,
+          41
+        ],
+        "24": [
+          81,
+          41
+        ]
+      },
+      "words": [
+        "observation",
+        "conceal",
+        "incomplete",
+        "orientation"
+      ]
+    },
+    {
+      "anchor": 3,
+      "arms": [
+        8,
+        21,
+        11,
+        15
+      ],
+      "canonical_arithmetic_block": "EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db\nSESSION NAVIGATION: 2\n[1] MATH-GATE: PASS (FULL, 19/19 checks)\n[2] M211 CALIBRATION: PASS | expected P3 | actual P3\n[3] M272 FRAME LOCK: written by the Navigator (Step 0.5)\n[4] SUBSTRATE LOCK\n    DOMAIN VERBATIM: Does local coherence guarantee global coherence?\n    DOMAIN SHA-256: 55a1f02130f0dd27a2a1a62b42d8c303c5cc79240dab8321bbdd0cdcc63247c1\n    FUNCTION WORDS REMOVED: none\n    LOCKED SUBSTRATE: Does * local * coherence * guarantee * global * coherence\n    SUBSTRATE SHA-256: eb0a6c8607ced4bfae3593cfeec041f0b9292149b5e043547ffa78ba81ad121f\n    CANONICAL SUBSTRATE: Voice C read from (2, 5), canonically unique under K (Part 1.8.4)\n    SELECTION SHA-256: ba66020c2bc22f951f2c008efdddfdf7d75c9c27af8fbbe3fc7b5d713178d4ed\n    GAPS: none\n    EXPOSED DOMAIN: NO\n[5] M210 EXTRACTION TABLE\n    # | Word | Letters | Syllables\n    ---------------------------------------------\n    1   | Does           |       4 |         1\n    2   | local          |       5 |         2\n    3   | coherence      |       9 |         3\n    4   | guarantee      |       9 |         2\n    5   | global         |       6 |         2\n    6   | coherence      |       9 |         3\n    ---------------------------------------------\n    TOTALS: n1=6 words, n2=42 letters, n3=13 syllables\n    M268 ROWS: 6 | n1: 6 | MATCH: YES\n[6] ENCODING AND ANCHOR\n    n = (6, 42, 13) | r = (3, 3, 2) | ANCHOR P3 (Desire), v = 3 | TFI = 0.67\n[7] ARMS\n    Yang     P8  Generation     v = 5\n    Yin      P21 Sublime        v = 4\n    4D       P11 Question       v = 6 | CROWN\n    Antipode P15 Other          v = 6 | CROWN\n    M88 CHECKSUM: dr(3 + 6) = 9 -> PASS\n[8] CCD = 0.50 -> PAB INACTIVE | MOBIUS ACTIVE | RPI INACTIVE | CRS = 0.60\n[9] M116 ALTERNATIVE PHRASING: NOT COMPUTED (no alternative supplied; rerun with --alt)\n    STABILITY: majority anchor\n[10..] SYNTHESIS SECTIONS: written by the Navigator; M209 echo by --echo",
+      "core_status": "REFERENCE_NAVIGATE_MATCH",
+      "counts": [
+        6,
+        42,
+        13
+      ],
+      "id": "global",
+      "question": "Does local coherence guarantee global coherence?",
+      "roots": [
+        3,
+        3,
+        2
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": {
+        "individual_edges_satisfiable": 3,
+        "joint_solutions": 0
+      },
+      "words": [
+        "Does",
+        "local",
+        "coherence",
+        "guarantee",
+        "global",
+        "coherence"
+      ]
+    },
+    {
+      "anchor": 7,
+      "arms": [
+        12,
+        1,
+        15,
+        19
+      ],
+      "canonical_arithmetic_block": "EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db\nSESSION NAVIGATION: 3\n[1] MATH-GATE: PASS (FULL, 19/19 checks)\n[2] M211 CALIBRATION: PASS | expected P3 | actual P3\n[3] M272 FRAME LOCK: written by the Navigator (Step 0.5)\n[4] SUBSTRATE LOCK\n    DOMAIN VERBATIM: Does an invariant determine the underlying state?\n    DOMAIN SHA-256: 8e7ee74d1d369ee2cb8802b5e9e5007b0225cca83add45ac58b1651b25c32188\n    FUNCTION WORDS REMOVED: an, the\n    LOCKED SUBSTRATE: Does * invariant * determine * underlying * state\n    SUBSTRATE SHA-256: 6419ebd35a24c29bbec8206a47c65b4b94f75ec64279820ad084fdf008408a8d\n    CANONICAL SUBSTRATE: Voice C read from (2, 5), canonically unique under K (Part 1.8.4)\n    SELECTION SHA-256: ba66020c2bc22f951f2c008efdddfdf7d75c9c27af8fbbe3fc7b5d713178d4ed\n    GAPS: none\n    EXPOSED DOMAIN: NO\n[5] M210 EXTRACTION TABLE\n    # | Word | Letters | Syllables\n    ---------------------------------------------\n    1   | Does           |       4 |         1\n    2   | invariant      |       9 |         3\n    3   | determine      |       9 |         3\n    4   | underlying     |      10 |         3\n    5   | state          |       5 |         1\n    ---------------------------------------------\n    TOTALS: n1=5 words, n2=37 letters, n3=11 syllables\n    M268 ROWS: 5 | n1: 5 | MATCH: YES\n[6] ENCODING AND ANCHOR\n    n = (5, 37, 11) | r = (7, 5, 1) | ANCHOR P7 (Navigator), v = 9 | TFI = 1.00 (tie-break to r1)\n[7] ARMS\n    Yang     P12 Opening        v = 7\n    Yin      P1  Fixpoint       v = 5\n    4D       P15 Other          v = 6 | CROWN\n    Antipode P19 Time           v = 9 | CROWN\n    M88 CHECKSUM: dr(9 + 9) = 9 -> PASS\n[8] CCD = 0.50 -> PAB INACTIVE | MOBIUS INACTIVE | RPI ACTIVE | CRS = 0.60\n[9] M116 ALTERNATIVE PHRASING: NOT COMPUTED (no alternative supplied; rerun with --alt)\n    STABILITY: tie-break anchor\n[10..] SYNTHESIS SECTIONS: written by the Navigator; M209 echo by --echo",
+      "core_status": "REFERENCE_NAVIGATE_MATCH",
+      "counts": [
+        5,
+        37,
+        11
+      ],
+      "id": "invariant",
+      "question": "Does an invariant determine the underlying state?",
+      "roots": [
+        7,
+        5,
+        1
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": {
+        "N_squared_fibers": {
+          "0": 9,
+          "1": 24,
+          "4": 24,
+          "7": 24
+        }
+      },
+      "words": [
+        "Does",
+        "invariant",
+        "determine",
+        "underlying",
+        "state"
+      ]
+    },
+    {
+      "anchor": 7,
+      "arms": [
+        12,
+        1,
+        15,
+        19
+      ],
+      "canonical_arithmetic_block": "EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db\nSESSION NAVIGATION: 4\n[1] MATH-GATE: PASS (FULL, 19/19 checks)\n[2] M211 CALIBRATION: PASS | expected P3 | actual P3\n[3] M272 FRAME LOCK: written by the Navigator (Step 0.5)\n[4] SUBSTRATE LOCK\n    DOMAIN VERBATIM: What is the relationship between consciousness and existence?\n    DOMAIN SHA-256: f8b97c10de5fe0b917cc28e955a927b8e0180a25c17b4baeb1b4f0f209e3eba7\n    FUNCTION WORDS REMOVED: is, the, and\n    LOCKED SUBSTRATE: What * relationship * between * consciousness * existence\n    SUBSTRATE SHA-256: edba336c3e7f1db623912e4ff54c72ea4a06cfdd9466c4c82d9a1e80f69a1179\n    CANONICAL SUBSTRATE: Voice C read from (2, 5), canonically unique under K (Part 1.8.4)\n    SELECTION SHA-256: ba66020c2bc22f951f2c008efdddfdf7d75c9c27af8fbbe3fc7b5d713178d4ed\n    GAPS: none\n    EXPOSED DOMAIN: NO\n[5] M210 EXTRACTION TABLE\n    # | Word | Letters | Syllables\n    ---------------------------------------------\n    1   | What           |       4 |         1\n    2   | relationship   |      12 |         4\n    3   | between        |       7 |         2\n    4   | consciousness  |      13 |         3\n    5   | existence      |       9 |         3\n    ---------------------------------------------\n    TOTALS: n1=5 words, n2=45 letters, n3=13 syllables\n    M268 ROWS: 5 | n1: 5 | MATCH: YES\n[6] ENCODING AND ANCHOR\n    n = (5, 45, 13) | r = (7, 9, 2) | ANCHOR P7 (Navigator), v = 9 | TFI = 1.00 (tie-break to r1)\n[7] ARMS\n    Yang     P12 Opening        v = 7\n    Yin      P1  Fixpoint       v = 5\n    4D       P15 Other          v = 6 | CROWN\n    Antipode P19 Time           v = 9 | CROWN\n    M88 CHECKSUM: dr(9 + 9) = 9 -> PASS\n[8] CCD = 0.50 -> PAB INACTIVE | MOBIUS INACTIVE | RPI ACTIVE | CRS = 0.60\n[9] M116 ALTERNATIVE PHRASING: \"How are consciousness and existence related?\" -> P2 | DIFFERENT ANCHOR | CFR (1 alternative) = 0.00\n    STABILITY: tie-break anchor, phrasing-sensitive (P7 -> P2)\n[10..] SYNTHESIS SECTIONS: written by the Navigator; M209 echo by --echo",
+      "core_status": "REFERENCE_NAVIGATE_MATCH",
+      "counts": [
+        5,
+        45,
+        13
+      ],
+      "id": "consciousness",
+      "question": "What is the relationship between consciousness and existence?",
+      "roots": [
+        7,
+        9,
+        2
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": "INTERPRETIVE; no typed semantic or physical bridge",
+      "words": [
+        "What",
+        "relationship",
+        "between",
+        "consciousness",
+        "existence"
+      ]
+    },
+    {
+      "anchor": 2,
+      "arms": [
+        7,
+        20,
+        10,
+        14
+      ],
+      "canonical_arithmetic_block": "EXECUTION STATUS: EXECUTED (canonical_reference.py --navigate) | SCRIPT SHA-256: ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db\nSESSION NAVIGATION: 5\n[1] MATH-GATE: PASS (FULL, 19/19 checks)\n[2] M211 CALIBRATION: PASS | expected P3 | actual P3\n[3] M272 FRAME LOCK: written by the Navigator (Step 0.5)\n[4] SUBSTRATE LOCK\n    DOMAIN VERBATIM: How are consciousness and existence related?\n    DOMAIN SHA-256: a22f9dee5ee6300c821942b883f737846ef5f461f5fd4b65bc4d02d41a0016dc\n    FUNCTION WORDS REMOVED: are, and\n    LOCKED SUBSTRATE: How * consciousness * existence * related\n    SUBSTRATE SHA-256: d11951c3865c428ddf0450dc3a0d55fe73afe051f1c7aa8a1230389ccf0b999b\n    CANONICAL SUBSTRATE: Voice C read from (2, 5), canonically unique under K (Part 1.8.4)\n    SELECTION SHA-256: ba66020c2bc22f951f2c008efdddfdf7d75c9c27af8fbbe3fc7b5d713178d4ed\n    GAPS: none\n    EXPOSED DOMAIN: NO\n[5] M210 EXTRACTION TABLE\n    # | Word | Letters | Syllables\n    ---------------------------------------------\n    1   | How            |       3 |         1\n    2   | consciousness  |      13 |         3\n    3   | existence      |       9 |         3\n    4   | related        |       7 |         3\n    ---------------------------------------------\n    TOTALS: n1=4 words, n2=32 letters, n3=10 syllables\n    M268 ROWS: 4 | n1: 4 | MATCH: YES\n[6] ENCODING AND ANCHOR\n    n = (4, 32, 10) | r = (2, 7, 5) | ANCHOR P2 (Generator), v = 7 | TFI = 1.00 (tie-break to r1)\n[7] ARMS\n    Yang     P7  Navigator      v = 9 | CROWN\n    Yin      P20 Reckoning      v = 4\n    4D       P10 Unity          v = 1\n    Antipode P14 Observer       v = 2\n    M88 CHECKSUM: dr(7 + 2) = 9 -> PASS\n[8] CCD = 0.25 -> PAB ACTIVE | MOBIUS ACTIVE | RPI INACTIVE | CRS = 0.20\n[9] M116 ALTERNATIVE PHRASING: NOT COMPUTED (no alternative supplied; rerun with --alt)\n    STABILITY: tie-break anchor\n[10..] SYNTHESIS SECTIONS: written by the Navigator; M209 echo by --echo",
+      "core_status": "REFERENCE_NAVIGATE_MATCH",
+      "counts": [
+        4,
+        32,
+        10
+      ],
+      "id": "paraphrase",
+      "question": "How are consciousness and existence related?",
+      "roots": [
+        2,
+        7,
+        5
+      ],
+      "semantic_warrant": "NOT_TESTED",
+      "tome": "INTERPRETIVE; semantic equivalence not established",
+      "words": [
+        "How",
+        "consciousness",
+        "existence",
+        "related"
+      ]
+    }
+  ]
+}
+DNP BENCH PASS 5 fixtures; 3 typed mathematics cases; 1 rejection control
+DNP REFERENCE MATCH 5 cases; math gate and calibration passed
+
+--- stderr
+

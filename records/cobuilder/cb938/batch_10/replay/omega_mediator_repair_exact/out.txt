@@ -1,0 +1,35 @@
+[
+  {
+    P: 8,
+    fail: [ 0, 7 ],
+    minimumIntegerRepair: 3,
+    singlePhaseLocations: [ 1 ],
+    precedingMarginNumerator: '-1',
+    phaseZeroMarginNumerator: '-257'
+  },
+  {
+    P: 24,
+    fail: [ 0, 23 ],
+    minimumIntegerRepair: 3,
+    singlePhaseLocations: [ 1 ],
+    precedingMarginNumerator: '-1',
+    phaseZeroMarginNumerator: '-16777217'
+  },
+  {
+    P: 72,
+    fail: [ 0, 71 ],
+    minimumIntegerRepair: 3,
+    singlePhaseLocations: [ 1 ],
+    precedingMarginNumerator: '-1',
+    phaseZeroMarginNumerator: '-4722366482869645213697'
+  },
+  {
+    P: 216,
+    fail: [ 0, 215 ],
+    minimumIntegerRepair: 3,
+    singlePhaseLocations: [ 1 ],
+    precedingMarginNumerator: '-1',
+    phaseZeroMarginNumerator: '-105312291668557186697918027683670432318895095400549111254310977537'
+  }
+]
+exit=0

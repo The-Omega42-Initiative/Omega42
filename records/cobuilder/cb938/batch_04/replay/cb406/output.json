@@ -1,0 +1,23 @@
+{
+  "cases": 648,
+  "phaseHist": {
+    "6": 162,
+    "18": 486
+  },
+  "pairHist": {
+    "231": 162,
+    "273": 486
+  },
+  "oneFull": 648,
+  "phaseFailures": 0,
+  "binaryDepth2": 648,
+  "witnesses": [
+    6,
+    9
+  ],
+  "witnessCertificates": [
+    2,
+    2
+  ],
+  "checks": 5
+}

@@ -1,0 +1,16 @@
+unitarity 2.3314683517128287e-15
+fragment rank 1 80
+fragment rank 3 78
+fragment rank 9 72
+fragment rank 27 54
+fragment rank 81 0
+singleton signatures 1 1
+singleton signatures 9 9
+singleton signatures 17 81
+singleton signatures 2 81
+covariance 9.90979001978765e-15
+1 4 9 [3, 5, 7, 9, 9, 9, 9, 9]
+2 12 81 [9, 17, 25, 33, 39, 45, 51, 57, 63, 69, 75, 81]
+3 36 729 [27, 53, 79, 105, 129, 153, 177, 201, 225, 249, 273, 297]
+4 108 6561 [81, 161, 241, 321, 399, 477, 555, 633, 711, 789, 867, 945]
+exit 0

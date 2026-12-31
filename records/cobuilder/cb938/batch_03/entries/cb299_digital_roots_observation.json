@@ -1,0 +1,51 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-302 (partial)",
+ "recomputed": [
+  {
+   "statement": "quotient cycles and the two orbits reaching 1320",
+   "stated": "149 cycles; two orbits L=440 with unipotent order-3 return matrices, 9 fixed vectors",
+   "recomputed": "149; two orbits L=440, return matrices order 3 (transpose convention [[1,0],[6,1]]/[[1,0],[5,1]]), 9 fixed vectors"
+  },
+  {
+   "statement": "C_N=2(81^r-9^r)/3 full 1320-cycles and fixed points 1+9^r, all 65 ordered splits N=3..12",
+   "stated": "formula holds",
+   "recomputed": "holds for all 65 splits; max 1320 for every split"
+  },
+  {
+   "statement": "K3,3 state-weighted digital roots",
+   "stated": "[14817998818,17384288040,66285205632,2671521102,1292077413,82927300230,52474878,6963432056,90035238312]",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "K3,3 cycle-weighted digital roots",
+   "stated": "[152825374,109785213,473817924,86159052,64593045,543537297,3228012,869720419,515867373]",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "3/6/9 shares",
+   "stated": "84.71059619151944% states; 54.37858710842602% cycles",
+   "recomputed": "84.71059619151944; 54.37858710842602"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "481275 assertions",
+   "recomputed": "481275 checks"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "modulus 2 and 5 controls (periods 18, 420); K4,4 probe indistinguishability 9^(2(m+n-6)) and 1543 K3,3 reconstructions",
+   "reason": "proof-level statements and seeded tests; replay passes but not independently recomputed"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/kmn_quotient.py",
+  "records/cobuilder/cb938/batch_03/replay/digital_roots_observation_cb299/omega_digital_roots_observation_cb299.js"
+ ],
+ "note": "Own quotient solver (lcm convolution over return-vector periods). Claude CB-302 had confirmed C_4 and C_5 by brute force.",
+ "contribution": "D native result for the chosen coupling (3-adic valuation law of the 1320-cycle count)",
+ "superseded_by": "CB-302 (B-06, B-08)",
+ "significance": "MEDIUM: exact multiplicity law; digital-root reading is base-dependent except as residue mod 9",
+ "destination": "P0108 unification paper"
+}

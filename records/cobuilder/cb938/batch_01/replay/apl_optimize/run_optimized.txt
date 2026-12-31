@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I -O omega_apl_optimize.py
+exit 0
+--- stdout
+PASS 240 solver comparisons; star peak rows 19683 9 orders [0, 1, 2, 3, 4, 5, 6, 7, 8] [1, 2, 3, 4, 5, 6, 7, 0, 8]
+
+--- stderr
+

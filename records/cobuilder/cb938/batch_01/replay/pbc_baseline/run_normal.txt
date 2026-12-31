@@ -1,0 +1,13 @@
+$ /usr/local/bin/python3 -I omega_pbc_baseline.py
+exit 0
+--- stdout
+regional fixed 6258 variable 1592 roots 28 setup ms 1.8698 2.9999
+sat 20 direct/cached witness ms 1.9008 0.5728
+unsat 20 direct/cached witness ms 0.5748 0.3071
+all_edges_variable fixed 0 variable 7850 roots 3994 setup ms 2.3687 1.4791
+sat 20 direct/cached witness ms 2.0198 4.0789
+unsat 20 direct/cached witness ms 0.6252 2.8421
+PBC BASELINE PASS 80 queries
+
+--- stderr
+

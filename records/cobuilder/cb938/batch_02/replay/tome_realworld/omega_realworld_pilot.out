@@ -1,0 +1,6 @@
+CLOCK PASS 48 assignments; feasible 1-hour starts [(18, 25, 32)] bad loop 0
+GTIN PASS 117 single-digit errors rejected; undetected adjacent swap indices [7]
+UNIT PASS 4 rejection controls; identity and explicit approximate adapter
+UNIFICATION PASS source12=1 quotient12=41 source24=81; no physical identification
+REALWORLD PILOT PASS 4 cases; budget control
+exit 0

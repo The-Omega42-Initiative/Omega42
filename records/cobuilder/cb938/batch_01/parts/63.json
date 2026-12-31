@@ -1,0 +1,32 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "clock interval",
+   "stated": "1.09150970499e-18",
+   "recomputed": "agrees (own Decimal)"
+  },
+  {
+   "statement": "selftest and evidence digests",
+   "stated": "21 controls; GRID 164aa941...; CLOCK d0b3f396...",
+   "recomputed": "identical (replay)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "14-bus DC flows (259 MW demand, 219 slack, 40 bus2)",
+   "reason": "frozen CB-214 data reused; flows not independently re-solved"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/ard_v04/"
+ ],
+ "contribution": "C standard DC power flow; P dual-route orchestration",
+ "significance": "LOW: not Omega42-specific",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "ard_v04",
+ "superseded_by": "",
+ "prior": ""
+}

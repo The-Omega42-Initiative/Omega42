@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+ "prior": "CB-168",
+ "contribution": "D fibre size gcd(F_n,3^k) for two-time readouts and the least-valuation history law",
+ "significance": "MEDIUM: native observability law, part of F-29",
+ "destination": "P0108 unification paper",
+ "note": "Fibre law every state and lag k=1..3, all 2048 histories at k=2 (verify_cobuilder_2026_12_06_g.py); omega_memory.py PASS 27252 rerun by Claude.",
+ "investigation": "memory_geometry",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

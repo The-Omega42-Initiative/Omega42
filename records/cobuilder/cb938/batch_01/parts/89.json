@@ -1,0 +1,32 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "graph structure",
+   "stated": "Penrose V3994 E7850 regions 17 cross 1592 roots 28; periodic 3969/7938/13/1560/13; random 3994/7850/98/855/125",
+   "recomputed": "identical (replay)"
+  },
+  {
+   "statement": "baseline counts",
+   "stated": "regional fixed 6258 variable 1592; all-variable 7850",
+   "recomputed": "identical"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "timing figures (ms, break-even)",
+   "reason": "environment-dependent; replay timings differ in absolute value, structure counts identical"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/pbc_penrose/",
+  "records/cobuilder/cb938/batch_01/replay/pbc_baseline/"
+ ],
+ "contribution": "P cached regional contraction with a clear negative control",
+ "significance": "LOW: conditional advantage only",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "pbc_penrose",
+ "superseded_by": "",
+ "prior": ""
+}

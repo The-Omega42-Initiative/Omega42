@@ -1,0 +1,7 @@
+$ /usr/local/bin/python3 -I omega_tome_cb225_trial_audit.py --selftest
+exit 0
+--- stdout
+CB225 TRIAL AUDIT PASS 16 controls; 144 synthetic records; no model trials
+
+--- stderr
+

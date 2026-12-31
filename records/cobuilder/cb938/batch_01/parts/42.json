@@ -1,0 +1,27 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "XOR cycle propagation exact (satisfiable iff even defect, 2 solutions)",
+   "stated": "120/120",
+   "recomputed": "120 own cases"
+  },
+  {
+   "statement": "brute candidates vs edge inspections",
+   "stated": "1853132 vs 2700",
+   "recomputed": "identical (replay)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_apl_parity.py",
+  "records/cobuilder/cb938/batch_01/replay/penrose_lens/"
+ ],
+ "contribution": "C standard XOR graph propagation; P dispatcher design",
+ "significance": "LOW: standard",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "penrose_optimization",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

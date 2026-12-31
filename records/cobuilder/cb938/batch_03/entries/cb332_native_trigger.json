@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-334)",
+ "prior": "CB-334",
+ "note": "Claude CB-334 replayed 288,953 checks, explained the eight trigger states as the nonzero elements of the ideal 3^(k-1)R (one 8-cycle), and recomputed (1-(1-2p)^M)/2 -> (1-e^-2)/2. CB-339 later scoped Claude's own 'never exceeds 1/2' to depth >= 2; the record itself makes no such statement.",
+ "contribution": "X construction (chosen valuation trigger) with D native facts (ideal cycle)",
+ "significance": "LOW: chosen trigger, small exact facts",
+ "destination": "archive",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

@@ -1,0 +1,375 @@
+{
+  "checks": 1587663,
+  "N": 531441,
+  "greedy": [
+    {
+      "probe": 0,
+      "partition": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "classes": 19,
+      "bits": 2.9917236910702028,
+      "residual": 16.02782631758367,
+      "largest": 277425,
+      "single": 0
+    },
+    {
+      "probe": 1,
+      "partition": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "classes": 199,
+      "bits": 5.296360666940364,
+      "residual": 13.723189341713509,
+      "largest": 178641,
+      "single": 0
+    },
+    {
+      "probe": 5,
+      "partition": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "classes": 745,
+      "bits": 7.083152201018544,
+      "residual": 11.936397807635329,
+      "largest": 119673,
+      "single": 0
+    },
+    {
+      "probe": 2,
+      "partition": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "classes": 1423,
+      "bits": 8.128603282640348,
+      "residual": 10.890946726013524,
+      "largest": 110097,
+      "single": 0
+    },
+    {
+      "probe": 6,
+      "partition": [
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "classes": 2021,
+      "bits": 8.875050041689892,
+      "residual": 10.14449996696398,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "probe": 3,
+      "partition": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "classes": 2293,
+      "bits": 9.126520357333261,
+      "residual": 9.893029651320612,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "probe": 4,
+      "partition": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "classes": 2497,
+      "bits": 9.312761452043773,
+      "residual": 9.7067885566101,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "probe": 7,
+      "partition": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "classes": 2633,
+      "bits": 9.436134967843444,
+      "residual": 9.58341504081043,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "probe": 8,
+      "partition": [
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "classes": 2701,
+      "bits": 9.497821725743282,
+      "residual": 9.52172828291059,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "probe": 9,
+      "partition": [
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "classes": 2701,
+      "bits": 9.497821725743282,
+      "residual": 9.52172828291059,
+      "largest": 100521,
+      "single": 0
+    }
+  ],
+  "fixed": [
+    {
+      "classes": 19,
+      "bits": 2.9917236910702028,
+      "residual": 16.02782631758367,
+      "largest": 277425,
+      "single": 0
+    },
+    {
+      "classes": 199,
+      "bits": 5.296360666940364,
+      "residual": 13.723189341713509,
+      "largest": 178641,
+      "single": 0
+    },
+    {
+      "classes": 727,
+      "bits": 6.898414084278234,
+      "residual": 12.12113592437564,
+      "largest": 144369,
+      "single": 0
+    },
+    {
+      "classes": 1501,
+      "bits": 7.632390127401739,
+      "residual": 11.387159881252135,
+      "largest": 144369,
+      "single": 0
+    },
+    {
+      "classes": 2015,
+      "bits": 8.613577449293365,
+      "residual": 10.405972559360508,
+      "largest": 110097,
+      "single": 0
+    },
+    {
+      "classes": 2293,
+      "bits": 9.126520357333261,
+      "residual": 9.893029651320612,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2497,
+      "bits": 9.312761452043773,
+      "residual": 9.7067885566101,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2633,
+      "bits": 9.436134967843444,
+      "residual": 9.58341504081043,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2701,
+      "bits": 9.497821725743282,
+      "residual": 9.52172828291059,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2701,
+      "bits": 9.497821725743282,
+      "residual": 9.52172828291059,
+      "largest": 100521,
+      "single": 0
+    }
+  ],
+  "adaptive": [
+    {
+      "classes": 19,
+      "bits": 2.9917236910702028,
+      "residual": 16.02782631758367,
+      "largest": 277425,
+      "single": 0
+    },
+    {
+      "classes": 253,
+      "bits": 5.500865791392787,
+      "residual": 13.518684217261086,
+      "largest": 178641,
+      "single": 0
+    },
+    {
+      "classes": 1089,
+      "bits": 7.593590642791313,
+      "residual": 11.42595936586256,
+      "largest": 119673,
+      "single": 0
+    },
+    {
+      "classes": 2036,
+      "bits": 8.947781007289166,
+      "residual": 10.071769001364707,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2598,
+      "bits": 9.429009647613894,
+      "residual": 9.590540361039979,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2701,
+      "bits": 9.497821725743155,
+      "residual": 9.521728282910718,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2701,
+      "bits": 9.497821725743155,
+      "residual": 9.521728282910718,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2701,
+      "bits": 9.497821725743155,
+      "residual": 9.521728282910718,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2701,
+      "bits": 9.497821725743155,
+      "residual": 9.521728282910718,
+      "largest": 100521,
+      "single": 0
+    },
+    {
+      "classes": 2701,
+      "bits": 9.497821725743155,
+      "residual": 9.521728282910718,
+      "largest": 100521,
+      "single": 0
+    }
+  ],
+  "stopCounts": [
+    0,
+    0,
+    3024,
+    57960,
+    284481,
+    163044,
+    22932,
+    0,
+    0,
+    0,
+    0
+  ],
+  "meanQueries": 4.272654913715727,
+  "weakH": {
+    "classes": 4683,
+    "bits": 12.166424438048926,
+    "residual": 6.853125570604947,
+    "largest": 126,
+    "single": 0
+  },
+  "weakOrders": 4683,
+  "classesWithMultipleOrders": 181,
+  "maxWeakOrdersPerClass": 993,
+  "noSwitchAllPartitions": 100521
+}

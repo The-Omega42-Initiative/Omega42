@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "D exact image census of the memory lift (1, 9, 81)",
+ "significance": "LOW: finite permutation census; Claude lists it among the Omega42-specific items",
+ "destination": "archive",
+ "note": "Arrow images over 25 phases and bijectivity on 6561 states reproduced (verify_cobuilder_2026_12_07.py).",
+ "investigation": "arrow",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

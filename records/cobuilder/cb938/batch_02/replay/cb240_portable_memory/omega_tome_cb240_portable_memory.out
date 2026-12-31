@@ -1,0 +1,338 @@
+{
+  "checks": 180,
+  "tamper": 96,
+  "results": [
+    {
+      "seed": 1,
+      "n": 4,
+      "bytes": 702,
+      "energy": -17,
+      "resumed": -14,
+      "full": 66,
+      "incremental": 66,
+      "validation": 66
+    },
+    {
+      "seed": 2,
+      "n": 5,
+      "bytes": 702,
+      "energy": -17,
+      "resumed": -17,
+      "full": 39,
+      "incremental": 18,
+      "validation": 39
+    },
+    {
+      "seed": 3,
+      "n": 6,
+      "bytes": 1008,
+      "energy": -20,
+      "resumed": -20,
+      "full": 120,
+      "incremental": 54,
+      "validation": 120
+    },
+    {
+      "seed": 4,
+      "n": 7,
+      "bytes": 945,
+      "energy": -23,
+      "resumed": -23,
+      "full": 57,
+      "incremental": 9,
+      "validation": 57
+    },
+    {
+      "seed": 5,
+      "n": 3,
+      "bytes": 536,
+      "energy": -12,
+      "resumed": -11,
+      "full": 39,
+      "incremental": 39,
+      "validation": 39
+    },
+    {
+      "seed": 6,
+      "n": 4,
+      "bytes": 579,
+      "energy": -18,
+      "resumed": -15,
+      "full": 30,
+      "incremental": 30,
+      "validation": 30
+    },
+    {
+      "seed": 7,
+      "n": 5,
+      "bytes": 851,
+      "energy": -25,
+      "resumed": -23,
+      "full": 93,
+      "incremental": 93,
+      "validation": 93
+    },
+    {
+      "seed": 8,
+      "n": 6,
+      "bytes": 821,
+      "energy": -18,
+      "resumed": -18,
+      "full": 48,
+      "incremental": 9,
+      "validation": 48
+    },
+    {
+      "seed": 9,
+      "n": 7,
+      "bytes": 1174,
+      "energy": -26,
+      "resumed": -26,
+      "full": 147,
+      "incremental": 27,
+      "validation": 147
+    },
+    {
+      "seed": 10,
+      "n": 3,
+      "bytes": 455,
+      "energy": -14,
+      "resumed": -14,
+      "full": 21,
+      "incremental": 18,
+      "validation": 21
+    },
+    {
+      "seed": 11,
+      "n": 4,
+      "bytes": 696,
+      "energy": -19,
+      "resumed": -16,
+      "full": 66,
+      "incremental": 66,
+      "validation": 66
+    },
+    {
+      "seed": 12,
+      "n": 5,
+      "bytes": 702,
+      "energy": -19,
+      "resumed": -16,
+      "full": 39,
+      "incremental": 39,
+      "validation": 39
+    }
+  ],
+  "total": {
+    "work": 468,
+    "verification": 765,
+    "fresh": 765
+  },
+  "example": {
+    "schema": "omega42.osm.min-sum/1",
+    "model": {
+      "n": 4,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "factors": [
+        {
+          "scope": [],
+          "values": [
+            -2
+          ]
+        },
+        {
+          "scope": [
+            0
+          ],
+          "values": [
+            -4,
+            2,
+            4
+          ]
+        },
+        {
+          "scope": [
+            1
+          ],
+          "values": [
+            -3,
+            -3,
+            0
+          ]
+        },
+        {
+          "scope": [
+            2
+          ],
+          "values": [
+            -1,
+            1,
+            2
+          ]
+        },
+        {
+          "scope": [
+            3
+          ],
+          "values": [
+            3,
+            -2,
+            -1
+          ]
+        },
+        {
+          "scope": [
+            0,
+            1
+          ],
+          "values": [
+            -1,
+            -3,
+            -1,
+            -4,
+            2,
+            -4,
+            -5,
+            -2,
+            -5
+          ]
+        },
+        {
+          "scope": [
+            1,
+            2
+          ],
+          "values": [
+            -1,
+            -2,
+            5,
+            -5,
+            2,
+            -4,
+            3,
+            5,
+            -2
+          ]
+        },
+        {
+          "scope": [
+            2,
+            3
+          ],
+          "values": [
+            4,
+            5,
+            -5,
+            5,
+            1,
+            2,
+            0,
+            4,
+            -5
+          ]
+        },
+        {
+          "scope": [
+            0,
+            3
+          ],
+          "values": [
+            -1,
+            0,
+            3,
+            -1,
+            3,
+            -2,
+            0,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "values": [
+          -6,
+          -9,
+          -10,
+          -6,
+          -9,
+          -10,
+          -5,
+          -8,
+          -9
+        ],
+        "args": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "values": [
+          -14,
+          -14,
+          -12,
+          -14,
+          -14,
+          -12,
+          -13,
+          -13,
+          -11
+        ],
+        "args": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "values": [
+          -15,
+          -12,
+          -14
+        ],
+        "args": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "values": [
+          -15
+        ],
+        "args": [
+          2
+        ]
+      }
+    ],
+    "energy": -17,
+    "witness": [
+      0,
+      1,
+      0,
+      2
+    ],
+    "work": 66
+  }
+}
+exit 0

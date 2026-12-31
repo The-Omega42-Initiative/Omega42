@@ -1,0 +1,45 @@
+{
+ "verdict": "PARTLY AGREES",
+ "prior": "CB-302 (partial)",
+ "recomputed": [
+  {
+   "statement": "balanced limit digital-root masses (of 6561)",
+   "stated": "[341,401,1542,62,30,1930,0,161,2094]",
+   "recomputed": "identical; root 3 = 1542/6561 = 23.5025%"
+  },
+  {
+   "statement": "star limit masses",
+   "stated": "[437,513,1462,62,22,1794,32,241,1998]",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "six-cell root-3 shares (state, cycle)",
+   "stated": "K1,5 62925973632, 22.280238255545644, 14.426484057622702; K2,4 65982874752, 23.362597118605155, 16.654849025841628; K3,3 66285205632, 23.469643599567085, 16.8048327454843",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "1187080 assertions",
+   "recomputed": "1187080 checks"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "reciprocal K3,3/prism map: 11 of 12 seeds no return through 100000, one period 120",
+   "reason": "seeded initial states not specified"
+  },
+  {
+   "statement": "all 63 unordered splits N=3..16",
+   "reason": "only N=3..12 ordered splits (C_N) and N=6 shares checked here"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/kmn_quotient.py",
+  "records/cobuilder/cb938/batch_03/replay/obliquity_geometry_cb300/omega_obliquity_geometry_cb300.js"
+ ],
+ "note": "The record classifies the 23.47% versus Earth obliquity resemblance as post hoc; Claude CB-302 concurred and gave look-elsewhere reasons. No physical meaning attached.",
+ "contribution": "D native result (exact limiting populations) plus I interpretation (obliquity resemblance, rejected) plus X reciprocal geometry toy",
+ "superseded_by": "CB-302 (feedback-alone result, B-08/B-09)",
+ "significance": "MEDIUM: exact limits; the obliquity link is coincidence",
+ "destination": "P0108 unification paper"
+}

@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-308 and CB-313 (partial)",
+ "recomputed": [
+  {
+   "statement": "dynamic three-class quotient over F9 with graph bit",
+   "stated": "1062882 states, 3445 cycles, longest 340516",
+   "recomputed": "1062882, 3445, 340516"
+  },
+  {
+   "statement": "lifted table for sizes [1,1,1],[1,1,6],[2,2,4],[3,3,2],[2,2,2],[1,1,2]: states, cycles, longest, distinct periods, persistent pairs",
+   "stated": "as printed (e.g. [1,1,6] 3706040377703682 / 10550388796697 / 1021548 / 93 / 15; [2,2,2] 564859072962 / 1190255817 / 1021548 / 136 / 3)",
+   "recomputed": "all six rows identical in every field"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "1929069 assertions",
+   "recomputed": "1929069"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "preservation directive, inventory of 101 sources, universal-instrument contract",
+   "reason": "administrative"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb306_dynamic_quotient.py",
+  "records/cobuilder/cb938/batch_03/replay/dynamic_quotient_cb306/omega_dynamic_quotient_cb306.js"
+ ],
+ "note": "Own solver: quotient cycles with per-class return matrices and lcm convolution over (size-1) internal vectors per class. Claude CB-308 had measured 1,021,548 as the shortest reciprocal K3,3/K3,3' return by simulation.",
+ "contribution": "D/X exact dynamic common-quotient theorem for a chosen aggregate switch; O counterexample (invariant-pair count does not fix the ceiling)",
+ "superseded_by": "CB-311 (recurrence core), CB-314 (four classes)",
+ "significance": "MEDIUM: exact census separating conservation from recurrence ceiling",
+ "destination": "P0108 unification paper"
+}

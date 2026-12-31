@@ -1,0 +1,15 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-215, Claude review of 2026-12-09)",
+ "prior": "CB-215",
+ "contribution": "P distribution integrity of the TOME candidate",
+ "significance": "MEDIUM: release blocker resolved through PR #31",
+ "destination": "PenTOME pathway",
+ "note": "Claude checked out bb762f0d: manifest 7/7, adaptor fix, downloads CURRENT (2026-12-09_claude_review_cb188_cb254.md). Replay here: omega_tome_distribution_regression.py --selftest prints ADAPTOR PASS 729 oracle comparisons; 3 boundary; 7 rejection, SHA256 c218361c..., both modes.",
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/replay/tome_distribution_regression/"
+ ],
+ "investigation": "cb215_distribution",
+ "recomputed": [],
+ "not_recomputed": [],
+ "superseded_by": ""
+}

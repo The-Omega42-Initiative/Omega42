@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-178)",
+ "prior": "CB-178",
+ "contribution": "X chosen weights; standard Forman curvature",
+ "significance": "LOW: compact-support control",
+ "destination": "archive",
+ "note": "Forman source/neighbour formulas reproduced from the standard formula. Tower gcd/lcm phase remark not separately recomputed.",
+ "investigation": "informational_curvature",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

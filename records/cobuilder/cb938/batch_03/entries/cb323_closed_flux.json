@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-324)",
+ "prior": "CB-324",
+ "note": "Claude CB-324 replayed 2,681 checks, rebuilt the translation gate on the 5x5x5 torus (15,750 translations), confirmed dispersion and sharpened E_min = 8 to n>=4 (nonabelian wrapped line cheaper at n=3). The record's n>=5 scope is consistent.",
+ "contribution": "O obstruction (creation gap 8 for the chosen cost) plus X construction",
+ "superseded_by": "CB-324 (scope n>=4, rational-conservation bound)",
+ "significance": "MEDIUM: exact minimum-flux bound; chosen cost",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": []
+}

@@ -1,0 +1,27 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "join/project with shared variables retained is exact",
+   "stated": "120/120 seeded cases",
+   "recomputed": "150 own cases equal to brute force (cases with kept variables outside both scopes skipped)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "hash join, witness reconstruction",
+   "reason": "not implemented in the record"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_apl_parity.py",
+  "records/cobuilder/cb938/batch_01/replay/apl_compose/"
+ ],
+ "contribution": "C standard variable elimination",
+ "significance": "LOW: standard",
+ "destination": "PenTOME pathway",
+ "note": "Replay passes, both modes identical.",
+ "investigation": "apl_compose",
+ "superseded_by": "",
+ "prior": ""
+}

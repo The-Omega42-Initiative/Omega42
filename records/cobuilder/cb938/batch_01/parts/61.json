@@ -1,0 +1,37 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "clock shift for g=9.81, h=1 cm",
+   "stated": "1.0915097049885996813670855374737478476948428028697E-18",
+   "recomputed": "1.09150970499E-18 (80-digit Decimal, own)"
+  },
+  {
+   "statement": "lbf*s conversion",
+   "stated": "4.4482216152605",
+   "recomputed": "4.4482216152605"
+  },
+  {
+   "statement": "closure 12 source / 12 quotient / 24 source",
+   "stated": "1, 41, 81",
+   "recomputed": "1, 41, 81"
+  },
+  {
+   "statement": "selftest",
+   "stated": "24 controls PASS",
+   "recomputed": "PASS both modes (replay)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py",
+  "records/cobuilder/cb938/batch_01/replay/ard_v02/"
+ ],
+ "contribution": "P pinned replay; C standard unit and weak-field arithmetic",
+ "significance": "LOW: operational",
+ "destination": "PenTOME pathway",
+ "note": "",
+ "investigation": "ard_v02",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

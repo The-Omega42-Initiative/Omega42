@@ -1,0 +1,8 @@
+$ /usr/local/bin/python3 -I -O omega_apl_boundary.py
+exit 0
+--- stdout
+PASS 120 exact projection cases; 273440 full assignments enumerated
+PASS 10000 edges compressed to one boundary relation
+
+--- stderr
+

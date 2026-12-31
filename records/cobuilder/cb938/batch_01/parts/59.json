@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "joint group size",
+   "stated": "72",
+   "recomputed": "72"
+  },
+  {
+   "statement": "A census / joint census",
+   "stated": "1+8+3*24 / 1+8+72",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "antipodal classes; quotient censuses",
+   "stated": "41; 1+4+3*12; 1+4+36",
+   "recomputed": "identical"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py"
+ ],
+ "contribution": "D antipodal quotient and joint scalar action census",
+ "significance": "LOW: finite census",
+ "destination": "archive",
+ "note": "The record JS was not needed; own Python enumeration.",
+ "investigation": "antipodal_quotient",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

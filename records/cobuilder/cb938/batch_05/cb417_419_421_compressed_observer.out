@@ -1,0 +1,16 @@
+k=3 groups=729 N=729 last_first_diff=45 L=46 2P/3-6=42
+  vmax first-diff by valuation: {0: 45, 1: 39, 2: 41}
+k=4 groups=6561 N=6561 last_first_diff=137 L=138 2P/3-6=138
+  vmax first-diff by valuation: {0: 131, 1: 123, 3: 137}
+k=5 groups=59049 N=59049 last_first_diff=425 L=426 2P/3-6=426
+  vmax first-diff by valuation: {0: 397, 1: 395, 2: 371, 3: 359, 4: 425}
+witness k=3 first_diff=41 2P/3-7=41 hits_s_of_1=[8, 12, 41, 64]
+witness k=4 first_diff=137 2P/3-7=137 hits_s_of_1=see
+witness k=5 first_diff=425 2P/3-7=425 hits_s_of_1=see
+witness k=6 first_diff=1289 2P/3-7=1289 hits_s_of_1=see
+witness k=7 first_diff=3881 2P/3-7=3881 hits_s_of_1=see
+witness k=8 first_diff=11657 2P/3-7=11657 hits_s_of_1=see
+witness k=9 first_diff=34985 2P/3-7=34985 hits_s_of_1=see
+witness k=10 first_diff=104969 2P/3-7=104969 hits_s_of_1=see
+witness k=11 first_diff=314921 2P/3-7=314921 hits_s_of_1=see
+witness k=12 first_diff=944777 2P/3-7=944777 hits_s_of_1=see

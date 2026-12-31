@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-291)",
+ "prior": "CB-291",
+ "note": "Claude CB-291 replayed 22,210 checks, recomputed the period census in Python and extended it to depth 5 ({1:1,8:1,24:3,72:9,216:27,648:81}), and checked det(A^n-I)=1-L_n+(-1)^n nonzero (no nonzero periodic 3-adic vector).",
+ "contribution": "D native result (depth tower periods, no 3-adic periodicity) plus I speculative essay",
+ "significance": "MEDIUM: exact statement that complete 3-adic trajectories never repeat, but standard",
+ "destination": "P0108 unification paper",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

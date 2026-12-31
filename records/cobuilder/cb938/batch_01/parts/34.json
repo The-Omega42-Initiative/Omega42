@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-180)",
+ "prior": "CB-180",
+ "contribution": "C spectrum 4 sin^2(pi j/n) on orbits 1,8,24,24,24; X chosen coupling H",
+ "significance": "LOW: standard cycle spectrum",
+ "destination": "archive",
+ "note": "Spectrum and five zero modes re-derived independently by Claude (2026-12-07_claude_resolution.md); script passes both modes.",
+ "investigation": "internal_identity",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}

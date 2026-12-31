@@ -1,0 +1,1 @@
+{"graphs": 32768, "pairs": 491520, "twins": 15360, "nonTwins": 476160, "witness": 476160, "rings": [{"m": 3, "states": 9, "charges": [5, 4], "units": 8}, {"m": 9, "states": 81, "charges": [45, 36], "units": 72}, {"m": 27, "states": 729, "charges": [405, 324], "units": 648}, {"m": 81, "states": 6561, "charges": [3645, 2916], "units": 5832}]}

@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-180 (script rerun only)",
+ "recomputed": [
+  {
+   "statement": "Gaussian trial energy 3/(4R^2) - g^2/(4 pi sqrt(2pi) R)",
+   "stated": "formula",
+   "recomputed": "kinetic 0.75 and pair constant 0.031747 at R=1 by quadrature"
+  },
+  {
+   "statement": "optimum R=6 pi sqrt(2pi)/g^2 with E<0",
+   "stated": "stated",
+   "recomputed": "stationary and negative"
+  },
+  {
+   "statement": "lattice quadratic coefficient lambda1/2 - 2g^2/(N lambda1)",
+   "stated": "stated",
+   "recomputed": "ratio 1.000 at n=3,9 for g=gc/2, 2gc"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_groups_spectra_dec07.py",
+  "records/cobuilder/cb938/batch_01/replay/persistent/"
+ ],
+ "contribution": "C attractive Hartree/Choquard control",
+ "significance": "LOW: standard",
+ "destination": "archive",
+ "note": "",
+ "investigation": "persistent_structures",
+ "not_recomputed": [],
+ "superseded_by": ""
+}

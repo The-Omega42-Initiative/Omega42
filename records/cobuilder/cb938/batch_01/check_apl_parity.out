@@ -1,0 +1,4 @@
+APL boundary: potential projection = brute force (own cases)   stated=150 recomputed=150 OK
+APL boundary: 10000-edge chain -> one relation x_end - x_0 = sum d stated=(9, True) recomputed=(9, True) OK
+APL compose: project-then-join (shared vars retained) = brute (own cases) stated=150 recomputed=150 OK
+Penrose lens: parity cycle satisfiable iff even defect, 2 solutions (own) stated=120 recomputed=120 OK

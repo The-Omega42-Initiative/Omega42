@@ -1,0 +1,42 @@
+{
+ "verdict": "AGREES",
+ "prior": "CB-313 (partial)",
+ "recomputed": [
+  {
+   "statement": "reduced and full accessible components",
+   "stated": "5337 reduced, 709791 full, largest full 1480",
+   "recomputed": "5337, 709791, largest reduced 370, largest full 1480"
+  },
+  {
+   "statement": "per-sector table (10 fields x 9 sectors)",
+   "stated": "as printed in the record",
+   "recomputed": "all 90 cells identical"
+  },
+  {
+   "statement": "graph 4060 with ternary [2,0,0,2,0,0]",
+   "stated": "singleton reduced component",
+   "recomputed": "singleton"
+  },
+  {
+   "statement": "E=2 states reaching both geometries",
+   "stated": "1392000 of 2437500",
+   "recomputed": "1392000"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "845800 checks",
+   "recomputed": "845800"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cubic_graphs.py",
+  "records/cobuilder/cb938/batch_03/compare_cubic.py",
+  "records/cobuilder/cb938/batch_03/replay/accessible_geometry_cb309/omega_accessible_geometry_cb309.js"
+ ],
+ "note": "Own union-find over 70*3^6 reduced states with donors = two smallest vertices of the switched 4-set; full lift 4^(s-1) components of size 4L.",
+ "contribution": "D/X exact reachability theorem (conserved relative Z4 phases) for a chosen gate set",
+ "superseded_by": "CB-310 (covariant generator set)",
+ "significance": "MEDIUM: exact accessibility census; label-dependent donors",
+ "destination": "P0108 unification paper",
+ "not_recomputed": []
+}

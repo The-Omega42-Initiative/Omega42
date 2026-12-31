@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "orders of 4 and 5 mod 9",
+   "stated": "3, 6",
+   "recomputed": "3, 6"
+  },
+  {
+   "statement": "A^12=-I on 81 states",
+   "stated": "true",
+   "recomputed": "true"
+  },
+  {
+   "statement": "S5=-S4, S5^3=-I",
+   "stated": "true",
+   "recomputed": "true"
+  },
+  {
+   "statement": "N(ux)=u^2N(x), factor 7",
+   "stated": "both units",
+   "recomputed": "true, 7"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_01/check_dec08_modular.py"
+ ],
+ "contribution": "D scalar unit actions commute with A and scale N by 7",
+ "significance": "LOW: elementary",
+ "destination": "archive",
+ "note": "",
+ "investigation": "antipodal_45",
+ "not_recomputed": [],
+ "superseded_by": "",
+ "prior": ""
+}

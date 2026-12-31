@@ -1,0 +1,45 @@
+{
+ "verdict": "AGREES",
+ "scripts": [
+  "records/cobuilder/cb938/batch_04/check_cb407_cb415_codes.py",
+  "records/cobuilder/cb938/batch_04/replay/cb407/omega_check_robust_cb407.js"
+ ],
+ "recomputed": [
+  {
+   "statement": "minimum distances of aligned prefixes n=2..24 (3240 pairs)",
+   "stated": "[1, 2, 3, 3, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 12, 13, 14, 15, 15, 16, 17, 18]",
+   "recomputed": "[1, 2, 3, 3, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 12, 13, 14, 15, 15, 16, 17, 18]"
+  },
+  {
+   "statement": "distance histogram at n=24",
+   "stated": "{18:324, 22:2916}",
+   "recomputed": "{18: 324, 22: 2916}"
+  },
+  {
+   "statement": "correction / detection radius from d=18",
+   "stated": "8 / 17",
+   "recomputed": "8 / 17"
+  },
+  {
+   "statement": "native (2,5) versus alternative laws (1,2),(2,1),(8,1),(1,8),(8,8), min over alternative seeds",
+   "stated": "14,18,18,10,18",
+   "recomputed": "14,18,18,10,18"
+  },
+  {
+   "statement": "zero distance between canonical and alternative only for the zero trajectory",
+   "stated": "yes",
+   "recomputed": "True"
+  },
+  {
+   "statement": "seeds whose single next value c*a+d*b distinguishes all six laws",
+   "stated": "12 of 81",
+   "recomputed": "12 of 81"
+  },
+  {
+   "statement": "unordered seed pairs whose two probes distinguish all six",
+   "stated": "2442/3240",
+   "recomputed": "2442/3240"
+  }
+ ],
+ "note": "Laws T(a,b)=(b, c*a+d*b) mod 9; probe value is the new second coordinate c*a+d*b. Instrument replayed under Node (exit 0)."
+}

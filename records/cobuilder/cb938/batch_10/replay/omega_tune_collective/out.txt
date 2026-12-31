@@ -1,0 +1,6 @@
+{
+  pass: 19440,
+  sharedFaultExample: [ 1, 1, 0 ],
+  twoSourceAmbiguity: true
+}
+exit=0

@@ -1,0 +1,54 @@
+{
+ "verdict": "PARTLY AGREES",
+ "prior": "CB-313 (partial)",
+ "recomputed": [
+  {
+   "statement": "lifts of phi to Z[phi]/9 with six distinct tags z=phi^(-e)x",
+   "stated": "60480 of 531441",
+   "recomputed": "60480"
+  },
+  {
+   "statement": "lifts whose graph changes under the tag-ordered 2-switch from K3,3",
+   "stated": "24192 (40% of distinct, 4.552151602906061% of all)",
+   "recomputed": "24192; 0.4; 4.552151602906061%"
+  },
+  {
+   "statement": "example x=[69,42,36,15,12,9], g=4060",
+   "stated": "y=[69,42,4,15,12,1], h=18390",
+   "recomputed": "y=[69,42,4,15,12,1], h=18390"
+  },
+  {
+   "statement": "unchanged example x=[9]*6",
+   "stated": "identity",
+   "recomputed": "identity"
+  },
+  {
+   "statement": "gate is an involution on all lifts",
+   "stated": "true",
+   "recomputed": "531441 of 531441"
+  },
+  {
+   "statement": "instrument replay",
+   "stated": "1599803 checks",
+   "recomputed": "1599803"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "automatic common-twin adapter census {1:1,2:31,3:360,4:2080,5:8820,6:21476}",
+   "reason": "already reproduced by Claude CB-313, not redone"
+  },
+  {
+   "statement": "5479 sampled relabelings",
+   "reason": "sampling procedure not specified"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_03/cb312_hidden_depth.py",
+  "records/cobuilder/cb938/batch_03/replay/hidden_depth_cb312/omega_hidden_depth_cb312.js"
+ ],
+ "contribution": "X construction (depth-sensitive gate breaking projection compatibility) plus P instrument (quotient adapter)",
+ "superseded_by": "CB-313 (symmetric score rule, 60,480), CB-314 (relational criterion)",
+ "significance": "MEDIUM: exact first-distinction count for a chosen rule",
+ "destination": "P0108 unification paper"
+}

@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "k": 1,
+      "m": 3,
+      "states": "81",
+      "phiOrder": 8,
+      "rotationOrder": 5,
+      "combinedOrder": 40,
+      "hist": {
+        "1": 1,
+        "40": 2
+      }
+    },
+    {
+      "k": 2,
+      "m": 9,
+      "states": "6561",
+      "phiOrder": 24,
+      "rotationOrder": 5,
+      "combinedOrder": 120,
+      "hist": {
+        "1": 1,
+        "40": 2,
+        "120": 54
+      }
+    },
+    {
+      "k": 3,
+      "m": 27,
+      "states": "531441",
+      "phiOrder": 72,
+      "rotationOrder": 5,
+      "combinedOrder": 360
+    },
+    {
+      "k": 4,
+      "m": 81,
+      "states": "43046721",
+      "phiOrder": 216,
+      "rotationOrder": 5,
+      "combinedOrder": 1080
+    }
+  ],
+  "orderHist": {
+    "1": 1,
+    "2": 1,
+    "4": 2,
+    "5": 4,
+    "8": 4,
+    "10": 4,
+    "16": 8,
+    "20": 8,
+    "40": 16,
+    "80": 32
+  },
+  "primitiveCount": 32,
+  "primitiveExample": [
+    2,
+    1,
+    0,
+    0
+  ]
+}
+exit 0

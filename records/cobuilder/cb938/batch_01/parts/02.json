@@ -1,0 +1,13 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-168)",
+ "prior": "CB-168",
+ "contribution": "D native result (single projective cycle of length 4*3^(k-1)), but a reproduction of MF-219 Prop. 20.10(a)",
+ "significance": "MEDIUM: native transitivity on directions, already in the mathematical paper",
+ "destination": "P0108 unification paper",
+ "note": "Rank of apparition = |P^1(Z/3^k)| checked k=1..10 and orbit k=1..4 by Claude; flagged as not new.",
+ "investigation": "discovery_projective",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "superseded_by": ""
+}
