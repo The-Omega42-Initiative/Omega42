@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "cases",
+   "stated": "1620",
+   "recomputed": "1620"
+  },
+  {
+   "statement": "flat counts: k<=s+1; k=s+2; k>=s+3",
+   "stated": "81; 27; 19",
+   "recomputed": "81; 27; 19 at every (k,s)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "modulated recurrence witness S=(1,0), r=0 vs 3",
+   "reason": "not separately replayed (analogous to VIII witness)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "C, X (holonomy of adopted clock connection)",
+ "superseded_by": "",
+ "significance": "LOW: reuses P0108 §11.3 gauge holonomy",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

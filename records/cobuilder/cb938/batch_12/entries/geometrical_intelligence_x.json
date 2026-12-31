@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-925)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-925",
+ "contribution": "C (Newton triangular interpolation)",
+ "superseded_by": "",
+ "significance": "LOW: conventional baseline",
+ "destination": "PenTOME pathway",
+ "note": "CB-925 replayed all six degree rows (AGREES)."
+}

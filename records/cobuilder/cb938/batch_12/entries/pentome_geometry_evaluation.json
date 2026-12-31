@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "vortex_classes partitions/coset closure, depth 1..4, degree 1..12",
+   "stated": "48 cases, 0 failures",
+   "recomputed": "48, 0 (cosets of (d-1)th powers checked independently)"
+  },
+  {
+   "statement": "joint_orbits on all states k=1..4: strata, orbit size, A invariance",
+   "stated": "7380 states, 0 failures",
+   "recomputed": "7380, 0 (orbit sizes against own BFS of <A,2I>)"
+  },
+  {
+   "statement": "coherence on triangle mod 9: coherent iff cycle sum 0, tree preserved, idempotent repair",
+   "stated": "729, 0 failures",
+   "recomputed": "729, 0"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/pentome_replay_harness.js",
+  "records/cobuilder/cb938/batch_12/pentome_replay.txt",
+  "records/cobuilder/cb938/batch_12/replay/"
+ ],
+ "prior": "",
+ "contribution": "P (geometry operations of CB-869 and SACRA repair)",
+ "superseded_by": "",
+ "significance": "LOW: instrument wrapper of verified results",
+ "destination": "PenTOME pathway",
+ "note": "Replayed from a copy in replay/pentome_geometry_evaluation with an own Node harness."
+}

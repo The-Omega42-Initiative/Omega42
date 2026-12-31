@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "A and D=2I commute (A^2-A-I=0)",
+   "stated": "yes",
+   "recomputed": "yes"
+  },
+  {
+   "statement": "seeds depths 1..3, joint-orbit state visits, edges",
+   "stated": "819, 430467, 860934",
+   "recomputed": "819, 430467, 860934 (own BFS)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "local ZIP tests",
+   "reason": "source not deposited; counts recomputed from the definition"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/pentome_math.py",
+  "records/cobuilder/cb938/batch_12/pentome_math.txt"
+ ],
+ "prior": "",
+ "contribution": "P, D (joint orbit encoding of CB-869)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": ""
+}

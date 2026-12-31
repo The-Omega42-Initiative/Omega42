@@ -1,0 +1,31 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "matrix M=[[2,h],[h,h^2-2]], h=phi-1: det, norm",
+   "stated": "-2-phi, 5",
+   "recomputed": "-2-phi, 5"
+  },
+  {
+   "statement": "commutes with multiplication by phi",
+   "stated": "yes",
+   "recomputed": "yes"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "regression 541836, native 819, fusion 860934 edges, complementary 6642",
+   "reason": "local runtime 0.8 not deposited (fusion visits recomputed under fusion_calibration)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/pentome_math.py",
+  "records/cobuilder/cb938/batch_12/pentome_math.txt"
+ ],
+ "prior": "",
+ "contribution": "P, C",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "CB-935 renames this checkpoint proto-20261229-integrated."
+}

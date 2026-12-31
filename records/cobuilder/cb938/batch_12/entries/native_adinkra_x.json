@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "C, G (existence of G+-equivariant Albert product via F4 subgroup theorem)",
+ "superseded_by": "",
+ "significance": "HIGH: existence of the equivariant exceptional product, later confirmed by the CB-926 exhaustive GL3(F3) census",
+ "destination": "P0115 exceptional geometry",
+ "note": "The external theorem is no longer the only support: CB-926 census; centralizer computed in CB-930."
+}

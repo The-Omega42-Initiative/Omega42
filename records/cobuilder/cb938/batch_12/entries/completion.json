@@ -1,0 +1,31 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-929)",
+ "recomputed": [
+  {
+   "statement": "coefficients /729 in representative order",
+   "stated": "1,0,-3,6,-6,3,3,0,0,0,0,3",
+   "recomputed": "consistent with the CB-929 Tri values 27,0,-27,27,-27,27/2,27/2,0,0,0,0,27/2: c*27 = multinomial*T on all 12 orbits (multinomials 1,3,3,6,...), assuming the same orbit order"
+  },
+  {
+   "statement": "4212 = 12 orbits x 351 maps; 864 = 32 x 27",
+   "stated": "counts",
+   "recomputed": "arithmetic agrees"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "exceptional_native_replay.js run",
+   "reason": "CB-929 replayed the native Jordan algebra independently; the JS source itself not rerun here"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/adinkra_q17.py",
+  "records/cobuilder/cb938/batch_12/adinkra_q17.txt"
+ ],
+ "prior": "CB-929",
+ "contribution": "X, G (explicit invariant cubic on the domains)",
+ "superseded_by": "",
+ "significance": "HIGH: explicit native-domain cubic norm of the Albert algebra (P0115 step 13)",
+ "destination": "P0115 exceptional geometry",
+ "note": ""
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "trace/reconstruct round trips k=1..3",
+   "stated": "538083, 0",
+   "recomputed": "538083, 0"
+  },
+  {
+   "statement": "four-reading authentication trials k=1..3 (all q error values incl. 0)",
+   "stated": "81756, 0",
+   "recomputed": "81756, 0"
+  },
+  {
+   "statement": "GRID selection; TRAJECTORY rejected",
+   "stated": "as stated",
+   "recomputed": "joint_orbits with 3 observations; TRAJECTORY NOT COMPUTED"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/pentome_replay_harness.js",
+  "records/cobuilder/cb938/batch_12/pentome_replay.txt",
+  "records/cobuilder/cb938/batch_12/replay/"
+ ],
+ "prior": "",
+ "contribution": "P (cyclotomic trace and authentication operations)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": ""
+}

@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "directed edges; grade counts",
+   "stated": "702; 351 each",
+   "recomputed": "702; 351 each"
+  },
+  {
+   "statement": "reversal flips grade (-1 = g^13)",
+   "stated": "702 checks",
+   "recomputed": "702 of 702; -1 = g^13"
+  },
+  {
+   "statement": "affine covariance: grade transforms by chi(u)",
+   "stated": "702*702 checks",
+   "recomputed": "492804 of 492804; total 493506"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "one-generator bound and octonion Cl(0,7) bridge",
+   "reason": "analytic; Cl(0,7) relations replayed for Part IV/VI in CB-926"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/adinkra_q17.py",
+  "records/cobuilder/cb938/batch_12/adinkra_q17.txt"
+ ],
+ "prior": "CB-926",
+ "contribution": "X, O (directed-edge grading; capacity one)",
+ "superseded_by": "",
+ "significance": "MEDIUM",
+ "destination": "P0115 exceptional geometry",
+ "note": ""
+}

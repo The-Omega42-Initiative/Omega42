@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "trials q=3,9,27 (target/inverse/modular E)",
+   "stated": "163512, 0 failures",
+   "recomputed": "163512, 0"
+  },
+  {
+   "statement": "XIX histogram correction: 27 distinct lengths",
+   "stated": "27",
+   "recomputed": "27 (see interaction_xix)"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C (decoder plus conservative correction)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": ""
+}

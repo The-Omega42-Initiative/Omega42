@@ -1,0 +1,12 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-935",
+ "contribution": "P (PenTOME 0.9 contracts, local ZIP)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "Local ZIP not deposited; CB-935 proposes renaming as proto-20261229-applicability."
+}

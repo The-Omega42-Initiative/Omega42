@@ -1,0 +1,12 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "",
+ "contribution": "P (mock adapter contract, local ZIP)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "Local ZIP PenTOME_12 not deposited; mock tests cannot be replayed. Superseded by the deposited runtime line (CB-914 onward)."
+}

@@ -1,0 +1,16 @@
+VERITAS truth [True, False, True, False, True, False, True, True, True, True, False, False]
+VERITAS evaluations [81, 1, 81, 2, 81, 2, 81, 81, 81, 81, 4, 2] sum 578 reduction 40.53%
+VERITAS period census Counter({24: 72, 8: 8, 1: 1})
+FRACTAL VII 3^nullity {'pair': 3, 'path3': 1, 'triangle': 1, 'path4': 3, 'ring4': 9, 'K4': 1}
+FRACTAL VII brute fixed points q 3 {'pair': 3, 'path3': 1, 'triangle': 1, 'path4': 3, 'ring4': 9, 'K4': 1}
+FRACTAL VII brute fixed points q 9 {'pair': 3, 'path3': 1, 'triangle': 1, 'path4': 3, 'ring4': 9, 'K4': 1}
+FRACTAL V inverse/sum checks 538083 failures 0
+FRACTAL VI q 3 fixed u [0, 1, 2]
+FRACTAL VI q 9 fixed u [0, 2, 7]
+FRACTAL VI q 27 fixed u [0, 11, 16]
+FRACTAL VI q 81 fixed u [0, 11, 70]
+FRACTAL VI q 243 fixed u [0, 11, 232]
+FRACTAL VIII moment formulas hold on 200 random cases True
+FRACTAL IX q 3 n 81 bad 0
+FRACTAL IX q 9 n 6561 bad 0
+FRACTAL IX q 27 n 531441 bad 0

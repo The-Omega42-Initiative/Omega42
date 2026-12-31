@@ -1,0 +1,16 @@
+g^26 mod 9 = (4, 3, 0)
+k 1 order 26*3^(k-1)= 26 True half power -1: True
+k 2 order 26*3^(k-1)= 78 True half power -1: True
+k 3 order 26*3^(k-1)= 234 True half power -1: True
+k 4 order 26*3^(k-1)= 702 True half power -1: True
+k 1 solutions of u^2=1: 2
+k 2 solutions of u^2=1: 2
+k 3 solutions of u^2=1: 2
+Z3 ball r 1 7 formula 7 0
+Z3 ball r 2 25 formula 25 0
+Z3 ball r 3 63 formula 63 0
+Z3 ball r 4 129 formula 129 0
+Z3 ball r 5 231 formula 231 0
+C_m^3 m 3 diameter 3 expected 3 ball agrees with Z3 for r<= 1 (m-1)/2= 1
+C_m^3 m 9 diameter 12 expected 12 ball agrees with Z3 for r<= 4 (m-1)/2= 4
+C_m^3 m 27 diameter 39 expected 39 ball agrees with Z3 for r<= 13 (m-1)/2= 13

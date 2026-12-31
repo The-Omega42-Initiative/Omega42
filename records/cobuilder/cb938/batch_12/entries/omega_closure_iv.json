@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "O, X (balanced vs elongated tower countermodels)",
+ "superseded_by": "",
+ "significance": "MEDIUM: dimension not forced by cardinality and degree",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 S21: balls 833 and 129 at k=3,r=8, formulas AGREE; 40878 = 2(27+729+19683) is arithmetic."
+}

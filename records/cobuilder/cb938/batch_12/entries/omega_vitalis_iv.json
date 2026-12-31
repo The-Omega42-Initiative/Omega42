@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "RK4 final z for (1,1,0),(1,.8,0),(1,0,0),(1,-1,0)",
+   "stated": ".9999092043, -.6368751564, 0, -.9999092043",
+   "recomputed": ".9999092043, -.6368751564, 0, -.9999092043"
+  },
+  {
+   "statement": "max invariant error",
+   "stated": "9.77e-15",
+   "recomputed": "9.77e-15"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "C (three-wave ODE)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0116 optimal living",
+ "note": ""
+}

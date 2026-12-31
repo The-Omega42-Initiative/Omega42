@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-930)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-930",
+ "contribution": "X (four graded generators on eight native phases)",
+ "superseded_by": "",
+ "significance": "MEDIUM: native-phase Clifford construction, P0115 step",
+ "destination": "P0115 exceptional geometry",
+ "note": "664240 = 80+800+7280+65600+590480 and 265536 = 0+288+2880+26208+236160 are the CB-930 replayed rows; CB-926 confirms 8 four-sets, no five-set."
+}

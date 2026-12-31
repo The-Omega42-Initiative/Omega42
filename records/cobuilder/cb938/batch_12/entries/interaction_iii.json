@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "e=1 states, inverse failures q=3,9,27",
+   "stated": "81, 6561, 531441; 0",
+   "recomputed": "bijective at all three"
+  },
+  {
+   "statement": "coarse deviations",
+   "stated": "27, 2916, 255879",
+   "recomputed": "27, 2916, 255879"
+  },
+  {
+   "statement": "carry formulas C'=AC+e(0,c), F'=AF+(0,c)",
+   "stated": "as stated",
+   "recomputed": "0 failures"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "invariant N(H^-1X)^2",
+   "reason": "algebraic (conjugacy)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "O (nested feedback is conjugacy: aperture-dependent)",
+ "superseded_by": "",
+ "significance": "MEDIUM: shows apparent cross-scale feedback can be a change of aperture",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

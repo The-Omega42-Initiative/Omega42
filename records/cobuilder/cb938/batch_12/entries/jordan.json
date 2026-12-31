@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-929)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-929",
+ "contribution": "X, G (Albert algebra transported to the 27 domains)",
+ "superseded_by": "",
+ "significance": "HIGH: explicit exceptional Jordan algebra on the native domains, step 13 of P0115",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-929 replayed R169 independently (3654 real coefficients, covariance under G+, Jordan/adjoint identities): AGREES. The 101601 comparison count itself was not re-counted."
+}

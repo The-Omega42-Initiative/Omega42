@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-923)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-923",
+ "contribution": "C (determinant, Smith form, decoding)",
+ "superseded_by": "",
+ "significance": "MEDIUM: SRH exact algebra",
+ "destination": "PenTOME pathway",
+ "note": "CB-923: determinant 118125, 7200 one/two-flip cases decode (AGREES)."
+}

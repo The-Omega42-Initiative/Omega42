@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "scalar conditional test q=3,9,27",
+   "stated": "538083, 0 failures",
+   "recomputed": "538083, 0"
+  },
+  {
+   "statement": "witness parent outputs",
+   "stated": "1 vs 1/2",
+   "recomputed": "1 vs 1/2"
+  },
+  {
+   "statement": "downward witness child differences",
+   "stated": "-1 each",
+   "recomputed": "-1 each"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "pair-field extension F^6=I",
+   "reason": "algebraic only (author says so)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_c.py",
+  "records/cobuilder/cb938/batch_12/interaction_c.txt"
+ ],
+ "prior": "",
+ "contribution": "X (conditional Householder parent-child gate)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

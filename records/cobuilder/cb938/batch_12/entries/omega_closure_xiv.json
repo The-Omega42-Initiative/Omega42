@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "singular values q=3,9,27",
+   "stated": "min .2321858..., max 3.4582409... at q=27",
+   "recomputed": "CB-935 S31 AGREES"
+  },
+  {
+   "statement": "random tests h=1, q=3,9,27, four checks",
+   "stated": "120/120",
+   "recomputed": "120/120"
+  },
+  {
+   "statement": "uniform stability",
+   "stated": "0<h<1/sqrt3",
+   "recomputed": "2/max|z| = 0.5773502691896258"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/closure_extras.py",
+  "records/cobuilder/cb938/batch_12/closure_extras.txt"
+ ],
+ "prior": "CB-935",
+ "contribution": "C (staggered Yee-type update)",
+ "superseded_by": "",
+ "significance": "LOW: conventional",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

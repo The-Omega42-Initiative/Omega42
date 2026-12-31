@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "D, G (equivariant bridge 702 edges of F27 to units of R_2)",
+ "superseded_by": "",
+ "significance": "HIGH: joins the F27 geometry of P0115 to the depth tower; basis of the proposed lifting test",
+ "destination": "P0108 unification paper; P0115 exceptional geometry",
+ "note": "CB-935 S24: 702 images, 492804 checks, 0 failures AGREE."
+}

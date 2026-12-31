@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "sign identity N_t(MD)=-N_t(D), all e and states q=3..81",
+   "stated": "551880, 0 failures",
+   "recomputed": "551880, 0"
+  },
+  {
+   "statement": "q9 seed (1,0) periods e=0..8",
+   "stated": "24,6,8,24,2,24,8,6,24",
+   "recomputed": "24,6,8,24,2,24,8,6,24"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "anti-invariant uniqueness by coefficient comparison",
+   "reason": "analytic"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "C, X (interaction-dependent binary quadratic form)",
+ "superseded_by": "",
+ "significance": "LOW: classical binary forms",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

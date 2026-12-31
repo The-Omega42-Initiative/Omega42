@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "per depth m, n, components, checks",
+   "stated": "3,8,2,24; 9,80,20,240; 27,728,182,2184; 81,6560,1640,19680; 243,59048,14762,177144",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "totals vertices, squares, checks",
+   "stated": "66424, 16606, 199272",
+   "recomputed": "66424, 16606, 199272"
+  },
+  {
+   "statement": "Q1^2=Q2^2=I, Q1Q2=-Q2Q1 on native basis",
+   "stated": "hold",
+   "recomputed": "hold on every phase"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "depth-compatible phase origins",
+   "reason": "the record says not tested; later replayed for Part II in CB-930"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/adinkra_q17.py",
+  "records/cobuilder/cb938/batch_12/adinkra_q17.txt"
+ ],
+ "prior": "CB-926",
+ "contribution": "X (phase-block Clifford construction without doubled vertices)",
+ "superseded_by": "",
+ "significance": "MEDIUM: entry point of the native Adinkra pathway of P0115",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926 replayed Parts I-IX in general terms; the Part I counts are recomputed here."
+}

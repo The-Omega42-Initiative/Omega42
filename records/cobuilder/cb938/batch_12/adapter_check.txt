@@ -1,0 +1,1 @@
+{"joint_orbitSize": 72, "version": "geometry-0.2", "registry_has_certify": true, "legacy_route": {"execution": "LEGACY_STUB", "op": "native"}, "bad_request": {"execution": "NOT COMPUTED", "error": "request must be an object"}}

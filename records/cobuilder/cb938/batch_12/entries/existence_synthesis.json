@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "correction of Sophontic step count",
+   "stated": "16106 -> 16104",
+   "recomputed": "16104"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "synthesis paper proofs",
+   "reason": "covered by the individual ΩEXISTENCE records in this batch"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/sophon_series.py",
+  "records/cobuilder/cb938/batch_12/sophon_series.txt"
+ ],
+ "prior": "",
+ "contribution": "I (consolidation request)",
+ "superseded_by": "",
+ "significance": "MEDIUM: consolidates ΩEXISTENCE I-IX for P0108",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

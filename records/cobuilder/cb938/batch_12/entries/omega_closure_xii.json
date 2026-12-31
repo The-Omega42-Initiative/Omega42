@@ -1,0 +1,35 @@
+{
+ "verdict": "DIFFERS",
+ "recomputed": [
+  {
+   "statement": "example coin for v=-1, w=1 (u=1)",
+   "stated": "a=2/3, b=-1/3, c=1/3",
+   "recomputed": "a=1/3, b=-2/3, c=1/3. The stated coin has u=a+b+4c=5/3, v=-1/3, row sum 5/3 and C^T C != I (exact rational check); the solved coin is orthogonal with (u,v,w)=(1,-1,1)"
+  },
+  {
+   "statement": "first-order projected generator eigenvalues",
+   "stated": "+-|p|/sqrt3, 0, 0",
+   "recomputed": "+-|p|/sqrt3 to 1e-16 on 3 random directions; vector-vector block 0"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "full walk slope range at |p|=1e-4",
+   "reason": "numerical eigenvalues of the 6x6 walk not run (no linear-algebra library used)"
+  },
+  {
+   "statement": "classification of zero-frequency eigenspaces",
+   "reason": "analytic"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/closure_extras.py",
+  "records/cobuilder/cb938/batch_12/closure_extras.txt"
+ ],
+ "prior": "CB-935",
+ "contribution": "X, C (acoustic cone in a chosen complex coin; not light)",
+ "superseded_by": "",
+ "significance": "LOW: conditional; example error does not change the classification",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 listed CLOSURE XII as not recomputed. Rechecked twice: the u,v,w formulas of CLOSURE XI and the exact orthogonality test both reject the stated example; a=1/3, b=-2/3, c=1/3 is the correct coin. Denominators 3 remain, so the statement that it does not reduce natively still holds."
+}

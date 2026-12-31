@@ -1,0 +1,12 @@
+XX states 7380 failures 0 one-step reduced image sizes [1, 3, 9, 27]
+XX valuations of x_n for x0=7 [1, 2, 3, 4, 5] ; E_sys+bath = True ; bath sum = (1-c^(2n))x0^2: True
+XXI prepared inputs 120 failures 0 distinct first records [3, 9, 27, 81]
+XXI real bound coefficient s/(1-|c|) = 2
+XXII C_2 = P U^T maps U(d,0,0) to (0,d,0) over Q True ; U_2(d,0,0)/d = [Fraction(9, 25), Fraction(4, 5), Fraction(-12, 25)]
+XXII mod q prepared inputs 120 failures 0 ; bath-only norm^2 544/625 rational square? False num 544 square False ; mod 3 1
+XXIII states 20439 failures 0 prepared clean 819 mod3-blind nonzero errors [0, 162, 5832]
+XXIV trials 66420 decode failures 0 common shift passes 7380
+XXV minimum distance {3: 3, 9: 3, 27: 3, 81: 3} trials 59040 failures 0
+XXVI trials 163512 failures 0
+XXVII trials 59040 failures 0
+XXVII first step ((1,0),0) -> (0, 1) [1, 0, 0, 0] norm^2 2

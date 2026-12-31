@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "O (orientation obstruction: determinant -1 vs connected F4)",
+ "superseded_by": "",
+ "significance": "HIGH: fixes the symmetry group of the native Albert construction to G+ (351 maps)",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926: 351 even and 351 odd affine permutations, sign = quadratic character; CB-926 GL3(F3) census: det 1 solvable 5616/5616, det -1 0/5616."
+}

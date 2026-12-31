@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-932)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-932",
+ "contribution": "C (gcd law for cyclic character fibres; existing ΩCOMPLETION frame)",
+ "superseded_by": "",
+ "significance": "LOW: existing instrument applied",
+ "destination": "PenTOME pathway",
+ "note": "CB-932: fibre size gcd(L,j1..jm) agrees on 2040 cases; the 472384/968/5824 counts not re-counted."
+}

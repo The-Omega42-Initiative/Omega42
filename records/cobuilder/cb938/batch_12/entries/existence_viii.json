@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "brute force seeds x coefficients q=3,9,27",
+   "stated": "538083, 0 fibre mismatches",
+   "recomputed": "538083, 0 mismatches (fibre = 9^s)"
+  },
+  {
+   "statement": "q81 seed census",
+   "stated": "unique 5832; 9:648; 81:72; 729:8; 6561:1",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "cross-depth rival u=1+q",
+   "stated": "indistinguishable at q, distinguished at 3q",
+   "recomputed": "confirmed"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/existence_series.py",
+  "records/cobuilder/cb938/batch_12/existence_series.txt"
+ ],
+ "prior": "",
+ "contribution": "C (shift-register identification; Reeds-Sloane antecedent)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

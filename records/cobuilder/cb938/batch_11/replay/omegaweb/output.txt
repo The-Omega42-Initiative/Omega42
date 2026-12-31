@@ -1,0 +1,4 @@
+items 5 empty false all true one missing 4 bad prefix false blank anchor false
+scheduler resume true OMEGAWEB-BATCH-001 cursor 5 next 2
+fresh OMEGAWEB-BATCH-002 [ 'a', 'b' ] blocked kept out true input unchanged true
+empty queue null

@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "saturation w*",
+   "stated": "0.0999004",
+   "recomputed": "0.0999004225046296"
+  },
+  {
+   "statement": "gap improvement ratio",
+   "stated": "3.93185",
+   "recomputed": "3.9318516525781377"
+  },
+  {
+   "statement": "normalized gap/(2+w) maximized at w*",
+   "stated": "w*",
+   "recomputed": "grid argmax 0.0999"
+  },
+  {
+   "statement": "antipodes on seed (2,5) mod 9",
+   "stated": "12/12",
+   "recomputed": "24 of 24 states, 12 pairs"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "C (circulant graph with antipodal matching)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0116 optimal living",
+ "note": ""
+}

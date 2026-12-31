@@ -1,0 +1,46 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "A^8, B1",
+   "stated": "[[13,21],[21,34]], [[4,7],[7,11]]",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "B_k mod 3 = [[1,1],[1,2]] k=1..4",
+   "stated": "as stated",
+   "recomputed": "as stated"
+  },
+  {
+   "statement": "M mod 81 at q=9",
+   "stated": "[[64,36],[36,19]]",
+   "recomputed": "[[64,36],[36,19]]"
+  },
+  {
+   "statement": "affine return comparison q=3,9,27,81",
+   "stated": "597780, 0 failures",
+   "recomputed": "597780, 0 failures"
+  },
+  {
+   "statement": "translation histogram mod 3 uniform q^2/9",
+   "stated": "uniform",
+   "recomputed": "uniform"
+  },
+  {
+   "statement": "return cycles per 81-state fibre",
+   "stated": "nine cycles of length 9",
+   "recomputed": "9 cycles of length 9 (fibre of (1,0), q=3,9)"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/existence_series.py",
+  "records/cobuilder/cb938/batch_12/existence_series.txt"
+ ],
+ "prior": "",
+ "contribution": "D (native return law on fibres; no upward causal influence)",
+ "superseded_by": "",
+ "significance": "MEDIUM: native lifting law, reuses existing results",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

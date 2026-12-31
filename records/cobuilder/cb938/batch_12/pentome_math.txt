@@ -1,0 +1,4 @@
+h^2-2 = (0, -1) (=-phi) det = (-2, -1) (-2-phi) norm 5
+commutes with scalar phi (entries in commutative ring): True
+fusion seeds 819 state visits 430467 edges (two generators) 860934
+A^2-A-I = [[0, 0], [0, 0]]

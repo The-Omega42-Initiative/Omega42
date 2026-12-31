@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "pairs mod 3,9,27 pass s(Ax,Ay)=-s, s(A^2x,A^2y)=s",
+   "stated": "81, 6561, 531441, all pass",
+   "recomputed": "81, 6561, 531441, 0 failures"
+  },
+  {
+   "statement": "one-step preservation counts",
+   "stated": "33, 945, 26001",
+   "recomputed": "33, 945, 26001"
+  },
+  {
+   "statement": "truncated oscillator [a,a+]=I-d|d-1><d-1|, d=3,9,27,81",
+   "stated": "exact on d-1 states, top 1-d, trace 0",
+   "recomputed": "exact on d-1, top 1-d, trace 0"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "antiunitary lift of A, no Virasoro",
+   "reason": "structural/interpretive statements"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/string_series.py",
+  "records/cobuilder/cb938/batch_12/string_series.txt"
+ ],
+ "prior": "",
+ "contribution": "C, O (finite-dimensional CCR obstruction; truncation chosen)",
+ "superseded_by": "",
+ "significance": "LOW: conventional obstruction; Weil quantization already CB-828 to CB-842",
+ "destination": "P0108 unification paper",
+ "note": "Statements scoped correctly; no string quantization statement."
+}

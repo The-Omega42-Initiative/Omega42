@@ -1,0 +1,1 @@
+[{"powerDistance":1.3623754385831347e-15,"phaseAwareDistance":3.16227766016838},{"powerDistance":0,"phaseAwareDistance":4.47213595499958},{"powerDistance":0,"phaseAwareDistance":0}]

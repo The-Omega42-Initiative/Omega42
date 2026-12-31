@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "n=3 scalar census (S,d1,d2): inputs, outputs, fibres",
+   "stated": "27/9/[3], 729/243/[3], 19683/6561/[3]",
+   "recomputed": "identical"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "philosophical platform extension",
+   "reason": "interpretation"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "C, I (kernel/fibre of collective channels; mediation principle)",
+ "superseded_by": "",
+ "significance": "LOW: standard module argument",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "pipeline trials q=3..81: decode, inverse acquisition, restored memory, disturbance",
+   "stated": "59040, 0 failures",
+   "recomputed": "59040, 0"
+  },
+  {
+   "statement": "acquisition norm witness",
+   "stated": "1 -> 2",
+   "recomputed": "1 -> 2"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "mutual information I=2log2 q",
+   "reason": "analytic"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C (Bennett compute/use/uncompute; reuses CB-847)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": ""
+}

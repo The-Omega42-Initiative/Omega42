@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "mod 3 states, inverse/pair energy/transposition/distinct-count failures",
+   "stated": "6561, 0",
+   "recomputed": "6561, 0"
+  },
+  {
+   "statement": "S changes",
+   "stated": "2808",
+   "recomputed": "2808"
+  },
+  {
+   "statement": "all equal / exactly two distinct / all distinct",
+   "stated": "81 / 1944 / 4536",
+   "recomputed": "81 / 1944 / 4536"
+  },
+  {
+   "statement": "parent witness P for S=2",
+   "stated": "(-3/5, 4/5)",
+   "recomputed": "(-3/5, 4/5)"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_c.py",
+  "records/cobuilder/cb938/batch_12/interaction_c.txt"
+ ],
+ "prior": "",
+ "contribution": "D-type symmetry fact in a chosen model (equivariant bijections preserve stabilizers)",
+ "superseded_by": "",
+ "significance": "MEDIUM: exact persistence of individuality; no spontaneous symmetry breaking",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

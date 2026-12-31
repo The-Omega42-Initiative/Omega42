@@ -1,0 +1,19 @@
+IV q 3 pairs 81 identity failures 0 one-step preservation 33
+IV q 9 pairs 6561 identity failures 0 one-step preservation 945
+IV q 27 pairs 531441 identity failures 0 one-step preservation 26001
+IV truncated oscillator d 3 exact on 2 top -2 trace 0
+IV truncated oscillator d 9 exact on 8 top -8 trace 0
+IV truncated oscillator d 27 exact on 26 top -26 trace 0
+IV truncated oscillator d 81 exact on 80 top -80 trace 0
+I k 1 period 8 gap 4sin^2(pi/N) 0.585786437626905
+I k 2 period 24 gap 4sin^2(pi/N) 0.0681483474218634
+I k 3 period 72 gap 4sin^2(pi/N) 0.007610603816508936
+I k 4 period 216 gap 4sin^2(pi/N) 0.000846099835598846
+I k 5 period 648 gap 4sin^2(pi/N) 9.401698554769338e-05
+I total sites 968
+I swap commutes 1 /81; N(Jx)=N(x) 21 /81
+II N 8 sites 64 null p=+-q 14 numeric symbol zeros 14 2N-2 14
+II N 24 sites 576 null p=+-q 46 numeric symbol zeros 46 2N-2 46
+II N 72 sites 5184 null p=+-q 142 numeric symbol zeros 142 2N-2 142
+II N 216 sites 46656 null p=+-q 430 numeric symbol zeros 430 2N-2 430
+II N 648 sites 419904 null p=+-q 1294 numeric symbol zeros 1294 2N-2 1294

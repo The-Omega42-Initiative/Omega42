@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-924)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-924",
+ "contribution": "O (fault boundary of the binary navigation code)",
+ "superseded_by": "",
+ "significance": "MEDIUM: shows SRH should not be presented as error correction (CB-924 Hadamard comparison)",
+ "destination": "PenTOME pathway",
+ "note": "CB-924 replayed all 190050 cases (AGREES)."
+}

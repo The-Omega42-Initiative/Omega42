@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "reduced states q=3,9,27, inverse/Q failures",
+   "stated": "538083, 0",
+   "recomputed": "538083, 0"
+  },
+  {
+   "statement": "source (1,0), h=0",
+   "stated": "h'=(2,-1), z'=(3,-1)",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "orders mod 3: sum, difference, total",
+   "stated": "4, 3, 12",
+   "recomputed": "4, 3, 12"
+  },
+  {
+   "statement": "chain leading coefficient at distance t",
+   "stated": "(-1)^t, nothing beyond",
+   "recomputed": "confirmed t=1..14 on a 30-face chain"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_b.py",
+  "records/cobuilder/cb938/batch_12/interaction_b.txt"
+ ],
+ "prior": "",
+ "contribution": "X (shared-edge reciprocal curvature)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

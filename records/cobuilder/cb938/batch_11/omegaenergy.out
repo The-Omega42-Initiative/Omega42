@@ -1,0 +1,24 @@
+I intertwiner dims k1..6 [5, 35, 299, 2669, 23993, 215903] formula k1..8 [5, 35, 299, 2669, 23993, 215903, 1943087, 17487737]
+II k 1 accessible rank 3 (9^k+3)/4 3
+II k 2 accessible rank 21 (9^k+3)/4 21
+II k 3 accessible rank 183 (9^k+3)/4 183
+II k 4 accessible rank 1641 (9^k+3)/4 1641
+II k 5 accessible rank 14763 (9^k+3)/4 14763
+II phases 26240 masks [(0, Fraction(0, 1)), (1, Fraction(1, 4)), (1, Fraction(1, 4))]
+VII k 1 torus gap 0.5 ratio 1.707106781186548
+   helical chord gap 0.6464466094067262
+VII k 2 torus gap 0.24999999999999994 ratio 7.336935067622633
+   helical chord gap 0.25
+VIII k 2 w* 0.3178372451957822 gap 0.34108137740210875 formula 0.3410813774021088 ratio 10.009967675098249
+VIII k 6 w* 7.83408045607299e-05 gap 8.356359761036563e-05 formula 8.356359761036564e-05 ratio 15.998537636241291
+VIII indices 2906
+IX checks 52480
+X Rabi formula residual 5.551115123125783e-17
+XI V(4)=max(1/4,1-2c) check True threshold 3/8 -> 0.25
+XII pair count 118096 n=4 candidates [1, 3, 4]
+XIII n 3 best 0.8293446239041952 formula 0.8293446239041949 checks 64
+XIII n 4 best 1.0 formula 1.0 checks 256
+XIII n 5 best 0.817269163781228 formula 0.8172691637812279 checks 1024
+XIII n 6 best 0.8293446239041949 formula 0.8293446239041949 checks 4096
+XIII n 8 best 0.853553390593274 formula 0.8535533905932735 checks 65536
+XIII n 9 best 0.8126302200238265 formula 0.8126302200238265 checks 262144

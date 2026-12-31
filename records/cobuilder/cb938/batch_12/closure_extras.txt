@@ -1,0 +1,14 @@
+IX mod 9 axis-column invertible candidates 48 edge-preserving 48
+XI m 3 reduced (c,w) 12 = 3 x 4 failures 0 formula 12*9^(k-1) 12
+XI m 9 reduced (c,w) 108 = 9 x 12 failures 0 formula 12*9^(k-1) 108
+XI m 27 reduced (c,w) 972 = 27 x 36 failures 0 formula 12*9^(k-1) 972
+XI charpoly identity on 20 random rational cases True
+XII record (2/3,-1/3,1/3) orthogonal False u,v,w = 5/3 -1/3 1 row sum 5/3
+XII solved from u=1,v=-1,w=1 orthogonal True u,v,w = 1 -1 1 row sum 1
+XII projected generator nonzero eigen |g| = 0.5763449358710416 |p|/sqrt3 = 0.5763449358710416 vector-vector block max 0.0
+XII projected generator nonzero eigen |g| = 0.7137889561533017 |p|/sqrt3 = 0.7137889561533017 vector-vector block max 0.0
+XII projected generator nonzero eigen |g| = 0.4713741806409511 |p|/sqrt3 = 0.47137418064095105 vector-vector block max 0.0
+centered [(3, 40, 0), (9, 40, 0), (27, 40, 0)]
+staggered [(3, 40, 0), (9, 40, 0), (27, 40, 0)]
+source [(3, 20, 0), (9, 20, 0), (27, 20, 0)]
+XIII h_max = 2/max s = 1.1547005383792517 ; XIV h_max = 2/max|z| = 0.5773502691896258 = 1/sqrt3 0.5773502691896258

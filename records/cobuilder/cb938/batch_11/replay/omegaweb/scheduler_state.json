@@ -1,0 +1,48 @@
+{
+  "cursor": 5,
+  "next_batch": 2,
+  "active_batch": {
+    "id": "OMEGAWEB-BATCH-001",
+    "reviewer_prefix": "Claude",
+    "task": "reconcile existing receipts first; full reading if none",
+    "items": [
+      {
+        "path": "records/cobuilder/2026-11-25_chatgpt_affinity_worlds_increment.md",
+        "blob": "9f4490b7363eaae0ce5687ca459af7cb8ab2ef81",
+        "bytes": 675,
+        "state": "RECONCILE",
+        "receipt_count": 0
+      },
+      {
+        "path": "records/cobuilder/2026-11-25_chatgpt_ballot_and_imagination.md",
+        "blob": "f29638d35dda2514851c58b678bad2f237659a3a",
+        "bytes": 1297,
+        "state": "RECONCILE",
+        "receipt_count": 0
+      },
+      {
+        "path": "records/cobuilder/2026-11-25_chatgpt_concordia_lab.md",
+        "blob": "2742b150c9f65a118df58bf64ce56ddbb3e102d2",
+        "bytes": 669,
+        "state": "RECONCILE",
+        "receipt_count": 0
+      },
+      {
+        "path": "records/cobuilder/2026-11-25_chatgpt_concordia.md",
+        "blob": "e402213d06538da37b6d8e6aa4f9420abb32ab6a",
+        "bytes": 1254,
+        "state": "RECONCILE",
+        "receipt_count": 0
+      },
+      {
+        "path": "records/cobuilder/2026-11-25_chatgpt_creative_increment.md",
+        "blob": "57cc1972efc2f51029d82ebbdab00ad386a2bd12",
+        "bytes": 627,
+        "state": "RECONCILE",
+        "receipt_count": 0
+      }
+    ]
+  },
+  "ratification": "Originator 2026-12-23; No Silent Omission and proceed",
+  "note": "Bootstrap oldest-only batch; no closure recorded."
+}

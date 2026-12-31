@@ -1,0 +1,41 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "linear coefficient of P19 for c=1,2,3",
+   "stated": "-19, -9728, -373977",
+   "recomputed": "-19, -9728, -373977"
+  },
+  {
+   "statement": "exact evaluation 1876572071974094803391179",
+   "stated": "value of P19",
+   "recomputed": "equals P19(19) exactly"
+  },
+  {
+   "statement": "Laurent identity n=3,5,7,9,11,19",
+   "stated": "holds",
+   "recomputed": "holds (exact rationals)"
+  },
+  {
+   "statement": "factorization into (x-y) and nine conics",
+   "stated": "by proof",
+   "recomputed": "numerical agreement to 6e-15 at 20 random points"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "symbolic factorization",
+   "reason": "not executed symbolically by either side"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/sophon_series.py",
+  "records/cobuilder/cb938/batch_12/sophon_series.txt"
+ ],
+ "prior": "",
+ "contribution": "C (Chebyshev; open-book FrontierMath example)",
+ "superseded_by": "",
+ "significance": "LOW: standard; open-book, not a capability test",
+ "destination": "archive",
+ "note": ""
+}

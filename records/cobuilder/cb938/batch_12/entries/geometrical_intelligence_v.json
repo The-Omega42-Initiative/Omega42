@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-925)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-925",
+ "contribution": "C (linear code distance on the grid; standard decoding)",
+ "superseded_by": "",
+ "significance": "LOW: conventional coding result, replayed",
+ "destination": "PenTOME pathway",
+ "note": "CB-925 replayed the mod 9 weight histogram 4:40, 6:128, 7:224, 8:336 (AGREES)."
+}

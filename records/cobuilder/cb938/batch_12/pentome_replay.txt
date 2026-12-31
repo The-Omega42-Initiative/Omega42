@@ -1,0 +1,88 @@
+{
+ "vortex": {
+  "cases": 48,
+  "bad": 0
+ },
+ "joint": {
+  "states": 7380,
+  "bad": 0,
+  "strata": {
+   "1:1": 1,
+   "1:0": 8,
+   "2:2": 1,
+   "2:0": 72,
+   "2:1": 8,
+   "3:3": 1,
+   "3:0": 648,
+   "3:1": 72,
+   "3:2": 8,
+   "4:4": 1,
+   "4:0": 5832,
+   "4:1": 648,
+   "4:2": 72,
+   "4:3": 8
+  }
+ },
+ "coherence": {
+  "cases": 729,
+  "bad": 0
+ },
+ "trace": {
+  "roundTrips": 538083,
+  "bad": 0
+ },
+ "authenticate": {
+  "trials": 81756,
+  "bad": 0
+ },
+ "select": {
+  "grid": {
+   "method": "joint_orbits",
+   "observations": 3
+  },
+  "trajectory": "NOT COMPUTED"
+ },
+ "certify": {
+  "cases": 12,
+  "bad": 0,
+  "methods": {
+   "constant1": "joint:2",
+   "constant2": "joint:3",
+   "constant3": "joint:4",
+   "norm1": "joint:2",
+   "norm2": "fibonacci:5",
+   "norm3": "fibonacci:14",
+   "valuation1": "joint:2",
+   "valuation2": "joint:3",
+   "valuation3": "joint:4",
+   "identity1": "identity:9",
+   "identity2": "identity:81",
+   "identity3": "identity:729"
+  }
+ },
+ "ready_v01": {
+  "status": "READY_GEOMETRY_ONLY",
+  "passed": 7,
+  "of": 7
+ },
+ "negative_v01": {
+  "status": "(mutated)",
+  "passed": 1,
+  "blockedBeforeMutation": true,
+  "executorCallsBefore": 0,
+  "afterMutationExecutorCalls": 1,
+  "afterMutationExecution": "NOT COMPUTED"
+ },
+ "negative_v02": {
+  "status": "(mutated)",
+  "passed": 1,
+  "blockedBeforeMutation": true,
+  "executorCallsBefore": 0,
+  "afterMutationExecutorCalls": 0,
+  "afterMutationExecution": "NOT COMPUTED"
+ },
+ "ready_v02": {
+  "status": "READY_GEOMETRY_ONLY",
+  "dispatch": 72
+ }
+}

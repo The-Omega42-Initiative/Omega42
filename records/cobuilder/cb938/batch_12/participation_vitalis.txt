@@ -1,0 +1,19 @@
+PART X q 3 n 81 bad 0 closed 9
+PART X q 9 n 6561 bad 0 closed 729
+PART X q 27 n 531441 bad 0 closed 59049
+PART XI q 3 inputs 27 outputs 9 fibres [3]
+PART XI q 9 inputs 729 outputs 243 fibres [3]
+PART XI q 27 inputs 19683 outputs 6561 fibres [3]
+VITALIS I variance identity on 50 random graphs True
+VITALIS II combinations 930 discrepancies 0 ratio (1-cos72)/(1-cos144) 0.38196601125010515 phi^-2 0.38196601125010515
+VITALIS III w* 0.0999004225046296 ratio 3.9318516525781377 gap(w*) 0.2679491924311226 2-2cos(pi/6) 0.2679491924311226
+VITALIS III argmax gap/(2+w) on grid 0.0999
+VITALIS III antipodes A^12 x=-x on orbit 24 /24 (12 pairs)
+VITALIS IV (1, 1, 0) final z 0.9999092043 max invariant error 9.77e-15
+VITALIS IV (1, 0.8, 0) final z -0.6368751564 max invariant error 9.33e-15
+VITALIS IV (1, 0, 0) final z 0.0000000000 max invariant error 0
+VITALIS IV (1, -1, 0) final z -0.9999092043 max invariant error 9.77e-15
+VITALIS V swap states 819 failures 0 ; F_d cases 20439 failures 0
+VITALIS VII q 3 cases 81 failures 0
+VITALIS VII q 9 cases 6561 failures 0
+VITALIS VII q 27 cases 531441 failures 0

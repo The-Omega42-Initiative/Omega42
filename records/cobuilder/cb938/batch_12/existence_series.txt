@@ -1,0 +1,48 @@
+NATURE projection checks 28602 failures 0
+NATURE A_d d 0 orbit lengths [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+NATURE A_d d 1 orbit lengths [1, 8, 24, 24, 24]
+NATURE A_d d 2 orbit lengths [1, 8, 24, 24, 24]
+NATURE A_d d 3 orbit lengths [1, 1, 1, 2, 2, 2, 3, 3, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+NATURE A_d d 4 orbit lengths [1, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+NATURE A_d d 5 orbit lengths [1, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+NATURE A_d d 6 orbit lengths [1, 1, 1, 2, 2, 2, 3, 3, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+NATURE A_d d 7 orbit lengths [1, 8, 24, 24, 24]
+NATURE A_d d 8 orbit lengths [1, 8, 24, 24, 24]
+II fibre checks 66339 failures 0
+II A^24 mod 81 identity? False order mod 81 216
+III A^8 [[13, 21], [21, 34]] B1 [[4, 7], [7, 11]]
+III k 1 B_k mod 3 [[1, 1], [1, 2]]
+III k 1 translation histogram mod 3 values [1] q^2/9 1.0
+III k 1 return cycles on fibre of (1,0) Counter({9: 9})
+III q=9 M mod 81 [[64, 36], [36, 19]]
+III k 2 B_k mod 3 [[1, 1], [1, 2]]
+III k 2 translation histogram mod 3 values [9] q^2/9 9.0
+III k 2 return cycles on fibre of (1,0) Counter({9: 9})
+III k 3 B_k mod 3 [[1, 1], [1, 2]]
+III k 3 translation histogram mod 3 values [81] q^2/9 81.0
+III k 4 B_k mod 3 [[1, 1], [1, 2]]
+III k 4 translation histogram mod 3 values [729] q^2/9 729.0
+III affine return checks 597780 failures 0
+IV q3 fine [9, 18, 36, 54, 81] mixed [9, 18, 36, 54, 81] coarse [9, 9, 9]
+IV q9 fine to 11 [81, 162, 324, 648, 1296, 2349, 3645, 4860, 5994, 6399, 6561]
+IV q9 mixed to 8 [81, 162, 324, 648, 1296, 2349, 3645, 4860]
+IV q27 fine to 8 [729, 1458, 2916, 5832, 11664, 21870, 40824, 71442]
+V q 3 distinct full codes 9 first injective prefix 4 evaluations 72
+V q 9 distinct full codes 81 first injective prefix 10 evaluations 1944
+V q 27 distinct full codes 729 first injective prefix 15 evaluations 52488
+V q 81 distinct full codes 6561 first injective prefix 20 evaluations 1417176
+VI q 3 cases 81 inverse failures 0 clean 27 corrected nonzero 18
+VI q 9 cases 6561 inverse failures 0 clean 729 corrected nonzero 648
+VI q 27 cases 531441 inverse failures 0 clean 19683 corrected nonzero 18954
+VII q 3 histories 27 constant 9 linear 9 quadratic 27
+VII q 9 histories 729 constant 81 linear 81 quadratic 729
+VII q 27 histories 19683 constant 729 linear 729 quadratic 19683
+VII q 81 histories 531441 constant 6561 linear 6561 quadratic 531441
+VIII combinations 538083 fibre mismatches vs g^2 0
+VIII q81 seed census {fibre: seeds} {1: 5832, 9: 648, 81: 72, 729: 8, 6561: 1}
+VIII rival u=1+q at q: readings equal mod q True ; distinguished mod 3q True
+IX q 3 reachable from zero with 2 scaled steps 9
+IX q 9 reachable from zero with 4 scaled steps 81
+IX q 27 reachable from zero with 6 scaled steps 729
+IX q 81 reachable from zero with 8 scaled steps 6561
+IX seeds 7380 action pairs 66420 seeds with collisions 0

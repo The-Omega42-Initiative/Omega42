@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "pair determinants",
+   "stated": "+-1 or +-2",
+   "recomputed": "+-1, +-2 (by inspection in script rows)"
+  },
+  {
+   "statement": "minimum Hamming distance",
+   "stated": "3",
+   "recomputed": "3 at q=3,9,27,81"
+  },
+  {
+   "statement": "single-fault trials",
+   "stated": "59040, 0 failures",
+   "recomputed": "59040, 0"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C (MDS-type four-reading code)",
+ "superseded_by": "",
+ "significance": "LOW: conventional; minimal four readings",
+ "destination": "PenTOME pathway",
+ "note": ""
+}

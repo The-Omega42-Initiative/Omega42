@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-923)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-923",
+ "contribution": "C (audit replay of existing results)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "papers register",
+ "note": "CB-923 replayed teams k=2..6 (597861 states) and MF221 classes 459298/35878/129. Not replayed there: per-class separating phase, mean 7.1357; MF202/207/208 individually not named."
+}

@@ -1,0 +1,8 @@
+units 72 order of t 24
+|G| 648
+[A,S]=ASA^-1S^-1 ((7, 3), (3, 4)) A^-1S^-1AS ((1, 6), (3, 1))
+normal closure of [[7,3],[3,4]] order 9
+derived group order 9 abelianization 72 normal closure == derived: True
+centre 18
+second derived order 1
+mod3 image order 8 cyclic: True

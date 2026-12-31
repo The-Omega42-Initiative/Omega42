@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "X, G (octonions from Clifford masks)",
+ "superseded_by": "",
+ "significance": "MEDIUM: Clifford-to-octonion bridge in P0115",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926: norm multiplicative and alternative on 65536 sign pairs, nonassociative (196608 = 3*65536 checks)."
+}

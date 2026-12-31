@@ -1,0 +1,7 @@
+vectors 26 opposite pairs 13 sum [0, 0, 0, 0, 0, 0]
+sum squared offsets 5064 variance /27 187.55555555555554
+all offsets orthogonal to v True rank 5
+Pv (-2, 1, 1, 1, -2, 1) v.Pv 3 norms 12 12 combined rank 6
+ternary inputs 729 single signatures 713 dual 729 checks 18954
+central-difference identities on 729x26 True
+states depths1..5 66429 fixed points 5

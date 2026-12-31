@@ -1,0 +1,29 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "certify_table cases depths 1..3, four observable families",
+   "stated": "12 cases, reconstruction and controls pass",
+   "recomputed": "12 cases, flags agree with own invariance test; identity control gives 9/81/729 observations"
+  },
+  {
+   "statement": "Python adapter integration",
+   "stated": "source only, not executed",
+   "recomputed": "executed here with a stub for the legacy v0.4 dispatcher: geometry route returns orbit size 72; legacy route and bad request handled"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/pentome_replay_harness.js",
+  "records/cobuilder/cb938/batch_12/pentome_replay.txt",
+  "records/cobuilder/cb938/batch_12/replay/",
+  "records/cobuilder/cb938/batch_12/adapter_check.py",
+  "records/cobuilder/cb938/batch_12/adapter_check.txt"
+ ],
+ "prior": "",
+ "contribution": "P (full-table certification)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "Minor: v0.3 returns version label 'geometry-0.2' for operations other than certify_table and registry."
+}

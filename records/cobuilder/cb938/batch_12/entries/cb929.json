@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-930)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-930",
+ "contribution": "X (Part II projection compatibility counts)",
+ "superseded_by": "",
+ "significance": "LOW: bookkeeping of the Clifford construction",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-930 replayed R170: Clifford 80,800,7280,65600,590480 and projections 0,288,2880,26208,236160 (AGREES). 128 zero-boundary checks and total 929904 not separately replayed."
+}

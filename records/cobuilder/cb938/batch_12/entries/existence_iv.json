@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "q3 fine/mixed history counts",
+   "stated": "9,18,36,54,81",
+   "recomputed": "9,18,36,54,81 (both)"
+  },
+  {
+   "statement": "q9 fine counts to 11",
+   "stated": "81,...,4860,5994,6399,6561",
+   "recomputed": "81,162,324,648,1296,2349,3645,4860,5994,6399,6561"
+  },
+  {
+   "statement": "q27 fine counts to 8",
+   "stated": "729,...,71442",
+   "recomputed": "729,1458,2916,5832,11664,21870,40824,71442"
+  },
+  {
+   "statement": "q9 mixed to 8",
+   "stated": "same as fine",
+   "recomputed": "same as fine (computed directly)"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/existence_series.py",
+  "records/cobuilder/cb938/batch_12/existence_series.txt"
+ ],
+ "prior": "",
+ "contribution": "D, I (aperture reconstruction horizons)",
+ "superseded_by": "",
+ "significance": "MEDIUM: exact reconstruction horizon 11 at q=9; apparent randomness is readout",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

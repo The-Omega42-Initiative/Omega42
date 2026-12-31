@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "orbit periods of seed (2,5), k=1..5; total",
+   "stated": "8,24,72,216,648; 968",
+   "recomputed": "8,24,72,216,648; 968"
+  },
+  {
+   "statement": "Laplacian gaps 4sin^2(pi/N)",
+   "stated": ".585786437626905, .0681483474218634, .007610603816508936, .000846099835598846, .00009401698554769338",
+   "recomputed": "identical to all printed digits"
+  },
+  {
+   "statement": "swap J commutes with T mod 9; N(Jx)=N(x)",
+   "stated": "1/81; 21/81",
+   "recomputed": "1/81; 21/81"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "max reflection spectral discrepancy 2.23e-15",
+   "reason": "floating-point artifact of the author's code"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/string_series.py",
+  "records/cobuilder/cb938/batch_12/string_series.txt"
+ ],
+ "prior": "",
+ "contribution": "C, O (classical cycle wave model; swap is not T-duality)",
+ "superseded_by": "",
+ "significance": "LOW: conventional; correctly negative on string identification",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

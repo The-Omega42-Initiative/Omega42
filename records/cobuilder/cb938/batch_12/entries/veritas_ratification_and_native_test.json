@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "truth values of the 12 predicates on (Z/9)^2",
+   "stated": "T,F,T,F,T,F,T,T,T,T,F,F",
+   "recomputed": "T,F,T,F,T,F,T,T,T,T,F,F"
+  },
+  {
+   "statement": "evaluations with early termination",
+   "stated": "81,1,81,2,81,2,81,81,81,81,4,2; 578/972; 40.53%",
+   "recomputed": "identical; 578; 40.53%"
+  },
+  {
+   "statement": "period census",
+   "stated": "72/8/1",
+   "recomputed": "24:72, 8:8, 1:1"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "median 0.3854485 ms timing",
+   "reason": "machine-dependent"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/veritas_fractal.py",
+  "records/cobuilder/cb938/batch_12/veritas_fractal.txt"
+ ],
+ "prior": "",
+ "contribution": "I, P (Principle of Foundational Truth; ordinary model checking prototype)",
+ "superseded_by": "",
+ "significance": "LOW: standard model checking; the principle restates existing trace rules",
+ "destination": "archive",
+ "note": ""
+}

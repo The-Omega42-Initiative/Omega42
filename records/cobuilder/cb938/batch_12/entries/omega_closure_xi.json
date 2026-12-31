@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "reduced (c,w) counts m=3,9,27 with zero failures of remaining norm equations",
+   "stated": "12, 108, 972",
+   "recomputed": "12, 108, 972; 0 failures; = 12*9^(k-1)"
+  },
+  {
+   "statement": "characteristic polynomial (l-u)(l-v)^2(l-w)^3",
+   "stated": "identity",
+   "recomputed": "holds on 20 random rational coins"
+  },
+  {
+   "statement": "M_k = 48*27^(k-1)",
+   "stated": "48, 1296 at k=1,2",
+   "recomputed": "48, 1296 via CB-935 S27, and A_k x 4*3^(k-1) = M_k"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "complex dispersion of the isolated uniform branch",
+   "reason": "conditional complex model, analytic first-order statement"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/closure_extras.py",
+  "records/cobuilder/cb938/batch_12/closure_extras.txt"
+ ],
+ "prior": "CB-935",
+ "contribution": "X, C (lifting theorem for coin counts)",
+ "superseded_by": "",
+ "significance": "LOW: count inside a chosen model",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

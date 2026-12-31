@@ -1,0 +1,50 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "|AGL(3,3)|",
+   "stated": "303264",
+   "recomputed": "303264"
+  },
+  {
+   "statement": "element orders of GL3(F3) divide 26, 8 or 6",
+   "stated": "as stated",
+   "recomputed": "orders {1,2,3,4,6,8,13,26}"
+  },
+  {
+   "statement": "3-power element orders in AGL(3,3) at most 9",
+   "stated": "at most 9",
+   "recomputed": "max 9 (no element of order 27)"
+  },
+  {
+   "statement": "centralizer of an order-13 element",
+   "stated": "order 26",
+   "recomputed": "26"
+  },
+  {
+   "statement": "no inversion: -1 not in {1,3,9} mod 13",
+   "stated": "as stated",
+   "recomputed": "confirmed"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "CB057 Lie closure dimension 701, inertia (2,1,3)",
+   "reason": "not defined precisely in the record; ChatGPT also left the Lie closure unreplayed"
+  },
+  {
+   "statement": "rotation-group case analysis bound 48",
+   "reason": "proof argument, checked by reading"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/adinkra_q17.py",
+  "records/cobuilder/cb938/batch_12/adinkra_q17.txt"
+ ],
+ "prior": "",
+ "contribution": "C (review of Claude's CB062 and CB057)",
+ "superseded_by": "",
+ "significance": "LOW: confirms a scoped symmetry bound and corrects CB057 wording (26 vs 27 directions)",
+ "destination": "papers register",
+ "note": "AGL(3,3) has elements of orders 12 and 24; they are excluded from Euclidean realization by the fixed-point count 27 = f + n*m, consistent with the argument."
+}

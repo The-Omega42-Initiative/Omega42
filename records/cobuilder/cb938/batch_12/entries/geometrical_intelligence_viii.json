@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-925)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-925",
+ "contribution": "C, O (model-mismatch countermodel: 34992 of 285768 wrong acceptances)",
+ "superseded_by": "",
+ "significance": "MEDIUM: measures wrong-model risk used in ΩCOMPLETION experiment planning",
+ "destination": "PenTOME pathway",
+ "note": "CB-925 replayed 35721 entries, 34992/285768, histogram {3:4,4:30,6:22,7:24} (AGREES)."
+}

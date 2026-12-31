@@ -1,0 +1,4 @@
+{'forall_exists': True, 'exists_forall': False, 'all_P': False, 'some_P': True}
+1 False
+2 True
+3 True

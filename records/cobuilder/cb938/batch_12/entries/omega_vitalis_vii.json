@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "F_d exhaustive q=3,9,27: cases, inverse/prepared failures",
+   "stated": "81, 6561, 531441; 0",
+   "recomputed": "81, 6561, 531441; 0"
+  },
+  {
+   "statement": "inverse formula (b-d,b-c,a) and output (0,d,d-m)",
+   "stated": "as stated",
+   "recomputed": "verified"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "C (one-sample additive disturbance learning)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0116 optimal living",
+ "note": ""
+}

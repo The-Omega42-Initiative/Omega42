@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "scalar pairs mod 3..81, inverse/energy failures",
+   "stated": "7380, 0",
+   "recomputed": "7380, 0"
+  },
+  {
+   "statement": "one-step reduced image sizes",
+   "stated": "1,3,9,27",
+   "recomputed": "1,3,9,27"
+  },
+  {
+   "statement": "v3(x_n)=v3(x0)+n; bath energy (1-c^(2n))x0^2",
+   "stated": "as stated",
+   "recomputed": "exact for x0=7, n=1..10"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C (collision model with fresh bath; effective dissipation)",
+ "superseded_by": "",
+ "significance": "LOW: conventional collision model",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

@@ -1,0 +1,17 @@
+{
+ "verdict": "NOT YET RECOMPUTED",
+ "recomputed": [],
+ "not_recomputed": [
+  {
+   "statement": "45 routing cases, 9 executions, 109827 iteration vs matrix-power comparisons",
+   "reason": "local ZIP PenTOME 0.10 not deposited; comparison set not defined in the record"
+  }
+ ],
+ "scripts": [],
+ "prior": "",
+ "contribution": "P (contract selection)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "Needs the undeposited source (R180)."
+}

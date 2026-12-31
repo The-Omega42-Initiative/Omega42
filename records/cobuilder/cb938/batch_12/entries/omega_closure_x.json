@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "X (six-channel coins)",
+ "superseded_by": "",
+ "significance": "LOW: coin census inside a chosen model",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 S27: mod 3 (729,48,44,32,12,8) and mod 9 (531441,1296,1188,1152,108,90) AGREE."
+}

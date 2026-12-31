@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "image of divergence = zero-sum fields",
+   "stated": "Smith form",
+   "recomputed": "CB-935 S32 AGREES"
+  },
+  {
+   "statement": "source kick: Gauss checks and detection of inconsistent zero-sum charge updates, q=3,9,27",
+   "stated": "30/30 and 30/30",
+   "recomputed": "30/30 and 30/30"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/closure_extras.py",
+  "records/cobuilder/cb938/batch_12/closure_extras.txt"
+ ],
+ "prior": "CB-935",
+ "contribution": "C (DEC Gauss/continuity)",
+ "superseded_by": "",
+ "significance": "LOW: conventional",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

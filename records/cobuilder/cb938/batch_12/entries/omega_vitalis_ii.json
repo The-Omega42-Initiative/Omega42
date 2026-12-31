@@ -1,0 +1,21 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "930 (a,b) combinations: cosine criterion vs b/a<phi^-2",
+   "stated": "0 discrepancies",
+   "recomputed": "0 discrepancies; ratio .38196601125010515 = phi^-2"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "C (circulant spectral threshold)",
+ "superseded_by": "",
+ "significance": "LOW: conventional; golden ratio enters via pentagon cosines",
+ "destination": "P0116 optimal living",
+ "note": ""
+}

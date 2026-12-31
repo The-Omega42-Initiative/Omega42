@@ -1,0 +1,10 @@
+I/VI anomaly-free tuples 17 with Q=0 13 Q!=0 [(-1, -2, 4, 3, -6), (-1, 4, -2, 3, -6), (1, -4, 2, -3, 6), (1, 2, -4, -3, 6)]
+SM q=6Y (1,-4,2,-3,6) in list True
+I orbit census k1..4 [{1: 1, 8: 1}, {1: 1, 8: 1, 24: 3}, {1: 1, 8: 1, 24: 3, 72: 9}, {1: 1, 8: 1, 24: 3, 72: 9, 216: 27}]
+III pair orbits 281 support-restricted dims r=0..8 [5, 5, 5, 5, 5, 5, 38, 200, 281]
+IV base orbits 62 nonzero 58
+IV fibre checks 558 cycle types {('zero', (1, 8)): 4, ('nonzero', (3, 3, 3)): 58}
+V fibres 174 lifted states 47502 all 3^r cycles of length 3^r True
+V r=2 detail dim 72 commutant dim 594 Counter({9: 6, 6: 3})
+VII profiles 48 {0: 8, 2: 4, 4: 16, 6: 8, 8: 8, 10: 4}
+VII Higgs neutral matrix rank 1 and mZ^2 = v^2(g^2+g'^2)/4, mW^2 = g^2 v^2/4 checks 81

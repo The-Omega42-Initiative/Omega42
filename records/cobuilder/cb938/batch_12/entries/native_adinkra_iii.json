@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "D, C (orbitwise maximum four generators by divisibility)",
+ "superseded_by": "",
+ "significance": "MEDIUM: native bound from orbit lengths 8*3^(j-1)",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926: Cl(6,0) module dimension 16 never divides 8*3^(j-1); proof correct."
+}

@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "X, O (eight generators on paired blocks; tower capacity four)",
+ "superseded_by": "",
+ "significance": "MEDIUM",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926: 8-clique among 64 candidates, no 9-clique; Cl(10,0) bound. The 576 mask-check count not re-counted."
+}

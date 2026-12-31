@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "scalar states q=3,9,27, inverse/E failures",
+   "stated": "20439, 0",
+   "recomputed": "20439, 0"
+  },
+  {
+   "statement": "prepared clean",
+   "stated": "819",
+   "recomputed": "819"
+  },
+  {
+   "statement": "mod 3 blind nonzero errors",
+   "stated": "0, 162, 5832",
+   "recomputed": "0, 162, 5832"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C (internal reference correction; standard)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0116 optimal living",
+ "note": ""
+}

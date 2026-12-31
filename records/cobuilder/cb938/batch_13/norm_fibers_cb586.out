@@ -1,0 +1,4 @@
+k 1 single-norm unit fiber sizes {4} expected 4 | squared-norm unit fiber sizes {8} expected 8
+k 2 single-norm unit fiber sizes {12} expected 12 | squared-norm unit fiber sizes {24} expected 24
+k 3 single-norm unit fiber sizes {36} expected 36 | squared-norm unit fiber sizes {72} expected 72
+k 4 single-norm unit fiber sizes {108} expected 108 | squared-norm unit fiber sizes {216} expected 216

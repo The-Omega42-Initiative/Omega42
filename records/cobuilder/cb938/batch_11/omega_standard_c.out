@@ -1,0 +1,18 @@
+XVI directions 13 triples 286 independent 234 dependent 52
+XVI Singer frame orbits 18 free True
+XVI C3^3 Laplacian eigenvalues {0: 1, 3: 6, 6: 12, 9: 8}
+XVII reach profiles {(7, 23, 27): 39, (7, 27, 27): 52, (7, 25, 27): 143}
+XVII Singer orbits per profile {(7, 23, 27): 3, (7, 27, 27): 4, (7, 25, 27): 11} orbit-constant True
+XVII polynomial basis all 13 phases {(7, 23, 27)}
+XVIII c(d)=min(3,cyclic dist) True
+XVIII minima [0, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 1] minimizer counts [1, 3, 6, 10, 3, 3, 3, 3, 3, 3, 10, 6, 3] configurations 2197
+XIX group order 24 orbits 9 reps cover True
+XIX gap histogram {0: 633, 1: 66, 2: 18, 3: 12} beta=.2 curved 30 beta=.5 0
+XX symmetric True distinct-orbit costs [9, 10, 11, 13, 14, 16, 17]
+XX cases 576 histogram {-34: 2, -32: 2, -28: 4, -26: 4, -23: 2, -22: 14, -20: 36, -19: 6, -18: 18, -17: 14, -16: 14, -15: 14, -14: 40, -13: 14, -12: 42, -11: 106, -9: 176, -8: 10, -6: 42, -5: 2, -3: 14}
+XXI offsets 8736 closed-form errors 0
+XXI cycle pseudoinverse N 8 max err 4.996003610813204e-16
+XXI cycle pseudoinverse N 24 max err 1.2378986724570495e-14
+XXII modes 960 max eigen-formula deviation 1.2913244280380049e-11 gaps [0.585786437626905, 0.585786437626905, 0.585786437626905, 0.585786437626905]
+XXIII B P1 v = mean 0.0
+XXIV max relative curvature error theta>=.1 2.519275753565253e-07 thresholds [0.1415394733244273, 0.044725087168733454, 0.0014142136802445852]

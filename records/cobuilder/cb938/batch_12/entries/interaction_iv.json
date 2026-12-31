@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "fixed points of T_1 (t=3)",
+   "stated": "three at each q",
+   "recomputed": "3 at q=3,9,27 (native A: 1)"
+  },
+  {
+   "statement": "deviations from M_3 coarse successor",
+   "stated": "54, 5103, 433026",
+   "recomputed": "54, 5103, 433026"
+  },
+  {
+   "statement": "every coarse fibre has multiple successors",
+   "stated": "9, 81, 729 fibres",
+   "recomputed": "9, 81, 729"
+  },
+  {
+   "statement": "bijectivity",
+   "stated": "0 inverse failures",
+   "recomputed": "bijective"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "O (refinement obstruction for nonconjugate nested model)",
+ "superseded_by": "",
+ "significance": "MEDIUM: standard inverse-limit compatibility forbids this feedback",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

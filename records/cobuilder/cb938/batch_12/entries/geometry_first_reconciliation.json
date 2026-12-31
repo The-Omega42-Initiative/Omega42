@@ -1,0 +1,12 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "",
+ "contribution": "P (design of geometry-first runtime gate)",
+ "superseded_by": "",
+ "significance": "LOW: design only, no executable change",
+ "destination": "PenTOME pathway",
+ "note": "States the fibre criterion (target factors through E iff constant on E-fibres), a standard fact; no finite census."
+}

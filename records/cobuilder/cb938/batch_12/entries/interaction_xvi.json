@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "exhaustive q=3,9,27 states, failures",
+   "stated": "81, 6561, 531441; 0",
+   "recomputed": "identical; 0"
+  },
+  {
+   "statement": "y changes",
+   "stated": "36, 4860, 472392",
+   "recomputed": "36, 4860, 472392"
+  },
+  {
+   "statement": "witnesses (1,0,1,0)->(0,1,1,0); (1,0,0,1)->(1,0,-1,0); (0,0,0,1) fixed",
+   "stated": "as stated",
+   "recomputed": "identical"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_c.py",
+  "records/cobuilder/cb938/batch_12/interaction_c.txt"
+ ],
+ "prior": "",
+ "contribution": "X (state-dependent Cayley rotations)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

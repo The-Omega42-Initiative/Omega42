@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-929)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-929",
+ "contribution": "C (real-form proof from standard classification theorems)",
+ "superseded_by": "",
+ "significance": "MEDIUM: supports the Euclidean form of the domain Albert algebra",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-929 read and accepted the R165 proof; replay trace form dot/9 positive definite agrees. R173 PR delta checked in CB-928/CB-929 (16 files, 0 patches differing). Proof dependency on external theorems remains."
+}

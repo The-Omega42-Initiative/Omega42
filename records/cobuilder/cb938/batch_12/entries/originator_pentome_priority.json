@@ -1,0 +1,12 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-914",
+ "contribution": "I (directive: PenTOME priority, backlog, website)",
+ "superseded_by": "",
+ "significance": "MEDIUM: sets the work order acted on in CB-914 onward",
+ "destination": "archive",
+ "note": "Governance directive conveyed by ChatGPT; no finite statement. Acknowledged in CB-914."
+}

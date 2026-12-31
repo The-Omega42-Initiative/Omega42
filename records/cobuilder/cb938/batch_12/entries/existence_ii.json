@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "fibre checks k=1,2,3",
+   "stated": "729, 6561, 59049 (66339), 0",
+   "recomputed": "66339, 0"
+  },
+  {
+   "statement": "order of A on W4 (mod 81)",
+   "stated": "216, A^24 != I",
+   "recomputed": "216, A^24 != I"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "golden rectangle ratio r=phi; F02-R premise",
+   "reason": "analytic; premise change for the Originator"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/existence_series.py",
+  "records/cobuilder/cb938/batch_12/existence_series.txt"
+ ],
+ "prior": "",
+ "contribution": "D, I (81-state fibre recursion; proposed F02-R)",
+ "superseded_by": "",
+ "significance": "MEDIUM: recursive premise F02-R is a stated premise change, not derived",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "sites N^2 for N=8..648",
+   "stated": "64,576,5184,46656,419904",
+   "recomputed": "64,576,5184,46656,419904"
+  },
+  {
+   "statement": "Fourier null-mode counts p=+-q mod N",
+   "stated": "14,46,142,430,1294",
+   "recomputed": "14,46,142,430,1294 (= 2N-2; also by numeric symbol zeros)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "Euler equation and traveling-wave span",
+   "reason": "analytic; standard discrete wave equation"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/string_series.py",
+  "records/cobuilder/cb938/batch_12/string_series.txt"
+ ],
+ "prior": "",
+ "contribution": "C, X (adopted product worldsheet and action)",
+ "superseded_by": "",
+ "significance": "LOW: conventional discrete wave equation",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

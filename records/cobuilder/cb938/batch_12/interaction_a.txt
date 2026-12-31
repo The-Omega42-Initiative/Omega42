@@ -1,0 +1,35 @@
+I feedback counts,failures {(3, 0): (0, 0), (3, 1): (54, 0), (3, 3): (0, 0), (3, 9): (0, 0), (9, 0): (0, 0), (9, 1): (5832, 0), (9, 3): (4374, 0), (9, 9): (0, 0), (27, 0): (0, 0), (27, 1): (511758, 0), (27, 3): (472392, 0), (27, 9): (354294, 0)}
+II evaluations 551880 sign identity failures 0
+II q9 seed (1,0) periods e=0..8 [24, 6, 8, 24, 2, 24, 8, 6, 24]
+III e=1 q 3 {'states': 81, 'bijective': True, 'formula_fail': 0, 'deviations': 27, 'fixed': 1, 'fibres_with_multiple': 9}
+III e=1 q 9 {'states': 6561, 'bijective': True, 'formula_fail': 0, 'deviations': 2916, 'fixed': 1, 'fibres_with_multiple': 81}
+III e=1 q 27 {'states': 531441, 'bijective': True, 'formula_fail': 0, 'deviations': 255879, 'fixed': 1, 'fibres_with_multiple': 729}
+IV e=1 t=3 q 3 {'states': 81, 'bijective': True, 'formula_fail': 0, 'deviations': 54, 'fixed': 3, 'fibres_with_multiple': 9}
+IV e=1 t=3 q 9 {'states': 6561, 'bijective': True, 'formula_fail': 0, 'deviations': 5103, 'fixed': 3, 'fibres_with_multiple': 81}
+IV e=1 t=3 q 27 {'states': 531441, 'bijective': True, 'formula_fail': 0, 'deviations': 433026, 'fixed': 3, 'fibres_with_multiple': 729}
+V q 3 inputs 81 preimages per output [9] deviations 54 recovery failures 0
+V q 9 inputs 729 preimages per output [9] deviations 648 recovery failures 0
+V q 27 inputs 6561 preimages per output [9] deviations 6318 recovery failures 0
+V q 81 inputs 59049 preimages per output [9] deviations 58320 recovery failures 0
+V fixed a=b=D(b) mod 3 [0, 1, 2]
+V fixed a=b=D(b) mod 9 [0, 4, 8]
+V fixed a=b=D(b) mod 27 [0, 13, 26]
+V fixed a=b=D(b) mod 81 [0, 40, 80]
+V fixed a=b=D(b) mod 243 [0, 121, 242]
+VI q 3 components 1
+VI q 9 components 1
+VI q 27 components 1
+VI q 81 components 1
+VI q 243 components 1
+VI vertices 66429 edges 199287
+VI edges realized by lifts (q=9,27) True
+VI witness N(0,3), N(T(0,3)) -9 (3, 2) 11
+VII evaluations 4842747 failures 0
+VII relative fixed r=2D(r) mod 9 [0, 5, 7]
+VII relative fixed r=2D(r) mod 27 [0, 23, 25]
+VII relative fixed r=2D(r) mod 81 [0, 77, 79]
+VIII evaluations 1614249 failures 0
+VIII R->S witness r=0 vs 1: (0, 1) (1, 2)
+VIII S->R witness S (0, 0) t 2 second relative output 1
+VIII S->R witness S (0, 1) t 5 second relative output -2
+IX cases 1620 flat counts {(1, 0): 81, (1, 1): 81, (2, 0): 27, (2, 1): 81, (2, 2): 81, (3, 0): 19, (3, 1): 27, (3, 2): 81, (3, 3): 81, (4, 0): 19, (4, 1): 19, (4, 2): 27, (4, 3): 81, (4, 4): 81, (5, 0): 19, (5, 1): 19, (5, 2): 19, (5, 3): 27, (5, 4): 81, (5, 5): 81}

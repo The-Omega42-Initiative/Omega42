@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-923)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-923",
+ "contribution": "X (finite clarification census)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "archive",
+ "note": "CB-923: counts 254, 3, 762, 64516 over 65535 world sets (AGREES)."
+}

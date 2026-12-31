@@ -1,0 +1,6 @@
+k 1 earliest positive exact horizon 4 expected 4 A^h0 = -I: True
+k 2 earliest positive exact horizon 12 expected 12 A^h0 = -I: True
+k2 support classes {1: [0, 12, 24], 9: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23], 3: [4, 8, 16, 20]} entropy bits {1: 0.0, 9: 3.169925, 3: 1.584963}
+k 3 earliest positive exact horizon 36 expected 36 A^h0 = -I: True
+k 4 earliest positive exact horizon 108 expected 108 A^h0 = -I: True
+horizons per period summed k1..4: 320

@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "variance change -2k x^T L x + k^2 ||Lx||^2",
+   "stated": "identity",
+   "recomputed": "exact on 50 random graphs"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "source attributions",
+   "reason": "literature, not recomputed"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "C, I (dissipative graph diffusion; qi as interpretation)",
+ "superseded_by": "",
+ "significance": "LOW: standard; safety caveats appropriate",
+ "destination": "P0116 optimal living",
+ "note": ""
+}

@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "D (one-way depth causality)",
+ "superseded_by": "",
+ "significance": "HIGH: native statement that deep digits cannot act on the shallow projection (CB-935 records it as new D)",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 S20: 66420 states, mixed fibres 9 states with 9 successors AGREE. Inverse formula analytic."
+}

@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "X, O (12 cubic orbits; line cubic excluded by Hessian rank)",
+ "superseded_by": "",
+ "significance": "MEDIUM",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926: 12 orbits (27, 117, ten of 351) = 3654; line cubic Hessian rank 26."
+}

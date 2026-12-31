@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "evaluations, inverse/sign failures",
+   "stated": "1614249, 0",
+   "recomputed": "1614249, 0"
+  },
+  {
+   "statement": "R->S witness S=(1,0), r=0 vs 1",
+   "stated": "(0,1) vs (1,2)",
+   "recomputed": "(0,1) vs (1,2)"
+  },
+  {
+   "statement": "S->R witness t=2 vs 5, output 1 vs -2",
+   "stated": "as stated",
+   "recomputed": "t 2 vs 5; 1 vs -2"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "X (mutually dependent conservative sectors)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

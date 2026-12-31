@@ -1,0 +1,17 @@
+I m 3 B=aI+bA 9 invertible 8
+I m 9 B=aI+bA 81 invertible 72
+I m 27 B=aI+bA 729 invertible 648
+I commutant mod 9 size 81
+IV nonzero vectors 19682 fixed divisor prime to 3 (depth 1) 19682
+IV falling-factorial depths 1+v3(a!)+v3(b!) 36 of 36
+V k 1 sensors 9 image-size mismatches 0
+V k 2 sensors 81 image-size mismatches 0
+V k 3 sensors 729 image-size mismatches 0
+V evaluations 538083 primitive sensors [8, 72, 648, 5832, 52488]
+VI received (0,0,1,2) mod 9 -> {(0, 1)}
+VI single-error tests k1..3 78480 bad 0
+III vectors 3900 min over 0..d vs 0..249 mismatches 0 | x^3-x fixed divisor 6 | d=9 falling factorial depth 5
+self-audit affine x^r mod 3 : [1, 3, 5, 7, 9, 11]
+self-audit affine x^r mod 9 : [1]
+self-audit affine x^r mod 27 : [1]
+VII x^3-x as function: mod3 zero True mod9 zero False mod27 zero False

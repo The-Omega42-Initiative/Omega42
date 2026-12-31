@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "distinct full carry codes",
+   "stated": "q^2",
+   "recomputed": "9,81,729,6561"
+  },
+  {
+   "statement": "first injective prefix lengths",
+   "stated": "4,10,15,20",
+   "recomputed": "4,10,15,20"
+  },
+  {
+   "statement": "carry evaluations",
+   "stated": "72+1944+52488+1417176=1471680",
+   "recomputed": "identical"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "observer extension maps",
+   "reason": "algebraic statements"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/existence_series.py",
+  "records/cobuilder/cb938/batch_12/existence_series.txt"
+ ],
+ "prior": "",
+ "contribution": "D (carry code injectivity)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

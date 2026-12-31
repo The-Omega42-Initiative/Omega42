@@ -1,0 +1,21 @@
+II c 1 linear coefficient of P19 -19
+II c 2 linear coefficient of P19 -9728
+II c 3 linear coefficient of P19 -373977
+II P19 odd, monic: True True
+II x with P19(x)=1876572071974094803391179: [19]
+II Laurent identity n=3..19 True
+II factorization max rel error 6.393169139210613e-15
+III K34 none 432
+III K34 single 216
+III K34 shared_left 96
+III K34 shared_right 81
+III K34 disjoint 105
+III cases 45 candidate subsets 32689 mismatches 0
+IV Krylov determinant -707644712824053070603130239680703075
+IV gcd 9811 prime True mod 7 4
+IV charpoly mod 11 (x^4..x^0) [1, 5, 3, 8, 5]
+IV residuals mod 121 at 11^j [[88, 22, 33, 44], [99, 0, 110, 77], [77, 11, 22, 33], [99, 0, 110, 77]]
+IV residuals mod 9811^2 [[9811, 9811, 9811, 9811], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+IV (A-I)^2 v mod 11 [0, 0, 0, 0]
+IV a_-1 -751233911324/370639957
+IV recurrence steps sum 11^k k=1..4 16104

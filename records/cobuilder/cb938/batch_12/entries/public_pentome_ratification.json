@@ -1,0 +1,12 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-924",
+ "contribution": "I (ratification of public 0.5.2 release and exploratory freedom)",
+ "superseded_by": "",
+ "significance": "MEDIUM: release policy",
+ "destination": "archive; website",
+ "note": "Governance record. Release executed in CB-924."
+}

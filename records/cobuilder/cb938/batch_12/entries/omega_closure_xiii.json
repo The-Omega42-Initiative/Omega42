@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "random tests h=1, q=3,9,27: inverse, both divergences, Q",
+   "stated": "30 cases, zero failures",
+   "recomputed": "30 cases x 4 checks = 120, 0 failures (own seed)"
+  },
+  {
+   "statement": "real stability bound",
+   "stated": "h < 2/sqrt3",
+   "recomputed": "2/max s = 1.1547005383792517"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "dispersion omega=+-2asin(hs/2), Brillouin corner zeros",
+   "reason": "analytic standard result; corner count not enumerated"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/closure_extras.py",
+  "records/cobuilder/cb938/batch_12/closure_extras.txt"
+ ],
+ "prior": "CB-935",
+ "contribution": "C (reversible centered curl; standard discrete Maxwell)",
+ "superseded_by": "",
+ "significance": "LOW: conventional (extends CB-669/CB-672)",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 did not replay XIII."
+}

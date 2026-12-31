@@ -1,0 +1,23 @@
+VI N 8 E_N 5.027339492125848 cot 5.027339492125848 asym diff -6.20047956090275e-07 c_N 1.0025796831143876
+VI N 24 E_N 15.25705168826554 cot 15.257051688265541 asym diff -2.5428903427382465e-09 c_N 1.0002856953884973
+VI N 72 E_N 45.82935117448455 cot 45.82935117448455 asym diff -1.0452083643031074e-11 c_N 1.0000317324190726
+VI N 216 E_N 137.50744675444554 cot 137.5074467544455 asym diff 0.0 c_N 1.0000035256748674
+VI N 648 E_N 412.52880447107435 cot 412.52880447107435 asym diff 0.0 c_N 1.0000003917539366
+V pairs 472384
+V pairing preserved under n->3n, w->w mod N True | E_R(n,w)=E_(1/R)(w,n) at R=2 True
+VIII joins [(64, 64), (576, 576), (5184, 5184)]
+VIII three-sheet cyclic splice cycle length [True, True, True, True, True]
+VIII edge energy change formula (energy kappa/2 sum of squares) 1000 of 1000; example u=0,v=1,Pu=0,Pv=1 -> 1
+X momenta 728 tensor inputs 4368 trace-free and transverse 728 idempotent on basis 4368
+X image vectors along p=(0,0,1) [(Fraction(-1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(-1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))]
+III kernel dim N 8 14 2N-2 14
+III kernel dim N 24 46 2N-2 46
+IV det reverses under A: pairs 538083 failures 0
+IV truncated [a,a+] d 3 max err 4.440892098500626e-16
+IV truncated [a,a+] d 9 max err 1.7763568394002505e-15
+IV truncated [a,a+] d 27 max err 7.105427357601002e-15
+IV truncated [a,a+] d 81 max err 2.842170943040401e-14
+IX d 1 gap multiplicity 2 2d 2 | Euler char 0
+IX d 2 gap multiplicity 4 2d 4 | Euler char 0
+IX d 3 gap multiplicity 6 2d 6 | Euler char 0
+pilot agreement 320 of 320, scan iterations 1180800

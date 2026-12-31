@@ -1,0 +1,51 @@
+{
+ "verdict": "DIFFERS",
+ "recomputed": [
+  {
+   "statement": "Krylov determinant",
+   "stated": "-707644712824053070603130239680703075",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "gcd of coefficient differences; prime; mod 7",
+   "stated": "9811, prime, 4",
+   "recomputed": "9811, prime, 4"
+  },
+  {
+   "statement": "charpoly mod 11",
+   "stated": "[1,5,3,8,5]",
+   "recomputed": "[1,5,3,8,5]"
+  },
+  {
+   "statement": "residuals mod 121 at 11^j, j=1..4",
+   "stated": "[88,22,33,44],[99,0,110,77],[77,11,22,33],[99,0,110,77]",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "residuals mod 9811^2",
+   "stated": "j1 [9811]*4, j2..4 zero",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "a_-1",
+   "stated": "-751233911324/370639957",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "direct recurrence steps to indices 11^k, k=1..4",
+   "stated": "16106",
+   "recomputed": "16104 = 11+121+1331+14641 (reading: one step per index advanced; ChatGPT's own ΩEXISTENCE synthesis corrects 16106 to 16104)"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/sophon_series.py",
+  "records/cobuilder/cb938/batch_12/sophon_series.txt"
+ ],
+ "prior": "",
+ "contribution": "C, O (unipotence criterion; withdrawn false candidate 11 preserved)",
+ "superseded_by": "",
+ "significance": "LOW: open-book reconstruction; only a bookkeeping count differs",
+ "destination": "archive",
+ "note": "Mathematical content agrees in full; the single difference is the step count, which the author later corrected to 16104."
+}

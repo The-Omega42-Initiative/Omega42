@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "coarse transition graph q=3..243: vertices, edges, components",
+   "stated": "66429, 199287, one each",
+   "recomputed": "66429, 199287, one each"
+  },
+  {
+   "statement": "edges realized by lifts",
+   "stated": "every edge",
+   "recomputed": "checked at q=9,27"
+  },
+  {
+   "statement": "N^2 not invariant: (0,3)",
+   "stated": "N=-9 -> T=(3,2), N=11",
+   "recomputed": "identical"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "no continuous Z3 invariant (proof)",
+   "reason": "analytic induction"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "O (finite-resolution conservation obstruction)",
+ "superseded_by": "",
+ "significance": "MEDIUM: rules out continuous Z3-valued invariants for the digit-shift law",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

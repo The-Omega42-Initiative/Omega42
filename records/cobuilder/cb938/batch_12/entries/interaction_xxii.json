@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "U_2(d,0,0)",
+   "stated": "(c^2 d, s d, s c d)",
+   "recomputed": "(9/25, 4/5, -12/25) d"
+  },
+  {
+   "statement": "C_n = P U_n^T maps to (0,d,0)",
+   "stated": "exact",
+   "recomputed": "exact over Q; 120 prepared inputs mod q, 0 failures"
+  },
+  {
+   "statement": "bath-only norm^2 for n=2",
+   "stated": "544/625, nonsquare, = 1 mod 3",
+   "recomputed": "544/625; nonsquare; 1 mod 3"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C (Householder cleanup; rational obstruction)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

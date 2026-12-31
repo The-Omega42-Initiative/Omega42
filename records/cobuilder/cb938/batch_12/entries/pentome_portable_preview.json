@@ -1,0 +1,17 @@
+{
+ "verdict": "NOT YET RECOMPUTED",
+ "recomputed": [],
+ "not_recomputed": [
+  {
+   "statement": "541836 regression cases, readiness 9/9, SHA256 8647da55...",
+   "reason": "local ZIP PenTOME_05 not deposited; the component operations are replayed under items 78-83"
+  }
+ ],
+ "scripts": [],
+ "prior": "",
+ "contribution": "P (Python port)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "Needs the undeposited ZIP (R180)."
+}

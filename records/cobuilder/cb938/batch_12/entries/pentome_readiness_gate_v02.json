@@ -1,0 +1,32 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "mutable receipt could alter gate decision (v0.1)",
+   "stated": "defect found",
+   "recomputed": "confirmed: v0.1 calls the executor after mutation"
+  },
+  {
+   "statement": "v0.2: failed activation, blocked dispatch, no executor call, mutation stays blocked",
+   "stated": "pass",
+   "recomputed": "pass; 0 executor calls"
+  },
+  {
+   "statement": "successful activation and dispatch",
+   "stated": "pass",
+   "recomputed": "READY_GEOMETRY_ONLY, orbit size 72"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/pentome_replay_harness.js",
+  "records/cobuilder/cb938/batch_12/pentome_replay.txt",
+  "records/cobuilder/cb938/batch_12/replay/"
+ ],
+ "prior": "",
+ "contribution": "P (fail-closed gate)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": ""
+}

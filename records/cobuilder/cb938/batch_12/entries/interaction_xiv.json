@@ -1,0 +1,41 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "spectrum max with weights 2^-j, n=1..3",
+   "stated": "4-3*2^-n",
+   "recomputed": "5/2, 13/4, 29/8 (exact determinants, trace)"
+  },
+  {
+   "statement": "repaired weights 2^-(j+1)",
+   "stated": "5/2-3*2^-(n+1)",
+   "recomputed": "7/4, 17/8, 37/16"
+  },
+  {
+   "statement": "K_{n+1}J=JK_n, E_{n+1}(Jh,Jz)=3E_n",
+   "stated": "as stated",
+   "recomputed": "exact at n=1->2"
+  },
+  {
+   "statement": "(3/8)^j sum and K max",
+   "stated": "3/5, 14/5",
+   "recomputed": "3/5, 14/5"
+  },
+  {
+   "statement": "modular tests n=1..4, q=3..81",
+   "stated": "1024, 0 failures",
+   "recomputed": "1024 (own seeds), 0 failures"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_b.py",
+  "records/cobuilder/cb938/batch_12/interaction_b.txt"
+ ],
+ "prior": "",
+ "contribution": "X (uniformly stable recursive energy)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

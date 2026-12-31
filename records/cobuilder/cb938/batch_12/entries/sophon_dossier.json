@@ -1,0 +1,45 @@
+{
+ "verdict": "DIFFERS",
+ "recomputed": [
+  {
+   "statement": "Pilot II six Laurent and three coefficient checks",
+   "stated": "pass",
+   "recomputed": "pass (see transfer_ii)"
+  },
+  {
+   "statement": "Pilot III 45 configurations, 32689 subsets",
+   "stated": "0 mismatches",
+   "recomputed": "0 mismatches"
+  },
+  {
+   "statement": "Pilot IV candidate 9811; 11 withdrawn",
+   "stated": "as stated",
+   "recomputed": "9811 confirmed; 11 not unipotent mod 11"
+  },
+  {
+   "statement": "direct recurrence steps to indices 11^k, k=1..4",
+   "stated": "16106",
+   "recomputed": "16104 = 11+121+1331+14641 (reading: one step per index advanced; ChatGPT's own ΩEXISTENCE synthesis corrects 16106 to 16104)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "Pilot I 551880+176904 evaluations, single edge plus isolated vertex",
+   "reason": "Pilot I model not defined in this record"
+  },
+  {
+   "statement": "dossier ZIP",
+   "reason": "local, not deposited"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/sophon_series.py",
+  "records/cobuilder/cb938/batch_12/sophon_series.txt"
+ ],
+ "prior": "",
+ "contribution": "I, P (evaluation dossier and arm design)",
+ "superseded_by": "",
+ "significance": "LOW: administrative; Sophontic hold applies",
+ "destination": "archive",
+ "note": ""
+}

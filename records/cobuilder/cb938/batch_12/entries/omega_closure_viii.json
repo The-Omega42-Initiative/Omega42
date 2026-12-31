@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "O (26-root steps give growth degree 12)",
+ "superseded_by": "",
+ "significance": "MEDIUM: cyclotomic growth obstruction",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 S25: balls 1,27,365,3303 at k=4 and 26 roots per depth AGREE; joint period 13*24=312 at k=2 is arithmetic (gcd(13,P_k)=1)."
+}

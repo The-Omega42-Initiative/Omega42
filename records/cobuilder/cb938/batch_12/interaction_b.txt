@@ -1,0 +1,41 @@
+X pairs 66429 failures 0 flat->curved, curved->flat {3: (2, 2), 9: (8, 8), 27: (26, 26), 81: (80, 80), 243: (242, 242)}
+XI evaluations 538083 failures 0
+XI source witness h',z' (2, -1) (3, -1)
+XI full reduced order mod 3 12 ; sum block A^2 mod 3 order 4 ; difference block [[1,3],[1,4]] mod 3 order 3
+XI chain: leading h at distance t is (-1)^t, nothing beyond True
+XII evaluations 538083 failures 0 full order mod 3,9,27 [6, 6, 6]
+XII integer order 6
+XII periodic chain C=I+L max eigen N 12 5.0
+XII periodic chain C=I+L max eigen N 30 5.0
+XII periodic chain C=I+L max eigen N 60 5.0
+XII local density difference formula and global conservation (20 random cases) True
+XIII orders l=1,2,3 mod 3,9,27 [[6, 6, 6], [4, 4, 4], [3, 3, 3]]
+XIII order l=1/2 mod 3^k k=1..5 [4, 12, 36, 108, 324]
+XIII l 1 disc -3 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 2 disc -4 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 3 disc -3 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 1/2 disc -7/4 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 3/4 disc -39/16 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 16/13 disc -576/169 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 1/4 disc -15/16 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 7/4 disc -63/16 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 5/2 disc -15/4 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 1/8 disc -31/64 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 1/5 disc -19/25 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 2/5 disc -36/25 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 3/2 disc -15/4 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 9/4 disc -63/16 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 4/5 disc -64/25 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 7/2 disc -7/4 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 1/7 disc -27/49 Q3 square (isotropic) False stable 0<l<4 True
+XIII l 9/5 disc -99/25 Q3 square (isotropic) True stable 0<l<4 True
+XIII l 11/5 disc -99/25 Q3 square (isotropic) True stable 0<l<4 True
+XIV 2^-j n 1 predicted eigenvalues singular True trace True max 5/2 formula 5/2
+XIV 2^-j n 2 predicted eigenvalues singular True trace True max 13/4 formula 13/4
+XIV 2^-j n 3 predicted eigenvalues singular True trace True max 29/8 formula 29/8
+XIV 2^-(j+1) n 1 predicted eigenvalues singular True trace True max 7/4 formula 7/4
+XIV 2^-(j+1) n 2 predicted eigenvalues singular True trace True max 17/8 formula 17/8
+XIV 2^-(j+1) n 3 predicted eigenvalues singular True trace True max 37/16 formula 37/16
+XIV K2 J = J K1 True E2(Jh,Jz)=3E1 True
+XIV weights (3/8)^j sum 3/5 K max 1+3*3/5 = 14/5
+XIV evaluations 1024 failures 0

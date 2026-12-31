@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "mod 3: invertible 3x3, survivors",
+   "stated": "11232, 48",
+   "recomputed": "11232, 48 (CB-935 S26)"
+  },
+  {
+   "statement": "mod 9: 48 invertible axis-column candidates all survive",
+   "stated": "48 of 48",
+   "recomputed": "48 of 48"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "joint covariance and labelled-axis argument",
+   "reason": "analytic"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/closure_extras.py",
+  "records/cobuilder/cb938/batch_12/closure_extras.txt"
+ ],
+ "prior": "CB-935",
+ "contribution": "D (exact frame transport = 48 signed permutations)",
+ "superseded_by": "",
+ "significance": "MEDIUM: classifies exact coordinated affine transport",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

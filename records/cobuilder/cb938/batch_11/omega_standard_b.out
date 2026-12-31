@@ -1,0 +1,20 @@
+IX k 1 pairs 81 changed 72 norm-sum failures 0
+IX k 2 pairs 6561 changed 6480 norm-sum failures 0
+IX k 3 pairs 531441 changed 530712 norm-sum failures 0
+IX example mod 9 ((4, 4), (5, 6), 0, 8, 7, 1)
+X k 2 new detail 16 min 0.0681483474218634
+X k 3 new detail 48 min 0.007610603816508936
+X k 4 new detail 144 min 0.000846099835598846
+X k 5 new detail 432 min 9.401698554769338e-05
+X k 6 new detail 1296 min 1.0446404478972513e-05
+X k 7 new detail 3888 min 1.1607125069435661e-06
+X gap ratios [8.595754112725151, 8.999435906925909, 8.999999226191612]
+XI interpolation Q_3N = Q_N/3 and local minimum 50 of 50
+XII checks 489 failures 0
+XIII positions 2904 q strobe failures 0 q single-step changes 968 p strobe failures 2904
+XIV eligible [40401, 13467, 4491, 1503, 519, 201, 201] sum 60783 interval and integrality True
+XV M 4 max error 0.06797449544676781 covering radius 0.06809431927445153
+XV M 16 max error 0.054310035608234664 covering radius 0.05443954885912139
+XV M 64 max error 0.004534118166882761 covering radius 0.004551590138446193
+XV M 256 max error 0.004001479043680645 covering radius 0.004012991731851323
+XV M 1024 max error 0.001665729350158962 covering radius 0.001679065303266447

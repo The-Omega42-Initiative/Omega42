@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "projection checks k=1..4",
+   "stated": "9,162,2187,26244 (28602), 0 failures",
+   "recomputed": "28602, 0 failures"
+  },
+  {
+   "statement": "A_d orbit census mod 9: d=1,2,7,8 share",
+   "stated": "[1,8,24,24,24]",
+   "recomputed": "[1,8,24,24,24] for d=1,2,7,8 (other d differ)"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "nonidentifiability, spectral minimality of phi",
+   "reason": "analytic arguments"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/existence_series.py",
+  "records/cobuilder/cb938/batch_12/existence_series.txt"
+ ],
+ "prior": "",
+ "contribution": "D, I (autonomous quotient criterion; ontology/observation distinction)",
+ "superseded_by": "",
+ "significance": "MEDIUM: frames the ΩEXISTENCE programme; finite results reuse P0034",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

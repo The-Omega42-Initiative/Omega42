@@ -1,0 +1,27 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "positive smoke checks with geometry source",
+   "stated": "7 pass",
+   "recomputed": "7 of 7, READY_GEOMETRY_ONLY"
+  },
+  {
+   "statement": "unavailable-executor negative control",
+   "stated": "NOT_READY; six fail, access rejection passes",
+   "recomputed": "1 of 7 pass (access rejection), investigate blocked"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/pentome_replay_harness.js",
+  "records/cobuilder/cb938/batch_12/pentome_replay.txt",
+  "records/cobuilder/cb938/batch_12/replay/"
+ ],
+ "prior": "",
+ "contribution": "P (readiness gate)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "The replay also shows the v0.1 defect fixed in readiness v0.2: mutating receipt.status after a failed activation lets dispatch reach the executor."
+}

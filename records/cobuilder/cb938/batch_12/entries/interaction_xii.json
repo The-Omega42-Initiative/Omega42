@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "reduced exhaustive q=3,9,27, inverse/E failures",
+   "stated": "538083, 0",
+   "recomputed": "538083, 0"
+  },
+  {
+   "statement": "full order (two faces, alpha=1)",
+   "stated": "6 over R and every quotient",
+   "recomputed": "6 over Z and mod 3, 9, 27"
+  },
+  {
+   "statement": "periodic chain C=I+L spectrum",
+   "stated": "up to 5",
+   "recomputed": "max 5.0"
+  },
+  {
+   "statement": "local density difference formula",
+   "stated": "antisymmetric edge terms",
+   "recomputed": "exact on 20 random rational cases; global conserved"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_b.py",
+  "records/cobuilder/cb938/batch_12/interaction_b.txt"
+ ],
+ "prior": "",
+ "contribution": "C (leapfrog discrete Klein-Gordon)",
+ "superseded_by": "",
+ "significance": "LOW: conventional",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

@@ -1,0 +1,21 @@
+III q 5 [(1, 2, 0.5775210181), (2, 5, 0.8753401647), (3, 14, 0.572844861), (4, 43, 0.8751426684), (5, 130, 0.5727874152)]
+III q 8 [(1, 1, 1.0), (2, 3, 1.0), (3, 9, 1.0), (4, 27, 1.0), (5, 81, 1.0)]
+III q 12 [(1, 1, 0.6878376626), (2, 2, 1.0), (3, 6, 1.0), (4, 18, 1.0), (5, 54, 1.0)]
+III q 24 [(1, 0, 0.6878376626), (2, 1, 1.0), (3, 3, 1.0), (4, 9, 1.0), (5, 27, 1.0)]
+III q 27 [(1, 0, 0.745917417), (2, 1, 0.960106183), (3, 3, 0.6839662169), (4, 8, 1.0), (5, 24, 1.0)]
+III q 72 [(1, 0, 0.960647976), (2, 0, 0.6843521827), (3, 1, 1.0), (4, 3, 1.0), (5, 9, 1.0)]
+III q 81 [(1, 0, 0.9688034271), (2, 0, 0.7429297246), (3, 1, 0.9600460064), (4, 3, 0.683923348), (5, 8, 1.0)]
+III q 125 [(1, 0, 0.9868048801), (2, 0, 0.8846414095), (3, 1, 0.5321345664), (4, 2, 0.7791067015), (5, 5, 0.8934641234)]
+IV cases 81920 mismatches 0
+V k 1 states 8 orbits 1 bad 0 addresses True | VI every a has 3^(k-1) addresses True buckets 3
+V k 2 states 72 orbits 3 bad 0 addresses True | VI every a has 3^(k-1) addresses True buckets 9
+V k 3 states 648 orbits 9 bad 0 addresses True | VI every a has 3^(k-1) addresses True buckets 27
+V k 4 states 5832 orbits 27 bad 0 addresses True | VI every a has 3^(k-1) addresses True buckets 81
+V k 5 states 52488 orbits 81 bad 0 addresses True | VI every a has 3^(k-1) addresses True buckets 243
+VI primitive states k1..5 59048 buckets 363
+V seed (2,5): mod 9 d 2 mod 27 d 5
+VII k 1 tests 72 bad 0
+VII k 2 tests 2592 bad 0
+VII k 3 tests 75816 bad 0
+VII k 4 tests 2099520 bad 0
+VII two-error example (2, 8, 1, 0)

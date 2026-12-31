@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "pairs q=3..243, inverse/norm failures",
+   "stated": "66429, 0",
+   "recomputed": "66429, 0"
+  },
+  {
+   "statement": "flat-to-curved and curved-to-flat counts",
+   "stated": "q-1 each",
+   "recomputed": "q-1 each at all five depths"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_b.py",
+  "records/cobuilder/cb938/batch_12/interaction_b.txt"
+ ],
+ "prior": "",
+ "contribution": "X (plaquette with reciprocal scalar source; reduced dynamics native A^2)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

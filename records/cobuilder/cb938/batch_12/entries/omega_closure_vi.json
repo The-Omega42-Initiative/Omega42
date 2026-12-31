@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "D (invariant metrics are valuation weights)",
+ "superseded_by": "",
+ "significance": "LOW: classification standard; no unique scale",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 S23: 2657205 = 5 x 531441 pairs; violation counts AGREE."
+}

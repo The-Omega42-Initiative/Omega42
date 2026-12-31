@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "real phase-shear distances eps=3^-k, k=1..5",
+   "stated": "n=6,15,43,128,382; 2.32816585, 2.11110708, 2.03696580, 2.01234553, 2.00411112",
+   "recomputed": "identical"
+  },
+  {
+   "statement": "T=H o F mod 3: states, failures, individual energy changes",
+   "stated": "6561, 0, 4212",
+   "recomputed": "6561, 0, 4212"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_c.py",
+  "records/cobuilder/cb938/batch_12/interaction_c.txt"
+ ],
+ "prior": "",
+ "contribution": "X (differentiation amplification in the real place only)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

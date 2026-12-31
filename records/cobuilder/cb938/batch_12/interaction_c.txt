@@ -1,0 +1,15 @@
+XV configurations 538083 inverse/energy failures 0
+XV witness parent outputs 1 1/2 ; downward child difference [Fraction(-1, 1), Fraction(-1, 1), Fraction(-1, 1)]
+XVI q 3 states 81 failures 0 y changes 36
+XVI q 9 states 6561 failures 0 y changes 4860
+XVI q 27 states 531441 failures 0 y changes 472392
+XVI witnesses (Fraction(0, 1), Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)) (Fraction(1, 1), Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)) (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1))
+XVII states 6561 failures 0 S changes 2808 distinct-children counts {1,2,3} {1: 81, 2: 1944, 3: 4536}
+XVII witness P for S=2 (Fraction(-3, 5), Fraction(4, 5))
+XVIII mod 3 states 6561 failures 0 with individual energy change 4212
+XIX cycle histogram {1: 84, 2: 36, 3: 19, 4: 45, 6: 9, 7: 6, 8: 12, 12: 2, 13: 3, 14: 6, 16: 6, 20: 3, 25: 3, 27: 6, 28: 3, 36: 3, 66: 3, 68: 3, 79: 6, 85: 6, 89: 6, 96: 3, 100: 3, 140: 6, 180: 5, 196: 3, 204: 2} distinct lengths 27 states 6561
+XVIII eps 3^-1 n 6 distance 2.32816585
+XVIII eps 3^-2 n 15 distance 2.11110708
+XVIII eps 3^-3 n 43 distance 2.03696580
+XVIII eps 3^-4 n 128 distance 2.01234553
+XVIII eps 3^-5 n 382 distance 2.00411112

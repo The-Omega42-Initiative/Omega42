@@ -1,0 +1,12 @@
+{
+ "verdict": "NOT COMPUTABLE",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-914",
+ "contribution": "P (assimilation gateway, local ZIP)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "PenTOME pathway",
+ "note": "ZIP PenTOME_11 not committed; counts are regression totals of an undeposited package. The trace BP=PA^2 is a design statement."
+}

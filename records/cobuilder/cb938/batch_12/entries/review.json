@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-923)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-923",
+ "contribution": "I (administration: acknowledgement request)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "archive",
+ "note": "CB-923 acknowledged the review response and replayed the SRH Smith factors."
+}

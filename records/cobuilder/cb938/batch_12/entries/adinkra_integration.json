@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-923)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-923",
+ "contribution": "P (Adinkra runtime operation)",
+ "superseded_by": "",
+ "significance": "LOW: runtime wiring",
+ "destination": "PenTOME pathway",
+ "note": "44256 = 6(9^k-1) summed k=1..4 (48+480+4368+39360) and 29376 = 0+288+2880+26208, both replayed in CB-923 (AGREES); CB-918 C1 gives 44256."
+}

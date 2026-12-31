@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "D, O (observer rigidity: faithful linear observations select no interaction)",
+ "superseded_by": "",
+ "significance": "MEDIUM: native rigidity result recorded by CB-935 as new D",
+ "destination": "P0108 unification paper",
+ "note": "CB-935 S19: counts 12/36/144 for 63/16/2 lambda and pointwise 1/3/12 AGREE; covers all finite statements of this record."
+}

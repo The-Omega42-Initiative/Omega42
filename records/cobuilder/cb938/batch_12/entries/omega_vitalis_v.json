@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "swaps q=3,9,27 states, failures",
+   "stated": "819, 0",
+   "recomputed": "819, 0"
+  },
+  {
+   "statement": "F_d(x,e)=(e,x+d) cases, inverse failures",
+   "stated": "20439, 0",
+   "recomputed": "20439, 0"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "capacity bound |E|>=q^T",
+   "reason": "counting argument, standard"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "C (reversible computing reset)",
+ "superseded_by": "",
+ "significance": "LOW: standard (CB-327 antecedent)",
+ "destination": "P0116 optimal living",
+ "note": ""
+}

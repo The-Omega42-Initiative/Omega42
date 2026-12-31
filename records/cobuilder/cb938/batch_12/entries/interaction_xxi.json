@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "prepared inputs, k-step zero and first record s*d",
+   "stated": "120, 0 failures",
+   "recomputed": "120, 0 failures"
+  },
+  {
+   "statement": "distinct first records",
+   "stated": "q each",
+   "recomputed": "3, 9, 27, 81"
+  },
+  {
+   "statement": "real worst-case coefficient 2B",
+   "stated": "2B(1-.6^n)",
+   "recomputed": "s/(1-|c|)=2"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "capacity N<=M",
+   "reason": "counting argument"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C (capacity of fresh reservoirs; reversible cleanup)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

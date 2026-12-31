@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "K_{3,4} T, single, shared-left, shared-right, disjoint",
+   "stated": "432, -, 96, 81, 105",
+   "recomputed": "432, 216, 96, 81, 105"
+  },
+  {
+   "statement": "enumeration m,n=2..4, five patterns",
+   "stated": "45 cases, 32689 subsets, 0 mismatches",
+   "recomputed": "45 cases, 32689 subsets, 0 mismatches (union-find and Kirchhoff)"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/sophon_series.py",
+  "records/cobuilder/cb938/batch_12/sophon_series.txt"
+ ],
+ "prior": "",
+ "contribution": "C (transfer-current deletion formula)",
+ "superseded_by": "",
+ "significance": "LOW: standard graph theory",
+ "destination": "archive",
+ "note": ""
+}

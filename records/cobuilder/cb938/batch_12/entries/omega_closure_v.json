@@ -1,0 +1,14 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-935)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb935/standard_closure_replay.py"
+ ],
+ "prior": "CB-935",
+ "contribution": "D given assumptions (irreducible transport forces (Z/3^k)^3)",
+ "superseded_by": "",
+ "significance": "MEDIUM",
+ "destination": "P0108 unification paper; P0115 exceptional geometry",
+ "note": "CB-935 S22: no invariant line or plane among 13+13 AGREES; theorem argument standard."
+}

@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "mod 3 cycle histogram of T",
+   "stated": "27 lengths, 1:84 ... 204:2",
+   "recomputed": "identical, 27 distinct lengths (as corrected in XXVI), 6561 states"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "unit-radius period 4 on M and Poincare recurrence",
+   "reason": "analytic; not separately enumerated"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_c.py",
+  "records/cobuilder/cb938/batch_12/interaction_c.txt"
+ ],
+ "prior": "",
+ "contribution": "C (conservative recurrence; no attractor)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

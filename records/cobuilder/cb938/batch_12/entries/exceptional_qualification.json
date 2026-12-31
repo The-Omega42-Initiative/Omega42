@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "C (reference H3(O) implementation)",
+ "superseded_by": "",
+ "significance": "LOW: reference qualification",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926 independent H3(O): unit, commutativity, Jordan, adjoint, norm-trace 48/48 each. 1524 count not re-counted."
+}

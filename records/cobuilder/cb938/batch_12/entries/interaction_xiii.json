@@ -1,0 +1,36 @@
+{
+ "verdict": "DIFFERS",
+ "recomputed": [
+  {
+   "statement": "orders l=1,2,3",
+   "stated": "6, 4, 3",
+   "recomputed": "6, 4, 3 mod 3, 9, 27"
+  },
+  {
+   "statement": "order l=1/2 mod 3^k, k=1..5",
+   "stated": "4,12,36,108,324",
+   "recomputed": "4,12,36,108,324"
+  },
+  {
+   "statement": "discriminants l(l-4) of all listed l",
+   "stated": "-3,-4,-3,-7/4,-39/16,-576/169,-15/16,-63/16,-15/4,-31/64,-19/25,-36/25,-15/4,-63/16,-64/25,-7/4,-27/49",
+   "recomputed": "identical; all nonsquares in Q3"
+  },
+  {
+   "statement": "'Actual isotropic example l=3/2'",
+   "stated": "isotropic",
+   "recomputed": "anisotropic: -15/4 has odd 3-adic valuation. A stable isotropic scalar example exists: l=9/5 (disc -99/25, valuation 2, unit -11 = 1 mod 3), also l=11/5"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_b.py",
+  "records/cobuilder/cb938/batch_12/interaction_b.txt"
+ ],
+ "prior": "",
+ "contribution": "C (Niven-type return selection; anisotropy of two-place energy)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": "The record itself withdraws the provisional examples (it withdraws them pending proof); every computed number agrees. The DIFFERS concerns only the l=3/2 line and supplies a correct isotropic example, so 'scalar E anisotropic' holds for l=1,2,3,1/2 but not for all stable l."
+}

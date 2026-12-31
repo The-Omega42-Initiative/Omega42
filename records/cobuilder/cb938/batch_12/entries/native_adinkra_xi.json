@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-926)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-926",
+ "contribution": "X (circle of equivariant transports via Paley matrix)",
+ "superseded_by": "",
+ "significance": "MEDIUM: measured residual freedom (no unique selection)",
+ "destination": "P0115 exceptional geometry",
+ "note": "CB-926: S^T=-S, S^2=J-27I, S1=0. 1485 check count not re-counted; CB-930 removed the dependence on the centralizer citation."
+}

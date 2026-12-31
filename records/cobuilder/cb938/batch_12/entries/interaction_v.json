@@ -1,0 +1,36 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "inputs mod 3q, preimages per output",
+   "stated": "66420 total, 9 each",
+   "recomputed": "81+729+6561+59049, 9 each"
+  },
+  {
+   "statement": "deviations",
+   "stated": "54, 648, 6318, 58320",
+   "recomputed": "54, 648, 6318, 58320"
+  },
+  {
+   "statement": "truncated recovery failures",
+   "stated": "0",
+   "recomputed": "0"
+  },
+  {
+   "statement": "infinite fixed points 0, -1/2, -1",
+   "stated": "3",
+   "recomputed": "residues 0, -1/2, -1 at every tested modulus"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "X, O (finite-lookahead 3-Lipschitz recurrence)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

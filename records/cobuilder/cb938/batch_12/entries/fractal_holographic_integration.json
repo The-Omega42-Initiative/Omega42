@@ -1,0 +1,54 @@
+{
+ "verdict": "PARTLY AGREES",
+ "recomputed": [
+  {
+   "statement": "VII fixed counts 3^nullity(I+L) pair/path3/triangle/path4/ring4/K4",
+   "stated": "3/1/1/3/9/1",
+   "recomputed": "3/1/1/3/9/1 (rank mod 3 and brute force at q=3, 9)"
+  },
+  {
+   "statement": "V reciprocal cubic interaction inverse and S'=AS, q=3,9,27",
+   "stated": "538083 pairs (prior report)",
+   "recomputed": "538083, 0 failures"
+  },
+  {
+   "statement": "VI fixed u(1+2u^2)=0: three simple roots mod 3 lift uniquely",
+   "stated": "three roots, unique lifts",
+   "recomputed": "3 roots at q=3..243"
+  },
+  {
+   "statement": "VIII moment formulas J(c) and J_CD",
+   "stated": "as stated",
+   "recomputed": "hold on 200 random integer cases"
+  },
+  {
+   "statement": "IX K_{2,3} synchronized quotient q=3,9,27",
+   "stated": "n 81, 6561, 531441, bad 0",
+   "recomputed": "n 81, 6561, 531441, bad 0"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "ΩVITALIS VIII-XI seven/six classes of C24",
+   "reason": "group action not defined precisely in the summary"
+  },
+  {
+   "statement": "ΩRESONANCE I-VIII summaries",
+   "reason": "consolidated summaries; two-step control recomputed under ΩEXISTENCE IX"
+  },
+  {
+   "statement": "VI 66429 states, VIII 20439 triples",
+   "reason": "prior counts of undeposited runs; the identities themselves recomputed"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/veritas_fractal.py",
+  "records/cobuilder/cb938/batch_12/veritas_fractal.txt"
+ ],
+ "prior": "",
+ "contribution": "X, I (graph cubic coupling constructions; directive)",
+ "superseded_by": "",
+ "significance": "MEDIUM: equitable-partition synchronized quotient is an exact conditional collective; directive content governance",
+ "destination": "P0108 unification paper",
+ "note": "Also an Originator directive; integration items are administrative."
+}

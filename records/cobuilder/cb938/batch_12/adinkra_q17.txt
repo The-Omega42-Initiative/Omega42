@@ -1,0 +1,11 @@
+ADINKRA I q 3 vertices 8 blocks 2 checks 24 identities True
+ADINKRA I q 9 vertices 80 blocks 20 checks 240 identities True
+ADINKRA I q 27 vertices 728 blocks 182 checks 2184 identities True
+ADINKRA I q 81 vertices 6560 blocks 1640 checks 19680 identities True
+ADINKRA I q 243 vertices 59048 blocks 14762 checks 177144 identities True
+ADINKRA I totals vertices, squares, checks [66424, 16606, 199272]
+ADINKRA V edges 702 reversal flips 702 affine covariance passes 492804 of 492804 total checks 493506 grade counts Counter({1: 351, -1: 351}) -1 = g^ 13
+COMPLETION c_i*27 == multinomial_i*T_i for all 12 orbits: True ; 4212 = 12*351: 4212 ; 864 = 32*27: 864
+Q17 |GL3(F3)| 11232 |AGL(3,3)| 303264 element orders {1: 1, 2: 235, 3: 728, 4: 1404, 6: 2600, 8: 2808, 13: 1728, 26: 1728}
+Q17 AGL(3,3) element orders {1: 1, 2: 1431, 3: 8450, 4: 25272, 6: 75114, 8: 50544, 9: 11232, 12: 12636, 13: 46656, 24: 25272, 26: 46656} max 3-power order 9
+Q17 centralizer of an order-13 element in GL3(F3) 26 ; -1 in {1,3,9} mod 13: False

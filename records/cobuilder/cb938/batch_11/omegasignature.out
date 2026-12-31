@@ -1,0 +1,21 @@
+I mod-9 histograms over 24 steps: {(24, 0, 0, 0, 0, 0, 0, 0, 0): 1, (2, 5, 2, 2, 2, 2, 2, 2, 5): 24, (2, 2, 5, 2, 2, 2, 2, 5, 2): 24, (6, 0, 0, 9, 0, 0, 9, 0, 0): 8, (2, 2, 2, 2, 5, 5, 2, 2, 2): 24}
+I k 1 orbits 2 distinct signatures 2 max fibre 1 primitive h0=h3=h6=L/12 0 of 0
+I k 2 orbits 5 distinct signatures 5 max fibre 1 primitive h0=h3=h6=L/12 3 of 3
+I k 3 orbits 14 distinct signatures 6 max fibre 3 primitive h0=h3=h6=L/12 9 of 9
+I k 4 orbits 41 distinct signatures 7 max fibre 9 primitive h0=h3=h6=L/12 27 of 27
+I k 5 orbits 122 distinct signatures 8 max fibre 27 primitive h0=h3=h6=L/12 81 of 81
+II counts of residues in {0,3,6} {'phi': 321, 'pi': 351, 'e': 325, 'sqrt2': 338, 'sqrt3': 326, '1/7': 333, '1/27': 334, '1/42': 167, '42.21': 999}
+II/III 1/3^1 digit period 1 residue period 3 expected 1 3 hist uniform Counter({3: 1, 6: 1, 0: 1})
+II/III 1/3^2 digit period 1 residue period 9 expected 1 9 hist uniform True
+II/III 1/3^3 digit period 3 residue period 27 expected 3 27 hist uniform True
+II/III 1/3^4 digit period 9 residue period 81 expected 9 81 hist uniform True
+II/III 1/3^5 digit period 27 residue period 243 expected 27 243 hist uniform True
+II/III 1/3^6 digit period 81 residue period 729 expected 81 729 hist uniform True
+II/III 1/3^7 digit period 243 residue period 2187 expected 243 2187 hist uniform True
+III floor identity checks 10000 of 10000
+IV nine relations hold on d=1..2999 [True, True, True, True, True, True, True, True, True]
+IV collision .10101 vs .19191 mod 9 identical True | mod 27 distinct True
+V carry residual in 0..a-1 7800 of 7800
+VI quadratic residual bound 398 of 398
+VII triples 124 unique 124 perturbed rejected 124
+VII single substitution detected mod 3,9,27 [66, 88, 90] of 90

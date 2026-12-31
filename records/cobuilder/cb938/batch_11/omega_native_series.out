@@ -1,0 +1,12 @@
+V failures 60 first (1, 1) sorted-first (1, 1)
+V commuting linear maps mod 9 81 | linear maps mod 9 6561 | affine mod 3 729
+V t=At solutions mod 27 1
+VI failures 48 first(row-major by a) (2, 1) correction vectors 819
+VII x^3-x Newton coeffs mod 3 [0, 0, 0]
+VII x^3-x Newton coeffs mod 9 [0, 0, 6, 6, 0]
+VII x^3-x Newton coeffs mod 27 [0, 0, 6, 6, 0]
+VII degrees {3: [3, 'q0:1'], 9: [3, 'q0:1'], 27: [3, 'q0:1']} fixtures 39
+VIII queries 20439
+IX cut positions 822
+XI True configs 24
+X ACI on 4096 triples True 4096

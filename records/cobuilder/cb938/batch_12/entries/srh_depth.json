@@ -1,0 +1,12 @@
+{
+ "verdict": "PREVIOUSLY VERIFIED (CB-923)",
+ "recomputed": [],
+ "not_recomputed": [],
+ "scripts": [],
+ "prior": "CB-923",
+ "contribution": "C (SNF, augmented SNF, kernels mod 3^k)",
+ "superseded_by": "",
+ "significance": "MEDIUM",
+ "destination": "PenTOME pathway",
+ "note": "Request record. CB-923 replayed determinant, SNF (20 ones,5,15,15,105), augmented SNF, kernels 27 at k=1..6, 7200 cases; CB-924 wrote the instrument crosswalk."
+}

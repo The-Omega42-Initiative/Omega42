@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "exhaustive four coordinates q=3,9,27: n, bad, closed",
+   "stated": "81/0/9, 6561/0/729, 531441/0/59049",
+   "recomputed": "81/0/9, 6561/0/729, 531441/0/59049"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "distance-to-synchrony theorem on general graphs",
+   "reason": "analytic (polynomial isometry)"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/participation_vitalis.py",
+  "records/cobuilder/cb938/batch_12/participation_vitalis.txt"
+ ],
+ "prior": "",
+ "contribution": "D (exact linear relative window mod 3^(3s); polynomial isometry)",
+ "superseded_by": "",
+ "significance": "MEDIUM: exact persistence of differentiation scale; no attraction",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "trials q=3..81",
+   "stated": "66420, 0 decode failures",
+   "recomputed": "66420, 0"
+  },
+  {
+   "statement": "common shift (1,0) passes",
+   "stated": "all 7380 references",
+   "recomputed": "7380"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_d.py",
+  "records/cobuilder/cb938/batch_12/interaction_d.txt"
+ ],
+ "prior": "",
+ "contribution": "C, O (repetition code; common-mode limit)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

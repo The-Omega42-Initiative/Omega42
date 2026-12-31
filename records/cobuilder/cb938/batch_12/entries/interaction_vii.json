@@ -1,0 +1,31 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "evaluations, truncated inverse/sum failures",
+   "stated": "4842747, 0",
+   "recomputed": "4842747, 0"
+  },
+  {
+   "statement": "fixed relative points",
+   "stated": "r=-2j, j=0,1,2 (3 points)",
+   "recomputed": "residues 0, -2, -4 at q=9,27,81"
+  }
+ ],
+ "not_recomputed": [
+  {
+   "statement": "non-equicontinuity and invariant classification",
+   "reason": "analytic"
+  }
+ ],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "X, O (collective conservation with infinite-depth feedback)",
+ "superseded_by": "",
+ "significance": "MEDIUM",
+ "destination": "P0108 unification paper",
+ "note": ""
+}

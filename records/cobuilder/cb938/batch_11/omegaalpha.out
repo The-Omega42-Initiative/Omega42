@@ -1,0 +1,11 @@
+I 10^5/729 137.17421124828533 rel err -0.0010075659953679983 required denominator 99899.24340046321
+I expressions 1080 best (0.0010075659953679983, 3, 3, 5) base-ranked [(0.0010075659953679983, 3), (0.05829578425210802, 8)]
+II cycle counts [2, 5, 14, 41, 122]
+III frame orbit sizes [8, 24, 72, 216, 648]
+III invariant [(0, 0, 0)] anti-invariant [(-4, -2, 4), (-2, -1, 2), (0, 0, 0), (2, 1, -2), (4, 2, -4)]
+IV n=12 (max residual, b) [(7.781890485396791e-10, 4.158867817105616e-05), (0.0005424611608105187, 0.035032475279794695), (0.1462068860406941, 0.6552797335678844), (0.8932548274767314, 2.1534266391466796)]
+V max residual 6.661338147750939e-16 majority derivative at 1/2 1.5
+VI N^2 x equivariant 66429 of 66429
+VI allowed degrees <=13 [1, 5, 9, 13]
+VII doubling mod 9 cycles [(0,), (1, 2, 4, 8, 7, 5), (3, 6)] quartic invariant tuples 64
+VII shear conservation/inverse 2401 of 2401

@@ -1,0 +1,26 @@
+{
+ "verdict": "AGREES",
+ "recomputed": [
+  {
+   "statement": "state-parameter evaluations, inverse/sum/N(S)^2 failures",
+   "stated": "2152332, 0",
+   "recomputed": "2152332, 0"
+  },
+  {
+   "statement": "feedback counts q3; q9; q27 for e=0,1,3,9",
+   "stated": "0,54,0,0; 0,5832,4374,0; 0,511758,472392,354294",
+   "recomputed": "identical"
+  }
+ ],
+ "not_recomputed": [],
+ "scripts": [
+  "records/cobuilder/cb938/batch_12/interaction_a.py",
+  "records/cobuilder/cb938/batch_12/interaction_a.txt"
+ ],
+ "prior": "",
+ "contribution": "X (two reciprocally coupled registers; native limit e=0)",
+ "superseded_by": "",
+ "significance": "LOW",
+ "destination": "P0108 unification paper",
+ "note": ""
+}
