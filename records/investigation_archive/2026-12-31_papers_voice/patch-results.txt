@@ -1,0 +1,12 @@
+radius 0 returned (0, 6, 0) reference (0, 6, 0)
+radius 1 returned (0, 66, 0) reference (0, 66, 0)
+radius 2 returned (0, 66, 0) reference (180, 126, 0)
+zero budget {'model_coefficients': 1, 'errors_corrected': 0, 'minimum_observations': 1, 'optimal_designs': [(0,)]}
+invalid negative allowance {'model_coefficients': 1, 'errors_corrected': -1, 'minimum_observations': 1, 'optimal_designs': [(0,)]}
+{"instrument_tests": 22, "failed": 0, "skipped": []}
+radius 0 returned (0, 6, 0) reference (0, 6, 0)
+radius 1 returned (0, 66, 0) reference (0, 66, 0)
+radius 2 refused as unsupported, reference (180, 126, 0)
+zero budget {'model_coefficients': 1, 'errors_corrected': 0, 'minimum_observations': None, 'optimal_designs': []}
+invalid argument checks passed 9/9
+{"instrument_tests": 22, "failed": 0, "skipped": []}
