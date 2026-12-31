@@ -136,3 +136,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [Complementary temporal phase recovery](2026-12-31_phase_recovery.md)
 
 - [Purpose and optimal living](2026-12-31_purpose_optimal_living.md)
+
+- [Art of Optimal Living paper receipt](2026-12-31_art_living_paper.md)
