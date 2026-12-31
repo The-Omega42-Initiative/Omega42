@@ -1,0 +1,1 @@
+Originator ratified continuation and asks whether life/human life has a goal and how to live optimally. Both heads 6e19f9a9 and 2a5e4225 checked; CB929 latest; Rules, handovers, ledger/index excerpts, purpose of life, CB252 flourishing, conscience and human-condition materials consulted. Extend existing human flourishing work; no new law.
