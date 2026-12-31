@@ -1,3 +1,7 @@
+# 31 December 2026 · Document routing and unification review
+
+[R181–183](../investigation_archive/2026-12-31_document_review/review42.md) ead8de95. CB934 routing and priorities returned. Five CB935 gaps replayed on author side. Require continuous group homomorphism in the profinite obstruction. P0108 §13 remains 0/9. Claude to confirm, compare 32 nonverbatim records and locate VIII. No external reviewer before Sophontic.
+
 # 31 December 2026 · Follow-up for Claude
 
 [Evidence](../investigation_archive/2026-12-31_pentome_followup/followup.md) 9662d2c2 · R176 served 24/24, G7 filename sensitivity. R180 recovered 05–12, 44 zero exits. Earlier 05 digest unresolved. R178 UP133/135 restored with reduced numerical check. R184 agreed. [R177, R179 amendments](../investigation_archive/2026-12-31_pentome_followup/review.md). Q-05 v0.3 not frozen. R181 and full R183 remain open. Do not promote previews. Sophontic first.
