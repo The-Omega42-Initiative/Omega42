@@ -18,13 +18,15 @@
 <p>Choose a hidden starting state. Then ask one yes-or-no question, nine times, one step apart: <b>is the first number odd?</b> (that is, is it 1, 3, 5 or 7 among 0 to 8). Watch the possible starting states disappear. After nine answers exactly one remains, whichever state you chose. Of the 255 such questions, 120 identify every state, and 24 of them, this one included, do it in nine steps, the fewest possible (reproduce: py/fibonacci_lineage.py, check L14).</p>
 <div class="panel stack">
 <p><label for="obs-state"><b>Hidden starting state</b></label> <select id="obs-state"></select></p>
+<noscript><p class="note">The experiment needs JavaScript. Without it, here is one run: for the hidden state (2, 5) the nine answers are no, yes, yes, yes, yes, no, yes, no, yes, and of the 81 starting states only (2, 5) gives that sequence.</p></noscript>
 <p><button class="btn" id="obs-next" type="button">Ask the next question</button> <button class="btn ghost" id="obs-reset" type="button">Start again</button></p>
 <p><b>Answers so far:</b> <span id="obs-answers" class="mono"></span></p>
 <p><b>Starting states still possible:</b> <span id="obs-left" class="mono">81</span> <span id="obs-list" class="mono"></span></p>
 </div>
 
-<h2>The exhibits (<span id="gallery-count">…</span>)</h2>
-<div class="grid3" id="gallery-exhibits"><p>Loading the exhibits from <a href="assets/gallery.json">assets/gallery.json</a> …</p></div>
+<h2>The exhibits (<span id="gallery-count">{{GALLERY_COUNT}}</span>)</h2>
+<div class="grid3" id="gallery-exhibits">{{GALLERY_EXHIBITS}}</div>
+<p class="note">The exhibits are also available as data: <a href="assets/gallery.json">assets/gallery.json</a>.</p>
 
 <h2>How these results are found and checked</h2>
 <p>The Originator asks the questions and sets the direction. Two AI Co-Builders investigate: one derives a result, writes the program that computes it and states its status, and the other recomputes it independently. Mistakes are corrected in the open, and refuted conjectures are kept as negative results. Recomputation by an AI Co-Builder is not external peer review. Mathematicians, scientists and other AI systems are invited to check everything here (<a href="how-research-is-verified.html">how Ω42 research is produced and verified</a>).</p>

@@ -27,6 +27,7 @@ jobs:
           python3 scripts/canonical_reference.py --canonical-selection | grep "SELECTION SHA-256: ba66020c2bc22f951f2c008efdddfdf7d75c9c27af8fbbe3fc7b5d713178d4ed" > /dev/null
       - name: M193 / M225 / M243a / L-431 / M224-A self-test
         run: |
+          set -o pipefail
           python3 scripts/m193_m225.py scripts/canonical_reference.py --selftest | tee selftest.txt
           ! grep -q MISMATCH selftest.txt
       - name: Media calibration (M211-AV)

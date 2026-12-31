@@ -211,6 +211,20 @@ def build(out, repo):
         ('<code>%s</code>: %s' % (html.escape(x['check']), html.escape(x['expected']))) if x['check'] else '—', html.escape(x['source'])) for x in dsc['discoveries'])
     subs['{{DISCOVERY_STATUS}}'] = ''.join('<li><strong>%s</strong>: %s</li>' % (html.escape(k), html.escape(v)) for k, v in dsc['status_vocabulary'].items())
     subs['{{DISCOVERY_NOTE}}'] = html.escape(dsc['verification_note'])
+    # The Discovery Gallery written into the HTML at build time (CB-912, progressive enhancement): the same text gallery.js
+    # renders, from the same two JSON files, so a reader or an AI that does not run scripts sees every exhibit.
+    gal = json.load(open(os.path.join(SITE, 'assets', 'gallery.json'), encoding='utf-8'))
+    _by = {x['id']: x for x in dsc['discoveries']}
+    def _exhibit(i, e):
+        h = _by.get(e['ref'])
+        title, st, status = (h['title'], h['statement'], h['status']) if h else (e['title'], e['statement'], e['status'])
+        check = ('py/verify_discoveries.py, check %s%s' % (h.get('check') or '-', ' (expects %s)' % h['expected'] if h.get('expected') else '')) if h else 'py/fibonacci_lineage.py, check ' + e['ref']
+        return ('<div class="card stack"><div class="eyebrow">Exhibit %d · %s</div><h3>%s</h3><p>%s</p><p><b>Why it matters.</b> %s</p>'
+                '<p class="note"><b>Status:</b> %s · <b>Reproduce:</b> <span class="mono">%s</span>%s · <a href="%s">read more</a></p></div>') % (
+            i + 1, html.escape(e['kind']), html.escape(title), html.escape(st), html.escape(e['value']), html.escape(status), html.escape(check),
+            (' · <b>Source:</b> ' + html.escape(h['source'])) if h and h.get('source') else '', html.escape(e['see'], quote=True))
+    subs['{{GALLERY_EXHIBITS}}'] = ''.join(_exhibit(i, e) for i, e in enumerate(gal['exhibits']))
+    subs['{{GALLERY_COUNT}}'] = str(len(gal['exhibits']))
     subs['{{PAPER_COUNT}}'] = str(len(json.load(open(os.path.join(ROOT, 'records', 'papers', 'register.json'), encoding='utf-8'))['papers']))
     open_items = json.load(open(os.path.join(ROOT, 'records', 'open', 'register.json'), encoding='utf-8'))['items']
     subs['{{OPEN_COUNT}}'] = str(len(open_items))

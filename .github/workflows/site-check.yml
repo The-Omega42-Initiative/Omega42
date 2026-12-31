@@ -20,6 +20,11 @@ jobs:
           node site/test/strike_node.mjs _site > /tmp/pyodide.txt
           python3 site/test/strike_cpython.py > /tmp/cpython.txt
           diff /tmp/cpython.txt /tmp/pyodide.txt
+      - name: Negative control, a failed check fails its step through tee (as in external-access)
+        shell: bash
+        run: |
+          if python3 -c 'raise SystemExit(1)' | tee /dev/null; then echo 'pipefail is not in force'; exit 1; fi
+          echo 'pipefail in force: a failing check piped through tee fails'
       - name: Integrated research and register checks
         run: |
           node site/test/osl_integration_check.cjs
@@ -33,6 +38,9 @@ jobs:
           python3 site/py/three_six_nine.py
           python3 site/py/fibonacci_lineage.py
           python3 site/test/gallery_check.py
+          python3 site/test/homepage_opening_check.py --selftest
+          python3 site/test/homepage_opening_check.py _site
+          python3 site/test/static_content_check.py _site
           python3 site/test/external_access_check.py --selftest
           python3 -c "import json;d=json.load(open('_site/api/freshness.json'));import sys;sys.exit(0 if d['revision']!='unknown' else 1)"
           grep -q 'name="omega42-revision"' _site/index.html && grep -q 'Published revision' _site/llms.txt
@@ -43,6 +51,7 @@ jobs:
           python3 -m http.server 8000 --directory _site > /tmp/omega42-http.log 2>&1 &
           node site/test/doorway_check.mjs http://127.0.0.1:8000
           node site/test/mobile_integrity.mjs http://127.0.0.1:8000 _site
+          node site/test/homepage_layout_check.mjs http://127.0.0.1:8000
       - uses: actions/upload-artifact@v4
         if: always()
         with:
