@@ -241,7 +241,10 @@ def verify(zpath):
             gate("G6 gateway refuses " + bad[:48], '"NOT COMPUTED"' in r.stdout)
         v = json.loads(files["VERSION.json"])
         gate("G7 version and state declared", v["engine_version"] == "0.5-development" and v["state"] == STATE and v["not"] == NOT_STATE
-             and v.get("package_version", v["engine_version"]) in Path(zpath).name, v.get("package_version", v["engine_version"]))
+             and bool(v.get("package_version")), v.get("package_version", v["engine_version"]))
+        if v.get("package_version", v["engine_version"]) not in Path(zpath).name:   # 0.5.6 (ChatGPT, R176): a renamed download is not a defect
+            print("NOTE the file name %s does not carry the declared package version %s (a renamed download?); identify the package"
+                  " by its SHA-256 and VERSION.json, not by its name" % (Path(zpath).name, v.get("package_version")))
         gate("G8 attribution follows the privacy rule", not any(private_name(files[k]) for k in files if not k.startswith(("documents/", "navigator/"))))
         if "pentome/examples.py" in files and "EXAMPLES.md" in files:
             r = run([str(root / "pentome/examples.py")])
