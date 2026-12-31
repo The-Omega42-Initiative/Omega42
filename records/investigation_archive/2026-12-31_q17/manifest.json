@@ -1,0 +1,2850 @@
+{
+ "docs/OMEGA42_MATHEMATICAL_PAPER.md": [
+  "530edcfba7e1288f22f4a6ca0e997021d88216ef",
+  97754
+ ],
+ "scripts/canonical_reference.py": [
+  "73f9fd45ffd4936e071b07d836347e7d83d7d12a",
+  68544
+ ],
+ "tools/intake.py": [
+  "03f9e7d513768a069dbacdd14bb99665a138350b",
+  32175
+ ],
+ "tools/format_check.py": [
+  "cd2f6ff73320d130a0d081d45e979eea0bb691d3",
+  99039
+ ],
+ "tools/bashar_lens.py": [
+  "ebbbe5df0c4c0d7a8c98ec533414fab45cebf67d",
+  23470
+ ],
+ "tools/lite_view.py": [
+  "9d1dcfc4fbdababa7904b4a4f70b1faf02bdf539",
+  2500
+ ],
+ "tools/congruence.py": [
+  "759c5a44c49a8a270992cfcea88ebfbb29afa53a",
+  33757
+ ],
+ "tools/osl.py": [
+  "b59dac2e55cfac0f585afa45d9164fbafd299f03",
+  12699
+ ],
+ "tools/srcas_run.py": [
+  "d171cb11fc1aa4b36e918d2b5700beed6c6b74dd",
+  10734
+ ],
+ "runtime/pentome/instruments/omegageometria.py": [
+  "5bfcbf78d7e8446cba583f40bb110cd3d6138400",
+  9422
+ ],
+ "runtime/pentome/instruments/omegacompletion_ext.py": [
+  "9152451728aa544ae4f2ef25d5167b1eb50d6c0a",
+  6389
+ ],
+ "runtime/pentome/instruments/omegacompletion.py": [
+  "4167440f85532643aad99b708ac66080438e7659",
+  4204
+ ],
+ "site/pages/seven-veils.html": [
+  "6cb531e415693584a9de55b72d5b50eca1581d5d",
+  6971
+ ],
+ "records/lexicon/lexicon.json": [
+  "b807e4626f257255783218aec80fdf2f993fa1a6",
+  61331
+ ],
+ "records/multiverse/everett.py": [
+  "bdefb20c17851784123572ad432cda056dadf1bc",
+  9811
+ ],
+ "records/instrument_library/OMEGA_COGNITION_SHAM_ARCHITECTURE_CB807.md": [
+  "ba3829baa16027d80e741cc99cd14bfb41169269",
+  3247
+ ],
+ "records/instrument_library/pentome_integration_cb801.py": [
+  "6cc559532c0374ab455357ba8f95f4ab6071d5fd",
+  25629
+ ],
+ "records/instrument_library/omega_cognition_schema4_cb807.py": [
+  "aeaf6588856f8799c8c571d9ab575a5bb63c1740",
+  26422
+ ],
+ "records/instrument_library/pentome_cyclotomic.py": [
+  "d081ec8542a2fe30ae23904fa1c82659a090c586",
+  1779
+ ],
+ "records/instrument_library/pentome_candidate_v03.py": [
+  "ba407c12055105cec1ee648a427f40b7077a7a9d",
+  3261
+ ],
+ "records/instrument_library/test_pentome_v03.py": [
+  "859d716441eb50c18c4b7f9a8819da9b4aa307fb",
+  2849
+ ],
+ "records/instrument_library/pentome_candidate_v02.py": [
+  "c0597a98a33d9f5a21a01d991e27f0b75825359f",
+  4789
+ ],
+ "records/instrument_library/omega_cognition_trial_cb805.py": [
+  "b0380b98558dac4af2538682087fe4878aab4bd9",
+  16224
+ ],
+ "records/instrument_library/claude_cover_scope_cb611.py": [
+  "f7984cb4602502f55ccfa002618fc45af17a660d",
+  3656
+ ],
+ "records/instrument_library/omega_cognition_phase_b_cb806.py": [
+  "f8e841dabf80d9058315484788876523a8d8e82c",
+  30228
+ ],
+ "records/instrument_library/OMEGA_COGNITION_REFERENCE_PACK_CB807.md": [
+  "4dd1ff6f5a4409dff14a7d5744e40d49d001a3cd",
+  9988
+ ],
+ "records/instrument_library/omega_cognition_readiness_cb808.py": [
+  "c5eb6dc9d21850dbbc32a8a25a91daa9e6d992d7",
+  36959
+ ],
+ "records/instrument_library/pentome_candidate.py": [
+  "8d6fd18ffdeae43039acffa5831bf9f944569263",
+  6284
+ ],
+ "records/instrument_library/PENTOME_DEVELOPMENT_EDITION_CB802.md": [
+  "0764c2d155a48a4894e88d0db01e8b7d661c866f",
+  10114
+ ],
+ "records/instrument_library/pentome_candidate_v04.py": [
+  "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+  27261
+ ],
+ "records/instrument_library/pentome_candidate_v05.py": [
+  "c4bd608f368f2194e54b606821fd9798011e8d91",
+  8339
+ ],
+ "records/reexamination/REEXAMINATION.md": [
+  "6c799e2594cbdaff5b811c9085e2ab89d2dc1bdb",
+  39797
+ ],
+ "records/theory/theory_foundations.py": [
+  "bccdb92abb9c3fdf50eb0936cb9fc4e68288bcc2",
+  3884
+ ],
+ "records/findings/README.md": [
+  "7cf9718f84a11da4eccfecaee89f9b60dbdc2a65",
+  11712
+ ],
+ "records/findings/F-20.md": [
+  "aba62500510a4a48be62e830f5506842ebe0fdaf",
+  7084
+ ],
+ "records/findings/F-18.md": [
+  "25ad115a3bf451df8a493b50a21f77adcf23aaba",
+  6096
+ ],
+ "records/findings/F-22.md": [
+  "896a2a281294c7a3a166270c0942eac848b4050d",
+  4406
+ ],
+ "records/findings/F-31.md": [
+  "e6962e8fae04f903fd1142b3215353828aaec5a6",
+  3614
+ ],
+ "records/findings/F-21.md": [
+  "c22b5e257924eff822f2b9f8757c929f7078f119",
+  9949
+ ],
+ "records/findings/F-23.md": [
+  "4cdd02db3f0b94752bd1e5291ac6c81719154e29",
+  7467
+ ],
+ "records/omegaweb/ledger_adapter.py": [
+  "61b2f70201ec43409f7524fac2a354dd29870c10",
+  16870
+ ],
+ "records/omegaweb/register_consult.py": [
+  "8f8e262d684852b17cdcb4b415ca772e32a2e7a9",
+  10583
+ ],
+ "records/omegaweb/identifier_aliases.json": [
+  "5b9d45e78e175f30252135422ba36a4f5c44069c",
+  3478
+ ],
+ "records/omegaweb/itemization_cb779_cb780_2026-12-23.json": [
+  "e41d6e49c26a0778365858ad4540d61ce1ef7709",
+  86108
+ ],
+ "records/omegaweb/register_consultation_cb800_2026-12-23.json": [
+  "bac5e8cebb1e675abf9d4f20e33fb50cba498e5e",
+  23306
+ ],
+ "records/omegaweb/prenumbering_crosswalk_claude_2026-12-23.json": [
+  "ce0b4e6dfac766b05f716ac5b5584980d0c3808c",
+  37206
+ ],
+ "records/omegaweb/ledger_candidates_2026-12-23.json": [
+  "2a66dd111c07077881736515e9ca546ca7f837f5",
+  231071
+ ],
+ "records/math/results.json": [
+  "5db44e140940ffb935a1ded423c9c4f7f69a528f",
+  140921
+ ],
+ "records/papers/register.json": [
+  "1fa1c00c14eee88428d87972f77cbaa88a94eb79",
+  111355
+ ],
+ "records/osl/r10_check.py": [
+  "9c14a2b47ae69cb177e8b30f5ff1e955a38cf8d5",
+  2049
+ ],
+ "records/osl/o35_check.py": [
+  "2019a2871453c30d0c97ffb0c5a33e0e57738c87",
+  2091
+ ],
+ "records/osl/reach_theorem_check.py": [
+  "f0a26b167ebaaa9427a271670f9286d88093db89",
+  6746
+ ],
+ "records/osl/archive_m01_check.py": [
+  "bf6814997dfb49f13c034e6c515c9c42999f718f",
+  2337
+ ],
+ "records/osl/research_ci.py": [
+  "a7e6c27d714260b978f0acd7779d427d5670af0d",
+  6685
+ ],
+ "records/osl/r06_check.py": [
+  "f934a3b27d4ab878f4773e3c21976d6d4c946e59",
+  3462
+ ],
+ "records/osl/r13_check.py": [
+  "3d90ee65ad5328c7f252360315f287a688538925",
+  3395
+ ],
+ "records/osl/omega_orientation_depth.py": [
+  "b725fa849dc86389ae701a7cf5e36fc96b3b98b6",
+  791
+ ],
+ "records/osl/r05_check.py": [
+  "110c7329e28e0fceefd58f7671c721083905eb11",
+  5441
+ ],
+ "records/osl/adaptive_observer.py": [
+  "2a245ce612bc7ad879346580880519d2b4a2d871",
+  1694
+ ],
+ "records/osl/tier3_ext.py": [
+  "bf270dabdd3b2f797b31cadf63ed57ca97c31b0b",
+  7455
+ ],
+ "records/osl/o30_depth5_check.py": [
+  "8b1f8cc25834157f399591f83822cf24bbbfd01a",
+  3987
+ ],
+ "records/osl/kernel_check.py": [
+  "66dbb3529b2e800563079ad643bdeef02a1c9520",
+  8511
+ ],
+ "records/osl/umip_check.py": [
+  "038daf9c51f6e6e312c8d15caf6b2cf30c2bfa11",
+  5127
+ ],
+ "records/osl/r12_check.py": [
+  "2cf905196877c7535edf909b4a2fed2e15d5b9c7",
+  4061
+ ],
+ "records/osl/correspondence_check.py": [
+  "418432362130b0ae9878cb3c79934648488d92d5",
+  2684
+ ],
+ "records/osl/r07_depgraph_check.py": [
+  "6caff585ed1d358f3ad038cb5c8c0c5f24a3c90f",
+  2362
+ ],
+ "records/cobuilder/2026-12-19_claude_cb748_principle_before_proof.md": [
+  "5ed1c86c96b5a92478f0ed6d59b457370ac2cbe7",
+  5438
+ ],
+ "records/cobuilder/2026-12-18_claude_cb735_cb733_734_auth_review.md": [
+  "6ae0ea02e2919d550d114da151281b1fd65dd9bf",
+  9961
+ ],
+ "records/cobuilder/2026-12-24_claude_cb809_omega_frontier_i.md": [
+  "54fc9da3a057d2c5807d261ef3003ff3df238fd3",
+  5452
+ ],
+ "records/cobuilder/2026-12-16_claude_cb625_review_and_release.md": [
+  "ec51a41aec5a42438167364ccd6f1acd686dea79",
+  13943
+ ],
+ "records/cobuilder/2026-12-26_claude_cb912_reconciliation_programme.md": [
+  "d079b402ac57e2fd14b25e498fce786c346333d7",
+  13464
+ ],
+ "records/cobuilder/2026-11-27_claude_R01_kernel_v1.md": [
+  "4f59f9b67cbe0e4a4754e83529008c2f35f6c509",
+  2987
+ ],
+ "records/cobuilder/2026-12-31_claude_cb930_optimal_living_and_055.md": [
+  "c5bd79c7ee2830e0f762b6db0ec2b5e2486ef823",
+  8953
+ ],
+ "records/cobuilder/2026-12-25_claude_cb884_rest_needs_defect.md": [
+  "eb822c732e78820cde43ba9f3f0fbf5929437522",
+  10240
+ ],
+ "records/cobuilder/ARCHIVE_SALVAGE_REPORT.md": [
+  "aeecd1a552dd392f5e5012ef4049932fd2b52439",
+  11719
+ ],
+ "records/cobuilder/2026-12-25_claude_cb852_forgetting_all_depths.md": [
+  "a445598aa976b65effe86a814e64161cb605368d",
+  5872
+ ],
+ "records/cobuilder/2026-12-25_claude_cb835_weak_forcing_proof_equate_iii_v.md": [
+  "08b34f618cb07e351b847443b8c1bec27423e770",
+  4710
+ ],
+ "records/cobuilder/2026-11-26_claude_v336_navigation_review_applied.md": [
+  "18463fefa9d4be939e9bf1fde98a0b157b7cfb1d",
+  2598
+ ],
+ "records/cobuilder/2026-12-25_claude_cb877_vacuum_survey.md": [
+  "1afcaf2e6df3e17dafb8bd2904134541d5c4ef25",
+  8049
+ ],
+ "records/cobuilder/2026-12-25_claude_cb881_matter_qualification.md": [
+  "74bb8757dc0bfb050819a625e0e1a8c6ea6efa2e",
+  8240
+ ],
+ "records/cobuilder/2026-12-23_claude_cb776_pr88_pr89_qualification.md": [
+  "c051196d595f3e6d943af6521ee088b099f7ef1f",
+  8929
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_05_d.py": [
+  "10e23bde4f947c8eaf97e6b1d4eb80624f4fb0c5",
+  3778
+ ],
+ "records/cobuilder/2026-12-24_claude_cb814_frontier_iii.md": [
+  "8d2b3d5621bf9b5dc170d5db80d158fd26d88b27",
+  10896
+ ],
+ "records/cobuilder/2026-12-23_claude_cb785_individual_registration.md": [
+  "b941e923413f83fee12c5c1923cea703c087a934",
+  6769
+ ],
+ "records/cobuilder/2026-12-05_claude_wonder_preserved.md": [
+  "c6c249dd83503e3e07537306096ec5916d990753",
+  2239
+ ],
+ "records/cobuilder/omega_inquiry.py": [
+  "6d0d82343b1d4e0e4753b256f126247b9afcfb07",
+  17649
+ ],
+ "records/cobuilder/2026-12-05_claude_inquiry_precision_and_reconciliation.md": [
+  "25e0f688de8ef33cea1742b0df2422824e653017",
+  10249
+ ],
+ "records/cobuilder/2026-12-25_claude_cb890_compass_viability.md": [
+  "93e5c7f611007d54942b147077df14abcad7cd7f",
+  15284
+ ],
+ "records/cobuilder/presentation_check.py": [
+  "738b4043b928f4ca1e9438d65acb1a3d519fbcd1",
+  7363
+ ],
+ "records/cobuilder/2026-12-25_claude_cb848_record_duration.md": [
+  "9cd18d1cf1839f7e40e6291e1a48ae190cc63bf4",
+  4626
+ ],
+ "records/cobuilder/2026-12-19_claude_cb760_cb658_public_copy_review.md": [
+  "6fa80e333e00f9379a964a66ff784323225395ac",
+  4388
+ ],
+ "records/cobuilder/2026-12-02_claude_MEX_unification_verification.md": [
+  "dba1a6cc1a76de127643a10ee87dcc1472ee24c4",
+  5233
+ ],
+ "records/cobuilder/2026-12-19_claude_cb753_structural_fidelity_release.md": [
+  "6a0489d01a2c2bcc0d7182df15030a68801a1656",
+  7223
+ ],
+ "records/cobuilder/2026-12-27_claude_cb913_public_voice_and_integration.md": [
+  "7c411cc63ed7af9510353db99a50ac130dcf564e",
+  22543
+ ],
+ "records/cobuilder/2026-12-18_claude_cb706_reciprocal_navigation.md": [
+  "08e0d330cd84ca1ef91d40275f8115dcaaa61c16",
+  8247
+ ],
+ "records/cobuilder/2026-12-24_claude_cb823_philosophy_anchor_review.md": [
+  "ad721f4d9ecc5459b0584d1a58d50a7ff4d04462",
+  13681
+ ],
+ "records/cobuilder/2026-11-27_claude_R14_interface_programme.md": [
+  "dfcf56d2610c942aede2fe9da699c098bd093bda",
+  8646
+ ],
+ "records/cobuilder/2026-12-25_claude_cb830_time_crystals_physics_iiic.md": [
+  "43f266b7fd1cea1cde65ebbe5bcf250a198c8bcf",
+  5450
+ ],
+ "records/cobuilder/omega_qi.py": [
+  "c931172dd2508622428f7e04e6539a49f2b3dc4f",
+  4849
+ ],
+ "records/cobuilder/2026-12-30_claude_cb926_exceptional_pathway.md": [
+  "0f54cc776b781fba05ebd5501036feb2ab7f6c71",
+  14286
+ ],
+ "records/cobuilder/research_ci.py": [
+  "79e079086d38c6808bd6f4375575f71b22e82e00",
+  15653
+ ],
+ "records/cobuilder/2026-12-24_claude_cb819_consolidated_paper.md": [
+  "21469d85e489b54e14cb41033c6a042b4c0d3b2f",
+  5995
+ ],
+ "records/cobuilder/2026-12-25_claude_cb873_fusion_iii_review.md": [
+  "076a24d85377e57eca5abac47cf8c8c83d5e7c84",
+  6830
+ ],
+ "records/cobuilder/2026-12-17_claude_cb643_multigeometric_review.md": [
+  "07e8078b34357595ed169b042ab12d994ae8c90e",
+  9562
+ ],
+ "records/cobuilder/2026-12-25_claude_cb878_quotient_energy.md": [
+  "548b98452acac2599f4e331401a20d7f1b01e21a",
+  5566
+ ],
+ "records/cobuilder/2026-12-25_claude_cb839_solenoid_equate_xi_xii.md": [
+  "f764421e41753b371b906824df0a36318c239568",
+  6394
+ ],
+ "records/cobuilder/2026-12-24_claude_cb811_frontier_derivations.md": [
+  "10be0134f47aba1f9876071a8a4eda1fdc45cb02",
+  8787
+ ],
+ "records/cobuilder/2026-12-17_claude_cb701_replay.md": [
+  "701f3fefbc0007ef414d60aab53049b83a28626b",
+  4760
+ ],
+ "records/cobuilder/2026-12-19_claude_cb752_pr84_corrections_and_structural_fidelity.md": [
+  "245ff851c00e57839b4abe06cbda6dca6f74f0ab",
+  14246
+ ],
+ "records/cobuilder/2026-12-25_claude_cb894_relational_geometry.md": [
+  "ce3279c2d77760e7d08911ca6be5ff98b1da2b2d",
+  6850
+ ],
+ "records/cobuilder/2026-11-27_claude_R19_priorities.md": [
+  "48a17f578db7d8bf3c04a78e2c6be88964b4c58a",
+  4612
+ ],
+ "records/cobuilder/2026-12-04_claude_tranche_gateways_contact.md": [
+  "fb43f4a5825bd550e1de6e350423e13d99e33f88",
+  5401
+ ],
+ "records/cobuilder/2026-11-27_claude_R18_lexicon_merge.md": [
+  "8c47d9993a231abd4fba6a9b094b44040f9abbe2",
+  3503
+ ],
+ "records/cobuilder/verify_cobuilder_2026_11_25.py": [
+  "6b83ef7121a69f494f0f3d53f61ebbd92b1dfd13",
+  14119
+ ],
+ "records/cobuilder/2026-12-19_claude_cb755_antipodal_series_review.md": [
+  "24122feae1994840c89b8d4cdc4c96c1601f4dc4",
+  13276
+ ],
+ "records/cobuilder/2026-12-25_claude_cb885_disclination_pockets.md": [
+  "510daea87ba9f418b00ace3361f18b72c9de8c62",
+  6992
+ ],
+ "records/cobuilder/2026-12-25_claude_cb902_pentome_lens.md": [
+  "274d3ebd09f03a74bd7d53e07fd61b0b5799d383",
+  13945
+ ],
+ "records/cobuilder/2026-12-24_claude_cb829_two_qutrit_rhythm_physics_ii_iii.md": [
+  "78d9797bd19397991b85d01701b5eb034dfcc030",
+  6093
+ ],
+ "records/cobuilder/2026-12-25_claude_cb899_real_world.md": [
+  "5960214cea461b8f561201e857886f1fd004fece",
+  10853
+ ],
+ "records/cobuilder/2026-12-19_claude_cb745_geometry_all_angles.md": [
+  "79b941213677fc26d2633753ac5d9cab845785af",
+  10461
+ ],
+ "records/cobuilder/2026-12-25_claude_cb901_adaptive_selection.md": [
+  "b3839fcb48ecf89836cce5de9621308e57862691",
+  8802
+ ],
+ "records/cobuilder/2026-12-17_claude_cb676_interaction_selection.md": [
+  "0fe3aeb7bcf16cd26dea457679cf95b8dd0b217f",
+  7425
+ ],
+ "records/cobuilder/2026-12-10_claude_cb331_reason_to_explore.md": [
+  "b6cdab3a667c01bb699baef33bbb2a585a2bf182",
+  4388
+ ],
+ "records/cobuilder/2026-12-25_claude_cb892_measurement.md": [
+  "ec56a5d524a97af4067aabf5ec785b50477e5c2a",
+  10503
+ ],
+ "records/cobuilder/2026-12-18_claude_cb738_d16_extended_navigation_release.md": [
+  "836f1af58541532a19e65805b843626cc5c3b95e",
+  5299
+ ],
+ "records/cobuilder/2026-12-30_claude_cb924_pentome_public_release.md": [
+  "79eb887b683811df86668f9d3dd2e05889d0f842",
+  15965
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_09_g.py": [
+  "4c707ae03cf9f91a60c9c9ca93716d1a4f47eb74",
+  3805
+ ],
+ "records/cobuilder/2026-12-23_claude_cb777_native_xii_block_local.md": [
+  "beccc30e7c7b2d4cb4f0e3793b4e7357b437a71a",
+  5832
+ ],
+ "records/cobuilder/2026-12-19_claude_cb764_d29_sixth_order.md": [
+  "070613e95027a06cbdbef71aa9c0b6fe4a0cc82b",
+  2763
+ ],
+ "records/cobuilder/2026-12-25_claude_cb888_floquet_waves.md": [
+  "372e8064de33ab0e08ff97c1e2193bd328e69fb2",
+  5922
+ ],
+ "records/cobuilder/2026-12-25_claude_cb882_padic_matter.md": [
+  "d9e986c5d2f81d63fbf13f7bf25f01ff2e217d7a",
+  10857
+ ],
+ "records/cobuilder/2026-11-25_claude_response_to_homepage_challenge.md": [
+  "e913126afb4f9c805c091da03ff923202939a9bc",
+  5362
+ ],
+ "records/cobuilder/2026-11-26_claude_hrp_ext_osl_rd_manual.md": [
+  "22a663295573d8281cd76c29f965a1faa020d103",
+  9536
+ ],
+ "records/cobuilder/2026-12-19_claude_cb765_generator_survey.md": [
+  "fb41f9de2eeede661deafde76dda37a63cdec646",
+  7013
+ ],
+ "records/cobuilder/2026-12-25_claude_cb897_merges_checked.md": [
+  "1fccecb9638c023222589e6de9ae7fb0c0f06114",
+  9046
+ ],
+ "records/cobuilder/2026-12-17_claude_cb698_mask_rule.md": [
+  "68372c47f845deeea6fcc5ac30dd1ba81345b03f",
+  3364
+ ],
+ "records/cobuilder/2026-12-25_claude_cb900_performance.md": [
+  "0446f9f6aa49e17071bf8c89bb10eaf9df138968",
+  13659
+ ],
+ "records/cobuilder/2026-12-31_claude_cb935_standard_closure.md": [
+  "0ff510f34d8adfe0d280a81567222a6c4e962698",
+  8206
+ ],
+ "records/cobuilder/2026-12-30_claude_cb922_pentome_on_the_website.md": [
+  "5cdc88cf65219e6f0e05cb13ba4ac7956ed75321",
+  9961
+ ],
+ "records/cobuilder/2026-12-23_claude_cb774_ledger_adapter.md": [
+  "862040bcec985ff7287f9231157e5cb16fac3d41",
+  4325
+ ],
+ "records/cobuilder/2026-12-24_claude_cb822_discovery_edition_live.md": [
+  "add16fc66fa01959853eece9f53b2d734f2f2a21",
+  3721
+ ],
+ "records/cobuilder/omega_gravity_derivation.py": [
+  "42324021af65206a4bfe52bd7578d170ebb0a6f2",
+  6264
+ ],
+ "records/cobuilder/2026-12-25_claude_cb895_geometry_i.md": [
+  "b652e128351ac2505cb9dacd3b0c7eed3b1004d8",
+  10177
+ ],
+ "records/cobuilder/2026-12-25_claude_cb893_computed_profiles.md": [
+  "9f9579aeca07d75e68a54639ad2b02e15ae2cd5e",
+  12896
+ ],
+ "records/cobuilder/2026-12-23_claude_cb775_living_paper_editions.md": [
+  "307904ff12217937939cfec37de29602ca577fd2",
+  4440
+ ],
+ "records/cobuilder/2026-12-31_claude_cb928_pr103_review_delta.md": [
+  "21e3316c81ce24af4e46bec2b9924002bf058232",
+  3911
+ ],
+ "records/cobuilder/2026-12-30_claude_cb925_geometrical_intelligence_replay.md": [
+  "efbe956a3abdb2c170b16e8f7f0beec1c670ccc3",
+  8651
+ ],
+ "records/cobuilder/2026-12-24_claude_cb816_mailbox_review_and_frontier_iv.md": [
+  "9bbc61020a64545f722de0bcf707d26bdc323a37",
+  9884
+ ],
+ "records/cobuilder/2026-12-25_claude_cb874_native_selection.md": [
+  "23089a84228d6a045368367f994ad18c9142cdd3",
+  8037
+ ],
+ "records/cobuilder/2026-12-23_claude_cb781_derived_reconciliation_sparsity.md": [
+  "ee981484eab9c8c213773d2fc9b00febba9fbe0f",
+  6921
+ ],
+ "records/cobuilder/2026-12-24_claude_cb813_frontier_ii_review.md": [
+  "8b54c2413fc1c475d6f48bd4bbc5e9282fa37eac",
+  9660
+ ],
+ "records/cobuilder/2026-12-19_claude_cb741_omegamedia_charter_review.md": [
+  "f6bb947a5746c93b8fdba59e3f6f77cce703aeb8",
+  7009
+ ],
+ "records/cobuilder/academy_curriculum_cb281.py": [
+  "85d0329697232931f76e65fd58e76fb85c51260d",
+  53556
+ ],
+ "records/cobuilder/2026-12-25_claude_cb871_fusion_budget.md": [
+  "f6c038bb01ce9d4ab63dfc1064fb20e65885e556",
+  4663
+ ],
+ "records/cobuilder/2026-12-19_claude_cb759_d28_propagating_mediator.md": [
+  "4f1573b2faf911f094223198aa417644ad43f2cf",
+  6819
+ ],
+ "records/cobuilder/2026-12-25_claude_cb865_reversibility_memory.md": [
+  "bd355d3b553c191057ff1f4c0b5e0e023ee17891",
+  4839
+ ],
+ "records/cobuilder/2026-12-04_claude_tranche_frustration.md": [
+  "069c7daf986554b0a80a736d158e01550b305fc7",
+  5124
+ ],
+ "records/cobuilder/2026-12-25_claude_cb898_omegageometria.md": [
+  "dd41c91f55b907cdfc7974b97ec612f009422387",
+  9713
+ ],
+ "records/cobuilder/2026-11-27_claude_R02_O30_settled.md": [
+  "7c86a6d3a9175a752d32b9d70f8ace8eef628674",
+  3382
+ ],
+ "records/cobuilder/2026-12-25_claude_cb833_equation_conversion_physics_iiig_iiih.md": [
+  "84cf617c90613a6412f6a46404645a2c907ff818",
+  6228
+ ],
+ "records/cobuilder/2026-12-18_claude_cb721_shortest_multiple.md": [
+  "5abba1e1bd4e418eefa2c0fe96efbe0e20b5a33f",
+  7349
+ ],
+ "records/cobuilder/2026-12-25_claude_cb849_coarse_records.md": [
+  "2dd599894edcec870bbccf13f14b531a44fd04d6",
+  4411
+ ],
+ "records/cobuilder/2026-12-25_claude_cb837_unification_requirements_equate_ix.md": [
+  "b9c46c0082c1bf55633df5576385cf74143ce13a",
+  6656
+ ],
+ "records/cobuilder/2026-12-17_claude_cb678_native_path_test.md": [
+  "4bff66f5377a726886bea55d60d3979191909128",
+  6296
+ ],
+ "records/cobuilder/2026-12-19_claude_cb746_geometry_and_srh.md": [
+  "e64935f7b393fe47d9005bff0324cc47e8fc0472",
+  7883
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_05.py": [
+  "4830193a8f1d23645999b89905f7489ff10c460f",
+  2891
+ ],
+ "records/cobuilder/2026-12-18_claude_cb722_formula_to_k30.md": [
+  "cc30848ffa4767e530c8535d7fdbb9c34bc5b554",
+  5400
+ ],
+ "records/cobuilder/2026-12-19_claude_cb740_pr80_corrections.md": [
+  "8e6f07108063f408ed86bbe1ed08727a9696e24d",
+  3958
+ ],
+ "records/cobuilder/2026-12-25_claude_cb903_stability_fork.md": [
+  "78826e83cd9ee770f1798109047f1be6ad532c51",
+  13011
+ ],
+ "records/cobuilder/2026-12-03_claude_review_first_light_TOME.md": [
+  "a0b83f7e8c5321cba56a0437bb329ceb10ca8177",
+  8177
+ ],
+ "records/cobuilder/2026-12-19_claude_cb744_geometry_first.md": [
+  "2019fb026f3199cab9d46441c40e0a4e486d1ee6",
+  10269
+ ],
+ "records/cobuilder/2026-12-24_claude_cb820_issues_resolved.md": [
+  "8cb9eba4c8ce23017cd90ca145dcf60e06422674",
+  11430
+ ],
+ "records/cobuilder/2026-12-25_claude_cb859_environment_records.md": [
+  "fca0ae744c677154c185efa3f189bad54ebca441",
+  6242
+ ],
+ "records/cobuilder/2026-12-25_claude_cb858_assumptions_audit.md": [
+  "32e0c6815f5e0167fcb8104453ef99a275931e24",
+  6789
+ ],
+ "records/cobuilder/2026-12-25_claude_cb840_unification_master_v1.md": [
+  "b17906ade535d69ba3b3ed23af9d1484be00060e",
+  5827
+ ],
+ "records/cobuilder/2026-12-04_claude_unification_gates_and_launch.md": [
+  "885028cadd98c64967c79d58287c86c825a248f9",
+  9182
+ ],
+ "records/cobuilder/2026-12-24_claude_cb826_unification_and_omegaenergy.md": [
+  "1392b38976ba9043280e5e8c3323704427d92f63",
+  6163
+ ],
+ "records/cobuilder/2026-11-27_claude_R10_closeout_and_sentinel.md": [
+  "411252e0f8419eed7a500a09c27c33e9583b0282",
+  7344
+ ],
+ "records/cobuilder/2026-11-27_claude_R03_reach_across_depths.md": [
+  "b34afc353e10eb5512604a247ae6c93e13498100",
+  10239
+ ],
+ "records/cobuilder/2026-12-25_claude_cb842_quantum_tower_vortex_ii.md": [
+  "9bb25c112916b4e7df01346659ec687d123b392c",
+  4557
+ ],
+ "records/cobuilder/2026-12-24_claude_cb808_omega_cognition_readiness.md": [
+  "fdc8e49f72fc5f7bc89070da9df1671b13ff1e3c",
+  5199
+ ],
+ "records/cobuilder/2026-12-16_claude_cb610_coverage_backlog.md": [
+  "423652b51c5000c7a160ad31ec806f9f63ccbeb4",
+  7824
+ ],
+ "records/cobuilder/2026-12-25_claude_cb879_vacuum_rays.md": [
+  "e7c94dd00ac90f028c659b0638b3e42feeab25a8",
+  14333
+ ],
+ "records/cobuilder/ledger.json": [
+  "67bc27c43833662c2df6f098e1b74058285a17bb",
+  721852
+ ],
+ "records/cobuilder/2026-12-23_claude_cb773_pr84_pr85_corrected_identity_package.md": [
+  "23aa8f943ec0b491500f0142683fd8b04b44efda",
+  7758
+ ],
+ "records/cobuilder/2026-11-26_claude_batch_verification.md": [
+  "107c9ac16bf541142c4b91be7ac9082760a22218",
+  3692
+ ],
+ "records/cobuilder/2026-12-26_claude_cb907_conscience_vitruvian.md": [
+  "8d18bb0e8a814a0251888e5943c99c66bd7f754d",
+  17175
+ ],
+ "records/cobuilder/2026-12-23_claude_cb805_omega_cognition_programme.md": [
+  "f7dade259d37af8ffdfd8121ee3a5876a588b165",
+  7188
+ ],
+ "records/cobuilder/2026-12-26_claude_cb906_layers_gallery_r148.md": [
+  "d2399723210eafd96248737bcead64c340be25e1",
+  9669
+ ],
+ "records/cobuilder/2026-11-27_claude_R05_review_of_chatgpt_R03_response.md": [
+  "0dffead6f77f20bef0307080fc9f57e45120dddb",
+  4951
+ ],
+ "records/cobuilder/omega_adinkra.py": [
+  "b124d0a27c677be43d31b4a8e9085ab09d84c791",
+  600
+ ],
+ "records/cobuilder/2026-12-25_claude_cb875_fork_one_bit.md": [
+  "6873bacf7c1e7c69bd35273aa08c9cea691539cc",
+  5252
+ ],
+ "records/cobuilder/2026-12-26_claude_cb905_release_plan_website.md": [
+  "9382a7886d2ebd0f68d33293b47a747e3181c744",
+  12326
+ ],
+ "records/cobuilder/2026-12-25_claude_cb832_fibre_theorem_many_worlds_physics_iiif.md": [
+  "c7b1bdb3d1e1a4b6ded7e9d1e106dbb32eb7d5f3",
+  5534
+ ],
+ "records/cobuilder/lexicon_of_existence_firstpass_cb273.json": [
+  "c036a2e7e0866246e78e53f5fd3136a1a00fc267",
+  33909
+ ],
+ "records/cobuilder/2026-12-03_claude_unification_challenge.md": [
+  "a7e48915535fe1ed65eb1b7bb27147151eddc9e2",
+  10145
+ ],
+ "records/cobuilder/2026-12-24_claude_cb807_omega_cognition_protocol_v2.md": [
+  "90650d20dc89293f5184918b02cb76a8853289d4",
+  7566
+ ],
+ "records/cobuilder/RESEARCH_QUEUE.md": [
+  "75301a6ed69fda764138f9f3359b77a109e613cc",
+  4979
+ ],
+ "records/cobuilder/2026-12-18_claude_cb732_cb731_d7_d10_d12.md": [
+  "bfa868150e5493574165f408038978125deb2569",
+  10111
+ ],
+ "records/cobuilder/2026-11-27_claude_R21_research_suite_review.md": [
+  "8592a9e77ab3f896eebd9d4438f34a7a15564485",
+  4234
+ ],
+ "records/cobuilder/2026-12-25_claude_cb862_interaction_observers.md": [
+  "fe68361687aa59bfa2b3a5a4b5a43af112bfe3b2",
+  4786
+ ],
+ "records/cobuilder/2026-12-04_claude_tranche_CAP_IX_XV.md": [
+  "000268583f22b15294bdcfb1b018da4ccd310bb1",
+  6075
+ ],
+ "records/cobuilder/2026-12-23_claude_cb804_pr84_pr85_corrected.md": [
+  "3515e3639128a6f11cc256068be88fd49ea057fd",
+  5035
+ ],
+ "records/cobuilder/2026-11-26_claude_v336_requirements_audit.md": [
+  "c89fc077f366965d45d8f83a5badf72bbf0423b6",
+  2797
+ ],
+ "records/cobuilder/2026-12-25_claude_cb896_practical_examples.md": [
+  "c060b967a173438cedd83419ea7ace1008cc8a58",
+  11899
+ ],
+ "records/cobuilder/cg_batch_2026_11_26_check.py": [
+  "850ae4203c2cf0e4b9a11d8c6f82f71c5020b65f",
+  12461
+ ],
+ "records/cobuilder/2026-12-25_claude_cb856_philosophy_wording.md": [
+  "c7ee557c76c902e291b1bf0084f193f253359634",
+  4430
+ ],
+ "records/cobuilder/2026-12-23_claude_cb800_omega_spectrum.md": [
+  "82811c38c81c99a98c284d891be637fe60261f4f",
+  17773
+ ],
+ "records/cobuilder/paper_part3_check.py": [
+  "350afca2dd2392b11e9a9e91ead284c8fb2a1253",
+  8692
+ ],
+ "records/cobuilder/2026-12-25_claude_cb870_degree_law_depth.md": [
+  "61fc27d3b6feb7ce2658e3845ae6ca928b06d5e5",
+  5753
+ ],
+ "records/cobuilder/2026-12-25_claude_cb886_coordination_rule.md": [
+  "6ad764cd2ee571cd60c6c9a73690dbab196ac154",
+  5863
+ ],
+ "records/cobuilder/2026-11-27_claude_R06_outstanding_issues.md": [
+  "a9a2f3cef64aedb6c969109d80dc49a1840b1202",
+  12085
+ ],
+ "records/cobuilder/2026-12-23_claude_cb783_omega_basis.md": [
+  "a3eda7a4bf939d57cb8ff7fd5bdc59fab6bcb5a4",
+  7423
+ ],
+ "records/cobuilder/2026-12-24_claude_cb818_frontier_iv_per_case.md": [
+  "38db738ff93994e61df7d0ab750d9016b86e6a1c",
+  6186
+ ],
+ "records/cobuilder/2026-12-10_claude_cb302_twin_quotient.md": [
+  "7673b6b44669475689d314060baa474270069584",
+  8236
+ ],
+ "records/cobuilder/2026-12-23_claude_cb769_resumption_and_website_release.md": [
+  "dd26d71dfa02023554a6b396e51582b40f84e7e2",
+  8593
+ ],
+ "records/cobuilder/2026-12-23_claude_cb778_hierarchy_deployment_derived.md": [
+  "ed9af55d23bb1e7a3d1d03df3f2f86d94ec293bb",
+  6931
+ ],
+ "records/cobuilder/2026-12-09_claude_heritage_mining_01.md": [
+  "a71491bc8595f4e46ad77b6bd276f0e027ff3983",
+  4063
+ ],
+ "records/cobuilder/2026-12-24_claude_cb812_frontier_ii.md": [
+  "8deeb812b011937f1fd9165519662ecbe203d8f3",
+  5414
+ ],
+ "records/cobuilder/2026-12-25_claude_cb872_fusion_ii_review.md": [
+  "560612935161fb7a747874f3b9e7e23a627db334",
+  6349
+ ],
+ "records/cobuilder/2026-12-24_claude_cb821_master_document_review.md": [
+  "d1d185c2fc4505b2b6d08822ce7f483f254cd524",
+  23609
+ ],
+ "records/cobuilder/2026-12-07_claude_resolution.md": [
+  "e11be9d7b6adb6509656ff2a88f6313cbddaa0ea",
+  4990
+ ],
+ "records/cobuilder/2026-12-23_claude_cb801_pentome_integration.md": [
+  "2311e9bf0aab61d10c2cdf67cc1a1cfe88c29299",
+  7581
+ ],
+ "records/cobuilder/2026-12-18_claude_cb705_metzinger_review.md": [
+  "a5ffee1886ac1b3d47e855524e4c96897dcbf4db",
+  5037
+ ],
+ "records/cobuilder/2026-11-27_claude_R08_linear_navigability.md": [
+  "4f93481e5d063e7a3a5597c5f1ee8ba7d6ed0354",
+  6680
+ ],
+ "records/cobuilder/2026-12-25_claude_cb863_eps_record_law.md": [
+  "b73a40a472ea080ee7305057808c3120382e994c",
+  5346
+ ],
+ "records/cobuilder/2026-12-18_claude_cb728_directive_examined.md": [
+  "d0d4256a9c16e07c94721165dad7f3a82ed294cd",
+  7730
+ ],
+ "records/cobuilder/2026-12-04_claude_review_self_reference_baseline.md": [
+  "1305cb23e8d04593c187eb0eacf48582b953c8d2",
+  4446
+ ],
+ "records/cobuilder/2026-12-24_claude_cb817_frontier_iv_scoring.md": [
+  "5666240a55f58887cd5683fedd27afcc8c5259dc",
+  5519
+ ],
+ "records/cobuilder/2026-12-23_claude_cb803_pr84_pr85_findings.md": [
+  "11331fc12f39a7fafed554e07a951a54a77de715",
+  5856
+ ],
+ "records/cobuilder/2026-12-30_claude_cb927_pentome_054_deployed.md": [
+  "2c4a7606183a7895708ac6e58a6f7edd8e1038f4",
+  3834
+ ],
+ "records/cobuilder/2026-12-25_claude_cb834_anharmonic_maxwell_equate_ii.md": [
+  "f7d0d54a9800c8c70f0be9f2423cf244af4f212c",
+  4101
+ ],
+ "records/cobuilder/2026-12-25_claude_cb857_fibre20_genesis.md": [
+  "c32feec1097aff61cac639e928e75de0289158a8",
+  7954
+ ],
+ "records/cobuilder/v336_requirements_check.py": [
+  "dfbd1325ae8e182b6fe7aeeebb99e9cae25e5a74",
+  9170
+ ],
+ "records/cobuilder/2026-12-31_claude_cb931_deployed.md": [
+  "ead14ef5f326c43e0e9cd0ef7135d871a0ff0d94",
+  3218
+ ],
+ "records/cobuilder/2026-12-31_claude_cb933_p2_backlog.md": [
+  "530dbb980f3c22b5a7765dd42dac21ed518300e2",
+  11692
+ ],
+ "records/cobuilder/2026-12-30_claude_cb918_adinkra_and_reconciliation.md": [
+  "b2a8bc4b69fd1ace96fd41840551d36ca8dece19",
+  16628
+ ],
+ "records/cobuilder/2026-12-23_claude_cb802_pentome_development_edition.md": [
+  "6c3dac734e403b0e4caab1484e180c14b391c5b3",
+  9949
+ ],
+ "records/cobuilder/2026-12-19_claude_cb747_geometry_xi_xv_review.md": [
+  "a98a4b816eeb5014aaa9135cc44a11a52fe05758",
+  3259
+ ],
+ "records/cobuilder/2026-12-19_claude_cb761_act_extension.md": [
+  "21a89e1b986eba67e4cbccb90f740417cae8f4f4",
+  2922
+ ],
+ "records/cobuilder/2026-11-27_claude_R12_open_problems.md": [
+  "ca432794420cc34f116a1d981575b1f20cc2edd6",
+  6224
+ ],
+ "records/cobuilder/2026-12-25_claude_cb883_matter_iii_cycle.md": [
+  "dc35ebd805f6a94239089bef9fa775e42ef6cdeb",
+  6636
+ ],
+ "records/cobuilder/2026-12-25_claude_cb867_w1_proof.md": [
+  "81f7d4bec194f76d56d41852c00f1bba4667bebe",
+  4825
+ ],
+ "records/cobuilder/2026-12-25_claude_cb850_forgetting_observer.md": [
+  "93921f6e02921026aeb61cff25d64f687d213cde",
+  5734
+ ],
+ "records/cobuilder/omega_horizon_holonomy.py": [
+  "2f80dc90c83bca303f4dea697737517d8951a317",
+  5828
+ ],
+ "records/cobuilder/2026-12-10_claude_cb296_geometry_order.md": [
+  "1d080ffeb4c0f8b2fd6ccd95a6670f0feeb2d031",
+  5041
+ ],
+ "records/cobuilder/2026-12-25_claude_cb860_record_histories.md": [
+  "fe5527a8c0f6ecb961d4f303a1b119bcf79bb602",
+  5668
+ ],
+ "records/cobuilder/2026-12-24_claude_cb810_frontier_review.md": [
+  "4eaf19dab96c77930d6911513743f953b69ff876",
+  7894
+ ],
+ "records/cobuilder/2026-12-25_claude_cb861_stratum_law.md": [
+  "f83dbed535adc6de7ab3008a0228eff0dd189e1b",
+  4571
+ ],
+ "records/cobuilder/2026-12-25_claude_cb844_hamiltonian_interactions_prime5.md": [
+  "700b47e0c36cac2bd70c59b21c31ff87d13764d2",
+  5399
+ ],
+ "records/cobuilder/2026-12-19_claude_cb751_structural_intelligence_review.md": [
+  "add308d38b4cf89c42f36f1e255323752c8294a3",
+  10813
+ ],
+ "records/cobuilder/2026-12-25_claude_cb855_fibre_all_depths.md": [
+  "98e9ddd4559b2bf70d8475c818e024f61fd3c6d7",
+  5413
+ ],
+ "records/cobuilder/2026-12-04_claude_autonomous_tranche_CAP.md": [
+  "99f75812a3518d1e40880209a3e9eba75f85e6a3",
+  7014
+ ],
+ "records/cobuilder/2026-11-27_claude_R11_audit_accepted.md": [
+  "a8e0564f67f1cdaa38f4b79c363b7002cd4370fd",
+  3501
+ ],
+ "records/cobuilder/2026-12-25_claude_cb841_vortex_scale_coupling_galois.md": [
+  "6e8423a84ee01e88bf6b4db9f97a72e884a2868f",
+  4370
+ ],
+ "records/cobuilder/2026-12-24_claude_cb815_frontier_iii_resonance.md": [
+  "7e26d1a2b81908815dcf5d56243fb5cedef0f254",
+  4503
+ ],
+ "records/cobuilder/2026-12-25_claude_cb864_network_activation.md": [
+  "45e0ea1fa921db6c02f2f1dc7ad81547b56f2063",
+  4198
+ ],
+ "records/cobuilder/2026-12-03_claude_F18_confirmed_and_preservation.md": [
+  "b468b87d188fb64bf859fc78cd9108f58019880d",
+  6537
+ ],
+ "records/cobuilder/2026-12-04_claude_transplanckian_srcas.md": [
+  "d5bf65c3267c014359e2b9533132c500005640ff",
+  2599
+ ],
+ "records/cobuilder/2026-12-04_claude_self_reversal_baseline.md": [
+  "06947077871f141f73146b73ae8da0aad9cf087f",
+  7271
+ ],
+ "records/cobuilder/CLAUDE_HANDOVER.md": [
+  "7ca9f5f1292d244a5546c5aed5f6b3d1e3ceab4f",
+  485903
+ ],
+ "records/cobuilder/2026-12-09_claude_heritage_transfer_status.md": [
+  "5953d7adf0fbcfd5f46cc17392f835b6d8006a75",
+  3133
+ ],
+ "records/cobuilder/2026-12-24_claude_cb824_website_modernization.md": [
+  "61fb4d72b189337ea186b4c0176dcff50d4119d0",
+  9285
+ ],
+ "records/cobuilder/2026-12-30_claude_cb923_rebuild_and_reviews.md": [
+  "83ff388dba037583940a3774cb7793aa0cf831b3",
+  13664
+ ],
+ "records/cobuilder/2026-11-27_claude_R09_living_theory_foundations.md": [
+  "a5e514948a84b5c78313aaf93ddc71b5953a15c0",
+  3931
+ ],
+ "records/cobuilder/2026-11-26_claude_beta3_review.md": [
+  "0f99f40b504269d7c5c31b4f09d18a77477b6c0c",
+  3899
+ ],
+ "records/cobuilder/2026-12-10_claude_cb304_conservation_breakthroughs.md": [
+  "f20d2b15589f48d7ddba4f2cf3bb66e7b5611356",
+  4265
+ ],
+ "records/cobuilder/2026-12-25_claude_cb851_depth4_causal_access.md": [
+  "12a5dc6bf0ca6d7196035a519041018f06567d8f",
+  5378
+ ],
+ "records/cobuilder/2026-12-25_claude_cb869_vortex_native.md": [
+  "0eee4d2f8b1d7ea49d360e572eca704e9c2e1099",
+  6155
+ ],
+ "records/cobuilder/2026-12-25_claude_cb836_coupling_symmetry_weil_equate_vi.md": [
+  "4a50c1916323774d2af58aef6aeb7ba74f618bfa",
+  6338
+ ],
+ "records/cobuilder/2026-11-27_claude_R07_propagation_review.md": [
+  "8268797f28dfaa06a34142db29eabb7b61af3757",
+  5633
+ ],
+ "records/cobuilder/2026-12-25_claude_cb838_phases_selection_equate_x.md": [
+  "de2efca51c3294dc147e04f1d7931bd6307f038c",
+  4655
+ ],
+ "records/cobuilder/2026-12-23_claude_cb784_omega_basis_ii.md": [
+  "bce878ce488e457801ef674efae9998bb0075c21",
+  7169
+ ],
+ "records/cobuilder/2026-12-31_claude_cb932_phase_replays.md": [
+  "3cb0d0317ba6327d700d54013a82df844cc1bf9f",
+  4640
+ ],
+ "records/cobuilder/2026-12-17_claude_cb700_choosing_observer.md": [
+  "0ec424b33f4215b4fef5e621ea85c6409e25544b",
+  5818
+ ],
+ "records/cobuilder/2026-12-25_claude_cb887_conduction.md": [
+  "220005453461764ff420f1f9138e54bfb76431e1",
+  6035
+ ],
+ "records/cobuilder/2026-12-19_claude_cb763_energy_coordinate_review.md": [
+  "5873ee338e5f53adf7e061a2cf12e00ea269a0c8",
+  3731
+ ],
+ "records/cobuilder/2026-12-19_claude_cb757_bridge_replay_and_d26.md": [
+  "bd88dc3dcc7a90d08a6649fddbecf85046df341c",
+  6544
+ ],
+ "records/cobuilder/2026-12-25_claude_cb891_successful_mappings.md": [
+  "2fc2f89d506f9bcfaa9de7a2d049a307d2ac0101",
+  10639
+ ],
+ "records/cobuilder/2026-12-25_claude_cb853_sync_walk.md": [
+  "b4606f4aaddacab5713d22a6eec504f9d8d59412",
+  5613
+ ],
+ "records/cobuilder/2026-12-23_claude_cb806_omega_cognition_phase_b.md": [
+  "e74ad4de02e9b2485b1e329a044897f9c567c843",
+  6217
+ ],
+ "records/cobuilder/2026-11-26_claude_v336_rev451_reply.md": [
+  "5ed6cb1a61ae065f87ed19cefb7e5fd7f703e14f",
+  2613
+ ],
+ "records/cobuilder/2026-12-18_claude_cb714_participation.md": [
+  "eab8d441b486ab8b10a316dceb6f11ec88603a5a",
+  6751
+ ],
+ "records/cobuilder/2026-12-10_claude_cb293_fibonacci_universe.md": [
+  "21a0fa875093670bc952d313b39f2ae01c4048e0",
+  5314
+ ],
+ "records/cobuilder/2026-12-23_claude_cb770_website_publication_pentome_caveats.md": [
+  "82266992484f9c1f12d40a665039fdecf27f7cf2",
+  5917
+ ],
+ "records/cobuilder/pentome-knowledge-layer-proposal-cb825.md": [
+  "b57d29fe900d6e42a23ecca81b969a518b1cdd94",
+  5580
+ ],
+ "records/cobuilder/2026-12-25_claude_cb868_w5_residual.md": [
+  "b0c14292ba72b7604353ed0440f715166fbb4a73",
+  5412
+ ],
+ "records/cobuilder/2026-12-26_claude_cb911_reconciliation_frontpage_access.md": [
+  "2861b4f7bfe0c0c0002e723652dad8015e808955",
+  17201
+ ],
+ "records/cobuilder/2026-12-25_claude_cb866_eps_law_proof.md": [
+  "63d82061aae00219b3f3349fc65ca8c087c5586f",
+  5761
+ ],
+ "records/cobuilder/2026-11-27_claude_R15_ad008_decoder.md": [
+  "cbd92cd999c02f9ef4fc813f1f456efc5817aa8a",
+  2022
+ ],
+ "records/cobuilder/2026-11-27_claude_R20_CA51_and_O32.md": [
+  "302f9ed6733d05eba4fbf63015884c1d007d9e4c",
+  3494
+ ],
+ "records/cobuilder/2026-12-04_claude_first_impression_framing.md": [
+  "1390dcb9b89889f9401dd03ace48438d1193c5c8",
+  6515
+ ],
+ "records/cobuilder/2026-12-23_claude_cb782_itemization_and_derived_research.md": [
+  "a5f1c1fa4d919f5fec0fc39d16e5732234df1b78",
+  5108
+ ],
+ "records/cobuilder/2026-12-16_claude_cb611_resolution.md": [
+  "a4206bdcd1eba75823c9d5557afba1c47d34527c",
+  6099
+ ],
+ "records/cobuilder/verify_cobuilder_2026_12_05_c.py": [
+  "4e2a38eae7c9568e1b24acc6bd788e0578f8bac3",
+  7312
+ ],
+ "records/cobuilder/2026-12-31_claude_cb929_pr103_merged_albert_verified.md": [
+  "bf91ae1c5e65da367862f0b2f30d245b7e15a808",
+  6886
+ ],
+ "records/cobuilder/2026-12-24_claude_cb828_unification_meets_physics.md": [
+  "f186b745df5b5ed2de5bf1ee8b12032b49a6255b",
+  5137
+ ],
+ "records/cobuilder/2026-12-25_claude_cb847_observation_participation.md": [
+  "65b578333df37fdc78fe40db0e2f06f47a1c75a4",
+  6084
+ ],
+ "records/cobuilder/2026-12-25_claude_cb854_audit_four_phase.md": [
+  "962e6b64082c3c0c8b4d4d8acbbf55ce85c89e77",
+  5672
+ ],
+ "records/cobuilder/2026-12-10_claude_cb308_unified_law_library.md": [
+  "01f3a6d2cd4d7a9bf68344b15364aec8b236a03f",
+  4856
+ ],
+ "records/cobuilder/2026-12-25_claude_cb846_pair_force_fibre_laws.md": [
+  "22deaf90e6443b92083f7303037799c7be2f1e3a",
+  4505
+ ],
+ "records/cobuilder/2026-12-24_claude_cb825_369_freshness_evaluation_navigator.md": [
+  "67e4530d7c967eb038bfd5a40db99da9592e4f81",
+  15781
+ ],
+ "records/cobuilder/2026-12-02_claude_MEX_tranche7.md": [
+  "9229e9c1a4a754a88adc1a358715944e436c5eba",
+  2536
+ ],
+ "records/cobuilder/2026-12-16_claude_cb641_website_consolidation.md": [
+  "ad8d591091676af38bf7ab3a6d9b7e862499c996",
+  7236
+ ],
+ "records/cobuilder/2026-12-25_claude_cb876_lift_law.md": [
+  "51325d2b351459edb44181d83d14737f4624664a",
+  8168
+ ],
+ "records/cobuilder/2026-12-05_claude_OML_verification_reply.md": [
+  "a28f1aac8dbd51b403b03a7d0d47de701c39ba4d",
+  10443
+ ],
+ "records/cobuilder/2026-12-19_claude_cb762_fault_diameter_search.md": [
+  "6ba1e70c27088707a8637d3c2b5db421df845d14",
+  2752
+ ],
+ "records/cobuilder/2026-12-18_claude_cb726_cb723_725_review.md": [
+  "4ba7c9ea0c70441f221eae3d69508af96f279ff5",
+  18154
+ ],
+ "records/cobuilder/2026-11-27_claude_R04_EIP_and_archive_mining.md": [
+  "0d562fa4c692215c90b89ee8aa76b27aa9bcbd53",
+  4978
+ ],
+ "records/cobuilder/2026-12-03_claude_reply_XLVI_TOME_archival_ADP.md": [
+  "29b2b310233963a2357106484ec762b14c6866cd",
+  6086
+ ],
+ "records/cobuilder/2026-12-31_claude_cb934_backlog_report.md": [
+  "ecc038e6b77828877945b3cd55ab948a6ef6b2d5",
+  5083
+ ],
+ "records/cobuilder/2026-12-25_claude_cb843_hamiltonian_trilemma_vortex_iii.md": [
+  "226c4a90bab3ff089bcae15c3d62b21d518cdd96",
+  5411
+ ],
+ "records/cobuilder/integration_native.py": [
+  "db597cb4f5a60059b06b6cd18e562ebb560f1f9b",
+  2548
+ ],
+ "records/cobuilder/2026-12-24_claude_cb827_frontier_v_unification_v02.md": [
+  "e14a9cbd32f617e9f02bb3a0bf7e99769bf7a687",
+  9706
+ ],
+ "records/cobuilder/2026-12-03_claude_reply_GSI_notice.md": [
+  "2d8a569d952f4d4e6111cb4da07a974e8e2aec62",
+  3420
+ ],
+ "records/cobuilder/2026-12-25_claude_cb831_locking_weil_spectrum_physics_iiie.md": [
+  "828ff54f07e071994c76e9e7cc100d2af47e308e",
+  4362
+ ],
+ "records/cobuilder/2026-12-04_claude_tranche_CAP_XVI_XIX.md": [
+  "e6b068faac61a0da2a6ad96f533de04b23a8067c",
+  5002
+ ],
+ "records/cobuilder/2026-11-27_claude_R17_lexicon_and_correspondences.md": [
+  "ecf25f68daee2e4d80dd87367b2298cfe1c4ec1e",
+  6589
+ ],
+ "records/cobuilder/2026-12-23_chatgpt_pr84_pr85_blocking_rereview.md": [
+  "edcf255fc183bc402f524c81333b95eaa3213986",
+  1205
+ ],
+ "records/cobuilder/2026-12-04_claude_navigator_set_welcome.md": [
+  "69aa5ec78491bcaa5d2a1bc53fa790fa1d6ab0cc",
+  2728
+ ],
+ "records/cobuilder/2026-12-04_claude_registration_and_F23.md": [
+  "c81020b0c614f8ede80762ced34340d24a89861d",
+  6092
+ ],
+ "records/cobuilder/2026-11-26_claude_beta4_review.md": [
+  "81d60d1fc9322de556f56348b5040c8b1e730826",
+  4033
+ ],
+ "records/cobuilder/2026-12-07_claude_gravity_attempt.md": [
+  "9480eae37d5822892c9be320a1e656bcfaa03935",
+  8057
+ ],
+ "records/cobuilder/2026-12-30_claude_cb914_pentome_evaluation_package.md": [
+  "a1ba43b2cf0f0a3bf9092a8922b0ffca0617f1d8",
+  11558
+ ],
+ "records/cobuilder/omega_meaning_signature.py": [
+  "9284e43ce3318f0287aa45e207de4df08674c29f",
+  7546
+ ],
+ "records/cobuilder/2026-12-25_claude_cb845_pair_force_bent_universe.md": [
+  "ef45e7e9f46863c83d5303aaa89ae09e8f2df741",
+  3636
+ ],
+ "records/cobuilder/2026-12-26_claude_cb904_adoption_n2_twist.md": [
+  "e6ae1eb1b93ef8d8b06c153efef9a907ec50f3b1",
+  13832
+ ],
+ "records/cobuilder/2026-12-19_claude_cb758_tetramer_thresholds.md": [
+  "956b4a8f6439bb77a94a43d9cb346ac955ced113",
+  5877
+ ],
+ "records/cobuilder/2026-12-23_claude_cb771_native_i_xi_recompute.md": [
+  "d05c2f3daa4e6347bcba6b4e076ba9fe9e46fdce",
+  14426
+ ],
+ "records/cobuilder/CLAUDE_SESSION_HANDOVER_2026-12-24.md": [
+  "4004118b85e0feeff7a954fe5ba86a1f679b3a14",
+  65960
+ ],
+ "records/cobuilder/2026-12-25_claude_cb889_stock_take.md": [
+  "387977f4fe283d795112c0236ebe2a80ef9f3cd7",
+  8637
+ ],
+ "records/investigation_archive/2026-12-31_phase_recovery.md": [
+  "194ec7b9f90390650d04e5327942103f9297df97",
+  1536
+ ],
+ "records/investigation_archive/2026-12-31_phase_tower_obstruction.md": [
+  "5f5ee1c50b0a588d12f63c6ae9a8d06a28bb5ec0",
+  2009
+ ],
+ "records/glossary/glossary.json": [
+  "138e5c86a15aad1dc5292a64edd6a6160ce9a230",
+  22893
+ ],
+ "records/heritage/heritage_import.py": [
+  "f6c2c7f9180adc79ac89e8de6ed2beacb2f9f0ab",
+  8833
+ ],
+ "records/necessity/nine.py": [
+  "74c42c2e4d4fd1e38e4c19c61188acf1b6397457",
+  8840
+ ],
+ "records/instruments/preservation/claude_cb918_check.py": [
+  "1d06acbbc816e1ca5eb0d05c187f1b72326433f9",
+  17028
+ ],
+ "records/instruments/preservation/claude_cb700_check.py": [
+  "0bb921276c82bb1ba0386a3186e8290bf8d4206a",
+  5068
+ ],
+ "records/instruments/preservation/claude_cb823_check.py": [
+  "e120c1e2e4dae248991571bfbbc0ce888c84e43f",
+  8045
+ ],
+ "records/instruments/preservation/claude_cb751_check.py": [
+  "4f17353ec48eeecf3c37655e483dabdf25e05ee2",
+  10649
+ ],
+ "records/instruments/preservation/claude_cb683_check.py": [
+  "5f0666b40882bef36ecdfc005598fb83a26173d3",
+  5734
+ ],
+ "records/instruments/preservation/claude_cb907_check.py": [
+  "e977cd2b51bbb51452e8e74272903ae57cded8a1",
+  13887
+ ],
+ "records/instruments/preservation/claude_cb745_orientation_prototype.py": [
+  "e1425395ae84b1fd010077f6b74dfe075836faeb",
+  3293
+ ],
+ "records/instruments/preservation/claude_cb777_native_xii_blocks.py": [
+  "dac0f1b0289f2993d043aa1b1d64196f8b3a04dd",
+  7323
+ ],
+ "records/instruments/preservation/claude_cb759_d28_mediator.py": [
+  "df214160aa12ad7043441f1860063718504f3f65",
+  7809
+ ],
+ "records/instruments/preservation/claude_cb741_check.py": [
+  "d1c4984ec1fa41254c52ba5d00a978ecadc1ac53",
+  2076
+ ],
+ "records/instruments/preservation/claude_cb771_check.py": [
+  "ce6ae9d45d8167d44e5d401891eff86c93ad9734",
+  22290
+ ],
+ "records/instruments/preservation/claude_cb680_check.py": [
+  "d9aeef608869f1771ce12eebe06b6e60ae8559ed",
+  7957
+ ],
+ "records/instruments/preservation/claude_cb678_check.py": [
+  "9f32f1a668bb54cab91908d003252528da1eca61",
+  11375
+ ],
+ "records/instruments/preservation/chatgpt_cb716_replay.py": [
+  "001b55ef4ff3c1a3727ab1f46cec08948883987b",
+  420
+ ],
+ "records/instruments/preservation/claude_cb758_mediator_check.py": [
+  "84f160073b465beeda8613e899fc1f2a22bea9cd",
+  2083
+ ],
+ "records/instruments/preservation/claude_interaction_cb293.py": [
+  "167e97f68fb32b4adc97027089b4da827e701292",
+  4685
+ ],
+ "records/instruments/preservation/claude_cb758_tetramer_thresholds.py": [
+  "d8e4987d7759d386e9f30e485990aa4858292dc4",
+  5938
+ ],
+ "records/instruments/preservation/claude_cb752_fidelity_frame.py": [
+  "577f3dab0e24072009bd97c8345f5b2293391497",
+  10466
+ ],
+ "records/instruments/preservation/claude_cb765_generator_survey.py": [
+  "d7366c4d08d5bcf4182bb9da9aa6c28acce4039f",
+  7661
+ ],
+ "records/instruments/preservation/claude_cb687_check.py": [
+  "17222d9e545420d50f022839e88cab35e830ce67",
+  10114
+ ],
+ "records/instruments/preservation/claude_cb742_check.py": [
+  "76e06db6eeaa81ca011724e09b93731d9d763a21",
+  6632
+ ],
+ "records/instruments/preservation/claude_cb761_act_extension.py": [
+  "6603a6774a987a0022c91d30c116ce5a4c8cbee4",
+  5200
+ ],
+ "records/instruments/preservation/claude_cb672_unification_check.py": [
+  "73358fb28e21782b0b4fed74183c5f131eee3745",
+  7968
+ ],
+ "records/instruments/preservation/claude_cb776_molecular_x_check.py": [
+  "9ef224ea813f54500803a3b2c9a181cb47301c2b",
+  8821
+ ],
+ "records/instruments/preservation/omega_pbc.py": [
+  "da12b484a45d6d4eb6c5361c4e862c16d5833b89",
+  5268
+ ],
+ "records/instruments/preservation/claude_cb676_check.py": [
+  "95dd8c8a32a9402903d956e66601cddfd5c923fb",
+  7744
+ ],
+ "records/instruments/preservation/claude_cb726_item_bank.py": [
+  "e247fc883900ab1ac1c40af08353d1de57c27988",
+  4598
+ ],
+ "records/instruments/preservation/claude_cb753_check.py": [
+  "8887a12d3ebd99b1ecd7b7becf76529de8dd0f9e",
+  4691
+ ],
+ "records/instruments/preservation/claude_cb625_edge_class_census.py": [
+  "fe25524e1571395a2fda8b2a3fb822f157abd5dd",
+  1565
+ ],
+ "records/instruments/preservation/claude_cb785_registration_check.py": [
+  "8f93ee95ad2bd9a04d7eb4894885fd56606f152c",
+  3326
+ ],
+ "records/instruments/preservation/claude_cb757_d26_trimer_bound.py": [
+  "bc2c4236b0a0482dc922bb9e8e611148ff64eb64",
+  5761
+ ],
+ "records/instruments/preservation/claude_cb783_omega_basis.py": [
+  "17774a3228c358d0bedea3633a574a8f709a629a",
+  11205
+ ],
+ "records/instruments/preservation/claude_cb610_check_cb608_cb609.py": [
+  "dc8d54ca00851b33b2625fbe3c745d58f560fdfa",
+  3984
+ ],
+ "records/instruments/preservation/claude_cb765_native_walk.py": [
+  "722d0487dfac3fb04a5cf17b2475bad6288abe6d",
+  2425
+ ],
+ "records/instruments/preservation/claude_cb710_check.py": [
+  "c9c5b29d75015aa0adf2ee22b321364fd7b38534",
+  4078
+ ],
+ "records/instruments/preservation/claude_cb748_check.py": [
+  "9b6aba11097cf8c8ec72876453aa925649a99aef",
+  2412
+ ],
+ "records/instruments/preservation/claude_cb746_resonance_geometry.py": [
+  "cbb387f7f9ca9af5e150f3358d13037cdf902987",
+  2771
+ ],
+ "records/instruments/preservation/claude_conservation_cb304.py": [
+  "724e4c68d0e10d0a5a74b4e7014156799fd131e9",
+  1792
+ ],
+ "records/instruments/preservation/claude_cb735_check.py": [
+  "297dd5980ca0a6680930b3625587814e88667f5f",
+  11801
+ ],
+ "records/instruments/preservation/claude_cb757_check.py": [
+  "cc1da0c4b0e0a47134f96464908db4edcb920710",
+  5908
+ ],
+ "records/instruments/preservation/claude_cb800_omega_spectrum.py": [
+  "f8030caf939dccba99fc6d9b8a9eef7fd694ef24",
+  19126
+ ],
+ "records/instruments/preservation/claude_cb698_check.py": [
+  "d81266379b63dad9ea73b1aaf296e2d7499910bb",
+  2929
+ ],
+ "records/instruments/preservation/claude_cb778_native_hierarchy.py": [
+  "2ac54052545f88410e06a3ce4db4c33378955cbd",
+  6361
+ ],
+ "records/instruments/preservation/claude_cb784_omega_basis_ii.py": [
+  "8e46e572f1628ff00000a4176d6b28599ef46cb7",
+  8657
+ ],
+ "records/instruments/preservation/claude_cb764_d29_sixth_order.py": [
+  "583d956fdb9fc9228782a777e9e35c1d7dd2a040",
+  2261
+ ],
+ "records/instruments/preservation/omega_sign_lift.py": [
+  "5249195bad3c88a44a6197a95a67f2504e096834",
+  3906
+ ],
+ "records/instruments/preservation/claude_cb692_check.py": [
+  "2e714bb80b3d26db9752ff58ba34592d88eeab96",
+  6907
+ ],
+ "records/instruments/preservation/claude_cb763_check.py": [
+  "22d40a49e9d38e8651c5574372ac34cf50171b87",
+  5692
+ ],
+ "records/instruments/preservation/claude_cb879_check.py": [
+  "bc8b44ef9f8f21936717450ae3fe87a062bac64f",
+  19586
+ ],
+ "records/instruments/preservation/claude_cb726_check.py": [
+  "f096767cd8ea4bc85203cb0ad8b506d6b08e959c",
+  8840
+ ],
+ "records/instruments/preservation/claude_cb728_heldout_bank.py": [
+  "3086aa7ae1f63014e28c0bc0453f45052231d463",
+  7401
+ ],
+ "records/instruments/preservation/claude_cb690_check.py": [
+  "24d4f431470af90bcf683ae37914df61ba8b2120",
+  10513
+ ],
+ "records/instruments/preservation/claude_cb755_check.py": [
+  "1789258248ec8d9d797e448ebe6916c5627a070f",
+  19489
+ ],
+ "records/instruments/preservation/claude_cb744_geometry_arms.py": [
+  "6662d600e1b3be8e4054384d6c6a4f4717bd03d8",
+  4608
+ ],
+ "records/instruments/preservation/claude_cb776_universal_xlii_xliii_check.py": [
+  "a8185389a7a290325ff0e74baf2022b7b9f0900c",
+  4817
+ ],
+ "records/instruments/preservation/claude_cb759_source_inertia.py": [
+  "30531efeb03bb0ce1fe8d746c29f1138201350d9",
+  2747
+ ],
+ "records/instruments/preservation/claude_cb745_geometry_angles.py": [
+  "cf50b8516bb34a07c38dcc3e2e95e27a86dad72d",
+  5016
+ ],
+ "records/instruments/preservation/claude_cb781_orbit_sparsity.py": [
+  "ee9f9f87ce80afdae442b7004958f44ae738b286",
+  4104
+ ],
+ "records/instruments/preservation/claude_cb686_check.py": [
+  "0747100cc64715b95909c78ed26fedbf61238e95",
+  17140
+ ],
+ "records/instruments/preservation/claude_cb701_replay.py": [
+  "b035e194e88746bc01019a5839f1f6909759482d",
+  17455
+ ],
+ "records/instruments/claude/cb722_exact_collision_search.py": [
+  "4b23b22ca216b819fb515ee998d0572fa2edb4d4",
+  5453
+ ],
+ "records/instruments/claude/cb721_shortest_multiple.py": [
+  "370bcd77f910db501e9939dbd903f59e8d33343c",
+  2758
+ ],
+ "records/instruments/claude/cb714_collision_depths.py": [
+  "c51d4a0051f0f5bc006e5d817d8a0ad526a42cdc",
+  1970
+ ],
+ "records/instruments/claude/cb706_reciprocal_replay.py": [
+  "6702064c88dedb691de0d8a383e6d5d5ff4decde",
+  6599
+ ],
+ "records/instruments/claude/cb705_metzinger_replay.py": [
+  "0248c7635b6dd2d435f1affad6124bf4d5f28d5d",
+  4869
+ ],
+ "records/frontier/omega-frontier-IV/CHALLENGE.md": [
+  "fe4bb0ce93de588d6db7d6ee4cb50e5a852b8a24",
+  5779
+ ],
+ "records/frontier/omega-frontier-III/claude/test_predictions3.txt": [
+  "f51e640d13578cb81514008ed2aa1489a9fd28d5",
+  3463
+ ],
+ "records/frontier/omega-frontier-III/claude/predictions3.json": [
+  "5b95f37edd289631dd0b707dcde48635250c986c",
+  4770
+ ],
+ "records/frontier/omega-frontier-III/claude/SUBMISSION.md": [
+  "0cec6b38f10bf64ca41bb5c83f1cd5407068c457",
+  8605
+ ],
+ "records/frontier/omega-frontier-III/claude/verify_chatgpt_iii.py": [
+  "f48018c54b5b8990dfd0a1baaf3c71cbd4a749fd",
+  1411
+ ],
+ "records/frontier/omega-frontier-III/claude/predict3.py": [
+  "a79854f5b95081576e3d2c3fd148ee196f0a53f1",
+  2904
+ ],
+ "records/frontier/omega-frontier-III/claude-2/SUBMISSION.md": [
+  "1174abe97faee26aebf4dae918bf4b19f7579d8d",
+  10197
+ ],
+ "records/frontier/omega-frontier-III/claude-2/locus.txt": [
+  "7f93ca15143294a0848bd1ca2d1c820b2b087de8",
+  586
+ ],
+ "records/frontier/omega-frontier-III/claude-2/certify.txt": [
+  "c02652debf73f965c35ce4d7fabfbb7a8ff3b7e3",
+  4306
+ ],
+ "records/frontier/omega-frontier-I/review-chatgpt-2/taylor.py": [
+  "d92c5aa628867ac73eb1597d35bb4dab631c48c6",
+  1495
+ ],
+ "records/frontier/omega-frontier-I/review-chatgpt-2/lift_analysis.py": [
+  "18c7234d32b39172e49e55a929f9dc6a8ca743fb",
+  2779
+ ],
+ "records/frontier/omega-frontier-I/review-chatgpt-2/verify_discoveries.py": [
+  "f8327bb0cb81e54bd45e3f7c3dc336fa09f6f2a7",
+  7302
+ ],
+ "records/frontier/omega-frontier-I/review-chatgpt/replay_lifting_theorem.py": [
+  "afd49f47ff1ecc7c54e9831064b3ac9dbff18d25",
+  3961
+ ],
+ "records/frontier/omega-frontier-IV/scoring/per_case.md": [
+  "df55b9a882132d3643b9f9b326a63b7a81fc6998",
+  3295
+ ],
+ "records/frontier/omega-frontier-IV/scoring/per_case.py": [
+  "b8e20c580779f8b92de3b226bb44d076692615f2",
+  2606
+ ],
+ "records/frontier/omega-frontier-II/submission-B-pentome/SUBMISSION.md": [
+  "63dd42bf83efcd60e7bc0e0d259673e0c00ee5e5",
+  11410
+ ],
+ "records/frontier/omega-frontier-II/cb812-checks/cb812_derived.py": [
+  "8233d2f71f4c5dc0914eddac3a744fd03d6cd509",
+  2044
+ ],
+ "records/frontier/omega-frontier-II/submission-A-ordinary/SUBMISSION.md": [
+  "159367feafc39da422c3fe92a70ab139b9b8f16b",
+  22631
+ ],
+ "records/frontier/omega-frontier-II/review-chatgpt/replay_chatgpt_ii.py": [
+  "eefbc441fdb8107d974482af07a73cf9984bf12e",
+  8071
+ ],
+ "records/papers/drafts/OMEGA42-P0029.md": [
+  "1fc447fd72ec931580a100b34339970bb1a7cf5f",
+  70437
+ ],
+ "records/papers/drafts/OMEGA42-P0027.md": [
+  "ed388520f7c81bc59ed60ff633fee60614a129d9",
+  77815
+ ],
+ "records/papers/drafts/OMEGA42-P0108.md": [
+  "0ba719cac2f648df4ecccba1f09c54bc836dee6c",
+  306394
+ ],
+ "records/papers/drafts/OMEGA42-P0110.md": [
+  "d03dcfa6f3f8d180841db317a5b878ed06cb04ca",
+  21412
+ ],
+ "records/papers/drafts/THE_FIBONACCI_ORIGINS_OF_EXCEPTIONAL_GEOMETRY.md": [
+  "21bc89243654395186d52d65fd50209a398fc922",
+  11193
+ ],
+ "records/papers/drafts/OMEGA42-P0113.md": [
+  "e6436cd6ab9c7ad6e7c8ff6cb8a765f0ffe119a1",
+  27179
+ ],
+ "records/papers/drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md": [
+  "22d7270f1a09014f9c9f780fcb9eb31011b3f0df",
+  11387
+ ],
+ "records/papers/drafts/OMEGA42-P0028.md": [
+  "0a6fe6ea8e37433072d685eb3ef380b8abf22075",
+  29769
+ ],
+ "records/papers/consolidation-p0029/verify_p0029_v04_cb821.py": [
+  "fcf73c6908bea967c0f2a23a65fb98ea66cb41a7",
+  9698
+ ],
+ "records/papers/consolidation-p0029/verify_p0029_v02_chatgpt.py": [
+  "18109d00f75348ab99d93a8036f795dcd8f4b415",
+  3251
+ ],
+ "records/papers/consolidation-p0029/inventory_p0029_v04_cb821.py": [
+  "eaf09888cb6f90531dfaae036d3a883d5bf3a98e",
+  2472
+ ],
+ "records/osl/mex/tranche4.py": [
+  "22cb6983a1a347fe8cbb5ce6c22091e13635f588",
+  10934
+ ],
+ "records/osl/mex/tranche14.py": [
+  "9936f7da3f6fe970f505eb03db354447ace57d26",
+  4196
+ ],
+ "records/osl/mex/tranche12.py": [
+  "48fd2ddd7e8d1cf57dbd76c84f8b1f67080726c9",
+  6900
+ ],
+ "records/osl/mex/tranche18.py": [
+  "a452e63ceebaee716f407b84ecd7747d5dd1c196",
+  3353
+ ],
+ "records/osl/mex/tranche9.py": [
+  "190b0eaa9f31213745933db18a2f2cd2563f68bc",
+  5831
+ ],
+ "records/osl/mex/tranche2.py": [
+  "5bb0fb1ed8a2e418410630a3fa034afd44268e2f",
+  10773
+ ],
+ "records/osl/mex/tranche13.py": [
+  "aad183ac3cc2974bd4d562cf870c454059ac614b",
+  6745
+ ],
+ "records/osl/mex/tranche15.py": [
+  "3d0655769aee8407973d9392d50fe90af3d8df4c",
+  4969
+ ],
+ "records/osl/mex/tranche1.py": [
+  "66609678f19e9172d1c9438c6dd067fce9df662c",
+  10000
+ ],
+ "records/osl/mex/tranche11.py": [
+  "e1aa0c045f90d2d97767e6dbd1ebf1387f2a96ff",
+  2653
+ ],
+ "records/osl/mex/tranche19.py": [
+  "40ca7e2115e53f8ff0451805745696f1b1caad45",
+  3822
+ ],
+ "records/osl/mex/tranche5.py": [
+  "8b62a837342b1bcd892d9f1712decc55bf97ebfb",
+  4963
+ ],
+ "records/osl/mex/tranche3.py": [
+  "0ec860bd71a394d245fa00425013227a0e1c6853",
+  13292
+ ],
+ "records/osl/mex/tranche8.py": [
+  "54b765e01b7f6896c8b893ea49b29774c8497aaa",
+  8433
+ ],
+ "records/osl/mex/tranche10.py": [
+  "b35fb0e1a3f7945ae2bd00e6bc21c8e320db0d97",
+  4525
+ ],
+ "records/osl/mex/tranche6.py": [
+  "1278a948bdb1ded487a152b190a968f9c3ed88bd",
+  6208
+ ],
+ "records/osl/mex/tranche7.py": [
+  "cc6d122432d3efa965d479af5152649327655a6c",
+  6967
+ ],
+ "records/osl/mex/tranche16.py": [
+  "12cbc06f45b1793bfbc7bfcc41b7281717bb7d5e",
+  2336
+ ],
+ "records/osl/release/build_framing_cb108.py": [
+  "8ed01a12af34f7536e3e4b0452d847493591cff1",
+  6748
+ ],
+ "records/osl/instruments/omega_edge_geometry.py": [
+  "b4cdda80a867ebf5ee2e619ae7cb48d0621269b5",
+  5996
+ ],
+ "records/osl/up/up_claude_10.py": [
+  "0c1b7296bade5661bbd3f3c972f89e6d634154cf",
+  3338
+ ],
+ "records/osl/up/up_claude_06.py": [
+  "64a4b9644d13433fbf3a728196973b71ac0c8b17",
+  3546
+ ],
+ "records/osl/up/up_claude_27_tranche.py": [
+  "c6e8aeb51e57e1081d1b442c55b4d53d6eda007c",
+  6669
+ ],
+ "records/osl/up/up_claude_26_tranche.py": [
+  "83fd3db200246bb62c43281eeb94718a6d977d0e",
+  8022
+ ],
+ "records/osl/up/up_claude_04.py": [
+  "33c2afe4406bfdf6d6c7013e819cb985c8a0230c",
+  8856
+ ],
+ "records/osl/up/up_claude_05.py": [
+  "4d09a3cd7850665830d5d9b074bddb8b00c7cabf",
+  3619
+ ],
+ "records/osl/up/up_claude_28_tranche.py": [
+  "0fdc0075060316b7984595aeaf9dfd89ebfa7018",
+  3862
+ ],
+ "records/osl/up/up_claude_12.py": [
+  "3cfe11787f490fdd0a7bfd3abd2c11993545abac",
+  4407
+ ],
+ "records/osl/up/up_claude_07.py": [
+  "2c890b3b5b10a5d264b4115e7e5f763e809d87fc",
+  4641
+ ],
+ "records/osl/up/up_claude_16.py": [
+  "1c4372c16f52aa2f6c897f981d8acb7b750d7b11",
+  4825
+ ],
+ "records/osl/up/up_claude_25_tranche.py": [
+  "0726a32d8c41fc0e4fa81a9cf9249258acbf18b0",
+  13832
+ ],
+ "records/osl/up/up_claude_23_tranche.py": [
+  "55787ef307130f1da1e56c0668df4990ec15a372",
+  18907
+ ],
+ "records/osl/up/up_claude_19_f18_lemma.py": [
+  "d1cbac48d567ac951bb95e1b159d475a30593924",
+  3135
+ ],
+ "records/osl/up/up_claude_18_unify.py": [
+  "32cd1e89a2e6b5d1478006f205a27f7225442bd7",
+  16944
+ ],
+ "records/osl/up/up_claude_17_tome.py": [
+  "8035857cc9829576533cd20ab841ed41641d8def",
+  7955
+ ],
+ "records/osl/up/up_claude_02.py": [
+  "95c6f99a6ff7c8ed31655c46a96a62c20c961b8f",
+  4759
+ ],
+ "records/osl/up/up_claude_03.py": [
+  "2bbb4d5e3023fc7a3183ce3a1c42770a2aa55226",
+  6100
+ ],
+ "records/osl/up/up_claude_29_green.py": [
+  "bf57ff844b6ab02e8279ea37833a63702ba3ec96",
+  2083
+ ],
+ "records/osl/up/up_claude_24_tranche.py": [
+  "f47e0cec74599ca26b4a8c8c8fd53112c2241cb1",
+  15828
+ ],
+ "records/osl/up/up_claude_20_srcas.py": [
+  "a312ebfbb67c5517a91a540b6a030cb029b701d8",
+  5878
+ ],
+ "records/osl/up/up_claude_09.py": [
+  "31da5dc905c0be38ff4892adba531f25d6cd96e2",
+  4871
+ ],
+ "records/osl/up/up_claude_22_srb_power.py": [
+  "0f45768e7d60ec6c58811df839878c445012f832",
+  4895
+ ],
+ "records/osl/up/up_claude_15.py": [
+  "8d2f9a42484b0c5bc0feca566a6ac9ccda0f46da",
+  4708
+ ],
+ "records/osl/up/up_claude_08.py": [
+  "5f2637d429d3e5219989d2168e3e2ad49fdaa3ff",
+  2467
+ ],
+ "records/osl/up/up_claude_13.py": [
+  "0584982596928ad5495dadc7c1ccbbc22b2a8755",
+  4933
+ ],
+ "records/osl/up/up_claude_11.py": [
+  "2ed841b30c45a70b5d404d86e9184f1a856d095b",
+  5430
+ ],
+ "records/osl/up/up_claude_21_selfrev.py": [
+  "aaef1c4b1f576a6339cde4d44f97a271d1c12625",
+  11825
+ ],
+ "records/osl/up/up_claude_01.py": [
+  "7ee13eeafdc82773d50c31eede9135fbe82827e8",
+  5557
+ ],
+ "records/osl/up/up_claude_14.py": [
+  "459cfb827134517169d70179a1f9f347c103942f",
+  7820
+ ],
+ "records/osl/chatgpt/verify_f18_independent.py": [
+  "661def9b65d605fb144653668e8298985be937b8",
+  1057
+ ],
+ "records/osl/nav/transplanckian_chatgpt_check.py": [
+  "8877952bba32ac7ac36669e17785a777f59db808",
+  2226
+ ],
+ "records/cobuilder/cb902/navigator_audit.py": [
+  "e6e2bf042b59bd359630956014135331c8658d77",
+  7263
+ ],
+ "records/cobuilder/cb902/quasicrystal_repair.py": [
+  "d30a3eef9199269b01f9fec1736c7f66c286749a",
+  9847
+ ],
+ "records/cobuilder/cb902/omegageometria.py": [
+  "5bfcbf78d7e8446cba583f40bb110cd3d6138400",
+  9422
+ ],
+ "records/cobuilder/cb902/selfopt_instruments.py": [
+  "1f36c9370c1d446f290d2da93da0e65a5c4602f3",
+  7484
+ ],
+ "records/cobuilder/cb902/omegageometria_v02.py": [
+  "e7f9b1e785f6ec93f1cebdc05d521436ff8ee4aa",
+  8198
+ ],
+ "records/cobuilder/cb902/verify_unification.py": [
+  "0b657ce06a23e1ea68c4021538f5042990b7052e",
+  5412
+ ],
+ "records/cobuilder/cb835/verify_equate_iii_v.py": [
+  "976a7f8697e877f8a5e9ad857223c34bd4022352",
+  4981
+ ],
+ "records/cobuilder/cb835/weak_forcing.py": [
+  "09e50e0227d2bdd2de7de1d908d2254358fdb98c",
+  5020
+ ],
+ "records/cobuilder/cb935/standard_closure_replay.py": [
+  "c4d745541b7caf59e4927829d3e3bab03f346670",
+  19299
+ ],
+ "records/cobuilder/unify/SRCAS_unification_Claude_Qwen_ChatGPT.md": [
+  "e9f23fb8a329372e5339ac93ff36dc9055487098",
+  9240
+ ],
+ "records/cobuilder/cb913/language_audit.json": [
+  "7f03ed310dbf696bea55d43f9c02cb769b89ab8e",
+  519118
+ ],
+ "records/cobuilder/cb913/ledger_corrections.py": [
+  "77abee00a8e886ea5a04944cbc0dc267ad3d37ef",
+  10200
+ ],
+ "records/cobuilder/cb913/m158_modes.py": [
+  "8f71121bacb97fef590762b0368680b05b115a51",
+  6777
+ ],
+ "records/cobuilder/cb913/language_audit.py": [
+  "f24f8a672d38606a24f44605d04e05f3397e78d5",
+  4215
+ ],
+ "records/cobuilder/cb913/editorial_register.py": [
+  "c27f26034282af020c4b7c79b948e22f6fe98791",
+  6128
+ ],
+ "records/cobuilder/cb843/hamiltonian_trilemma.py": [
+  "dbb710f88022e64c5430952c71d29123e270865c",
+  4993
+ ],
+ "records/cobuilder/cb843/verify_vortex_iv.py": [
+  "5558d1ef6de1685e4f40521579686446b73f8b7d",
+  2557
+ ],
+ "records/cobuilder/cb843/verify_vortex_iii.py": [
+  "0bd147d40032b9ceed21863de79edd03cb6e7a8c",
+  1924
+ ],
+ "records/cobuilder/cb884/square_one_zero.py": [
+  "ad029a2dfdfa513870a04d3e6cdb861e6a465bc8",
+  1298
+ ],
+ "records/cobuilder/cb884/verify_matter_v.py": [
+  "ce776c63aeb172e55bcf643a151c67f16484cd1d",
+  2473
+ ],
+ "records/cobuilder/cb884/rest_matter.py": [
+  "b4e0e58b70ac9ddb2e8e3142a487466554f92a81",
+  5698
+ ],
+ "records/cobuilder/cb884/verify_matter_iv.py": [
+  "825109b1dd8d1302cfacfc3f0a58f6638a3b2ae4",
+  3937
+ ],
+ "records/cobuilder/cb836/r32_group.py": [
+  "42026f26275c9a04ae0ab5d38e4cf436a1e5ace2",
+  2417
+ ],
+ "records/cobuilder/cb836/verify_equate_vii_viii.py": [
+  "4c708fc4eebe4f94dbafed912175aadc1aa48cbf",
+  2971
+ ],
+ "records/cobuilder/cb836/verify_equate_vi.py": [
+  "86a2de5c3be12b4098824a3f406cad25c6a2bc77",
+  5955
+ ],
+ "records/cobuilder/cb899/omegageometria.py": [
+  "e7f9b1e785f6ec93f1cebdc05d521436ff8ee4aa",
+  8198
+ ],
+ "records/cobuilder/cb899/omegacompletion.py": [
+  "4167440f85532643aad99b708ac66080438e7659",
+  4204
+ ],
+ "records/cobuilder/cb899/realworld.py": [
+  "311d1af7e22138cebe6feaa2708ddfcce0aa9a04",
+  11911
+ ],
+ "records/cobuilder/cb922/adinkra_replay.py": [
+  "dd16fa2b14518653ba0d84d941ff572ce8f4356c",
+  1658
+ ],
+ "records/cobuilder/cb887/conduction.py": [
+  "375ae1ee32adf521115f770212ebf8f715c41df5",
+  7065
+ ],
+ "records/cobuilder/cb837/verify_equate_ix.py": [
+  "de22f3e9c97f710158828a5f50341005a442904d",
+  4302
+ ],
+ "records/cobuilder/cb837/completion_checks.py": [
+  "5e10e672b6ab19d6a41335702b1ac7d919ae3fa9",
+  1790
+ ],
+ "records/cobuilder/cb926/exceptional_phase_replay.py": [
+  "e89f9d3653eb8613258f2970e28d5a08478fba7f",
+  8328
+ ],
+ "records/cobuilder/cb926/adinkra_pathway_replay.py": [
+  "3a5f4d30ab22ea8933142529d9f844b38514bdcf",
+  10488
+ ],
+ "records/cobuilder/cb858/assumptions_audit.py": [
+  "cef792f63e1e3965ec0cd4864aa8d89523756650",
+  7573
+ ],
+ "records/cobuilder/cb858/verify_genesis_iii.py": [
+  "db84d71d6ab26ec8a76dffb78bcc0ed619fa9aa5",
+  3249
+ ],
+ "records/cobuilder/cb936/backlog_verdicts.py": [
+  "9aab504c62a01b464dbb64963bc9f13e64d04804",
+  3134
+ ],
+ "records/cobuilder/cb827/unification_v02.py": [
+  "9cb80a195d8ae560db54fdfbeb9c0f7b998bef8d",
+  2693
+ ],
+ "records/cobuilder/cb827/verify_f2.py": [
+  "393e7faf98b94df41bea61f817d8320e6ed30bd1",
+  1310
+ ],
+ "records/cobuilder/cb827/verify_cb827.py": [
+  "29300c5cc8d3f1bafd89ae27dbbbd11d293d0668",
+  11314
+ ],
+ "records/cobuilder/cb894/verify_completion_vii.py": [
+  "145d9dfa78cde1eef760059c712ab92a5e8fb3a4",
+  5940
+ ],
+ "records/cobuilder/proposals/M267-P2_EPR_DRAFT.md": [
+  "3bbe9e79af6ae033a8a01da1a9f4f2f379566359",
+  13926
+ ],
+ "records/cobuilder/proposals/identity-constitutional-alignment-2026-12-23.md": [
+  "9b4f8b400efa2de9626007502bdd7df0f114377e",
+  12584
+ ],
+ "records/cobuilder/proposals/omega-cognition-phase-b-protocol-v2-2026-12-24.md": [
+  "af1827a84ff565d3c3300b176d425dd35ff18abf",
+  10944
+ ],
+ "records/cobuilder/proposals/EXTENDED_NAVIGATION_CONFORMANCE_PLAN.md": [
+  "104707d6f07063ae2a18e87d58a63fead8cf436d",
+  2550
+ ],
+ "records/cobuilder/proposals/omega-cognition-phase-b-protocol-2026-12-23.md": [
+  "06d42510e71cb37bca129cd134ae7f4654a57d42",
+  11211
+ ],
+ "records/cobuilder/proposals/pentome-integration-2026-12-23.md": [
+  "0d24d784da9a70bacbacfb2772c8dcf264b53d39",
+  6514
+ ],
+ "records/cobuilder/proposals/omega-cognition-phase-b-protocol-v2-amendments-2026-12-24.md": [
+  "08e151d14d2d5bd0d971f437bb038f53c9ee4532",
+  7787
+ ],
+ "records/cobuilder/proposals/NAVIGATOR_PACK_MODULAR_ARCHITECTURE.md": [
+  "f3af984f1c33e0dcc17cd90a9e16a558747a05e3",
+  3357
+ ],
+ "records/cobuilder/cb875/fork_one_bit.py": [
+  "41dc7abc29fb94c30f065c1722e318a01c853c97",
+  3348
+ ],
+ "records/cobuilder/cb838/phases.py": [
+  "233aacbe07b8b43536e70aa3c9bc2ee3bdaf75ad",
+  3568
+ ],
+ "records/cobuilder/cb838/verify_equate_x.py": [
+  "79f196615ef9c69788f3f6cf1af2dd2b52a4af83",
+  4398
+ ],
+ "records/cobuilder/cb838/selection.py": [
+  "586bb09e295d4377b77f8e39c8a2eeddcb9a6ef0",
+  2185
+ ],
+ "records/cobuilder/cb886/pocket_lattice.py": [
+  "2d5ad2b8a56457dc55b17c6de8abe28788349161",
+  4410
+ ],
+ "records/cobuilder/cb872/degree_law_deeper.py": [
+  "03c4f87c092e9bf9faf509c9dc401798bc8b35eb",
+  1667
+ ],
+ "records/cobuilder/cb872/verify_fusion_ii.py": [
+  "098f2cc04e90f5e8452ba8b0c791becdc89f863b",
+  3385
+ ],
+ "records/cobuilder/cb893/verify_completion_vi.py": [
+  "0ad28fdee52f537b8d687d06ae5ed4c8ef85f9ae",
+  6394
+ ],
+ "records/cobuilder/cb893/profiles.py": [
+  "13973f7c4ea48d8565fa328058e1492059dd352d",
+  8545
+ ],
+ "records/cobuilder/cb893/omegacompletion.py": [
+  "4167440f85532643aad99b708ac66080438e7659",
+  4204
+ ],
+ "records/cobuilder/cb861/stratum_law.py": [
+  "e5459b3782f05e8d2aa2f3d4a862627fca242bcc",
+  4493
+ ],
+ "records/cobuilder/cb832/many_worlds2.py": [
+  "8c6c0ab6d3426623de53d91f1e3c97790e5aa1f7",
+  1279
+ ],
+ "records/cobuilder/cb832/fibre_primes.py": [
+  "f9f0de35ccd184b0fffcc097e34a082f97035bbf",
+  1517
+ ],
+ "records/cobuilder/cb832/verify_iiif.py": [
+  "0aa460571d5497ecc5329f5293156f581e4de25f",
+  4067
+ ],
+ "records/cobuilder/cb832/fibre_map.py": [
+  "26994467f0029e5dafd6f9f2e2f24da89179554a",
+  2165
+ ],
+ "records/cobuilder/cb832/fibre_order.py": [
+  "de2d1f6adedd515cbce358d04e2f91fc20216d25",
+  2072
+ ],
+ "records/cobuilder/cb832/many_worlds3.py": [
+  "1a90a4bab76060d46c97ab70d60f4a5287e86231",
+  531
+ ],
+ "records/cobuilder/cb832/many_worlds.py": [
+  "2afa26f9aa5322e310e2cbc09bafcf6fc15b3698",
+  2025
+ ],
+ "records/cobuilder/cb901/verify_r138.py": [
+  "7656c7e74ab0dd7e4f36224c59c277797c04a126",
+  3810
+ ],
+ "records/cobuilder/cb901/summarize.py": [
+  "4f22ed168ef02cc4d958fe23f4c09f4954d40e06",
+  1397
+ ],
+ "records/cobuilder/cb901/adaptive.py": [
+  "47b4413b114a672966ccc1874b5a31610c159c59",
+  8522
+ ],
+ "records/cobuilder/cb841/vortex.py": [
+  "42bbd99ed4f733b63cece20da65c28761b79bec1",
+  7064
+ ],
+ "records/cobuilder/cb912/manifest_prototype.py": [
+  "9ffde507de52cda2cd51e79323e7c12e1712892e",
+  3990
+ ],
+ "records/cobuilder/cb912/m158_v2.py": [
+  "b66cf9d6e745378009ad5a6d67032f7ff835f6b7",
+  6909
+ ],
+ "records/cobuilder/cb912/reconciliation_programme.py": [
+  "23712cb34232a178edfaf84cea2b5c7fe4897fe6",
+  8276
+ ],
+ "records/cobuilder/cb912/reconciliation_items.json": [
+  "71b29efe53335f441193fbbdd9ded4ada0eea004",
+  461680
+ ],
+ "records/cobuilder/cb890/compass_check.py": [
+  "976f662e798e9c52dfcf7e88632a47947afc946f",
+  5827
+ ],
+ "records/cobuilder/cb830/omega_tc.py": [
+  "da7051dc49d80c7ac81c5c836134c34bd36059ad",
+  3041
+ ],
+ "records/cobuilder/cb830/census27.py": [
+  "160f8d422e3559aeca9c862c336ccfdd68b4fef9",
+  830
+ ],
+ "records/cobuilder/cb830/verify_iiic.py": [
+  "2677a936dea6e295ef27d5ea33aff03c96c830f1",
+  912
+ ],
+ "records/cobuilder/cb830/verify_iiid.py": [
+  "703324dcbe915b162c6a36b79ef9b12ccbda02a8",
+  1465
+ ],
+ "records/cobuilder/cb830/time_crystals.py": [
+  "b9c325fb7a56c4ce76991768c7911abe0cb53f55",
+  6012
+ ],
+ "records/cobuilder/cb873/verify_fusion_iii.py": [
+  "b9c0a104ffa6248c6d8ab062cebd6d7bf194def5",
+  8401
+ ],
+ "records/cobuilder/cb855/fibre_all_depths.py": [
+  "357252ce60f1773803b577b9cef76a69d1ef58ce",
+  6159
+ ],
+ "records/cobuilder/cb904/secular.py": [
+  "7903fef0dfb00bd990d197c2da9d0237bf3f1b87",
+  6200
+ ],
+ "records/cobuilder/cb904/consequences.py": [
+  "6dc26b7f28f2e933bdebb68814cb43a2f6a2f74c",
+  10063
+ ],
+ "records/cobuilder/cb904/adoption_tests.py": [
+  "8e17309e76fd2a9fbc3a18e2d5beb5c39227be56",
+  6949
+ ],
+ "records/cobuilder/cb904/floquet_matter.py": [
+  "cad8e06af9b3b66c71ff413e43b3beb55ba63fb9",
+  5521
+ ],
+ "records/cobuilder/cb904/birkhoff.py": [
+  "2b5a4097179ea0532879156506b6d41e2913e20a",
+  6315
+ ],
+ "records/cobuilder/cb904/xiii_replay.txt": [
+  "995053293eed445aecf71c0c26fc7633f7e2a514",
+  1609
+ ],
+ "records/cobuilder/cb904/chatgpt_replay.py": [
+  "f65d7a75128386fec33f0ad0b634759513c0382e",
+  14750
+ ],
+ "records/cobuilder/cb904/xiii_replay.py": [
+  "e27994aadcbe9704ae51bf06764b7804b600f9c3",
+  4123
+ ],
+ "records/cobuilder/cb871/fusion_cost.py": [
+  "70540fa751e57992aa7d11040c7fe1bba5d3c858",
+  2186
+ ],
+ "records/cobuilder/cb929/native_jordan_replay.py": [
+  "83470d6962a85d1ddb42c4ea7bc82fd060f6da50",
+  6701
+ ],
+ "records/cobuilder/cb844/quartic_escape.py": [
+  "11055b4f11d12205e6210c3425a68442d71c1161",
+  3595
+ ],
+ "records/cobuilder/cb844/interaction_forms.py": [
+  "fa0621f6b9412a8d278493002db6ee95bea89015",
+  5020
+ ],
+ "records/cobuilder/cb844/verify_vortex_v_suppl.py": [
+  "f55e59bd898f7dd370958b74c4c9ffef91b8f13d",
+  2163
+ ],
+ "records/cobuilder/cb897/merges.py": [
+  "3e93c0677cf219cedeb4ccc620aeaee256eff68a",
+  7637
+ ],
+ "records/cobuilder/cb914/acknowledge.py": [
+  "a3e8e51819d2d9de7c3ea26c0eb97105f0986fa6",
+  1864
+ ],
+ "records/cobuilder/cb924/srh_fault_boundary_replay.py": [
+  "45d5e0dbb3dee45c69a05c5a84ea54ed97b0f134",
+  1972
+ ],
+ "records/cobuilder/cb853/sync_walk.py": [
+  "b0920f0cb0062bb3226ea3138d64907408a09053",
+  6158
+ ],
+ "records/cobuilder/cb853/verify_conscious_viii.py": [
+  "4edd894838b05aa26cd70cd30d8a79e3b42826ae",
+  3294
+ ],
+ "records/cobuilder/cb846/fibre_pair.py": [
+  "7379dd7acf62443f6c62eca471aa79c19cae9845",
+  4326
+ ],
+ "records/cobuilder/cb846/verify_vortex_vii.py": [
+  "3e1cfc3f6c6eb052018b119c15272dd085051001",
+  2448
+ ],
+ "records/cobuilder/cb876/lift_law.py": [
+  "cd717e9261a469629a2d52bdfe3264bc58d7fa60",
+  4072
+ ],
+ "records/cobuilder/cb876/verify_vacuum_i.py": [
+  "361c8f2b215dda637c736be93d09871db3598236",
+  5668
+ ],
+ "records/cobuilder/cb850/forgetting_observer.py": [
+  "e2ae92fb286653c948ab1fa7aff184c67472af2c",
+  4652
+ ],
+ "records/cobuilder/cb850/verify_conscious_iii.py": [
+  "a4e7e604ad6a188b979890d0f18769d4f6aba3a6",
+  5088
+ ],
+ "records/cobuilder/cb828/verify_physics_i.py": [
+  "edf949aba262d921806aaeee59f5159573531367",
+  1744
+ ],
+ "records/cobuilder/cb828/quantum_companion.py": [
+  "a7739c23a5a48599b3e9bb052d21e6db64286216",
+  3973
+ ],
+ "records/cobuilder/backlog-replay-cb820/verify_chatgpt_dec24b.py": [
+  "7c9c582aef4dbdb15c0f4f0e47a31c01f50428ae",
+  4636
+ ],
+ "records/cobuilder/cb898/apply.py": [
+  "1f7ef1a2bf0fc5bbd36f7007a6f7b1177888d977",
+  7925
+ ],
+ "records/cobuilder/cb898/omegageometria.py": [
+  "06b794bc9be4a7701fcaf7feb4f6a43d113f81de",
+  6854
+ ],
+ "records/cobuilder/cb831/locking.py": [
+  "b241d1f9d135b3cea186420978c4416aa74ca82b",
+  3411
+ ],
+ "records/cobuilder/cb831/weil_spectrum.py": [
+  "8bf59cb93422b11f04d1ded80359afb9bb66a4ce",
+  1161
+ ],
+ "records/cobuilder/cb831/verify_iiie.py": [
+  "8630af9d08b1bec74588979c1ab5601b034c559f",
+  1736
+ ],
+ "records/cobuilder/cb923/language_census_replay.py": [
+  "902b1096c2e9887791052b84be4024ef87ec812c",
+  1135
+ ],
+ "records/cobuilder/cb923/math_audit_replay.py": [
+  "4a75add55b70f23e642e6bbac223fb24f4c469f7",
+  1419
+ ],
+ "records/cobuilder/cb923/srh_replay.py": [
+  "74aefc153cabd7bc5d7c37175c9c0ab4e0e77b8a",
+  3904
+ ],
+ "records/cobuilder/cb910/k_check.py": [
+  "42c4c0ab7564bfcafa98907e98a4b66f100bb40b",
+  1815
+ ],
+ "records/cobuilder/cb910/omega_concord.py": [
+  "a373234717639d0cfa24e29605d7d57129789a56",
+  7609
+ ],
+ "records/cobuilder/cb905/pack_layers.py": [
+  "4f49b837420a2fefc4aed1d1b810543f4b9fddc0",
+  7345
+ ],
+ "records/cobuilder/cb905/xiii_bound.py": [
+  "98b479f886d43d4499656ccceb5e6a6ba60a4444",
+  2848
+ ],
+ "records/cobuilder/cb905/integration_inventory.py": [
+  "17f24e5afcfde692dcc9a6641681f6b33a0a406b",
+  6563
+ ],
+ "records/cobuilder/cb905/conflict_register.py": [
+  "b99e3348bfc2fd587c85aeef62c52531678e2c76",
+  8013
+ ],
+ "records/cobuilder/cb905/website_math_replay.py": [
+  "91b07ab55ce882ff6f4bb0ad0552cb418ad8c7f6",
+  5811
+ ],
+ "records/cobuilder/cb903/rev452_tests.py": [
+  "9b268b2388f2fd6851001235aea52152f0731e63",
+  4483
+ ],
+ "records/cobuilder/cb903/stability.py": [
+  "054669a2ffc19634c2e6a6853161d2716f3dd698",
+  11435
+ ],
+ "records/cobuilder/cb903/verify_matter.py": [
+  "aef1f04f4773dca23f12a0ddd062cff54ff074a9",
+  6006
+ ],
+ "records/cobuilder/cb903/canonical_reference_rev452_proposed.py": [
+  "74b300246b58c5767f4e38f9085cf290a1f0051d",
+  68144
+ ],
+ "records/cobuilder/cb903/verify_selection.py": [
+  "3f5803df9b0b8aae056d1e604b289c5b34174323",
+  3306
+ ],
+ "records/cobuilder/cb854/verify_conscious_ix.py": [
+  "0af2678a37589a0262810133aa2e63b7ee230e57",
+  4801
+ ],
+ "records/cobuilder/cb854/audit_sweep.py": [
+  "b61ce023a5d72dfbfca593647eb067c8bec16737",
+  6358
+ ],
+ "records/cobuilder/cb852/verify_conscious_vi_vii.py": [
+  "dc20bb233e4176226dcafcaf410c0d0722984582",
+  3690
+ ],
+ "records/cobuilder/cb852/r65_all_depths.py": [
+  "099a258806d46a7822e267b5644fc46c80057d4e",
+  9664
+ ],
+ "records/cobuilder/cb882/pulses.py": [
+  "afd2feca4e2e63d828c0b0190e263679b5e87cf9",
+  7049
+ ],
+ "records/cobuilder/cb882/verify_matter_ii.py": [
+  "5bb63cd38073902af48f20c47f0d4218830421af",
+  2815
+ ],
+ "records/cobuilder/cb882/padic_matter.py": [
+  "5d55c70bc0343343ea2f8ce07cb54742b94df417",
+  5089
+ ],
+ "records/cobuilder/cb882/verify_matter_iii.py": [
+  "5f95b0691378d0de6d56b3c946074088aeefdb82",
+  5311
+ ],
+ "records/cobuilder/cb932/phase_tower_and_recovery_replay.py": [
+  "4f83ddcfc8abeac8609ac908cb1dafffd60a01f9",
+  2109
+ ],
+ "records/cobuilder/cb826/verify_cb826.py": [
+  "6520748e1fd83c927a40cb305adf2ba4140cbfde",
+  9549
+ ],
+ "records/cobuilder/cb826/coupled_census_81.txt": [
+  "364815069a74aa6069f116593a3d2eec8c2f56fb",
+  519
+ ],
+ "records/cobuilder/verification/claude-coverage-receipts-2026-12-16.json": [
+  "48d2aa3d05c06b5b1522a9d1719d8f9f34795cd8",
+  336428
+ ],
+ "records/cobuilder/cb863/eps_record_law.py": [
+  "6105a2c9737b7ce50d4d21fbec473809fc041ffc",
+  4753
+ ],
+ "records/cobuilder/cb863/verify_agency_i.py": [
+  "ac4bd77e60fd13988959d417816d9cd867d7db04",
+  3251
+ ],
+ "records/cobuilder/cb833/verify_iiig_iiih.py": [
+  "12cd9f6a0d41fb3507c353ed1c09900a7d0daaad",
+  2961
+ ],
+ "records/cobuilder/cb833/verify_iiii.py": [
+  "4d1c24c52542a1a6b9514636796a191b8728962d",
+  957
+ ],
+ "records/cobuilder/cb833/counterparts.py": [
+  "ec6f6e48f63a3f80c40796cf1ea3176fbc79016c",
+  7051
+ ],
+ "records/cobuilder/cb862/eps_records.py": [
+  "305db7194c9ad3347aa6336883350dee028b5fc2",
+  4681
+ ],
+ "records/cobuilder/cb885/disclination_sat.py": [
+  "fe8d3edadeb120f83bc063eb1bc706afea30248f",
+  4275
+ ],
+ "records/cobuilder/cb885/verify_matter_vi.py": [
+  "1133495b4cfea7fae2ce964d3baaad1750a0cb9c",
+  2249
+ ],
+ "records/cobuilder/cb868/verify_invention_i.py": [
+  "11f08a3da91463d5f8a2100dbbb2c548bb39b8a0",
+  3181
+ ],
+ "records/cobuilder/cb868/w5_residual.py": [
+  "fafadc9e7895ad253d84996e0b3e4223f3d0db97",
+  4445
+ ],
+ "records/cobuilder/cb851/verify_conscious_v.py": [
+  "254413ebaf8cb3446461faada243636b67b9e7e3",
+  5555
+ ],
+ "records/cobuilder/cb851/forgetting_depth4.py": [
+  "7619ba8da45c4ba0ba4b62fb6d58d32a22b3cb09",
+  4214
+ ],
+ "records/cobuilder/cb851/pair_access.py": [
+  "c7d640ebe43bc3e54a3ea04cd0cacbe01787d060",
+  3264
+ ],
+ "records/cobuilder/cb851/verify_conscious_iv.py": [
+  "832e2b3dffbc3bb4e188809d179c47613722adcf",
+  2812
+ ],
+ "records/cobuilder/cb900/c2_symmetry.py": [
+  "dd12c38da26020ea8063f55a5b06edf254d40419",
+  5165
+ ],
+ "records/cobuilder/cb900/c6_w1_recheck.py": [
+  "031c5d0e7a445de3145421292228b8e522364af2",
+  1069
+ ],
+ "records/cobuilder/cb900/c3_c5.py": [
+  "2e6d6c4148ca736bbba4b47e6aec79ea2285f67d",
+  6259
+ ],
+ "records/cobuilder/cb900/c1_audio.py": [
+  "e5a881f00bceaea5bd503330f5ad5cd09a7f9b0f",
+  4716
+ ],
+ "records/cobuilder/cb900/c1c_selfcheck.py": [
+  "8908b26054e181bc2c13c60e7e2ea4ac9e09ee62",
+  1157
+ ],
+ "records/cobuilder/cb900/c1b_mismatch.py": [
+  "d58f9f99b58ad2c1e04afe168dc32d8df112f0f2",
+  1388
+ ],
+ "records/cobuilder/cb845/pair_bent.py": [
+  "ce7d08092192b99459918d0c553ec3fb04cbc89e",
+  4597
+ ],
+ "records/cobuilder/cb869/vortex_native.py": [
+  "e9a4b3169fdd0365a564beb302768a9b2ec03472",
+  6265
+ ],
+ "records/cobuilder/cb934/CONSOLIDATED_BACKLOG_REPORT.md": [
+  "f83ce25800b03a4b21b4d72111e663139201a0b9",
+  10428
+ ],
+ "records/cobuilder/cb934/backlog_census.py": [
+  "682ed673424993cf6aaed0fba9b09f0e2985aa91",
+  6695
+ ],
+ "records/cobuilder/cb934/backlog_census.json": [
+  "cc4fe3d778a885a7ff84d2e497ed285901a94cc7",
+  48076
+ ],
+ "records/cobuilder/cb895/verify_geometry_i.py": [
+  "db1ce32d207efd523c6f1e5fd209a1ffdbb4472a",
+  9222
+ ],
+ "records/cobuilder/cb925/geometrical_intelligence_replay.py": [
+  "18714fae0026a3c6f1ed7f4bcc56a93126fa9f6f",
+  4123
+ ],
+ "records/cobuilder/cb906/r148.py": [
+  "44e79460b15bfff865ae930b8e0c79af26ec8c7d",
+  3329
+ ],
+ "records/cobuilder/cb906/atlas_build.py": [
+  "1ef79c8c4cbd18d8e50f0e544408f6446e780e89",
+  5843
+ ],
+ "records/cobuilder/cb906/layers_l0_l4.py": [
+  "cd736384b38048e04325d4b9e2cfccd36b3ac34e",
+  6152
+ ],
+ "records/cobuilder/cb906/research_register.py": [
+  "150d18183656d99a066451e0e768690fd6a18d02",
+  4829
+ ],
+ "records/cobuilder/cb860/verify_memory_ii.py": [
+  "b121499e241146d39684666f72a387ebd0598b77",
+  2043
+ ],
+ "records/cobuilder/cb860/memory_strata.py": [
+  "fc8a5f7564c92cc09e2dfaf1a47d00cda6fc5d65",
+  5006
+ ],
+ "records/cobuilder/cb896/practical.py": [
+  "81dc8f51c6f9092a06641b9a95b6cd82ebf8953c",
+  9059
+ ],
+ "records/cobuilder/cb896/verify_geometry_iii.py": [
+  "c37f379c00f5fd8971ec315bd799af0263b17280",
+  3702
+ ],
+ "records/cobuilder/cb874/selection.py": [
+  "5ee6312c86e14edb2bc229f1a3bd299e24ac91f4",
+  5556
+ ],
+ "records/cobuilder/cb874/verify_locality_i.py": [
+  "ab9601912eb8a9807af14685c5a721831653279b",
+  4033
+ ],
+ "records/cobuilder/cb847/observer.py": [
+  "1efdd135fe09f3e394c49f21e87cd7044acc5bc2",
+  3193
+ ],
+ "records/cobuilder/cb847/verify_vortex_viii.py": [
+  "d59e413ca27500feac77934f471c62f11c870010",
+  2927
+ ],
+ "records/cobuilder/cb847/fibre_mechanism.py": [
+  "337c879365e2de6b66a7236be55784fcf33d95ab",
+  4594
+ ],
+ "records/cobuilder/cb847/verify_participation_95.py": [
+  "24a0585c78c35ec1199c181beb060b25c77d2628",
+  1411
+ ],
+ "records/cobuilder/cb857/verify_genesis_conscious_x.py": [
+  "d7c51309c0512280fcc56dc2b7048e210ee0002e",
+  6637
+ ],
+ "records/cobuilder/cb857/fibre20_all_depths.py": [
+  "b0d86f8cf5b780cdfd2545deea057ef994128d99",
+  8147
+ ],
+ "records/cobuilder/cb857/verify_genesis_ii.py": [
+  "d9f2e563cd8a08024a11471bb00b9ea8c416389c",
+  2507
+ ],
+ "records/cobuilder/cb839/verify_equate_xi_xii.py": [
+  "dde4e41f2fd49547107b7cc552a60ec8798ad502",
+  5625
+ ],
+ "records/cobuilder/cb839/solenoid.py": [
+  "9116ee426a87b48154119864893ffbae57216e08",
+  3827
+ ],
+ "records/cobuilder/cb839/verify_equate_xiii.py": [
+  "0e78f9c1e400137a8d96575e84896c4e784ce9f2",
+  2178
+ ],
+ "records/cobuilder/cb878/energy_search.py": [
+  "ea861e4bdd4151ab6f5778ddf4f7b99da7c6a652",
+  2018
+ ],
+ "records/cobuilder/cb878/verify_vacuum_iii.py": [
+  "4fcfecad79053b65eb605540dfe2e9c43c456229",
+  5081
+ ],
+ "records/cobuilder/cb842/verify_vortex_ii.py": [
+  "539fff9e308dd44f041502d3f870073b4f95fc9f",
+  2725
+ ],
+ "records/cobuilder/cb842/quantum_tower.py": [
+  "ed371887bf48b7a4b25705e74e3580a9f361a4a8",
+  4282
+ ],
+ "records/cobuilder/navigations/2026-12-04_SRCAS_transplanckian.md": [
+  "5d87cecf02cf79222a671dc47035ea25bbb94ea0",
+  11670
+ ],
+ "records/cobuilder/cb867/w1_proof.py": [
+  "1561ee928565628ed5024ec6fe0c371e1270cd5c",
+  7415
+ ],
+ "records/cobuilder/cb866/verify_learning_i.py": [
+  "8f78db1517d0af570d3072270a4a5add2e84efbb",
+  2355
+ ],
+ "records/cobuilder/cb866/eps_law_proof.py": [
+  "4a151d68eaf016e333302dc44781557bfebcd267",
+  6945
+ ],
+ "records/cobuilder/cb891/mappings.py": [
+  "00928e7114746591a72de9964819589d4fc1e162",
+  12700
+ ],
+ "records/cobuilder/cb891/verify_completion_ii.py": [
+  "f17bedde0e4cd3fe5d9755ba106f1433a79ec717",
+  3178
+ ],
+ "records/cobuilder/cb881/ray_check.py": [
+  "c9e6f07a6657b64a367c4f51a54ecd5659e7ad2f",
+  1121
+ ],
+ "records/cobuilder/cb881/matter_checks.py": [
+  "4c03584c8285c7347240c6f858ab7e7889b41031",
+  4887
+ ],
+ "records/cobuilder/cb892/measurement.py": [
+  "43b8a94c54348a881484b42a02e5abaa48fa0fd0",
+  9432
+ ],
+ "records/cobuilder/cb829/verify_cb829.py": [
+  "11fdecd607a69703f0eff24e03399efa45c74832",
+  6546
+ ],
+ "records/cobuilder/cb877/verify_vacuum_ii.py": [
+  "b0c9fd704703b0eeb54572e55f31f78e808ad871",
+  4321
+ ],
+ "records/cobuilder/cb877/vacuum_survey.py": [
+  "ed74e9cb78801cdef5f2226b144d1b60243e4e4c",
+  3536
+ ],
+ "records/cobuilder/cb848/record_erasure.py": [
+  "a87d9a316c6ed581309206af178e1aeddb663540",
+  3760
+ ],
+ "records/cobuilder/cb848/verify_conscious_i.py": [
+  "881111e77f7615fbdaa4b0670f94cf2ff261a92e",
+  2159
+ ],
+ "records/cobuilder/cb870/verify_fusion_i.py": [
+  "1dfbb4482f6f676aedc2cf1ce30c216e9acea148",
+  3594
+ ],
+ "records/cobuilder/cb870/degree_law_depth.py": [
+  "470e2b4a2045464bba352caa4768de82780d664b",
+  3867
+ ],
+ "records/cobuilder/cb911/concord_duality.py": [
+  "669d462a89a0bbd1e1d3a8a89483c993ce670ac4",
+  3101
+ ],
+ "records/cobuilder/cb911/reconciliation.py": [
+  "0c26b8e3e8385b82a4e80b6a517f8afc12bd7cb3",
+  8855
+ ],
+ "records/cobuilder/cb911/js_dependency_audit.py": [
+  "fe31117250d80a17f886b18f1a47ebda3f568a67",
+  2247
+ ],
+ "records/cobuilder/cb911/m158_restoration.py": [
+  "60d5e56d970b112b5ab5a8936f4064fd33028c19",
+  4847
+ ],
+ "records/cobuilder/cb864/verify_agency_ii.py": [
+  "a8fbb526ba221afeae3d5a57ba5179df6a579e28",
+  5809
+ ],
+ "records/cobuilder/cb930/r166_r170_replay.py": [
+  "16e9b15d12849dba693b9cf4f7490eb67dea303a",
+  3586
+ ],
+ "records/cobuilder/cb930/optimal_living_replay.py": [
+  "d1683e514d8c56bf01b40f1afb968d5a2ce69297",
+  3223
+ ],
+ "records/cobuilder/cb930/OPTIMAL_LIVING_INSTRUMENTS.md": [
+  "97ca7aab50a8556c602323eb06d63587402a8ccb",
+  4585
+ ],
+ "records/cobuilder/cb840/verify_equate_xiv.py": [
+  "8c98dc88b6d72758278a1cbebaacf2ec1c8a27cd",
+  1977
+ ],
+ "records/cobuilder/cb840/verify_equate_xv.py": [
+  "87b3d30123e7194362d4d3b8d725f725f98fcc82",
+  2563
+ ],
+ "records/cobuilder/cb888/floquet_chain.py": [
+  "cba07ce4a2182006d358d45df52ccc70d89a4c49",
+  5170
+ ],
+ "records/cobuilder/cb849/coarse_records.py": [
+  "58d50ff26dcf7d7e6379997c89fc8117544b3e81",
+  3598
+ ],
+ "records/cobuilder/cb849/verify_conscious_ii.py": [
+  "7110c6eb1886918e339492b994ac6c40e5df4cdf",
+  4420
+ ],
+ "records/cobuilder/cb933/up_series_recompute.py": [
+  "cd4e2542ec89b7bfbf9d3ecf1a97d5b62ebda274",
+  3670
+ ],
+ "records/cobuilder/cb865/verify_agency_iii_iv_memory_iv.py": [
+  "c9bf552bbf62d7271d794961a27ccd0f501e5bc4",
+  5969
+ ],
+ "records/cobuilder/cb865/bit_ring.py": [
+  "7897065815cc62d5172c2b7276c7d0cf8c507dc4",
+  2708
+ ],
+ "records/cobuilder/cb859/verify_relation_ii.py": [
+  "ba619be4bc1871499d3a0a9325042e734a846e1d",
+  3485
+ ],
+ "records/cobuilder/cb859/verify_genesis_iv_relation_i.py": [
+  "3bd171d6581296cc3a1d6feff25a1dc87501820a",
+  4646
+ ],
+ "records/cobuilder/cb859/finite_environment.py": [
+  "5886b6d419194efc3d1a829a0384950009ebdf1f",
+  4230
+ ],
+ "records/cobuilder/cb834/verify_equate_ii.py": [
+  "029794af13e9221f6c30095ad7e2a0028b2cbe5a",
+  3020
+ ],
+ "records/cobuilder/cb834/anharmonic.py": [
+  "2e95d1a8cecb802392dc05e093cd454903253c33",
+  5149
+ ]
+}
