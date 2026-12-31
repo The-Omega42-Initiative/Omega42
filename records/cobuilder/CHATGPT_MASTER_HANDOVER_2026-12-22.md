@@ -1,3 +1,6 @@
+# 31 December — temporal phase obstruction
+Continuous circle characters of native inverse-limit time factor through finite depth; exact compatible antipodal family has four base choices, no faithful adjacent pair. See ../investigation_archive/2026-12-31_phase_tower_obstruction.md. Do not identify inverse limit with real circle. Native absolute phase remains open; prioritize package and matched trials.
+
 # 31 December — R166 checkpoint
 Direct centralizer E proof via 27 cubes,117 lines, rank23, nullity3; full G+ centralizer trivial. See ../investigation_archive/2026-12-31_exceptional_centralizer.md. Independent review pending; native selection remains open.
 
