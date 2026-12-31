@@ -1,0 +1,25 @@
+GATE PASS G1 checksums 54 files
+GATE PASS G2 dependency closure (standard library, plus the declared optional dependencies of ΩGEOMETRIA) 
+GATE PASS G3 host assimilation: evaluate.py selftest 
+GATE PASS G0 required inventory: every test the package declares is present 12 tests
+GATE PASS G4 verify_and_test.py CB802 selftest exited successfully; not full qualification
+GATE PASS G4 actual_engine_test.py Actual engine acceptance controls complete
+GATE PASS G4 stress_test.py STRESS SUMMARY {"passed": 11, "total": 11}
+GATE PASS G4 strict_gateway_test.py GATE PASS actual positive; 14 negatives zero engine invocations
+GATE PASS G4 native_economy_test.py ECONOMY 16/16
+GATE PASS G4 network_geometry_test.py NETWORK total 120 faults 409 zero errors; ambiguity witnessed
+GATE PASS G4 network_noise_test.py NOISE 64 1/1000000000 TP FP FN TN 44 0 116 2400 finite intervals 862 total 2560
+GATE PASS G4 network_excitation_test.py EXCITE 64 1/1000000000 [[48, 0], [160, 0]]
+GATE PASS G4 network_budget_test.py BUDGET 64 1/1000000000 sites 3 lower 4096/41523861603 counts [[45, 0], [160, 0], [160, 0]]
+GATE PASS G4 network_graph_test.py GRAPH 36 [[48, 0], [48, 0], [48, 0]] sites 55 uniform 432
+GATE PASS G4 adinkra_geometry_test.py ADINKRA PASS
+GATE PASS G4 instruments/instruments_selftest.py {"instrument_tests": 22, "failed": 0, "skipped": []}
+GATE PASS G5 geometry-first trace: valid request executes through the gateway S0 INTAKE > S2 OmegaNATIVE > S3 OmegaBASIS > S4-S5 OBSERVE/RECONSTRUCT > S6 VERIFY > S7 OmegaANCHOR
+GATE PASS G6 gateway refuses {"op":"investigate","params":{"depth":3,"mode":" 
+GATE PASS G6 gateway refuses {"op":"investigate","params":{"depth":9,"mode":" 
+GATE PASS G6 gateway refuses not json 
+GATE PASS G7 version and state declared 0.5.5-development
+GATE PASS G8 attribution follows the privacy rule 
+GATE PASS G11 the worked examples reproduce exactly 
+GATE PASS G9 fail-fast integrity: a changed engine file stops execution 
+{"passed": 24, "total": 24, "state": "READY FOR SCOPED EXTERNAL EVALUATION", "not": "NOT INDEPENDENTLY QUALIFIED"}
