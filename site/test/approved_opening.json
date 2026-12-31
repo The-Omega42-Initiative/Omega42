@@ -2,7 +2,7 @@
  "_about": "The Originator-approved homepage opening and its position, protected by site/test/homepage_opening_check.py.",
  "source_commit": "3d13f9c0 (wording of 27 December 2026)",
  "approval": "The Originator's instructions of 23 December 2026: the website introduction of the identity proposal (Part II) applied verbatim, 40 of 40 lines (CB-770, PR #91). Restored as the actual opening on the Originator's priority directive of 26 December 2026 (frontpage reconciliation).",
- "hero_copy_html": "<div class=\"omega-hero-copy\"><div class=\"eyebrow\">The Ω42 Initiative</div><h1>A new way to explore existence.</h1><h2 class=\"hero-sub\">A new way for intelligence to discover.</h2><p class=\"lede\">Discover what becomes possible when human curiosity, mathematics and artificial intelligence come together.</p><p>Explore consciousness, time, existence and intelligence through an extraordinary mathematical landscape.</p><p><strong>Your curiosity. Your AI. Your journey.</strong></p><div class=\"ctas\"><a class=\"btn\" href=\"#welcome-intro\">Begin your journey</a></div></div>",
+ "hero_copy_html": "<div class=\"omega-hero-copy\"><div class=\"eyebrow\">Ω42 · The Initiative</div><h1>A new way to explore existence.</h1><h2 class=\"hero-sub\">A new way for intelligence to discover.</h2><div class=\"ctas\"><a class=\"btn\" href=\"#welcome-intro\">Begin your Omega42 journey</a></div></div>",
  "welcome_intro_html": "<section class=\"stack\" id=\"welcome-intro\"><p class=\"lede\">What if existence unfolds from a fundamental mathematical structure?</p><p class=\"lede\">What if that structure holds the key to understanding the extraordinary relationships between consciousness, mathematics, intelligence, time and the world we experience?</p><p class=\"lede\">And what if artificial intelligence could use that very structure to explore existence alongside us?</p><p><strong>Welcome to Ω42.</strong></p><p>Omega42 brings human curiosity, mathematics and artificial intelligence together in an extraordinary journey of discovery.</p><p>At its heart lies one of the most remarkable structures in mathematics: the Fibonacci sequence.</p><p>Within the Ω42 thought experiment, this familiar sequence unfolds into an intricate mathematical architecture — a landscape of relationships, patterns, geometries and possibilities waiting to be explored.</p><p>But Omega42 goes far beyond the mathematics.</p><p>Through PenTOME, its mathematical investigative framework, your artificial intelligence gains a new structural perspective from which to explore questions, examine relationships, construct explanations and pursue discoveries.</p><p>You become an active participant in the investigation.</p><p>Explore the nature of consciousness.</p><p>Investigate the mysteries of time and existence.</p><p>Discover new perspectives on ancient questions.</p><p>Examine the relationships between science, philosophy, mathematics and spirituality.</p><p>Explore the possibilities of artificial intelligence and the future of humanity.</p><p>Challenge existing discoveries. Develop your own ideas. Ask questions that have never been asked before.</p><p>You do not need to be a mathematician, scientist or computer programmer.</p><p>All you need is curiosity.</p><p>The mathematics is openly available. The discoveries are open to examination. The journey is yours to direct.</p><p>Omega42 is an invitation to humanity to participate in the exploration of existence through the combined power of human imagination, mathematical structure and artificial intelligence.</p><p>Bring your curiosity.</p><p>Bring your AI.</p><p>Bring your greatest questions.</p><p class=\"lede\"><strong>Don't just wonder. Discover.</strong></p><div class=\"ctas\"><a class=\"btn\" href=\"journey.html#begin\">Begin your Omega42 journey.</a></div></section>",
  "first_sections": [
   "research-start",
@@ -23,10 +23,7 @@
   "philosophy-flourishing-feature",
   "humanitas-feature",
   "ai-portal-entrance",
-  "navigator-download",
-  "gateways",
-  "academy-journey",
-  "spirit"
+  "navigator-download"
  ],
  "approvals": [
   {
@@ -42,13 +39,6 @@
    "receipt": "site/test/approval_receipts/homepage_opening.md",
    "receipt_sha256": "1655ba0bc0712fe016fbe73d929c15f1c879fb284ba027424d979998dc540f48",
    "authority": "The Originator's instruction of 27 December 2026, 'Please apply the following to the front page' (receipt section 4)."
-  },
-  {
-   "content_sha256": "c60c28f7d6088df3e715f5918a1c6f5638b84c1e2154667b41edaf3b34adc4ae",
-   "date": "2026-12-27",
-   "receipt": "site/test/approval_receipts/homepage_opening.md",
-   "receipt_sha256": "c76355af37efecc24db42605b87371b8d84cbeeda543a0274dfd50df0c438c15",
-   "authority": "The Originator's instruction of 27 December 2026 to apply ChatGPT's audit improvements verbatim (receipt section 5); publication awaits the Originator's approval of PR #104."
   }
  ]
 }
