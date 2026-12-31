@@ -1,0 +1,28 @@
+const z=[0,0],one=[1,0],w=[[1,0],[0,1],[-1,-1]],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],neg=a=>[-a[0],-a[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]-a[1]*b[1]],con=a=>[a[0]-a[1],-a[1]],sum=a=>a.reduce(add,z),eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],mod=x=>(x%3+3)%3;
+const M=f=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>f(i,j))),ma=(A,B)=>M((i,j)=>add(A[i][j],B[i][j])),mm=(A,B)=>M((i,j)=>sum([0,1,2].map(k=>mul(A[i][k],B[k][j])))),star=A=>M((i,j)=>con(A[j][i])),tr=A=>sum([0,1,2].map(i=>A[i][i])),det=A=>sum([0,1,2].flatMap(i=>[mul(mul(A[0][i],A[1][(i+1)%3]),A[2][(i+2)%3]),neg(mul(mul(A[0][i],A[1][(i+2)%3]),A[2][(i+1)%3]))]));
+const F=Array.from({length:27},(_,i)=>[i%3,Math.floor(i/3)%3,Math.floor(i/9)]),id=a=>a[0]+3*a[1]+9*a[2],plus=(a,b)=>a.map((x,i)=>mod(x+b[i])),W=(p,q)=>M((i,j)=>i===mod(j+p)?w[mod(2*p*q+q*j)]:z);
+
+const h=a=>[mod(-a[1]),mod(a[1]-a[2]),mod(a[0]+a[2])],H=F.map(a=>id(h(a))),dual=F.map(a=>F.findIndex(b=>F.every((v,i)=>mod(a.reduce((s,x,j)=>s+x*v[j],0))===mod(b.reduce((s,x,j)=>s+x*F[H[i]][j],0))))),minus=a=>id(F[a].map(x=>mod(-x)));
+const V=F.map(([a,b,c])=>Array.from({length:3},(_,k)=>k===c?W(b,mod(-a)):M(()=>z)));
+const va=(x,y)=>x.map((A,i)=>ma(A,y[i])),N=x=>sum([...x.map(det),neg(tr(mm(mm(x[0],x[1]),x[2])))]),pol=(x,y,z0)=>sum([N(va(va(x,y),z0)),neg(N(va(x,y))),neg(N(va(x,z0))),neg(N(va(y,z0))),N(x),N(y),N(z0)]);
+const roots=[one,w[2].map(x=>-x),w[1],[-1,0],w[2],[0,-1]],rep=F.map((_,i)=>Math.min(i,minus(i))),reps=[...new Set(rep)].slice(1),row=(a,b,c)=>{let v=Array(13).fill(0);for(let i of [a,b,c]){if(i)v[reps.indexOf(rep[i])]+=i===rep[i]?1:-1;let j=dual[i];if(j)v[reps.indexOf(rep[j])]-=j===rep[j]?1:-1}return v};
+let equations=[],bad=0,nonzero=0;for(let a=0;a<27;a++)for(let b=a;b<27;b++){let c=id(F[a].map((x,i)=>mod(-x-F[b][i])));if(c<b)continue;let u=pol(V[a],V[b],V[c]),v=pol(V[dual[a]],V[dual[b]],V[dual[c]]);if(eq(u,z)&&eq(v,z))continue;nonzero++;let k=roots.findIndex(t=>eq(mul(u,t),v));if(k<0){bad++;continue}equations.push([...row(a,b,c),k])}
+function solve(p){let A=equations.map(r=>r.map(x=>(x%p+p)%p)),rank=0,piv=[];for(let j=0;j<13;j++){let i=A.findIndex((r,i)=>i>=rank&&r[j]);if(i<0)continue;[A[i],A[rank]]=[A[rank],A[i]];let inv=A[rank][j];A[rank]=A[rank].map(x=>x*inv%p);for(let k=0;k<A.length;k++)if(k!==rank){let f=A[k][j];A[k]=A[k].map((x,l)=>(x-f*A[rank][l]+p*p)%p)}piv.push(j);rank++}let inconsistent=A.some(r=>r.slice(0,13).every(x=>!x)&&r[13]);let x=Array(13).fill(0);piv.forEach((j,i)=>x[j]=A[i][13]);return {rank,inconsistent,x}}
+let s2=solve(2),s3=solve(3),phase=s2.x.map((x,i)=>[0,1,2,3,4,5].find(k=>k%2===x&&k%3===s3.x[i]));text({nonzero,bad,s2,s3,phase,verified:equations.filter(r=>((r.slice(0,13).reduce((s,x,i)=>s+x*phase[i],0)-r[13])%6+6)%6===0).length,total:equations.length,dual});
+
+const phaseOf=i=>i===0?0:((i===rep[i]?1:-1)*phase[reps.indexOf(rep[i])]+6)%6;
+const D=F.map(a=>V.reduce((s,v,i)=>va(s,v.map(A=>A.map(row=>row.map(x=>mul(x,mul(roots[phaseOf(i)],w[mod(a.reduce((s,x,j)=>s+x*F[i][j],0))])))))),Array.from({length:3},()=>M(()=>z))));
+let tensor=Array.from({length:27},()=>Array.from({length:27},()=>Array(27).fill(0))),coeff={},checks=0;const key=(a,b,c)=>[a,b,c].sort((x,y)=>x-y).join(",");
+for(let a=0;a<27;a++)for(let b=a;b<27;b++)for(let c=b;c<27;c++){let v=pol(D[a],D[b],D[c]);if(v[1])throw Error("nonreal");coeff[key(a,b,c)]=v[0];for(let t of [[a,b,c],[a,c,b],[b,a,c],[b,c,a],[c,a,b],[c,b,a]])tensor[t[0]][t[1]][t[2]]=v[0]}
+let repsC=[];let seen=new Set();for(let k of Object.keys(coeff)){if(seen.has(k))continue;let t=k.split(",").map(Number),orbit=new Set();for(let j=0;j<13;j++){for(let a of F){let k2=key(...t.map(i=>id(plus(F[i],a))));if(coeff[k2]!==coeff[k])throw Error("covariance "+k+" "+k2);checks++;orbit.add(k2)}t=t.map(i=>H[i])}for(let k2 of orbit)seen.add(k2);let [a,b,c]=k.split(",").map(Number);repsC.push([k,orbit.size,coeff[k]/(a===c?6:a===b||b===c?2:1)])}
+const sharp=x=>tensor.map(A=>A.reduce((s,row,i)=>s+row.reduce((t,v,j)=>t+v*x[i]*x[j],0),0));let seed=42,rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed>>>16)%3-1};let adj=0;for(let n=0;n<32;n++){let x=F.map(rand),y=sharp(x),q=sharp(y),v=x.reduce((s,a,i)=>s+a*y[i],0); // sharp actual = 9/(2*27^3) tensor contraction = 1/4374
+// q /4374^3 = N(x)*x = v/(6*27^3)*x; use BigInt for equality
+for(let i=0;i<27;i++){if(!Number.isSafeInteger(q[i]))throw Error("unsafe");if(BigInt(q[i])*BigInt(6*19683)!==BigInt(v)*BigInt(x[i])*4374n**3n)throw Error("adjoint");adj++}}
+text({repsC,checks,adj,seen:seen.size});
+
+const unit=F.map(()=>1),basis=F.map((_,i)=>F.map((_,j)=>+(i===j))),dot=(x,y)=>x.reduce((s,v,i)=>s+v*y[i],0),S=x=>x.reduce((s,v)=>s+v,0);
+// product scaled by 4374: polarized adjoint term plus trace terms
+const prod=(x,y)=>tensor.map((A,k)=>A.reduce((s,row,i)=>s+row.reduce((t,v,j)=>t+v*x[i]*y[j],0),0)+243*(S(x)*y[k]+S(y)*x[k])+243*dot(x,y)-27*S(x)*S(y));
+let counts={unit:0,comm:0,trace:0,jordan:0,covariance:0};const check=(a,b,k)=>{if(a!==b||!Number.isSafeInteger(a)||!Number.isSafeInteger(b))throw Error(k+" "+a+" "+b);counts[k]++};
+for(let x of basis){let p=prod(unit,x);p.forEach((v,i)=>check(v,4374*x[i],"unit"));for(let y of basis){let p=prod(x,y),q=prod(y,x);p.forEach((v,i)=>check(v,q[i],"comm"));check(S(p),4374*dot(x,y),"trace");for(let perm of [H,F.map(a=>id(plus(a,F[1]))),F.map(a=>id(plus(a,F[3]))),F.map(a=>id(plus(a,F[9])))]){let q=prod(basis[perm[x.indexOf(1)]],basis[perm[y.indexOf(1)]]);p.forEach((v,i)=>check(v,q[perm[i]],"covariance"))}}}
+for(let n=0;n<64;n++){let x=F.map(rand),y=F.map(rand),xx=prod(x,x),a=prod(xx,prod(x,y)),b=prod(x,prod(xx,y));a.forEach((v,i)=>check(v,b[i],"jordan"))}text(counts);
