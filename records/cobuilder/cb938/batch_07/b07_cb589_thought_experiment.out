@@ -1,0 +1,4 @@
+N(Tx)=-N(x) on all 81: True
+O(Tx)=b mod 3: True
+observation histories classes: 9 (9 reduced pairs => 9 lifts each)
+lcm of orbit periods mod 9: 24

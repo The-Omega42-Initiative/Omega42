@@ -1,0 +1,12 @@
+== fibonacci_arithmetic_bridge.js
+[  { n: 4, v: 1, log10Expansion: 1.6719011219998299 },  { n: 12, v: 2, log10Expansion: 5.01570336599949 },  { n: 36, v: 3, log10Expansion: 15.04711009799847 },  { n: 108, v: 4, log10Expansion: 45.14133029399541 },  { n: 324, v: 5, log10Expansion: 135.4239908819862 },  { n: 972, v: 6, log10Expansion: 406.27197264595867 }]
+
+== fibonacci_multiprime_identity.js
+{ families: 4304, tests: 5614, collisions: 0 }
+
+== fibonacci_norm_identity.js
+[  { k: 1, q: 1, count: 4 },  { k: 1, q: 4, count: 4 },  { k: 1, q: 5, count: 4 },  { k: 1, q: 11, count: 4 },  { k: 1, q: 19, count: 4 },  { k: 1, q: 121, count: 4 },  { k: 1, q: 209, count: 4 },  { k: 2, q: 1, count: 12 },  { k: 2, q: 4, count: 12 },  { k: 2, q: 5, count: 12 },  { k: 2, q: 11, count: 12 },  { k: 2, q: 19, count: 12 },  { k: 2, q: 121, count: 12 },  { k: 2, q: 209, count: 12 },  
+
+== fibonacci_norm_shells.js
+{  allowed: 1828,  total: 4304,  first: [    [ '1', [Array] ],  [ '4', [Array] ],    [ '5', [Array] ],  [ '9', [Array] ],    [ '11', [Array] ], [ '16', [Array] ],    [ '19', [Array] ], [ '20', [Array] ],    [ '25', [Array] ], [ '29', [Array] ],    [ '31', [Array] ], [ '36', [Array] ],    [ '41', [Array] ], [ '44', [Array] ],    [ '45', [Array] ], [ '49', [Array] ],    [ '55', [Array] ], [ '59', [A
+

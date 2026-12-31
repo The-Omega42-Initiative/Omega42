@@ -1,0 +1,1 @@
+{"jointLinearGroup":72,"scalarIntersection":[[[1,0],0],[[8,0],12]],"jointOrbitSizes":[1,8,72],"offsetBank":19,"transportClosure":153,"returns":[19,1,1,1,9,1,1,1,9,1,1,1,19,1,1,1,9,1,1,1,9,1,1,1],"offsetPeriods":{"1":1,"8":8,"24":10}}

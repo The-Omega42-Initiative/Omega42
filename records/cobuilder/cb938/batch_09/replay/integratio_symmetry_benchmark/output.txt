@@ -1,0 +1,2 @@
+{"groups":[1,6,6,6,6,6,6,6,6,6,6,6,6,6,2],"checks":145800,"steps":120,"seeds":15,"fullUpdates":145800,"reducedUpdates":27000,"fullNeighborReads":874800,"reducedNeighborReads":162000,"asymmetricAccepted":false}
+exit=0 secs=1

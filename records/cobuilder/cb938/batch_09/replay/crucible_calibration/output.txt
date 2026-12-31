@@ -1,0 +1,2 @@
+[{"k":1,"m":3,"cases":24,"agree":24,"full":216,"compact":72},{"k":2,"m":9,"cases":24,"agree":24,"full":1944,"compact":72},{"k":3,"m":27,"cases":24,"agree":24,"full":17496,"compact":72},{"k":4,"m":81,"cases":24,"agree":24,"full":157464,"compact":72},{"k":5,"m":243,"cases":24,"agree":24,"full":1417176,"compact":72}]
+exit=0 secs=3

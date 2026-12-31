@@ -1,0 +1,12 @@
+{
+  cases: 829,
+  excluded: 195,
+  exact: 25251,
+  fullGreedy: 29400,
+  targetGreedy: 28185,
+  lookahead: 25605,
+  betterTarget: 398,
+  betterLookahead: 126,
+  zeroGainSolvable: 0,
+  work: [ 152532, 23784, 16596, 605306 ]
+}

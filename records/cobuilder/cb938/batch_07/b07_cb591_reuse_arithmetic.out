@@ -1,0 +1,4 @@
+1 batches reuse 1233 fresh 765
+2 batches reuse 1701 fresh 1530
+3 batches reuse 2169 fresh 2295
+break-even n=floor(V/d)+1 = 3

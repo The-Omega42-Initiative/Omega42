@@ -54,7 +54,7 @@ CB593 mutual cycles
    recomputed: [('P0010', 'P0011')]
 CB594 ledger entries / candidates
    stated: 593 / 232
-   recomputed: 593 / rows 232; own regex on claim+note 232; row IDs equal own hits: True
+   recomputed: 593 / rows 232; own regex on the ledger text and note fields 232; row IDs equal own hits: True
 CB595 open/agenda/avenues/held
    stated: 33/44/29/2
    recomputed: 33/44/29/2

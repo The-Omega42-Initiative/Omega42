@@ -1,0 +1,25 @@
+{
+  rows: [
+    { p: 2, inert: true, r: 3, anti: false },
+    { p: 3, inert: true, r: 8, anti: true },
+    { p: 5, inert: false, r: 20, anti: true },
+    { p: 7, inert: true, r: 16, anti: true },
+    { p: 11, inert: false, r: 10, anti: false },
+    { p: 13, inert: true, r: 28, anti: true },
+    { p: 17, inert: true, r: 36, anti: true },
+    { p: 19, inert: false, r: 18, anti: false },
+    { p: 23, inert: true, r: 48, anti: true },
+    { p: 29, inert: false, r: 14, anti: false },
+    { p: 31, inert: false, r: 30, anti: false },
+    { p: 37, inert: true, r: 76, anti: true },
+    { p: 41, inert: false, r: 40, anti: true },
+    { p: 43, inert: true, r: 88, anti: true },
+    { p: 47, inert: true, r: 32, anti: true },
+    { p: 53, inert: true, r: 108, anti: true },
+    { p: 59, inert: false, r: 58, anti: false }
+  ],
+  passing: [
+     3,  7, 13, 17, 23,
+    37, 43, 47, 53
+  ]
+}

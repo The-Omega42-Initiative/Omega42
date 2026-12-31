@@ -1,0 +1,22 @@
+{
+  allowed: 1828,
+  total: 4304,
+  first: [
+    [ '1', [Array] ],  [ '4', [Array] ],
+    [ '5', [Array] ],  [ '9', [Array] ],
+    [ '11', [Array] ], [ '16', [Array] ],
+    [ '19', [Array] ], [ '20', [Array] ],
+    [ '25', [Array] ], [ '29', [Array] ],
+    [ '31', [Array] ], [ '36', [Array] ],
+    [ '41', [Array] ], [ '44', [Array] ],
+    [ '45', [Array] ], [ '49', [Array] ],
+    [ '55', [Array] ], [ '59', [Array] ],
+    [ '61', [Array] ], [ '64', [Array] ],
+    [ '71', [Array] ], [ '76', [Array] ],
+    [ '79', [Array] ], [ '80', [Array] ],
+    [ '81', [Array] ]
+  ],
+  max: 8,
+  maxq: 6061
+}
+exit=0 secs=1

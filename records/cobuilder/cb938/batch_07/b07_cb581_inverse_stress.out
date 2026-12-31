@@ -1,0 +1,6 @@
+readings 36 erased idx [1, 6, 13, 19, 27, 34] corrupt idx [3, 9, 16, 23, 31] increments [4, 10, 17, 24, 6] expected i%26+1 [4, 10, 17, 24, 6]
+hypotheses 354294 distinct quotient tuples 121014 reduction 65.8436%
+candidates within 5 [((2, 5, 7, 4), 5), ((2, 22, 7, 23), 5)]
+odd phases 1..71 36 distinguishing (x_t nonzero) 34
+phase1 reading 5 held-out 72..79 [2, 5, 7, 9, 4, 25, 20, 12]
+twin even phases equal True twin odd = -truth True

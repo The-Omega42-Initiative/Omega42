@@ -1,0 +1,2 @@
+{"n":9,"hist":{"8":1,"24":3},"graphs":[{"degree":24,"reachable":81,"diameter":2},{"degree":24,"reachable":81,"diameter":2},{"degree":8,"reachable":9,"diameter":1},{"degree":24,"reachable":81,"diameter":2}],"residual":1.5543122344752192e-15}
+exit=0 secs=1

@@ -1,0 +1,6 @@
+{
+  n: 1024,
+  fail: 0,
+  counts: { UNRESOLVED: 784, BLOCKED: 168, AUTHORIZED: 56, AMBIGUOUS: 16 }
+}
+exit=0 secs=1

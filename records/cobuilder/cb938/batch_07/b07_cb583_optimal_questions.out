@@ -1,0 +1,8 @@
+root totals [26, 26, 25, 26, 26] nonterminal memo subsets 28
+Q1 split 2/6 entropy 0.811278
+Q2 split 4/4 entropy 1.000000
+Q3 split 5/3 entropy 0.954434
+Q4 split 2/6 entropy 0.811278
+Q5 split 2/6 entropy 0.811278
+means 3.125 vs balanced 3.25 reduction 0.038461538461538464
+max depth root Q3 4 root Q2 4

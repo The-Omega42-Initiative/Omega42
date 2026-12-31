@@ -1,0 +1,9 @@
+[
+  { k: 1, states: 9, orbits: 3, fibres: 3, zero: [ 1, 1 ] },
+  { k: 2, states: 81, orbits: 9, fibres: 7, zero: [ 9, 3 ] },
+  { k: 3, states: 729, orbits: 27, fibres: 21, zero: [ 9, 3 ] },
+  { k: 4, states: 6561, orbits: 81, fibres: 61, zero: [ 81, 9 ] },
+  { k: 5, states: 59049, orbits: 243, fibres: 183, zero: [ 81, 9 ] },
+  { k: 6, states: 531441, orbits: 729, fibres: 547, zero: [ 729, 27 ] }
+]
+exit=0 secs=1

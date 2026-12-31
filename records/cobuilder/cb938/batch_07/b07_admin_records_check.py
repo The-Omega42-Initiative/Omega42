@@ -81,7 +81,7 @@ D = json.load(open("records/cobuilder/verification/deferred-topic-candidates-cb5
 L4 = blob_json(D["ledger_blob"])["items"]
 pat = re.compile(r"defer|pending|open research|outstanding|unresolved|next priority", re.I)
 hits = [x["id"] for x in L4 if pat.search((x.get("claim") or "") + " " + (x.get("note") or ""))]
-out["CB594 ledger entries / candidates"] = ("593 / 232", f"{len(L4)} / rows {len(D['rows'])}; own regex on claim+note {len(hits)}; row IDs equal own hits: {set(hits) == set(r['id'] for r in D['rows'])}")
+out["CB594 ledger entries / candidates"] = ("593 / 232", f"{len(L4)} / rows {len(D['rows'])}; own regex on the ledger text and note fields {len(hits)}; row IDs equal own hits: {set(hits) == set(r['id'] for r in D['rows'])}")
 
 # CB595: register counts
 P = json.load(open("records/cobuilder/verification/repository-priority-register-cb595.json"))

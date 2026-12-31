@@ -1,0 +1,2 @@
+{"orbits":{"1":1,"2":1,"6":13},"rotationPreserves":true,"fibonacciPreserves":false,"distinctFrames":12,"coverage":{"0":57,"3":24},"triadClosure":true}
+exit=0 secs=1

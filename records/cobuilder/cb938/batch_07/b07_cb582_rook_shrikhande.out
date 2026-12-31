@@ -1,0 +1,17 @@
+Rook A^2=4I+2J True triangles 32 K4 8
+  r 0 {0: 1}
+  r 1 {0: 6}
+  r 2 {0: 9, 1: 6}
+  r 3 {1: 18, 3: 2}
+  r 4 {2: 9, 3: 6}
+  r 5 {4: 6}
+  r 6 {6: 1}
+Shrikhande A^2=4I+2J True triangles 32 K4 0
+  r 0 {0: 1}
+  r 1 {0: 6}
+  r 2 {0: 9, 1: 6}
+  r 3 {0: 2, 1: 12, 2: 6}
+  r 4 {2: 9, 3: 6}
+  r 5 {4: 6}
+  r 6 {6: 1}
+r=3 optimal accuracy 7/10 TV 2/5

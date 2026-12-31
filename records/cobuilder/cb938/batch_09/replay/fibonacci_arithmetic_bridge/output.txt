@@ -1,0 +1,9 @@
+[
+  { n: 4, v: 1, log10Expansion: 1.6719011219998299 },
+  { n: 12, v: 2, log10Expansion: 5.01570336599949 },
+  { n: 36, v: 3, log10Expansion: 15.04711009799847 },
+  { n: 108, v: 4, log10Expansion: 45.14133029399541 },
+  { n: 324, v: 5, log10Expansion: 135.4239908819862 },
+  { n: 972, v: 6, log10Expansion: 406.27197264595867 }
+]
+exit=0 secs=1

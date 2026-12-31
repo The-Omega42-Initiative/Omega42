@@ -1,0 +1,9 @@
+{
+  cases: 829,
+  better: 608,
+  equal: 221,
+  opt: 25251,
+  greedy: 29400,
+  work: 125082,
+  excluded: 195
+}

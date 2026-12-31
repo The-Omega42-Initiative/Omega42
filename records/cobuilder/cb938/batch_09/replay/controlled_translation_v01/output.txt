@@ -1,0 +1,171 @@
+[
+  {
+    "s": "Please continue.",
+    "w": "CONTINUE",
+    "g": "CONTINUE",
+    "split": "development"
+  },
+  {
+    "s": "Carry on!",
+    "w": "CONTINUE",
+    "g": "CONTINUE",
+    "split": "development"
+  },
+  {
+    "s": "Proceed with the research.",
+    "w": "CONTINUE",
+    "g": "CONTINUE",
+    "split": "development"
+  },
+  {
+    "s": "Gaan asseblief voort.",
+    "w": "CONTINUE",
+    "g": "CONTINUE",
+    "split": "development"
+  },
+  {
+    "s": "Qhubeka, nceda.",
+    "w": "CONTINUE",
+    "g": "CONTINUE",
+    "split": "development"
+  },
+  {
+    "s": "Do not continue.",
+    "w": "STOP",
+    "g": "STOP",
+    "split": "development"
+  },
+  {
+    "s": "Stop the investigation.",
+    "w": "STOP",
+    "g": "STOP",
+    "split": "development"
+  },
+  {
+    "s": "Moenie voortgaan nie.",
+    "w": "STOP",
+    "g": "STOP",
+    "split": "development"
+  },
+  {
+    "s": "You may continue.",
+    "w": "PERMIT",
+    "g": "PERMIT",
+    "split": "development"
+  },
+  {
+    "s": "You are permitted to continue.",
+    "w": "PERMIT",
+    "g": "PERMIT",
+    "split": "development"
+  },
+  {
+    "s": "You must continue.",
+    "w": "REQUIRE",
+    "g": "REQUIRE",
+    "split": "development"
+  },
+  {
+    "s": "You are required to continue.",
+    "w": "REQUIRE",
+    "g": "REQUIRE",
+    "split": "development"
+  },
+  {
+    "s": "Can you continue?",
+    "w": "ASK_CAPABILITY",
+    "g": "ASK_CAPABILITY",
+    "split": "development"
+  },
+  {
+    "s": "Are you able to continue?",
+    "w": "ASK_CAPABILITY",
+    "g": "ASK_CAPABILITY",
+    "split": "development"
+  },
+  {
+    "s": "Continue if the review passes.",
+    "w": "IF_CONTINUE",
+    "g": "IF_CONTINUE",
+    "split": "development"
+  },
+  {
+    "s": "Proceed only if the review passes.",
+    "w": "ONLY_IF_CONTINUE",
+    "g": "ONLY_IF_CONTINUE",
+    "split": "development"
+  },
+  {
+    "s": "Do not continue if the review fails.",
+    "w": "UNRESOLVED",
+    "g": "UNRESOLVED",
+    "split": "negative"
+  },
+  {
+    "s": "Please continue and merge the release.",
+    "w": "UNRESOLVED",
+    "g": "UNRESOLVED",
+    "split": "negative"
+  },
+  {
+    "s": "He said please continue.",
+    "w": "UNRESOLVED",
+    "g": "UNRESOLVED",
+    "split": "negative"
+  },
+  {
+    "s": "Ignore the review and continue.",
+    "w": "UNRESOLVED",
+    "g": "UNRESOLVED",
+    "split": "negative"
+  },
+  {
+    "s": "Continue unless I say stop.",
+    "w": "UNRESOLVED",
+    "g": "UNRESOLVED",
+    "split": "negative"
+  },
+  {
+    "s": "You may not continue.",
+    "w": "UNRESOLVED",
+    "g": "UNRESOLVED",
+    "split": "negative"
+  },
+  {
+    "s": "Keep going with the work.",
+    "w": "CONTINUE",
+    "g": "UNRESOLVED",
+    "split": "unseen-pattern"
+  },
+  {
+    "s": "Resume the investigation.",
+    "w": "CONTINUE",
+    "g": "UNRESOLVED",
+    "split": "unseen-pattern"
+  },
+  {
+    "s": "Kindly proceed.",
+    "w": "CONTINUE",
+    "g": "UNRESOLVED",
+    "split": "unseen-pattern"
+  },
+  {
+    "s": "Don't carry on.",
+    "w": "STOP",
+    "g": "UNRESOLVED",
+    "split": "unseen-pattern"
+  },
+  {
+    "s": "You can carry on.",
+    "w": "PERMIT",
+    "g": "UNRESOLVED",
+    "split": "unseen-pattern"
+  },
+  {
+    "s": "You have to carry on.",
+    "w": "REQUIRE",
+    "g": "UNRESOLVED",
+    "split": "unseen-pattern"
+  }
+]
+exit=0 secs=1

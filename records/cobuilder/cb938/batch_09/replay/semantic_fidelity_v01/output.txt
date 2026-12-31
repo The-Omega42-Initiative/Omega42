@@ -1,0 +1,139 @@
+[
+  {
+    "name": "quantifier dual",
+    "expected": true,
+    "equal": true,
+    "diffs": [],
+    "pass": true
+  },
+  {
+    "name": "existential dual",
+    "expected": true,
+    "equal": true,
+    "diffs": [],
+    "pass": true
+  },
+  {
+    "name": "implication",
+    "expected": true,
+    "equal": true,
+    "diffs": [],
+    "pass": true
+  },
+  {
+    "name": "commutativity",
+    "expected": true,
+    "equal": true,
+    "diffs": [],
+    "pass": true
+  },
+  {
+    "name": "universal conjunction",
+    "expected": true,
+    "equal": true,
+    "diffs": [],
+    "pass": true
+  },
+  {
+    "name": "existential disjunction",
+    "expected": true,
+    "equal": true,
+    "diffs": [],
+    "pass": true
+  },
+  {
+    "name": "all vs some",
+    "expected": false,
+    "equal": false,
+    "diffs": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ],
+    "pass": true
+  },
+  {
+    "name": "not all vs none",
+    "expected": false,
+    "equal": false,
+    "diffs": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ],
+    "pass": true
+  },
+  {
+    "name": "direction",
+    "expected": false,
+    "equal": false,
+    "diffs": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      11,
+      12,
+      13,
+      14
+    ],
+    "pass": true
+  },
+  {
+    "name": "shared witness",
+    "expected": false,
+    "equal": false,
+    "diffs": [
+      6,
+      9
+    ],
+    "pass": true
+  },
+  {
+    "name": "scope",
+    "expected": false,
+    "equal": false,
+    "diffs": [
+      6,
+      9
+    ],
+    "pass": true
+  },
+  {
+    "name": "polarity",
+    "expected": false,
+    "equal": false,
+    "diffs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "pass": true
+  }
+]
+exit=0 secs=1

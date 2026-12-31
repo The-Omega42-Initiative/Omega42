@@ -1,0 +1,10 @@
+// CB602B: run node records/instruments/preservation/omega_fusion_cb602b.js from repository root.
+const fs=require("fs");
+const A=JSON.parse(fs.readFileSync("records/construct/seed_offsets.json"));
+const B=JSON.parse(fs.readFileSync("records/instruments/preservation/primordial_actual_seed_offsets_cb602.json"));
+const key=v=>v.join(","),z=[0,0,0,0,0,0],mod=(x,m)=>(x%m+m)%m;
+function span(bank,m){let S=new Map([[key(z),z]]);for(let v of Object.values(bank)){let N=new Map;for(let a of S.values())for(let n=0;n<m;n++){let b=a.map((x,i)=>mod(x+n*v[i],m));N.set(key(b),b)}S=N;}return S;}
+function divisors(vs,m){let a=Array.from({length:6},(_,i)=>vs.map(v=>mod(v[i],m))),n=vs.length,out=[];for(let t=0;t<Math.min(6,n);t++){let best=null;for(let i=t;i<6;i++)for(let j=t;j<n;j++){let x=a[i][j];if(!x)continue;let d=1;while(x%3===0){d*=3;x/=3}if(!best||d<best.d)best={i,j,d}}if(!best)break;let {i,j,d}=best;[a[t],a[i]]=[a[i],a[t]];for(let row of a)[row[t],row[j]]=[row[j],row[t]];let q=m/d,u=a[t][t]/d,inv=1;while(u*inv%q!==1)inv++;for(let j=t;j<n;j++)a[t][j]=mod(a[t][j]*inv,m);for(let i=t+1;i<6;i++){let c=a[i][t]/d;for(let j=t;j<n;j++)a[i][j]=mod(a[i][j]-c*a[t][j],m)}out.push(d)}return {d:out,size:out.reduce((s,d)=>s*BigInt(m/d),1n).toString()}}
+let a=span(A,9),b=span(B,9);console.log("mod9",a.size,b.size,[...a.keys()].filter(k=>b.has(k)).length);
+for(let m of [9,27,81,243])console.log(m,divisors(Object.values(A),m),divisors(Object.values(B),m),divisors([...Object.values(A),...Object.values(B)],m));
+for(let bank of [A,B]){let M=span(bank,9),H=new Map([...M.values()].map(v=>[key(v.map(x=>mod(3*x,9))),v.map(x=>mod(3*x,9))]));let cos=v=>[...H.values()].map(h=>key(v.map((x,i)=>mod(x+h[i],9)))).sort()[0];let Q=new Map([...M.values()].map(v=>[cos(v),v])),lines=new Map;for(let v of Q.values())if(cos(v)!==cos(z))lines.set([cos(z),cos(v),cos(v.map(x=>mod(2*x,9)))].sort().join(";"),v);let hist={};for(let v of lines.values()){let qkey=a=>[0,1,2].map(n=>cos(a.map((x,i)=>mod(x+n*v[i],9)))).sort()[0];let n=new Set(Object.values(bank).map(qkey)).size;hist[n]=(hist[n]||0)+1}console.log("quotients",Q.size,lines.size,hist)}

@@ -1,0 +1,5 @@
+p 2 inert True order 3 antipode False
+p 3 inert True order 8 antipode True
+p 7 inert True order 16 antipode True
+primes 17 passing [3, 7, 13, 17, 23, 37, 43, 47, 53]
+det -1, tr 1: rho 1.618033988749895 ; det +1, tr 3: rho 2.618033988749895 phi^2 2.618033988749895

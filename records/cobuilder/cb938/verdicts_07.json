@@ -1,0 +1,2063 @@
+[
+ {
+  "investigation": "cb581_inverse_stress",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb581_inverse_stress.md"
+  ],
+  "commits": [
+   "c0e4474f"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "hypotheses",
+    "stated": "354294 (18*27^3)",
+    "recomputed": "354294"
+   },
+   {
+    "statement": "erasure / corruption indices and increments i mod 26 + 1",
+    "stated": "erased 1,6,13,19,27,34; corrupted 3,9,16,23,31",
+    "recomputed": "same; increments 4,10,17,24,6"
+   },
+   {
+    "statement": "candidates within error budget 5",
+    "stated": "(2,5,7,4),(2,22,7,23), each distance 5",
+    "recomputed": "same"
+   },
+   {
+    "statement": "distinct quotient tuples (p,v,a,c)",
+    "stated": "121014; 65.84% fewer",
+    "recomputed": "121014; 65.8436%"
+   },
+   {
+    "statement": "odd phases distinguishing twin",
+    "stated": "34/36",
+    "recomputed": "34/36"
+   },
+   {
+    "statement": "phase-1 reading; held-out 72..79",
+    "stated": "5; [2,5,7,9,4,25,20,12]",
+    "recomputed": "5; same"
+   },
+   {
+    "statement": "sign-twin symmetry z_t=(-1)^t x_t",
+    "stated": "even readings identical",
+    "recomputed": "confirmed"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb581_inverse_stress.py",
+   "records/cobuilder/cb938/batch_07/b07_cb581_inverse_stress.out",
+   "records/cobuilder/cb938/batch_07/replay/pentome_inverse_stress_cb581/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C/O standard sign-symmetry obstruction and Cayley-Hamilton quotient in a synthetic identification problem",
+  "superseded_by": "",
+  "significance": "LOW: synthetic benchmark; method lesson for PenTOME",
+  "destination": "PenTOME pathway",
+  "note": "Own search uses the even-subsequence recurrence; instrument replay (node) also matches. CB-610 had replayed the instrument only."
+ },
+ {
+  "investigation": "cb582_inverse_spectral",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb582_inverse_spectral.md"
+  ],
+  "commits": [
+   "5e80da2d"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "A^2=4I+2J for both graphs (512 entries)",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "triangles; K4",
+    "stated": "32 each; Rook 8, Shrikhande 0",
+    "recomputed": "same"
+   },
+   {
+    "statement": "r=3 neighbor-subset edge counts 0,1,2,3",
+    "stated": "Rook (0,18,0,2); Shrikhande (2,12,6,0)",
+    "recomputed": "same"
+   },
+   {
+    "statement": "other r distributions identical",
+    "stated": "r=0,1,2,4,5,6 identical",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "one-sample optimal accuracy; TV",
+    "stated": "7/10; 2/5",
+    "recomputed": "7/10; 2/5"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb582_rook_shrikhande.py",
+   "records/cobuilder/cb938/batch_07/b07_cb582_rook_shrikhande.out",
+   "records/cobuilder/cb938/batch_07/replay/pentome_spectral_cb582/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C known cospectral SRG(16,6,2,2) pair; local statistic information",
+  "superseded_by": "",
+  "significance": "LOW: conventional example, method lesson",
+  "destination": "PenTOME pathway",
+  "note": ""
+ },
+ {
+  "investigation": "cb583_optimal_questions",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb583_optimal_questions.md"
+  ],
+  "commits": [
+   "ce0bc62d"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "forced-root optimal total depths",
+    "stated": "26,26,25,26,26",
+    "recomputed": "26,26,25,26,26"
+   },
+   {
+    "statement": "memoized nonterminal subsets",
+    "stated": "29",
+    "recomputed": "28 strict subsets plus the root = 29"
+   },
+   {
+    "statement": "Q2 balanced entropy / mean",
+    "stated": "1 bit; 26/8=3.25",
+    "recomputed": "1.000000; 3.25"
+   },
+   {
+    "statement": "Q3 split entropy / mean / reduction",
+    "stated": "5/3, 0.954434; 25/8; 1/26=3.846%",
+    "recomputed": "0.954434; 3.125; 1/26"
+   },
+   {
+    "statement": "maximum depth of both trees",
+    "stated": "4",
+    "recomputed": "4"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb583_optimal_questions.py",
+   "records/cobuilder/cb938/batch_07/b07_cb583_optimal_questions.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_query_cb583/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C standard Bellman decision-tree counterexample to greedy entropy",
+  "superseded_by": "",
+  "significance": "LOW: conventional",
+  "destination": "PenTOME pathway",
+  "note": "Memo count 29 includes the full set."
+ },
+ {
+  "investigation": "cb584_research_strategy",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb584_research_strategy.md"
+  ],
+  "commits": [
+   "4d9b2491"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "solvable / unidentifiable",
+    "stated": "829 / 195",
+    "recomputed": "829 / 195"
+   },
+   {
+    "statement": "strict improvements / ties",
+    "stated": "608 / 221",
+    "recomputed": "608 / 221"
+   },
+   {
+    "statement": "total leaf costs exact vs greedy",
+    "stated": "25251 vs 29400",
+    "recomputed": "25251 vs 29400"
+   },
+   {
+    "statement": "savings; improvement frequency",
+    "stated": "14.1122449%; 73.341375%",
+    "recomputed": "14.1122449%; 73.341375%"
+   },
+   {
+    "statement": "break-even 4149/(8*829)",
+    "stated": "stated as formula",
+    "recomputed": "0.6256 acquisition units per instance"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "125082 question evaluations",
+    "reason": "implementation counter; replay reproduces it"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb584_585_strategy.py",
+   "records/cobuilder/cb938/batch_07/b07_cb584_585_strategy.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_strategy_cb584/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C exact target-terminal Bellman DP vs hypothesis-entropy greedy on a fixed synthetic generator",
+  "superseded_by": "CB585 (stronger controls)",
+  "significance": "LOW: synthetic, heuristic baseline weak (record says so)",
+  "destination": "PenTOME pathway",
+  "note": "Own DP and greedy written from the stated definitions; generator taken as specified."
+ },
+ {
+  "investigation": "cb585_system_impact",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb585_system_impact.md"
+  ],
+  "commits": [
+   "6d0ef6e1"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "exact / full greedy / target greedy totals",
+    "stated": "25251 / 29400 / 28185",
+    "recomputed": "25251 / 29400 / 28185"
+   },
+   {
+    "statement": "exact strictly better than target greedy",
+    "stated": "398/829",
+    "recomputed": "398/829"
+   },
+   {
+    "statement": "passing primes below 60 (inert, distinct antipode)",
+    "stated": "3,7,13,17,23,37,43,47,53 of 17 primes",
+    "recomputed": "same"
+   },
+   {
+    "statement": "p=2 order 3 no antipode; p=3 order 8; p=7 order 16",
+    "stated": "as stated",
+    "recomputed": "as stated"
+   },
+   {
+    "statement": "det -1 trace 1 gives rho=phi; det +1 |tr|>=3 gives rho>=phi^2",
+    "stated": "as stated",
+    "recomputed": "phi and phi^2 at the minimum traces"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "two-step lookahead total 25605 and 126/829",
+    "reason": "own lookahead not implemented in this pass; instrument replay reproduces 25605 and 126"
+   },
+   {
+    "statement": "planning evaluation counts",
+    "reason": "implementation counters"
+   },
+   {
+    "statement": "impact crosswalk",
+    "reason": "not finite"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb584_585_strategy.py",
+   "records/cobuilder/cb938/batch_07/b07_cb584_585_strategy.out",
+   "records/cobuilder/cb938/batch_07/b07_cb585_uniqueness.py",
+   "records/cobuilder/cb938/batch_07/b07_cb585_uniqueness.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_strategy_cb585/out.txt",
+   "records/cobuilder/cb938/batch_07/replay/pentome_uniqueness_audit_cb585/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C planning controls; O least-prime selection needs an explicit least-prime criterion (p=7 counterexample to unqualified uniqueness)",
+  "superseded_by": "",
+  "significance": "MEDIUM: clarifies MF-49 scope (least prime, not unique prime)",
+  "destination": "P0108 unification paper",
+  "note": "Uniqueness census reproduces CB396 as CB588 notes."
+ },
+ {
+  "investigation": "cb587_prior_work_review",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb587_prior_work_review.md"
+  ],
+  "commits": [
+   "fb79c87e"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "main ledger entries (blob e70bb81)",
+    "stated": "167",
+    "recomputed": "167"
+   },
+   {
+    "statement": "legacy mailbox ledger entries (blob d268157)",
+    "stated": "68",
+    "recomputed": "68"
+   },
+   {
+    "statement": "active ledger entries (blob bfcb20d)",
+    "stated": "574",
+    "recomputed": "574"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "994 directory entries; HTTP 400 on proposal endpoint",
+    "reason": "connector state at that time, not reproducible here"
+   },
+   {
+    "statement": "recovered CB167 blobs",
+    "reason": "source excerpts, not a finite statement"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.py",
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.out"
+  ],
+  "prior": "",
+  "contribution": "P governance: section 20 prior-work rule",
+  "superseded_by": "",
+  "significance": "LOW: administration",
+  "destination": "archive",
+  "note": "Ledger counts confirmed from the git blobs."
+ },
+ {
+  "investigation": "cb588_mailbox_recovery",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb588_mailbox_recovery.md"
+  ],
+  "commits": [
+   "f21899a0"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "active ledger entries (blob d1b4252)",
+    "stated": "587",
+    "recomputed": "587"
+   },
+   {
+    "statement": "status census",
+    "stated": "PROPOSED337 RATIFIED90 DONE65 AGREED45 INTEGRATED22 VERIFIED20 other8",
+    "recomputed": "same"
+   },
+   {
+    "statement": "handover characters",
+    "stated": "235376",
+    "recomputed": "235376 UTF-16 units (235370 code points)"
+   },
+   {
+    "statement": "handover headings",
+    "stated": "219",
+    "recomputed": "219"
+   },
+   {
+    "statement": "recovery index sources / ledger IDs",
+    "stated": "17 / 587",
+    "recomputed": "17 / 587, ID set equals ledger"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "CB479 baseline 478/732/709/158",
+    "reason": "not part of this record's deposited data"
+   },
+   {
+    "statement": "CB534 token estimates",
+    "reason": "estimates quoted from earlier record"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.py",
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.out"
+  ],
+  "prior": "",
+  "contribution": "P recovery index and queue",
+  "superseded_by": "",
+  "significance": "LOW: administration",
+  "destination": "archive",
+  "note": "Character count is a JS UTF-16 length; code-point length is 235370."
+ },
+ {
+  "investigation": "cb589_operational_thought_experiment",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb589_operational_thought_experiment.md"
+  ],
+  "commits": [
+   "a2eb2c36"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "N(Tx)=-N(x) mod 9",
+    "stated": "true",
+    "recomputed": "true on all 81"
+   },
+   {
+    "statement": "O(Tx)=b mod 3; 9 lifts per reduced pair observationally equivalent",
+    "stated": "true",
+    "recomputed": "9 observation-history classes of 9 states"
+   },
+   {
+    "statement": "T^24=I mod 9",
+    "stated": "true",
+    "recomputed": "lcm of orbit periods 24"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "embedding obstruction U^24=I for injective intertwining",
+    "reason": "short proof, checked by reading"
+   },
+   {
+    "statement": "framing and explanatory scope",
+    "reason": "interpretation"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb589_thought_experiment.py",
+   "records/cobuilder/cb938/batch_07/b07_cb589_thought_experiment.out"
+  ],
+  "prior": "",
+  "contribution": "I framing of Ω42 as an operationalised thought experiment; C inherited exact examples",
+  "superseded_by": "",
+  "significance": "MEDIUM: ratified project framing (CB590, P0017)",
+  "destination": "website",
+  "note": "Framing was already explicit in January v12 per CB594."
+ },
+ {
+  "investigation": "cb590_thought_experiment_integration",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb590_thought_experiment_integration.md"
+  ],
+  "commits": [
+   "9f9ab164"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "contribution": "X editorial integration of the ratified framing; P0017 draft",
+  "superseded_by": "",
+  "significance": "LOW: administration",
+  "destination": "archive",
+  "note": "No finite statement; record lists commits and editorial changes."
+ },
+ {
+  "investigation": "cb591_recursive_enrichment",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb591_recursive_enrichment.md"
+  ],
+  "commits": [
+   "cb2cc9f4"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "batches 1/2/3 reuse vs fresh",
+    "stated": "1233 vs 765; 1701 vs 1530; 2169 vs 2295",
+    "recomputed": "same"
+   },
+   {
+    "statement": "strict break-even n=floor(V/d)+1",
+    "stated": "3 batches",
+    "recomputed": "3"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "CB239 savings 87.95/89.32/84.82%, CB240 1233 vs 765",
+    "reason": "historical figures quoted, not recomputed here"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb591_reuse_arithmetic.py",
+   "records/cobuilder/cb938/batch_07/b07_cb591_reuse_arithmetic.out"
+  ],
+  "prior": "",
+  "contribution": "C elementary amortized-reuse accounting",
+  "superseded_by": "",
+  "significance": "LOW: conventional accounting",
+  "destination": "archive",
+  "note": ""
+ },
+ {
+  "investigation": "cb592_practical_utility",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb592_practical_utility.md"
+  ],
+  "commits": [
+   "6cfe2ab0"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "id occurrences before/after b39c229",
+    "stated": "66 / 67 (practical-utility added)",
+    "recomputed": "66 / 67, only practical-utility added"
+   },
+   {
+    "statement": "first seven section ids",
+    "stated": "research-start, practical-utility, welcome, paper-journey, common-architecture, operational-thought-experiment, origin-story",
+    "recomputed": "identical"
+   },
+   {
+    "statement": "duplicate welcome id retained",
+    "stated": "yes",
+    "recomputed": "welcome x2"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.py",
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.out"
+  ],
+  "prior": "",
+  "contribution": "X website editorial; I evidence-nesting remark (standard)",
+  "superseded_by": "CB-611 site fix; CB641 homepage consolidation",
+  "significance": "LOW: website ordering",
+  "destination": "website",
+  "note": "Duplicate welcome id later renamed welcome-nav by CB-611."
+ },
+ {
+  "investigation": "cb593_knowledge_accessibility",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb593_knowledge_accessibility.md"
+  ],
+  "commits": [
+   "450a0a5b"
+  ],
+  "verdict": "DIFFERS",
+  "recomputed": [
+   {
+    "statement": "papers / total UTF-16 units; row lengths equal blob lengths",
+    "stated": "17 / 149535",
+    "recomputed": "17 / 149535, all rows match blobs"
+   },
+   {
+    "statement": "directed reference edges",
+    "stated": "37",
+    "recomputed": "37"
+   },
+   {
+    "statement": "aggregate closure vs full corpus",
+    "stated": "843896 vs 2542095, 66.8031%",
+    "recomputed": "843896 vs 2542095, 66.8031%"
+   },
+   {
+    "statement": "P0009 closure",
+    "stated": "7 papers / 50514",
+    "recomputed": "7 / 50514"
+   },
+   {
+    "statement": "P0016 closure",
+    "stated": "11 papers / 108477",
+    "recomputed": "12 papers / 108477"
+   },
+   {
+    "statement": "P0017 closure",
+    "stated": "12 papers / 121703",
+    "recomputed": "13 papers / 121703"
+   },
+   {
+    "statement": "mutual cycle",
+    "stated": "P0010/P0011",
+    "recomputed": "P0010/P0011"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "closure algebra (extensive, monotone, idempotent, union)",
+    "reason": "standard proof; not a finite census"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.py",
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.out"
+  ],
+  "prior": "",
+  "contribution": "C reference-graph closure; P retrieval census",
+  "superseded_by": "",
+  "significance": "LOW: corpus administration",
+  "destination": "archive",
+  "note": "The record's prose counts for P0016 and P0017 are one too low. The deposited census JSON itself lists 12 and 13 papers (root included, as for P0009 = 7); my own DFS agrees with the JSON. Character totals agree, so only the paper count in the prose is wrong. Right values: 12 and 13."
+ },
+ {
+  "investigation": "cb594_historical_drift",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb594_historical_drift.md"
+  ],
+  "commits": [
+   "37f5c81f"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "ledger entries at blob 916dc44 / lexical candidates",
+    "stated": "593 / 232",
+    "recomputed": "593 / 232; own regex on the ledger text and note fields gives exactly the same 232 IDs"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "Drive and OneDrive document contents and character counts",
+    "reason": "private storage, not deposited"
+   },
+   {
+    "statement": "priority register",
+    "reason": "authorial judgment"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.py",
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.out"
+  ],
+  "prior": "",
+  "contribution": "P historical recovery and provisional priority list",
+  "superseded_by": "",
+  "significance": "LOW: administration (priority register used by later work)",
+  "destination": "archive",
+  "note": ""
+ },
+ {
+  "investigation": "cb595_anchoring_deferred_work",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb595_anchoring_deferred_work.md"
+  ],
+  "commits": [
+   "ab01c978"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "open / agenda / avenues / held",
+    "stated": "33/44/29/2",
+    "recomputed": "33/44/29/2"
+   },
+   {
+    "statement": "agenda statuses",
+    "stated": "22 OPEN, 7 STARTED, 4 READY, 10 HELD, 1 DONE",
+    "recomputed": "same"
+   },
+   {
+    "statement": "avenue IDs",
+    "stated": "sequential 1..29",
+    "recomputed": "sequential"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "12 frame departures, 48 demands, 743 audit sentences, 67 held entries",
+    "reason": "historical registers not re-counted in this pass"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.py",
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.out"
+  ],
+  "prior": "",
+  "contribution": "P governance: anchoring rule; priority crosswalk",
+  "superseded_by": "",
+  "significance": "LOW: administration",
+  "destination": "archive",
+  "note": ""
+ },
+ {
+  "investigation": "cb596_fusion_audit",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb596_fusion_audit.md"
+  ],
+  "commits": [
+   "33d81222"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "scalar commutations T(ux)=uT(x)",
+    "stated": "486/486",
+    "recomputed": "486/486"
+   },
+   {
+    "statement": "A^4=2I+3A; four-step doubling mod 3 on 81 inputs; mod 9 count",
+    "stated": "true; 81; exactly 9",
+    "recomputed": "true; 81; 9"
+   },
+   {
+    "statement": "bank A: 26 vectors, 13 negation pairs, 19 distinct mod 9, T1/T3 zero",
+    "stated": "as stated",
+    "recomputed": "as stated"
+   },
+   {
+    "statement": "A^12=-I=(2I)^3 mod 9; <A> cap <2I> = {I,-I}",
+    "stated": "as stated",
+    "recomputed": "as stated"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "QAM 216 -> 72 addresses with triple fibers",
+    "reason": "needs the Construct X address convention; not implemented here"
+   },
+   {
+    "statement": "Eye sums 36 with 9-as-zero display",
+    "reason": "definition of the scalar Eye sum not fully stated in the record"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_audit_cb596/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C/O audit: common arithmetic and scalar operations exist; faithful joint dynamics not established",
+  "superseded_by": "CB602 (bank provenance), CB605 (specification)",
+  "significance": "MEDIUM: opens the fusion series with correct scope",
+  "destination": "P0108 unification paper",
+  "note": "Instrument replay exit 0."
+ },
+ {
+  "investigation": "cb597_joint_action",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb597_joint_action.md"
+  ],
+  "commits": [
+   "499024bc"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "group <phi,2> in R=(Z/9)[phi]",
+    "stated": "72 = all of R^x",
+    "recomputed": "72, equals the unit group"
+   },
+   {
+    "statement": "orbit sizes on (Z/9)^2",
+    "stated": "1, 8, 72",
+    "recomputed": "1, 8, 72"
+   },
+   {
+    "statement": "A^j scalar for j in 0..23",
+    "stated": "j=0,12",
+    "recomputed": "j=0,12"
+   },
+   {
+    "statement": "bank A mod 9 periods",
+    "stated": "1 zero, 8 period 8, 10 period 24",
+    "recomputed": "same"
+   },
+   {
+    "statement": "closure of embedded offsets",
+    "stated": "153",
+    "recomputed": "153"
+   },
+   {
+    "statement": "|T^h(bank) cap bank|, h=0..23",
+    "stated": "[19,1,1,1,9,1,1,1,9,1,1,1,19,...]",
+    "recomputed": "identical list"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb597/out.txt"
+  ],
+  "prior": "",
+  "contribution": "D/C joint scalar-Fibonacci group equals R^x; X chosen (c,0) embedding",
+  "superseded_by": "CB602 (bank B), CB600 depth law",
+  "significance": "LOW: depends on the old bank (CB602)",
+  "destination": "archive",
+  "note": ""
+ },
+ {
+  "investigation": "cb598_generated_module",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb598_generated_module.md"
+  ],
+  "commits": [
+   "80b4df9c"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "additive span of 26 offsets mod 9; |3M|; |M mod 3|",
+    "stated": "729; 9; 9",
+    "recomputed": "729; 9; 9"
+   },
+   {
+    "statement": "seven two-label collisions",
+    "stated": "T1/T3, N2/P7, N4/P5, N8/P1, N7/P2, N5/P4, N1/P8",
+    "recomputed": "same"
+   },
+   {
+    "statement": "affine group order 531441*72",
+    "stated": "38263752",
+    "recomputed": "38263752"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb598/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C module structure (Z/9)^2+(Z/3)^2 of the old bank",
+  "superseded_by": "CB602B, CB602C",
+  "significance": "LOW: old bank; module equality survives for bank B at mod 9",
+  "destination": "archive",
+  "note": "M type follows from |M|=729, |3M|=9, |M/3M|=81."
+ },
+ {
+  "investigation": "cb599_quotient_obstruction",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb599_quotient_obstruction.md"
+  ],
+  "commits": [
+   "01f1ea51"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "kernels (lines in Q=M/3M)",
+    "stated": "40",
+    "recomputed": "40"
+   },
+   {
+    "statement": "distinct offset images per kernel",
+    "stated": "7 (4), 9 (16), 11 (20)",
+    "recomputed": "7 (4), 9 (16), 11 (20)"
+   },
+   {
+    "statement": "images in Q",
+    "stated": "11",
+    "recomputed": "11"
+   },
+   {
+    "statement": "distinct signed offsets mod 3,9,18,19,27",
+    "stated": "5,19,25,26,26",
+    "recomputed": "5,19,25,26,26"
+   },
+   {
+    "statement": "T period mod 27",
+    "stated": "72",
+    "recomputed": "72"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb599/out.txt"
+  ],
+  "prior": "",
+  "contribution": "O no additive quotient to F27 recovers 26 signed seeds; X mod 27 faithful encoding",
+  "superseded_by": "CB602B (bank B census)",
+  "significance": "MEDIUM: exact obstruction (old bank; B census in CB602B)",
+  "destination": "P0108 unification paper",
+  "note": ""
+ },
+ {
+  "investigation": "cb600_signed_transport",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb600_signed_transport.md"
+  ],
+  "commits": [
+   "5210175f"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "closures mod 9, 27, 81",
+    "stated": "153, 680, 2040",
+    "recomputed": "153, 680, 2040"
+   },
+   {
+    "statement": "orbits at 27 and 81",
+    "stated": "13, each two exact-negative labels; periods 8/24/72 at 27",
+    "recomputed": "13; 1x8, 4x24, 8x72 at 27; tripled at 81"
+   },
+   {
+    "statement": "label-phase fibers at 27",
+    "stated": "576 x2, 96 x6, 8 x18",
+    "recomputed": "same"
+   },
+   {
+    "statement": "label-phase fibers at 81",
+    "stated": "1728, 288, 24",
+    "recomputed": "same"
+   },
+   {
+    "statement": "27->9 projection fibers",
+    "stated": "80 x3, 72 x6, 1 x8",
+    "recomputed": "same"
+   },
+   {
+    "statement": "81->27 projection",
+    "stated": "all 680 targets x3",
+    "recomputed": "same"
+   },
+   {
+    "statement": "return census at 27",
+    "stated": "h=0,36: 26; h=12,24,48,60: 10; other multiples of 4: 2; 54 others: 0",
+    "recomputed": "same"
+   },
+   {
+    "statement": "no zero offset at 27",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "all-depth law 680*3^(k-3)",
+    "reason": "proof read; checked at k=3,4 only"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb600/out.txt"
+  ],
+  "prior": "",
+  "contribution": "D signed transport depth law; pair separation at 27",
+  "superseded_by": "",
+  "significance": "MEDIUM: law carries over to bank B (CB602)",
+  "destination": "P0108 unification paper",
+  "note": ""
+ },
+ {
+  "investigation": "cb601_directional_lifts",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb601_directional_lifts.md"
+  ],
+  "commits": [
+   "1a1d6e74"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "inverse of 2 for m=9,27,81,243",
+    "stated": "5,14,41,122",
+    "recomputed": "5,14,41,122"
+   },
+   {
+    "statement": "ord 2 / ord 4",
+    "stated": "6,18,54,162 / 3,9,27,81",
+    "recomputed": "same"
+   },
+   {
+    "statement": "T periods",
+    "stated": "24,72,216,648",
+    "recomputed": "same"
+   },
+   {
+    "statement": "10I fixes exactly 81 states (k>=2)",
+    "stated": "81",
+    "recomputed": "81 at every m"
+   },
+   {
+    "statement": "doubling bank lands in bank",
+    "stated": "22/26, 2/26, 0/26, 0/26",
+    "recomputed": "same"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb601/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C scalar directional lifts; O lifted law does not reproduce signed row permutations",
+  "superseded_by": "",
+  "significance": "LOW: negative control",
+  "destination": "archive",
+  "note": "Replay of the original preserved witness still exits 1 (ReferenceError ord2), as CB-610 found; CB-611 successor claude_cb611_fusion_cb601_corrected.js exists. Own values agree with the record for all four depths."
+ },
+ {
+  "investigation": "cb602_primordial_recovery",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb602_primordial_recovery.md"
+  ],
+  "commits": [
+   "e48c23c1"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "label-matched equality of actual bank B with prior bank A",
+    "stated": "none of 26",
+    "recomputed": "0 of 26"
+   },
+   {
+    "statement": "B negation pairs",
+    "stated": "T1/T2, T3/T4, N3/P3, N6/P6 (and others)",
+    "recomputed": "13 pairs incl. T1/T2, T3/T4, N3/P3, N6/P6"
+   },
+   {
+    "statement": "B distinct mod 9; closure mod 9, 27, 81",
+    "stated": "15; 137, 680, 2040",
+    "recomputed": "15; 137, 680, 2040"
+   },
+   {
+    "statement": "B mod 9 orbits",
+    "stated": "1 fixed, two of 8, five of 24",
+    "recomputed": "same"
+   },
+   {
+    "statement": "B 13 pairs at 27 and 81 with same period histogram",
+    "stated": "yes",
+    "recomputed": "yes"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "workbook XML cell extraction and SHA256",
+    "reason": "original workbook is not deposited in the repository"
+   },
+   {
+    "statement": "formula cell links and reversed-square row shifts",
+    "reason": "workbook not deposited"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out"
+  ],
+  "prior": "",
+  "contribution": "X/O provenance correction: the frozen bank is second-layer offsets, not the domain seed links",
+  "superseded_by": "",
+  "significance": "HIGH: invalidates naive reuse of CB597-601 bank conclusions for actual seeds and forces typed banks",
+  "destination": "P0108 unification paper",
+  "note": "Bank B JSON taken as data; its extraction from the workbook not checked."
+ },
+ {
+  "investigation": "cb602b_bank_authentication",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb602b_bank_authentication.md"
+  ],
+  "commits": [
+   "55d07879"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "spans of A and B mod 9",
+    "stated": "same 729 set; |3M|=9",
+    "recomputed": "same set; 9"
+   },
+   {
+    "statement": "modular fibers",
+    "stated": "B 11 doubletons/15 distinct; A 7/19",
+    "recomputed": "same"
+   },
+   {
+    "statement": "B kernel census",
+    "stated": "16 retain 7, 24 retain 9",
+    "recomputed": "16 / 24"
+   },
+   {
+    "statement": "orders mod 27 (enumerated)",
+    "stated": "A 531441, B 59049, intersection 59049, union A",
+    "recomputed": "A 531441, B 59049, intersection 59049, B inside A"
+   },
+   {
+    "statement": "orders mod 81 / 243",
+    "stated": "A 387420489 / 282429536481; B 14348907 / 3486784401",
+    "recomputed": "same (from own Smith invariants)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "workbook XML cell extraction and SHA256",
+    "reason": "original workbook is not deposited in the repository"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb602b/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C module comparison of the two banks",
+  "superseded_by": "CB602C (integer certificate)",
+  "significance": "MEDIUM: shows the banks agree mod 9 and diverge deeper",
+  "destination": "P0108 unification paper",
+  "note": ""
+ },
+ {
+  "investigation": "cb602c_integer_lattices",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb602c_integer_lattices.md"
+  ],
+  "commits": [
+   "82f8620b"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "Smith invariants A / B / C",
+    "stated": "(1,1,3,3,18,18) / (1,1,3,3,108,0) / (1,1,3,3,9,18)",
+    "recomputed": "same, by own Hermite reduction and determinantal divisors"
+   },
+   {
+    "statement": "[Z^6:A], [Z^6:C], [C:A]",
+    "stated": "2916, 1458, 2",
+    "recomputed": "2916, 1458, 2"
+   },
+   {
+    "statement": "h=(1,1,0,1,1,0): h.A even, h.B[T1]=3",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "w=(-1,2,-1,-1,2,-1) kills B; A violations",
+    "stated": "ND -18, PD 18, N3 18, N9 -18, P6 -18, P9 18",
+    "recomputed": "same"
+   },
+   {
+    "statement": "orders 3^(6k-6) and 3^(5k-5) for k>=3; both 9 at k=1, 729 at k=2",
+    "stated": "as stated",
+    "recomputed": "checked k=1..5"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb602c/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C integer lattice certificate; B lies in a hyperplane, A does not",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact certificate requested by CB602B, independently confirmed",
+  "destination": "P0108 unification paper",
+  "note": "Own method (determinantal divisors) differs from ChatGPT's Smith reduction."
+ },
+ {
+  "investigation": "cb603_common_field",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb603_common_field.md"
+  ],
+  "commits": [
+   "24f8fc0e"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "x^2-x-1 irreducible over F27",
+    "stated": "true",
+    "recomputed": "no root"
+   },
+   {
+    "statement": "x^728=1; phi^4=g^13=-1",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "|H|=|<phi,g>|; orbits",
+    "stated": "104; seven nonzero",
+    "recomputed": "104; x^104 has 7 fibers of 104 and kernel H"
+   },
+   {
+    "statement": "relative norm x^28 fibers",
+    "stated": "26 fibers of 28",
+    "recomputed": "26 x 28"
+   },
+   {
+    "statement": "5 does not divide 728",
+    "stated": "true",
+    "recomputed": "true"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "Penrose and ring/field scope remarks",
+    "reason": "interpretation"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb603/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C standard finite-field facts applied to the common field K=F729",
+  "superseded_by": "",
+  "significance": "MEDIUM: basis for CB604-609",
+  "destination": "P0108 unification paper",
+  "note": ""
+ },
+ {
+  "investigation": "cb604_ablation",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb604_ablation.md"
+  ],
+  "commits": [
+   "ec7e046b"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "nine BFS rows reachable/max/mean/edge evaluations",
+    "stated": "phi 8/7/3.5/8 ... h,+1 729/12/8.7503429355/1458",
+    "recomputed": "all nine rows identical"
+   },
+   {
+    "statement": "order of h=g+phi",
+    "stated": "728",
+    "recomputed": "728"
+   },
+   {
+    "statement": "+1 effect on character",
+    "stated": "changes 624, retains 103, one to zero",
+    "recomputed": "624 / 103 / 1"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb604/out.txt"
+  ],
+  "prior": "",
+  "contribution": "C reachability ablation; no unique fusion advantage in coverage",
+  "superseded_by": "",
+  "significance": "LOW: matched control showing tradeoff",
+  "destination": "archive",
+  "note": ""
+ },
+ {
+  "investigation": "cb605_fusion_specification",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb605_fusion_specification.md"
+  ],
+  "commits": [
+   "7b561396"
+  ],
+  "verdict": "AGREES",
+  "recomputed": [
+   {
+    "statement": "sigma=(N3 N6)(T2 T3) conjugates A partners to B partners for all 26 labels",
+    "stated": "true",
+    "recomputed": "true"
+   },
+   {
+    "statement": "partner changes / label-position changes",
+    "stated": "8 / 4",
+    "recomputed": "8 / 4"
+   },
+   {
+    "statement": "consolidated counts (A19/B15, 153/137, 680, 2040, Smith forms, H 104, BFS 7.384/11 vs 8.750/12)",
+    "stated": "as stated",
+    "recomputed": "all recomputed in this series"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "paper readiness",
+    "reason": "not finite"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out",
+   "records/cobuilder/cb938/batch_07/replay/omega_fusion_cb605/out.txt"
+  ],
+  "prior": "",
+  "contribution": "X typed fusion specification and address adapter",
+  "superseded_by": "",
+  "significance": "MEDIUM: consolidated typed contract for P0018",
+  "destination": "P0108 unification paper",
+  "note": ""
+ },
+ {
+  "investigation": "cb606_integration_impact",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb606_integration_impact.md"
+  ],
+  "commits": [
+   "7e0694ca"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "BFS reach F 8, C 26, FC 104, F+1 9, C+1 27, FC+1 729, primitive+1 729",
+    "stated": "as stated",
+    "recomputed": "same (CB604 rows)"
+   },
+   {
+    "statement": "unused leaves 1597-729",
+    "stated": "868",
+    "recomputed": "868"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "729/729 CB490 retrieval, descent steps 64..5832 and scan counts 260..266085",
+    "reason": "no CB606 witness was deposited (CB-625/632/643 list it as outstanding); would need the CB490 Robinson instrument harness"
+   },
+   {
+    "statement": "impact matrix",
+    "reason": "not finite"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out"
+  ],
+  "prior": "",
+  "contribution": "X injected address interface; P impact plan",
+  "superseded_by": "",
+  "significance": "LOW: addressing convention, not geometry",
+  "destination": "archive",
+  "note": "Address-interface figures remain unverified pending the separate witness."
+ },
+ {
+  "investigation": "cb607_expert_invitation_uniqueness",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb607_expert_invitation_uniqueness.md"
+  ],
+  "commits": [
+   "bfc4bf85"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "13!*2^13",
+    "stated": "51011754393600",
+    "recomputed": "51011754393600"
+   },
+   {
+    "statement": "tr(A_d^2)=3 forces d=+-1; d=1: P=S A^2 S; d=-1 via sign reversal and swap",
+    "stated": "as stated",
+    "recomputed": "as stated"
+   },
+   {
+    "statement": "embedding pairs for F9 and F27 in F729; lcm(2,3)",
+    "stated": "6; 6",
+    "recomputed": "6; 6"
+   },
+   {
+    "statement": "CB604 path improvement / edge ratio",
+    "stated": "15.61% / 50% more",
+    "recomputed": "15.614% / 1.5"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "CB396/397 rival traces and lifts",
+    "reason": "quoted from earlier records"
+   },
+   {
+    "statement": "website and briefing",
+    "reason": "not finite"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.py",
+   "records/cobuilder/cb938/batch_07/b07_fusion_series_cb596_607.out"
+  ],
+  "prior": "",
+  "contribution": "C conditional Penrose-compatibility selector within a declared family; P website invitation",
+  "superseded_by": "",
+  "significance": "LOW: conditional criterion, explicitly not an independent selector",
+  "destination": "P0108 unification paper",
+  "note": ""
+ },
+ {
+  "investigation": "cb608_geometry_obstruction",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb608_geometry_obstruction.md"
+  ],
+  "commits": [
+   "89a7cb70"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-611)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-611",
+  "contribution": "O obstruction: no relabeling of the 729 assigned leaves makes the phi, g, +1 permutations graph automorphisms; invariant graphs have degree a multiple of 104",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact obstruction to direct Penrose-field adjacency intertwining",
+  "destination": "P0108 unification paper",
+  "note": "CB-610 recomputed the witness figures and the SRG check; CB-611 closed the <phi,g>=H order-104 condition. Agreed."
+ },
+ {
+  "investigation": "cb609_relational_geometry",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb609_relational_geometry.md"
+  ],
+  "commits": [
+   "9d5084fe"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-610)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-610",
+  "contribution": "C standard affine-plane direction fusion on AG(2,27) applied to the fused field; SRG(729,104,31,12)",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact relational classes reused by CB622-624 decoders",
+  "destination": "P0108 unification paper",
+  "note": "CB-610 independent F729 construction: 7 bundles of 4 directions, 31/12/16, spectrum {104:1,23:104,-4:624}."
+ },
+ {
+  "investigation": "cb612_pathway_comparison",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb612_pathway_comparison.md"
+  ],
+  "commits": [
+   "e3584037"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "O negative control: class distance signal comes from address assignment, not Penrose geometry",
+  "superseded_by": "",
+  "significance": "LOW: descriptive control, establishes absence of a geometric advantage",
+  "destination": "archive",
+  "note": "CB-625 replayed all figures and quantified the artifact (778/1037 Penrose edges in class H; 1404/1404 square edges)."
+ },
+ {
+  "investigation": "cb613_accessibility",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb613_accessibility.md"
+  ],
+  "commits": [
+   "f6c5317e"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "X construction: transit through unassigned leaves connects all 265356 assigned pairs",
+  "superseded_by": "",
+  "significance": "LOW: connectivity fact of a chosen addressing",
+  "destination": "archive",
+  "note": "CB-625 replayed: 852 vertices, 2343 edges, max 77, accuracy 17.2074%."
+ },
+ {
+  "investigation": "cb615_philosophy_fusion",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb615_philosophy_fusion.md"
+  ],
+  "commits": [
+   "aaddcb13"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "I interpretation with exact anchors",
+  "superseded_by": "",
+  "significance": "LOW: interpretive; anchors are previously verified counts",
+  "destination": "P0116 optimal living",
+  "note": "CB-625 checked the anchors (8/26/104/729, AG(2,27) 756 lines, 28 per point, 530712, 189063+76293=265356). Interpretive content not computable."
+ },
+ {
+  "investigation": "cb616_617_pentome_consolidation",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb616_617_pentome_consolidation.md"
+  ],
+  "commits": [
+   "c4bf3ca6"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "P PenTOME consolidation of Extension, pack and Lens index",
+  "superseded_by": "",
+  "significance": "LOW: administration of candidate sources",
+  "destination": "PenTOME pathway",
+  "note": "CB-625 verified pack prefix equals Extension, archive byte-identical, 15 embedded sources equal repository files. Character counts 50433/76402/636 not rechecked."
+ },
+ {
+  "investigation": "cb618_qualification",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb618_qualification.md"
+  ],
+  "commits": [
+   "266d8065"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "C gcd fiber census of x -> F_t x mod 3^k; reach controls",
+  "superseded_by": "",
+  "significance": "LOW: elementary census supporting P0020",
+  "destination": "PenTOME pathway",
+  "note": "CB-625 ran the standalone witness and recomputed the census in its own Python: identical."
+ },
+ {
+  "investigation": "cb619_ratification_runtime",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb619_ratification_runtime.md"
+  ],
+  "commits": [
+   "835e1468"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "P runtime test design and static contract findings",
+  "superseded_by": "CB-643 runtime guard",
+  "significance": "MEDIUM: two contract gaps confirmed by execution and closed by the CB-643 guard",
+  "destination": "PenTOME pathway",
+  "note": "CB-625 executed the tests (4/4 OK) and confirmed repair='yes' and unknown-field acceptance."
+ },
+ {
+  "investigation": "cb620_common_platform",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb620_common_platform.md"
+  ],
+  "commits": [
+   "bf9b4641"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "contribution": "P platform architecture proposal (P0021)",
+  "superseded_by": "",
+  "significance": "LOW: design",
+  "destination": "archive",
+  "note": "Design and paper registration; CB-625 reviewed P0021 scope."
+ },
+ {
+  "investigation": "cb621_frame_certainty",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb621_frame_certainty.md"
+  ],
+  "commits": [
+   "2ba1895c"
+  ],
+  "verdict": "NOT COMPUTABLE",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "contribution": "I governance directive (PROTOCOL section 21)",
+  "superseded_by": "",
+  "significance": "LOW: governance",
+  "destination": "archive",
+  "note": "Directive record; no finite statement."
+ },
+ {
+  "investigation": "cb622_adversarial_reconstruction",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb622_adversarial_reconstruction.md"
+  ],
+  "commits": [
+   "13f9abbc"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "C gradient code on SRG(729,104,31,12): distance 104, radius 51 (Brouwer-Mesner connectivity)",
+  "superseded_by": "CB623 global decoder",
+  "significance": "MEDIUM: exact decoding bounds on the fused relation graph",
+  "destination": "P0108 unification paper",
+  "note": "CB-625 agreed with graph facts recomputed in CB-610; the seed-42 local-repair trials were not replayed there."
+ },
+ {
+  "investigation": "cb623_global_reconstruction_newcomer",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb623_global_reconstruction_newcomer.md"
+  ],
+  "commits": [
+   "6e9616be"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "C Menger-path global decoder on the relation graph; website reading journey",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact decoder with certified 75712 paths",
+  "destination": "P0108 unification paper",
+  "note": "CB-625 replayed with NetworkX 3.7: every figure identical."
+ },
+ {
+  "investigation": "cb624_scalar_observation_welcome",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb624_scalar_observation_welcome.md"
+  ],
+  "commits": [
+   "bee52ec6"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-625)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-625",
+  "contribution": "D/C schedule distance d=|S|-max class count from Fibonacci anisotropy mod 3; product distance 104d",
+  "superseded_by": "",
+  "significance": "MEDIUM: native observation schedule law reused in P0022",
+  "destination": "papers register",
+  "note": "CB-625 replayed and independently tested the closed form on 55430 schedules (L<=5); welcome candidate reviewed."
+ },
+ {
+  "investigation": "cb626_retrospective_pentome_review",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb626_retrospective_pentome_review.md"
+  ],
+  "commits": [
+   "27f9f2a8"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "target-specific distance equals local edge connectivity lambda(u,v)",
+    "stated": "derived theorem",
+    "recomputed": "120/120 agreements on random graphs n<=6, q=2,3 (exhaustive potentials)"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "paper development map and corrections",
+    "reason": "review and planning, not finite"
+   },
+   {
+    "statement": "778/1037 and 1404/1404 edge classes",
+    "reason": "quoted from CB-625, previously verified there"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_cb626_target_distance.py",
+   "records/cobuilder/cb938/batch_07/b07_cb626_target_distance.out"
+  ],
+  "prior": "",
+  "contribution": "C standard cut theory applied to target recovery; P retrospective paper map",
+  "superseded_by": "",
+  "significance": "LOW: conventional result, planning",
+  "destination": "papers register",
+  "note": "Small-graph test only; general proof is the standard cut argument."
+ },
+ {
+  "investigation": "cb628_combined_decoder",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb628_combined_decoder.md"
+  ],
+  "commits": [
+   "b3802917"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-632)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-632",
+  "contribution": "C combined path-phase decoder; boundaries at 2e+s=104d",
+  "superseded_by": "",
+  "significance": "MEDIUM: executed boundary-exact decoder",
+  "destination": "papers register",
+  "note": "CB-632 replayed with NetworkX 3.7: distances 1872/1872/1248/1664 and all boundary outcomes."
+ },
+ {
+  "investigation": "cb633_website_consistency_audit",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb633_website_consistency_audit.md"
+  ],
+  "commits": [
+   "c7bed666"
+  ],
+  "verdict": "PARTLY AGREES",
+  "recomputed": [
+   {
+    "statement": "index.html at main 0dac795e: characters / section tags / h1-h3 / href",
+    "stated": "75864 / 37 / 44 / 170",
+    "recomputed": "75864 / 37 / 44 / 170"
+   },
+   {
+    "statement": "submit.html line 121 sends question text in GitHub title parameter",
+    "stated": "yes",
+    "recomputed": "yes: window.open(... &title= + encodeURIComponent(question ...).slice)"
+   },
+   {
+    "statement": "duplicate ids in nine pages",
+    "stated": "0",
+    "recomputed": "0"
+   }
+  ],
+  "not_recomputed": [
+   {
+    "statement": "live site, accessibility, link crawl",
+    "reason": "not executed by the record either"
+   },
+   {
+    "statement": "recommendations",
+    "reason": "not finite"
+   }
+  ],
+  "scripts": [
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.py",
+   "records/cobuilder/cb938/batch_07/b07_admin_records_check.out"
+  ],
+  "prior": "",
+  "contribution": "P website privacy and consistency audit",
+  "superseded_by": "CB641 website consolidation",
+  "significance": "MEDIUM: identified a real privacy leak in submit.html (fixed in CB641/PR73)",
+  "destination": "website",
+  "note": "Privacy finding confirmed in source."
+ },
+ {
+  "investigation": "cb634_complementary_geometries",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb634_complementary_geometries.md"
+  ],
+  "commits": [
+   "19aef85c"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "D native projective 12-cycle mod 9; X quadratic map census",
+  "superseded_by": "CB635",
+  "significance": "LOW: projective cycle is a replay of 6 Dec/CB229 (per CB635)",
+  "destination": "archive",
+  "note": "CB-643 replayed the witness: 72 primitive states, 12 classes of 6, one 12-cycle."
+ },
+ {
+  "investigation": "cb635_projective_norm",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb635_projective_norm.md"
+  ],
+  "commits": [
+   "0bd6768e"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "D direction+norm fibers are exactly antipodal pairs at every depth (norm anisotropy mod 3)",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact native observation theorem (P0023 Theorem 1)",
+  "destination": "P0108 unification paper",
+  "note": "CB-643 replay and independent check of direction+norm fibers k=1..3."
+ },
+ {
+  "investigation": "cb636_quadratic_depth",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb636_quadratic_depth.md"
+  ],
+  "commits": [
+   "19c2e9ec"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "D/C square image count formula in Z[phi]/3^k; polarization probes",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact all-depth count (P0023 Theorem 2)",
+  "destination": "P0108 unification paper",
+  "note": "CB-643 enumerated square images k=1..4 against the formula; limit 9/20."
+ },
+ {
+  "investigation": "cb637_platonic_geometry",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb637_platonic_geometry.md"
+  ],
+  "commits": [
+   "059ded30"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "C golden Platonic geometry; O no order-12/24 icosahedral automorphism",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact obstruction plus landmark distance law |V|-4",
+  "destination": "P0115 exceptional geometry",
+  "note": "CB-643 replay plus NetworkX automorphism counts (120) and 4-equidistant census."
+ },
+ {
+  "investigation": "cb638_persistent_topology",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb638_persistent_topology.md"
+  ],
+  "commits": [
+   "994e9d52"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "C Rips persistence of cycles and Platonic graphs; projective ultrametric barcode",
+  "superseded_by": "",
+  "significance": "LOW: standard topology; metric dependence shown",
+  "destination": "archive",
+  "note": "CB-643 replayed: cycle bars [1,ceil(n/3)), chord two [1,5) bars, dodecahedron 11 H1 bars, icosahedron one H2 bar."
+ },
+ {
+  "investigation": "cb639_projective_hierarchy",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb639_projective_hierarchy.md"
+  ],
+  "commits": [
+   "25a2d35d"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "D native projective tree metric d_tree=2 d_proj from Fibonacci 3-adic valuation",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact native hierarchy (P0023 Theorem 4)",
+  "destination": "P0108 unification paper",
+  "note": "CB-643 independent check over 58806 pairs k<=5; total 530712 through k=6."
+ },
+ {
+  "investigation": "cb640_multigeometric_selection",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb640_multigeometric_selection.md"
+  ],
+  "commits": [
+   "eae59a43"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "P target-directed channel selection census",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact optima per target; basis of selection lens",
+  "destination": "PenTOME pathway",
+  "note": "CB-643 replay: optima and full-set distances 2,2,0,1,1,0,3,4."
+ },
+ {
+  "investigation": "checkpoint_reconciliation_and_optimal_inquiry",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_checkpoint_reconciliation_and_optimal_inquiry.md"
+  ],
+  "commits": [
+   "7490678f"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-632)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-632",
+  "contribution": "C/D law identification schedule D=N-max n_i with four Fibonacci directions; activation cost formula",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact cost law min_k ceil(k(2e+1)/(k-1))+kc",
+  "destination": "papers register",
+  "note": "CB-632 independent Python: 54 laws, 1431 pairs, masks {7,11,13,14,15}, exhaustive allocations equal the formula; e=5 costs 15/19/26/34; CB-629 decoder figures replayed."
+ },
+ {
+  "investigation": "cb642_geometry_marginal_value",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb642_geometry_marginal_value.md"
+  ],
+  "commits": [
+   "00cdca21"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "O/C all-budget theorem D*(n)=floor(3n/4): no gain from nine channels in the equal-cost full-state model",
+  "superseded_by": "",
+  "significance": "MEDIUM: exact redundancy certificate",
+  "destination": "papers register",
+  "note": "CB-643 own implementation: bound for n<=10 and the eight-pair certificate counts 6,6,6,6,3,3,0,4,4."
+ },
+ {
+  "investigation": "cb643_adaptive_geometry",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb643_adaptive_geometry.md"
+  ],
+  "commits": [
+   "d9fe269e"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-643)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-643",
+  "contribution": "C adaptive bounded-error stopping; square/orientation switching",
+  "superseded_by": "CB645-649",
+  "significance": "LOW: exact averages over enumerated transcripts (ledger CB-644)",
+  "destination": "papers register",
+  "note": "CB-643 independent enumeration: 2673 and 113481 transcripts, depth histograms and means identical; switching 81/81."
+ },
+ {
+  "investigation": "cb645_adaptive_minimax",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb645_adaptive_minimax.md"
+  ],
+  "commits": [
+   "60a5ce78"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "C exact finite minimax DP for adaptive one-error recovery on F3^2",
+  "superseded_by": "CB646, CB647",
+  "significance": "LOW: small exact model, superseded by depth-independent results",
+  "destination": "archive",
+  "note": "CB-655 replayed: 4/4, 12/10, 4/4, 8/7; extra-symbol and activation cases; zero wrong."
+ },
+ {
+  "investigation": "cb646_canonical_adaptive",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb646_canonical_adaptive.md"
+  ],
+  "commits": [
+   "1741b940"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "C exact adaptive optimum on Z9^2 with pair pruning; fixed certificate 18",
+  "superseded_by": "CB647",
+  "significance": "LOW: finite census, generalized by CB647",
+  "destination": "archive",
+  "note": "CB-655 replayed: optima 4,4,10,7; 17658 leaves; fixed controls."
+ },
+ {
+  "investigation": "cb647_universal_adaptive",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb647_universal_adaptive.md"
+  ],
+  "commits": [
+   "e1d3ddcb"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "D/C depth-independent adaptive optimum 10 vs fixed 18 for one error (quadratic+orientation channels)",
+  "superseded_by": "CB649",
+  "significance": "MEDIUM: exact all-depth theorem with constructive policy",
+  "destination": "papers register",
+  "note": "CB-655 replay (651391 cases) and independent check of the exclusive pairs at depths 2-6."
+ },
+ {
+  "investigation": "cb648_multiple_errors_collective",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb648_multiple_errors_collective.md"
+  ],
+  "commits": [
+   "5463bb10"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "C multiple-error optima census and bounds; group-fault signature",
+  "superseded_by": "CB649",
+  "significance": "LOW: bounds superseded by CB649 exact optimum",
+  "destination": "archive",
+  "note": "CB-655 replayed: 16,22,28 (k=1), 16,22 (k=2); 25875 group transcripts."
+ },
+ {
+  "investigation": "cb649_general_adaptive_optimum",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb649_general_adaptive_optimum.md"
+  ],
+  "commits": [
+   "f90a9a7f"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "D/C exact adaptive optimum 6E+4 for all E at k>=2 by cancellation",
+  "superseded_by": "CB651",
+  "significance": "MEDIUM: exact all-error theorem, P0024",
+  "destination": "papers register",
+  "note": "CB-655 checked each cancellation step and the lower bound; replay 914895 cases."
+ },
+ {
+  "investigation": "cb650_structural_recovery",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb650_structural_recovery.md"
+  ],
+  "commits": [
+   "adbe602b"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "P executable BigInt recovery generator with erasures",
+  "superseded_by": "",
+  "significance": "LOW: implementation of CB649",
+  "destination": "PenTOME pathway",
+  "note": "CB-655 replayed 2880 scenarios to depth 100, zero wrong."
+ },
+ {
+  "investigation": "cb651_mixed_optimum_supervisor",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb651_mixed_optimum_supervisor.md"
+  ],
+  "commits": [
+   "8237dc33"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "D/C exact mixed optimum 6e+3s+4 at k>=2; catalogue supervisor",
+  "superseded_by": "",
+  "significance": "MEDIUM: closes mixed fault case",
+  "destination": "papers register",
+  "note": "CB-655 own search at depth 2 for five (e,s) pairs equals 6e+3s+4; 80/80 forced sequences."
+ },
+ {
+  "investigation": "cb653_structural_synthesis",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb653_structural_synthesis.md"
+  ],
+  "commits": [
+   "f8f2c0b6"
+  ],
+  "verdict": "PREVIOUSLY VERIFIED (CB-655)",
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-655",
+  "contribution": "C linear cancellation of polynomial observations; sufficient certificate",
+  "superseded_by": "",
+  "significance": "LOW: standard linear algebra; timings machine-dependent",
+  "destination": "archive",
+  "note": "CB-655: integer vector (42091,0,...), 42091 mod 3 = 1, five-probe combination mod 9; non-timing outputs and hashes match."
+ }
+]

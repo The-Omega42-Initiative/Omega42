@@ -1,0 +1,2 @@
+[{"d":8,"L":8,"ops":129,"holdout":272,"errors":0,"coeffMatch":true,"corruptHoldoutResiduals":272},{"d":16,"L":16,"ops":513,"holdout":288,"errors":0,"coeffMatch":true,"corruptHoldoutResiduals":283},{"d":32,"L":32,"ops":2021,"holdout":320,"errors":0,"coeffMatch":true,"corruptHoldoutResiduals":320},{"d":64,"L":64,"ops":8083,"holdout":384,"errors":0,"coeffMatch":true,"corruptHoldoutResiduals":380},{"d":128,"L":128,"ops":32747,"holdout":512,"errors":0,"coeffMatch":true,"corruptHoldoutResiduals":508}]
+exit=0 secs=1

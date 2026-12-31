@@ -1,0 +1,92 @@
+== CB596
+scalar commutations 486 of 486
+A^4 [[2, 3], [3, 5]] == 2I+3A: True
+A^4 x = 2x mod 3 for all 81 lifted inputs: True ; mod 9 count A^4x=2x: 9
+bank A size 26 negation pairs 13 distinct mod 9 19 T1,T3 mod 9 (0, 0, 0, 0, 0, 0) (0, 0, 0, 0, 0, 0)
+A^12 mod 9 [[8, 0], [0, 8]] ; (2I)^3 = 8I = -I mod 9
+<A> cap <2I> = [((1, 0), (0, 1)), ((8, 0), (0, 8))]
+== CB597
+group <phi,2> size 72 = units of R: True units 72
+orbit sizes {1: 1, 72: 1, 8: 1}
+j in 0..23 with F_j = 0 mod 9: [0, 12]
+A mod 9: distinct 19 period histogram of the distinct vectors {8: 8, 24: 10, 1: 1} closure 153
+|T^h(bank) cap bank| h=0..23 [19, 1, 1, 1, 9, 1, 1, 1, 9, 1, 1, 1, 19, 1, 1, 1, 9, 1, 1, 1, 9, 1, 1, 1]
+== CB598
+span A mod 9 729 |3M| 9 |M mod 3| 9
+A two-label modular collisions: [('N1', 'P8'), ('N2', 'P7'), ('N4', 'P5'), ('N5', 'P4'), ('N7', 'P2'), ('N8', 'P1'), ('T1', 'T3')]
+531441*72 = 38263752
+== CB599
+|Q| = |M/3M| 81
+lines (kernels) 40
+distinct offset images per kernel: {9: 16, 11: 20, 7: 4} ; images in Q itself: 11
+distinct signed offsets mod 3,9,18,19,27: [5, 19, 25, 26, 26]
+T period mod 27: 72
+== CB600
+m=27: closure 680, orbits 13, every orbit two exact-negative labels: True, orbit lengths [(8, 1), (24, 4), (72, 8)]
+   label-phase fibers (26x72): {2: 576, 6: 96, 18: 8}
+   27->9 projection fiber sizes: {3: 80, 6: 72, 8: 1}
+   return census by h: {0: 54, 2: 12, 10: 4, 26: 2} h with 26: [0, 36] h with 10: [12, 24, 48, 60] h with 2 all multiples of 4: True
+m=81: closure 2040, orbits 13, every orbit two exact-negative labels: True, orbit lengths [(24, 1), (72, 4), (216, 8)]
+   label-phase fibers (26x216): {2: 1728, 6: 288, 18: 24}
+   81->27 projection fiber sizes: {3: 680} targets 680
+zero offset in bank at 27: False
+== CB601
+m=9: inverse of 2 = 5 ((m+1)/2=5), ord2 6, ord4 3, T period 24, fixed points of 10I 81, additive order of 3 3
+m=27: inverse of 2 = 14 ((m+1)/2=14), ord2 18, ord4 9, T period 72, fixed points of 10I 81, additive order of 3 9
+m=81: inverse of 2 = 41 ((m+1)/2=41), ord2 54, ord4 27, T period 216, fixed points of 10I 81, additive order of 3 27
+m=243: inverse of 2 = 122 ((m+1)/2=122), ord2 162, ord4 81, T period 648, fixed points of 10I 81, additive order of 3 81
+doubling lands in bank mod 9: 22/26
+doubling lands in bank mod 27: 2/26
+doubling lands in bank mod 81: 0/26
+doubling lands in bank mod 243: 0/26
+== CB602
+label-matched A==B: 0 of 26
+B negation pairs: [('N1', 'P1'), ('N2', 'P2'), ('N3', 'P3'), ('N4', 'P4'), ('N5', 'P5'), ('N6', 'P6'), ('N7', 'P7'), ('N8', 'P8'), ('N9', 'P9'), ('ND', 'PD'), ('NU', 'PU'), ('T1', 'T2'), ('T3', 'T4')]
+B distinct mod 9 15 closure mod 9 137 orbit lengths [(1, 1), (8, 2), (24, 5)]
+B m=27: closure 680, orbits 13, lengths [(8, 1), (24, 4), (72, 8)]
+B m=81: closure 2040, orbits 13, lengths [(24, 1), (72, 4), (216, 8)]
+== CB602B
+span B mod 9 729 same set as span A: True |3M_B| 9
+B modular fibers: distinct 15 doubletons 11 ; A distinct 19 doubletons 7
+B kernel census: {9: 24, 7: 16}
+mod 27 enumerated: |A| 531441 |B| 59049 |A cap B| 59049 B subset A: True
+== CB602C
+Smith A [1, 1, 3, 3, 18, 18] B [1, 1, 3, 3, 108, 0] C=A+B [1, 1, 3, 3, 9, 18]
+[Z^6:A] 2916 [Z^6:C] 1458 [C:A] 2
+h.A all even: True h.B[T1] = 3
+w.B all zero: True A violations: {'ND': -18, 'PD': 18, 'N3': 18, 'N9': -18, 'P6': -18, 'P9': 18}
+k=1: |A mod 3^k| = 3^2, |B| = 3^2, |C| = 3^2
+k=2: |A mod 3^k| = 3^6, |B| = 3^6, |C| = 3^6
+k=3: |A mod 3^k| = 3^12, |B| = 3^10, |C| = 3^12
+k=4: |A mod 3^k| = 3^18, |B| = 3^15, |C| = 3^18
+k=5: |A mod 3^k| = 3^24, |B| = 3^20, |C| = 3^24
+mod 27/81/243 orders A: [531441, 387420489, 282429536481] B: [59049, 14348907, 3486784401]
+== CB603
+x^2-x-1 has no root in F27: True
+x^728=1 all nonzero: True ; phi^4=-1: True ; g^13=-1: True
+|H| 104 kernel of x^104 equals H: True ; fibers of x^104: {104: 7} ; fibers of x^28: {28: 26}
+5 divides 728: False
+== CB604
+order of h=g+phi: 728
+phi 8/7/3.5000000000/8
+g 26/25/12.5000000000/26
+phi,g 104/19/9.5000000000/208
+phi,g,h 728/22/11.6923076923/2184
+phi,g,+1 729/11/7.3840877915/2187
+phi,+1 9/3/1.8888888889/18
+g,+1 27/6/3.5185185185/54
+h 728/727/363.5000000000/728
+h,+1 729/12/8.7503429355/1458
++1 effect on character: {'change': 624, 'same': 103, 'zero': 1}
+path improvement 0.15613732559962376 edge ratio 1.5
+== CB605
+partner changes A vs B: 8 ; labels moved by sigma: 4
+e_B(l)=e_A(sigma(l)) conjugates partners (sigma(pB(l)) == pA(sigma(l))) for all 26: True
+== CB606/607
+1597-729 = 868
+13!*2^13 = 51011754393600
+d with tr(A_d^2)=3 (P=[[2,1],[1,1]] has trace 3, det 1): -1 [[1, -1], [-1, 2]]
+d with tr(A_d^2)=3 (P=[[2,1],[1,1]] has trace 3, det 1): 1 [[1, 1], [1, 2]]
+S A^2 S = [[2, 1], [1, 1]]
+A_-1^2 = [[1, -1], [-1, 2]] ; conj by diag(1,-1) then swap: [[2, 1], [1, 1]]
+embeddings F9->F729 x F27->F729: 6 ; lcm(2,3) = 6

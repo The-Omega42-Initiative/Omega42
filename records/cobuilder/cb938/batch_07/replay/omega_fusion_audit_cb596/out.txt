@@ -1,0 +1,149 @@
+{
+  "orbits": [
+    {
+      "seed": [
+        0,
+        0
+      ],
+      "period": 1,
+      "eyes": [
+        9
+      ],
+      "contains25": false
+    },
+    {
+      "seed": [
+        0,
+        1
+      ],
+      "period": 24,
+      "eyes": [
+        9,
+        3,
+        3,
+        9,
+        6,
+        6
+      ],
+      "contains25": false
+    },
+    {
+      "seed": [
+        0,
+        2
+      ],
+      "period": 24,
+      "eyes": [
+        9,
+        6,
+        6,
+        9,
+        3,
+        3
+      ],
+      "contains25": false
+    },
+    {
+      "seed": [
+        0,
+        3
+      ],
+      "period": 8,
+      "eyes": [
+        9,
+        3,
+        3,
+        6,
+        9,
+        6,
+        6,
+        3
+      ],
+      "contains25": false
+    },
+    {
+      "seed": [
+        0,
+        4
+      ],
+      "period": 24,
+      "eyes": [
+        9,
+        3,
+        3,
+        9,
+        6,
+        6
+      ],
+      "contains25": true
+    }
+  ],
+  "scalar_commutation": 486,
+  "four_step_equals_doubling_mod9": 9,
+  "four_step_equals_doubling_mod3": 81,
+  "seed_vectors": 26,
+  "distinct_mod9": 19,
+  "negpairs": [
+    [
+      "T1",
+      "T3"
+    ],
+    [
+      "T2",
+      "T4"
+    ],
+    [
+      "NU",
+      "PU"
+    ],
+    [
+      "ND",
+      "PD"
+    ],
+    [
+      "N3",
+      "P6"
+    ],
+    [
+      "N6",
+      "P3"
+    ],
+    [
+      "N9",
+      "P9"
+    ],
+    [
+      "N2",
+      "P2"
+    ],
+    [
+      "N4",
+      "P4"
+    ],
+    [
+      "N8",
+      "P8"
+    ],
+    [
+      "N7",
+      "P7"
+    ],
+    [
+      "N5",
+      "P5"
+    ],
+    [
+      "N1",
+      "P1"
+    ]
+  ],
+  "qam_inputs": 216,
+  "qam_distinct": 72,
+  "qam_multiplicities": [
+    3
+  ],
+  "zero_offsets": [
+    "T1",
+    "T3"
+  ]
+}

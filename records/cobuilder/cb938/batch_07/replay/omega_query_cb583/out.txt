@@ -1,0 +1,18 @@
+{
+  q: [ 65, 90, 94, 48, 12 ],
+  roots: [
+    { question: 1, yes: 2, sum: 26 },
+    { question: 2, yes: 4, sum: 26 },
+    { question: 3, yes: 5, sum: 25 },
+    { question: 4, yes: 2, sum: 26 },
+    { question: 5, yes: 2, sum: 26 }
+  ],
+  best: { sum: 25, tree: { question: 3, yes: [Object], no: [Object] } },
+  greedy: { question: 2, yes: 4, sum: 26 },
+  greedyTree: {
+    question: 2,
+    yes: { question: 1, yes: [Object], no: [Object] },
+    no: { question: 1, yes: [Object], no: [Object] }
+  },
+  states: 29
+}

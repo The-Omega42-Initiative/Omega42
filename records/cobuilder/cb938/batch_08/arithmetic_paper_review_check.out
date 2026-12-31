@@ -1,0 +1,11 @@
+q checked 10000 mismatches 0 allowed 1828 excluded 8172 families 4304 max multiplicity 8 first at 6061 {11: 1, 19: 1, 29: 1}
+q=11 reps [(3, 1), (3, 2)] q=121 count 3
+families 4304 component tests 5614 collisions 0
+fibres 42 bad 0 sizes [4, 12, 36, 108, 324, 972]
+bridge ok True log10 expansions [1.671901122, 5.015703366, 15.047110098, 45.141330294, 135.423990882, 406.271972646]
+A^8 - I = 3C with C [[4, 7], [7, 11]] det C -5
+products (10, 7) (11, 11) (13, 16) norms [121, 121, 121]
+roots mod 11 [4, 8] seed N(2,5) -11 A(2,5) (5, 7) N 11
+residues of z1,z2 at roots (4,8) [(7, 0), (0, 8)]
+constants 0.6180339887498948 1.6180339887498947 sum of squares 2.9999999999999996
+cosh eta, sinh eta for eta=2 log phi 1.5 1.118033988749895 1.118033988749895

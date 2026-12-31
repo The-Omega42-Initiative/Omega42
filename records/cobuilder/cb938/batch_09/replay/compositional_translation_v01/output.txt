@@ -1,0 +1,2 @@
+{ n: 300, fail: 0, unique: 120, novel: 16, negative: 10, rejected: 10 }
+exit=0 secs=1

@@ -1,0 +1,2 @@
+function run(){const mul=(a,b)=>[a[0]*b[0]+a[1]*b[1],a[0]*b[1]+a[1]*b[0]+a[1]*b[1]];const norm=([a,b])=>a*a+a*b-b*b;const v3=n=>{if(n===0n)return Infinity;let k=0;while(n%3n===0n){n/=3n;k++}return k};let rows=[],z=[1n,0n],step=[1n,1n];for(let n=1;n<=972;n++){z=mul(z,step);if(norm(z)!==1n)throw Error("norm");if(n%4===0){let v=Math.min(v3(z[0]-1n),v3(z[1]));if(v!==1+v3(BigInt(n/4)))throw Error("valuation");if([4,12,36,108,324,972].includes(n))rows.push({n,v,log10Expansion:2*n*Math.log10((1+Math.sqrt(5))/2)})}}return rows}
+console.log(run());
