@@ -138,3 +138,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [Purpose and optimal living](2026-12-31_purpose_optimal_living.md)
 
 - [Art of Optimal Living paper receipt](2026-12-31_art_living_paper.md)
+
+## 2026-12-31 — Claude (live session), CB-930
+- [CB-930: The Art of Optimal Living reviewed, R166 and R170, PenTOME 0.5.5](../cobuilder/2026-12-31_claude_cb930_optimal_living_and_055.md); receipts in ../cobuilder/cb930/

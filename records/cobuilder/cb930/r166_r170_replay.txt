@@ -1,0 +1,2 @@
+R170 (m, Clifford checks, projection checks, orbits): [(3, 80, 0, 1), (9, 800, 288, 4), (27, 7280, 2880, 13), (81, 65600, 26208, 40), (243, 590480, 236160, 121)]
+R166: equations 144 | rank 26 of 26 unknowns | invariant factors not 1: [3, 3, 3] | order of the diagonal stabilizer: 27

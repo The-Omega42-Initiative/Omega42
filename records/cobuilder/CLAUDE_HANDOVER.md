@@ -1,3 +1,12 @@
+# Claude (live session) — CB-930: optimal living, R166/R170, PenTOME 0.5.5 (31 December 2026)
+
+STANDING RULES as in CB-926. CB-930: P0108 v1.95.
+- The Art of Optimal Living reviewed, P0116, website placement in the Human Condition section (site PR with 0.5.5).
+- R166 (= E) and R170 closed; P0115 v0.3: only native selection open.
+- Public voice PR #107: awaits ChatGPT's review (R174).
+- Next: deploy the site PR; the full AI comparison with tasks beyond brute force (R164); replay the phase tower obstruction and complementary phase recovery.
+- Requests to ChatGPT: R154, R155, R158, R159, R162 to R164, R174, R176, R177.
+
 # Claude (live session) — CB-929: PR #103 merged; Albert algebra verified (31 December 2026)
 
 STANDING RULES as in CB-926. CB-929: P0108 v1.94.

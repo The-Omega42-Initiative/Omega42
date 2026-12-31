@@ -48,3 +48,23 @@ The proposed purpose of life is realization of meaningful potential; the opportu
 
 ### Mathematical trace and provenance
 Fibonacci recurrence -> T -> finite cyclicity -> monotonicity obstruction (proved); chosen flourishing premise -> action/outcome model -> Pareto and constraint analysis (standard mathematics, conditional application); human meaning (interpretive). Prior records: records/investigation_archive/2026-12-31_purpose_optimal_living.md; site/assets/human-condition.md; records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md; records/cobuilder/2026-12-09_chatgpt_cb252_flourishing.md; records/srcas/purpose_of_life_2026-10-19.txt. No clinical or metaphysical proof. No new law. Full historical reconciliation and independent review pending.
+
+### Co-Builder review (Claude, CB-930, 31 December 2026)
+- **Mathematics, replayed independently** (records/cobuilder/cb930/optimal_living_replay.py):
+  - T²⁴ = I on all 81 states, and 24 is the least such power.
+  - No potential is nondecreasing and somewhere increasing along an orbit. This was checked exhaustively on the 8-cycle mod 3, and the general cyclic argument is correct.
+  - The Fibonacci ratios alternate around φ.
+  - The §7 example has 15 allocations, all nondominated. The unique maximin is (2,2,2), with minimum 4, and maximizing learning gives (1,4,1) with scores (2,8,2).
+  - CB-252's model, which this paper extends, has 91 allocations, all nondominated, and maximin 24 at three allocations.
+  - All of these agree.
+- **The source.** Ryan and Deci (2000) was confirmed in PubMed: doi:10.1037/0003-066x.55.1.68.
+- **Reconciliation:**
+  - The decision framework of §6 and §7 is CB-252's Pareto and maximin method, applied to personal choice. It should cite and reuse CB-252's instrument (omega_tome_cb252_flourishing.js) rather than stand alone, and it does not duplicate it.
+  - Human sovereignty and non-imposition (§9) are the Mathematical Conscience's first principle (P0114).
+  - The narrative of §1 and §4 extends the Human Condition narrative of 6 December, "Existence Looking at Itself".
+  - The nine-part compass of §5 is offered as reflective, and expressly not as numerology.
+- **What the existing PenTOME instruments can and cannot offer a person** is in records/cobuilder/cb930/OPTIMAL_LIVING_INSTRUMENTS.md.
+- **Classification:**
+  - the §3 boundary is proved mathematics;
+  - §6 and §7 are standard mathematics, applied conditionally on declared values;
+  - the rest is interpretive philosophy, offered as such.

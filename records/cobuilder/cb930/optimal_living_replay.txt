@@ -1,0 +1,5 @@
+T^24 = I on all 81 states: True | smallest such power: 24
+orbit of (1,1) mod 3 has length 8 | no nondecreasing, somewhere increasing potential among all 3^8 functions: True
+ratios alternate around phi: True | |r30 - phi| = 6.46e-13
+§7 allocations: 15 | nondominated: 15 | maximin value 4 at [(2, 2, 2)] | max learning: (1, 4, 1) (2, 8, 2)
+CB-252 model: allocations 91 | nondominated 91 | maximin 24 at [(5, 4, 3), (6, 2, 4), (6, 3, 3)]
