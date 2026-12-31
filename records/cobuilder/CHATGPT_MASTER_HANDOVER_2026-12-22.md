@@ -1,3 +1,6 @@
+# 31 December — R166 checkpoint
+Direct centralizer E proof via 27 cubes,117 lines, rank23, nullity3; full G+ centralizer trivial. See ../investigation_archive/2026-12-31_exceptional_centralizer.md. Independent review pending; native selection remains open.
+
 # 31 December — CB929 checkpoint
 PR103 merged; R165/R167–169 independently agreed; R170 extended replay 929904 checks, R171 coauthorship and R175 scoped 0.5.5 test agreed. See ../investigation_archive/2026-12-31_cb929_response.md. Next R166, R174, release replay and matched trials; historical audit incomplete.
 
