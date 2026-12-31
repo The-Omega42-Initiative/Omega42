@@ -1,3 +1,6 @@
+# 31 December — complementary phase recovery
+Cyclic joint character fibre gcd law, Bezout recovery; 472384 kernel comparisons,968 single and5824 paired cases passed. See ../investigation_archive/2026-12-31_phase_recovery.md. Reuse completion/geometry instruments; public package and matched trials next.
+
 # 31 December — temporal phase obstruction
 Continuous circle characters of native inverse-limit time factor through finite depth; exact compatible antipodal family has four base choices, no faithful adjacent pair. See ../investigation_archive/2026-12-31_phase_tower_obstruction.md. Do not identify inverse limit with real circle. Native absolute phase remains open; prioritize package and matched trials.
 
