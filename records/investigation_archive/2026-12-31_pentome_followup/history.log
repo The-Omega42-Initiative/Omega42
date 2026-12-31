@@ -1,0 +1,6 @@
+depth 1 first modular collision 4
+depth 2 first modular collision 7
+depth 3 first modular collision 11
+depth 4 first modular collision 17
+depth 5 first modular collision 21
+{'depth': 2, 'first_possible_length': 7, 'left': [0, 1, 0, 1, 1, 1, 1], 'right': [1, 0, 1, 0, 0, 0, 0], 'exact': [(11, 19), (2, 1)], 'residue': [2, 1], 'scope': 'binary sums of powers of phi, low to high, excluding exact coincidences'}
