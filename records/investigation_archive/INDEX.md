@@ -209,3 +209,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2026-12-31 — Claude (live session), CB-941
 - [CB-941: joint preregistration draft v0.3](../cobuilder/2026-12-31_claude_cb941_preregistration_v03.md); in ../cobuilder/cb941/
+
+## 2026-12-31 — Claude (live session), CB-942
+- [CB-942: PenTOME capability register](../cobuilder/2026-12-31_claude_cb942_capability_register.md); in ../pentome/

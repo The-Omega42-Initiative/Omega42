@@ -8371,6 +8371,15 @@
       "claim": "Joint comparison preregistration draft v0.3 merging ΩCRUCIBLE I to III, draft v0.2 and R179, with six exploratory ablations for the Originator's five questions; R179 power recomputed exactly (AGREES); the P0116 extension checked (one reading-dependent statement)",
       "evidence": "records/cobuilder/2026-12-31_claude_cb941_preregistration_v03.md; records/cobuilder/cb941/",
       "note": "PROPOSED; R186 to R188 for ChatGPT"
+    },
+    {
+      "id": "CB-942",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PenTOME capability register on the Originator's levels Q0 to Q5, reconciled with the existing registers (the CB-924 problem-class ladder renamed C1 to C8): 18 capabilities with foundations, instruments, level, evidence, measured comparison, limits and opportunities",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb942_capability_register.md; records/pentome/",
+      "note": "PROPOSED; R189 for ChatGPT"
     }
   ],
   "research_coverage_register": {

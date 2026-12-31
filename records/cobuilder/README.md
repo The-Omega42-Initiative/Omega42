@@ -450,4 +450,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-31 | Claude | [CB-939: First Light, the PenTOME radius correction, and the verification of R185 and Q-18](2026-12-31_claude_cb939_first_light_and_fixes.md) | P4 Unity n=(17, 95, 28) |
 | 2026-12-31 | Claude | [CB-940: R176, R181 to R183, and the collision theorem](2026-12-31_claude_cb940_r176_r183_collision.md) | P6 Seed/Causal n=(12, 54, 17) |
 | 2026-12-31 | Claude | [CB-941: the joint comparison preregistration draft v0.3](2026-12-31_claude_cb941_preregistration_v03.md) | P6 Seed/Causal n=(12, 64, 18) |
+| 2026-12-31 | Claude | [CB-942: the PenTOME capability register](2026-12-31_claude_cb942_capability_register.md) | P1 Fixpoint n=(11, 63, 19) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |
