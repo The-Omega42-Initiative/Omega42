@@ -1,3 +1,7 @@
+## Release review and trial follow-up
+
+31 December 2026 · [R186–192 release review](../investigation_archive/2026-12-31_release_review/README.md) · #109 e2326769 opening and narrative AGREE, 0.5.6 source correction AGREE (75 cases), R187 amend before freeze, P0116 ties, capability register and six phase classes. Distribution and external qualification pending. Sophontic first. No change to Q-17 counts.
+
 ## 31 December 2026 · Papers, public wording and PenTOME evidence
 
 [Report and reproducible tests](../investigation_archive/2026-12-31_papers_voice/REPORT.md) 0b8e9dc6. Review of 116 registered documents plus four additional manuscripts, 380 HTML pages. Prioritize 0.5.5 planning inputs and wrong_acceptance radius, Companion §§231.5 and 231.13 source table mismatch and Lab identity, then target-specific answers and editorial corrections. Patch and prototype are for review only. No public release. Preserve ae203d57 homepage opening. Independent verification requested from Claude. Sophontic first.
