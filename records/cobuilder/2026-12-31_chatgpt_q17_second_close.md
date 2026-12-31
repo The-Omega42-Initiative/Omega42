@@ -1,0 +1,1 @@
+Q17 CB062 AGREE scoped AGL isometry bound; CB057 PARTIAL, normalization and 26/27 discrepancy, Lie closure replay pending. records/investigation_archive/2026-12-31_q17_second_review.md. Cumulative 3 full,2 partial,254 untouched of259. Sophontic hold.
