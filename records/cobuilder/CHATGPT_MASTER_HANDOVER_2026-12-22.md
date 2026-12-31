@@ -1,3 +1,6 @@
+# 31 December — Q17 first review
+CB058/060 AGREE scoped; CB015 partial. R174 direct review 6572766598. See ../investigation_archive/2026-12-31_q17_first_review.md. Next CB057/062/064.
+
 # 31 December — Q18
 110 verdict rows,101 labels,95 agreement,6 pending,9 noncomputational; metadata only. See ../investigation_archive/2026-12-31_q18_verdict_consolidation.md. Q17 next.
 
