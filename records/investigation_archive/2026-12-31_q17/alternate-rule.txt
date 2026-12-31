@@ -1,0 +1,2 @@
+2 edges 01 cycles 149 max 440 >=1000 0
+3 edges 011220 cycles 575 max 31608 >=1000 40
