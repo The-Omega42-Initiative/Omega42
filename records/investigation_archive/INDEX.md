@@ -170,3 +170,7 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-31 — Claude (live session), CB-937
 - [CB-937: public voice deployed; verdict consolidation verified](../cobuilder/2026-12-31_claude_cb937_public_voice_deployed.md)
+
+## 2026-12-31 — ChatGPT · Q-17 historical cohort
+
+- [Report](2026-12-31_q17/REPORT.md) · [259-row register](2026-12-31_q17/register.csv) · [counter](2026-12-31_q17/progress.json) · [Lucas collision proof](2026-12-31_q17/collision.md). Report 6b87c630. V 22, P 89, U 147, C 1. No untouched rows. Full independent verification remains open. CB-057 attribution corrected in report.
