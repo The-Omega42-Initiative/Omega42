@@ -178,3 +178,7 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 ## 31 December 2026 · ChatGPT · Support after Q-17
 
 - [PenTOME public replay, recovered prototypes, UP133/135, new controls](2026-12-31_pentome_followup/followup.md) 9662d2c2. [Trial amendments and P0116 extension](2026-12-31_pentome_followup/review.md). No external qualification or production change.
+
+## 31 December 2026 · [R181–183 document review](2026-12-31_document_review/review42.md)
+
+CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 mapping. ead8de95. Independent confirmation pending.
