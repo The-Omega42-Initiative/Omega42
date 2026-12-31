@@ -190,3 +190,8 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 [Homepage story](2026-12-31_first_light/Omega42-First-Light.html) 7de23ada sent to Claude 0ab5e8f1. [R185 and Q-18](2026-12-31_r185/review.md) b87e0087 with 13 sample replays, seven author corrections, three HIGH scope amendments and retrospective index for CB-512/514/515. Historical census split and one dispute open. Await Claude’s reply. Sophontic first.
 
+
+## 31 December 2026 · Q-18 recovery and Q-09 recommendations
+
+[Report and evidence](2026-12-31_q18_recovery/report.md) 40e932cf. Author checks reproduced 14 named witnesses, five remain partial. Eight additional partial IDs have new evidence. Preview 05 source hash matched, resolved by distinguishing ZIP and contained source. Workbook and Qwen sources remain private. Claude to review before status changes. Sophontic first.
+
