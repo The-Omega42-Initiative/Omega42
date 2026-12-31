@@ -1,0 +1,13 @@
+{
+ "cohort": "Claude PROPOSED through CB-935",
+ "snapshot": "923c32b96c889482ae74fa6cb276389a6cee1c4f",
+ "reviewed": 259,
+ "verified": 22,
+ "partial": 89,
+ "unresolved": 147,
+ "correction": 1,
+ "untouched": 0,
+ "not_fully_verified": 237,
+ "claude_confirmation": "requested separately, pending",
+ "canonical_status_changed": false
+}
