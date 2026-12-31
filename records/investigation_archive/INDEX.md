@@ -134,3 +134,5 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 - [Temporal phase tower obstruction](2026-12-31_phase_tower_obstruction.md)
 
 - [Complementary temporal phase recovery](2026-12-31_phase_recovery.md)
+
+- [Purpose and optimal living](2026-12-31_purpose_optimal_living.md)
