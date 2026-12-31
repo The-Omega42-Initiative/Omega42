@@ -17,8 +17,20 @@ out = {}
 L = json.load(open('records/cobuilder/ledger.json'))['items']
 G = [e for e in L if 'ChatGPT' in e['by'] and not e['by'].startswith(('Claude', 'Originator', 'the Originator'))]
 def cited(i): return re.search(r'\b' + re.escape(i) + r'\b', BLOB) is not None
+VERI = {}
+try:
+    for _v in json.load(open('records/cobuilder/BACKLOG_VERDICTS.json'))['verdicts']:
+        VERI[_v['item']] = _v['verdict'].split(' (')[0]
+        for _f in _v.get('files', []): VERI[_f] = _v['verdict'].split(' (')[0]
+except FileNotFoundError: pass
 def state(e):
     i, s = e['id'], e['status']; r = R.get(i, {}); note = (e.get('note') or '') + ' ' + ' '.join(w['action'] for w in r.get('worked', []))
+    if s == 'PROPOSED':
+        _ev = re.findall(r'records/[^\s;,)]+', e.get('evidence') or '')
+        _hit = [VERI[x] for x in [i] + _ev if x in VERI]
+        if _hit:
+            return {'AGREES': 'independently verified (CB-938 verdict)', 'PREVIOUSLY VERIFIED': 'independently verified (CB-938 verdict)', 'PARTLY AGREES': 'partially verified',
+                    'DIFFERS': 'returned for correction', 'NOT COMPUTABLE': 'examined (nothing to compute)', 'NOT YET RECOMPUTED': 'examined, not yet recomputed'}[_hit[0]]
     if s == 'INTEGRATED' or (r and any(w.get('p1') == 'integrated' for w in r.get('worked', []))): return 'integrated into PenTOME or the canon'
     if r.get('disposition_candidate') == 'SUPERSEDED' or re.search(r'supersed', note, re.I): return 'superseded'
     if s in ('CORRECTED', 'CHALLENGED'): return 'returned for correction'
@@ -59,8 +71,21 @@ for f in files:
 ser = collections.defaultdict(list)
 for k, v in inv.items(): ser[series(k)].append(k)
 named = {s: any(x in blob for x in forms(s)) for s in ser}
+# CB-938: verdicts recorded in BACKLOG_VERDICTS.json take precedence over citation heuristics
+VER = {}
+try:
+    for _v in json.load(open('records/cobuilder/BACKLOG_VERDICTS.json'))['verdicts']:
+        for _f in _v.get('files', []): VER[_f] = _v['verdict'].split(' (')[0]
+except FileNotFoundError: pass
+def vstate(vd):
+    return {'AGREES': 'independently verified (verdict recorded)', 'PREVIOUSLY VERIFIED': 'independently verified (verdict recorded)',
+            'PARTLY AGREES': 'partially verified (verdict recorded)', 'DIFFERS': 'returned for correction (verdict DIFFERS)',
+            'NOT COMPUTABLE': 'examined, nothing to compute (verdict recorded)', 'NOT YET RECOMPUTED': 'examined, not yet recomputed (verdict recorded)'}.get(vd, vd)
 B = collections.Counter()
 for k, v in inv.items():
+    _vs = [VER[x['file']] for x in v if x['file'] in VER]
+    if _vs and not any(x['derived'] for x in v):
+        B[vstate(_vs[0])] += 1; continue
     if any(x['derived'] for x in v): B['independently verified (a DERIVED row names its commit)'] += 1
     elif any(x['cited'] for x in v): B['examined (a Claude record cites its file or commit)'] += 1
     elif named[series(k)]: B['series examined, this item not cited (partially examined)'] += 1

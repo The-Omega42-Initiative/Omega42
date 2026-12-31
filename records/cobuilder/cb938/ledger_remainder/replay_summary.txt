@@ -1,0 +1,9 @@
+pentome_uncertainty exit=0 boundary 4 16
+pentome_stress exit=0 exact distinct True naive float (0.0, 0.0) (0.0, -32768.0)
+pentome_model_audit exit=0 exact cross-model aliases 0
+pentome_parameter_cb495 exit=0 same population for all ratios depth 3 True
+pentome_local_law_cb496 exit=0 deep 453973694165307953197296969697410619233826 32 hierarchy 5244 5402 binary 4287 4320
+test_pentome_candidate exit=0 {'population': 7, 'retrieval': 377, 'location': 56, 'deep roundtrip': 3, 'parameter': 29, 'residual': 60, 'inq
+test_pentome_v02 exit=0 invalid 3
+test_pentome_v03 exit=0 invalid 8
+test_pentome_standalone exit=0 11 isolated parity checks and 4 rejection checks passed

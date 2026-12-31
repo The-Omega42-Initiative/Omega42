@@ -1,0 +1,9 @@
+1 30 res 1.11e-16 growth 8.667e-01 pair action 0.97827844 mu -7.968713
+1 60 res 1.11e-16 growth 2.220e-15 pair action 0.99518137 mu -22.994256
+1 120 res 2.22e-16 growth 5.329e-15 pair action 0.99884745 mu -52.998744
+2 30 res 2.22e-16 growth 1.536e-07 pair action 0.98114243 mu -8.991358
+2 60 res 2.22e-16 growth 4.441e-15 pair action 0.99549059 mu -23.998953
+2 120 res 3.79e-16 growth 3.553e-15 pair action 0.99888486 mu -53.999870
+3 30 res 1.91e-17 growth 1.570e-07 pair action 0.97273599 mu -8.998392
+3 60 res 2.22e-16 growth 2.665e-15 pair action 0.99329622 mu -23.999783
+3 120 res 2.22e-16 growth 7.994e-15 pair action 0.99833102 mu -53.999972

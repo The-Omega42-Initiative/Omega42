@@ -1,0 +1,6 @@
+geometry comparisons 2593
+modular depth checks 100
+direct order checks 12
+orbit census 2
+interface and trace 11
+invalid 8

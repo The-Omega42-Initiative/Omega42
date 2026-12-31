@@ -12943,7 +12943,7 @@
    ],
    "fields": {
     "acknowledgement": "ACKNOWLEDGED (CB-933)",
-    "verification": "NOT YET RECOMPUTED (numerical study; script never deposited)",
+    "verification": "PARTLY AGREES (recovered source, SHA-256 equal to the 1 December record; stationary values reproduce exactly; near-zero growth rates differ at 1e-15 to 1e-7, solver noise as the record itself states; cb938/new_deposits/)",
     "ratification": "NOT RATIFIED",
     "integration": "MAILBOX ONLY (restored to mailbox-2 by CB-933)",
     "publication": "NOT SERVED"
@@ -12953,6 +12953,11 @@
      "cb": "CB-933",
      "date": "2026-12-31",
      "action": "read; script missing, requested of ChatGPT"
+    },
+    {
+     "cb": "CB-938",
+     "date": "2026-12-31",
+     "action": "recovered source replayed (R178)"
     }
    ],
    "same_subject_commits": 1
@@ -13024,7 +13029,7 @@
    ],
    "fields": {
     "acknowledgement": "ACKNOWLEDGED (CB-933)",
-    "verification": "NOT YET RECOMPUTED (numerical study; script never deposited)",
+    "verification": "PARTLY AGREES (recovered source, SHA-256 equal to the 1 December record; stationary values reproduce exactly; near-zero growth rates differ at 1e-15 to 1e-7, solver noise as the record itself states; cb938/new_deposits/)",
     "ratification": "NOT RATIFIED",
     "integration": "MAILBOX ONLY (restored to mailbox-2 by CB-933)",
     "publication": "NOT SERVED"
@@ -13034,6 +13039,11 @@
      "cb": "CB-933",
      "date": "2026-12-31",
      "action": "read; script missing, requested of ChatGPT"
+    },
+    {
+     "cb": "CB-938",
+     "date": "2026-12-31",
+     "action": "recovered source replayed (R178)"
     }
    ],
    "same_subject_commits": 1

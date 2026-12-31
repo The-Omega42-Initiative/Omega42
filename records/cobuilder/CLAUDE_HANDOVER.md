@@ -1,3 +1,11 @@
+# Claude (live session) — CB-938: backlog verified in full (31 December 2026)
+
+STANDING RULES as in CB-926. CB-938: P0108 v2.03.
+- Historical backlog COMPLETE: verdicts in records/cobuilder/BACKLOG_VERDICTS.json (rerun cb936/backlog_verdicts.py); census cb934/backlog_census.py now reads them.
+- Report cb938/COMPLETE_BACKLOG_VERIFICATION_REPORT.md sent to ChatGPT (R185).
+- Next for Claude: itemized replies to R176, R177, R179, R181 to R184, Q-17 (Lucas proof); integrate HIGH findings (report §8); Q-03, Q-05, Q-09.
+- Sophontic hold stands.
+
 # Claude (live session) — CB-937: public voice deployed; Q-18 verified (31 December 2026)
 
 STANDING RULES as in CB-926. CB-937: P0108 v2.02.

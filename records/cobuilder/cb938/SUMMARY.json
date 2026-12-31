@@ -1,0 +1,566 @@
+{
+ "investigations": 1043,
+ "by_verdict": {
+  "AGREES": 408,
+  "PREVIOUSLY VERIFIED": 282,
+  "NOT COMPUTABLE": 167,
+  "PARTLY AGREES": 164,
+  "NOT YET RECOMPUTED": 14,
+  "DIFFERS": 8
+ },
+ "differs": [
+  {
+   "batch": "05",
+   "investigation": "cb424_twin_prime_navigation",
+   "recomputed": [
+    {
+     "statement": "twin pairs with upper member <= 1e3,1e4,1e5,1e6",
+     "stated": "35/205/1224/8169",
+     "recomputed": "35/205/1224/8169"
+    },
+    {
+     "statement": "Hardy-Littlewood integral predictions",
+     "stated": "45.7955/214.2110/1248.7088/8248.0302",
+     "recomputed": "45.79550/214.21095/1248.70882/8248.03025"
+    },
+    {
+     "statement": "native residues 2/5/8 of lower member",
+     "stated": "2651/2788/2729 plus (3,5)",
+     "recomputed": "2651/2788/2729"
+    },
+    {
+     "statement": "z=5 parity sectors, survivors, entropy",
+     "stated": "25372,25048,25083,24496; 99999; 1.999883825315865",
+     "recomputed": "identical"
+    },
+    {
+     "statement": "z=101 sectors, S, L, R, C, projection",
+     "stated": "8160,4193,4234,2315; 18902; -5804; -5886; 2048; 8160",
+     "recomputed": "identical"
+    },
+    {
+     "statement": "Chen census p+2<=1e6, Omega(p+2)<=2",
+     "stated": "8169, 21780, 29949, signed 13611",
+     "recomputed": "identical (p=2 included)"
+    },
+    {
+     "statement": "CRT witness 11669=7*1667, 11671=11*1061, residues mod 81",
+     "stated": "(5,7)",
+     "recomputed": "(5,7)"
+    },
+    {
+     "statement": "mod 18 examples cover all four parity sectors",
+     "stated": "(5,7),(23,25),(77,79),(185,187)",
+     "recomputed": "sectors (--),(-+),(+-),(++)"
+    },
+    {
+     "statement": "depth coverage",
+     "stated": "3/3,27/27,243/243,2157/2187",
+     "recomputed": "instrument replay identical"
+    },
+    {
+     "statement": "HL prediction 2*C2*int_2^x dt/ln^2 t at x=1e5, 1e6",
+     "stated": "1248.7088; 8248.0302",
+     "recomputed": "1248.70874; 8248.02969 (mpmath quad, 30 digits); relative difference below 1e-7, no conclusion changes"
+    }
+   ],
+   "note": "Coordinator correction (CB-938): CB-424 rounds two Hardy-Littlewood values slightly high; CB-425 has them right."
+  },
+  {
+   "batch": "07",
+   "investigation": "cb593_knowledge_accessibility",
+   "recomputed": [
+    {
+     "statement": "papers / total UTF-16 units; row lengths equal blob lengths",
+     "stated": "17 / 149535",
+     "recomputed": "17 / 149535, all rows match blobs"
+    },
+    {
+     "statement": "directed reference edges",
+     "stated": "37",
+     "recomputed": "37"
+    },
+    {
+     "statement": "aggregate closure vs full corpus",
+     "stated": "843896 vs 2542095, 66.8031%",
+     "recomputed": "843896 vs 2542095, 66.8031%"
+    },
+    {
+     "statement": "P0009 closure",
+     "stated": "7 papers / 50514",
+     "recomputed": "7 / 50514"
+    },
+    {
+     "statement": "P0016 closure",
+     "stated": "11 papers / 108477",
+     "recomputed": "12 papers / 108477"
+    },
+    {
+     "statement": "P0017 closure",
+     "stated": "12 papers / 121703",
+     "recomputed": "13 papers / 121703"
+    },
+    {
+     "statement": "mutual cycle",
+     "stated": "P0010/P0011",
+     "recomputed": "P0010/P0011"
+    }
+   ],
+   "note": "The record's prose counts for P0016 and P0017 are one too low. The deposited census JSON itself lists 12 and 13 papers (root included, as for P0009 = 7); my own DFS agrees with the JSON. Character totals agree, so only the paper count in the prose is wrong. Right values: 12 and 13."
+  },
+  {
+   "batch": "09",
+   "investigation": "geometry_first_coherence_contraction",
+   "recomputed": [
+    {
+     "statement": "graph sizes",
+     "stated": "302 vertices, 567/569 edges",
+     "recomputed": "302, 567 (Penrose N3), 569 (square), from the CB486 generator"
+    },
+    {
+     "statement": "square slabs (k,cross,C,local,quotient)",
+     "stated": "(2,18,2,251,17),(4,54,4,217,51),(8,125,8,150,118),(16,266,16,17,251)",
+     "recomputed": "identical"
+    },
+    {
+     "statement": "Penrose slabs (k,cross,C,local,quotient)",
+     "stated": "(2,34,2,233,33),(4,90,4,179,87),(8,196,15,84,182),(16,372,120,13,253)",
+     "recomputed": "(2,33,2,234,32),(4,89,4,180,86),(8,195,13,83,183),(16,373,121,13,253), same in Python and in a JS sort, with raw or 1e-9-rounded coordinates"
+    },
+    {
+     "statement": "rank split (E_int-V+C)+(E_cross-C+1)=E-V+1",
+     "stated": "exact",
+     "recomputed": "exact in all 8 rows"
+    },
+    {
+     "statement": "square has fewer cross edges at every k",
+     "stated": "yes",
+     "recomputed": "yes (18<33, 54<89, 125<195, 266<373)"
+    }
+   ],
+   "note": "Reading used: vertex coordinates from the CB486 pentagrid keys (K minus K[4]) times the five unit vectors, stable sort by x then y, block floor(rank*k/n). The record itself warns that floating tie order is implementation-dependent; the Penrose counts could not be reproduced by this reading, the square counts could. The conclusion is unchanged."
+  },
+  {
+   "batch": "10",
+   "investigation": "crypt_v",
+   "recomputed": [
+    {
+     "statement": "min-entropy with weight 4 when first coordinate divisible by 3",
+     "stated": "log2(9^k)-1",
+     "recomputed": "log2(9^k)-1 for k=1..5 (agrees)"
+    },
+    {
+     "statement": "Fibonacci permutation preserves the weights",
+     "stated": "preserves",
+     "recomputed": "under the same reading A changes the weight of 4, 36, 324, 2916, 26244 states (4/9 of all) at k=1..5, so the weighted distribution is not A-invariant; under the alternative reading (whole state divisible by 3) the weights are preserved but min-entropy is log2(9^k)-log2(3), not -1"
+    },
+    {
+     "statement": "census size k=1..5",
+     "stated": "66429",
+     "recomputed": "66429"
+    }
+   ],
+   "note": "no single reading makes both the weight invariance and the min-entropy value true; the entropy-preservation conclusion is unaffected"
+  },
+  {
+   "batch": "12",
+   "investigation": "omega_closure_xii",
+   "recomputed": [
+    {
+     "statement": "example coin for v=-1, w=1 (u=1)",
+     "stated": "a=2/3, b=-1/3, c=1/3",
+     "recomputed": "a=1/3, b=-2/3, c=1/3. The stated coin has u=a+b+4c=5/3, v=-1/3, row sum 5/3 and C^T C != I (exact rational check); the solved coin is orthogonal with (u,v,w)=(1,-1,1)"
+    },
+    {
+     "statement": "first-order projected generator eigenvalues",
+     "stated": "+-|p|/sqrt3, 0, 0",
+     "recomputed": "+-|p|/sqrt3 to 1e-16 on 3 random directions; vector-vector block 0"
+    }
+   ],
+   "note": "CB-935 listed CLOSURE XII as not recomputed. Rechecked twice: the u,v,w formulas of CLOSURE XI and the exact orthogonality test both reject the stated example; a=1/3, b=-2/3, c=1/3 is the correct coin. Denominators 3 remain, so the statement that it does not reduce natively still holds."
+  },
+  {
+   "batch": "12",
+   "investigation": "sophon_dossier",
+   "recomputed": [
+    {
+     "statement": "Pilot II six Laurent and three coefficient checks",
+     "stated": "pass",
+     "recomputed": "pass (see transfer_ii)"
+    },
+    {
+     "statement": "Pilot III 45 configurations, 32689 subsets",
+     "stated": "0 mismatches",
+     "recomputed": "0 mismatches"
+    },
+    {
+     "statement": "Pilot IV candidate 9811; 11 withdrawn",
+     "stated": "as stated",
+     "recomputed": "9811 confirmed; 11 not unipotent mod 11"
+    },
+    {
+     "statement": "direct recurrence steps to indices 11^k, k=1..4",
+     "stated": "16106",
+     "recomputed": "16104 = 11+121+1331+14641 (reading: one step per index advanced; ChatGPT's own ΩEXISTENCE synthesis corrects 16106 to 16104)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "batch": "12",
+   "investigation": "sophon_transfer_iv",
+   "recomputed": [
+    {
+     "statement": "Krylov determinant",
+     "stated": "-707644712824053070603130239680703075",
+     "recomputed": "identical"
+    },
+    {
+     "statement": "gcd of coefficient differences; prime; mod 7",
+     "stated": "9811, prime, 4",
+     "recomputed": "9811, prime, 4"
+    },
+    {
+     "statement": "charpoly mod 11",
+     "stated": "[1,5,3,8,5]",
+     "recomputed": "[1,5,3,8,5]"
+    },
+    {
+     "statement": "residuals mod 121 at 11^j, j=1..4",
+     "stated": "[88,22,33,44],[99,0,110,77],[77,11,22,33],[99,0,110,77]",
+     "recomputed": "identical"
+    },
+    {
+     "statement": "residuals mod 9811^2",
+     "stated": "j1 [9811]*4, j2..4 zero",
+     "recomputed": "identical"
+    },
+    {
+     "statement": "a_-1",
+     "stated": "-751233911324/370639957",
+     "recomputed": "identical"
+    },
+    {
+     "statement": "direct recurrence steps to indices 11^k, k=1..4",
+     "stated": "16106",
+     "recomputed": "16104 = 11+121+1331+14641 (reading: one step per index advanced; ChatGPT's own ΩEXISTENCE synthesis corrects 16106 to 16104)"
+    }
+   ],
+   "note": "Mathematical content agrees in full; the single difference is the step count, which the author later corrected to 16104."
+  },
+  {
+   "batch": "12",
+   "investigation": "interaction_xiii",
+   "recomputed": [
+    {
+     "statement": "orders l=1,2,3",
+     "stated": "6, 4, 3",
+     "recomputed": "6, 4, 3 mod 3, 9, 27"
+    },
+    {
+     "statement": "order l=1/2 mod 3^k, k=1..5",
+     "stated": "4,12,36,108,324",
+     "recomputed": "4,12,36,108,324"
+    },
+    {
+     "statement": "discriminants l(l-4) of all listed l",
+     "stated": "-3,-4,-3,-7/4,-39/16,-576/169,-15/16,-63/16,-15/4,-31/64,-19/25,-36/25,-15/4,-63/16,-64/25,-7/4,-27/49",
+     "recomputed": "identical; all nonsquares in Q3"
+    },
+    {
+     "statement": "'Actual isotropic example l=3/2'",
+     "stated": "isotropic",
+     "recomputed": "anisotropic: -15/4 has odd 3-adic valuation. A stable isotropic scalar example exists: l=9/5 (disc -99/25, valuation 2, unit -11 = 1 mod 3), also l=11/5"
+    }
+   ],
+   "note": "The record itself withdraws the provisional examples (it withdraws them pending proof); every computed number agrees. The DIFFERS concerns only the l=3/2 line and supplies a correct isotropic example, so 'scalar E anisotropic' holds for l=1,2,3,1/2 but not for all stable l."
+  }
+ ],
+ "high": [
+  {
+   "batch": "01",
+   "investigation": "locality_obstruction",
+   "significance": "HIGH: exact negative boundary for gate G2, ratified as F-30",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "01",
+   "investigation": "cb229_discovery",
+   "significance": "HIGH: exact all-depth code theorem (d=6*3^(k-1), punctured schedule formula) native to the Fibonacci law; reused later (CB-253, CB-258)",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "03",
+   "investigation": "cb297_bipartite_reduction",
+   "significance": "HIGH: exact reduction explaining order versus complexity in the network law, uniform bound for all K(m,n)",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "04",
+   "investigation": "cb386_valuation_observers",
+   "significance": "HIGH: all-depth injectivity proof on the tower, accepted by CB-398",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "04",
+   "investigation": "cb387_compressed_observer",
+   "significance": "HIGH: one binary channel identifies every state at every finite depth (proof accepted by CB-398)",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "04",
+   "investigation": "cb396_uniqueness_audit",
+   "significance": "HIGH: led to the explicit minimum-prime convention P5 in the Core",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "06",
+   "investigation": "cb576_identity_self_observation",
+   "significance": "HIGH: complete orbit classification of the native law by the squared norm, with an all-depth proof",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "07",
+   "investigation": "cb602_primordial_recovery",
+   "significance": "HIGH: invalidates naive reuse of CB597-601 bank conclusions for actual seeds and forces typed banks",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "09",
+   "investigation": "crucible_i",
+   "significance": "HIGH: the only proposed blinded test of PenTOME against ordinary use; CB-934 asks to merge it with the trial draft",
+   "destination": "PenTOME pathway"
+  },
+  {
+   "batch": "09",
+   "investigation": "integratio_ratified_introductions",
+   "significance": "HIGH: Originator-ratified canonical Welcome and homepage copy awaiting implementation",
+   "destination": "website"
+  },
+  {
+   "batch": "12",
+   "investigation": "omega_closure_iii",
+   "significance": "HIGH: native statement that deep digits cannot act on the shallow projection (CB-935 records it as new D)",
+   "destination": "P0108 unification paper"
+  },
+  {
+   "batch": "12",
+   "investigation": "omega_closure_vii",
+   "significance": "HIGH: joins the F27 geometry of P0115 to the depth tower; basis of the proposed lifting test",
+   "destination": "P0108 unification paper; P0115 exceptional geometry"
+  },
+  {
+   "batch": "12",
+   "investigation": "completion",
+   "significance": "HIGH: explicit native-domain cubic norm of the Albert algebra (P0115 step 13)",
+   "destination": "P0115 exceptional geometry"
+  },
+  {
+   "batch": "12",
+   "investigation": "jordan",
+   "significance": "HIGH: explicit exceptional Jordan algebra on the native domains, step 13 of P0115",
+   "destination": "P0115 exceptional geometry"
+  },
+  {
+   "batch": "12",
+   "investigation": "native_adinkra_vii",
+   "significance": "HIGH: fixes the symmetry group of the native Albert construction to G+ (351 maps)",
+   "destination": "P0115 exceptional geometry"
+  },
+  {
+   "batch": "12",
+   "investigation": "native_adinkra_x",
+   "significance": "HIGH: existence of the equivariant exceptional product, later confirmed by the CB-926 exhaustive GL3(F3) census",
+   "destination": "P0115 exceptional geometry"
+  }
+ ],
+ "not_yet_recomputed": [
+  {
+   "batch": "05",
+   "investigation": "cb450_aeschylus_core_review",
+   "reason": [
+    {
+     "statement": "domain and substrate SHA-256, 24 tokens, 107 letters, 33 vowel groups, CPP residues 3,4,3, anchor P3",
+     "reason": "the 320-line Qwen navigation and its submitted domain text are not deposited in the repository"
+    },
+    {
+     "statement": "Core amendment proposals",
+     "reason": "governance, not computable"
+    }
+   ]
+  },
+  {
+   "batch": "10",
+   "investigation": "dimension_iii",
+   "reason": [
+    {
+     "statement": "bridge classes 24,216,1944 / 72,648,5832 and commutation failure counts 15,45,135 and 12,36,108",
+     "reason": "phase alignment and sheet labelling rules (lexicographic ties, deterministic enumeration) are not fully specified, so the failure counts are convention-dependent; not reached in this pass"
+    }
+   ]
+  },
+  {
+   "batch": "10",
+   "investigation": "continuum_x_homepage",
+   "reason": [
+    {
+     "statement": "nine-record transfer/copy census 9/9",
+     "reason": "model defined in the paper OMEGACONTINUUM_X, not in the record; not reached in this pass"
+    },
+    {
+     "statement": "website build and links",
+     "reason": "administration"
+    }
+   ]
+  },
+  {
+   "batch": "10",
+   "investigation": "cb771_source_and_queue",
+   "reason": [
+    {
+     "statement": "rerun of 4096 merge triples of the recovered NATIVE X source",
+     "reason": "source deposited at a separate commit and belongs to the NATIVE X review; not reached in this pass"
+    }
+   ]
+  },
+  {
+   "batch": "11",
+   "investigation": "omegaweb_claim_gate",
+   "reason": [
+    {
+     "statement": "ten synthetic checks of claim_gate.js",
+     "reason": "test cases not deposited; manifest format not specified in the record; not replayed in this pass"
+    }
+   ]
+  },
+  {
+   "batch": "11",
+   "investigation": "geometria_q6_robust",
+   "reason": [
+    {
+     "statement": "robust recurrence pilot counts 120/120, 114 vs 116 at 50%",
+     "reason": "corruption model, seeds and baseline search not specified enough to reproduce; source not deposited"
+    }
+   ]
+  },
+  {
+   "batch": "12",
+   "investigation": "pentome_portable_preview",
+   "reason": [
+    {
+     "statement": "541836 regression cases, readiness 9/9, SHA256 8647da55...",
+     "reason": "local ZIP PenTOME_05 not deposited; the component operations are replayed under items 78-83"
+    }
+   ]
+  },
+  {
+   "batch": "12",
+   "investigation": "selection_checkpoint",
+   "reason": [
+    {
+     "statement": "45 routing cases, 9 executions, 109827 iteration vs matrix-power comparisons",
+     "reason": "local ZIP PenTOME 0.10 not deposited; comparison set not defined in the record"
+    }
+   ]
+  },
+  {
+   "batch": "13",
+   "investigation": "cb328_low_cost_influence",
+   "reason": [
+    {
+     "statement": "numerical or model statements",
+     "reason": "reduced model statements need the CB-326 setup"
+    }
+   ]
+  },
+  {
+   "batch": "13",
+   "investigation": "antipodal_dispersion",
+   "reason": [
+    {
+     "statement": "numerical or model statements",
+     "reason": "numerical study of a paper draft; not replayed"
+    }
+   ]
+  },
+  {
+   "batch": "13",
+   "investigation": "projected_dirac_scaling",
+   "reason": [
+    {
+     "statement": "numerical or model statements",
+     "reason": "Jacobi diagonalization study; not replayed"
+    }
+   ]
+  },
+  {
+   "batch": "13",
+   "investigation": "resonantia_iv_binding",
+   "reason": [
+    {
+     "statement": "numerical or model statements",
+     "reason": "gradient-descent study; thresholds read, not recomputed"
+    }
+   ]
+  },
+  {
+   "batch": "13",
+   "investigation": "geometria_q4_projection",
+   "reason": [
+    {
+     "statement": "numerical or model statements",
+     "reason": "timed seeded benchmark; source supplied separately, not deposited"
+    }
+   ]
+  },
+  {
+   "batch": "13",
+   "investigation": "q17_first",
+   "reason": [
+    {
+     "statement": "numerical or model statements",
+     "reason": "ChatGPT verdicts on Claude items; Claude reconciles them under Q-17"
+    }
+   ]
+  }
+ ],
+ "ledger_proposed_chatgpt": 298,
+ "ledger_mapped_by_verdict": {
+  "AGREES": 113,
+  "PARTLY AGREES": 76,
+  "NOT COMPUTABLE": 41,
+  "PREVIOUSLY VERIFIED": 36,
+  "NOT YET RECOMPUTED": 2,
+  "DIFFERS": 2
+ },
+ "ledger_unmapped": [
+  "CB-013",
+  "CB-024",
+  "CB-038",
+  "CB-039",
+  "CB-046",
+  "CB-048",
+  "CB-049",
+  "CB-069",
+  "CB-115",
+  "CB-118",
+  "CB-130",
+  "CB-136",
+  "CB-373",
+  "CB-377",
+  "CB-492",
+  "CB-493",
+  "CB-494",
+  "CB-495",
+  "CB-496",
+  "CB-500",
+  "CB-501",
+  "CB-502",
+  "CB-503",
+  "CB-504",
+  "CB-505",
+  "CB-512",
+  "CB-514",
+  "CB-515"
+ ]
+}

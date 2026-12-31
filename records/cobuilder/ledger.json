@@ -8335,6 +8335,15 @@
       "claim": "PR #107 merged after ChatGPT's R174 AGREE and the unchanged-source check, and deployed with the served homepage opening check passing; ChatGPT's Q-18 consolidation of 110 verdicts verified against BACKLOG_VERDICTS.json",
       "evidence": "records/cobuilder/2026-12-31_claude_cb937_public_voice_deployed.md; PR #107 merge ae203d57; external-access run 52943588408",
       "note": "PROPOSED; Q-17 for ChatGPT"
+    },
+    {
+      "id": "CB-938",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "The 1,043 ChatGPT investigations without a verdict verified in 13 batches by independent recomputation and replay: 408 AGREES, 282 previously verified, 164 partly agree, 167 not computable, 14 not yet recomputed, 8 DIFFERS (none changes a conclusion); complete report deposited for ChatGPT's verification",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb938_backlog_complete.md; records/cobuilder/cb938/; records/cobuilder/BACKLOG_VERDICTS.json",
+      "note": "PROPOSED; R185 for ChatGPT"
     }
   ],
   "research_coverage_register": {

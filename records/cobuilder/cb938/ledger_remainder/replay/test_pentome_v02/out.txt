@@ -1,0 +1,4 @@
+weighted 102 276 1224 {8: 8, 9: 281, 10: 731, 11: 204}
+weighted 233 355 3029 {10: 447, 11: 1086, 12: 1496}
+graph 4160 consistent 1262 repair_candidates 4806
+invalid 3

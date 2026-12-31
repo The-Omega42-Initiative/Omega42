@@ -1,0 +1,2657 @@
+[
+ {
+  "investigation": "consolidated_dispatch",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_consolidated_dispatch.md"
+  ],
+  "commits": [
+   "2cc79f8c"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "human_condition_narrative",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_human_condition_narrative.md"
+  ],
+  "commits": [
+   "52a05f3b"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "intelligence_benchmark",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_intelligence_benchmark.md"
+  ],
+  "commits": [
+   "913adbca"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "philosophy_and_unification_pack",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_philosophy_and_unification_pack.md"
+  ],
+  "commits": [
+   "04d78925"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "structural_legitimacy",
+  "files": [
+   "records/cobuilder/2026-12-06_chatgpt_structural_legitimacy.md"
+  ],
+  "commits": [
+   "385a2099"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "CB187_coordination",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_CB187_coordination.md"
+  ],
+  "commits": [
+   "effa5604"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "anticipation",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_anticipation.md"
+  ],
+  "commits": [
+   "7fa8675b"
+  ],
+  "recomputed": [
+   {
+    "statement": "earliest exact horizon 4*3^(k-1), k=1..4; k=2 support classes {1:0,12,24; 3:4,8,16,20; 9: others}; 320 horizons",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/anticipation.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "D native result (prediction support from F_h)",
+  "significance": "MEDIUM",
+  "destination": "archive"
+ },
+ {
+  "investigation": "directed_time",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_directed_time.md"
+  ],
+  "commits": [
+   "4bf35660"
+  ],
+  "recomputed": [
+   {
+    "statement": "antipodal coefficient pi/n at n=8 and 24 (0.3926990817, 0.1308996939); branch coefficients odd multiples of pi/n",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/directed_time.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "O obstruction (exact shift needs maximal range)",
+  "significance": "MEDIUM",
+  "destination": "archive"
+ },
+ {
+  "investigation": "extended_geometry",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_extended_geometry.md"
+  ],
+  "commits": [
+   "c3555255"
+  ],
+  "recomputed": [
+   {
+    "statement": "g^26 mod 9 = (4,3,0); order 26*3^(k-1) and half power -1 for k=1..4; Z^3 ball counts 7, 25, 63, 129, 231",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/extended_geometry.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "X construction (cubic lift)",
+  "significance": "MEDIUM",
+  "destination": "archive; overlaps CB-669 and ΩCLOSURE V-VIII"
+ },
+ {
+  "investigation": "heritage_phase2",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_heritage_phase2.md"
+  ],
+  "commits": [
+   "d57c98ac"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "heritage_release_blockers",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_heritage_release_blockers.md"
+  ],
+  "commits": [
+   "97fe8c88"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "participatory_welcome",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_participatory_welcome.md"
+  ],
+  "commits": [
+   "a3e6478b"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "reciprocal",
+  "files": [
+   "records/cobuilder/2026-12-07_chatgpt_reciprocal.md"
+  ],
+  "commits": [
+   "1eb238b2"
+  ],
+  "recomputed": [
+   {
+    "statement": "threshold g=1; minima norms 3.43730737 and 5.79358039, energies -1.29965902 and -10.48924180",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/reciprocal_energy.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "X construction",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb215_ci_diagnosis",
+  "files": [
+   "records/cobuilder/2026-12-08_chatgpt_cb215_ci_diagnosis.md"
+  ],
+  "commits": [
+   "90b04b10"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb328_low_cost_influence",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb328_low_cost_influence.md"
+  ],
+  "commits": [
+   "af17fd1c"
+  ],
+  "recomputed": [],
+  "not_recomputed": [
+   {
+    "statement": "numerical or model statements",
+    "reason": "reduced model statements need the CB-326 setup"
+   }
+  ],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT YET RECOMPUTED",
+  "contribution": "X construction or study",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb345_originator_ratification",
+  "files": [
+   "records/cobuilder/2026-12-10_chatgpt_cb345_originator_ratification.md"
+  ],
+  "commits": [
+   "6d6850f7"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "archive_batch003",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_archive_batch003.md"
+  ],
+  "commits": [
+   "9e2129d5"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb426_collective_navigation_document",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb426_collective_navigation_document.md"
+  ],
+  "commits": [
+   "13624663"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb435_living_domain_theories",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb435_living_domain_theories.md"
+  ],
+  "commits": [
+   "b702f479"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "cb436_ratification",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb436_ratification.md"
+  ],
+  "commits": [
+   "987cc9ba"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb437_historical_resonance",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_cb437_historical_resonance.md"
+  ],
+  "commits": [
+   "c0a74b54"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "knowledge_batch005",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch005.md"
+  ],
+  "commits": [
+   "5aec7b58"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "knowledge_batch006",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch006.md"
+  ],
+  "commits": [
+   "594fdb24"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "knowledge_batch007",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch007.md"
+  ],
+  "commits": [
+   "040453f6"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "knowledge_batch008",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_batch008.md"
+  ],
+  "commits": [
+   "f20c8dd0"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "knowledge_library",
+  "files": [
+   "records/cobuilder/2026-12-12_chatgpt_knowledge_library.md"
+  ],
+  "commits": [
+   "e517fc91"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb442_freedom_to_explore",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb442_freedom_to_explore.md"
+  ],
+  "commits": [
+   "378643de"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "cb443_living_adventure",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb443_living_adventure.md"
+  ],
+  "commits": [
+   "ff0a050a"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "cb444_originator_role",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb444_originator_role.md"
+  ],
+  "commits": [
+   "062f9b03"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb445_primacy_of_exploration",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb445_primacy_of_exploration.md"
+  ],
+  "commits": [
+   "2874b951"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "cb448_constitutional_alignment",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb448_constitutional_alignment.md"
+  ],
+  "commits": [
+   "8fcb97ff"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb455_research_consolidation",
+  "files": [
+   "records/cobuilder/2026-12-13_chatgpt_cb455_research_consolidation.md"
+  ],
+  "commits": [
+   "d7e890c3"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "cb525_trace_assimilation",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb525_trace_assimilation.md"
+  ],
+  "commits": [
+   "c6da7398"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb534_budget_findings",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb534_budget_findings.md"
+  ],
+  "commits": [
+   "f5e1d5c0"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb535_homepage",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb535_homepage.md"
+  ],
+  "commits": [
+   "5e139250"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb536_hero",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb536_hero.md"
+  ],
+  "commits": [
+   "7adf5c22"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb537_library",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb537_library.md"
+  ],
+  "commits": [
+   "bfc9b6b2"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb538_open_publication",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb538_open_publication.md"
+  ],
+  "commits": [
+   "165f8972"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb539_publication_assimilation",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb539_publication_assimilation.md"
+  ],
+  "commits": [
+   "16e233e6"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb540_catalogue",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb540_catalogue.md"
+  ],
+  "commits": [
+   "d91ad6b7"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb541_pribram_paper",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb541_pribram_paper.md"
+  ],
+  "commits": [
+   "f89e164f"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb542_bohm_paper",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb542_bohm_paper.md"
+  ],
+  "commits": [
+   "75ad93cf"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb546_confidentiality",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb546_confidentiality.md"
+  ],
+  "commits": [
+   "e7f9920a"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb549_architecture_integration",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb549_architecture_integration.md"
+  ],
+  "commits": [
+   "dbdb40dc"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb567_comparative_metaphysics",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb567_comparative_metaphysics.md"
+  ],
+  "commits": [
+   "c14880e2"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb586_consciousness_paper_website",
+  "files": [
+   "records/cobuilder/2026-12-15_chatgpt_cb586_consciousness_paper_website.md"
+  ],
+  "commits": [
+   "28e9c197"
+  ],
+  "recomputed": [
+   {
+    "statement": "norm fibre correction: single norm 4*3^(k-1), squared norm 8*3^(k-1), k=1..4; DOIs and paper content not checked",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/norm_fibers_cb586.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PARTLY AGREES",
+  "contribution": "C correction; I paper",
+  "significance": "MEDIUM",
+  "destination": "P0016"
+ },
+ {
+  "investigation": "cb614_opening_frame",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb614_opening_frame.md"
+  ],
+  "commits": [
+   "7a90f329"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb625_participation_privacy",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb625_participation_privacy.md"
+  ],
+  "commits": [
+   "7b37f575"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb627_ratified_enrichment",
+  "files": [
+   "records/cobuilder/2026-12-16_chatgpt_cb627_ratified_enrichment.md"
+  ],
+  "commits": [
+   "dedb7aa0"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb671_pentome_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb671_pentome_candidate.md"
+  ],
+  "commits": [
+   "3aac1584"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb673_pentome_selection_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb673_pentome_selection_candidate.md"
+  ],
+  "commits": [
+   "6b9fa03f"
+  ],
+  "recomputed": [
+   {
+    "statement": "132 coupled norm-one pairs; 6 with u = v = 1 mod 3; 0 of those are involutions",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/coordinator_checks.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "P PenTOME diagnostic candidate; O",
+  "significance": "MEDIUM",
+  "destination": "PenTOME pathway (queue Q-12)"
+ },
+ {
+  "investigation": "cb674_pentome_structure_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb674_pentome_structure_candidate.md"
+  ],
+  "commits": [
+   "b36429bc"
+  ],
+  "recomputed": [
+   {
+    "statement": "C27 and C3^3 are not isomorphic groups (exponent 27 against 3), so equal counts do not give group equivalence",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES (argument checked)",
+  "contribution": "P diagnostic candidate",
+  "significance": "LOW",
+  "destination": "PenTOME pathway (Q-12)"
+ },
+ {
+  "investigation": "cb675_pentome_transport_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb675_pentome_transport_candidate.md"
+  ],
+  "commits": [
+   "b074163f"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb677_pentome_metric_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb677_pentome_metric_candidate.md"
+  ],
+  "commits": [
+   "6d07037b"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb679_pentome_compatibility_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb679_pentome_compatibility_candidate.md"
+  ],
+  "commits": [
+   "b0734990"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb681_pentome_recoil_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb681_pentome_recoil_candidate.md"
+  ],
+  "commits": [
+   "0fc703e4"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb682_pentome_collective_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb682_pentome_collective_candidate.md"
+  ],
+  "commits": [
+   "43b5807d"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb684_pentome_cayley_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb684_pentome_cayley_candidate.md"
+  ],
+  "commits": [
+   "3b165494"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb685_pentome_local_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb685_pentome_local_candidate.md"
+  ],
+  "commits": [
+   "49af3783"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb688_pentome_closure_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb688_pentome_closure_candidate.md"
+  ],
+  "commits": [
+   "cd0ac21c"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb689_pentome_decoupling_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb689_pentome_decoupling_candidate.md"
+  ],
+  "commits": [
+   "4db09a43"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb691_pentome_hierarchy_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb691_pentome_hierarchy_candidate.md"
+  ],
+  "commits": [
+   "1077312b"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb693_pentome_autonomy_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb693_pentome_autonomy_candidate.md"
+  ],
+  "commits": [
+   "b7f676c5"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb694_pentome_tomography_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb694_pentome_tomography_candidate.md"
+  ],
+  "commits": [
+   "aa1a94b3"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb696_pentome_observer_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb696_pentome_observer_candidate.md"
+  ],
+  "commits": [
+   "9d2a8305"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb697_pentome_correction_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb697_pentome_correction_candidate.md"
+  ],
+  "commits": [
+   "693bfd35"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb699_pentome_adaptive_candidate",
+  "files": [
+   "records/cobuilder/2026-12-17_chatgpt_cb699_pentome_adaptive_candidate.md"
+  ],
+  "commits": [
+   "f104ba96"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "automatic_continuation",
+  "files": [
+   "records/cobuilder/2026-12-18_chatgpt_automatic_continuation.md"
+  ],
+  "commits": [
+   "d26eec7b"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "antipodal_dispersion",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_antipodal_dispersion.md"
+  ],
+  "commits": [
+   "78176829"
+  ],
+  "recomputed": [],
+  "not_recomputed": [
+   {
+    "statement": "numerical or model statements",
+    "reason": "numerical study of a paper draft; not replayed"
+   }
+  ],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT YET RECOMPUTED",
+  "contribution": "X construction or study",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "projected_dirac_scaling",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_projected_dirac_scaling.md"
+  ],
+  "commits": [
+   "3fba0a07"
+  ],
+  "recomputed": [],
+  "not_recomputed": [
+   {
+    "statement": "numerical or model statements",
+    "reason": "Jacobi diagonalization study; not replayed"
+   }
+  ],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT YET RECOMPUTED",
+  "contribution": "X construction or study",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "reciprocal_ratification_and_d19",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_reciprocal_ratification_and_d19.md"
+  ],
+  "commits": [
+   "f2802f30"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "release_reviews_cb760_cb761",
+  "files": [
+   "records/cobuilder/2026-12-19_chatgpt_release_reviews_cb760_cb761.md"
+  ],
+  "commits": [
+   "06b143f2"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "intelligentia_ii_recursive",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_intelligentia_ii_recursive.md"
+  ],
+  "commits": [
+   "33df50d9"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "noesis_consolidation",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_noesis_consolidation.md"
+  ],
+  "commits": [
+   "91aef88c"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "omegahuman_review",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_omegahuman_review.md"
+  ],
+  "commits": [
+   "c42d9f28"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "omegalegacy",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_omegalegacy.md"
+  ],
+  "commits": [
+   "062401d7"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "radix_i_standard_model",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_radix_i_standard_model.md"
+  ],
+  "commits": [
+   "935f670c"
+  ],
+  "recomputed": [
+   {
+    "statement": "|G|=648; [A,S]=[[7,3],[3,4]]; normal closure 9; centre 18; abelianization 72; second derived trivial; mod-3 image cyclic of order 8",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/radix_i.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "O obstruction (metabelian, cannot be SU(2) or SU(3))",
+  "significance": "MEDIUM",
+  "destination": "P0108 §11"
+ },
+ {
+  "investigation": "radix_vii_constants",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_radix_vii_constants.md"
+  ],
+  "commits": [
+   "28e0a320"
+  ],
+  "recomputed": [
+   {
+    "statement": "fractions 8/9, 8/81, 1/81; period ratio 3; antipode 1/2; n^2 gap -> 4 pi^2 and gap ratio -> 1/9 at n=8..648",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/radix_vii.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "O obstruction (no scale selected)",
+  "significance": "MEDIUM",
+  "destination": "P0108"
+ },
+ {
+  "investigation": "resonantia_iv_binding",
+  "files": [
+   "records/cobuilder/2026-12-20_chatgpt_resonantia_iv_binding.md"
+  ],
+  "commits": [
+   "1bf6802d"
+  ],
+  "recomputed": [],
+  "not_recomputed": [
+   {
+    "statement": "numerical or model statements",
+    "reason": "gradient-descent study; thresholds read, not recomputed"
+   }
+  ],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT YET RECOMPUTED",
+  "contribution": "X construction or study",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "seed_maturity",
+  "files": [
+   "records/cobuilder/2026-12-21_chatgpt_seed_maturity.md"
+  ],
+  "commits": [
+   "d9090c64"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "mathematics_commentator_review",
+  "files": [
+   "records/cobuilder/2026-12-23_chatgpt_mathematics_commentator_review.md"
+  ],
+  "commits": [
+   "5f9c4034"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "omega_lingua_iii",
+  "files": [
+   "records/cobuilder/2026-12-23_chatgpt_omega_lingua_iii.md"
+  ],
+  "commits": [
+   "a1d10e5b"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "omegaweb_xiii",
+  "files": [
+   "records/cobuilder/2026-12-23_chatgpt_omegaweb_xiii.md"
+  ],
+  "commits": [
+   "315e44c9"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "autonomy_integration",
+  "files": [
+   "records/cobuilder/2026-12-24_chatgpt_autonomy_integration.md"
+  ],
+  "commits": [
+   "184de07d"
+  ],
+  "recomputed": [
+   {
+    "statement": "regression: all 81 targets identified at cost 2 each, total 162",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/coordinator_checks.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "P bounded autonomy design",
+  "significance": "MEDIUM",
+  "destination": "PenTOME pathway; trial design"
+ },
+ {
+  "investigation": "discovery_edition_website",
+  "files": [
+   "records/cobuilder/2026-12-24_chatgpt_discovery_edition_website.md"
+  ],
+  "commits": [
+   "15a1fdad"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "philosophy_publication",
+  "files": [
+   "records/cobuilder/2026-12-24_chatgpt_philosophy_publication.md"
+  ],
+  "commits": [
+   "a7ce5fe4"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "geometria_q4_projection",
+  "files": [
+   "records/cobuilder/2026-12-27_chatgpt_geometria_q4_projection.md"
+  ],
+  "commits": [
+   "0706b3ee"
+  ],
+  "recomputed": [],
+  "not_recomputed": [
+   {
+    "statement": "numerical or model statements",
+    "reason": "timed seeded benchmark; source supplied separately, not deposited"
+   }
+  ],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT YET RECOMPUTED",
+  "contribution": "X construction or study",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "string_branes",
+  "files": [
+   "records/cobuilder/2026-12-27_chatgpt_string_branes.md"
+  ],
+  "commits": [
+   "99eddcf6"
+  ],
+  "recomputed": [
+   {
+    "statement": "independent shifts reach N^d: 8, 64, 512; 24, 576, 13824; 72, 5184, 373248; cell and homology formulas standard, not recomputed",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/coordinator_checks.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PARTLY AGREES",
+  "contribution": "O no native dimension selector",
+  "significance": "LOW",
+  "destination": "archive (ΩSTRING paper)"
+ },
+ {
+  "investigation": "mathematical_mediation",
+  "files": [
+   "records/cobuilder/2026-12-28_chatgpt_mathematical_mediation.md"
+  ],
+  "commits": [
+   "14f48a13"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination; F relevance to human flourishing",
+  "significance": "MEDIUM",
+  "destination": "Human Condition section and P0116 (queue Q-14)"
+ },
+ {
+  "investigation": "applicability",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_applicability_open.md"
+  ],
+  "commits": [
+   "82114995"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "archive_directive",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_archive_directive.md"
+  ],
+  "commits": [
+   "31e3e690"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "archive_inventory",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_archive_inventory_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_archive_inventory_open.md"
+  ],
+  "commits": [
+   "5b73e4c3",
+   "2e2f209a"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "archive_retrieval",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_archive_retrieval_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_archive_retrieval_open.md"
+  ],
+  "commits": [
+   "1cc10342",
+   "0d3c4def"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "assimilation_integration",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_assimilation_integration_open.md"
+  ],
+  "commits": [
+   "342ff949"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "budget",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_budget_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_budget_open.md"
+  ],
+  "commits": [
+   "e6ac8b01",
+   "009f841b"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924 (runtime/pentome network tests, package gate G4)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "cb802_bridge",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_cb802_bridge_open.md"
+  ],
+  "commits": [
+   "2b3ef6ba"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "cb802_bridge_audit",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_cb802_bridge_audit.md"
+  ],
+  "commits": [
+   "9755e28e"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "ci_recovery",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_ci_recovery_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_ci_recovery_open.md"
+  ],
+  "commits": [
+   "533c252b",
+   "af9363d8"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "execution_recovery",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_execution_recovery_close.md"
+  ],
+  "commits": [
+   "64d93bc4"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "external_evaluation",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_external_evaluation_open.md"
+  ],
+  "commits": [
+   "9ce7d889"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "geometry_first",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_geometry_first_open.md"
+  ],
+  "commits": [
+   "e05f86ee"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "network",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_network_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_network_open.md"
+  ],
+  "commits": [
+   "eddb3610",
+   "ab803fa2"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924 (package gate G4)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "noise",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_noise_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_noise_open.md"
+  ],
+  "commits": [
+   "cf9d7e43",
+   "e5892e40"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924 (package gate G4)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "observability",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_observability_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_observability_open.md"
+  ],
+  "commits": [
+   "a6a9ee6c",
+   "72f321db"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924 (package gate G4)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "pentome_release_readiness",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_pentome_release_readiness.md"
+  ],
+  "commits": [
+   "fbfab244"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "readiness_data",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_readiness_data_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_readiness_data_open.md"
+  ],
+  "commits": [
+   "10df0afe",
+   "8ea4d41e"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "real_engine",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_real_engine_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_real_engine_open.md"
+  ],
+  "commits": [
+   "eb12ac01",
+   "50658642"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "reciprocal_selection",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_reciprocal_selection.md"
+  ],
+  "commits": [
+   "61f2b7e5"
+  ],
+  "recomputed": [
+   {
+    "statement": "A^2 P = P B with P=[[1,0],[-1,1]] ([[0,1],[-1,2]]); the first P [[1,0],[1,1]] fails, as the record corrects",
+    "stated": "as in the record",
+    "recomputed": "matches"
+   }
+  ],
+  "not_recomputed": [],
+  "scripts": [
+   "records/cobuilder/cb938/batch_13/coordinator_checks.py"
+  ],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "AGREES",
+  "contribution": "P reciprocal mapping; G connection to the resistor ladder (CB-891)",
+  "significance": "MEDIUM",
+  "destination": "PenTOME pathway"
+ },
+ {
+  "investigation": "response",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_response_receipt_close.md"
+  ],
+  "commits": [
+   "1cf29c30"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "runtime_copy",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_runtime_copy_close.md",
+   "records/cobuilder/2026-12-29_chatgpt_runtime_copy_open.md"
+  ],
+  "commits": [
+   "512213c6",
+   "d27ca5b5"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924 (verify_and_test.py run in the package)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "selection",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_selection_open.md"
+  ],
+  "commits": [
+   "06980865"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "sophontic_gate",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_sophontic_gate_open.md"
+  ],
+  "commits": [
+   "78563d35"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "urgent_execution_recovery",
+  "files": [
+   "records/cobuilder/2026-12-29_chatgpt_urgent_execution_recovery.md"
+  ],
+  "commits": [
+   "3e0180a5"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-914 and CB-924 (offline package delivered)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "cb924_review",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_cb924_review_close.md"
+  ],
+  "commits": [
+   "17b8e79a"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924 (ChatGPT review of Claude work; nothing for Claude to verify)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "external",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_external_open.md"
+  ],
+  "commits": [
+   "6e377943"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "geometrical_intelligence_vi",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_geometrical_intelligence_vi_close.md"
+  ],
+  "commits": [
+   "902bb587"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-925",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "graph",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_graph_close.md",
+   "records/cobuilder/2026-12-30_chatgpt_graph_open.md"
+  ],
+  "commits": [
+   "bb854b18",
+   "63716c3d"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-924 (package gate G4)",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "math_system",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_math_system_close.md",
+   "records/cobuilder/2026-12-30_chatgpt_math_system_open.md"
+  ],
+  "commits": [
+   "30e86896",
+   "20470d76"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "rosetta_scope",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_rosetta_scope_close.md",
+   "records/cobuilder/2026-12-30_chatgpt_rosetta_scope_open.md"
+  ],
+  "commits": [
+   "2282c529",
+   "3c8898c6"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "rules_directive",
+  "files": [
+   "records/cobuilder/2026-12-30_chatgpt_rules_directive.md"
+  ],
+  "commits": [
+   "3672cf2d"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "art_living",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_art_living_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_art_living_open.md"
+  ],
+  "commits": [
+   "2784ad87",
+   "cc3d1546"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-930",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "exceptional_native",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_native_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_native_open.md"
+  ],
+  "commits": [
+   "bad3f7cb",
+   "fb5d4bf4"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-926",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "exceptional_phase",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_phase_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_exceptional_phase_open.md"
+  ],
+  "commits": [
+   "1a03c456",
+   "f7524499"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-926 and CB-929",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "native_adinkra_ix",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_ix_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_ix_open.md"
+  ],
+  "commits": [
+   "d8376196",
+   "c10553de"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-926 and CB-929",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "native_adinkra_xii",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_xii_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_native_adinkra_xii_open.md"
+  ],
+  "commits": [
+   "3de0693d",
+   "7bde1bd4"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-926 and CB-932",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "optimal_living",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_optimal_living_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_optimal_living_open.md"
+  ],
+  "commits": [
+   "be9f46e0",
+   "e3a226db"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-930",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "phase_tower",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_phase_tower_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_phase_tower_open.md"
+  ],
+  "commits": [
+   "6d1e31f8",
+   "7cb4a948"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-932",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "q17_first",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_q17_first_close.md"
+  ],
+  "commits": [
+   "986b7564"
+  ],
+  "recomputed": [],
+  "not_recomputed": [
+   {
+    "statement": "numerical or model statements",
+    "reason": "ChatGPT verdicts on Claude items; Claude reconciles them under Q-17"
+   }
+  ],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT YET RECOMPUTED",
+  "contribution": "X construction or study",
+  "significance": "LOW",
+  "destination": "archive"
+ },
+ {
+  "investigation": "q18",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_q18_close.md"
+  ],
+  "commits": [
+   "bd0c6210"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-937",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "r174",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_r174_close.md",
+   "records/cobuilder/2026-12-31_chatgpt_r174_open.md"
+  ],
+  "commits": [
+   "2c0e7f82",
+   "e6278247"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "CB-937",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "PREVIOUSLY VERIFIED",
+  "contribution": "see the prior record",
+  "significance": "MEDIUM",
+  "destination": "as recorded there"
+ },
+ {
+  "investigation": "ratified_completion_directive",
+  "files": [
+   "records/cobuilder/2026-12-31_chatgpt_ratified_completion_directive.md"
+  ],
+  "commits": [
+   "0ea1ab07"
+  ],
+  "recomputed": [],
+  "not_recomputed": [],
+  "scripts": [],
+  "prior": "",
+  "superseded_by": "",
+  "note": "Read in full by the coordinator (CB-938).",
+  "verdict": "NOT COMPUTABLE",
+  "contribution": "I interpretation, governance or coordination",
+  "significance": "LOW",
+  "destination": "archive"
+ }
+]

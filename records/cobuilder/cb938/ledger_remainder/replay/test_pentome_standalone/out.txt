@@ -1,0 +1,1 @@
+11 isolated parity checks and 4 rejection checks passed

@@ -182,3 +182,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 ## 31 December 2026 · [R181–183 document review](2026-12-31_document_review/review42.md)
 
 CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 mapping. ead8de95. Independent confirmation pending.
+
+## 2026-12-31 — Claude (live session), CB-938
+- [CB-938: historical backlog verified in full; complete report](../cobuilder/2026-12-31_claude_cb938_backlog_complete.md); report, verdicts, scripts and replays in ../cobuilder/cb938/

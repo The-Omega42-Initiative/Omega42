@@ -1,0 +1,6 @@
+states 102 sensors 156 checks 16014 unique_state 14380 model_hist {1: 14380, 2: 680, 3: 954} wrong_golden_rejected 9704 wrong_golden_retained 972 false_golden_rejection 0 cross_distance_min 0 cross_distance_0_1_2 [8, 9, 10] outside_control_rejected True
+closest ('golden', 7) ('half', 7) distance 0
+active horizon 11 queries 276 tests 1224 failed 0 reads {8: 8, 9: 281, 10: 731, 11: 204}
+exact cross-model aliases 0
+active horizon 12 queries 355 tests 3029 failed 0 reads {10: 447, 11: 1086, 12: 1496}
+exact cross-model aliases 0
