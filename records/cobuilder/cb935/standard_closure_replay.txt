@@ -1,0 +1,37 @@
+S1 N(Ax)=-N(x), N(Bx)=N(x) mod 81: True | order of A mod 3^k, k=1..6: [8, 24, 72, 216, 648, 1944]
+S1 <A> on W_2: group order 24 | irrep multiplicities [(3, 16), (4, 7), (5, 1)] | sum m^2 = 281
+S1 cubic anomaly equals -18q(u+4q)(u-2q) on 41x41 integer grid: True | roots u/q: -4 2 (then d/q = 2, -4)
+S2 dim of A-invariant forms of degree 1..8: [0, 0, 0, 1, 0, 0, 0, 1] (N^2 has degree 4, N^4 degree 8)
+S2 cycle Laplacian gap 4 sin^2(pi/N) at N=8,24,72: [0.585786437627, 0.068148347422, 0.007610603817]
+S2 (j mod N, floor(j/3) mod N) injective on Z/3N for N=3..60: True
+S3 unordered independent projective triples: 234 | directions 13 | Singer-averaged weight per nonzero displacement: {Fraction(3, 13)} on 26 displacements
+S4 A-orbits on W_k, k=1..5: [2, 5, 14, 41, 122] | (3^k+1)/2: [2, 5, 14, 41, 122]
+S5 det(A-I), det(B-I): -1 -1
+S5 |ker(V^T-I) u ker(V^T+I)| for V=B^r, r=1,2,4, at m=3,9,27: {1: [1, 1, 1], 2: [9, 9, 9], 4: [9, 9, 9]}
+S5 relational norm sum = nQ - N(S), 200 random integer configurations: True
+S7 XXXIV endpoint counts [1, 8, 28, 56, 70, 56, 28, 8, 1] | |x8|=8 words [85, 170]
+S11 XXXV count(C=c) = 2 binom(P,c) for even c, else 0; P=8,12,16: True | words 69888
+S12 XXXVI m=3 states 2m^4=162 active 32 32(m/3)^4=32
+S12 XXXVI m=9 states 2m^4=13122 active 2592 32(m/3)^4=2592
+S12 XXXVI m=27 states 2m^4=1062882 active 209952 32(m/3)^4=209952
+S12 XXXVI kernel vector (1,1,2) annihilated by rows: [0, 0]
+S13 XXXVII position checks 4992 discrepancies 0
+S14 XXXVIII max |Fourier| discrepancy over all r, n=8..216: 2.2e-14
+S15 XXXIX nonzero states [8, 80, 728, 6560] | c(Az)=1-c(z) and reduction compatibility: True
+S17 XLI norm-one elements of Z[phi]/9: 12 | admissible (u,v) 144 | uncoupled u=v 12 | coupled 132
+S18 CLOSURE I order of B mod 3^k: [4, 12, 36, 108, 324, 972] | maximal-period exponents [2, 4, 12, 36, 108, 324]
+S19 CLOSURE II graph-preserving {count: number of lambda} {12: 63, 36: 16, 144: 2} | pointwise {1: 63, 3: 16, 12: 2}
+S20 CLOSURE III states 66420 | projection and carry formula: True | every mixed fibre 9 states, 9 distinct successors: True
+S21 CLOSURE IV k=3 balanced balls r=1,2,8 [7, 25, 833] formula [7, 25, 833] | elongated [7, 21, 129] formula 18r-15 (r>=2) [21, 129]
+S22 CLOSURE V lines 13 invariant 0 | planes 13 invariant 0
+S23 CLOSURE VI pairs per weight 531441 | triangle violations [0, 0, 0, 0, 18252] | ultrametric violations [0, 0, 18252, 18252, 18252]
+S24 CLOSURE VII edges 702 distinct images 702 all units True | equivariance checks 492804 failures 0
+S25 CLOSURE VIII union balls radii 0..3, k=1..4: [(26, [1, 27, 27, 27]), (26, [1, 27, 365, 729]), (26, [1, 27, 365, 3121]), (26, [1, 27, 365, 3303])]
+S26 CLOSURE IX invertible 3x3 mod 3 11232 axis-preserving 48
+S27 CLOSURE X coins mod 3 (examined, norm-preserving, a unit, c nonzero, row sum 1, all three): (729, 48, 44, 32, 12, 8)
+S27 CLOSURE X coins mod 9: (531441, 1296, 1188, 1152, 108, 90)
+S31 CLOSURE XIV q=3 min nonzero 1.732050807568877 max 3
+S31 CLOSURE XIV q=9 min nonzero 0.6840402866513374 max 3.411474127809773
+S31 CLOSURE XIV q=27 min nonzero 0.2321858282504599 max 3.458240903472697
+S16 XL two-tick weight preserved, n=4,8,12: True | configurations with uniform two-tick output [2, 2, 2]
+S32 CLOSURE XV divergence 27x81: unit invariant factors 26 | remaining block nonzero: False (26 units and a zero block means image = zero-sum fields over any commutative ring)

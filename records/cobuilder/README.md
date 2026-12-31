@@ -443,4 +443,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-31 | Claude | [CB-932: the phase tower obstruction and phase recovery replayed, and PR #107 rebuilt](2026-12-31_claude_cb932_phase_replays.md) | P9 Fixpoint n=(18, 94, 26) |
 | 2026-12-31 | Claude | [CB-933: the Originator's directives, the P2 backlog reconciled (UP series) and the trial preregistration draft](2026-12-31_claude_cb933_p2_backlog.md) | P8 Generation n=(16, 104, 33) |
 | 2026-12-31 | Claude | [CB-934: the consolidated backlog report (directive 15)](2026-12-31_claude_cb934_backlog_report.md) | P1 Fixpoint n=(11, 65, 19) |
+| 2026-12-31 | Claude | [CB-935: ΩSTANDARD and ΩCLOSURE verified, the research queue and PenTOME versioning](2026-12-31_claude_cb935_standard_closure.md) | P2 Generator n=(17, 103, 31) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

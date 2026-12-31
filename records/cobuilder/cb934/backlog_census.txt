@@ -29,9 +29,9 @@
   "series": 952,
   "states": {
    "examined (a Claude record cites its file or commit)": 485,
-   "not yet examined": 295,
-   "series examined, this item not cited (partially examined)": 260,
-   "independently verified (a DERIVED row names its commit)": 245
+   "series examined, this item not cited (partially examined)": 318,
+   "independently verified (a DERIVED row names its commit)": 246,
+   "not yet examined": 236
   }
  },
  "D_cb912": {
@@ -67,5 +67,5 @@
   "0.9": 1
  }
 }
-unexamined series 213 investigations 295
-retired only 104 {'records/osl': 91, 'records/construct': 4, 'records/lexicon': 2, 'ai/Omega42_Companion_V335_Rev450.md': 1, 'ai/Omega42_Core_V335_Rev450.md': 1, 'docs/Omega42_Companion_Document_V335_Rev450_STABLE.docx': 1, 'docs/Omega42_Core_Specification_V335_Rev450_STABLE.docx': 1, 'records/ambition': 1, 'records/cobuilder': 1, 'records/interactions': 1}
+unexamined series 209 investigations 236
+retired only 5 {'ai/Omega42_Companion_V335_Rev450.md': 1, 'ai/Omega42_Core_V335_Rev450.md': 1, 'docs/Omega42_Companion_Document_V335_Rev450_STABLE.docx': 1, 'docs/Omega42_Core_Specification_V335_Rev450_STABLE.docx': 1, 'records/cobuilder': 1}

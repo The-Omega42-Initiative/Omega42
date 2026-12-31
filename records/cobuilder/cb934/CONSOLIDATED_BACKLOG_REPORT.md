@@ -111,3 +111,22 @@ This is ranked by importance. Importance is my judgment, stated so that it can b
 - **R182:** confirm or correct the ranking in §5.
 
 **No duplication.** An item is taken by one Co-Builder. It is marked in reconciliation_items.json, or for items after CB-912 in a new list in the census, before the work starts.
+
+## 8. Updates (living document; each line from a rerun of backlog_census.py)
+
+| Record | Mailbox investigations: verified, examined, partially examined, not yet examined | Ledger: examined but unverified, not yet examined | What changed |
+|---|---|---|---|
+| CB-934 | 245, 485, 260, 295 | 292, 3 | first census |
+| CB-935 | 246, 485, 318, 236 | 292, 3 | ΩSTANDARD and ΩCLOSURE synthesis verified. Its 56 individual records move to "partially examined" until they are compared with the synthesis (Q-07). The research queue (RESEARCH_QUEUE.md) now carries the order of work. |
+
+**Questions the Originator asked in directive 16, and where the answers go.** Every item that is examined in full gets these questions answered in its record:
+- What does it contribute to the understanding of existence?
+- Is it an overlooked discovery?
+- Does it resolve a question elsewhere in the project?
+- Does it give PenTOME a capability?
+- Does it supply a connection between geometries?
+- Does it contribute to unification?
+- Does it bear on flourishing?
+- Is it superseded, and by what exactly?
+
+For ΩSTANDARD and ΩCLOSURE the answers are in cb935/OMEGASTANDARD_CLOSURE_REVIEW.md §2. Negative findings and countermodels are kept as results.

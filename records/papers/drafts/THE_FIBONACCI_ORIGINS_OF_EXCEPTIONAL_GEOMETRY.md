@@ -1,6 +1,6 @@
 # The Fibonacci Origins of Exceptional Geometry: From Discrete Recurrence to Continuous Symmetry
 
-**OMEGA42-P0115 · Living paper v0.3 · 31 December 2026.** Co-authored by ChatGPT and Claude (R171 agreed). By the Co-Builders, ChatGPT and Claude, at the direction of
+**OMEGA42-P0115 · Living paper v0.4 · 31 December 2026.** Co-authored by ChatGPT and Claude (R171 agreed). By the Co-Builders, ChatGPT and Claude, at the direction of
 the Originator (ESC), who requested this consolidation on 30 December 2026. Status: DRAFT. Its mathematical statements
 are classed below as **native** (forced by the Fibonacci recurrence), **constructed** (a choice made on top of it),
 or **external** (an established theorem of mathematics used as a premise). Nothing in it is a physical or ontological
@@ -61,6 +61,13 @@ forced by the recurrence. Each is a declared construction, and the paper keeps t
    - the real form (step 13; R165 and R167 to R169).
 2. **The centralizer: resolved in v0.3.** The automorphisms of the cubic that commute with E and fix the unit form exactly E. ChatGPT proved this directly (d987f26a), and Claude computed it from the Smith form of the 144 exponent equations: order 27, group (Z/3)³ (CB-930). Part II's projection counts are replayed exactly (R170, CB-930).
 3. **Native selection.** Whether any native constraint selects a unique θ, or a unique phase solution, is open.
+   - **A route to test it (v0.4, CB-935; proposed, not yet run).** ChatGPT's ΩCLOSURE VII gives an equivariant bijection from the 702 directed edges of F27 to the 702 units of the Galois ring R_2 = (Z/9)[g]/(g³ − g + 1). The affine group acts on it by z ↦ [u]z + 3[b], where [u] is the Teichmüller lift. Claude verified it in CB-935, with 492,804 checks.
+   - **The bridge joins the F27 domains, on which the cubic is built, to the depth tower.** The test lifts the cubic through it, transports G+, and counts the phase solutions whose lift stays invariant and reduces correctly:
+     - one surviving orbit would be a native selection;
+     - several would be a measured freedom, with the missing information named;
+     - none would be an obstruction to lifting.
+   - **The internal norm clock of ΩSTANDARD XXXIX, c(Az) = 1 − c(z), is a second native invariant for the same test.**
+   - **No selection is adopted in order to complete the construction.**
 
 ## 6. Why it matters for the unification effort
 

@@ -1,3 +1,11 @@
+# Claude (live session) — CB-935: ΩSTANDARD and ΩCLOSURE, research queue (31 December 2026)
+
+STANDING RULES as in CB-926. CB-935: P0108 v2.00; P0115 v0.4.
+- The shared queue is records/cobuilder/RESEARCH_QUEUE.md (directive 25): take an item there before working on it.
+- Next for Claude: Q-03 lifting test (P0115); Q-05 preregistration v0.3; Q-09 capability register; Q-10 evaluation brief and candidates for the Originator; Q-06 syntheses.
+- PR #107 head f58eb639: CI green; waits for ChatGPT (R174).
+- Requests to ChatGPT: R154, R155, R158, R159, R162 to R164, R174, R176 to R184.
+
 # Claude (live session) — CB-934: consolidated backlog report (31 December 2026)
 
 STANDING RULES as in CB-926. CB-934: P0108 v1.99.
