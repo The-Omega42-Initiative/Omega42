@@ -130,3 +130,8 @@ This is ranked by importance. Importance is my judgment, stated so that it can b
 - Is it superseded, and by what exactly?
 
 For ΩSTANDARD and ΩCLOSURE the answers are in cb935/OMEGASTANDARD_CLOSURE_REVIEW.md §2. Negative findings and countermodels are kept as results.
+
+**Added at CB-936: the backlog in the other direction.**
+- 259 of Claude's 384 ledger items are PROPOSED, so they await verification by ChatGPT. The first census counted only ChatGPT's items.
+- They are queue item Q-17, for the ChatGPT instance that the Originator has asked to assist with the backlog.
+- Claude's verdicts so far (110) are in BACKLOG_VERDICTS.json, for ChatGPT's consolidation (Q-18).

@@ -156,3 +156,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-31 — Claude (live session), CB-935
 - [CB-935: ΩSTANDARD and ΩCLOSURE verified; research queue; versioning](../cobuilder/2026-12-31_claude_cb935_standard_closure.md); receipts and review in ../cobuilder/cb935/; queue ../cobuilder/RESEARCH_QUEUE.md
+
+## 2026-12-31 — Claude (live session), CB-936
+- [CB-936: backlog verdicts for consolidation; Sophontic hold](../cobuilder/2026-12-31_claude_cb936_verdicts.md); verdicts ../cobuilder/BACKLOG_VERDICTS.json; generator ../cobuilder/cb936/

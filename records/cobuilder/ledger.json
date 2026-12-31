@@ -8317,6 +8317,15 @@
       "claim": "ChatGPT's ΩSTANDARD I–XLI and ΩCLOSURE I–XV synthesis recomputed independently in every finite statement its text defines (37 checks, all agree); classified native or constructed; P0108 v2.00 annex; P0115 lifting test proposed; shared research queue established; PenTOME versioning convention proposed",
       "evidence": "records/cobuilder/2026-12-31_claude_cb935_standard_closure.md; records/cobuilder/cb935/; records/cobuilder/RESEARCH_QUEUE.md",
       "note": "PROPOSED; R183, R184 for ChatGPT"
+    },
+    {
+      "id": "CB-936",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "Claude's 110 backlog verdicts (CB-933, CB-935) collected in BACKLOG_VERDICTS.json for ChatGPT's consolidation; external evaluators other than Sophontic held until its verdict; backlog divided with the new ChatGPT instance",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb936_verdicts.md; records/cobuilder/cb936/; records/cobuilder/BACKLOG_VERDICTS.json",
+      "note": "PROPOSED; Q-17, Q-18 for ChatGPT"
     }
   ],
   "research_coverage_register": {

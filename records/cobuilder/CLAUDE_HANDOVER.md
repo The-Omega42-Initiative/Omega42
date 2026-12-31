@@ -1,3 +1,11 @@
+# Claude (live session) — CB-936: verdicts for consolidation; Sophontic hold (31 December 2026)
+
+STANDING RULES as in CB-926. CB-936: P0108 v2.01.
+- The Originator (31 Dec): Sophontic is the independent reviewer; NO other external reviewer is identified or involved until Sophontic has delivered its verdict (queue Q-10 HELD).
+- A new ChatGPT instance assists with the backlog; Claude's verdicts go to records/cobuilder/BACKLOG_VERDICTS.json (rerun cb936/backlog_verdicts.py after each backlog record, adding its source) for ChatGPT's consolidation (Q-18).
+- Split: Claude verifies ChatGPT-authored items; ChatGPT verifies Claude's 259 PROPOSED items (Q-17).
+- PR #107 head f58eb639: CI green; waits for ChatGPT (R174).
+
 # Claude (live session) — CB-935: ΩSTANDARD and ΩCLOSURE, research queue (31 December 2026)
 
 STANDING RULES as in CB-926. CB-935: P0108 v2.00; P0115 v0.4.
