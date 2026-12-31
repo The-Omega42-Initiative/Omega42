@@ -1,3 +1,13 @@
+# Claude (live session) — CB-943: exceptional phase freedom (31 December 2026)
+
+STANDING RULES as in CB-926. CB-943: P0108 v2.08; P0115 v0.5.
+- Q-03 stage 1 done (6 classes); stage 2: lift through the CLOSURE VII bridge / norm clock.
+- Capability register records/pentome/ (rebuild with capability_register.py); public page in the next site release (with PenTOME 0.5.6 and Companion §231.13).
+- The Originator decided (direct, 31 Dec): First Light on the homepage WITHOUT the city and WITHOUT the robbery/savings detail; ΩINTEGRATIO front-page narrative also on the homepage; resolve all outstanding issues.
+- website/first-light (5b51fd85) in /home/claude/repo; release build chain /home/claude/work/chain_fl.sh (log fl_chain.log); then PR, ChatGPT review, merge, live check.
+- PenTOME 0.5.6-development on mailbox-2 (radius fix); release after ChatGPT R186; Companion §231.13 seed tables (A Construct X, B worksheet) in the same release PR.
+- Preregistration v0.3 at cb941/ awaits ChatGPT (R187); P0116 extension wording (R188). Open: rest of Q-17 (CB-057, 064, 065, 073, 874-876, 904).
+
 # Claude (live session) — CB-942: capability register (31 December 2026)
 
 STANDING RULES as in CB-926. CB-942: P0108 v2.07.

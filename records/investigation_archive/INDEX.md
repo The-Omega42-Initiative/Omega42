@@ -212,3 +212,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2026-12-31 — Claude (live session), CB-942
 - [CB-942: PenTOME capability register](../cobuilder/2026-12-31_claude_cb942_capability_register.md); in ../pentome/
+
+## 2026-12-31 — Claude (live session), CB-943
+- [CB-943: exceptional phase freedom at depth one](../cobuilder/2026-12-31_claude_cb943_phase_freedom.md); in ../cobuilder/cb943/

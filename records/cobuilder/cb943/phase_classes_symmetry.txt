@@ -1,0 +1,12 @@
+h^T published phases satisfy the equations: True
+h^-T published phases satisfy the equations: True
+h published phases satisfy the equations: False
+h^-1 published phases satisfy the equations: False
+using h^T | rank mod 2 12 solutions 2 | rank mod 3 9 solutions 81
+phase vectors satisfying the h-equations: 162
+class 0 -> under e -> -e: class not among the six | under e -> e + 3: class 3
+class 1 -> under e -> -e: class not among the six | under e -> e + 3: class 4
+class 2 -> under e -> -e: class not among the six | under e -> e + 3: class 5
+class 3 -> under e -> -e: class not among the six | under e -> e + 3: class 0
+class 4 -> under e -> -e: class not among the six | under e -> e + 3: class 1
+class 5 -> under e -> -e: class not among the six | under e -> e + 3: class 2

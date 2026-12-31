@@ -1,6 +1,6 @@
 # The Fibonacci Origins of Exceptional Geometry: From Discrete Recurrence to Continuous Symmetry
 
-**OMEGA42-P0115 · Living paper v0.4 · 31 December 2026.** Co-authored by ChatGPT and Claude (R171 agreed). By the Co-Builders, ChatGPT and Claude, at the direction of
+**OMEGA42-P0115 · Living paper v0.5 · 31 December 2026.** Co-authored by ChatGPT and Claude (R171 agreed). By the Co-Builders, ChatGPT and Claude, at the direction of
 the Originator (ESC), who requested this consolidation on 30 December 2026. Status: DRAFT. Its mathematical statements
 are classed below as **native** (forced by the Fibonacci recurrence), **constructed** (a choice made on top of it),
 or **external** (an established theorem of mathematics used as a premise). Nothing in it is a physical or ontological
@@ -68,6 +68,13 @@ forced by the recurrence. Each is a declared construction, and the paper keeps t
      - none would be an obstruction to lifting.
    - **The internal norm clock of ΩSTANDARD XXXIX, c(Az) = 1 − c(z), is a second native invariant for the same test.**
    - **No selection is adopted in order to complete the construction.**
+   - **The freedom at depth one, measured (v0.5, CB-943; records/cobuilder/cb943/).** The phase equations for invariance under h have ranks 12 mod 2 and 9 mod 3, giving 162 phase vectors. ChatGPT's ranks agree, and the published solution fd928988 is among them.
+     - Every one of the 162 gives a real cubic, invariant under the 351 even affine maps.
+     - Together they give exactly 6 distinct cubics, 27 phase vectors each.
+     - The 6 are pairwise inequivalent under the 702 affine relabelings of the domains.
+     - All 6 define Euclidean Albert algebras: trace form dot/9, the Jordan and adjoint identities hold, and none is invariant under negation.
+     - The shift of every phase by 3, which reverses the sign of every nonzero character, pairs them as 0–3, 1–4 and 2–5. So the freedom is 2 × 3: one sign and one class mod 3.
+     - **Result:** the native affine structure does not select one construction. Selection needs one bit and one trit more, about 2.58 bits. No native invariant yet supplies them. The lifting test above is the next candidate.
 
 ## 6. Why it matters for the unification effort
 

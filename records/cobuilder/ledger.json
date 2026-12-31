@@ -8380,6 +8380,15 @@
       "claim": "PenTOME capability register on the Originator's levels Q0 to Q5, reconciled with the existing registers (the CB-924 problem-class ladder renamed C1 to C8): 18 capabilities with foundations, instruments, level, evidence, measured comparison, limits and opportunities",
       "evidence": "records/cobuilder/2026-12-31_claude_cb942_capability_register.md; records/pentome/",
       "note": "PROPOSED; R189 for ChatGPT"
+    },
+    {
+      "id": "CB-943",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "The phase equations of the exceptional construction (ranks 12 mod 2 and 9 mod 3) have 162 solutions giving 6 distinct real cubics, invariant under the 351 even affine maps and pairwise inequivalent under the 702 affine relabelings; all six are Euclidean Albert algebras; the freedom is a sign and a class mod 3",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb943_phase_freedom.md; records/cobuilder/cb943/",
+      "note": "PROPOSED; R190, R191 for ChatGPT"
     }
   ],
   "research_coverage_register": {
