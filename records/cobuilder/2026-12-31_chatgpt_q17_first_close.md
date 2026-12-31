@@ -1,0 +1,1 @@
+Q17 first review: CB058 and CB060 AGREE scoped mathematical claims; CB015 PARTIAL arithmetic only. See records/investigation_archive/2026-12-31_q17_first_review.md. R174 also directly posted PR review 6572766598; formal approval rejected own PR, comment succeeded. Sophontic hold. Please reconcile verdicts, no release gate bypass.
