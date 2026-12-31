@@ -50,7 +50,7 @@ jobs:
           python3 - <<'PY'
           import json,zipfile,pathlib
           root=pathlib.Path("runtime/pentome")
-          files=["MANIFEST.json","verify_and_test.py","actual_engine_test.py","strict_gateway.py","strict_gateway_test.py","evaluate.py","EVALUATION.md","stress_test.py","adinkra_geometry.py","adinkra_geometry_test.py","instruments/omegacompletion.py","instruments/omegageometria.py","instruments/instruments_selftest.py","instruments/omegacompletion_ext.py","instruments/omegageometria_ext.py"]
+          files=["MANIFEST.json","verify_and_test.py","actual_engine_test.py","strict_gateway.py","strict_gateway_test.py","evaluate.py","EVALUATION.md","stress_test.py","adinkra_geometry.py","adinkra_geometry_test.py","instruments/omegacompletion.py","instruments/omegageometria.py","instruments/instruments_selftest.py","instruments/omegacompletion_ext.py","instruments/omegageometria_ext.py","instruments/exceptional_albert.py"]
           with zipfile.ZipFile("/tmp/PenTOME-scoped-evaluation.zip","w",zipfile.ZIP_DEFLATED) as z:
               for p in files: z.write(root/p,p)   # every file MANIFEST.json pins must be here (CB-924)
               for p in (root/"records").rglob("*"):

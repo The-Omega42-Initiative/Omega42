@@ -5,6 +5,8 @@ omegacompletion  (standard library)          ΩCOMPLETION measurement profile v0
 omegacompletion_ext (standard library)       ΩCOMPLETION v0.3: linear frames (fibres from the Smith form) and experiment
                                               planning (minimum designs, error correction, wrong-acceptance risk).
 omegageometria_ext  (standard library)       ΩGEOMETRIA v0.4: the cyclic turnpike (sets with the same overlap profile).
+exceptional_albert  (standard library)       the exceptional geometry pathway (P0115): the Tits cubic, lifting of maps of
+                                              the characters, the Albert algebra on the 27 domains with its symmetry.
 omegageometria   (needs numpy, scipy, sympy)  ΩGEOMETRIA v0.3 (CB-902): geometry selection. It detects a rotational
                                               symmetry and names the number field it needs, identifies the least
                                               recurrence of a sequence and its level (derived, contained, related,
@@ -61,6 +63,33 @@ wa = X.wrong_acceptance(basis, p["optimal_designs"][0], 3, lambda x: x[0] * x[0]
 check("omegacompletion_ext", "a wrong model (an a^2 term) is wrongly accepted at a measured rate, never on clean words", wa["accepted"] > 0 and wa["accepted_clean"] == 0, "%.4f" % wa["rate"])
 t = GX.cyclic_turnpike((0, 5, 8, 12, 18), 24)
 check("omegageometria_ext", "the native set S is the only 5-set with its overlap profile, up to rotation and reflection", t["sets"] == 48 and len(t["classes_up_to_rotation"]) == 2 and len(t["classes_up_to_rotation_and_reflection"]) == 1, t["sets"])
+
+# The exceptional geometry pathway (P0115; CB-930): standard library only
+import random as _r, time as _t
+import exceptional_albert as XA
+_t0 = _t.time()
+T = XA.tits_cubic()
+check("exceptional_albert", "the Tits cubic has 144 nonzero polarized coefficients on the character basis", len(T) == 144, len(T))
+def det3(M): return (M[0][0]*(M[1][1]*M[2][2]-M[1][2]*M[2][1])-M[0][1]*(M[1][0]*M[2][2]-M[1][2]*M[2][0])+M[0][2]*(M[1][0]*M[2][1]-M[1][1]*M[2][0])) % 3
+rg = _r.Random(930); sample = []
+while len(sample) < 40:
+    M = [[rg.randrange(3) for _ in range(3)] for _ in range(3)]
+    if det3(M): sample.append(M)
+ok = all(XA.lifts(M) == (det3(M) == 1) for M in sample)
+check("exceptional_albert", "40 random invertible maps: lifts exactly when the determinant is 1 (full census: CB-926)", ok, sum(det3(M) == 1 for M in sample))
+C = XA.domain_cubic()
+check("exceptional_albert", "domain coordinates: all 3654 cubic coefficients are real", C is not None and len(C) == 3654)
+g2 = (0, 0, 1)   # g^2 in coordinates (x0, x1, x2) = x0 + x1 g + x2 g^2
+inv_t = all(XA.invariant(XA.affine_perm((1, 0, 0), t)) for t in ((1, 0, 0), (0, 1, 0), (0, 0, 1)))
+check("exceptional_albert", "the domain cubic is invariant under translations and multiplication by g^2, not under negation",
+      inv_t and XA.invariant(XA.affine_perm(g2, (0, 0, 0))) and not XA.invariant(XA.affine_perm((2, 0, 0), (0, 0, 0))))
+A = XA.Albert()
+diag = {A.G[i][i] for i in range(27)}; off = {A.G[i][j] for i in range(27) for j in range(27) if i != j}
+check("exceptional_albert", "the trace form is the dot product divided by 9 (positive: Euclidean)", diag == {XA.Fr(1, 9)} and off == {0})
+x = [XA.Fr(rg.randint(-2, 2)) for _ in range(27)]; y = [XA.Fr(rg.randint(-2, 2)) for _ in range(27)]
+x2 = A.square(x)
+check("exceptional_albert", "Jordan identity (x^2 y) x = x^2 (y x) and adjoint identity (x#)# = N(x) x on a random pair",
+      A.jordan(A.jordan(x2, y), x) == A.jordan(x2, A.jordan(y, x)) and A.sharp(A.sharp(x)) == [A.norm(x) * v for v in x], "%.1f s" % (_t.time() - _t0))
 
 # ΩGEOMETRIA: numpy, scipy, sympy
 need = missing(["numpy", "scipy", "sympy"])

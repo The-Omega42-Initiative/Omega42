@@ -64,6 +64,10 @@
     {
       "path": "instruments/omegageometria_ext.py",
       "blob": "c3e2e913459cb6fd250bfda67315328f941807fc"
+    },
+    {
+      "path": "instruments/exceptional_albert.py",
+      "blob": "38a5482d585c09e629efe2c77aa62a8f95b82e7d"
     }
   ],
   "source_commit": "64d93bc41382a38c66751b49c7eb6a1043bfecce",

@@ -21,6 +21,8 @@ EXAMPLES.md and the tests, which are verified. Each direction names what would s
 - **Signed geometry.** The Adinkra operation shows two anticommuting operations on the Fibonacci world. The potential:
   error detection and graded structure inherited from the native law, with the adopted parts marked.
 
+- **Exceptional geometry.** The Fibonacci world's orbits carry at most four anticommuting graded operations, and that bound is proved. From them, declared constructions reach the octonions and a 27-dimensional Euclidean Albert algebra. Its cubic norm is invariant under the 351 even symmetries of the 27 domains, and orientation is the one obstruction (instruments/exceptional_albert.py; living paper P0115). The potential, speculative: a finite, checkable doorway from a discrete recurrence to the exceptional structures of continuous symmetry. This is mathematical compatibility, not physical identity.
+
 ## Directions under investigation
 
 | Direction | What would show it |
