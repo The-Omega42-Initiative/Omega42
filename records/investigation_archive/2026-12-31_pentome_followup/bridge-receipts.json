@@ -1,0 +1,706 @@
+[
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "GRID",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 1,
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "4caafe735d8c1e01f99ba589c0bbabc0951dc31883e23ddf196bcd3dd3b041d6",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 1,
+     "mode": "DISCOVER",
+     "access": "GRID",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 2,
+     "states_in_scope": 9,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 9,
+     "coefficients": 9,
+     "storage_trits": 9,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 1,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 9,
+    "coefficients": 9,
+    "storage_trits": 9,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "22d2c82658b95bcbb14cd438bafadad77f74dc329436b7e80f3fc13d6a55b4de",
+    "response_sha256": "d894bc361ad3c0711bb30da5b9b0986d59d0dc4cfd5d841163d8fd4f205ee221",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ },
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "TRAJECTORY",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 1,
+    "start": [
+     2,
+     1
+    ],
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "16fabd0f67bc68b385150a7393487d529853dfea2b1ab48bb9d19bb0c2f430ea",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 1,
+     "mode": "DISCOVER",
+     "access": "TRAJECTORY",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 1,
+     "states_in_scope": 8,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 8,
+     "coefficients": 8,
+     "storage_trits": 8,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 1,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 8,
+    "coefficients": 8,
+    "storage_trits": 8,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "07e3ddd9a5bbc4e1756c8486739175368fe114a5cfaeedc83eaada5023205175",
+    "response_sha256": "032023265ff4737d919b7be5a8e35138868da841be228e614a41aaf870e3a794",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ },
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "GRID",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 2,
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "6e44ced35a79e17c4a2d407bd94d81808d73b9c63f97f51f3c4096c35318c81d",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 2,
+     "mode": "DISCOVER",
+     "access": "GRID",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 5,
+     "states_in_scope": 81,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 81,
+     "coefficients": 81,
+     "storage_trits": 162,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 2,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 81,
+    "coefficients": 81,
+    "storage_trits": 162,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "7e2d87dfcbed0845ca93c1b5bab301e8487a0022da5563e79648efc19faae258",
+    "response_sha256": "b82cd3c7e81d34121948c69a1b62177fed4b6095540d87264949fb1946951e38",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ },
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "TRAJECTORY",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 2,
+    "start": [
+     2,
+     1
+    ],
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "05306019b80faf0eedf7380d05f43918ee88df9a422a8e05ca67f121f2200657",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 2,
+     "mode": "DISCOVER",
+     "access": "TRAJECTORY",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 1,
+     "states_in_scope": 24,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 24,
+     "coefficients": 24,
+     "storage_trits": 48,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 2,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 24,
+    "coefficients": 24,
+    "storage_trits": 48,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "69f24b481288876e340590b771bb5e35bb27616173c125c404c1e04d645060f9",
+    "response_sha256": "c9043176708f68fd3dbb7e514318f888edf9a686d6ebd5dc043d8e13d738f5a7",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ },
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "GRID",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 3,
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "048818d1da894ebd8fadc7a50fc9e8432f8c538f84bd5796d097a464ff9d1b6e",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 3,
+     "mode": "DISCOVER",
+     "access": "GRID",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 14,
+     "states_in_scope": 729,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 729,
+     "coefficients": 729,
+     "storage_trits": 2187,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 3,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 729,
+    "coefficients": 729,
+    "storage_trits": 2187,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "c9fb37659e116bb41fe4b365b7eca58de8cc40b295ed2edef513cbf97a56f735",
+    "response_sha256": "e169e9f10e048bbdaba856df5823ed8aab7f912d638923ab5079f2c45f29851a",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ },
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "TRAJECTORY",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 3,
+    "start": [
+     2,
+     1
+    ],
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "c507c3cf00d74f6012d22dfca8ae02957022cd05135a9d8db298d7ab1339fc7d",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 3,
+     "mode": "DISCOVER",
+     "access": "TRAJECTORY",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 1,
+     "states_in_scope": 72,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 72,
+     "coefficients": 72,
+     "storage_trits": 216,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 3,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 72,
+    "coefficients": 72,
+    "storage_trits": 216,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "f623bb79d7bde31556a27cd8a084696be582bd6e10b24105e14f197db143ad17",
+    "response_sha256": "84d1760fa002834db3fbefb3df3af79c08ed90f1191e849e47d552634e43c9e5",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ },
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "GRID",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 4,
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "f8e921d0b18d4303edfeca9d1a869e5d7d5d16a29e1ad59cd4004cc996eb7602",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 4,
+     "mode": "DISCOVER",
+     "access": "GRID",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 41,
+     "states_in_scope": 6561,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 6561,
+     "coefficients": 6561,
+     "storage_trits": 26244,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 4,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 6561,
+    "coefficients": 6561,
+    "storage_trits": 26244,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "310d7a1777e2b86dce256bf1d7d5bc007bf8ca2c806586012b56dffa85543c3f",
+    "response_sha256": "56598611a82fce1ceff7b8ca2726fc443c2b8218fd932434e1e562debc0ce77c",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ },
+ {
+  "request": {
+   "op": "investigate",
+   "params": {
+    "mode": "DISCOVER",
+    "access": "TRAJECTORY",
+    "observable": {
+     "poly": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "depth": 4,
+    "start": [
+     2,
+     1
+    ],
+    "verification": {
+     "mode": "EXHAUSTIVE"
+    }
+   }
+  },
+  "receipt": {
+   "version": "0.5-development",
+   "request_sha256": "4ac258c9545548a062667f0b2460c605118d8eb87225bb70be782b3e1ebf8d42",
+   "stages": [
+    {
+     "stage": "S0 INTAKE",
+     "depth": 4,
+     "mode": "DISCOVER",
+     "access": "TRAJECTORY",
+     "declared_class": "unknown",
+     "degree": null
+    },
+    {
+     "stage": "S2 OmegaNATIVE",
+     "orbits_in_scope": 1,
+     "states_in_scope": 216,
+     "census": "matches the native law"
+    },
+    {
+     "stage": "S3 OmegaBASIS",
+     "mode": "DISCOVER",
+     "representation": "RAW"
+    },
+    {
+     "stage": "S4-S5 OBSERVE/RECONSTRUCT",
+     "representation": "RAW",
+     "observations": 216,
+     "coefficients": 216,
+     "storage_trits": 864,
+     "ring_multiplications": 0
+    },
+    {
+     "stage": "S6 VERIFY",
+     "verification": "EXHAUSTIVE",
+     "note": "every state in scope was observed"
+    },
+    {
+     "stage": "S7 OmegaANCHOR",
+     "certified_precision_trits": 4,
+     "decision": "RELEASE"
+    }
+   ],
+   "costs": {
+    "observations": 216,
+    "coefficients": 216,
+    "storage_trits": 864,
+    "ring_multiplications": 0,
+    "verification_observations": 0
+   },
+   "verification": "EXHAUSTIVE",
+   "outcome": "RELEASED",
+   "execution": "EXECUTED",
+   "trace": {
+    "request_sha256": "35b56677d378c5470303fef83775097533a3fe4e308dc1eac004fb03e0931b83",
+    "response_sha256": "e22ce8f2764fd0dcee98def31e2fc6806435b7b1224a4c0b23288dea57534155",
+    "contract": "depth 1..4; declared polynomial or full table; GRID or TRAJECTORY access; typed verification",
+    "scope": "execution receipt, not independent proof"
+   },
+   "engine": {
+    "engine": "pentome_candidate_v04.py",
+    "engine_blob": "83910e8f1b3b4cb8b21d90e762bb03d36d7848d5",
+    "engine_version": "0.4-development"
+   }
+  }
+ }
+]
