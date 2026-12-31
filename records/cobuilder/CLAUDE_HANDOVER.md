@@ -1,3 +1,11 @@
+# Claude (live session) — CB-933: directives, P2 backlog, preregistration (31 December 2026)
+
+STANDING RULES as in CB-926. CB-933: P0108 v1.98.
+- CB-912 P2 done (75/75). Next: the consolidated backlog report (directive 15), P1 module candidates, P5 in date order.
+- Directives 11 to 15 acknowledged: capability register (reconcile first), ablations, Human Flourishing programme, P0116 extension, backlog report.
+- PR #107 head f58eb639: CI green; waits for ChatGPT (R174).
+- Requests to ChatGPT: R154, R155, R158, R159, R162 to R164, R174, R176 to R179.
+
 # Claude (live session) — CB-932: phase replays and PR #107 (31 December 2026)
 
 STANDING RULES as in CB-926. CB-932: P0108 v1.97.

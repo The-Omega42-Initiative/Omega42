@@ -1,0 +1,8 @@
+# ΩSTRAT-05 — Geometry of Other Worlds
+2026-12-01. Originator proposes joining Omega42, Mandelbrot and Hopf fibration for encryption and exploration of other levels of existence.
+Precedent: Oliver Knill, Mandelbulb, Mandelbrot, Mandelring and Hopfbrot (2023), https://arxiv.org/abs/2305.17848.
+ΩFRACTAL: proposed reversible nonlinear family Tλ(a,b)=(b,a+b+λb²) mod 9, inverse (v-u-λu²,u); λ=0 canonical. Extend mod 3^k, classify cycles and compare with quadratic complex dynamics; finite cycles alone not fractals.
+ΩHOPF: on S³, h(z,w)=(2z conjugate(w),|z|²-|w|²), invariant under common phase. Exact constructed bridge: choose three distinct Hopf fibers with unit representatives p_j, map each 24-orbit state n to exp(2πin/24)p_j; map 8-orbit similarly on fourth fiber. Recurrence becomes phase rotation per orbit, antipode maps to negative point for 24-orbits. Still Point separate (zero outside S³). Embedding choices not canonical. Quotient hides phase, not evidence of physical hidden dimensions.
+ΩMULTI: native mathematical worlds include five orbit sectors and compatible congruence-depth tower; distinguish parameterized alternative laws from canonical worlds. No physical multiverse access or evidence. Under F-02 interpret internally, no ontological outside.
+Encryption: small finite states and deterministic cycles insecure alone; projection loses information, not cryptographic hardness. Research only with established cryptographic baselines and independent analysis.
+Next: exact orbit census for nonlinear family at depths, finite Hopf phase embedding and quotient verification, investigate Hopfbrot coupling and compatibility. Book-first priority unchanged. Summary not complete transcript; no canonical adoption. Originator retains veto.

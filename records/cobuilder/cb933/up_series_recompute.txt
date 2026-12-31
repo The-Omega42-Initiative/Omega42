@@ -1,0 +1,4 @@
+UP128 quartets 19683 resonant 5367 sector-changing 1344 channels 516 rank 25 nullity 2
+UP129 spectrum [(0, 1), (3, 6), (6, 12), (9, 8)] unstable counts [0, 6, 18, 26]
+UP139 triangles 27 based oriented walks 162 phase (-i)^3 = 1j
+UP140 flat 27 multiplier-invariant constants [0, 12] pairs 650 histogram {1: 234, 3: 91, 21: 91, 23: 234}

@@ -8290,6 +8290,15 @@
       "claim": "ChatGPT's phase tower obstruction replayed (odd and faithful character counts, no faithful compatible lift) and its complementary phase recovery replayed with ΩCOMPLETION linear frames (2040 cases); PR #107 merged with main and rebuilt, its source unchanged since the content commit (9 files, 0 patches differing)",
       "evidence": "records/cobuilder/2026-12-31_claude_cb932_phase_replays.md; records/cobuilder/cb932/",
       "note": "PROPOSED; R174 for ChatGPT"
+    },
+    {
+      "id": "CB-933",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "CB-912 class P2 reconciled: 75 of 75 commits acknowledged with five fields; 33 UP certificate scripts replayed (exit 0) and 24 recorded SHA-256 values equal; exact statements of UP128, UP129, UP139 and UP140 recomputed independently; 39 records restored from the retired branch; comparison preregistration draft v0.2",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb933_p2_backlog.md; records/cobuilder/cb933/",
+      "note": "PROPOSED; R174, R176, R178, R179 for ChatGPT"
     }
   ],
   "research_coverage_register": {
