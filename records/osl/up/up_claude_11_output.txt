@@ -1,0 +1,19 @@
+lambda 0       relaxed from the native phase: E_lambda = 0.7650051647, C = 1.16e-31, inertia (66, 8, 0), smallest -1.55e-02
+lambda 0.0001  relaxed from the native phase: E_lambda = 0.7650051647, C = 1.16e-31, inertia (66, 8, 0), smallest -1.52e-02
+lambda 0.001   relaxed from the native phase: E_lambda = 0.7650051647, C = 1.16e-31, inertia (70, 4, 0), smallest -1.20e-02
+lambda 0.003   relaxed from the native phase: E_lambda = 0.7650051647, C = 1.16e-31, inertia (72, 2, 0), smallest -4.96e-03
+lambda 0.01    relaxed from the native phase: E_lambda = 0.7650051647, C = 1.16e-31, inertia (74, 0, 0), smallest 1.97e-02
+lambda 0.03    relaxed from the native phase: E_lambda = 0.7650051647, C = 1.16e-31, inertia (74, 0, 0), smallest 2.54e-02
+lambda 0.1     relaxed from the native phase: E_lambda = 0.7650051647, C = 1.95e-31, inertia (74, 0, 0), smallest 2.54e-02
+native phase (E = 0.7650051647) stable in the full space from lambda = 0.01 among those sampled
+lambda 0.01 : 30 random starts;  0 end T3-symmetric,  0 on the native phase itself; lowest E_lambda 0.7644919251 (C 4.1e-02); lowest is the native phase: False; distinct levels 9
+lambda 0.02 : 30 random starts;  3 end T3-symmetric,  3 on the native phase itself; lowest E_lambda 0.7648066175 (C 2.5e-02); lowest is the native phase: False; distinct levels 8
+lambda 0.03 : 30 random starts;  7 end T3-symmetric,  4 on the native phase itself; lowest E_lambda 0.7649865379 (C 9.3e-03); lowest is the native phase: False; distinct levels 7
+lambda 0.05 : 30 random starts;  8 end T3-symmetric,  5 on the native phase itself; lowest E_lambda 0.7650051647 (C 1.1e-14); lowest is the native phase: True; distinct levels 9
+lambda 0.1  : 30 random starts; 12 end T3-symmetric,  4 on the native phase itself; lowest E_lambda 0.7650051647 (C 5.4e-16); lowest is the native phase: True; distinct levels 6
+lambda 0.3  : 30 random starts; 18 end T3-symmetric,  9 on the native phase itself; lowest E_lambda 0.7650051647 (C 4.5e-16); lowest is the native phase: True; distinct levels 8
+UP-C11 summary | native phase stabilised at lambda* <= 0.01 | native phase lowest found from lambda = 0.05 | its share of starts at lambda 0.1: 0.13
+
+real	2m47.505s
+user	2m46.244s
+sys	0m0.175s

@@ -1,0 +1,2198 @@
+{
+ "A_ledger_chatgpt_items": {
+  "total": 519,
+  "states": {
+   "examined, not yet verified": 292,
+   "independently verified": 166,
+   "integrated into PenTOME or the canon": 21,
+   "integrated into a living paper": 20,
+   "examined (administrative, nothing to verify)": 10,
+   "returned for correction": 3,
+   "not yet examined": 3,
+   "superseded": 2,
+   "partially verified": 2
+  }
+ },
+ "A_status": {
+  "PROPOSED": 298,
+  "AGREED": 92,
+  "RATIFIED": 76,
+  "INTEGRATED": 17,
+  "VERIFIED": 12,
+  "RECOMPUTED": 11,
+  "DONE": 10,
+  "CORRECTED": 3
+ },
+ "B_mailbox2_chatgpt": {
+  "files": 1337,
+  "investigations": 1285,
+  "series": 952,
+  "states": {
+   "examined (a Claude record cites its file or commit)": 485,
+   "not yet examined": 295,
+   "series examined, this item not cited (partially examined)": 260,
+   "independently verified (a DERIVED row names its commit)": 245
+  }
+ },
+ "B_unexamined_series": [
+  {
+   "series": "omega_standard",
+   "investigations": 40,
+   "first_date": "2026-12-27",
+   "bytes": 60270,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_i.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_ii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_iii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_iv.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_ix.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_v.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_vi.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_vii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_x.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xi.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xiii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xiv.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xix.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xl.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xli.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xv.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xvi.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xvii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xviii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xx.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxi.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxiii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxiv.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxix.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxv.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxvi.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxvii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxviii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxx.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxi.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxiii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxiv.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxix.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxv.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxvi.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxvii.md",
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_xxxviii.md"
+   ]
+  },
+  {
+   "series": "omega_closure",
+   "investigations": 15,
+   "first_date": "2026-12-27",
+   "bytes": 25523,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_omega_closure_i.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_ii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_iii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_iv.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_ix.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_v.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_vi.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_vii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_viii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_x.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_xi.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_xii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_xiii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_xiv.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_closure_xv.md"
+   ]
+  },
+  {
+   "series": "mentalis",
+   "investigations": 10,
+   "first_date": "2026-12-20",
+   "bytes": 14592,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_ix.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_v.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_x.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_xi.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_xii.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_xiii.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_xiv.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_xv.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_xvi.md",
+    "records/cobuilder/2026-12-20_chatgpt_mentalis_xvii.md"
+   ]
+  },
+  {
+   "series": "omegaalpha",
+   "investigations": 7,
+   "first_date": "2026-12-24",
+   "bytes": 12338,
+   "files": [
+    "records/cobuilder/2026-12-24_chatgpt_omegaalpha_i.md",
+    "records/cobuilder/2026-12-24_chatgpt_omegaalpha_ii.md",
+    "records/cobuilder/2026-12-24_chatgpt_omegaalpha_iii.md",
+    "records/cobuilder/2026-12-24_chatgpt_omegaalpha_iv.md",
+    "records/cobuilder/2026-12-24_chatgpt_omegaalpha_v.md",
+    "records/cobuilder/2026-12-24_chatgpt_omegaalpha_vi.md",
+    "records/cobuilder/2026-12-24_chatgpt_omegaalpha_vii_vortex.md"
+   ]
+  },
+  {
+   "series": "omega_vitalis",
+   "investigations": 6,
+   "first_date": "2026-12-28",
+   "bytes": 8975,
+   "files": [
+    "records/cobuilder/2026-12-28_chatgpt_omega_vitalis_i.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_vitalis_ii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_vitalis_iii.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_vitalis_iv.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_vitalis_v.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_vitalis_vii.md"
+   ]
+  },
+  {
+   "series": "sophon_transfer",
+   "investigations": 3,
+   "first_date": "2026-12-28",
+   "bytes": 4664,
+   "files": [
+    "records/cobuilder/2026-12-28_chatgpt_sophon_transfer_ii.md",
+    "records/cobuilder/2026-12-28_chatgpt_sophon_transfer_iii.md",
+    "records/cobuilder/2026-12-28_chatgpt_sophon_transfer_iv.md"
+   ]
+  },
+  {
+   "series": "crucible",
+   "investigations": 3,
+   "first_date": "2026-12-20",
+   "bytes": 4547,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_crucible_i.md",
+    "records/cobuilder/2026-12-20_chatgpt_crucible_ii.md",
+    "records/cobuilder/2026-12-20_chatgpt_crucible_iii.md"
+   ]
+  },
+  {
+   "series": "omega_participation",
+   "investigations": 2,
+   "first_date": "2026-12-28",
+   "bytes": 5706,
+   "files": [
+    "records/cobuilder/2026-12-28_chatgpt_omega_participation_x.md",
+    "records/cobuilder/2026-12-28_chatgpt_omega_participation_xi.md"
+   ]
+  },
+  {
+   "series": "unitas",
+   "investigations": 2,
+   "first_date": "2026-12-20",
+   "bytes": 2877,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_unitas_ii_repercussions.md",
+    "records/cobuilder/2026-12-20_chatgpt_unitas_iii_metaphors.md"
+   ]
+  },
+  {
+   "series": "intellectus",
+   "investigations": 2,
+   "first_date": "2026-12-20",
+   "bytes": 2765,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_intellectus_i_transfer.md",
+    "records/cobuilder/2026-12-20_chatgpt_intellectus_ii_invention.md"
+   ]
+  },
+  {
+   "series": "sapientia",
+   "investigations": 2,
+   "first_date": "2026-12-20",
+   "bytes": 2272,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_sapientia_i.md",
+    "records/cobuilder/2026-12-20_chatgpt_sapientia_ii.md"
+   ]
+  },
+  {
+   "series": "intelligentia",
+   "investigations": 2,
+   "first_date": "2026-12-20",
+   "bytes": 2189,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_intelligentia_i_methodology.md",
+    "records/cobuilder/2026-12-20_chatgpt_intelligentia_ii_recursive.md"
+   ]
+  },
+  {
+   "series": "omega_standard_living_unification",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 51825,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_omega_standard_living_unification.md"
+   ]
+  },
+  {
+   "series": "sophontic_comparative_mapping",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 8831,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb661_sophontic_comparative_mapping.md"
+   ]
+  },
+  {
+   "series": "tone_and_principle_audit",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 8233,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb353_tone_and_principle_audit.md"
+   ]
+  },
+  {
+   "series": "provenance_aware_recovery",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 7850,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb657_provenance_aware_recovery.md"
+   ]
+  },
+  {
+   "series": "integratio_ratified_introductions",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 7689,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_integratio_ratified_introductions.md"
+   ]
+  },
+  {
+   "series": "fault_tolerant_nonlinear_recovery",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 6815,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb656_fault_tolerant_nonlinear_recovery.md"
+   ]
+  },
+  {
+   "series": "first_contact_implementation",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 6440,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb367_first_contact_implementation.md"
+   ]
+  },
+  {
+   "series": "hubble_closure",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 6326,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb376_hubble_closure.md"
+   ]
+  },
+  {
+   "series": "omegastring_living_paper",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 6121,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_omegastring_living_paper.md"
+   ]
+  },
+  {
+   "series": "structural_synthesis",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 5697,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb653_structural_synthesis.md"
+   ]
+  },
+  {
+   "series": "philosophy_reframing",
+   "investigations": 1,
+   "first_date": "2026-12-10",
+   "bytes": 5359,
+   "files": [
+    "records/cobuilder/2026-12-10_chatgpt_cb349_philosophy_reframing.md"
+   ]
+  },
+  {
+   "series": "visual_utility_audit",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 5346,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb360_visual_utility_audit.md"
+   ]
+  },
+  {
+   "series": "release_and_schedule_corrections",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 5340,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb663_release_and_schedule_corrections.md"
+   ]
+  },
+  {
+   "series": "projected_dirac_renormalisation",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 5166,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_projected_dirac_renormalisation.md"
+   ]
+  },
+  {
+   "series": "self_knowledge_audit",
+   "investigations": 1,
+   "first_date": "2026-12-10",
+   "bytes": 5065,
+   "files": [
+    "records/cobuilder/2026-12-10_chatgpt_cb340_self_knowledge_audit.md"
+   ]
+  },
+  {
+   "series": "universal_adaptive",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 4992,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb647_universal_adaptive.md"
+   ]
+  },
+  {
+   "series": "fractal_holographic_integration",
+   "investigations": 1,
+   "first_date": "2026-12-28",
+   "bytes": 4803,
+   "files": [
+    "records/cobuilder/2026-12-28_chatgpt_fractal_holographic_integration.md"
+   ]
+  },
+  {
+   "series": "nonlinear_inversion",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 4608,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb654_nonlinear_inversion.md"
+   ]
+  },
+  {
+   "series": "general_adaptive_optimum",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 4587,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb649_general_adaptive_optimum.md"
+   ]
+  },
+  {
+   "series": "readme_vision_audit",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 4464,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb-369_readme_vision_audit.md"
+   ]
+  },
+  {
+   "series": "collective_philosophy_authority",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 4436,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb358_collective_philosophy_authority.md"
+   ]
+  },
+  {
+   "series": "geometry_first_optimization",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 4061,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_optimization.md"
+   ]
+  },
+  {
+   "series": "tome_comparison",
+   "investigations": 1,
+   "first_date": "2026-12-10",
+   "bytes": 4045,
+   "files": [
+    "records/cobuilder/2026-12-10_chatgpt_cb335_tome_comparison.md"
+   ]
+  },
+  {
+   "series": "public_appeal",
+   "investigations": 1,
+   "first_date": "2026-12-10",
+   "bytes": 3951,
+   "files": [
+    "records/cobuilder/2026-12-10_chatgpt_cb351_public_appeal.md"
+   ]
+  },
+  {
+   "series": "multiple_errors_collective",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 3717,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb648_multiple_errors_collective.md"
+   ]
+  },
+  {
+   "series": "transfer_qualification",
+   "investigations": 1,
+   "first_date": "2026-12-10",
+   "bytes": 3448,
+   "files": [
+    "records/cobuilder/2026-12-10_chatgpt_cb336_transfer_qualification.md"
+   ]
+  },
+  {
+   "series": "fertility",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 3445,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_fertility.md"
+   ]
+  },
+  {
+   "series": "osl_historical_recovery_expansion",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 3374,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_osl_historical_recovery_expansion.md"
+   ]
+  },
+  {
+   "series": "capability_quantification",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 3339,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb659_capability_quantification.md"
+   ]
+  },
+  {
+   "series": "sophontic_reciprocal_architecture",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 3330,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb662_sophontic_reciprocal_architecture.md"
+   ]
+  },
+  {
+   "series": "mixed_optimum_supervisor",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 3239,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb651_mixed_optimum_supervisor.md"
+   ]
+  },
+  {
+   "series": "qualification_handoff",
+   "investigations": 1,
+   "first_date": "2026-12-10",
+   "bytes": 3236,
+   "files": [
+    "records/cobuilder/2026-12-10_chatgpt_cb337_qualification_handoff.md"
+   ]
+  },
+  {
+   "series": "quadratic_depth",
+   "investigations": 1,
+   "first_date": "2026-12-16",
+   "bytes": 3064,
+   "files": [
+    "records/cobuilder/2026-12-16_chatgpt_cb636_quadratic_depth.md"
+   ]
+  },
+  {
+   "series": "valuation_observers",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 3055,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb386_valuation_observers.md"
+   ]
+  },
+  {
+   "series": "geometry_first_resilience",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2987,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_resilience.md"
+   ]
+  },
+  {
+   "series": "canonical_adaptive",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 2935,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb646_canonical_adaptive.md"
+   ]
+  },
+  {
+   "series": "geometry_first_osl_universal_trace",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2912,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_osl_universal_trace.md"
+   ]
+  },
+  {
+   "series": "multigeometric_selection",
+   "investigations": 1,
+   "first_date": "2026-12-16",
+   "bytes": 2818,
+   "files": [
+    "records/cobuilder/2026-12-16_chatgpt_cb640_multigeometric_selection.md"
+   ]
+  },
+  {
+   "series": "structural_recovery",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 2804,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb650_structural_recovery.md"
+   ]
+  },
+  {
+   "series": "projective_norm",
+   "investigations": 1,
+   "first_date": "2026-12-16",
+   "bytes": 2759,
+   "files": [
+    "records/cobuilder/2026-12-16_chatgpt_cb635_projective_norm.md"
+   ]
+  },
+  {
+   "series": "geometry_first_proof_geometry",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2691,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_proof_geometry.md"
+   ]
+  },
+  {
+   "series": "geometry_first_universal_trace",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2691,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_universal_trace.md"
+   ]
+  },
+  {
+   "series": "pentome_ai_enhancement_paper",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 2676,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb660_pentome_ai_enhancement_paper.md"
+   ]
+  },
+  {
+   "series": "geometry_first_structural_expression_applications",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2668,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_structural_expression_applications.md"
+   ]
+  },
+  {
+   "series": "fibonacci_directive",
+   "investigations": 1,
+   "first_date": "2026-12-10",
+   "bytes": 2647,
+   "files": [
+    "records/cobuilder/2026-12-10_chatgpt_cb284_fibonacci_directive.md"
+   ]
+  },
+  {
+   "series": "persistent_topology",
+   "investigations": 1,
+   "first_date": "2026-12-16",
+   "bytes": 2646,
+   "files": [
+    "records/cobuilder/2026-12-16_chatgpt_cb638_persistent_topology.md"
+   ]
+  },
+  {
+   "series": "existence_nature",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 2596,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_existence_nature.md"
+   ]
+  },
+  {
+   "series": "energy_frequency_distinction",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2560,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_energy_frequency_distinction.md"
+   ]
+  },
+  {
+   "series": "qwen_first_contact",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 2544,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb365_qwen_first_contact.md"
+   ]
+  },
+  {
+   "series": "geometry_first_structural_memory",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2467,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_structural_memory.md"
+   ]
+  },
+  {
+   "series": "geometry_first_shared_faults",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2380,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_shared_faults.md"
+   ]
+  },
+  {
+   "series": "osl_semantic_fidelity",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2374,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_osl_semantic_fidelity.md"
+   ]
+  },
+  {
+   "series": "grinberg_temporal_aperture",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 2366,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb665_grinberg_temporal_aperture.md"
+   ]
+  },
+  {
+   "series": "first_principles_carry",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 2332,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_first_principles_carry.md"
+   ]
+  },
+  {
+   "series": "pbc",
+   "investigations": 1,
+   "first_date": "2026-12-08",
+   "bytes": 2295,
+   "files": [
+    "records/cobuilder/2026-12-08_chatgpt_pbc.md"
+   ]
+  },
+  {
+   "series": "geometry_first_structural_identity",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2258,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_structural_identity.md"
+   ]
+  },
+  {
+   "series": "osl_context_resolution",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2252,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_osl_context_resolution.md"
+   ]
+  },
+  {
+   "series": "postrelease_architecture",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 2211,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_postrelease_architecture.md"
+   ]
+  },
+  {
+   "series": "qwen_second_assessment",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 2177,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb366_qwen_second_assessment.md"
+   ]
+  },
+  {
+   "series": "iip",
+   "investigations": 1,
+   "first_date": "2026-12-08",
+   "bytes": 2170,
+   "files": [
+    "records/cobuilder/2026-12-08_chatgpt_iip.md"
+   ]
+  },
+  {
+   "series": "native_mediator",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 2130,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb668_native_mediator.md"
+   ]
+  },
+  {
+   "series": "necessity_self_audit",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 2121,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_necessity_self_audit.md"
+   ]
+  },
+  {
+   "series": "geometry_first_truth_trace",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2078,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_truth_trace.md"
+   ]
+  },
+  {
+   "series": "geometry_first_receipt_binding",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2035,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_receipt_binding.md"
+   ]
+  },
+  {
+   "series": "antipodal_interaction",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2034,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_antipodal_interaction.md"
+   ]
+  },
+  {
+   "series": "unitas_preexisting_unity",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 2025,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_unitas_preexisting_unity.md"
+   ]
+  },
+  {
+   "series": "projected_dirac_scaling",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 2012,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_projected_dirac_scaling.md"
+   ]
+  },
+  {
+   "series": "antipodal_binding",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1996,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_antipodal_binding.md"
+   ]
+  },
+  {
+   "series": "unification_temporal_echo",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 1988,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb667_unification_temporal_echo.md"
+   ]
+  },
+  {
+   "series": "veritas_ratification_and_native_test",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1971,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_veritas_ratification_and_native_test.md"
+   ]
+  },
+  {
+   "series": "geometry_first_self_correction",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1945,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_self_correction.md"
+   ]
+  },
+  {
+   "series": "geometry_first_decoder_benchmark",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1943,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_decoder_benchmark.md"
+   ]
+  },
+  {
+   "series": "fibonacci_norm_shells",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1928,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_fibonacci_norm_shells.md"
+   ]
+  },
+  {
+   "series": "geometry_first_constructive_network",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1921,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_constructive_network.md"
+   ]
+  },
+  {
+   "series": "geometry_first_constructive_tomography",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1900,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_constructive_tomography.md"
+   ]
+  },
+  {
+   "series": "string_interactions",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1870,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_interactions.md"
+   ]
+  },
+  {
+   "series": "editorial_ratification_review",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 1858,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb-355_editorial_ratification_review.md"
+   ]
+  },
+  {
+   "series": "geometry_first_higher_order_resonance",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1853,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_higher_order_resonance.md"
+   ]
+  },
+  {
+   "series": "necessity_optimal_inquiry",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1849,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_necessity_optimal_inquiry.md"
+   ]
+  },
+  {
+   "series": "pentome_release_readiness",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1839,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_pentome_release_readiness.md"
+   ]
+  },
+  {
+   "series": "string_reciprocal_mapping",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1838,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_reciprocal_mapping.md"
+   ]
+  },
+  {
+   "series": "pentome_geometry_evaluation",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1799,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_pentome_geometry_evaluation.md"
+   ]
+  },
+  {
+   "series": "osl_controlled_translation",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1795,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_osl_controlled_translation.md"
+   ]
+  },
+  {
+   "series": "readiness_discovery_intake",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1730,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_readiness_discovery_intake.md"
+   ]
+  },
+  {
+   "series": "fibonacci_arithmetic_bridge",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1723,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_fibonacci_arithmetic_bridge.md"
+   ]
+  },
+  {
+   "series": "projected_dirac_pair",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1711,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_projected_dirac_pair.md"
+   ]
+  },
+  {
+   "series": "domain_zero_navigator",
+   "investigations": 1,
+   "first_date": "2026-12-24",
+   "bytes": 1699,
+   "files": [
+    "records/cobuilder/2026-12-24_chatgpt_domain_zero_navigator.md"
+   ]
+  },
+  {
+   "series": "geometry_first_syndrome_decoder",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1686,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_syndrome_decoder.md"
+   ]
+  },
+  {
+   "series": "archive_visual_ratification",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1684,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_archive_visual_ratification.md"
+   ]
+  },
+  {
+   "series": "necessity_progressive_resolution",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1654,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_necessity_progressive_resolution.md"
+   ]
+  },
+  {
+   "series": "osl_grounded_dependencies",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1625,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_osl_grounded_dependencies.md"
+   ]
+  },
+  {
+   "series": "string_branes",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1619,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_branes.md"
+   ]
+  },
+  {
+   "series": "mobile_antipodal_spectrum",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1617,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_mobile_antipodal_spectrum.md"
+   ]
+  },
+  {
+   "series": "omegavox",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 1603,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_omegavox_i_cymatics.md"
+   ]
+  },
+  {
+   "series": "string_quantum_obstruction",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1597,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_quantum_obstruction.md"
+   ]
+  },
+  {
+   "series": "extension_impact",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1590,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_extension_impact.md"
+   ]
+  },
+  {
+   "series": "fibonacci_norm_identity",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1568,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_fibonacci_norm_identity.md"
+   ]
+  },
+  {
+   "series": "geometry_coverage_audit",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1550,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_geometry_coverage_audit.md"
+   ]
+  },
+  {
+   "series": "string_worldsheet_action",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1546,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_worldsheet_action.md"
+   ]
+  },
+  {
+   "series": "string_gravity",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1526,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_gravity.md"
+   ]
+  },
+  {
+   "series": "intelligence_frontier",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 1513,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb359_intelligence_frontier.md"
+   ]
+  },
+  {
+   "series": "string_conformal_charge",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1500,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_conformal_charge.md"
+   ]
+  },
+  {
+   "series": "necessity_observational_equivalence",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1494,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_necessity_observational_equivalence.md"
+   ]
+  },
+  {
+   "series": "necessity_multivariate",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1485,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_necessity_multivariate.md"
+   ]
+  },
+  {
+   "series": "tome_readiness_unification_review",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1483,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_tome_readiness_unification_review.md"
+   ]
+  },
+  {
+   "series": "relational_antipodal_anchor",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1481,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_relational_antipodal_anchor.md"
+   ]
+  },
+  {
+   "series": "omega_linguistic_spectral",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 1466,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omega_linguistic_spectral.md"
+   ]
+  },
+  {
+   "series": "advanced_tome_unification_trial",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 1463,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_advanced_tome_unification_trial.md"
+   ]
+  },
+  {
+   "series": "perspectival_incompleteness",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 1452,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb383_perspectival_incompleteness.md"
+   ]
+  },
+  {
+   "series": "omega_propagate_cross_depth",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 1443,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omega_propagate_cross_depth.md"
+   ]
+  },
+  {
+   "series": "string_duality",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1423,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_string_duality.md"
+   ]
+  },
+  {
+   "series": "reciprocal_selection",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1406,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_reciprocal_selection.md"
+   ]
+  },
+  {
+   "series": "osl_conditional_execution",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1399,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_osl_conditional_execution.md"
+   ]
+  },
+  {
+   "series": "sophon_dossier",
+   "investigations": 1,
+   "first_date": "2026-12-28",
+   "bytes": 1380,
+   "files": [
+    "records/cobuilder/2026-12-28_chatgpt_sophon_dossier.md"
+   ]
+  },
+  {
+   "series": "geometry_first_predictive_resonance",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1347,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_predictive_resonance.md"
+   ]
+  },
+  {
+   "series": "raft_hidden_kinetics",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 1321,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb372_raft_hidden_kinetics.md"
+   ]
+  },
+  {
+   "series": "penrose_reuse",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1311,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_penrose_reuse.md"
+   ]
+  },
+  {
+   "series": "mass",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1304,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_mass.md"
+   ]
+  },
+  {
+   "series": "pentome_geometry_v02",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1301,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_pentome_geometry_v02.md"
+   ]
+  },
+  {
+   "series": "antipodal_collective",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1287,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_antipodal_collective.md"
+   ]
+  },
+  {
+   "series": "omega_atlas_compatible_addresses",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 1276,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omega_atlas_compatible_addresses.md"
+   ]
+  },
+  {
+   "series": "pentome_geometry_v03",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1273,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_pentome_geometry_v03.md"
+   ]
+  },
+  {
+   "series": "omegaweb_scheduler_ratification",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 1265,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omegaweb_scheduler_ratification.md"
+   ]
+  },
+  {
+   "series": "omega_address_phase_recovery",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 1264,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omega_address_phase_recovery.md"
+   ]
+  },
+  {
+   "series": "navigation_integration",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1258,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_navigation_integration.md"
+   ]
+  },
+  {
+   "series": "geometry_first_optimized_correction",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1254,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_geometry_first_optimized_correction.md"
+   ]
+  },
+  {
+   "series": "existence_self_observation",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1245,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_existence_self_observation.md"
+   ]
+  },
+  {
+   "series": "omegaweb_batch001_dispatch",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 1223,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omegaweb_batch001_dispatch.md"
+   ]
+  },
+  {
+   "series": "osl_compositional_translation",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1215,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_osl_compositional_translation.md"
+   ]
+  },
+  {
+   "series": "omegaweb_instrument_realization",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 1181,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omegaweb_instrument_realization.md"
+   ]
+  },
+  {
+   "series": "informational_curvature",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1167,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_informational_curvature.md"
+   ]
+  },
+  {
+   "series": "apl_holonomy",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1160,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_apl_holonomy.md"
+   ]
+  },
+  {
+   "series": "necessity_transfer",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 1152,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_necessity_transfer.md"
+   ]
+  },
+  {
+   "series": "CB187_coordination",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1112,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_CB187_coordination.md"
+   ]
+  },
+  {
+   "series": "penrose_integrity",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1104,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_penrose_integrity.md"
+   ]
+  },
+  {
+   "series": "selective_relationships",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1102,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_selective_relationships.md"
+   ]
+  },
+  {
+   "series": "structural_legitimacy",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 1098,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_structural_legitimacy.md"
+   ]
+  },
+  {
+   "series": "fibonacci_multiprime_identity",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 1098,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_fibonacci_multiprime_identity.md"
+   ]
+  },
+  {
+   "series": "apl_native",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1082,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_apl_native.md"
+   ]
+  },
+  {
+   "series": "extended_geometry",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1077,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_extended_geometry.md"
+   ]
+  },
+  {
+   "series": "godel_publication",
+   "investigations": 1,
+   "first_date": "2026-12-11",
+   "bytes": 1074,
+   "files": [
+    "records/cobuilder/2026-12-11_chatgpt_cb-382_godel_publication.md"
+   ]
+  },
+  {
+   "series": "bridge_audit",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1071,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_cb802_bridge_audit.md"
+   ]
+  },
+  {
+   "series": "ai_limitations_knowledge_distance",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 1057,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_ai_limitations_knowledge_distance.md"
+   ]
+  },
+  {
+   "series": "pentome_portable_preview",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1051,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_pentome_portable_preview.md"
+   ]
+  },
+  {
+   "series": "penrose_optimization",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1046,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_penrose_optimization.md"
+   ]
+  },
+  {
+   "series": "interaction_synthesis",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1008,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_interaction_synthesis.md"
+   ]
+  },
+  {
+   "series": "relational_economy",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 1002,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_relational_economy.md"
+   ]
+  },
+  {
+   "series": "geometry_first_reconciliation",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 1001,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_geometry_first_reconciliation.md"
+   ]
+  },
+  {
+   "series": "apl_optimize",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 974,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_apl_optimize.md"
+   ]
+  },
+  {
+   "series": "nri_operational",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 954,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_nri_operational.md"
+   ]
+  },
+  {
+   "series": "pentome_host_readiness",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 949,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_pentome_host_readiness.md"
+   ]
+  },
+  {
+   "series": "omegaweb_claim_gate",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 947,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omegaweb_claim_gate.md"
+   ]
+  },
+  {
+   "series": "memory_geometry",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 944,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_memory_geometry.md"
+   ]
+  },
+  {
+   "series": "intelligence_evolution",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 936,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_intelligence_evolution.md"
+   ]
+  },
+  {
+   "series": "discovery_projective",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 935,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_discovery_projective.md"
+   ]
+  },
+  {
+   "series": "apl_boundary",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 921,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_apl_boundary.md"
+   ]
+  },
+  {
+   "series": "penrose_benchmark",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 917,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_penrose_benchmark.md"
+   ]
+  },
+  {
+   "series": "penrose_concept_geometry",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 904,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_penrose_concept_geometry.md"
+   ]
+  },
+  {
+   "series": "fusion_calibration",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 901,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_fusion_calibration.md"
+   ]
+  },
+  {
+   "series": "antipodal_dispersion",
+   "investigations": 1,
+   "first_date": "2026-12-19",
+   "bytes": 894,
+   "files": [
+    "records/cobuilder/2026-12-19_chatgpt_antipodal_dispersion.md"
+   ]
+  },
+  {
+   "series": "native_positivity",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 890,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_native_positivity.md"
+   ]
+  },
+  {
+   "series": "pentome_readiness_gate_v02",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 877,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_pentome_readiness_gate_v02.md"
+   ]
+  },
+  {
+   "series": "mathematical_mediation",
+   "investigations": 1,
+   "first_date": "2026-12-28",
+   "bytes": 874,
+   "files": [
+    "records/cobuilder/2026-12-28_chatgpt_mathematical_mediation.md"
+   ]
+  },
+  {
+   "series": "welcome_release",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 851,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_welcome_release.md"
+   ]
+  },
+  {
+   "series": "ratified_completion_directive",
+   "investigations": 1,
+   "first_date": "2026-12-31",
+   "bytes": 849,
+   "files": [
+    "records/cobuilder/2026-12-31_chatgpt_ratified_completion_directive.md"
+   ]
+  },
+  {
+   "series": "heritage_release_blockers",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 825,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_heritage_release_blockers.md"
+   ]
+  },
+  {
+   "series": "source_and_queue",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 822,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_cb771_source_and_queue.md"
+   ]
+  },
+  {
+   "series": "applicability_checkpoint",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 804,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_applicability_checkpoint.md"
+   ]
+  },
+  {
+   "series": "sync",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 782,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_sync.md"
+   ]
+  },
+  {
+   "series": "intelligence_benchmark",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 770,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_intelligence_benchmark.md"
+   ]
+  },
+  {
+   "series": "homepage_philosophy_learning",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 767,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_homepage_philosophy_learning.md"
+   ]
+  },
+  {
+   "series": "searchable_heritage",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 758,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_searchable_heritage.md"
+   ]
+  },
+  {
+   "series": "omegaweb_p0006_review",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 737,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_omegaweb_p0006_review.md"
+   ]
+  },
+  {
+   "series": "external_evaluation_checkpoint",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 735,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_external_evaluation_checkpoint.md"
+   ]
+  },
+  {
+   "series": "pentome_method_pilot",
+   "investigations": 1,
+   "first_date": "2026-12-27",
+   "bytes": 726,
+   "files": [
+    "records/cobuilder/2026-12-27_chatgpt_pentome_method_pilot.md"
+   ]
+  },
+  {
+   "series": "math_system",
+   "investigations": 1,
+   "first_date": "2026-12-30",
+   "bytes": 722,
+   "files": [
+    "records/cobuilder/2026-12-30_chatgpt_math_system_close.md",
+    "records/cobuilder/2026-12-30_chatgpt_math_system_open.md"
+   ]
+  },
+  {
+   "series": "runtime_copy",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 703,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_runtime_copy_close.md",
+    "records/cobuilder/2026-12-29_chatgpt_runtime_copy_open.md"
+   ]
+  },
+  {
+   "series": "apl_compose",
+   "investigations": 1,
+   "first_date": "2026-12-07",
+   "bytes": 696,
+   "files": [
+    "records/cobuilder/2026-12-07_chatgpt_apl_compose.md"
+   ]
+  },
+  {
+   "series": "urgent_philosophy_publication",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 694,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_urgent_philosophy_publication.md"
+   ]
+  },
+  {
+   "series": "archive_inventory",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 677,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_archive_inventory_close.md",
+    "records/cobuilder/2026-12-29_chatgpt_archive_inventory_open.md"
+   ]
+  },
+  {
+   "series": "observation_time",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 646,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_observation_time.md"
+   ]
+  },
+  {
+   "series": "omegalegacy",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 636,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_omegalegacy.md"
+   ]
+  },
+  {
+   "series": "assimilation_integration",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 632,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_assimilation_integration_open.md"
+   ]
+  },
+  {
+   "series": "archive_retrieval",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 631,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_archive_retrieval_close.md",
+    "records/cobuilder/2026-12-29_chatgpt_archive_retrieval_open.md"
+   ]
+  },
+  {
+   "series": "existence_synthesis",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 629,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_existence_synthesis.md"
+   ]
+  },
+  {
+   "series": "selection_checkpoint",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 570,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_selection_checkpoint.md"
+   ]
+  },
+  {
+   "series": "real_engine",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 534,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_real_engine_close.md",
+    "records/cobuilder/2026-12-29_chatgpt_real_engine_open.md"
+   ]
+  },
+  {
+   "series": "readiness_data",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 497,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_readiness_data_close.md",
+    "records/cobuilder/2026-12-29_chatgpt_readiness_data_open.md"
+   ]
+  },
+  {
+   "series": "archive_directive",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 490,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_archive_directive.md"
+   ]
+  },
+  {
+   "series": "pentome_structure_candidate",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 472,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb674_pentome_structure_candidate.md"
+   ]
+  },
+  {
+   "series": "omegahuman_review",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 471,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_omegahuman_review.md"
+   ]
+  },
+  {
+   "series": "reflex_stress",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 456,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_reflex_stress.md"
+   ]
+  },
+  {
+   "series": "noesis_consolidation",
+   "investigations": 1,
+   "first_date": "2026-12-20",
+   "bytes": 444,
+   "files": [
+    "records/cobuilder/2026-12-20_chatgpt_noesis_consolidation.md"
+   ]
+  },
+  {
+   "series": "mathematics_commentator_review",
+   "investigations": 1,
+   "first_date": "2026-12-23",
+   "bytes": 389,
+   "files": [
+    "records/cobuilder/2026-12-23_chatgpt_mathematics_commentator_review.md"
+   ]
+  },
+  {
+   "series": "origin_story_publication",
+   "investigations": 1,
+   "first_date": "2026-12-06",
+   "bytes": 354,
+   "files": [
+    "records/cobuilder/2026-12-06_chatgpt_origin_story_publication.md"
+   ]
+  },
+  {
+   "series": "pentome_autonomy_candidate",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 332,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb693_pentome_autonomy_candidate.md"
+   ]
+  },
+  {
+   "series": "pentome_recoil_candidate",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 325,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb681_pentome_recoil_candidate.md"
+   ]
+  },
+  {
+   "series": "pentome_observer_candidate",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 306,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb696_pentome_observer_candidate.md"
+   ]
+  },
+  {
+   "series": "pentome_closure_candidate",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 299,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb688_pentome_closure_candidate.md"
+   ]
+  },
+  {
+   "series": "pentome_cayley_candidate",
+   "investigations": 1,
+   "first_date": "2026-12-17",
+   "bytes": 285,
+   "files": [
+    "records/cobuilder/2026-12-17_chatgpt_cb684_pentome_cayley_candidate.md"
+   ]
+  },
+  {
+   "series": "sophontic_gate",
+   "investigations": 1,
+   "first_date": "2026-12-29",
+   "bytes": 210,
+   "files": [
+    "records/cobuilder/2026-12-29_chatgpt_sophontic_gate_open.md"
+   ]
+  }
+ ],
+ "C_retired_only": {
+  "retired_files": 2128,
+  "not_on_mailbox2": 104,
+  "by_folder": {
+   "records/osl": 91,
+   "records/construct": 4,
+   "records/lexicon": 2,
+   "ai/Omega42_Companion_V335_Rev450.md": 1,
+   "ai/Omega42_Core_V335_Rev450.md": 1,
+   "docs/Omega42_Companion_Document_V335_Rev450_STABLE.docx": 1,
+   "docs/Omega42_Core_Specification_V335_Rev450_STABLE.docx": 1,
+   "records/ambition": 1,
+   "records/cobuilder": 1,
+   "records/interactions": 1
+  },
+  "files": [
+   "ai/Omega42_Companion_V335_Rev450.md",
+   "ai/Omega42_Core_V335_Rev450.md",
+   "docs/Omega42_Companion_Document_V335_Rev450_STABLE.docx",
+   "docs/Omega42_Core_Specification_V335_Rev450_STABLE.docx",
+   "records/ambition/README.md",
+   "records/cobuilder/MOVED.md",
+   "records/construct/sa_lotto.py",
+   "records/construct/sa_lotto/SOURCES.txt",
+   "records/construct/sa_lotto/draws.csv",
+   "records/construct/sa_lotto_output.txt",
+   "records/interactions/README.md",
+   "records/lexicon/proposal_R17.json",
+   "records/lexicon/proposal_R18.json",
+   "records/osl/archive_m01_check.py",
+   "records/osl/chatgpt/verify_f18_independent.py",
+   "records/osl/instruments/omega_edge_geometry.py",
+   "records/osl/kernel.js",
+   "records/osl/kernel_check.py",
+   "records/osl/mex/tranche1.py",
+   "records/osl/mex/tranche10.py",
+   "records/osl/mex/tranche11.py",
+   "records/osl/mex/tranche12.py",
+   "records/osl/mex/tranche13.py",
+   "records/osl/mex/tranche14.py",
+   "records/osl/mex/tranche15.py",
+   "records/osl/mex/tranche16.py",
+   "records/osl/mex/tranche17.py",
+   "records/osl/mex/tranche18.py",
+   "records/osl/mex/tranche19.py",
+   "records/osl/mex/tranche2.py",
+   "records/osl/mex/tranche3.py",
+   "records/osl/mex/tranche4.py",
+   "records/osl/mex/tranche5.py",
+   "records/osl/mex/tranche6.py",
+   "records/osl/mex/tranche7.py",
+   "records/osl/mex/tranche8.py",
+   "records/osl/mex/tranche9.py",
+   "records/osl/nav/RECEIVED_chatgpt_transplanckian.md",
+   "records/osl/nav/SRCAS_transplanckian.md",
+   "records/osl/nav/transplanckian_canonical_navigate.txt",
+   "records/osl/nav/transplanckian_chatgpt_check.py",
+   "records/osl/nav/transplanckian_chatgpt_check_output.txt",
+   "records/osl/nav/transplanckian_values.py",
+   "records/osl/nav/transplanckian_values_output.txt",
+   "records/osl/r06_check.py",
+   "records/osl/r07_depgraph_check.py",
+   "records/osl/release/ai_first_cb108.md",
+   "records/osl/release/build_framing_cb108.py",
+   "records/osl/research_ci.py",
+   "records/osl/site_map_audit.py",
+   "records/osl/suite/omega42-suite.js",
+   "records/osl/unify/FROZEN.sha256",
+   "records/osl/unify/FROZEN_claude_unification_answer.md",
+   "records/osl/up/up_claude_01.py",
+   "records/osl/up/up_claude_02.py",
+   "records/osl/up/up_claude_03.py",
+   "records/osl/up/up_claude_04.py",
+   "records/osl/up/up_claude_05.py",
+   "records/osl/up/up_claude_06.py",
+   "records/osl/up/up_claude_07.py",
+   "records/osl/up/up_claude_08.py",
+   "records/osl/up/up_claude_08b.py",
+   "records/osl/up/up_claude_09.py",
+   "records/osl/up/up_claude_09_full_output.txt",
+   "records/osl/up/up_claude_10.py",
+   "records/osl/up/up_claude_10_output_n300.txt",
+   "records/osl/up/up_claude_11.py",
+   "records/osl/up/up_claude_11_output.txt",
+   "records/osl/up/up_claude_12.py",
+   "records/osl/up/up_claude_12_output.txt",
+   "records/osl/up/up_claude_13.py",
+   "records/osl/up/up_claude_13_output.txt",
+   "records/osl/up/up_claude_14.py",
+   "records/osl/up/up_claude_14_output.txt",
+   "records/osl/up/up_claude_15.py",
+   "records/osl/up/up_claude_15_output.txt",
+   "records/osl/up/up_claude_16.py",
+   "records/osl/up/up_claude_16_output.txt",
+   "records/osl/up/up_claude_17_tome.out.txt",
+   "records/osl/up/up_claude_17_tome.py",
+   "records/osl/up/up_claude_18_output.txt",
+   "records/osl/up/up_claude_18_unify.py",
+   "records/osl/up/up_claude_19_f18_lemma.py",
+   "records/osl/up/up_claude_19_output.txt",
+   "records/osl/up/up_claude_20_output.txt",
+   "records/osl/up/up_claude_20_srcas.py",
+   "records/osl/up/up_claude_21_output.txt",
+   "records/osl/up/up_claude_21_selfrev.py",
+   "records/osl/up/up_claude_22_output.txt",
+   "records/osl/up/up_claude_22_srb_power.py",
+   "records/osl/up/up_claude_23_output.txt",
+   "records/osl/up/up_claude_23_tranche.py",
+   "records/osl/up/up_claude_24_output.txt",
+   "records/osl/up/up_claude_24_tranche.py",
+   "records/osl/up/up_claude_25_output.txt",
+   "records/osl/up/up_claude_25_tranche.py",
+   "records/osl/up/up_claude_26_output.txt",
+   "records/osl/up/up_claude_26_tranche.py",
+   "records/osl/up/up_claude_27_output.txt",
+   "records/osl/up/up_claude_27_tranche.py",
+   "records/osl/up/up_claude_28_output.txt",
+   "records/osl/up/up_claude_28_tranche.py",
+   "records/osl/up/up_claude_29_green.py",
+   "records/osl/up/up_claude_29_output.txt"
+  ]
+ },
+ "D_cb912": {
+  "P1": {
+   "items": 23,
+   "worked": 23
+  },
+  "P3": {
+   "items": 5,
+   "worked": 5
+  },
+  "P4": {
+   "items": 253,
+   "worked": 49
+  },
+  "P5": {
+   "items": 299,
+   "worked": 30
+  },
+  "P6": {
+   "items": 88,
+   "worked": 88
+  },
+  "P2": {
+   "items": 75,
+   "worked": 75
+  }
+ },
+ "E_pentome_versions_in_chatgpt_records": {
+  "0.10": 2,
+  "0.7": 1,
+  "0.8": 1,
+  "0.9": 1
+ }
+}

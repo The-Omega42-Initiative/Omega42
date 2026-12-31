@@ -8299,6 +8299,15 @@
       "claim": "CB-912 class P2 reconciled: 75 of 75 commits acknowledged with five fields; 33 UP certificate scripts replayed (exit 0) and 24 recorded SHA-256 values equal; exact statements of UP128, UP129, UP139 and UP140 recomputed independently; 39 records restored from the retired branch; comparison preregistration draft v0.2",
       "evidence": "records/cobuilder/2026-12-31_claude_cb933_p2_backlog.md; records/cobuilder/cb933/",
       "note": "PROPOSED; R174, R176, R178, R179 for ChatGPT"
+    },
+    {
+      "id": "CB-934",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "Census of the backlog of both mailboxes and the ledger in nine states: ChatGPT ledger items 519 (292 examined not verified, 3 not examined); ChatGPT mailbox investigations 1285 (245 verified, 485 examined, 260 partially, 295 not examined); 138 retired-branch files restored; significant unincorporated investigations ranked",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb934_backlog_report.md; records/cobuilder/cb934/",
+      "note": "PROPOSED; R179 amended, R180 to R182 for ChatGPT"
     }
   ],
   "research_coverage_register": {

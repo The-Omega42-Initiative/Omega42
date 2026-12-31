@@ -1,0 +1,62 @@
+R1. Round trip: forward t, then reverse t
+  [PASS] T^-t T^t = I for A mod 3^k (k = 1..4) and T3 mod 3, every t in the period
+R2. Plane law A mod 9: reversal
+    R A = A^-1 R: 0 solutions; R A = -A^-1 R: 72 solutions, of which 12 are norm-keeping involutions
+  [PASS] A is not linearly conjugate to its inverse mod 9 (L-544 (18), recomputed)
+  [PASS] A is linearly conjugate to -A^-1 = A^11, by norm-keeping involutions among others (L-544 (18))
+R3. Space law T3 mod 3: which powers is it conjugate to?
+    T3 conjugate to T3^e for e in [1, 3, 9]; to -T3^e for e in []; fixed points [(0, 0, 0)]
+  [PASS] T3 is conjugate in GL(3,3) only to T3, T3^3, T3^9 (its Frobenius conjugates)
+  [PASS] no linear reversor: T3 is not conjugate to T3^-1 = T3^12, nor to -T3^e for any e
+  [PASS] T3 has the single fixed point 0, so an affine reversor would be linear: no geometric reversor on AG(3,3)
+R4. Arithmetic reversal of the space law (field inversion of F_27)
+  [PASS] F3^3 = F_27 with T3 acting as multiplication by x (through v = p(T3) e0)
+  [PASS] iota(T3 v) = T3^-1 iota(v) on all 27 points, and iota is an involution
+    lines of AG(3,3): 117; carried to lines by iota: 13 (the 13 lines through 0 among them: 13)
+  [PASS] iota is not a collineation: it carries only some of the 117 lines to lines
+R5. The space law against its reverse: T3 x T3^-1 and the graph of iota
+  [PASS] graph {(v, iota v)} is invariant under T3 x T3^-1
+    orbits (length, iota-symmetric, iota-fixed points): [(13, True, 1), (13, True, 1)]
+  [PASS] each 13-cycle is iota-symmetric with exactly one iota-fixed point (u = 1 and u = -1)
+R6. Echo of a perturbation: forward t, perturb at 3-adic depth d, reverse t (exact integers)
+    depth 1, t =  0: 3-adic valuation of the error 1, real size 3
+    depth 1, t = 10: 3-adic valuation of the error 1, real size 313.9
+    depth 1, t = 20: 3-adic valuation of the error 1, real size 3.86e+04
+    depth 1, t = 40: 3-adic valuation of the error 1, real size 5.84e+08
+    depth 2, t =  0: 3-adic valuation of the error 2, real size 9
+    depth 2, t = 10: 3-adic valuation of the error 2, real size 941.6
+    depth 2, t = 20: 3-adic valuation of the error 2, real size 1.158e+05
+    depth 2, t = 40: 3-adic valuation of the error 2, real size 1.752e+09
+    depth 3, t =  0: 3-adic valuation of the error 3, real size 27
+    depth 3, t = 10: 3-adic valuation of the error 3, real size 2825
+    depth 3, t = 20: 3-adic valuation of the error 3, real size 3.474e+05
+    depth 3, t = 40: 3-adic valuation of the error 3, real size 5.256e+09
+  [PASS] 3-adic size of the echo error is constant for every t (A is a 3-adic isometry): no butterfly effect 3-adically
+  [PASS] real size grows like phi^t: (|e_40|/|e_20|)^(1/20) = 1.618034 vs phi = 1.618034
+R7. Quantum Loschmidt echo of the cat map U_N
+    N=27 cat   eps=0.00: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+    N=27 cat   eps=0.02: F(t), t = 0..12: 1.000 0.992 0.984 0.977 0.969 0.961 0.954 0.946 0.939 0.932 0.924 0.917 0.910
+    N=27 cat   eps=0.10: F(t), t = 0..12: 1.000 0.817 0.667 0.544 0.444 0.372 0.305 0.262 0.228 0.209 0.177 0.165 0.147
+    N=27 shift eps=0.00: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+    N=27 shift eps=0.02: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+    N=27 shift eps=0.10: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+    N=81 cat   eps=0.00: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+    N=81 cat   eps=0.02: F(t), t = 0..12: 1.000 0.992 0.984 0.977 0.969 0.961 0.954 0.946 0.939 0.931 0.924 0.917 0.910
+    N=81 cat   eps=0.10: F(t), t = 0..12: 1.000 0.817 0.667 0.545 0.444 0.362 0.297 0.242 0.199 0.167 0.138 0.116 0.096
+    N=81 shift eps=0.00: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+    N=81 shift eps=0.02: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+    N=81 shift eps=0.10: F(t), t = 0..12: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+  [PASS] eps = 0: the echo is exactly 1 at every t (perfect reversal) for the cat map and the control
+  [PASS] eps = 0.1: the cat map loses echo fidelity faster than the integrable shift control (N = 81, t = 6)
+
+OMEGA42 SELF-REVERSAL BASELINE (canonical lines):
+    R1 round-trip exact
+    R2 plane: rev 0, antirev 72, involutive-norm 12
+    R3 space: conj [1, 3, 9], anticonj []
+    R4 space-reversal arithmetic: lines kept 13/117
+    R5 symmetric orbits 2x13, one fixed point each
+    R6 echo: 3-adic constant, real growth phi
+    R7 echo: eps 0 exact; cat 1.000 0.817 0.667 0.545 0.444 0.362 0.297
+BASELINE SHA-256: fb4d017c2bd8cd8942f672812bdf0f9ef652f60cd01a9a1a808de74d4cb85f80
+
+RESULT: 15 of 15 PASS

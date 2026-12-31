@@ -1,0 +1,3 @@
+lemma (coset support of size 3^(k-v), flat magnitude, quadratic phase with unit coefficient): 88560 of 88560
+negative control (shift permutation passes the v = 0 clause): False
+LEMMA: PASS

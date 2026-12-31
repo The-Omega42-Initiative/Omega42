@@ -1,0 +1,17 @@
+S1. ChatGPT coupled functional: gauge invariance on a triangulated 3x3 torus
+  [PASS] S invariant under local frame change: 10448.331522 -> 10448.331522
+  [PASS] control: rotating the states without the transports changes S (10448.332 -> 10517.952)
+S2. ChatGPT: commutator of T and P mod 9
+  [PASS] T P T^-1 P^-1 = [[8, 2], [5, 7]] != I
+S3. Qwen: N(u - v) as a distance
+  [PASS] not a metric: 8 nonzero vectors with N = 0 mod 9 (e.g. (0, 3)); over Z, N(1,2) = -1 < 0
+S4. Qwen: entanglement in T (+) T orbits
+  [PASS] T (x) T keeps 20 random product states as products (max entropy 1.6e-15 bits): no native entanglement
+S5. Qwen: gravity as maximising N^2
+  [PASS] N^2 is constant on every T-orbit of (Z/9)^2: a T-generated dynamics cannot increase it
+S6. Qwen: T^12 = -I as curvature
+  [PASS] T^12 = [[8, 0], [0, 8]] = -I mod 9; around a square face (-I)^4 = [[1, 0], [0, 1]] = I: the antipode alone is flat
+S7. Qwen trace arithmetic
+  [PASS] N(2,5) = 7, N(5,7) = 2, N(7,4) = 7; N^2 = 4, 4, 4
+
+RESULT: 8 of 8 PASS

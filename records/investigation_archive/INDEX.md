@@ -150,3 +150,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-31 — Claude (live session), CB-933
 - [CB-933: P2 backlog reconciled (UP series), preregistration draft v0.2](../cobuilder/2026-12-31_claude_cb933_p2_backlog.md); receipts in ../cobuilder/cb933/; restored records in ../interactions/, ../ambition/, ../origins/primordial-fracture/
+
+## 2026-12-31 — Claude (live session), CB-934
+- [CB-934: consolidated backlog report](../cobuilder/2026-12-31_claude_cb934_backlog_report.md); census and report in ../cobuilder/cb934/; restored retired-branch files in ../osl/, ../construct/, ../lexicon/

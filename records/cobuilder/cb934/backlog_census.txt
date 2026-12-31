@@ -1,0 +1,71 @@
+{
+ "A_ledger_chatgpt_items": {
+  "total": 519,
+  "states": {
+   "examined, not yet verified": 292,
+   "independently verified": 166,
+   "integrated into PenTOME or the canon": 21,
+   "integrated into a living paper": 20,
+   "examined (administrative, nothing to verify)": 10,
+   "returned for correction": 3,
+   "not yet examined": 3,
+   "superseded": 2,
+   "partially verified": 2
+  }
+ },
+ "A_status": {
+  "PROPOSED": 298,
+  "AGREED": 92,
+  "RATIFIED": 76,
+  "INTEGRATED": 17,
+  "VERIFIED": 12,
+  "RECOMPUTED": 11,
+  "DONE": 10,
+  "CORRECTED": 3
+ },
+ "B_mailbox2_chatgpt": {
+  "files": 1337,
+  "investigations": 1285,
+  "series": 952,
+  "states": {
+   "examined (a Claude record cites its file or commit)": 485,
+   "not yet examined": 295,
+   "series examined, this item not cited (partially examined)": 260,
+   "independently verified (a DERIVED row names its commit)": 245
+  }
+ },
+ "D_cb912": {
+  "P1": {
+   "items": 23,
+   "worked": 23
+  },
+  "P3": {
+   "items": 5,
+   "worked": 5
+  },
+  "P4": {
+   "items": 253,
+   "worked": 49
+  },
+  "P5": {
+   "items": 299,
+   "worked": 30
+  },
+  "P6": {
+   "items": 88,
+   "worked": 88
+  },
+  "P2": {
+   "items": 75,
+   "worked": 75
+  }
+ },
+ "E_pentome_versions_in_chatgpt_records": {
+  "0.10": 2,
+  "0.7": 1,
+  "0.8": 1,
+  "0.9": 1
+ }
+}
+unexamined series 213 investigations 295
+retired only 104 {'records/osl': 91, 'records/construct': 4, 'records/lexicon': 2, 'ai/Omega42_Companion_V335_Rev450.md': 1, 'ai/Omega42_Core_V335_Rev450.md': 1, 'docs/Omega42_Companion_Document_V335_Rev450_STABLE.docx': 1, 'docs/Omega42_Core_Specification_V335_Rev450_STABLE.docx': 1, 'records/ambition': 1, 'records/cobuilder': 1, 'records/interactions': 1}

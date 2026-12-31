@@ -1,0 +1,18 @@
+P1. ChatGPT phase profile, recomputed
+  [PASS] profile matches ChatGPT's stated values for n = 0..24
+P2. Blind spots of the profile
+  [PASS] swapped convention J A J gives the identical profile
+  [PASS] wrong law (b, a+2b) (trace 2, not conjugate to A) gives the identical profile
+P3/P4. Fault table: which checks fire
+    correct A                  fires: nothing
+    swapped convention JAJ     fires: trajectory T^7(2,5) = (0,5), sign rule N(Tx) = -N(x)
+    wrong law (b, a+2b)        fires: trajectory T^7(2,5) = (0,5), sign rule N(Tx) = -N(x)
+    reverse = forward          fires: reverse undoes forward, phase profile
+    antipode used as reverse   fires: reverse undoes forward, phase profile
+    modulus 10 instead of 9    fires: trajectory T^7(2,5) = (0,5), sign rule N(Tx) = -N(x), period 24 with T^12 = -I, reverse undoes forward, phase profile
+  [PASS] correct A passes every check
+  [PASS] the phase profile misses the swapped convention and the wrong law; the trajectory anchor catches both
+  [PASS] the sign rule, read in the fixed coordinates, catches both the wrong law and the swapped convention
+  [PASS] every faulty implementation is caught by at least one check of the combined baseline
+
+RESULT: 7 of 7 PASS

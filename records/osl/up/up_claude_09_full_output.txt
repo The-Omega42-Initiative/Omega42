@@ -1,0 +1,20 @@
+cycles of T3: 13 + 13 + 1; -v in the other cycle: True; negative control (random not symmetric): True
+C13 k=1  E = 0.7650051647  inertia (66, 8, 3)  AGL isometries 13  T3 isometry True  smallest Gram eigenvalue 0.3324  lowest Hessian [-0.015509, -0.015509, -0.006271]
+C13 k=2  E = 0.7668428647  inertia (58, 16, 3)  AGL isometries 13  T3 isometry True  smallest Gram eigenvalue 0.3314  lowest Hessian [-0.023663, -0.023663, -0.016542]
+C13 k=3  E = 0.7650051647  inertia (66, 8, 3)  AGL isometries 13  T3 isometry True  smallest Gram eigenvalue 0.3324  lowest Hessian [-0.015509, -0.015509, -0.006271]
+C13 k=4  E = 0.7650051647  inertia (66, 8, 3)  AGL isometries 13  T3 isometry True  smallest Gram eigenvalue 0.3324  lowest Hessian [-0.015509, -0.015509, -0.006271]
+C13 k=5  E = 0.7668428647  inertia (58, 16, 3)  AGL isometries 13  T3 isometry True  smallest Gram eigenvalue 0.3314  lowest Hessian [-0.023663, -0.023663, -0.016542]
+C13 k=6  E = 0.7668428647  inertia (58, 16, 3)  AGL isometries 13  T3 isometry True  smallest Gram eigenvalue 0.3314  lowest Hessian [-0.023663, -0.023663, -0.016542]
+C26 k=1  E = 0.7749227504  inertia (32, 42, 3)  AGL isometries 26  T3 isometry True  smallest Gram eigenvalue 0.3333  lowest Hessian [-0.045752, -0.045752, -0.044081]
+C26 k=2  E = 0.7693757485  inertia (54, 20, 3)  AGL isometries 26  T3 isometry True  smallest Gram eigenvalue 0.3333  lowest Hessian [-0.024112, -0.024112, -0.018148]
+C26 k=3  E = 0.7749227504  inertia (32, 42, 3)  AGL isometries 26  T3 isometry True  smallest Gram eigenvalue 0.3333  lowest Hessian [-0.045752, -0.045752, -0.044081]
+C26 k=4  E = 0.7749227504  inertia (32, 42, 3)  AGL isometries 26  T3 isometry True  smallest Gram eigenvalue 0.3333  lowest Hessian [-0.045752, -0.045752, -0.044081]
+C26 k=5  E = 0.7693757485  inertia (54, 20, 3)  AGL isometries 26  T3 isometry True  smallest Gram eigenvalue 0.3333  lowest Hessian [-0.024112, -0.024112, -0.018148]
+C26 k=6  E = 0.7693757485  inertia (54, 20, 3)  AGL isometries 26  T3 isometry True  smallest Gram eigenvalue 0.3333  lowest Hessian [-0.024112, -0.024112, -0.018148]
+UP-C09 summary | sectors 12 | locally stable sectors 0 | lowest C13 k=1 E=0.7650051647 | below glassy minimum 0.7631378378: False | all T3-isometric: True
+
+real	26m18.319s
+user	26m4.472s
+sys	0m0.231s
+
+[exited with code 0]

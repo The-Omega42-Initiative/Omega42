@@ -1,0 +1,11 @@
+UNITY   gamma 0.001  sector minimum U = 0.7645124158 | full-space gradient 2.5e-09 | negative modes 16 | exact lambda_s 0.010335 | zero-to-others min 0.5755
+UNITY   gamma 0.01   sector minimum U = 0.7395755181 | full-space gradient 1.5e-08 | negative modes  6 | exact lambda_s 0.009035 | zero-to-others min 0.6156
+DIPOLE  gamma 0.001  sector minimum U = 0.7661435509 | full-space gradient 7.5e-09 | negative modes 20 | exact lambda_s 0.010835 | zero-to-others min 0.5587
+DIPOLE  gamma 0.01   sector minimum U = 0.7568092037 | full-space gradient 2.2e-08 | negative modes 16 | exact lambda_s 0.013827 | zero-to-others min 0.5161
+e0-e26  gamma 0.001  sector minimum U = 0.7652731795 | full-space gradient 2.1e-03 | negative modes 17 | exact lambda_s n/a (not critical) | zero-to-others min 0.5696
+e0-e26  gamma 0.01   sector minimum U = 0.7481552052 | full-space gradient 2.3e-02 | negative modes  7 | exact lambda_s n/a (not critical) | zero-to-others min 0.6015
+UP-C13 summary | invariant sources keep the native phase critical: True | non-invariant source breaks criticality (negative control): True | lambda_s range [0.010335, 0.009035, 0.010835, 0.013827]
+
+real	27m15.885s
+user	27m6.391s
+sys	0m0.326s

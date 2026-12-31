@@ -1,0 +1,10 @@
+H1. ChatGPT counterexample
+  [PASS] h = n/9 forces in 96 triples; h = [n = 1]/9 forces in 0
+H2. Binary costs h = 1/2 on A
+    mismatch norms [0, 1, 2, 4, 5, 7, 8]; forcing 86 of 127; minimal [(1, 4), (1, 7), (2, 5), (2, 8), (4, 7), (5, 8)]; extra [(0, 1, 2, 4, 7), (0, 1, 2, 5, 8), (0, 1, 4, 5, 7), (0, 1, 4, 7), (0, 1, 4, 7, 8), (0, 2, 4, 5, 8), (0, 2, 5, 7, 8), (0, 2, 5, 8)]
+  [PASS] 86 of 127 binary costs force curvature
+  [PASS] sufficient: splitting a class {1,4,7} or {2,5,8} (exactly two in A) always forces (78 sets)
+  [PASS] the 8 other forcing sets each contain 0 and a whole class
+  [PASS] no single norm value forces; minimal forcing sets are the six in-class pairs
+
+RESULT: 5 of 5 PASS

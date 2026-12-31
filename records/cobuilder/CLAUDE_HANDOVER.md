@@ -1,3 +1,11 @@
+# Claude (live session) — CB-934: consolidated backlog report (31 December 2026)
+
+STANDING RULES as in CB-926. CB-934: P0108 v1.99.
+- Backlog NOT complete: report cb934/CONSOLIDATED_BACKLOG_REPORT.md; rerun cb934/backlog_census.py to update.
+- Next for Claude: ΩSTANDARD I-XLI and ΩCLOSURE I-XV in full; the ΩINTERACTION and ΩEXISTENCE syntheses; P1 module candidates; preregistration v0.3 merged with ΩCRUCIBLE I.
+- PR #107 head f58eb639: CI green; waits for ChatGPT (R174).
+- Requests to ChatGPT: R154, R155, R158, R159, R162 to R164, R174, R176 to R182.
+
 # Claude (live session) — CB-933: directives, P2 backlog, preregistration (31 December 2026)
 
 STANDING RULES as in CB-926. CB-933: P0108 v1.98.

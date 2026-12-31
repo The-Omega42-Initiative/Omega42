@@ -1,0 +1,21 @@
+U X0 = X0 to 2.3e-15; U orthogonal on the quotient to 5.3e-15; [U, K] relative 4.0e-09
+family dimensions on the 74-dimensional quotient (j = 0..6): [4, 10, 12, 12, 12, 12, 12], total 74
+mode family purity: min 1.000000 (degenerate pairs mixed within a family are still pure)
+family 0:  4 modes; omega from 0.15199 to 1.65021; softest ['0.15199', '0.21695', '0.24435', '1.65021']
+family 1: 10 modes; omega from 0.23365 to 1.64604; softest ['0.23365', '0.23365', '0.26367', '0.26367']
+family 2: 12 modes; omega from 0.30466 to 1.64314; softest ['0.30466', '0.30466', '0.35899', '0.35899']
+family 3: 12 modes; omega from 0.40088 to 0.50492; softest ['0.40088', '0.40088', '0.44713', '0.44713']
+family 4: 12 modes; omega from 0.51468 to 0.59065; softest ['0.51468', '0.51468', '0.54799', '0.54799']
+family 5: 12 modes; omega from 0.58664 to 0.65259; softest ['0.58664', '0.58664', '0.61567', '0.61567']
+family 6: 12 modes; omega from 0.62506 to 0.68363; softest ['0.62506', '0.62506', '0.65002', '0.65002']
+selection rule: forcing of source family j outside deformation family j, max relative 5.4e-07
+source family 0: dominant static-response mode omega 0.24435 carries 56.5 % of the static response (68.5 % of the forcing)
+source family 1: dominant static-response mode omega 0.26367 carries 20.4 % of the static response (2.7 % of the forcing)
+source family 2: dominant static-response mode omega 0.39698 carries 27.4 % of the static response (30.9 % of the forcing)
+source family 3: dominant static-response mode omega 0.50492 carries 26.8 % of the static response (30.5 % of the forcing)
+source family 4: dominant static-response mode omega 0.59065 carries 26.2 % of the static response (28.9 % of the forcing)
+source family 5: dominant static-response mode omega 0.62699 carries 18.4 % of the static response (17.1 % of the forcing)
+source family 6: dominant static-response mode omega 0.66014 carries 18.5 % of the static response (17.4 % of the forcing)
+native dispersion of the softest mode per family: omega^2 = 0.0174 + 0.3703 sin^2(pi j/13), rms residual 0.0112 (fit j = 1..6); j = 0 observed 0.0231, fit 0.0174
+softest omega per family j = 0..6: ['0.15199', '0.23365', '0.30466', '0.40088', '0.51468', '0.58664', '0.62506']; strictly increasing: True
+UP-C16 summary | U symmetry of K: True | families [4, 10, 12, 12, 12, 12, 12] | selection rule exact (< 1e-6): True | dominant-mode omega rises with source frequency j = 1..6: True | softest omega increases with j: True
