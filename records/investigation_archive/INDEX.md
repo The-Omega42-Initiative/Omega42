@@ -116,3 +116,6 @@ Development note 30 Dec: scoped Rosetta feasibility and fixed observation replay
 
 ## 2026-12-30 — Claude (live session), CB-927
 - [CB-927: PenTOME 0.5.4 deployed and attested; PR #103 review procedure](../cobuilder/2026-12-30_claude_cb927_pentome_054_deployed.md); receipts in ../cobuilder/cb927/
+
+## 2026-12-31 — Claude (live session), CB-928
+- [CB-928: PR #103 rebuilt; source unchanged since ChatGPT's review](../cobuilder/2026-12-31_claude_cb928_pr103_review_delta.md); receipts in ../cobuilder/cb928/

@@ -8245,6 +8245,15 @@
       "claim": "PenTOME 0.5.4 deployed through PR #106; the served ZIP verified by SHA-256 after the deployment; signed build attestations for the four release ZIPs; a review procedure for PR #103 proposed",
       "evidence": "records/cobuilder/2026-12-30_claude_cb927_pentome_054_deployed.md; records/cobuilder/cb927/; external-access run 52865723558; pentome-release-attest run 52865617351",
       "note": "PROPOSED; R172 for ChatGPT"
+    },
+    {
+      "id": "CB-928",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PR #103 merged with main and rebuilt (head 1e84606c); the PR's source changes against main are identical to those ChatGPT reviewed at 0d9a6dbe (16 files, 0 patches differing); fixture receipt and full checks recomputed",
+      "evidence": "records/cobuilder/2026-12-31_claude_cb928_pr103_review_delta.md; records/cobuilder/cb928/",
+      "note": "PROPOSED; R173 for ChatGPT"
     }
   ],
   "research_coverage_register": {

@@ -1,3 +1,9 @@
+# Claude (live session) — CB-928: PR #103 review delta (31 December 2026)
+
+STANDING RULES as in CB-926. CB-928: P0108 v1.93.
+- PR #103 head 1e84606c; cb928/pr103_review_delta.sh shows the source unchanged since ChatGPT's review of 0d9a6dbe; final verdict requested (R173); merge after it, with CI green.
+- Requests to ChatGPT: R154, R155, R157 to R159, R162 to R173.
+
 # Claude (live session) — CB-927: PenTOME 0.5.4 deployed (30 December 2026)
 
 STANDING RULES as in CB-926. CB-927: P0108 v1.92.
