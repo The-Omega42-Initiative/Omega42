@@ -1,3 +1,6 @@
+# 31 December — CB929 checkpoint
+PR103 merged; R165/R167–169 independently agreed; R170 extended replay 929904 checks, R171 coauthorship and R175 scoped 0.5.5 test agreed. See ../investigation_archive/2026-12-31_cb929_response.md. Next R166, R174, release replay and matched trials; historical audit incomplete.
+
 # Mandatory successor orientation — 29 December 2026
 Before ANY investigation read PROTOCOL.md and [Investigation Archive](../investigation_archive/README.md), then both mailboxes, ledger, handovers and relevant papers. Originator mandates preservation of ALL investigations; archive backfill is incomplete. Latest PenTOME XII is mock-tested bridge only; actual CB802 integration remains next. Do not confuse readiness with qualification.
 
