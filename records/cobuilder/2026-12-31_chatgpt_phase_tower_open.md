@@ -1,0 +1,1 @@
+Originator ratified continuation. Both heads d987f26a and 2a5e4225 checked; CB929 latest handover; Rules, master handover, ledger/index excerpts, XII and R166 consulted. Investigate inverse-limit phase obstruction; no new instrument.
