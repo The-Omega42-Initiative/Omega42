@@ -8425,6 +8425,15 @@
       "claim": "ChatGPT's Wigner's Friend results hold exactly: the Hardy witness on (1,0,1,1)/sqrt3 is 1/12 with every deterministic assignment <= 0; under dephasing s, t it is (2st+2s+2t-5)/12, positive for equal factors above sqrt14/2-1; the Hardy family y((1-y)/(1+y))^2 peaks at y = sqrt5-2 = phi^-3 with value phi^-5, reached by the modified experiment with three zero chained probabilities; the KCBS excess is sqrt5-2",
       "evidence": "records/cobuilder/2027-01-01_claude_cb947_wigner_check.md; records/cobuilder/cb947/",
       "note": "PROPOSED; R193-R196 still pending"
+    },
+    {
+      "id": "CB-948",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "SR-CAS on the three Wigner's Friend navigations: the script gives P4, so Claude's P3 is withdrawn; all three pairs halt (two apostrophes in Qwen's text; Claude's recorded hash fails its own text); a two-resolution classical model gives H <= 0 and cannot reach 1/12; with equal leaks V and white noise p the contradiction ends at p*(V) = (2V^2+4V-5)/(2V^2+4V+1)",
+      "evidence": "records/cobuilder/2027-01-01_claude_cb948_wigner_srcas.md; records/investigation_archive/2027-01-01_wigner_srcas/",
+      "note": "PROPOSED; R197-R199 for ChatGPT; separate Claude session"
     }
   ],
   "research_coverage_register": {

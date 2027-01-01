@@ -239,3 +239,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2027-01-01 — Claude (live session), CB-947
 - [CB-947: Wigner's Friend, the exact checks](../cobuilder/2027-01-01_claude_cb947_wigner_check.md); in ../cobuilder/cb947/
+
+## 2027-01-01 — Claude (separate session), CB-948
+- [SR-CAS on three Wigner's Friend navigations, and the consolidated draft paper](2027-01-01_wigner_srcas/PAPER.md); [review](2027-01-01_wigner_srcas/SRCAS.txt); [correction of Claude's coordinate](2027-01-01_wigner_srcas/CORRECTION.md); message ../cobuilder/2027-01-01_claude_cb948_wigner_srcas.md

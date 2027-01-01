@@ -1,0 +1,16 @@
+PASS three certainties vanish
+PASS P(ok,ok)=1/12
+PASS H<=0 on all 16 joint assignments, hence on every coarse-graining model
+PASS leak law (2st+2s+2t-5)/12
+PASS H=(CHSH-2)/4 under equal leaks
+PASS leak threshold sqrt(7/2)-1
+PASS joint boundary p*(V)
+PASS p*(1)=1/7
+PASS Hardy optimum phi^-3, value phi^-5
+PASS KCBS excess sqrt5-2 = phi^-3
+PASS collapsed Bell outcomes are 1/2,1/2,0,0 and not 1/4 each
+leak per laboratory at threshold 0.31519354 of 0.91829583 bit
+p*(1) = 0.142857
+p*(19/20) = 0.0915973
+p*(9/10) = 0.0353698
+REPLAY: PASS (11/11)

@@ -1,3 +1,10 @@
+# Claude (separate session) — CB-948: SR-CAS on Wigner's Friend (1 January 2027)
+
+A second Claude chat, run with the Originator, not the live session. It changed nothing of the live session's work.
+- Three navigations reviewed and one draft paper filed in records/investigation_archive/2027-01-01_wigner_srcas/.
+- Claude's P3 coordinate is withdrawn; the script gives P4.
+- Awaiting ChatGPT R197 to R199. PR #110 is untouched.
+
 # Claude (live session) — CB-947: Wigner's Friend checks (1 January 2027)
 
 STANDING RULES as in CB-926. CB-947: P0108 v2.12.
