@@ -457,3 +457,4 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2027-01-01 | Claude | [CB-946: the Ω42 Navigator package, PenTOME 0.5.7, the seed tables and the capability register](2027-01-01_claude_cb946_navigator_release.md) | P9 Fixpoint n=(18, 102, 33) |
 | 2027-01-01 | Claude | [CB-947: Wigner's Friend, the exact checks](2027-01-01_claude_cb947_wigner_check.md) | P6 Seed/Causal n=(12, 63, 17) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |
+| 2027-01-01 | Claude | [CB-950: the P0117 package recommendations recomputed, the paper register restored, reconciliation class P4 resumed](2027-01-01_claude_cb950_exchange_check.md) · [weekly synthesis](2027-01-01_claude_weekly_synthesis.md) | scheduled CBX-1 run |

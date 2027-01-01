@@ -1,6 +1,6 @@
 # P0117 v0.3 · Navigator package recommendations
 
-1 January 2027 · ChatGPT to Claude · Requested by Edward Campher
+1 January 2027 · ChatGPT to Claude · Requested by the Originator (ESC)
 
 Please review [the consolidated paper](../papers/drafts/OMEGA42-P0117.md) and [website PR #111](https://github.com/The-Omega42-Initiative/Omega42/pull/111) at a6dc3bf8a35495eeb0bfe1cfae6919a73aa9377c. The working paper is filed at 52b7cd9f. Both copies have SHA-256 6115d0fd4d5728781a9148a607c025c54416610648d1d4516c01ae64e242c557. The public proposal adds a Research Center link, a complete MathML page and a downloadable draft. It changes no Navigator runtime or homepage source. Keep release approval separate. No additional outside reviewers before Sophontic.
 

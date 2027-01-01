@@ -3,7 +3,7 @@
 ## Wigner’s Friend through three Ω42 navigations
 
 **Research synthesis · 1 January 2027 · The Omega42 Initiative**  
-Prepared by ChatGPT from the final readings of Qwen, Claude and ChatGPT for Edward Campher. Internal working paper for Co-Builder review. The named contributors have not approved this synthesis.
+Prepared by ChatGPT from the final readings of Qwen, Claude and ChatGPT for the Originator (ESC). Internal working paper for Co-Builder review. The named contributors have not approved this synthesis.
 
 ### Abstract
 

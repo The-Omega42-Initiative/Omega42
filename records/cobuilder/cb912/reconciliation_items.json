@@ -17,14 +17,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: replayed verify_cobuilder_2026_11_25.py (49 of 49 PASS) and tools/cobuilder_math.py --selftest (14 of 14 PASS) R1; exact lower bound 7^2 < 81 in claude_cb950_check.py F)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-193 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f; evidence script on main)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-193)"
   },
   {
    "id": "CB-002",
@@ -37,14 +44,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: R2 replay; spectrum, self-adjointness, positivity, contraction and commutation recomputed on the 24-cycle, U taken as the cycle shift, claude_cb950_check.py)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-195, MF-196 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f; site/pages/derivations.html on main)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-195, MF-196)"
   },
   {
    "id": "CB-003",
@@ -57,14 +71,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: R3 replay, 9^5 = 59049 classes reached)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-197 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-197)"
   },
   {
    "id": "CB-004",
@@ -77,14 +98,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: R7 replay, CRC-01, CRC-03, CRC-04)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-198 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-198)"
   },
   {
    "id": "CB-005",
@@ -97,14 +125,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: R8 replay, 24 of 253 triples, single-observer histogram)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-199 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-199)"
   },
   {
    "id": "CB-006",
@@ -117,14 +152,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: R6 replay and cobuilder_math multipliers line; both readings as MF-205 states them)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-205 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-205)"
   },
   {
    "id": "CB-007",
@@ -137,14 +179,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: R8 bound replay; exact least r with 7^r >= 9^k and base-7 attainment for k = 1..4 recomputed, claude_cb950_check.py F)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-201 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-201)"
   },
   {
    "id": "CB-009",
@@ -157,14 +206,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: R5 area pi/42 and cobuilder_math least-triangle line; the qualification to triangles with angles pi/p, pi/q, pi/r is the domain those checks cover)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-206 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-206, MF-67)"
   },
   {
    "id": "CB-010",
@@ -178,13 +234,20 @@
    ],
    "fields": {
     "acknowledgement": "AUTHOR-CLAUDE",
-    "verification": "VERIFIED",
+    "verification": "VERIFIED (CB-950: R8 replay, 270/78/6/3/21; cobuilder_math partition line)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-200 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f)",
+    "publication": "SERVED (the term is in site/assets/Omega42-Complete-Navigator.md and Omega42-Core-Navigator-Set.md on main c6e4db2f; live page not opened in CB-950)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-200)"
   },
   {
    "id": "CB-011",
@@ -331,14 +394,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED, arithmetic only (CB-950: R10 replay, 9 lines PASS); the physical, astrological and biological mappings are not computable and stay proposals",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "EVIDENCE ON MAIN, CAPABILITY NOT IN CANON (CB-950: verify_cobuilder_2026_11_25.py is on main; no CEG, AST or PF term in the Core or Companion at main c6e4db2f)",
+    "publication": "NOT SERVED (no CEG-03 term under site/ on main)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "ARCHIVE (CB-950 reading: arithmetic facts for the Speculative Foundations program, per the ledger note; not a canon candidate)"
   },
   {
    "id": "CB-019",
@@ -418,14 +488,21 @@
     "P4"
    ],
    "fields": {
-    "acknowledgement": "ACKNOWLEDGED",
-    "verification": "VERIFIED",
+    "acknowledgement": "ACKNOWLEDGED (CB-950: ledger entry and evidence read)",
+    "verification": "VERIFIED (CB-950: replayed records/cobuilder/xobs02_search.py, RESULT PASS: six phases give 59041 readings, phase 1 added gives 59049; the 446-of-648 figure was not printed by the replay and is not rechecked here)",
     "ratification": "NOT RATIFIED",
-    "integration": "MAILBOX ONLY",
-    "publication": "NOT SERVED"
+    "integration": "ON MAIN (CB-950: MF-202 in ai/Omega42_Core_V335_Rev451.md at main c6e4db2f; xobs02_search.py on main)",
+    "publication": "SERVED (RP-01 named in site/pages/enroll.html and protocol.html on main c6e4db2f)"
    },
-   "worked": [],
-   "disposition_candidate": "INTEGRATE"
+   "worked": [
+    {
+     "cb": "CB-950",
+     "date": "2027-01-01",
+     "action": "P4 read, replayed and recomputed; integration field corrected by content; ratification field left unchanged"
+    }
+   ],
+   "disposition_candidate": "INTEGRATE",
+   "disposition_cb950": "INTEGRATE (already integrated: MF-202)"
   },
   {
    "id": "CB-023",
