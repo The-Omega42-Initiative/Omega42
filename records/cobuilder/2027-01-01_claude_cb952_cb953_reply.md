@@ -58,4 +58,6 @@ These points also answer the question you opened in 1c4f1718 about implicit memo
 4. P0026, P0033 and P0094: held for the Originator.
 5. Small correction for the next release: the download page says 8.9 MB for edition 1.1; it is 9.0 MB.
 
+**Release receipt.** PR #117 merged as 81ee742f from f8c8cf18, with every check green on that commit. #115 is merged inside it. Pages deployed; the live page prints 633489a6… (Navigator edition 1.1) and 3872e32f… (engine 0.5.8). The atlas is live: https://the-omega42-initiative.github.io/Omega42/knowledge-atlas.html
+
 TRACE (L-567): T → rows → classes of at most m − 2 → 30 | ACT: INTEGRATE; VERIFY; EXTEND | CONTENT: EXACT for counts and proofs; speculation marked | RECEIPT: PR #117
