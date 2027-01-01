@@ -100,13 +100,39 @@ def design_distance(basis, points, m):
     return best
 
 
-def plan(basis, candidates, m, errors=0, max_size=None):
+def _limit(name, value):
+    if value is not None and (type(value) is not int or value < 0):
+        raise ValueError("%s must be a nonnegative integer or None" % name)
+
+
+def search_cost(basis, m, n_points, radius=None, candidates=None, max_size=None):
+    """What a search will visit, before it runs (0.5.7; ChatGPT, R186). With radius: the Hamming ball size
+    sum_{r<=radius} C(n,r)(m-1)^r and the words wrong_acceptance visits, m^(b+1) times the ball (b = len(basis)).
+    With candidates: the designs plan may test, sum over sizes b..max_size of C(candidates, size), each against m^b
+    coefficient vectors."""
+    b = len(basis)
+    out = {"hypotheses": m ** b}
+    if radius is not None:
+        ball = sum(math.comb(n_points, r) * (m - 1) ** r for r in range(0, min(radius, n_points) + 1))
+        out.update(ball_size=ball, visits=m ** (b + 1) * ball)
+    if candidates is not None:
+        top = candidates if max_size is None else min(max_size, candidates)
+        designs = sum(math.comb(candidates, k) for k in range(b, top + 1))
+        out.update(designs=designs, visits=designs * m ** b)
+    return out
+
+
+def plan(basis, candidates, m, errors=0, max_size=None, max_visits=None):
     """The smallest designs that identify the declared model and correct `errors` arbitrary errors.
-    Returns the minimum size, the optimal designs, and the information needed (the number of coefficients)."""
+    Returns the minimum size, the optimal designs, and the information needed (the number of coefficients).
+    max_visits (0.5.7): refuse, with the estimate, a search that may test more than this many design-hypothesis pairs."""
     if type(errors) is not int or errors < 0:
         raise ValueError("errors must be a nonnegative integer")
-    if max_size is not None and (type(max_size) is not int or max_size < 0):
-        raise ValueError("max_size must be a nonnegative integer or None")
+    _limit("max_size", max_size)
+    _limit("max_visits", max_visits)
+    cost = search_cost(basis, m, len(candidates), candidates=len(candidates), max_size=max_size)
+    if max_visits is not None and cost["visits"] > max_visits:
+        raise ValueError("search may visit %d design-hypothesis pairs, above max_visits %d" % (cost["visits"], max_visits))
     need = 2 * errors + 1
     for size in range(len(basis), (len(candidates) if max_size is None else min(max_size, len(candidates))) + 1):
         best = [S for S in combinations(candidates, size) if design_distance(basis, S, m) >= need]
@@ -116,13 +142,17 @@ def plan(basis, candidates, m, errors=0, max_size=None):
     return {"model_coefficients": len(basis), "errors_corrected": errors, "minimum_observations": None, "optimal_designs": []}
 
 
-def wrong_acceptance(basis, design, m, alternative, radius=1):
+def wrong_acceptance(basis, design, m, alternative, radius=1, max_visits=None):
     """Risk of a wrong model: for every declared law and every alternative perturbation s * alternative(x), count the
     received words (clean and with up to `radius` errors, any radius >= 0) that a bounded-distance decoder for the
     declared model accepts. Returns accepted, rejected, and accepted clean words. Exhaustive over (Z/m)^len(basis) and
     s in 1..m-1. (0.5.6: the full Hamming ball of the given radius; 0.5.5 and earlier treated every radius >= 1 as 1.)"""
     if type(radius) is not int or radius < 0:
         raise ValueError("radius must be a nonnegative integer")
+    _limit("max_visits", max_visits)
+    cost = search_cost(basis, m, len(design), radius=radius)
+    if max_visits is not None and cost["visits"] > max_visits:
+        raise ValueError("search visits %d words (ball size %d), above max_visits %d" % (cost["visits"], cost["ball_size"], max_visits))
     table = set()
     def words(y):
         out = [y]
@@ -148,3 +178,45 @@ def wrong_acceptance(basis, design, m, alternative, radius=1):
                 else:
                     rej += 1
     return {"accepted": acc, "rejected": rej, "accepted_clean": clean, "rate": acc / (acc + rej)}
+
+
+def fibonacci_value(t):
+    """F_t for t >= 0 (F_0 = 0, F_1 = 1)."""
+    a, b = 0, 1
+    for _ in range(t):
+        a, b = b, a + b
+    return a
+
+
+def fibonacci_pair(t1, t2, k, j=None):
+    """Two first-coordinate readings of T^t(a, b), T(a, b) = (b, a + b) mod m = 3^k, at times t1 < t2 (0.5.7; ChatGPT,
+    9bb57b9f item 4, from the linear frames here and ΩCOMPLETION VII). T is invertible, so shift t1 to 0: the first reading
+    fixes a and the second fixes F_d b mod m, d = t2 - t1. With g = gcd(F_d, m), consistent readings leave exactly g states
+    and any other pair of readings none; the reduction mod 3^j is determined exactly when 3^j divides m / g.
+    Noiseless first-coordinate pairs only; use linear_frame_resolution for other designs."""
+    for v in (t1, t2, k):
+        if type(v) is not int:
+            raise ValueError("times and depth must be integers")
+    if not (0 <= t1 < t2) or k < 1:
+        raise ValueError("need 0 <= t1 < t2 and k >= 1")
+    m = 3 ** k
+    g = gcd(fibonacci_value(t2 - t1), m)
+    out = {"modulus": m, "lag": t2 - t1, "survivors": g, "complete": g == 1}
+    if j is not None:
+        if type(j) is not int or not 0 <= j <= k:
+            raise ValueError("j must be an integer in 0..k")
+        out["determines_mod_3^j"] = (m // g) % 3 ** j == 0
+    return out
+
+
+def next_reading(t0, candidates, k, j):
+    """The first candidate time after t0 whose reading, with the reading at t0, determines the state mod 3^j.
+    Returns {"time": t, ...} or {"time": None} when no candidate does. A property already fixed by the reading at t0
+    alone (j = 0) needs no further reading: {"time": "none needed"}."""
+    if j == 0:
+        return {"time": "none needed", "reason": "the requested reduction is fixed without another reading"}
+    for t in sorted(c for c in candidates if c > t0):
+        r = fibonacci_pair(t0, t, k, j)
+        if r["determines_mod_3^j"]:
+            return dict(r, time=t)
+    return {"time": None, "reason": "no candidate reading determines the state mod 3^%d" % j}

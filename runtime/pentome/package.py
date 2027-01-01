@@ -19,13 +19,14 @@ RUNTIME_FILES = ["MANIFEST.json", "README.md", "EVALUATION.md", "evaluate.py", "
                  "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
                  "network_graph_test.py", "adinkra_geometry.py", "adinkra_geometry_test.py", "package.py", "examples.py",
                  "instruments/omegacompletion.py", "instruments/omegageometria.py", "instruments/instruments_selftest.py",
-                 "instruments/omegacompletion_ext.py", "instruments/omegageometria_ext.py", "instruments/exceptional_albert.py"]
+                 "instruments/omegacompletion_ext.py", "instruments/omegageometria_ext.py", "instruments/exceptional_albert.py",
+                 "receipt.py", "receipt_test.py"]
 TOP_DOCS = {"ASSIMILATION.md": "docs/ASSIMILATION.md", "CHANGELOG.md": "docs/CHANGELOG.md", "POTENTIALS.md": "docs/POTENTIALS.md"}
 # instruments that need more than the standard library, with what they need (G2 checks they import nothing else)
 OPTIONAL_DEPS = {"pentome/instruments/omegageometria.py": ["numpy", "scipy", "sympy"]}
 TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
          "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
-         "network_graph_test.py", "adinkra_geometry_test.py", "instruments/instruments_selftest.py"]
+         "network_graph_test.py", "adinkra_geometry_test.py", "instruments/instruments_selftest.py", "receipt_test.py"]
 DOC_COMMIT_REF = "d473062b1f7ba398cd565ea60f3d96f78f31457b"   # main at the Rev.452 release (PR #100 to #102); documents are taken from this commit
 DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
         "documents/Omega42_Companion.md": "ai/Omega42_Companion_V335_Rev451.md",
@@ -38,7 +39,7 @@ EPOCH = (2026, 12, 30, 0, 0, 0)
 # The package version changes whenever the package contents change; the engine version only when the engine does.
 # 0.5-development: published on the website (PR #104, SHA-256 4b81416f...). 0.5.1-development: adds the optional
 # Adinkra graded-geometry operation (ChatGPT, 04f79b7e), not yet published (CB-923).
-PACKAGE_VERSION = "0.5.6-development"   # 0.5.6: wrong_acceptance counts the full Hamming ball; plan validates its inputs (ChatGPT, CB-939); 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923); 0.5.3: self-contained release (CB-924); 0.5.4: instrument extensions (CB-926); 0.5.5: exceptional geometry (CB-930)
+PACKAGE_VERSION = "0.5.7-development"   # 0.5.7: detached outer receipt and replay, coverage labels, pair planner, search cost and work limit, build receipt from a clean tree (ChatGPT, 9bb57b9f and R186; CB-946); 0.5.6: wrong_acceptance counts the full Hamming ball; plan validates its inputs (ChatGPT, CB-939); 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923); 0.5.3: self-contained release (CB-924); 0.5.4: instrument extensions (CB-926); 0.5.5: exceptional geometry (CB-930)
 LEGACY_TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
                 "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
                 "network_graph_test.py"]   # the required tests of a package whose VERSION.json lists none (0.5, the published ZIP)
@@ -66,6 +67,11 @@ everything else runs. No network access is needed or used.
    A request outside the contract returns {"execution": "NOT COMPUTED", "error": ...} and the engine is not run.
    Before every investigate or adinkra request, evaluate.py checks the pinned Git blob of every engine file and refuses
    to execute if one has changed.
+   Each result carries "coverage": "direct census" (every state in scope was observed), "no held-out states" or
+   "verified on N unseen states", with the observation and verification counts.
+   To keep a receipt for the entire returned JSON: `python3 pentome/evaluate.py receipt < request.json` prints
+   {"response", "receipt"}. To check it later: `python3 pentome/evaluate.py replay < {request, response, receipt}` runs
+   the request again and compares; pentome/receipt.py states what each digest covers.
 5. Record every failure, every withheld result and every cost the output reports. Compare against direct modular evaluation
    with matched budgets.
 
@@ -92,6 +98,11 @@ LIMITATIONS = """# Limitations
 - `verify` runs the package with the proxy variables pointed at a closed port. That stops HTTP fetches; it is not a
   network sandbox. The dependency-closure gate (G2) is the check that nothing outside the standard library is imported,
   apart from the declared dependencies of ΩGEOMETRIA (numpy, scipy, sympy).
+- Receipts: the engine's trace.response_sha256 is an inner receipt, made before the 0.5 wrapper and the gateway changed
+  the result; the outer receipt (evaluate.py receipt) covers the entire returned JSON. Both check consistency with a
+  receipt kept earlier. Neither certifies who made a result, nor that its mathematics is true.
+- The reconstructed table is not exported: a reader can replay the scope, the controls and the receipts, not every
+  value of a polynomial output.
 - The SHA-256 of the ZIP is published in the repository and on the website. Neither is a signature: the digest shows
   that the file is the one published, not who published it (the signed-manifest model of CB-913 is a proposal).
 """ % (STATE, NOT_STATE)
@@ -182,7 +193,17 @@ def stdlib_closure(files):
     return bad
 
 
+def runtime_tree_clean():
+    """The package is built from the working tree but labelled with HEAD: refuse unless they agree (0.5.7; ChatGPT,
+    9bb57b9f item 1: CB-945 cited a commit that was not the build input)."""
+    st = git("status", "--porcelain", "--", "runtime/pentome").decode().splitlines()
+    return [l for l in st if "__pycache__" not in l]
+
+
 def build(out):
+    dirty = runtime_tree_clean()
+    if dirty:
+        raise SystemExit("runtime/pentome differs from HEAD; commit first so VERSION.json names the build input:\n" + "\n".join(dirty))
     version, files = contents()
     bad = stdlib_closure(files)
     if bad:
@@ -195,7 +216,12 @@ def build(out):
             zf.writestr(info, files[k])
     digest = hashlib.sha256(z.read_bytes()).hexdigest()
     (out / (z.name + ".sha256")).write_text("%s  %s\n" % (digest, z.name))
-    print(json.dumps({"zip": str(z), "sha256": digest, "files": len(files), "bytes": z.stat().st_size}))
+    v = json.loads(files["VERSION.json"])
+    rec = {"package_version": PACKAGE_VERSION, "zip": z.name, "sha256": digest, "files": len(files), "bytes": z.stat().st_size,
+           "runtime_source_commit": v["runtime_source_commit"], "documents_commit": v["documents_commit"],
+           "version_json_sha256": hashlib.sha256(files["VERSION.json"]).hexdigest()}
+    (out / (z.name[:-4] + ".build.json")).write_text(json.dumps(rec, indent=2) + "\n")   # the website takes version, commit and digest from here
+    print(json.dumps(dict(rec, zip=str(z))))
 
 
 def verify(zpath):
@@ -249,6 +275,17 @@ def verify(zpath):
         if "pentome/examples.py" in files and "EXAMPLES.md" in files:
             r = run([str(root / "pentome/examples.py")])
             gate("G11 the worked examples reproduce exactly", r.returncode == 0 and r.stdout.encode() == files["EXAMPLES.md"])
+        if "pentome/receipt.py" in files:
+            r = run([str(root / "pentome/evaluate.py"), "receipt"], good)
+            rr = json.loads(r.stdout) if r.returncode == 0 else {}
+            rec = rr.get("receipt", {})
+            gate("G12 outer receipt names this package", rec.get("package") == hashlib.sha256(files["VERSION.json"]).hexdigest())
+            trip = json.dumps({"request": json.loads(good), "response": rr.get("response"), "receipt": rec})
+            r = run([str(root / "pentome/evaluate.py"), "replay"], trip)
+            ok = r.returncode == 0 and '"MATCH"' in r.stdout
+            alt = dict(rr.get("response") or {}, outcome="WITHHELD")
+            r = run([str(root / "pentome/evaluate.py"), "replay"], json.dumps({"request": json.loads(good), "response": alt, "receipt": rec}))
+            gate("G13 replay: the request executed again matches its receipt, and an altered result does not", ok and r.returncode == 1 and '"MISMATCH"' in r.stdout)
         eng = root / "pentome/records/instrument_library/pentome_candidate_v05.py"
         if eng.exists():
             eng.write_bytes(eng.read_bytes() + b"\n# tampered\n")

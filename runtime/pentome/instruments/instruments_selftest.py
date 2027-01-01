@@ -68,6 +68,33 @@ try:
 except ValueError:
     _bad = True
 check("omegacompletion_ext", "plan refuses a negative error count and honors max_size=0 (CB-939)", _bad and X.plan([lambda x: 1], [0, 1, 2], 9, max_size=0)["minimum_observations"] is None)
+c2 = X.search_cost([lambda x: 1], 3, 5, radius=2)
+try:
+    X.wrong_acceptance([lambda x: 1], list(range(5)), 3, lambda x: x, radius=2, max_visits=458); _lim = False
+except ValueError:
+    _lim = True
+check("omegacompletion_ext", "the search cost is shown before the search: ball 51, 459 words visited; max_visits 458 refuses, 459 runs (0.5.7, R186)",
+      (c2["ball_size"], c2["visits"]) == (51, 459) and _lim and X.wrong_acceptance([lambda x: 1], list(range(5)), 3, lambda x: x, radius=2, max_visits=459)["accepted"] == 180)
+from itertools import product as _prod
+_agree = True
+for _k in (1, 2):
+    _m = 3 ** _k
+    for _t1 in range(0, 6):
+        for _t2 in range(_t1 + 1, 9):
+            _fib = {}
+            for _a, _b in _prod(range(_m), repeat=2):
+                _s, _r = (_a, _b), []
+                for _t in range(_t2 + 1):
+                    if _t in (_t1, _t2): _r.append(_s[0])
+                    _s = (_s[1], (_s[0] + _s[1]) % _m)
+                _fib.setdefault(tuple(_r), []).append((_a, _b))
+            for _j in range(_k + 1):
+                _R = X.fibonacci_pair(_t1, _t2, _k, _j)
+                _agree &= all(len(v) == _R["survivors"] for v in _fib.values()) and \
+                          _R["determines_mod_3^j"] == all(len({(a % 3 ** _j, b % 3 ** _j) for a, b in v}) == 1 for v in _fib.values())
+check("omegacompletion_ext", "pair readings leave gcd(F_d, 3^k) states and fix the state mod 3^j exactly when 3^j divides 3^k/g (enumeration, k <= 2; ChatGPT 9bb57b9f)", _agree)
+check("omegacompletion_ext", "readings at times 0 and 4 leave 3 states at every depth 1..4; adding time 5 completes (next_reading picks 5)",
+      all(X.fibonacci_pair(0, 4, k)["survivors"] == 3 and X.next_reading(0, [4, 5], k, k)["time"] == 5 for k in range(1, 5)))
 t = GX.cyclic_turnpike((0, 5, 8, 12, 18), 24)
 check("omegageometria_ext", "the native set S is the only 5-set with its overlap profile, up to rotation and reflection", t["sets"] == 48 and len(t["classes_up_to_rotation"]) == 2 and len(t["classes_up_to_rotation_and_reflection"]) == 1, t["sets"])
 

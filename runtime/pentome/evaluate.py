@@ -14,7 +14,7 @@ def pins_ok():
   if hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=e["blob"]: return False
  return True
 def main():
- if len(sys.argv)==2 and sys.argv[1] in ("investigate","adinkra") and not pins_ok():
+ if len(sys.argv)==2 and sys.argv[1] in ("investigate","adinkra","receipt","replay") and not pins_ok():
   print(json.dumps({"execution":"NOT COMPUTED","error":"integrity failure: a pinned file differs from MANIFEST.json; run selftest"}));return
  if len(sys.argv)==2 and sys.argv[1]=="selftest":
   for p in ("verify_and_test.py","actual_engine_test.py","strict_gateway_test.py"):
@@ -32,5 +32,22 @@ def main():
   except ValueError as e:
    print(json.dumps({"execution":"NOT COMPUTED","error":str(e)}));return
   print(json.dumps(execute(request)))
- else: raise SystemExit("Usage: python evaluate.py selftest | investigate < request.json | adinkra < request.json")
+ elif len(sys.argv)==2 and sys.argv[1] in ("receipt","replay"):
+  # 0.5.7: the detached outer receipt over the submitted request, the entire returned JSON and VERSION.json (receipt.py)
+  from strict_gateway import execute
+  import receipt as R
+  try: data=json.load(sys.stdin)
+  except ValueError as e:
+   print(json.dumps({"execution":"NOT COMPUTED","error":str(e)}));return
+  if sys.argv[1]=="receipt":
+   response=execute(data)
+   print(json.dumps({"response":response,"receipt":R.outer_receipt(data,response)}))
+  else:
+   if type(data) is not dict or set(data)!={"request","response","receipt"}:
+    print(json.dumps({"execution":"NOT COMPUTED","error":"replay needs {request, response, receipt}"}));return
+   res=R.check(data["request"],data["response"],data["receipt"],rerun=execute)
+   print(json.dumps(res))
+   if res["verdict"]!="MATCH": raise SystemExit(1)
+ else: raise SystemExit("Usage: python evaluate.py selftest | investigate < request.json | adinkra < request.json\n"
+                        "       | receipt < request.json (result with its outer receipt) | replay < {request, response, receipt}")
 if __name__=="__main__":main()
