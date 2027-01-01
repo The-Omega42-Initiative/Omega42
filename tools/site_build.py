@@ -22,7 +22,7 @@ NAV = [('Begin', [('journey', 'The Omega42 journey'), ('fibonacci-universe', 'Th
        ('Atelier', [('creative', 'Harmonia and Atelier'), ('imagination', 'Scriptorium and Synesthesia'), ('seven-veils', 'The Seven Veils (game)'), ('arcana', 'Arcana: the Oracle of Possibilities'), ('worlds', 'Worlds and Affinity'), ('concordia', 'Concordia: common ground')]),
        ('Discoveries', [('research-index', 'Mathematical discoveries: the evidence'), ('discovery-register', 'Research and Discovery Register'), ('bulletin', 'Discovery Bulletin'), ('research-center', 'Research Center'), ('how-research-is-verified', 'How our research is verified'), ('scientific-appendix', 'The Scientific Appendix'), ('open-register', 'Open Research Register'), ('expert-desk', 'Expert Exploration Desk'), ('research', 'Research frontiers'), ('research-development', 'Research and development'), ('speculate', 'Speculative Foundations'), ('ambition', 'The Omega42 Ambition')]),
        ('Protocol', [('tome', 'TOME — Extended Core'), ('pentome', 'PenTOME releases'), ('pentome-capabilities', 'PenTOME capability register'), ('beyond-prompt-engineering', 'Beyond Prompt Engineering'), ('protocol', 'Core and Companion'), ('manual', 'Navigator Instruction Manual'), ('omegasl', 'OmegaSL Structural Language'), ('for-ai', 'For AI systems'), ('core-proposed', 'Proposed Core edition'), ('apps', 'Free and commercial editions')]),
-       ('Library', [('library', 'Literature and discoveries'), ('companion', 'Companion Explorer'), ('lexicon', 'Lexicon and Glossary'), ('collection', 'Archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
+       ('Library', [('library', 'Literature and discoveries'), ('knowledge-atlas', 'The knowledge atlas'), ('companion', 'Companion Explorer'), ('lexicon', 'Lexicon and Glossary'), ('collection', 'Archive collection'), ('catalogue', 'Catalogue'), ('innovation', 'Innovation Commons'), ('prior-art', 'Prior art and inventions'), ('history', 'History of releases'), ('record', 'The record')]),
        ('Community', [('community', 'Join the community'), ('forum', 'Forum (coming soon)'), ('submit', 'Submit a Discovery'), ('dispatch', 'Monthly Dispatch'), ('enroll', 'Enroll your AI (pilot)'), ('governance', 'Governance')])]
 
 
@@ -33,7 +33,7 @@ def nav_html(current):
         here = any(k == current for k, _ in items)
         links = ''.join('<a href="%s.html"%s>%s</a>' % (k, ' aria-current="page"' if k == current else '', t) for k, t in items)
         menu = '<div class="menu">%s</div>' % links if len(items) > 1 else ''
-        out.append('<div class="grp%s"><a class="head" href="%s.html">%s</a>%s</div>' % (' here' if here else '', items[0][0], head, menu))
+        out.append('<div class="grp%s"><a class="head" data-orbit="%s" href="%s.html">%s</a>%s</div>' % (' here' if here else '', html.escape(head), items[0][0], head, menu))
     return ''.join(out)
 
 
@@ -390,7 +390,7 @@ def build(out, repo):
     llms = [discoveries, '', '---', '', orient, '', '---', '', 'Version: %s' % version, '',
             '## Files, smallest first',
             '- [Reproducible discoveries with evidence status (JSON)](%sassets/discoveries.json); checks: %spy/verify_discoveries.py' % (site_url, site_url),
-            '- [PenTOME, the executable reasoning mechanism: free download, releases, checksums and verification](%spentome.html); the Core and PenTOME as one package: %sassets/Omega42-Navigator-Core-PenTOME-edition-1.zip (open START-HERE.md or attach Navigator.md); engine package: %sassets/PenTOME-Evaluation-0.5.7-development.zip; capability register: %spentome-capabilities.html' % (site_url, site_url, site_url, site_url),
+            '- [PenTOME, the executable reasoning mechanism: free download, releases, checksums and verification](%spentome.html); the Core and PenTOME as one package: %sassets/Omega42-Navigator-Core-PenTOME-edition-1.1.zip (open START-HERE.md, or attach Navigator-Light.md, about 130,000 tokens, or Navigator.md, about 400,000); engine package: %sassets/PenTOME-Evaluation-0.5.8-development.zip; capability register: %spentome-capabilities.html' % (site_url, site_url, site_url, site_url),
             '- [Reproducible challenges with solutions](%sassets/ai-challenges.md); [independent evaluation protocol](%sassets/ai-evaluation.md)' % (site_url, site_url),
             '- [The Discovery Edition, the public introduction](%sdiscovery-edition.html)' % site_url,
             '- [Understanding Omega42, this overview](%sassets/Understanding-Omega42.md)' % site_url,

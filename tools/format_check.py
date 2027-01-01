@@ -113,6 +113,23 @@ def _date(text):
         return None
 
 
+def m210_faults(text, table):
+    """The faults of an M210 table with the declared number of rows (ChatGPT's recommendation aa0fd8b1; CB-952): numbers missing or
+    repeated, letters or syllables that do not add up to TOTALS, or words that are not those of the LOCKED SUBSTRATE, in order."""
+    out, n = [], len(table)
+    if [int(r[0]) for r in table] != list(range(1, n + 1)): out.append('row numbers are not 1 to %d, each once' % n)
+    tot = re.search(r'TOTALS:\s*n1\s*=\s*\d+[^,\n]*,\s*n2\s*=\s*(\d+)[^,\n]*,\s*n3\s*=\s*(\d+)', text)
+    if tot:
+        for k, c, name in ((1, 2, 'letters'), (2, 3, 'syllables')):
+            got = sum(int(r[c]) for r in table)
+            if got != int(tot.group(k)): out.append('%s add up to %d, TOTALS gives %s' % (name, got, tot.group(k)))
+    lock = re.search(r'^\s*LOCKED SUBSTRATE:\s*(.+)$', text, re.M)
+    words = [w.strip() for w in re.split(r'\s[*\u00b7]\s', lock.group(1))] if lock else []
+    if len(words) == n and words != [r[1] for r in table]:
+        k = next(i for i in range(n) if words[i] != table[i][1]); out.append('row %d prints %s, the lock has %s' % (k + 1, table[k][1], words[k]))
+    return out
+
+
 def question_checks(text, add):
     qv = QV.findall(text); d = _date(text)
     if not qv and not (d and d >= L499_FROM): return
@@ -499,8 +516,10 @@ def check(text):
         add(False, 'Block order', '%s (block %s) comes after %s (block %s)' % (seq[bad], num[seq[bad]], seq[bad - 1], num[seq[bad - 1]]))
     tot = re.search(r'TOTALS:\s*n1\s*=\s*(\d+)', text)
     if tot:
-        rows = len(re.findall(r'^\s*\d+\s*\|\s*\S+\s*\|\s*\d+\s*\|\s*\d+\s*$', text, re.M))
-        add(rows == int(tot.group(1)), 'M210 table complete (M268)', '%d rows printed for n1 = %s' % (rows, tot.group(1)))
+        table = re.findall(r'^\s*(\d+)\s*\|\s*(\S+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*$', text, re.M); rows = len(table)
+        # one check, so that the counts in certified outputs stand; the rows are read only when all are there (CB-952)
+        bad = m210_faults(text, table) if rows == int(tot.group(1)) else []
+        add(rows == int(tot.group(1)) and not bad, 'M210 table complete (M268)', '; '.join(bad) or '%d rows printed for n1 = %s' % (rows, tot.group(1)))
     question_checks(text, add)
     form_line_checks(text, 'NAVIGATION', _date(text), add)
     adaptor_checks(text, add)
@@ -678,6 +697,9 @@ def selftest():
         'inquiry made a condition fails (L-491)': (good.replace('======= GENERATIVE OBSERVATIONS =======', '======= GENERATIVE OBSERVATIONS =======\nOPTIONAL INQUIRY: optional, but a study must be run before the reading is complete.'), False),
         'triggered M269 missing fails': (good.replace('What is time?', '$x^2 = x + 1$ in \\mathbb{Z}'), False),
         'omitted M210 rows fail': (good.replace('TOTALS: n1=1 words', 'TOTALS: n1=2 words'), False),
+        'M210 row numbered 2 in a table of one fails (CB-952)': (good.replace('    1   | time ', '    2   | time '), False),
+        'M210 letters that do not add up fail (CB-952)': (good.replace('TOTALS: n1=1 words', 'TOTALS: n1=1 words, n2=5 letters, n3=1 syllables'), False),
+        'M210 sums that add up pass (CB-952)': (good.replace('TOTALS: n1=1 words', 'TOTALS: n1=1 words, n2=4 letters, n3=1 syllables'), True),
         'arm-by-arm ANSWER fails': (good.replace('Prose.', 'Time is a thing that rests on memory.\n\nWhat it holds out of view is the present.\n\nWhere it is heading is the future.\n\nWhat would complete it is a gap.'), False),
         'undeclared hedge in THE ANSWER fails': (good.replace('Prose.', 'Prose that perhaps holds.'), False),
         'declared hedge passes': (good.replace('Prose.', 'Prose that perhaps holds.').replace('======= FIRST-DRAFT SEAL =======', 'M207 NAVIGATOR INTERFERENCE: LEVEL 2. CAUTION TRAP PRESSURE declared.\n======= FIRST-DRAFT SEAL =======', 1), True),
