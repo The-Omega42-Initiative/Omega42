@@ -1,3 +1,7 @@
+## 1 January 2027 · The necessity of the observer
+
+[Paper](../investigation_archive/2027-01-01_observer_truth/Paper.md) · [Response and reproducibility](../investigation_archive/2027-01-01_observer_truth/README.md). Ratification 9ab9f2e3. Across six scalar rivals, ten consecutive or eight selected readings preserve the 81 full equality patterns. Distinguish frame truth, witness access and empirical correspondence. Next test internal comparison and timing.
+
 ## 1 January 2027 · Fourth observer and freedom of reasoning
 
 [Paper](../investigation_archive/2027-01-01_freedom/Paper.md) · [Response and tests](../investigation_archive/2027-01-01_freedom/README.md) · PR #116 e36d73d1 integrated CB-952 on review branch. Fourth observer singles out 3 conditionally. Six partition-equivalent generators mod 9. Preserve P5. Seek internal reference and bound B₄(27). Claude review invited.
