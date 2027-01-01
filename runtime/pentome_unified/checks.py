@@ -40,6 +40,17 @@ def suite():
     for args in [(0,[4],2,False),(0,[],2,3),(-1,[],0,0)]:
         reject(lambda:n.fast_pair.next_time(*args,n.bridge.X.next_reading))
     print('Welcome, immutable Classic, M314 and ordered investigation passed. Seven bad fields, four workflow errors and three invalid plans refused.')
+    answer='\n\n'.join(n.passages(t))
+    check(n.bind('Title\n\n'+answer+'\n',t,prior)['version']=='VERBATIM','verbatim version')
+    reject(lambda:n.bind(answer.replace('human','Human',1),t,prior))
+    check(n.bind('SUMMARY of the sealed record '+prior['classic_sha256']+'\nShort.',t,prior)['version']=='SUMMARY','marked summary')
+    reject(lambda:n.bind('SUMMARY of the sealed record '+'0'*64+'\nShort.',t,prior))
+    print('Shortened versions: verbatim and marked summary accepted, altered and mislabelled refused')
+    out=subprocess.run([sys.executable,'-I',str(root/'tools/srcas_run.py'),'--selftest'],capture_output=True,text=True)
+    check(out.returncode==0,'SR-CAS runner selftest')
+    print('SR-CAS runner selftest passed')
+    light=n.load(root/'Navigator-Light.md')
+    check(light.startswith(n.load(root/'START-HERE.md')) and len(light)<600000,'light guide')
     counts={'fixed':0,'open':0,'inconsistent':0}
     for m in (3,9,27):
         for gap in range(1,13):

@@ -72,6 +72,24 @@ wa = X.wrong_acceptance(basis, pl["optimal_designs"][0], 9, lambda x: x[0] * x[0
 w("- risk if the model is wrong (the truth has an extra a² term): %d of %d received words are wrongly accepted (%.1f %%); clean words wrongly accepted: %d\n" % (wa["accepted"], wa["accepted"] + wa["rejected"], 100 * wa["rate"], wa["accepted_clean"]))
 w("Reading: the plan states, before any data, how many observations are needed, which ones, how many errors they survive, and how often a wrong model would slip through. The last number is the one most plans omit. These are standard coding-theory results (ChatGPT's Geometrical Intelligence V, VI and VIII), packaged as one declared procedure.\n")
 
-w("## 6. With an AI\n")
+w("## 6. Ask for what you did not read (0.5.8)\n")
+rq = {"op": "recover", "params": {"depth": 2, "degree": 1, "readings": [[0, 0, 4], [1, 0, 6], [0, 3, 7]], "ask": [[2, 0], [0, 1]]}}
+w("Three readings of an unknown quantity modulo 9, assumed linear in the state: value 4 at (0, 0), 6 at (1, 0) and 7 at (0, 3). Request: `%s`\n" % json.dumps(rq))
+r = run("recover", rq)
+for x in r["answers"]: w("- state %s: %s" % (x["state"], ", ".join("%s %s" % kv for kv in x.items() if kv[0] != "state")))
+w("- %s" % r["meaning"])
+rq["params"]["readings"] += [[2, 0, 1]]
+r = run("recover", rq); w("- with a fourth reading, 1 at (2, 0): %s (%s)\n" % (r["outcome"], r["meaning"]))
+w("Reading: the first asked state is settled. The second is not, because a step of 3 in b shows its coefficient only modulo 3. A reading that contradicts the others is reported, and no value is returned.\n")
+
+w("## 7. Does a certainty survive the step? (0.5.8)\n")
+S9 = [(a, b) for a in range(9) for b in range(9)]
+r = run("transfer", {"op": "transfer", "params": {"kind": "map", "records": [(a + b) % 9 for a, b in S9], "facts": [a for a, b in S9]}})
+w("- is a recoverable from a + b alone, modulo 9? %s; conflicting states %s" % (r["verdict"], [list(S9[i]) for i in r["conflict"]["states"]]))
+Z = [[1, 0], [0, 0]]
+r = run("transfer", {"op": "transfer", "params": {"kind": "channel", "kraus": [[[1, 0], [0, 0]], [[0, 1], [0, 0]]], "P": Z, "Q": Z}})
+w("- a reset to 0: %s; probability preserved on every input: %s\n" % (r["verdict"], r["probability_preserved_on_every_input"]))
+
+w("## 8. With an AI\n")
 w("Attach `navigator/Omega42-Unified-Core.md` and `navigator/Omega42-Unified-PenTOME.md` to a fresh conversation, type **Welcome Navigator**, and ask in ordinary language. Before investigating, the AI should follow ASSIMILATION.md: run the readiness tests if it can execute code, and declare what it can and cannot do in that session. Every substantive answer ends with its mathematical trace.\n")
 print("\n".join(out))

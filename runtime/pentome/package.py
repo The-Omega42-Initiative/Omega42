@@ -20,13 +20,13 @@ RUNTIME_FILES = ["MANIFEST.json", "README.md", "EVALUATION.md", "evaluate.py", "
                  "network_graph_test.py", "adinkra_geometry.py", "adinkra_geometry_test.py", "package.py", "examples.py",
                  "instruments/omegacompletion.py", "instruments/omegageometria.py", "instruments/instruments_selftest.py",
                  "instruments/omegacompletion_ext.py", "instruments/omegageometria_ext.py", "instruments/exceptional_albert.py",
-                 "receipt.py", "receipt_test.py"]
+                 "receipt.py", "receipt_test.py", "recover.py", "recover_test.py", "transfer.py", "transfer_test.py"]
 TOP_DOCS = {"ASSIMILATION.md": "docs/ASSIMILATION.md", "CHANGELOG.md": "docs/CHANGELOG.md", "POTENTIALS.md": "docs/POTENTIALS.md"}
 # instruments that need more than the standard library, with what they need (G2 checks they import nothing else)
 OPTIONAL_DEPS = {"pentome/instruments/omegageometria.py": ["numpy", "scipy", "sympy"]}
 TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
          "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
-         "network_graph_test.py", "adinkra_geometry_test.py", "instruments/instruments_selftest.py", "receipt_test.py"]
+         "network_graph_test.py", "adinkra_geometry_test.py", "instruments/instruments_selftest.py", "receipt_test.py", "recover_test.py", "transfer_test.py"]
 DOC_COMMIT_REF = "d473062b1f7ba398cd565ea60f3d96f78f31457b"   # main at the Rev.452 release (PR #100 to #102); documents are taken from this commit
 DOCS = {"documents/Omega42_Core.md": "ai/Omega42_Core_V335_Rev451.md",
         "documents/Omega42_Companion.md": "ai/Omega42_Companion_V335_Rev451.md",
@@ -39,7 +39,7 @@ EPOCH = (2026, 12, 30, 0, 0, 0)
 # The package version changes whenever the package contents change; the engine version only when the engine does.
 # 0.5-development: published on the website (PR #104, SHA-256 4b81416f...). 0.5.1-development: adds the optional
 # Adinkra graded-geometry operation (ChatGPT, 04f79b7e), not yet published (CB-923).
-PACKAGE_VERSION = "0.5.7-development"   # 0.5.7: detached outer receipt and replay, coverage labels, pair planner, search cost and work limit, build receipt from a clean tree (ChatGPT, 9bb57b9f and R186; CB-946); 0.5.6: wrong_acceptance counts the full Hamming ball; plan validates its inputs (ChatGPT, CB-939); 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923); 0.5.3: self-contained release (CB-924); 0.5.4: instrument extensions (CB-926); 0.5.5: exceptional geometry (CB-930)
+PACKAGE_VERSION = "0.5.8-development"   # 0.5.8: recover (answers from readings), transfer (certainty through a step), one search mode at a time (CB-952). 0.5.7: detached outer receipt and replay, coverage labels, pair planner, search cost and work limit, build receipt from a clean tree (ChatGPT, 9bb57b9f and R186; CB-946); 0.5.6: wrong_acceptance counts the full Hamming ball; plan validates its inputs (ChatGPT, CB-939); 0.5.2: ChatGPT's review of 30 December (9dbc1a87) applied (CB-923); 0.5.3: self-contained release (CB-924); 0.5.4: instrument extensions (CB-926); 0.5.5: exceptional geometry (CB-930)
 LEGACY_TESTS = ["verify_and_test.py", "actual_engine_test.py", "stress_test.py", "strict_gateway_test.py", "native_economy_test.py",
                 "network_geometry_test.py", "network_noise_test.py", "network_excitation_test.py", "network_budget_test.py",
                 "network_graph_test.py"]   # the required tests of a package whose VERSION.json lists none (0.5, the published ZIP)
@@ -72,6 +72,11 @@ everything else runs. No network access is needed or used.
    To keep a receipt for the entire returned JSON: `python3 pentome/evaluate.py receipt < request.json` prints
    {"response", "receipt"}. To check it later: `python3 pentome/evaluate.py replay < {request, response, receipt}` runs
    the request again and compares; pentome/receipt.py states what each digest covers.
+   `investigate` starts from a formula you already have and certifies how few states determine it; it returns no values.
+   To get answers from readings of an unknown quantity use `python3 pentome/evaluate.py recover < request.json`, for example
+   {"op":"recover","params":{"depth":2,"degree":1,"readings":[[0,0,4],[1,0,6],[0,3,7]],"ask":[[2,0],[0,1]]}}
+   Each asked state comes back FIXED or OPEN, and INCONSISTENT readings get no answer (recover.py).
+   `python3 pentome/evaluate.py transfer < request.json` tests whether a certainty survives a map or a quantum channel (transfer.py).
 5. Record every failure, every withheld result and every cost the output reports. Compare against direct modular evaluation
    with matched budgets.
 
@@ -89,6 +94,10 @@ LIMITATIONS = """# Limitations
 
 - Status: %s. It is %s. No outside party has replayed or reviewed it.
 - Scope: the canonical Fibonacci law, depths 1 to 4, exhaustive verification, polynomial observables only.
+- No evidence yet that an AI reasons better with PenTOME than without it. The one matched comparison so far, a pilot of ten
+  tasks (CB-926), ended level, 10 of 10 each. The preregistered trial has not run.
+- `recover` answers under one assumption, that the quantity is an integer polynomial of the state. It reports how many readings
+  tested that assumption; with 0 it was not tested.
 - Engine 0.5-development is the 0.4 engine with the request contract enforced at the source. 0.4 executed a request with an
   unknown mode as DISCOVER (stress case invalid_mode); 0.5 rejects it before the engine runs. 0.4 stays in the package,
   pinned, for comparison.

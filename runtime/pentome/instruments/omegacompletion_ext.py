@@ -109,9 +109,9 @@ def search_cost(basis, m, n_points, radius=None, candidates=None, max_size=None)
     """What a search will visit, before it runs (0.5.7; ChatGPT, R186). With radius: the Hamming ball size
     sum_{r<=radius} C(n,r)(m-1)^r and the words wrong_acceptance visits, m^(b+1) times the ball (b = len(basis)).
     With candidates: the designs plan may test, sum over sizes b..max_size of C(candidates, size), each against m^b
-    coefficient vectors."""
-    if radius is not None and candidates is not None:
-        raise ValueError("choose either radius or candidates, not both")
+    coefficient vectors. One mode at a time: until 0.5.8 a call with both returned the visits of the second only (ChatGPT, CB-951)."""
+    if (radius is None) == (candidates is None):
+        raise ValueError("give radius (a check of received words) or candidates (a choice of designs), one of the two")
     b = len(basis)
     out = {"hypotheses": m ** b}
     if radius is not None:

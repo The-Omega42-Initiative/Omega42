@@ -47,6 +47,23 @@ def seal(t,q):
         need(re.search(r'\b'+key+r':\s*[^\s|]',fields),'missing preflight field '+key)
     checks=check(t,q)
     return {'question':q,'route':'EXTENDED','classic_sha256':hashlib.sha256(t.encode()).hexdigest(),'checks':checks}
+def passages(t):
+    """THE ANSWER with its Takeaway, as the sealed Classic prints them."""
+    i=t.index('┌─ THE ANSWER ─┐'); k=re.search(r'(?m)^\*{0,2}Takeaway:.*$',t[i:])
+    need(k,'no Takeaway in the Classic record')
+    body=t[i:i+k.start()].split('\n',1)[1].strip()
+    return [p.strip() for p in re.split(r'\n\s*\n',body) if p.strip()]+[k.group(0).strip()]
+def bind(version,classic,prior):
+    """A shortened version is VERBATIM (every paragraph of THE ANSWER and the Takeaway, in order) or a marked SUMMARY."""
+    need(seal(classic,prior['question'])==prior,'retained Classic receipt differs')
+    at=0
+    for p in passages(classic):
+        at=version.find(p,at)
+        if at<0:break
+        at+=len(p)
+    else:return {'version':'VERBATIM','classic_sha256':prior['classic_sha256']}
+    need(re.search(r'(?m)^.*SUMMARY of the sealed record:? '+prior['classic_sha256']+r'\b',version),'the version changes THE ANSWER or the Takeaway and is not marked as a SUMMARY of the sealed record with its SHA-256')
+    return {'version':'SUMMARY','classic_sha256':prior['classic_sha256']}
 def pair_response(req):
     q=bridge.parse(req['question'])
     c,proof=fast_pair.pair(q.m,q.a,q.time,q.reading,q.target)
@@ -106,6 +123,9 @@ def main(a):
     elif op=='seal':
         q,file=args
         result=seal(load(file),q)
+    elif op=='bind':
+        version,classic,prior=args
+        result=bind(load(version),load(classic),json.loads(load(prior)))
     elif op=='finish':
         classic,prior,work=args
         print(compose(load(classic),json.loads(load(prior)),json.loads(load(work))),end='');return
