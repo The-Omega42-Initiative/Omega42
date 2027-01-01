@@ -1,0 +1,7 @@
+same observed PROCEED expected under L-414 PROCEED
+stale observed PROCEED expected under L-414 HALT
+direct pointer parsed as as printed above (L-512)
+two Fibonacci readings recover 81/81, second alone loses the first
+Bell agreement one-way, all-state statistics (True, True)
+Bell zero one-way, all-state statistics (False, False)
+reset one-way, all-state statistics (True, False)
