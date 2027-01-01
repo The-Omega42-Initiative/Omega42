@@ -1,0 +1,11 @@
+{
+  "question": "The Quantum Measurement Problem and the Wigner's Friend Paradox: The unitary evolution of a closed quantum system is governed by the Schrödinger equation $i\\hbar \\frac{\\partial}{\\partial t}|\\Psi\\rangle = \\hat{H}|\\Psi\\rangle$, which is linear, deterministic, and preserves information. However, upon measurement, the state appears to undergo a non-unitary, probabilistic collapse $|\\Psi\\rangle \\to |a_n\\rangle$ with probability $P_n = |\\langle a_n | \\Psi \\rangle|^2$. The structural anomaly is crystallized in Wigner’s Friend: an observer $F$ inside a sealed laboratory measures a qubit initially in superposition $\\frac{1}{\\sqrt{2}}(|0\\rangle + |1\\rangle)$, obtaining a definite outcome (e.g., $|0\\rangle_F$). From $F$'s perspective, collapse has occurred at time $t_1$. However, an external super-observer $W$ describes the entire laboratory (including $F$) as a coherent superposition $\\frac{1}{\\sqrt{2}}(|0\\rangle_S|0\\rangle_F + |1\\rangle_S|1\\rangle_F)$ evolving unitarily under $\\hat{H}_{lab}$. At a later time $t_2 > t_1$, $W$ can perform an interference measurement in the Bell basis $\\{|\\Phi^\\pm\\rangle, |\\Psi^\\pm\\rangle\\}$ on the joint system-lab state, verifying that no collapse occurred from $W$'s frame. The Frauchiger-Renner theorem (2018) formalizes this contradiction, proving that no single-world interpretation can simultaneously satisfy three assumptions: (Q) quantum mechanics applies universally to all systems including observers, (C) different observers’ predictions are consistent with each other, and (S) measurements yield single, definite outcomes. Since experiments confirm (Q) to extraordinary precision ($>10^{-15}$ relative accuracy in atomic spectroscopy), either objective reality is observer-dependent (violating C), or definite outcomes do not exist universally (violating S), leaving the ontological status of the wavefunction and the physical mechanism of measurement structurally unresolved.",
+  "route": "EXTENDED",
+  "classic_sha256": "9951cd11f8bdabc8e2514d2ad40e0bde50426218e279302ccc2ceb20ec8ab936",
+  "checks": [
+    "A1 anchor",
+    "A2 arms",
+    "A3 format",
+    "A4 layer 1"
+  ]
+}
