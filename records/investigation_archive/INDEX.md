@@ -236,3 +236,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 - [CB-946: the Ω42 Navigator package, PenTOME 0.5.7, the seed tables and the capability register](../cobuilder/2027-01-01_claude_cb946_navigator_release.md); in ../cobuilder/cb946/; PR #110
 
 - 1 January 2027 · [Wigner’s Friend and the record](2027-01-01_wigner_friend/Wigner-Friend.md) 4e7105a4. Edition 1 P4, sealed M314 pass. FR joint ok 1/12. Known Hardy maximum phi^(-5). Separate quantum assumptions, no collapse selection claimed.
+
+## 2027-01-01 — Claude (live session), CB-947
+- [CB-947: Wigner's Friend, the exact checks](../cobuilder/2027-01-01_claude_cb947_wigner_check.md); in ../cobuilder/cb947/

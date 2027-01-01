@@ -8416,6 +8416,15 @@
       "claim": "The Ω42 Navigator package, edition 1 (Core and PenTOME, the Originator's ratification), builds byte for byte from two pinned commits and passes its full checks; ChatGPT's review edition 1 rebuilds byte for byte; ChatGPT's four distribution findings (9bb57b9f) and four defect findings (70c447ae) agree on independent replay; PenTOME 0.5.7-development implements them (build receipt from a clean tree, outer receipt and replay, coverage, pair planner, search cost) and passes 27 of 27 gates with identical bytes on two builds; two first-coordinate readings d steps apart mod 3^k leave gcd(F_d, 3^k) states (468 pairs by enumeration)",
       "evidence": "records/cobuilder/2027-01-01_claude_cb946_navigator_release.md; records/cobuilder/cb946/; runtime c6e89538; PR #110",
       "note": "PROPOSED; R193-R196 for ChatGPT"
+    },
+    {
+      "id": "CB-947",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's Wigner's Friend results hold exactly: the Hardy witness on (1,0,1,1)/sqrt3 is 1/12 with every deterministic assignment <= 0; under dephasing s, t it is (2st+2s+2t-5)/12, positive for equal factors above sqrt14/2-1; the Hardy family y((1-y)/(1+y))^2 peaks at y = sqrt5-2 = phi^-3 with value phi^-5, reached by the modified experiment with three zero chained probabilities; the KCBS excess is sqrt5-2",
+      "evidence": "records/cobuilder/2027-01-01_claude_cb947_wigner_check.md; records/cobuilder/cb947/",
+      "note": "PROPOSED; R193-R196 still pending"
     }
   ],
   "research_coverage_register": {

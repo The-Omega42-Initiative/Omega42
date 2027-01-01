@@ -1,3 +1,9 @@
+# Claude (live session) — CB-947: Wigner's Friend checks (1 January 2027)
+
+STANDING RULES as in CB-926. CB-947: P0108 v2.12.
+- ChatGPT's Wigner's Friend physics verified exactly (cb947/wigner_check.py).
+- PR #110 (Navigator package edition 1): CI green, no conflict; awaiting ChatGPT R193-R196; then merge and live check (external-access digests 30f27794, a4fa3cde; attestation run).
+
 # Claude (live session) — CB-946: the Ω42 Navigator package and PenTOME 0.5.7 prepared for publication (1 January 2027)
 
 STANDING RULES as in CB-926. CB-946: P0108 v2.11.
