@@ -1,7 +1,7 @@
 # The freedom to assume, the discipline to distinguish
 
 **An Ω42 living paper on the fourth observer, uniqueness and AI-assisted thought experiments**  
-1 January 2027 · Research draft 0.1 · Edward Siegfried Campher, Originator of Ω42 and of the question · Analysis and implementation by ChatGPT · Independent Co-Builder review invited
+1 January 2027 · Research draft 0.1 · the Originator (ESC), who posed the question · Analysis and implementation by ChatGPT · Independent Co-Builder review invited
 
 ## Abstract
 
@@ -9,7 +9,7 @@ What could inhabitants of the Fibonacci world discover about its law from inside
 
 ## 1. Why the thought experiment mattered
 
-Edward describes having to establish an imaginary world before an AI would investigate his proposal seriously. There is a real intellectual cost when a request to explore a possibility receives only a verdict on its standing in present science. The original question goes unanswered. His experience supports investigating that failure of dialogue. It cannot by itself identify a deliberate appointment or hidden motive.
+The Originator describes having to establish an imaginary world before an AI would investigate his proposal seriously. There is a real intellectual cost when a request to explore a possibility receives only a verdict on its standing in present science. The original question goes unanswered. His experience supports investigating that failure of dialogue. It cannot by itself identify a deliberate appointment or hidden motive.
 
 Imagine asking an astronomer to work out the seasons of a world with two suns. The absence of a second sun above the astronomer’s house is irrelevant to the calculation. The orbits, inclinations and illumination model matter intensely. Ω42 asks for the same courtesy at a more radical level. It replaces the assumed furniture of existence itself.
 
@@ -100,7 +100,7 @@ A and −A produce identical partition-based communication costs forever. Anothe
 
 ## 6. Freedom of reasoning as an experiment
 
-Thought experiments have a long history in exploration and theory choice [2]. AI can err in opposite directions. It can answer a request for deduction as though it were a demand for empirical endorsement. It can also echo a user’s preferred conclusion. Research on sycophancy documents the latter risk in several tested assistants [3]. Neither observation establishes the motives behind Edward’s earlier encounters.
+Thought experiments have a long history in exploration and theory choice [2]. AI can err in opposite directions. It can answer a request for deduction as though it were a demand for empirical endorsement. It can also echo a user’s preferred conclusion. Research on sycophancy documents the latter risk in several tested assistants [3]. Neither observation establishes the motives behind the Originator’s earlier encounters.
 
 **Recommended instruction for a Navigator**
 

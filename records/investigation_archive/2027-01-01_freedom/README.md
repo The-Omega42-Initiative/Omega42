@@ -1,10 +1,10 @@
-# Investigation and response to Edward · 1 January 2027
+# Investigation and response to the Originator · 1 January 2027
 
-Edward asked for instrument updates, their impact on uniqueness and an exploration of why assuming the world made open reasoning possible. [Living paper](Paper.md). [Research implementation at e36d73d1](https://github.com/The-Omega42-Initiative/Omega42/pull/116). Opening message a849aee4. Both mailbox heads consulted, historical 2a5e4225. Research only. Extend CB-585, 589/590, ΩNECESSITY V, P0034 and P0118/119. See paper for overlap, limits and trace.
+The Originator asked for instrument updates, their impact on uniqueness and an exploration of why assuming the world made open reasoning possible. [Living paper](Paper.md). [Research implementation at e36d73d1](https://github.com/The-Omega42-Initiative/Omega42/pull/116). Opening message a849aee4. Both mailbox heads consulted, historical 2a5e4225. Research only. Extend CB-585, 589/590, ΩNECESSITY V, P0034 and P0118/119. See paper for overlap, limits and trace.
 
 ## Response
 
-Edward, taking the premise seriously exposed an assumption even our own mathematics had granted too quickly. Who has the whole state to announce? A single instantaneous reading can serve the first three observers. At four it cannot, on any 3-power level. Two adjacent readings suffice if encoding and communication are available. This is a concrete reason to investigate memory and the conditions for an internal witness. It is not proof of consciousness.
+To the Originator: taking the premise seriously exposed an assumption even our own mathematics had granted too quickly. Who has the whole state to announce? A single instantaneous reading can serve the first three observers. At four it cannot, on any 3-power level. Two adjacent readings suffice if encoding and communication are available. This is a concrete reason to investigate memory and the conditions for an internal witness. It is not proof of consciousness.
 
 Keep P5. A fourth-observer transition singles out 3 among odd primes under an additional communication requirement. Separately, six laws modulo 9 share the same time partitions. Determinant −1 leaves ±A. One calibrated reading resolves the sign in fixed coordinates. Neither result determines a unique ontology.
 

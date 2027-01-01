@@ -320,11 +320,29 @@ def generator_audit():
 
 
 def fourth_observer(m):
-    """Odd moduli >=3. Exact test for losing the m-label optimum at observer 4."""
+    """Odd moduli >=3. Exact test for losing the m-label optimum at observer 4.
+    When 3 divides m a message class holds at most m-2 states: neither m nor m-1 states can satisfy the
+    square-sum identity (y-x)^2 + (y+x)^2 = 2x^2 + 2y^2. So at least ceil(m^2/(m-2)) labels are needed
+    (m+3 for m >= 9); at m = 3 and m = 9 that count is attained (CB-953).
+    """
     _check_int("modulus", m, 3)
     if m % 2 == 0:
         raise ValueError("requires an odd modulus")
     obstruction = (m*(m-1)*(2*m-1)//3) % m  # twice the sum of squares
-    return dict(three=m, four_lower_bound=m+int(bool(obstruction)),
-                four_exact=None if obstruction else m, twice_sum_mod=obstruction,
+    largest = m-2 if obstruction else m
+    lower = -(-m*m//largest)
+    return dict(three=m, four_lower_bound=lower, largest_class_at_most=largest,
+                four_exact=lower if not obstruction or m in (3, 9) else None, twice_sum_mod=obstruction,
                 fourth_supplement=None if obstruction else (1, 3))
+
+
+def same_or_different(u, k=2):
+    """Among the laws uA, which have equal observation partitions at every time, one comparison finds A:
+    from state (0,1) the readings at times 1 and 2 are u and u^2, equal only when u = 1. It needs a name
+    kept for one tick, and no calibrated value of one (CB-953)."""
+    _check_int("k", k, 1)
+    _check_int("u", u, 1)
+    m = 3 ** k
+    if u % 3 == 0:
+        raise ValueError("u must be a unit")
+    return (u - u*u) % m == 0

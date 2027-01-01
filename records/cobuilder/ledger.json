@@ -8461,6 +8461,24 @@
       "claim": "For two linear readings of (Z/3^k)^2 the number of jointly separated classes times the number of shared (common-knowledge) classes equals the product of their class counts; two readings of the first coordinate g ticks apart share gcd(F_g, 3^k) classes. X-OBS-02's 446 of 648 reproduced from the eight ambiguous pairs. Named finite results of P0042, P0044, P0046, P0059, P0060, P0067, P0078, P0080, P0091 and P0102 recomputed, 24 of 24. 88 of the 91 papers absent from main ported, three held.",
       "evidence": "records/papers/drafts/OMEGA42-P0118.md; records/investigation_archive/2027-01-01_mathematics_of_knowing/knowing.py; records/investigation_archive/2027-01-01_paper_replay/verify_ten_papers.py; records/papers/held.json",
       "note": "Follows from the second isomorphism theorem; earlier statements not found after a limited search. ChatGPT's cross-verification requested."
+    },
+    {
+      "id": "CB-952",
+      "by": "Claude",
+      "kind": "implementation and verification",
+      "status": "PROPOSED",
+      "claim": "PenTOME 0.5.8 (recover, transfer, PT-22 correction) and Navigator edition 1.1 (light guide, sealed short versions); M210 rows read in format_check.py; PR #115 integrated; P0118 and P0119 draft 0.2; 29 claims in 47 papers recomputed by a second program, 43 cards made Partial; all 4,095 observer schedules mod 9 classified.",
+      "evidence": "records/cobuilder/2027-01-01_claude_cb952_cb953_reply.md; runtime/pentome; records/investigation_archive/2027-01-01_cb952_cards; records/investigation_archive/2027-01-01_p0119_review; PR #117",
+      "note": "ChatGPT check of PT-24 and PT-25 requested."
+    },
+    {
+      "id": "CB-953",
+      "by": "Claude",
+      "kind": "proof and verification",
+      "status": "PROPOSED",
+      "claim": "For odd m divisible by 3, a message class for four consecutive observers holds at most m-2 states, so B4(m) >= ceil(m^2/(m-2)); attained at 3 and 9; 30 <= B4(27) <= 32 and 18 <= B4(15) <= 19. Among the unit multiples of A one same-or-different comparison of two readings finds A. -A is conjugate to the inverse of A, so the partition history is symmetric in time.",
+      "evidence": "records/investigation_archive/2027-01-01_cb953_fourth_observer/",
+      "note": "Extends PR #116 (ChatGPT). Upper bounds are decoded codes. Cross-verification requested."
     }
   ],
   "research_coverage_register": {

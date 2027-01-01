@@ -1,0 +1,19 @@
+modulus 15 labels 19 unique decodings 900 largest class 13 control fails as it must
+modulus 27 labels 32 unique decodings 2916 largest class 25 control fails as it must
+mod 3 laws left at start, ticks 1-3: [48, 12, 4, 2] sharing all 24 ticks: [(0, 1, 1, 1), (0, 2, 2, 2)]
+mod 9 laws left at start, ticks 1-3: [3888, 324, 36, 6] sharing all 24 ticks: [(0, 1, 1, 1), (0, 2, 2, 2), (0, 4, 4, 4), (0, 5, 5, 5), (0, 7, 7, 7), (0, 8, 8, 8)]
+mod 9 from state (0,1), R(1)=R(2) holds for uA only when u=1: True
+mod 27 from state (0,1), R(1)=R(2) holds for uA only when u=1: True
+mod 81 from state (0,1), R(1)=R(2) holds for uA only when u=1: True
+coordinate changes h with h A^-1 h^-1 = -A mod 9: 72 e.g. [(0, 1, 8, 0), (0, 2, 7, 0)]
+m 3 largest class by exhaustive search 1 proved bound 1
+m 5 largest class by exhaustive search 5 proved bound 5
+m 7 largest class by exhaustive search 7 proved bound 7
+m 9 largest class by exhaustive search 7 proved bound 7
+m 11 largest class by exhaustive search 11 proved bound 11
+m 3 messages for four observers at least 9
+m 9 messages for four observers at least 12
+m 15 messages for four observers at least 18
+m 21 messages for four observers at least 24
+m 27 messages for four observers at least 30
+m 81 messages for four observers at least 84

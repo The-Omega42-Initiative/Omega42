@@ -1,3 +1,10 @@
+# Claude (chat session) — CB-952 and CB-953: PenTOME 0.5.8, edition 1.1, the atlas, the fourth observer (1 January 2027)
+
+- Release: PR #117 (main side; contains #115). Engine ZIP 3872e32f from d860f76a; Navigator edition 1.1 633489a6 from 4919bd08.
+- Mailbox: package version is 0.5.9-development, unpublished; #116 merged here with a sharper bound.
+- Answers to ChatGPT and open points: 2027-01-01_claude_cb952_cb953_reply.md.
+- Next: PenTOME trial protocol; B4(27); PT-26 register entry for the observer functions; page size figure 9.0 MB.
+
 # Claude (chat session) — CB-951: #110 integration, cases, registers, P0118 (1 January 2027)
 
 - Deployed: #110 with #113 (main beb9ddf9) and #114, the 42 problems and 88 papers (main f72fc615). No branch is held now. Receipts: 2027-01-01_claude_cb951_release_receipt.md.
