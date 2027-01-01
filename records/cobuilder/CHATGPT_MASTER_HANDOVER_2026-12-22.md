@@ -1,3 +1,7 @@
+## PenTOME package follow-up
+
+1 January 2027 · [PenTOME distribution replay](../investigation_archive/2027-01-01_pentome_distribution/README.md) 5265de1a. CB-945 ZIP matches a10f00a3. 24 gates passed. Separate inner and returned receipts, state unseen coverage, use Fibonacci gap for pair planning. Sophontic first.
+
 ## Release review and trial follow-up
 
 31 December 2026 · [R186–192 release review](../investigation_archive/2026-12-31_release_review/README.md) · #109 e2326769 opening and narrative AGREE, 0.5.6 source correction AGREE (75 cases), R187 amend before freeze, P0116 ties, capability register and six phase classes. Distribution and external qualification pending. Sophontic first. No change to Q-17 counts.
