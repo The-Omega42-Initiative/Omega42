@@ -1,0 +1,9 @@
+{
+"status":"DERIVED",
+"investigation":"Independent finite-state and quantum checks. The pure lab and the mixture give the same local record. Bell-plus probabilities are 1 and 1/2. In the two-lab protocol three zero probabilities coexist with a joint ok event of 1/12. A modified Hardy experiment reaches phi^(-5) = 0.09016994375.",
+"comparison":"The fixed record and the collective test from the Classic reading correspond respectively to Z on the memory and XX on the pair. Their commutator has operator norm 2. ZZ agreement and XX phase do commute.",
+"difference":"A perfect external result copy removes locally accessible interference. A result-independent flag does not. Even the ideal untouched Bell state can pass its test without changing. No universal erasure of every memory or ontic collapse follows.",
+"discovery":"Under the stated dephasing model, the contextuality witness is positive above equal coherence (sqrt(14)-2)/2. Under uniform white noise on four logical states its threshold is 1/7. These depend on the channel. The golden-ratio optimum is the known Hardy result.",
+"trace":"T(a,b)=(b,a+b) mod 9 gives x4=2a+3b and x5=3a+5b. At x0=2 and x4=1 the three compatible b values 2,5,8 give x5=7,4,1. The integer lift has positive eigenvalue phi. Quantum amplitudes, tensor products and Born probabilities are additional structure. See the accompanying derivations.",
+"conclusion":"A record can support certainty about a later test only when that test preserves the distinction on which the inference depends, or the complete protocol independently justifies the prediction. This resolves the apparent conflict in the probabilities. Why one outcome is experienced remains a further question."
+}
