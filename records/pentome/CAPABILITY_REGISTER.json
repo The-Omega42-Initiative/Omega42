@@ -366,12 +366,14 @@
    "level": "Q3",
    "evidence": [
     "ChatGPT papers_voice §4",
-    "CB-939 independent count: 2,592 of 46,656 cases"
+    "CB-939 independent count: 2,592 of 46,656 cases",
+    "CB-946 challenge (R189): 3,666 verdicts agree with an independent enumerator, including repeated and conflicting readings; 16 of 19 out-of-scope inputs refused, 3 malformed containers raise TypeError or AttributeError, none answered"
    ],
    "advantage": "",
    "limitations": [
     "a bounded prototype, separate from package availability: not in the package",
-    "noiseless; small finite models"
+    "noiseless; small finite models",
+    "needs a type check at entry so that every malformed request is refused the same way"
    ],
    "opportunities": [
     "next development build"
@@ -382,8 +384,8 @@
    "level_name": "cross-verified",
    "owner": "ChatGPT",
    "independent_checker": "Claude",
-   "tested_revision": "ChatGPT prototype of 31 December (papers_voice)",
-   "replay": "python3 target_check.py (ChatGPT prototype)",
+   "tested_revision": "ChatGPT prototype eb1580b9 (papers_voice)",
+   "replay": "python3 target_check.py (ChatGPT prototype); records/cobuilder/cb946/pt12_challenge.py",
    "failure_example": "readings 2 and 1 reported as a unique state; three states, (2,2), (2,5), (2,8), remain"
   },
   {

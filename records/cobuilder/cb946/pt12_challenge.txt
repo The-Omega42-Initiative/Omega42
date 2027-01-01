@@ -1,0 +1,5 @@
+verdicts checked against the enumerator: 3666 | disagreements: 0
+out-of-scope inputs refused with ValueError: 16 of 19
+  NOT A CLEAN REFUSAL ('TypeError', {0: 1}, 'state', {})
+  NOT A CLEAN REFUSAL ('AttributeError', [(0, 1)], 'state', [])
+  NOT A CLEAN REFUSAL ('TypeError', None, 'state', {})
