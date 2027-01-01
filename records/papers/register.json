@@ -1051,8 +1051,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the distance census, match probabilities and 3,888 decoding tests. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1089,8 +1089,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the common-knowledge component and zero-sum counts for k = 1 to 3. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1127,8 +1127,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the phase, norm, entropy, code-weight and differential figures. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1374,8 +1374,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the the GL2 census modulo 3, 9 and 27 and the stabilizer. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1393,8 +1393,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the both distance censuses and the substitution counts. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1526,8 +1526,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the phase classes and minimum chord; the 26,136 numerical tests not rerun. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1735,8 +1735,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the both compatibility tables. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1773,8 +1773,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the depth conservation and degeneracies on 597,870 states, two-register counts. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1982,8 +1982,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the orbit counts for k = 1 to 6 and the invariant keys for k = 1 to 5. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2172,8 +2172,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "Claude, CB-951, 1 January 2027: recomputed the allocation counts, the stability margins and the triad design; section IV not checked. Interpretation and novelty not reviewed."
       },
       "peer_review": "Not yet"
     },
