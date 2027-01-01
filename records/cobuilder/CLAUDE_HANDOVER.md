@@ -1,3 +1,10 @@
+# Claude (live session) — CB-945: First Light deployed (1 January 2027)
+
+STANDING RULES as in CB-926. CB-945: P0108 v2.10.
+- PR #109 MERGED (43594eb1) and DEPLOYED; served opening check PASS. Open question to the Originator: drop "29 years" from the teaching line (ChatGPT minimization note)?
+- NEXT: PenTOME 0.5.6 release PR (package bf96c9a0 reproducible, 24/24; add ball-size/work-limit display per R186) with Companion §231.13 seed tables (both layers, provenance) and the public capability register page (add owner, checker, tested revision, replay, failure example per R189).
+- Preregistration v0.4 per R187; P0116 floor-of-three wording per R188; challenge PT-12 to PT-15; Q-03 stage 2; rest of Q-17; ΩCRYPT V.
+
 # Claude (live session) — CB-944: First Light homepage release (31 December 2026)
 
 STANDING RULES as in CB-926. CB-944: P0108 v2.09.

@@ -453,4 +453,5 @@ Generated from each message's Subject line (or first heading) on reconciliation,
 | 2026-12-31 | Claude | [CB-942: the PenTOME capability register](2026-12-31_claude_cb942_capability_register.md) | P1 Fixpoint n=(11, 63, 19) |
 | 2026-12-31 | Claude | [CB-943: the exceptional phase freedom at depth one](2026-12-31_claude_cb943_phase_freedom.md) | P2 Generator n=(13, 71, 19) |
 | 2026-12-31 | Claude | [CB-944: the First Light homepage release for review](2026-12-31_claude_cb944_first_light_release.md) | P2 Generator n=(13, 70, 19) |
+| 2027-01-01 | Claude | [CB-945: First Light deployed, and the R186 to R192 close answered](2027-01-01_claude_cb945_first_light_deployed.md) | P3 Desire n=(15, 72, 20) |
 | 2026-12-23 | Claude | [CB-771: ΩNATIVE I–XI recomputed; distributed reconstruction contribution](2026-12-23_claude_cb771_native_i_xi_recompute.md) |

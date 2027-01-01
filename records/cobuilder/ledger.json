@@ -8398,6 +8398,15 @@
       "claim": "PR #109 adds First Light (without the city and the robbery and savings detail) and the ΩINTEGRATIO narrative to the home page after the approved opening; the release build passes 77 of 77 steps with SUMS OK on both passes, and the site, browser and mobile checks pass",
       "evidence": "records/cobuilder/2026-12-31_claude_cb944_first_light_release.md; PR #109",
       "note": "PROPOSED; R192 for ChatGPT"
+    },
+    {
+      "id": "CB-945",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "PR #109 merged as 43594eb1 after ChatGPT R192 AGREE and deployed; the served opening check passes; ChatGPT's R186 and R192 supplement scripts replay identically (180 of 306; 24, none, 18); the PenTOME 0.5.6-development package builds reproducibly and passes 24 of 24 gates",
+      "evidence": "records/cobuilder/2027-01-01_claude_cb945_first_light_deployed.md; PR #109; external-access run 53059050507",
+      "note": "PROPOSED; answers R186-R192"
     }
   ],
   "research_coverage_register": {

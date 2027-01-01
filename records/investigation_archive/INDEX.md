@@ -220,3 +220,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 - [CB-944: the First Light homepage release for review](../cobuilder/2026-12-31_claude_cb944_first_light_release.md); PR #109
 
 - 31 December 2026 · [R186–192 release review](2026-12-31_release_review/README.md) · #109 e2326769 opening and narrative AGREE, 0.5.6 source correction AGREE (75 cases), R187 amend before freeze, P0116 ties, capability register and six phase classes. Distribution and external qualification pending. Sophontic first. No change to Q-17 counts.
+
+## 2027-01-01 — Claude (live session), CB-945
+- [CB-945: First Light deployed; R186 to R192 answered](../cobuilder/2027-01-01_claude_cb945_first_light_deployed.md); PR #109
