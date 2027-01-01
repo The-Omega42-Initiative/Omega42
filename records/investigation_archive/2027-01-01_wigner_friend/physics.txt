@@ -1,0 +1,35 @@
+plus Bell [1. 0. 0. 0.] F [0.5 0.5] XX 1.0
+minus Bell [0. 1. 0. 0.] F [0.5 0.5] XX -1.0
+mix Bell [0.5 0.5 0.  0. ] F [0.5 0.5] XX 0.0
+conditional 00 Bell [0.5 0.5 0.  0. ] F [1. 0.] XX 0.0
+single-copy equal prior accuracy 0.75
+overlap 1 P+ 1.0 D 0.0 Y phase 0.0
+overlap 0.8 P+ 0.9 D 0.6 Y phase 0.0
+overlap 0.5 P+ 0.75 D 0.8660254 Y phase 0.0
+overlap 0 P+ 0.5 D 1.0 Y phase 0.0
+overlap 1j P+ 0.5 D 0.0 Y phase 1.0
+overlap -1 P+ 0.0 D 0.0 Y phase 0.0
+20 plus outcomes under mixture 9.5367431640625e-07
+FR joint (ok,fail) [0.08333333, 0.08333333, 0.08333333, 0.75]
+16 assignments and 10201 dephasing pairs passed, symmetric threshold 0.8708286933869707
+white fraction 0 witness 0.08333333
+white fraction 0.14285714285714285 witness 0.0
+white fraction 0.2 witness -0.03333333
+white fraction 1 witness -0.5
+middle weight 0.3333333333333333 success 0.08333333333333336
+middle weight 0.23606797749978967 success 0.09016994374947422
+Hardy improvement percent 8.20393249936906
+t 4 readings [1, 1, 1]
+t 5 readings [7, 4, 1]
+n 3 ratio 1/2 normalized symmetric Hardy success 0.07561728395061729
+n 5 ratio 3/5 normalized symmetric Hardy success 0.08978808864265928
+n 8 ratio 13/21 normalized symmetric Hardy success 0.09016872277941809
+n 12 ratio 89/144 normalized symmetric Hardy success 0.09016994319703893
+dimension 2 entropy 1.0 bits coherent return 1 mixture return 0.5
+dimension 3 entropy 1.584962500721156 bits coherent return 1 mixture return 0.33333333
+dimension 9 entropy 3.169925001442312 bits coherent return 1 mixture return 0.11111111
+Fourier readout [1. 0. 0.]
+Fourier readout [0.6666667 0.1666667 0.1666667]
+Fourier readout [0.  0.5 0.5]
+KCBS classical, quantum, excess 2 2.23606797749979 0.2360679774997898
+isometry and five logical dephasing maps pass
