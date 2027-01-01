@@ -37,6 +37,20 @@ chk = R.check(req, res, rec, rerun=G.execute)
 gate("replay: executing the request again gives the same receipt", chk["verdict"] == "MATCH", json.dumps(chk))
 bad = R.check(req, dict(res, outcome="WITHHELD"), rec, rerun=G.execute)
 gate("replay: an altered result is reported MISMATCH", bad["verdict"] == "MISMATCH" and not bad["returned"])
+mal = []
+for resp, rc in ((dict(res, trace=None), rec), (dict(res, engine=None), rec), (dict(res, engine={"x": 1}), rec), (res, {}), (res, None),
+                 (None, rec), ("text", rec), (dict(res, trace="x"), rec)):
+    try:
+        mal.append(R.check(req, resp, rc)["verdict"] == "MISMATCH")
+    except Exception as ex:
+        mal.append(False); print("raised", type(ex).__name__)
+gate("malformed results and receipts give MISMATCH, never an exception (8 cases; ChatGPT, 70c447ae)", all(mal), "%d/8" % sum(mal))
+words = "Under the Fibonacci rule modulo 9, readings 2 at step 0 and 1 at step 4 fix the state mod 3 as (2, 2)."
+recw = R.outer_receipt(req, res, wording=words)
+gate("the wording is bound to the receipt: the same text matches, changed text or missing text does not",
+     R.check(req, res, recw, wording=words)["verdict"] == "MATCH" and R.check(req, res, recw, wording=words.replace("(2, 2)", "(2, 5)"))["verdict"] == "MISMATCH"
+     and R.check(req, res, recw)["verdict"] == "MISMATCH" and R.check(req, res, rec, wording=words)["verdict"] == "MISMATCH"
+     and R.check(req, res, recw, wording=7)["verdict"] == "MISMATCH")
 try:
     R.canonical({"x": float("nan")}); nan_ok = False
 except ValueError:

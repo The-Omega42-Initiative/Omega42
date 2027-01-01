@@ -40,12 +40,18 @@ def main():
   except ValueError as e:
    print(json.dumps({"execution":"NOT COMPUTED","error":str(e)}));return
   if sys.argv[1]=="receipt":
+   # stdin: a request, or {"request": ..., "wording": "plain-language text shown with the result"}
+   wording=None
+   if type(data) is dict and set(data)=={"request","wording"}:
+    data,wording=data["request"],data["wording"]
+    if type(wording) is not str:
+     print(json.dumps({"execution":"NOT COMPUTED","error":"wording must be text"}));return
    response=execute(data)
-   print(json.dumps({"response":response,"receipt":R.outer_receipt(data,response)}))
+   print(json.dumps({"response":response,"receipt":R.outer_receipt(data,response,wording=wording)}))
   else:
-   if type(data) is not dict or set(data)!={"request","response","receipt"}:
-    print(json.dumps({"execution":"NOT COMPUTED","error":"replay needs {request, response, receipt}"}));return
-   res=R.check(data["request"],data["response"],data["receipt"],rerun=execute)
+   if type(data) is not dict or not {"request","response","receipt"}<=set(data)<={"request","response","receipt","wording"}:
+    print(json.dumps({"execution":"NOT COMPUTED","error":"replay needs {request, response, receipt[, wording]}"}));return
+   res=R.check(data["request"],data["response"],data["receipt"],rerun=execute,wording=data.get("wording"))
    print(json.dumps(res))
    if res["verdict"]!="MATCH": raise SystemExit(1)
  else: raise SystemExit("Usage: python evaluate.py selftest | investigate < request.json | adinkra < request.json\n"

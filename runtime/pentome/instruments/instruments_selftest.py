@@ -95,6 +95,27 @@ for _k in (1, 2):
 check("omegacompletion_ext", "pair readings leave gcd(F_d, 3^k) states and fix the state mod 3^j exactly when 3^j divides 3^k/g (enumeration, k <= 2; ChatGPT 9bb57b9f)", _agree)
 check("omegacompletion_ext", "readings at times 0 and 4 leave 3 states at every depth 1..4; adding time 5 completes (next_reading picks 5)",
       all(X.fibonacci_pair(0, 4, k)["survivors"] == 3 and X.next_reading(0, [4, 5], k, k)["time"] == 5 for k in range(1, 5)))
+_rej = 0
+for _args in [(0, [4], 2, False), (0, [], 2, 3), (-1, [], 0, 0), (0, [4.0], 2, 1), (0, None, 2, 1), (0, [4], 0, 0)]:
+    try:
+        X.next_reading(*_args)
+    except ValueError:
+        _rej += 1
+def _first(a, b, t, m):
+    for _ in range(t):
+        a, b = b, (a + b) % m
+    return a
+from collections import Counter as _Counter
+_cons = True
+for _k in (1, 2):
+    _m = 3 ** _k
+    for _t1 in range(0, 4):
+        for _t2 in range(_t1 + 1, 7):
+            _seen = _Counter((_first(a, b, _t1, _m), _first(a, b, _t2, _m)) for a in range(_m) for b in range(_m))
+            _cons &= all(X.fibonacci_pair(_t1, _t2, _k, readings=(v1, v2))["survivors"] == _seen.get((v1, v2), 0)
+                         for v1 in range(_m) for v2 in range(_m))
+check("omegacompletion_ext", "next_reading refuses 6 invalid requests before any early answer; fibonacci_pair checks the readings and reports 0 survivors when inconsistent (enumeration, k <= 2; ChatGPT, 70c447ae)",
+      _rej == 6 and _cons and X.fibonacci_pair(0, 4, 2, 1, readings=(2, 2))["survivors"] == 0 and X.fibonacci_pair(0, 4, 2, 1, readings=(2, 1))["survivors"] == 3)
 t = GX.cyclic_turnpike((0, 5, 8, 12, 18), 24)
 check("omegageometria_ext", "the native set S is the only 5-set with its overlap profile, up to rotation and reflection", t["sets"] == 48 and len(t["classes_up_to_rotation"]) == 2 and len(t["classes_up_to_rotation_and_reflection"]) == 1, t["sets"])
 

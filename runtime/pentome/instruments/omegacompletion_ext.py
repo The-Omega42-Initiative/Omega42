@@ -188,24 +188,38 @@ def fibonacci_value(t):
     return a
 
 
-def fibonacci_pair(t1, t2, k, j=None):
+def _check_int(name, v, lo=None, hi=None):
+    if type(v) is not int or (lo is not None and v < lo) or (hi is not None and v > hi):
+        raise ValueError("%s must be an integer%s" % (name, "" if lo is None else " in %s..%s" % (lo, "" if hi is None else hi)))
+
+
+def fibonacci_pair(t1, t2, k, j=None, readings=None):
     """Two first-coordinate readings of T^t(a, b), T(a, b) = (b, a + b) mod m = 3^k, at times t1 < t2 (0.5.7; ChatGPT,
     9bb57b9f item 4, from the linear frames here and ΩCOMPLETION VII). T is invertible, so shift t1 to 0: the first reading
     fixes a and the second fixes F_d b mod m, d = t2 - t1. With g = gcd(F_d, m), consistent readings leave exactly g states
     and any other pair of readings none; the reduction mod 3^j is determined exactly when 3^j divides m / g.
+    With readings = (v1, v2), the observed values (0.5.7; ChatGPT, 70c447ae): the pair is first checked for consistency,
+    v2 - F_(d-1) v1 divisible by g, and an inconsistent pair reports 0 survivors.
     Noiseless first-coordinate pairs only; use linear_frame_resolution for other designs."""
-    for v in (t1, t2, k):
-        if type(v) is not int:
-            raise ValueError("times and depth must be integers")
-    if not (0 <= t1 < t2) or k < 1:
-        raise ValueError("need 0 <= t1 < t2 and k >= 1")
-    m = 3 ** k
-    g = gcd(fibonacci_value(t2 - t1), m)
-    out = {"modulus": m, "lag": t2 - t1, "survivors": g, "complete": g == 1}
+    _check_int("t1", t1, 0); _check_int("t2", t2, 0); _check_int("k", k, 1)
+    if not t1 < t2:
+        raise ValueError("need t1 < t2")
     if j is not None:
-        if type(j) is not int or not 0 <= j <= k:
-            raise ValueError("j must be an integer in 0..k")
-        out["determines_mod_3^j"] = (m // g) % 3 ** j == 0
+        _check_int("j", j, 0, k)
+    m = 3 ** k
+    d = t2 - t1
+    g = gcd(fibonacci_value(d), m)
+    out = {"modulus": m, "lag": d, "survivors": g, "complete": g == 1}
+    if readings is not None:
+        if type(readings) not in (list, tuple) or len(readings) != 2:
+            raise ValueError("readings must be two residues (v1, v2)")
+        v1, v2 = readings
+        _check_int("v1", v1, 0, m - 1); _check_int("v2", v2, 0, m - 1)
+        out["consistent"] = (v2 - fibonacci_value(d - 1) * v1) % g == 0
+        if not out["consistent"]:
+            out["survivors"], out["complete"] = 0, False
+    if j is not None:
+        out["determines_mod_3^j"] = out["survivors"] > 0 and (m // g) % 3 ** j == 0
     return out
 
 
@@ -213,6 +227,11 @@ def next_reading(t0, candidates, k, j):
     """The first candidate time after t0 whose reading, with the reading at t0, determines the state mod 3^j.
     Returns {"time": t, ...} or {"time": None} when no candidate does. A property already fixed by the reading at t0
     alone (j = 0) needs no further reading: {"time": "none needed"}."""
+    _check_int("t0", t0, 0); _check_int("k", k, 1); _check_int("j", j, 0, k)   # 0.5.7: validate before any early answer (ChatGPT, 70c447ae)
+    if type(candidates) not in (list, tuple, set, frozenset):
+        raise ValueError("candidates must be a collection of times")
+    for c in candidates:
+        _check_int("candidate time", c, 0)
     if j == 0:
         return {"time": "none needed", "reason": "the requested reduction is fixed without another reading"}
     for t in sorted(c for c in candidates if c > t0):
