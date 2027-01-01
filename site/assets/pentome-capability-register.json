@@ -667,6 +667,37 @@
    "tested_revision": "0.5.7-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a search of 459 visits run under a limit of 458"
+  },
+  {
+   "id": "PT-23",
+   "name": "The Core and PenTOME as one package: the Welcome alone, then for every substantive question Classic Navigation sealed first, an independent PenTOME investigation, comparison, trace, fidelity check and integrated conclusion (Core L-565, amended 1 January 2027)",
+   "foundations": "Core L-565, L-566, L-467; the seal of the Classic record; M314 A1 to A4",
+   "instruments": [
+    "Ω42 Navigator package, edition 1: Navigator.md, navigator.py (welcome, plan, seal, finish, pair), checks.py"
+   ],
+   "level": "Q3",
+   "evidence": [
+    "ChatGPT review edition 1 (6b473d70): three matching builds, 27 of 27 engine gates, 28,296 solver agreements",
+    "CB-946: 9f1c90b2 rebuilt byte for byte; challenge 23 of 23 on the seal, the work and the pair solver; 3 host gaps in plan, 2 fixed (the Welcome with punctuation, the explicit Classic request)"
+   ],
+   "advantage": "",
+   "limitations": [
+    "the helper checks form, coordinates, the seal and the controlled two-reading mathematics, not the truth of open-ended prose",
+    "whether a message is substantive is the host's judgement",
+    "a host that does not invoke the helper is not checked by it"
+   ],
+   "opportunities": [
+    "a clean-host test in a fresh AI session; the M314 route gate in the Core tools"
+   ],
+   "applications": [
+    "one download to navigate with the Core and PenTOME together"
+   ],
+   "level_name": "cross-verified",
+   "owner": "ChatGPT (helper and build); Claude (release edits, amendment)",
+   "independent_checker": "Claude (ChatGPT's code); ChatGPT (Claude's edits)",
+   "tested_revision": "review edition 1 (6b473d70), cross-verified by Claude; the edition 1 edits (c6e89538) await ChatGPT (R196)",
+   "replay": "python3 -I checks.py --full; records/cobuilder/cb946/unified_challenge.py",
+   "failure_example": "one word of the sealed Classic changed before the PenTOME blocks are added is refused"
   }
  ]
 }
