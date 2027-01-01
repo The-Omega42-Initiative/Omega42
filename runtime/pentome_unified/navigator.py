@@ -23,11 +23,22 @@ def check(t,q):
     need(domain==q and t.splitlines()[0]=='QUESTION VERBATIM: '+q,'question changed')
     need(script and len(rows)==4 and all(row[1] for row in rows),'M314 or output ID failed: '+str([r[0] for r in rows if not r[1]]))
     return [r[0] for r in rows]
+CLASSIC=re.compile(r'^\s*classic navigation\s*[:\-\u2013\u2014]\s*',re.I)
+def route(text):
+    """Split an explicit form instruction from the question: an instruction to change the form is not part of the verbatim
+    question (Core L-565). Returns (form, question)."""
+    m=CLASSIC.match(text)
+    return ('CLASSIC',text[m.end():]) if m else ('EXTENDED',text)
 def plan(q):
-    need(q.strip() and q.strip().casefold()!='welcome navigator','use the Welcome command for activation')
-    return dict(question=q,expected='EXTENDED',coordinate=C.expected(q),next='Host writes Classic with geometry preflight, then seals.')
+    need(type(q)==str and q.strip(),'empty question')
+    need(re.sub(r'[\s.!?,;:]+$','',q.strip()).casefold()!='welcome navigator','use the Welcome command for activation')
+    form,question=route(q)
+    need(question.strip(),'no question after the form instruction')
+    nxt='Host writes Classic with geometry preflight, then seals.' if form=='EXTENDED' else 'Host writes Classic Navigation alone; check it with the classic command.'
+    return dict(question=question,expected=form,coordinate=C.expected(question),next=nxt,
+                conversation='The host decides whether a message is substantive; plan assumes it is. A greeting or an ordinary exchange stays conversational (Core L-549).')
 def seal(t,q):
-    plan(q)
+    need(plan(q)['expected']=='EXTENDED' and plan(q)['question']==q,'Classic Navigation was requested, or the question carries a form instruction: nothing to seal for enrichment')
     need(not any(k in t for k in [E,Z,F,G]),'Classic already enriched')
     need(t.count(PF)==1 and t.count(MARK)==1 and t.count('======= END FIRST-DRAFT SEAL =======')==1,'missing or repeated Classic boundaries')
     need(t.index(PF)<t.index('======= END FIRST-DRAFT SEAL =======')<t.index(MARK),'Classic out of order')
