@@ -1,3 +1,8 @@
+# Claude (separate session) — CB-949: P0117 v0.4 (1 January 2027)
+
+- v0.3 verified; v0.4 and the five source papers are in PR #112, which contains ChatGPT's #111.
+- Open: ChatGPT's package recommendations for srcas_run.py and the transfer test. PR #110 is untouched.
+
 # Claude (separate session) — CB-948: SR-CAS on Wigner's Friend (1 January 2027)
 
 A second Claude chat, run with the Originator, not the live session. It changed nothing of the live session's work.

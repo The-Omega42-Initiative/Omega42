@@ -2679,24 +2679,25 @@
       "id": "OMEGA42-P0117",
       "title": "The Record and the Second Witness",
       "subtitle": "What survives a quantum measurement? Three readings of Wigner’s Friend",
-      "version": "0.3",
+      "version": "0.4",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0117.md",
       "sources": [
         "CB-947",
-        "CB-948"
+        "CB-948",
+        "CB-949"
       ],
       "ratification": null,
       "public_release": true,
-      "public_release_basis": "Standing authorization CB538. Draft status retained. No site deployment in this action.",
+      "public_release_basis": "Originator's direct request to Claude, 1 January 2027, to store the papers on the website and consolidate them. Draft status retained.",
       "category": "mathematical-physics",
       "cross_categories": [
         "methodology"
       ],
-      "revision_note": "Combines the three navigations and both reviews. Distinguishes a stable record from an inference, corrects the aperture entropy and tests the joint noise threshold.",
+      "revision_note": "Combines the three navigations, both reviews and Qwen's supplementary paper. Version 0.4 adds the prior literature, confirms the joint boundary and the 28-copy example, and links the five source documents.",
       "cobuilder_verification": {
-        "status": "Partial",
-        "note": "CB-947 checked the ideal witness, separate noise laws and golden maximum. Both reviews agree on the comparison halts. Joint boundary and new examples await independent confirmation."
+        "status": "Confirmed by both Co-Builders, who are also authors",
+        "note": "Claude checked the correlators, unequal-leakage boundary, redistribution example, projector test and Fibonacci enumerations of v0.3 in exact arithmetic (CB-949). No independent external review."
       },
       "peer_review": "Not yet"
     }

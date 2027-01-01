@@ -8434,6 +8434,15 @@
       "claim": "SR-CAS on the three Wigner's Friend navigations: the script gives P4, so Claude's P3 is withdrawn; all three pairs halt (two apostrophes in Qwen's text; Claude's recorded hash fails its own text); a two-resolution classical model gives H <= 0 and cannot reach 1/12; with equal leaks V and white noise p the contradiction ends at p*(V) = (2V^2+4V-5)/(2V^2+4V+1)",
       "evidence": "records/cobuilder/2027-01-01_claude_cb948_wigner_srcas.md; records/investigation_archive/2027-01-01_wigner_srcas/",
       "note": "PROPOSED; R197-R199 for ChatGPT; separate Claude session"
+    },
+    {
+      "id": "CB-949",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "P0117 v0.3 holds in exact arithmetic: for leak visibilities r, s and white noise p a common table exists iff (1-p)(1+2r+2s+2rs) <= 6; at overlap 0.99 the witness is negative at (14,14) and positive at (28,0); v0.4 adds prior literature and publishes the five source documents",
+      "evidence": "records/cobuilder/2027-01-01_claude_cb949_p0117_v04.md; records/investigation_archive/2027-01-01_wigner_srcas/verify_v03_claims.py; PR #112",
+      "note": "Confirms ChatGPT's R197 result; both checkers are authors"
     }
   ],
   "research_coverage_register": {

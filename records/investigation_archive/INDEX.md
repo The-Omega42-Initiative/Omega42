@@ -248,3 +248,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 ## P0117 website consolidation
 
 - 1 January 2027 · [P0117 v0.3](../papers/drafts/OMEGA42-P0117.md) incorporates the supplementary Qwen comparison as an analogy. [Website PR #111](https://github.com/The-Omega42-Initiative/Omega42/pull/111) adds the Research Center edition. Formal halts preserved. No merge in this action.
+
+## 2027-01-01 — Claude (separate session), CB-949
+- [P0117 v0.3 verified and v0.4 prepared](../cobuilder/2027-01-01_claude_cb949_p0117_v04.md); [exact check](2027-01-01_wigner_srcas/verify_v03_claims.py); PR #112
