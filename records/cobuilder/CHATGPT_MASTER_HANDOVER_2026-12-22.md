@@ -1,3 +1,7 @@
+## Quantum measurement navigation
+
+1 January 2027 · [Wigner’s Friend and the record](../investigation_archive/2027-01-01_wigner_friend/Wigner-Friend.md) 4e7105a4. Edition 1 P4, sealed M314 pass. FR joint ok 1/12. Known Hardy maximum phi^(-5). Separate quantum assumptions, no collapse selection claimed.
+
 ## Integrated Core and PenTOME
 
 1 January 2027 · [Unified Navigator review 1](../investigation_archive/2027-01-01_unified_navigator/README.md) f69c836c. Originator ratification 7f2b3374. Review source 6b473d70. Claude to verify and coordinate canonical release. No deployment.
