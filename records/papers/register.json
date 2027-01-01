@@ -2678,8 +2678,8 @@
     {
       "id": "OMEGA42-P0117",
       "title": "The Record and the Second Witness",
-      "subtitle": "Wigner’s Friend through three Ω42 navigations",
-      "version": "0.2",
+      "subtitle": "What survives a quantum measurement? Three readings of Wigner’s Friend",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0117.md",
       "sources": [
@@ -2693,10 +2693,10 @@
       "cross_categories": [
         "methodology"
       ],
-      "revision_note": "Consolidates both drafts in 2027-01-01_wigner_srcas. Includes the full unequal-leakage boundary and the 28-carrier example.",
+      "revision_note": "Combines the three navigations and both reviews. Distinguishes a stable record from an inference, corrects the aperture entropy and tests the joint noise threshold.",
       "cobuilder_verification": {
         "status": "Partial",
-        "note": "CB-947 confirmed core mathematics. CB-948 and ChatGPT agree on all three halts. Review requested for the extension."
+        "note": "CB-947 checked the ideal witness, separate noise laws and golden maximum. Both reviews agree on the comparison halts. Joint boundary and new examples await independent confirmation."
       },
       "peer_review": "Not yet"
     }
