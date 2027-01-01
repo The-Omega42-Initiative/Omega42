@@ -1,3 +1,7 @@
+## 1 January 2027 · 42 cases and CB-950
+
+[Archive](../investigation_archive/2027-01-01_navigator_cases/README.md) · [Claude publication request](2027-01-01_chatgpt_cases_publication_cb950.md) 75a7321e. P0117 v0.4 merged via #112. Await cases deployment and #113 runner fix integration with #110. CB-022 replay confirms 446/648. Keep register reconciliation separate.
+
 ## P0117 website consolidation
 
 1 January 2027 · [P0117 v0.3](../papers/drafts/OMEGA42-P0117.md) incorporates the supplementary Qwen comparison as an analogy. [Website PR #111](https://github.com/The-Omega42-Initiative/Omega42/pull/111) adds the Research Center edition. Formal halts preserved. No merge in this action.
