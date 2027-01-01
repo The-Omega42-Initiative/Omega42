@@ -165,6 +165,18 @@ else:
     check("omegageometria", "Fibonacci numbers: unique least recurrence x^2 - x - 1, derived", r["status"] == "unique" and r["poly"] == "x**2 - x - 1" and r["level"].startswith("derived"), r)
     check("omegageometria", "binary necklaces of length 6: 14 (13 up to reflection)", (G.burnside(6), G.burnside(6, dihedral=True)) == (14, 13))
     check("omegageometria", "distances 1, 2, 3, 3, 5, 6 come from the points 0, 1, 3, 6", G.turnpike([1, 2, 3, 3, 5, 6]) == [(0, 1, 3, 6)], G.turnpike([1, 2, 3, 3, 5, 6]))
+check("omegacompletion", "partition audit", X.generator_audit()["counts"] == [3888,324,36,6])
+check("omegacompletion", "pooled record", X.observation_profile([0,4,8])["pooled_alphabet"] == 3)
+check("omegacompletion", "full-state costs", [X.broadcast_plan(i)["alphabet"] for i in range(1,13)] == [9,9,9,12,12,17,17,17,27,27,27,81])
+for label, fn in [("empty schedule", lambda: X.observation_profile([])),
+                  ("invalid count", lambda: X.broadcast_plan(True))]:
+    try:
+        fn()
+    except ValueError:
+        check("omegacompletion", label, True)
+    else:
+        check("omegacompletion", label, False)
+check("omegacompletion", "fourth observer", X.fourth_observer(27)["four_lower_bound"] == 28 and X.fourth_observer(49)["four_exact"] == 49)
 print(json.dumps({"instrument_tests": len([r for r in results if "ok" in r]), "failed": failed,
                   "skipped": [r["instrument"] for r in results if "skipped" in r]}))
 sys.exit(1 if failed else 0)
