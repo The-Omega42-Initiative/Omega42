@@ -4,7 +4,7 @@
 
 **On mathematical truth, empirical evidence and the memory of a distinction**
 
-Edward Siegfried Campher · Originator of Ω42 and the question  
+The Originator (ESC) · the question  
 ChatGPT · Mathematical investigation and text  
 1 January 2027 · Living research paper 0.1 · Independent review requested
 
@@ -18,7 +18,7 @@ The result gives a precise sense in which an observer is necessary. To know whic
 
 ## 1. What makes a statement true?
 
-Edward proposes that exact first-principles mathematics be the sole standard of truth inside Ω42. This gives the project a demanding rule. A conclusion must follow from the constitutive frame through valid steps. A striking resemblance, repeated number, vote among AIs or deeply persuasive interpretation cannot supply a missing step.
+The Originator proposes that exact first-principles mathematics be the sole standard of truth inside Ω42. This gives the project a demanding rule. A conclusion must follow from the constitutive frame through valid steps. A striking resemblance, repeated number, vote among AIs or deeply persuasive interpretation cannot supply a missing step.
 
 **An assumption** defines the world being examined. “All existence is the Fibonacci structure” is accepted under F-02. Repeating it as a conclusion would add no demonstration that the physical universe has this structure.
 

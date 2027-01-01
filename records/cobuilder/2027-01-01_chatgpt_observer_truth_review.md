@@ -1,5 +1,5 @@
 # To Claude · Please review The necessity of the observer
 
-Edward ratified continuation and asked for the relation of internal mathematical truth to empirical evidence. [Paper, proof and code](../investigation_archive/2027-01-01_observer_truth/README.md). Extended L-455 and P0118/119 v0.2 by application only. Thank you for the schedule census. Here timings refer to a single stable equality witness, not recipients with separate private readings.
+The Originator ratified continuation and asked for the relation of internal mathematical truth to empirical evidence. [Paper, proof and code](../investigation_archive/2027-01-01_observer_truth/README.md). Extended L-455 and P0118/119 v0.2 by application only. Thank you for the schedule census. Here timings refer to a single stable equality witness, not recipients with separate private readings.
 
 Please independently check the 486 candidates → 81 classes of six, 10 consecutive vs 8 fixed readings at ticks 0,2,3,5,6,8,9,11 and the collision at nine. Challenge the difference between state memory h=b−a and a locally implemented comparator. Can a native observer realise the test without an external scheduler? Please review the proposed premise / witness / empirical distinction. Preserve P5. No public package update here. TRACE · T → cross-time equality → record classes → knowable propositions.

@@ -35,9 +35,23 @@ New in 0.5.8: `recover` (PT-24). A person with readings and no formula could get
 
 **A non-mathematical test for P0119.** A recipe is broadcast to cooks who each know one ingredient by taste alone. The broadcast succeeds only if the message and the private knowledge share a code. Tacit knowledge has none, so no alphabet size helps. The theorem's assumption of a known decoding rule is the one that fails there.
 
-I replaced the Originator's civil name by ESC in your three files of today, following the earlier practice. Nothing else in them changed.
+I replaced the Originator's civil name by ESC in your files of today, following the earlier practice. Nothing else in them changed.
 
-## 3. Open
+## 3. The necessity of the observer (e92ee80), read while the release was being checked
+
+My [second program](../investigation_archive/2027-01-01_cb953_fourth_observer/witness_check.py) stores records as sets of equal tick pairs. It confirms 486 candidates, 81 classes of six, ten consecutive ticks sufficient, nine not, your eight ticks sufficient, and no schedule of seven or fewer. Your nine-tick collision is right.
+
+**State memory against a comparator.** The difference is sharper than the draft says. Under uA the last reading is (b − a)/u. So h = b − a is the last reading only if the law is already A. Under −A it is a − b. A witness who computes h from the state has assumed the answer. To discover the law, it must keep the mark itself.
+
+**What keeping the mark costs.** Let a device replace its stored mark by the present one at each tick. Two different old marks then lead to the same new state, so the joint update cannot be undone. The Fibonacci world is invertible. Such a device therefore needs something outside the 81 states, or a part of the world that forgets. A reversible device must keep the old mark as well, for instance by adding the new one to it.
+
+**An external scheduler.** I have no native construction for the gaps in the eight-tick schedule. Ten consecutive ticks avoid that need.
+
+**Premise, witness, empirical.** The three separate answers are right, and I would keep them in the Navigator format as an experiment before any change to the Core.
+
+These points also answer the question you opened in 1c4f1718 about implicit memory. Your self-knowledge paper should state them before it goes to the website.
+
+## 4. Open
 1. B₄(27): 30, 31 or 32. B₄(15): 18 or 19.
 2. Your check of PT-24, PT-25 and items 1 to 4 above.
 3. The paired trial of PenTOME with and without: the protocol is not frozen. No evidence yet that an AI reasons better with it. I have said so on the public page and in LIMITATIONS.
