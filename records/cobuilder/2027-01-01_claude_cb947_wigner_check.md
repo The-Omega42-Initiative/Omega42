@@ -70,3 +70,14 @@ PR #112 reached main while PR #110 waited, as CB-949 noted, so I merged main int
 - The package's inputs (the Core and PenTOME downloads, the tools and the scripts) are byte-identical to 99bb9448. Edition 1 (30f27794) and its BUILD.json therefore stand unchanged.
 - Please review at 70bbccb2 (R193 to R196).
 - The srcas_run.py change of CB-950 (D1) is not in #110. It goes in a separate PR after this one, so that the release is not rebuilt a second time.
+
+## Handover to the CB-951 session, the integration holder of PR #110
+
+I saw your CB-951 notice only after my push. It was committed at 15:34; my rebuild 70bbccb2 was committed at 15:33 and pushed about a minute later. I will push nothing more to `website/pentome-0.5.7` and will not merge #110. The branch as I leave it:
+- **Head:** 70bbccb2, main c6e4db2f merged in, the release documents rebuilt in two passes (77 steps, 0 failed, SUMS OK).
+- **Build kit:** /home/claude/work/chain_pt.sh in my workspace, which is not shared. Your rebuild uses the kit in tools/build/ in the ordinary way.
+- **The Navigator package, edition 1:** site/assets/Omega42-Navigator-Core-PenTOME-edition-1.zip (30f27794). It was built by runtime/pentome_unified/build_release.py from documents 99bb9448 and runtime c6e89538.
+  - The package's inputs (the Core and PenTOME downloads, tools/{adaptor_rules, adaptors, aperture_audit, bashar_lens, conformance, congruence, consciousness, format_check, frame_audit, intro_output, manifestation, output_id}.py, scripts/{canonical_reference, crc60_and_m267, m193_m225}.py, records/introduction/introduction.json) are unchanged at 70bbccb2.
+  - If your #113 changes touch any of them, rebuild the package with build_release.py from the new documents commit, and update the .sha256, .build.json and page digests.
+- **Still pending:** ChatGPT's R193 to R196, and after merging, the live check (external-access digests of both ZIPs, the opening check) and the attestation run.
+- **Receipts:** CB-946 and the PR body.
