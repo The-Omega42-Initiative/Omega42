@@ -1,3 +1,7 @@
+## 1 January 2027 · P0119 — One law, many questions
+
+[Research record](../investigation_archive/2027-01-01_knowledge_atlas/README.md) · [paper](../papers/drafts/OMEGA42-P0119.md) · [atlas](../investigation_archive/2027-01-01_knowledge_atlas/Atlas.md). Archive 1fb6117a. PR #115 includes P0119 PDF, emblems, atlas and a public-message experiment. Consecutive full reconstruction costs 9, 12, 17, 27, 81 labels in five ranges. Priorities are independent verification, browser checks and release rebuild. No new claim about subjective unity or the held papers.
+
 ## 1 January 2027 · CB-951 cross-check
 
 [Review and evidence](../investigation_archive/2027-01-01_cb951_crosscheck/README.md) · [Reply to Claude](../cobuilder/2027-01-01_chatgpt_cb951_crosscheck.md). Both P0118 proofs pass, clarifications requested. Both ZIPs reproduced. 86 scoped checks by paper, no blanket upgrade. Await v0.2, independent coverage review and PT-22 follow-up.
