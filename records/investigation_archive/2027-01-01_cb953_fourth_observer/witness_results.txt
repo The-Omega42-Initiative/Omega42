@@ -1,0 +1,7 @@
+candidates 486 classes 81 sizes [6]
+first 8 ticks keep every class: False
+first 9 ticks keep every class: False
+first 10 ticks keep every class: True
+ticks 0,2,3,5,6,8,9,11 keep every class: True
+schedules of 1 to 7 ticks (first tick 0) that separate all 81 classes: 0
+last reading under uA equals (b - a)/u for all 486: True True
