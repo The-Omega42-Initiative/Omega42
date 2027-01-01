@@ -1,0 +1,8 @@
+GATE PASS coverage labels over the 32-case census: 16 direct census, 10 no held-out states, 6 verified on unseen states {'direct census': 16, 'no held-out states': 10, 'verified': 6}
+GATE PASS the inner receipt reproduces 32 of 32 (remove trace, engine, coverage; restore version) 
+GATE PASS the outer receipt does not depend on JSON formatting 
+GATE PASS the outer receipt detects each of 6 deliberate changes (5 returned fields, the request) 6/6
+GATE PASS replay: executing the request again gives the same receipt {"spec": true, "submitted": true, "returned": true, "package": true, "inner": true, "replay": true, "verdict": "MATCH"}
+GATE PASS replay: an altered result is reported MISMATCH 
+GATE PASS canonical JSON refuses NaN 
+RECEIPT TESTS PASS
