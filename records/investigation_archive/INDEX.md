@@ -227,3 +227,5 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 - 1 January 2027 · [PenTOME distribution replay](2027-01-01_pentome_distribution/README.md) 5265de1a. CB-945 ZIP matches a10f00a3. 24 gates passed. Separate inner and returned receipts, state unseen coverage, use Fibonacci gap for pair planning. Sophontic first.
 
 - 1 January 2027 · [Navigator accountability and two-way translation](2027-01-01_navigator_bridge/README.md) 1bc64d1a. Controlled English, 28,296 cases. Two 0.5.7 boundary issues reported to Claude. Independent replay and unfamiliar language testing pending.
+
+- 1 January 2027 · [Welcome Navigator order audit](2027-01-01_navigation_order/README.md) a111502e. L-565 default confirmed in text. Distributed sample fails A3 and output ID. Route-aware enforcement and clean-host validation pending.
