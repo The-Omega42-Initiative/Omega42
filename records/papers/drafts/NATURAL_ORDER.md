@@ -4,7 +4,7 @@ Living paper v0.1 · 21 December 2026 · Ω42 Initiative · ChatGPT Co-Builder �
 
 ## Abstract
 
-We examine Fibonacci as the stipulated foundation of the Ω42 thought experiment, not as an empirically established ontology. Its two-dimensional reversible integer generator attains the least possible hyperbolic spectral radius in its class. A modular census shows that alternatives reproduce the 81-state cycle architecture, so economy is an independent selection criterion. We derive the Pisano periods of 432 and 25,920 and a general family with period equal to one-sixth of the modulus. We distinguish exact results, adopted constructions and physical interpretations.
+We examine Fibonacci as the stipulated foundation of the Ω42 thought experiment, accepted as true within that frame. Its two-dimensional reversible integer generator attains the least possible hyperbolic spectral radius in its class. A modular census shows that alternatives reproduce the 81-state cycle architecture, so economy is an independent selection criterion. We derive the Pisano periods of 432 and 25,920 and a general family with period equal to one-sixth of the modulus. We distinguish exact results, adopted constructions and physical interpretations.
 
 ## 1. Why begin with Fibonacci?
 
@@ -16,7 +16,7 @@ Over Z/9Z the state space has 81 elements. A^12=−I and A^24=I modulo 9. The or
 
 ## 3. Conditional selection theorem
 
-For a hyperbolic unimodular integer 2×2 matrix, the characteristic polynomial is x²−tx+ε, with integer trace t and determinant ε=±1. For ε=−1, hyperbolicity excludes t=0 and the spectral radius is (|t|+√(t²+4))/2, minimized at |t|=1. For ε=+1, hyperbolicity requires |t|≥3 and the minimum is (3+√5)/2=φ². Thus φ is the global minimum in this class. This selects a spectral class, not a unique matrix in fixed coordinates. For companion recurrences x(n+2)=d x(n+1)+x(n), positive d selects d=1. Negative d=−1 is equivalent under time reversal and coordinate exchange. The smallest qualifying inert prime is 3 under an explicit minimum-prime convention; other qualifying primes exist. See CB-396 and CB-397. Neither the dimensionality nor the optimization objective is derived from existence.
+For a hyperbolic unimodular integer 2×2 matrix, the characteristic polynomial is x²−tx+ε, with integer trace t and determinant ε=±1. For ε=−1, hyperbolicity excludes t=0 and the spectral radius is (|t|+√(t²+4))/2, minimized at |t|=1. For ε=+1, hyperbolicity requires |t|≥3 and the minimum is (3+√5)/2=φ². Thus φ is the global minimum in this class. This selects a spectral class, not a unique matrix in fixed coordinates. For companion recurrences x(n+2)=d x(n+1)+x(n), positive d selects d=1. Negative d=−1 is equivalent under time reversal and coordinate exchange. The smallest qualifying inert prime is 3 under an explicit minimum-prime convention; other qualifying primes exist. [Editorial correction CB-820, 24 December 2026: 2 is also inert in Z[phi] (x^2 - x - 1 is irreducible mod 2); the convention restricts to odd primes, as in CB-396 and CB-397] See CB-396 and CB-397. Neither the dimensionality nor the optimization objective is derived from existence.
 
 ## 4. Competing foundations
 
@@ -78,3 +78,7 @@ Fibonacci is a defensible and economical foundation for a deliberately constrain
 - [CB-397](https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/cobuilder/2026-12-12_chatgpt_cb397_selection_independence.md)
 - [Foundation investigation](https://github.com/The-Omega42-Initiative/Omega42/blob/cobuilder/mailbox-2/records/cobuilder/2026-12-21_chatgpt_fibonacci_foundation_432.md)
 - D. D. Wall, Fibonacci Series Modulo m, American Mathematical Monthly 67 (1960), 525–532.
+
+
+### Editorial revision — 23 December 2026
+CB-770 foundational wording alignment; mathematical claims unchanged. Derived from main blob 5167c73a91bf401fef303ef248eabf333fe71ed9; review pending.

@@ -42,6 +42,9 @@ jobs:
           python3 site/test/homepage_opening_check.py --selftest
           python3 site/test/homepage_opening_check.py _site
           python3 site/test/static_content_check.py _site
+          python3 site/test/paper_registers_check.py _site
+          python3 site/test/navigator_cases_check.py _site
+          python3 site/test/navigator_cases_check.py --mathematics
           python3 site/test/external_access_check.py --selftest
           python3 -c "import json;d=json.load(open('_site/api/freshness.json'));import sys;sys.exit(0 if d['revision']!='unknown' else 1)"
           grep -q 'name="omega42-revision"' _site/index.html && grep -q 'Published revision' _site/llms.txt
@@ -53,6 +56,7 @@ jobs:
           node site/test/doorway_check.mjs http://127.0.0.1:8000
           node site/test/mobile_integrity.mjs http://127.0.0.1:8000 _site
           node site/test/homepage_layout_check.mjs http://127.0.0.1:8000
+          node site/test/navigator_cases_copy.mjs http://127.0.0.1:8000 records/questions/navigator_cases.md
       - uses: actions/upload-artifact@v4
         if: always()
         with:
