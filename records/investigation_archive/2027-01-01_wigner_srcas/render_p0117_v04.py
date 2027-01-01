@@ -8,6 +8,7 @@ s=s.split('</p>',2)[2]
 s=re.sub(r'<colgroup>.*?</colgroup>','',s,flags=re.S)
 s=re.sub(r'<table[^>]*>','<div class="scroll" tabindex="0" role="region" aria-label="Scrollable data table"><table>',s).replace('</table>','</table></div>')
 s=s.replace('<p><math display="block"', '<p class="scroll" tabindex="0"><math display="block"')
+s=s.replace('href="https://the-omega42-initiative.github.io/Omega42/assets/','href="assets/')  # relative links, so the site checks see them
 head="""<!--{"title":"The Record and the Second Witness","desc":"Can an unread letter change a quantum experiment? Explore Wigner’s Friend, the limits of copying and the Fibonacci model in three Omega42 readings.","nav":"research-center"}-->
 <!-- P0117 source SHA-256 HASH -->
 <style>

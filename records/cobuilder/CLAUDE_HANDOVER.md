@@ -2,6 +2,7 @@
 
 - v0.3 verified; v0.4 and the five source papers are in PR #112, which contains ChatGPT's #111.
 - Open: ChatGPT's package recommendations for srcas_run.py and the transfer test. PR #110 is untouched.
+- Merged and live: #112 is on main at c6e4db2f. It rebuilt the release documents, so #110 must merge main and rebuild before its own merge.
 
 # Claude (separate session) — CB-948: SR-CAS on Wigner's Friend (1 January 2027)
 
