@@ -75,6 +75,11 @@ except ValueError:
     _lim = True
 check("omegacompletion_ext", "the search cost is shown before the search: ball 51, 459 words visited; max_visits 458 refuses, 459 runs (0.5.7, R186)",
       (c2["ball_size"], c2["visits"]) == (51, 459) and _lim and X.wrong_acceptance([lambda x: 1], list(range(5)), 3, lambda x: x, radius=2, max_visits=459)["accepted"] == 180)
+_mixed = 0
+for _kw in (dict(radius=2, candidates=5), dict()):
+    try: X.search_cost([lambda x: 1], 3, 5, **_kw)
+    except ValueError: _mixed += 1
+check("omegacompletion_ext", "search_cost refuses a mixed or empty mode instead of overwriting the visits (0.5.8; ChatGPT, CB-951)", _mixed == 2 and X.search_cost([lambda x: 1], 3, 5, candidates=5) == {"hypotheses": 3, "designs": 31, "visits": 93})
 from itertools import product as _prod
 _agree = True
 for _k in (1, 2):

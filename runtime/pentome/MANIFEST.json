@@ -59,7 +59,7 @@
     },
     {
       "path": "instruments/omegacompletion_ext.py",
-      "blob": "4c1a486107811d10e05f5f056a664d41279859e8"
+      "blob": "851d68615083c127ddbc6c67f4a1bb0330fd66ac"
     },
     {
       "path": "instruments/omegageometria_ext.py",
@@ -68,6 +68,14 @@
     {
       "path": "instruments/exceptional_albert.py",
       "blob": "38a5482d585c09e629efe2c77aa62a8f95b82e7d"
+    },
+    {
+      "path": "recover.py",
+      "blob": "d8c5193dcc4690715a05526a5f6ff7b4eb7098a0"
+    },
+    {
+      "path": "transfer.py",
+      "blob": "3ad20c07aeca3b737fad82066bb8e68eea7ff89c"
     }
   ],
   "source_commit": "64d93bc41382a38c66751b49c7eb6a1043bfecce",

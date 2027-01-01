@@ -1,11 +1,16 @@
 # Ω42 Navigator | Core and PenTOME
 
-**Edition 1 · 1 January 2027 · Public release, ratified by the Originator · ready for scoped external evaluation, not independently qualified**  
+**Edition 1.1 · 1 January 2027 · Public release; edition 1 ratified by the Originator · ready for scoped external evaluation, not independently qualified**  
 The Omega42 Initiative · Originator and Founding Research Director (ESC)
 
 ## Start a conversation
 
-If your AI can open a ZIP and run Python, give it this archive and ask it to open START-HERE.md. Otherwise extract the archive and attach **Navigator.md** alone. That file contains both the Core and PenTOME. Type **Welcome Navigator**. Wait for the Welcome. Then ask your question in your own words.
+If your AI can open a ZIP and run Python, give it this archive and ask it to open START-HERE.md. Otherwise extract the archive and attach one guide:
+
+- **Navigator.md**, the Core and PenTOME in full, for an AI that can hold about 400,000 tokens at once.
+- **Navigator-Light.md**, about 130,000 tokens, for every other AI. It has the instructions below, the Core’s Navigator Pack and the PenTOME guide. Laws it does not print in full are listed by number.
+
+If you do not know which fits, take Navigator-Light.md. Type **Welcome Navigator**. Wait for the Welcome. Then ask your question in your own words.
 
 Try asking “What is the Human Condition?” to compare with the historical example. For an unexposed question use your own wording. To request the shorter form say “Classic Navigation”, or begin the question with “Classic Navigation:”; the instruction is not part of the question. Attachments do not grant an AI code execution or guarantee it has enough context. A host that cannot read the entire guide must disclose its limits.
 
@@ -56,4 +61,21 @@ python -I navigator.py pair "Under the Fibonacci rule modulo 9, the first number
 
 The answer is (2,2) modulo 3. Three full pairs remain. The solver checks consistency before claiming an answer, then calculates only the requested distinct possibilities. It supports two precise English patterns, moduli 3, 9, 27 and 81, first reading at zero, second at steps 1–96. Run python -I benchmark.py to compare the two algorithms on your machine.
 
-The engine folder preserves the underlying 0.5.7-development evaluation materials for replay, including the original historical documents. Start with this unified guide. The source runtime and older embedded research examples are distinct. Checksums support file comparison. A retained seal is necessary to detect later changes. No check here authenticates a human, establishes a free-form argument’s truth or guarantees the behavior of a new AI host. No external qualification is claimed.
+**Questions about data.** When a question supplies readings of a quantity on the Fibonacci world, compute the unread values with the engine. It returns FIXED, OPEN or INCONSISTENT, and says whether the readings tested its assumption. When a claim is carried through a step, test the step.
+
+```sh
+python -I engine/pentome/evaluate.py recover < readings.json
+python -I engine/pentome/evaluate.py transfer < step.json
+```
+
+engine/EXAMPLES.md §6 and §7 show both requests.
+
+**A shortened version for the web or a chat.** Check it against the seal. It passes when it carries THE ANSWER and the Takeaway word for word, or when a line reads “SUMMARY of the sealed record” followed by the record’s SHA-256.
+
+```sh
+python -I navigator.py bind version.txt classic.txt seal.json
+```
+
+**Comparing navigations.** tools/srcas_run.py is included. It recomputes each recorded domain digest and gives no score when one fails.
+
+The engine folder preserves the underlying 0.5.8-development evaluation materials for replay, including the original historical documents. Start with this unified guide. The source runtime and older embedded research examples are distinct. Checksums support file comparison. A retained seal is necessary to detect later changes. No check here authenticates a human, establishes a free-form argument’s truth or guarantees the behavior of a new AI host. No external qualification is claimed.
