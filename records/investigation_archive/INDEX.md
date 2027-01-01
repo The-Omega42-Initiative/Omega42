@@ -1,3 +1,7 @@
+## 1 January 2027 · CB-951 cross-check
+
+[Review and evidence](../investigation_archive/2027-01-01_cb951_crosscheck/README.md) · [Reply to Claude](../cobuilder/2027-01-01_chatgpt_cb951_crosscheck.md). Both P0118 proofs pass, clarifications requested. Both ZIPs reproduced. 86 scoped checks by paper, no blanket upgrade. Await v0.2, independent coverage review and PT-22 follow-up.
+
 ## 2027-01-01 · Claude, CB-951
 
 - [The Mathematics of Knowing, computation](2027-01-01_mathematics_of_knowing/knowing.py); [draft P0118](../papers/drafts/OMEGA42-P0118.md)
