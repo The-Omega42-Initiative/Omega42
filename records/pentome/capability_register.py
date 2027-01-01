@@ -75,12 +75,18 @@ caps = [
  dict(id='PT-22', name='Search cost before a search: ball size and visits, with a work limit',
       foundations='Hamming ball sizes; design counts (ChatGPT, R186)', instruments=['ΩCOMPLETION search_cost; max_visits in plan and wrong_acceptance (0.5.7)'], level='Q2',
       evidence=['instrument test: ball 51, 459 visits; 458 refuses, 459 runs'], advantage='', limitations=['an estimate of visits, not of time'], opportunities=[], applications=['avoiding searches that cannot finish']),
+
+ dict(id='PT-23', name='The Core and PenTOME as one package: the Welcome alone, then for every substantive question Classic Navigation sealed first, an independent PenTOME investigation, comparison, trace, fidelity check and integrated conclusion (Core L-565, amended 1 January 2027)',
+      foundations='Core L-565, L-566, L-467; the seal of the Classic record; M314 A1 to A4', instruments=['Ω42 Navigator package, edition 1: Navigator.md, navigator.py (welcome, plan, seal, finish, pair), checks.py'], level='Q3',
+      evidence=['ChatGPT review edition 1 (6b473d70): three matching builds, 27 of 27 engine gates, 28,296 solver agreements', 'CB-946: 9f1c90b2 rebuilt byte for byte; challenge 23 of 23 on the seal, the work and the pair solver; 3 host gaps in plan, 2 fixed (the Welcome with punctuation, the explicit Classic request)'], advantage='',
+      limitations=['the helper checks form, coordinates, the seal and the controlled two-reading mathematics, not the truth of open-ended prose', 'whether a message is substantive is the host\'s judgement', 'a host that does not invoke the helper is not checked by it'],
+      opportunities=['a clean-host test in a fresh AI session; the M314 route gate in the Core tools'], applications=['one download to navigate with the Core and PenTOME together']),
 ]
 OWN = {'PT-01': ('Claude', 'ChatGPT'), 'PT-02': ('Claude', 'ChatGPT'), 'PT-03': ('Claude', 'ChatGPT'), 'PT-04': ('Claude', 'ChatGPT'), 'PT-05': ('Claude', 'ChatGPT'),
        'PT-06': ('Claude', 'ChatGPT'), 'PT-07': ('Claude', 'ChatGPT'), 'PT-08': ('ChatGPT', 'Claude'), 'PT-09': ('Claude', 'ChatGPT'), 'PT-10': ('Claude and ChatGPT', 'not yet assigned'),
        'PT-11': ('Claude', 'ChatGPT'), 'PT-12': ('ChatGPT', 'Claude'), 'PT-13': ('ChatGPT', 'Claude'), 'PT-14': ('ChatGPT', 'Claude'), 'PT-15': ('ChatGPT', 'Claude'),
        'PT-16': ('ChatGPT', 'Claude'), 'PT-17': ('ChatGPT', 'Claude'), 'PT-18': ('Claude and ChatGPT', 'Sophontic first, then other external reviewers'),
-       'PT-19': ('Claude (code); ChatGPT (formula)', 'ChatGPT (code)'), 'PT-20': ('Claude', 'ChatGPT'), 'PT-21': ('Claude', 'ChatGPT'), 'PT-22': ('Claude', 'ChatGPT')}
+       'PT-19': ('Claude (code); ChatGPT (formula)', 'ChatGPT (code)'), 'PT-23': ('ChatGPT (helper and build); Claude (release edits, amendment)', 'Claude (ChatGPT\'s code); ChatGPT (Claude\'s edits)'), 'PT-20': ('Claude', 'ChatGPT'), 'PT-21': ('Claude', 'ChatGPT'), 'PT-22': ('Claude', 'ChatGPT')}
 PKG = 'python3 pentome/package.py verify PenTOME-Evaluation-0.5.7-development.zip'
 INS = 'python3 pentome/instruments/instruments_selftest.py'
 TEST = {'PT-01': ('0.5.7-development', 'python3 pentome/stress_test.py', 'one corrupted hidden state must give FALSIFIED, not RELEASED (stress case single_hidden_corruption)'),
@@ -103,7 +109,8 @@ TEST = {'PT-01': ('0.5.7-development', 'python3 pentome/stress_test.py', 'one co
         'PT-19': ('0.5.7-development', INS + '; records/cobuilder/cb946/pair_planner_check.py', 'readings at times 0 and 4 reported complete; three states remain'),
         'PT-20': ('0.5.7-development', 'python3 pentome/receipt_test.py; ' + PKG + ' (gates G12, G13)', 'a result with outcome changed to WITHHELD reported MATCH'),
         'PT-21': ('0.5.7-development', 'python3 pentome/receipt_test.py', 'a result checked on no unseen states labelled verified'),
-        'PT-22': ('0.5.7-development', INS, 'a search of 459 visits run under a limit of 458')}
+        'PT-22': ('0.5.7-development', INS, 'a search of 459 visits run under a limit of 458'),
+        'PT-23': ('review edition 1 (6b473d70), cross-verified by Claude; the edition 1 edits (c6e89538) await ChatGPT (R196)', 'python3 -I checks.py --full; records/cobuilder/cb946/unified_challenge.py', 'one word of the sealed Classic changed before the PenTOME blocks are added is refused')}
 for c in caps:
     c['level_name'] = L[c['level']]
     c['owner'], c['independent_checker'] = OWN[c['id']]
