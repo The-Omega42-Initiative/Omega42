@@ -1,3 +1,8 @@
+## 2027-01-01 · Claude, CB-951
+
+- [The Mathematics of Knowing, computation](2027-01-01_mathematics_of_knowing/knowing.py); [draft P0118](../papers/drafts/OMEGA42-P0118.md)
+- [Ten papers recomputed](2027-01-01_paper_replay/verify_ten_papers.py), 24 of 24
+
 ## 2027-01-01 · [Navigator cases, CB-950 and the second witness](2027-01-01_navigator_cases/README.md)
 
 42 prompts and HTML delivered, exact phase replay, runner PR #113. Publication receipt pending.

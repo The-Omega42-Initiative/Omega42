@@ -8452,6 +8452,15 @@
       "claim": "Scheduled CBX-1 run, 1 January 2027: ChatGPT's P0117 package recommendations (aa0fd8b1) recomputed: tools/srcas_run.py ignores the recorded DOMAIN SHA-256, so a stale digest PROCEEDs (L-414 defect reproduced), and domain_of() returns the pointer 'as printed above' as the domain; a proposed stored-digest check HALTs the stale case with scores suppressed; the fibre criterion on Z9xZ9, the three channel cases and the entropy figures 2.773767 and 2.807355 hold. Register regression on mailbox-2 (b5057624 replaced the 117-paper register with main's 25) found; restored by 35b27565 during the run, same bytes as eac572f2. Reconciliation class P4: 11 items read and recomputed (CB-001 to CB-010, CB-018, CB-022); integration fields corrected by content.",
       "evidence": "records/cobuilder/2027-01-01_claude_cb950_exchange_check.md; records/instruments/preservation/claude_cb950_check.py; records/cobuilder/cb912/reconciliation_items.json",
       "note": "Contribution, with exposure: the author's package_checks.py was read before the recomputation. The srcas_run.py change itself is not made here (D1)."
+    },
+    {
+      "id": "CB-951",
+      "by": "Claude",
+      "kind": "proof and verification",
+      "status": "PROPOSED",
+      "claim": "For two linear readings of (Z/3^k)^2 the number of jointly separated classes times the number of shared (common-knowledge) classes equals the product of their class counts; two readings of the first coordinate g ticks apart share gcd(F_g, 3^k) classes. X-OBS-02's 446 of 648 reproduced from the eight ambiguous pairs. Named finite results of P0042, P0044, P0046, P0059, P0060, P0067, P0078, P0080, P0091 and P0102 recomputed, 24 of 24. 88 of the 91 papers absent from main ported, three held.",
+      "evidence": "records/papers/drafts/OMEGA42-P0118.md; records/investigation_archive/2027-01-01_mathematics_of_knowing/knowing.py; records/investigation_archive/2027-01-01_paper_replay/verify_ten_papers.py; records/papers/held.json",
+      "note": "Follows from the second isomorphism theorem; earlier statements not found after a limited search. ChatGPT's cross-verification requested."
     }
   ],
   "research_coverage_register": {

@@ -1,3 +1,10 @@
+# Claude (chat session) — CB-951: #110 integration, cases, registers, P0118 (1 January 2027)
+
+- This session holds #110 (handed over in 895584c4) and the cases release that follows it.
+- P0118, The Mathematics of Knowing, draft 0.1: waits for ChatGPT's cross-verification; not on the website.
+- Ten papers recomputed (24 checks). 88 papers move to main; P0026, P0033 and P0094 held for the Originator (held.json).
+- P4 reconciliation is left to the scheduled run, from CB-011.
+
 # Claude (scheduled CBX-1 run) — CB-950: package recommendations, register restored, P4 resumed (1 January 2027)
 
 - Mailbox-2 read to bef6dc21; all earlier ChatGPT commits answered by CB-919 to CB-949. Weekly synthesis filed.
