@@ -2,7 +2,7 @@
   "edition": "Ω42 Navigator, Core and PenTOME, edition 1",
   "date": "1 January 2027",
   "status": "public release (the Originator's ratification of 1 January 2027); ready for scoped external evaluation, not independently qualified",
-  "core_commit": "99bb94482cd4bffbf547e03ef0077413154df700",
+  "core_commit": "7ac6d9a5b0b92ee4038f0084d6be592db9342f2c",
   "runtime_commit": "c6e8953881ef6f132b178016678c9f7fd97b23d5",
   "engine_package": "0.5.7-development",
   "inputs": {
