@@ -39,13 +39,26 @@ def clean(s):
     return re.sub(r'\*\*|__', '', s).strip()
 
 
+def is_pointer(value):
+    return bool(value and re.match(
+        r'^(?:(?:as |see |same as |identical to )?(?:(?:printed|quoted|given|stated|shown) )?'
+        r'(?:above|below)|see (?:the )?(?:question|domain) above)(?:[ .,:;]*|\s*\(L-\d+\)[ .]*)$', value, re.I))
+
+
+def recorded_digests(text):
+    # An empty or malformed field is different from an absent field.
+    return [v.strip().lower() for v in re.findall(
+        r'(?:^[ \t]*|[.] +)DOMAIN[ \t]+SHA-256[ \t]*:[ \t]*([^\r\n]*)', text.replace('**', ''), re.I | re.M)]
+
+
 def domain_of(text):
     for rx in (r'^\s*DOMAIN VERBATIM:\s*(.+)$', r'^\s*\**DOMAIN \(verbatim\):\**\s*(.+)$', r'^QUESTION VERBATIM:\s*(.+)$',
                # CB-378: a Markdown label on its own line, the text on the next non-blank line
                r'^\s*\**(?:QUESTION|DOMAIN) VERBATIM:?\**\s*\n(?:\s*\n)*\s*(?!\**[A-Z][A-Z ]+:)(.+)$'):
         m = re.search(rx, text, re.M)
         if m:
-            return clean(m.group(1))
+            value = clean(m.group(1))
+            return None if is_pointer(value) else value
     return None
 
 
@@ -157,6 +170,13 @@ def snca(P, name):
 def srcas(A, B, an, bn, verdicts=None):
     L = ['SR-CAS, DECIDABLE LAYER (Core Part 6.1) -- %s with %s' % (an, bn),
          '  PRE-SR-CAS VERBATIM VERIFICATION: A %s | B %s' % (A['hash'] or 'NONE', B['hash'] or 'NONE')]
+    for name, item in ((an, A), (bn, B)):
+        for digest in recorded_digests(item['text']):
+            if item['hash'] and digest != item['hash']:
+                L.append('  %s DOMAIN SHA-256 recorded %s | reconstructed %s' %
+                         (name, digest or 'EMPTY', item['hash']))
+                L.append('  MATCH: NO | VERDICT: HALT -- RECORDED DOMAIN DIGEST MISMATCH')
+                return '\n'.join(L), None
     if not (A['hash'] and B['hash'] and A['hash'] == B['hash']):
         L.append('  MATCH: NO | VERDICT: HALT -- VERBATIM MISMATCH%s' % (' (a navigation that quotes no domain counts as a mismatch)' if not (A['hash'] and B['hash']) else ''))
         return '\n'.join(L), None
@@ -181,7 +201,8 @@ def srcas(A, B, an, bn, verdicts=None):
 def remediate(P, domain):
     """CBG-36 R7: an output quoting no domain but printing the domain's own DOMAIN SHA-256 is read against that domain."""
     h = CR.domain_sha256(domain)
-    if P['domain'] or h not in P['text']:
+    if P['domain'] or recorded_digests(P['text']) != [h] or re.search(
+            r'(?im)^\s*\**(?:DOMAIN|QUESTION)\s+\(?verbatim\)?', P['text']):
         return None
     Q = dict(P); Q['domain'] = domain; Q['hash'] = h; Q['script'], Q['nav'] = script_values(domain); Q['remediated'] = True
     if Q.get('reading'):
@@ -233,6 +254,34 @@ def selftest():
              ('CB-378: a Markdown domain label on its own line is read', domain_of('**QUESTION VERBATIM:**\n\nWhat is a Human Being?\n\n**REQUEST:** x') == 'What is a Human Being?'),
              ('CB-378: counts in a Markdown table are read', reported('| Content words | 1,127 | 2 |\n| Letters | 9 | 1 |\n| Canonical vowel groups | 3 | 0 |\n')
               .get('n1') == 1127)]
+    q = 'Which record survives the test?'
+    h, stale = CR.domain_sha256(q), CR.domain_sha256(q + ' Extra.')
+
+    def sample(label, body):
+        path = os.path.join(d, label + '.txt')
+        with open(path, 'w', encoding='utf8') as f:
+            f.write(body)
+        return profile(path)
+
+    quoted = 'DOMAIN VERBATIM: ' + q + '\n'
+    field = 'DOMAIN SHA-256: '
+    good_sample = sample('valid', quoted + field + h)
+    for label, body, proceed in [
+            ('matching', quoted + field + h, True),
+            ('absent', quoted, True),
+            ('stale', quoted + field + stale, False),
+            ('malformed', quoted + field + 'invalid', False),
+            ('conflict', quoted + field + h + '\n' + field + stale, False),
+            ('pointer', 'QUESTION VERBATIM: ' + q + '\nDOMAIN VERBATIM: as printed above (L-512)\n', False)]:
+        other = sample(label, body)
+        result, scores = srcas(good_sample, other, 'valid', label)
+        ok_pair = ('VERDICT: PROCEED' in result and scores is not None) if proceed else (
+            'VERDICT: HALT' in result and scores is None and 'T1' not in result)
+        if label == 'stale':
+            ok_pair &= stale in result and h in result
+        if label == 'pointer':
+            ok_pair &= other['domain'] is None
+        cases.append(('CB-950 ' + label, ok_pair))
     for name, good in cases:
         print('  %-62s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good
     print('SR-CAS RUN SELFTEST: %s' % ('PASS' if ok else 'FAIL'))
