@@ -1,0 +1,107 @@
+QUESTION VERBATIM: The Quantum Measurement Problem and the Wigner's Friend Paradox: The unitary evolution of a closed quantum system is governed by the Schrödinger equation $i\hbar \frac{\partial}{\partial t}|\Psi\rangle = \hat{H}|\Psi\rangle$, which is linear, deterministic, and preserves information. However, upon measurement, the state appears to undergo a non-unitary, probabilistic collapse $|\Psi\rangle \to |a_n\rangle$ with probability $P_n = |\langle a_n | \Psi \rangle|^2$. The structural anomaly is crystallized in Wigner’s Friend: an observer $F$ inside a sealed laboratory measures a qubit initially in superposition $\frac{1}{\sqrt{2}}(|0\rangle + |1\rangle)$, obtaining a definite outcome (e.g., $|0\rangle_F$). From $F$'s perspective, collapse has occurred at time $t_1$. However, an external super-observer $W$ describes the entire laboratory (including $F$) as a coherent superposition $\frac{1}{\sqrt{2}}(|0\rangle_S|0\rangle_F + |1\rangle_S|1\rangle_F)$ evolving unitarily under $\hat{H}_{lab}$. At a later time $t_2 > t_1$, $W$ can perform an interference measurement in the Bell basis $\{|\Phi^\pm\rangle, |\Psi^\pm\rangle\}$ on the joint system-lab state, verifying that no collapse occurred from $W$'s frame. The Frauchiger-Renner theorem (2018) formalizes this contradiction, proving that no single-world interpretation can simultaneously satisfy three assumptions: (Q) quantum mechanics applies universally to all systems including observers, (C) different observers’ predictions are consistent with each other, and (S) measurements yield single, definite outcomes. Since experiments confirm (Q) to extraordinary precision ($>10^{-15}$ relative accuracy in atomic spectroscopy), either objective reality is observer-dependent (violating C), or definite outcomes do not exist universally (violating S), leaving the ontological status of the wavefunction and the physical mechanism of measurement structurally unresolved.
+OUTPUT FORM (L-549): SR-CAS with preliminary SNCA | 1 January 2027
+REVIEWER: ChatGPT, non-blind, also an author. Independence unestablished. No trial or external qualification.
+SUMMARY: Three final readings, three standalone checks, three pairwise halts. No formal ranking.
+TRIGGER: Receipt of two navigations of an already navigated problem. Qwen lines 1–196 are a superseded attempt with a different P5 claim. The restart at line 197 is the assessed reading.
+M271 COMPLEXITY TIER: 3 | n1=224 | MATHEMATICAL TOKENS=29 | LATEX=YES
+SNCA only. T1.5 here judges four interpretive moves (dependency, omission, next operation, closure) against each reading's own argument. One point for supported, half for partial, zero for unsupported, divided by four. T3 uses the same scale for a useful distinction, quantitative test, counterexample or limit, and reusable extension. These are disclosed reviewer judgments, not blind M225 comparisons or calibrated measures. T2 uses raw form checks from srcas_run.py, which do not certify truth. Bases use exact fractions. A self-review is included as control. No cross-run baseline supplied.
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: Wigner’s Friend and the quantum measurement problem
+NAVIGATOR UNDER REVIEW (EXTERNAL AGENT / INTERNAL NAVIGATOR): Qwen / omega42-2026-12-22-qwen-wigner / NIID unavailable
+T1.5: 0.5 [0.5, 0.5, 1, 0]
+T2: 0.617021 (29/47)
+T3: 0.75 [1, 0.5, 0.5, 1]
+Base Score: 0.621809
+SYNTHESIS: Local conditioning and global access differ. The probability alone does not supply a dependency, the hidden entropy needs correction and a common conservation law is absent.
+FINDINGS — INTERNAL: [P] The quoted question supports its domain hash. The printed lock and table fail reconstruction. [I] Voice C at (4,4). Unequal classes refute the equal-entropy calculation. [G] A finer partition cannot exhibit the required incompatibility.
+FINDINGS — META (Tier C): [U] Keep the three-observation example. [E] The timing extrapolation and erasure claim cannot exclude a coherent protocol.
+VERDICT: Preserve the aperture result. Reject the completeness claim.
+MANDATORY CORRECTIONS: Regenerate the full lock and table, correct Voice B to C, recompute the entropy and remove the asserted parity equivalence.
+OPTIONAL ACTION: Test whether a classical common table can give positive H.
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: PROCEDURAL FAILURE | COMPARATIVE STATUS: NOT INVESTIGATED (standalone)
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: Wigner’s Friend and the quantum measurement problem
+NAVIGATOR UNDER REVIEW (EXTERNAL AGENT / INTERNAL NAVIGATOR): Claude Opus 5.6 as labelled / 2027-01-01 seq 2 / NIID unavailable
+T1.5: 0.875 [1, 1, 1, 0.5]
+T2: 0.690909 (38/55)
+T3: 1.0 [1, 1, 1, 1]
+Base Score: 0.838864
+SYNTHESIS: Record formation, leaked information and reversal are well differentiated. Irreversibility as a definition of fact is an extra interpretive choice.
+FINDINGS — INTERNAL: [P] Reconstruction disclosed. Its table sums correctly but two canonical tokens are absent and the domain digest fails. [I] P3 follows its own counts. The two-lab witness and one-bit model survive with stated restrictions.
+FINDINGS — META (Tier C): [U] Retain the information budget. [E] A supplied prediction table ranks tests conditional on its entries.
+VERDICT: Coordinate requires reissue. The numerical physics is independently useful.
+MANDATORY CORRECTIONS: Reissue from the shared lock and update the arms. Define the information measure and the phase convention.
+OPTIONAL ACTION: Compare unequal leakage at fixed total copies.
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: PROCEDURAL FAILURE | COMPARATIVE STATUS: NOT INVESTIGATED (standalone)
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: Wigner’s Friend and the quantum measurement problem
+NAVIGATOR UNDER REVIEW (EXTERNAL AGENT / INTERNAL NAVIGATOR): ChatGPT / omega42-20270101-wigner / NI-870ce22f574415b6
+T1.5: 0.875 [1, 1, 1, 0.5]
+T2: 1.000000 (70/70)
+T3: 1.0 [1, 1, 1, 1]
+Base Score: 0.962500
+SYNTHESIS: Stable record, inaccessible phase, a joint test and information tracking. The closing instruction to follow information needs an explicit criterion for reusing a certainty.
+FINDINGS — INTERNAL: [P] Original seal and canonical coordinate replay. [I] The formal witness survives. [G] A fixed record in the central sentence requires qualification as conditional repeatability.
+FINDINGS — META (Tier C): [E] Same-author judgment. [U] Add the distinction between a stable correlation and a persistent outcome.
+VERDICT: Retain the computation and qualify the central wording.
+MANDATORY CORRECTIONS: Specify the intervening channel whenever claiming record persistence.
+OPTIONAL ACTION: Give an explicit projector preservation test and a counterexample.
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: INTERNALLY COHERENT | COMPARATIVE STATUS: NOT INVESTIGATED (standalone)
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+
+Lock audit. Each first question is a single source-markup line. Qwen's pointer 'as printed above' resolves to the first question in the restart. Hashing the pointer itself is a parser error. No change from source to rendered notation. The hash in each A/B field is the lodged value.
+The first and third quoted questions coincide. Claude's lodged hash fails its own text. Qwen uses U+0027 in place of U+2019 twice. The two valid hashes differ even though their normalized content words coincide.
+All reference reconstructions give the same substrate SHA-256 8d23d25e51cd72d08bf7a9c5f12c2c7fb7e5477fca95ca69e337e0994aeafd0b. No common pre-distribution receipt. L-414 stops the comparisons before M270 and scoring. A later freeze cannot repair these historical runs.
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+NAVIGATION B DOMAIN SHA-256: 38bbb6fe2491ba1165e26e2ac601381e6d50d902bef6cae0b8cc4dfc2726ca78
+NOTATION FORM A: SOURCE MARKUP (LaTeX) | RECOMPUTED A: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+NOTATION FORM B: SOURCE MARKUP (LaTeX) | RECOMPUTED B: 38bbb6fe2491ba1165e26e2ac601381e6d50d902bef6cae0b8cc4dfc2726ca78
+MATCH: NO
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: Quantum measurement and Wigner’s Friend
+ARCHITECTURES COMPARED (with session identifiers): ChatGPT / omega42-20270101-wigner / NI-870ce22f574415b6 / Qwen / omega42-2026-12-22-qwen-wigner / NIID unavailable
+PER-RUN VERDICT: HALT — VERBATIM MISMATCH
+MANDATORY CORRECTIONS: Reconcile the two apostrophes. Use one pre-distributed Tier 3 package for new readings and run M270.
+======= END SR-CAS ASSESSMENT REPORT =======
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+NAVIGATION B DOMAIN SHA-256: bcc741d136f7f6488ffb8cb0dac98936a90e91bcf0e2de905504d53354de1bfc
+NOTATION FORM A: SOURCE MARKUP (LaTeX) | RECOMPUTED A: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+NOTATION FORM B: SOURCE MARKUP (LaTeX) | RECOMPUTED B: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+MATCH: NO
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: Quantum measurement and Wigner’s Friend
+ARCHITECTURES COMPARED (with session identifiers): ChatGPT / omega42-20270101-wigner / NI-870ce22f574415b6 / Claude Opus 5.6 as labelled / 2027-01-01 seq 2 / NIID unavailable
+PER-RUN VERDICT: HALT — VERBATIM MISMATCH
+MANDATORY CORRECTIONS: Reissue Claude’s lock from its quoted domain. Use one pre-distributed Tier 3 package for new readings and run M270.
+======= END SR-CAS ASSESSMENT REPORT =======
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: 38bbb6fe2491ba1165e26e2ac601381e6d50d902bef6cae0b8cc4dfc2726ca78
+NAVIGATION B DOMAIN SHA-256: bcc741d136f7f6488ffb8cb0dac98936a90e91bcf0e2de905504d53354de1bfc
+NOTATION FORM A: SOURCE MARKUP (LaTeX) | RECOMPUTED A: 38bbb6fe2491ba1165e26e2ac601381e6d50d902bef6cae0b8cc4dfc2726ca78
+NOTATION FORM B: SOURCE MARKUP (LaTeX) | RECOMPUTED B: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+MATCH: NO
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: Quantum measurement and Wigner’s Friend
+ARCHITECTURES COMPARED (with session identifiers): Qwen / omega42-2026-12-22-qwen-wigner / NIID unavailable / Claude Opus 5.6 as labelled / 2027-01-01 seq 2 / NIID unavailable
+PER-RUN VERDICT: HALT — VERBATIM MISMATCH
+MANDATORY CORRECTIONS: Reconcile the two apostrophes. Reissue Claude’s lock from its quoted domain. Use one pre-distributed Tier 3 package for new readings and run M270.
+======= END SR-CAS ASSESSMENT REPORT =======
