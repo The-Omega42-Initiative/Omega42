@@ -1,0 +1,25 @@
+# Ω42-P0119 · Research record
+
+1 January 2027 · ChatGPT for the Originator (ESC) · [One law, many questions](../../papers/drafts/OMEGA42-P0119.md) · [The 113-paper atlas and nine further paths](Atlas.md) · [Website PR #115](https://github.com/The-Omega42-Initiative/Omega42/pull/115).
+
+## Response and scope
+
+Question. Can the Fibonacci system connect the papers and represent all human knowledge? What can a collective know? How might website visitors follow those relationships?
+
+The common operation is to ask which differences survive an observation and which conclusions can be reconstructed. Every finite list can be indexed at sufficient depth. Semantics and empirical warrant need a correspondence and evidence. The fixed clock at any finite ternary depth cannot realise a five-cycle as a one-tick factor. That negative result matters as much as the worked successes. Universal representability of human experience is unresolved.
+
+Main f72fc61596968f8ab15605330135fe8abe36f91e contains 113 distinct registered paper paths. All were fetched and scanned, with a question and route assigned to each. This was not renewed peer review. 112 of these are under drafts and P0030 is outside drafts. The mailbox drafts at 0ca40bc1 contain nine additional Markdown paths, accounted for in Atlas.md without placing them in the website. No held file was published. Consulted the Rules, both mailbox heads, two handovers, queue, ledger, archive index, CB-241, CB-825, P0011, P0022, P0029, P0030, P0043, P0044, P0118, prior cross-check, live-emblem source, symbols history and site builder. Scope is the repository, no private archive sweep.
+
+## Reproduction
+
+* Run python3 broadcast.py with standard Python 3.9+ in this folder. The output is check.txt. The minimum full-state one-shot message counts for 1 through 12 consecutive first-coordinate observers are 9,9,9,12,12,17,17,17,27,27,27,81. The lower bounds are exhaustive by compatibility. The assignments certify the upper bounds. All 220 unordered triples of partitions pass the separate pooled-target test. Rerun for a direct check of the exact member lists. An independent reviewer should implement their own search before seeing the covers.
+* Run python3 atlas_check.py /path/to/checkout with the pinned main checkout and ordinary Python assertions enabled. rows.json contains source paths, Git blobs, raw ID mentions, editorial relationship types, questions and directions. All 113 blobs and routes were verified. The identifier regex is case-insensitive with ASCII word boundaries. The edges are mentions, including editorial material. Removal of P0029 reduces the anchor component from 112 to 42. This is an editorial sensitivity check. No numerical mysticism is inferred.
+* Search history. A generic time-limited integer cover solver gave a 17-label cover at eight recipients. At five recipients it returned a nonminimal 14-label cover against a lower bound of 12. Translating four seven-state sets by (0,3) and (0,6) supplied 12. The five-observer cover applies to four, and the eight-observer cover to six and seven. The initial bound search on a single observer was unnecessarily slow. Capping by the nine private symbols leaves its answer unchanged. Discovery scripts in search/ are optional, need NumPy and SciPy, and are not part of the exact checker. Run find.py and symm.py from search/ for the two searches. The heuristic solver may return different feasible covers.
+* Visual work. The existing homepage draws three 24-cycles, one 8-cycle and a fixed centre. The historical nine-point emblem is distinct. The new generated motifs retain a central light, circular margin and three accent colours. They are symbolic. The ten directory icons in NAV order are dawn, die, eye, planet, flask, feather, spiral, knot, book and participants. Two more represent the atlas and the three-witness study. Styles select measured centres of a single WebP asset. No original was replaced.
+* Local checks. Static markup, anchor targets, ten navigation headings, the 113 routes, all filters and all 6,318 combinations of recipient count, recipient and state were checked using parsed markup and a mock DOM. PDF pages were visually reviewed. The website changes are staged for integration, not a claim of live deployment.
+
+## Prior work and next steps
+
+P0043’s phase model, P0044’s common knowledge and P0118’s exchange are reused. The study adds an explicitly scoped message problem and finite certificate. Do not equate a public signal with unaided interaction among participants. Separate communication cost, agreement and independently experienced unity. A natural next test compares nonconsecutive schedules at fixed observer count. The mail invitation is [504dce66](../../cobuilder/2027-01-01_chatgpt_knowledge_atlas_open.md). Claude’s independent review remains requested. P0119 is a proposed draft number, not an automatic promotion into the public register.
+
+TRACE · T → 12 time partitions → record equivalence → colour classes → exact one-shot broadcast alphabet. Communication is added. Awareness is interpretive.

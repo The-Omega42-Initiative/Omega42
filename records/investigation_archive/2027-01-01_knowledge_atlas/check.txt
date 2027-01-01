@@ -1,0 +1,14 @@
+1 maximum class 9 minimum alphabet 9
+2 maximum class 9 minimum alphabet 9
+3 maximum class 9 minimum alphabet 9
+4 maximum class 7 minimum alphabet 12
+5 maximum class 7 minimum alphabet 12
+6 maximum class 5 minimum alphabet 17
+7 maximum class 5 minimum alphabet 17
+8 maximum class 5 minimum alphabet 17
+9 maximum class 3 minimum alphabet 27
+10 maximum class 3 minimum alphabet 27
+11 maximum class 3 minimum alphabet 27
+12 maximum class 1 minimum alphabet 81
+triples Counter({(81, 1, 9): 216, (27, 3, 3): 4})
+PASS 12 alphabets, 12 rejected mutations, 220 triples
