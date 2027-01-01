@@ -55,10 +55,28 @@ def heading_level(style, t):
     if re.match(r'(PART \d+(\.\d+)*:|APPENDIX [A-Z]:)', t) and len(t) < 220: return 1 if re.match(r'(PART \d+:|APPENDIX)', t) else 2
     if re.match(r'(\d+\.\d+(\.\d+)? [A-Z]|FC-\d+(\.\d+)?: )', t) and len(t) < 160: return 3
     return 0
+SAMPLE = ('======= BEGIN SAMPLE NAVIGATION =======', '======= END SAMPLE NAVIGATION =======')
+def sample_lines(path):
+    """The Part 8.5 sample exactly as tools/core_sample.py extracts it: every paragraph one line, whitespace kept, empty
+    paragraphs kept (ChatGPT's distribution audit, 1 January 2027: stripping lost the indentation and escaped a #, so the
+    Markdown sample failed A3 and its OUTPUT ID)."""
+    x = zipfile.ZipFile(path).read('word/document.xml').decode('utf-8')
+    ps = [html.unescape(''.join(re.findall(r'<w:t(?: [^>]*)?>(.*?)</w:t>', p, re.S)))
+          for p in re.findall(r'<w:p(?: [^>]*[^/>])?>.*?</w:p>|<w:p/>', x, re.S)]
+    if SAMPLE[0] not in ps: return None
+    return ps[ps.index(SAMPLE[0]):ps.index(SAMPLE[1]) + 1]
 def render(doc):
-    """(markdown, sections) of a document's prose, embedded files left out"""
+    """(markdown, sections) of a document's prose, embedded files left out; the Part 8.5 sample as a literal block"""
     L, secs, cur = [], [], None
+    sample, in_sample = sample_lines(DOCS[doc]), False
     for style, t in paras(DOCS[doc]):
+        if sample and t == SAMPLE[0]:
+            L.append('~~~~~~~~text\n' + '\n'.join(sample) + '\n~~~~~~~~\n'); in_sample = True
+            if cur is not None: cur['text'] += sample
+            continue
+        if in_sample:
+            in_sample = t != SAMPLE[1]
+            continue
         if t.startswith('# ===== ') or t.startswith('#!/usr/bin/env'): continue
         lv = heading_level(style, t)
         if lv:

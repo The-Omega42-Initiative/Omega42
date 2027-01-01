@@ -39,13 +39,40 @@ def clean(s):
     return re.sub(r'\*\*|__', '', s).strip()
 
 
+def is_pointer(value):
+    return bool(value and re.match(
+        r'^(?:(?:as |see |same as |identical to )?(?:(?:printed|quoted|given|stated|shown) )?'
+        r'(?:above|below)|see (?:the )?(?:question|domain) above)(?:[ .,:;]*|\s*\(L-\d+\)[ .]*)$', value, re.I))
+
+
+NOT_COMPUTED = re.compile(r'^[\[⟨(]*\s*(?:not computed|simulated|fill\b|unavailable|none computed)', re.I)
+
+
+def recorded_digests(text):
+    """The DOMAIN SHA-256 values a text declares. CB-950 (ChatGPT, PR #113), fields read as the record prints them (CB-951):
+    a digest counts as its 64 hex digits whatever follows it on the line (a SCRIPT SHA-256, a remark) and may stand on the
+    next line under a Markdown label; an honest "not computed" declares nothing (L-456). Anything else is returned as
+    written, so that an empty or malformed field is never taken for an absent one."""
+    out, t = [], text.replace('**', '').replace('`', '')
+    for m in re.finditer(r'(?:^[ \t]*|[.] +)DOMAIN[ \t]+SHA-256[ \t]*:[ \t]*([^\r\n]*)', t, re.I | re.M):
+        v = m.group(1).strip()
+        if not v:
+            nxt = re.match(r'\s*(?:text\s+)?([0-9a-f]{64})(?![0-9a-z])', t[m.end():], re.I)
+            v = nxt.group(1) if nxt else v
+        h = re.match(r'([0-9a-f]{64})(?![0-9a-z])', v, re.I)
+        if h: out.append(h.group(1).lower())
+        elif not NOT_COMPUTED.match(v): out.append(v.lower())
+    return out
+
+
 def domain_of(text):
     for rx in (r'^\s*DOMAIN VERBATIM:\s*(.+)$', r'^\s*\**DOMAIN \(verbatim\):\**\s*(.+)$', r'^QUESTION VERBATIM:\s*(.+)$',
                # CB-378: a Markdown label on its own line, the text on the next non-blank line
                r'^\s*\**(?:QUESTION|DOMAIN) VERBATIM:?\**\s*\n(?:\s*\n)*\s*(?!\**[A-Z][A-Z ]+:)(.+)$'):
         m = re.search(rx, text, re.M)
         if m:
-            return clean(m.group(1))
+            value = clean(m.group(1))
+            return None if is_pointer(value) else value
     return None
 
 
@@ -157,6 +184,15 @@ def snca(P, name):
 def srcas(A, B, an, bn, verdicts=None):
     L = ['SR-CAS, DECIDABLE LAYER (Core Part 6.1) -- %s with %s' % (an, bn),
          '  PRE-SR-CAS VERBATIM VERIFICATION: A %s | B %s' % (A['hash'] or 'NONE', B['hash'] or 'NONE')]
+    for name, item in ((an, A), (bn, B)):
+        if item['hash'] and not recorded_digests(item['text']):
+            L.append('  %s DOMAIN SHA-256 NOT RECORDED: reconstructed from its quoted text, not checked against its own statement (L-456)' % name)
+        for digest in recorded_digests(item['text']):
+            if item['hash'] and digest != item['hash']:
+                L.append('  %s DOMAIN SHA-256 recorded %s | reconstructed %s' %
+                         (name, digest or 'EMPTY', item['hash']))
+                L.append('  MATCH: NO | VERDICT: HALT -- RECORDED DOMAIN DIGEST MISMATCH')
+                return '\n'.join(L), None
     if not (A['hash'] and B['hash'] and A['hash'] == B['hash']):
         L.append('  MATCH: NO | VERDICT: HALT -- VERBATIM MISMATCH%s' % (' (a navigation that quotes no domain counts as a mismatch)' if not (A['hash'] and B['hash']) else ''))
         return '\n'.join(L), None
@@ -181,7 +217,8 @@ def srcas(A, B, an, bn, verdicts=None):
 def remediate(P, domain):
     """CBG-36 R7: an output quoting no domain but printing the domain's own DOMAIN SHA-256 is read against that domain."""
     h = CR.domain_sha256(domain)
-    if P['domain'] or h not in P['text']:
+    if P['domain'] or set(recorded_digests(P['text'])) != {h} or re.search(
+            r'(?im)^\s*\**(?:DOMAIN|QUESTION)\s+\(?verbatim\)?', P['text']):
         return None
     Q = dict(P); Q['domain'] = domain; Q['hash'] = h; Q['script'], Q['nav'] = script_values(domain); Q['remediated'] = True
     if Q.get('reading'):
@@ -233,6 +270,42 @@ def selftest():
              ('CB-378: a Markdown domain label on its own line is read', domain_of('**QUESTION VERBATIM:**\n\nWhat is a Human Being?\n\n**REQUEST:** x') == 'What is a Human Being?'),
              ('CB-378: counts in a Markdown table are read', reported('| Content words | 1,127 | 2 |\n| Letters | 9 | 1 |\n| Canonical vowel groups | 3 | 0 |\n')
               .get('n1') == 1127)]
+    q = 'Which record survives the test?'
+    h, stale = CR.domain_sha256(q), CR.domain_sha256(q + ' Extra.')
+
+    def sample(label, body):
+        path = os.path.join(d, label + '.txt')
+        with open(path, 'w', encoding='utf8') as f:
+            f.write(body)
+        return profile(path)
+
+    quoted = 'DOMAIN VERBATIM: ' + q + '\n'
+    field = 'DOMAIN SHA-256: '
+    good_sample = sample('valid', quoted + field + h)
+    for label, body, proceed in [
+            ('matching', quoted + field + h, True),
+            ('absent', quoted, True),
+            ('stale', quoted + field + stale, False),
+            ('malformed', quoted + field + 'invalid', False),
+            ('empty field', quoted + field + '\n\nNo digest here.', False),
+            ('CB-951 script hash on the same line', quoted + field + h + ' | SCRIPT SHA-256: ' + stale, True),
+            ('CB-951 remark after the digest', quoted + field + h + ' (recomputed)', True),
+            ('CB-951 stale with a script hash', quoted + field + stale + ' | SCRIPT SHA-256: ' + h, False),
+            ('CB-951 Markdown, digest on the next line', quoted + '**DOMAIN SHA-256:**\n\n`' + h + '`', True),
+            ('CB-951 text-only, not computed (L-456)', quoted + field + 'not computed (text-only navigator)', True),
+            ('CB-951 65 hex digits', quoted + field + h + '0', False),
+            ('conflict', quoted + field + h + '\n' + field + stale, False),
+            ('pointer', 'QUESTION VERBATIM: ' + q + '\nDOMAIN VERBATIM: as printed above (L-512)\n', False)]:
+        other = sample(label, body)
+        result, scores = srcas(good_sample, other, 'valid', label)
+        ok_pair = ('VERDICT: PROCEED' in result and scores is not None) if proceed else (
+            'VERDICT: HALT' in result and scores is None and 'T1' not in result)
+        if label == 'stale':
+            ok_pair &= stale in result and h in result
+        if label == 'pointer':
+            ok_pair &= other['domain'] is None
+        ok_pair &= ('NOT RECORDED' in result) == (label in ('absent', 'pointer', 'CB-951 text-only, not computed (L-456)') and other['hash'] is not None)
+        cases.append((label if label.startswith('CB-') else 'CB-950 ' + label, ok_pair))
     for name, good in cases:
         print('  %-62s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good
     print('SR-CAS RUN SELFTEST: %s' % ('PASS' if ok else 'FAIL'))

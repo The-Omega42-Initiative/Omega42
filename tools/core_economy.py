@@ -41,7 +41,7 @@ def lines(text):
     out, skip = [], False
     for line in text.split('\n'):
         if re.match(r'^# ===== \S+ BEGIN =====', line): skip = True
-        if not skip and line.strip(): out.append(norm(line.strip()))
+        if not skip and line.strip() and not line.startswith('~~~~~~~~'): out.append(norm(line.strip()))   # a code fence is markup, not prose (the Part 8.5 sample, printed literally)
         if re.match(r'^# ===== \S+ END =====', line): skip = False
     return out
 h = lambda s: hashlib.sha256(s.encode('utf-8')).hexdigest()[:20]
