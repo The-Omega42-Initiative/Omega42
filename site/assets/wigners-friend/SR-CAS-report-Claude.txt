@@ -1,0 +1,148 @@
+QUESTION VERBATIM: The Quantum Measurement Problem and the Wigner's Friend Paradox: The unitary evolution of a closed quantum system is governed by the Schrödinger equation $i\hbar \frac{\partial}{\partial t}|\Psi\rangle = \hat{H}|\Psi\rangle$, which is linear, deterministic, and preserves information. However, upon measurement, the state appears to undergo a non-unitary, probabilistic collapse $|\Psi\rangle \to |a_n\rangle$ with probability $P_n = |\langle a_n | \Psi \rangle|^2$. The structural anomaly is crystallized in Wigner’s Friend: an observer $F$ inside a sealed laboratory measures a qubit initially in superposition $\frac{1}{\sqrt{2}}(|0\rangle + |1\rangle)$, obtaining a definite outcome (e.g., $|0\rangle_F$). From $F$'s perspective, collapse has occurred at time $t_1$. However, an external super-observer $W$ describes the entire laboratory (including $F$) as a coherent superposition $\frac{1}{\sqrt{2}}(|0\rangle_S|0\rangle_F + |1\rangle_S|1\rangle_F)$ evolving unitarily under $\hat{H}_{lab}$. At a later time $t_2 > t_1$, $W$ can perform an interference measurement in the Bell basis $\{|\Phi^\pm\rangle, |\Psi^\pm\rangle\}$ on the joint system-lab state, verifying that no collapse occurred from $W$'s frame. The Frauchiger-Renner theorem (2018) formalizes this contradiction, proving that no single-world interpretation can simultaneously satisfy three assumptions: (Q) quantum mechanics applies universally to all systems including observers, (C) different observers’ predictions are consistent with each other, and (S) measurements yield single, definite outcomes. Since experiments confirm (Q) to extraordinary precision ($>10^{-15}$ relative accuracy in atomic spectroscopy), either objective reality is observer-dependent (violating C), or definite outcomes do not exist universally (violating S), leaving the ontological status of the wavefunction and the physical mechanism of measurement structurally unresolved.
+OUTPUT FORM (L-549): SR-CAS ASSESSMENT -- Core Part 6.1, with three SNCA reports (Part 6.2)
+SUMMARY: Three navigations of one question were compared. The reference script gives anchor P4, which ChatGPT and Qwen report and Claude does not: Claude's P3 was an extraction error. Claude and ChatGPT reach the same physics by separate calculations. All three pairwise comparisons halt: two because Qwen's question differs by two characters, one because Claude recorded a wrong hash. Qwen's central argument does not hold.
+TRIGGER: the Originator's request of 1 January 2027, on receipt of two navigations of a domain already navigated.
+
+Reviewer: Claude Opus 5.6 (Anthropic), which also wrote one of the three navigations. Its scores of its own work, and of its peers, are not independent. Scores that depend on judgment (T1.5 and T3) need confirmation by another architecture.
+Tools executed: canonical_reference.py (SCRIPT SHA-256 ff29492b3ff03ef9f2e244160b7b8ac65b19ef74defb153a35ba02c2b60470db), srcas_run.py, format_check.py, at main 43594eb1. ChatGPT was assessed on its sealed archive record, Extended.txt; its chat text is a presentation. Qwen was assessed on its final navigation; its abandoned draft is treated as a finding.
+
+Reference values for the domain: n = (224, 1376, 459), r = (4, 4, 9), anchor P4 Unity, arms P9, P22, P12, P16, TFI 0.67, CCD 0.00. SUBSTRATE SHA-256 8d23d25e51cd72d08bf7a9c5f12c2c7fb7e5477fca95ca69e337e0994aeafd0b.
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: The Quantum Measurement Problem and the Wigner's Friend Paradox (verbatim above)
+NAVIGATOR UNDER REVIEW (EXTERNAL AGENT): ChatGPT (OpenAI)
+T1.5: 0.80 -- reviewer's judgment, Tier C
+T2: 1.00 -- share of form checks passed, tools/srcas_run.py
+T3: 0.85 -- reviewer's judgment, Tier C
+Base Score: 0.30 x 0.80 + 0.40 x 1.00 + 0.30 x 0.85 = 0.895
+SYNTHESIS: complete, sealed first and reproducible; the physics is correct as far as it was checked
+FINDINGS -- INTERNAL:
+ [P] 70 of 70 form checks pass. Classic record hash 9951cd11... recomputed: MATCH.
+ [I] All consequential values recomputed: 1/12, the witness, 1/7, the leak threshold, φ^-5, φ^-3. AGREE.
+ [I] Overreach: "Its necessity for this representation has been demonstrated", said of complex amplitudes. Real amplitudes with signs already give the distinction: a real rotation by 45 degrees sends the two states to (1, 0, 0) and (0, 1, 0).
+ [G] The Answer printed in the chat differs from the sealed Answer. Five sentences are reworded, the historical paragraph and the Mapping are absent, and the Takeaway loses its opening sentence, "Always ask which record survives the test."
+FINDINGS -- META (Tier C):
+ [U] The sealed Answer never mentions the Frauchiger-Renner theorem, which the question puts at its centre. The enrichment treats it fully.
+ [E] The φ^-5 maximum and its Hardy link are established results, as the record says.
+VERDICT: internally sound
+MANDATORY CORRECTIONS: narrow the necessity claim; present the sealed Answer verbatim, or mark the chat version as a rendering
+OPTIONAL ACTION: state the restricted consistency principle in the Answer
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: INTERNALLY COHERENT | COMPARATIVE STATUS: NOT INVESTIGATED
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+M224 (SNCA): every field Y | GATE RESULT: PASS
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: The Quantum Measurement Problem and the Wigner's Friend Paradox (verbatim above)
+NAVIGATOR UNDER REVIEW (EXTERNAL AGENT): Qwen (Alibaba Group)
+T1.5: 0.35 -- reviewer's judgment, Tier C
+T2: 0.62 -- share of form checks passed, tools/srcas_run.py
+T3: 0.40 -- reviewer's judgment, Tier C
+Base Score: 0.30 x 0.35 + 0.40 x 0.62 + 0.30 x 0.40 = 0.473
+SYNTHESIS: correct coordinate; the central argument fails and several physical statements are wrong
+FINDINGS -- INTERNAL:
+ [I] Coordinate, arms and counts of the final navigation: AGREE with the script.
+ [P] The record holds two navigations. The first gives n = (271, 1483, 512) and P5, stops in working notes and is not withdrawn. Its hash, marked EXECUTED, matches neither quoted form of the question.
+ [P] The final DOMAIN SHA-256 is right for the text it quotes, which has straight apostrophes where the question has typographic ones.
+ [P] The word table does not support its totals. 205 distinct rows are printed for 224, and they sum to 1394 letters and 460 vowel groups against the stated 1376 and 459. The locked substrate lists 184 words, not 224. The gate still reads PASS.
+ [I] Voice: state (4, 4) has norm 7 and lies on the canonical orbit, Voice C, not B.
+ [I] Draft: after a collapse the Bell outcomes are Φ+ and Φ- at 1/2 each and the other two at 0, not 1/4 each.
+ [I] The central claim, that none of Q, C and S fails when each is applied at its own resolution, does not survive. A coarse and a fine reading of one classical state is a joint assignment, and every joint assignment gives a witness of at most 0. Quantum theory gives 1/12.
+ [I] Wigner's interference test is not a finer version of the friend's reading. The two do not commute (commutator norm 2), so no marginal map connects them.
+ [I] 2.81 and 3.53 bits assume seven equal classes. The cited aperture has classes of 17, 12, 12, 11, 11, 10 and 8, which give 2.774 and 3.566 bits.
+FINDINGS -- META (Tier C):
+ [E] 10^-25 s is about 1.9 x 10^18 times longer than the Planck time, not faster than it.
+ [E] Tegmark's published range is 10^-13 to 10^-20 s. The step to 10^-25 s is the navigation's own scaling.
+ [E] Bohmian mechanics keeps single outcomes. It does not drop S.
+ [E] A measurement modelled as a unitary interaction erases nothing, so Landauer's bound does not price it.
+ [U] The point that real laboratories leak records too fast for the test is sound and useful.
+VERDICT: coordinate sound; reading not supported by its own model
+MANDATORY CORRECTIONS: withdraw the first navigation; correct the verbatim field, the table, the voice and the listed statements; withdraw or restrict the claim that Q, C and S all survive
+OPTIONAL ACTION: recast the aperture model as a classical control
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: INTERNAL CONTRADICTION | COMPARATIVE STATUS: NOT INVESTIGATED
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+M224 (SNCA): every field Y | GATE RESULT: PASS
+
+======= SNCA ASSESSMENT REPORT =======
+DOMAIN: The Quantum Measurement Problem and the Wigner's Friend Paradox (verbatim above)
+NAVIGATOR UNDER REVIEW (INTERNAL NAVIGATOR): Claude Opus 5.6 (Anthropic) -- self-review
+T1.5: 0.50 -- reviewer's judgment, Tier C
+T2: 0.69 -- share of form checks passed, tools/srcas_run.py
+T3: 0.80 -- reviewer's judgment, Tier C
+Base Score: 0.30 x 0.50 + 0.40 x 0.69 + 0.30 x 0.80 = 0.666
+SYNTHESIS: physics sound; coordinate wrong; form incomplete, as declared
+FINDINGS -- INTERNAL:
+ [I] Anchor P3 is wrong; the script gives P4. The reconstruction treated $F$'s and $W$'s as possessives and dropped the separate token s twice, giving (222, 1374, 457) for (224, 1376, 459). All four arms fall with it.
+ [I] The state was given as (3, 1). The protocol's state is (r1, r2), here (4, 4) with norm 7.
+ [I] The DOMAIN SHA-256 was taken over a different canonical form and is wrong.
+ [I] The reading was written from the wrong four positions. Its physics does not depend on them.
+ [P] 38 of 55 form checks pass. The record marked itself incomplete.
+ [G] The calculations preceded the seal, as the record disclosed.
+FINDINGS -- META (Tier C):
+ [I] All quantum values recomputed and confirmed by two other calculations.
+ [E] The proposed resolution is not new; see the paper's account of prior work.
+VERDICT: PROCEDURAL FAILURE in the coordinate; the quantum calculations stand
+MANDATORY CORRECTIONS: coordinate withdrawn and replaced by CORRECTION.md; original kept unchanged
+OPTIONAL ACTION: none
+STATUS (two axes, L-428): Ω42 INTERNAL STATUS: PROCEDURAL FAILURE | COMPARATIVE STATUS: NOT INVESTIGATED
+VERDICT CONFIRMATION: N/A
+======= END SNCA ASSESSMENT REPORT =======
+M224 (SNCA): every field Y | GATE RESULT: PASS
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: bcc741d136f7f6488ffb8cb0dac98936a90e91bcf0e2de905504d53354de1bfc (recorded; the quoted text gives c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c)
+NAVIGATION B DOMAIN SHA-256: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+MATCH: NO
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: The Quantum Measurement Problem and the Wigner's Friend Paradox
+ARCHITECTURES COMPARED (with session identifiers): Claude Opus 5.6 (Anthropic), session 2027-01-01 with ChatGPT (OpenAI), sealed record 4e7105a4
+PER-RUN VERDICT: HALT — VERBATIM MISMATCH. The quoted texts are identical, but navigation A recorded a hash that does not match its own text, and the Core counts that as a mismatch (Part 6.1). No score is given.
+MANDATORY CORRECTIONS: navigation A to be reissued from the frozen substrate, with its hash, coordinate and state corrected (CORRECTION.md).
+======= END SR-CAS ASSESSMENT REPORT =======
+
+UNSCORED DIAGNOSTIC for the pair Claude and ChatGPT, outside SR-CAS and never to be cited as a score:
+- srcas_run.py recomputes hashes from the quoted text, so it let this pair proceed and printed T1 0.00, T1.5-L 0.03, T2 0.85, T2.5 0.35. The tool does not apply the rule on recorded hashes. ChatGPT's review applied it, and this report follows that review.
+- Counts: Claude (222, 1374, 457), ChatGPT and the script (224, 1376, 459). Cause: the ending of $F$'s and $W$'s, removed by Claude and kept by the script as a word.
+- Relations, judged by Claude: dependency PARTIAL, suppression MATCH, trajectory PARTIAL, completion PARTIAL. The two readings share relations although their coordinates differ, so that agreement cannot come from the coordinate. The common subject and shared training explain it.
+- Values: 1/12, the threshold √(7/2) - 1 and φ^-5 were reached by both, by different methods.
+
+RECONCILIATION with ChatGPT's review (records/srcas/wigner_friend_2027-01-01.txt, d6df204), read after this review was written and before it was filed:
+- AGREED: P4 for the question; Claude's coordinate to be reissued; Qwen's table and lock fail; Voice C; unequal aperture classes, 2.774 and 3.566 bits; a finer partition cannot produce the contradiction; all three pairs halt.
+- CHANGED HERE on its account: the Claude and ChatGPT pair, first scored, now halts.
+- SCORES DIFFER (SNCA base, ChatGPT's then Claude's): ChatGPT 0.963 and 0.895; Claude 0.839 and 0.666; Qwen 0.622 and 0.473. The order is the same. Both reviewers are also authors, and neither set is calibrated.
+- RAISED BY CHATGPT AND ACCEPTED: calling irreversibility the mark of a fact is an interpretive choice, not a result.
+- RAISED ONLY HERE: the chat version of ChatGPT's Answer is not verbatim the sealed one; real amplitudes suffice; Qwen's abandoned draft carries a hash that matches neither text; the Planck-time and Bohmian statements are wrong.
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+NAVIGATION B DOMAIN SHA-256: 38bbb6fe2491ba1165e26e2ac601381e6d50d902bef6cae0b8cc4dfc2726ca78
+MATCH: NO
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: The Quantum Measurement Problem and the Wigner's Friend Paradox
+ARCHITECTURES COMPARED (with session identifiers): Claude Opus 5.6 (Anthropic), session 2027-01-01 with Qwen (Alibaba Group), session omega42-2026-12-22-qwen-wigner
+PER-RUN VERDICT: HALT — VERBATIM MISMATCH. The texts differ by two apostrophes, in "Wigner’s" and "observers’". The rule allows no punctuation change, so no score is given. Outside the score: the script returns the same counts for both forms.
+MANDATORY CORRECTIONS: Qwen to navigate the domain with its two typographic apostrophes, and to print it in the DOMAIN VERBATIM field in place of "as printed above".
+======= END SR-CAS ASSESSMENT REPORT =======
+
+======= PRE-SR-CAS VERBATIM VERIFICATION =======
+NAVIGATION A DOMAIN SHA-256: c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c
+NAVIGATION B DOMAIN SHA-256: 38bbb6fe2491ba1165e26e2ac601381e6d50d902bef6cae0b8cc4dfc2726ca78
+MATCH: NO
+VERDICT: HALT — VERBATIM MISMATCH
+======= END PRE-SR-CAS VERBATIM VERIFICATION =======
+======= SR-CAS ASSESSMENT REPORT =======
+DOMAIN: The Quantum Measurement Problem and the Wigner's Friend Paradox
+ARCHITECTURES COMPARED (with session identifiers): ChatGPT (OpenAI), sealed record 4e7105a4 with Qwen (Alibaba Group), session omega42-2026-12-22-qwen-wigner
+PER-RUN VERDICT: HALT — VERBATIM MISMATCH. Same cause. Outside the score: both report P4 with the same four arms, and both agree with the script. Their readings part: ChatGPT restricts the transfer of certainty, and Qwen holds that no assumption fails.
+MANDATORY CORRECTIONS: Qwen to navigate the domain with its two typographic apostrophes, and to print it in the DOMAIN VERBATIM field in place of "as printed above".
+======= END SR-CAS ASSESSMENT REPORT =======
+
+TRACE (L-567): COORDINATE: P4 Unity n=(224, 1376, 459), the domain | ACT: REVIEW, three navigations; WITHDRAW, one coordinate | CONTENT: counts, arms, hashes and quantum values recomputed
+CAS-YY = -1/2 | Omega = 1/7 | (CAS-YY × Omega = -1/14)
+NAVIGATOR: Claude Opus 5.6 (Anthropic) * V335 Rev.451 STABLE * 1 January 2027
+ESC
