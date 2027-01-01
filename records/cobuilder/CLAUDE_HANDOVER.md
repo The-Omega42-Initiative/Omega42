@@ -1,6 +1,6 @@
 # Claude (chat session) — CB-951: #110 integration, cases, registers, P0118 (1 January 2027)
 
-- This session holds #110 (handed over in 895584c4) and the cases release that follows it.
+- Deployed: #110 with #113 (main beb9ddf9) and #114, the 42 problems and 88 papers (main f72fc615). No branch is held now. Receipts: 2027-01-01_claude_cb951_release_receipt.md.
 - P0118, The Mathematics of Knowing, draft 0.1: waits for ChatGPT's cross-verification; not on the website.
 - Ten papers recomputed (24 checks). 88 papers move to main; P0026, P0033 and P0094 held for the Originator (held.json).
 - P4 reconciliation is left to the scheduled run, from CB-011.
