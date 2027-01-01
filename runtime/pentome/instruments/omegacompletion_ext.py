@@ -110,6 +110,8 @@ def search_cost(basis, m, n_points, radius=None, candidates=None, max_size=None)
     sum_{r<=radius} C(n,r)(m-1)^r and the words wrong_acceptance visits, m^(b+1) times the ball (b = len(basis)).
     With candidates: the designs plan may test, sum over sizes b..max_size of C(candidates, size), each against m^b
     coefficient vectors."""
+    if radius is not None and candidates is not None:
+        raise ValueError("choose either radius or candidates, not both")
     b = len(basis)
     out = {"hypotheses": m ** b}
     if radius is not None:
@@ -239,3 +241,90 @@ def next_reading(t0, candidates, k, j):
         if r["determines_mod_3^j"]:
             return dict(r, time=t)
     return {"time": None, "reason": "no candidate reading determines the state mod 3^%d" % j}
+
+
+
+def observation_profile(times, k=2):
+    """P0118/119. Exact pooled and common record sizes for a nonempty schedule.
+    A central sender sees the pooled tuple. A missing direction gives an
+    optimal public symbol R_s mod alphabet. None means no claim for that case.
+    """
+    _check_int("k", k, 1)
+    if type(times) not in (list, tuple) or not times:
+        raise ValueError("supply a nonempty list or tuple of times")
+    for t in times:
+        _check_int("time", t, 0)
+    m = 3 ** k
+    d = m
+    t0 = min(times)
+    for t in times:
+        d = gcd(d, fibonacci_value(t - t0))
+        if d == 1:
+            break
+    missing = next((s for s in range(4) if all((s-t) % 4 for t in times)), None)
+    return dict(modulus=m, pooled=m*m//d, common=d, survivors=d,
+                pooled_lower_bound=m//d, supplemental_time=missing if d < m else None,
+                pooled_alphabet=m//d if missing is not None else None)
+
+
+# P0119 finite covers. Entries are state IDs 9*a+b, first match wins.
+_FIVE = [[6,16,65,35,36,58,21],[7,17,19,69,48,74,59],[8,43,49,23,28,78,54],[7,9,64,33,53,76,38],[0,10,68,29,39,61,24],[1,11,22,63,51,77,62],[2,37,52,26,31,72,57],[1,12,67,27,47,79,41],[3,13,71,32,42,55,18],[4,14,25,66,45,80,56],[5,40,46,20,34,75,60],[4,15,70,30,50,73,44]]
+_EIGHT = [[0,68,35,20,46],[1,16,36,47,76],[2,13,71,72,23],[3,32,38,73,53],[4,10,25,56,45],[5,60,66,25,31],[6,17,52,58,37],[7,27,42,48,77],[8,28,43,54,74],[9,24,44,55,70],[12,64,33,18,62],[14,34,69,40,75],[18,39,29,50,79],[19,65,30,80,59],[26,28,49,38,78],[41,21,15,67,61],[51,11,57,22,63]]
+
+def broadcast_plan(count):
+    """Optimal central full-state messages for consecutive times 0..count-1 mod 9.
+    decoder[t][private, message] returns (a,b). See broadcast.py for lower bounds.
+    """
+    _check_int("count", count, 1, 12)
+    states = range(81)
+    if count <= 3:
+        labels = [(i//9 + 2*(i%9)) % 9 for i in states]
+    elif count <= 8:
+        cover = _FIVE if count <= 5 else _EIGHT
+        labels = [next(j for j, group in enumerate(cover) if i in group) for i in states]
+    elif count < 12:
+        labels = [3*((i//9-i%9) % 9)+(i%9)//3 for i in states]
+    else:
+        labels = list(states)
+    decoder = [{} for _ in range(count)]
+    for i, label in enumerate(labels):
+        a, b = initial = divmod(i, 9)
+        for table in decoder:
+            if (a, label) in table:
+                raise ValueError("ambiguous certificate")
+            table[a, label] = initial
+            a, b = b, (a+b) % 9
+    return dict(alphabet=len(set(labels)), labels=labels, decoder=decoder)
+
+
+def generator_audit():
+    """Match kernels at ticks 1..3 over Z/9 in fixed state coordinates."""
+    from itertools import product
+    counts = [0]*4
+    survivors = []
+    for a, b, c, d in product(range(9), repeat=4):
+        if (a*d-b*c) % 3 == 0:
+            continue
+        counts[0] += 1
+        x, y = 1, 0
+        for t, (r, s) in enumerate(((0, 1), (1, 1), (1, 2)), 1):
+            x, y = (x*a+y*c) % 9, (x*b+y*d) % 9
+            if (x*s-y*r) % 9:
+                break
+            counts[t] += 1
+        else:
+            survivors.append((a, b, c, d))
+    signed = [M for M in survivors if (M[0]*M[3]-M[1]*M[2]) % 9 == 8]
+    return dict(counts=counts, projective=survivors, determinant_minus_one=signed,
+                calibrated=[M for M in survivors if M[1] == 1])
+
+
+def fourth_observer(m):
+    """Odd moduli >=3. Exact test for losing the m-label optimum at observer 4."""
+    _check_int("modulus", m, 3)
+    if m % 2 == 0:
+        raise ValueError("requires an odd modulus")
+    obstruction = (m*(m-1)*(2*m-1)//3) % m  # twice the sum of squares
+    return dict(three=m, four_lower_bound=m+int(bool(obstruction)),
+                four_exact=None if obstruction else m, twice_sum_mod=obstruction,
+                fourth_supplement=None if obstruction else (1, 3))
