@@ -38,6 +38,7 @@ jobs:
           python3 site/py/three_six_nine.py
           python3 site/py/fibonacci_lineage.py
           python3 site/test/gallery_check.py
+          python3 tools/capability_register_page.py --check
           python3 site/test/homepage_opening_check.py --selftest
           python3 site/test/homepage_opening_check.py _site
           python3 site/test/static_content_check.py _site

@@ -1,0 +1,10 @@
+{
+  "package_version": "0.5.7-development",
+  "zip": "PenTOME-Evaluation-0.5.7-development.zip",
+  "sha256": "a4fa3cde8fcd299d06eaefbd838565dcaa36e0bdda39e9286c7f321078859d7b",
+  "files": 57,
+  "bytes": 6218036,
+  "runtime_source_commit": "c6e8953881ef6f132b178016678c9f7fd97b23d5",
+  "documents_commit": "d473062b1f7ba398cd565ea60f3d96f78f31457b",
+  "version_json_sha256": "798197453a483945776a025bf592eef0b3d3881072860ac60d050b48cafd48df"
+}

@@ -2,19 +2,19 @@
  "_about": "The sections of the AI reading editions (Companion Part 142): heading, characters, estimated tokens (characters / 4) and SHA-256 of the section text; rendered from docs/*.docx by tools/ai_edition.py.",
  "editions": {
   "Omega42_Core_V335_Rev451.md": {
-   "chars": 1371576,
-   "tokens_est": 342894,
-   "sha256": "36af18bd73b70109a2fd7e407fa0a472785a640ddddb99c0d8c3e3af01737c11"
+   "chars": 1373689,
+   "tokens_est": 343423,
+   "sha256": "da6690fee13875e11fdd4b8986890e96f383b167a8ac5dc00fb1e3f83c4bcb53"
   },
   "Omega42_Companion_V335_Rev451.md": {
-   "chars": 2185092,
-   "tokens_est": 546273,
-   "sha256": "396bcb85506e56df5766622fa0cce1850893cc872929d9945850b33f2888fbb7"
+   "chars": 2188838,
+   "tokens_est": 547210,
+   "sha256": "1c812f918ac6847b2252e253743b3f49d36acaa26f68c6713260e381096fc3a1"
   },
   "Omega42_Navigator_Pack.md": {
-   "chars": 476739,
-   "tokens_est": 119185,
-   "sha256": "8b06b99da52d99ebb101c87914db48269f09274a385fa186cbe865cb162832f2"
+   "chars": 477352,
+   "tokens_est": 119338,
+   "sha256": "558178a573769bfc400e6ed419925578c668ace14bd9ef2b11f9e9feaf5853e6"
   },
   "Omega42_Existential_Framework.md": {
    "chars": 29101,
@@ -1104,9 +1104,9 @@
   {
    "doc": "Core",
    "heading": "5.2 Key Constitutional Laws",
-   "chars": 198676,
-   "tokens_est": 49669,
-   "sha256": "3340e3e2c8df46087a9f00cb9c091d1c861c46c499527e075aa6f703b58c8093"
+   "chars": 200102,
+   "tokens_est": 50026,
+   "sha256": "2f5567758b2f9826c54e95d0738fa5abf5655fe202536d95da6806432c772885"
   },
   {
    "doc": "Core",
@@ -1188,9 +1188,9 @@
   {
    "doc": "Core",
    "heading": "8.5 Sample Navigation (format exemplar)",
-   "chars": 28451,
-   "tokens_est": 7113,
-   "sha256": "5162366a4fa6686348718bf323d46b778a8fd557057815fb2a094599ff7369a9"
+   "chars": 28994,
+   "tokens_est": 7249,
+   "sha256": "4afcfb21df88dd96e6d5c6c6dbca54e8b5826f3cfde671fa1e5e2898f4205a8b"
   },
   {
    "doc": "Core",
@@ -1321,9 +1321,9 @@
   {
    "doc": "Core",
    "heading": "APPENDIX R: REFERENCE TOOLS, DATA AND REGISTERS [REFERENCE — L-493]",
-   "chars": 35612,
-   "tokens_est": 8903,
-   "sha256": "fcb0524bd45223f3feeee17d5bb6effa90339172700377fdbec911f9a63c546a"
+   "chars": 35735,
+   "tokens_est": 8934,
+   "sha256": "931fd23e9190b06ea89476b7fe3008b938dde77f4317aecad44313807b49e7da"
   },
   {
    "doc": "Companion",
@@ -5304,9 +5304,9 @@
   {
    "doc": "Companion",
    "heading": "231.5 Domains, seeds and nodes",
-   "chars": 1119,
-   "tokens_est": 280,
-   "sha256": "c1469ed900d4d7d8b88d3cfbc58fbce5a157860761a1046d706b0f4530b13651"
+   "chars": 1328,
+   "tokens_est": 332,
+   "sha256": "338fcfebf7ace52157208c7c3afe2d72f10b1d967e5a0a383ff4383499bfb2b1"
   },
   {
    "doc": "Companion",
@@ -5360,9 +5360,9 @@
   {
    "doc": "Companion",
    "heading": "231.13 The Classic Seed-Offset Register",
-   "chars": 7232,
-   "tokens_est": 1808,
-   "sha256": "3392b41d5538ed17313a1d3746078e0f0454f9f9b194cc63af5f5ddf989dc71e"
+   "chars": 10051,
+   "tokens_est": 2513,
+   "sha256": "b532a3c1b810ae7c4273ec316dd019d4449a045c9797d7c7403cb45ee36c91aa"
   },
   {
    "doc": "Companion",
@@ -5381,9 +5381,9 @@
   {
    "doc": "Companion",
    "heading": "PART 232: THE NEW MATHEMATICS READ ACROSS THE COMPANION — WHAT THE RECORD HELD, WHAT IS NEW, AND THE PARTS IT TOUCHES [EXACT for the computations, each a regist",
-   "chars": 6890,
-   "tokens_est": 1723,
-   "sha256": "8e1775614aba96bdd645e5a9490a767fd228d3a0c65b474d110bf530b5f61717"
+   "chars": 7084,
+   "tokens_est": 1771,
+   "sha256": "fb4e488cd90c63904f0ae91bb5e20ce9caad50807ee8d391f1568847266135a3"
   },
   {
    "doc": "Companion",
@@ -5535,9 +5535,9 @@
   {
    "doc": "Companion",
    "heading": "APPENDIX X: EVERYTHING ELSE IN THE RELEASE [REFERENCE — Core L-493]",
-   "chars": 309145,
-   "tokens_est": 77286,
-   "sha256": "d8db816e0d6caa9adbddae383e9db3db8731ec743d166a83e7f8e4548142f313"
+   "chars": 309669,
+   "tokens_est": 77417,
+   "sha256": "10ee29405957b232a2c31061954d2f312bd514b1fa5eef5c3757becd86267b8c"
   }
  ]
 }

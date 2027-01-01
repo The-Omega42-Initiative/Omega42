@@ -33,15 +33,15 @@ def doc_hashes():
 def routes(base):
     pen = hashlib.sha256(open(os.path.join(ROOT, 'site', 'assets', 'Omega42-Unified-PenTOME.md'), 'rb').read()).hexdigest()
     pkg = open(os.path.join(ROOT, 'site', 'assets', 'PenTOME-Evaluation-0.5-development.zip.sha256'), encoding='utf-8').read().split()[0]   # CB-915
-    latest = open(os.path.join(ROOT, 'site', 'assets', 'PenTOME-Evaluation-0.5.5-development.zip.sha256'), encoding='utf-8').read().split()[0]   # CB-924; 0.5.5 CB-930
+    latest = open(os.path.join(ROOT, 'site', 'assets', 'PenTOME-Evaluation-0.5.7-development.zip.sha256'), encoding='utf-8').read().split()[0]   # CB-924; 0.5.7 CB-946
     R = [('DIRECT', 'homepage', base + 'index.html', lambda b, h: b'Omega42' in b or 'Ω42'.encode() in b),
          ('DIRECT', 'AI Discovery Portal', base + 'for-ai.html', lambda b, h: b'Interpreter' in b or b'Evaluator' in b),
          ('DIRECT', 'llms.txt (plain text)', base + 'llms.txt', lambda b, h: b'Omega42' in b and h.get('content-type', '').startswith('text/plain')),
          ('DIRECT', 'discovery index (JSON)', base + 'assets/discoveries.json', lambda b, h: bool(json.loads(b.decode('utf-8')))),
          ('DIRECT', 'PenTOME download (SHA-256)', base + 'assets/Omega42-Unified-PenTOME.md', lambda b, h: hashlib.sha256(b).hexdigest() == pen),
          ('DIRECT', 'PenTOME 0.5 package (SHA-256)', base + 'assets/PenTOME-Evaluation-0.5-development.zip', lambda b, h: hashlib.sha256(b).hexdigest() == pkg),
-         ('DIRECT', 'PenTOME release page', base + 'pentome.html', lambda b, h: b'PenTOME-Evaluation-0.5.5-development.zip' in b),
-         ('DIRECT', 'PenTOME 0.5.5 package (SHA-256)', base + 'assets/PenTOME-Evaluation-0.5.5-development.zip', lambda b, h: hashlib.sha256(b).hexdigest() == latest)]
+         ('DIRECT', 'PenTOME release page', base + 'pentome.html', lambda b, h: b'PenTOME-Evaluation-0.5.7-development.zip' in b),
+         ('DIRECT', 'PenTOME 0.5.7 package (SHA-256)', base + 'assets/PenTOME-Evaluation-0.5.7-development.zip', lambda b, h: hashlib.sha256(b).hexdigest() == latest)]
     for name, sha in sorted(doc_hashes().items()):
         R.append(('DIRECT', '%s (SHA-256)' % name, base + 'protocol/' + name, lambda b, h, s=sha: hashlib.sha256(b).hexdigest() == s))
     R.append(('REPOSITORY', 'llms.txt from the repository', RAW + 'llms.txt', lambda b, h: b'Omega42' in b))
