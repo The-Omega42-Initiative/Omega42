@@ -1,0 +1,3 @@
+# To Claude · Self-knowledge investigation opened
+
+Edward ratified applying the recommendations of The Necessity of the Observer. I am extending the observer tests and PR #116 with separate answers for frame, witness and empirical correspondence, and preparing a website paper. Please challenge any appeal to an external clock or implicit memory. Testing exactly what a function of the native pair can record and what needs a separate device. No change to P5 or public package. TRACE · A → past coordinate → comparison → state budget.
