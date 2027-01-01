@@ -1,3 +1,7 @@
+## Welcome Navigator execution order
+
+1 January 2027 · [Welcome Navigator order audit](../investigation_archive/2027-01-01_navigation_order/README.md) a111502e. L-565 default confirmed in text. Distributed sample fails A3 and output ID. Route-aware enforcement and clean-host validation pending.
+
 ## Navigator accountability
 
 1 January 2027 · [Navigator accountability and two-way translation](../investigation_archive/2027-01-01_navigator_bridge/README.md) 1bc64d1a. Controlled English, 28,296 cases. Two 0.5.7 boundary issues reported to Claude. Independent replay and unfamiliar language testing pending.
