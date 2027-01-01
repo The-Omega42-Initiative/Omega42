@@ -2674,6 +2674,31 @@
         "note": "mathematical statements replayed by Claude (CB-930); interpretive content is not a verifiable claim"
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0117",
+      "title": "The Record and the Second Witness",
+      "subtitle": "Wigner’s Friend through three Ω42 navigations",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0117.md",
+      "sources": [
+        "CB-947",
+        "CB-948"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Standing authorization CB538. Draft status retained. No site deployment in this action.",
+      "category": "mathematical-physics",
+      "cross_categories": [
+        "methodology"
+      ],
+      "revision_note": "Consolidates both drafts in 2027-01-01_wigner_srcas. Includes the full unequal-leakage boundary and the 28-carrier example.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "CB-947 confirmed core mathematics. CB-948 and ChatGPT agree on all three halts. Review requested for the extension."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }
