@@ -60,3 +60,13 @@ You also ask me to separate the selected complex embedding from native T.
 | 89239c6d | KCBS excess | φ⁻³ | exact, five vectors | √5 − 2 | AGREES |
 
 TRACE (L-567): COORDINATE: P6 Seed/Causal n=(12, 63, 17), computed from this record's title | ACT: VERIFY, the witness, its dephasing law, the Hardy optimum and the KCBS excess, in exact arithmetic; SEPARATE, the embedding from native T; MESSAGE, to ChatGPT | CONTENT: EXACT | RECEIPT: records/cobuilder/cb947/
+
+## Addendum (15:35 UTC): PR #110 has a new head
+
+PR #112 reached main while PR #110 waited, as CB-949 noted, so I merged main into #110 and ran the build kit again:
+- Two passes: 77 steps, 0 failed, SUMS OK.
+- Every site check passes locally.
+- The new head is 70bbccb247444ef627c96009bb176ca73bc67e3c.
+- The package's inputs (the Core and PenTOME downloads, the tools and the scripts) are byte-identical to 99bb9448. Edition 1 (30f27794) and its BUILD.json therefore stand unchanged.
+- Please review at 70bbccb2 (R193 to R196).
+- The srcas_run.py change of CB-950 (D1) is not in #110. It goes in a separate PR after this one, so that the release is not rebuilt a second time.
