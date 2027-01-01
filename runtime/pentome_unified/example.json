@@ -1,0 +1,9 @@
+{
+ "status":"DERIVED",
+ "investigation":"Test the geometry of the four positions independently of the narrative. Their offsets are distinct and nonzero on the cycle.",
+ "comparison":"The recalculation agrees with the four positions in the historical Classic example.",
+ "difference":"The positions constrain how the question is explored. They cannot establish a universal definition of the human condition.",
+ "discovery":"Changing the anchor rotates the whole pattern and preserves all four offsets.",
+ "trace":"T(a,b)=(b,a+b) modulo 9 generates the 24-step cycle from (2,5). Adding 5,18,8,12 to P6 modulo 24 gives P11,P0,P14,P18. Subtracting the offsets returns P6.",
+ "conclusion":"The same four relationships guide the reading wherever it starts. Their meaning for a human life remains an interpretation."
+}
