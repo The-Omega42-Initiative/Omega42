@@ -1,0 +1,11 @@
+Independent iteration, two question forms and answer round trip {'fixed': 22329, 'open': 729, 'inconsistent': 5238} 28296
+{"frame": "T(a,b)=(b,a+b) mod m; exact first-coordinate readings", "inputs": {"m": 9, "a": 2, "reading": 1, "time": 4, "target": 3}, "equation": {"coefficient": 3, "residual": 6, "gcd": 3}, "second_coordinates": [2, 5, 8], "answer": "Under the Fibonacci rule modulo 9, the first number is 2 at step 0 and 1 at step 4. For the starting pair modulo 3, 3 full states fit. The only answer is (2, 2).", "status": "fixed"}
+Mutations rejected 8/8 plus missing alternative. Receipt replay MATCH.
+Under the Fibonacci rule modulo 9, the first number is 2 at step 0 and 1 at step 4. For the starting pair modulo 9, 3 full states fit. The possible answers are exactly (2, 2) or (2, 5) or (2, 8).
+Under the Fibonacci rule modulo 9, the first number is 2 at step 0 and 2 at step 4. For the starting pair modulo 3, no starting state fits the readings.
+Unsupported or incomplete inputs withheld 4/4
+trace AttributeError
+engine TypeError
+(0, [4], 2, False) {'time': 'none needed', 'reason': 'the requested reduction is fixed without another reading'}
+(0, [], 2, 3) {'time': None, 'reason': 'no candidate reading determines the state mod 3^3'}
+(-1, [], 0, 0) {'time': 'none needed', 'reason': 'the requested reduction is fixed without another reading'}
