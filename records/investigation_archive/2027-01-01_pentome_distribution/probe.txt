@@ -1,0 +1,11 @@
+Counter({'RELEASED': 32, 'scope': 32, 'normalized': 32, 'inner_digest_match': 32, "{'stage': 'S6 VERIFY', 'verification': 'EXHAUSTIVE', 'note': 'every state in scope was observed'}": 16, 'empty': 10, 'nonempty': 6, 'public_digest_match': 0})
+precision 4/4
+refusals 8/8
+Fibonacci observation pairs 1200
+modulus 3 survivors 3 after time 5 1
+modulus 9 survivors 3 after time 5 1
+modulus 27 survivors 3 after time 5 1
+modulus 81 survivors 3 after time 5 1
+24 {'sets': 48, 'classes_up_to_rotation': [(0, 3, 7, 13, 19), (0, 3, 8, 14, 20)], 'classes_up_to_rotation_and_reflection': [(0, 3, 7, 13, 19)]}
+12 {'sets': 48, 'classes_up_to_rotation': [(0, 1, 3, 7), (0, 1, 4, 6), (0, 1, 6, 10), (0, 1, 7, 9)], 'classes_up_to_rotation_and_reflection': [(0, 1, 3, 7), (0, 1, 4, 6)]}
+outer receipt example {'spec': 'outer-v1', 'submitted': '0f72d3bbda0d99a2ede5476d9e27af823be1d83f1821025f3fc31474489b8dc4', 'returned': '152bf3857d62e3e65cce8f38bad6f752ccbc9bb0a3a535ae70ed31f0b7e0ab9f', 'package': '6251d8e8475186f8b29ad814632117d405da47c654895534be8bc46076fa7a90'} 5/5 changes detected
