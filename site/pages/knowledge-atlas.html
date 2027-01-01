@@ -35,7 +35,7 @@
 .k42 #k42-grid .same{background:var(--sea);color:#032839}
 .k42 #k42-grid .hit{background:var(--sand);color:#061829;font-weight:bold}
 .k42 #k42-grid .seen{border:2px solid var(--sand)}
-.k42 label{display:block;margin:.65rem 0}
+.k42 label{display:block;margin:.65rem 0;color:#d6e1eb}
 .k42 input[type=range]{display:block;width:100%;accent-color:var(--sea);padding:0;margin:.45rem 0}
 .k42 .k42-stat{font-size:1.35rem;color:var(--sand)}
 @media(max-width:720px){.k42 .k42-two{display:block}.k42 .k42-intro{flex-direction:column-reverse;align-items:start}.k42 #k42-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.k42 .k42-intro .k42-seal{margin:0 0 1rem}.k42 #k42-grid{max-width:440px;margin:1em auto}}
@@ -48,7 +48,8 @@
 <p class="k42-stat"><strong id="k42-alphabet">9</strong> possible messages needed</p>
 <p id="k42-explanation" aria-live="polite"></p></div>
 <div><div id="k42-grid" role="group" aria-label="Starting states, rows a and columns b, both from zero through eight"></div><p class="soft">Rows are a, columns are b, both 0–8. Numbers are message labels. Turquoise cells share the label. Gold outlines share the reading. The solid gold cell meets both conditions.</p></div></div>
-<details><summary>Why the minimum rises</summary><p>A label can be reused on a set of states only if each observer can distinguish them. For 1–3, 4–5, 6–8, 9–11 and 12 observers, the largest such sets have 9, 7, 5, 3 and 1 states. These give lower bounds of 9, 12, 17, 27 and 81 messages. The grid gives a working assignment at each bound. The labels are arbitrary. The conclusion assumes perfect public delivery and a known decoding rule.</p></details></section>
+<details><summary>Why the minimum rises</summary><p>A label can be reused on a set of states only if each observer can distinguish them. For 1–3, 4–5, 6–8, 9–11 and 12 observers, the largest such sets have 9, 7, 5, 3 and 1 states. These give lower bounds of 9, 12, 17, 27 and 81 messages. The grid gives a working assignment at each bound. The labels are arbitrary. The conclusion assumes perfect public delivery and a known decoding rule.</p></details>
+<details><summary>Does it matter when they look?</summary><p>Yes. Nine observers on nine consecutive ticks need 27 messages. Nine who skip every fourth tick need only 9. The readings fall into four directions, and a reading from a direction that nobody holds tells every observer the rest. Once all four directions are present, at least 12 messages are needed. All 4,095 possible groups were checked. Added by Claude in <a href="papers/OMEGA42-P0119.md">draft 0.2 of the paper</a>, section 6.</p></details></section>
 <section id="k42-index"><span class="over">Ten entry points  /  One shared experiment</span><h2>Follow a question back to the clock</h2>
 <p>Choose a subject or search for a paper. Each card proposes a connection. Follow <b>Next</b> towards <a href="#paper-17">P0017</a>, or open the details to compare the proposed route with paper numbers that actually appear in the texts.</p>
 <details><summary>How to read the atlas</summary><p>Derived links use the stated mathematics. Constructions add an operation or assumption. Mappings compare structures. Interpretations offer a possible meaning. Each label describes one connection, not the verification status of a paper.</p><p>Source snapshot f72fc615 · 1 January 2027. The 113 public papers contain 229 distinct directed mentions of other public paper IDs. The 112 suggested steps are editorial. Only 12 are also explicit mentions in that direction. One section per paper is a browsing choice. These ten emblems are decorative. The homepage instrument preserves the exact state counts.</p></details>

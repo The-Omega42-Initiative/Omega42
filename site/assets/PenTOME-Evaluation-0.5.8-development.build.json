@@ -1,0 +1,10 @@
+{
+  "package_version": "0.5.8-development",
+  "zip": "PenTOME-Evaluation-0.5.8-development.zip",
+  "sha256": "3872e32ff16b3acbc3f0d4876d02445c7b30107876dff4dd68f278d1426258a7",
+  "files": 61,
+  "bytes": 6243298,
+  "runtime_source_commit": "d860f76a93497c72d5e21e002969eaf836e91563",
+  "documents_commit": "d473062b1f7ba398cd565ea60f3d96f78f31457b",
+  "version_json_sha256": "2f29661f70799a5c63d3397690c608ec438888218e1810913e5344da9253ca03"
+}

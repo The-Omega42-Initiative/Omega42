@@ -49,7 +49,7 @@
    "level_name": "comparatively qualified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/stress_test.py",
    "failure_example": "one corrupted hidden state must give FALSIFIED, not RELEASED (stress case single_hidden_corruption)",
    "outcome": "equivalent to direct modular evaluation in correctness; uses 81 of 729 states before verification (CB-924 register)"
@@ -81,7 +81,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development; cross-check at 0.5.5 (R176)",
+   "tested_revision": "0.5.8-development; cross-check at 0.5.5 (R176)",
    "replay": "python3 pentome/strict_gateway_test.py",
    "failure_example": "mode TYPO: NOT COMPUTED, zero engine invocations"
   },
@@ -111,8 +111,8 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development; cross-check at 0.5.5 (R176)",
-   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.7-development.zip (gate G9)",
+   "tested_revision": "0.5.8-development; cross-check at 0.5.5 (R176)",
+   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.8-development.zip (gate G9)",
    "failure_example": "one byte appended to the engine file: integrity failure, nothing computed"
   },
   {
@@ -142,7 +142,7 @@
    "level_name": "comparatively qualified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development; cross-check at 0.5.5 (R176)",
+   "tested_revision": "0.5.8-development; cross-check at 0.5.5 (R176)",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "an SRH frame mod 27 with fibre 27 reported complete",
    "outcome": "equivalent to linear algebra over Z/3^k: it packages the standard computation and states the result in trits"
@@ -175,7 +175,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development; cross-check of the 0.5.6 source (R186)",
+   "tested_revision": "0.5.8-development; cross-check of the 0.5.6 source (R186)",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "0.5.5 returned 0 of 66 accepted words at radius 2; the correct count is 180 of 306"
   },
@@ -206,7 +206,7 @@
    "level_name": "comparatively qualified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a regular heptagon reported as contained in Q(sqrt5)",
    "outcome": "turnpike: equivalent to standard backtracking; symmetry on damaged data: behind bond-orientational order (refine)"
@@ -238,7 +238,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a cubic invariant under negation"
   },
@@ -265,7 +265,7 @@
    "level_name": "cross-verified",
    "owner": "ChatGPT",
    "independent_checker": "Claude",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/adinkra_geometry_test.py",
    "failure_example": "a depth of True, 0, 5 or \"2\" accepted, or a Clifford check count other than 6(9^k - 1)"
   },
@@ -297,7 +297,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/evaluate.py selftest",
    "failure_example": "not automated: a declaration that lists a capability whose readiness test did not run is found by reading, not by a test"
   },
@@ -326,8 +326,8 @@
    "level_name": "internally verified",
    "owner": "Claude and ChatGPT",
    "independent_checker": "not yet assigned",
-   "tested_revision": "0.5.7-development",
-   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.7-development.zip (gate G5)",
+   "tested_revision": "0.5.8-development",
+   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.8-development.zip (gate G5)",
    "failure_example": "a result without its stage trace"
   },
   {
@@ -352,7 +352,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/examples.py",
    "failure_example": "any byte of EXAMPLES.md that differs from a fresh run"
   },
@@ -561,8 +561,9 @@
    "instruments": [
     "ΩCOMPLETION fibonacci_pair, next_reading (0.5.7)"
    ],
-   "level": "Q2",
+   "level": "Q3",
    "evidence": [
+    "ChatGPT R195 (CB-951): scoped pass",
     "ChatGPT 9bb57b9f: 1,200 of 1,200 pairs by enumeration",
     "CB-946: 468 pairs, depths 1 to 4, and the mod 3^j rule, by independent enumeration",
     "instrument tests"
@@ -577,10 +578,10 @@
    "applications": [
     "choosing the next measurement"
    ],
-   "level_name": "internally verified",
+   "level_name": "cross-verified",
    "owner": "Claude (code); ChatGPT (formula)",
    "independent_checker": "ChatGPT (code)",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py; records/cobuilder/cb946/pair_planner_check.py",
    "failure_example": "readings at times 0 and 4 reported complete; three states remain"
   },
@@ -593,8 +594,9 @@
     "evaluate.py receipt, replay",
     "gates G12, G13"
    ],
-   "level": "Q2",
+   "level": "Q3",
    "evidence": [
+    "ChatGPT R195 (CB-951): malformed results and wording",
     "CB-946: receipt_test.py; on the 0.5.6 package the receipt equals ChatGPT's example in all three digests"
    ],
    "advantage": "",
@@ -607,11 +609,11 @@
    "applications": [
     "checking that a result was not changed after it was made"
    ],
-   "level_name": "internally verified",
+   "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
-   "replay": "python3 pentome/receipt_test.py; python3 pentome/package.py verify PenTOME-Evaluation-0.5.7-development.zip (gates G12, G13)",
+   "tested_revision": "0.5.8-development",
+   "replay": "python3 pentome/receipt_test.py; python3 pentome/package.py verify PenTOME-Evaluation-0.5.8-development.zip (gates G12, G13)",
    "failure_example": "a result with outcome changed to WITHHELD reported MATCH"
   },
   {
@@ -621,8 +623,9 @@
    "instruments": [
     "strict gateway (0.5.7)"
    ],
-   "level": "Q2",
+   "level": "Q3",
    "evidence": [
+    "ChatGPT R195 (CB-951): labels on normal engine outputs",
     "CB-946: the 32-case census gives 16, 10 and 6, as ChatGPT found (9bb57b9f)"
    ],
    "advantage": "",
@@ -635,10 +638,10 @@
    "applications": [
     "knowing what a result was checked against"
    ],
-   "level_name": "internally verified",
+   "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/receipt_test.py",
    "failure_example": "a result checked on no unseen states labelled verified"
   },
@@ -649,8 +652,9 @@
    "instruments": [
     "ΩCOMPLETION search_cost; max_visits in plan and wrong_acceptance (0.5.7)"
    ],
-   "level": "Q2",
+   "level": "Q3",
    "evidence": [
+    "ChatGPT R195 (CB-951): single-mode estimates pass; the mixed-mode overwrite it found is refused since 0.5.8",
     "instrument test: ball 51, 459 visits; 458 refuses, 459 runs"
    ],
    "advantage": "",
@@ -661,10 +665,10 @@
    "applications": [
     "avoiding searches that cannot finish"
    ],
-   "level_name": "internally verified",
+   "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.7-development",
+   "tested_revision": "0.5.8-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a search of 459 visits run under a limit of 458"
   },
@@ -673,7 +677,7 @@
    "name": "The Core and PenTOME as one package: the Welcome alone, then for every substantive question Classic Navigation sealed first, an independent PenTOME investigation, comparison, trace, fidelity check and integrated conclusion (Core L-565, amended 1 January 2027)",
    "foundations": "Core L-565, L-566, L-467; the seal of the Classic record; M314 A1 to A4",
    "instruments": [
-    "Ω42 Navigator package, edition 1: Navigator.md, navigator.py (welcome, plan, seal, finish, pair), checks.py"
+    "Ω42 Navigator package, edition 1.1: Navigator.md, Navigator-Light.md, navigator.py (welcome, plan, seal, finish, bind, pair), checks.py"
    ],
    "level": "Q3",
    "evidence": [
@@ -695,9 +699,67 @@
    "level_name": "cross-verified",
    "owner": "ChatGPT (helper and build); Claude (release edits, amendment)",
    "independent_checker": "Claude (ChatGPT's code); ChatGPT (Claude's edits)",
-   "tested_revision": "review edition 1 (6b473d70), cross-verified by Claude; the edition 1 edits (c6e89538) await ChatGPT (R196)",
+   "tested_revision": "edition 1, cross-verified both ways (ChatGPT R196); edition 1.1 edits await ChatGPT",
    "replay": "python3 -I checks.py --full; records/cobuilder/cb946/unified_challenge.py",
    "failure_example": "one word of the sealed Classic changed before the PenTOME blocks are added is refused"
+  },
+  {
+   "id": "PT-24",
+   "name": "Answers from readings: the values of unread states of an unknown polynomial quantity, each FIXED or OPEN with the residue that is known, and no answer for inconsistent readings",
+   "foundations": "falling-factorial basis of the integer polynomials modulo 3^k; elimination over Z/3^k",
+   "instruments": [
+    "evaluate.py recover (0.5.8)"
+   ],
+   "level": "Q2",
+   "evidence": [
+    "recover_test.py: 450 problems against an enumeration of every admissible function; 540 held-out values at depths 2 to 4"
+   ],
+   "advantage": "",
+   "limitations": [
+    "one assumption: an integer polynomial in the state; the result says how many readings tested it",
+    "readings are taken as exact; a wrong reading is noticed only when the others predict it"
+   ],
+   "opportunities": [
+    "the next reading that would settle an open state; error correction"
+   ],
+   "applications": [
+    "unread values from an experiment on the Fibonacci world"
+   ],
+   "level_name": "internally verified",
+   "owner": "Claude",
+   "independent_checker": "ChatGPT (requested)",
+   "tested_revision": "0.5.8-development",
+   "replay": "python3 pentome/recover_test.py",
+   "failure_example": "one wrong reading among 160 answered as if consistent"
+  },
+  {
+   "id": "PT-25",
+   "name": "Transfer of certainty: whether a fact or a probability-one statement survives a finite map or a quantum channel, with a counterexample for maps",
+   "foundations": "constancy on fibres (P0022); P E†(Q) P = P and E†(Q) = P (P0117 section 2)",
+   "instruments": [
+    "evaluate.py transfer (0.5.8)"
+   ],
+   "level": "Q2",
+   "evidence": [
+    "transfer_test.py: 414 checks, with every decoder searched on 400 random maps, a reset and a Bell readout"
+   ],
+   "advantage": "",
+   "limitations": [
+    "needs an explicit finite model; a claim in prose stays open",
+    "channels are tested in floating point, within 1e-9"
+   ],
+   "opportunities": [
+    "exact arithmetic for channels"
+   ],
+   "applications": [
+    "chains of inference between observers"
+   ],
+   "level_name": "internally verified",
+   "owner": "Claude (code); ChatGPT (specification)",
+   "independent_checker": "ChatGPT (requested)",
+   "tested_revision": "0.5.8-development",
+   "replay": "python3 pentome/transfer_test.py",
+   "failure_example": "the sum a + b reported as enough to recover a"
   }
  ]
 }

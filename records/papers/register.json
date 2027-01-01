@@ -53,8 +53,8 @@
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
       "category": "comparative-mathematical-metaphysics",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: x and -x together give (m^2+1)/2 classes: 5, 41, 365, 3281. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -72,8 +72,8 @@
       "public_release_basis": "Originator standing authorization, 2026-12-15; research status unchanged",
       "category": "comparative-mathematical-metaphysics",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: best guesses of b over all decoders: 9 of 81 right from a, 81 from b. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -180,8 +180,8 @@
       "category": "mathematical-foundations",
       "revision_note": "CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending.",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: laws x(n+2) = p x(n+1) + q x(n) fitting four readings: 1 for 72 starts, 9 for 8, 81 for 1. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -264,8 +264,8 @@
         "comparative-mathematical-metaphysics"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: slope 11/14: slant over half-base 1.618590347. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -311,8 +311,8 @@
       "public_release_basis": "CB538 standing authorization",
       "category": "comparative-mathematical-metaphysics",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "CB665 independent manuscript and mathematical review requested; v0.3 adds temporal aperture and fault theorem"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: a mask s + z is uniform for every s, and s is recovered from it with z: 81 pairs. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -333,8 +333,8 @@
       "public_release_basis": "CB538 standing authorization",
       "category": "comparative-mathematical-metaphysics",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: inputs u_t added to the second number: every endpoint reached by 1, 9, 81 input histories of length 2, 3, 4. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -369,8 +369,8 @@
       ],
       "revision_note": "CB628 dated addendum; independent replay pending.",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: period 8*3^(k-1) with T^(P/2) = -I, k = 1..4; N(Tx) = -N(x), an identity of integer polynomials, so at every depth. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -398,8 +398,8 @@
         "philosophy"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: orbit lengths modulo 9 are 1, 8, 24, 24, 24. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -711,8 +711,8 @@
         "mathematical-foundations"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Full manuscript review requested in CB660; specified antecedent components independently reviewed, not a manuscript verification."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T^6 = (5,8;8,4), T^12 = -I, T^24 = I. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet",
       "revision_note": "Initial formal manuscript: evidence inventory, operational repertoire proposition, 18 capability families, 19 operation audit, matched comparison proposal, speculative future applications. No actual comparative model trial."
@@ -741,8 +741,8 @@
         "mathematical-physics"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "CB667/668 theorem, instrument and complete v0.2 manuscript review requested."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: first Fibonacci number divisible by 3, 9, 27, 81: indices 4, 12, 36, 108. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -861,8 +861,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: the stride P/2 + 1 is prime to P and squares to 1 modulo P, P = 8..216. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -880,8 +880,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: N(Tx) = -N(x), an identity of integer polynomials, so at every depth. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -899,8 +899,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T is invertible, T^8 is not the identity, T^12 = -I, T^24 = I. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -918,8 +918,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: orbit lengths modulo 9 are 1, 8, 24, 24, 24. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -975,8 +975,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T^6 = (5,8;8,4), T^12 = -I, T^24 = I. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -994,8 +994,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: ordered pairs of primitive readings recover 9, 27, 81 classes in 432, 864, 3888 cases. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1108,8 +1108,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: period 8*3^(k-1) with T^(P/2) = -I, k = 1..4. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1146,8 +1146,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: GL2(Z/9) has 3,888 elements; the class of T has 3888/72 = 54 (centraliser counted). Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1222,8 +1222,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T^6 = (5,8;8,4), T^12 = -I, T^24 = I; inputs u_t added to the second number: every endpoint reached by 1, 9, 81 input histories of length 2, 3, 4. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1241,8 +1241,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: states modulo 27 seen modulo 9: 81 classes of 9, at one time or over ten ticks. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1260,8 +1260,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: N(Tx) = -N(x), an identity of integer polynomials, so at every depth. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1298,8 +1298,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: orbit lengths modulo 9 are 1, 8, 24, 24, 24. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1317,8 +1317,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T is invertible, T^8 is not the identity, T^12 = -I, T^24 = I. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1431,8 +1431,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: GL2 modulo 3, 9, 27: order, trace 1, trace 1 with determinant -1. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1545,8 +1545,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: GL2(Z/9) has 3,888 elements; the class of T has 3888/72 = 54 (centraliser counted). Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1583,8 +1583,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: adding 12 to a phase modulo 24 is an involution without fixed points. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1602,8 +1602,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: N(Tx) = -N(x), an identity of integer polynomials, so at every depth. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1621,8 +1621,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: multiplication by phi on a + b phi is the step T modulo 9 (81 elements), scalars act as c + 0 phi. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1754,8 +1754,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: two-register shells. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1792,8 +1792,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: distances from a corner of the 27-cell cube: 1, 6, 12, 8 by number of changed coordinates; 13 directions in F3^3 and 234 independent triples of them. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1887,8 +1887,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: coefficients of (1+x+x^2)^4: 1,4,10,16,19,16,10,4,1. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -1963,8 +1963,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "mathematical-foundations",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: integer L1 balls in 1, 2, 3 dimensions, radius 1..10, against 2r+1, 2r^2+2r+1 and the octahedral formula. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2020,8 +2020,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: period 8*3^(k-1) with T^(P/2) = -I, k = 1..4. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2039,8 +2039,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: matrices of GL2(Z/9) by number of cyclic vectors. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2077,8 +2077,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T^6 = (5,8;8,4), T^12 = -I, T^24 = I. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2153,8 +2153,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: orbit lengths modulo 9 are 1, 8, 24, 24, 24. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2191,8 +2191,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: orbit lengths modulo 9 are 1, 8, 24, 24, 24. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2210,8 +2210,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "philosophy",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T is invertible, T^8 is not the identity, T^12 = -I, T^24 = I. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2229,8 +2229,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T is invertible, T^8 is not the identity, T^12 = -I, T^24 = I; the offsets 5, 18, 8, 12 have orders 24, 4, 3, 2 in Z/24. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2248,8 +2248,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: modulo 9: T is invertible, T^8 is not the identity, T^12 = -I, T^24 = I. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2267,8 +2267,8 @@
       "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
       "category": "methodology",
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: 24 centred readings from (2,5): no power at any even index; total power 24 * sum of squares (Parseval). Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2444,8 +2444,8 @@
         "mathematical-foundations"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Claude (CB-828); computations in records/cobuilder/cb828/quantum_companion.py; independent review by ChatGPT requested."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: multiplication by phi on a + b phi is the step T modulo 9 (81 elements), scalars act as c + 0 phi. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2496,8 +2496,8 @@
         "mathematical-foundations"
       ],
       "cobuilder_verification": {
-        "status": "Not yet",
-        "note": "Claude (CB-833); computations in records/cobuilder/cb833/counterparts.py; independent review by ChatGPT requested (R26)."
+        "status": "Partial",
+        "note": "ChatGPT (CB-951) and Claude (CB-952), with separate programs: the kappa = 1 symplectic Euler step is T^2 with the coordinates exchanged. Everything else in the paper, and its interpretation and novelty, is not reviewed."
       },
       "peer_review": "Not yet"
     },
@@ -2617,6 +2617,58 @@
       "cobuilder_verification": {
         "status": "Confirmed by both Co-Builders, who are also authors",
         "note": "Claude checked the correlators, unequal-leakage boundary, redistribution example, projector test and Fibonacci enumerations of v0.3 in exact arithmetic (CB-949). No independent external review."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0118",
+      "title": "The Mathematics of Knowing",
+      "subtitle": "Observation, reconstruction and the conditions under which truth becomes accessible",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0118.md",
+      "sources": [
+        "CB-950",
+        "CB-951"
+      ],
+      "ratification": "The Originator ratified the investigation on 1 January 2027, relayed by ChatGPT (fbd1d034). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "Standing authorisation for research drafts; ChatGPT's cross-verification passed (CB-951) and its four clarifications are applied",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "philosophy",
+        "consciousness-and-mind"
+      ],
+      "revision_note": "Applies ChatGPT's four clarifications, adds its identity for three observers and two references.",
+      "cobuilder_verification": {
+        "status": "Confirmed by both Co-Builders, who are also authors",
+        "note": "Both proofs and the finite checks (CB-951). Section 5 is analysis and section 7 speculation."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0119",
+      "title": "One law, many questions",
+      "subtitle": "The Mathematics of Collective Consciousness I: a Fibonacci atlas of knowledge and a test of what a group can learn together",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0119.md",
+      "sources": [
+        "CB-951",
+        "CB-952"
+      ],
+      "ratification": "The Originator requested the investigation (relayed by ChatGPT, 504dce66). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator's request for the atlas on the website, PR #115",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations",
+        "philosophy"
+      ],
+      "revision_note": "0.1 by ChatGPT. 0.2 adds Claude's census of all observation schedules (section 6).",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude (CB-952): the twelve message counts, the 220 triples and the mention census, by a separate program for the lower bounds and a replay for the covers. Sections 4, 7 and 8 are argument, not computation."
       },
       "peer_review": "Not yet"
     }
