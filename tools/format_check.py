@@ -517,9 +517,9 @@ def check(text):
     tot = re.search(r'TOTALS:\s*n1\s*=\s*(\d+)', text)
     if tot:
         table = re.findall(r'^\s*(\d+)\s*\|\s*(\S+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*$', text, re.M); rows = len(table)
-        add(rows == int(tot.group(1)), 'M210 table complete (M268)', '%d rows printed for n1 = %s' % (rows, tot.group(1)))
-        if rows == int(tot.group(1)):
-            add(not m210_faults(text, table), 'M210 rows numbered, summed and as locked (M210, M268)', '; '.join(m210_faults(text, table)) or 'numbers 1 to %d, both sums, and the locked words' % rows)
+        # one check, so that the counts in certified outputs stand; the rows are read only when all are there (CB-952)
+        bad = m210_faults(text, table) if rows == int(tot.group(1)) else []
+        add(rows == int(tot.group(1)) and not bad, 'M210 table complete (M268)', '; '.join(bad) or '%d rows printed for n1 = %s' % (rows, tot.group(1)))
     question_checks(text, add)
     form_line_checks(text, 'NAVIGATION', _date(text), add)
     adaptor_checks(text, add)
