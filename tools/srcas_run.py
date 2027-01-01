@@ -185,6 +185,8 @@ def srcas(A, B, an, bn, verdicts=None):
     L = ['SR-CAS, DECIDABLE LAYER (Core Part 6.1) -- %s with %s' % (an, bn),
          '  PRE-SR-CAS VERBATIM VERIFICATION: A %s | B %s' % (A['hash'] or 'NONE', B['hash'] or 'NONE')]
     for name, item in ((an, A), (bn, B)):
+        if item['hash'] and not recorded_digests(item['text']):
+            L.append('  %s DOMAIN SHA-256 NOT RECORDED: reconstructed from its quoted text, not checked against its own statement (L-456)' % name)
         for digest in recorded_digests(item['text']):
             if item['hash'] and digest != item['hash']:
                 L.append('  %s DOMAIN SHA-256 recorded %s | reconstructed %s' %
@@ -302,6 +304,7 @@ def selftest():
             ok_pair &= stale in result and h in result
         if label == 'pointer':
             ok_pair &= other['domain'] is None
+        ok_pair &= ('NOT RECORDED' in result) == (label in ('absent', 'pointer', 'CB-951 text-only, not computed (L-456)') and other['hash'] is not None)
         cases.append((label if label.startswith('CB-') else 'CB-950 ' + label, ok_pair))
     for name, good in cases:
         print('  %-62s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good
