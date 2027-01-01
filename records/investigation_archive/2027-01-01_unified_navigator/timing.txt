@@ -1,0 +1,3 @@
+modulus 9, 972 cases, median of 7 batches, prior 1.696 ms, direct 1.462 ms, 1.16x
+modulus 27, 3240 cases, median of 7 batches, prior 7.423 ms, direct 4.875 ms, 1.52x
+modulus 81, 9720 cases, median of 7 batches, prior 38.812 ms, direct 15.049 ms, 2.58x
