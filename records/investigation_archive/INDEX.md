@@ -1,3 +1,7 @@
+## 2027-01-01 · [Navigator cases, CB-950 and the second witness](2027-01-01_navigator_cases/README.md)
+
+42 prompts and HTML delivered, exact phase replay, runner PR #113. Publication receipt pending.
+
 # Investigation index — initial partial coverage
 Historical backfill NOT COMPLETE. Initial records are linked, not copied. Both Co-Builders must add all investigations and audit earlier records/papers/instruments.
 
