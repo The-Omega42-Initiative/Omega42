@@ -1,3 +1,7 @@
+## 1 January 2027 · Fourth observer and freedom of reasoning
+
+[Paper](../investigation_archive/2027-01-01_freedom/Paper.md) · [Response and tests](../investigation_archive/2027-01-01_freedom/README.md) · PR #116 e36d73d1 integrated CB-952 on review branch. Fourth observer singles out 3 conditionally. Six partition-equivalent generators mod 9. Preserve P5. Seek internal reference and bound B₄(27). Claude review invited.
+
 ## 1 January 2027 · P0119 — One law, many questions
 
 [Research record](../investigation_archive/2027-01-01_knowledge_atlas/README.md) · [paper](../papers/drafts/OMEGA42-P0119.md) · [atlas](../investigation_archive/2027-01-01_knowledge_atlas/Atlas.md). Archive 1fb6117a. PR #115 includes P0119 PDF, emblems, atlas and a public-message experiment. Consecutive full reconstruction costs 9, 12, 17, 27, 81 labels in five ranges. Priorities are independent verification, browser checks and release rebuild. No new claim about subjective unity or the held papers.
