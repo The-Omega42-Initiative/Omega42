@@ -1,0 +1,54 @@
+Pinned files verified: 17
+  [PASS] P(detect) = 1 - C(N-b,s)/C(N,s) equals exhaustive enumeration at N=9, b=2, s=3 (49/84)
+  [PASS] Monte Carlo agrees at N=432, b=4, s=60: 0.4477 against 0.4514
+  [PASS] b = 1: P(detect) = s/N, so certainty needs s = N (exhaustive)
+  [PASS] sample sizes for 95%: b=1 -> 411, b=10 -> 111, b=43 -> 28 of 432
+  [PASS] Kempner fit from the 6x6 grid reproduces 5 random polynomials (degree up to 16) at every state of depth 2
+  [PASS] Kempner fit from the 9x9 grid reproduces 5 random polynomials (degree up to 16) at every state of depth 3
+  [PASS] registry keeps every PenTOME 0.3 operation and adds investigate
+  [PASS] a PenTOME 0.3 operation returns the same result through 0.4
+  [PASS] investigate is serialisable for a declared polynomial: EXPLOIT via KEMPNER, RELEASED, 81 observations
+  [PASS] a linear law of the same type, (b, a + 2b), is no sham for OmegaSPECTRUM: same orbit census, exact reconstruction (the sham arm uses a nonlinear law)
+PenTOME 0.4 selftest 10/10
+PASS valid request executed (outcome RELEASED)
+PASS rejected: unknown mode (invalid mode: 'TYPO' (EXPLOIT or DISCOVER))
+PASS rejected: bool depth (depth must be an int in 1..4)
+PASS rejected: depth 5 (depth must be an int in 1..4)
+PASS rejected: unknown access (invalid access: 'ANY')
+PASS rejected: start without trajectory (start only with TRAJECTORY access)
+PASS rejected: trajectory without start (TRAJECTORY needs start = two ints in 0..3^depth - 1)
+PASS rejected: unknown class (invalid declared_class)
+PASS rejected: unknown parameter (unknown parameter: speed)
+PASS rejected: empty poly (poly needs 1..64 terms)
+PASS rejected: float coefficient (each term is three ints [i, j, c])
+PASS rejected: invalid verification (invalid verification)
+PASS rejected: invalid precision (invalid precision_trits)
+PASS rejected: invalid query (invalid query)
+PASS rejected: missing mode (required parameter missing: mode)
+PASS the engine was invoked 0 times for the 14 rejected requests
+INFO the pinned 0.4 engine on the same unknown mode: execution EXECUTED, outcome RELEASED (the defect, preserved for comparison)
+PenTOME 0.5 selftest: ALL PASS
+CB802 selftest exited successfully; not full qualification
+PASS actual polynomial reconstruction
+PASS exhaustive verification
+PASS 81 reconstruction observations
+PASS 648 held-out observations
+PASS unsupported class refused
+PASS unsupported depth rejected
+Actual engine acceptance controls complete
+GATE PASS reject {'mode': 'TYPO'}
+GATE PASS reject {'depth': True}
+GATE PASS reject {'depth': '3'}
+GATE PASS reject {'access': 'TYPO'}
+GATE PASS reject {'declared_class': 'TYPO'}
+GATE PASS reject {'verification': {'mode': 'TYPO'}}
+GATE PASS reject {'verification': {'mode': 'DEDUCTIVE'}}
+GATE PASS reject {'observable': {'poly': [[-1, 0, 1]]}}
+GATE PASS reject {'observable': {'poly': [[1, 0, True]]}}
+GATE PASS reject {'access': 'TRAJECTORY', 'start': [27, 0]}
+GATE PASS reject {'skip_gate': True}
+GATE PASS reject {'precision_trits': 0}
+GATE PASS reject {'query': 'TYPO'}
+GATE PASS reject {'degree': True}
+GATE PASS actual positive; 14 negatives zero engine invocations
+READY_SCOPED_EXTERNAL_EVALUATION
