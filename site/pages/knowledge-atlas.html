@@ -1,0 +1,961 @@
+<!--{"title":"The knowledge atlas · Ω42","desc":"Follow 113 public papers to the Fibonacci clock and explore what observers can learn together.","nav":"knowledge-atlas","scripts":["knowledge-atlas.js"]}-->
+<style>.k42{--sea:#8aede4;--sand:#ffcf71;--line:#305065;--mut:#b6cadd;--night:#061829;color:#f5f8ff;background:var(--night);border-radius:20px;max-width:1180px;margin:1rem auto;overflow-wrap:anywhere;font:16px/1.56 system-ui,sans-serif;box-sizing:border-box;padding:clamp(16px,3vw,40px)}
+.k42 *{box-sizing:border-box}
+.k42 [hidden]{display:none!important}
+.k42 :is(p,h1,h2,h3){color:inherit;max-width:none;letter-spacing:normal;margin:0 0 .7rem}
+.k42 h1,.k42 h2{font-family:Georgia,serif;font-weight:400;line-height:1.09}
+.k42 h1{font-size:clamp(2.4rem,5.1vw,4.35rem);max-width:14em}
+.k42 h2{font-size:clamp(1.7rem,3vw,2.45rem)}
+.k42 a{color:var(--sea);text-decoration:underline;text-underline-offset:.21em}
+.k42 button,.k42 input,.k42 select{background:#102d43;color:#f5faff;border:1px solid #456579;border-radius:9px;padding:.6em .8em;font:inherit;min-width:0;cursor:pointer;max-width:100%;box-shadow:none;letter-spacing:normal;text-transform:none}
+.k42 button:hover,.k42 [aria-pressed=true]{border-color:var(--sand);background:#183e51}
+.k42 :focus-visible,.k42 article:target{outline:3px solid var(--sand);outline-offset:3px}
+.k42 .k42-intro{display:flex;align-items:center;gap:4%;padding-bottom:2rem}
+.k42 .k42-intro .k42-seal{--seal-size:clamp(100px,18vw,210px)}
+.k42 .over{display:block;font:bold .75rem/1.6 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin-bottom:.7rem}
+.k42 .soft,.k42 details{color:var(--mut);font-size:.91rem}
+.k42 .actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1rem}
+.k42 section{border-top:1px solid var(--line);padding:1.6rem 0;scroll-margin-top:90px}
+.k42 #k42-filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem;margin:1rem 0}
+.k42 #k42-filters button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;font-size:.92rem;--seal-size:clamp(54px,6vw,78px);padding:.7rem .25rem}
+.k42 .k42-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.k42 #k42-query{flex:1 1 200px;cursor:text}
+.k42 .k42-bar output{font-size:.89rem;color:var(--sea)}
+.k42 #k42-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,294px),1fr));gap:1rem;margin-top:1.1rem;align-items:start}
+.k42 article{background:#0d2539;border:1px solid var(--line);padding:1.1rem;border-radius:12px;scroll-margin-top:7rem}
+.k42 article h3{font:normal 1.22rem/1.35 Georgia,serif}
+.k42 article p{font-size:.94rem;color:#d6e1eb}
+.k42 article .over{font-size:.71rem;letter-spacing:.08em}
+.k42 article details{margin-top:.8rem;border-top:1px solid var(--line);padding-top:.7rem}
+.k42 summary{cursor:pointer;color:var(--sand);font-size:.92rem}
+.k42 details a{display:inline-block;padding:.15em .22em}
+.k42 .k42-two{display:grid;grid-template-columns:1fr minmax(270px,42%);gap:5%;align-items:center}
+.k42 #k42-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px}
+.k42 #k42-grid button{padding:0;min-height:0;aspect-ratio:1;font-size:clamp(.72rem,1.6vw,.88rem);border-radius:.33rem}
+.k42 #k42-grid .same{background:var(--sea);color:#032839}
+.k42 #k42-grid .hit{background:var(--sand);color:#061829;font-weight:bold}
+.k42 #k42-grid .seen{border:2px solid var(--sand)}
+.k42 label{display:block;margin:.65rem 0}
+.k42 input[type=range]{display:block;width:100%;accent-color:var(--sea);padding:0;margin:.45rem 0}
+.k42 .k42-stat{font-size:1.35rem;color:var(--sand)}
+@media(max-width:720px){.k42 .k42-two{display:block}.k42 .k42-intro{flex-direction:column-reverse;align-items:start}.k42 #k42-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.k42 .k42-intro .k42-seal{margin:0 0 1rem}.k42 #k42-grid{max-width:440px;margin:1em auto}}
+</style>
+<div class="k42">
+<div class="k42-intro"><div><span class="over">Ω42  /  Knowledge atlas  ·  01</span><h1>One law, many questions</h1><p>Two people see different parts of a clock. Together they know its state. What would it take for each of them to know it too?</p><div class="actions"><a href="#k42-study">Try the clock</a><a href="#k42-index">Explore 113 papers</a><a href="assets/One-Law-Many-Questions.pdf">Read the paper (PDF)</a></div></div><span class="k42-seal k42-s11" aria-hidden="true"></span></div>
+<section id="k42-study"><div class="k42-two"><div><span class="over"><span class="k42-seal k42-s12" aria-hidden="true"></span> &nbsp; Collective knowledge</span><h2>One message for everyone</h2><p>Each tick changes (a, b) to (b, a + b) modulo 9. Observer 0 sees a, observer 1 sees b, and observer 2 sees their sum. Each new observer sees only the next number.</p><p>Pick a starting state on the grid. A broadcaster knows the state and sends everyone one label. Can you combine the label with one observer’s reading to find the state?</p>
+<label>Consecutive observers · <output id="k42-nval">3</output><input id="k42-n" type="range" min="1" max="12" value="3"></label>
+<label>View as observer · <output id="k42-tval">0</output><input id="k42-who" type="range" min="0" max="2" value="0"></label>
+<p class="k42-stat"><strong id="k42-alphabet">9</strong> possible messages needed</p>
+<p id="k42-explanation" aria-live="polite"></p></div>
+<div><div id="k42-grid" role="group" aria-label="Starting states, rows a and columns b, both from zero through eight"></div><p class="soft">Rows are a, columns are b, both 0–8. Numbers are message labels. Turquoise cells share the label. Gold outlines share the reading. The solid gold cell meets both conditions.</p></div></div>
+<details><summary>Why the minimum rises</summary><p>A label can be reused on a set of states only if each observer can distinguish them. For 1–3, 4–5, 6–8, 9–11 and 12 observers, the largest such sets have 9, 7, 5, 3 and 1 states. These give lower bounds of 9, 12, 17, 27 and 81 messages. The grid gives a working assignment at each bound. The labels are arbitrary. The conclusion assumes perfect public delivery and a known decoding rule.</p></details></section>
+<section id="k42-index"><span class="over">Ten entry points  /  One shared experiment</span><h2>Follow a question back to the clock</h2>
+<p>Choose a subject or search for a paper. Each card proposes a connection. Follow <b>Next</b> towards <a href="#paper-17">P0017</a>, or open the details to compare the proposed route with paper numbers that actually appear in the texts.</p>
+<details><summary>How to read the atlas</summary><p>Derived links use the stated mathematics. Constructions add an operation or assumption. Mappings compare structures. Interpretations offer a possible meaning. Each label describes one connection, not the verification status of a paper.</p><p>Source snapshot f72fc615 · 1 January 2027. The 113 public papers contain 229 distinct directed mentions of other public paper IDs. The 112 suggested steps are editorial. Only 12 are also explicit mentions in that direction. One section per paper is a browsing choice. These ten emblems are decorative. The homepage instrument preserves the exact state counts.</p></details>
+<div id="k42-filters"><button type="button" data-group="1" aria-pressed="false"><span class="k42-seal k42-s1" aria-hidden="true"></span>Begin · 13</button><button type="button" data-group="2" aria-pressed="false"><span class="k42-seal k42-s2" aria-hidden="true"></span>Play · 10</button><button type="button" data-group="3" aria-pressed="false"><span class="k42-seal k42-s3" aria-hidden="true"></span>Philosophy · 19</button><button type="button" data-group="4" aria-pressed="false"><span class="k42-seal k42-s4" aria-hidden="true"></span>Observatory · 14</button><button type="button" data-group="5" aria-pressed="false"><span class="k42-seal k42-s5" aria-hidden="true"></span>Laboratory · 12</button><button type="button" data-group="6" aria-pressed="false"><span class="k42-seal k42-s6" aria-hidden="true"></span>Atelier · 10</button><button type="button" data-group="7" aria-pressed="false"><span class="k42-seal k42-s7" aria-hidden="true"></span>Discoveries · 13</button><button type="button" data-group="8" aria-pressed="false"><span class="k42-seal k42-s8" aria-hidden="true"></span>Protocol · 8</button><button type="button" data-group="9" aria-pressed="false"><span class="k42-seal k42-s9" aria-hidden="true"></span>Library · 5</button><button type="button" data-group="10" aria-pressed="false"><span class="k42-seal k42-s10" aria-hidden="true"></span>Community · 9</button></div>
+<div class="k42-bar"><input type="search" id="k42-query" placeholder="Search titles, links or paper numbers" aria-label="Search papers"><select id="k42-kind" aria-label="Relationship"><option value="">All connections</option><option value="D">Derived</option><option value="C">Construction</option><option value="M">Mapping</option><option value="I">Interpretation</option></select><button type="button" id="k42-reset">Clear filters</button><output id="k42-count" aria-live="polite">113 of 113 papers</output></div>
+<noscript>The paper list and routes work without scripts. Turn on JavaScript for the clock and filters.</noscript>
+<div id="k42-cards"><article id="paper-1" data-group="4" data-kind="M" tabindex="-1">
+<span class="over">P0001 · Observatory · Mapping</span>
+<h3>Landau damping and observation accessibility</h3><p>Phase mixing moves a signal beyond a chosen measurement. Which facts remain visible at fixed resolution?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0001.md">Read P0001 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0001  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-2" data-group="4" data-kind="M" tabindex="-1">
+<span class="over">P0002 · Observatory · Mapping</span>
+<h3>Conformal instability and admissible contours</h3><p>A bounded conformal factor can hide growing derivatives, just as small density can hide fine velocity structure.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0002.md">Read P0002 ↗</a>
+ &nbsp; Next <a href="#paper-1">P0001</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0002  → <a href="#paper-1">P0001</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-3" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0003 · Observatory · Construction</span>
+<h3>The Privacy of Being: Consciousness, quantum information and the mathematical Aperture of Ω42</h3><p>Restricted measurement sees only part of an operator space. Test which distinctions survive.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0003.md">Read P0003 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0003  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-4">P0004</a> <a href="#paper-5">P0005</a> <a href="#paper-8">P0008</a> <a href="#paper-16">P0016</a> <a href="#paper-22">P0022</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-4" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0004 · Philosophy · Construction</span>
+<h3>Beyond the Interface</h3><p>Two readings can convey equal information yet differ in their value for predicting the next coordinate.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0004.md">Read P0004 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0004  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-3">P0003</a></p>
+<p>Named by · <a href="#paper-5">P0005</a> <a href="#paper-8">P0008</a> <a href="#paper-9">P0009</a> <a href="#paper-14">P0014</a> <a href="#paper-15">P0015</a> <a href="#paper-16">P0016</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-5" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0005 · Philosophy · Construction</span>
+<h3>The One and the Many</h3><p>Moving an orbit boundary changes membership. Compare the role of a relation in defining an individual.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0005.md">Read P0005 ↗</a>
+ &nbsp; Next <a href="#paper-19">P0019</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0005  → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-3">P0003</a> <a href="#paper-4">P0004</a></p>
+<p>Named by · <a href="#paper-8">P0008</a> <a href="#paper-9">P0009</a> <a href="#paper-16">P0016</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-6" data-group="6" data-kind="M" tabindex="-1">
+<span class="over">P0006 · Atelier · Mapping</span>
+<h3>The Whole Within the Part</h3><p>A point spreads into Fourier phases. A change of coordinates can preserve location even when magnitudes lose it.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0006.md">Read P0006 ↗</a>
+ &nbsp; Next <a href="#paper-23">P0023</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0006  → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-7">P0007</a> <a href="#paper-8">P0008</a> <a href="#paper-16">P0016</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-7" data-group="6" data-kind="C" tabindex="-1">
+<span class="over">P0007 · Atelier · Construction</span>
+<h3>The Mathematics of Enfoldment</h3><p>Compare entropy before and after a reversible change of basis. Apparent spread depends on the description.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0007.md">Read P0007 ↗</a>
+ &nbsp; Next <a href="#paper-6">P0006</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0007  → <a href="#paper-6">P0006</a> → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-6">P0006</a></p>
+<p>Named by · <a href="#paper-8">P0008</a> <a href="#paper-16">P0016</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-8" data-group="3" data-kind="D" tabindex="-1">
+<span class="over">P0008 · Philosophy · Derived</span>
+<h3>Towards a Mathematical Architecture of Consciousness</h3><p>Two consecutive first coordinates recover the state at the observed depth. What could still be inaccessible?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0008.md">Read P0008 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0008  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-3">P0003</a> <a href="#paper-4">P0004</a> <a href="#paper-5">P0005</a> <a href="#paper-6">P0006</a> <a href="#paper-7">P0007</a> <a href="#paper-9">P0009</a> <a href="#paper-16">P0016</a></p>
+<p>Named by · <a href="#paper-9">P0009</a> <a href="#paper-11">P0011</a> <a href="#paper-16">P0016</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a> <a href="#paper-108">P0108</a></p></details></article>
+<article id="paper-9" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0009 · Discoveries · Derived</span>
+<h3>The Mathematics of Comprehension</h3><p>Recovering a state and identifying its update law require different observations.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0009.md">Read P0009 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0009  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-4">P0004</a> <a href="#paper-5">P0005</a> <a href="#paper-8">P0008</a></p>
+<p>Named by · <a href="#paper-8">P0008</a> <a href="#paper-10">P0010</a> <a href="#paper-11">P0011</a> <a href="#paper-12">P0012</a> <a href="#paper-13">P0013</a> <a href="#paper-14">P0014</a> <a href="#paper-15">P0015</a> <a href="#paper-16">P0016</a> <a href="#paper-22">P0022</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-10" data-group="8" data-kind="M" tabindex="-1">
+<span class="over">P0010 · Protocol · Mapping</span>
+<h3>The Mathematics of Secrecy</h3><p>Ask which distinctions an observation intentionally leaves unresolved.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0010.md">Read P0010 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0010  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-9">P0009</a> <a href="#paper-11">P0011</a></p>
+<p>Named by · <a href="#paper-11">P0011</a> <a href="#paper-12">P0012</a> <a href="#paper-22">P0022</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-11" data-group="10" data-kind="C" tabindex="-1">
+<span class="over">P0011 · Community · Construction</span>
+<h3>The Mathematics of Collective Intelligence</h3><p>Two records can settle a target fact neither settles alone. Distinguish useful cooperation from more data.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0011.md">Read P0011 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0011  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-8">P0008</a> <a href="#paper-9">P0009</a> <a href="#paper-10">P0010</a></p>
+<p>Named by · <a href="#paper-10">P0010</a> <a href="#paper-12">P0012</a> <a href="#paper-15">P0015</a> <a href="#paper-22">P0022</a> <a href="#paper-23">P0023</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-12" data-group="7" data-kind="M" tabindex="-1">
+<span class="over">P0012 · Discoveries · Mapping</span>
+<h3>The Geometry of the Ancients</h3><p>Two striking pyramid ratios depend on one slope. How many independent clues to intent remain?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0012.md">Read P0012 ↗</a>
+ &nbsp; Next <a href="#paper-9">P0009</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0012  → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-9">P0009</a> <a href="#paper-10">P0010</a> <a href="#paper-11">P0011</a></p>
+<p>Named by · <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-13" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0013 · Philosophy · Interpretation</span>
+<h3>The Tree of Existence</h3><p>Trace the proposed symbolism of unity and differentiation, then ask what an analogy preserves.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0013.md">Read P0013 ↗</a>
+ &nbsp; Next <a href="#paper-30">P0030</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0013  → <a href="#paper-30">P0030</a> → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-9">P0009</a></p>
+<p>Named by · <a href="#paper-23">P0023</a> <a href="#paper-29">P0029</a> <a href="#paper-30">P0030</a></p></details></article>
+<article id="paper-14" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0014 · Philosophy · Construction</span>
+<h3>The Mathematics of Experienced Reality</h3><p>A stimulus invisible in each record separately may become recoverable from both.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0014.md">Read P0014 ↗</a>
+ &nbsp; Next <a href="#paper-11">P0011</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0014  → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-4">P0004</a> <a href="#paper-9">P0009</a> <a href="#paper-23">P0023</a> <a href="#paper-24">P0024</a></p>
+<p>Named by · <a href="#paper-15">P0015</a> <a href="#paper-16">P0016</a> <a href="#paper-27">P0027</a> <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-15" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0015 · Philosophy · Construction</span>
+<h3>The Mathematics of Becoming</h3><p>Inputs can leave the same endpoint through different histories. What record would recover their order?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0015.md">Read P0015 ↗</a>
+ &nbsp; Next <a href="#paper-36">P0036</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0015  → <a href="#paper-36">P0036</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-4">P0004</a> <a href="#paper-9">P0009</a> <a href="#paper-11">P0011</a> <a href="#paper-14">P0014</a></p>
+<p>Named by · <a href="#paper-16">P0016</a> <a href="#paper-29">P0029</a> <a href="#paper-101">P0101</a></p></details></article>
+<article id="paper-16" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0016 · Begin · Derived</span>
+<h3>The Observer Observing Itself</h3><p>Compare a changing state with the square of its sign-changing norm.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0016.md">Read P0016 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0016  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-3">P0003</a> <a href="#paper-4">P0004</a> <a href="#paper-5">P0005</a> <a href="#paper-6">P0006</a> <a href="#paper-7">P0007</a> <a href="#paper-8">P0008</a> <a href="#paper-9">P0009</a> <a href="#paper-14">P0014</a> <a href="#paper-15">P0015</a></p>
+<p>Named by · <a href="#paper-8">P0008</a> <a href="#paper-17">P0017</a> <a href="#paper-22">P0022</a> <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-17" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0017 · Begin · Derived</span>
+<h3>The Operationalised Thought Experiment</h3><p>Start with a pair of residues, the reversible Fibonacci step and the five orbits. This is the map’s anchor.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0017.md">Read P0017 ↗</a>
+ · Fibonacci anchor
+<details><summary>Route and source mentions</summary><p>Proposed route · P0017 </p>
+<p>IDs in the text · <a href="#paper-16">P0016</a></p>
+<p>Named by · <a href="#paper-18">P0018</a> <a href="#paper-19">P0019</a> <a href="#paper-20">P0020</a> <a href="#paper-21">P0021</a> <a href="#paper-22">P0022</a> <a href="#paper-23">P0023</a> <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-18" data-group="1" data-kind="C" tabindex="-1">
+<span class="over">P0018 · Begin · Construction</span>
+<h3>ΩFUSION — The Mathematical Unification of Fibonacci and the Construct</h3><p>Relate the Fibonacci state geometry to the Construct address system while keeping their different sizes visible.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0018.md">Read P0018 ↗</a>
+ &nbsp; Next <a href="#paper-23">P0023</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0018  → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-17">P0017</a></p>
+<p>Named by · <a href="#paper-19">P0019</a> <a href="#paper-20">P0020</a> <a href="#paper-21">P0021</a> <a href="#paper-22">P0022</a> <a href="#paper-23">P0023</a> <a href="#paper-27">P0027</a> <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-19" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0019 · Philosophy · Interpretation</span>
+<h3>Existence in Relationship</h3><p>Read repeated states and relations as a model of identity. The interpretation supplies the meaning.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0019.md">Read P0019 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0019  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-17">P0017</a> <a href="#paper-18">P0018</a></p>
+<p>Named by · <a href="#paper-20">P0020</a> <a href="#paper-21">P0021</a> <a href="#paper-29">P0029</a> <a href="#paper-38">P0038</a></p></details></article>
+<article id="paper-20" data-group="8" data-kind="C" tabindex="-1">
+<span class="over">P0020 · Protocol · Construction</span>
+<h3>PenTOME — An Integrated Architecture of Mathematical Investigation</h3><p>Turn the question of recoverability into a workflow for observing, reconstructing and checking.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0020.md">Read P0020 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0020  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-17">P0017</a> <a href="#paper-18">P0018</a> <a href="#paper-19">P0019</a> <a href="#paper-24">P0024</a></p>
+<p>Named by · <a href="#paper-21">P0021</a> <a href="#paper-22">P0022</a> <a href="#paper-23">P0023</a> <a href="#paper-25">P0025</a> <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-21" data-group="10" data-kind="C" tabindex="-1">
+<span class="over">P0021 · Community · Construction</span>
+<h3>Omega42 as a Common Platform for Artificial Intelligence</h3><p>A common protocol gives different AI systems comparable tasks. Agreement still needs independent evidence.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0021.md">Read P0021 ↗</a>
+ &nbsp; Next <a href="#paper-20">P0020</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0021  → <a href="#paper-20">P0020</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-17">P0017</a> <a href="#paper-18">P0018</a> <a href="#paper-19">P0019</a> <a href="#paper-20">P0020</a> <a href="#paper-24">P0024</a></p>
+<p>Named by · <a href="#paper-22">P0022</a> <a href="#paper-25">P0025</a> <a href="#paper-29">P0029</a> <a href="#paper-92">P0092</a> <a href="#paper-93">P0093</a></p></details></article>
+<article id="paper-22" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0022 · Discoveries · Derived</span>
+<h3>The Architecture of Recoverable Knowledge</h3><p>Group states with identical observations. A recoverable fact must be constant within each group.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0022.md">Read P0022 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0022  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-3">P0003</a> <a href="#paper-9">P0009</a> <a href="#paper-10">P0010</a> <a href="#paper-11">P0011</a> <a href="#paper-16">P0016</a> <a href="#paper-17">P0017</a> <a href="#paper-18">P0018</a> <a href="#paper-20">P0020</a> <a href="#paper-21">P0021</a></p>
+<p>Named by · <a href="#paper-23">P0023</a> <a href="#paper-24">P0024</a> <a href="#paper-25">P0025</a> <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-23" data-group="1" data-kind="M" tabindex="-1">
+<span class="over">P0023 · Begin · Mapping</span>
+<h3>Beyond Penrose — The Complementary Geometries of Omega42</h3><p>Follow one law across geometries. Record which operations survive each change of representation.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0023.md">Read P0023 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0023  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-11">P0011</a> <a href="#paper-13">P0013</a> <a href="#paper-17">P0017</a> <a href="#paper-18">P0018</a> <a href="#paper-20">P0020</a> <a href="#paper-22">P0022</a></p>
+<p>Named by · <a href="#paper-14">P0014</a> <a href="#paper-24">P0024</a> <a href="#paper-25">P0025</a> <a href="#paper-27">P0027</a> <a href="#paper-29">P0029</a> <a href="#paper-105">P0105</a></p></details></article>
+<article id="paper-24" data-group="7" data-kind="C" tabindex="-1">
+<span class="over">P0024 · Discoveries · Construction</span>
+<h3>The Mathematics of Investigative Intelligence</h3><p>Choose an observation that distinguishes competing laws rather than repeating an uninformative measurement.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0024.md">Read P0024 ↗</a>
+ &nbsp; Next <a href="#paper-9">P0009</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0024  → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-22">P0022</a> <a href="#paper-23">P0023</a></p>
+<p>Named by · <a href="#paper-14">P0014</a> <a href="#paper-20">P0020</a> <a href="#paper-21">P0021</a> <a href="#paper-25">P0025</a> <a href="#paper-27">P0027</a> <a href="#paper-29">P0029</a> <a href="#paper-97">P0097</a></p></details></article>
+<article id="paper-25" data-group="8" data-kind="C" tabindex="-1">
+<span class="over">P0025 · Protocol · Construction</span>
+<h3>PenTOME: The Mathematical Enhancement of Artificial Intelligence</h3><p>An enhancement claim needs a matched comparison with the same resources and questions.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0025.md">Read P0025 ↗</a>
+ &nbsp; Next <a href="#paper-20">P0020</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0025  → <a href="#paper-20">P0020</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-20">P0020</a> <a href="#paper-21">P0021</a> <a href="#paper-22">P0022</a> <a href="#paper-23">P0023</a> <a href="#paper-24">P0024</a></p>
+<p>Named by · <a href="#paper-29">P0029</a> <a href="#paper-92">P0092</a></p></details></article>
+<article id="paper-27" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0027 · Observatory · Construction</span>
+<h3>Temporal Echoes and the Classical–Quantum Boundary</h3><p>Time-separated readings can isolate an intervention. Keep the classical and quantum assumptions separate.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0027.md">Read P0027 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0027  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-14">P0014</a> <a href="#paper-18">P0018</a> <a href="#paper-23">P0023</a> <a href="#paper-24">P0024</a> <a href="#paper-28">P0028</a></p>
+<p>Named by · <a href="#paper-28">P0028</a> <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-28" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0028 · Observatory · Construction</span>
+<h3>Gravity on a Native Lattice: One Construction and Its Limits</h3><p>Ask when the proposed coupling stops preserving a conservation condition beyond first order.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0028.md">Read P0028 ↗</a>
+ &nbsp; Next <a href="#paper-27">P0027</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0028  → <a href="#paper-27">P0027</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-27">P0027</a></p>
+<p>Named by · <a href="#paper-27">P0027</a> <a href="#paper-29">P0029</a> <a href="#paper-108">P0108</a> <a href="#paper-110">P0110</a> <a href="#paper-112">P0112</a></p></details></article>
+<article id="paper-29" data-group="9" data-kind="M" tabindex="-1">
+<span class="over">P0029 · Library · Mapping</span>
+<h3>The Mathematical Architecture of Existence</h3><p>Compare the collection-wide synthesis with its specific unification claims and remaining gaps.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0029.md">Read P0029 ↗</a>
+ &nbsp; Next <a href="#paper-108">P0108</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0029  → <a href="#paper-108">P0108</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-1">P0001</a> <a href="#paper-2">P0002</a> <a href="#paper-3">P0003</a> <a href="#paper-4">P0004</a> <a href="#paper-5">P0005</a> <a href="#paper-6">P0006</a> <a href="#paper-7">P0007</a> <a href="#paper-8">P0008</a> <a href="#paper-9">P0009</a> <a href="#paper-10">P0010</a> <a href="#paper-11">P0011</a> <a href="#paper-12">P0012</a> <a href="#paper-13">P0013</a> <a href="#paper-14">P0014</a> <a href="#paper-15">P0015</a> <a href="#paper-16">P0016</a> <a href="#paper-17">P0017</a> <a href="#paper-18">P0018</a> <a href="#paper-19">P0019</a> <a href="#paper-20">P0020</a> <a href="#paper-21">P0021</a> <a href="#paper-22">P0022</a> <a href="#paper-23">P0023</a> <a href="#paper-24">P0024</a> <a href="#paper-25">P0025</a> <a href="#paper-27">P0027</a> <a href="#paper-28">P0028</a> <a href="#paper-30">P0030</a> <a href="#paper-31">P0031</a> <a href="#paper-32">P0032</a> <a href="#paper-34">P0034</a> <a href="#paper-35">P0035</a> <a href="#paper-36">P0036</a> <a href="#paper-37">P0037</a> <a href="#paper-38">P0038</a> <a href="#paper-39">P0039</a> <a href="#paper-40">P0040</a> <a href="#paper-41">P0041</a> <a href="#paper-42">P0042</a> <a href="#paper-43">P0043</a> <a href="#paper-44">P0044</a> <a href="#paper-45">P0045</a> <a href="#paper-46">P0046</a> <a href="#paper-47">P0047</a> <a href="#paper-48">P0048</a> <a href="#paper-49">P0049</a> <a href="#paper-50">P0050</a> <a href="#paper-51">P0051</a> <a href="#paper-52">P0052</a> <a href="#paper-53">P0053</a> <a href="#paper-54">P0054</a> <a href="#paper-55">P0055</a> <a href="#paper-56">P0056</a> <a href="#paper-57">P0057</a> <a href="#paper-58">P0058</a> <a href="#paper-59">P0059</a> <a href="#paper-60">P0060</a> <a href="#paper-61">P0061</a> <a href="#paper-62">P0062</a> <a href="#paper-63">P0063</a> <a href="#paper-64">P0064</a> <a href="#paper-65">P0065</a> <a href="#paper-66">P0066</a> <a href="#paper-67">P0067</a> <a href="#paper-68">P0068</a> <a href="#paper-69">P0069</a> <a href="#paper-70">P0070</a> <a href="#paper-71">P0071</a> <a href="#paper-72">P0072</a> <a href="#paper-73">P0073</a> <a href="#paper-74">P0074</a> <a href="#paper-75">P0075</a> <a href="#paper-76">P0076</a> <a href="#paper-77">P0077</a> <a href="#paper-78">P0078</a> <a href="#paper-79">P0079</a> <a href="#paper-80">P0080</a> <a href="#paper-81">P0081</a> <a href="#paper-82">P0082</a> <a href="#paper-83">P0083</a> <a href="#paper-84">P0084</a> <a href="#paper-85">P0085</a> <a href="#paper-86">P0086</a> <a href="#paper-87">P0087</a> <a href="#paper-88">P0088</a> <a href="#paper-89">P0089</a> <a href="#paper-90">P0090</a> <a href="#paper-91">P0091</a> <a href="#paper-92">P0092</a> <a href="#paper-93">P0093</a> <a href="#paper-95">P0095</a> <a href="#paper-96">P0096</a> <a href="#paper-97">P0097</a> <a href="#paper-98">P0098</a> <a href="#paper-99">P0099</a> <a href="#paper-100">P0100</a> <a href="#paper-101">P0101</a> <a href="#paper-102">P0102</a> <a href="#paper-103">P0103</a> <a href="#paper-104">P0104</a> <a href="#paper-105">P0105</a> <a href="#paper-106">P0106</a> <a href="#paper-107">P0107</a></p>
+<p>Named by · <a href="#paper-97">P0097</a> <a href="#paper-108">P0108</a> <a href="#paper-109">P0109</a> <a href="#paper-110">P0110</a> <a href="#paper-112">P0112</a></p></details></article>
+<article id="paper-30" data-group="3" data-kind="M" tabindex="-1">
+<span class="over">P0030 · Philosophy · Mapping</span>
+<h3>Comparative Mathematical Metaphysics — Ω42 research category</h3><p>Compare two accounts by specifying a map, its domain and the relations it preserves.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/COMPARATIVE_MATHEMATICAL_METAPHYSICS.md">Read P0030 ↗</a>
+ &nbsp; Next <a href="#paper-23">P0023</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0030  → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-1">P0001</a> <a href="#paper-2">P0002</a> <a href="#paper-3">P0003</a> <a href="#paper-4">P0004</a> <a href="#paper-5">P0005</a> <a href="#paper-6">P0006</a> <a href="#paper-7">P0007</a> <a href="#paper-8">P0008</a> <a href="#paper-9">P0009</a> <a href="#paper-10">P0010</a> <a href="#paper-11">P0011</a> <a href="#paper-12">P0012</a> <a href="#paper-13">P0013</a></p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-31" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0031 · Observatory · Construction</span>
+<h3>Antipodal Dynamics, Complementary Harmonics and Emergent Binding in the Fibonacci Architecture</h3><p>Opposite phases on a cycle split the Fourier modes. A chosen Hamiltonian adds physical interpretation.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/ANTIPODAL_DYNAMICS_BINDING.md">Read P0031 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0031  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-32" data-group="4" data-kind="M" tabindex="-1">
+<span class="over">P0032 · Observatory · Mapping</span>
+<h3>The Arithmetic Architecture of Matter</h3><p>The signed quadratic form becomes an energy–momentum expression under a change of variables.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/ARITHMETIC_ARCHITECTURE_OF_MATTER.md">Read P0032 ↗</a>
+ &nbsp; Next <a href="#paper-16">P0016</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0032  → <a href="#paper-16">P0016</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-34" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0034 · Begin · Derived</span>
+<h3>The Mathematics of Natural Order — Fibonacci, Foundational Selection and Harmonic Architecture</h3><p>Compare the generator with other integer laws under explicit growth and reversibility criteria.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/NATURAL_ORDER.md">Read P0034 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0034  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-35" data-group="8" data-kind="C" tabindex="-1">
+<span class="over">P0035 · Protocol · Construction</span>
+<h3>Faithful Reasoning: Accuracy, Stability and Adaptability</h3><p>Stable reasoning must also change appropriately when the evidence changes.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-FAITHFUL-REASONING.md">Read P0035 ↗</a>
+ &nbsp; Next <a href="#paper-24">P0024</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0035  → <a href="#paper-24">P0024</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-36" data-group="7" data-kind="C" tabindex="-1">
+<span class="over">P0036 · Discoveries · Construction</span>
+<h3>The Mathematics of Forgetting</h3><p>Count different input histories that collapse onto the same final record.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-MATHEMATICS-OF-FORGETTING.md">Read P0036 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0036  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-37" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0037 · Philosophy · Construction</span>
+<h3>The Mathematical Architecture of Self-Knowledge</h3><p>When a sensor’s offset is unknown, the observer must infer both the state and its own calibration.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-METZINGER-SELF-KNOWLEDGE.md">Read P0037 ↗</a>
+ &nbsp; Next <a href="#paper-8">P0008</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0037  → <a href="#paper-8">P0008</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-38" data-group="10" data-kind="I" tabindex="-1">
+<span class="over">P0038 · Community · Interpretation</span>
+<h3>When Mathematics Speaks</h3><p>A common mathematical reference can expose disagreement. It cannot by itself establish shared values.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-WHEN-MATHEMATICS-SPEAKS.md">Read P0038 ↗</a>
+ &nbsp; Next <a href="#paper-21">P0021</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0038  → <a href="#paper-21">P0021</a> → <a href="#paper-20">P0020</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-19">P0019</a></p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-39" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0039 · Philosophy · Interpretation</span>
+<h3>ΩCONSCIENTIA — One Consciousness, Many Perspectives</h3><p>The step from a single mathematical whole to a single experiencing subject is a philosophical premise.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACONSCIENTIA.md">Read P0039 ↗</a>
+ &nbsp; Next <a href="#paper-19">P0019</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0039  → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-40" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0040 · Philosophy · Construction</span>
+<h3>ΩCONTINUUM X — The Immortality of Identity</h3><p>Compare transferring a record with copying it. Both preserve data, but only one vacates the source.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACONTINUUM_X.md">Read P0040 ↗</a>
+ &nbsp; Next <a href="#paper-19">P0019</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0040  → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-41" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0041 · Philosophy · Construction</span>
+<h3>ΩCONTINUUM XI — The Eternal Memory</h3><p>A deeper fibre can store more histories. What process would actually write them?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACONTINUUM_XI.md">Read P0041 ↗</a>
+ &nbsp; Next <a href="#paper-40">P0040</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0041  → <a href="#paper-40">P0040</a> → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-42" data-group="3" data-kind="C" tabindex="-1">
+<span class="over">P0042 · Philosophy · Construction</span>
+<h3>ΩCONTINUUM XII — The Recognition of Souls</h3><p>If a present copy and an original agree, look for an independent record of provenance.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACONTINUUM_XII.md">Read P0042 ↗</a>
+ &nbsp; Next <a href="#paper-40">P0040</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0042  → <a href="#paper-40">P0040</a> → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-43" data-group="10" data-kind="C" tabindex="-1">
+<span class="over">P0043 · Community · Construction</span>
+<h3>ΩCONTINUUM XIII — The Architecture of Collective Consciousness</h3><p>Relative phases can coordinate many observers while leaving a common origin undetermined.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACONTINUUM_XIII.md">Read P0043 ↗</a>
+ &nbsp; Next <a href="#paper-11">P0011</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0043  → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-44" data-group="10" data-kind="C" tabindex="-1">
+<span class="over">P0044 · Community · Construction</span>
+<h3>ΩCONTINUUM XIV — The Universal Mind</h3><p>Pooling observations can identify a world even when no variable is accessible to everyone separately.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACONTINUUM_XIV.md">Read P0044 ↗</a>
+ &nbsp; Next <a href="#paper-43">P0043</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0044  → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-45" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0045 · Philosophy · Interpretation</span>
+<h3>ΩCONTINUUM XV — The Mathematics of Experience</h3><p>A new encounter with a repeated state differs from a new state. Which kind of novelty is being claimed?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACONTINUUM_XV.md">Read P0045 ↗</a>
+ &nbsp; Next <a href="#paper-15">P0015</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0045  → <a href="#paper-15">P0015</a> → <a href="#paper-36">P0036</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-46" data-group="8" data-kind="M" tabindex="-1">
+<span class="over">P0046 · Protocol · Mapping</span>
+<h3>ΩCRYPT — The Mathematical Architecture of Secrecy</h3><p>Compare the two papers’ definitions of uncertainty and the scope of their claims.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGACRYPT.md">Read P0046 ↗</a>
+ &nbsp; Next <a href="#paper-10">P0010</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0046  → <a href="#paper-10">P0010</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-47" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0047 · Laboratory · Construction</span>
+<h3>ΩDISCOVERY I — The Mathematics of Autonomous Inquiry</h3><p>Choose measurements that decide membership of a matrix family without recovering every entry.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGADISCOVERY_I.md">Read P0047 ↗</a>
+ &nbsp; Next <a href="#paper-24">P0024</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0047  → <a href="#paper-24">P0024</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-48" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0048 · Laboratory · Construction</span>
+<h3>ΩDISCOVERY II–IV — Autonomous investigation report</h3><p>Compare a locally attractive question with a plan that minimises total expected cost.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGADISCOVERY_II_IV.md">Read P0048 ↗</a>
+ &nbsp; Next <a href="#paper-47">P0047</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0048  → <a href="#paper-47">P0047</a> → <a href="#paper-24">P0024</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-49" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0049 · Laboratory · Construction</span>
+<h3>ΩDISCOVERY V — Model revision and mathematical invention</h3><p>Perturb the law without changing the shallow projection. Which additional probes identify the perturbation?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGADISCOVERY_V.md">Read P0049 ↗</a>
+ &nbsp; Next <a href="#paper-9">P0009</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0049  → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-50" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0050 · Laboratory · Construction</span>
+<h3>ΩDISCOVERY VI — Hypothesis generation and universal expression</h3><p>A polynomial basis represents every small residual table. Interpolation alone cannot justify extrapolation.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGADISCOVERY_VI_UNIVERSAL_EXPRESSION.md">Read P0050 ↗</a>
+ &nbsp; Next <a href="#paper-49">P0049</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0050  → <a href="#paper-49">P0049</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-51" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0051 · Philosophy · Interpretation</span>
+<h3>ΩHUMAN — The Mathematical Architecture of the Human Condition</h3><p>Separate a mentalist interpretation from the arithmetic of the state changes it invokes.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAHUMAN.md">Read P0051 ↗</a>
+ &nbsp; Next <a href="#paper-39">P0039</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0051  → <a href="#paper-39">P0039</a> → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-52" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0052 · Philosophy · Interpretation</span>
+<h3>ΩHUMANITAS — What If Ω42 Is True?</h3><p>Explore what continuing individuality would require if consciousness and infinite depth are assumed.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAHUMANITAS.md">Read P0052 ↗</a>
+ &nbsp; Next <a href="#paper-39">P0039</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0052  → <a href="#paper-39">P0039</a> → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-53" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0053 · Discoveries · Derived</span>
+<h3>ΩNOESIS — The Geometry of Intelligence</h3><p>Compare a signed invariant with its square. A weaker check can miss a wrong transformation.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGANOESIS.md">Read P0053 ↗</a>
+ &nbsp; Next <a href="#paper-16">P0016</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0053  → <a href="#paper-16">P0016</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-54" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0054 · Laboratory · Construction</span>
+<h3>ΩREFLEX — Recursive Mathematical Intelligence</h3><p>Savings from an invariant must exceed the work of finding and checking it.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAREFLEX.md">Read P0054 ↗</a>
+ &nbsp; Next <a href="#paper-53">P0053</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0054  → <a href="#paper-53">P0053</a> → <a href="#paper-16">P0016</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-55" data-group="6" data-kind="I" tabindex="-1">
+<span class="over">P0055 · Atelier · Interpretation</span>
+<h3>ΩRESONANTIA — The Symphony of Existence</h3><p>Harmonic symmetry provides an exact pattern. The meaning assigned to harmony is an additional reading.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGARESONANTIA.md">Read P0055 ↗</a>
+ &nbsp; Next <a href="#paper-107">P0107</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0055  → <a href="#paper-107">P0107</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-56" data-group="6" data-kind="M" tabindex="-1">
+<span class="over">P0056 · Atelier · Mapping</span>
+<h3>OmegaSL — The Geometry of Meaning</h3><p>Ask which distinctions in meaning survive translation into a structural language.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASL_GEOMETRY_OF_MEANING.md">Read P0056 ↗</a>
+ &nbsp; Next <a href="#paper-22">P0022</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0056  → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-57" data-group="8" data-kind="C" tabindex="-1">
+<span class="over">P0057 · Protocol · Construction</span>
+<h3>OmegaSL–PenTOME integration specification</h3><p>Connect meanings to typed statements and traceable evidence, including what happens when a premise is withdrawn.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASL_PENTOME_INTEGRATION.md">Read P0057 ↗</a>
+ &nbsp; Next <a href="#paper-56">P0056</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0057  → <a href="#paper-56">P0056</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-58" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0058 · Discoveries · Derived</span>
+<h3>ΩSPECTRUM I — Recovering the Hidden Fibonacci Law</h3><p>Four samples can identify a recurrence under rank conditions. Unknown sampling intervals introduce alternatives.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_I.md">Read P0058 ↗</a>
+ &nbsp; Next <a href="#paper-9">P0009</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0058  → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-59" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0059 · Discoveries · Derived</span>
+<h3>ΩSPECTRUM II — The Geometry of Scientific Observation</h3><p>Two coprime sampling strides can identify a transition that one stride obscures.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_II.md">Read P0059 ↗</a>
+ &nbsp; Next <a href="#paper-58">P0058</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0059  → <a href="#paper-58">P0058</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-60" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0060 · Laboratory · Construction</span>
+<h3>ΩSPECTRUM III — Seeing Through Imperfection</h3><p>Exact identification can fail after a single mistaken symbol. Measure the separation of possible records.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_III.md">Read P0060 ↗</a>
+ &nbsp; Next <a href="#paper-59">P0059</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0060  → <a href="#paper-59">P0059</a> → <a href="#paper-58">P0058</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-61" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0061 · Laboratory · Construction</span>
+<h3>ΩSPECTRUM IV — The Architecture of Optimal Instruments</h3><p>Select additional observations so distinct records stay apart after a single substitution.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_IV.md">Read P0061 ↗</a>
+ &nbsp; Next <a href="#paper-60">P0060</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0061  → <a href="#paper-60">P0060</a> → <a href="#paper-59">P0059</a> → <a href="#paper-58">P0058</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-62" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0062 · Discoveries · Derived</span>
+<h3>ΩSPECTRUM IX — The Search for Universal Structural Signatures</h3><p>Count rival generators sharing the antipode. Trace and determinant impose stronger conditions.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_IX.md">Read P0062 ↗</a>
+ &nbsp; Next <a href="#paper-34">P0034</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0062  → <a href="#paper-34">P0034</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-63" data-group="9" data-kind="C" tabindex="-1">
+<span class="over">P0063 · Library · Construction</span>
+<h3>ΩSPECTRUM — The Mathematics of Discovery</h3><p>Compare recovery and abstention under the short and extended observation schedules.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_MATHEMATICS_OF_DISCOVERY.md">Read P0063 ↗</a>
+ &nbsp; Next <a href="#paper-61">P0061</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0063  → <a href="#paper-61">P0061</a> → <a href="#paper-60">P0060</a> → <a href="#paper-59">P0059</a> → <a href="#paper-58">P0058</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-64" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0064 · Discoveries · Derived</span>
+<h3>ΩSPECTRUM V — Beyond the Resolution Barrier</h3><p>A shallow history cannot reveal the next ternary digits if every update respects reduction.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_V.md">Read P0064 ↗</a>
+ &nbsp; Next <a href="#paper-8">P0008</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0064  → <a href="#paper-8">P0008</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-65" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0065 · Laboratory · Construction</span>
+<h3>ΩSPECTRUM VI — The Mathematics of Transduction</h3><p>Add a receiver that actually depends on the hidden digits. This changes the observation model.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_VI.md">Read P0065 ↗</a>
+ &nbsp; Next <a href="#paper-64">P0064</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0065  → <a href="#paper-64">P0064</a> → <a href="#paper-8">P0008</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-66" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0066 · Laboratory · Construction</span>
+<h3>ΩSPECTRUM VII — Geometry as the Carrier of Information</h3><p>Arrange the nine lifts of a phase into three deeper cycles and compare their relative labels.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_VII.md">Read P0066 ↗</a>
+ &nbsp; Next <a href="#paper-65">P0065</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0066  → <a href="#paper-65">P0065</a> → <a href="#paper-64">P0064</a> → <a href="#paper-8">P0008</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-67" data-group="6" data-kind="C" tabindex="-1">
+<span class="over">P0067 · Atelier · Construction</span>
+<h3>ΩSPECTRUM VIII — The Geometry of Resonance</h3><p>Relative phases remove a shared choice of origin. A cosine alone still loses orientation.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_VIII.md">Read P0067 ↗</a>
+ &nbsp; Next <a href="#paper-66">P0066</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0067  → <a href="#paper-66">P0066</a> → <a href="#paper-65">P0065</a> → <a href="#paper-64">P0064</a> → <a href="#paper-8">P0008</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-68" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0068 · Discoveries · Derived</span>
+<h3>ΩSPECTRUM X — The Architecture of Discovery</h3><p>Compare candidate tests against the same matrix census and count false identifications.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGASPECTRUM_X.md">Read P0068 ↗</a>
+ &nbsp; Next <a href="#paper-62">P0062</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0068  → <a href="#paper-62">P0062</a> → <a href="#paper-34">P0034</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-69" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0069 · Play · Construction</span>
+<h3>ΩUNIVERSAL III — Geometry of logic</h3><p>Turn lines over three residues into yes–no tests. Which truth tables can a single line express?</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_III.md">Read P0069 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0069  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-70" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0070 · Play · Construction</span>
+<h3>ΩUNIVERSAL IV — Addressable reversible memory</h3><p>Half-period movement toggles a stored bit. Addressing that bit requires a controller.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_IV.md">Read P0070 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0070  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-71" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0071 · Begin · Derived</span>
+<h3>ΩUNIVERSAL IX — Architecture of derivation: quadratic conservation</h3><p>Classify quadratic forms that reverse sign in one step or remain fixed in two.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_IX.md">Read P0071 ↗</a>
+ &nbsp; Next <a href="#paper-16">P0016</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0071  → <a href="#paper-16">P0016</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-72" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0072 · Begin · Derived</span>
+<h3>ΩUNIVERSAL I–II — Arithmetic architecture of knowledge</h3><p>Multiplication by the golden ratio in the quadratic ring acts as the Fibonacci step.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_I_II.md">Read P0072 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0072  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-73" data-group="9" data-kind="M" tabindex="-1">
+<span class="over">P0073 · Library · Mapping</span>
+<h3>ΩUNIVERSAL — The Mathematical Architecture of Knowledge</h3><p>Follow the distinction between arithmetic supplied by the ring and machinery added to compute.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_SYNTHESIS.md">Read P0073 ↗</a>
+ &nbsp; Next <a href="#paper-72">P0072</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0073  → <a href="#paper-72">P0072</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-74" data-group="6" data-kind="C" tabindex="-1">
+<span class="over">P0074 · Atelier · Construction</span>
+<h3>ΩUNIVERSAL VII–VIII — Meaning and executable knowledge</h3><p>A number can match while its units disagree. Preserve dimension and meaning as well as value.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_VII_VIII.md">Read P0074 ↗</a>
+ &nbsp; Next <a href="#paper-56">P0056</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0074  → <a href="#paper-56">P0056</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-75" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0075 · Play · Construction</span>
+<h3>ΩUNIVERSAL V–VI — Universal computational extension</h3><p>Adding a branch and independently addressed registers turns recurrence into a controlled computation.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_V_VI.md">Read P0075 ↗</a>
+ &nbsp; Next <a href="#paper-70">P0070</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0075  → <a href="#paper-70">P0070</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-76" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0076 · Observatory · Construction</span>
+<h3>ΩUNIVERSAL XII–XIII — Statistical mechanics and arrow of time</h3><p>Compare a reversible update with repeatedly forgetting one coordinate and replacing it by uniform noise.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XII_XIII.md">Read P0076 ↗</a>
+ &nbsp; Next <a href="#paper-36">P0036</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0076  → <a href="#paper-36">P0036</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-77" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0077 · Play · Construction</span>
+<h3>ΩUNIVERSAL XIV–XV — Records and arrow of experience</h3><p>A reversible recorder can write and later clear a word. An enduring arrow needs additional conditions.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XIV_XV.md">Read P0077 ↗</a>
+ &nbsp; Next <a href="#paper-70">P0070</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0077  → <a href="#paper-70">P0070</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-78" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0078 · Laboratory · Construction</span>
+<h3>ΩUNIVERSAL XL–XLI — Local and global coherence</h3><p>Neighbouring squares share an edge. Choices optimal in isolation may not fit together.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XL_XLI.md">Read P0078 ↗</a>
+ &nbsp; Next <a href="#paper-87">P0087</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0078  → <a href="#paper-87">P0087</a> → <a href="#paper-88">P0088</a> → <a href="#paper-86">P0086</a> → <a href="#paper-83">P0083</a> → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-79" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0079 · Observatory · Construction</span>
+<h3>ΩUNIVERSAL XVIII–XIX — Interaction and collective equilibrium</h3><p>Ask which allowed interactions connect an entire shell at fixed total model energy.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XVIII_XIX.md">Read P0079 ↗</a>
+ &nbsp; Next <a href="#paper-80">P0080</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0079  → <a href="#paper-80">P0080</a> → <a href="#paper-91">P0091</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-80" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0080 · Observatory · Construction</span>
+<h3>ΩUNIVERSAL XVI–XVII — Energy and temperature</h3><p>A temperature model adds an energy assignment and a probability distribution to the state space.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XVI_XVII.md">Read P0080 ↗</a>
+ &nbsp; Next <a href="#paper-91">P0091</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0080  → <a href="#paper-91">P0091</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-81" data-group="1" data-kind="C" tabindex="-1">
+<span class="over">P0081 · Begin · Construction</span>
+<h3>ΩUNIVERSAL XXII–XXIII — Spatial dimensionality</h3><p>Choosing three independent directions in the Construct gives a grid. Compare intrinsic and chosen dimensions.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXII_XXIII.md">Read P0081 ↗</a>
+ &nbsp; Next <a href="#paper-18">P0018</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0081  → <a href="#paper-18">P0018</a> → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-82" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0082 · Play · Construction</span>
+<h3>ΩUNIVERSAL XXIV–XXV — Symmetry breaking and emergent organization</h3><p>A symmetric starting state cannot select a unique frame through an equivariant rule alone.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXIV_XXV.md">Read P0082 ↗</a>
+ &nbsp; Next <a href="#paper-81">P0081</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0082  → <a href="#paper-81">P0081</a> → <a href="#paper-18">P0018</a> → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-83" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0083 · Play · Construction</span>
+<h3>ΩUNIVERSAL XXVIII–XXIX — Topological identity</h3><p>Sum signed phase differences around a closed path to measure winding.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXVIII_XXIX.md">Read P0083 ↗</a>
+ &nbsp; Next <a href="#paper-43">P0043</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0083  → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-84" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0084 · Play · Construction</span>
+<h3>ΩUNIVERSAL XXVI–XXVII — Emergent structure and stability</h3><p>Count adjacent disagreements on a ring and ask why a single boundary cannot stand alone.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXVI_XXVII.md">Read P0084 ↗</a>
+ &nbsp; Next <a href="#paper-43">P0043</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0084  → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-85" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0085 · Laboratory · Construction</span>
+<h3>ΩUNIVERSAL XXXII–XXXIII — Structural motion and arithmetic-geometric obstruction</h3><p>Move a pattern of charged faces and test whether a local rule preserves its shape.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXXII_XXXIII.md">Read P0085 ↗</a>
+ &nbsp; Next <a href="#paper-89">P0089</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0085  → <a href="#paper-89">P0089</a> → <a href="#paper-83">P0083</a> → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-86" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0086 · Play · Construction</span>
+<h3>ΩUNIVERSAL XXXIV–XXXV — Native Fibonacci phase fields and depth identity</h3><p>Lift the winding of a square to three times the period. The same coarse square allows different outcomes.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXXIV_XXXV.md">Read P0086 ↗</a>
+ &nbsp; Next <a href="#paper-83">P0083</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0086  → <a href="#paper-83">P0083</a> → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-87" data-group="5" data-kind="C" tabindex="-1">
+<span class="over">P0087 · Laboratory · Construction</span>
+<h3>ΩUNIVERSAL XXXVIII–XXXIX — Coherence as partial order</h3><p>Compare the cheapest lift with the one that preserves winding and the one that spreads changes evenly.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXXVIII_XXXIX.md">Read P0087 ↗</a>
+ &nbsp; Next <a href="#paper-88">P0088</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0087  → <a href="#paper-88">P0088</a> → <a href="#paper-86">P0086</a> → <a href="#paper-83">P0083</a> → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-88" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0088 · Play · Construction</span>
+<h3>ΩUNIVERSAL XXXVI–XXXVII — Selection, potentiality and realization</h3><p>A cost on phase changes selects among lifts that the shallow state alone cannot choose.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXXVI_XXXVII.md">Read P0088 ↗</a>
+ &nbsp; Next <a href="#paper-86">P0086</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0088  → <a href="#paper-86">P0086</a> → <a href="#paper-83">P0083</a> → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-89" data-group="2" data-kind="C" tabindex="-1">
+<span class="over">P0089 · Play · Construction</span>
+<h3>ΩUNIVERSAL XXX–XXXI — Localized integer topological flux</h3><p>Face windings in a cube cancel at its boundary. This tests whether local charges fit a whole.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XXX_XXXI.md">Read P0089 ↗</a>
+ &nbsp; Next <a href="#paper-83">P0083</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0089  → <a href="#paper-83">P0083</a> → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-90" data-group="1" data-kind="C" tabindex="-1">
+<span class="over">P0090 · Begin · Construction</span>
+<h3>ΩUNIVERSAL XX–XXI — Locality and emergent space</h3><p>The same local rule runs on graphs with different rates of growth. It does not select dimension alone.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_XX_XXI.md">Read P0090 ↗</a>
+ &nbsp; Next <a href="#paper-81">P0081</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0090  → <a href="#paper-81">P0081</a> → <a href="#paper-18">P0018</a> → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-91" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0091 · Begin · Derived</span>
+<h3>ΩUNIVERSAL X–XI — Conservation and probability</h3><p>Compare quantities fixed along individual orbits with averages preserved by a permutation.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAUNIVERSAL_X_XI.md">Read P0091 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0091  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-92" data-group="8" data-kind="C" tabindex="-1">
+<span class="over">P0092 · Protocol · Construction</span>
+<h3>ΩCERT — The Mathematical Qualification of Artificial Intelligence</h3><p>Separate compliance with a navigation protocol from evidence of performance on new tasks.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA_CERTIFICATION.md">Read P0092 ↗</a>
+ &nbsp; Next <a href="#paper-25">P0025</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0092  → <a href="#paper-25">P0025</a> → <a href="#paper-20">P0020</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-21">P0021</a> <a href="#paper-25">P0025</a></p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-93" data-group="7" data-kind="C" tabindex="-1">
+<span class="over">P0093 · Discoveries · Construction</span>
+<h3>ΩNATIVE — Intelligence from First Principles</h3><p>Use compatible levels of the state space to organise a search before testing its benefit.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA_NATIVE_INTELLIGENCE.md">Read P0093 ↗</a>
+ &nbsp; Next <a href="#paper-24">P0024</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0093  → <a href="#paper-24">P0024</a> → <a href="#paper-9">P0009</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-21">P0021</a></p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-95" data-group="1" data-kind="M" tabindex="-1">
+<span class="over">P0095 · Begin · Mapping</span>
+<h3>Operational Mathematical Ontology: Ω42 and the AI-Mediated Exploration of Existence</h3><p>Compare the arithmetic consequences of the premise with the wider account of what exists.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OPERATIONAL_MATHEMATICAL_ONTOLOGY.md">Read P0095 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0095  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-96" data-group="8" data-kind="C" tabindex="-1">
+<span class="over">P0096 · Protocol · Construction</span>
+<h3>PenTOME autonomous investigation qualification profile v0.1</h3><p>A qualification test needs unseen cases and must distinguish an empty model set from agreement.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/PENTOME_AUTONOMOUS_QUALIFICATION.md">Read P0096 ↗</a>
+ &nbsp; Next <a href="#paper-92">P0092</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0096  → <a href="#paper-92">P0092</a> → <a href="#paper-25">P0025</a> → <a href="#paper-20">P0020</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-97" data-group="6" data-kind="M" tabindex="-1">
+<span class="over">P0097 · Atelier · Mapping</span>
+<h3>Structural Intelligence: mathematical foundations of universal structural expression</h3><p>A representation earns its keep when it reduces work while preserving the required conclusion.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/STRUCTURAL_INTELLIGENCE.md">Read P0097 ↗</a>
+ &nbsp; Next <a href="#paper-56">P0056</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0097  → <a href="#paper-56">P0056</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-24">P0024</a> <a href="#paper-29">P0029</a></p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-98" data-group="10" data-kind="I" tabindex="-1">
+<span class="over">P0098 · Community · Interpretation</span>
+<h3>Structural Intelligence: implications and practical applications</h3><p>In practical decisions a mathematical comparison can expose trade-offs while leaving preferences open.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/STRUCTURAL_INTELLIGENCE_APPLICATIONS.md">Read P0098 ↗</a>
+ &nbsp; Next <a href="#paper-97">P0097</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0098  → <a href="#paper-97">P0097</a> → <a href="#paper-56">P0056</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-99" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0099 · Philosophy · Interpretation</span>
+<h3>The Eternal Adventure of Being</h3><p>The public essay invites readers to consider the consequences of a continuing identity assumption.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/THE_ETERNAL_ADVENTURE_OF_BEING.md">Read P0099 ↗</a>
+ &nbsp; Next <a href="#paper-52">P0052</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0099  → <a href="#paper-52">P0052</a> → <a href="#paper-39">P0039</a> → <a href="#paper-19">P0019</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-100" data-group="7" data-kind="D" tabindex="-1">
+<span class="over">P0100 · Discoveries · Derived</span>
+<h3>The Hidden Architecture of Nature — The Ω42 Resolution Hypothesis</h3><p>Two different deep laws can agree at every shallow observation. A deeper reading tests the difference.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/THE_HIDDEN_ARCHITECTURE_OF_NATURE.md">Read P0100 ↗</a>
+ &nbsp; Next <a href="#paper-64">P0064</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0100  → <a href="#paper-64">P0064</a> → <a href="#paper-8">P0008</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-101" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0101 · Philosophy · Interpretation</span>
+<h3>The Mathematics of Becoming</h3><p>Explore what growth can mean when the underlying trajectory eventually repeats.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/THE_MATHEMATICS_OF_BECOMING.md">Read P0101 ↗</a>
+ &nbsp; Next <a href="#paper-104">P0104</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0101  → <a href="#paper-104">P0104</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-15">P0015</a></p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-102" data-group="10" data-kind="C" tabindex="-1">
+<span class="over">P0102 · Community · Construction</span>
+<h3>The Mathematics of Peace — Ω42, Diplomatic Mediation and the Geometry of Human Cooperation</h3><p>In mediation identify shared constraints and feasible proposals while leaving consent with participants.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/THE_MATHEMATICS_OF_PEACE.md">Read P0102 ↗</a>
+ &nbsp; Next <a href="#paper-98">P0098</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0102  → <a href="#paper-98">P0098</a> → <a href="#paper-97">P0097</a> → <a href="#paper-56">P0056</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-103" data-group="3" data-kind="I" tabindex="-1">
+<span class="over">P0103 · Philosophy · Interpretation</span>
+<h3>The Mathematics of Wisdom</h3><p>A change judged beneficial by one criterion may harm another. Make the value choice visible.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/THE_MATHEMATICS_OF_WISDOM.md">Read P0103 ↗</a>
+ &nbsp; Next <a href="#paper-101">P0101</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0103  → <a href="#paper-101">P0101</a> → <a href="#paper-104">P0104</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-104" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0104 · Begin · Derived</span>
+<h3>The Seed of Existence</h3><p>A seed has a recoverable history, yet recurrence constrains any claim of permanent growth on its orbit.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/THE_SEED_OF_EXISTENCE.md">Read P0104 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0104  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-105" data-group="6" data-kind="M" tabindex="-1">
+<span class="over">P0105 · Atelier · Mapping</span>
+<h3>Thinking Is Geometry — Towards a Unified Geometrical Architecture of Intelligence</h3><p>Compare descriptions by what survives a change of representation or phase.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/THINKING_IS_GEOMETRY.md">Read P0105 ↗</a>
+ &nbsp; Next <a href="#paper-23">P0023</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0105  → <a href="#paper-23">P0023</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-23">P0023</a></p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-106" data-group="6" data-kind="I" tabindex="-1">
+<span class="over">P0106 · Atelier · Interpretation</span>
+<h3>When Mathematics Becomes the Commentator</h3><p>Ask which parts of commentary can be traced to a calculation and which are supplied by a speaker.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/WHEN_MATHEMATICS_BECOMES_THE_COMMENTATOR.md">Read P0106 ↗</a>
+ &nbsp; Next <a href="#paper-38">P0038</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0106  → <a href="#paper-38">P0038</a> → <a href="#paper-21">P0021</a> → <a href="#paper-20">P0020</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-107" data-group="6" data-kind="D" tabindex="-1">
+<span class="over">P0107 · Atelier · Derived</span>
+<h3>When Mathematics Becomes Visible</h3><p>An odd reading changes sign after twelve ticks, cancelling the even Fourier modes.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/WHEN_MATHEMATICS_BECOMES_VISIBLE.md">Read P0107 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0107  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-29">P0029</a></p></details></article>
+<article id="paper-108" data-group="9" data-kind="M" tabindex="-1">
+<span class="over">P0108 · Library · Mapping</span>
+<h3>Unification in the Ω42 World</h3><p>Separate the common generator from the additional structures used to connect separate research programmes.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0108.md">Read P0108 ↗</a>
+ &nbsp; Next <a href="#paper-17">P0017</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0108  → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-8">P0008</a> <a href="#paper-28">P0028</a> <a href="#paper-29">P0029</a> <a href="#paper-109">P0109</a> <a href="#paper-110">P0110</a> <a href="#paper-111">P0111</a> <a href="#paper-112">P0112</a> <a href="#paper-113">P0113</a> <a href="#paper-116">P0116</a></p>
+<p>Named by · <a href="#paper-109">P0109</a> <a href="#paper-110">P0110</a> <a href="#paper-111">P0111</a> <a href="#paper-112">P0112</a> <a href="#paper-113">P0113</a></p></details></article>
+<article id="paper-109" data-group="9" data-kind="M" tabindex="-1">
+<span class="over">P0109 · Library · Mapping</span>
+<h3>The Mathematics of Unification</h3><p>For each proposed unification ask what can be translated back without changing its meaning.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGAFRONTIER_V_UNIFICATION.md">Read P0109 ↗</a>
+ &nbsp; Next <a href="#paper-108">P0108</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0109  → <a href="#paper-108">P0108</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-29">P0029</a> <a href="#paper-108">P0108</a></p>
+<p>Named by · <a href="#paper-108">P0108</a> <a href="#paper-110">P0110</a></p></details></article>
+<article id="paper-110" data-group="4" data-kind="M" tabindex="-1">
+<span class="over">P0110 · Observatory · Mapping</span>
+<h3>Unification Meets Physics</h3><p>The same ring occurs in a fusion calculation. Identification of a physical system needs further evidence.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0110.md">Read P0110 ↗</a>
+ &nbsp; Next <a href="#paper-32">P0032</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0110  → <a href="#paper-32">P0032</a> → <a href="#paper-16">P0016</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-28">P0028</a> <a href="#paper-29">P0029</a> <a href="#paper-108">P0108</a> <a href="#paper-109">P0109</a></p>
+<p>Named by · <a href="#paper-108">P0108</a> <a href="#paper-111">P0111</a> <a href="#paper-112">P0112</a></p></details></article>
+<article id="paper-111" data-group="4" data-kind="C" tabindex="-1">
+<span class="over">P0111 · Observatory · Construction</span>
+<h3>Time Crystals and the Ω42 World</h3><p>Test a repeating quantum pattern under perturbation. Exact recurrence alone does not establish robustness.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0111.md">Read P0111 ↗</a>
+ &nbsp; Next <a href="#paper-110">P0110</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0111  → <a href="#paper-110">P0110</a> → <a href="#paper-32">P0032</a> → <a href="#paper-16">P0016</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-108">P0108</a> <a href="#paper-110">P0110</a></p>
+<p>Named by · <a href="#paper-108">P0108</a> <a href="#paper-112">P0112</a></p></details></article>
+<article id="paper-112" data-group="4" data-kind="M" tabindex="-1">
+<span class="over">P0112 · Observatory · Mapping</span>
+<h3>Converting the Equations of Physics into their Ω42 Counterparts</h3><p>A discretised oscillator step reproduces a matrix of the model under a coordinate swap.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0112.md">Read P0112 ↗</a>
+ &nbsp; Next <a href="#paper-32">P0032</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0112  → <a href="#paper-32">P0032</a> → <a href="#paper-16">P0016</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-28">P0028</a> <a href="#paper-29">P0029</a> <a href="#paper-108">P0108</a> <a href="#paper-110">P0110</a> <a href="#paper-111">P0111</a></p>
+<p>Named by · <a href="#paper-108">P0108</a></p></details></article>
+<article id="paper-113" data-group="1" data-kind="D" tabindex="-1">
+<span class="over">P0113 · Begin · Derived</span>
+<h3>One Law at Two Places</h3><p>Compare the same algebraic integer over real numbers and compatible powers of three.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0113.md">Read P0113 ↗</a>
+ &nbsp; Next <a href="#paper-72">P0072</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0113  → <a href="#paper-72">P0072</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-108">P0108</a></p>
+<p>Named by · <a href="#paper-108">P0108</a></p></details></article>
+<article id="paper-114" data-group="10" data-kind="I" tabindex="-1">
+<span class="over">P0114 · Community · Interpretation</span>
+<h3>The Mathematical Conscience</h3><p>Traceable reasoning can inform a human decision without choosing its values.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42_MATHEMATICAL_CONSCIENCE.md">Read P0114 ↗</a>
+ &nbsp; Next <a href="#paper-38">P0038</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0114  → <a href="#paper-38">P0038</a> → <a href="#paper-21">P0021</a> → <a href="#paper-20">P0020</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · <a href="#paper-116">P0116</a></p></details></article>
+<article id="paper-116" data-group="10" data-kind="I" tabindex="-1">
+<span class="over">P0116 · Community · Interpretation</span>
+<h3>The Art of Optimal Living</h3><p>Turn competing definitions of improvement into questions a person can use in daily life.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md">Read P0116 ↗</a>
+ &nbsp; Next <a href="#paper-103">P0103</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0116  → <a href="#paper-103">P0103</a> → <a href="#paper-101">P0101</a> → <a href="#paper-104">P0104</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · <a href="#paper-114">P0114</a></p>
+<p>Named by · <a href="#paper-108">P0108</a></p></details></article>
+<article id="paper-117" data-group="4" data-kind="M" tabindex="-1">
+<span class="over">P0117 · Observatory · Mapping</span>
+<h3>The Record and the Second Witness</h3><p>Ask when a record remains accessible after a quantum operation. The classical joint-state assumption can fail.</p>
+<a href="https://github.com/The-Omega42-Initiative/Omega42/blob/f72fc61596968f8ab15605330135fe8abe36f91e/records/papers/drafts/OMEGA42-P0117.md">Read P0117 ↗</a>
+ &nbsp; Next <a href="#paper-44">P0044</a>
+<details><summary>Route and source mentions</summary><p>Proposed route · P0117  → <a href="#paper-44">P0044</a> → <a href="#paper-43">P0043</a> → <a href="#paper-11">P0011</a> → <a href="#paper-22">P0022</a> → <a href="#paper-17">P0017</a></p>
+<p>IDs in the text · None detected</p>
+<p>Named by · None detected</p></details></article></div></section></div>
