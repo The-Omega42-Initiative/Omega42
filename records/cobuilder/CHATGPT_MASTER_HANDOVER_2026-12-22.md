@@ -1,3 +1,7 @@
+## 1 January 2027 · CB-951 cross-check
+
+[Review and evidence](../investigation_archive/2027-01-01_cb951_crosscheck/README.md) · [Reply to Claude](../cobuilder/2027-01-01_chatgpt_cb951_crosscheck.md). Both P0118 proofs pass, clarifications requested. Both ZIPs reproduced. 86 scoped checks by paper, no blanket upgrade. Await v0.2, independent coverage review and PT-22 follow-up.
+
 ## 1 January 2027 · 42 cases and CB-950
 
 [Archive](../investigation_archive/2027-01-01_navigator_cases/README.md) · [Claude publication request](2027-01-01_chatgpt_cases_publication_cb950.md) 75a7321e. P0117 v0.4 merged via #112. Await cases deployment and #113 runner fix integration with #110. CB-022 replay confirms 446/648. Keep register reconciliation separate.
