@@ -45,10 +45,24 @@ def is_pointer(value):
         r'(?:above|below)|see (?:the )?(?:question|domain) above)(?:[ .,:;]*|\s*\(L-\d+\)[ .]*)$', value, re.I))
 
 
+NOT_COMPUTED = re.compile(r'^[\[⟨(]*\s*(?:not computed|simulated|fill\b|unavailable|none computed)', re.I)
+
+
 def recorded_digests(text):
-    # An empty or malformed field is different from an absent field.
-    return [v.strip().lower() for v in re.findall(
-        r'(?:^[ \t]*|[.] +)DOMAIN[ \t]+SHA-256[ \t]*:[ \t]*([^\r\n]*)', text.replace('**', ''), re.I | re.M)]
+    """The DOMAIN SHA-256 values a text declares. CB-950 (ChatGPT, PR #113), fields read as the record prints them (CB-951):
+    a digest counts as its 64 hex digits whatever follows it on the line (a SCRIPT SHA-256, a remark) and may stand on the
+    next line under a Markdown label; an honest "not computed" declares nothing (L-456). Anything else is returned as
+    written, so that an empty or malformed field is never taken for an absent one."""
+    out, t = [], text.replace('**', '').replace('`', '')
+    for m in re.finditer(r'(?:^[ \t]*|[.] +)DOMAIN[ \t]+SHA-256[ \t]*:[ \t]*([^\r\n]*)', t, re.I | re.M):
+        v = m.group(1).strip()
+        if not v:
+            nxt = re.match(r'\s*(?:text\s+)?([0-9a-f]{64})(?![0-9a-z])', t[m.end():], re.I)
+            v = nxt.group(1) if nxt else v
+        h = re.match(r'([0-9a-f]{64})(?![0-9a-z])', v, re.I)
+        if h: out.append(h.group(1).lower())
+        elif not NOT_COMPUTED.match(v): out.append(v.lower())
+    return out
 
 
 def domain_of(text):
@@ -201,7 +215,7 @@ def srcas(A, B, an, bn, verdicts=None):
 def remediate(P, domain):
     """CBG-36 R7: an output quoting no domain but printing the domain's own DOMAIN SHA-256 is read against that domain."""
     h = CR.domain_sha256(domain)
-    if P['domain'] or recorded_digests(P['text']) != [h] or re.search(
+    if P['domain'] or set(recorded_digests(P['text'])) != {h} or re.search(
             r'(?im)^\s*\**(?:DOMAIN|QUESTION)\s+\(?verbatim\)?', P['text']):
         return None
     Q = dict(P); Q['domain'] = domain; Q['hash'] = h; Q['script'], Q['nav'] = script_values(domain); Q['remediated'] = True
@@ -271,6 +285,13 @@ def selftest():
             ('absent', quoted, True),
             ('stale', quoted + field + stale, False),
             ('malformed', quoted + field + 'invalid', False),
+            ('empty field', quoted + field + '\n\nNo digest here.', False),
+            ('CB-951 script hash on the same line', quoted + field + h + ' | SCRIPT SHA-256: ' + stale, True),
+            ('CB-951 remark after the digest', quoted + field + h + ' (recomputed)', True),
+            ('CB-951 stale with a script hash', quoted + field + stale + ' | SCRIPT SHA-256: ' + h, False),
+            ('CB-951 Markdown, digest on the next line', quoted + '**DOMAIN SHA-256:**\n\n`' + h + '`', True),
+            ('CB-951 text-only, not computed (L-456)', quoted + field + 'not computed (text-only navigator)', True),
+            ('CB-951 65 hex digits', quoted + field + h + '0', False),
             ('conflict', quoted + field + h + '\n' + field + stale, False),
             ('pointer', 'QUESTION VERBATIM: ' + q + '\nDOMAIN VERBATIM: as printed above (L-512)\n', False)]:
         other = sample(label, body)
@@ -281,7 +302,7 @@ def selftest():
             ok_pair &= stale in result and h in result
         if label == 'pointer':
             ok_pair &= other['domain'] is None
-        cases.append(('CB-950 ' + label, ok_pair))
+        cases.append((label if label.startswith('CB-') else 'CB-950 ' + label, ok_pair))
     for name, good in cases:
         print('  %-62s %s' % (name, 'OK' if good else 'MISMATCH')); ok &= good
     print('SR-CAS RUN SELFTEST: %s' % ('PASS' if ok else 'FAIL'))
