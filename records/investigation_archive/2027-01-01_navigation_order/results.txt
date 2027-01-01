@@ -1,0 +1,30 @@
+Omega42-Unified-Core.md: OK
+Omega42-Unified-PenTOME.md: OK
+live.zip: OK
+INTRODUCTION OUTPUT SELFTEST: 26 of 26
+M314 SELFTEST: PASS
+M301 SKELETON AND GATES SELFTEST: PASS
+Welcome errors 0 extra line errors 1
+stock Classic required 4 failed [] script True
+preflight only required 4 failed [] script True
+ordered required 4 failed [] script True
+reverse required 4 failed ['A3 format'] script True
+reflex alone required 4 failed [] script True
+enrichment alone required 4 failed ['A3 format'] script True
+placeholder trace required 4 failed [] script True
+repeated required 4 failed ['A3 format'] script True
+early required 4 failed ['A3 format'] script True
+as distributed . (['A3 format'], False)
+in-memory verbatim replacement ([], True)
+as distributed zip/navigator (['A3 format'], False)
+in-memory verbatim replacement ([], True)
+Fixture guard: 7/7. Structural tests only.
+    n = (3, 18, 6) | r = (6, 9, 3) | ANCHOR P6 (Seed/Causal), v = 5 | TFI = 1.00 (tie-break to r1)
+    Yang     P11 Question       v = 6 | CROWN
+    Yin      P0  Seed           v = 2
+    4D       P14 Observer       v = 2
+    Antipode P18 Threshold      v = 4
+[10..] SYNTHESIS SECTIONS: written by the Navigator; M209 echo by --echo
+READY_SCOPED_EXTERNAL_EVALUATION
+{"execution": "NOT COMPUTED", "error": "Expecting value: line 1 column 1 (char 0)"}
+RELEASED ['S0 INTAKE', 'S2 OmegaNATIVE', 'S3 OmegaBASIS', 'S4-S5 OBSERVE/RECONSTRUCT', 'S6 VERIFY', 'S7 OmegaANCHOR']
