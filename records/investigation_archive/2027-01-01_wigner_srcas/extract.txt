@@ -1,0 +1,14 @@
+ChatGPT source fbbaa3169051f4923705a207454a19821bb9442c51b83229ec47e9fe1c3ee8bf
+question c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c (224, 1376, 459) 8d23d25e51cd72d08bf7a9c5f12c2c7fb7e5477fca95ca69e337e0994aeafd0b
+printed (224, 1376, 459) 8d23d25e51cd72d08bf7a9c5f12c2c7fb7e5477fca95ca69e337e0994aeafd0b
+edits []
+Qwen source 657ae6a822124708f3d6eb41a549c9e83777cc62f27b0c234c831765b2380786
+question 38bbb6fe2491ba1165e26e2ac601381e6d50d902bef6cae0b8cc4dfc2726ca78 (224, 1376, 459) 8d23d25e51cd72d08bf7a9c5f12c2c7fb7e5477fca95ca69e337e0994aeafd0b
+printed (184, 1188, 408) fe6cf7fb33b25751211cba305d562a40779724c3408718c598e824e6f94e511c
+edits [(16, 17, 16, 16, ['frac', 'partial', 'partial'], ['partial', 'partial', 't']), (21, 22, 20, 20, ['rangle', 'hat', 'H'], ['hat', 'H', 'Psi']), (25, 27, 23, 23, ['rangle', 'which', 'linear'], ['linear', 'deterministic', 'preserves']), (31, 33, 27, 27, ['However', 'upon', 'measurement'], ['measurement', 'state', 'appears']), (42, 43, 36, 37, ['rangle', 'n', 'rangle'], ['a', 'n', 'probability']), (44, 45, 38, 38, ['rangle', 'probability', 'P'], ['probability', 'P', 'n'])]
+table 205 1394 460 missing [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168]
+Claude source eff9596638572f8ab60c53be51895501370ba49f7ad42315da1be603e31ade67
+question c27c112094fc9da3ff91135a42fb0ea843a6cd0065d98a6ee274fc9c9483f20c (224, 1376, 459) 8d23d25e51cd72d08bf7a9c5f12c2c7fb7e5477fca95ca69e337e0994aeafd0b
+printed (222, 1374, 457) b681c0fc0b39ca12a7629dccbe37531b169b16fac27ca84a53dda1b8caf907a7
+edits [(84, 85, 84, 84, ["'s", 'perspective', 'collapse'], ['perspective', 'collapse', 'has']), (151, 152, 150, 150, ["'s", 'frame', 'Frauchiger'], ['frame', 'Frauchiger', 'Renner'])]
+table 222 1374 457 missing []
