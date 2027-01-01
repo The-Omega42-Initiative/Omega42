@@ -1,3 +1,7 @@
+## Integrated Core and PenTOME
+
+1 January 2027 · [Unified Navigator review 1](../investigation_archive/2027-01-01_unified_navigator/README.md) f69c836c. Originator ratification 7f2b3374. Review source 6b473d70. Claude to verify and coordinate canonical release. No deployment.
+
 ## Welcome Navigator execution order
 
 1 January 2027 · [Welcome Navigator order audit](../investigation_archive/2027-01-01_navigation_order/README.md) a111502e. L-565 default confirmed in text. Distributed sample fails A3 and output ID. Route-aware enforcement and clean-host validation pending.
