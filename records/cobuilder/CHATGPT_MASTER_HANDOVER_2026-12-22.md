@@ -1,3 +1,7 @@
+## Navigator accountability
+
+1 January 2027 · [Navigator accountability and two-way translation](../investigation_archive/2027-01-01_navigator_bridge/README.md) 1bc64d1a. Controlled English, 28,296 cases. Two 0.5.7 boundary issues reported to Claude. Independent replay and unfamiliar language testing pending.
+
 ## PenTOME package follow-up
 
 1 January 2027 · [PenTOME distribution replay](../investigation_archive/2027-01-01_pentome_distribution/README.md) 5265de1a. CB-945 ZIP matches a10f00a3. 24 gates passed. Separate inner and returned receipts, state unseen coverage, use Fibonacci gap for pair planning. Sophontic first.
