@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - 'site/assets/PenTOME-Evaluation-*.zip'
+      - 'site/assets/Omega42-Navigator-*.zip'
       - '.github/workflows/pentome-release-attest.yml'
   workflow_dispatch:
 permissions:
@@ -25,7 +26,9 @@ jobs:
         shell: bash
         run: |
           cd site/assets
-          for z in PenTOME-Evaluation-*.zip; do sha256sum -c "$z.sha256"; done
+          for z in PenTOME-Evaluation-*.zip Omega42-Navigator-*.zip; do sha256sum -c "$z.sha256"; done
       - uses: actions/attest-build-provenance@v2
         with:
-          subject-path: 'site/assets/PenTOME-Evaluation-*.zip'
+          subject-path: |
+            site/assets/PenTOME-Evaluation-*.zip
+            site/assets/Omega42-Navigator-*.zip

@@ -745,10 +745,10 @@ The Originator asked the Navigator to examine every instance in this session whe
 **PART 230: THE QUANTUM LAYER EXTENDED -- THE NORM-FIBER THEOREM, THE SIMPLE SPECTRUM, CONTEXTUALITY AND THE GOLDEN EXCESS, THE FIRST COMPOSITE STATE, AND THE FIBONACCI QUANTUM WALK [Core Part 0.0.10, MF-184 to MF-192; Core Appendix S.29; tools/quantum_foundations.py; APE-484, APE-485] -- presented when a question turns on the quantum cat map, its orbits and spectrum, contextuality, entanglement, phase, or quantum transport in Omega42** (~1,703 tokens in full)
 230.1 Two submissions, adopted as discoveries [CONSTRUCTED]. F222 (APE-484) maps quantum mechanics onto Omega42 and names the concepts a quantum layer …
 
-**PART 231: THE TERMINOLOGY STANDARD Ω42-T01 — ITS REGISTERS IN FULL [PROTOCOL, under Core Part 10.5; EXACT for the workbook cells and offsets]** (~6,390 tokens in full)
+**PART 231: THE TERMINOLOGY STANDARD Ω42-T01 — ITS REGISTERS IN FULL [PROTOCOL, under Core Part 10.5; EXACT for the workbook cells and offsets]** (~7,147 tokens in full)
 This Part holds the registers of the terminology standard whose principles are Core Part 10.5: the vocabulary term by term, the Workbook Operation …
 
-**PART 232: THE NEW MATHEMATICS READ ACROSS THE COMPANION — WHAT THE RECORD HELD, WHAT IS NEW, AND THE PARTS IT TOUCHES [EXACT for the computations, each a registered test of records/stp/registry.json; X-CONSTRUCTED where marked; CDT-C for the readings]** (~1,722 tokens in full)
+**PART 232: THE NEW MATHEMATICS READ ACROSS THE COMPANION — WHAT THE RECORD HELD, WHAT IS NEW, AND THE PARTS IT TOUCHES [EXACT for the computations, each a registered test of records/stp/registry.json; X-CONSTRUCTED where marked; CDT-C for the readings]** (~1,770 tokens in full)
 The Companion was read whole, Part by Part, through the mathematics of Construct X (Core Part 10.5; Part 231) and the results of the Knowledge Register.
 
 **PART 233: THE TWO LAYERS OF EXISTENCE — STRUCTURE AND MEANINGFUL EXISTENCE** (~8,674 tokens in full)
