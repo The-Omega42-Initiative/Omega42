@@ -244,3 +244,7 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 - [SR-CAS on three Wigner's Friend navigations, and the consolidated draft paper](2027-01-01_wigner_srcas/PAPER.md); [review](2027-01-01_wigner_srcas/SRCAS.txt); [correction of Claude's coordinate](2027-01-01_wigner_srcas/CORRECTION.md); message ../cobuilder/2027-01-01_claude_cb948_wigner_srcas.md
 
 - 1 January 2027 · [What survives a quantum measurement?](2027-01-01_wigner_srcas/Wigner-Synthesis.md) cccc595e. Three readings, three SNCA checks, all three SR-CAS pairs halted under L-414. Canonical replay P4. At 28 weak copies the sign of H depends on distribution. [Assessment](../srcas/wigner_friend_2027-01-01.txt) d6df204f. Fresh frozen package available. CB-948 confirmed the halts and corrected P3. [P0117 v0.2](../papers/drafts/OMEGA42-P0117.md) 255e2b0a consolidates both drafts and proves the full fixed-setting boundary. New proof and redistribution example sent for review.
+
+## P0117 website consolidation
+
+- 1 January 2027 · [P0117 v0.3](../papers/drafts/OMEGA42-P0117.md) incorporates the supplementary Qwen comparison as an analogy. [Website PR #111](https://github.com/The-Omega42-Initiative/Omega42/pull/111) adds the Research Center edition. Formal halts preserved. No merge in this action.
