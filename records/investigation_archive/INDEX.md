@@ -229,3 +229,5 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 - 1 January 2027 · [Navigator accountability and two-way translation](2027-01-01_navigator_bridge/README.md) 1bc64d1a. Controlled English, 28,296 cases. Two 0.5.7 boundary issues reported to Claude. Independent replay and unfamiliar language testing pending.
 
 - 1 January 2027 · [Welcome Navigator order audit](2027-01-01_navigation_order/README.md) a111502e. L-565 default confirmed in text. Distributed sample fails A3 and output ID. Route-aware enforcement and clean-host validation pending.
+
+- 1 January 2027 · [Unified Navigator review 1](2027-01-01_unified_navigator/README.md) f69c836c. Originator ratification 7f2b3374. Review source 6b473d70. Claude to verify and coordinate canonical release. No deployment.
