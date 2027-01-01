@@ -15,17 +15,17 @@ caps = [
       limitations=['declared polynomial class only', 'depth limits of the engine'], opportunities=['other declared classes', 'noisy observations'], applications=['reconstruction of a quantity from partial data with a release check']),
  dict(id='PT-02', name='Refuse malformed or out-of-scope requests before any computation (strict gateway)',
       foundations='request contract enforced at the source', instruments=['strict gateway', 'evaluate.py'], level='Q3',
-      evidence=['CB-914', 'gates G6 (14 refusals, zero engine invocations)', 'ChatGPT R176 replay of 0.5.5'], advantage='', limitations=['refuses by contract, not by meaning'], opportunities=['typed applicability contracts (prototype 09)'], applications=['safe use by any host AI']),
+      evidence=['CB-914', 'gates G6 (14 refusals, zero engine invocations)', 'ChatGPT R176 replay (0.5.5 gates and examples)'], advantage='', limitations=['refuses by contract, not by meaning'], opportunities=['typed applicability contracts (prototype 09)'], applications=['safe use by any host AI']),
  dict(id='PT-03', name='Fail-fast integrity: a changed engine file stops execution', foundations='pinned Git blob identities', instruments=['evaluate.py', 'MANIFEST.json'], level='Q3',
-      evidence=['gate G9', 'ChatGPT R176 replay'], advantage='', limitations=['integrity, not authenticity; no signature inside the package'], opportunities=['signed releases (Sigstore attestations exist for the ZIP)'], applications=['reproducible evaluation']),
+      evidence=['gate G9', 'ChatGPT R176 replay (0.5.5 gates)'], advantage='', limitations=['integrity, not authenticity; no signature inside the package'], opportunities=['signed releases (Sigstore attestations exist for the ZIP)'], applications=['reproducible evaluation']),
  dict(id='PT-04', name='Linear frames: the information an observation set leaves undetermined (fibre size, unresolved trits) from the Smith form',
       foundations='Smith normal form over Z/3^k; fibre of a linear observation map', instruments=['ΩCOMPLETION linear_frame_resolution, linear_fibre_size, smith_invariants'], level='Q4',
-      evidence=['CB-926', 'CB-932 phase recovery (2,040 cases)', 'ChatGPT R176 replay', 'COMPARISON_REGISTER'], advantage='equivalent to linear algebra over Z/3^k: it packages the standard computation and states the result in trits',
+      evidence=['CB-926', 'CB-932 phase recovery (2,040 cases)', 'ChatGPT R176 replay (0.5.5 instrument tests)', 'COMPARISON_REGISTER'], advantage='equivalent to linear algebra over Z/3^k: it packages the standard computation and states the result in trits',
       limitations=['linear observations only; fibre statement holds for attainable outcomes'], opportunities=['the scoped target certificate (PT-12)'], applications=['how many readings an experiment needs']),
  dict(id='PT-05', name='Experiment planning: smallest observation designs that identify a declared model and correct t errors; risk that a wrong model is accepted',
       foundations='minimum distance of the evaluation code of the declared basis', instruments=['ΩCOMPLETION plan, design_distance, wrong_acceptance'], level='Q3',
-      evidence=['CB-926', 'CB-939: radius defect found by ChatGPT and corrected in 0.5.6 (independent count 180 of 306)', 'readiness tests (24)'], advantage='',
-      limitations=['0.5.5 and earlier: wrong_acceptance treats every radius of 2 or more as 1 (corrected in 0.5.6)', 'exhaustive, so small models only'], opportunities=['an acquisition-cost planner for small identifiable tasks (ChatGPT, Q-18)'], applications=['design of measurements with a stated error budget']),
+      evidence=['CB-926', 'CB-939: radius defect found by ChatGPT and corrected in 0.5.6 (independent count 180 of 306)', 'ChatGPT R186: the 0.5.6 source correction AGREES (75 independent cases)', 'instrument tests (27 in 0.5.7)'], advantage='',
+      limitations=['0.5.5 and earlier: wrong_acceptance treats every radius of 2 or more as 1 (corrected in 0.5.6)', 'exhaustive, so small models only: 0.5.7 shows the cost first and takes max_visits'], opportunities=['an acquisition-cost planner for small identifiable tasks (ChatGPT, Q-18)'], applications=['design of measurements with a stated error budget']),
  dict(id='PT-06', name='Geometric adaptivity: identify the symmetry of a point set, the least recurrence of a sequence, and point sets from distances',
       foundations='exact symmetry detection; least recurrence over number fields; turnpike reconstruction', instruments=['ΩGEOMETRIA symmetry, identify, burnside, turnpike; cyclic_turnpike'], level='Q4',
       evidence=['CB-925', 'CB-926', 'COMPARISON_REGISTER (turnpike, symmetry under damage)'], advantage='turnpike: equivalent to standard backtracking; symmetry on damaged data: behind bond-orientational order (refine)',
@@ -37,18 +37,18 @@ caps = [
       evidence=['CB-922', 'CB-923'], advantage='', limitations=['optional operation'], opportunities=[], applications=['graded structure exploration']),
  dict(id='PT-09', name='Assimilation protocol: examine, run the readiness tests, declare actual capabilities, navigate with a trace',
       foundations='Co-Builder Rules; structural fidelity', instruments=['ASSIMILATION.md', 'readiness tests', 'capability declaration table'], level='Q3',
-      evidence=['CB-924', 'CB-926', 'ChatGPT R176'], advantage='', limitations=['no change to a host model is made or asserted'], opportunities=['a single entry point that routes a question to the instrument that fits (CB-933 §1.4)'], applications=['any AI can use the mechanism and say what it could and could not run']),
+      evidence=['CB-924', 'CB-926', 'ChatGPT R176 (0.5.5)'], advantage='', limitations=['no change to a host model is made or asserted'], opportunities=['a single entry point that routes a question to the instrument that fits (CB-933 §1.4)'], applications=['any AI can use the mechanism and say what it could and could not run']),
  dict(id='PT-10', name='Mathematical trace and structural fidelity: every result carries its inputs, assumptions, steps and scope',
       foundations='Universal Mathematical Trace (L-567)', instruments=['trace fields of the engine; record TRACE lines'], level='Q2',
       evidence=['gate G5', 'records CB-9xx'], advantage='', limitations=['a trace shows the checkable steps, not hidden model processes'], opportunities=['present the trace in everyday language (ChatGPT, Q-18 recommendation 5)'], applications=['checkable explanations for any user']),
- dict(id='PT-11', name='Worked examples that reproduce byte for byte', foundations='executed examples', instruments=['examples.py', 'EXAMPLES.md'], level='Q3', evidence=['gate G11', 'ChatGPT R176'],
+ dict(id='PT-11', name='Worked examples that reproduce byte for byte', foundations='executed examples', instruments=['examples.py', 'EXAMPLES.md'], level='Q3', evidence=['gate G11', 'ChatGPT R176 (0.5.5)'],
       advantage='', limitations=[], opportunities=[], applications=['learning by replay']),
  dict(id='PT-12', name='Scoped target certificate: answer the precise question (for example the state mod 3) when the full state is still ambiguous, with witnesses and a resolving next observation',
       foundations='P0022 identification criterion; P0093 candidate-set update', instruments=['prototype target_check.py (ChatGPT)'], level='Q3',
-      evidence=['ChatGPT papers_voice §4', 'CB-939 independent count: 2,592 of 46,656 cases'], advantage='', limitations=['noiseless; small finite models; not yet in the package'], opportunities=['next development build'], applications=['telling a user what the evidence settles and what it does not']),
+      evidence=['ChatGPT papers_voice §4', 'CB-939 independent count: 2,592 of 46,656 cases'], advantage='', limitations=['a bounded prototype, separate from package availability: not in the package', 'noiseless; small finite models'], opportunities=['next development build'], applications=['telling a user what the evidence settles and what it does not']),
  dict(id='PT-13', name='Typed applicability contracts and unique-match selection (prototypes 09 and 10)', foundations='structured objective families; refuse on zero or multiple matches',
       instruments=['PenTOME_09_Applicability_Preview', 'PenTOME_10_Selection_Preview (ChatGPT prototypes)'], level='Q2',
-      evidence=['ChatGPT 29 December; restored and replayed by Claude in CB-938 (replay only)'], advantage='', limitations=['no natural-language inference; contracts disjoint by construction'], opportunities=['merge into the single development line (R180, R184)'], applications=['routing a question to the right instrument']),
+      evidence=['ChatGPT 29 December; restored and replayed by Claude in CB-938 (replay only)', 'stays Q2 until independent tests exercise counterexamples (R189)'], advantage='', limitations=['no natural-language inference; contracts disjoint by construction'], opportunities=['merge into the single development line (R180, R184)'], applications=['routing a question to the right instrument']),
  dict(id='PT-14', name='Fusion calibration and complementary mapping (prototypes 07 and 08)', foundations='joint orbits of A and 2I; complementary matrix M with h = phi - 1',
       instruments=['PenTOME_07_Fusion_Preview', 'PenTOME_08_Integrated_Preview'], level='Q2', evidence=['ChatGPT 29 December; replay in CB-938'], advantage='', limitations=['preview status'], opportunities=['independent recomputation, then integration'], applications=['combining geometries']),
  dict(id='PT-15', name='Host readiness gate and assimilation gateway (prototypes 11 and 12)', foundations='readiness captured in closure; fail-closed dispatch', instruments=['PenTOME_11, PenTOME_12 previews; pentome_host_readiness_v02.js'],
@@ -59,15 +59,64 @@ caps = [
       foundations='ChatGPT Q-18 recommendations 1, 2 and 4', instruments=[], level='Q0', evidence=['ChatGPT Q-18 report; CB-939'], advantage='', limitations=[], opportunities=['next development build'], applications=['answers that state what was tested']),
  dict(id='PT-18', name='Comparative advantage over ordinary AI', foundations='the joint preregistration v0.3 (CB-941)', instruments=['the whole mechanism'], level='Q0',
       evidence=['pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent'], advantage='not established', limitations=['no controlled trial run yet'], opportunities=['the trial after freeze'], applications=[]),
+
+ dict(id='PT-19', name='Pair planner: two first-coordinate readings d steps apart leave gcd(F_d, 3^k) states; choose the first further reading that settles the requested property',
+      foundations='invertibility of T; linear frames; ΩCOMPLETION VII moving basis (ChatGPT, 9bb57b9f)', instruments=['ΩCOMPLETION fibonacci_pair, next_reading (0.5.7)'], level='Q2',
+      evidence=['ChatGPT 9bb57b9f: 1,200 of 1,200 pairs by enumeration', 'CB-946: 468 pairs, depths 1 to 4, and the mod 3^j rule, by independent enumeration', 'instrument tests'], advantage='',
+      limitations=['noiseless first-coordinate pairs only; the general solver for other designs'], opportunities=['noisy readings'], applications=['choosing the next measurement']),
+ dict(id='PT-20', name='Outer receipt and replay: a detached receipt over the submitted request, the entire returned result and the package version record',
+      foundations='canonical JSON digests (ChatGPT, 9bb57b9f item 2)', instruments=['receipt.py', 'evaluate.py receipt, replay', 'gates G12, G13'], level='Q2',
+      evidence=['CB-946: receipt_test.py; on the 0.5.6 package the receipt equals ChatGPT\'s example in all three digests'], advantage='',
+      limitations=['consistency with a kept receipt; not authorship, not mathematical truth'], opportunities=['signed receipts'], applications=['checking that a result was not changed after it was made']),
+ dict(id='PT-21', name='Coverage statement: every result says whether it is a direct census, had no held-out states, or was verified on N unseen states',
+      foundations='the engine\'s own S2, S4-S5 and S6 counts', instruments=['strict gateway (0.5.7)'], level='Q2',
+      evidence=['CB-946: the 32-case census gives 16, 10 and 6, as ChatGPT found (9bb57b9f)'], advantage='',
+      limitations=['the reconstructed table is not exported'], opportunities=['optional table export for pointwise replay'], applications=['knowing what a result was checked against']),
+ dict(id='PT-22', name='Search cost before a search: ball size and visits, with a work limit',
+      foundations='Hamming ball sizes; design counts (ChatGPT, R186)', instruments=['ΩCOMPLETION search_cost; max_visits in plan and wrong_acceptance (0.5.7)'], level='Q2',
+      evidence=['instrument test: ball 51, 459 visits; 458 refuses, 459 runs'], advantage='', limitations=['an estimate of visits, not of time'], opportunities=[], applications=['avoiding searches that cannot finish']),
 ]
-for c in caps: c['level_name'] = L[c['level']]
-out = {'about': 'PenTOME capability register (CB-942). Levels Q0 to Q5 (the Originator, directive 11); the CB-924 problem-class ladder is C1 to C8. No capability is externally qualified (Q5) yet; Sophontic is the first external reviewer.',
+OWN = {'PT-01': ('Claude', 'ChatGPT'), 'PT-02': ('Claude', 'ChatGPT'), 'PT-03': ('Claude', 'ChatGPT'), 'PT-04': ('Claude', 'ChatGPT'), 'PT-05': ('Claude', 'ChatGPT'),
+       'PT-06': ('Claude', 'ChatGPT'), 'PT-07': ('Claude', 'ChatGPT'), 'PT-08': ('ChatGPT', 'Claude'), 'PT-09': ('Claude', 'ChatGPT'), 'PT-10': ('Claude and ChatGPT', 'not yet assigned'),
+       'PT-11': ('Claude', 'ChatGPT'), 'PT-12': ('ChatGPT', 'Claude'), 'PT-13': ('ChatGPT', 'Claude'), 'PT-14': ('ChatGPT', 'Claude'), 'PT-15': ('ChatGPT', 'Claude'),
+       'PT-16': ('ChatGPT', 'Claude'), 'PT-17': ('ChatGPT', 'Claude'), 'PT-18': ('Claude and ChatGPT', 'Sophontic first, then other external reviewers'),
+       'PT-19': ('Claude (code); ChatGPT (formula)', 'ChatGPT (code)'), 'PT-20': ('Claude', 'ChatGPT'), 'PT-21': ('Claude', 'ChatGPT'), 'PT-22': ('Claude', 'ChatGPT')}
+PKG = 'python3 pentome/package.py verify PenTOME-Evaluation-0.5.7-development.zip'
+INS = 'python3 pentome/instruments/instruments_selftest.py'
+TEST = {'PT-01': ('0.5.7-development', 'python3 pentome/stress_test.py', 'one corrupted hidden state must give FALSIFIED, not RELEASED (stress case single_hidden_corruption)'),
+        'PT-02': ('0.5.7-development; cross-check at 0.5.5 (R176)', 'python3 pentome/strict_gateway_test.py', 'mode TYPO: NOT COMPUTED, zero engine invocations'),
+        'PT-03': ('0.5.7-development; cross-check at 0.5.5 (R176)', PKG + ' (gate G9)', 'one byte appended to the engine file: integrity failure, nothing computed'),
+        'PT-04': ('0.5.7-development; cross-check at 0.5.5 (R176)', INS, 'an SRH frame mod 27 with fibre 27 reported complete'),
+        'PT-05': ('0.5.7-development; cross-check of the 0.5.6 source (R186)', INS, '0.5.5 returned 0 of 66 accepted words at radius 2; the correct count is 180 of 306'),
+        'PT-06': ('0.5.7-development', INS, 'a regular heptagon reported as contained in Q(sqrt5)'),
+        'PT-07': ('0.5.7-development', INS, 'a cubic invariant under negation'),
+        'PT-08': ('0.5.7-development', 'python3 pentome/adinkra_geometry_test.py', 'a depth of True, 0, 5 or "2" accepted, or a Clifford check count other than 6(9^k - 1)'),
+        'PT-09': ('0.5.7-development', 'python3 pentome/evaluate.py selftest', 'not automated: a declaration that lists a capability whose readiness test did not run is found by reading, not by a test'),
+        'PT-10': ('0.5.7-development', PKG + ' (gate G5)', 'a result without its stage trace'),
+        'PT-11': ('0.5.7-development', 'python3 pentome/examples.py', 'any byte of EXAMPLES.md that differs from a fresh run'),
+        'PT-12': ('ChatGPT prototype of 31 December (papers_voice)', 'python3 target_check.py (ChatGPT prototype)', 'readings 2 and 1 reported as a unique state; three states, (2,2), (2,5), (2,8), remain'),
+        'PT-13': ('ChatGPT prototypes 09 and 10 (29 December)', 'prototype self-tests (CB-938 replay)', 'a question that matches two contracts must be refused; not yet tested independently'),
+        'PT-14': ('ChatGPT prototypes 07 and 08 (29 December)', 'prototype self-tests (CB-938 replay)', 'not yet tested independently'),
+        'PT-15': ('ChatGPT prototypes 11 and 12 (29 December)', 'prototype self-tests (CB-938 replay)', 'not yet tested independently'),
+        'PT-16': ('none', 'none', 'none'), 'PT-17': ('none', 'none', 'none'),
+        'PT-18': ('none: no controlled trial yet', 'the preregistered trial (v0.4, not frozen)', 'a tie reported as an advantage'),
+        'PT-19': ('0.5.7-development', INS + '; records/cobuilder/cb946/pair_planner_check.py', 'readings at times 0 and 4 reported complete; three states remain'),
+        'PT-20': ('0.5.7-development', 'python3 pentome/receipt_test.py; ' + PKG + ' (gates G12, G13)', 'a result with outcome changed to WITHHELD reported MATCH'),
+        'PT-21': ('0.5.7-development', 'python3 pentome/receipt_test.py', 'a result checked on no unseen states labelled verified'),
+        'PT-22': ('0.5.7-development', INS, 'a search of 459 visits run under a limit of 458')}
+for c in caps:
+    c['level_name'] = L[c['level']]
+    c['owner'], c['independent_checker'] = OWN[c['id']]
+    c['tested_revision'], c['replay'], c['failure_example'] = TEST[c['id']]
+    if c['level'] == 'Q4':
+        c['outcome'] = c['advantage']
+out = {'about': 'PenTOME capability register (CB-942; fields of ChatGPT R189 added in CB-946). Levels Q0 to Q5 (the Originator, directive 11); the CB-924 problem-class ladder is C1 to C8. No capability is externally qualified (Q5) yet; Sophontic is the first external reviewer.',
        'levels': L, 'problem_classes': {'C1': 'geometric adaptivity', 'C2': 'theorem discovery', 'C3': 'nonlinear systems', 'C4': 'causal reasoning', 'C5': 'cross-domain translation', 'C6': 'scientific model reconstruction', 'C7': 'autonomous invention', 'C8': 'autonomous investigation'},
        'capabilities': caps}
 json.dump(out, open('records/pentome/CAPABILITY_REGISTER.json', 'w'), indent=1, ensure_ascii=False)
-md = ['# PenTOME capability register', '', out['about'], '', '| Level | Meaning |', '|---|---|'] + ['| %s | %s |' % kv for kv in L.items()] + ['', '| Id | Capability | Level | Evidence | Measured against conventional methods | Limits |', '|---|---|---|---|---|---|']
+md = ['# PenTOME capability register', '', out['about'], '', '| Level | Meaning |', '|---|---|'] + ['| %s | %s |' % kv for kv in L.items()] + ['', '| Id | Capability | Level | Owner | Independent checker | Tested revision | Replay | Failure it catches | Evidence | Measured against conventional methods | Limits |', '|---|---|---|---|---|---|---|---|---|---|---|']
 for c in caps:
-    md.append('| %s | %s | %s %s | %s | %s | %s |' % (c['id'], c['name'], c['level'], c['level_name'], '; '.join(c['evidence']), c['advantage'] or 'not measured', '; '.join(c['limitations']) or '—'))
+    md.append('| %s | %s | %s %s | %s | %s | %s | `%s` | %s | %s | %s | %s |' % (c['id'], c['name'], c['level'], c['level_name'], c['owner'], c['independent_checker'], c['tested_revision'], c['replay'], c['failure_example'], '; '.join(c['evidence']), c['advantage'] or 'not measured', '; '.join(c['limitations']) or '—'))
 from collections import Counter
 md += ['', 'Counts by level: ' + ', '.join('%s %d' % (k, v) for k, v in sorted(Counter(c['level'] for c in caps).items())) + '.']
 open('records/pentome/CAPABILITY_REGISTER.md', 'w').write('\n'.join(md) + '\n')
