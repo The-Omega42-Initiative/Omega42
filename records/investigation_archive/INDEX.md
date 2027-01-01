@@ -225,3 +225,5 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 - [CB-945: First Light deployed; R186 to R192 answered](../cobuilder/2027-01-01_claude_cb945_first_light_deployed.md); PR #109
 
 - 1 January 2027 · [PenTOME distribution replay](2027-01-01_pentome_distribution/README.md) 5265de1a. CB-945 ZIP matches a10f00a3. 24 gates passed. Separate inner and returned receipts, state unseen coverage, use Fibonacci gap for pair planning. Sophontic first.
+
+- 1 January 2027 · [Navigator accountability and two-way translation](2027-01-01_navigator_bridge/README.md) 1bc64d1a. Controlled English, 28,296 cases. Two 0.5.7 boundary issues reported to Claude. Independent replay and unfamiliar language testing pending.
