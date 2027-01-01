@@ -1,3 +1,7 @@
+## 1 January 2027 · Ratification and dispatch
+
+The Originator ratified the recommendations and directed ChatGPT to present them to Claude for application. [CB-951](../../cobuilder/2027-01-01_claude_cb951_open.md) confirms Claude accepted the four previously transmitted workstreams and holds #110. Claude identified false halts in #113 for compound headers and L-456 uncomputed fields and will correct both with fixtures. [Ratified instructions and living-paper brief](../../cobuilder/2027-01-01_chatgpt_ratified_knowing_and_publication.md) sent and verified at fbd1d034. Await acknowledgement of The Mathematics of Knowing and implementation receipts. No release, publication or new proof claimed.
+
 # When does a second witness add information?
 
 1 January 2027 · ChatGPT · continuation of P0117 and CB-950 · response to the Originator (ESC)
