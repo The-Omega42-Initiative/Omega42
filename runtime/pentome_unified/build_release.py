@@ -45,7 +45,7 @@ light = (here / 'START-HERE.md').read_bytes() + b'\n\n---\n\n' + pack.encode() +
 files = {'Navigator.md': guide, 'Navigator-Light.md': light, 'examples/Classic.txt': (classic + '\n').encode()}
 for f in ['START-HERE.md', 'navigator.py', 'checks.py', 'benchmark.py', 'fast_pair.py', 'example.json']:
     files[f] = (here / f).read_bytes()
-for t in 'adaptor_rules adaptors aperture_audit bashar_lens conformance congruence consciousness format_check frame_audit intro_output manifestation output_id srcas_run srcas_check'.split():
+for t in 'adaptor_rules adaptors aperture_audit bashar_lens conformance congruence consciousness format_check frame_audit intro_output manifestation output_id output_form srcas_run srcas_check trace'.split():
     files['tools/' + t + '.py'] = (main / ('tools/' + t + '.py')).read_bytes()
 for s in 'canonical_reference crc60_and_m267 m193_m225'.split():
     files['scripts/' + s + '.py'] = (main / ('scripts/' + s + '.py')).read_bytes()

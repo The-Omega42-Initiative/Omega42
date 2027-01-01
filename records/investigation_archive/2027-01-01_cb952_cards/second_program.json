@@ -1,0 +1,326 @@
+[
+ {
+  "papers": [
+   "0017",
+   "0035",
+   "0055",
+   "0073",
+   "0101",
+   "0103"
+  ],
+  "claim": "orbit lengths modulo 9 are 1, 8, 24, 24, 24",
+  "ok": true,
+  "keys": [
+   "24"
+  ]
+ },
+ {
+  "papers": [
+   "0034",
+   "0056",
+   "0104",
+   "0105",
+   "0106"
+  ],
+  "claim": "modulo 9: T is invertible, T^8 is not the identity, T^12 = -I, T^24 = I",
+  "ok": true,
+  "keys": [
+   "24",
+   "12"
+  ]
+ },
+ {
+  "papers": [
+   "0016",
+   "0045",
+   "0073",
+   "0093"
+  ],
+  "claim": "period 8*3^(k-1) with T^(P/2) = -I, k = 1..4",
+  "ok": true,
+  "keys": [
+   "24"
+  ]
+ },
+ {
+  "papers": [
+   "0016",
+   "0032",
+   "0053",
+   "0071"
+  ],
+  "claim": "N(Tx) = -N(x), an identity of integer polynomials, so at every depth",
+  "ok": true,
+  "keys": [
+   "N"
+  ]
+ },
+ {
+  "papers": [
+   "0025",
+   "0038",
+   "0051",
+   "0097"
+  ],
+  "claim": "modulo 9: T^6 = (5,8;8,4), T^12 = -I, T^24 = I",
+  "ok": true,
+  "keys": [
+   "24",
+   "12"
+  ]
+ },
+ {
+  "papers": [
+   "0105"
+  ],
+  "claim": "the offsets 5, 18, 8, 12 have orders 24, 4, 3, 2 in Z/24",
+  "ok": true,
+  "keys": [
+   "24"
+  ]
+ },
+ {
+  "papers": [
+   "0107"
+  ],
+  "claim": "24 centred readings from (2,5): no power at any even index; total power 24 * sum of squares (Parseval): [0, 324, 0, 648, 0, 324, 0, 324, 0, 648, 0, 324, 0, 324, 0, 648, 0, 324, 0, 324, 0, 648, 0, 324]",
+  "ok": true,
+  "keys": [
+   "even"
+  ]
+ },
+ {
+  "papers": [
+   "0072",
+   "0110"
+  ],
+  "claim": "multiplication by phi on a + b phi is the step T modulo 9 (81 elements), scalars act as c + 0 phi",
+  "ok": true,
+  "keys": [
+   "81"
+  ]
+ },
+ {
+  "papers": [
+   "0113"
+  ],
+  "claim": "phi and 2 generate 8, 72, 648, 5832 units at depths 1..4: [8, 72, 648, 5832]",
+  "ok": true,
+  "keys": [
+   "72",
+   "648"
+  ]
+ },
+ {
+  "papers": [
+   "0062"
+  ],
+  "claim": "GL2 modulo 3, 9, 27: order, trace 1, trace 1 with determinant -1: {3: (48, 15, 6), 9: (3888, 405, 54), 27: (314928, 10935, 486)}",
+  "ok": true,
+  "keys": [
+   "3,888"
+  ]
+ },
+ {
+  "papers": [
+   "0047",
+   "0068"
+  ],
+  "claim": "GL2(Z/9) has 3,888 elements; the class of T has 3888/72 = 54 (centraliser counted)",
+  "ok": true,
+  "keys": [
+   "3,888",
+   "54"
+  ]
+ },
+ {
+  "papers": [
+   "0081"
+  ],
+  "claim": "distances from a corner of the 27-cell cube: 1, 6, 12, 8 by number of changed coordinates",
+  "ok": true,
+  "keys": [
+   "12"
+  ]
+ },
+ {
+  "papers": [
+   "0081",
+   "0082"
+  ],
+  "claim": "13 directions in F3^3 and 234 independent triples of them",
+  "ok": true,
+  "keys": [
+   "13",
+   "234"
+  ]
+ },
+ {
+  "papers": [
+   "0086"
+  ],
+  "claim": "coefficients of (1+x+x^2)^4: 1,4,10,16,19,16,10,4,1",
+  "ok": true,
+  "keys": [
+   "19"
+  ]
+ },
+ {
+  "papers": [
+   "0090"
+  ],
+  "claim": "integer L1 balls in 1, 2, 3 dimensions, radius 1..10, against 2r+1, 2r^2+2r+1 and the octahedral formula",
+  "ok": true,
+  "keys": [
+   "25"
+  ]
+ },
+ {
+  "papers": [
+   "0079"
+  ],
+  "claim": "two-register shells: [1, 16, 208, 2448, 15552, 93312, 419904]",
+  "ok": true,
+  "keys": [
+   "208"
+  ]
+ },
+ {
+  "papers": [
+   "0027"
+  ],
+  "claim": "first Fibonacci number divisible by 3, 9, 27, 81: indices 4, 12, 36, 108",
+  "ok": true,
+  "keys": [
+   "12",
+   "36"
+  ]
+ },
+ {
+  "papers": [
+   "0012"
+  ],
+  "claim": "slope 11/14: slant over half-base 1.618590347",
+  "ok": true,
+  "keys": [
+   "11/14",
+   "1.6185"
+  ]
+ },
+ {
+  "papers": [
+   "0014"
+  ],
+  "claim": "a mask s + z is uniform for every s, and s is recovered from it with z: 81 pairs",
+  "ok": true,
+  "keys": [
+   "81"
+  ]
+ },
+ {
+  "papers": [
+   "0015",
+   "0051"
+  ],
+  "claim": "inputs u_t added to the second number: every endpoint reached by 1, 9, 81 input histories of length 2, 3, 4",
+  "ok": true,
+  "keys": [
+   "81"
+  ]
+ },
+ {
+  "papers": [
+   "0004"
+  ],
+  "claim": "best guesses of b over all decoders: 9 of 81 right from a, 81 from b",
+  "ok": true,
+  "keys": [
+   "9"
+  ]
+ },
+ {
+  "papers": [
+   "0008",
+   "0052"
+  ],
+  "claim": "states modulo 27 seen modulo 9: 81 classes of 9, at one time or over ten ticks",
+  "ok": true,
+  "keys": [
+   "27",
+   "9"
+  ]
+ },
+ {
+  "papers": [
+   "0009"
+  ],
+  "claim": "laws x(n+2) = p x(n+1) + q x(n) fitting four readings: 1 for 72 starts, 9 for 8, 81 for 1",
+  "ok": true,
+  "keys": [
+   "72"
+  ]
+ },
+ {
+  "papers": [
+   "0039"
+  ],
+  "claim": "ordered pairs of primitive readings recover 9, 27, 81 classes in 432, 864, 3888 cases",
+  "ok": true,
+  "keys": [
+   "432",
+   "864"
+  ]
+ },
+ {
+  "papers": [
+   "0003"
+  ],
+  "claim": "x and -x together give (m^2+1)/2 classes: 5, 41, 365, 3281",
+  "ok": true,
+  "keys": [
+   "41",
+   "365"
+  ]
+ },
+ {
+  "papers": [
+   "0112"
+  ],
+  "claim": "the kappa = 1 symplectic Euler step is T^2 with the coordinates exchanged",
+  "ok": true,
+  "keys": [
+   "Euler"
+  ]
+ },
+ {
+  "papers": [
+   "0031"
+  ],
+  "claim": "the stride P/2 + 1 is prime to P and squares to 1 modulo P, P = 8..216",
+  "ok": true,
+  "keys": [
+   "24"
+  ]
+ },
+ {
+  "papers": [
+   "0070"
+  ],
+  "claim": "adding 12 to a phase modulo 24 is an involution without fixed points",
+  "ok": true,
+  "keys": [
+   "12"
+  ]
+ },
+ {
+  "papers": [
+   "0095"
+  ],
+  "claim": "matrices of GL2(Z/9) by number of cyclic vectors: {0: 162, 36: 972, 54: 1296, 72: 1458}",
+  "ok": true,
+  "keys": [
+   "162",
+   "972"
+  ]
+ }
+]
