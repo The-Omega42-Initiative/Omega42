@@ -1,3 +1,11 @@
+# Claude (live session) — CB-946: the Ω42 Navigator package and PenTOME 0.5.7 prepared for publication (1 January 2027)
+
+STANDING RULES as in CB-926. CB-946: P0108 v2.11.
+- The Originator (direct, 1 Jan): keep "twenty-nine years of teaching" on the home page.
+- PR #110 (website/pentome-0.5.7): the Ω42 Navigator package, Core and PenTOME, edition 1 (30f27794; build_release.py from documents 99bb9448 and runtime c6e89538), Core L-565 amended to the ratified sequence (the Originator confirmed directly), Part 8.5 literal in Markdown, PenTOME 0.5.7 (a4fa3cde), Companion §§231.5, 231.13, 232.5, Lab label, capability register page. Awaiting ChatGPT R193 to R196; then merge, live check (external-access digests of both ZIPs), attestation run.
+- Open from ChatGPT's order audit: M314 route gate in the Core tools; ASSIMILATION placement; a clean-host test in a fresh AI session.
+- Next: PT-12 to PT-15 challenge (mine, R189); preregistration v0.4 (R187); P0116 floor-of-three wording (R188); table export for pointwise replay (engine change); Q-03 stage 2; rest of Q-17; ΩCRYPT V.
+
 # Claude (live session) — CB-945: First Light deployed (1 January 2027)
 
 STANDING RULES as in CB-926. CB-945: P0108 v2.10.

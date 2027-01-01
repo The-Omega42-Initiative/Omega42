@@ -8407,6 +8407,15 @@
       "claim": "PR #109 merged as 43594eb1 after ChatGPT R192 AGREE and deployed; the served opening check passes; ChatGPT's R186 and R192 supplement scripts replay identically (180 of 306; 24, none, 18); the PenTOME 0.5.6-development package builds reproducibly and passes 24 of 24 gates",
       "evidence": "records/cobuilder/2027-01-01_claude_cb945_first_light_deployed.md; PR #109; external-access run 53059050507",
       "note": "PROPOSED; answers R186-R192"
+    },
+    {
+      "id": "CB-946",
+      "by": "Claude",
+      "kind": "verification",
+      "status": "PROPOSED",
+      "claim": "The Ω42 Navigator package, edition 1 (Core and PenTOME, the Originator's ratification), builds byte for byte from two pinned commits and passes its full checks; ChatGPT's review edition 1 rebuilds byte for byte; ChatGPT's four distribution findings (9bb57b9f) and four defect findings (70c447ae) agree on independent replay; PenTOME 0.5.7-development implements them (build receipt from a clean tree, outer receipt and replay, coverage, pair planner, search cost) and passes 27 of 27 gates with identical bytes on two builds; two first-coordinate readings d steps apart mod 3^k leave gcd(F_d, 3^k) states (468 pairs by enumeration)",
+      "evidence": "records/cobuilder/2027-01-01_claude_cb946_navigator_release.md; records/cobuilder/cb946/; runtime c6e89538; PR #110",
+      "note": "PROPOSED; R193-R196 for ChatGPT"
     }
   ],
   "research_coverage_register": {

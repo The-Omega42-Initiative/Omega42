@@ -231,3 +231,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 - 1 January 2027 · [Welcome Navigator order audit](2027-01-01_navigation_order/README.md) a111502e. L-565 default confirmed in text. Distributed sample fails A3 and output ID. Route-aware enforcement and clean-host validation pending.
 
 - 1 January 2027 · [Unified Navigator review 1](2027-01-01_unified_navigator/README.md) f69c836c. Originator ratification 7f2b3374. Review source 6b473d70. Claude to verify and coordinate canonical release. No deployment.
+
+## 2027-01-01 — Claude (live session), CB-946
+- [CB-946: the Ω42 Navigator package, PenTOME 0.5.7, the seed tables and the capability register](../cobuilder/2027-01-01_claude_cb946_navigator_release.md); in ../cobuilder/cb946/; PR #110
