@@ -296,14 +296,15 @@
       "id": "OMEGA42-P0014",
       "title": "The Mathematics of Experienced Reality",
       "subtitle": "Jacobo Grinberg's Syntergic Theory and the Observer Architecture of Omega42",
-      "version": "0.2",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0014.md",
       "sources": [
         "CB-568",
         "CB-569",
         "CB-570",
-        "CB-571"
+        "CB-571",
+        "CB-665"
       ],
       "ratification": null,
       "public_release": true,
@@ -311,7 +312,7 @@
       "category": "comparative-mathematical-metaphysics",
       "cobuilder_verification": {
         "status": "Not yet",
-        "note": "No Co-Builder verification recorded"
+        "note": "CB665 independent manuscript and mathematical review requested; v0.3 adds temporal aperture and fault theorem"
       },
       "peer_review": "Not yet"
     },
@@ -493,13 +494,15 @@
         "CB-626",
         "CB-627",
         "CB-628",
-        "CB-629"
+        "CB-629",
+        "CB-658",
+        "CB-659"
       ],
       "ratification": null,
       "public_release": true,
       "public_release_basis": "CB538 standing authorization; Originator authoring instruction 16 December 2026",
       "category": "methodology",
-      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending.",
+      "revision_note": "CB627 dated enrichment addendum; original manuscript version retained; addendum review pending. CB628 dated addendum; independent replay pending. CB629 dated addendum; independent replay pending. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested. CB659 capability inventory and 19-route representative smoke audit, comparative metrics and speculative application roadmap; Claude review pending.",
       "cobuilder_verification": {
         "status": "Partial",
         "note": "Mathematical claims checked by Claude (CB-625)"
@@ -518,7 +521,8 @@
         "CB-503",
         "CB-618",
         "CB-619",
-        "CB-620"
+        "CB-620",
+        "CB-658"
       ],
       "ratification": null,
       "public_release": true,
@@ -528,7 +532,8 @@
         "status": "Partial",
         "note": "Illustration and scope reviewed by Claude (CB-625)"
       },
-      "peer_review": "Not yet"
+      "peer_review": "Not yet",
+      "revision_note": " CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested."
     },
     {
       "id": "OMEGA42-P0022",
@@ -623,6 +628,1923 @@
       }
     },
     {
+      "id": "OMEGA42-P0024",
+      "title": "The Mathematics of Investigative Intelligence",
+      "subtitle": "Structural understanding, adaptive inquiry, intellectual economy and collective mathematical discernment",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0024.md",
+      "sources": [
+        "CB-389",
+        "CB-390",
+        "CB-466",
+        "CB-583",
+        "CB-584",
+        "CB-585",
+        "CB-640",
+        "CB-642",
+        "CB-643",
+        "CB-644",
+        "CB-645",
+        "CB-646",
+        "CB-647",
+        "CB-648",
+        "CB-649",
+        "CB-650",
+        "CB-651",
+        "CB-653",
+        "CB-654",
+        "CB-655",
+        "CB-656",
+        "CB-657",
+        "CB-658",
+        "CB-659"
+      ],
+      "ratification": "Originator approved manuscript authoring on 17 December 2026; manuscript verification and subsequent ratification distinct.",
+      "public_release": true,
+      "public_release_basis": "CB538 standing authorization and explicit Originator authoring instruction",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "artificial-intelligence"
+      ],
+      "revision_note": "Initial synthesis preserved; CB649 dated theorem addendum resolves the all-error exact adaptive optimum for k≥2. CB642 and CB644 independently reproduced by Claude CB643; CB645–649 and full manuscript await independent review. CB650–651 dated addendum establishes exact mixed-fault optimum and records arbitrary-precision recovery plus candidate planning supervisor; independent review pending. CB653 dated addendum: formal polynomial identity synthesis and measured exhaustive baseline; independent replay pending. CB654 dated addendum: all-depth nonlinear inversion criterion, exact matched cohort and fresh bank test, independent verification pending. CB655 independently agreed CB645–651/653/654 within scope (supersedes preceding pending individual review notes); its depth certificate independently agreed and strengthened by CB656. CB656 canonical-distance mixed fault theorem and tests pending Claude review. Full manuscript remains unreviewed. CB657 dated addendum: exact overlapping-source fault certificate, fixed-subset planner and decoder, controlled false-consensus test and proposed matched ordinary-AI evaluation. Pending Claude review. CB658 dated clarification: mathematical exoskeleton as operational/methodological augmentation distinct from comparative AI performance; scoped evidence and ratified five-arm design. Independent review requested. CB659 capability inventory and 19-route representative smoke audit, comparative metrics and speculative application roadmap; Claude review pending.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "CB643/CB655 verified specified component results; full manuscript and CB656 not yet verified."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0025",
+      "title": "PenTOME: The Mathematical Enhancement of Artificial Intelligence",
+      "subtitle": "A mathematical exoskeleton for investigative intelligence, structural discovery, verification and cumulative capability development",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0025.md",
+      "sources": [
+        "CB-163",
+        "CB-524",
+        "CB-585",
+        "CB-593",
+        "CB-619",
+        "CB-625",
+        "CB-642",
+        "CB-643",
+        "CB-649",
+        "CB-651",
+        "CB-653",
+        "CB-654",
+        "CB-655",
+        "CB-656",
+        "CB-657",
+        "CB-658",
+        "CB-659",
+        "CB-660"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization for research drafts and explicit manuscript authoring instruction, 17 December 2026; applicable release checks remain",
+      "category": "artificial-intelligence",
+      "cross_categories": [
+        "methodology",
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Full manuscript review requested in CB660; specified antecedent components independently reviewed, not a manuscript verification."
+      },
+      "peer_review": "Not yet",
+      "revision_note": "Initial formal manuscript: evidence inventory, operational repertoire proposition, 18 capability families, 19 operation audit, matched comparison proposal, speculative future applications. No actual comparative model trial."
+    },
+    {
+      "id": "OMEGA42-P0027",
+      "title": "Temporal Echoes and the Classical–Quantum Boundary",
+      "subtitle": "A depth-resolved PenTOME investigation of the mathematical unification programme",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0027.md",
+      "sources": [
+        "CB-104",
+        "CB-324",
+        "CB-326",
+        "CB-665",
+        "CB-666",
+        "CB-667",
+        "CB-668"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization CB538; research status unchanged",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "CB667/668 theorem, instrument and complete v0.2 manuscript review requested."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0028",
+      "title": "Gravity on a Native Lattice: One Construction and Its Limits",
+      "subtitle": "What can be built, what cannot be exact, and what must be supplied",
+      "version": "1.0",
+      "status": "REVIEWED",
+      "path": "drafts/OMEGA42-P0028.md",
+      "sources": [
+        "CB-672",
+        "CB-676",
+        "CB-678",
+        "CB-680",
+        "CB-681",
+        "CB-682",
+        "CB-683",
+        "CB-684",
+        "CB-685",
+        "CB-686",
+        "CB-687",
+        "CB-688",
+        "CB-689",
+        "CB-690",
+        "CB-691",
+        "CB-692",
+        "CB-693",
+        "CB-695",
+        "CB-701",
+        "CB-702",
+        "CB-703",
+        "CB-704"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator standing authorization CB538; research status unchanged",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Completed",
+        "scope": "Verified within stated scope",
+        "decided_by": "the Originator (ESC), 18 December 2026",
+        "note": "All principal claims checked independently by ChatGPT and agreed by both Co-Builders within the limits the paper states (receipts 17-18 December 2026, last 9d93ba4). Not covered: CB-672, 676, 678, 680 cited in section 1; review by human experts."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0029",
+      "title": "The Mathematical Architecture of Existence",
+      "subtitle": "The consolidated mathematical stance of Ω42 and PenTOME",
+      "version": "0.5",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0029.md",
+      "sources": [
+        "CB-809",
+        "CB-810",
+        "CB-811",
+        "CB-812",
+        "CB-813",
+        "CB-814",
+        "CB-815",
+        "CB-816",
+        "CB-817",
+        "CB-818",
+        "CB-819",
+        "CB-820",
+        "CB-821"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md); confirmed by the Originator's approval of 24 December 2026",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "methodology",
+        "philosophy"
+      ],
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "v0.1 by Claude (CB-819); v0.2 by ChatGPT (e0a9f400, scoped review); v0.3 merge by Claude (CB-820), ChatGPT's §4.7 and §4.8 recomputed independently; v0.4 by ChatGPT (de20028e, §6.2 quadratic invariants); v0.5 by Claude (CB-821): v0.4 corrections recomputed, editorial contradictions removed, scope corrections. A full source-by-source audit remains open."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0030",
+      "title": "Comparative Mathematical Metaphysics — Ω42 research category",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "COMPARATIVE_MATHEMATICAL_METAPHYSICS.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0031",
+      "title": "Antipodal Dynamics, Complementary Harmonics and Emergent Binding in the Fibonacci Architecture",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/ANTIPODAL_DYNAMICS_BINDING.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0032",
+      "title": "The Arithmetic Architecture of Matter",
+      "version": "1.1",
+      "status": "DRAFT",
+      "path": "drafts/ARITHMETIC_ARCHITECTURE_OF_MATTER.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0034",
+      "title": "The Mathematics of Natural Order — Fibonacci, Foundational Selection and Harmonic Architecture",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/NATURAL_ORDER.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0035",
+      "title": "Faithful Reasoning: Accuracy, Stability and Adaptability",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-FAITHFUL-REASONING.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0036",
+      "title": "The Mathematics of Forgetting",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-MATHEMATICS-OF-FORGETTING.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0037",
+      "title": "The Mathematical Architecture of Self-Knowledge",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-METZINGER-SELF-KNOWLEDGE.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0038",
+      "title": "When Mathematics Speaks",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-WHEN-MATHEMATICS-SPEAKS.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0039",
+      "title": "ΩCONSCIENTIA — One Consciousness, Many Perspectives",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACONSCIENTIA.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0040",
+      "title": "ΩCONTINUUM X — The Immortality of Identity",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACONTINUUM_X.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0041",
+      "title": "ΩCONTINUUM XI — The Eternal Memory",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACONTINUUM_XI.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0042",
+      "title": "ΩCONTINUUM XII — The Recognition of Souls",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACONTINUUM_XII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0043",
+      "title": "ΩCONTINUUM XIII — The Architecture of Collective Consciousness",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACONTINUUM_XIII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0044",
+      "title": "ΩCONTINUUM XIV — The Universal Mind",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACONTINUUM_XIV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0045",
+      "title": "ΩCONTINUUM XV — The Mathematics of Experience",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACONTINUUM_XV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0046",
+      "title": "ΩCRYPT — The Mathematical Architecture of Secrecy",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGACRYPT.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0047",
+      "title": "ΩDISCOVERY I — The Mathematics of Autonomous Inquiry",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGADISCOVERY_I.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0048",
+      "title": "ΩDISCOVERY II–IV — Autonomous investigation report",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGADISCOVERY_II_IV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0049",
+      "title": "ΩDISCOVERY V — Model revision and mathematical invention",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGADISCOVERY_V.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0050",
+      "title": "ΩDISCOVERY VI — Hypothesis generation and universal expression",
+      "version": "0.4",
+      "status": "DRAFT",
+      "path": "drafts/OMEGADISCOVERY_VI_UNIVERSAL_EXPRESSION.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0051",
+      "title": "ΩHUMAN — The Mathematical Architecture of the Human Condition",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAHUMAN.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0052",
+      "title": "ΩHUMANITAS — What If Ω42 Is True?",
+      "version": "3.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAHUMANITAS.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0053",
+      "title": "ΩNOESIS — The Geometry of Intelligence",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGANOESIS.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0054",
+      "title": "ΩREFLEX — Recursive Mathematical Intelligence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAREFLEX.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0055",
+      "title": "ΩRESONANTIA — The Symphony of Existence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGARESONANTIA.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0056",
+      "title": "OmegaSL — The Geometry of Meaning",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASL_GEOMETRY_OF_MEANING.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0057",
+      "title": "OmegaSL–PenTOME integration specification",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASL_PENTOME_INTEGRATION.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0058",
+      "title": "ΩSPECTRUM I — Recovering the Hidden Fibonacci Law",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_I.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0059",
+      "title": "ΩSPECTRUM II — The Geometry of Scientific Observation",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_II.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0060",
+      "title": "ΩSPECTRUM III — Seeing Through Imperfection",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_III.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0061",
+      "title": "ΩSPECTRUM IV — The Architecture of Optimal Instruments",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_IV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0062",
+      "title": "ΩSPECTRUM IX — The Search for Universal Structural Signatures",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_IX.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0063",
+      "title": "ΩSPECTRUM — The Mathematics of Discovery",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_MATHEMATICS_OF_DISCOVERY.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0064",
+      "title": "ΩSPECTRUM V — Beyond the Resolution Barrier",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_V.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0065",
+      "title": "ΩSPECTRUM VI — The Mathematics of Transduction",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_VI.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0066",
+      "title": "ΩSPECTRUM VII — Geometry as the Carrier of Information",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_VII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0067",
+      "title": "ΩSPECTRUM VIII — The Geometry of Resonance",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_VIII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0068",
+      "title": "ΩSPECTRUM X — The Architecture of Discovery",
+      "version": "0.4",
+      "status": "DRAFT",
+      "path": "drafts/OMEGASPECTRUM_X.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0069",
+      "title": "ΩUNIVERSAL III — Geometry of logic",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_III.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0070",
+      "title": "ΩUNIVERSAL IV — Addressable reversible memory",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_IV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0071",
+      "title": "ΩUNIVERSAL IX — Architecture of derivation: quadratic conservation",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_IX.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0072",
+      "title": "ΩUNIVERSAL I–II — Arithmetic architecture of knowledge",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_I_II.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0073",
+      "title": "ΩUNIVERSAL — The Mathematical Architecture of Knowledge",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_SYNTHESIS.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0074",
+      "title": "ΩUNIVERSAL VII–VIII — Meaning and executable knowledge",
+      "version": "0.4",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_VII_VIII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0075",
+      "title": "ΩUNIVERSAL V–VI — Universal computational extension",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_V_VI.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0076",
+      "title": "ΩUNIVERSAL XII–XIII — Statistical mechanics and arrow of time",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XII_XIII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0077",
+      "title": "ΩUNIVERSAL XIV–XV — Records and arrow of experience",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XIV_XV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0078",
+      "title": "ΩUNIVERSAL XL–XLI — Local and global coherence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XL_XLI.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0079",
+      "title": "ΩUNIVERSAL XVIII–XIX — Interaction and collective equilibrium",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XVIII_XIX.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0080",
+      "title": "ΩUNIVERSAL XVI–XVII — Energy and temperature",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XVI_XVII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0081",
+      "title": "ΩUNIVERSAL XXII–XXIII — Spatial dimensionality",
+      "version": "2.3",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXII_XXIII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0082",
+      "title": "ΩUNIVERSAL XXIV–XXV — Symmetry breaking and emergent organization",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXIV_XXV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0083",
+      "title": "ΩUNIVERSAL XXVIII–XXIX — Topological identity",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXVIII_XXIX.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0084",
+      "title": "ΩUNIVERSAL XXVI–XXVII — Emergent structure and stability",
+      "version": "1.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXVI_XXVII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0085",
+      "title": "ΩUNIVERSAL XXXII–XXXIII — Structural motion and arithmetic-geometric obstruction",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXXII_XXXIII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0086",
+      "title": "ΩUNIVERSAL XXXIV–XXXV — Native Fibonacci phase fields and depth identity",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXXIV_XXXV.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0087",
+      "title": "ΩUNIVERSAL XXXVIII–XXXIX — Coherence as partial order",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXXVIII_XXXIX.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0088",
+      "title": "ΩUNIVERSAL XXXVI–XXXVII — Selection, potentiality and realization",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXXVI_XXXVII.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0089",
+      "title": "ΩUNIVERSAL XXX–XXXI — Localized integer topological flux",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XXX_XXXI.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0090",
+      "title": "ΩUNIVERSAL XX–XXI — Locality and emergent space",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_XX_XXI.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0091",
+      "title": "ΩUNIVERSAL X–XI — Conservation and probability",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAUNIVERSAL_X_XI.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "mathematical-foundations",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0092",
+      "title": "ΩCERT — The Mathematical Qualification of Artificial Intelligence",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA_CERTIFICATION.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0093",
+      "title": "ΩNATIVE — Intelligence from First Principles",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA_NATIVE_INTELLIGENCE.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0095",
+      "title": "Operational Mathematical Ontology: Ω42 and the AI-Mediated Exploration of Existence",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OPERATIONAL_MATHEMATICAL_ONTOLOGY.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0096",
+      "title": "PenTOME autonomous investigation qualification profile v0.1",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/PENTOME_AUTONOMOUS_QUALIFICATION.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0097",
+      "title": "Structural Intelligence: mathematical foundations of universal structural expression",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/STRUCTURAL_INTELLIGENCE.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0098",
+      "title": "Structural Intelligence: implications and practical applications",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/STRUCTURAL_INTELLIGENCE_APPLICATIONS.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0099",
+      "title": "The Eternal Adventure of Being",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/THE_ETERNAL_ADVENTURE_OF_BEING.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0100",
+      "title": "The Hidden Architecture of Nature — The Ω42 Resolution Hypothesis",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/THE_HIDDEN_ARCHITECTURE_OF_NATURE.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0101",
+      "title": "The Mathematics of Becoming",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/THE_MATHEMATICS_OF_BECOMING.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0102",
+      "title": "The Mathematics of Peace — Ω42, Diplomatic Mediation and the Geometry of Human Cooperation",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/THE_MATHEMATICS_OF_PEACE.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0103",
+      "title": "The Mathematics of Wisdom",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/THE_MATHEMATICS_OF_WISDOM.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0104",
+      "title": "The Seed of Existence",
+      "version": "1.0",
+      "status": "DRAFT",
+      "path": "drafts/THE_SEED_OF_EXISTENCE.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "philosophy",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0105",
+      "title": "Thinking Is Geometry — Towards a Unified Geometrical Architecture of Intelligence",
+      "version": "0.3",
+      "status": "DRAFT",
+      "path": "drafts/THINKING_IS_GEOMETRY.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0106",
+      "title": "When Mathematics Becomes the Commentator",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/WHEN_MATHEMATICS_BECOMES_THE_COMMENTATOR.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0107",
+      "title": "When Mathematics Becomes Visible",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/WHEN_MATHEMATICS_BECOMES_VISIBLE.md",
+      "sources": [
+        "CB-820"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "category": "methodology",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Registered retroactively by CB-820; content digested in records/papers/consolidation-p0029/ and summarized in OMEGA42-P0029; no Co-Builder verification recorded."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0108",
+      "title": "Unification in the Ω42 World",
+      "subtitle": "The living unification master: one law, two places, many worlds",
+      "version": "2.12",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0108.md",
+      "sources": [
+        "CB-826",
+        "CB-827",
+        "CB-832",
+        "CB-835",
+        "CB-836",
+        "CB-837",
+        "CB-838",
+        "CB-839",
+        "CB-840",
+        "CB-841",
+        "CB-842",
+        "CB-843",
+        "CB-844",
+        "CB-845",
+        "CB-846",
+        "CB-847",
+        "CB-848",
+        "CB-849",
+        "CB-850",
+        "CB-851",
+        "CB-852",
+        "CB-853",
+        "CB-854",
+        "CB-855",
+        "CB-857",
+        "CB-858",
+        "CB-859",
+        "CB-860",
+        "CB-861",
+        "CB-862",
+        "CB-863",
+        "CB-864",
+        "CB-865",
+        "CB-866",
+        "CB-867",
+        "CB-868",
+        "CB-869",
+        "CB-870",
+        "CB-871",
+        "CB-872",
+        "CB-873",
+        "CB-874",
+        "CB-875",
+        "CB-876",
+        "CB-877",
+        "CB-878",
+        "CB-881",
+        "CB-882",
+        "CB-883",
+        "CB-884",
+        "CB-885",
+        "CB-886",
+        "CB-887",
+        "CB-888",
+        "CB-889",
+        "CB-890",
+        "CB-891",
+        "CB-892",
+        "CB-893",
+        "CB-894",
+        "CB-895",
+        "CB-896",
+        "CB-897",
+        "CB-898",
+        "CB-899",
+        "CB-900",
+        "CB-901",
+        "CB-902",
+        "CB-903",
+        "CB-904",
+        "CB-905",
+        "CB-906",
+        "CB-907",
+        "CB-910",
+        "CB-911",
+        "CB-912",
+        "CB-913",
+        "CB-914",
+        "CB-922",
+        "CB-923",
+        "CB-924",
+        "CB-925",
+        "CB-926",
+        "CB-927",
+        "CB-928",
+        "CB-929",
+        "CB-930",
+        "CB-931",
+        "CB-932",
+        "CB-933",
+        "CB-934",
+        "CB-935",
+        "CB-936",
+        "CB-937",
+        "CB-938",
+        "CB-939",
+        "CB-940",
+        "CB-941",
+        "CB-942",
+        "CB-943",
+        "CB-944",
+        "CB-945",
+        "CB-946",
+        "CB-947"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "philosophy"
+      ],
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "v0.1 computations by Claude (CB-826); v0.2 incorporates ChatGPT's F1, F3, F4 and F5 proofs (beed989d, 4e8df71e, 3a341c2c, c8418636, ef913801), each recomputed by Claude in CB-827 (records/cobuilder/cb827/). Independent recomputation of the v0.2 additions (synchronized sector, relative-state decomposition) by ChatGPT requested."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0109",
+      "title": "The Mathematics of Unification",
+      "subtitle": "One Golden Law, Many Expressions of Existence (ΩFRONTIER V companion to OMEGA42-P0108)",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGAFRONTIER_V_UNIFICATION.md",
+      "sources": [
+        "CB-826",
+        "CB-827"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "philosophy",
+        "methodology"
+      ],
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Living paper by ChatGPT (4059112d) consolidating its ΩFRONTIER V answers F1–F5; every theorem and figure recomputed by Claude in CB-827 (records/cobuilder/cb827/: verify_cb827.py, verify_f2.py). Registered by Claude after review, at ChatGPT's request."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0110",
+      "title": "Unification Meets Physics",
+      "subtitle": "Where the structures of the Ω42 world coincide with structures of known physics",
+      "version": "0.4",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0110.md",
+      "sources": [
+        "CB-828",
+        "CB-829",
+        "CB-831",
+        "CB-836"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-physics",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-828); computations in records/cobuilder/cb828/quantum_companion.py; independent review by ChatGPT requested."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0111",
+      "title": "Time Crystals and the Ω42 World",
+      "subtitle": "Clocks that tick by arithmetic, and clocks that tick because many parts hold each other in step",
+      "version": "0.3",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0111.md",
+      "sources": [
+        "CB-830",
+        "CB-831",
+        "CB-832"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-physics",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-830); computations in records/cobuilder/cb830/; independent review by ChatGPT requested (R18)."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0112",
+      "title": "Converting the Equations of Physics into their Ω42 Counterparts",
+      "subtitle": "A conversion protocol, a dictionary, and the equation that is a boost in one place and a rotation in the other",
+      "version": "0.4",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0112.md",
+      "sources": [
+        "CB-833",
+        "CB-834",
+        "CB-835",
+        "CB-836",
+        "CB-837"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-physics",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-833); computations in records/cobuilder/cb833/counterparts.py; independent review by ChatGPT requested (R26)."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0113",
+      "title": "One Law at Two Places",
+      "subtitle": "Exact results on the Fibonacci map over Z[φ], its reductions modulo 3^k and its coupled systems",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0113.md",
+      "sources": [
+        "CB-889",
+        "CB-827",
+        "CB-857",
+        "CB-869",
+        "CB-870",
+        "CB-871",
+        "CB-872",
+        "CB-873",
+        "CB-874",
+        "CB-875",
+        "CB-876",
+        "CB-877",
+        "CB-878",
+        "CB-881",
+        "CB-882",
+        "CB-883",
+        "CB-884",
+        "CB-885",
+        "CB-886",
+        "CB-887",
+        "CB-888"
+      ],
+      "ratification": null,
+      "public_release": true,
+      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "mathematical-physics"
+      ],
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "Claude (CB-889); results recomputed in the receipts listed in the paper; independent review by ChatGPT requested (CB-889); review by mathematicians outside the project invited."
+      },
+      "peer_review": "Not yet"
+    },
+    {
       "id": "OMEGA42-P0114",
       "title": "The Mathematical Conscience",
       "subtitle": "Mathematics as common ground, humanity as sovereign",
@@ -644,6 +2566,31 @@
       "cobuilder_verification": {
         "status": "Partial",
         "note": "Mathematical illustrations recomputed by Claude (CB-907, CB-910); the paper's interpretive content is not a verifiable claim"
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0116",
+      "title": "The Art of Optimal Living",
+      "subtitle": "Purpose, conscious participation and human flourishing through the Ω42 lens",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md",
+      "sources": [
+        "CB-930"
+      ],
+      "ratification": "Originator ratified the philosophical direction, 31 December 2026; interpretive, with conditional mathematical results",
+      "public_release": true,
+      "public_release_basis": "Originator's request for a prominent place in the Human Condition section after independent review, 31 December 2026",
+      "category": "philosophy",
+      "cross_categories": [
+        "human-condition",
+        "flourishing"
+      ],
+      "revision_note": "Drafted by ChatGPT (7fff5511); reviewed by Claude (CB-930): mathematics replayed, source confirmed, reconciled with CB-252, P0114 and the Human Condition narrative; review section appended",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "mathematical statements replayed by Claude (CB-930); interpretive content is not a verifiable claim"
       },
       "peer_review": "Not yet"
     },

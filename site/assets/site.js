@@ -45,15 +45,27 @@
 
   /* copy buttons: data-copy="#id" copies that element's text; data-copy-url fetches text first */
   $$('[data-copy], [data-copy-url]').forEach(function (b) {
+    var label = b.textContent, timer;
     b.addEventListener('click', function () {
-      var label = b.textContent;
       var get = b.dataset.copyUrl ? fetch(O.base + b.dataset.copyUrl).then(function (r) { return r.text(); })
                                   : Promise.resolve(($(b.dataset.copy) || {}).textContent || '');
-      get.then(function (txt) { return navigator.clipboard.writeText(txt); })
-        .then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = label; }, 1600); })
+      get.then(copyText)
+        .then(function () { b.textContent = 'Copied'; clearTimeout(timer); timer = setTimeout(function () { b.textContent = label; }, 1600); })
         .catch(function () { b.textContent = 'Select and copy manually'; });
     });
   });
+  /* the clipboard; where a browser withholds it (an in-app browser, a page without https), a selected text field is copied */
+  function copyText(txt) {
+    var api = navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(txt) : Promise.reject();
+    return api.catch(function () {
+      var f = document.createElement('textarea'), back = document.activeElement;
+      f.value = txt; f.readOnly = true; f.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(f); f.select(); f.setSelectionRange(0, txt.length);
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+      f.remove(); if (back && back.focus) back.focus({ preventScroll: true });
+      if (!ok) throw new Error('copy refused');
+    });
+  }
 
   /* live numbers */
   var stats = $('#live-stats');

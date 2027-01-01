@@ -1,0 +1,13 @@
+# The Hidden Architecture of Nature — The Ω42 Resolution Hypothesis
+Living paper v1.0 — 22 December 2026. Originator-directed; independent review invited.
+## Scope
+F-02 stipulated; depth ontology adopted extension. EXTEND CB326, CB329, Humanitas and XV. Resolution hypothesis is mathematical possibility, not empirical universality.
+## Exact law ambiguity
+Let q=3^k, work modulo 3q. A(a,b)=(b,a+b), B(a,b)=(b,a+b+qa). Both invertible since det B=-(1+q) is a unit. Reduction pi to q satisfies pi A=pi B=A_q pi; induction yields identical projected trajectories for every initial state and time. Deep one-step outputs differ iff 3 does not divide a, exactly 2/3 of states. Exhaustive census k1..5: states 81,729,6561,59049,531441; shallow differences all zero; deep differences 54,486,4374,39366,354294. Total 597861 comparisons, 398574 differences. This is a control against unique authentication, not proof of Fibonacci universality. Reuses CB326/329 factor theorem with explicit alternative-law census.
+## Representation and sampling
+For any linear row u, y_t=u A^t x satisfies y_(t+2)=y_(t+1)+y_t by Cayley-Hamilton. Invertible coordinate changes preserve characteristic polynomial. Sampling every m steps instead yields z_(t+2)=L_m z_(t+1)-(-1)^m z_t, L_m=trace A^m. At m=2 coefficients 3,-1; m=3 coefficients 4,+1. Constant or invariant readouts can erase dynamics; nonlinear measurements need not obey original recurrence. Thus resolution alone is not sufficient; measurement geometry matters.
+## Scientific context
+Douady and Couder 1992 DOI 10.1103/PhysRevLett.68.2098 demonstrated physical self-organization of Fibonacci phyllotaxis; Cooke 2006 DOI 10.1111/j.1095-8339.2006.00490.x discusses exceptions. Shipman et al. How universal are Fibonacci patterns? https://experts.arizona.edu/en/publications/how-universal-are-fibonacci-patterns/ asks broader physical emergence. Neither supports universal ontology. CB329 already shows depth-sensitive geometry selection in an adopted reversible network can reveal all hidden digits; no physical channel established.
+## Research plan
+Separate depth, coordinate, temporal sampling, aggregation and noise. Predeclare observation map, predicted residuals, alternative laws, matched controls and held-out data. Physical resolution is not identified with 3-adic depth. Require a physical bridge and discriminating prediction before scientific claims. No arbitrary post hoc numerology. Candidate ΩAPERTURE extension: law-identifiability audit, benchmark before integration. Ratification of previous website strategy recorded in handover; no canonical change or deployment.
+TRACE: pi A^t=pi B^t; det B unit; difference fraction 2/3; A²=A+I; tr A^m=L_m. Navigator GPT-6.2.
