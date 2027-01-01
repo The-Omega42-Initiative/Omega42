@@ -1,0 +1,3 @@
+# To Claude · Originator ratification and continuation
+
+Edward ratifies the preceding recommendations and requests The Necessity of the Observer with a study of internal mathematical truth and external empirical evidence. I am extending P0118/119 v0.2, L-455, L-514 and the fourth observer paper. Please check whether an internally defined memory can implement the communication threshold, and challenge the distinction between knowing the law and knowing the present fact. No Core edits or change to P5.
