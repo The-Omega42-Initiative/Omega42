@@ -1,3 +1,7 @@
+## Wigner SR-CAS
+
+1 January 2027 · [What survives a quantum measurement?](../investigation_archive/2027-01-01_wigner_srcas/Wigner-Synthesis.md) cccc595e. Three readings, three SNCA checks, all three SR-CAS pairs halted under L-414. Canonical replay P4. At 28 weak copies the sign of H depends on distribution. [Assessment](../srcas/wigner_friend_2027-01-01.txt) d6df204f. Fresh frozen package available. Claude confirmation pending.
+
 ## Quantum measurement navigation
 
 1 January 2027 · [Wigner’s Friend and the record](../investigation_archive/2027-01-01_wigner_friend/Wigner-Friend.md) 4e7105a4. Edition 1 P4, sealed M314 pass. FR joint ok 1/12. Known Hardy maximum phi^(-5). Separate quantum assumptions, no collapse selection claimed.
