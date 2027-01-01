@@ -1,0 +1,73 @@
+"""Offline checks for the integrated review build."""
+import sys,subprocess,hashlib,json,zipfile,tempfile
+from pathlib import Path
+root=Path(__file__).resolve().parent
+sys.path.insert(0,str(root))
+import navigator as n
+def check(ok,note):
+    if not ok:raise RuntimeError(note)
+def verify():
+    for line in (root/'SHA256SUMS').read_text().splitlines():
+        check(hashlib.sha256((root/line[66:]).read_bytes()).hexdigest()==line[:64],line[66:])
+    print('File inventory verified')
+def demo():
+    q='What is the Human Condition?'
+    original=n.load(root/'examples/Classic.txt')
+    check(n.check(original,q),'historical fixture')
+    preflight=n.PF+' TARGET: position | REPRESENTATION: 24-cycle | MAPS: translations | INVARIANT: relative offsets | OBSERVATIONS: wording | COST: one pass | FAULTS: count drift\n'
+    t=n.identify(original.replace('    n = (3, 18, 6)',preflight+'    n = (3, 18, 6)',1))
+    prior=n.seal(t,q)
+    work=json.loads(n.load(root/'example.json'))
+    return q,t,prior,work,n.compose(t,prior,work)
+def suite():
+    verify()
+    q,t,prior,work,final=demo()
+    check(final==n.load(root/'examples/Extended.txt'),'fixture drift')
+    check(n.plan(q)['coordinate']['anchor']==6,'wrong anchor')
+    w=n.I.render(n.I.load(),'Test','Test','1 January 2027','SCRIPT-CAPABLE')
+    check(not n.I.check(w,n.I.load()) and n.I.check(w+'\nExtra text',n.I.load()),'Welcome')
+    check(final.index(n.MARK)<final.index(n.E)<final.index(n.F)<final.index('INTEGRATED CONCLUSION:'),'order')
+    check(n.identify(final[:final.index(n.E)]+final.split('INTEGRATED CONCLUSION: '+work['conclusion']+'\n',1)[1])==t,'Classic changed')
+    def reject(f):
+        try:f()
+        except ValueError:return
+        raise RuntimeError('accepted invalid case')
+    for key in work:reject(lambda:n.compose(t,prior,{**work,key:'x'}))
+    reject(lambda:n.compose(n.identify(t.replace('Seed/Causal','Modified',1)),prior,work))
+    reject(lambda:n.seal(final,q))
+    reject(lambda:n.seal(t,q+'!'))
+    reject(lambda:n.plan('Welcome Navigator'))
+    for args in [(0,[4],2,False),(0,[],2,3),(-1,[],0,0)]:
+        reject(lambda:n.fast_pair.next_time(*args,n.bridge.X.next_reading))
+    print('Welcome, immutable Classic, M314 and ordered investigation passed. Seven bad fields, four workflow errors and three invalid plans refused.')
+    counts={'fixed':0,'open':0,'inconsistent':0}
+    for m in (3,9,27):
+        for gap in range(1,13):
+            for a in range(m):
+                for x in range(m):
+                    for u in (v for v in (3,9,27) if v<=m):
+                        obj=n.bridge.Question(m,a,x,gap,u)
+                        got=n.fast_pair.pair(m,a,gap,x,u)[0]
+                        check(got==n.bridge.solve(obj)[0],'solver disagreement')
+                        counts[got[0]]+=1
+    print('Fast solver versus enumeration',counts)
+    req={'question':n.bridge.Question(9,2,1,4,3).ask()}
+    result=n.pair_response(req)
+    rec=n.R.outer_receipt(req,result)
+    check(n.receipt_check(req,result,rec),'replay')
+    for bad in [dict(result,trace=None,engine=None),dict(result,answer='wrong')]:
+        check(not n.receipt_check(req,bad,rec),'invalid receipt')
+    print('Pair replay passed, malformed and modified results rejected')
+def engine():
+    with tempfile.TemporaryDirectory() as d:
+        tmp=Path(d)/'engine.zip'
+        with zipfile.ZipFile(tmp,'w') as z:
+            for line in (root/'SHA256SUMS').read_text().splitlines():
+                k=line[66:]
+                if k.startswith('engine/'):z.write(root/k,k[7:])
+        subprocess.run([sys.executable,'-I',str(root/'engine/pentome/package.py'),'verify',str(tmp)],check=True)
+if __name__=='__main__':
+    if '--example' in sys.argv:print(demo()[-1],end='')
+    else:
+        suite()
+        if '--full' in sys.argv:engine()
