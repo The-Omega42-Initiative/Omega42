@@ -6677,175 +6677,178 @@ X.4.102 site/assets/visuals/resonance.svg — the file site/assets/visuals/reson
 X.4.103 site/assets/visuals/state-atlas.svg — the file site/assets/visuals/state-atlas.svg.
 X.4.104 site/assets/website-integrity.js — website code (website-integrity.js).
 X.4.105 site/assets/website-obligations.json — the data of site/assets.
-X.4.106 site/assets/wigners-friend/OMEGA42-P0117-v0.2.md — The Record and the Second Witness.
-X.4.107 site/assets/wigners-friend/OMEGA42-P0117-v0.3-web-edition.html — a page of the website (OMEGA42-P0117-v0.3-web-edition.html).
-X.4.108 site/assets/wigners-friend/OMEGA42-P0117-v0.3.md — The Record and the Second Witness.
-X.4.109 site/assets/wigners-friend/Qwen-Resolution-Not-Contradiction.txt — QUESTION VERBATIM: "Please run an SR-CAS evaluation on the following navigations (including your own). Once done, please consolidate all navigations into one co".
-X.4.110 site/assets/wigners-friend/SHA256SUMS — a hash of site/assets/wigners-friend, stated before the result.
-X.4.111 site/assets/wigners-friend/SR-CAS-report-Claude.txt — QUESTION VERBATIM: "The Quantum Measurement Problem and the Wigner's Friend Paradox: The unitary evolution of a closed quantum system is governed by the Schrödi".
-X.4.112 site/config.json — the data of site.
-X.4.113 site/construct_x_lab.html — a page of the website (construct_x_lab.html).
-X.4.114 site/construct_x_lab.src.html — a page of the website (construct_x_lab.src.html).
-X.4.115 site/layout.html — a page of the website (layout.html).
-X.4.116 site/pages/404.html — a page of the website (404.html).
-X.4.117 site/pages/adaptor-lab.html — a page of the website (adaptor-lab.html).
-X.4.118 site/pages/ai.html — a page of the website (ai.html).
-X.4.119 site/pages/ambition.html — a page of the website (ambition.html).
-X.4.120 site/pages/aperture.html — a page of the website (aperture.html).
-X.4.121 site/pages/apps.html — a page of the website (apps.html).
-X.4.122 site/pages/arcana.html — a page of the website (arcana.html).
-X.4.123 site/pages/archive-report.html — a page of the website (archive-report.html).
-X.4.124 site/pages/art-of-optimal-living.html — a page of the website (art-of-optimal-living.html).
-X.4.125 site/pages/being-human.html — a page of the website (being-human.html).
-X.4.126 site/pages/beyond-369.html — a page of the website (beyond-369.html).
-X.4.127 site/pages/beyond-knowledge.html — a page of the website (beyond-knowledge.html).
-X.4.128 site/pages/beyond-ordinary-ai.html — a page of the website (beyond-ordinary-ai.html).
-X.4.129 site/pages/beyond-prompt-engineering.html — a page of the website (beyond-prompt-engineering.html).
-X.4.130 site/pages/bridges.html — a page of the website (bridges.html).
-X.4.131 site/pages/bulletin.html — a page of the website (bulletin.html).
-X.4.132 site/pages/catalogue.html — a page of the website (catalogue.html).
-X.4.133 site/pages/cobuilder.html — a page of the website (cobuilder.html).
-X.4.134 site/pages/collection.html — a page of the website (collection.html).
-X.4.135 site/pages/community.html — a page of the website (community.html).
-X.4.136 site/pages/companion.html — a page of the website (companion.html).
-X.4.137 site/pages/concordia.html — a page of the website (concordia.html).
-X.4.138 site/pages/consciousness.html — a page of the website (consciousness.html).
-X.4.139 site/pages/construct-x.html — a page of the website (construct-x.html).
-X.4.140 site/pages/core-proposed.html — a page of the website (core-proposed.html).
-X.4.141 site/pages/creative.html — a page of the website (creative.html).
-X.4.142 site/pages/daily-navigator.html — a page of the website (daily-navigator.html).
-X.4.143 site/pages/derivations.html — a page of the website (derivations.html).
-X.4.144 site/pages/discover.html — a page of the website (discover.html).
-X.4.145 site/pages/discovery-edition.html — a page of the website (discovery-edition.html).
-X.4.146 site/pages/discovery-register.html — a page of the website (discovery-register.html).
-X.4.147 site/pages/discovery-report.html — a page of the website (discovery-report.html).
-X.4.148 site/pages/discovery-studio.html — a page of the website (discovery-studio.html).
-X.4.149 site/pages/dispatch.html — a page of the website (dispatch.html).
-X.4.150 site/pages/echo.html — a page of the website (echo.html).
-X.4.151 site/pages/elements.html — a page of the website (elements.html).
-X.4.152 site/pages/enroll.html — a page of the website (enroll.html).
-X.4.153 site/pages/evaluate.html — a page of the website (evaluate.html).
-X.4.154 site/pages/existence-as-inquiry.html — a page of the website (existence-as-inquiry.html).
-X.4.155 site/pages/expert-desk.html — a page of the website (expert-desk.html).
-X.4.156 site/pages/explore-further.html — a page of the website (explore-further.html).
-X.4.157 site/pages/explore.html — a page of the website (explore.html).
-X.4.158 site/pages/faq.html — a page of the website (faq.html).
-X.4.159 site/pages/fibonacci-universe.html — a page of the website (fibonacci-universe.html).
-X.4.160 site/pages/fibonacci.html — a page of the website (fibonacci.html).
-X.4.161 site/pages/for-ai.html — a page of the website (for-ai.html).
-X.4.162 site/pages/forum.html — a page of the website (forum.html).
-X.4.163 site/pages/from-classification-to-understanding.html — a page of the website (from-classification-to-understanding.html).
-X.4.164 site/pages/gallery.html — a page of the website (gallery.html).
-X.4.165 site/pages/geometria.html — a page of the website (geometria.html).
-X.4.166 site/pages/godel.html — a page of the website (godel.html).
-X.4.167 site/pages/governance.html — a page of the website (governance.html).
-X.4.168 site/pages/hidden.html — a page of the website (hidden.html).
-X.4.169 site/pages/history.html — a page of the website (history.html).
-X.4.170 site/pages/how-research-is-verified.html — a page of the website (how-research-is-verified.html).
-X.4.171 site/pages/human-condition-flourishing.html — a page of the website (human-condition-flourishing.html).
-X.4.172 site/pages/human-condition.html — a page of the website (human-condition.html).
-X.4.173 site/pages/humanitas.html — a page of the website (humanitas.html).
-X.4.174 site/pages/hypotheses.html — a page of the website (hypotheses.html).
-X.4.175 site/pages/imagination.html — a page of the website (imagination.html).
-X.4.176 site/pages/index.html — a page of the website (index.html).
-X.4.177 site/pages/innovation.html — a page of the website (innovation.html).
-X.4.178 site/pages/integrity.html — a page of the website (integrity.html).
-X.4.179 site/pages/intelligence-extended.html — a page of the website (intelligence-extended.html).
-X.4.180 site/pages/intelligence-frontier.html — a page of the website (intelligence-frontier.html).
-X.4.181 site/pages/intelligence.html — a page of the website (intelligence.html).
-X.4.182 site/pages/international.html — a page of the website (international.html).
-X.4.183 site/pages/journey.html — a page of the website (journey.html).
-X.4.184 site/pages/knowledge-atlas.html — a page of the website (knowledge-atlas.html).
-X.4.185 site/pages/learn.html — a page of the website (learn.html).
-X.4.186 site/pages/lexicon.html — a page of the website (lexicon.html).
-X.4.187 site/pages/library.html — a page of the website (library.html).
-X.4.188 site/pages/living-theory.html — a page of the website (living-theory.html).
-X.4.189 site/pages/manual.html — a page of the website (manual.html).
-X.4.190 site/pages/mathematical-atlas.html — a page of the website (mathematical-atlas.html).
-X.4.191 site/pages/mathematics.html — a page of the website (mathematics.html).
-X.4.192 site/pages/mirror-match.html — a page of the website (mirror-match.html).
-X.4.193 site/pages/natural-order.html — a page of the website (natural-order.html).
-X.4.194 site/pages/navigator-cases.html — a page of the website (navigator-cases.html).
-X.4.195 site/pages/observatory.html — a page of the website (observatory.html).
-X.4.196 site/pages/observers.html — a page of the website (observers.html).
-X.4.197 site/pages/omegasl.html — a page of the website (omegasl.html).
-X.4.198 site/pages/open-mathematics.html — a page of the website (open-mathematics.html).
-X.4.199 site/pages/open-register.html — a page of the website (open-register.html).
-X.4.200 site/pages/osl-research.html — a page of the website (osl-research.html).
-X.4.201 site/pages/paper-register.html — a page of the website (paper-register.html).
-X.4.202 site/pages/paper.html — a page of the website (paper.html).
-X.4.203 site/pages/pentome-capabilities.html — a page of the website (pentome-capabilities.html).
-X.4.204 site/pages/pentome.html — a page of the website (pentome.html).
-X.4.205 site/pages/personal-navigator.html — a page of the website (personal-navigator.html).
-X.4.206 site/pages/philosophy-becoming.html — a page of the website (philosophy-becoming.html).
-X.4.207 site/pages/philosophy-intelligible.html — a page of the website (philosophy-intelligible.html).
-X.4.208 site/pages/philosophy-journey.html — a page of the website (philosophy-journey.html).
-X.4.209 site/pages/philosophy-omega42.html — a page of the website (philosophy-omega42.html).
-X.4.210 site/pages/philosophy-understanding.html — a page of the website (philosophy-understanding.html).
-X.4.211 site/pages/philosophy.html — a page of the website (philosophy.html).
-X.4.212 site/pages/play.html — a page of the website (play.html).
-X.4.213 site/pages/playground.html — a page of the website (playground.html).
-X.4.214 site/pages/prior-art.html — a page of the website (prior-art.html).
-X.4.215 site/pages/protocol.html — a page of the website (protocol.html).
-X.4.216 site/pages/questions.html — a page of the website (questions.html).
-X.4.217 site/pages/record.html — a page of the website (record.html).
-X.4.218 site/pages/research-center.html — a page of the website (research-center.html).
-X.4.219 site/pages/research-development.html — a page of the website (research-development.html).
-X.4.220 site/pages/research-index.html — a page of the website (research-index.html).
-X.4.221 site/pages/research-integration.html — a page of the website (research-integration.html).
-X.4.222 site/pages/research-suite.html — a page of the website (research-suite.html).
-X.4.223 site/pages/research.html — a page of the website (research.html).
-X.4.224 site/pages/scientific-appendix.html — a page of the website (scientific-appendix.html).
-X.4.225 site/pages/search.html — a page of the website (search.html).
-X.4.226 site/pages/sentinel.html — a page of the website (sentinel.html).
-X.4.227 site/pages/seven-veils.html — a page of the website (seven-veils.html).
-X.4.228 site/pages/sky.html — a page of the website (sky.html).
-X.4.229 site/pages/solve.html — a page of the website (solve.html).
-X.4.230 site/pages/speculate.html — a page of the website (speculate.html).
-X.4.231 site/pages/strike.html — a page of the website (strike.html).
-X.4.232 site/pages/submit.html — a page of the website (submit.html).
-X.4.233 site/pages/symbols.html — a page of the website (symbols.html).
-X.4.234 site/pages/three-six-nine.html — a page of the website (three-six-nine.html).
-X.4.235 site/pages/tome.html — a page of the website (tome.html).
-X.4.236 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
-X.4.237 site/pages/understanding.html — a page of the website (understanding.html).
-X.4.238 site/pages/units.html — a page of the website (units.html).
-X.4.239 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
-X.4.240 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
-X.4.241 site/pages/vision.html — a page of the website (vision.html).
-X.4.242 site/pages/visual-commons.html — a page of the website (visual-commons.html).
-X.4.243 site/pages/website-integrity.html — a page of the website (website-integrity.html).
-X.4.244 site/pages/wigners-friend.html — a page of the website (wigners-friend.html).
-X.4.245 site/pages/workbench.html — a page of the website (workbench.html).
-X.4.246 site/pages/worlds.html — a page of the website (worlds.html).
-X.4.247 site/py/ai_challenges.py — Reference solutions to the Omega42 AI Discovery Ladder (site/assets/ai-challenges.md).
-X.4.248 site/py/fibonacci_lineage.py — The lineage from Fibonacci to Omega42, step by step (fibonacci.html, "The lineage, and what each step adds").
-X.4.249 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
-X.4.250 site/py/three_six_nine.py — The exact mathematics behind 3, 6 and 9 in Omega42 (three-six-nine.html).
-X.4.251 site/py/verify_discoveries.py — Reproduce the headline Omega42 discoveries listed on the homepage and in site/assets/discoveries.json.
-X.4.252 site/test/approval_receipts/homepage_opening.md — Approval receipt: the homepage opening.
-X.4.253 site/test/approved_opening.json — the data of site/test.
-X.4.254 site/test/domains.json — the data of site/test.
-X.4.255 site/test/doorway_check.mjs — website code (doorway_check.mjs).
-X.4.256 site/test/external_access_check.py — external_access_check.py -- the external accessibility qualification of a public release (ChatGPT's website source audit of.
-X.4.257 site/test/gallery_check.py — gallery_check.py -- the Discovery Gallery (gallery.html, assets/gallery.json, assets/gallery.js; CB-906) agrees with its sources.
-X.4.258 site/test/generated_registers_check.py — import json, pathlib, sys.
-X.4.259 site/test/homepage_layout_check.mjs — website code (homepage_layout_check.mjs).
-X.4.260 site/test/homepage_opening_check.py — homepage_opening_check.py -- the Originator-approved homepage opening, verbatim and in its place.
-X.4.261 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
-X.4.262 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
-X.4.263 site/test/navigator_cases_check.py — The 42 investigation problems of the World of Questions (ChatGPT, 75a7321e; CB-951).
-X.4.264 site/test/navigator_cases_copy.mjs — website code (navigator_cases_copy.mjs).
-X.4.265 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
-X.4.266 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
-X.4.267 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
-X.4.268 site/test/paper_registers_check.py — The website's paper register against the living register (CB-951).
-X.4.269 site/test/research_suite_check.js — website code (research_suite_check.js).
-X.4.270 site/test/static_content_check.py — static_content_check.py -- essential information is in the HTML as served, without JavaScript (progressive enhancement;.
-X.4.271 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
-X.4.272 site/test/strike_node.mjs — website code (strike_node.mjs).
-X.4.273 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
-X.4.274 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
+X.4.106 site/assets/what-one-mark-cannot-tell-us.md — What one mark cannot tell us.
+X.4.107 site/assets/wigners-friend/OMEGA42-P0117-v0.2.md — The Record and the Second Witness.
+X.4.108 site/assets/wigners-friend/OMEGA42-P0117-v0.3-web-edition.html — a page of the website (OMEGA42-P0117-v0.3-web-edition.html).
+X.4.109 site/assets/wigners-friend/OMEGA42-P0117-v0.3.md — The Record and the Second Witness.
+X.4.110 site/assets/wigners-friend/Qwen-Resolution-Not-Contradiction.txt — QUESTION VERBATIM: "Please run an SR-CAS evaluation on the following navigations (including your own). Once done, please consolidate all navigations into one co".
+X.4.111 site/assets/wigners-friend/SHA256SUMS — a hash of site/assets/wigners-friend, stated before the result.
+X.4.112 site/assets/wigners-friend/SR-CAS-report-Claude.txt — QUESTION VERBATIM: "The Quantum Measurement Problem and the Wigner's Friend Paradox: The unitary evolution of a closed quantum system is governed by the Schrödi".
+X.4.113 site/config.json — the data of site.
+X.4.114 site/construct_x_lab.html — a page of the website (construct_x_lab.html).
+X.4.115 site/construct_x_lab.src.html — a page of the website (construct_x_lab.src.html).
+X.4.116 site/layout.html — a page of the website (layout.html).
+X.4.117 site/pages/404.html — a page of the website (404.html).
+X.4.118 site/pages/adaptor-lab.html — a page of the website (adaptor-lab.html).
+X.4.119 site/pages/ai.html — a page of the website (ai.html).
+X.4.120 site/pages/ambition.html — a page of the website (ambition.html).
+X.4.121 site/pages/aperture.html — a page of the website (aperture.html).
+X.4.122 site/pages/apps.html — a page of the website (apps.html).
+X.4.123 site/pages/arcana.html — a page of the website (arcana.html).
+X.4.124 site/pages/archive-report.html — a page of the website (archive-report.html).
+X.4.125 site/pages/art-of-optimal-living.html — a page of the website (art-of-optimal-living.html).
+X.4.126 site/pages/being-human.html — a page of the website (being-human.html).
+X.4.127 site/pages/beyond-369.html — a page of the website (beyond-369.html).
+X.4.128 site/pages/beyond-knowledge.html — a page of the website (beyond-knowledge.html).
+X.4.129 site/pages/beyond-ordinary-ai.html — a page of the website (beyond-ordinary-ai.html).
+X.4.130 site/pages/beyond-prompt-engineering.html — a page of the website (beyond-prompt-engineering.html).
+X.4.131 site/pages/bridges.html — a page of the website (bridges.html).
+X.4.132 site/pages/bulletin.html — a page of the website (bulletin.html).
+X.4.133 site/pages/catalogue.html — a page of the website (catalogue.html).
+X.4.134 site/pages/cobuilder.html — a page of the website (cobuilder.html).
+X.4.135 site/pages/collection.html — a page of the website (collection.html).
+X.4.136 site/pages/community.html — a page of the website (community.html).
+X.4.137 site/pages/companion.html — a page of the website (companion.html).
+X.4.138 site/pages/concordia.html — a page of the website (concordia.html).
+X.4.139 site/pages/consciousness.html — a page of the website (consciousness.html).
+X.4.140 site/pages/construct-x.html — a page of the website (construct-x.html).
+X.4.141 site/pages/core-proposed.html — a page of the website (core-proposed.html).
+X.4.142 site/pages/creative.html — a page of the website (creative.html).
+X.4.143 site/pages/daily-navigator.html — a page of the website (daily-navigator.html).
+X.4.144 site/pages/derivations.html — a page of the website (derivations.html).
+X.4.145 site/pages/discover.html — a page of the website (discover.html).
+X.4.146 site/pages/discovery-edition.html — a page of the website (discovery-edition.html).
+X.4.147 site/pages/discovery-register.html — a page of the website (discovery-register.html).
+X.4.148 site/pages/discovery-report.html — a page of the website (discovery-report.html).
+X.4.149 site/pages/discovery-studio.html — a page of the website (discovery-studio.html).
+X.4.150 site/pages/dispatch.html — a page of the website (dispatch.html).
+X.4.151 site/pages/echo.html — a page of the website (echo.html).
+X.4.152 site/pages/elements.html — a page of the website (elements.html).
+X.4.153 site/pages/enroll.html — a page of the website (enroll.html).
+X.4.154 site/pages/evaluate.html — a page of the website (evaluate.html).
+X.4.155 site/pages/existence-as-inquiry.html — a page of the website (existence-as-inquiry.html).
+X.4.156 site/pages/expert-desk.html — a page of the website (expert-desk.html).
+X.4.157 site/pages/explore-further.html — a page of the website (explore-further.html).
+X.4.158 site/pages/explore.html — a page of the website (explore.html).
+X.4.159 site/pages/faq.html — a page of the website (faq.html).
+X.4.160 site/pages/fibonacci-universe.html — a page of the website (fibonacci-universe.html).
+X.4.161 site/pages/fibonacci.html — a page of the website (fibonacci.html).
+X.4.162 site/pages/for-ai.html — a page of the website (for-ai.html).
+X.4.163 site/pages/forum.html — a page of the website (forum.html).
+X.4.164 site/pages/from-classification-to-understanding.html — a page of the website (from-classification-to-understanding.html).
+X.4.165 site/pages/gallery.html — a page of the website (gallery.html).
+X.4.166 site/pages/geometria.html — a page of the website (geometria.html).
+X.4.167 site/pages/godel.html — a page of the website (godel.html).
+X.4.168 site/pages/governance.html — a page of the website (governance.html).
+X.4.169 site/pages/hidden.html — a page of the website (hidden.html).
+X.4.170 site/pages/history.html — a page of the website (history.html).
+X.4.171 site/pages/how-research-is-verified.html — a page of the website (how-research-is-verified.html).
+X.4.172 site/pages/human-condition-flourishing.html — a page of the website (human-condition-flourishing.html).
+X.4.173 site/pages/human-condition.html — a page of the website (human-condition.html).
+X.4.174 site/pages/humanitas.html — a page of the website (humanitas.html).
+X.4.175 site/pages/hypotheses.html — a page of the website (hypotheses.html).
+X.4.176 site/pages/imagination.html — a page of the website (imagination.html).
+X.4.177 site/pages/index.html — a page of the website (index.html).
+X.4.178 site/pages/innovation.html — a page of the website (innovation.html).
+X.4.179 site/pages/integrity.html — a page of the website (integrity.html).
+X.4.180 site/pages/intelligence-extended.html — a page of the website (intelligence-extended.html).
+X.4.181 site/pages/intelligence-frontier.html — a page of the website (intelligence-frontier.html).
+X.4.182 site/pages/intelligence.html — a page of the website (intelligence.html).
+X.4.183 site/pages/international.html — a page of the website (international.html).
+X.4.184 site/pages/journey.html — a page of the website (journey.html).
+X.4.185 site/pages/knowledge-atlas.html — a page of the website (knowledge-atlas.html).
+X.4.186 site/pages/learn.html — a page of the website (learn.html).
+X.4.187 site/pages/lexicon.html — a page of the website (lexicon.html).
+X.4.188 site/pages/library.html — a page of the website (library.html).
+X.4.189 site/pages/living-theory.html — a page of the website (living-theory.html).
+X.4.190 site/pages/manual.html — a page of the website (manual.html).
+X.4.191 site/pages/mathematical-atlas.html — a page of the website (mathematical-atlas.html).
+X.4.192 site/pages/mathematical-methods.html — a page of the website (mathematical-methods.html).
+X.4.193 site/pages/mathematics.html — a page of the website (mathematics.html).
+X.4.194 site/pages/mirror-match.html — a page of the website (mirror-match.html).
+X.4.195 site/pages/natural-order.html — a page of the website (natural-order.html).
+X.4.196 site/pages/navigator-cases.html — a page of the website (navigator-cases.html).
+X.4.197 site/pages/observatory.html — a page of the website (observatory.html).
+X.4.198 site/pages/observers.html — a page of the website (observers.html).
+X.4.199 site/pages/omegasl.html — a page of the website (omegasl.html).
+X.4.200 site/pages/one-mark.html — a page of the website (one-mark.html).
+X.4.201 site/pages/open-mathematics.html — a page of the website (open-mathematics.html).
+X.4.202 site/pages/open-register.html — a page of the website (open-register.html).
+X.4.203 site/pages/osl-research.html — a page of the website (osl-research.html).
+X.4.204 site/pages/paper-register.html — a page of the website (paper-register.html).
+X.4.205 site/pages/paper.html — a page of the website (paper.html).
+X.4.206 site/pages/pentome-capabilities.html — a page of the website (pentome-capabilities.html).
+X.4.207 site/pages/pentome.html — a page of the website (pentome.html).
+X.4.208 site/pages/personal-navigator.html — a page of the website (personal-navigator.html).
+X.4.209 site/pages/philosophy-becoming.html — a page of the website (philosophy-becoming.html).
+X.4.210 site/pages/philosophy-intelligible.html — a page of the website (philosophy-intelligible.html).
+X.4.211 site/pages/philosophy-journey.html — a page of the website (philosophy-journey.html).
+X.4.212 site/pages/philosophy-omega42.html — a page of the website (philosophy-omega42.html).
+X.4.213 site/pages/philosophy-understanding.html — a page of the website (philosophy-understanding.html).
+X.4.214 site/pages/philosophy.html — a page of the website (philosophy.html).
+X.4.215 site/pages/play.html — a page of the website (play.html).
+X.4.216 site/pages/playground.html — a page of the website (playground.html).
+X.4.217 site/pages/prior-art.html — a page of the website (prior-art.html).
+X.4.218 site/pages/protocol.html — a page of the website (protocol.html).
+X.4.219 site/pages/questions.html — a page of the website (questions.html).
+X.4.220 site/pages/record.html — a page of the website (record.html).
+X.4.221 site/pages/research-center.html — a page of the website (research-center.html).
+X.4.222 site/pages/research-development.html — a page of the website (research-development.html).
+X.4.223 site/pages/research-index.html — a page of the website (research-index.html).
+X.4.224 site/pages/research-integration.html — a page of the website (research-integration.html).
+X.4.225 site/pages/research-suite.html — a page of the website (research-suite.html).
+X.4.226 site/pages/research.html — a page of the website (research.html).
+X.4.227 site/pages/scientific-appendix.html — a page of the website (scientific-appendix.html).
+X.4.228 site/pages/search.html — a page of the website (search.html).
+X.4.229 site/pages/sentinel.html — a page of the website (sentinel.html).
+X.4.230 site/pages/seven-veils.html — a page of the website (seven-veils.html).
+X.4.231 site/pages/sky.html — a page of the website (sky.html).
+X.4.232 site/pages/solve.html — a page of the website (solve.html).
+X.4.233 site/pages/speculate.html — a page of the website (speculate.html).
+X.4.234 site/pages/strike.html — a page of the website (strike.html).
+X.4.235 site/pages/submit.html — a page of the website (submit.html).
+X.4.236 site/pages/symbols.html — a page of the website (symbols.html).
+X.4.237 site/pages/three-six-nine.html — a page of the website (three-six-nine.html).
+X.4.238 site/pages/tome.html — a page of the website (tome.html).
+X.4.239 site/pages/tower-frontier.html — a page of the website (tower-frontier.html).
+X.4.240 site/pages/understanding.html — a page of the website (understanding.html).
+X.4.241 site/pages/units.html — a page of the website (units.html).
+X.4.242 site/pages/vision-chatgpt.html — a page of the website (vision-chatgpt.html).
+X.4.243 site/pages/vision-qwen.html — a page of the website (vision-qwen.html).
+X.4.244 site/pages/vision.html — a page of the website (vision.html).
+X.4.245 site/pages/visual-commons.html — a page of the website (visual-commons.html).
+X.4.246 site/pages/website-integrity.html — a page of the website (website-integrity.html).
+X.4.247 site/pages/wigners-friend.html — a page of the website (wigners-friend.html).
+X.4.248 site/pages/workbench.html — a page of the website (workbench.html).
+X.4.249 site/pages/worlds.html — a page of the website (worlds.html).
+X.4.250 site/py/ai_challenges.py — Reference solutions to the Omega42 AI Discovery Ladder (site/assets/ai-challenges.md).
+X.4.251 site/py/fibonacci_lineage.py — The lineage from Fibonacci to Omega42, step by step (fibonacci.html, "The lineage, and what each step adds").
+X.4.252 site/py/strike.py — strike.py -- the free Strike app's computation (site/strike.html). Runs the unchanged reference script.
+X.4.253 site/py/three_six_nine.py — The exact mathematics behind 3, 6 and 9 in Omega42 (three-six-nine.html).
+X.4.254 site/py/verify_discoveries.py — Reproduce the headline Omega42 discoveries listed on the homepage and in site/assets/discoveries.json.
+X.4.255 site/test/approval_receipts/homepage_opening.md — Approval receipt: the homepage opening.
+X.4.256 site/test/approved_opening.json — the data of site/test.
+X.4.257 site/test/domains.json — the data of site/test.
+X.4.258 site/test/doorway_check.mjs — website code (doorway_check.mjs).
+X.4.259 site/test/external_access_check.py — external_access_check.py -- the external accessibility qualification of a public release (ChatGPT's website source audit of.
+X.4.260 site/test/gallery_check.py — gallery_check.py -- the Discovery Gallery (gallery.html, assets/gallery.json, assets/gallery.js; CB-906) agrees with its sources.
+X.4.261 site/test/generated_registers_check.py — import json, pathlib, sys.
+X.4.262 site/test/homepage_layout_check.mjs — website code (homepage_layout_check.mjs).
+X.4.263 site/test/homepage_opening_check.py — homepage_opening_check.py -- the Originator-approved homepage opening, verbatim and in its place.
+X.4.264 site/test/living_links_check.py — Living papers (Originator, 23 December 2026): every link from a built page into a working branch of the repository.
+X.4.265 site/test/mobile_integrity.mjs — website code (mobile_integrity.mjs).
+X.4.266 site/test/navigator_cases_check.py — The 42 investigation problems of the World of Questions (ChatGPT, 75a7321e; CB-951).
+X.4.267 site/test/navigator_cases_copy.mjs — website code (navigator_cases_copy.mjs).
+X.4.268 site/test/osl_bindings_verification.cjs — /* Independent verification of the OmegaSL research bindings (CIVP, CA-52): coding over every state and every error pattern of.
+X.4.269 site/test/osl_integration_check.cjs — const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');const base=path.resolve(__dirname,'../assets');const M=require(base+'.
+X.4.270 site/test/paper_editions_check.py — Living papers (Originator, 23 December 2026): every published paper card names its reviewed, published and latest.
+X.4.271 site/test/paper_registers_check.py — The website's paper register against the living register (CB-951).
+X.4.272 site/test/research_suite_check.js — website code (research_suite_check.js).
+X.4.273 site/test/static_content_check.py — static_content_check.py -- essential information is in the HTML as served, without JavaScript (progressive enhancement;.
+X.4.274 site/test/strike_cpython.py — Prints the Strike app's output for the test domains under CPython (compared with Pyodide in site-check.yml).
+X.4.275 site/test/strike_node.mjs — website code (strike_node.mjs).
+X.4.276 site/test/units_check.py — Independent check of the converter's unit table (records/units/units.json).
+X.4.277 site/test/website_obligations_check.py — Check structural coverage, not semantic coherence or visitor resonance.
 X.5 The research areas: the page of each open area of the network.
 X.5.1 research/ai-safety-and-sovereignty/README.md — AI safety and sovereignty.
 X.5.2 research/arts-music-and-literature/README.md — Arts, music and literature.
