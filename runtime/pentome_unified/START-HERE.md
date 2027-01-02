@@ -84,3 +84,7 @@ python -I navigator.py bind version.txt classic.txt seal.json
 **Comparing navigations.** tools/srcas_run.py is included. It recomputes each recorded domain digest and gives no score when one fails.
 
 The engine folder preserves the underlying 0.5.9-development evaluation materials for replay, including the original historical documents. Start with this unified guide. The source runtime and older embedded research examples are distinct. Checksums support file comparison. A retained seal is necessary to detect later changes. No check here authenticates a human, establishes a free-form argument’s truth or guarantees the behavior of a new AI host. No external qualification is claimed.
+
+## Checking the wording before solving
+
+Use `python -I navigator.py interpret "Fibonacci mod 9: x0=2, x4=1. Start mod 3?"` to propose a formal question. Another supported example is “Fibonacci modulo 9: the first coordinate is 2 at step 0 and 1 at step 4. Find the starting pair modulo 3?” Confirm the interpretation before passing the proposed text to `pair`. Keep the original wording in the navigation. This narrow helper does not solve unstructured prose. It rejects missing, out-of-scope or ambiguous details. Obvious standalone greetings and thanks are routed away from planning. The host remains responsible for other conversational messages.
