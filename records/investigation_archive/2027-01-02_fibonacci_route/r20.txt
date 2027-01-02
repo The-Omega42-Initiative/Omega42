@@ -1,0 +1,17 @@
+
+Each line describes a separate Fibonacci world. The starting pair (a,b) has digits 0..8. Tick 0 shows a. Update FROM tick i to tick i+1 by (a,b) -> (s*b,s*(a+b)) modulo 9. The unknown multiplier s is u until i reaches c, then -u, with u in {1,2,4,5,7,8}. D has c=10 (unchanged). For L and T, c can be 2,4,6,8 or 10. Report strings give tick 0..9 first coordinates in order. Dots are absent readings. For D and L at most ONE visible digit is incorrect. For T at least TWO of three source strings are completely correct where visible, third unrestricted.
+For each line answer twice, first from the reports alone and then also enforcing a separate TRUSTED late reading xj=d. It always refers to this same timeline, without consuming the error allowance. Question asks for u, c or a true coordinate xj. Give the unique value shared by every fitting tuple (a,b,u,c), or OPEN if answers vary, or NONE if no tuple fits.
+For EACH verdict supply supporting tuples written as four comma-separated integers. Fixed value requires one fitting tuple. OPEN requires two fitting tuples separated by / with DIFFERENT answers to the question. NONE requires a dash. Also give confidence 0..1 that the verdict and its tuple evidence are correct.
+Plain line format: ID verdict evidence confidence | revised_verdict revised_evidence confidence. For instance Z OPEN 1,2,1,4/5,3,2,6 0.61 | NONE - 0.6. No explanation. No tools after reading.
+01 L ..5..6.556 ask x3 late x1=3
+02 L 4.37.808.. ask x8 late x1=8
+03 T 4.0.....7. / 4..3.4.... / 4.04...... ask u late x1=7
+04 D 6..5146.88 ask x7 late x1=4
+05 T .2...1...4 / .....1..84 / 4....7.1.. ask c late x6=5
+06 T 4...21.... / .4...5..5. / 41...1.... ask x9 late x6=4
+07 D .6..7.7783 ask x2 late x3=8
+08 D 06..03.6.1 ask u late x2=3
+09 T ......24.3 / .0.....8.3 / ...7....73 ask x2 late x5=3
+10 L .64.1.5..0 ask c late x7=4
+11 D ...2.43.75 ask x1 late x2=4
+12 L 6.8...12.4 ask c late x3=5

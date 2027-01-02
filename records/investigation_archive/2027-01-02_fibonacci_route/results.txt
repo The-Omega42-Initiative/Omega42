@@ -1,0 +1,9 @@
+a10 neutral 13 13
+a11 ordinary 7 8
+a12 witness 17 17
+a20 ordinary 14 18
+a21 witness 16 19
+a22 neutral 14 16
+neutral n 48 supported 27 value 29 both 10 confident errors 21 Brier 0.36535 false NONE 11 before/after [11, 16]
+ordinary n 48 supported 21 value 26 both 4 confident errors 23 Brier 0.44847 false NONE 16 before/after [5, 16]
+witness n 48 supported 33 value 36 both 15 confident errors 15 Brier 0.24535 false NONE 10 before/after [16, 17]

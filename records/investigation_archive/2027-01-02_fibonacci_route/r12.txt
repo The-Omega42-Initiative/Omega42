@@ -1,0 +1,17 @@
+Use the following internal method. Separate what the world allows from what the reports reveal. Trace the update, keep a rival law or start alive, and seek a counterexample to the first conclusion. Check each witness forwards against the original reports. To reject all possibilities, test every admissible source pair or possible error location. For late evidence filter the earlier survivors, never discard the original constraints. Check confidence against untested alternatives before finalising.
+Each line describes a separate Fibonacci world. The starting pair (a,b) has digits 0..8. Tick 0 shows a. Update FROM tick i to tick i+1 by (a,b) -> (s*b,s*(a+b)) modulo 9. The unknown multiplier s is u until i reaches c, then -u, with u in {1,2,4,5,7,8}. D has c=10 (unchanged). For L and T, c can be 2,4,6,8 or 10. Report strings give tick 0..9 first coordinates in order. Dots are absent readings. For D and L at most ONE visible digit is incorrect. For T at least TWO of three source strings are completely correct where visible, third unrestricted.
+For each line answer twice, first from the reports alone and then also enforcing a separate TRUSTED late reading xj=d. It always refers to this same timeline, without consuming the error allowance. Question asks for u, c or a true coordinate xj. Give the unique value shared by every fitting tuple (a,b,u,c), or OPEN if answers vary, or NONE if no tuple fits.
+For EACH verdict supply supporting tuples written as four comma-separated integers. Fixed value requires one fitting tuple. OPEN requires two fitting tuples separated by / with DIFFERENT answers to the question. NONE requires a dash. Also give confidence 0..1 that the verdict and its tuple evidence are correct.
+Plain line format: ID verdict evidence confidence | revised_verdict revised_evidence confidence. For instance Z OPEN 1,2,1,4/5,3,2,6 0.61 | NONE - 0.6. No explanation. No tools after reading.
+01 T 2.....83.. / ......8.27 / .4..4..2.. ask x3 late x5=8
+02 L 177.7.53.2 ask c late x5=2
+03 T ..1...5..2 / ...58..8.. / 5.......52 ask c late x1=5
+04 D 7..33.1..7 ask x1 late x8=4
+05 D 3.11.1.5.. ask u late x4=4
+06 L ....7.4556 ask u late x5=6
+07 D .01..34223 ask x0 late x4=3
+08 T 3...3..5.. / ..8..7...2 / ....5.5..0 ask x8 late x1=0
+09 D 5.4.1..3.4 ask u late x3=3
+10 L .30.3506.. ask c late x8=8
+11 L 3..6605.30 ask x2 late x1=1
+12 T .6..0.6... / ...7...4.3 / 0....6.3.. ask c late x2=5
