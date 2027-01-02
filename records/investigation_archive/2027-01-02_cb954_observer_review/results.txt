@@ -1,0 +1,23 @@
+laws (1,) histories 81 fewest yes/no readings 9 sensors attaining it 24 (1,2,3,4) needs 9
+laws (1, 8) histories 161 fewest yes/no readings 11 sensors attaining it 18 (1,2,3,4) needs 11
+laws (1, 2, 4, 5, 7, 8) histories 449 fewest yes/no readings 12 sensors attaining it 6 (1,2,3,4) needs 12
+class sizes {6: 1, 1: 432, 3: 16}
+canonical record 100111000010 cases left after 8..12 readings [4, 2, 1, 1, 1]
+sign from 10 bits: sensors that always decide 0
+sign from 11 bits: sensors that always decide 22
+modulus 3 comparator states 5 2m-1 = 5
+modulus 9 comparator states 17 2m-1 = 17
+modulus 27 comparator states 53 2m-1 = 53
+modulus 81 comparator states 161 2m-1 = 161
+modulus 3 records of 3, 4 and 8 readings 15 17 17 formula 17
+modulus 9 records of 3, 4 and 8 readings 321 449 449 formula 449
+modulus 27 records of 3, 4 and 8 readings 8259 12113 12113 formula 12113
+modulus 81 records of 3, 4 and 8 readings 216753 327041 327041 formula 327041
+equality patterns 81
+adaptive, at most 6 readings by tick 23 : False
+adaptive, at most 7 readings by tick 19 : False
+adaptive, at most 7 readings by tick 20 : True
+one wrong mark: consecutive lengths that fail [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+laws (1,) memory states 81 histories 81 settled from any content after 9 answers
+laws (1, 8) memory states 161 histories 161 settled from any content after 11 answers
+laws (1, 2, 4, 5, 7, 8) memory states 449 histories 449 settled from any content after 12 answers

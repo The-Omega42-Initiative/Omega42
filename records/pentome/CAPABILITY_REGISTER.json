@@ -49,7 +49,7 @@
    "level_name": "comparatively qualified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/stress_test.py",
    "failure_example": "one corrupted hidden state must give FALSIFIED, not RELEASED (stress case single_hidden_corruption)",
    "outcome": "equivalent to direct modular evaluation in correctness; uses 81 of 729 states before verification (CB-924 register)"
@@ -81,7 +81,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development; cross-check at 0.5.5 (R176)",
+   "tested_revision": "0.5.9-development; cross-check at 0.5.5 (R176)",
    "replay": "python3 pentome/strict_gateway_test.py",
    "failure_example": "mode TYPO: NOT COMPUTED, zero engine invocations"
   },
@@ -111,8 +111,8 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development; cross-check at 0.5.5 (R176)",
-   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.8-development.zip (gate G9)",
+   "tested_revision": "0.5.9-development; cross-check at 0.5.5 (R176)",
+   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.9-development.zip (gate G9)",
    "failure_example": "one byte appended to the engine file: integrity failure, nothing computed"
   },
   {
@@ -142,7 +142,7 @@
    "level_name": "comparatively qualified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development; cross-check at 0.5.5 (R176)",
+   "tested_revision": "0.5.9-development; cross-check at 0.5.5 (R176)",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "an SRH frame mod 27 with fibre 27 reported complete",
    "outcome": "equivalent to linear algebra over Z/3^k: it packages the standard computation and states the result in trits"
@@ -175,7 +175,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development; cross-check of the 0.5.6 source (R186)",
+   "tested_revision": "0.5.9-development; cross-check of the 0.5.6 source (R186)",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "0.5.5 returned 0 of 66 accepted words at radius 2; the correct count is 180 of 306"
   },
@@ -206,7 +206,7 @@
    "level_name": "comparatively qualified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a regular heptagon reported as contained in Q(sqrt5)",
    "outcome": "turnpike: equivalent to standard backtracking; symmetry on damaged data: behind bond-orientational order (refine)"
@@ -238,7 +238,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a cubic invariant under negation"
   },
@@ -265,7 +265,7 @@
    "level_name": "cross-verified",
    "owner": "ChatGPT",
    "independent_checker": "Claude",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/adinkra_geometry_test.py",
    "failure_example": "a depth of True, 0, 5 or \"2\" accepted, or a Clifford check count other than 6(9^k - 1)"
   },
@@ -297,7 +297,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/evaluate.py selftest",
    "failure_example": "not automated: a declaration that lists a capability whose readiness test did not run is found by reading, not by a test"
   },
@@ -326,8 +326,8 @@
    "level_name": "internally verified",
    "owner": "Claude and ChatGPT",
    "independent_checker": "not yet assigned",
-   "tested_revision": "0.5.8-development",
-   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.8-development.zip (gate G5)",
+   "tested_revision": "0.5.9-development",
+   "replay": "python3 pentome/package.py verify PenTOME-Evaluation-0.5.9-development.zip (gate G5)",
    "failure_example": "a result without its stage trace"
   },
   {
@@ -352,7 +352,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/examples.py",
    "failure_example": "any byte of EXAMPLES.md that differs from a fresh run"
   },
@@ -581,7 +581,7 @@
    "level_name": "cross-verified",
    "owner": "Claude (code); ChatGPT (formula)",
    "independent_checker": "ChatGPT (code)",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py; records/cobuilder/cb946/pair_planner_check.py",
    "failure_example": "readings at times 0 and 4 reported complete; three states remain"
   },
@@ -612,8 +612,8 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
-   "replay": "python3 pentome/receipt_test.py; python3 pentome/package.py verify PenTOME-Evaluation-0.5.8-development.zip (gates G12, G13)",
+   "tested_revision": "0.5.9-development",
+   "replay": "python3 pentome/receipt_test.py; python3 pentome/package.py verify PenTOME-Evaluation-0.5.9-development.zip (gates G12, G13)",
    "failure_example": "a result with outcome changed to WITHHELD reported MATCH"
   },
   {
@@ -641,7 +641,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/receipt_test.py",
    "failure_example": "a result checked on no unseen states labelled verified"
   },
@@ -668,7 +668,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a search of 459 visits run under a limit of 458"
   },
@@ -729,7 +729,7 @@
    "level_name": "cross-verified",
    "owner": "Claude",
    "independent_checker": "ChatGPT (scoped replay 2 Jan 2027)",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/recover_test.py",
    "failure_example": "one wrong reading among 160 answered as if consistent"
   },
@@ -759,7 +759,7 @@
    "level_name": "cross-verified",
    "owner": "Claude (code); ChatGPT (specification)",
    "independent_checker": "ChatGPT (scoped replay 2 Jan 2027)",
-   "tested_revision": "0.5.8-development",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/transfer_test.py",
    "failure_example": "the sum a + b reported as enough to recover a"
   },
@@ -770,9 +770,10 @@
    "instruments": [
     "omegacompletion_ext.py functions observation_profile, broadcast_plan, generator_audit, fourth_observer, fourth_label and same_or_different"
    ],
-   "level": "Q2",
+   "level": "Q3",
    "evidence": [
-    "39 instrument checks in the development tree including all four decoders at 15, 21 and 27"
+    "44 instrument checks including all four decoders at 15, 21, 27, 33, 39, 45, 51 and 57",
+    "Claude, CB-954: every claim of the two papers of 2 January replayed by a separate program (records/investigation_archive/2027-01-02_cb954_observer_review/verify.py)"
    ],
    "advantage": "",
    "limitations": [
@@ -781,17 +782,47 @@
     "Python functions only, not a free-text interface"
    ],
    "opportunities": [
-    "independent replay of translation codes"
+    "a proof, or a counterexample, that m + 3 messages suffice for every odd multiple of 3 above 3"
    ],
    "applications": [
     "choosing readings and public messages"
    ],
-   "level_name": "internally verified",
+   "level_name": "cross-verified",
    "owner": "ChatGPT and Claude",
-   "independent_checker": "independent replay of new codes requested",
-   "tested_revision": "0.5.9-development candidate",
+   "independent_checker": "each replayed the other's results, 2 January 2027",
+   "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/instruments/instruments_selftest.py",
    "failure_example": "a shared label and private reading decode to two different states"
+  },
+  {
+   "id": "PT-27",
+   "name": "Verdict of a witness: whether a record of readings entails, excludes or leaves open a claim about the law, the start or another reading, with a surviving rival and the next tick to read",
+   "foundations": "constancy of a claim on the classes of equal records (P0022; The Necessity of the Observer, section 6)",
+   "instruments": [
+    "evaluate.py witness (0.5.9)"
+   ],
+   "level": "Q2",
+   "evidence": [
+    "witness_test.py: 700 random requests against step-by-step simulation, and the published results on the canonical record"
+   ],
+   "advantage": "",
+   "limitations": [
+    "the possible laws, the order of the readings and the instrument are taken as given",
+    "at most two wrong readings; no skipped ticks",
+    "depths 1 to 3"
+   ],
+   "opportunities": [
+    "skipped ticks; a schedule that stops early"
+   ],
+   "applications": [
+    "the ACCESSIBLE KNOWLEDGE answer of the Extended form"
+   ],
+   "level_name": "internally verified",
+   "owner": "Claude (code); ChatGPT (the four verdicts)",
+   "independent_checker": "ChatGPT (requested)",
+   "tested_revision": "0.5.9-development",
+   "replay": "python3 pentome/witness_test.py",
+   "failure_example": "a claim called ENTAILED while a fitting case violates it"
   }
  ]
 }

@@ -122,7 +122,12 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 All entries are unratified research papers, at the status shown for each (P0028 is REVIEWED within its stated scope); P0001 and P0002 were reconstructed from recorded investigations. The [register](register.json) is authoritative; this list was regenerated from it on 16 December 2026 (CB-611). Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
 - [Ω42-P0117 — The Record and the Second Witness](drafts/OMEGA42-P0117.md) · DRAFT v0.3 · three Wigner navigations and the combined noise boundary
 - [Ω42-P0118 — The Mathematics of Knowing](drafts/OMEGA42-P0118.md) · DRAFT v0.2
-- [Ω42-P0119 — One law, many questions](drafts/OMEGA42-P0119.md) · DRAFT v0.2
+- [Ω42-P0119 — One law, many questions](drafts/OMEGA42-P0119.md) · DRAFT v0.3
+- [Ω42-P0120 — The freedom to assume, the discipline to distinguish](drafts/OMEGA42-P0120.md) · DRAFT v0.2
+- [Ω42-P0121 — The necessity of the observer](drafts/OMEGA42-P0121.md) · DRAFT v0.2
+- [Ω42-P0122 — The emergence of self-knowledge](drafts/OMEGA42-P0122.md) · DRAFT v0.2
+- [Ω42-P0123 — The mathematics of individuality](drafts/OMEGA42-P0123.md) · DRAFT v0.3
+- [Ω42-P0124 — The price of knowing](drafts/OMEGA42-P0124.md) · DRAFT v0.1
 
 ## Lifecycle
 Research status: CANDIDATE → DRAFT → UNDER REVIEW → REVIEWED → RATIFIED. Publication is a separate axis and may occur at any paper stage; corrections and supersession are append-only. Negative and unresolved findings are eligible. A single Navigator may propose a paper after cumulative investigation; a multi-Navigator paper preserves each original, SNCA, SR-CAS pairwise results or explicit halt, and a separately reviewed synthesis. A halted comparison never becomes a passed comparison by consolidation. Never invent evidence, review, consent, publication or originality.

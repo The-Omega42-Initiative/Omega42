@@ -176,9 +176,9 @@ for label, fn in [("empty schedule", lambda: X.observation_profile([])),
         check("omegacompletion", label, True)
     else:
         check("omegacompletion", label, False)
-check("omegacompletion", "fourth observer", [X.fourth_observer(m)["four_lower_bound"] for m in (3, 9, 27, 49)] == [9, 12, 30, 49] and X.fourth_observer(9)["four_exact"] == 12 and X.fourth_observer(33)["four_exact"] is None)
+check("omegacompletion", "fourth observer", [X.fourth_observer(m)["four_lower_bound"] for m in (3, 9, 27, 49)] == [9, 12, 30, 49] and X.fourth_observer(9)["four_exact"] == 12 and X.fourth_observer(63)["four_exact"] is None)
 check("omegacompletion", "one same-or-different comparison finds A among its unit multiples", all([u for u in range(1, 3**k) if u % 3 and X.same_or_different(u, k)] == [1] for k in (1, 2, 3, 4)))
-for m in (15, 21, 27):
+for m in (15, 21, 27, 33, 39, 45, 51, 57):
     rows = [(X.fourth_label(m,a,b), (a,b,(a+b)%m,(a+2*b)%m)) for a in range(m) for b in range(m)]
     check("omegacompletion", "four observers mod %d" % m,
           len({c for c,r in rows}) == X.fourth_observer(m)["four_exact"] == m+3

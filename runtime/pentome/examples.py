@@ -90,6 +90,17 @@ Z = [[1, 0], [0, 0]]
 r = run("transfer", {"op": "transfer", "params": {"kind": "channel", "kraus": [[[1, 0], [0, 0]], [[0, 1], [0, 0]]], "P": Z, "Q": Z}})
 w("- a reset to 0: %s; probability preserved on every input: %s\n" % (r["verdict"], r["probability_preserved_on_every_input"]))
 
-w("## 8. With an AI\n")
+w("## 8. What does a record settle? (0.5.9)\n")
+w("A witness sees only whether the number showing is 1, 2, 3 or 4. The law is one of the six unit multiples of the Fibonacci step modulo 9. The true case is the canonical one, law 1 from (2, 5).\n")
+T = [1, 2, 3, 4]; x, y, seq = 2, 5, []
+for _ in range(24): seq.append(x); x, y = y, (x + y) % 9
+for n in (4, 9, 10):
+    r = run("witness", {"op": "witness", "params": {"depth": 2, "laws": "all", "sensor": T, "readings": [[t, int(v in T)] for t, v in enumerate(seq[:n])], "claim": {"start": [2, 5]}}})
+    w("- after %d answers, \"it started at (2, 5)\": %s; %d of %d cases fit%s" % (n, r["verdict"], r["cases_that_fit"], r["cases_tried"], "; read tick %d next, which leaves at most %d undecided" % (r["next_tick"]["tick"], r["next_tick"]["cases_left_at_worst"]) if "next_tick" in r else ""))
+r = run("witness", {"op": "witness", "params": {"depth": 2, "laws": [1, 4, 7], "sensor": "number", "readings": [[0, 3], [1, 0], [2, 3]], "claim": {"law": 1}}})
+w("- numbers 3, 0, 3 and the claim \"the law is 1\" among 1, 4 and 7: %s; further reading %s\n" % (r["verdict"], r["reading_on"]))
+w("Reading: the verdict speaks for the witness, not for the world. The start was (2, 5) all along.\n")
+
+w("## 9. With an AI\n")
 w("Attach `navigator/Omega42-Unified-Core.md` and `navigator/Omega42-Unified-PenTOME.md` to a fresh conversation, type **Welcome Navigator**, and ask in ordinary language. Before investigating, the AI should follow ASSIMILATION.md: run the readiness tests if it can execute code, and declare what it can and cannot do in that session. Every substantive answer ends with its mathematical trace.\n")
 print("\n".join(out))

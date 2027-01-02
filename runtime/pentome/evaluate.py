@@ -14,14 +14,15 @@ def pins_ok():
   if hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=e["blob"]: return False
  return True
 def dispatch(request):
- """One request to the operation it names (0.5.8): recover, transfer, otherwise the strict investigation gateway."""
+ """One request to the operation it names (0.5.8): recover, transfer, witness (0.5.9), otherwise the strict investigation gateway."""
  op=request.get("op") if type(request) is dict else None
  if op=="recover": from recover import execute
  elif op=="transfer": from transfer import execute
+ elif op=="witness": from witness import execute
  else: from strict_gateway import execute
  return execute(request)
 def main():
- if len(sys.argv)==2 and sys.argv[1] in ("investigate","adinkra","recover","transfer","receipt","replay") and not pins_ok():
+ if len(sys.argv)==2 and sys.argv[1] in ("investigate","adinkra","recover","transfer","witness","receipt","replay") and not pins_ok():
   print(json.dumps({"execution":"NOT COMPUTED","error":"integrity failure: a pinned file differs from MANIFEST.json; run selftest"}));return
  if len(sys.argv)==2 and sys.argv[1]=="selftest":
   for p in ("verify_and_test.py","actual_engine_test.py","strict_gateway_test.py"):
@@ -33,7 +34,7 @@ def main():
   try: request=json.load(sys.stdin)
   except ValueError: request=None
   print(json.dumps(execute(request)))
- elif len(sys.argv)==2 and sys.argv[1] in ("recover","transfer"):
+ elif len(sys.argv)==2 and sys.argv[1] in ("recover","transfer","witness"):
   try: request=json.load(sys.stdin)
   except ValueError as e:
    print(json.dumps({"execution":"NOT COMPUTED","error":str(e)}));return
@@ -70,5 +71,6 @@ def main():
    if res["verdict"]!="MATCH": raise SystemExit(1)
  else: raise SystemExit("Usage: python evaluate.py selftest | investigate < request.json | adinkra < request.json\n"
                         "       | recover < request.json (answers from your readings) | transfer < request.json\n"
+                        "       | witness < request.json (what a record of readings settles)\n"
                         "       | receipt < request.json (result with its outer receipt) | replay < {request, response, receipt}")
 if __name__=="__main__":main()

@@ -323,7 +323,7 @@ def fourth_observer(m):
     """Odd moduli >=3. Exact test for losing the m-label optimum at observer 4.
     When 3 divides m a message class holds at most m-2 states: neither m nor m-1 states can satisfy the
     square-sum identity (y-x)^2 + (y+x)^2 = 2x^2 + 2y^2. So at least ceil(m^2/(m-2)) labels are needed
-    (m+3 for m >= 9); attained for 3 and 9 (CB-953), and 15, 21 and 27 (translation certificates).
+    (m+3 for m >= 9); attained for 3 and 9 (CB-953) and for every modulus in _TRANSLATION_SEEDS (15 to 57).
     """
     _check_int("modulus", m, 3)
     if m % 2 == 0:
@@ -332,7 +332,7 @@ def fourth_observer(m):
     largest = m-2 if obstruction else m
     lower = -(-m*m//largest)
     return dict(three=m, four_lower_bound=lower, largest_class_at_most=largest,
-                four_exact=lower if not obstruction or m in (3, 9, 15, 21, 27) else None, twice_sum_mod=obstruction,
+                four_exact=lower if not obstruction or m in (3, 9) or m in _TRANSLATION_SEEDS else None, twice_sum_mod=obstruction,
                 fourth_supplement=None if obstruction else (1, 3))
 
 
@@ -348,11 +348,17 @@ def same_or_different(u, k=2):
     return (u - u*u) % m == 0
 
 
-# Ordered by intercept i from 2 through m-1. See the 2 January translation proof.
+# Ordered by intercept i from 2 through m-1. 15, 21, 27: ChatGPT, translation proof of 2 January 2027. 33 to 57: Claude, CB-954,
+# found among the lists that are symmetric about the line halfway between the two reserved ones.
 _TRANSLATION_SEEDS = {
  15:(0,10,8,3,5,11,1,6,12,14,9,7,2),
  21:(0,7,4,1,15,19,16,6,8,9,10,12,2,20,3,17,14,11,18),
- 27:(0,21,17,1,5,3,20,7,13,2,8,9,4,19,23,10,14,11,6,25,22,12,18,16,26)
+ 27:(0,21,17,1,5,3,20,7,13,2,8,9,4,19,23,10,14,11,6,25,22,12,18,16,26),
+ 33:(18,10,22,1,26,17,29,2,6,25,3,20,28,14,24,0,9,19,5,13,30,8,27,31,4,16,7,32,11,23,15),
+ 39:(25,37,19,23,29,1,33,5,8,18,36,24,11,4,17,26,27,30,0,9,12,13,22,35,28,15,3,21,31,34,6,38,10,16,20,2,14),
+ 45:(42,12,14,37,20,27,22,1,28,13,5,35,7,36,30,24,41,16,19,43,11,0,34,2,26,29,4,21,15,9,38,10,40,32,17,44,23,18,25,8,31,33,3),
+ 51:(27,14,28,49,36,21,7,16,4,45,10,31,26,38,29,40,46,50,32,34,48,8,12,18,0,33,39,43,3,17,19,1,5,11,22,13,25,20,41,6,47,35,44,30,15,2,23,37,24),
+ 57:(19,48,49,25,4,35,27,15,37,50,28,39,17,5,10,26,51,55,36,34,3,13,46,41,24,12,43,0,14,45,33,16,11,44,54,23,21,2,6,31,47,52,40,18,29,7,20,42,30,22,53,32,8,9,38)
 }
 
 
@@ -362,7 +368,7 @@ def fourth_label(m, a, b):
     """
     _check_int("m", m, 1)
     if m not in _TRANSLATION_SEEDS:
-        raise ValueError("translation certificate available for 15, 21 and 27 only")
+        raise ValueError("translation certificate available for %s only" % sorted(_TRANSLATION_SEEDS))
     _check_int("a", a, 0, m-1)
     _check_int("b", b, 0, m-1)
     i = (a-b) % m

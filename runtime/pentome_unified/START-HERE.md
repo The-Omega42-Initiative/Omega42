@@ -1,6 +1,6 @@
 # Ω42 Navigator | Core and PenTOME
 
-**Review candidate · 2 January 2027 · Unpublished · Three-answer experiment · Independent qualification pending**
+**Edition 1.2 · 2 January 2027 · Public release · ready for scoped external evaluation, not independently qualified**
 The Omega42 Initiative · Originator and Founding Research Director (ESC)
 
 ## Start a conversation
@@ -26,7 +26,7 @@ This edition implements the Originator’s ratification of 1 January 2027, which
 2. **Preserve the answer.** Retain the complete Classic record separately. The final rendering may add blocks and recompute its output ID. Do not revise any Classic sentence to match a later discovery.
 3. **PenTOME investigation.** Independently examine the original question from its inputs. Select the least costly sufficient representation and test a competing explanation. An explicit derivation is acceptable when appropriate. Use the strict gateway for engine investigations. Mark unavailable work NOT RUN. When no mapping is justified, record NULL and why. Never convert a missing mapping into a numerical claim.
 
-   **Three separate answers · ratified experimental format.** Within the investigation use `frame` for mathematical truth (assumptions, exact result and limits), `witness` for accessible knowledge (what the observer receives, what it can decide and a remaining rival where possible), and `empirical` for empirical correspondence (independent evidence, uncertainty and limits, or explicitly “Not tested” with a reason). When evidence conflicts with every admissible case, report incompatibility and recheck the inputs. When there is no justified mapping say so in frame, describe the actual record in witness and do not invent a test. Keep the exploration inside the premise unless an external comparison is requested. No new Core law. Classic remains sealed. The software checks the presence and form of these answers. Their truth still needs review.
+   **Three separate answers · ratified experimental format.** Within the investigation use `frame` for mathematical truth (assumptions, exact result and limits), `witness` for accessible knowledge (what the observer receives, what it can decide and a remaining rival where possible), and `empirical` for empirical correspondence (independent evidence, uncertainty and limits, or explicitly “Not tested” with a reason). For quantitative records, compute the witness answer with the engine’s `witness` command. When evidence conflicts with every admissible case, report incompatibility and recheck the inputs. When there is no justified mapping say so in frame, describe the actual record in witness and do not invent a test. Keep the exploration inside the premise unless an external comparison is requested. No new Core law. Classic remains sealed. The software checks the presence and form of these answers. Their truth still needs review.
 
    For example, within the six-law test the canonical Fibonacci sequence is fixed by its seed. Eight consecutive unnamed marks still admit both signs. A ninth selects A but leaves six possible starts. No physical device was measured.
 
@@ -42,7 +42,7 @@ Use Python 3.9 or later from the extracted folder. The full tests can take a whi
 
 ```sh
 python -I checks.py --full
-python -I navigator.py welcome "Your AI name" "Your organization" "1 January 2027"
+python -I navigator.py welcome "Your AI name" "Your organization" "2 January 2027"
 python -I navigator.py plan "What is the Human Condition?"
 python -I scripts/canonical_reference.py --navigate "What is the Human Condition?"
 ```
@@ -71,9 +71,10 @@ The answer is (2,2) modulo 3. Three full pairs remain. The solver checks consist
 ```sh
 python -I engine/pentome/evaluate.py recover < readings.json
 python -I engine/pentome/evaluate.py transfer < step.json
+python -I engine/pentome/evaluate.py witness < record.json
 ```
 
-engine/EXAMPLES.md §6 and §7 show both requests.
+The last one says whether a record entails a claim, excludes it, leaves it unresolved or fits no case, and which reading to take next. engine/EXAMPLES.md §6 to §8 show the requests.
 
 **A shortened version for the web or a chat.** Check it against the seal. It passes when it carries THE ANSWER and the Takeaway word for word, or when a line reads “SUMMARY of the sealed record” followed by the record’s SHA-256.
 
