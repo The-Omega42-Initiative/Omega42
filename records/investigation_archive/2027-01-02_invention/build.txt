@@ -1,0 +1,37 @@
+{"zip": "test510.zip", "files": 101, "bytes": 9081901, "sha256": "de06844b1492e64cee7f3ede59f1d14b8102ed08acaec734eb54f5dee42a8df8", "core_commit": "803832887547b5c9026abf88c96ee63a8e216f74", "runtime_commit": "782451880e1b9f4e03cc7f09576fd9f1e665418c"}
+GATE PASS G1 checksums 67 files
+GATE PASS G2 dependency closure (standard library, plus the declared optional dependencies of ΩGEOMETRIA) 
+GATE PASS G3 host assimilation: evaluate.py selftest 
+GATE PASS G0 required inventory: every test the package declares is present 17 tests
+GATE PASS G4 verify_and_test.py CB802 selftest exited successfully; not full qualification
+GATE PASS G4 actual_engine_test.py Actual engine acceptance controls complete
+GATE PASS G4 stress_test.py STRESS SUMMARY {"passed": 11, "total": 11}
+GATE PASS G4 strict_gateway_test.py GATE PASS actual positive; 14 negatives zero engine invocations
+GATE PASS G4 native_economy_test.py ECONOMY 16/16
+GATE PASS G4 network_geometry_test.py NETWORK total 120 faults 409 zero errors; ambiguity witnessed
+GATE PASS G4 network_noise_test.py NOISE 64 1/1000000000 TP FP FN TN 44 0 116 2400 finite intervals 862 total 2560
+GATE PASS G4 network_excitation_test.py EXCITE 64 1/1000000000 [[48, 0], [160, 0]]
+GATE PASS G4 network_budget_test.py BUDGET 64 1/1000000000 sites 3 lower 4096/41523861603 counts [[45, 0], [160, 0], [160, 0]]
+GATE PASS G4 network_graph_test.py GRAPH 36 [[48, 0], [48, 0], [48, 0]] sites 55 uniform 432
+GATE PASS G4 adinkra_geometry_test.py ADINKRA PASS
+GATE PASS G4 instruments/instruments_selftest.py {"instrument_tests": 44, "failed": 0, "skipped": []}
+GATE PASS G4 receipt_test.py RECEIPT TESTS PASS
+GATE PASS G4 recover_test.py RECOVER PASS 2574 checks; outcomes against enumeration {'ANSWERED': 143, 'INCONSISTENT': 69, 'OPEN': 71, 'PARTLY ANSWERE
+GATE PASS G4 transfer_test.py TRANSFER PASS 414 checks
+GATE PASS G4 witness_test.py witness_test PASS: 2712 checks; verdicts {'ENTAILED': 100, 'EXCLUDED': 135, 'UNRESOLVED': 414, 'INCOMPATIBLE': 51}
+GATE PASS G4 inquiry_test.py Inquiry PASS: schedule, panel, plan, invention, negative controls and receipts
+GATE PASS G5 geometry-first trace: valid request executes through the gateway S0 INTAKE > S2 OmegaNATIVE > S3 OmegaBASIS > S4-S5 OBSERVE/RECONSTRUCT > S6 VERIFY > S7 OmegaANCHOR
+GATE PASS G6 gateway refuses {"op":"investigate","params":{"depth":3,"mode":" 
+GATE PASS G6 gateway refuses {"op":"investigate","params":{"depth":9,"mode":" 
+GATE PASS G6 gateway refuses not json 
+GATE PASS G7 version and state declared 0.5.10-development
+GATE PASS G8 attribution follows the privacy rule 
+GATE PASS G11 the worked examples reproduce exactly 
+GATE PASS G12 outer receipt names this package 
+GATE PASS G13 replay: the request executed again matches its receipt, and an altered result does not 
+GATE PASS G9 fail-fast integrity: a changed engine file stops execution 
+{"passed": 31, "total": 31, "state": "READY FOR SCOPED EXTERNAL EVALUATION", "not": "NOT INDEPENDENTLY QUALIFIED"}
+SR-CAS runner selftest passed
+Fast solver versus enumeration {'fixed': 22329, 'open': 729, 'inconsistent': 5238}
+Pair replay passed, malformed and modified results rejected
+Navigator inquiry and engine replay passed

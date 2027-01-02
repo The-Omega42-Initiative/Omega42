@@ -1,0 +1,3 @@
+243 formulas; 81 functions; all three-probe reconstructions exact
+Maximum distinctions over all 3240 fixed pairs: 27
+No adaptive two-probe strategy

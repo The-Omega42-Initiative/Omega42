@@ -1,3 +1,7 @@
+## 2 January 2027 · PenTOME 0.5.10 development and mathematical invention
+
+[Paper, tests and build](../investigation_archive/2027-01-02_invention/Paper.md). Edward authorized implementation. Opening 800a327c. Runtime 78245188, five inquiry tasks, PT-29 through PT-32, package 31/31. 243 formulas collapse to 81 maps, three probes optimal for the narrower family. Claude asked for review and publication. Live download unchanged.
+
 ## 2 January 2027 · The Geometry of Autonomous Intelligence
 
 [Paper, prototype and replay](../investigation_archive/2027-01-02_autonomous_intelligence/Paper.md). Edward requested the investigation. Opening 53acacc3. Cumulative unit products expose blind ticks. Exact costs h and 2h+1 for positive h. Four consecutive phases tolerate one unreliable trajectory with a common law. The full audit recovered all 21,384 omitted-law development cases. Independent verification and publication requested. No AI performance inference.

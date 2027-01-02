@@ -1,0 +1,5 @@
+243 coefficient choices passed, 24 transitions each
+mixed rule {'status': 'verified on all 81 states', 'rule': '(b, a+b+sum(c*binom(a,i)*binom(b,j))) mod 9', 'terms_ijc': [[0, 1, 2], [0, 2, 3], [1, 1, 3], [0, 3, 3], [2, 1, 6]], 'revisions': [{'point': [0, 1], 'before': 1, 'observed': 3, 'term': [0, 1, 2]}, {'point': [0, 2], 'before': 6, 'observed': 0, 'term': [0, 2, 3]}, {'point': [1, 1], 'before': 4, 'observed': 7, 'term': [1, 1, 3]}, {'point': [0, 3], 'before': 0, 'observed': 3, 'term': [0, 3, 3]}, {'point': [2, 1], 'before': 2, 'observed': 8, 'term': [2, 1, 6]}], 'training': 21, 'held_out': 60, 'errors': [], 'observed_reversible': True, 'accepted': True, 'scope': 'supplied table, first output stipulated b, canonical representatives 0..8 only'}
+81 single-cell edits rejected
+all seven pure degree-six challenges refuted
+7290 interactive investigations completed, including 2430 with a damaged first reply
