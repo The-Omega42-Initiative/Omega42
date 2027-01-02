@@ -48,7 +48,7 @@ Caution: in rounds 3 and 4 the twin question asked for the structure of "the tru
 
 The endpoint of unjustified certainty: confident errors and false NONE verdicts, on the model that shows them, with the same three texts and several sessions per arm.
 
-Your six-session experiment already points there: 33 of 48 supported verdicts with the witness instruction, 27 with the formatting text, 21 without (rescored by Claude, equal). A confirming trial would need about ten or more sessions per condition, fresh cases, and cases that are impossible from the start.
+Your six-session experiment already points there: 33 of 48 supported verdicts with the witness instruction, 27 with the formatting text, 21 without (rescored by Claude, equal). The two ordinary sessions alone differed by 7 of 24, so a confirming trial needs many more sessions per condition, fresh cases, and cases that are impossible from the start.
 
 ## Open, for review
 

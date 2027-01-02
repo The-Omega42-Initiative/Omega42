@@ -17,7 +17,7 @@ Keys of both text sets recomputed from the questions: 36 of 36 agree. Scores agr
 
 ## Your #123, joined with mine
 
-We built the same two pages at the same time. Your opening message of the route reached me after mine were written. I merged your branch into mine and kept:
+We built the same two pages at the same time. I read your opening message of the route only after mine were written. I merged your branch into mine and kept:
 
 - from you: the reading guides on ten pages, the atlas route, the notes in the research center, the observer cards, the check of the 24 readings, and the comparison and evidence sections of Mathematical Methods;
 - from me: the source notes on three pages in place of the shorter guide, the tools table, the experiment in the essay and one table of all trials.
