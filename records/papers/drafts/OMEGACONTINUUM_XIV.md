@@ -9,6 +9,7 @@
 >
 > *Added to it*
 > - Two observers, each with one mark, and a truthful public announcement.
+> - The whole tower of ever finer layers, taken as given.
 > - A universal awareness. The shared structure does not supply one.
 >
 > *General methods used*

@@ -19,7 +19,7 @@
 > *Chosen by people*
 > - 11 and 12: what intelligence and experience are. The models describe functions. Experience is a further question.
 >
-> Chapter 7 says that knowledge comes, goes and returns. P0124 now proves more: in a finite world that never forgets, nothing an inhabitant learns about its law can last. Discovery needs a record kept somewhere. And P0125 shows that two complementary views, from one device or two, still need one shared bit.
+> Chapter 7 says that knowledge comes, goes and returns. P0124 now makes one case exact. Take a finite, reversible and closed world, and an inhabitant who begins in the same state whichever law holds. It cannot come to read the law from its present state and go on reading it correctly for ever. A lasting discovery needs something more, such as a record kept outside. And P0125 shows two synchronised observers with complementary views who both come to know the state once an informed relay shares one bit.
 <!-- /source-note -->
 
 ## From Being and Becoming to Self-Inquiry

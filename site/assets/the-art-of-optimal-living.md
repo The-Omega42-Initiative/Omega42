@@ -4,7 +4,7 @@
 > **Source note, 2 January 2027. The text below is unchanged.**
 >
 > *From the Fibonacci world*
-> - 3. Every path returns after 24 steps, so nothing in the world can only ever grow. A direction has to come from somewhere else. (needs only a world that returns)
+> - 3. Every path of the 81 states is back at its beginning after 24 steps, so no quantity read from the state can only ever grow. A direction has to come from somewhere else. (needs only a world that returns)
 >
 > *Added to it*
 > - A person who can act, learn and change course.

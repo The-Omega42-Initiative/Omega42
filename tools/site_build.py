@@ -209,6 +209,7 @@ def build(out, repo):
     subs['{{SOURCE_SECTIONS}}'], subs['{{SOURCE_DOCUMENTS}}'] = source_notes.sections(), source_notes.documents()
     for k in source_notes.DOC: subs['{{SOURCE_NOTE:%s}}' % k] = source_notes.panel(k)
     subs['{{OBSERVER_PAPERS}}'] = '\n'.join(reader(n) for n in range(120, 126))
+    subs['{{REASONING_PAPERS}}'] = '\n'.join(reader(n) for n in (126, 127))   # CB-958
     # The headline discoveries with their evidence status, one source for the homepage cards and the AI Discovery Portal (CB-824)
     dsc = json.load(open(os.path.join(SITE, 'assets', 'discoveries.json'), encoding='utf-8'))
     _st = lambda x: x['status'].split(';')[0].lower().replace(' ', '-')

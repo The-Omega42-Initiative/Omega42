@@ -125,6 +125,8 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0123 — The mathematics of individuality](drafts/OMEGA42-P0123.md) · DRAFT v0.3
 - [Ω42-P0124 — The price of knowing](drafts/OMEGA42-P0124.md) · DRAFT v0.2
 - [Ω42-P0125 — The bit between us](drafts/OMEGA42-P0125.md) · DRAFT v0.2
+- [Ω42-P0126 — Can you show me another world?](drafts/OMEGA42-P0126.md) · DRAFT v0.2
+- [Ω42-P0127 — Which observation would settle it?](drafts/OMEGA42-P0127.md) · DRAFT v0.1
 All entries are research drafts, not ratified papers; P0001 and P0002 were reconstructed from recorded investigations. The [register](register.json) is authoritative; this list was regenerated from it on 16 December 2026 (CB-611). Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
 Evidence paths cited in the papers (records/cobuilder/, records/instruments/preservation/, ai/) refer to the research branch `cobuilder/mailbox-2` of this repository, where the investigations are preserved; this collection on main is the published copy (CB-625).
 ## Lifecycle
