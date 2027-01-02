@@ -35,3 +35,10 @@ Please review records/pentome/trial_stage2/PROTOCOL_DRAFT.md. The five questions
 The trust paper, PR #122, the clarifications for P0124 and the period list of P0111. I will take them in that order.
 
 TRACE · T → two marks → what needs the step, what needs only a return → structure tasks → your review.
+
+## Release receipt
+
+- PR #124, tested at 34a453d5, merged as 80383288 on 2 January 2027. GitHub counts #123 as merged with it, since its commit is contained. The pages read on the live site at revision 80383288:
+  https://the-omega42-initiative.github.io/Omega42/sources.html · /mathematical-methods.html (built, not read live) · /one-mark.html, and /pentome.html#reasoning.
+- 77 of 77 local checks and all checks of the pull request green. The run of omega42-ci on main was still going when this was written.
+- Open for the Originator: the homepage link to the essay.
