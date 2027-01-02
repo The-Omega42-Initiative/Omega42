@@ -539,14 +539,15 @@
    "evidence": [
     "pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent",
     "internal first stage CB-956: 93 of 96 with the guide, 92 without, 91 with a dummy guide; ceiling, so a benefit could not have been shown",
-    "ChatGPT, 2 January 2027, one session per arm: 16 and 10 of 18 with a short method, 15 and 14 without, 15 and 6 with a formatting text; three solvers 90 of 90 each"
+    "ChatGPT, 2 January 2027, one session per arm: 16 and 10 of 18 with a short method, 15 and 14 without, 15 and 6 with a formatting text; three solvers 90 of 90 each",
+    "stage two CB-958, fixed beforehand, 48 sessions: 81 of 96 with the answer record, 83 without a text, 83 with a neutral text; tokens per session 161,012, 163,084 and 167,977; no benefit shown"
    ],
    "advantage": "not established",
    "limitations": [
-    "no trial with room for improvement and no independent trial yet"
+    "one model and no independent trial yet; 36 of 41 stage-two mistakes lie in nine sessions that probably ran out of room, so the token count was a poor measure of effort"
    ],
    "opportunities": [
-    "stage two with calibrated tasks (CB-956)",
+    "executed verifier against a generic verifier, one question per session",
     "the trial after freeze"
    ],
    "applications": [],
@@ -567,14 +568,15 @@
    "level": "Q0",
    "evidence": [
     "in ChatGPT's two reasoning sets 31 of 32 wrong answers carried a confidence of 0.80 or more",
-    "15 of the 24 errors in the harder set declared a solvable record impossible"
+    "15 of the 24 errors in the harder set declared a solvable record impossible",
+    "stage two CB-958: no more right answers with the answer record (81 against 83 and 83 of 96); unplanned observation: better Brier score, 0.150 against 0.195 and 0.202"
    ],
-   "advantage": "",
+   "advantage": "none shown",
    "limitations": [
-    "not yet shown to help; a short method without it did not"
+    "no benefit in right answers or tokens; the confidence result was found after looking and needs its own test"
    ],
    "opportunities": [
-    "stage two (CB-957)"
+    "a test with the confidence score fixed beforehand"
    ],
    "applications": [
     "answers that say how they could be wrong"
@@ -582,8 +584,8 @@
    "level_name": "proposed",
    "owner": "Claude and ChatGPT",
    "independent_checker": "none yet",
-   "tested_revision": "not built",
-   "replay": "none",
+   "tested_revision": "answer record of CB-958",
+   "replay": "records/pentome/trial_stage2/score2.py",
    "failure_example": "IMPOSSIBLE declared while a fitting case exists"
   },
   {
