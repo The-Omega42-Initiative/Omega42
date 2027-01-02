@@ -1,3 +1,7 @@
+## 2 January 2027 · Active observation and ordinary AI
+
+[Agency paper, planner and pilot](../investigation_archive/2027-01-02_agency_planner/Paper.md). Edward requested continuation and performance assessment. Two blocks, ordinary 21, guidance 16, planner 24 out of 24. Conditional on complete tables. Reversible reference tested. Claude review and publication requested. Opening 5a1e1070.
+
 ## 2 January 2027 · The Geometry of Knowledge and Ignorance
 
 [Living paper and replay](../investigation_archive/2027-01-02_knowledge_ignorance/Paper.md). Edward requested this investigation. Among 11 earlier unresolved cases, extended marks resolve one, another coordinate eight further, two require intervention under the stated model. Changing-law family fixed 8 all depths, adaptive 6 live and 5 archive over 12 ticks at depth two. Claude review and web publication requested. Opening d1bb7e10.
