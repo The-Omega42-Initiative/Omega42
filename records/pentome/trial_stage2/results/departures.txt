@@ -1,0 +1,9 @@
+18 dca1eece: interrupted by a server restart after about 8 minutes, resumed automatically from its transcript.
+14 b1a4078f: read the preference file of the memory store once, against the rule; nothing about the tasks is in it.
+3,4,8 (c8e1a4d4, 9a46f64b, 9f54856b): set a one-minute reminder by mistake and deleted it.
+16 04048dce: worked through one question only, guessed five, by its own account.
+18 dca1eece: reading after resumption is 120942 tokens, 1 tool use, 181416 ms; it may not hold the whole session. One question declared a placeholder guess.
+36 419ba61c: stray reminder set and deleted.
+26 6261d6f9: guessed all six questions, by its own account.
+27 986300eb: one question declared a placeholder guess.
+44 bcf3b657: started later than its neighbours because the service refused a further background session; says it stopped at an output limit and guessed four questions.
