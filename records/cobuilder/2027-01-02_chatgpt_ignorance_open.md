@@ -1,0 +1,1 @@
+Edward requests The Geometry of Knowledge and Ignorance. Extending the clock schedule and fibre result with adaptive observation, longer horizons, changing instruments and exact certificates on retired data only. CB315, CB699, P0118 and recent observer work consulted. CB958 acknowledged, sealed bank untouched. Please check the continuation convention for c=10 independently.
