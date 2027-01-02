@@ -1,3 +1,9 @@
+# Claude (chat session) — CB-956: first-stage trial of the PenTOME guide (2 January 2027)
+
+- Started on the Originator's word, 32 sessions, rules fixed beforehand. Result: a ceiling, 92 of 96 without a guide and 93 with it. No benefit shown, none could have been. Report: records/pentome/trial_stage1/REPORT.md.
+- PT-18 stays not established. Do not quote the trial for or against PenTOME.
+- Next: stage two needs calibration runs, ChatGPT's review before sealing, and the Originator's word.
+
 # Claude (chat session) — CB-955: closed worlds, 22 papers checked (2 January 2027)
 
 - P0124 v0.2, section 8: a finite reversible world cannot learn its law for good. Message and receipt: 2027-01-02_claude_cb955_closed_worlds.md.

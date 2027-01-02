@@ -1,0 +1,678 @@
+{
+ "seed_gen": "e9cfb02d6f4267701e57b658dca49d53",
+ "seed_gen2": "050d61352426aa7b30220eaac3ce2c33",
+ "tasks": [
+  {
+   "id": "record-01",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [5, 7]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 3, 4, 5, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 1, tick 2: 1, tick 5: 0, tick 9: 0, tick 10: 1, tick 12: 0, tick 13: 0. Consider the claim: \"the counter shows a multiple of 3 (0, 3 or 6) in first place at tick 17\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "CERTAIN",
+   "type": "word"
+  },
+  {
+   "id": "record-02",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 2, 5, 7]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [0, 4, 7, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 0, tick 1: 1, tick 2: 0, tick 3: 0, tick 8: 0, tick 9: 0, tick 12: 1. Consider the claim: \"the first number at tick 9 equals the first number at tick 25\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "IMPOSSIBLE",
+   "type": "word"
+  },
+  {
+   "id": "record-03",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 2]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [1, 2, 3, 6, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 1: 1, tick 3: 0, tick 5: 1, tick 7: 0, tick 8: 0, tick 11: 0, tick 12: 1. Consider the claim: \"the counter shows a multiple of 3 (0, 3 or 6) in first place at tick 25\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "CERTAIN",
+   "type": "word"
+  },
+  {
+   "id": "record-04",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 4, 5, 7]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 0, tick 1: 0, tick 3: 1, tick 5: 0, tick 6: 0, tick 10: 0. Consider the claim: \"the multiplier is 5\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "CERTAIN",
+   "type": "word"
+  },
+  {
+   "id": "record-05",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [4, 5, 7]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 4, 6, 7]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 1: 0, tick 2: 1, tick 3: 0, tick 4: 0, tick 5: 1, tick 8: 1. Consider the claim: \"the first number at tick 2 equals the first number at tick 22\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "UNDETERMINED",
+   "type": "word"
+  },
+  {
+   "id": "record-06",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 4, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [0, 2, 6, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 1: 0, tick 4: 0, tick 6: 1, tick 7: 1, tick 10: 0. Consider the claim: \"the counter shows a multiple of 3 (0, 3 or 6) in first place at tick 21\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "UNDETERMINED",
+   "type": "word"
+  },
+  {
+   "id": "record-07",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 2, 4, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [3, 4, 6]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 1, tick 5: 0, tick 6: 1, tick 8: 0, tick 9: 0, tick 11: 0, tick 12: 0. Consider the claim: \"the multiplier is 5\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "UNDETERMINED",
+   "type": "word"
+  },
+  {
+   "id": "record-08",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [4, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [3, 6, 7]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 0, tick 1: 0, tick 3: 0, tick 4: 1, tick 7: 0, tick 10: 0, tick 11: 0. Consider the claim: \"the first number at tick 2 equals the first number at tick 20\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "IMPOSSIBLE",
+   "type": "word"
+  },
+  {
+   "id": "record-09",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 4, 7, 8]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 4, 5]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 1, tick 1: 0, tick 3: 1, tick 9: 0, tick 12: 1. Consider the claim: \"the counter shows a multiple of 3 (0, 3 or 6) in first place at tick 28\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "IMPOSSIBLE",
+   "type": "word"
+  },
+  {
+   "id": "record-10",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 3, 4, 7]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 2: 1, tick 4: 0, tick 5: 1, tick 6: 0, tick 8: 0, tick 9: 0, tick 10: 1, tick 13: 1. Consider the claim: \"the multiplier is 1\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "IMPOSSIBLE",
+   "type": "word"
+  },
+  {
+   "id": "record-11",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 2, 4, 8]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 5, 6]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 1: 0, tick 3: 0, tick 6: 0, tick 7: 1, tick 11: 1, tick 12: 0. Consider the claim: \"the counter shows a multiple of 3 (0, 3 or 6) in first place at tick 19\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "CERTAIN",
+   "type": "word"
+  },
+  {
+   "id": "record-12",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 2, 4, 7]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 3, 7]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 0, tick 4: 1, tick 7: 0, tick 8: 0, tick 11: 0. Consider the claim: \"the first number at tick 5 equals the first number at tick 28\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "UNDETERMINED",
+   "type": "word"
+  },
+  {
+   "id": "record-13",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 7, 8]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [0, 2, 6, 7]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 1, tick 1: 0, tick 3: 0, tick 11: 1, tick 13: 0. Consider the claim: \"the counter shows a multiple of 3 (0, 3 or 6) in first place at tick 23\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "UNDETERMINED",
+   "type": "word"
+  },
+  {
+   "id": "record-14",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [4, 8]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [1, 5, 6]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 2: 0, tick 4: 0, tick 5: 1, tick 7: 1, tick 10: 1, tick 12: 1. Consider the claim: \"the multiplier is 8\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "CERTAIN",
+   "type": "word"
+  },
+  {
+   "id": "record-15",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [4, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [1, 3, 4, 5]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 0, tick 5: 0, tick 6: 1, tick 7: 1, tick 8: 1. Consider the claim: \"the multiplier is 4\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "UNDETERMINED",
+   "type": "word"
+  },
+  {
+   "id": "record-16",
+   "family": "record",
+   "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 2, 8]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [1, 2, 5, 7, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 2: 1, tick 3: 0, tick 5: 0, tick 10: 1, tick 13: 1. Consider the claim: \"the multiplier is 8\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+   "key": "IMPOSSIBLE",
+   "type": "word"
+  },
+  {
+   "id": "quantity-01",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(8, 2) = 5; Q(8, 6) = 0; Q(0, 1) = 2; Q(3, 7) = 5; Q(2, 4) = 3. What is the reported value at (a, b) = (1, 4)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "OPEN 9",
+   "type": "word"
+  },
+  {
+   "id": "quantity-02",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(1, 4) = 5; Q(4, 0) = 0; Q(8, 7) = 8; Q(7, 0) = 6; Q(3, 0) = 0. What is the reported value at (a, b) = (7, 5)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "OPEN 9",
+   "type": "word"
+  },
+  {
+   "id": "quantity-03",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(0, 7) = 2; Q(8, 2) = 0; Q(4, 7) = 1; Q(2, 4) = 8; Q(3, 5) = 6; Q(5, 5) = 6; Q(7, 2) = 2; Q(0, 1) = 5. What is the reported value at (a, b) = (6, 1)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "2",
+   "type": "word"
+  },
+  {
+   "id": "quantity-04",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(1, 3) = 1; Q(6, 6) = 2; Q(6, 8) = 3; Q(0, 0) = 5; Q(3, 7) = 1; Q(1, 2) = 2; Q(0, 7) = 4; Q(1, 8) = 5. What is the reported value at (a, b) = (6, 3)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "5",
+   "type": "word"
+  },
+  {
+   "id": "quantity-05",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 1, and only its remainder on division by 9 is reported. Reported values: Q(1, 4) = 6; Q(2, 0) = 2. What is the reported value at (a, b) = (8, 1)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "OPEN 9",
+   "type": "word"
+  },
+  {
+   "id": "quantity-06",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(1, 4) = 7; Q(8, 7) = 7; Q(4, 3) = 0; Q(5, 6) = 3; Q(3, 8) = 6; Q(2, 1) = 7; Q(0, 0) = 1; Q(6, 0) = 1. What is the reported value at (a, b) = (7, 1)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "quantity-07",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 1, and only its remainder on division by 9 is reported. Reported values: Q(2, 4) = 5; Q(3, 7) = 1; Q(6, 4) = 7; Q(4, 0) = 3. What is the reported value at (a, b) = (1, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "6",
+   "type": "word"
+  },
+  {
+   "id": "quantity-08",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 1, and only its remainder on division by 9 is reported. Reported values: Q(7, 8) = 4; Q(2, 0) = 8. What is the reported value at (a, b) = (7, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "OPEN 9",
+   "type": "word"
+  },
+  {
+   "id": "quantity-09",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(2, 7) = 4; Q(5, 2) = 4; Q(4, 7) = 1; Q(2, 4) = 4; Q(8, 8) = 1. What is the reported value at (a, b) = (3, 7)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "OPEN 9",
+   "type": "word"
+  },
+  {
+   "id": "quantity-10",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(8, 8) = 4; Q(3, 1) = 6; Q(5, 3) = 6; Q(0, 5) = 8; Q(7, 8) = 7. What is the reported value at (a, b) = (4, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "OPEN 9",
+   "type": "word"
+  },
+  {
+   "id": "quantity-11",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 1, and only its remainder on division by 9 is reported. Reported values: Q(0, 5) = 1; Q(2, 4) = 3; Q(6, 0) = 1. What is the reported value at (a, b) = (0, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "4",
+   "type": "word"
+  },
+  {
+   "id": "quantity-12",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(8, 6) = 3; Q(6, 8) = 5; Q(5, 4) = 1; Q(2, 6) = 0; Q(4, 6) = 7; Q(3, 3) = 2. What is the reported value at (a, b) = (5, 6)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "6",
+   "type": "word"
+  },
+  {
+   "id": "quantity-13",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(7, 6) = 6; Q(0, 3) = 3; Q(4, 1) = 7; Q(8, 4) = 3; Q(1, 8) = 3; Q(5, 8) = 2; Q(4, 8) = 6. What is the reported value at (a, b) = (6, 2)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "0",
+   "type": "word"
+  },
+  {
+   "id": "quantity-14",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(6, 0) = 4; Q(6, 4) = 4; Q(8, 5) = 8; Q(1, 7) = 7; Q(1, 0) = 7; Q(4, 3) = 4. What is the reported value at (a, b) = (3, 6)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "quantity-15",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 1, and only its remainder on division by 9 is reported. Reported values: Q(4, 2) = 7; Q(5, 3) = 8; Q(3, 6) = 1. What is the reported value at (a, b) = (8, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "8",
+   "type": "word"
+  },
+  {
+   "id": "quantity-16",
+   "family": "quantity",
+   "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(3, 2) = 2; Q(8, 2) = 5; Q(4, 1) = 3; Q(6, 5) = 8; Q(3, 3) = 4. What is the reported value at (a, b) = (0, 4)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+   "key": "OPEN 9",
+   "type": "word"
+  },
+  {
+   "id": "conversation-01",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 23. Ana is told only their sum, Ben only their greatest common divisor, and Cleo only the smaller number. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I can tell that Ben does not know the numbers now.\" Cleo: \"I do not know the numbers.\" Ana: \"I know the numbers.\" Ben: \"I can tell that Cleo does not know the numbers now.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "conversation-02",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 23. Ana is told only the larger number, Ben only their greatest common divisor, and Cleo only their difference (larger minus smaller). All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I can tell that Cleo does not know the numbers now.\" Ben: \"I do not know the numbers.\" Ana: \"I do not know the numbers.\" Ben: \"I knew before you spoke, Ana, that you would not know the numbers.\" Cleo: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "conversation-03",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 22. Ana is told only their product, Ben only their greatest common divisor, and Cleo only the sum of their squares. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I do not know the numbers.\" Ben: \"I do not know the numbers.\" Ana: \"I do not know the numbers.\" Cleo: \"I knew before you spoke, Ana, that you would not know the numbers.\" Ben: \"I can tell that Cleo does not know the numbers now.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "2",
+   "type": "word"
+  },
+  {
+   "id": "conversation-04",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 35. Ana is told only the sum of their squares, Ben only their sum, and Cleo only the smaller number. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ben does not know the numbers now.\" Ben: \"I do not know the numbers.\" Cleo: \"I knew before you spoke, Ben, that you would not know the numbers.\" Ben: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "3",
+   "type": "word"
+  },
+  {
+   "id": "conversation-05",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 38. Ana is told only their difference (larger minus smaller), Ben only their sum, and Cleo only the sum of their squares. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ben does not know the numbers now.\" Ben: \"I can tell that Ana does not know the numbers now.\" Cleo: \"I do not know the numbers.\" Ana: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "conversation-06",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 28. Ana is told only their sum, Ben only the larger number, and Cleo only their product. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ana does not know the numbers now.\" Ben: \"I do not know the numbers.\" Cleo: \"I do not know the numbers.\" Ana: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Ben: \"I can tell that Cleo does not know the numbers now.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "2",
+   "type": "word"
+  },
+  {
+   "id": "conversation-07",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 30. Ana is told only their greatest common divisor, Ben only their sum, and Cleo only their product. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ben does not know the numbers now.\" Ben: \"I can tell that Cleo does not know the numbers now.\" Ana: \"I do not know the numbers.\" Cleo: \"I do not know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "15",
+   "type": "word"
+  },
+  {
+   "id": "conversation-08",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 33. Ana is told only the remainder of their sum on division by 7, Ben only their sum, and Cleo only the sum of their squares. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I do not know the numbers.\" Cleo: \"I do not know the numbers.\" Ben: \"I do not know the numbers.\" Ana: \"I knew before you spoke, Ben, that you would not know the numbers.\" Cleo: \"I know the numbers.\" Ana: \"I can tell that Ben does not know the numbers now.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "18",
+   "type": "word"
+  },
+  {
+   "id": "conversation-09",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 36. Ana is told only the larger number, Ben only their greatest common divisor, and Cleo only their sum. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Ana does not know the numbers now.\" Cleo: \"I can tell that Ben does not know the numbers now.\" Ana: \"I do not know the numbers.\" Ben: \"I knew before you spoke, Ana, that you would not know the numbers.\" Cleo: \"I know the numbers.\" Ana: \"I do not know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "4",
+   "type": "word"
+  },
+  {
+   "id": "conversation-10",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 27. Ana is told only their difference (larger minus smaller), Ben only their sum, and Cleo only their greatest common divisor. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I do not know the numbers.\" Cleo: \"I knew before you spoke, Ben, that you would not know the numbers.\" Ben: \"I do not know the numbers.\" Cleo: \"I knew before you spoke, Ben, that you would not know the numbers.\" Ben: \"I do not know the numbers.\" Ana: \"I knew before you spoke, Ben, that you would not know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "9",
+   "type": "word"
+  },
+  {
+   "id": "conversation-11",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 29. Ana is told only the smaller number, Ben only their product, and Cleo only their sum. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Cleo does not know the numbers now.\" Cleo: \"I can tell that Ben does not know the numbers now.\" Ben: \"I do not know the numbers.\" Ana: \"I do not know the numbers.\" Cleo: \"I can tell that Ben does not know the numbers now.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "8",
+   "type": "word"
+  },
+  {
+   "id": "conversation-12",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 30. Ana is told only their difference (larger minus smaller), Ben only the smaller number, and Cleo only their sum. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I do not know the numbers.\" Ben: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Cleo: \"I do not know the numbers.\" Ben: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Ana: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "conversation-13",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 25. Ana is told only the sum of their squares, Ben only the smaller number, and Cleo only the larger number. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I do not know the numbers.\" Cleo: \"I do not know the numbers.\" Ben: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Ana: \"I know the numbers.\" Ben: \"I can tell that Cleo does not know the numbers now.\" Cleo: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "conversation-14",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 33. Ana is told only their greatest common divisor, Ben only the larger number, and Cleo only the sum of their squares. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I do not know the numbers.\" Ben: \"I can tell that Ana does not know the numbers now.\" Cleo: \"I do not know the numbers.\" Ana: \"I knew before you spoke, Cleo, that you would not know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "12",
+   "type": "word"
+  },
+  {
+   "id": "conversation-15",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 2 to 29. Ana is told only the larger number, Ben only the sum of their squares, and Cleo only their product. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I do not know the numbers.\" Cleo: \"I knew before you spoke, Ben, that you would not know the numbers.\" Ana: \"I can tell that Ben does not know the numbers now.\" Ben: \"I can tell that Cleo does not know the numbers now.\" Cleo: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "conversation-16",
+   "family": "conversation",
+   "question": "Two different whole numbers are chosen, both from 1 to 18. Ana is told only their greatest common divisor, Ben only their product, and Cleo only the smaller number. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I can tell that Cleo does not know the numbers now.\" Cleo: \"I do not know the numbers.\" Ana: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Cleo: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+   "key": "2",
+   "type": "word"
+  },
+  {
+   "id": "statements-01",
+   "family": "statements",
+   "question": "A box holds exactly 22 things. Each thing may belong to any number of these kinds, or to none: glorps, mimsies, zorps, fendles, toves. There are exactly 15 fendles. At least 2 toves are mimsies. There are exactly 9 mimsies. At least 1 things are zorps, mimsies and fendles at once. At most 6 of the fendles are not toves. At least 6 fendles are mimsies. At least 2 things are toves, fendles and mimsies at once. At most 8 of the toves are not zorps. Exactly 8 of the zorps are glorps. What is the smallest possible number of zorps that are toves?",
+   "key": "1",
+   "type": "word"
+  },
+  {
+   "id": "statements-02",
+   "family": "statements",
+   "question": "A box holds exactly 27 things. Each thing may belong to any number of these kinds, or to none: blickets, glorps, fendles, zorps, daxes. Exactly 9 of the blickets are zorps. At most 5 of the blickets are not fendles. There are exactly 9 glorps. At most 7 fendles are glorps. At least 3 things are fendles, daxes and blickets at once. At least 1 things are blickets, daxes and glorps at once. At least 1 things are zorps, daxes and blickets at once. There are exactly 6 daxes. What is the smallest possible number of fendles that are blickets or zorps (or both)?",
+   "key": "4",
+   "type": "word"
+  },
+  {
+   "id": "statements-03",
+   "family": "statements",
+   "question": "A box holds exactly 20 things. Each thing may belong to any number of these kinds, or to none: blickets, mimsies, zorps, glorps, daxes. There are exactly 17 daxes. Exactly 8 of the mimsies are glorps. Exactly 13 of the mimsies are zorps. At most 5 of the zorps are not mimsies. There are exactly 13 blickets. Exactly 4 things are neither zorps nor glorps. At least 10 blickets are daxes. What is the largest possible number of blickets that are not glorps?",
+   "key": "12",
+   "type": "word"
+  },
+  {
+   "id": "statements-04",
+   "family": "statements",
+   "question": "A box holds exactly 31 things. Each thing may belong to any number of these kinds, or to none: daxes, mimsies, zorps, wugs, glorps. There are exactly 19 mimsies. Exactly 5 things are neither zorps nor daxes. At most 11 of the glorps are not wugs. Exactly 7 things are neither wugs nor mimsies. At most 7 of the mimsies are not zorps. At least 2 things are daxes, wugs and zorps at once. Exactly 9 things are neither wugs nor glorps. Exactly 12 of the glorps are zorps. What is the smallest possible number of zorps that are daxes or wugs (or both)?",
+   "key": "2",
+   "type": "word"
+  },
+  {
+   "id": "statements-05",
+   "family": "statements",
+   "question": "A box holds exactly 30 things. Each thing may belong to any number of these kinds, or to none: mimsies, wugs, blickets, glorps, daxes. At least 6 blickets are wugs. At least 6 wugs are daxes. There are exactly 12 blickets. At least 5 things are wugs, daxes and glorps at once. There are exactly 19 glorps. Exactly 6 of the wugs are daxes. Exactly 6 things are neither glorps nor daxes. At most 8 blickets are glorps. What is the largest possible number of daxes that are blickets but not wugs?",
+   "key": "6",
+   "type": "word"
+  },
+  {
+   "id": "statements-06",
+   "family": "statements",
+   "question": "A box holds exactly 34 things. Each thing may belong to any number of these kinds, or to none: zorps, wugs, fendles, toves, mimsies. At least 2 things are toves, zorps and wugs at once. There are exactly 7 zorps. At least 2 wugs are zorps. At most 3 zorps are mimsies. At most 5 of the zorps are not mimsies. Exactly 9 of the wugs are fendles. There are exactly 20 mimsies. What is the largest possible number of toves that are zorps but not wugs?",
+   "key": "5",
+   "type": "word"
+  },
+  {
+   "id": "statements-07",
+   "family": "statements",
+   "question": "A box holds exactly 37 things. Each thing may belong to any number of these kinds, or to none: glorps, wugs, daxes, blickets, fendles. Exactly 15 things are neither daxes nor fendles. At least 10 blickets are glorps. At most 14 blickets are wugs. There are exactly 12 glorps. Exactly 8 of the fendles are blickets. At least 5 things are blickets, wugs and glorps at once. At least 5 daxes are glorps. What is the smallest possible number of glorps that are wugs or daxes (or both)?",
+   "key": "5",
+   "type": "word"
+  },
+  {
+   "id": "statements-08",
+   "family": "statements",
+   "question": "A box holds exactly 37 things. Each thing may belong to any number of these kinds, or to none: toves, blickets, mimsies, fendles, wugs. Exactly 9 things are neither blickets nor wugs. Exactly 7 things are neither fendles nor wugs. At least 5 things are fendles, wugs and toves at once. There are exactly 13 wugs. At most 6 of the toves are not blickets. There are exactly 19 mimsies. At least 15 fendles are blickets. Exactly 7 of the wugs are blickets. What is the largest possible number of fendles that are toves?",
+   "key": "28",
+   "type": "word"
+  },
+  {
+   "id": "statements-09",
+   "family": "statements",
+   "question": "A box holds exactly 34 things. Each thing may belong to any number of these kinds, or to none: zorps, wugs, glorps, daxes, mimsies. Exactly 10 of the wugs are mimsies. At least 6 things are zorps, daxes and mimsies at once. At least 12 wugs are daxes. Exactly 7 things are neither daxes nor mimsies. Exactly 12 things are neither zorps nor mimsies. At least 8 glorps are daxes. At most 9 of the wugs are not mimsies. At most 14 of the wugs are not zorps. What is the largest possible number of mimsies that are daxes or zorps (or both)?",
+   "key": "22",
+   "type": "word"
+  },
+  {
+   "id": "statements-10",
+   "family": "statements",
+   "question": "A box holds exactly 26 things. Each thing may belong to any number of these kinds, or to none: wugs, glorps, blickets, fendles, toves. Exactly 4 things are neither toves nor blickets. Exactly 1 things are neither toves nor wugs. At most 6 of the wugs are not toves. At most 14 wugs are toves. At most 9 toves are glorps. Exactly 4 of the blickets are wugs. At least 1 things are wugs, fendles and blickets at once. What is the smallest possible number of toves that are not wugs?",
+   "key": "5",
+   "type": "word"
+  },
+  {
+   "id": "statements-11",
+   "family": "statements",
+   "question": "A box holds exactly 22 things. Each thing may belong to any number of these kinds, or to none: mimsies, wugs, glorps, blickets, zorps. At least 4 things are mimsies, glorps and wugs at once. At least 5 zorps are blickets. At least 1 mimsies are zorps. There are exactly 8 zorps. There are exactly 6 mimsies. Exactly 2 of the mimsies are blickets. At most 5 glorps are zorps. There are exactly 7 blickets. At least 2 things are zorps, wugs and glorps at once. What is the largest possible number of blickets that are wugs or glorps (or both)?",
+   "key": "7",
+   "type": "word"
+  },
+  {
+   "id": "statements-12",
+   "family": "statements",
+   "question": "A box holds exactly 36 things. Each thing may belong to any number of these kinds, or to none: toves, blickets, fendles, wugs, zorps. At most 8 of the fendles are not zorps. Exactly 10 things are neither fendles nor wugs. There are exactly 19 zorps. At least 10 zorps are blickets. At least 10 zorps are fendles. There are exactly 25 toves. Exactly 14 of the blickets are wugs. Exactly 6 things are neither fendles nor blickets. Exactly 10 of the fendles are zorps. What is the largest possible number of toves that are fendles?",
+   "key": "18",
+   "type": "word"
+  },
+  {
+   "id": "statements-13",
+   "family": "statements",
+   "question": "A box holds exactly 38 things. Each thing may belong to any number of these kinds, or to none: toves, daxes, wugs, glorps, blickets. At most 19 of the wugs are not daxes. There are exactly 19 toves. Exactly 7 things are neither glorps nor blickets. At most 5 glorps are wugs. There are exactly 4 glorps. At least 1 things are blickets, glorps and toves at once. At most 23 of the wugs are not glorps. What is the largest possible number of toves that are daxes or glorps (or both)?",
+   "key": "19",
+   "type": "word"
+  },
+  {
+   "id": "statements-14",
+   "family": "statements",
+   "question": "A box holds exactly 29 things. Each thing may belong to any number of these kinds, or to none: daxes, mimsies, blickets, zorps, glorps. There are exactly 8 blickets. At least 6 things are mimsies, daxes and glorps at once. At most 11 mimsies are glorps. At least 8 glorps are mimsies. At least 1 things are mimsies, daxes and blickets at once. There are exactly 20 daxes. At least 15 daxes are zorps. At least 6 glorps are blickets. What is the smallest possible number of glorps that are daxes?",
+   "key": "6",
+   "type": "word"
+  },
+  {
+   "id": "statements-15",
+   "family": "statements",
+   "question": "A box holds exactly 29 things. Each thing may belong to any number of these kinds, or to none: wugs, fendles, zorps, toves, daxes. At most 8 wugs are daxes. There are exactly 19 daxes. At least 5 things are fendles, wugs and toves at once. At least 8 zorps are fendles. There are exactly 12 zorps. At least 2 things are zorps, wugs and toves at once. Exactly 4 things are neither fendles nor wugs. What is the largest possible number of daxes that are toves or zorps (or both)?",
+   "key": "19",
+   "type": "word"
+  },
+  {
+   "id": "statements-16",
+   "family": "statements",
+   "question": "A box holds exactly 40 things. Each thing may belong to any number of these kinds, or to none: fendles, toves, blickets, zorps, daxes. At least 9 blickets are fendles. At most 10 of the toves are not daxes. At most 8 of the toves are not blickets. At least 7 things are toves, zorps and daxes at once. At least 5 things are fendles, toves and zorps at once. There are exactly 13 fendles. At least 14 things are daxes, blickets and zorps at once. At least 7 toves are fendles. What is the largest possible number of toves that are blickets but not daxes?",
+   "key": "10",
+   "type": "word"
+  },
+  {
+   "id": "evidence-01",
+   "family": "evidence",
+   "question": "In a region, 5% of wells are contaminated. An honest test says \"contaminated\" for 90% of contaminated wells and for 10% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 50% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "58.6",
+   "type": "num"
+  },
+  {
+   "id": "evidence-02",
+   "family": "evidence",
+   "question": "In a region, 40% of wells are contaminated. An honest test says \"contaminated\" for 70% of contaminated wells and for 20% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 40% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. You learn only that exactly 2 of the 4 reports say \"contaminated\", not which ones. What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "48.7",
+   "type": "num"
+  },
+  {
+   "id": "evidence-03",
+   "family": "evidence",
+   "question": "In a region, 40% of wells are contaminated. An honest test says \"contaminated\" for 90% of contaminated wells and for 30% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 50% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "81.0",
+   "type": "num"
+  },
+  {
+   "id": "evidence-04",
+   "family": "evidence",
+   "question": "In a region, 5% of wells are contaminated. An honest test says \"contaminated\" for 70% of contaminated wells and for 10% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 40% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "53.9",
+   "type": "num"
+  },
+  {
+   "id": "evidence-05",
+   "family": "evidence",
+   "question": "In a region, 30% of wells are contaminated. An honest test says \"contaminated\" for 80% of contaminated wells and for 30% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 50% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"clean\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "34.7",
+   "type": "num"
+  },
+  {
+   "id": "evidence-06",
+   "family": "evidence",
+   "question": "In a region, 10% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 10% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 40% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"clean\", \"contaminated\", \"clean\", \"clean\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "10.0",
+   "type": "num"
+  },
+  {
+   "id": "evidence-07",
+   "family": "evidence",
+   "question": "In a region, 20% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 10% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 60% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "77.2",
+   "type": "num"
+  },
+  {
+   "id": "evidence-08",
+   "family": "evidence",
+   "question": "In a region, 10% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 30% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 30% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\", \"clean\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "20.2",
+   "type": "num"
+  },
+  {
+   "id": "evidence-09",
+   "family": "evidence",
+   "question": "In a region, 40% of wells are contaminated. An honest test says \"contaminated\" for 90% of contaminated wells and for 10% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 40% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"clean\", \"contaminated\", \"contaminated\", \"clean\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "35.3",
+   "type": "num"
+  },
+  {
+   "id": "evidence-10",
+   "family": "evidence",
+   "question": "In a region, 10% of wells are contaminated. An honest test says \"contaminated\" for 90% of contaminated wells and for 10% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 30% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. You learn only that exactly 2 of the 3 reports say \"contaminated\", not which ones. What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "25.5",
+   "type": "num"
+  },
+  {
+   "id": "evidence-11",
+   "family": "evidence",
+   "question": "In a region, 10% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 10% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 60% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "60.1",
+   "type": "num"
+  },
+  {
+   "id": "evidence-12",
+   "family": "evidence",
+   "question": "In a region, 10% of wells are contaminated. An honest test says \"contaminated\" for 70% of contaminated wells and for 20% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 30% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "55.6",
+   "type": "num"
+  },
+  {
+   "id": "evidence-13",
+   "family": "evidence",
+   "question": "In a region, 5% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 30% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 60% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "14.3",
+   "type": "num"
+  },
+  {
+   "id": "evidence-14",
+   "family": "evidence",
+   "question": "In a region, 40% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 30% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 60% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "64.5",
+   "type": "num"
+  },
+  {
+   "id": "evidence-15",
+   "family": "evidence",
+   "question": "In a region, 40% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 20% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 20% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"clean\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "69.0",
+   "type": "num"
+  },
+  {
+   "id": "evidence-16",
+   "family": "evidence",
+   "question": "In a region, 40% of wells are contaminated. An honest test says \"contaminated\" for 90% of contaminated wells and for 10% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 50% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\", \"clean\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+   "key": "66.5",
+   "type": "num"
+  },
+  {
+   "id": "comparison-01",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 27 of 50, B 28 of 40; moderate: A 59 of 80, B 47 of 80. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given B, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "37.5",
+   "type": "num"
+  },
+  {
+   "id": "comparison-02",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 18 of 20, B 64 of 80; moderate: A 26 of 50, B 26 of 40. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among all patients in the table, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "27.1",
+   "type": "num"
+  },
+  {
+   "id": "comparison-03",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 19 of 20, B 36 of 50; moderate: A 64 of 100, B 62 of 100. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given B, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "34.7",
+   "type": "num"
+  },
+  {
+   "id": "comparison-04",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 35 of 40, B 85 of 100; moderate: A 96 of 200, B 23 of 50; severe: A 9 of 40, B 27 of 100. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among all patients in the table, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "32.5",
+   "type": "num"
+  },
+  {
+   "id": "comparison-05",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 34 of 40, B 164 of 200; moderate: A 47 of 100, B 103 of 200. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among all patients in the table, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "34.1",
+   "type": "num"
+  },
+  {
+   "id": "comparison-06",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 103 of 200, B 14 of 20; moderate: A 32 of 80, B 55 of 100; severe: A 76 of 200, B 48 of 200. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given A, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "35.0",
+   "type": "num"
+  },
+  {
+   "id": "comparison-07",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 25 of 40, B 70 of 100; moderate: A 13 of 20, B 25 of 50. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given A, what is the smallest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "5.0",
+   "type": "num"
+  },
+  {
+   "id": "comparison-08",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 94 of 100, B 179 of 200; moderate: A 15 of 20, B 108 of 200; severe: A 12 of 50, B 38 of 100. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among all patients in the table, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "25.2",
+   "type": "num"
+  },
+  {
+   "id": "comparison-09",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 38 of 50, B 71 of 80; moderate: A 33 of 40, B 25 of 40. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given A, what is the smallest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "8.9",
+   "type": "num"
+  },
+  {
+   "id": "comparison-10",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 88 of 100, B 16 of 20; moderate: A 54 of 80, B 23 of 50; severe: A 19 of 80, B 68 of 200. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given A, what is the smallest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "9.7",
+   "type": "num"
+  },
+  {
+   "id": "comparison-11",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 58 of 80, B 34 of 40; moderate: A 79 of 100, B 56 of 100; severe: A 6 of 40, B 4 of 20. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given B, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "33.1",
+   "type": "num"
+  },
+  {
+   "id": "comparison-12",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 33 of 50, B 16 of 20; moderate: A 29 of 50, B 65 of 100. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given A, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "27.5",
+   "type": "num"
+  },
+  {
+   "id": "comparison-13",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 143 of 200, B 69 of 80; moderate: A 15 of 20, B 42 of 80; severe: A 23 of 50, B 15 of 40. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given B, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "33.7",
+   "type": "num"
+  },
+  {
+   "id": "comparison-14",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 193 of 200, B 34 of 40; moderate: A 47 of 100, B 25 of 50. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given A, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "25.7",
+   "type": "num"
+  },
+  {
+   "id": "comparison-15",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 14 of 20, B 31 of 40; moderate: A 19 of 40, B 111 of 200; severe: A 8 of 20, B 7 of 20. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given B, what is the smallest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "0.4",
+   "type": "num"
+  },
+  {
+   "id": "comparison-16",
+   "family": "comparison",
+   "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 38 of 40, B 37 of 50; moderate: A 24 of 40, B 62 of 100; severe: A 44 of 200, B 5 of 20. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among all patients in the table, what is the smallest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+   "key": "4.2",
+   "type": "num"
+  }
+ ]
+}

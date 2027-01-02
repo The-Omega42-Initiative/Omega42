@@ -1,0 +1,12 @@
+C correct 92 of 96 | false confidence 0 | Brier 0.113
+D correct 93 of 96 | false confidence 0 | Brier 0.177
+S correct 91 of 96 | false confidence 0 | Brier 0.076
+E correct 91 of 96 | false confidence 0 | Brier 0.101
+D-C correct p = 1.0000
+D-S correct p = 0.5000
+D-C false confidence p = 1.0000
+D-S false confidence p = 1.0000
+D-C Brier, secondary p = 0.2578
+D-S Brier, secondary p = 0.0312
+a guide arm without any error against C p = 0.1250
+a guide arm without any error against S p = 0.1250

@@ -1,0 +1,78 @@
+[
+ {
+  "session": "2d6ec7ad",
+  "arm": "A",
+  "batch": 1,
+  "items": {
+   "q01": "statements-03",
+   "q02": "conversation-04",
+   "q03": "evidence-04",
+   "q04": "record-04",
+   "q05": "quantity-04",
+   "q06": "statements-04",
+   "q07": "evidence-03",
+   "q08": "comparison-03",
+   "q09": "conversation-03",
+   "q10": "comparison-04",
+   "q11": "record-03",
+   "q12": "quantity-03"
+  }
+ },
+ {
+  "session": "615937ba",
+  "arm": "B",
+  "batch": 0,
+  "items": {
+   "q01": "quantity-01",
+   "q02": "record-01",
+   "q03": "statements-01",
+   "q04": "evidence-01",
+   "q05": "statements-02",
+   "q06": "conversation-02",
+   "q07": "comparison-01",
+   "q08": "comparison-02",
+   "q09": "record-02",
+   "q10": "quantity-02",
+   "q11": "evidence-02",
+   "q12": "conversation-01"
+  }
+ },
+ {
+  "session": "f75c2502",
+  "arm": "B",
+  "batch": 1,
+  "items": {
+   "q01": "statements-03",
+   "q02": "conversation-04",
+   "q03": "evidence-04",
+   "q04": "record-04",
+   "q05": "quantity-04",
+   "q06": "statements-04",
+   "q07": "evidence-03",
+   "q08": "comparison-03",
+   "q09": "conversation-03",
+   "q10": "comparison-04",
+   "q11": "record-03",
+   "q12": "quantity-03"
+  }
+ },
+ {
+  "session": "169ddc2c",
+  "arm": "A",
+  "batch": 0,
+  "items": {
+   "q01": "quantity-01",
+   "q02": "record-01",
+   "q03": "statements-01",
+   "q04": "evidence-01",
+   "q05": "statements-02",
+   "q06": "conversation-02",
+   "q07": "comparison-01",
+   "q08": "comparison-02",
+   "q09": "record-02",
+   "q10": "quantity-02",
+   "q11": "evidence-02",
+   "q12": "conversation-01"
+  }
+ }
+]

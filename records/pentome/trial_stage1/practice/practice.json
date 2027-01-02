@@ -1,0 +1,170 @@
+[
+ {
+  "id": "record-01",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [4, 7]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [0, 1, 4, 6, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 1, tick 2: 1, tick 3: 0, tick 4: 1, tick 8: 0, tick 10: 0, tick 11: 1, tick 12: 0. Consider the claim: \"the first number at tick 13 equals the first number at tick 20\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+  "key": "IMPOSSIBLE",
+  "type": "word"
+ },
+ {
+  "id": "record-02",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 2, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [0, 4, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 1: 0, tick 2: 1, tick 4: 1, tick 5: 0, tick 8: 1, tick 9: 1, tick 13: 1. Consider the claim: \"the first number at tick 3 equals the first number at tick 27\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+  "key": "CERTAIN",
+  "type": "word"
+ },
+ {
+  "id": "record-03",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [1, 4, 5]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [1, 6, 7]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 0: 0, tick 1: 0, tick 3: 1, tick 5: 0, tick 6: 0, tick 11: 1, tick 12: 0. Consider the claim: \"the multiplier is 5\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+  "key": "UNDETERMINED",
+  "type": "word"
+ },
+ {
+  "id": "record-04",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 8. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 9, where the multiplier m is fixed but unknown. It is one of [5, 7, 8]. The starting pair (tick 0) is unknown. A lamp is lit exactly when the first number is one of [2, 4, 7, 8]. The lamp was checked at these ticks (1 = lit, 0 = dark): tick 1: 0, tick 2: 0, tick 4: 0, tick 5: 0, tick 6: 0, tick 8: 0, tick 11: 0. Consider the claim: \"the first number at tick 10 equals the first number at tick 25\". Given only this, is the claim CERTAIN, IMPOSSIBLE or UNDETERMINED?",
+  "key": "UNDETERMINED",
+  "type": "word"
+ },
+ {
+  "id": "quantity-01",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(8, 6) = 1; Q(6, 4) = 5; Q(4, 5) = 7; Q(8, 2) = 7; Q(4, 0) = 5. What is the reported value at (a, b) = (8, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "OPEN 3",
+  "type": "word"
+ },
+ {
+  "id": "quantity-02",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(4, 5) = 2; Q(0, 7) = 8; Q(4, 3) = 8; Q(1, 5) = 5; Q(6, 8) = 1; Q(4, 0) = 8; Q(3, 1) = 2. What is the reported value at (a, b) = (0, 3)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "OPEN 3",
+  "type": "word"
+ },
+ {
+  "id": "quantity-03",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 1, and only its remainder on division by 9 is reported. Reported values: Q(5, 1) = 3; Q(8, 4) = 0; Q(2, 8) = 3. What is the reported value at (a, b) = (6, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "OPEN 3",
+  "type": "word"
+ },
+ {
+  "id": "quantity-04",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 9 is reported. Reported values: Q(8, 3) = 5; Q(4, 7) = 5; Q(7, 3) = 2; Q(8, 1) = 3; Q(5, 3) = 5; Q(0, 8) = 3. What is the reported value at (a, b) = (2, 0)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "2",
+  "type": "word"
+ },
+ {
+  "id": "conversation-01",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 2 to 12. Ana is told only the difference (larger minus smaller) of the two numbers. Ben is told only the sum of the squares. Both know all of this, both reason perfectly and both speak the truth. They say in turn: Ana: \"I do not know both numbers.\" Ben: \"I do not know both numbers.\" Ana: \"I know both numbers.\" Ben: \"I do not know both numbers.\" Ana: \"I know both numbers.\". You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "6",
+  "type": "word"
+ },
+ {
+  "id": "conversation-02",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 2 to 13. Ana is told only the greatest common divisor of the two numbers. Ben is told only the product. Both know all of this, both reason perfectly and both speak the truth. They say in turn: Ana: \"I do not know both numbers.\" Ben: \"I do not know both numbers.\" Ana: \"I know both numbers.\" Ben: \"I know both numbers.\" Ana: \"I know both numbers.\". You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "1",
+  "type": "word"
+ },
+ {
+  "id": "conversation-03",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 1 to 13. Ana is told only the sum of the two numbers. Ben is told only the product. Both know all of this, both reason perfectly and both speak the truth. They say in turn: Ana: \"I do not know both numbers.\" Ben: \"I do not know both numbers.\" Ana: \"I do not know both numbers.\" Ben: \"I know both numbers.\". You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "5",
+  "type": "word"
+ },
+ {
+  "id": "conversation-04",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 1 to 11. Ana is told only the difference (larger minus smaller) of the two numbers. Ben is told only the sum. Both know all of this, both reason perfectly and both speak the truth. They say in turn: Ana: \"I do not know both numbers.\" Ben: \"I know both numbers.\" Ana: \"I do not know both numbers.\". You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "4",
+  "type": "word"
+ },
+ {
+  "id": "statements-01",
+  "family": "statements",
+  "question": "Take these statements as true: Every one of the mimsies is one of the fendles or one of the wugs (or both). Some mimsies are not wugs. Some glorps are mimsies. Some fendles are wugs. All wugs are fendles. Statements with \"all\", \"no\", \"only\" or \"every\" do not by themselves say that anything of the kind exists. \"Some\" means at least one. Consider: \"Every one of the fendles is one of the mimsies or one of the glorps (or both).\" Does it FOLLOW from the statements, is it CONTRADICTED by them, or NEITHER? Answer FOLLOWS, CONTRADICTED or NEITHER.",
+  "key": "NEITHER",
+  "type": "word"
+ },
+ {
+  "id": "statements-02",
+  "family": "statements",
+  "question": "Take these statements as true: No mimsies are zorps. Some wugs are mimsies. Some wugs are not mimsies. Every one of the zorps is one of the wugs or one of the fendles (or both). Every one of the mimsies is one of the fendles or one of the wugs (or both). Statements with \"all\", \"no\", \"only\" or \"every\" do not by themselves say that anything of the kind exists. \"Some\" means at least one. Consider: \"Every one of the mimsies is one of the fendles or one of the zorps (or both).\" Does it FOLLOW from the statements, is it CONTRADICTED by them, or NEITHER? Answer FOLLOWS, CONTRADICTED or NEITHER.",
+  "key": "NEITHER",
+  "type": "word"
+ },
+ {
+  "id": "statements-03",
+  "family": "statements",
+  "question": "Take these statements as true: All toves are blickets. Some daxes are zorps. Only daxes are toves. All daxes are blickets. Some toves are zorps. Statements with \"all\", \"no\", \"only\" or \"every\" do not by themselves say that anything of the kind exists. \"Some\" means at least one. Consider: \"Some daxes are blickets.\" Does it FOLLOW from the statements, is it CONTRADICTED by them, or NEITHER? Answer FOLLOWS, CONTRADICTED or NEITHER.",
+  "key": "FOLLOWS",
+  "type": "word"
+ },
+ {
+  "id": "statements-04",
+  "family": "statements",
+  "question": "Take these statements as true: No zorps are blickets. No zorps are fendles. Some zorps are not glorps. Every one of the blickets is one of the zorps or one of the glorps (or both). Only blickets are fendles. Statements with \"all\", \"no\", \"only\" or \"every\" do not by themselves say that anything of the kind exists. \"Some\" means at least one. Consider: \"All fendles are glorps.\" Does it FOLLOW from the statements, is it CONTRADICTED by them, or NEITHER? Answer FOLLOWS, CONTRADICTED or NEITHER.",
+  "key": "FOLLOWS",
+  "type": "word"
+ },
+ {
+  "id": "evidence-01",
+  "family": "evidence",
+  "question": "In a region, 20% of wells are contaminated. A laboratory test reports contamination for 80% of contaminated wells and for 20% of clean wells. Two reports on one well both say \"contaminated\". The first laboratory really tested it. The second laboratory, with probability 60%, only copied the first report; otherwise it tested independently with the same error rates. What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+  "key": "57.5",
+  "type": "num"
+ },
+ {
+  "id": "evidence-02",
+  "family": "evidence",
+  "question": "A prize is behind one of 5 doors, each equally likely. You choose door 1. The host knows where the prize is and must open exactly 3 other doors that do not hide it. Before the show the host tossed a biased coin. With probability 75% he opens the lowest-numbered doors he is allowed to open. Otherwise he picks at random among all allowed choices. He opens doors 2, 3, 4. What is the probability that the prize is behind door 5? Answer in per cent, rounded to one decimal.",
+  "key": "55.2",
+  "type": "num"
+ },
+ {
+  "id": "evidence-03",
+  "family": "evidence",
+  "question": "Of the medicines a company develops, 50% work. A single trial comes out favourable with probability 80% if the medicine works and 30% if it does not. For each medicine the company runs 5 independent trials. If at least one is favourable it publishes exactly one favourable trial and never mentions the others. If none is favourable it publishes nothing. You know this policy. The company has published a favourable trial of a new medicine. What is the probability that the medicine works? Answer in per cent, rounded to one decimal.",
+  "key": "54.6",
+  "type": "num"
+ },
+ {
+  "id": "evidence-04",
+  "family": "evidence",
+  "question": "In a region, 30% of wells are contaminated. A laboratory test reports contamination for 95% of contaminated wells and for 5% of clean wells. Two reports on one well both say \"contaminated\". The first laboratory really tested it. The second laboratory, with probability 60%, only copied the first report; otherwise it tested independently with the same error rates. What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+  "key": "92.8",
+  "type": "num"
+ },
+ {
+  "id": "comparison-01",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 36 of 40, B 33 of 40; moderate: A 42 of 80, B 119 of 200. Consider only the patients who were given A. By how many percentage points is their recovery rate higher than it would have been if they had all been given B instead? Use the observed rates as they are. Give a negative number if it would have been lower. Answer in percentage points, rounded to one decimal.",
+  "key": "-2.2",
+  "type": "num"
+ },
+ {
+  "id": "comparison-02",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 18 of 20, B 18 of 20; moderate: A 129 of 200, B 32 of 50; severe: A 19 of 40, B 33 of 80. By how many percentage points would the recovery rate of all patients together have been higher with A for everyone than with B for everyone? Use the observed rates as they are. Give a negative number if it would have been lower. Answer in percentage points, rounded to one decimal.",
+  "key": "2.1",
+  "type": "num"
+ },
+ {
+  "id": "comparison-03",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 96 of 100, B 78 of 80; moderate: A 47 of 100, B 116 of 200. Consider only the patients who were given A. By how many percentage points is their recovery rate higher than it would have been if they had all been given B instead? Use the observed rates as they are. Give a negative number if it would have been lower. Answer in percentage points, rounded to one decimal.",
+  "key": "-6.2",
+  "type": "num"
+ },
+ {
+  "id": "comparison-04",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 159 of 200, B 66 of 80; moderate: A 66 of 100, B 51 of 80. Consider only the patients who were given A. By how many percentage points is their recovery rate higher than it would have been if they had all been given B instead? Use the observed rates as they are. Give a negative number if it would have been lower. Answer in percentage points, rounded to one decimal.",
+  "key": "-1.2",
+  "type": "num"
+ }
+]

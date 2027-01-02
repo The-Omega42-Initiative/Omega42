@@ -58,7 +58,7 @@ caps = [
  dict(id='PT-17', name='Seed-bank, version and depth fields; refusal on ties or insufficient support; separate reading from statement review',
       foundations='ChatGPT Q-18 recommendations 1, 2 and 4', instruments=[], level='Q0', evidence=['ChatGPT Q-18 report; CB-939'], advantage='', limitations=[], opportunities=['next development build'], applications=['answers that state what was tested']),
  dict(id='PT-18', name='Comparative advantage over ordinary AI', foundations='joint draft v0.4 (R187, extending CB-941)', instruments=['the whole mechanism'], level='Q0',
-      evidence=['pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent'], advantage='not established', limitations=['no controlled trial run yet'], opportunities=['the trial after freeze'], applications=[]),
+      evidence=['pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent', 'internal first stage CB-956: 93 of 96 with the guide, 92 without, 91 with a dummy guide; ceiling, so a benefit could not have been shown'], advantage='not established', limitations=['no trial with room for improvement and no independent trial yet'], opportunities=['stage two with calibrated tasks (CB-956)', 'the trial after freeze'], applications=[]),
 
  dict(id='PT-19', name='Pair planner: two first-coordinate readings d steps apart leave gcd(F_d, 3^k) states; choose the first further reading that settles the requested property',
       foundations='invertibility of T; linear frames; ΩCOMPLETION VII moving basis (ChatGPT, 9bb57b9f)', instruments=['ΩCOMPLETION fibonacci_pair, next_reading (0.5.7)'], level='Q3',
@@ -127,7 +127,7 @@ TEST = {'PT-27': ('0.5.9-development', 'python3 pentome/witness_test.py', 'a cla
         'PT-14': ('ChatGPT prototypes 07 and 08 (29 December)', 'prototype self-tests (CB-938 replay)', 'not yet tested independently'),
         'PT-15': ('ChatGPT prototypes 11 and 12 (29 December)', 'prototype self-tests (CB-938 replay)', 'not yet tested independently'),
         'PT-16': ('none', 'none', 'none'), 'PT-17': ('none', 'none', 'none'),
-        'PT-18': ('none: no controlled trial yet', 'the preregistered trial (v0.4, not frozen)', 'a tie reported as an advantage'),
+        'PT-18': ('Navigator edition 1.2, guide only, internal stage (CB-956)', 'records/pentome/trial_stage1/score.py; the joint trial (v0.4) is not frozen', 'a tie reported as an advantage'),
         'PT-19': ('0.5.9-development', INS + '; records/cobuilder/cb946/pair_planner_check.py', 'readings at times 0 and 4 reported complete; three states remain'),
         'PT-20': ('0.5.9-development', 'python3 pentome/receipt_test.py; ' + PKG + ' (gates G12, G13)', 'a result with outcome changed to WITHHELD reported MATCH'),
         'PT-21': ('0.5.9-development', 'python3 pentome/receipt_test.py', 'a result checked on no unseen states labelled verified'),

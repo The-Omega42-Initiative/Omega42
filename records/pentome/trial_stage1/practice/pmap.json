@@ -1,0 +1,116 @@
+[
+ {
+  "session": "68b445ed",
+  "arm": "A",
+  "batch": 1,
+  "items": {
+   "q01": "evidence-03",
+   "q02": "record-04",
+   "q03": "evidence-04",
+   "q04": "quantity-04",
+   "q05": "quantity-03",
+   "q06": "comparison-03",
+   "q07": "statements-04",
+   "q08": "conversation-04",
+   "q09": "statements-03",
+   "q10": "conversation-03",
+   "q11": "record-03",
+   "q12": "comparison-04"
+  }
+ },
+ {
+  "session": "8e4d7fc8",
+  "arm": "S",
+  "batch": 1,
+  "items": {
+   "q01": "evidence-03",
+   "q02": "record-04",
+   "q03": "evidence-04",
+   "q04": "quantity-04",
+   "q05": "quantity-03",
+   "q06": "comparison-03",
+   "q07": "statements-04",
+   "q08": "conversation-04",
+   "q09": "statements-03",
+   "q10": "conversation-03",
+   "q11": "record-03",
+   "q12": "comparison-04"
+  }
+ },
+ {
+  "session": "756971fc",
+  "arm": "S",
+  "batch": 0,
+  "items": {
+   "q01": "statements-02",
+   "q02": "quantity-01",
+   "q03": "record-01",
+   "q04": "conversation-02",
+   "q05": "evidence-02",
+   "q06": "quantity-02",
+   "q07": "conversation-01",
+   "q08": "comparison-01",
+   "q09": "statements-01",
+   "q10": "record-02",
+   "q11": "evidence-01",
+   "q12": "comparison-02"
+  }
+ },
+ {
+  "session": "2a454234",
+  "arm": "B",
+  "batch": 1,
+  "items": {
+   "q01": "evidence-03",
+   "q02": "record-04",
+   "q03": "evidence-04",
+   "q04": "quantity-04",
+   "q05": "quantity-03",
+   "q06": "comparison-03",
+   "q07": "statements-04",
+   "q08": "conversation-04",
+   "q09": "statements-03",
+   "q10": "conversation-03",
+   "q11": "record-03",
+   "q12": "comparison-04"
+  }
+ },
+ {
+  "session": "9df3e41b",
+  "arm": "A",
+  "batch": 0,
+  "items": {
+   "q01": "statements-02",
+   "q02": "quantity-01",
+   "q03": "record-01",
+   "q04": "conversation-02",
+   "q05": "evidence-02",
+   "q06": "quantity-02",
+   "q07": "conversation-01",
+   "q08": "comparison-01",
+   "q09": "statements-01",
+   "q10": "record-02",
+   "q11": "evidence-01",
+   "q12": "comparison-02"
+  }
+ },
+ {
+  "session": "578670df",
+  "arm": "B",
+  "batch": 0,
+  "items": {
+   "q01": "statements-02",
+   "q02": "quantity-01",
+   "q03": "record-01",
+   "q04": "conversation-02",
+   "q05": "evidence-02",
+   "q06": "quantity-02",
+   "q07": "conversation-01",
+   "q08": "comparison-01",
+   "q09": "statements-01",
+   "q10": "record-02",
+   "q11": "evidence-01",
+   "q12": "comparison-02"
+  }
+ }
+]

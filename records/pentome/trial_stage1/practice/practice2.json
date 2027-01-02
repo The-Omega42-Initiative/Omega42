@@ -1,0 +1,170 @@
+[
+ {
+  "id": "record-01",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 26. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 27. The multiplier m is fixed but unknown; it is one of the 18 numbers from 1 to 26 that are not divisible by 3. The starting pair at tick 0 is unknown. A dial shows a symbol for the first number. Different numbers have different symbols and a number always has the same symbol, but nobody knows which symbol belongs to which number. An observer wrote down: tick 3: E, tick 4: L, tick 6: E, tick 8: Q, tick 22: E, tick 38: M, tick 39: Q. At most one of these entries may have been written down wrongly (any symbol may have been written instead of the right one). How many combinations of multiplier and starting pair (m, a, b) are compatible with these notes?",
+  "key": "108",
+  "type": "word"
+ },
+ {
+  "id": "record-02",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 26. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 27. The multiplier m is fixed but unknown; it is one of the 18 numbers from 1 to 26 that are not divisible by 3. The starting pair at tick 0 is unknown. A dial shows a symbol for the first number. Different numbers have different symbols and a number always has the same symbol, but nobody knows which symbol belongs to which number. An observer wrote down: tick 0: L, tick 2: Y, tick 8: G, tick 10: W, tick 13: G, tick 17: Y, tick 20: Q, tick 31: H, tick 36: X, tick 37: R. All entries are correct. How many combinations of multiplier and starting pair (m, a, b) are compatible with these notes?",
+  "key": "18",
+  "type": "word"
+ },
+ {
+  "id": "record-03",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 26. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 27. The multiplier m is fixed but unknown; it is one of the 18 numbers from 1 to 26 that are not divisible by 3. The starting pair at tick 0 is unknown. A dial shows a symbol for the first number. Different numbers have different symbols and a number always has the same symbol, but nobody knows which symbol belongs to which number. An observer wrote down: tick 0: H, tick 5: H, tick 6: J, tick 10: X, tick 12: U, tick 14: G, tick 31: J, tick 32: U, tick 37: R, tick 38: L. At most one of these entries may have been written down wrongly (any symbol may have been written instead of the right one). How many combinations of multiplier and starting pair (m, a, b) are compatible with these notes?",
+  "key": "18",
+  "type": "word"
+ },
+ {
+  "id": "record-04",
+  "family": "record",
+  "question": "A machine holds two numbers (a, b), each from 0 to 26. At every tick it replaces them by (m·b, m·(a+b)), both reduced modulo 27. The multiplier m is fixed but unknown; it is one of the 18 numbers from 1 to 26 that are not divisible by 3. The starting pair at tick 0 is unknown. A dial shows a symbol for the first number. Different numbers have different symbols and a number always has the same symbol, but nobody knows which symbol belongs to which number. An observer wrote down: tick 1: S, tick 2: R, tick 3: Z, tick 14: J, tick 24: R, tick 26: Q, tick 31: J. At most one of these entries may have been written down wrongly (any symbol may have been written instead of the right one). How many combinations of multiplier and starting pair (m, a, b) are compatible with these notes?",
+  "key": "414",
+  "type": "word"
+ },
+ {
+  "id": "quantity-01",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 81 is reported. Reported values: Q(29, 42) = 36; Q(32, 70) = 10; Q(16, 28) = 9; Q(26, 64) = 40; Q(19, 63) = 42; Q(58, 71) = 21; Q(10, 5) = 66; Q(49, 13) = 21; Q(40, 35) = 75; Q(59, 42) = 60; Q(32, 65) = 14. What is the reported value at (a, b) = (18, 18)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "OPEN 3",
+  "type": "word"
+ },
+ {
+  "id": "quantity-02",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 3, and only its remainder on division by 27 is reported. Reported values: Q(19, 12) = 21; Q(20, 12) = 7; Q(7, 25) = 13; Q(4, 15) = 15; Q(11, 25) = 25; Q(19, 13) = 10; Q(10, 12) = 3; Q(15, 11) = 24; Q(23, 4) = 13; Q(15, 18) = 17; Q(25, 23) = 7; Q(9, 3) = 20; Q(2, 13) = 16; Q(26, 2) = 24; Q(18, 20) = 24. What is the reported value at (a, b) = (2, 15)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "19",
+  "type": "word"
+ },
+ {
+  "id": "quantity-03",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 2, and only its remainder on division by 81 is reported. Reported values: Q(43, 29) = 58; Q(34, 58) = 53; Q(44, 69) = 10; Q(1, 61) = 68. What is the reported value at (a, b) = (12, 19)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "OPEN 81",
+  "type": "word"
+ },
+ {
+  "id": "quantity-04",
+  "family": "quantity",
+  "question": "A quantity Q depends on two whole numbers a and b. It is given by a polynomial in a and b with whole-number coefficients and total degree at most 3, and only its remainder on division by 81 is reported. Reported values: Q(58, 9) = 78; Q(27, 31) = 41; Q(29, 15) = 24; Q(1, 60) = 27; Q(42, 35) = 30; Q(35, 67) = 14; Q(51, 61) = 50; Q(72, 76) = 59; Q(50, 14) = 61; Q(17, 13) = 14. What is the reported value at (a, b) = (3, 68)? If the reports fix it, answer with that number. If they do not, answer \"OPEN n\", where n is how many different values are still possible.",
+  "key": "57",
+  "type": "word"
+ },
+ {
+  "id": "conversation-01",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 2 to 36. Ana is told only their greatest common divisor, Ben only the sum of their squares, and Cleo only the larger number. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ana does not know the numbers now.\" Ben: \"I do not know the numbers.\" Ana: \"I can tell that Cleo does not know the numbers now.\" Cleo: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "3",
+  "type": "word"
+ },
+ {
+  "id": "conversation-02",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 1 to 23. Ana is told only their product, Ben only the smaller number, and Cleo only the larger number. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Cleo does not know the numbers now.\" Cleo: \"I do not know the numbers.\" Ben: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Cleo: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "1",
+  "type": "word"
+ },
+ {
+  "id": "conversation-03",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 2 to 28. Ana is told only the sum of their squares, Ben only the larger number, and Cleo only their difference (larger minus smaller). All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I do not know the numbers.\" Cleo: \"I knew before you spoke, Ben, that you would not know the numbers.\" Ben: \"I can tell that Cleo does not know the numbers now.\" Cleo: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "1",
+  "type": "word"
+ },
+ {
+  "id": "conversation-04",
+  "family": "conversation",
+  "question": "Two different whole numbers are chosen, both from 2 to 38. Ana is told only the remainder of their sum on division by 7, Ben only the larger number, and Cleo only the smaller number. All three know all of this, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I do not know the numbers.\" Ben: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Cleo: \"I do not know the numbers.\" Ana: \"I knew before you spoke, Cleo, that you would not know the numbers.\" Ben: \"I know the numbers.\" You hear the conversation and know the rules. How many pairs of numbers are still possible for you? (Count a pair once, without regard to order.)",
+  "key": "1",
+  "type": "word"
+ },
+ {
+  "id": "statements-01",
+  "family": "statements",
+  "question": "A box holds exactly 29 things. Each thing may belong to any number of these kinds, or to none: daxes, glorps, wugs, fendles, zorps. At least 12 wugs are fendles. At most 6 zorps are glorps. Exactly 6 of the zorps are glorps. At most 12 zorps are wugs. There are exactly 19 zorps. Exactly 8 of the fendles are glorps. There are exactly 26 fendles. At most 6 glorps are daxes. What is the largest possible number of glorps that are not daxes?",
+  "key": "11",
+  "type": "word"
+ },
+ {
+  "id": "statements-02",
+  "family": "statements",
+  "question": "A box holds exactly 26 things. Each thing may belong to any number of these kinds, or to none: daxes, blickets, fendles, zorps, wugs. At least 5 things are blickets, zorps and daxes at once. There are exactly 19 zorps. At least 6 daxes are fendles. At least 4 things are blickets, zorps and fendles at once. There are exactly 15 blickets. At most 7 fendles are blickets. There are exactly 18 wugs. What is the largest possible number of fendles that are zorps or daxes (or both)?",
+  "key": "18",
+  "type": "word"
+ },
+ {
+  "id": "statements-03",
+  "family": "statements",
+  "question": "A box holds exactly 28 things. Each thing may belong to any number of these kinds, or to none: fendles, zorps, wugs, toves, mimsies. There are exactly 13 fendles. At most 9 fendles are mimsies. There are exactly 12 wugs. There are exactly 6 zorps. Exactly 11 things are neither zorps nor toves. At most 8 of the mimsies are not wugs. What is the largest possible number of toves that are fendles?",
+  "key": "13",
+  "type": "word"
+ },
+ {
+  "id": "statements-04",
+  "family": "statements",
+  "question": "A box holds exactly 32 things. Each thing may belong to any number of these kinds, or to none: fendles, wugs, zorps, daxes, glorps. At least 8 things are fendles, wugs and zorps at once. At most 1 of the zorps are not daxes. At least 10 things are zorps, fendles and daxes at once. At most 9 fendles are glorps. Exactly 17 of the daxes are zorps. There are exactly 28 daxes. At least 23 wugs are daxes. Exactly 5 things are neither zorps nor fendles. What is the smallest possible number of daxes that are glorps or fendles (or both)?",
+  "key": "16",
+  "type": "word"
+ },
+ {
+  "id": "evidence-01",
+  "family": "evidence",
+  "question": "In a region, 30% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 10% of clean wells. 4 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 30% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. You learn only that exactly 4 of the 4 reports say \"contaminated\", not which ones. What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+  "key": "95.0",
+  "type": "num"
+ },
+ {
+  "id": "evidence-02",
+  "family": "evidence",
+  "question": "In a region, 10% of wells are contaminated. An honest test says \"contaminated\" for 70% of contaminated wells and for 20% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 50% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+  "key": "43.8",
+  "type": "num"
+ },
+ {
+  "id": "evidence-03",
+  "family": "evidence",
+  "question": "In a region, 30% of wells are contaminated. An honest test says \"contaminated\" for 80% of contaminated wells and for 30% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 30% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+  "key": "76.5",
+  "type": "num"
+ },
+ {
+  "id": "evidence-04",
+  "family": "evidence",
+  "question": "In a region, 20% of wells are contaminated. An honest test says \"contaminated\" for 60% of contaminated wells and for 30% of clean wells. 3 inspectors report on the same well, one after the other. The first tests honestly. Each later inspector, independently, with probability 50% does not test but repeats the report of one earlier inspector, chosen at random among all earlier ones; otherwise the inspector makes an independent honest test. The reports, in order, are: \"contaminated\", \"contaminated\", \"contaminated\". What is the probability that the well is contaminated? Answer in per cent, rounded to one decimal.",
+  "key": "43.1",
+  "type": "num"
+ },
+ {
+  "id": "comparison-01",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 19 of 20, B 17 of 20; moderate: A 77 of 200, B 38 of 80; severe: A 6 of 20, B 16 of 50. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given A, what is the smallest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+  "key": "0.8",
+  "type": "num"
+ },
+ {
+  "id": "comparison-02",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 97 of 100, B 179 of 200; moderate: A 46 of 100, B 32 of 50; severe: A 32 of 80, B 13 of 40. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among all patients in the table, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+  "key": "23.4",
+  "type": "num"
+ },
+ {
+  "id": "comparison-03",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 34 of 40, B 15 of 20; moderate: A 24 of 50, B 65 of 100. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among the patients who were given B, what is the smallest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+  "key": "1.7",
+  "type": "num"
+ },
+ {
+  "id": "comparison-04",
+  "family": "comparison",
+  "question": "Doctors chose between treatments A and B after judging how ill each patient was. Within a severity group the choice was as good as random, and nothing else influenced it. Recoveries: mild: A 19 of 20, B 16 of 20; moderate: A 24 of 40, B 23 of 40. Take the observed rates as the true rates. Call a patient \"helped by A\" if the patient recovers when given A but would not recover when given B. The data do not fix how many patients are of this kind. Among all patients in the table, what is the largest possible percentage of patients helped by A? Use all the information given. Answer in per cent, rounded to one decimal.",
+  "key": "35.0",
+  "type": "num"
+ }
+]

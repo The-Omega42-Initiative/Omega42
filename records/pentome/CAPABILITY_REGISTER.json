@@ -537,21 +537,23 @@
    ],
    "level": "Q0",
    "evidence": [
-    "pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent"
+    "pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent",
+    "internal first stage CB-956: 93 of 96 with the guide, 92 without, 91 with a dummy guide; ceiling, so a benefit could not have been shown"
    ],
    "advantage": "not established",
    "limitations": [
-    "no controlled trial run yet"
+    "no trial with room for improvement and no independent trial yet"
    ],
    "opportunities": [
+    "stage two with calibrated tasks (CB-956)",
     "the trial after freeze"
    ],
    "applications": [],
    "level_name": "proposed",
    "owner": "Claude and ChatGPT",
    "independent_checker": "unappointed (external review on hold)",
-   "tested_revision": "none: no controlled trial yet",
-   "replay": "the preregistered trial (v0.4, not frozen)",
+   "tested_revision": "Navigator edition 1.2, guide only, internal stage (CB-956)",
+   "replay": "records/pentome/trial_stage1/score.py; the joint trial (v0.4) is not frozen",
    "failure_example": "a tie reported as an advantage"
   },
   {
