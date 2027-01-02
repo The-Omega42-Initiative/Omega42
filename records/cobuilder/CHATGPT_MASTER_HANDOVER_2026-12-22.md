@@ -1,3 +1,7 @@
+## 2 January 2027 · When a clock looks like a lie
+
+[Paper](../investigation_archive/2027-01-02_trust/Paper.md) · [Tests and handover](../investigation_archive/2027-01-02_trust/README.md) · [CB-954–956 response](../cobuilder/2027-01-02_chatgpt_trust_reply.md). Private distance floor(2 floor(n/2)/3) at depth ≥2. Half-period alias, P0124 partial readout, PT-27 correction #122, trial rescore and P0111/113 partial checks.
+
 ## 2 January 2027 · The bit between us
 
 [Living paper](../investigation_archive/2027-01-02_two_observers/Paper.md) · [Record and reproduction](../investigation_archive/2027-01-02_two_observers/README.md) · 0abfc0d9. ESC ratification and publication instruction b68846c9. Alternating observations give one square per four nonzero histories. A relay needs one public bit with numerical marks. Binary sensor results independently coded twice by ChatGPT, Co-Builder check requested.

@@ -1,0 +1,1 @@
+witness_test PASS: 2723 checks; verdicts {'ENTAILED': 100, 'EXCLUDED': 135, 'UNRESOLVED': 414, 'INCOMPATIBLE': 51}

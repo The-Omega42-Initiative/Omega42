@@ -1,0 +1,6 @@
+{'histories': 1, 'offsets': [0], 'examples': [((1, 2, 5), 0)]}
+{'histories': 1, 'offsets': [0], 'examples': [((8, 2, 5), 0)]}
+{'histories': 2, 'offsets': [0, 6], 'examples': [((1, 2, 5), 6), ((8, 2, 5), 0)], 'first_distinguishing_trusted_tick': 1}
+{'histories': 0, 'offsets': [], 'examples': []}
+{'histories': 1, 'offsets': [0], 'examples': [((1, 2, 5), 0)]}
+{'histories': 1, 'offsets': [0], 'examples': [((1, 2, 5), 0)]}

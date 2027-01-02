@@ -1,0 +1,12 @@
+C 92 0 0.68438 0.11266
+D 93 0 0.61260 0.17746
+S 91 0 0.71198 0.07586
+E 91 0 0.69146 0.10060
+D vs C accuracy 1.0
+D vs C confident errors 1.0
+D vs C Brier 0.2578125
+D vs C perfect 0.125
+D vs S accuracy 0.5
+D vs S confident errors 1.0
+D vs S Brier 0.03125
+D vs S perfect 0.125
