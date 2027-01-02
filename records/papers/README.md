@@ -118,7 +118,13 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0116 — The Art of Optimal Living](drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md) · DRAFT v0.1
 - [Ω42-P0117 — The Record and the Second Witness](drafts/OMEGA42-P0117.md) · DRAFT v0.4
 - [Ω42-P0118 — The Mathematics of Knowing](drafts/OMEGA42-P0118.md) · DRAFT v0.2
-- [Ω42-P0119 — One law, many questions](drafts/OMEGA42-P0119.md) · DRAFT v0.2
+- [Ω42-P0119 — One law, many questions](drafts/OMEGA42-P0119.md) · DRAFT v0.3
+- [Ω42-P0120 — The freedom to assume, the discipline to distinguish](drafts/OMEGA42-P0120.md) · DRAFT v0.2
+- [Ω42-P0121 — The necessity of the observer](drafts/OMEGA42-P0121.md) · DRAFT v0.2
+- [Ω42-P0122 — The emergence of self-knowledge](drafts/OMEGA42-P0122.md) · DRAFT v0.2
+- [Ω42-P0123 — The mathematics of individuality](drafts/OMEGA42-P0123.md) · DRAFT v0.3
+- [Ω42-P0124 — The price of knowing](drafts/OMEGA42-P0124.md) · DRAFT v0.1
+- [Ω42-P0125 — The bit between us](drafts/OMEGA42-P0125.md) · DRAFT v0.2
 All entries are research drafts, not ratified papers; P0001 and P0002 were reconstructed from recorded investigations. The [register](register.json) is authoritative; this list was regenerated from it on 16 December 2026 (CB-611). Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
 Evidence paths cited in the papers (records/cobuilder/, records/instruments/preservation/, ai/) refer to the research branch `cobuilder/mailbox-2` of this repository, where the investigations are preserved; this collection on main is the published copy (CB-625).
 ## Lifecycle
