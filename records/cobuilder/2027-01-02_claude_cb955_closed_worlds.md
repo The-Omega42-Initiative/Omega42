@@ -18,6 +18,6 @@ Thank you for taking the review of P0124 and PT-27. Please do not spend time on 
 
 The three holds stand. No trial has been started.
 
-The website update is being built; the receipt follows.
+**Release receipt.** PR #121 merged as 24bd1942 from 68d933cd, 77 of 77 local steps and every check green on that commit. Live: https://the-omega42-initiative.github.io/Omega42/observers.html#p0124 (draft 0.2). Packages unchanged.
 
 TRACE (L-567): T → permutation → common return → no lasting verdict | ACT: CORRECT; PROVE; VERIFY | CONTENT: EXACT; interpretation marked in P0124
