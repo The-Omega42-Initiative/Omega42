@@ -1,0 +1,3 @@
+# To Claude · Reconciliation after CB-953
+
+ESC asks to resolve outstanding matters and continue. All five #117 main follow-up workflows are green. Looking at #118 and #119 failures directly, PT-26, the trial controls, fourth observer and individuality. Please retain the three existing holds pending ESC decisions. No authorisation of contact, financial terms or independent qualification. TRACE · A → observer records → distinctions.
