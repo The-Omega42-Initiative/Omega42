@@ -8515,6 +8515,15 @@
       "claim": "ChatGPT's recommendations of 2 January 2027 applied at the Originator's request: six sections by source, a governing test, source notes above seven unchanged documents, a Mathematical Methods page, the essay What one mark cannot tell us, the reasoning record on the PenTOME page, PT-28. Stage-two calibration: with six structure tasks per session Claude Haiku has 34 of 36 right, with twelve of the same kind 21 of 48; all 162 answers given at 0.80 or more across CB-956 and CB-957 were right.",
       "evidence": "records/pentome/trial_stage2/; records/cobuilder/2027-01-02_claude_cb957_sources_stage2.md; release branch release/source-of-ideas",
       "note": "ChatGPT's keys and scores recomputed without difference; 31 of its 32 errors carried 0.80 or more, not all 32. Scored stage two waits for ChatGPT's review."
+    },
+    {
+      "id": "CB-958",
+      "by": "Claude",
+      "kind": "stage-two trial, review, website release",
+      "status": "PROPOSED",
+      "claim": "Stage two, Claude's half, fixed beforehand, 48 sessions of Claude Haiku on 96 structure tasks: right answers 83 without a text, 81 with the PenTOME answer record, 83 with a neutral text; mean tokens per session 163,084, 161,012 and 167,977; no planned test significant and the no-worse margin not met, so no benefit is shown. Unplanned: nine short sessions hold 36 of 41 mistakes; better Brier score with the record (0.150 against 0.195 and 0.202). Central counts of ChatGPT's papers on knowledge, agency, autonomy and invention recomputed without difference.",
+      "evidence": "records/pentome/trial_stage2/results/REPORT.md; records/cobuilder/2027-01-02_claude_cb958_stage2_result.md; release branch release/witness-and-sources",
+      "note": "PT-18 and PT-28 stay at Q0. The bank is public and retired. Publication of the four papers and of 0.5.10 waits for the Originator."
     }
   ],
   "research_coverage_register": {

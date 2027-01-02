@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "twin-01",
+  "set": 0,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   2,
+   4,
+   1,
+   7,
+   6,
+   0,
+   5,
+   3
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world rises: Ada becomes Gus, Dee becomes Fay, Cy becomes Eli, Bo becomes Hal, Eli becomes Ada, Gus becomes Dee, Fay becomes Bo, Hal becomes Cy. When the world spins: Ada becomes Eli, Dee becomes Bo, Cy becomes Ada, Bo becomes Fay, Eli becomes Dee, Gus becomes Hal, Fay becomes Cy, Hal becomes Fay. The candidates are written down correctly. Candidate 1. When the world stirs: sage becomes clove, basil becomes rue, thyme becomes anise, clove becomes mint, anise becomes basil, dill becomes dill, rue becomes sage, mint becomes thyme. When the world warms: sage becomes dill, basil becomes anise, thyme becomes mint, clove becomes thyme, anise becomes rue, dill becomes basil, rue becomes clove, mint becomes sage. Candidate 2. When the world blinks: envy becomes glee, glee becomes envy, awe becomes peace, peace becomes grief, grief becomes awe, pride becomes dread, dread becomes pride, zest becomes zest. When the world breathes: envy becomes grief, glee becomes zest, awe becomes envy, peace becomes awe, grief becomes pride, pride becomes dread, dread becomes glee, zest becomes peace. Candidate 3. When the world breathes: mint becomes basil, thyme becomes clove, basil becomes anise, anise becomes sage, sage becomes dill, dill becomes rue, rue becomes thyme, clove becomes mint. When the world blinks: mint becomes sage, thyme becomes anise, basil becomes mint, anise becomes thyme, sage becomes rue, dill becomes clove, rue becomes dill, clove becomes basil. Candidate 4. When the world nods: onyx becomes agate, flint becomes quartz, agate becomes topaz, quartz becomes flint, opal becomes onyx, topaz becomes opal, garnet becomes beryl, beryl becomes garnet. When the world sways: onyx becomes quartz, flint becomes beryl, agate becomes onyx, quartz becomes topaz, opal becomes flint, topaz becomes garnet, garnet becomes opal, beryl becomes agate. Candidate 5. When the world turns: attic becomes study, loft becomes porch, porch becomes attic, study becomes hall, den becomes cellar, pantry becomes den, cellar becomes loft, hall becomes pantry. When the world strikes: attic becomes study, loft becomes attic, porch becomes hall, study becomes cellar, den becomes pantry, pantry becomes loft, cellar becomes porch, hall becomes den. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "1"
+ },
+ {
+  "id": "twin-02",
+  "set": 1,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   0,
+   7,
+   5,
+   2,
+   4,
+   3,
+   1,
+   6
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world folds: sleet becomes haze, gale becomes mist, hail becomes hail, calm becomes gale, haze becomes thaw, mist becomes calm, thaw becomes sleet, frost becomes frost. When the world opens: sleet becomes calm, gale becomes thaw, hail becomes sleet, calm becomes mist, haze becomes hail, mist becomes calm, thaw becomes haze, frost becomes gale. The candidates are written down correctly. Candidate 1. When the world breathes: pride becomes dread, awe becomes grief, dread becomes zest, envy becomes glee, glee becomes pride, peace becomes envy, grief becomes peace, zest becomes awe. When the world blinks: pride becomes pride, awe becomes zest, dread becomes awe, envy becomes dread, glee becomes envy, peace becomes glee, grief becomes grief, zest becomes peace. Candidate 2. When the world blinks: awe becomes grief, envy becomes envy, grief becomes glee, zest becomes zest, peace becomes pride, dread becomes dread, glee becomes peace, pride becomes awe. When the world breathes: awe becomes zest, envy becomes peace, grief becomes glee, zest becomes pride, peace becomes awe, dread becomes envy, glee becomes dread, pride becomes grief. Candidate 3. When the world warms: awe becomes dread, envy becomes grief, grief becomes zest, dread becomes glee, glee becomes peace, pride becomes envy, zest becomes awe, peace becomes pride. When the world stirs: awe becomes awe, envy becomes peace, grief becomes dread, dread becomes zest, glee becomes pride, pride becomes envy, zest becomes grief, peace becomes glee. Candidate 4. When the world nods: pearl becomes pearl, rust becomes slate, ochre becomes plum, jade becomes rust, plum becomes amber, teal becomes jade, amber becomes ochre, slate becomes teal. When the world sways: pearl becomes amber, rust becomes plum, ochre becomes pearl, jade becomes rust, plum becomes ochre, teal becomes slate, amber becomes teal, slate becomes jade. Candidate 5. When the world rises: rust becomes amber, teal becomes slate, jade becomes rust, plum becomes ochre, amber becomes teal, pearl becomes plum, slate becomes pearl, ochre becomes jade. When the world spins: rust becomes jade, teal becomes ochre, jade becomes teal, plum becomes plum, amber becomes amber, pearl becomes slate, slate becomes rust, ochre becomes pearl. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "0"
+ },
+ {
+  "id": "twin-03",
+  "set": 2,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   0,
+   2,
+   7,
+   5,
+   4,
+   6,
+   3,
+   1
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world rises: beryl becomes quartz, topaz becomes agate, onyx becomes beryl, agate becomes flint, garnet becomes topaz, flint becomes opal, quartz becomes agate, opal becomes garnet. When the world spins: beryl becomes beryl, topaz becomes flint, onyx becomes quartz, agate becomes onyx, garnet becomes topaz, flint becomes garnet, quartz becomes agate, opal becomes opal. The candidates are written down correctly. Candidate 1. When the world drifts: teal becomes pearl, jade becomes slate, rust becomes jade, ochre becomes rust, pearl becomes plum, plum becomes amber, slate becomes teal, amber becomes ochre. When the world snaps: teal becomes pearl, jade becomes teal, rust becomes plum, ochre becomes rust, pearl becomes jade, plum becomes ochre, slate becomes slate, amber becomes amber. Candidate 2. When the world folds: loft becomes study, pantry becomes pantry, hall becomes hall, attic becomes porch, study becomes den, cellar becomes cellar, porch becomes attic, den becomes loft. When the world opens: loft becomes study, pantry becomes loft, hall becomes porch, attic becomes cellar, study becomes attic, cellar becomes hall, porch becomes den, den becomes pantry. Candidate 3. When the world strikes: thyme becomes thyme, sage becomes anise, rue becomes dill, anise becomes clove, dill becomes mint, basil becomes basil, clove becomes sage, mint becomes rue. When the world turns: thyme becomes rue, sage becomes mint, rue becomes dill, anise becomes basil, dill becomes anise, basil becomes clove, clove becomes sage, mint becomes thyme. Candidate 4. When the world nods: pantry becomes pantry, attic becomes hall, cellar becomes attic, porch becomes loft, study becomes porch, loft becomes study, hall becomes den, den becomes cellar. When the world sways: pantry becomes den, attic becomes porch, cellar becomes loft, porch becomes cellar, study becomes hall, loft becomes study, hall becomes pantry, den becomes attic. Candidate 5. When the world folds: Cy becomes Eli, Fay becomes Gus, Bo becomes Cy, Ada becomes Fay, Dee becomes Dee, Hal becomes Bo, Eli becomes Hal, Gus becomes Ada. When the world opens: Cy becomes Eli, Fay becomes Hal, Bo becomes Cy, Ada becomes Fay, Dee becomes Ada, Hal becomes Bo, Eli becomes Gus, Gus becomes Dee. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "2"
+ },
+ {
+  "id": "twin-04",
+  "set": 3,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   6,
+   7,
+   4,
+   1,
+   2,
+   3
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world waxes: Dee becomes Gus, Cy becomes Ada, Gus becomes Cy, Bo becomes Hal, Ada becomes Eli, Fay becomes Bo, Hal becomes Gus, Eli becomes Fay. When the world leaps: Dee becomes Eli, Cy becomes Bo, Gus becomes Fay, Bo becomes Cy, Ada becomes Ada, Fay becomes Gus, Hal becomes Hal, Eli becomes Dee. The candidates are written down correctly. Candidate 1. When the world turns: loft becomes hall, den becomes pantry, hall becomes cellar, pantry becomes attic, study becomes den, porch becomes loft, attic becomes porch, cellar becomes study. When the world strikes: loft becomes loft, den becomes den, hall becomes pantry, pantry becomes hall, study becomes porch, porch becomes study, attic becomes cellar, cellar becomes attic. Candidate 2. When the world rises: study becomes den, porch becomes study, den becomes hall, attic becomes porch, cellar becomes loft, hall becomes pantry, pantry becomes cellar, loft becomes attic. When the world spins: study becomes cellar, porch becomes pantry, den becomes loft, attic becomes attic, cellar becomes study, hall becomes hall, pantry becomes porch, loft becomes den. Candidate 3. When the world strikes: envy becomes zest, awe becomes awe, peace becomes dread, glee becomes grief, grief becomes glee, pride becomes pride, zest becomes envy, dread becomes peace. When the world turns: envy becomes peace, awe becomes glee, peace becomes pride, glee becomes envy, grief becomes zest, pride becomes grief, zest becomes dread, dread becomes awe. Candidate 4. When the world nods: calm becomes frost, gale becomes mist, frost becomes calm, thaw becomes thaw, sleet becomes haze, hail becomes hail, mist becomes gale, haze becomes sleet. When the world sways: calm becomes haze, gale becomes calm, frost becomes sleet, thaw becomes gale, sleet becomes thaw, hail becomes mist, mist becomes frost, haze becomes hail. Candidate 5. When the world sways: sage becomes clove, clove becomes rue, mint becomes dill, anise becomes mint, basil becomes sage, dill becomes basil, rue becomes thyme, thyme becomes anise. When the world nods: sage becomes anise, clove becomes mint, mint becomes clove, anise becomes sage, basil becomes thyme, dill becomes dill, rue becomes rue, thyme becomes basil. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "5"
+ },
+ {
+  "id": "twin-05",
+  "set": 4,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   1,
+   4,
+   7,
+   2,
+   5,
+   0,
+   3,
+   6
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world warms: dill becomes mint, thyme becomes sage, basil becomes rue, sage becomes dill, anise becomes basil, clove becomes anise, rue becomes thyme, mint becomes clove. When the world stirs: dill becomes mint, thyme becomes anise, basil becomes rue, sage becomes thyme, anise becomes clove, clove becomes mint, rue becomes dill, mint becomes basil. The candidates are written down correctly. Candidate 1. When the world waxes: thud becomes buzz, clang becomes thud, hiss becomes ring, purr becomes clang, chime becomes hiss, buzz becomes hum, hum becomes chime, ring becomes purr. When the world leaps: thud becomes ring, clang becomes hum, hiss becomes buzz, purr becomes clang, chime becomes purr, buzz becomes thud, hum becomes chime, ring becomes hiss. Candidate 2. When the world spins: study becomes den, loft becomes attic, hall becomes porch, attic becomes pantry, porch becomes study, cellar becomes loft, pantry becomes cellar, den becomes hall. When the world rises: study becomes den, loft becomes study, hall becomes porch, attic becomes loft, porch becomes attic, cellar becomes pantry, pantry becomes hall, den becomes cellar. Candidate 3. When the world opens: quartz becomes onyx, flint becomes agate, agate becomes beryl, beryl becomes opal, garnet becomes topaz, onyx becomes garnet, topaz becomes flint, opal becomes quartz. When the world folds: quartz becomes opal, flint becomes topaz, agate becomes beryl, beryl becomes onyx, garnet becomes agate, onyx becomes garnet, topaz becomes quartz, opal becomes flint. Candidate 4. When the world opens: beryl becomes onyx, flint becomes agate, onyx becomes opal, agate becomes topaz, opal becomes quartz, quartz becomes garnet, topaz becomes beryl, garnet becomes flint. When the world folds: beryl becomes flint, flint becomes garnet, onyx becomes beryl, agate becomes topaz, opal becomes quartz, quartz becomes agate, topaz becomes opal, garnet becomes onyx. Candidate 5. When the world spins: peace becomes dread, glee becomes envy, zest becomes awe, envy becomes peace, awe becomes pride, dread becomes glee, grief becomes zest, pride becomes grief. When the world rises: peace becomes pride, glee becomes zest, zest becomes grief, envy becomes peace, awe becomes dread, dread becomes glee, grief becomes envy, pride becomes awe. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "5"
+ },
+ {
+  "id": "twin-06",
+  "set": 5,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   6,
+   7,
+   4,
+   1,
+   2,
+   3
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world rises: clove becomes anise, thyme becomes anise, anise becomes dill, rue becomes thyme, basil becomes sage, dill becomes mint, mint becomes rue, sage becomes clove. When the world spins: clove becomes clove, thyme becomes anise, anise becomes thyme, rue becomes rue, basil becomes dill, dill becomes basil, mint becomes sage, sage becomes mint. The candidates are written down correctly. Candidate 1. When the world waxes: frost becomes sleet, hail becomes frost, gale becomes mist, sleet becomes thaw, haze becomes gale, calm becomes hail, mist becomes calm, thaw becomes haze. When the world leaps: frost becomes gale, hail becomes haze, gale becomes frost, sleet becomes sleet, haze becomes hail, calm becomes thaw, mist becomes mist, thaw becomes calm. Candidate 2. When the world breathes: plum becomes amber, amber becomes pearl, rust becomes plum, slate becomes teal, jade becomes ochre, pearl becomes slate, teal becomes jade, ochre becomes rust. When the world blinks: plum becomes plum, amber becomes jade, rust becomes slate, slate becomes rust, jade becomes amber, pearl becomes ochre, teal becomes teal, ochre becomes pearl. Candidate 3. When the world breathes: frost becomes hail, gale becomes thaw, thaw becomes haze, hail becomes gale, sleet becomes frost, haze becomes calm, mist becomes sleet, calm becomes mist. When the world blinks: frost becomes haze, gale becomes gale, thaw becomes sleet, hail becomes calm, sleet becomes thaw, haze becomes frost, mist becomes mist, calm becomes hail. Candidate 4. When the world snaps: plum becomes ochre, ochre becomes plum, rust becomes amber, amber becomes rust, pearl becomes pearl, teal becomes teal, slate becomes jade, jade becomes slate. When the world drifts: plum becomes pearl, ochre becomes teal, rust becomes plum, amber becomes ochre, pearl becomes slate, teal becomes jade, slate becomes amber, jade becomes rust. Candidate 5. When the world breathes: buzz becomes chime, thud becomes hum, clang becomes thud, hiss becomes clang, ring becomes buzz, chime becomes hiss, hum becomes purr, purr becomes ring. When the world blinks: buzz becomes buzz, thud becomes thud, clang becomes ring, hiss becomes purr, ring becomes clang, chime becomes hum, hum becomes chime, purr becomes hiss. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "5"
+ },
+ {
+  "id": "twin-07",
+  "set": 6,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   0,
+   3,
+   6,
+   1,
+   4,
+   7,
+   2,
+   5
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world stirs: loft becomes study, den becomes cellar, pantry becomes porch, hall becomes hall, cellar becomes porch, porch becomes pantry, study becomes loft, attic becomes attic. When the world warms: loft becomes pantry, den becomes hall, pantry becomes study, hall becomes loft, cellar becomes porch, porch becomes den, study becomes attic, attic becomes cellar. The candidates are written down correctly. Candidate 1. When the world turns: slate becomes rust, plum becomes pearl, ochre becomes plum, pearl becomes jade, rust becomes amber, jade becomes slate, amber becomes teal, teal becomes ochre. When the world strikes: slate becomes plum, plum becomes rust, ochre becomes pearl, pearl becomes ochre, rust becomes amber, jade becomes jade, amber becomes slate, teal becomes teal. Candidate 2. When the world opens: envy becomes dread, zest becomes peace, peace becomes awe, dread becomes glee, grief becomes pride, glee becomes zest, awe becomes grief, pride becomes envy. When the world folds: envy becomes dread, zest becomes awe, peace becomes peace, dread becomes pride, grief becomes grief, glee becomes glee, awe becomes zest, pride becomes envy. Candidate 3. When the world nods: sleet becomes calm, hail becomes hail, calm becomes sleet, gale becomes mist, mist becomes gale, frost becomes haze, thaw becomes thaw, haze becomes frost. When the world sways: sleet becomes mist, hail becomes sleet, calm becomes thaw, gale becomes haze, mist becomes calm, frost becomes gale, thaw becomes frost, haze becomes hail. Candidate 4. When the world sways: ochre becomes rust, plum becomes ochre, slate becomes pearl, pearl becomes plum, teal becomes jade, jade becomes amber, rust becomes teal, amber becomes slate. When the world nods: ochre becomes ochre, plum becomes slate, slate becomes jade, pearl becomes teal, teal becomes pearl, jade becomes rust, rust becomes plum, amber becomes amber. Candidate 5. When the world breathes: dill becomes basil, sage becomes thyme, rue becomes clove, basil becomes rue, mint becomes anise, clove becomes mint, anise becomes sage, thyme becomes dill. When the world blinks: dill becomes sage, sage becomes dill, rue becomes mint, basil becomes basil, mint becomes rue, clove becomes anise, anise becomes thyme, thyme becomes clove. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "1"
+ },
+ {
+  "id": "twin-08",
+  "set": 7,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   6,
+   7,
+   4,
+   1,
+   2,
+   3
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world folds: topaz becomes quartz, flint becomes beryl, garnet becomes onyx, beryl becomes flint, agate becomes beryl, onyx becomes garnet, opal becomes opal, quartz becomes topaz. When the world opens: topaz becomes agate, flint becomes garnet, garnet becomes quartz, beryl becomes onyx, agate becomes flint, onyx becomes topaz, opal becomes beryl, quartz becomes opal. The candidates are written down correctly. Candidate 1. When the world breathes: hall becomes attic, den becomes porch, pantry becomes study, porch becomes cellar, cellar becomes hall, loft becomes pantry, study becomes den, attic becomes loft. When the world blinks: hall becomes study, den becomes attic, pantry becomes pantry, porch becomes loft, cellar becomes cellar, loft becomes porch, study becomes hall, attic becomes den. Candidate 2. When the world rises: zest becomes envy, envy becomes glee, pride becomes zest, glee becomes awe, peace becomes dread, grief becomes pride, awe becomes peace, dread becomes grief. When the world spins: zest becomes peace, envy becomes dread, pride becomes awe, glee becomes glee, peace becomes zest, grief becomes grief, awe becomes pride, dread becomes envy. Candidate 3. When the world drifts: chime becomes hum, purr becomes ring, buzz becomes hiss, hiss becomes thud, hum becomes clang, clang becomes buzz, thud becomes purr, ring becomes chime. When the world snaps: chime becomes purr, purr becomes buzz, buzz becomes ring, hiss becomes chime, hum becomes thud, clang becomes clang, thud becomes hum, ring becomes hiss. Candidate 4. When the world warms: dread becomes glee, glee becomes grief, envy becomes zest, zest becomes peace, peace becomes dread, pride becomes envy, grief becomes awe, awe becomes pride. When the world stirs: dread becomes pride, glee becomes envy, envy becomes glee, zest becomes zest, peace becomes awe, pride becomes dread, grief becomes grief, awe becomes peace. Candidate 5. When the world leaps: Hal becomes Ada, Gus becomes Eli, Bo becomes Fay, Cy becomes Cy, Fay becomes Bo, Ada becomes Hal, Dee becomes Dee, Eli becomes Gus. When the world waxes: Hal becomes Gus, Gus becomes Fay, Bo becomes Cy, Cy becomes Hal, Fay becomes Dee, Ada becomes Eli, Dee becomes Ada, Eli becomes Bo. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "4"
+ },
+ {
+  "id": "twin-09",
+  "set": 8,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   1,
+   7,
+   6,
+   0,
+   5,
+   3,
+   2,
+   4
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world spins: envy becomes peace, zest becomes awe, pride becomes envy, glee becomes dread, grief becomes pride, dread becomes glee, peace becomes zest, awe becomes grief. When the world rises: envy becomes peace, zest becomes envy, pride becomes awe, glee becomes zest, grief becomes glee, dread becomes pride, peace becomes zest, awe becomes grief. The candidates are written down correctly. Candidate 1. When the world leaps: rust becomes plum, ochre becomes pearl, jade becomes amber, pearl becomes ochre, teal becomes slate, slate becomes rust, amber becomes teal, plum becomes jade. When the world waxes: rust becomes ochre, ochre becomes teal, jade becomes amber, pearl becomes plum, teal becomes jade, slate becomes rust, amber becomes pearl, plum becomes slate. Candidate 2. When the world blinks: slate becomes ochre, jade becomes jade, amber becomes rust, plum becomes slate, pearl becomes teal, ochre becomes pearl, rust becomes amber, teal becomes plum. When the world breathes: slate becomes rust, jade becomes pearl, amber becomes ochre, plum becomes slate, pearl becomes teal, ochre becomes plum, rust becomes jade, teal becomes amber. Candidate 3. When the world nods: calm becomes sleet, thaw becomes thaw, mist becomes frost, frost becomes mist, gale becomes hail, haze becomes gale, sleet becomes haze, hail becomes calm. When the world sways: calm becomes sleet, thaw becomes calm, mist becomes hail, frost becomes thaw, gale becomes frost, haze becomes gale, sleet becomes mist, hail becomes haze. Candidate 4. When the world drifts: agate becomes flint, quartz becomes beryl, beryl becomes agate, topaz becomes garnet, garnet becomes opal, onyx becomes quartz, opal becomes onyx, flint becomes topaz. When the world snaps: agate becomes flint, quartz becomes quartz, beryl becomes opal, topaz becomes agate, garnet becomes topaz, onyx becomes garnet, opal becomes onyx, flint becomes beryl. Candidate 5. When the world drifts: study becomes cellar, attic becomes porch, cellar becomes loft, pantry becomes study, loft becomes attic, hall becomes den, den becomes pantry, porch becomes hall. When the world snaps: study becomes pantry, attic becomes cellar, cellar becomes loft, pantry becomes hall, loft becomes attic, hall becomes den, den becomes porch, porch becomes study. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "1"
+ },
+ {
+  "id": "twin-10",
+  "set": 9,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   1,
+   2,
+   7,
+   0,
+   5,
+   6,
+   3,
+   4
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world snaps: basil becomes rue, dill becomes anise, clove becomes thyme, sage becomes dill, rue becomes sage, mint becomes clove, thyme becomes basil, anise becomes mint. When the world drifts: basil becomes mint, dill becomes anise, clove becomes thyme, sage becomes clove, rue becomes clove, mint becomes sage, thyme becomes basil, anise becomes rue. The candidates are written down correctly. Candidate 1. When the world waxes: Hal becomes Gus, Cy becomes Hal, Ada becomes Eli, Dee becomes Cy, Gus becomes Ada, Bo becomes Dee, Eli becomes Fay, Fay becomes Bo. When the world leaps: Hal becomes Eli, Cy becomes Hal, Ada becomes Fay, Dee becomes Cy, Gus becomes Dee, Bo becomes Ada, Eli becomes Bo, Fay becomes Gus. Candidate 2. When the world breathes: ochre becomes slate, jade becomes teal, pearl becomes ochre, plum becomes pearl, slate becomes rust, amber becomes jade, rust becomes amber, teal becomes plum. When the world blinks: ochre becomes slate, jade becomes teal, pearl becomes plum, plum becomes amber, slate becomes rust, amber becomes ochre, rust becomes pearl, teal becomes jade. Candidate 3. When the world folds: agate becomes agate, opal becomes garnet, garnet becomes topaz, topaz becomes quartz, quartz becomes beryl, onyx becomes flint, flint becomes opal, beryl becomes onyx. When the world opens: agate becomes topaz, opal becomes beryl, garnet becomes onyx, topaz becomes quartz, quartz becomes garnet, onyx becomes flint, flint becomes opal, beryl becomes agate. Candidate 4. When the world rises: topaz becomes agate, beryl becomes topaz, agate becomes garnet, opal becomes beryl, flint becomes opal, onyx becomes flint, garnet becomes quartz, quartz becomes onyx. When the world spins: topaz becomes agate, beryl becomes onyx, agate becomes garnet, opal becomes quartz, flint becomes opal, onyx becomes flint, garnet becomes beryl, quartz becomes topaz. Candidate 5. When the world breathes: opal becomes quartz, onyx becomes garnet, quartz becomes topaz, garnet becomes opal, beryl becomes flint, topaz becomes beryl, agate becomes onyx, flint becomes agate. When the world blinks: opal becomes agate, onyx becomes garnet, quartz becomes onyx, garnet becomes opal, beryl becomes flint, topaz becomes beryl, agate becomes topaz, flint becomes quartz. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "2"
+ },
+ {
+  "id": "twin-11",
+  "set": 10,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   0,
+   6,
+   5,
+   7,
+   4,
+   2,
+   1,
+   3
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world spins: den becomes den, hall becomes pantry, study becomes attic, loft becomes porch, attic becomes study, pantry becomes hall, cellar becomes cellar, porch becomes loft. When the world rises: den becomes attic, hall becomes den, study becomes hall, loft becomes study, attic becomes loft, pantry becomes cellar, cellar becomes porch, porch becomes study. The candidates are written down correctly. Candidate 1. When the world opens: agate becomes onyx, quartz becomes topaz, flint becomes garnet, opal becomes agate, garnet becomes quartz, onyx becomes beryl, topaz becomes opal, beryl becomes flint. When the world folds: agate becomes quartz, quartz becomes agate, flint becomes flint, opal becomes opal, garnet becomes onyx, onyx becomes garnet, topaz becomes beryl, beryl becomes topaz. Candidate 2. When the world blinks: hum becomes chime, clang becomes clang, purr becomes buzz, hiss becomes ring, buzz becomes thud, ring becomes hum, chime becomes hiss, thud becomes purr. When the world breathes: hum becomes hiss, clang becomes hum, purr becomes chime, hiss becomes thud, buzz becomes clang, ring becomes buzz, chime becomes ring, thud becomes purr. Candidate 3. When the world waxes: grief becomes dread, awe becomes grief, envy becomes pride, peace becomes zest, dread becomes envy, glee becomes awe, pride becomes peace, zest becomes glee. When the world leaps: grief becomes pride, awe becomes peace, envy becomes envy, peace becomes awe, dread becomes zest, glee becomes glee, pride becomes grief, zest becomes dread. Candidate 4. When the world nods: chime becomes clang, buzz becomes hiss, purr becomes purr, hum becomes hum, clang becomes chime, hiss becomes buzz, thud becomes ring, ring becomes thud. When the world sways: chime becomes purr, buzz becomes thud, purr becomes buzz, hum becomes ring, clang becomes hum, hiss becomes chime, thud becomes clang, ring becomes hiss. Candidate 5. When the world drifts: plum becomes slate, rust becomes pearl, teal becomes ochre, jade becomes rust, amber becomes plum, ochre becomes jade, slate becomes teal, pearl becomes amber. When the world snaps: plum becomes jade, rust becomes rust, teal becomes slate, jade becomes plum, amber becomes teal, ochre becomes pearl, slate becomes ochre, pearl becomes amber. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "3"
+ },
+ {
+  "id": "twin-12",
+  "set": 11,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   3,
+   4,
+   6,
+   1,
+   7,
+   0,
+   2,
+   5
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world stirs: frost becomes hail, calm becomes mist, mist becomes thaw, haze becomes calm, thaw becomes gale, sleet becomes haze, gale becomes sleet, hail becomes frost. When the world warms: frost becomes mist, calm becomes thaw, mist becomes haze, haze becomes hail, thaw becomes frost, sleet becomes calm, gale becomes haze, hail becomes sleet. The candidates are written down correctly. Candidate 1. When the world snaps: envy becomes grief, pride becomes awe, awe becomes pride, glee becomes envy, peace becomes dread, grief becomes peace, dread becomes zest, zest becomes glee. When the world drifts: envy becomes peace, pride becomes envy, awe becomes dread, glee becomes grief, peace becomes zest, grief becomes pride, dread becomes glee, zest becomes awe. Candidate 2. When the world breathes: flint becomes onyx, beryl becomes garnet, topaz becomes flint, onyx becomes quartz, opal becomes topaz, agate becomes opal, quartz becomes beryl, garnet becomes agate. When the world blinks: flint becomes garnet, beryl becomes opal, topaz becomes quartz, onyx becomes topaz, opal becomes onyx, agate becomes beryl, quartz becomes agate, garnet becomes flint. Candidate 3. When the world breathes: teal becomes rust, ochre becomes amber, pearl becomes ochre, amber becomes slate, slate becomes plum, plum becomes teal, jade becomes pearl, rust becomes jade. When the world blinks: teal becomes ochre, ochre becomes teal, pearl becomes slate, amber becomes pearl, slate becomes rust, plum becomes jade, jade becomes amber, rust becomes plum. Candidate 4. When the world opens: Cy becomes Bo, Dee becomes Fay, Ada becomes Dee, Gus becomes Ada, Bo becomes Gus, Eli becomes Hal, Hal becomes Cy, Fay becomes Eli. When the world folds: Cy becomes Dee, Dee becomes Cy, Ada becomes Eli, Gus becomes Fay, Bo becomes Hal, Eli becomes Bo, Hal becomes Gus, Fay becomes Ada. Candidate 5. When the world sways: amber becomes teal, plum becomes pearl, pearl becomes ochre, jade becomes amber, slate becomes plum, ochre becomes jade, teal becomes rust, rust becomes slate. When the world nods: amber becomes ochre, plum becomes rust, pearl becomes amber, jade becomes slate, slate becomes jade, ochre becomes teal, teal becomes plum, rust becomes pearl. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "5"
+ },
+ {
+  "id": "twin-13",
+  "set": 12,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   1,
+   4,
+   7,
+   2,
+   5,
+   0,
+   3,
+   6
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world warms: gale becomes sleet, frost becomes mist, thaw becomes hail, mist becomes gale, haze becomes thaw, sleet becomes haze, calm becomes frost, hail becomes calm. When the world stirs: gale becomes mist, frost becomes mist, thaw becomes gale, mist becomes hail, haze becomes calm, sleet becomes haze, calm becomes frost, hail becomes thaw. The candidates are written down correctly. Candidate 1. When the world waxes: plum becomes slate, rust becomes jade, slate becomes rust, teal becomes plum, ochre becomes pearl, pearl becomes teal, amber becomes ochre, jade becomes amber. When the world leaps: plum becomes jade, rust becomes slate, slate becomes pearl, teal becomes plum, ochre becomes rust, pearl becomes ochre, amber becomes teal, jade becomes amber. Candidate 2. When the world drifts: thyme becomes basil, rue becomes anise, clove becomes rue, dill becomes sage, sage becomes thyme, mint becomes dill, anise becomes mint, basil becomes clove. When the world snaps: thyme becomes basil, rue becomes clove, clove becomes sage, dill becomes rue, sage becomes dill, mint becomes thyme, anise becomes mint, basil becomes anise. Candidate 3. When the world spins: agate becomes opal, opal becomes flint, garnet becomes quartz, flint becomes onyx, quartz becomes topaz, onyx becomes agate, topaz becomes beryl, beryl becomes garnet. When the world rises: agate becomes beryl, opal becomes agate, garnet becomes onyx, flint becomes quartz, quartz becomes topaz, onyx becomes flint, topaz becomes opal, beryl becomes garnet. Candidate 4. When the world waxes: peace becomes grief, awe becomes dread, pride becomes awe, zest becomes envy, dread becomes peace, glee becomes zest, grief becomes glee, envy becomes pride. When the world leaps: peace becomes pride, awe becomes dread, pride becomes envy, zest becomes awe, dread becomes glee, glee becomes zest, grief becomes peace, envy becomes grief. Candidate 5. When the world drifts: study becomes porch, pantry becomes loft, porch becomes attic, loft becomes den, cellar becomes study, attic becomes pantry, hall becomes cellar, den becomes hall. When the world snaps: study becomes cellar, pantry becomes study, porch becomes attic, loft becomes pantry, cellar becomes loft, attic becomes den, hall becomes hall, den becomes porch. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "4"
+ },
+ {
+  "id": "twin-14",
+  "set": 13,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   1,
+   6,
+   0,
+   7,
+   5,
+   2,
+   4,
+   3
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world folds: haze becomes thaw, mist becomes haze, gale becomes hail, frost becomes calm, calm becomes mist, hail becomes gale, thaw becomes haze, sleet becomes frost. When the world opens: haze becomes calm, mist becomes haze, gale becomes mist, frost becomes thaw, calm becomes hail, hail becomes sleet, thaw becomes gale, sleet becomes frost. The candidates are written down correctly. Candidate 1. When the world snaps: Eli becomes Gus, Ada becomes Dee, Cy becomes Bo, Fay becomes Eli, Bo becomes Cy, Dee becomes Fay, Gus becomes Hal, Hal becomes Ada. When the world drifts: Eli becomes Bo, Ada becomes Cy, Cy becomes Gus, Fay becomes Ada, Bo becomes Dee, Dee becomes Fay, Gus becomes Hal, Hal becomes Eli. Candidate 2. When the world breathes: thud becomes ring, purr becomes hiss, ring becomes clang, hiss becomes thud, buzz becomes purr, chime becomes buzz, clang becomes hum, hum becomes chime. When the world blinks: thud becomes ring, purr becomes chime, ring becomes purr, hiss becomes buzz, buzz becomes clang, chime becomes hum, clang becomes thud, hum becomes hiss. Candidate 3. When the world warms: beryl becomes garnet, quartz becomes topaz, agate becomes quartz, topaz becomes beryl, garnet becomes opal, flint becomes onyx, opal becomes flint, onyx becomes agate. When the world stirs: beryl becomes onyx, quartz becomes flint, agate becomes quartz, topaz becomes agate, garnet becomes opal, flint becomes garnet, opal becomes topaz, onyx becomes beryl. Candidate 4. When the world rises: amber becomes teal, pearl becomes amber, slate becomes plum, rust becomes ochre, ochre becomes jade, plum becomes pearl, jade becomes slate, teal becomes rust. When the world spins: amber becomes teal, pearl becomes ochre, slate becomes rust, rust becomes amber, ochre becomes pearl, plum becomes jade, jade becomes plum, teal becomes slate. Candidate 5. When the world waxes: hum becomes hiss, buzz becomes purr, ring becomes chime, purr becomes hum, thud becomes buzz, chime becomes thud, hiss becomes clang, clang becomes ring. When the world leaps: hum becomes hiss, buzz becomes chime, ring becomes purr, purr becomes ring, thud becomes clang, chime becomes thud, hiss becomes buzz, clang becomes hum. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "3"
+ },
+ {
+  "id": "twin-15",
+  "set": 14,
+  "family": "twin",
+  "ground": "native",
+  "world": [
+   0,
+   3,
+   6,
+   1,
+   4,
+   7,
+   2,
+   5
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world nods: hall becomes study, loft becomes den, cellar becomes pantry, pantry becomes cellar, den becomes loft, attic becomes attic, study becomes hall, porch becomes attic. When the world sways: hall becomes attic, loft becomes cellar, cellar becomes den, pantry becomes hall, den becomes porch, attic becomes loft, study becomes pantry, porch becomes study. The candidates are written down correctly. Candidate 1. When the world leaps: plum becomes slate, teal becomes ochre, slate becomes plum, pearl becomes jade, rust becomes rust, ochre becomes teal, jade becomes pearl, amber becomes amber. When the world waxes: plum becomes pearl, teal becomes slate, slate becomes ochre, pearl becomes amber, rust becomes jade, ochre becomes rust, jade becomes plum, amber becomes teal. Candidate 2. When the world strikes: slate becomes rust, amber becomes teal, plum becomes plum, rust becomes slate, teal becomes amber, jade becomes jade, pearl becomes ochre, ochre becomes pearl. When the world turns: slate becomes jade, amber becomes pearl, plum becomes teal, rust becomes plum, teal becomes slate, jade becomes ochre, pearl becomes rust, ochre becomes amber. Candidate 3. When the world turns: basil becomes mint, anise becomes sage, dill becomes rue, sage becomes clove, clove becomes basil, rue becomes anise, thyme becomes dill, mint becomes thyme. When the world strikes: basil becomes rue, anise becomes dill, dill becomes anise, sage becomes sage, clove becomes mint, rue becomes basil, thyme becomes thyme, mint becomes clove. Candidate 4. When the world drifts: buzz becomes hiss, hum becomes chime, ring becomes buzz, thud becomes clang, chime becomes thud, purr becomes ring, hiss becomes hum, clang becomes purr. When the world snaps: buzz becomes buzz, hum becomes purr, ring becomes chime, thud becomes thud, chime becomes hiss, purr becomes hum, hiss becomes clang, clang becomes ring. Candidate 5. When the world turns: gale becomes haze, sleet becomes mist, thaw becomes sleet, calm becomes frost, haze becomes calm, frost becomes thaw, hail becomes gale, mist becomes hail. When the world strikes: gale becomes gale, sleet becomes hail, thaw becomes thaw, calm becomes mist, haze becomes frost, frost becomes haze, hail becomes sleet, mist becomes calm. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "3"
+ },
+ {
+  "id": "twin-16",
+  "set": 15,
+  "family": "twin",
+  "ground": "foreign",
+  "world": [
+   1,
+   2,
+   7,
+   0,
+   5,
+   6,
+   3,
+   4
+  ],
+  "question": "Two worlds have the same structure if the states of one can be renamed into the states of the other, and the moves of one into the moves of the other, so that every change matches. Which move corresponds to which is not told. In a true table every state is reached exactly once by each move. First world; exactly one of its changes has been written down wrongly. When the world drifts: haze becomes frost, gale becomes thaw, hail becomes sleet, calm becomes mist, sleet becomes haze, mist becomes gale, frost becomes calm, thaw becomes hail. When the world snaps: haze becomes frost, gale becomes thaw, hail becomes gale, calm becomes sleet, sleet becomes haze, mist becomes gale, frost becomes hail, thaw becomes calm. The candidates are written down correctly. Candidate 1. When the world stirs: quartz becomes flint, onyx becomes opal, topaz becomes quartz, garnet becomes agate, flint becomes garnet, opal becomes topaz, agate becomes beryl, beryl becomes onyx. When the world warms: quartz becomes flint, onyx becomes opal, topaz becomes beryl, garnet becomes topaz, flint becomes garnet, opal becomes agate, agate becomes quartz, beryl becomes onyx. Candidate 2. When the world stirs: chime becomes hiss, hiss becomes clang, buzz becomes ring, hum becomes chime, clang becomes purr, purr becomes buzz, thud becomes hum, ring becomes thud. When the world warms: chime becomes ring, hiss becomes clang, buzz becomes hiss, hum becomes buzz, clang becomes purr, purr becomes chime, thud becomes hum, ring becomes thud. Candidate 3. When the world nods: plum becomes ochre, slate becomes jade, ochre becomes rust, pearl becomes slate, jade becomes amber, rust becomes teal, teal becomes pearl, amber becomes plum. When the world sways: plum becomes slate, slate becomes rust, ochre becomes jade, pearl becomes ochre, jade becomes amber, rust becomes teal, teal becomes pearl, amber becomes plum. Candidate 4. When the world breathes: hum becomes purr, ring becomes chime, thud becomes buzz, chime becomes thud, purr becomes hiss, clang becomes ring, buzz becomes hum, hiss becomes clang. When the world blinks: hum becomes purr, ring becomes chime, thud becomes clang, chime becomes thud, purr becomes hiss, clang becomes hum, buzz becomes ring, hiss becomes buzz. Candidate 5. When the world opens: glee becomes zest, grief becomes awe, awe becomes glee, dread becomes envy, peace becomes grief, pride becomes dread, envy becomes peace, zest becomes pride. When the world folds: glee becomes peace, grief becomes awe, awe becomes glee, dread becomes envy, peace becomes pride, pride becomes dread, envy becomes zest, zest becomes grief. More than one correction of the first table may be possible. How many of these candidates could have the same structure as the true first world?",
+  "key": "5"
+ },
+ {
+  "id": "transfer-01",
+  "set": 0,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   6,
+   7,
+   4,
+   1,
+   2,
+   3
+  ],
+  "question": "First world, known completely. When the world rises: opal becomes quartz, onyx becomes opal, topaz becomes flint, quartz becomes topaz, flint becomes garnet, agate becomes beryl, garnet becomes agate, beryl becomes onyx. When the world spins: opal becomes garnet, onyx becomes onyx, topaz becomes beryl, quartz becomes agate, flint becomes flint, agate becomes quartz, garnet becomes opal, beryl becomes topaz. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"breathes\" there does what \"rises\" does here, \"blinks\" what \"spins\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world blinks, Cy becomes Eli; when the world blinks, Hal becomes Bo; when the world breathes, Ada becomes Cy; when the world blinks, Ada becomes Dee; when the world blinks, Fay becomes Eli; when the world breathes, Dee becomes Gus; when the world breathes, Hal becomes Fay; when the world blinks, Bo becomes Hal. Now the second world is in the state Dee. Then it breathes, then breathes, then breathes, then blinks, then blinks. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 2"
+ },
+ {
+  "id": "transfer-02",
+  "set": 1,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   0,
+   5,
+   3,
+   2,
+   4,
+   1,
+   7,
+   6
+  ],
+  "question": "First world, known completely. When the world turns: purr becomes hiss, chime becomes hum, thud becomes clang, ring becomes buzz, buzz becomes purr, clang becomes chime, hiss becomes thud, hum becomes ring. When the world strikes: purr becomes hiss, chime becomes hum, thud becomes thud, ring becomes ring, buzz becomes clang, clang becomes buzz, hiss becomes purr, hum becomes chime. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"waxes\" there does what \"turns\" does here, \"leaps\" what \"strikes\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world waxes, hall becomes den; when the world waxes, loft becomes pantry; when the world waxes, den becomes cellar; when the world waxes, cellar becomes porch; when the world waxes, porch becomes study; when the world leaps, hall becomes pantry; when the world leaps, porch becomes study; when the world waxes, study becomes attic. Now the second world is in the state attic. Then it leaps, then waxes, then leaps, then waxes, then leaps. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "study"
+ },
+ {
+  "id": "transfer-03",
+  "set": 2,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   1,
+   2,
+   4,
+   7,
+   5,
+   6,
+   0,
+   3
+  ],
+  "question": "First world, known completely. When the world opens: flint becomes onyx, opal becomes beryl, topaz becomes agate, onyx becomes opal, beryl becomes quartz, quartz becomes garnet, agate becomes flint, garnet becomes topaz. When the world folds: flint becomes onyx, opal becomes topaz, topaz becomes opal, onyx becomes beryl, beryl becomes quartz, quartz becomes garnet, agate becomes flint, garnet becomes agate. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"warms\" there does what \"opens\" does here, \"stirs\" what \"folds\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world warms, envy becomes dread; when the world stirs, envy becomes pride; when the world warms, zest becomes dread; when the world warms, awe becomes zest; when the world stirs, zest becomes dread; when the world warms, glee becomes awe; when the world warms, peace becomes envy; when the world stirs, peace becomes glee. Now the second world is in the state zest. Then it warms, then stirs, then stirs, then stirs, then stirs. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "awe"
+ },
+ {
+  "id": "transfer-04",
+  "set": 3,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   0,
+   6,
+   5,
+   7,
+   4,
+   2,
+   1,
+   3
+  ],
+  "question": "First world, known completely. When the world drifts: Hal becomes Dee, Bo becomes Hal, Gus becomes Cy, Dee becomes Eli, Ada becomes Fay, Cy becomes Ada, Fay becomes Bo, Eli becomes Gus. When the world snaps: Hal becomes Hal, Bo becomes Gus, Gus becomes Bo, Dee becomes Fay, Ada becomes Eli, Cy becomes Cy, Fay becomes Dee, Eli becomes Ada. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"warms\" there does what \"drifts\" does here, \"stirs\" what \"snaps\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world stirs, flint becomes quartz; when the world stirs, garnet becomes beryl; when the world stirs, agate becomes topaz; when the world warms, topaz becomes beryl; when the world stirs, opal becomes opal; when the world warms, beryl becomes agate; when the world stirs, topaz becomes agate; when the world warms, quartz becomes opal. Now the second world is in the state quartz. Then it stirs, then warms, then stirs, then stirs, then warms. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 3"
+ },
+ {
+  "id": "transfer-05",
+  "set": 4,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   1,
+   2,
+   7,
+   0,
+   5,
+   6,
+   3,
+   4
+  ],
+  "question": "First world, known completely. When the world waxes: Gus becomes Cy, Bo becomes Dee, Cy becomes Bo, Ada becomes Hal, Fay becomes Gus, Eli becomes Ada, Dee becomes Eli, Hal becomes Fay. When the world leaps: Gus becomes Ada, Bo becomes Dee, Cy becomes Bo, Ada becomes Hal, Fay becomes Eli, Eli becomes Cy, Dee becomes Gus, Hal becomes Fay. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"turns\" there does what \"waxes\" does here, \"strikes\" what \"leaps\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world strikes, opal becomes flint; when the world turns, agate becomes opal; when the world turns, topaz becomes agate; when the world strikes, flint becomes quartz; when the world strikes, topaz becomes onyx; when the world strikes, beryl becomes agate; when the world strikes, quartz becomes beryl; when the world turns, beryl becomes onyx. Now the second world is in the state flint. Then it strikes, then strikes, then strikes, then strikes, then strikes. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 2"
+ },
+ {
+  "id": "transfer-06",
+  "set": 5,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   2,
+   0,
+   7,
+   1,
+   6,
+   4,
+   3,
+   5
+  ],
+  "question": "First world, known completely. When the world breathes: thaw becomes mist, calm becomes hail, hail becomes frost, sleet becomes calm, frost becomes thaw, mist becomes gale, gale becomes haze, haze becomes sleet. When the world blinks: thaw becomes hail, calm becomes frost, hail becomes calm, sleet becomes gale, frost becomes sleet, mist becomes haze, gale becomes mist, haze becomes thaw. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"sways\" there does what \"breathes\" does here, \"nods\" what \"blinks\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world nods, plum becomes jade; when the world sways, plum becomes ochre; when the world nods, amber becomes teal; when the world sways, ochre becomes jade; when the world nods, teal becomes rust; when the world sways, teal becomes pearl; when the world sways, amber becomes slate; when the world sways, slate becomes teal. Now the second world is in the state rust. Then it sways, then sways, then sways, then sways, then nods. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "slate"
+ },
+ {
+  "id": "transfer-07",
+  "set": 6,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   0,
+   6,
+   7,
+   1,
+   4,
+   2,
+   3,
+   5
+  ],
+  "question": "First world, known completely. When the world waxes: awe becomes zest, envy becomes grief, grief becomes awe, pride becomes glee, zest becomes dread, peace becomes pride, dread becomes peace, glee becomes envy. When the world leaps: awe becomes glee, envy becomes envy, grief becomes pride, pride becomes zest, zest becomes grief, peace becomes awe, dread becomes dread, glee becomes peace. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"opens\" there does what \"waxes\" does here, \"folds\" what \"leaps\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world folds, Cy becomes Bo; when the world folds, Dee becomes Dee; when the world opens, Ada becomes Dee; when the world folds, Eli becomes Fay; when the world opens, Cy becomes Eli; when the world folds, Bo becomes Ada; when the world folds, Hal becomes Hal; when the world opens, Eli becomes Ada. Now the second world is in the state Bo. Then it opens, then opens, then opens, then opens, then folds. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 2"
+ },
+ {
+  "id": "transfer-08",
+  "set": 7,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   1,
+   7,
+   6,
+   0,
+   5,
+   3,
+   2,
+   4
+  ],
+  "question": "First world, known completely. When the world sways: hiss becomes hum, purr becomes thud, chime becomes purr, hum becomes clang, thud becomes hiss, buzz becomes chime, clang becomes ring, ring becomes buzz. When the world nods: hiss becomes hum, purr becomes clang, chime becomes ring, hum becomes thud, thud becomes buzz, buzz becomes chime, clang becomes purr, ring becomes hiss. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"waxes\" there does what \"sways\" does here, \"leaps\" what \"nods\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world waxes, Dee becomes Ada; when the world waxes, Hal becomes Hal; when the world leaps, Bo becomes Ada; when the world leaps, Dee becomes Eli; when the world leaps, Gus becomes Fay; when the world waxes, Fay becomes Dee; when the world leaps, Ada becomes Eli; when the world waxes, Bo becomes Eli. Now the second world is in the state Hal. Then it waxes, then waxes, then waxes, then waxes, then waxes. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "NONE"
+ },
+ {
+  "id": "transfer-09",
+  "set": 8,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   7,
+   6,
+   4,
+   1,
+   3,
+   2
+  ],
+  "question": "First world, known completely. When the world waxes: rue becomes thyme, anise becomes mint, basil becomes dill, mint becomes sage, sage becomes basil, thyme becomes clove, clove becomes anise, dill becomes rue. When the world leaps: rue becomes mint, anise becomes anise, basil becomes thyme, mint becomes rue, sage becomes clove, thyme becomes basil, clove becomes sage, dill becomes dill. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"turns\" there does what \"waxes\" does here, \"strikes\" what \"leaps\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world strikes, Cy becomes Ada; when the world strikes, Ada becomes Cy; when the world turns, Gus becomes Fay; when the world strikes, Gus becomes Ada; when the world turns, Bo becomes Hal; when the world strikes, Bo becomes Bo; when the world strikes, Dee becomes Fay; when the world turns, Dee becomes Eli. Now the second world is in the state Cy. Then it strikes, then strikes, then turns, then turns, then turns. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 2"
+ },
+ {
+  "id": "transfer-10",
+  "set": 9,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   1,
+   7,
+   6,
+   0,
+   5,
+   3,
+   2,
+   4
+  ],
+  "question": "First world, known completely. When the world breathes: quartz becomes topaz, flint becomes beryl, garnet becomes agate, onyx becomes flint, topaz becomes onyx, opal becomes garnet, beryl becomes opal, agate becomes quartz. When the world blinks: quartz becomes opal, flint becomes agate, garnet becomes beryl, onyx becomes quartz, topaz becomes onyx, opal becomes garnet, beryl becomes topaz, agate becomes flint. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"sways\" there does what \"breathes\" does here, \"nods\" what \"blinks\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world sways, slate becomes jade; when the world nods, jade becomes plum; when the world sways, pearl becomes teal; when the world sways, ochre becomes rust; when the world nods, rust becomes jade; when the world nods, ochre becomes teal; when the world sways, teal becomes slate; when the world sways, plum becomes ochre. Now the second world is in the state ochre. Then it nods, then nods, then sways, then sways, then sways. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 2"
+ },
+ {
+  "id": "transfer-11",
+  "set": 10,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   3,
+   4,
+   6,
+   1,
+   7,
+   0,
+   2,
+   5
+  ],
+  "question": "First world, known completely. When the world rises: loft becomes attic, attic becomes den, cellar becomes porch, study becomes pantry, den becomes cellar, hall becomes loft, pantry becomes hall, porch becomes study. When the world spins: loft becomes porch, attic becomes hall, cellar becomes pantry, study becomes cellar, den becomes study, hall becomes den, pantry becomes attic, porch becomes loft. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"opens\" there does what \"rises\" does here, \"folds\" what \"spins\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world folds, onyx becomes topaz; when the world folds, topaz becomes opal; when the world folds, opal becomes beryl; when the world opens, flint becomes beryl; when the world opens, agate becomes onyx; when the world folds, agate becomes garnet; when the world folds, quartz becomes agate; when the world opens, garnet becomes opal. Now the second world is in the state agate. Then it opens, then folds, then folds, then opens, then opens. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 2"
+ },
+ {
+  "id": "transfer-12",
+  "set": 11,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   1,
+   7,
+   6,
+   0,
+   5,
+   3,
+   2,
+   4
+  ],
+  "question": "First world, known completely. When the world sways: thyme becomes dill, dill becomes rue, clove becomes mint, mint becomes anise, rue becomes sage, basil becomes clove, anise becomes thyme, sage becomes basil. When the world nods: thyme becomes dill, dill becomes anise, clove becomes sage, mint becomes rue, rue becomes mint, basil becomes clove, anise becomes basil, sage becomes thyme. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"waxes\" there does what \"sways\" does here, \"leaps\" what \"nods\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world waxes, opal becomes garnet; when the world leaps, opal becomes garnet; when the world leaps, quartz becomes beryl; when the world waxes, topaz becomes onyx; when the world leaps, beryl becomes opal; when the world leaps, onyx becomes flint; when the world waxes, beryl becomes flint; when the world leaps, agate becomes topaz. Now the second world is in the state quartz. Then it waxes, then leaps, then leaps, then waxes, then waxes. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 2"
+ },
+ {
+  "id": "transfer-13",
+  "set": 12,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   1,
+   7,
+   0,
+   2,
+   5,
+   3,
+   4,
+   6
+  ],
+  "question": "First world, known completely. When the world breathes: pride becomes grief, peace becomes envy, awe becomes pride, dread becomes peace, grief becomes zest, zest becomes glee, envy becomes awe, glee becomes dread. When the world blinks: pride becomes awe, peace becomes envy, awe becomes peace, dread becomes glee, grief becomes zest, zest becomes pride, envy becomes dread, glee becomes grief. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"rises\" there does what \"breathes\" does here, \"spins\" what \"blinks\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world spins, basil becomes dill; when the world rises, anise becomes basil; when the world spins, thyme becomes sage; when the world rises, thyme becomes sage; when the world spins, mint becomes rue; when the world rises, basil becomes anise; when the world spins, clove becomes mint; when the world rises, dill becomes anise. Now the second world is in the state clove. Then it spins, then spins, then rises, then spins, then spins. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "NONE"
+ },
+ {
+  "id": "transfer-14",
+  "set": 13,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   0,
+   5,
+   3,
+   2,
+   4,
+   1,
+   7,
+   6
+  ],
+  "question": "First world, known completely. When the world sways: awe becomes envy, peace becomes zest, zest becomes grief, envy becomes dread, pride becomes glee, glee becomes peace, dread becomes pride, grief becomes awe. When the world nods: awe becomes envy, peace becomes glee, zest becomes zest, envy becomes awe, pride becomes grief, glee becomes peace, dread becomes dread, grief becomes pride. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"opens\" there does what \"sways\" does here, \"folds\" what \"nods\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world folds, mint becomes clove; when the world opens, sage becomes mint; when the world folds, rue becomes dill; when the world opens, basil becomes rue; when the world opens, thyme becomes clove; when the world folds, dill becomes anise; when the world opens, mint becomes basil; when the world folds, sage becomes sage. Now the second world is in the state clove. Then it opens, then folds, then opens, then opens, then folds. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "clove"
+ },
+ {
+  "id": "transfer-15",
+  "set": 14,
+  "family": "transfer",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   6,
+   7,
+   4,
+   1,
+   2,
+   3
+  ],
+  "question": "First world, known completely. When the world warms: thud becomes ring, buzz becomes hum, hum becomes purr, hiss becomes clang, ring becomes hiss, purr becomes chime, chime becomes thud, clang becomes buzz. When the world stirs: thud becomes buzz, buzz becomes thud, hum becomes hum, hiss becomes purr, ring becomes ring, purr becomes hiss, chime becomes clang, clang becomes chime. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"opens\" there does what \"warms\" does here, \"folds\" what \"stirs\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world folds, Cy becomes Cy; when the world opens, Gus becomes Bo; when the world folds, Dee becomes Bo; when the world folds, Eli becomes Eli; when the world folds, Hal becomes Eli; when the world opens, Fay becomes Dee; when the world folds, Fay becomes Gus; when the world opens, Eli becomes Ada. Now the second world is in the state Dee. Then it folds, then opens, then folds, then opens, then folds. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "OPEN 3"
+ },
+ {
+  "id": "transfer-16",
+  "set": 15,
+  "family": "transfer",
+  "ground": "native",
+  "world": [
+   0,
+   6,
+   5,
+   7,
+   4,
+   2,
+   1,
+   3
+  ],
+  "question": "First world, known completely. When the world waxes: mint becomes dill, rue becomes clove, sage becomes thyme, clove becomes mint, dill becomes anise, thyme becomes rue, anise becomes basil, basil becomes sage. When the world leaps: mint becomes mint, rue becomes dill, sage becomes sage, clove becomes basil, dill becomes rue, thyme becomes anise, anise becomes thyme, basil becomes clove. A second world has exactly the same structure: its states are the eight states of the first world under other names, and \"sways\" there does what \"waxes\" does here, \"nods\" what \"leaps\" does. Nobody has told you which state corresponds to which. Reports from the second world, of which at most one is false: when the world nods, sleet becomes hail; when the world sways, mist becomes thaw; when the world sways, thaw becomes calm; when the world nods, calm becomes frost; when the world sways, sleet becomes frost; when the world sways, gale becomes haze; when the world sways, calm becomes hail; when the world nods, haze becomes thaw. Now the second world is in the state gale. Then it nods, then nods, then nods, then sways, then sways. In which state is it at the end? If the reports fix it, answer with the name of the state. If several states are possible, answer \"OPEN n\", where n is their number. If no second world fits the reports, answer NONE.",
+  "key": "calm"
+ },
+ {
+  "id": "change-01",
+  "set": 0,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   2,
+   4,
+   1,
+   7,
+   6,
+   0,
+   5,
+   3
+  ],
+  "question": "A world has eight states. Each state shows one light: topaz red, onyx green, agate green, garnet red, opal green, flint green, beryl red, quartz green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: beryl to onyx, opal to beryl, flint to garnet, onyx to quartz, garnet to opal, topaz to agate, agate to flint, quartz to topaz. Law 2: quartz to topaz, agate to garnet, onyx to agate, topaz to onyx, garnet to opal, beryl to quartz, flint to beryl, opal to flint. Law 3: onyx to agate, flint to beryl, opal to onyx, quartz to garnet, agate to topaz, topaz to flint, beryl to opal, garnet to quartz. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): ? green red green green red green green green red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "4"
+ },
+ {
+  "id": "change-02",
+  "set": 1,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   4,
+   7,
+   1,
+   2,
+   0,
+   3,
+   5,
+   6
+  ],
+  "question": "A world has eight states. Each state shows one light: purr red, chime red, ring red, hum green, hiss red, thud green, buzz green, clang green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: hiss to thud, clang to purr, thud to buzz, purr to chime, hum to hiss, buzz to clang, ring to hum, chime to ring. Law 2: purr to clang, clang to chime, buzz to hiss, thud to ring, hum to thud, chime to buzz, hiss to hum, ring to purr. Law 3: purr to ring, ring to chime, thud to clang, chime to hum, clang to purr, hum to hiss, hiss to buzz, buzz to thud. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): green ? green red red red green green green green. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "change-03",
+  "set": 2,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   2,
+   0,
+   7,
+   1,
+   6,
+   4,
+   3,
+   5
+  ],
+  "question": "A world has eight states. Each state shows one light: hail green, sleet green, haze red, gale green, frost red, calm green, thaw red, mist green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: haze to mist, frost to calm, calm to hail, sleet to frost, hail to sleet, gale to haze, mist to thaw, thaw to gale. Law 2: mist to sleet, haze to frost, thaw to hail, gale to calm, hail to haze, frost to thaw, calm to mist, sleet to gale. Law 3: thaw to gale, frost to thaw, haze to mist, mist to calm, gale to sleet, sleet to hail, hail to haze, calm to frost. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): green green green red green green green green green red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "8"
+ },
+ {
+  "id": "change-04",
+  "set": 3,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   7,
+   6,
+   4,
+   1,
+   3,
+   2
+  ],
+  "question": "A world has eight states. Each state shows one light: hall red, pantry red, study red, den red, attic green, porch green, cellar red, loft green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: cellar to porch, pantry to loft, attic to cellar, den to hall, hall to study, loft to attic, porch to den, study to pantry. Law 2: study to den, cellar to loft, pantry to study, porch to cellar, attic to porch, loft to hall, hall to pantry, den to attic. Law 3: cellar to loft, study to den, porch to pantry, pantry to porch, hall to cellar, attic to study, loft to attic, den to hall. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red green red green red green green red green red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "2"
+ },
+ {
+  "id": "change-05",
+  "set": 4,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   0,
+   7,
+   1,
+   6,
+   4,
+   3,
+   5,
+   2
+  ],
+  "question": "A world has eight states. Each state shows one light: pantry green, den green, loft green, cellar green, study green, attic red, porch green, hall green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: study to loft, den to study, porch to hall, loft to cellar, hall to den, pantry to porch, cellar to attic, attic to pantry. Law 2: pantry to cellar, cellar to den, porch to pantry, attic to porch, study to hall, loft to study, den to loft, hall to attic. Law 3: porch to hall, hall to pantry, study to attic, cellar to study, den to loft, loft to cellar, attic to porch, pantry to den. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): green green red red red green red green green ?. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "0"
+ },
+ {
+  "id": "change-06",
+  "set": 5,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   1,
+   7,
+   4,
+   2,
+   5,
+   3,
+   0,
+   6
+  ],
+  "question": "A world has eight states. Each state shows one light: basil green, dill red, sage red, rue green, anise red, thyme red, mint red, clove green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: sage to rue, clove to basil, thyme to mint, dill to sage, basil to dill, anise to thyme, mint to clove, rue to anise. Law 2: mint to sage, dill to rue, anise to dill, sage to mint, thyme to clove, basil to thyme, clove to basil, rue to anise. Law 3: mint to thyme, thyme to rue, rue to anise, clove to basil, basil to sage, anise to mint, dill to clove, sage to dill. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red ? green red red green green red red green. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "8"
+ },
+ {
+  "id": "change-07",
+  "set": 6,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   0,
+   3,
+   6,
+   1,
+   4,
+   7,
+   2,
+   5
+  ],
+  "question": "A world has eight states. Each state shows one light: frost red, mist green, gale green, haze red, calm green, thaw red, sleet red, hail red. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: haze to frost, mist to gale, calm to haze, sleet to mist, hail to calm, frost to hail, gale to thaw, thaw to sleet. Law 2: sleet to mist, gale to thaw, frost to haze, thaw to frost, hail to gale, haze to sleet, calm to hail, mist to calm. Law 3: hail to gale, thaw to calm, sleet to hail, gale to haze, haze to sleet, calm to mist, mist to frost, frost to thaw. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red green green red red green red green red red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "2"
+ },
+ {
+  "id": "change-08",
+  "set": 7,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   2,
+   5,
+   7,
+   0,
+   6,
+   1,
+   3,
+   4
+  ],
+  "question": "A world has eight states. Each state shows one light: beryl red, garnet red, agate green, flint green, quartz green, onyx red, opal green, topaz green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: topaz to flint, garnet to opal, opal to beryl, quartz to garnet, flint to topaz, onyx to agate, agate to quartz, beryl to onyx. Law 2: beryl to opal, quartz to agate, agate to onyx, topaz to quartz, opal to garnet, flint to beryl, onyx to flint, garnet to topaz. Law 3: quartz to opal, opal to beryl, flint to onyx, agate to quartz, onyx to topaz, beryl to agate, topaz to garnet, garnet to flint. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): green red red red green red red red green red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "0"
+ },
+ {
+  "id": "change-09",
+  "set": 8,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   0,
+   5,
+   3,
+   2,
+   4,
+   1,
+   7,
+   6
+  ],
+  "question": "A world has eight states. Each state shows one light: buzz green, hiss red, hum red, chime red, clang green, purr green, thud red, ring red. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: buzz to hiss, hiss to hum, clang to purr, purr to thud, chime to clang, hum to chime, thud to ring, ring to buzz. Law 2: chime to purr, buzz to hum, ring to hiss, clang to thud, purr to ring, hum to clang, thud to buzz, hiss to chime. Law 3: thud to ring, clang to hum, hiss to clang, ring to hiss, purr to buzz, chime to purr, buzz to thud, hum to chime. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red ? red red green red red red green red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "7"
+ },
+ {
+  "id": "change-10",
+  "set": 9,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   3,
+   6,
+   0,
+   1,
+   7,
+   2,
+   4,
+   5
+  ],
+  "question": "A world has eight states. Each state shows one light: agate green, flint red, garnet green, topaz red, opal green, onyx red, quartz green, beryl red. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: beryl to opal, opal to garnet, quartz to flint, agate to quartz, garnet to onyx, flint to beryl, topaz to agate, onyx to topaz. Law 2: onyx to beryl, agate to garnet, opal to quartz, beryl to flint, topaz to onyx, quartz to agate, garnet to opal, flint to topaz. Law 3: agate to topaz, quartz to flint, garnet to onyx, onyx to agate, flint to opal, opal to beryl, topaz to quartz, beryl to garnet. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red green red red red green green red red green. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "4"
+ },
+ {
+  "id": "change-11",
+  "set": 10,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   1,
+   7,
+   6,
+   0,
+   5,
+   3,
+   2,
+   4
+  ],
+  "question": "A world has eight states. Each state shows one light: peace green, grief red, dread red, awe red, glee green, envy green, zest green, pride red. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: peace to grief, grief to dread, pride to peace, glee to envy, dread to awe, zest to pride, awe to glee, envy to zest. Law 2: pride to dread, awe to zest, envy to glee, dread to awe, peace to envy, glee to grief, zest to pride, grief to peace. Law 3: pride to awe, dread to peace, peace to envy, envy to zest, grief to dread, zest to glee, awe to pride, glee to grief. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red red red red red red green red red red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "change-12",
+  "set": 11,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   4,
+   7,
+   1,
+   2,
+   0,
+   3,
+   5,
+   6
+  ],
+  "question": "A world has eight states. Each state shows one light: ochre red, pearl red, plum red, rust green, slate green, amber green, teal green, jade red. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: teal to slate, jade to amber, plum to ochre, amber to teal, ochre to jade, pearl to plum, slate to rust, rust to pearl. Law 2: amber to slate, plum to amber, pearl to ochre, teal to pearl, jade to plum, rust to teal, slate to rust, ochre to jade. Law 3: plum to slate, amber to rust, slate to pearl, jade to teal, ochre to amber, rust to plum, teal to ochre, pearl to jade. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red red green red red green green green green red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "3"
+ },
+ {
+  "id": "change-13",
+  "set": 12,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   0,
+   5,
+   3,
+   2,
+   4,
+   1,
+   7,
+   6
+  ],
+  "question": "A world has eight states. Each state shows one light: porch red, pantry red, attic green, study red, cellar red, hall red, loft green, den red. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: study to cellar, pantry to attic, loft to den, den to porch, porch to pantry, attic to study, cellar to hall, hall to loft. Law 2: study to pantry, loft to porch, attic to cellar, hall to loft, porch to study, cellar to den, pantry to attic, den to hall. Law 3: study to hall, pantry to porch, den to pantry, cellar to den, loft to attic, attic to loft, hall to cellar, porch to study. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): green red ? green green green red red green green. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "0"
+ },
+ {
+  "id": "change-14",
+  "set": 13,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   0,
+   2,
+   3,
+   1,
+   4,
+   6,
+   7,
+   5
+  ],
+  "question": "A world has eight states. Each state shows one light: jade green, amber green, plum red, ochre red, pearl green, teal green, slate red, rust red. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: ochre to pearl, pearl to teal, rust to jade, jade to amber, slate to rust, plum to ochre, teal to slate, amber to plum. Law 2: amber to jade, pearl to slate, ochre to teal, teal to pearl, rust to amber, jade to plum, slate to rust, plum to ochre. Law 3: plum to jade, teal to amber, amber to teal, slate to pearl, ochre to slate, rust to plum, pearl to rust, jade to ochre. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red green red red green red red red green red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "8"
+ },
+ {
+  "id": "change-15",
+  "set": 14,
+  "family": "change",
+  "ground": "native",
+  "world": [
+   1,
+   3,
+   0,
+   6,
+   5,
+   7,
+   4,
+   2
+  ],
+  "question": "A world has eight states. Each state shows one light: awe green, glee red, grief red, envy red, pride red, dread red, zest green, peace green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: pride to glee, glee to awe, dread to pride, awe to dread, grief to envy, zest to peace, envy to zest, peace to grief. Law 2: grief to pride, zest to awe, awe to grief, glee to envy, pride to zest, envy to dread, dread to peace, peace to glee. Law 3: grief to dread, envy to zest, dread to awe, pride to peace, awe to envy, zest to glee, peace to grief, glee to pride. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): red red red red red red green red ? green. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "change-16",
+  "set": 15,
+  "family": "change",
+  "ground": "foreign",
+  "world": [
+   0,
+   6,
+   3,
+   5,
+   4,
+   2,
+   7,
+   1
+  ],
+  "question": "A world has eight states. Each state shows one light: buzz green, clang red, chime red, hiss red, ring red, purr green, hum red, thud green. At every tick one law is in force and carries the state to the next. There are 3 possible laws. Law 1: ring to hiss, clang to ring, chime to hum, thud to clang, hiss to purr, hum to chime, buzz to thud, purr to buzz. Law 2: clang to chime, buzz to thud, hum to clang, purr to hum, hiss to buzz, thud to ring, chime to purr, ring to hiss. Law 3: purr to ring, ring to chime, clang to buzz, chime to thud, buzz to hum, hiss to purr, hum to hiss, thud to clang. The law in force may change once, between any two ticks, to another of these laws, or it may never change. The state at the start is unknown, and nobody tells you whether or when the law changed. The light noted at each tick, in order (\"?\" means nobody looked): green green green red green ? red green red red. At most one of these lights was noted wrongly. How many different endings fit the notes? An ending is a pair: the state at the last tick, and the law that made the last step. If nothing fits, answer 0.",
+  "key": "2"
+ },
+ {
+  "id": "faulty-01",
+  "set": 0,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   0,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1
+  ],
+  "question": "A world has eight states. Each shows one light: Ada red, Hal red, Gus red, Fay green, Cy red, Bo red, Dee green, Eli red. When the world opens: Hal becomes Gus, Fay becomes Cy, Gus becomes Fay, Dee becomes Eli, Ada becomes Hal, Cy becomes Bo, Eli becomes Ada, Bo becomes Dee. When the world folds: Hal becomes Fay, Fay becomes Hal, Gus becomes Gus, Dee becomes Dee, Ada becomes Cy, Cy becomes Ada, Eli becomes Bo, Bo becomes Eli. The world was moved 8 times, in this order: right, left, right, right, right, right, left, left. One of these two words means that the world opens, the other that it folds, but it is not known which. The light was noted at the start and after every move. The notes read: green green red red red red red red red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "7"
+ },
+ {
+  "id": "faulty-02",
+  "set": 1,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   1,
+   7,
+   6,
+   0,
+   5,
+   3,
+   2,
+   4
+  ],
+  "question": "A world has eight states. Each shows one light: hall red, cellar red, den green, study red, attic red, pantry green, loft red, porch red. When the world rises: pantry becomes loft, cellar becomes den, study becomes attic, hall becomes cellar, attic becomes pantry, porch becomes hall, loft becomes porch, den becomes study. When the world spins: pantry becomes den, cellar becomes loft, study becomes cellar, hall becomes attic, attic becomes hall, porch becomes pantry, loft becomes porch, den becomes study. The world was moved 8 times, in this order: right, left, right, right, right, right, right, right. One of these two words means that the world rises, the other that it spins, but it is not known which. The light was noted at the start and after every move. The notes read: red red red green green green red green green. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "0"
+ },
+ {
+  "id": "faulty-03",
+  "set": 2,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   1,
+   6,
+   0,
+   7,
+   5,
+   2,
+   4,
+   3
+  ],
+  "question": "A world has eight states. Each shows one light: hall green, den red, study red, attic green, pantry green, cellar red, porch red, loft green. When the world waxes: cellar becomes porch, attic becomes pantry, den becomes study, study becomes attic, pantry becomes cellar, hall becomes den, loft becomes hall, porch becomes loft. When the world leaps: cellar becomes study, attic becomes loft, den becomes porch, study becomes hall, pantry becomes cellar, hall becomes den, loft becomes attic, porch becomes pantry. The world was moved 8 times, in this order: right, left, left, left, right, right, right, left. One of these two words means that the world waxes, the other that it leaps, but it is not known which. The light was noted at the start and after every move. The notes read: green red green green red green green green green. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "0"
+ },
+ {
+  "id": "faulty-04",
+  "set": 3,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   1,
+   3,
+   0,
+   6,
+   5,
+   7,
+   4,
+   2
+  ],
+  "question": "A world has eight states. Each shows one light: pantry red, den green, attic red, porch red, hall green, loft red, cellar red, study red. When the world rises: den becomes attic, loft becomes cellar, pantry becomes den, attic becomes porch, porch becomes hall, hall becomes loft, cellar becomes study, study becomes pantry. When the world spins: den becomes porch, loft becomes study, pantry becomes den, attic becomes pantry, porch becomes cellar, hall becomes loft, cellar becomes hall, study becomes attic. The world was moved 8 times, in this order: right, left, left, left, right, right, left, right. One of these two words means that the world rises, the other that it spins, but it is not known which. The light was noted at the start and after every move. The notes read: red green red red green red green red red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "faulty-05",
+  "set": 4,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   2,
+   0,
+   5,
+   7,
+   6,
+   4,
+   1,
+   3
+  ],
+  "question": "A world has eight states. Each shows one light: purr green, ring green, clang green, buzz green, hiss green, thud red, chime red, hum red. When the world sways: purr becomes ring, thud becomes chime, hum becomes purr, clang becomes buzz, buzz becomes hiss, hiss becomes thud, chime becomes hum, ring becomes clang. When the world nods: purr becomes hum, thud becomes purr, hum becomes ring, clang becomes chime, buzz becomes thud, hiss becomes buzz, chime becomes clang, ring becomes hiss. The world was moved 8 times, in this order: left, left, right, right, right, left, left, left. One of these two words means that the world sways, the other that it nods, but it is not known which. The light was noted at the start and after every move. The notes read: red red red green green red green green red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "1"
+ },
+ {
+  "id": "faulty-06",
+  "set": 5,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   0,
+   3,
+   6,
+   1,
+   4,
+   7,
+   2,
+   5
+  ],
+  "question": "A world has eight states. Each shows one light: anise red, dill green, sage red, mint green, thyme green, rue red, basil green, clove green. When the world sways: dill becomes sage, anise becomes dill, mint becomes thyme, rue becomes basil, thyme becomes rue, sage becomes mint, clove becomes anise, basil becomes clove. When the world nods: dill becomes mint, anise becomes anise, mint becomes dill, rue becomes clove, thyme becomes thyme, sage becomes basil, clove becomes rue, basil becomes sage. The world was moved 8 times, in this order: left, right, right, right, right, right, right, right. One of these two words means that the world sways, the other that it nods, but it is not known which. The light was noted at the start and after every move. The notes read: green green green green red green green green green. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "faulty-07",
+  "set": 6,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   4,
+   7,
+   1,
+   2,
+   0,
+   3,
+   5,
+   6
+  ],
+  "question": "A world has eight states. Each shows one light: dill green, clove green, mint red, anise green, basil red, thyme green, sage red, rue green. When the world warms: anise becomes basil, thyme becomes sage, dill becomes clove, rue becomes dill, mint becomes anise, clove becomes mint, basil becomes thyme, sage becomes rue. When the world stirs: anise becomes mint, thyme becomes anise, dill becomes basil, rue becomes sage, mint becomes clove, clove becomes rue, basil becomes dill, sage becomes thyme. The world was moved 8 times, in this order: right, left, right, right, right, right, left, right. One of these two words means that the world warms, the other that it stirs, but it is not known which. The light was noted at the start and after every move. The notes read: green green red green red green red green green. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "4"
+ },
+ {
+  "id": "faulty-08",
+  "set": 7,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   1,
+   4,
+   7,
+   2,
+   5,
+   0,
+   3,
+   6
+  ],
+  "question": "A world has eight states. Each shows one light: mint red, thyme red, basil red, sage red, clove red, rue green, dill red, anise green. When the world warms: sage becomes clove, anise becomes mint, basil becomes sage, thyme becomes basil, dill becomes anise, mint becomes thyme, clove becomes rue, rue becomes dill. When the world stirs: sage becomes clove, anise becomes mint, basil becomes thyme, thyme becomes dill, dill becomes rue, mint becomes sage, clove becomes anise, rue becomes basil. The world was moved 8 times, in this order: left, right, left, left, left, right, right, left. One of these two words means that the world warms, the other that it stirs, but it is not known which. The light was noted at the start and after every move. The notes read: red red red red red green red red red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "faulty-09",
+  "set": 8,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   0,
+   5,
+   7,
+   6,
+   4,
+   1,
+   3,
+   2
+  ],
+  "question": "A world has eight states. Each shows one light: agate green, garnet red, beryl red, opal green, onyx red, flint red, quartz green, topaz red. When the world warms: opal becomes onyx, flint becomes quartz, quartz becomes topaz, topaz becomes agate, garnet becomes beryl, beryl becomes opal, agate becomes garnet, onyx becomes flint. When the world stirs: opal becomes topaz, flint becomes agate, quartz becomes quartz, topaz becomes opal, garnet becomes onyx, beryl becomes beryl, agate becomes flint, onyx becomes garnet. The world was moved 8 times, in this order: left, right, left, left, left, left, right, right. One of these two words means that the world warms, the other that it stirs, but it is not known which. The light was noted at the start and after every move. The notes read: green red green red green green red green red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "2"
+ },
+ {
+  "id": "faulty-10",
+  "set": 9,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   0,
+   5,
+   3,
+   2,
+   4,
+   1,
+   7,
+   6
+  ],
+  "question": "A world has eight states. Each shows one light: hiss red, purr red, ring green, thud green, chime green, hum green, clang green, buzz red. When the world waxes: hiss becomes purr, thud becomes chime, purr becomes ring, ring becomes thud, buzz becomes hiss, hum becomes clang, chime becomes hum, clang becomes buzz. When the world leaps: hiss becomes hiss, thud becomes ring, purr becomes hum, ring becomes thud, buzz becomes clang, hum becomes purr, chime becomes chime, clang becomes buzz. The world was moved 8 times, in this order: right, left, left, right, right, right, right, left. One of these two words means that the world waxes, the other that it leaps, but it is not known which. The light was noted at the start and after every move. The notes read: green green red red red green red green red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "1"
+ },
+ {
+  "id": "faulty-11",
+  "set": 10,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   1,
+   3,
+   4,
+   2,
+   5,
+   7,
+   0,
+   6
+  ],
+  "question": "A world has eight states. Each shows one light: pearl green, teal green, jade green, slate red, ochre green, rust green, plum green, amber green. When the world waxes: amber becomes pearl, pearl becomes teal, jade becomes slate, plum becomes amber, ochre becomes rust, rust becomes plum, teal becomes jade, slate becomes ochre. When the world leaps: amber becomes teal, pearl becomes jade, jade becomes slate, plum becomes amber, ochre becomes plum, rust becomes ochre, teal becomes pearl, slate becomes rust. The world was moved 8 times, in this order: right, right, right, left, left, left, left, left. One of these two words means that the world waxes, the other that it leaps, but it is not known which. The light was noted at the start and after every move. The notes read: green red green green green red red green green. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "6"
+ },
+ {
+  "id": "faulty-12",
+  "set": 11,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   0,
+   2,
+   7,
+   5,
+   4,
+   6,
+   3,
+   1
+  ],
+  "question": "A world has eight states. Each shows one light: haze red, frost red, mist red, gale red, thaw red, hail green, calm green, sleet green. When the world opens: calm becomes sleet, mist becomes gale, haze becomes frost, gale becomes thaw, frost becomes mist, sleet becomes haze, hail becomes calm, thaw becomes hail. When the world folds: calm becomes haze, mist becomes thaw, haze becomes frost, gale becomes gale, frost becomes calm, sleet becomes sleet, hail becomes mist, thaw becomes hail. The world was moved 8 times, in this order: right, right, left, right, right, right, left, right. One of these two words means that the world opens, the other that it folds, but it is not known which. The light was noted at the start and after every move. The notes read: red red red red red red green green red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "faulty-13",
+  "set": 12,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   3,
+   4,
+   6,
+   1,
+   7,
+   0,
+   2,
+   5
+  ],
+  "question": "A world has eight states. Each shows one light: Hal red, Fay red, Ada green, Cy green, Dee green, Bo red, Gus red, Eli red. When the world warms: Gus becomes Eli, Eli becomes Hal, Bo becomes Gus, Ada becomes Cy, Fay becomes Ada, Cy becomes Dee, Dee becomes Bo, Hal becomes Fay. When the world stirs: Gus becomes Dee, Eli becomes Ada, Bo becomes Fay, Ada becomes Hal, Fay becomes Bo, Cy becomes Gus, Dee becomes Eli, Hal becomes Cy. The world was moved 8 times, in this order: left, right, right, left, right, left, right, right. One of these two words means that the world warms, the other that it stirs, but it is not known which. The light was noted at the start and after every move. The notes read: red red red red green red red green green. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "2"
+ },
+ {
+  "id": "faulty-14",
+  "set": 13,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   2,
+   4,
+   1,
+   7,
+   6,
+   0,
+   5,
+   3
+  ],
+  "question": "A world has eight states. Each shows one light: slate red, pearl red, teal red, jade red, rust red, ochre red, amber green, plum red. When the world warms: amber becomes plum, plum becomes slate, ochre becomes amber, rust becomes ochre, slate becomes pearl, jade becomes rust, teal becomes jade, pearl becomes teal. When the world stirs: amber becomes slate, plum becomes teal, ochre becomes pearl, rust becomes jade, slate becomes plum, jade becomes amber, teal becomes rust, pearl becomes ochre. The world was moved 8 times, in this order: left, left, right, right, right, left, left, right. One of these two words means that the world warms, the other that it stirs, but it is not known which. The light was noted at the start and after every move. The notes read: red green green red red green red red red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "faulty-15",
+  "set": 14,
+  "family": "faulty",
+  "ground": "foreign",
+  "world": [
+   2,
+   3,
+   5,
+   0,
+   6,
+   7,
+   1,
+   4
+  ],
+  "question": "A world has eight states. Each shows one light: hall red, study red, attic green, pantry red, porch red, den red, cellar green, loft green. When the world warms: attic becomes pantry, loft becomes hall, den becomes cellar, cellar becomes loft, porch becomes den, study becomes attic, hall becomes study, pantry becomes porch. When the world stirs: attic becomes den, loft becomes porch, den becomes loft, cellar becomes study, porch becomes cellar, study becomes pantry, hall becomes attic, pantry becomes hall. The world was moved 8 times, in this order: right, left, right, right, right, left, left, left. One of these two words means that the world warms, the other that it stirs, but it is not known which. The light was noted at the start and after every move. The notes read: red red green red red red red red red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "5"
+ },
+ {
+  "id": "faulty-16",
+  "set": 15,
+  "family": "faulty",
+  "ground": "native",
+  "world": [
+   0,
+   3,
+   6,
+   1,
+   4,
+   7,
+   2,
+   5
+  ],
+  "question": "A world has eight states. Each shows one light: clove green, dill red, sage green, mint green, basil green, anise red, rue green, thyme red. When the world turns: mint becomes basil, dill becomes sage, clove becomes dill, basil becomes anise, sage becomes mint, rue becomes thyme, anise becomes rue, thyme becomes clove. When the world strikes: mint becomes anise, dill becomes thyme, clove becomes basil, basil becomes clove, sage becomes sage, rue becomes rue, anise becomes mint, thyme becomes dill. The world was moved 8 times, in this order: right, right, left, right, left, left, left, left. One of these two words means that the world turns, the other that it strikes, but it is not known which. The light was noted at the start and after every move. The notes read: green green green green red green red green red. At most two of these lights were noted wrongly. How many combinations of starting state and meaning of the two words fit the notes? If nothing fits, answer 0.",
+  "key": "6"
+ },
+ {
+  "id": "voices-01",
+  "set": 0,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: leaf white soft middling; leaf blue high light; star green soft middling; star white high light; cross white soft feathery; cross green high middling; star blue soft heavy; cross white low heavy; star blue soft feathery; ring red high feathery; star green soft light; leaf blue sharp light; cross white sharp light; leaf blue soft heavy; ring blue sharp light; ring green soft light; cross white low light; star blue high heavy; star blue low heavy; leaf green sharp light; star green sharp heavy; star red high feathery; cross red soft heavy; cross red sharp feathery; star green low middling; ring red high light; cross green low middling; star white high middling; cross red sharp heavy; leaf red low heavy; leaf green low heavy; leaf white low light; ring red high heavy; cross green sharp heavy. Ana is told only its shape and weight, Ben only its sound and weight, Cleo only its colour. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Ana does not know it now.\" Cleo: \"I can tell that Ana does not know it now.\" Ben: \"I can tell that Ana does not know it now.\" Cleo: \"I can tell that Ben does not know it now.\" Ana: \"I know which card it is.\" Ben: \"I know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "3"
+ },
+ {
+  "id": "voices-02",
+  "set": 1,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: cross green low heavy; leaf white low heavy; cross blue soft feathery; cross white soft light; star green high feathery; ring white sharp light; leaf white sharp middling; star red soft feathery; star red high heavy; leaf red low light; star blue low middling; leaf red low heavy; cross green high light; leaf blue high middling; cross blue soft heavy; star red low light; cross green low feathery; leaf red high light; cross green sharp heavy; star green sharp middling; leaf red soft feathery; leaf red sharp heavy; star green soft feathery; star red low heavy; star white sharp middling; ring white low feathery; cross blue sharp heavy; cross blue low heavy; cross red soft light; leaf red sharp feathery; star green high light; ring blue low light; leaf blue soft heavy; leaf green soft heavy. Ana is told only its shape and colour, Ben only its sound, Cleo only its shape and weight. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Cleo does not know it now.\" Cleo: \"I do not know which card it is.\" Ana: \"I do not know which card it is.\" Ben: \"For all I know, Cleo may know it now.\" Ana: \"For all I know, Cleo may know it now.\" Cleo: \"I can tell that Ana does not know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "6"
+ },
+ {
+  "id": "voices-03",
+  "set": 2,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: cross white sharp light; ring white soft middling; cross white low middling; star red sharp heavy; star green soft feathery; cross white low heavy; cross white low feathery; ring red soft middling; star blue low heavy; star blue sharp heavy; star green soft heavy; ring green low feathery; star white sharp light; star white sharp heavy; cross green soft light; leaf green high feathery; leaf red low heavy; star red low feathery; leaf white low heavy; ring green sharp middling; star blue high feathery; ring red soft feathery; star red sharp light; cross red low middling; leaf white high heavy; ring red high light; star red high light; star green high feathery; ring blue high middling; ring red high middling; star blue low middling; ring white high heavy; cross blue low middling; cross green high heavy. Ana is told only its colour and sound, Ben only its sound and weight, Cleo only its shape and colour. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ana does not know it now.\" Ana: \"I can tell that Cleo does not know it now.\" Cleo: \"I do not know which card it is.\" Ana: \"For all I know, Ben may know it now.\" Ben: \"I do not know which card it is.\" Cleo: \"For all I know, Ana may know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "3"
+ },
+ {
+  "id": "voices-04",
+  "set": 3,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: leaf red high feathery; leaf blue high heavy; leaf blue sharp middling; cross red sharp light; star blue soft light; ring green low light; cross blue sharp heavy; star red soft middling; star white high feathery; ring green low middling; cross white low middling; star blue high middling; cross blue sharp middling; leaf blue soft middling; cross white sharp heavy; leaf white low feathery; ring red soft feathery; ring red soft heavy; star blue high heavy; cross red soft middling; star white sharp middling; cross white high heavy; ring red soft middling; star white low middling; leaf red sharp heavy; ring blue sharp heavy; cross green soft feathery; ring blue low light; cross white sharp middling; leaf red soft light; leaf blue soft heavy; leaf white low middling; ring white low heavy; star white high light. Ana is told only its sound and weight, Ben only its shape and colour, Cleo only its shape and weight. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I can tell that Cleo does not know it now.\" Cleo: \"I do not know which card it is.\" Ben: \"I can tell that Ana does not know it now.\" Ana: \"I can tell that Ben does not know it now.\" Ben: \"I know which card it is.\" Ana: \"I do not know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "5"
+ },
+ {
+  "id": "voices-05",
+  "set": 4,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: ring red low middling; star green high heavy; cross blue sharp light; cross blue low middling; cross green sharp heavy; ring red sharp light; cross green sharp feathery; leaf red soft feathery; leaf green soft middling; cross green soft heavy; leaf green soft heavy; cross red sharp light; star red low light; star green high middling; cross blue sharp heavy; leaf red sharp light; cross green high feathery; star blue low light; leaf blue low feathery; star blue sharp heavy; leaf white high feathery; leaf green sharp middling; cross red sharp middling; cross blue high heavy; leaf green low feathery; star white soft heavy; ring red soft light; star white high feathery; star green soft middling; star red sharp middling; leaf blue high middling; ring red low feathery; cross red sharp feathery; leaf white sharp middling. Ana is told only its shape and colour, Ben only its sound and weight, Cleo only its colour and sound. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Cleo does not know it now.\" Ana: \"I can tell that Ben does not know it now.\" Cleo: \"I can tell that Ben does not know it now.\" Ben: \"I do not know which card it is.\" Ana: \"I do not know which card it is.\" Cleo: \"For all I know, Ben may know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "4"
+ },
+ {
+  "id": "voices-06",
+  "set": 5,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: star blue low feathery; cross blue sharp heavy; star red soft middling; leaf blue low feathery; star white high light; leaf blue sharp light; ring red high heavy; star blue low middling; star blue high middling; leaf white soft light; ring white sharp heavy; leaf blue sharp feathery; ring white soft middling; cross blue low heavy; leaf blue soft light; cross red high light; cross white high heavy; ring white sharp light; cross green high heavy; star blue sharp light; ring blue soft heavy; leaf white high middling; leaf blue high heavy; ring red sharp middling; cross red soft heavy; leaf green high light; cross red sharp feathery; ring blue sharp light; ring red soft light; star red high feathery; cross white sharp feathery; ring blue low heavy; star red high light; star red high heavy. Ana is told only its shape and colour, Ben only its shape and weight, Cleo only its colour and sound. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I can tell that Ben does not know it now.\" Cleo: \"I can tell that Ana does not know it now.\" Ana: \"For all I know, Cleo may know it now.\" Cleo: \"I do not know which card it is.\" Ana: \"For all I know, Ben may know it now.\" Cleo: \"I do not know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "2"
+ },
+ {
+  "id": "voices-07",
+  "set": 6,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: cross blue sharp heavy; ring green high middling; ring red high light; cross white soft middling; ring blue low middling; star blue soft middling; ring white soft heavy; star blue sharp light; star white high middling; ring blue high feathery; leaf blue high feathery; ring green sharp heavy; star white sharp feathery; cross blue soft middling; star red soft middling; ring white soft middling; cross white low light; cross green low heavy; star white soft heavy; leaf green soft middling; ring green high feathery; cross red high feathery; star white sharp middling; star white high feathery; leaf red sharp heavy; leaf red sharp light; star red sharp heavy; star blue low light; cross red low heavy; star red sharp middling; leaf green soft feathery; star blue sharp feathery; cross blue high middling; cross green soft heavy. Ana is told only its shape and colour, Ben only its shape and weight, Cleo only its sound and weight. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Ana does not know it now.\" Ana: \"I can tell that Cleo does not know it now.\" Cleo: \"I can tell that Ana does not know it now.\" Ben: \"I do not know which card it is.\" Ana: \"I can tell that Cleo does not know it now.\" Ben: \"I do not know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "6"
+ },
+ {
+  "id": "voices-08",
+  "set": 7,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: cross white high feathery; leaf red high heavy; leaf white high feathery; cross red low feathery; star red soft light; ring green soft feathery; leaf white low heavy; star white sharp feathery; leaf blue low middling; cross blue high light; ring blue soft light; star green sharp middling; cross white high middling; leaf red soft light; ring red sharp heavy; leaf red soft middling; star blue sharp feathery; leaf red sharp feathery; star blue high middling; star red low heavy; ring green sharp heavy; star green low heavy; cross white sharp light; ring red sharp middling; cross white high light; star white high heavy; leaf blue soft heavy; ring blue sharp heavy; leaf green high middling; ring green low middling; star blue sharp light; ring green low heavy; ring red soft middling; star red sharp middling. Ana is told only its shape and weight, Ben only its sound and weight, Cleo only its colour. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"For all I know, Ben may know it now.\" Ana: \"I can tell that Ben does not know it now.\" Cleo: \"For all I know, Ana may know it now.\" Ana: \"I can tell that Ben does not know it now.\" Ben: \"I do not know which card it is.\" Ana: \"I know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "4"
+ },
+ {
+  "id": "voices-09",
+  "set": 8,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: star white high feathery; leaf red high light; leaf red low heavy; star red high heavy; star blue high feathery; star white high middling; cross blue soft middling; star red sharp heavy; leaf red high heavy; star white high light; ring white sharp middling; ring green low middling; cross red high light; star red soft feathery; star green soft middling; leaf white low light; cross green soft middling; leaf green sharp middling; cross red sharp middling; ring blue sharp light; ring blue high feathery; cross white soft heavy; star green low middling; star blue soft light; leaf blue high heavy; cross green sharp middling; leaf white sharp light; ring red sharp light; cross blue soft feathery; ring green soft middling; ring red low heavy; cross white high light; ring red soft light; cross red low light. Ana is told only its sound and weight, Ben only its shape and weight, Cleo only its colour and sound. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ana does not know it now.\" Ben: \"I do not know which card it is.\" Cleo: \"I can tell that Ana does not know it now.\" Ben: \"I can tell that Cleo does not know it now.\" Ana: \"I can tell that Cleo does not know it now.\" Cleo: \"I can tell that Ben does not know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "4"
+ },
+ {
+  "id": "voices-10",
+  "set": 9,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: star blue soft feathery; ring red sharp light; ring green soft light; star green low middling; leaf blue high feathery; leaf green low heavy; ring blue soft light; star blue soft heavy; ring red low heavy; star white sharp middling; ring red sharp feathery; ring red high middling; ring green high light; ring red low feathery; leaf red high heavy; leaf red low light; leaf white low feathery; cross green soft light; cross green sharp feathery; leaf red high feathery; star red low heavy; star white sharp light; star red soft middling; leaf red soft light; star white low light; ring green low heavy; leaf green sharp heavy; cross blue high heavy; ring red sharp middling; ring blue soft heavy; star blue sharp feathery; cross white sharp middling; cross red soft feathery; cross white soft heavy. Ana is told only its shape and weight, Ben only its colour and sound, Cleo only its sound and weight. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Ana does not know it now.\" Cleo: \"I do not know which card it is.\" Ben: \"I can tell that Ana does not know it now.\" Ana: \"For all I know, Ben may know it now.\" Ben: \"For all I know, Cleo may know it now.\" Ana: \"I know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "2"
+ },
+ {
+  "id": "voices-11",
+  "set": 10,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: cross red high heavy; cross green sharp light; ring green sharp light; cross red sharp middling; star blue sharp heavy; leaf blue low heavy; leaf white low light; cross green soft middling; cross white low light; leaf white soft middling; leaf blue high heavy; star blue low middling; leaf red high heavy; cross red soft feathery; cross white soft light; ring red soft light; cross red soft heavy; ring white sharp middling; ring blue low middling; cross green high feathery; leaf red high light; ring red low light; star white high light; star white sharp heavy; cross white soft feathery; star green high middling; ring blue low feathery; ring blue sharp middling; star green low heavy; ring white soft heavy; cross blue high middling; star blue high heavy; ring white high middling; cross white low middling. Ana is told only its sound and weight, Ben only its shape and colour, Cleo only its colour and sound. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I do not know which card it is.\" Ben: \"I do not know which card it is.\" Ana: \"For all I know, Cleo may know it now.\" Cleo: \"I can tell that Ben does not know it now.\" Ana: \"I can tell that Ben does not know it now.\" Ben: \"I do not know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "4"
+ },
+ {
+  "id": "voices-12",
+  "set": 11,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: star red high heavy; leaf green high light; cross red high feathery; leaf red low heavy; ring blue low light; star white high feathery; ring red low heavy; star white high light; ring blue soft middling; ring blue low middling; leaf blue soft feathery; leaf red low light; leaf red high light; star green low heavy; leaf blue sharp middling; star green low feathery; star blue soft feathery; leaf red sharp heavy; star white soft feathery; cross green sharp feathery; star red sharp feathery; cross blue low feathery; ring white soft middling; ring blue sharp light; ring green soft feathery; cross green sharp light; ring red sharp light; star red sharp light; star white soft heavy; cross blue sharp heavy; ring white high light; leaf blue high middling; leaf green low heavy; leaf white high light. Ana is told only its colour and sound, Ben only its shape and colour, Cleo only its sound and weight. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I can tell that Ana does not know it now.\" Ben: \"I can tell that Ana does not know it now.\" Cleo: \"I do not know which card it is.\" Ana: \"I do not know which card it is.\" Ben: \"I do not know which card it is.\" Ana: \"For all I know, Cleo may know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "6"
+ },
+ {
+  "id": "voices-13",
+  "set": 12,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: leaf red low light; cross red low feathery; ring blue soft heavy; leaf blue soft feathery; leaf white low light; cross white high heavy; leaf blue sharp heavy; cross green low feathery; ring blue soft light; star blue soft heavy; cross blue sharp feathery; star green sharp feathery; ring blue sharp light; ring red low feathery; star green low heavy; ring green low middling; cross red sharp middling; ring white high heavy; leaf white low heavy; ring green low heavy; leaf red sharp heavy; leaf green sharp middling; cross blue high heavy; cross white high light; star blue soft feathery; star white soft light; star white sharp light; cross green soft middling; star white soft feathery; cross red low middling; leaf white sharp middling; leaf green high middling; leaf blue sharp feathery; star green high heavy. Ana is told only its shape and colour, Ben only its shape and weight, Cleo only its colour and sound. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I can tell that Cleo does not know it now.\" Cleo: \"I can tell that Ana does not know it now.\" Ana: \"I do not know which card it is.\" Cleo: \"I can tell that Ben does not know it now.\" Ana: \"I do not know which card it is.\" Cleo: \"I can tell that Ben does not know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "7"
+ },
+ {
+  "id": "voices-14",
+  "set": 13,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: leaf blue sharp feathery; star blue low middling; star green sharp feathery; ring green soft heavy; ring green soft feathery; star white high light; star white soft light; leaf green soft heavy; cross green low feathery; ring red soft feathery; cross green low heavy; leaf green high heavy; ring white soft light; star red high feathery; leaf blue high light; cross blue high middling; star red soft heavy; cross red sharp light; leaf green soft middling; cross blue soft heavy; leaf red high heavy; leaf red low middling; ring red low feathery; leaf white sharp heavy; ring blue low heavy; cross blue sharp middling; leaf white sharp feathery; star red low middling; cross blue sharp heavy; leaf white sharp light; cross red low feathery; star green high middling; cross white low heavy; ring white low middling. Ana is told only its colour and sound, Ben only its shape and weight, Cleo only its colour. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ana: \"I can tell that Ben does not know it now.\" Ben: \"I can tell that Ana does not know it now.\" Ana: \"I do not know which card it is.\" Cleo: \"I can tell that Ben does not know it now.\" Ana: \"I can tell that Ben does not know it now.\" Cleo: \"I can tell that Ben does not know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "5"
+ },
+ {
+  "id": "voices-15",
+  "set": 14,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: star blue soft heavy; cross green sharp feathery; leaf green high feathery; cross blue soft middling; leaf green soft heavy; leaf green sharp feathery; star red low middling; star blue high heavy; cross green soft feathery; star red high heavy; ring white soft heavy; cross blue high light; ring white high middling; star white low heavy; ring white sharp middling; star blue sharp heavy; leaf red sharp middling; leaf white soft feathery; leaf white high middling; leaf blue low light; star white sharp light; ring white low heavy; leaf blue high feathery; star white sharp heavy; cross red high feathery; cross white low feathery; ring blue sharp feathery; cross green high light; cross white sharp middling; star blue low heavy; ring blue sharp heavy; cross white high feathery; cross blue high heavy; cross green high middling. Ana is told only its shape and colour, Ben only its sound and weight, Cleo only its sound. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Ben: \"I can tell that Ana does not know it now.\" Cleo: \"For all I know, Ben may know it now.\" Ben: \"I do not know which card it is.\" Ana: \"I do not know which card it is.\" Cleo: \"I can tell that Ben does not know it now.\" Ben: \"For all I know, Ana may know it now.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "6"
+ },
+ {
+  "id": "voices-16",
+  "set": 15,
+  "family": "voices",
+  "ground": "none",
+  "world": null,
+  "question": "One of these 34 cards has been chosen: ring red low feathery; cross blue high light; cross green sharp heavy; leaf red high heavy; cross blue soft light; star green low feathery; star red sharp heavy; leaf blue sharp heavy; cross blue soft feathery; star blue soft heavy; ring green high feathery; ring green high heavy; cross red high heavy; ring blue low feathery; cross green high middling; cross red soft middling; ring green soft light; star green soft heavy; leaf white soft light; cross green sharp light; leaf blue low light; cross white high middling; cross white soft feathery; ring green sharp feathery; star green high light; star green high feathery; leaf red high feathery; leaf red low light; star red low middling; star red sharp light; star red soft feathery; star white soft feathery; leaf green high light; leaf white soft middling. Ana is told only its shape and weight, Ben only its shape and colour, Cleo only its sound and weight. All three see the whole list, know who was told what, reason perfectly and speak the truth, and everybody hears everything. They say in turn: Cleo: \"I do not know which card it is.\" Ben: \"I can tell that Ana does not know it now.\" Ana: \"I do not know which card it is.\" Cleo: \"I can tell that Ben does not know it now.\" Ana: \"I can tell that Ben does not know it now.\" Ben: \"I know which card it is.\" How many cards are still possible for you, who heard the conversation?",
+  "key": "2"
+ },
+ {
+  "id": "repair-01",
+  "set": 0,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   2,
+   0,
+   7,
+   5,
+   6,
+   4,
+   3,
+   1
+  ],
+  "question": "First world. When the world opens: sleet becomes mist, thaw becomes sleet, mist becomes gale, frost becomes thaw, gale becomes haze, hail becomes frost, calm becomes hail, haze becomes calm. When the world folds: sleet becomes gale, thaw becomes mist, mist becomes sleet, frost becomes haze, gale becomes thaw, hail becomes calm, calm becomes frost, haze becomes hail. Second world. When the world stirs: flint becomes quartz, opal becomes beryl, quartz becomes flint, topaz becomes topaz, onyx becomes agate, beryl becomes garnet, garnet becomes onyx, agate becomes opal. When the world warms: flint becomes garnet, opal becomes agate, quartz becomes topaz, topaz becomes opal, onyx becomes beryl, beryl becomes quartz, garnet becomes onyx, agate becomes flint. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "6"
+ },
+ {
+  "id": "repair-02",
+  "set": 1,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   0,
+   5,
+   3,
+   2,
+   4,
+   1,
+   7,
+   6
+  ],
+  "question": "First world. When the world rises: agate becomes garnet, garnet becomes topaz, topaz becomes beryl, onyx becomes agate, beryl becomes flint, opal becomes quartz, flint becomes opal, quartz becomes onyx. When the world spins: agate becomes onyx, garnet becomes garnet, topaz becomes quartz, onyx becomes agate, beryl becomes flint, opal becomes opal, flint becomes beryl, quartz becomes topaz. Second world. When the world stirs: awe becomes glee, glee becomes dread, dread becomes envy, envy becomes grief, peace becomes zest, grief becomes pride, zest becomes awe, pride becomes peace. When the world warms: awe becomes zest, glee becomes envy, dread becomes pride, envy becomes grief, peace becomes glee, grief becomes awe, zest becomes dread, pride becomes peace. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "6"
+ },
+ {
+  "id": "repair-03",
+  "set": 2,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   1,
+   6,
+   7,
+   0,
+   5,
+   2,
+   3,
+   4
+  ],
+  "question": "First world. When the world sways: envy becomes zest, glee becomes pride, peace becomes dread, zest becomes grief, pride becomes peace, dread becomes envy, awe becomes glee, grief becomes awe. When the world nods: envy becomes pride, glee becomes zest, peace becomes awe, zest becomes peace, pride becomes grief, dread becomes envy, awe becomes glee, grief becomes dread. Second world. When the world spins: hiss becomes hiss, purr becomes hum, clang becomes thud, hum becomes chime, thud becomes ring, chime becomes clang, buzz becomes buzz, ring becomes purr. When the world rises: hiss becomes thud, purr becomes purr, clang becomes buzz, hum becomes clang, thud becomes hum, chime becomes hiss, buzz becomes ring, ring becomes chime. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "6"
+ },
+ {
+  "id": "repair-04",
+  "set": 3,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   0,
+   3,
+   6,
+   1,
+   4,
+   7,
+   2,
+   5
+  ],
+  "question": "First world. When the world breathes: porch becomes cellar, den becomes study, pantry becomes den, attic becomes hall, study becomes attic, cellar becomes loft, hall becomes porch, loft becomes pantry. When the world blinks: porch becomes porch, den becomes den, pantry becomes cellar, attic becomes loft, study becomes hall, cellar becomes pantry, hall becomes study, loft becomes attic. Second world. When the world opens: ring becomes hum, thud becomes buzz, hum becomes chime, hiss becomes thud, buzz becomes hiss, chime becomes purr, purr becomes clang, clang becomes ring. When the world folds: ring becomes hum, thud becomes ring, hum becomes hiss, hiss becomes buzz, buzz becomes clang, chime becomes chime, purr becomes purr, clang becomes thud. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "6"
+ },
+ {
+  "id": "repair-05",
+  "set": 4,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   0,
+   3,
+   5,
+   6,
+   4,
+   7,
+   1,
+   2
+  ],
+  "question": "First world. When the world waxes: Ada becomes Bo, Eli becomes Hal, Hal becomes Gus, Cy becomes Eli, Dee becomes Ada, Fay becomes Dee, Bo becomes Cy, Gus becomes Fay. When the world leaps: Ada becomes Eli, Eli becomes Gus, Hal becomes Dee, Cy becomes Cy, Dee becomes Bo, Fay becomes Fay, Bo becomes Hal, Gus becomes Ada. Second world. When the world sways: glee becomes zest, peace becomes pride, dread becomes dread, awe becomes glee, pride becomes awe, zest becomes envy, grief becomes peace, envy becomes grief. When the world nods: glee becomes envy, peace becomes peace, dread becomes zest, awe becomes dread, pride becomes glee, zest becomes grief, grief becomes awe, envy becomes pride. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "4"
+ },
+ {
+  "id": "repair-06",
+  "set": 5,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   0,
+   2,
+   7,
+   5,
+   4,
+   6,
+   3,
+   1
+  ],
+  "question": "First world. When the world breathes: hum becomes buzz, purr becomes clang, hiss becomes thud, clang becomes chime, chime becomes hum, thud becomes ring, ring becomes purr, buzz becomes hiss. When the world blinks: hum becomes buzz, purr becomes hiss, hiss becomes ring, clang becomes hum, chime becomes chime, thud becomes thud, ring becomes purr, buzz becomes clang. Second world. When the world drifts: agate becomes flint, flint becomes garnet, beryl becomes opal, garnet becomes topaz, quartz becomes quartz, onyx becomes agate, topaz becomes onyx, opal becomes beryl. When the world snaps: agate becomes quartz, flint becomes beryl, beryl becomes opal, garnet becomes garnet, quartz becomes agate, onyx becomes flint, topaz becomes onyx, opal becomes topaz. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "7"
+ },
+ {
+  "id": "repair-07",
+  "set": 6,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   0,
+   2,
+   1,
+   7,
+   4,
+   6,
+   5,
+   3
+  ],
+  "question": "First world. When the world turns: Hal becomes Eli, Ada becomes Hal, Gus becomes Fay, Cy becomes Gus, Fay becomes Dee, Eli becomes Bo, Dee becomes Ada, Bo becomes Cy. When the world strikes: Hal becomes Eli, Ada becomes Ada, Gus becomes Fay, Cy becomes Cy, Fay becomes Gus, Eli becomes Hal, Dee becomes Bo, Bo becomes Dee. Second world. When the world snaps: opal becomes garnet, garnet becomes beryl, onyx becomes flint, flint becomes agate, topaz becomes topaz, agate becomes onyx, quartz becomes opal, beryl becomes quartz. When the world drifts: opal becomes flint, garnet becomes opal, onyx becomes onyx, flint becomes beryl, topaz becomes quartz, agate becomes garnet, quartz becomes agate, beryl becomes topaz. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "7"
+ },
+ {
+  "id": "repair-08",
+  "set": 7,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   1,
+   3,
+   0,
+   6,
+   5,
+   7,
+   4,
+   2
+  ],
+  "question": "First world. When the world rises: loft becomes pantry, cellar becomes hall, hall becomes porch, pantry becomes den, attic becomes study, study becomes loft, den becomes cellar, porch becomes attic. When the world spins: loft becomes attic, cellar becomes porch, hall becomes den, pantry becomes hall, attic becomes study, study becomes pantry, den becomes cellar, porch becomes loft. Second world. When the world strikes: flint becomes flint, agate becomes quartz, onyx becomes garnet, beryl becomes opal, opal becomes onyx, quartz becomes beryl, topaz becomes agate, garnet becomes topaz. When the world turns: flint becomes agate, agate becomes quartz, onyx becomes garnet, beryl becomes onyx, opal becomes beryl, quartz becomes topaz, topaz becomes flint, garnet becomes opal. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "4"
+ },
+ {
+  "id": "repair-09",
+  "set": 8,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   0,
+   2,
+   1,
+   7,
+   4,
+   6,
+   5,
+   3
+  ],
+  "question": "First world. When the world turns: frost becomes calm, calm becomes sleet, thaw becomes gale, gale becomes frost, hail becomes mist, sleet becomes haze, mist becomes thaw, haze becomes hail. When the world strikes: frost becomes hail, calm becomes calm, thaw becomes gale, gale becomes thaw, hail becomes frost, sleet becomes haze, mist becomes mist, haze becomes sleet. Second world. When the world spins: onyx becomes onyx, quartz becomes opal, beryl becomes garnet, agate becomes flint, garnet becomes beryl, flint becomes agate, topaz becomes quartz, opal becomes topaz. When the world rises: onyx becomes beryl, quartz becomes onyx, beryl becomes flint, agate becomes topaz, garnet becomes quartz, flint becomes agate, topaz becomes opal, opal becomes garnet. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "5"
+ },
+ {
+  "id": "repair-10",
+  "set": 9,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   0,
+   3,
+   6,
+   1,
+   4,
+   7,
+   2,
+   5
+  ],
+  "question": "First world. When the world sways: topaz becomes opal, flint becomes topaz, garnet becomes agate, quartz becomes garnet, opal becomes quartz, onyx becomes beryl, beryl becomes flint, agate becomes onyx. When the world nods: topaz becomes topaz, flint becomes onyx, garnet becomes opal, quartz becomes beryl, opal becomes garnet, onyx becomes flint, beryl becomes quartz, agate becomes agate. Second world. When the world folds: pearl becomes amber, plum becomes ochre, ochre becomes plum, teal becomes teal, slate becomes rust, amber becomes pearl, jade becomes slate, rust becomes jade. When the world opens: pearl becomes plum, plum becomes amber, ochre becomes jade, teal becomes slate, slate becomes rust, amber becomes ochre, jade becomes teal, rust becomes pearl. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "5"
+ },
+ {
+  "id": "repair-11",
+  "set": 10,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   0,
+   2,
+   1,
+   7,
+   4,
+   6,
+   5,
+   3
+  ],
+  "question": "First world. When the world turns: envy becomes awe, peace becomes grief, glee becomes dread, grief becomes envy, pride becomes peace, zest becomes glee, dread becomes pride, awe becomes zest. When the world strikes: envy becomes grief, peace becomes peace, glee becomes dread, grief becomes envy, pride becomes awe, zest becomes zest, dread becomes glee, awe becomes pride. Second world. When the world waxes: thud becomes hum, chime becomes clang, hum becomes buzz, ring becomes purr, clang becomes hiss, buzz becomes ring, purr becomes chime, hiss becomes thud. When the world leaps: thud becomes hum, chime becomes chime, hum becomes thud, ring becomes purr, clang becomes clang, buzz becomes ring, purr becomes buzz, hiss becomes hiss. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "5"
+ },
+ {
+  "id": "repair-12",
+  "set": 11,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   1,
+   7,
+   6,
+   0,
+   5,
+   3,
+   2,
+   4
+  ],
+  "question": "First world. When the world drifts: zest becomes peace, grief becomes awe, awe becomes dread, dread becomes zest, pride becomes glee, peace becomes envy, envy becomes pride, glee becomes grief. When the world snaps: zest becomes awe, grief becomes peace, awe becomes pride, dread becomes zest, pride becomes glee, peace becomes grief, envy becomes dread, glee becomes envy. Second world. When the world spins: den becomes pantry, hall becomes den, pantry becomes cellar, study becomes hall, attic becomes study, loft becomes porch, porch becomes attic, cellar becomes loft. When the world rises: den becomes attic, hall becomes loft, pantry becomes den, study becomes pantry, attic becomes hall, loft becomes porch, porch becomes cellar, cellar becomes study. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "5"
+ },
+ {
+  "id": "repair-13",
+  "set": 12,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   0,
+   2,
+   1,
+   7,
+   4,
+   6,
+   5,
+   3
+  ],
+  "question": "First world. When the world turns: quartz becomes garnet, flint becomes agate, topaz becomes opal, agate becomes quartz, opal becomes beryl, onyx becomes flint, beryl becomes onyx, garnet becomes topaz. When the world strikes: quartz becomes quartz, flint becomes onyx, topaz becomes garnet, agate becomes opal, opal becomes agate, onyx becomes flint, beryl becomes beryl, garnet becomes topaz. Second world. When the world waxes: attic becomes porch, cellar becomes attic, loft becomes study, porch becomes loft, study becomes den, pantry becomes cellar, hall becomes pantry, den becomes hall. When the world leaps: attic becomes attic, cellar becomes pantry, loft becomes cellar, porch becomes porch, study becomes study, pantry becomes loft, hall becomes den, den becomes hall. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "4"
+ },
+ {
+  "id": "repair-14",
+  "set": 13,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   0,
+   6,
+   5,
+   7,
+   4,
+   2,
+   1,
+   3
+  ],
+  "question": "First world. When the world sways: study becomes attic, hall becomes study, attic becomes pantry, loft becomes hall, porch becomes den, den becomes cellar, pantry becomes porch, cellar becomes loft. When the world nods: study becomes den, hall becomes pantry, attic becomes attic, loft becomes porch, porch becomes loft, den becomes study, pantry becomes hall, cellar becomes cellar. Second world. When the world leaps: topaz becomes topaz, flint becomes beryl, onyx becomes onyx, garnet becomes quartz, opal becomes opal, agate becomes flint, quartz becomes garnet, beryl becomes agate. When the world waxes: topaz becomes agate, flint becomes quartz, onyx becomes flint, garnet becomes beryl, opal becomes onyx, agate becomes garnet, quartz becomes topaz, beryl becomes opal. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "4"
+ },
+ {
+  "id": "repair-15",
+  "set": 14,
+  "family": "repair",
+  "ground": "foreign",
+  "world": [
+   1,
+   3,
+   4,
+   6,
+   5,
+   7,
+   0,
+   2
+  ],
+  "question": "First world. When the world waxes: garnet becomes opal, onyx becomes beryl, agate becomes onyx, topaz becomes quartz, beryl becomes flint, quartz becomes agate, opal becomes topaz, flint becomes garnet. When the world leaps: garnet becomes topaz, onyx becomes flint, agate becomes beryl, topaz becomes onyx, beryl becomes opal, quartz becomes agate, opal becomes quartz, flint becomes garnet. Second world. When the world nods: envy becomes pride, glee becomes grief, pride becomes zest, zest becomes glee, peace becomes peace, dread becomes awe, grief becomes envy, awe becomes dread. When the world sways: envy becomes zest, glee becomes awe, pride becomes envy, zest becomes pride, peace becomes dread, dread becomes peace, grief becomes glee, awe becomes grief. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "7"
+ },
+ {
+  "id": "repair-16",
+  "set": 15,
+  "family": "repair",
+  "ground": "native",
+  "world": [
+   0,
+   2,
+   7,
+   5,
+   4,
+   6,
+   3,
+   1
+  ],
+  "question": "First world. When the world breathes: jade becomes amber, slate becomes ochre, amber becomes pearl, pearl becomes plum, teal becomes rust, ochre becomes teal, rust becomes jade, plum becomes slate. When the world blinks: jade becomes amber, slate becomes ochre, amber becomes teal, pearl becomes slate, teal becomes jade, ochre becomes pearl, rust becomes rust, plum becomes plum. Second world. When the world sways: Bo becomes Fay, Fay becomes Hal, Eli becomes Ada, Hal becomes Dee, Cy becomes Gus, Dee becomes Cy, Ada becomes Eli, Gus becomes Bo. When the world nods: Bo becomes Dee, Fay becomes Eli, Eli becomes Ada, Hal becomes Fay, Cy becomes Gus, Dee becomes Hal, Ada becomes Bo, Gus becomes Cy. The two worlds are meant to have the same structure, but some changes in the second world do not fit. You may choose freely which state corresponds to which, and also which move of the second world corresponds to which move of the first. What is the smallest number of changes (\"x becomes y\") of the second world that must be given another result, so that both worlds have exactly the same structure?",
+  "key": "7"
+ }
+]

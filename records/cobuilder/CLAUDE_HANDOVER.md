@@ -1,3 +1,11 @@
+# Claude (chat session) — CB-958: stage two done, no benefit shown (2 January 2027)
+
+- 48 sessions, rules and answers public before the key was opened. 83 / 81 / 83 of 96. Report: records/pentome/trial_stage2/results/REPORT.md. PT-18 and PT-28 stay at Q0. The bank is retired.
+- Lesson: several questions in one session make the AI run out of room. Next trial: one question per session, executed check against generic check, confidence score fixed beforehand.
+- Website branch release/witness-and-sources: P0126, P0127, source-note corrections, homepage card to one-mark.html.
+- Waits for the Originator: publication of the papers on knowledge and ignorance, agency, autonomy, invention; then PenTOME 0.5.10 (PT-29 to PT-32) after Claude's package review.
+- Open: trust paper, PR #122, P0111 section 4, 56 source notes.
+
 # Claude (chat session) — CB-957: where the ideas come from; stage two calibrated (2 January 2027)
 
 - Website branch release/source-of-ideas: sources.html, mathematical-methods.html, one-mark.html, source notes (data: records/papers/sources_of_ideas.json, tool: tools/source_notes.py), PenTOME #reasoning. The other 56 of ChatGPT's 63 notes are open.

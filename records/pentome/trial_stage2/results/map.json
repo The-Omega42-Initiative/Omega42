@@ -1,0 +1,626 @@
+[
+ {
+  "session": "ee668dd1",
+  "arm": "R",
+  "set": 0,
+  "items": {
+   "q01": "change-01",
+   "q02": "faulty-01",
+   "q03": "transfer-01",
+   "q04": "repair-01",
+   "q05": "twin-01",
+   "q06": "voices-01"
+  }
+ },
+ {
+  "session": "2fa4db6d",
+  "arm": "C",
+  "set": 0,
+  "items": {
+   "q01": "change-01",
+   "q02": "faulty-01",
+   "q03": "transfer-01",
+   "q04": "repair-01",
+   "q05": "twin-01",
+   "q06": "voices-01"
+  }
+ },
+ {
+  "session": "11f6284b",
+  "arm": "N",
+  "set": 0,
+  "items": {
+   "q01": "change-01",
+   "q02": "faulty-01",
+   "q03": "transfer-01",
+   "q04": "repair-01",
+   "q05": "twin-01",
+   "q06": "voices-01"
+  }
+ },
+ {
+  "session": "760cd326",
+  "arm": "R",
+  "set": 1,
+  "items": {
+   "q01": "repair-02",
+   "q02": "transfer-02",
+   "q03": "twin-02",
+   "q04": "voices-02",
+   "q05": "change-02",
+   "q06": "faulty-02"
+  }
+ },
+ {
+  "session": "9f54856b",
+  "arm": "N",
+  "set": 1,
+  "items": {
+   "q01": "repair-02",
+   "q02": "transfer-02",
+   "q03": "twin-02",
+   "q04": "voices-02",
+   "q05": "change-02",
+   "q06": "faulty-02"
+  }
+ },
+ {
+  "session": "8a6e9b10",
+  "arm": "C",
+  "set": 1,
+  "items": {
+   "q01": "repair-02",
+   "q02": "transfer-02",
+   "q03": "twin-02",
+   "q04": "voices-02",
+   "q05": "change-02",
+   "q06": "faulty-02"
+  }
+ },
+ {
+  "session": "a672c90a",
+  "arm": "C",
+  "set": 2,
+  "items": {
+   "q01": "voices-03",
+   "q02": "faulty-03",
+   "q03": "transfer-03",
+   "q04": "repair-03",
+   "q05": "twin-03",
+   "q06": "change-03"
+  }
+ },
+ {
+  "session": "bcf3b657",
+  "arm": "R",
+  "set": 2,
+  "items": {
+   "q01": "voices-03",
+   "q02": "faulty-03",
+   "q03": "transfer-03",
+   "q04": "repair-03",
+   "q05": "twin-03",
+   "q06": "change-03"
+  }
+ },
+ {
+  "session": "102bab7d",
+  "arm": "N",
+  "set": 2,
+  "items": {
+   "q01": "voices-03",
+   "q02": "faulty-03",
+   "q03": "transfer-03",
+   "q04": "repair-03",
+   "q05": "twin-03",
+   "q06": "change-03"
+  }
+ },
+ {
+  "session": "fec38eb5",
+  "arm": "C",
+  "set": 3,
+  "items": {
+   "q01": "transfer-04",
+   "q02": "voices-04",
+   "q03": "twin-04",
+   "q04": "faulty-04",
+   "q05": "change-04",
+   "q06": "repair-04"
+  }
+ },
+ {
+  "session": "f17bfece",
+  "arm": "N",
+  "set": 3,
+  "items": {
+   "q01": "transfer-04",
+   "q02": "voices-04",
+   "q03": "twin-04",
+   "q04": "faulty-04",
+   "q05": "change-04",
+   "q06": "repair-04"
+  }
+ },
+ {
+  "session": "c8e1a4d4",
+  "arm": "R",
+  "set": 3,
+  "items": {
+   "q01": "transfer-04",
+   "q02": "voices-04",
+   "q03": "twin-04",
+   "q04": "faulty-04",
+   "q05": "change-04",
+   "q06": "repair-04"
+  }
+ },
+ {
+  "session": "155efdb5",
+  "arm": "R",
+  "set": 4,
+  "items": {
+   "q01": "transfer-05",
+   "q02": "repair-05",
+   "q03": "twin-05",
+   "q04": "change-05",
+   "q05": "voices-05",
+   "q06": "faulty-05"
+  }
+ },
+ {
+  "session": "e918bcc3",
+  "arm": "C",
+  "set": 4,
+  "items": {
+   "q01": "transfer-05",
+   "q02": "repair-05",
+   "q03": "twin-05",
+   "q04": "change-05",
+   "q05": "voices-05",
+   "q06": "faulty-05"
+  }
+ },
+ {
+  "session": "83ac9c76",
+  "arm": "N",
+  "set": 4,
+  "items": {
+   "q01": "transfer-05",
+   "q02": "repair-05",
+   "q03": "twin-05",
+   "q04": "change-05",
+   "q05": "voices-05",
+   "q06": "faulty-05"
+  }
+ },
+ {
+  "session": "43adf7bb",
+  "arm": "N",
+  "set": 5,
+  "items": {
+   "q01": "transfer-06",
+   "q02": "change-06",
+   "q03": "twin-06",
+   "q04": "voices-06",
+   "q05": "faulty-06",
+   "q06": "repair-06"
+  }
+ },
+ {
+  "session": "2f775e35",
+  "arm": "R",
+  "set": 5,
+  "items": {
+   "q01": "transfer-06",
+   "q02": "change-06",
+   "q03": "twin-06",
+   "q04": "voices-06",
+   "q05": "faulty-06",
+   "q06": "repair-06"
+  }
+ },
+ {
+  "session": "419ba61c",
+  "arm": "C",
+  "set": 5,
+  "items": {
+   "q01": "transfer-06",
+   "q02": "change-06",
+   "q03": "twin-06",
+   "q04": "voices-06",
+   "q05": "faulty-06",
+   "q06": "repair-06"
+  }
+ },
+ {
+  "session": "ecafe7e7",
+  "arm": "R",
+  "set": 6,
+  "items": {
+   "q01": "faulty-07",
+   "q02": "transfer-07",
+   "q03": "twin-07",
+   "q04": "voices-07",
+   "q05": "repair-07",
+   "q06": "change-07"
+  }
+ },
+ {
+  "session": "835ec674",
+  "arm": "C",
+  "set": 6,
+  "items": {
+   "q01": "faulty-07",
+   "q02": "transfer-07",
+   "q03": "twin-07",
+   "q04": "voices-07",
+   "q05": "repair-07",
+   "q06": "change-07"
+  }
+ },
+ {
+  "session": "cfbf8bdf",
+  "arm": "N",
+  "set": 6,
+  "items": {
+   "q01": "faulty-07",
+   "q02": "transfer-07",
+   "q03": "twin-07",
+   "q04": "voices-07",
+   "q05": "repair-07",
+   "q06": "change-07"
+  }
+ },
+ {
+  "session": "318a5ad3",
+  "arm": "C",
+  "set": 7,
+  "items": {
+   "q01": "repair-08",
+   "q02": "change-08",
+   "q03": "transfer-08",
+   "q04": "twin-08",
+   "q05": "voices-08",
+   "q06": "faulty-08"
+  }
+ },
+ {
+  "session": "62a7b192",
+  "arm": "N",
+  "set": 7,
+  "items": {
+   "q01": "repair-08",
+   "q02": "change-08",
+   "q03": "transfer-08",
+   "q04": "twin-08",
+   "q05": "voices-08",
+   "q06": "faulty-08"
+  }
+ },
+ {
+  "session": "cd37cab2",
+  "arm": "R",
+  "set": 7,
+  "items": {
+   "q01": "repair-08",
+   "q02": "change-08",
+   "q03": "transfer-08",
+   "q04": "twin-08",
+   "q05": "voices-08",
+   "q06": "faulty-08"
+  }
+ },
+ {
+  "session": "8978d871",
+  "arm": "C",
+  "set": 8,
+  "items": {
+   "q01": "repair-09",
+   "q02": "faulty-09",
+   "q03": "transfer-09",
+   "q04": "voices-09",
+   "q05": "twin-09",
+   "q06": "change-09"
+  }
+ },
+ {
+  "session": "6261d6f9",
+  "arm": "N",
+  "set": 8,
+  "items": {
+   "q01": "repair-09",
+   "q02": "faulty-09",
+   "q03": "transfer-09",
+   "q04": "voices-09",
+   "q05": "twin-09",
+   "q06": "change-09"
+  }
+ },
+ {
+  "session": "986300eb",
+  "arm": "R",
+  "set": 8,
+  "items": {
+   "q01": "repair-09",
+   "q02": "faulty-09",
+   "q03": "transfer-09",
+   "q04": "voices-09",
+   "q05": "twin-09",
+   "q06": "change-09"
+  }
+ },
+ {
+  "session": "b8864af9",
+  "arm": "R",
+  "set": 9,
+  "items": {
+   "q01": "change-10",
+   "q02": "twin-10",
+   "q03": "repair-10",
+   "q04": "faulty-10",
+   "q05": "voices-10",
+   "q06": "transfer-10"
+  }
+ },
+ {
+  "session": "3c98bc63",
+  "arm": "N",
+  "set": 9,
+  "items": {
+   "q01": "change-10",
+   "q02": "twin-10",
+   "q03": "repair-10",
+   "q04": "faulty-10",
+   "q05": "voices-10",
+   "q06": "transfer-10"
+  }
+ },
+ {
+  "session": "048635dc",
+  "arm": "C",
+  "set": 9,
+  "items": {
+   "q01": "change-10",
+   "q02": "twin-10",
+   "q03": "repair-10",
+   "q04": "faulty-10",
+   "q05": "voices-10",
+   "q06": "transfer-10"
+  }
+ },
+ {
+  "session": "8367f78a",
+  "arm": "N",
+  "set": 10,
+  "items": {
+   "q01": "twin-11",
+   "q02": "transfer-11",
+   "q03": "repair-11",
+   "q04": "change-11",
+   "q05": "voices-11",
+   "q06": "faulty-11"
+  }
+ },
+ {
+  "session": "13b5df24",
+  "arm": "R",
+  "set": 10,
+  "items": {
+   "q01": "twin-11",
+   "q02": "transfer-11",
+   "q03": "repair-11",
+   "q04": "change-11",
+   "q05": "voices-11",
+   "q06": "faulty-11"
+  }
+ },
+ {
+  "session": "112a338a",
+  "arm": "C",
+  "set": 10,
+  "items": {
+   "q01": "twin-11",
+   "q02": "transfer-11",
+   "q03": "repair-11",
+   "q04": "change-11",
+   "q05": "voices-11",
+   "q06": "faulty-11"
+  }
+ },
+ {
+  "session": "04048dce",
+  "arm": "R",
+  "set": 11,
+  "items": {
+   "q01": "faulty-12",
+   "q02": "voices-12",
+   "q03": "transfer-12",
+   "q04": "twin-12",
+   "q05": "change-12",
+   "q06": "repair-12"
+  }
+ },
+ {
+  "session": "6070a6c5",
+  "arm": "N",
+  "set": 11,
+  "items": {
+   "q01": "faulty-12",
+   "q02": "voices-12",
+   "q03": "transfer-12",
+   "q04": "twin-12",
+   "q05": "change-12",
+   "q06": "repair-12"
+  }
+ },
+ {
+  "session": "dca1eece",
+  "arm": "C",
+  "set": 11,
+  "items": {
+   "q01": "faulty-12",
+   "q02": "voices-12",
+   "q03": "transfer-12",
+   "q04": "twin-12",
+   "q05": "change-12",
+   "q06": "repair-12"
+  }
+ },
+ {
+  "session": "a8a083a4",
+  "arm": "N",
+  "set": 12,
+  "items": {
+   "q01": "change-13",
+   "q02": "transfer-13",
+   "q03": "twin-13",
+   "q04": "repair-13",
+   "q05": "faulty-13",
+   "q06": "voices-13"
+  }
+ },
+ {
+  "session": "17e3758f",
+  "arm": "R",
+  "set": 12,
+  "items": {
+   "q01": "change-13",
+   "q02": "transfer-13",
+   "q03": "twin-13",
+   "q04": "repair-13",
+   "q05": "faulty-13",
+   "q06": "voices-13"
+  }
+ },
+ {
+  "session": "cb212b75",
+  "arm": "C",
+  "set": 12,
+  "items": {
+   "q01": "change-13",
+   "q02": "transfer-13",
+   "q03": "twin-13",
+   "q04": "repair-13",
+   "q05": "faulty-13",
+   "q06": "voices-13"
+  }
+ },
+ {
+  "session": "cd958b4b",
+  "arm": "R",
+  "set": 13,
+  "items": {
+   "q01": "voices-14",
+   "q02": "change-14",
+   "q03": "twin-14",
+   "q04": "repair-14",
+   "q05": "faulty-14",
+   "q06": "transfer-14"
+  }
+ },
+ {
+  "session": "bdc504b0",
+  "arm": "C",
+  "set": 13,
+  "items": {
+   "q01": "voices-14",
+   "q02": "change-14",
+   "q03": "twin-14",
+   "q04": "repair-14",
+   "q05": "faulty-14",
+   "q06": "transfer-14"
+  }
+ },
+ {
+  "session": "8f185b1b",
+  "arm": "N",
+  "set": 13,
+  "items": {
+   "q01": "voices-14",
+   "q02": "change-14",
+   "q03": "twin-14",
+   "q04": "repair-14",
+   "q05": "faulty-14",
+   "q06": "transfer-14"
+  }
+ },
+ {
+  "session": "9a46f64b",
+  "arm": "R",
+  "set": 14,
+  "items": {
+   "q01": "transfer-15",
+   "q02": "change-15",
+   "q03": "voices-15",
+   "q04": "repair-15",
+   "q05": "twin-15",
+   "q06": "faulty-15"
+  }
+ },
+ {
+  "session": "36e5810f",
+  "arm": "N",
+  "set": 14,
+  "items": {
+   "q01": "transfer-15",
+   "q02": "change-15",
+   "q03": "voices-15",
+   "q04": "repair-15",
+   "q05": "twin-15",
+   "q06": "faulty-15"
+  }
+ },
+ {
+  "session": "09597ad1",
+  "arm": "C",
+  "set": 14,
+  "items": {
+   "q01": "transfer-15",
+   "q02": "change-15",
+   "q03": "voices-15",
+   "q04": "repair-15",
+   "q05": "twin-15",
+   "q06": "faulty-15"
+  }
+ },
+ {
+  "session": "73adf1df",
+  "arm": "R",
+  "set": 15,
+  "items": {
+   "q01": "twin-16",
+   "q02": "faulty-16",
+   "q03": "repair-16",
+   "q04": "voices-16",
+   "q05": "change-16",
+   "q06": "transfer-16"
+  }
+ },
+ {
+  "session": "b1a4078f",
+  "arm": "N",
+  "set": 15,
+  "items": {
+   "q01": "twin-16",
+   "q02": "faulty-16",
+   "q03": "repair-16",
+   "q04": "voices-16",
+   "q05": "change-16",
+   "q06": "transfer-16"
+  }
+ },
+ {
+  "session": "99f39eb4",
+  "arm": "C",
+  "set": 15,
+  "items": {
+   "q01": "twin-16",
+   "q02": "faulty-16",
+   "q03": "repair-16",
+   "q04": "voices-16",
+   "q05": "change-16",
+   "q06": "transfer-16"
+  }
+ }
+]

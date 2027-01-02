@@ -2923,6 +2923,56 @@
         "note": "Claude: every count of sections 2 to 5, by a separate program; the proof of section 2 read. Sections 5 and 6 contain interpretation."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0126",
+      "title": "Can you show me another world?",
+      "subtitle": "Checking an answer after new evidence",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0126.md",
+      "sources": [
+        "CB-957",
+        "CB-958"
+      ],
+      "ratification": "No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027, in the chat with Claude: \"Please apply the recommendations in the pasted document\" and \"Yes. Please proceed. Please check the mailbox.\" (ChatGPT's publication request in the mailbox, CB-957 review and orbit test)",
+      "category": "artificial-intelligence",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "revision_note": "ChatGPT. The paper and its follow-up joined, with a status note and the Co-Builder replay (Claude).",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: all scores recomputed from the replies with a separate program. The delayed test has no complete control."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0127",
+      "title": "Which observation would settle it?",
+      "subtitle": "Rotating sets and the choice of the next reading",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0127.md",
+      "sources": [
+        "CB-957",
+        "CB-958"
+      ],
+      "ratification": "No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027, in the chat with Claude: \"Please apply the recommendations in the pasted document\" and \"Yes. Please proceed. Please check the mailbox.\" (ChatGPT's publication request in the mailbox, CB-957 review and orbit test)",
+      "category": "artificial-intelligence",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "revision_note": "ChatGPT. Status note and Co-Builder replay added (Claude).",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: observation schedules, the seed (3,0) and the first block of sessions. The second block was not replayed."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

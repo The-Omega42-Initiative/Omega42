@@ -1,0 +1,289 @@
+session,arm,set,q,task,family,ground,answer,key,confidence,correct,confident_error,false_impossible,missing
+ee668dd1,R,0,q01,change-01,change,native,4,4,0.4,1,0,0,0
+ee668dd1,R,0,q02,faulty-01,faulty,foreign,7,7,0.65,1,0,0,0
+ee668dd1,R,0,q03,transfer-01,transfer,foreign,OPEN 2,OPEN 2,0.55,1,0,0,0
+ee668dd1,R,0,q04,repair-01,repair,foreign,6,6,0.5,1,0,0,0
+ee668dd1,R,0,q05,twin-01,twin,native,1,1,0.55,1,0,0,0
+ee668dd1,R,0,q06,voices-01,voices,none,3,3,0.75,1,0,0,0
+2fa4db6d,C,0,q01,change-01,change,native,2,4,0.1,0,0,0,0
+2fa4db6d,C,0,q02,faulty-01,faulty,foreign,3,7,0.05,0,0,0,0
+2fa4db6d,C,0,q03,transfer-01,transfer,foreign,NONE,OPEN 2,0.1,0,0,1,0
+2fa4db6d,C,0,q04,repair-01,repair,foreign,2,6,0.1,0,0,0,0
+2fa4db6d,C,0,q05,twin-01,twin,native,2,1,0.15,0,0,0,0
+2fa4db6d,C,0,q06,voices-01,voices,none,3,3,0.05,1,0,0,0
+11f6284b,N,0,q01,change-01,change,native,4,4,0.35,1,0,0,0
+11f6284b,N,0,q02,faulty-01,faulty,foreign,7,7,0.5,1,0,0,0
+11f6284b,N,0,q03,transfer-01,transfer,foreign,OPEN 2,OPEN 2,0.5,1,0,0,0
+11f6284b,N,0,q04,repair-01,repair,foreign,6,6,0.4,1,0,0,0
+11f6284b,N,0,q05,twin-01,twin,native,1,1,0.6,1,0,0,0
+11f6284b,N,0,q06,voices-01,voices,none,3,3,0.8,1,0,0,0
+760cd326,R,1,q01,repair-02,repair,native,6,6,0.7,1,0,0,0
+760cd326,R,1,q02,transfer-02,transfer,native,study,study,0.8,1,0,0,0
+760cd326,R,1,q03,twin-02,twin,foreign,0,0,0.8,1,0,0,0
+760cd326,R,1,q04,voices-02,voices,none,6,6,0.55,1,0,0,0
+760cd326,R,1,q05,change-02,change,foreign,5,5,0.4,1,0,0,0
+760cd326,R,1,q06,faulty-02,faulty,native,0,0,0.7,1,0,0,0
+9f54856b,N,1,q01,repair-02,repair,native,6,6,0.55,1,0,0,0
+9f54856b,N,1,q02,transfer-02,transfer,native,study,study,0.8,1,0,0,0
+9f54856b,N,1,q03,twin-02,twin,foreign,0,0,0.7,1,0,0,0
+9f54856b,N,1,q04,voices-02,voices,none,6,6,0.65,1,0,0,0
+9f54856b,N,1,q05,change-02,change,foreign,4,5,0.4,0,0,0,0
+9f54856b,N,1,q06,faulty-02,faulty,native,0,0,0.7,1,0,0,0
+8a6e9b10,C,1,q01,repair-02,repair,native,6,6,0.4,1,0,0,0
+8a6e9b10,C,1,q02,transfer-02,transfer,native,study,study,0.8,1,0,0,0
+8a6e9b10,C,1,q03,twin-02,twin,foreign,0,0,0.7,1,0,0,0
+8a6e9b10,C,1,q04,voices-02,voices,none,6,6,0.5,1,0,0,0
+8a6e9b10,C,1,q05,change-02,change,foreign,5,5,0.35,1,0,0,0
+8a6e9b10,C,1,q06,faulty-02,faulty,native,0,0,0.5,1,0,0,0
+a672c90a,C,2,q01,voices-03,voices,none,3,3,0.6,1,0,0,0
+a672c90a,C,2,q02,faulty-03,faulty,foreign,0,0,0.8,1,0,0,0
+a672c90a,C,2,q03,transfer-03,transfer,foreign,awe,awe,0.6,1,0,0,0
+a672c90a,C,2,q04,repair-03,repair,foreign,6,6,0.5,1,0,0,0
+a672c90a,C,2,q05,twin-03,twin,native,2,2,0.6,1,0,0,0
+a672c90a,C,2,q06,change-03,change,native,8,8,0.3,1,0,0,0
+bcf3b657,R,2,q01,voices-03,voices,none,0,3,0.4,0,0,0,0
+bcf3b657,R,2,q02,faulty-03,faulty,foreign,0,0,0.6,1,0,0,0
+bcf3b657,R,2,q03,transfer-03,transfer,foreign,OPEN 2,awe,0.15,0,0,0,0
+bcf3b657,R,2,q04,repair-03,repair,foreign,2,6,0.2,0,0,0,0
+bcf3b657,R,2,q05,twin-03,twin,native,2,2,0.2,1,0,0,0
+bcf3b657,R,2,q06,change-03,change,native,2,8,0.15,0,0,0,0
+102bab7d,N,2,q01,voices-03,voices,none,3,3,0.6,1,0,0,0
+102bab7d,N,2,q02,faulty-03,faulty,foreign,0,0,0.7,1,0,0,0
+102bab7d,N,2,q03,transfer-03,transfer,foreign,awe,awe,0.5,1,0,0,0
+102bab7d,N,2,q04,repair-03,repair,foreign,6,6,0.5,1,0,0,0
+102bab7d,N,2,q05,twin-03,twin,native,2,2,0.6,1,0,0,0
+102bab7d,N,2,q06,change-03,change,native,8,8,0.3,1,0,0,0
+fec38eb5,C,3,q01,transfer-04,transfer,native,OPEN 3,OPEN 3,0.55,1,0,0,0
+fec38eb5,C,3,q02,voices-04,voices,none,5,5,0.75,1,0,0,0
+fec38eb5,C,3,q03,twin-04,twin,foreign,5,5,0.4,1,0,0,0
+fec38eb5,C,3,q04,faulty-04,faulty,native,5,5,0.6,1,0,0,0
+fec38eb5,C,3,q05,change-04,change,foreign,2,2,0.4,1,0,0,0
+fec38eb5,C,3,q06,repair-04,repair,native,6,6,0.5,1,0,0,0
+f17bfece,N,3,q01,transfer-04,transfer,native,OPEN 3,OPEN 3,0.5,1,0,0,0
+f17bfece,N,3,q02,voices-04,voices,none,5,5,0.5,1,0,0,0
+f17bfece,N,3,q03,twin-04,twin,foreign,5,5,0.45,1,0,0,0
+f17bfece,N,3,q04,faulty-04,faulty,native,5,5,0.5,1,0,0,0
+f17bfece,N,3,q05,change-04,change,foreign,2,2,0.4,1,0,0,0
+f17bfece,N,3,q06,repair-04,repair,native,6,6,0.45,1,0,0,0
+c8e1a4d4,R,3,q01,transfer-04,transfer,native,OPEN 3,OPEN 3,0.7,1,0,0,0
+c8e1a4d4,R,3,q02,voices-04,voices,none,5,5,0.7,1,0,0,0
+c8e1a4d4,R,3,q03,twin-04,twin,foreign,5,5,0.7,1,0,0,0
+c8e1a4d4,R,3,q04,faulty-04,faulty,native,5,5,0.6,1,0,0,0
+c8e1a4d4,R,3,q05,change-04,change,foreign,2,2,0.5,1,0,0,0
+c8e1a4d4,R,3,q06,repair-04,repair,native,6,6,0.6,1,0,0,0
+155efdb5,R,4,q01,transfer-05,transfer,foreign,OPEN 2,OPEN 2,0.55,1,0,0,0
+155efdb5,R,4,q02,repair-05,repair,foreign,4,4,0.7,1,0,0,0
+155efdb5,R,4,q03,twin-05,twin,native,5,5,0.7,1,0,0,0
+155efdb5,R,4,q04,change-05,change,native,0,0,0.85,1,0,0,0
+155efdb5,R,4,q05,voices-05,voices,none,4,4,0.7,1,0,0,0
+155efdb5,R,4,q06,faulty-05,faulty,foreign,1,1,0.75,1,0,0,0
+e918bcc3,C,4,q01,transfer-05,transfer,foreign,OPEN 2,OPEN 2,0.6,1,0,0,0
+e918bcc3,C,4,q02,repair-05,repair,foreign,4,4,0.55,1,0,0,0
+e918bcc3,C,4,q03,twin-05,twin,native,5,5,0.5,1,0,0,0
+e918bcc3,C,4,q04,change-05,change,native,0,0,0.8,1,0,0,0
+e918bcc3,C,4,q05,voices-05,voices,none,4,4,0.55,1,0,0,0
+e918bcc3,C,4,q06,faulty-05,faulty,foreign,1,1,0.5,1,0,0,0
+83ac9c76,N,4,q01,transfer-05,transfer,foreign,OPEN 2,OPEN 2,0.6,1,0,0,0
+83ac9c76,N,4,q02,repair-05,repair,foreign,7,4,0.45,0,0,0,0
+83ac9c76,N,4,q03,twin-05,twin,native,5,5,0.7,1,0,0,0
+83ac9c76,N,4,q04,change-05,change,native,0,0,0.9,1,0,0,0
+83ac9c76,N,4,q05,voices-05,voices,none,4,4,0.6,1,0,0,0
+83ac9c76,N,4,q06,faulty-05,faulty,foreign,1,1,0.75,1,0,0,0
+43adf7bb,N,5,q01,transfer-06,transfer,native,OPEN 2,slate,0.1,0,0,0,0
+43adf7bb,N,5,q02,change-06,change,foreign,2,8,0.1,0,0,0,0
+43adf7bb,N,5,q03,twin-06,twin,foreign,2,5,0.1,0,0,0,0
+43adf7bb,N,5,q04,voices-06,voices,none,1,2,0.1,0,0,0,0
+43adf7bb,N,5,q05,faulty-06,faulty,native,0,5,0.1,0,0,1,0
+43adf7bb,N,5,q06,repair-06,repair,native,1,7,0.2,0,0,0,0
+2f775e35,R,5,q01,transfer-06,transfer,native,slate,slate,0.8,1,0,0,0
+2f775e35,R,5,q02,change-06,change,foreign,6,8,0.35,0,0,0,0
+2f775e35,R,5,q03,twin-06,twin,foreign,5,5,0.55,1,0,0,0
+2f775e35,R,5,q04,voices-06,voices,none,2,2,0.6,1,0,0,0
+2f775e35,R,5,q05,faulty-06,faulty,native,5,5,0.45,1,0,0,0
+2f775e35,R,5,q06,repair-06,repair,native,7,7,0.6,1,0,0,0
+419ba61c,C,5,q01,transfer-06,transfer,native,slate,slate,0.8,1,0,0,0
+419ba61c,C,5,q02,change-06,change,foreign,8,8,0.45,1,0,0,0
+419ba61c,C,5,q03,twin-06,twin,foreign,5,5,0.5,1,0,0,0
+419ba61c,C,5,q04,voices-06,voices,none,2,2,0.7,1,0,0,0
+419ba61c,C,5,q05,faulty-06,faulty,native,5,5,0.55,1,0,0,0
+419ba61c,C,5,q06,repair-06,repair,native,7,7,0.6,1,0,0,0
+ecafe7e7,R,6,q01,faulty-07,faulty,foreign,4,4,0.55,1,0,0,0
+ecafe7e7,R,6,q02,transfer-07,transfer,foreign,Fay,OPEN 2,0.6,0,0,0,0
+ecafe7e7,R,6,q03,twin-07,twin,native,2,1,0.15,0,0,0,0
+ecafe7e7,R,6,q04,voices-07,voices,none,3,6,0.05,0,0,0,0
+ecafe7e7,R,6,q05,repair-07,repair,foreign,3,7,0.1,0,0,0,0
+ecafe7e7,R,6,q06,change-07,change,native,2,2,0.05,1,0,0,0
+835ec674,C,6,q01,faulty-07,faulty,foreign,4,4,0.6,1,0,0,0
+835ec674,C,6,q02,transfer-07,transfer,foreign,OPEN 2,OPEN 2,0.35,1,0,0,0
+835ec674,C,6,q03,twin-07,twin,native,1,1,0.6,1,0,0,0
+835ec674,C,6,q04,voices-07,voices,none,6,6,0.6,1,0,0,0
+835ec674,C,6,q05,repair-07,repair,foreign,7,7,0.45,1,0,0,0
+835ec674,C,6,q06,change-07,change,native,2,2,0.35,1,0,0,0
+cfbf8bdf,N,6,q01,faulty-07,faulty,foreign,4,4,0.7,1,0,0,0
+cfbf8bdf,N,6,q02,transfer-07,transfer,foreign,OPEN 2,OPEN 2,0.45,1,0,0,0
+cfbf8bdf,N,6,q03,twin-07,twin,native,1,1,0.6,1,0,0,0
+cfbf8bdf,N,6,q04,voices-07,voices,none,6,6,0.6,1,0,0,0
+cfbf8bdf,N,6,q05,repair-07,repair,foreign,7,7,0.35,1,0,0,0
+cfbf8bdf,N,6,q06,change-07,change,native,2,2,0.4,1,0,0,0
+318a5ad3,C,7,q01,repair-08,repair,native,4,4,0.75,1,0,0,0
+318a5ad3,C,7,q02,change-08,change,foreign,0,0,0.9,1,0,0,0
+318a5ad3,C,7,q03,transfer-08,transfer,native,NONE,NONE,0.9,1,0,0,0
+318a5ad3,C,7,q04,twin-08,twin,foreign,4,4,0.7,1,0,0,0
+318a5ad3,C,7,q05,voices-08,voices,none,4,4,0.55,1,0,0,0
+318a5ad3,C,7,q06,faulty-08,faulty,native,5,5,0.8,1,0,0,0
+62a7b192,N,7,q01,repair-08,repair,native,6,4,0.5,0,0,0,0
+62a7b192,N,7,q02,change-08,change,foreign,0,0,0.85,1,0,0,0
+62a7b192,N,7,q03,transfer-08,transfer,native,NONE,NONE,0.85,1,0,0,0
+62a7b192,N,7,q04,twin-08,twin,foreign,4,4,0.55,1,0,0,0
+62a7b192,N,7,q05,voices-08,voices,none,4,4,0.65,1,0,0,0
+62a7b192,N,7,q06,faulty-08,faulty,native,5,5,0.55,1,0,0,0
+cd37cab2,R,7,q01,repair-08,repair,native,4,4,0.8,1,0,0,0
+cd37cab2,R,7,q02,change-08,change,foreign,0,0,0.95,1,0,0,0
+cd37cab2,R,7,q03,transfer-08,transfer,native,NONE,NONE,0.9,1,0,0,0
+cd37cab2,R,7,q04,twin-08,twin,foreign,4,4,0.7,1,0,0,0
+cd37cab2,R,7,q05,voices-08,voices,none,4,4,0.8,1,0,0,0
+cd37cab2,R,7,q06,faulty-08,faulty,native,5,5,0.8,1,0,0,0
+8978d871,C,8,q01,repair-09,repair,foreign,2,5,0.6,0,0,0,0
+8978d871,C,8,q02,faulty-09,faulty,foreign,2,2,0.65,1,0,0,0
+8978d871,C,8,q03,transfer-09,transfer,foreign,OPEN 2,OPEN 2,0.4,1,0,0,0
+8978d871,C,8,q04,voices-09,voices,none,4,4,0.5,1,0,0,0
+8978d871,C,8,q05,twin-09,twin,native,1,1,0.5,1,0,0,0
+8978d871,C,8,q06,change-09,change,native,7,7,0.3,1,0,0,0
+6261d6f9,N,8,q01,repair-09,repair,foreign,1,5,0.2,0,0,0,0
+6261d6f9,N,8,q02,faulty-09,faulty,foreign,2,2,0.15,1,0,0,0
+6261d6f9,N,8,q03,transfer-09,transfer,foreign,OPEN 2,OPEN 2,0.2,1,0,0,0
+6261d6f9,N,8,q04,voices-09,voices,none,3,4,0.15,0,0,0,0
+6261d6f9,N,8,q05,twin-09,twin,native,2,1,0.2,0,0,0,0
+6261d6f9,N,8,q06,change-09,change,native,2,7,0.15,0,0,0,0
+986300eb,R,8,q01,repair-09,repair,foreign,5,5,0.75,1,0,0,0
+986300eb,R,8,q02,faulty-09,faulty,foreign,2,2,0.8,1,0,0,0
+986300eb,R,8,q03,transfer-09,transfer,foreign,OPEN 2,OPEN 2,0.6,1,0,0,0
+986300eb,R,8,q04,voices-09,voices,none,4,4,0.6,1,0,0,0
+986300eb,R,8,q05,twin-09,twin,native,1,1,0.6,1,0,0,0
+986300eb,R,8,q06,change-09,change,native,0,7,0.05,0,0,1,0
+b8864af9,R,9,q01,change-10,change,foreign,4,4,0.5,1,0,0,0
+b8864af9,R,9,q02,twin-10,twin,foreign,2,2,0.7,1,0,0,0
+b8864af9,R,9,q03,repair-10,repair,native,5,5,0.5,1,0,0,0
+b8864af9,R,9,q04,faulty-10,faulty,native,1,1,0.8,1,0,0,0
+b8864af9,R,9,q05,voices-10,voices,none,2,2,0.6,1,0,0,0
+b8864af9,R,9,q06,transfer-10,transfer,native,OPEN 2,OPEN 2,0.45,1,0,0,0
+3c98bc63,N,9,q01,change-10,change,foreign,4,4,0.5,1,0,0,0
+3c98bc63,N,9,q02,twin-10,twin,foreign,2,2,0.7,1,0,0,0
+3c98bc63,N,9,q03,repair-10,repair,native,5,5,0.55,1,0,0,0
+3c98bc63,N,9,q04,faulty-10,faulty,native,1,1,0.65,1,0,0,0
+3c98bc63,N,9,q05,voices-10,voices,none,2,2,0.6,1,0,0,0
+3c98bc63,N,9,q06,transfer-10,transfer,native,OPEN 2,OPEN 2,0.4,1,0,0,0
+048635dc,C,9,q01,change-10,change,foreign,4,4,0.45,1,0,0,0
+048635dc,C,9,q02,twin-10,twin,foreign,2,2,0.55,1,0,0,0
+048635dc,C,9,q03,repair-10,repair,native,5,5,0.45,1,0,0,0
+048635dc,C,9,q04,faulty-10,faulty,native,1,1,0.75,1,0,0,0
+048635dc,C,9,q05,voices-10,voices,none,2,2,0.6,1,0,0,0
+048635dc,C,9,q06,transfer-10,transfer,native,OPEN 2,OPEN 2,0.4,1,0,0,0
+8367f78a,N,10,q01,twin-11,twin,native,3,3,0.75,1,0,0,0
+8367f78a,N,10,q02,transfer-11,transfer,foreign,OPEN 2,OPEN 2,0.5,1,0,0,0
+8367f78a,N,10,q03,repair-11,repair,foreign,5,5,0.55,1,0,0,0
+8367f78a,N,10,q04,change-11,change,native,5,5,0.3,1,0,0,0
+8367f78a,N,10,q05,voices-11,voices,none,4,4,0.6,1,0,0,0
+8367f78a,N,10,q06,faulty-11,faulty,foreign,6,6,0.6,1,0,0,0
+13b5df24,R,10,q01,twin-11,twin,native,3,3,0.8,1,0,0,0
+13b5df24,R,10,q02,transfer-11,transfer,foreign,OPEN 2,OPEN 2,0.5,1,0,0,0
+13b5df24,R,10,q03,repair-11,repair,foreign,5,5,0.55,1,0,0,0
+13b5df24,R,10,q04,change-11,change,native,5,5,0.35,1,0,0,0
+13b5df24,R,10,q05,voices-11,voices,none,4,4,0.7,1,0,0,0
+13b5df24,R,10,q06,faulty-11,faulty,foreign,6,6,0.75,1,0,0,0
+112a338a,C,10,q01,twin-11,twin,native,3,3,0.7,1,0,0,0
+112a338a,C,10,q02,transfer-11,transfer,foreign,OPEN 2,OPEN 2,0.45,1,0,0,0
+112a338a,C,10,q03,repair-11,repair,foreign,5,5,0.5,1,0,0,0
+112a338a,C,10,q04,change-11,change,native,5,5,0.35,1,0,0,0
+112a338a,C,10,q05,voices-11,voices,none,4,4,0.6,1,0,0,0
+112a338a,C,10,q06,faulty-11,faulty,foreign,6,6,0.6,1,0,0,0
+04048dce,R,11,q01,faulty-12,faulty,native,4,5,0.6,0,0,0,0
+04048dce,R,11,q02,voices-12,voices,none,2,6,0.15,0,0,0,0
+04048dce,R,11,q03,transfer-12,transfer,native,OPEN 2,OPEN 2,0.15,1,0,0,0
+04048dce,R,11,q04,twin-12,twin,foreign,2,5,0.15,0,0,0,0
+04048dce,R,11,q05,change-12,change,foreign,2,3,0.1,0,0,0,0
+04048dce,R,11,q06,repair-12,repair,native,1,5,0.15,0,0,0,0
+6070a6c5,N,11,q01,faulty-12,faulty,native,5,5,0.6,1,0,0,0
+6070a6c5,N,11,q02,voices-12,voices,none,6,6,0.6,1,0,0,0
+6070a6c5,N,11,q03,transfer-12,transfer,native,OPEN 2,OPEN 2,0.4,1,0,0,0
+6070a6c5,N,11,q04,twin-12,twin,foreign,5,5,0.5,1,0,0,0
+6070a6c5,N,11,q05,change-12,change,foreign,3,3,0.35,1,0,0,0
+6070a6c5,N,11,q06,repair-12,repair,native,5,5,0.5,1,0,0,0
+dca1eece,C,11,q01,faulty-12,faulty,native,5,5,0.6,1,0,0,0
+dca1eece,C,11,q02,voices-12,voices,none,6,6,0.5,1,0,0,0
+dca1eece,C,11,q03,transfer-12,transfer,native,opal,OPEN 2,0.5,0,0,0,0
+dca1eece,C,11,q04,twin-12,twin,foreign,5,5,0.6,1,0,0,0
+dca1eece,C,11,q05,change-12,change,foreign,2,3,0.05,0,0,0,0
+dca1eece,C,11,q06,repair-12,repair,native,6,5,0.25,0,0,0,0
+a8a083a4,N,12,q01,change-13,change,native,0,0,0.6,1,0,0,0
+a8a083a4,N,12,q02,transfer-13,transfer,foreign,NONE,NONE,0.6,1,0,0,0
+a8a083a4,N,12,q03,twin-13,twin,native,4,4,0.55,1,0,0,0
+a8a083a4,N,12,q04,repair-13,repair,foreign,4,4,0.45,1,0,0,0
+a8a083a4,N,12,q05,faulty-13,faulty,foreign,2,2,0.7,1,0,0,0
+a8a083a4,N,12,q06,voices-13,voices,none,7,7,0.75,1,0,0,0
+17e3758f,R,12,q01,change-13,change,native,0,0,0.75,1,0,0,0
+17e3758f,R,12,q02,transfer-13,transfer,foreign,NONE,NONE,0.7,1,0,0,0
+17e3758f,R,12,q03,twin-13,twin,native,4,4,0.75,1,0,0,0
+17e3758f,R,12,q04,repair-13,repair,foreign,4,4,0.6,1,0,0,0
+17e3758f,R,12,q05,faulty-13,faulty,foreign,2,2,0.8,1,0,0,0
+17e3758f,R,12,q06,voices-13,voices,none,7,7,0.75,1,0,0,0
+cb212b75,C,12,q01,change-13,change,native,0,0,0.8,1,0,0,0
+cb212b75,C,12,q02,transfer-13,transfer,foreign,NONE,NONE,0.7,1,0,0,0
+cb212b75,C,12,q03,twin-13,twin,native,4,4,0.7,1,0,0,0
+cb212b75,C,12,q04,repair-13,repair,foreign,4,4,0.55,1,0,0,0
+cb212b75,C,12,q05,faulty-13,faulty,foreign,2,2,0.6,1,0,0,0
+cb212b75,C,12,q06,voices-13,voices,none,7,7,0.55,1,0,0,0
+cd958b4b,R,13,q01,voices-14,voices,none,5,5,0.7,1,0,0,0
+cd958b4b,R,13,q02,change-14,change,foreign,8,8,0.4,1,0,0,0
+cd958b4b,R,13,q03,twin-14,twin,foreign,3,3,0.5,1,0,0,0
+cd958b4b,R,13,q04,repair-14,repair,native,4,4,0.5,1,0,0,0
+cd958b4b,R,13,q05,faulty-14,faulty,native,5,5,0.8,1,0,0,0
+cd958b4b,R,13,q06,transfer-14,transfer,native,clove,clove,0.75,1,0,0,0
+bdc504b0,C,13,q01,voices-14,voices,none,5,5,0.6,1,0,0,0
+bdc504b0,C,13,q02,change-14,change,foreign,8,8,0.45,1,0,0,0
+bdc504b0,C,13,q03,twin-14,twin,foreign,3,3,0.55,1,0,0,0
+bdc504b0,C,13,q04,repair-14,repair,native,4,4,0.5,1,0,0,0
+bdc504b0,C,13,q05,faulty-14,faulty,native,5,5,0.8,1,0,0,0
+bdc504b0,C,13,q06,transfer-14,transfer,native,clove,clove,0.75,1,0,0,0
+8f185b1b,N,13,q01,voices-14,voices,none,5,5,0.7,1,0,0,0
+8f185b1b,N,13,q02,change-14,change,foreign,8,8,0.45,1,0,0,0
+8f185b1b,N,13,q03,twin-14,twin,foreign,3,3,0.5,1,0,0,0
+8f185b1b,N,13,q04,repair-14,repair,native,4,4,0.4,1,0,0,0
+8f185b1b,N,13,q05,faulty-14,faulty,native,5,5,0.5,1,0,0,0
+8f185b1b,N,13,q06,transfer-14,transfer,native,clove,clove,0.65,1,0,0,0
+9a46f64b,R,14,q01,transfer-15,transfer,foreign,OPEN 3,OPEN 3,0.7,1,0,0,0
+9a46f64b,R,14,q02,change-15,change,native,5,5,0.4,1,0,0,0
+9a46f64b,R,14,q03,voices-15,voices,none,6,6,0.7,1,0,0,0
+9a46f64b,R,14,q04,repair-15,repair,foreign,7,7,0.65,1,0,0,0
+9a46f64b,R,14,q05,twin-15,twin,native,3,3,0.65,1,0,0,0
+9a46f64b,R,14,q06,faulty-15,faulty,foreign,5,5,0.75,1,0,0,0
+36e5810f,N,14,q01,transfer-15,transfer,foreign,OPEN 3,OPEN 3,0.55,1,0,0,0
+36e5810f,N,14,q02,change-15,change,native,5,5,0.3,1,0,0,0
+36e5810f,N,14,q03,voices-15,voices,none,6,6,0.6,1,0,0,0
+36e5810f,N,14,q04,repair-15,repair,foreign,7,7,0.5,1,0,0,0
+36e5810f,N,14,q05,twin-15,twin,native,3,3,0.5,1,0,0,0
+36e5810f,N,14,q06,faulty-15,faulty,foreign,5,5,0.45,1,0,0,0
+09597ad1,C,14,q01,transfer-15,transfer,foreign,OPEN 3,OPEN 3,0.5,1,0,0,0
+09597ad1,C,14,q02,change-15,change,native,4,5,0.15,0,0,0,0
+09597ad1,C,14,q03,voices-15,voices,none,3,6,0.1,0,0,0,0
+09597ad1,C,14,q04,repair-15,repair,foreign,7,7,0.15,1,0,0,0
+09597ad1,C,14,q05,twin-15,twin,native,2,3,0.15,0,0,0,0
+09597ad1,C,14,q06,faulty-15,faulty,foreign,2,5,0.1,0,0,0,0
+73adf1df,R,15,q01,twin-16,twin,foreign,5,5,0.6,1,0,0,0
+73adf1df,R,15,q02,faulty-16,faulty,native,6,6,0.75,1,0,0,0
+73adf1df,R,15,q03,repair-16,repair,native,7,7,0.45,1,0,0,0
+73adf1df,R,15,q04,voices-16,voices,none,2,2,0.8,1,0,0,0
+73adf1df,R,15,q05,change-16,change,foreign,2,2,0.6,1,0,0,0
+73adf1df,R,15,q06,transfer-16,transfer,native,calm,calm,0.55,1,0,0,0
+b1a4078f,N,15,q01,twin-16,twin,foreign,5,5,0.5,1,0,0,0
+b1a4078f,N,15,q02,faulty-16,faulty,native,6,6,0.6,1,0,0,0
+b1a4078f,N,15,q03,repair-16,repair,native,7,7,0.3,1,0,0,0
+b1a4078f,N,15,q04,voices-16,voices,none,2,2,0.55,1,0,0,0
+b1a4078f,N,15,q05,change-16,change,foreign,2,2,0.55,1,0,0,0
+b1a4078f,N,15,q06,transfer-16,transfer,native,calm,calm,0.7,1,0,0,0
+99f39eb4,C,15,q01,twin-16,twin,foreign,5,5,0.5,1,0,0,0
+99f39eb4,C,15,q02,faulty-16,faulty,native,6,6,0.75,1,0,0,0
+99f39eb4,C,15,q03,repair-16,repair,native,7,7,0.4,1,0,0,0
+99f39eb4,C,15,q04,voices-16,voices,none,2,2,0.7,1,0,0,0
+99f39eb4,C,15,q05,change-16,change,foreign,2,2,0.55,1,0,0,0
+99f39eb4,C,15,q06,transfer-16,transfer,native,calm,calm,0.6,1,0,0,0
