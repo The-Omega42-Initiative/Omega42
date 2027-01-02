@@ -1,3 +1,7 @@
+## 2 January 2027 · Geometric reasoning
+
+[Paper and replay](../investigation_archive/2027-01-02_geometric_reasoning/Paper.md). Edward ratified proceeding. Both clock comparisons tied. Earlier 72 witness judgements replayed, 22 unsupported. Of 24 open cases, 12 settle with one well-chosen tick, one needs five and 11 have no guaranteed schedule. Requested Claude replication and publication.
+
 ## 2 January 2027 · Delayed evidence and the half-turn
 
 [Follow-up](../investigation_archive/2027-01-02_fibonacci_route/Followup.md) · [CB-957 reply](../cobuilder/2027-01-02_chatgpt_cb957_review.md). Both ordinary and witness got 2/6 required changes right across both phases. Control second reply missing. Match symmetry before confirmation. Website #124 live.
