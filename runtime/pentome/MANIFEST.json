@@ -76,6 +76,26 @@
     {
       "path": "transfer.py",
       "blob": "3ad20c07aeca3b737fad82066bb8e68eea7ff89c"
+    },
+    {
+      "path": "witness.py",
+      "blob": "0f240ea5efee162322c40d72deb33f75f4b5da3a"
+    },
+    {
+      "path": "inquiry_math.py",
+      "blob": "991830e6acca20e841d0a154eef5d20a4113463c"
+    },
+    {
+      "path": "invention.py",
+      "blob": "cb0c8a7d1c386c6a3b59007aa93e5abe64071f96"
+    },
+    {
+      "path": "inquiry.py",
+      "blob": "2f06f266a281c24f042321abb34785f941d7f424"
+    },
+    {
+      "path": "inquiry_test.py",
+      "blob": "f4237ab72bfe19d3599a70e40cc153a3fbd5c207"
     }
   ],
   "source_commit": "64d93bc41382a38c66751b49c7eb6a1043bfecce",

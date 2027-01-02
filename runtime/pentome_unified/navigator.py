@@ -137,6 +137,14 @@ def main(a):
     elif op=='interpret':
         text,=args
         result=interpret(text)
+    elif op=='inquiry':
+        import evaluate
+        file,=args
+        req=json.loads(load(file))
+        need(type(req) is dict and req.get('op')=='inquiry','inquiry request required')
+        need(evaluate.pins_ok(),'engine integrity failure')
+        out=evaluate.dispatch(req)
+        result={'request':req,'response':out,'receipt':R.outer_receipt(req,out)}
     elif op=='pair':
         req={'question':args[0]}
         out=pair_response(req)

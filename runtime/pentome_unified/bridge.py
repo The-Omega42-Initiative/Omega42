@@ -1,11 +1,12 @@
 """Controlled English and exact two-reading Fibonacci claims. Research only.
-Set O42 to the checkout root. No free-form language inference."""
+Use only the adjacent engine. No free-form language inference."""
 import os, sys, re, math, json
 from pathlib import Path
 from dataclasses import dataclass, asdict
 from collections import Counter
-root=Path(os.getenv('O42','src')).resolve()
-sys.path[:0]=[str(root/'runtime/pentome'),str(root/'runtime/pentome/instruments')]
+root=Path(__file__).resolve().parent
+engine=root/'engine/pentome' if (root/'engine').is_dir() else root.parent/'pentome'
+sys.path[:0]=[str(engine),str(engine/'instruments')]
 import receipt, omegacompletion_ext as X
 
 @dataclass(frozen=True)

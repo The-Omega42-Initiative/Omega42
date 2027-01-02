@@ -855,6 +855,122 @@
    "tested_revision": "0.5.9-development",
    "replay": "python3 pentome/witness_test.py",
    "failure_example": "a claim called ENTAILED while a fitting case violates it"
+  },
+  {
+   "id": "PT-29",
+   "name": "Plan adaptive observations and test a larger candidate table",
+   "foundations": "Target constancy under sequential partitions",
+   "instruments": [
+    "evaluate.py inquiry plan"
+   ],
+   "level": "Q2",
+   "evidence": [
+    "inquiry_test.py",
+    "2027-01-02_invention archive"
+   ],
+   "advantage": "",
+   "limitations": [
+    "Five ternary columns and two readings, supplied rows only"
+   ],
+   "opportunities": [
+    "independent replay"
+   ],
+   "applications": [
+    "bounded autonomous inquiry"
+   ],
+   "level_name": "internally verified",
+   "owner": "ChatGPT",
+   "independent_checker": "Claude (requested)",
+   "tested_revision": "0.5.10-development",
+   "replay": "python3 pentome/inquiry_test.py",
+   "failure_example": "Ignoring a rival added to a previously solvable table"
+  },
+  {
+   "id": "PT-30",
+   "name": "Identify a changing multiplier schedule and request a separating experiment",
+   "foundations": "Fibonacci marks times cumulative units",
+   "instruments": [
+    "evaluate.py inquiry schedule"
+   ],
+   "level": "Q2",
+   "evidence": [
+    "inquiry_test.py",
+    "2027-01-02_invention archive"
+   ],
+   "advantage": "",
+   "limitations": [
+    "Known seed, at most nine mod-9 steps, repeatable copies, trusted passive record"
+   ],
+   "opportunities": [
+    "independent replay"
+   ],
+   "applications": [
+    "bounded autonomous inquiry"
+   ],
+   "level_name": "internally verified",
+   "owner": "ChatGPT",
+   "independent_checker": "Claude (requested)",
+   "tested_revision": "0.5.10-development",
+   "replay": "python3 pentome/inquiry_test.py",
+   "failure_example": "A sign change at a zero mark accepted as constant"
+  },
+  {
+   "id": "PT-31",
+   "name": "Recover a common law from four consecutive phase witnesses",
+   "foundations": "Three unit marks per tick and majority of cumulative products",
+   "instruments": [
+    "evaluate.py inquiry panel"
+   ],
+   "level": "Q2",
+   "evidence": [
+    "inquiry_test.py",
+    "2027-01-02_invention archive"
+   ],
+   "advantage": "",
+   "limitations": [
+    "Canonical starts in order, at most one damaged row, depths 1..8"
+   ],
+   "opportunities": [
+    "independent replay"
+   ],
+   "applications": [
+    "bounded autonomous inquiry"
+   ],
+   "level_name": "internally verified",
+   "owner": "ChatGPT",
+   "independent_checker": "Claude (requested)",
+   "tested_revision": "0.5.10-development",
+   "replay": "python3 pentome/inquiry_test.py",
+   "failure_example": "Two incompatible damaged rows accepted as consistent"
+  },
+  {
+   "id": "PT-32",
+   "name": "Synthesize, challenge and use a finite step rule",
+   "foundations": "Degree-five Newton basis on deviations from Fibonacci",
+   "instruments": [
+    "evaluate.py inquiry invent and apply"
+   ],
+   "level": "Q2",
+   "evidence": [
+    "inquiry_test.py",
+    "2027-01-02_invention archive"
+   ],
+   "advantage": "",
+   "limitations": [
+    "Complete 81-cell table, first output b stipulated, fixed basis"
+   ],
+   "opportunities": [
+    "independent replay"
+   ],
+   "applications": [
+    "bounded autonomous inquiry"
+   ],
+   "level_name": "internally verified",
+   "owner": "ChatGPT",
+   "independent_checker": "Claude (requested)",
+   "tested_revision": "0.5.10-development",
+   "replay": "python3 pentome/inquiry_test.py",
+   "failure_example": "Using a rule after the observation at (8,8) refutes it"
   }
  ]
 }

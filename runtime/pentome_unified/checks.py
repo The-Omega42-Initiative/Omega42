@@ -81,6 +81,15 @@ def suite():
     for bad in [dict(result,trace=None,engine=None),dict(result,answer='wrong')]:
         check(not n.receipt_check(req,bad,rec),'invalid receipt')
     print('Pair replay passed, malformed and modified results rejected')
+def inquiry_check():
+    with tempfile.TemporaryDirectory() as d:
+        request=Path(d)/'question.json'
+        request.write_text(json.dumps(dict(op="inquiry",params=dict(task="panel",depth=2,rows=[[8],[7],[3],[1]]))))
+        result=subprocess.check_output([sys.executable,'-I',str(root/'navigator.py'),'inquiry',str(request)],cwd=d)
+        check(json.loads(result)['response']['result']['law']==[1],'inquiry result')
+        proof=subprocess.check_output([sys.executable,'-I',str(root/'engine/pentome/evaluate.py'),'replay'],input=result,cwd=d)
+        check(json.loads(proof)['verdict']=='MATCH','inquiry replay')
+    print('Navigator inquiry and engine replay passed')
 def engine():
     with tempfile.TemporaryDirectory() as d:
         tmp=Path(d)/'engine.zip'
@@ -93,4 +102,5 @@ if __name__=='__main__':
     if '--example' in sys.argv:print(demo()[-1],end='')
     else:
         suite()
+        inquiry_check()
         if '--full' in sys.argv:engine()

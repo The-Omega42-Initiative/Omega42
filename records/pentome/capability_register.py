@@ -135,6 +135,18 @@ TEST = {'PT-28': ('not built', 'none', 'IMPOSSIBLE declared while a fitting case
         'PT-21': ('0.5.9-development', 'python3 pentome/receipt_test.py', 'a result checked on no unseen states labelled verified'),
         'PT-22': ('0.5.9-development', INS, 'a search of 459 visits run under a limit of 458'),
         'PT-23': ('edition 1, cross-verified both ways (ChatGPT R196); edition 1.1 archive 633489a6 checked by ChatGPT, 29/29 engine gates and 28,296 pair cases', 'python3 -I checks.py --full; records/cobuilder/cb946/unified_challenge.py', 'one word of the sealed Classic changed before the PenTOME blocks are added is refused')}
+# 0.5.10 inquiry family. Engineering checks only.
+for code,task,name,basis,limit,failure in [
+ ('PT-29','plan','Plan adaptive observations and test a larger candidate table','Target constancy under sequential partitions','Five ternary columns and two readings, supplied rows only','Ignoring a rival added to a previously solvable table'),
+ ('PT-30','schedule','Identify a changing multiplier schedule and request a separating experiment','Fibonacci marks times cumulative units','Known seed, at most nine mod-9 steps, repeatable copies, trusted passive record','A sign change at a zero mark accepted as constant'),
+ ('PT-31','panel','Recover a common law from four consecutive phase witnesses','Three unit marks per tick and majority of cumulative products','Canonical starts in order, at most one damaged row, depths 1..8','Two incompatible damaged rows accepted as consistent'),
+ ('PT-32','invent and apply','Synthesize, challenge and use a finite step rule','Degree-five Newton basis on deviations from Fibonacci','Complete 81-cell table, first output b stipulated, fixed basis','Using a rule after the observation at (8,8) refutes it')]:
+    caps.append(dict(id=code,name=name,foundations=basis,instruments=['evaluate.py inquiry '+task],
+                     level='Q2',evidence=['inquiry_test.py','2027-01-02_invention archive'],advantage='',
+                     limitations=[limit],opportunities=['independent replay'],applications=['bounded autonomous inquiry']))
+    assert sum(x["id"]==code for x in caps)==1
+    OWN[code]=('ChatGPT','Claude (requested)')
+    TEST[code]=('0.5.10-development','python3 pentome/inquiry_test.py',failure)
 for c in caps:
     c['level_name'] = L[c['level']]
     c['owner'], c['independent_checker'] = OWN[c['id']]

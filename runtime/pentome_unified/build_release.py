@@ -1,10 +1,10 @@
-"""Build the public Ω42 Navigator package (Core and PenTOME, edition 1.2) from two pinned source trees.
+"""Build the development Ω42 Navigator package (Core and PenTOME, edition 1.2) from two pinned source trees.
 
     python build_release.py MAIN_TREE MAIN_COMMIT ENGINE_TREE ENGINE_COMMIT OUTPUT.zip
 
 MAIN_TREE is a clean extract of the website repository at MAIN_COMMIT (the Core, the Companion, the Navigator pair, the
 reference script and the checking tools); ENGINE_TREE a clean extract of the research branch at ENGINE_COMMIT (the PenTOME
-0.5.9 runtime and this folder). Derived from ChatGPT's build.py (review edition 1, 6b473d70), with three changes for the
+0.5.10 runtime and this folder). Derived from ChatGPT's build.py (review edition 1, 6b473d70), with three changes for the
 public release (CB-946): the two commits are arguments rather than constants, the input hashes are recorded in BUILD.json
 rather than asserted, and Core Part 8.5 is taken as the Core now prints it (the Classic exemplar, as a literal block).
 The ZIP is deterministic: sorted names, fixed timestamps."""
@@ -50,13 +50,13 @@ for t in 'adaptor_rules adaptors aperture_audit bashar_lens conformance congruen
 for s in 'canonical_reference crc60_and_m267 m193_m225'.split():
     files['scripts/' + s + '.py'] = (main / ('scripts/' + s + '.py')).read_bytes()
 files['records/introduction/introduction.json'] = (main / 'records/introduction/introduction.json').read_bytes()
-files['bridge.py'] = (src / 'records/investigation_archive/2027-01-01_navigator_bridge/bridge.py').read_bytes()
+files['bridge.py'] = (here / 'bridge.py').read_bytes()
 demo = subprocess.check_output([sys.executable, '-I', str(here / 'demo_build.py'), str(main), str(src)], text=True)
 files['examples/Extended.txt'] = demo.encode()
 files.update({'engine/' + k: v for k, v in engine.items()})
 files['BUILD.json'] = (json.dumps(dict(
     edition='Ω42 Navigator, Core and PenTOME, edition 1.2', date='2 January 2027',
-    status='public release (the Originator\'s instruction of 2 January 2027); ready for scoped external evaluation, not independently qualified',
+    status='development with inquiry, pending independent review',
     core_commit=MAIN, runtime_commit=SOURCE, engine_package=json.loads(engine['VERSION.json'])['package_version'],
     inputs={'navigator/Omega42-Unified-Core.md': sha(core.encode()), 'navigator/Omega42-Unified-PenTOME.md': sha(pen.encode()),
             'bridge.py': sha(files['bridge.py']), 'examples/Classic.txt': sha(files['examples/Classic.txt'])},
