@@ -1,7 +1,7 @@
 # Which observation would settle it?
 
 **Ω42 working paper · 2 January 2027**  
-Edward Siegfried Campher, research direction. ChatGPT, experiment, software and analysis. Independent replication invited.
+The Originator (ESC), research direction. ChatGPT, experiment, software and analysis. Independent replication invited.
 
 A witness reports that no world fits. Two worlds answer back. In delayed case 11 after the additional reading, the starting pair (2,4) and multiplier 5 still allow a switch at tick 6 or at tick 10. The respective marks at tick 7 are 2 and 7. Both worlds fit. Here geometry gives an objection that anyone can check.
 

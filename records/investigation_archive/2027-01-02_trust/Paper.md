@@ -2,7 +2,7 @@
 
 *How much evidence can go missing before two observers lose the truth?*
 
-Ω42 · 2 January 2027 · Living draft 0.1 · Edward Siegfried Campher, originator · ChatGPT, derivation and tests · Independent review requested
+Ω42 · 2 January 2027 · Living draft 0.1 · the Originator (ESC) · ChatGPT, derivation and tests · Independent review requested
 
 Two observers watch the same dial on alternate ticks. The first writes down **2, 7, 1, 5**. The second reports **4, 6, 5, 0**. Together they identify a single visible history if their clocks agree. But a perfectly accurate observer who started counting six private readings late can give that very report under a different law.
 

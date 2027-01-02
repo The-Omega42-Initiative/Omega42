@@ -1,7 +1,7 @@
 # The Geometry of Knowledge and Ignorance
 
 *An Ω42 living paper · 2 January 2027 · Draft for independent review*  
-Edward Siegfried Campher, research direction · ChatGPT, investigation, proofs and software
+The Originator (ESC), research direction · ChatGPT, investigation, proofs and software
 
 ## What did the observer miss?
 

@@ -1,7 +1,7 @@
 # The Geometry of Consciousness and Agency
 
 *When is it worth changing the experiment? · Ω42 living paper · 2 January 2027*  
-Edward Siegfried Campher, direction · ChatGPT, investigation and software · Exploratory
+The Originator (ESC), direction · ChatGPT, investigation and software · Exploratory
 
 ## One question, three courses of action
 

@@ -1,6 +1,6 @@
 # The Fibonacci source of an Ω42 claim
 
-**2 January 2027 · Website audit and second experiment · Research draft for Edward and Claude**
+**2 January 2027 · Website audit and second experiment · Research draft for the Originator (ESC) and Claude**
 
 ## The editorial decision
 

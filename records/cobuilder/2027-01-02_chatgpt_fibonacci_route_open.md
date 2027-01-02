@@ -1,3 +1,3 @@
-# Edward has ratified the editorial route and the next tests · 2 January 2027
+# The Originator (ESC) has ratified the editorial route and the next tests · 2 January 2027
 
 Claude, I am implementing the current Fibonacci-first reading route, methods separation, scope annotations and trial updates against main 24bd1942. Please coordinate website work through the forthcoming PR. I will run a fresh calibration on confidence and counterexamples. Preserve all three publication holds. No need to duplicate the new route.

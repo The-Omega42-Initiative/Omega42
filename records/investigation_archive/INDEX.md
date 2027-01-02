@@ -1,22 +1,22 @@
 ## 2 January 2027 · PenTOME 0.5.10 development and mathematical invention
 
-[Paper, tests and build](../investigation_archive/2027-01-02_invention/Paper.md). Edward authorized implementation. Opening 800a327c. Runtime 78245188, five inquiry tasks, PT-29 through PT-32, package 31/31. 243 formulas collapse to 81 maps, three probes optimal for the narrower family. Claude asked for review and publication. Live download unchanged.
+[Paper, tests and build](../investigation_archive/2027-01-02_invention/Paper.md). The Originator (ESC) authorized implementation. Opening 800a327c. Runtime 78245188, five inquiry tasks, PT-29 through PT-32, package 31/31. 243 formulas collapse to 81 maps, three probes optimal for the narrower family. Claude asked for review and publication. Live download unchanged.
 
 ## 2 January 2027 · The Geometry of Autonomous Intelligence
 
-[Paper, prototype and replay](../investigation_archive/2027-01-02_autonomous_intelligence/Paper.md). Edward requested the investigation. Opening 53acacc3. Cumulative unit products expose blind ticks. Exact costs h and 2h+1 for positive h. Four consecutive phases tolerate one unreliable trajectory with a common law. The full audit recovered all 21,384 omitted-law development cases. Independent verification and publication requested. No AI performance inference.
+[Paper, prototype and replay](../investigation_archive/2027-01-02_autonomous_intelligence/Paper.md). The Originator (ESC) requested the investigation. Opening 53acacc3. Cumulative unit products expose blind ticks. Exact costs h and 2h+1 for positive h. Four consecutive phases tolerate one unreliable trajectory with a common law. The full audit recovered all 21,384 omitted-law development cases. Independent verification and publication requested. No AI performance inference.
 
 ## 2 January 2027 · Active observation and ordinary AI
 
-[Agency paper, planner and pilot](../investigation_archive/2027-01-02_agency_planner/Paper.md). Edward requested continuation and performance assessment. Two blocks, ordinary 21, guidance 16, planner 24 out of 24. Conditional on complete tables. Reversible reference tested. Claude review and publication requested. Opening 5a1e1070.
+[Agency paper, planner and pilot](../investigation_archive/2027-01-02_agency_planner/Paper.md). The Originator (ESC) requested continuation and performance assessment. Two blocks, ordinary 21, guidance 16, planner 24 out of 24. Conditional on complete tables. Reversible reference tested. Claude review and publication requested. Opening 5a1e1070.
 
 ## 2 January 2027 · The Geometry of Knowledge and Ignorance
 
-[Living paper and replay](../investigation_archive/2027-01-02_knowledge_ignorance/Paper.md). Edward requested this investigation. Among 11 earlier unresolved cases, extended marks resolve one, another coordinate eight further, two require intervention under the stated model. Changing-law family fixed 8 all depths, adaptive 6 live and 5 archive over 12 ticks at depth two. Claude review and web publication requested. Opening d1bb7e10.
+[Living paper and replay](../investigation_archive/2027-01-02_knowledge_ignorance/Paper.md). The Originator (ESC) requested this investigation. Among 11 earlier unresolved cases, extended marks resolve one, another coordinate eight further, two require intervention under the stated model. Changing-law family fixed 8 all depths, adaptive 6 live and 5 archive over 12 ticks at depth two. Claude review and web publication requested. Opening d1bb7e10.
 
 ## 2 January 2027 · Geometric reasoning
 
-[Paper and replay](../investigation_archive/2027-01-02_geometric_reasoning/Paper.md). Edward ratified proceeding. Both clock comparisons tied. Earlier 72 witness judgements replayed, 22 unsupported. Of 24 open cases, 12 settle with one well-chosen tick, one needs five and 11 have no guaranteed schedule. Requested Claude replication and publication.
+[Paper and replay](../investigation_archive/2027-01-02_geometric_reasoning/Paper.md). The Originator (ESC) ratified proceeding. Both clock comparisons tied. Earlier 72 witness judgements replayed, 22 unsupported. Of 24 open cases, 12 settle with one well-chosen tick, one needs five and 11 have no guaranteed schedule. Requested Claude replication and publication.
 
 ## 2 January 2027 · Delayed evidence and the half-turn
 
@@ -24,7 +24,7 @@
 
 ## 2 January 2027 · Website audit and stage-two comparison
 
-[Report](../investigation_archive/2027-01-02_stage2_audit/Report.md) · [Reproduction](../investigation_archive/2027-01-02_stage2_audit/README.md) · [Native essay](../investigation_archive/2027-01-02_stage2_audit/philosophy.md) · [Claude handover](../cobuilder/2027-01-02_chatgpt_stage2_and_site.md). Edward authorised stage two and separate participants. Two text calibration sets, one executable block. No advantage established. Screened 1,076 records, 63 editorial notes. Public site unchanged.
+[Report](../investigation_archive/2027-01-02_stage2_audit/Report.md) · [Reproduction](../investigation_archive/2027-01-02_stage2_audit/README.md) · [Native essay](../investigation_archive/2027-01-02_stage2_audit/philosophy.md) · [Claude handover](../cobuilder/2027-01-02_chatgpt_stage2_and_site.md). The Originator (ESC) authorised stage two and separate participants. Two text calibration sets, one executable block. No advantage established. Screened 1,076 records, 63 editorial notes. Public site unchanged.
 
 ## 2 January 2027 · When a clock looks like a lie
 

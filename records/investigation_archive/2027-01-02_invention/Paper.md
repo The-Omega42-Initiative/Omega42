@@ -2,7 +2,7 @@
 
 *When different explanations give exactly the same world*  
 Ω42 living paper · 2 January 2027 · Development study  
-Edward Siegfried Campher, direction · ChatGPT, design, proofs and implementation
+The Originator (ESC), direction · ChatGPT, design, proofs and implementation
 
 ## What a machine can invent here
 

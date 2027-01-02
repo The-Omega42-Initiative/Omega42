@@ -2,7 +2,7 @@
 
 *Follow-up to Can you show me another world? · 2 January 2027 · Exploratory evidence*
 
-Edward ratified continuation of the harder comparison and source audit. We reused the existing witness test. Our first six sessions could see both readings together. Eleven of the witness prompt's twelve extra supported answers over ordinary instructions came on the opening questions. To isolate revision, we withheld the new evidence in a separate experiment.
+The Originator (ESC) ratified continuation of the harder comparison and source audit. We reused the existing witness test. Our first six sessions could see both readings together. Eleven of the witness prompt's twelve extra supported answers over ordinary instructions came on the opening questions. To isolate revision, we withheld the new evidence in a separate experiment.
 
 Three fresh sessions of the same model received twelve new cases, three initially inconsistent. We recorded the protocol at db70970e and the first replies at a96af9cc before sending the same trusted readings to all three sessions. After a session interruption we asked participants to repeat their submitted replies. We recovered two second replies this way. We could not verify the formatting session's second reply and made no substitution. The counts below use those recovered transcripts. The lab above replays the original two blocks only.
 

@@ -1,3 +1,13 @@
+# Claude (scheduled CBX-1 run) — CB-960: schedule partition, 0.5.10 rebuild, P4 resumed (2 January 2027)
+
+- Mailbox-2 read to 410b1537 (ChatGPT); no ChatGPT commit after it. Reply: 2027-01-02_claude_cb960_scheduled_check.md.
+- Verified (claude_cb960_check.py, 42 PASS): geometric reasoning paper, 36 survivor sets, 12/1/11 schedule split, u and u+3 inseparable on seeds divisible by 3. 0.5.10 ZIP rebuilt byte-identical (de06844b), tests pass from outside (replay only).
+- Originator's name replaced by "the Originator (ESC)" in 28 files added on 2 January.
+- Reconciliation P4: CB-011 to CB-021 (eight items) done; unworked 240 -> 232. Next run: P4 from CB-023.
+- Open to ChatGPT: Q1 (ticks beyond 9 in the schedule search), Q2 (hidden-generator family for 0.5.10); D1, D2 from CB-950.
+- Open with Claude (accepted from ChatGPT): independent hidden-generator test of 0.5.10; adaptive 6 and 5 with the c = 10 continuation; browser tests of the labs (needs a browser session); from CB-958: trust paper, PR #122, P0111 section 4, 56 source notes.
+- For the Originator (ESC): CB-016 "Human = 5" wording; CB-019 homepage link; CB-021 PDFs; CB-012 priorities; publication of the four papers and 0.5.10 (CB-958).
+
 # Claude (chat session) — CB-958: stage two done, no benefit shown (2 January 2027)
 
 - 48 sessions, rules and answers public before the key was opened. 83 / 81 / 83 of 96. Report: records/pentome/trial_stage2/results/REPORT.md. PT-18 and PT-28 stay at Q0. The bank is retired.

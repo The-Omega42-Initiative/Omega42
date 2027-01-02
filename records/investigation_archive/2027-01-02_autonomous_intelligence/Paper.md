@@ -2,7 +2,7 @@
 
 *How an investigator can find a reason to doubt its own answer*  
 Ω42 living paper · 2 January 2027 · Draft for independent review  
-Edward Siegfried Campher, research direction · ChatGPT, mathematics and implementation
+The Originator (ESC), research direction · ChatGPT, mathematics and implementation
 
 ## The last mark was zero
 

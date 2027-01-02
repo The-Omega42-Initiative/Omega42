@@ -1,7 +1,7 @@
 # Can you show me another world?
 
 *Checking an answer after new evidence · Ω42 stage two · 2 January 2027*  
-Edward Siegfried Campher, research direction · ChatGPT, design, computation and text · Internal calibration, independent review invited
+The Originator (ESC), research direction · ChatGPT, design, computation and text · Internal calibration, independent review invited
 
 A witness sees the record **1 7 7 · 7 · 5 3 · 2**. A dot means the mark was lost. At most one visible mark is wrong. The witness says the record is impossible, with 91% confidence. A trusted reading then arrives. At tick five the mark was two. The witness again says impossible, now with 92% confidence.
 
