@@ -1,0 +1,7 @@
+(1, 1, 2, 2, 2) native 12 other 408 commute 16 symmetries [(1, 392), (2, 16)]
+(1, 1, 3, 3) native 8 other 1112 commute 24 symmetries [(1, 1088), (2, 24)]
+(8,) native 8 other 5028 commute 36 symmetries [(1, 4992), (2, 32), (4, 4)]
+(4, 4) native 4 other 1254 commute 54 symmetries [(1, 1200), (2, 48), (4, 6)]
+(2, 6) native 8 other 3352 commute 24 symmetries [(1, 3328), (2, 24)]
+weighted foreign rate 48114257/2069302730 0.02325143455447913 balanced classification accuracy 0.9883742827227604
+native stabilizers Counter({((1, 1, 2, 2, 2), 2): 12, ((1, 1, 3, 3), 2): 8, ((8,), 2): 8, ((2, 6), 2): 8, ((4, 4), 2): 4})

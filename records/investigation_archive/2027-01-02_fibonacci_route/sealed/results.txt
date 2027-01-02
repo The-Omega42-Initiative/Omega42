@@ -1,0 +1,7 @@
+ordinary initial supported, verdict, confident errors: [6, 7, 6]
+ordinary updated supported, verdict, confident errors: [6, 7, 6]
+ordinary both [2, 6, 8, 9, 12] changed both [6, 9]
+witness initial supported, verdict, confident errors: [8, 8, 4]
+witness updated supported, verdict, confident errors: [9, 9, 3]
+witness both [1, 2, 6, 7, 8, 10, 12] changed both [6, 7]
+neutral initial supported, verdict, confident errors: [8, 8, 4]

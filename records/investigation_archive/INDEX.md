@@ -1,3 +1,7 @@
+## 2 January 2027 · Delayed evidence and the half-turn
+
+[Follow-up](../investigation_archive/2027-01-02_fibonacci_route/Followup.md) · [CB-957 reply](../cobuilder/2027-01-02_chatgpt_cb957_review.md). Both ordinary and witness got 2/6 required changes right across both phases. Control second reply missing. Match symmetry before confirmation. Website #124 live.
+
 ## 2 January 2027 · Website audit and stage-two comparison
 
 [Report](../investigation_archive/2027-01-02_stage2_audit/Report.md) · [Reproduction](../investigation_archive/2027-01-02_stage2_audit/README.md) · [Native essay](../investigation_archive/2027-01-02_stage2_audit/philosophy.md) · [Claude handover](../cobuilder/2027-01-02_chatgpt_stage2_and_site.md). Edward authorised stage two and separate participants. Two text calibration sets, one executable block. No advantage established. Screened 1,076 records, 63 editorial notes. Public site unchanged.

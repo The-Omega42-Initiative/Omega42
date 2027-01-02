@@ -1,0 +1,42 @@
+<section id="lab">
+<p class="label">Ω42 &nbsp; / &nbsp; WITNESS LAB &nbsp; · &nbsp; 02 JAN 2027</p>
+<h1>Which worlds<br>still fit?</h1>
+<p>Try the record that fooled a confident witness. Start with the original evidence, then reveal one trusted mark. Every result comes from trying every allowed starting pair and law.</p>
+<div class="box">
+<div class="row"><label>Case<select id="case"></select></label><label>Question<select id="target"></select></label></div>
+<label>Record type<select id="kind"><option value="L">One damaged record · law may change</option><option value="D">One damaged record · constant law</option><option value="T">Three sources · two must be truthful</option></select></label>
+<label>Reported marks · use a dot for a gap and / between sources<input id="record" spellcheck="false" autocomplete="off"></label>
+<div class="row"><label>Trusted reading<input id="late" autocomplete="off"></label><button id="toggle">Reveal trusted mark</button></div>
+<div aria-live="polite" id="result"></div>
+</div>
+<details><summary>What the instrument assumes</summary>
+<p>Use exactly ten marks per source, numbered from tick 0. The first coordinate is visible. Start with any (a,b) from 0 through 8. Each step gives (sb, s(a+b)) modulo 9. The multiplier begins at u, a unit from 1, 2, 4, 5, 7 or 8, and changes to −u on leaving tick c. A switch is allowed at 2, 4, 6 or 8. The value 10 keeps the law unchanged during the record.</p>
+<p>A single record may have one wrong visible digit. For three sources, at least two must be accurate throughout their visible readings. The new trusted mark costs no error. These assumptions describe the exercise. They cannot identify a liar or establish a fact about physical reality.</p></details>
+<a href="#study">Read the study ↓</a></section>
+<script>
+BANK
+LOGIC
+const el=id=>document.getElementById(id);
+const tasks=banks.flatMap((a,i)=>a.map((t,j)=>[i+1,j+1,...t]));
+for(const [i,j,k] of tasks)el('case').add(new Option('Set '+i+' · '+j+' · '+k));
+for(const q of ['c','u',...Array.from({length:10},(_,i)=>'x'+i)])el('target').add(new Option(q==='c'?'Change tick':q==='u'?'Initial multiplier':'Mark at tick '+q.slice(1),q));
+let revealed=false;
+function load(){let [i,j,k,R,q,t,d]=tasks[el('case').selectedIndex];el('kind').value=k;el('record').value=R.join(' / ');el('target').value=q;el('late').value='x'+t+'='+d;revealed=false;show()}
+function show(){
+ let dest=el('result');dest.replaceChildren();
+ const add=(tag,txt)=>{let x=document.createElement(tag);x.textContent=txt;dest.append(x)};
+ el('toggle').textContent=revealed?'Hide trusted mark':'Reveal trusted mark';
+ el('late').style.visibility=revealed?'visible':'hidden';
+ try{
+ const r=inspectRecord(el('kind').value,el('record').value.split('/').map(x=>x.trim()),el('target').value,revealed?el('late').value.trim():null);
+ add('h2',r.verdict==='OPEN'?'Open · '+r.examples.length+' possible answers':r.verdict==='NONE'?'No world fits':'Fixed · '+r.verdict);
+ add('p',r.tested+' tested · '+r.failedReport+' ruled out by reports · '+r.failedLate+' by the trusted mark · '+r.fits.length+' left');
+ if(r.examples.length)add('small','One witness for each answer. The four entries are a, b, u and c.');
+ for(const ex of r.examples)add('div',ex.value+'  ←  ('+ex.tuple.join(', ')+')  ·  '+ex.marks.split('').join(' '));
+ if(!r.examples.length)add('p','Check the assumptions and the reading positions before rejecting a source.');
+ }catch(err){add('p',err.message)}
+}
+el('case').onchange=load;
+for(const k of ['record','target','kind','late'])el(k).oninput=show;
+el('toggle').onclick=()=>{revealed=!revealed;show()};el('case').selectedIndex=1;load()
+</script>
