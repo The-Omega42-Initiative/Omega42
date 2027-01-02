@@ -34,7 +34,7 @@ def plan(q):
     need(re.sub(r'[\s.!?,;:]+$','',q.strip()).casefold()!='welcome navigator','use the Welcome command for activation')
     form,question=route(q)
     need(question.strip(),'no question after the form instruction')
-    nxt='Host writes Classic with geometry preflight, then seals.' if form=='EXTENDED' else 'Host writes Classic Navigation alone; check it with the classic command.'
+    nxt='Host writes Classic with geometry preflight, then seals. Report frame, witness and empirical correspondence separately.' if form=='EXTENDED' else 'Host writes Classic Navigation alone; check it with the classic command.'
     return dict(question=question,expected=form,coordinate=C.expected(question),next=nxt,
                 conversation='The host decides whether a message is substantive; plan assumes it is. A greeting or an ordinary exchange stays conversational (Core L-549).')
 def seal(t,q):
@@ -81,7 +81,7 @@ def compose(t,prior,work):
         out=pair_response({'question':q})
         work.setdefault('investigation',out['answer'])
         work.setdefault('trace','T(a,b)=(b,a+b) modulo m. Exact first-coordinate pair solver. '+json.dumps(out['evidence'],sort_keys=True))
-    keys=['investigation','comparison','difference','discovery','trace','conclusion']
+    keys=['investigation','frame','witness','empirical','comparison','difference','discovery','trace','conclusion']
     for name in keys:
         v=work.get(name)
         need(type(v)==str and v==v.strip() and len(v)>10 and len(v.splitlines())==1 and '=======' not in v and not v.startswith(('OUTPUT ID:', 'CAS-YY')),'missing or malformed '+name)
@@ -93,7 +93,7 @@ def compose(t,prior,work):
         need(bridge.verify(q,out['answer']),'independent pair check failed')
     if case=='NO JUSTIFIED MAPPING':
         need(work['trace'].startswith('NULL '),'declare NULL and give reason')
-    lines=[E,'INVESTIGATION: '+case+' | '+work['investigation'],'COMPARISON: '+work['comparison'],'CONTRADICTIONS OR LIMITS: '+work['difference'],'DISCOVERY: '+work['discovery'],'MATHEMATICAL TRACE: '+work['trace'],Z,F,'FORM: NAVIGATION | A1 anchor: PASS | A2 arms: PASS | A3 format: PASS | A4 layer 1: PASS',G,'INTEGRATED CONCLUSION: '+work['conclusion']]
+    lines=[E,'INVESTIGATION: '+case+' | '+work['investigation'],'MATHEMATICAL TRUTH: '+work['frame'],'ACCESSIBLE KNOWLEDGE: '+work['witness'],'EMPIRICAL CORRESPONDENCE: '+work['empirical'],'COMPARISON: '+work['comparison'],'CONTRADICTIONS OR LIMITS: '+work['difference'],'DISCOVERY: '+work['discovery'],'MATHEMATICAL TRACE: '+work['trace'],Z,F,'FORM: NAVIGATION | A1 anchor: PASS | A2 arms: PASS | A3 format: PASS | A4 layer 1: PASS',G,'INTEGRATED CONCLUSION: '+work['conclusion']]
     # This draft is returned only if its final M314 check also succeeds.
     final=identify(t.replace(MARK,MARK+'\n'+'\n'.join(lines),1))
     need(all(final.count(x)==1 for x in (E,Z,F,G)),'duplicate boundary')
