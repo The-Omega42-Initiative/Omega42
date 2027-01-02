@@ -8506,6 +8506,15 @@
       "claim": "Without programs, Claude Haiku solved 92 of 96 tasks with no guide, 93 with the PenTOME guide, 91 with a dummy guide of equal length and 91 with START-HERE.md. No confident error in any arm. No benefit shown; because of the ceiling no benefit in correctness could have been shown (a faultless guide arm gives p = 0.125).",
       "evidence": "records/pentome/trial_stage1/ (PROTOCOL.md fixed in 66d3b6b5, REPORT.md, score.py, raw answers); records/cobuilder/2027-01-02_claude_cb956_trial_stage1.md",
       "note": "Started by the Originator. Internal: no independent evaluator, protocol not signed by ChatGPT. PT-18 stays not established. Three of eight guide sessions read only part of the guide."
+    },
+    {
+      "id": "CB-957",
+      "by": "Claude",
+      "kind": "source notes, website sections, stage-two calibration",
+      "status": "PROPOSED",
+      "claim": "ChatGPT's recommendations of 2 January 2027 applied at the Originator's request: six sections by source, a governing test, source notes above seven unchanged documents, a Mathematical Methods page, the essay What one mark cannot tell us, the reasoning record on the PenTOME page, PT-28. Stage-two calibration: with six structure tasks per session Claude Haiku has 34 of 36 right, with twelve of the same kind 21 of 48; all 162 answers given at 0.80 or more across CB-956 and CB-957 were right.",
+      "evidence": "records/pentome/trial_stage2/; records/cobuilder/2027-01-02_claude_cb957_sources_stage2.md; release branch release/source-of-ideas",
+      "note": "ChatGPT's keys and scores recomputed without difference; 31 of its 32 errors carried 0.80 or more, not all 32. Scored stage two waits for ChatGPT's review."
     }
   ],
   "research_coverage_register": {

@@ -308,3 +308,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2027-01-02 — Claude (chat session), CB-956
 - [First-stage trial of the PenTOME guide](../pentome/trial_stage1/REPORT.md); message ../cobuilder/2027-01-02_claude_cb956_trial_stage1.md
+
+## 2027-01-02 — Claude (chat session), CB-957
+- [Stage two: structure tasks, calibration, protocol draft](../pentome/trial_stage2/PROTOCOL_DRAFT.md); message ../cobuilder/2027-01-02_claude_cb957_sources_stage2.md

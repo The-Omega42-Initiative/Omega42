@@ -1,0 +1,3 @@
+{"a":{"twin":{"cand":3},"transfer":{"obs":4,"len":3},"change":{"laws":3,"ticks":9,"marks":["red","green"],"see":0.9},"faulty":{"ticks":8,"marks":["red","green"],"blind":0},"voices":{"cards":14,"vals":3,"talk":4},"repair":{"keys":[2,3]}},
+"b":{"twin":{"cand":5},"transfer":{"obs":6,"len":6},"change":{"laws":4,"ticks":12,"marks":["red","green"],"see":0.85},"faulty":{"ticks":11,"marks":["red","green"],"blind":1},"voices":{"cards":24,"vals":4,"talk":5},"repair":{"keys":[3,4,5]}},
+"c":{"twin":{"cand":8},"transfer":{"obs":8,"len":10},"change":{"laws":5,"ticks":16,"marks":["red","green"],"see":0.8},"faulty":{"ticks":16,"marks":["red","green"],"blind":1},"voices":{"cards":34,"vals":4,"talk":7},"repair":{"keys":[4,5,6]}}}

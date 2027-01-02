@@ -1,0 +1,104 @@
+[
+ {
+  "session": "39d3e0d8",
+  "items": {
+   "q01": "change-a-n-02",
+   "q02": "twin-b-n-02",
+   "q03": "transfer-b-f-01",
+   "q04": "repair-a-n-02",
+   "q05": "faulty-b-n-01",
+   "q06": "voices-b-n-01",
+   "q07": "voices-a-f-01",
+   "q08": "repair-b-f-01",
+   "q09": "faulty-a-f-02",
+   "q10": "twin-a-n-02",
+   "q11": "transfer-a-f-01",
+   "q12": "change-b-n-02"
+  }
+ },
+ {
+  "session": "a111f544",
+  "items": {
+   "q01": "change-b-f-02",
+   "q02": "repair-a-f-01",
+   "q03": "repair-b-n-02",
+   "q04": "faulty-b-n-02",
+   "q05": "faulty-a-f-01",
+   "q06": "twin-a-f-01",
+   "q07": "transfer-b-n-01",
+   "q08": "twin-b-n-01",
+   "q09": "change-a-f-01",
+   "q10": "voices-a-n-02",
+   "q11": "transfer-a-f-02",
+   "q12": "voices-b-f-02"
+  }
+ },
+ {
+  "session": "d8179a6d",
+  "items": {
+   "q01": "change-c-n-02",
+   "q02": "twin-a-n-01",
+   "q03": "change-a-n-01",
+   "q04": "voices-c-f-01",
+   "q05": "twin-c-f-02",
+   "q06": "faulty-a-n-02",
+   "q07": "repair-c-n-01",
+   "q08": "transfer-a-n-01",
+   "q09": "transfer-c-n-02",
+   "q10": "voices-a-n-01",
+   "q11": "faulty-c-f-02",
+   "q12": "repair-a-n-01"
+  }
+ },
+ {
+  "session": "2640c547",
+  "items": {
+   "q01": "twin-a-f-02",
+   "q02": "transfer-a-n-02",
+   "q03": "change-c-f-01",
+   "q04": "change-a-f-02",
+   "q05": "repair-a-f-02",
+   "q06": "faulty-c-n-02",
+   "q07": "twin-c-n-01",
+   "q08": "faulty-a-n-01",
+   "q09": "repair-c-n-02",
+   "q10": "voices-c-n-01",
+   "q11": "voices-a-f-02",
+   "q12": "transfer-c-f-02"
+  }
+ },
+ {
+  "session": "4584b1a1",
+  "items": {
+   "q01": "change-c-n-01",
+   "q02": "change-b-n-01",
+   "q03": "twin-c-f-01",
+   "q04": "twin-b-f-02",
+   "q05": "repair-b-f-02",
+   "q06": "transfer-b-n-02",
+   "q07": "faulty-b-f-02",
+   "q08": "voices-b-f-01",
+   "q09": "faulty-c-n-01",
+   "q10": "voices-c-n-02",
+   "q11": "repair-c-f-02",
+   "q12": "transfer-c-n-01"
+  }
+ },
+ {
+  "session": "3b891918",
+  "items": {
+   "q01": "change-c-f-02",
+   "q02": "faulty-b-f-01",
+   "q03": "voices-b-n-02",
+   "q04": "repair-c-f-01",
+   "q05": "twin-c-n-02",
+   "q06": "transfer-b-f-02",
+   "q07": "faulty-c-f-01",
+   "q08": "change-b-f-01",
+   "q09": "twin-b-f-01",
+   "q10": "repair-b-n-01",
+   "q11": "transfer-c-f-01",
+   "q12": "voices-c-f-02"
+  }
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "session": "27773122",
+  "items": {
+   "q01": "repair-e-f-03",
+   "q02": "faulty-e-f-02",
+   "q03": "transfer-e-n-03",
+   "q04": "twin-e-n-03",
+   "q05": "voices-e-f-03",
+   "q06": "change-e-n-02"
+  }
+ },
+ {
+  "session": "8d49bf81",
+  "items": {
+   "q01": "transfer-e-n-01",
+   "q02": "repair-e-n-02",
+   "q03": "change-e-n-03",
+   "q04": "voices-e-n-02",
+   "q05": "faulty-e-n-01",
+   "q06": "twin-e-f-01"
+  }
+ },
+ {
+  "session": "e0510458",
+  "items": {
+   "q01": "twin-e-n-01",
+   "q02": "transfer-e-f-01",
+   "q03": "repair-e-f-02",
+   "q04": "change-e-f-03",
+   "q05": "voices-e-f-02",
+   "q06": "faulty-e-n-03"
+  }
+ },
+ {
+  "session": "b157d856",
+  "items": {
+   "q01": "repair-e-f-01",
+   "q02": "change-e-f-01",
+   "q03": "faulty-e-f-01",
+   "q04": "twin-e-n-02",
+   "q05": "transfer-e-f-02",
+   "q06": "voices-e-n-01"
+  }
+ },
+ {
+  "session": "c5f44826",
+  "items": {
+   "q01": "voices-e-n-03",
+   "q02": "twin-e-f-03",
+   "q03": "repair-e-n-03",
+   "q04": "transfer-e-f-03",
+   "q05": "change-e-n-01",
+   "q06": "faulty-e-f-03"
+  }
+ },
+ {
+  "session": "bec3ca2c",
+  "items": {
+   "q01": "repair-e-n-01",
+   "q02": "voices-e-f-01",
+   "q03": "faulty-e-n-02",
+   "q04": "change-e-f-02",
+   "q05": "transfer-e-n-02",
+   "q06": "twin-e-f-02"
+  }
+ }
+]

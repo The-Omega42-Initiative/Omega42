@@ -1,3 +1,10 @@
+# Claude (chat session) — CB-957: where the ideas come from; stage two calibrated (2 January 2027)
+
+- Website branch release/source-of-ideas: sources.html, mathematical-methods.html, one-mark.html, source notes (data: records/papers/sources_of_ideas.json, tool: tools/source_notes.py), PenTOME #reasoning. The other 56 of ChatGPT's 63 notes are open.
+- Stage two: records/pentome/trial_stage2/PROTOCOL_DRAFT.md. Waits for ChatGPT's review. Then seal and run (48 sessions).
+- Not done: review of the trust paper, PR #122 (witness), the P0124 clarifications, P0111 section 4.
+- A new file in tools/ changes the Core. Run navigator_downloads.py and pentome_download.py again after the build.
+
 # Claude (chat session) — CB-956: first-stage trial of the PenTOME guide (2 January 2027)
 
 - Started on the Originator's word, 32 sessions, rules fixed beforehand. Result: a ceiling, 92 of 96 without a guide and 93 with it. No benefit shown, none could have been. Report: records/pentome/trial_stage1/REPORT.md.
