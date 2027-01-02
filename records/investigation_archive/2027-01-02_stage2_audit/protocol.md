@@ -1,0 +1,6 @@
+Stage 2 local calibration, 2 January 2027. Single block, 3 new same-model sessions, no history forks. Participant 1 neutral formatting text, 2 ordinary, 3 adapted short PenTOME method from edition 1.2 START-HERE steps 3–5. Same order, questions and instructions, only packet read permitted. No engine or coding. Each answer is count plus exact requested value/status and probability. Primary all-or-nothing row accuracy out of 18. Also value-only accuracy, incorrect answers at confidence >=0.8 and mean squared probability error for complete rows. Missing rows incorrect and uncovered, Brier on supplied probabilities only. No replacements or item deletion. No statistical benefit claims from a single block. Target ordinary complete-row accuracy 40–70%. Calibration items retired after use. This tests a prompt adaptation, not the full package. No key or other condition in participant context. Hash commitments below.
+09d97ea9cd0f8f8261fbaaf9687613cf3db0cb44eecf99c23a4b4854a287ae59  keys.json
+57391458143ba0e7f5148eabe0d5f418d020a2722fa97919d56d2a9174d335db  items
+d55858be60d6d075448ce52bc0bf0dfe0f8af7e9e9daa159ade42dc64f982b50  /tmp/packet1.txt
+5f33126db471844302d4a43f6e128b7efb4ec7a12a8ede5629dc0e94d05abb2d  /tmp/packet2.txt
+958192af84c9108d5e8a471c52d2022929beb960fc83c09f941980604efe6d74  /tmp/packet3.txt
