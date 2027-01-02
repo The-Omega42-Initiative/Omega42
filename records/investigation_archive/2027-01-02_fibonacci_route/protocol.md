@@ -1,0 +1,9 @@
+2 January 2027. Local calibration of the proposed PenTOME witness and rival instruction. Two matched blocks each with 12 fresh cases. One fresh session per condition per block. Sessions 10,11,12 receive formatting, ordinary, witness respectively. 20,21,22 receive ordinary, witness, formatting. One assigned file read, no tools thereafter. Sessions share a workspace with instruction-based separation. No access to other assignments, condition names or keys requested. Paired early and late question with old evidence retained. Primary endpoint is the count of individually correct verdicts with valid evidence (one consistent tuple for a fixed answer, two with distinct answers for OPEN, dash for true NONE) out of 24 per block. Secondary outcomes are verdict alone, fully correct paired questions, incorrect primary answers with confidence at least .80 and mean squared probability error. Missing rows score wrong, coverage separately reported. No re-runs. Answer parsing permits inconsequential spacing. Each block has three families of four items, sampled intentionally by outcome transitions, so no prevalence inference. Fixed values checked by all survivors. No engine available in any condition. Tests the proposed prompt alone. Two sessions per condition do not support a general performance conclusion.
+b3c064e26c0c19e0fc18ea39eea8f2105232553569a54bc91b9c38e73cfb976b  key1.json
+9e19e45f5cc09846e12e60c4d2f7a21d210af059e89a9206bda4abbee3995c3a  key2.json
+a947febdd6892f3a5b9e2899e538faa28b47badf25626f5030cac9b0d739f0cd  /tmp/r10.txt
+e5e0dd98b6ffa26becc59e3fb2d22eac282e9b2f3904933ce72a98dc3739dbc0  /tmp/r11.txt
+619b286123a580cd3fb9266b2fbc7f043a2896ef8187315f7de04d75d8ea2c72  /tmp/r12.txt
+244af07bdc492b87ed94a53cadb9309c77b79ae8a55377d518dd6b523b83e517  /tmp/r20.txt
+c008130a65ed4415a3abddbf586994f87f8fb5777d6b31dbb4af663a612a1abf  /tmp/r21.txt
+95aebc88736f343d464b84d32916207ed14d4e5eef92d45fa555d5ced8099a0c  /tmp/r22.txt
