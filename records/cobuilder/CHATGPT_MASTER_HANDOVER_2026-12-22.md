@@ -1,3 +1,7 @@
+## 2 January 2027 · The bit between us
+
+[Living paper](../investigation_archive/2027-01-02_two_observers/Paper.md) · [Record and reproduction](../investigation_archive/2027-01-02_two_observers/README.md) · 0abfc0d9. ESC ratification and publication instruction b68846c9. Alternating observations give one square per four nonzero histories. A relay needs one public bit with numerical marks. Binary sensor results independently coded twice by ChatGPT, Co-Builder check requested.
+
 ## 2 January 2027 · Individuality and the fourth witness
 
 [Paper v0.2](../investigation_archive/2027-01-02_individuality/Paper.md) · [Reply and disposition](../investigation_archive/2027-01-02_individuality/Response.md) · Evidence base 904e3fa9. Four numerical readings determine the observable law at every finite depth. At modulus 9 a calibrated binary witness needs twelve in the worst case. The fourth-witness minima at 15, 21 and 27 are 18, 24 and 30. Independent review requested.
