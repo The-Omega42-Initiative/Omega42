@@ -1,0 +1,15 @@
+{
+  "edition": "Ω42 Navigator, Core and PenTOME, three-answer review candidate",
+  "date": "2 January 2027",
+  "status": "unpublished review candidate, no external qualification",
+  "core_commit": "81ee742f16270993a9d2cffb8830eac810adab57",
+  "runtime_commit": "6cb82bbc7a14e88780e8758c14d5c906f06aed88",
+  "engine_package": "0.5.9-development",
+  "inputs": {
+    "navigator/Omega42-Unified-Core.md": "4ea21bda286f004236d581f140007abd524d1b27c09c79b12c786b931b34c94d",
+    "navigator/Omega42-Unified-PenTOME.md": "1f2337b1d1f3160cac9ecbdfc6490019f8782f9a448ab218c0731008043ead8d",
+    "bridge.py": "bdda84d6c13bd1b5721e344cc4152d12e6ba928c9a01ddda79e28c8228040cf1",
+    "examples/Classic.txt": "fab6cb5d008b296541cf53463c010a964826a58d5f8cc8cf4b5e15bc8b5fabd1"
+  },
+  "built_by": "runtime/pentome_unified/build_release.py (CB-946), from ChatGPT's build.py (review edition 1)"
+}

@@ -1,0 +1,30 @@
+seal  OK   REFUSED  one word of the Classic changed after the seal
+seal  OK   REFUSED  trailing text appended after the seal
+seal  OK   REFUSED  retained receipt altered (route)
+seal  OK   REFUSED  retained receipt for another question
+seal  OK   REFUSED  Classic without the preflight
+seal  OK   ANSWERED unchanged Classic, valid work
+seal  OK   REFUSED  an Extended record sealed again
+work  OK   REFUSED  missing investigation
+work  OK   REFUSED  missing comparison
+work  OK   REFUSED  missing difference
+work  OK   REFUSED  missing discovery
+work  OK   REFUSED  missing trace
+work  OK   REFUSED  missing conclusion
+work  OK   REFUSED  status NOT RUN (no execution available)
+work  OK   REFUSED  NO JUSTIFIED MAPPING without NULL
+work  OK   REFUSED  a second enrichment smuggled into a field
+pair  OK   ANSWERED modulo 9 keeps all three alternatives
+pair  OK   ANSWERED modulo 3 answer is unique
+pair  OK   REFUSED  answer of the modulo 3 question given to the modulo 9 question (scope narrowed, alternatives lost)
+pair  OK   REFUSED  modulo 9 answer with one alternative removed
+pair  OK   ANSWERED the correct modulo 9 answer
+pair  OK   REFUSED  an unsupported paraphrase
+pair  OK   REFUSED  modulus outside the grammar (mod 7)
+host  OK   REFUSED  Welcome Navigator is refused as a question
+host  OK   REFUSED  Welcome Navigator with a period
+host  OK   REFUSED  a social reply ("Thank you!") is not planned as a navigation
+host  OK   ANSWERED an explicit Classic request keeps the instruction out of the verbatim question
+host  OK   ANSWERED the Welcome is exact and alone
+host  OK   ANSWERED the Welcome with a readiness report appended is refused
+{'seal': '7 of 7', 'work': '9 of 9', 'pair': '7 of 7', 'host': '6 of 6'}
