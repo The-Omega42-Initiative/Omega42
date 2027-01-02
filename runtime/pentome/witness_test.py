@@ -56,4 +56,22 @@ need(run(depth=3, laws="all", sensor="number", readings=[[t, x] for t, x in enum
 for p in (dict(depth=4), dict(laws=[3]), dict(laws=[]), dict(sensor=[]), dict(sensor=list(range(9))), dict(readings=[[0, 9]]), dict(readings=[[0, 1], [0, 1]]), dict(claim={}), dict(claim={"law": 2}), dict(errors=3), dict(errors=True), dict(claim={"value": [1, 9]}), dict(extra=1)):
     q = dict(depth=2, laws=[1, 8], sensor="number", readings=[[0, 1]], claim={"law": 1}); q.update(p)
     need(run(**q)["execution"] == "NOT COMPUTED", "accepted a bad request: %r" % p)
+# Many different reports, each forever compatible with both answers.
+for k in (1, 2, 3):
+    m = 3 ** k
+    r = run(depth=k, laws=[1, m-1], sensor=[0], readings=[[0, 0]], claim={"law": 1})
+    need(r["reading_on"].startswith("never") and "next_tick" not in r, "all groups mixed")
+    good, bad = r["indistinguishable_pair"]
+    need(good["law"] == 1 and bad["law"] == m-1, "opposite answers")
+    def zero_report(c):
+        a, b = c["start"]
+        u = c["law"]
+        for _ in range(8 * (m // 3)):
+            yield a == 0
+            a, b = u*b % m, u*(a+b) % m
+    need(list(zero_report(good)) == list(zero_report(bad)), "identical full reports")
+r = run(depth=2, laws=[1,8], sensor="number", readings=[], claim={"law":1})
+need("some cases" in r["reading_on"] and "indistinguishable_pair" in r, "partly decidable")
+r = run(depth=2, laws=[1,8], sensor="number", readings=[[0,2]], claim={"law":1})
+need("every case" in r["reading_on"] and "indistinguishable_pair" not in r, "fully decidable")
 print("witness_test PASS: %d checks; verdicts %s" % (n, seen))

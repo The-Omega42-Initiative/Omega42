@@ -76,10 +76,18 @@ def witness(depth, laws, sensor, readings, claim, errors=0):
     out["fits_and_satisfies"], out["fits_and_violates"] = show(good[0]), show(bad[0])
     P = period(depth); full = [rows(t) for t in range(P)]; rec = {}
     for c in alive:
-        w = [see(value(c, r)) for r in full]; rec.setdefault(_pattern(w) if marks else tuple(w), set()).add(holds(c))
+        w = [see(value(c, r)) for r in full]
+        key = _pattern(w) if marks else tuple(w)
+        rec.setdefault(key, {}).setdefault(holds(c), c)
     mixed = {k for k, v in rec.items() if len(v) == 2}
+    if mixed:
+        # Exhibit a pair with identical full instrument records, not merely two
+        # cases agreeing on the readings so far. Preserve deterministic order.
+        both = next(v for v in rec.values() if len(v) == 2)
+        out["indistinguishable_pair"] = [show(both[True]), show(both[False])]
     out["reading_on"] = ("settles the claim in every case that fits" if not mixed else
                          "never settles the claim: all cases that fit look alike under this instrument" if len(mixed) == len(rec) == 1 else
+                         "never settles the claim: every possible full report fits both answers" if len(mixed) == len(rec) else
                          "settles the claim in some cases only: in others both answers look alike for ever")
     if errors == 0 and len(mixed) < len(rec):
         last = max([t for t, _ in readings], default=-1); best = None
