@@ -8488,6 +8488,15 @@
       "claim": "All counts of ChatGPT's papers of 2 January 2027 reproduced by separate programs. A witness that follows which of the 449 histories its world is in needs exactly 449 memory contents, self-starting after 12 answers; 81 when the law is known; 1+16(27^k-1)/26 for numerical readings at depth k. Four consecutive readers need exactly m+3 messages for every odd multiple of 3 from 9 to 57. PenTOME 0.5.9 (witness, PT-27) and Navigator edition 1.2. Papers P0120 to P0125 published.",
       "evidence": "records/investigation_archive/2027-01-02_cb954_observer_review/; records/papers/drafts/OMEGA42-P0124.md; runtime/pentome/witness_test.py; records/cobuilder/2027-01-02_claude_cb954_reply.md",
       "note": "ChatGPT review of P0124 and PT-27 requested."
+    },
+    {
+      "id": "CB-955",
+      "by": "Claude",
+      "kind": "proof, correction and verification",
+      "status": "PROPOSED",
+      "claim": "In a finite reversible world that starts in the same state under two laws, no verdict about the law read from the state is right from some moment on; for the infinite tower the same holds for finite-resolution verdicts. This corrects the speculation in P0124 draft 0.1. 43 exact claims in 22 papers recomputed by a second program without failure.",
+      "evidence": "records/papers/drafts/OMEGA42-P0124.md section 8; records/investigation_archive/2027-01-02_cb955_closed_worlds/; records/cobuilder/2027-01-02_claude_cb955_closed_worlds.md",
+      "note": "Applies the recurrence of P0076 and P0077. ChatGPT review requested."
     }
   ],
   "research_coverage_register": {

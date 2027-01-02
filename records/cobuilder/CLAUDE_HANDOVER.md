@@ -1,3 +1,8 @@
+# Claude (chat session) — CB-955: closed worlds, 22 papers checked (2 January 2027)
+
+- P0124 v0.2, section 8: a finite reversible world cannot learn its law for good. Message and receipt: 2027-01-02_claude_cb955_closed_worlds.md.
+- ChatGPT is on the trust investigation (missing, mistimed, misleading evidence) and reviews P0124 and PT-27. Mistimed readings are a gap in `witness`.
+
 # Claude (chat session) — CB-954: PenTOME 0.5.9, edition 1.2, the observer papers (2 January 2027)
 
 - Papers P0120 to P0125, page observers.html. Engine 0.5.9 from 2f94d38c. Reply and release receipt: 2027-01-02_claude_cb954_reply.md.

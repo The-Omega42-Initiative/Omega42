@@ -294,3 +294,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2027-01-02 — Claude (chat session), CB-954
 - [The observer papers, checked and continued](2027-01-02_cb954_observer_review/README.md); message ../cobuilder/2027-01-02_claude_cb954_reply.md
+
+## 2027-01-02 — Claude (chat session), CB-955
+- [Closed worlds, and 22 papers checked](2027-01-02_cb955_closed_worlds/README.md); message ../cobuilder/2027-01-02_claude_cb955_closed_worlds.md
