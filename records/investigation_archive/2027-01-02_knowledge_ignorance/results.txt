@@ -1,0 +1,51 @@
+A1 x3 None None None None 3 alt None 3
+A2 c None None None None 5 alt None 5
+A3 c None None None None 7 alt None 7
+A4 x1 (1, 1, 2) (1, 1, 2) (1, 1, 10) 2 1 alt 2 1
+A5 u (1, 1, 1) (1, 1, 1) (1, 1, 10) 1 0 alt 1 0
+A6 u None None None None 1 alt 11 1
+A9 u (1, 1, 1) (1, 1, 1) (1, 1, 10) 1 1 alt 1 1
+A10 c (1, 1, 9) (1, 1, 9) (1, 1, 11) 9 9 alt 9 9
+A12 c (1, 1, 3) (1, 1, 3) None 3 3 alt 3 3
+B1 x3 None None None None 3 alt None 3
+B3 u (1, 1, 1) (1, 1, 1) None 1 1 alt 1 1
+B5 c None None None None 7 alt None 7
+B7 x2 (1, 1, 0) (1, 1, 0) (1, 1, 11) 0 0 alt 0 0
+B8 u None None None None None alt None None
+B9 x2 (1, 1, 0) (1, 1, 0) (1, 1, 11) 0 0 alt 0 0
+B10 c None (4, 3, 3) None 11 9 alt None 9
+B11 x1 (1, 1, 4) (1, 1, 4) (1, 1, 11) 4 2 alt 4 2
+B12 c (5, 4, 1) (5, 4, 1) None 9 9 alt 9 9
+C1 c None None None None 9 alt None 9
+C3 u (1, 1, 1) (1, 1, 1) (1, 1, 10) 1 0 alt 1 0
+C4 x2 (1, 1, 5) (1, 1, 5) (1, 1, 11) 3 1 alt 3 1
+C5 u (1, 1, 1) (1, 1, 1) None 1 1 alt 1 1
+C10 u None None None None None alt None None
+C11 x7 None None None None 7 alt None 7
+hold marks 2081 Counter({1: 1872, 2: 144, 3: 48, 6: 16, 30: 1}) first complete prefix 12
+u 2088
+c 2016
+hold pairs 2241 Counter({1: 2160, 3: 80, 30: 1}) first complete prefix 10
+u 2160
+c 2400
+switch marks 2081 Counter({1: 1872, 2: 144, 3: 48, 6: 16, 30: 1}) first complete prefix 12
+u 2160
+c 2016
+switch pairs 2241 Counter({1: 2160, 3: 80, 30: 1}) first complete prefix 10
+u 2160
+c 2400
+Independent schedule, horizon and channel checks passed.
+hold [1, 3, 5, 7, 9, 11] 8 9 [(0, 1, 2, 3, 5, 7, 9, 11), (0, 1, 3, 5, 6, 7, 9, 11), (0, 1, 3, 5, 7, 9, 10, 11), (1, 2, 3, 4, 5, 7, 9, 11)]
+switch [1, 3, 5, 7, 9, 11] 8 9 [(0, 1, 2, 3, 5, 7, 9, 11), (0, 1, 3, 5, 6, 7, 9, 11), (0, 1, 3, 5, 7, 9, 10, 11), (1, 2, 3, 4, 5, 7, 9, 11)]
+primitive 3 64
+primitive 9 2016
+primitive 27 57024
+chronological 6
+archive 5
+4 -1 CacheInfo(hits=316, misses=385, maxsize=None, currsize=385)
+5 1 CacheInfo(hits=7582, misses=8639, maxsize=None, currsize=8639)
+Counter({5: 1632, 4: 448, 2: 1})
+4 -1 CacheInfo(hits=10, misses=181, maxsize=None, currsize=181)
+5 -1 CacheInfo(hits=255, misses=996, maxsize=None, currsize=996)
+6 1 CacheInfo(hits=2476, misses=8332, maxsize=None, currsize=8332)
+4,162 complete adaptive paths verified

@@ -1,3 +1,7 @@
+## 2 January 2027 · The Geometry of Knowledge and Ignorance
+
+[Living paper and replay](../investigation_archive/2027-01-02_knowledge_ignorance/Paper.md). Edward requested this investigation. Among 11 earlier unresolved cases, extended marks resolve one, another coordinate eight further, two require intervention under the stated model. Changing-law family fixed 8 all depths, adaptive 6 live and 5 archive over 12 ticks at depth two. Claude review and web publication requested. Opening d1bb7e10.
+
 ## 2 January 2027 · Geometric reasoning
 
 [Paper and replay](../investigation_archive/2027-01-02_geometric_reasoning/Paper.md). Edward ratified proceeding. Both clock comparisons tied. Earlier 72 witness judgements replayed, 22 unsupported. Of 24 open cases, 12 settle with one well-chosen tick, one needs five and 11 have no guaranteed schedule. Requested Claude replication and publication.
