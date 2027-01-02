@@ -29,14 +29,14 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0023 — Beyond Penrose — The Complementary Geometries of Omega42](drafts/OMEGA42-P0023.md) · DRAFT v0.1
 - [Ω42-P0024 — The Mathematics of Investigative Intelligence](drafts/OMEGA42-P0024.md) · DRAFT v0.1
 - [Ω42-P0025 — PenTOME: The Mathematical Enhancement of Artificial Intelligence](drafts/OMEGA42-P0025.md) · DRAFT v0.1
-- [Ω42-P0026 — Omega42 and Sophontic: A Reciprocal Architecture for Mathematically Grounded Investigative Intelligence](drafts/OMEGA42-P0026.md) · DRAFT v0.1
+- [Ω42-P0026 — Omega42 and Sophontic: A Reciprocal Architecture for Mathematically Grounded Investigative Intelligence](drafts/OMEGA42-P0026.md) · DRAFT v0.1 · HELD — unpublished by ESC instruction, 2 January 2027
 - [Ω42-P0027 — Temporal Echoes and the Classical–Quantum Boundary](drafts/OMEGA42-P0027.md) · DRAFT v0.2
 - [Ω42-P0028 — Gravity on a Native Lattice: One Construction and Its Limits](drafts/OMEGA42-P0028.md) · REVIEWED v1.0, verified within stated scope
 - [Ω42-P0029 — The Mathematical Architecture of Existence: the consolidated mathematical stance of Ω42 and PenTOME](drafts/OMEGA42-P0029.md) · DRAFT v0.3, the entry point to the corpus; partial Co-Builder verification
 - [Ω42-P0030 — Comparative Mathematical Metaphysics — Ω42 research category](COMPARATIVE_MATHEMATICAL_METAPHYSICS.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0031 — Antipodal Dynamics, Complementary Harmonics and Emergent Binding in the Fibonacci Architecture](drafts/ANTIPODAL_DYNAMICS_BINDING.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0032 — The Arithmetic Architecture of Matter](drafts/ARITHMETIC_ARCHITECTURE_OF_MATTER.md) · DRAFT, registered retroactively (CB-820)
-- [Ω42-P0033 — ΩHUMANITAS — Website and development impact assessment](drafts/HUMANITAS_WEBSITE_DEVELOPMENT_IMPACT.md) · DRAFT, registered retroactively (CB-820)
+- [Ω42-P0033 — ΩHUMANITAS — Website and development impact assessment](drafts/HUMANITAS_WEBSITE_DEVELOPMENT_IMPACT.md) · DRAFT, registered retroactively (CB-820) · HELD — unpublished by ESC instruction, 2 January 2027
 - [Ω42-P0034 — The Mathematics of Natural Order — Fibonacci, Foundational Selection and Harmonic Architecture](drafts/NATURAL_ORDER.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0035 — Faithful Reasoning: Accuracy, Stability and Adaptability](drafts/OMEGA42-FAITHFUL-REASONING.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0036 — The Mathematics of Forgetting](drafts/OMEGA42-MATHEMATICS-OF-FORGETTING.md) · DRAFT, registered retroactively (CB-820)
@@ -97,7 +97,7 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0091 — ΩUNIVERSAL X–XI — Conservation and probability](drafts/OMEGAUNIVERSAL_X_XI.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0092 — ΩCERT — The Mathematical Qualification of Artificial Intelligence](drafts/OMEGA_CERTIFICATION.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0093 — ΩNATIVE — Intelligence from First Principles](drafts/OMEGA_NATIVE_INTELLIGENCE.md) · DRAFT, registered retroactively (CB-820)
-- [Ω42-P0094 — Ω42 — Open Mathematics, Sustainable Intelligence](drafts/OMEGA_OPEN_SUSTAINABILITY.md) · DRAFT, registered retroactively (CB-820)
+- [Ω42-P0094 — Ω42 — Open Mathematics, Sustainable Intelligence](drafts/OMEGA_OPEN_SUSTAINABILITY.md) · DRAFT, registered retroactively (CB-820) · HELD — unpublished by ESC instruction, 2 January 2027
 - [Ω42-P0095 — Operational Mathematical Ontology: Ω42 and the AI-Mediated Exploration of Existence](drafts/OPERATIONAL_MATHEMATICAL_ONTOLOGY.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0096 — PenTOME autonomous investigation qualification profile v0.1](drafts/PENTOME_AUTONOMOUS_QUALIFICATION.md) · DRAFT, registered retroactively (CB-820)
 - [Ω42-P0097 — Structural Intelligence: mathematical foundations of universal structural expression](drafts/STRUCTURAL_INTELLIGENCE.md) · DRAFT, registered retroactively (CB-820)
@@ -118,7 +118,7 @@ The central research objective of substantive TOME/PenTOME navigation is to harv
 - [Ω42-P0112 — Converting the Equations of Physics into their Ω42 Counterparts: a conversion protocol, a dictionary, and the equation that is a boost in one place and a rotation in the other](drafts/OMEGA42-P0112.md) · DRAFT v0.4 (CB-833, CB-834, CB-835, CB-836); Newton = A², two places, classification of x'' = κx, anharmonic force (weak case proved), Maxwell, U(1), the Sp₄ gauge group and the Clifford group, twenty-six-entry dictionary, graded
 - [Ω42-P0113 — One Law at Two Places: exact results on the Fibonacci map over Z[φ], its reductions modulo 3^k and its coupled systems](drafts/OMEGA42-P0113.md) · DRAFT v0.1 (CB-889); the standalone mathematics of the programme, with no frame reading: the tower and the unit group, the two places, the degree law, two-place fusion, addresses in Z[ζ₅], coupled worlds and the selection theorem, stability at the real place, localization on graphs; every result graded and tied to a receipt; ChatGPT review requested
 - [Ω42-P0115 — The Fibonacci Origins of Exceptional Geometry: From Discrete Recurrence to Continuous Symmetry](drafts/THE_FIBONACCI_ORIGINS_OF_EXCEPTIONAL_GEOMETRY.md) · LIVING DRAFT v0.3 (CB-926, CB-929, CB-930; co-authored with ChatGPT; consolidation of ChatGPT's native Adinkra I to XII and the exceptional records with Claude's replays)
-- [Ω42-P0116 — The Art of Optimal Living: Purpose, conscious participation and human flourishing through the Ω42 lens](drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md) · LIVING DRAFT v0.1 (ChatGPT; reviewed by Claude, CB-930); public in the Human Condition section
+- [Ω42-P0116 — The Art of Optimal Living: Purpose, conscious participation and human flourishing through the Ω42 lens](drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md) · LIVING DRAFT v0.2 (ChatGPT; reviewed by Claude, CB-930); public in the Human Condition section
 All entries are unratified research papers, at the status shown for each (P0028 is REVIEWED within its stated scope); P0001 and P0002 were reconstructed from recorded investigations. The [register](register.json) is authoritative; this list was regenerated from it on 16 December 2026 (CB-611). Original navigations, failed comparisons, computations and subsequent corrections remain separate evidence.
 - [Ω42-P0117 — The Record and the Second Witness](drafts/OMEGA42-P0117.md) · DRAFT v0.3 · three Wigner navigations and the combined noise boundary
 - [Ω42-P0118 — The Mathematics of Knowing](drafts/OMEGA42-P0118.md) · DRAFT v0.2

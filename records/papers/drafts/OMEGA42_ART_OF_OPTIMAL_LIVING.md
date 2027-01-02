@@ -1,6 +1,6 @@
 # The Art of Optimal Living
 ## Purpose, conscious participation and human flourishing through the Ω42 lens
-31 December 2026 | Living paper v0.1 | Originator ESC: philosophical direction; ChatGPT: drafting Co-Builder | INTERPRETIVE, with conditional mathematical results | Independent review pending
+31 December 2026 | Living paper v0.2 | Originator ESC: philosophical direction; ChatGPT: drafting Co-Builder | INTERPRETIVE, with conditional mathematical results | Independent review pending
 
 ### Abstract
 This paper asks whether life has a purpose and how human beings can organize their lives towards flourishing. Within the Ω42 thought experiment, existence is the whole and individuality is a localized expression of it. We propose realization of potential in relationship with the whole as a philosophical purpose, and conscious participation as the distinctive opportunity of human life. We distinguish mathematical transformation from normative direction, develop a practical decision framework, and show why optimal living cannot be reduced to maximizing a single score. The paper extends the Human Condition narrative, CB252 and Mathematical Conscience; it is not a new foundational law or a validated therapy.
@@ -25,6 +25,10 @@ Represent feasible actions by a set A(s) and anticipated outcomes by a vector f(
 
 ### 7. Worked example: a week of discretionary effort
 Illustrative integer allocation of six units to restoration r, learning l, and connection c, r+l+c=6. Protect r>=1 and c>=1. Scores R=2r, L=2l, C=2c are invented dimensionless proxies, not empirical utilities. There are 15 feasible allocations. Every allocation is Pareto nondominated because improving one component requires reducing another. Maximize minimum score: unique (2,2,2), minimum4. Maximize learning alone: (1,4,1), scores (2,8,2). The preferred answer changes with the declared objective. A person recovering from illness might instead prioritize restoration. The point is transparent choice, not equal allocation.
+
+**Changing the minimum.** Suppose we reserve at least three units for restoration. Of the six feasible allocations, three maximise the minimum score. They are (3,1,2), (3,2,1) and (4,1,1). Learning and connection now share at most three units. The lesser allocation cannot exceed one, so the best minimum score is 2. Requiring exactly three for restoration removes the last tie. Choosing the floor is a value judgement. The calculation shows what that choice entails.
+
+**Two further tests.** Changing a pair of scores from (4,4) to (2,8) increases their sum from 8 to 10 while violating an agreed minimum of 3. A stock starting at 10 with renewal 2 and use 3 per turn has 10 − t units after t turns. It reaches 5 at turn five and first falls below it at turn six. Use of 2 leaves the stock unchanged. Neither arithmetic result chooses the minimum for us.
 
 ### 8. Practical art of living
 Choose a direction consistent with your values. Identify what matters and what is within your influence. Protect sleep, nourishment, appropriate healthcare and safety. Cultivate relationships and ask for help when needed. Pursue curiosity and creative activity without turning every interest into an obligation. Make space for contemplation, humour, beauty and enjoyment. Treat feelings as information rather than infallible commands. Review the consequences of actions, including effects on others. When a plan fails, revise it rather than equating failure with personal worth.

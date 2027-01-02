@@ -735,8 +735,8 @@
         "CB-662"
       ],
       "ratification": null,
-      "public_release": true,
-      "public_release_basis": "Originator standing authorization and explicit manuscript authoring request, 17 December 2026; release checks remain",
+      "public_release": false,
+      "public_release_basis": "ESC 2 January 2027 (1c42ce8d). Keep unpublished. Revisit only on explicit instruction from the Originator.",
       "category": "artificial-intelligence",
       "cross_categories": [
         "methodology",
@@ -927,8 +927,8 @@
         "CB-820"
       ],
       "ratification": null,
-      "public_release": true,
-      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "public_release": false,
+      "public_release_basis": "ESC 2 January 2027 (1c42ce8d). Internal website proposal. Keep unpublished.",
       "category": "philosophy",
       "cobuilder_verification": {
         "status": "Not yet",
@@ -2086,8 +2086,8 @@
         "CB-820"
       ],
       "ratification": null,
-      "public_release": true,
-      "public_release_basis": "Originator directive, 15 December 2026 (records/papers/README.md): all Ω42 research papers authorized for public release, including drafts; registered retroactively by CB-820 after a private-information scan",
+      "public_release": false,
+      "public_release_basis": "ESC 2 January 2027 (1c42ce8d). Keep unpublished. Revisit only on explicit instruction from the Originator.",
       "category": "methodology",
       "cobuilder_verification": {
         "status": "Not yet",
@@ -2670,7 +2670,7 @@
       "id": "OMEGA42-P0116",
       "title": "The Art of Optimal Living",
       "subtitle": "Purpose, conscious participation and human flourishing through the Ω42 lens",
-      "version": "0.1",
+      "version": "0.2",
       "status": "DRAFT",
       "path": "drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md",
       "sources": [
@@ -2684,7 +2684,7 @@
         "human-condition",
         "flourishing"
       ],
-      "revision_note": "Drafted by ChatGPT (7fff5511); reviewed by Claude (CB-930): mathematics replayed, source confirmed, reconciled with CB-252, P0114 and the Human Condition narrative; review section appended",
+      "revision_note": "Drafted by ChatGPT (7fff5511); reviewed by Claude (CB-930): mathematics replayed, source confirmed, reconciled with CB-252, P0114 and the Human Condition narrative; review section appended · v0.2 adds the CB-941/R188 worked allocation, collective and stock examples.",
       "cobuilder_verification": {
         "status": "Partial",
         "note": "mathematical statements replayed by Claude (CB-930); interpretive content is not a verifiable claim"
