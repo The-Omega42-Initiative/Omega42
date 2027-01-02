@@ -1,6 +1,6 @@
 # Ω42 Navigator | Core and PenTOME
 
-**Edition 1.1 · 1 January 2027 · Public release; edition 1 ratified by the Originator · ready for scoped external evaluation, not independently qualified**  
+**Review candidate · 2 January 2027 · Unpublished · Three-answer experiment · Independent qualification pending**
 The Omega42 Initiative · Originator and Founding Research Director (ESC)
 
 ## Start a conversation
@@ -83,4 +83,4 @@ python -I navigator.py bind version.txt classic.txt seal.json
 
 **Comparing navigations.** tools/srcas_run.py is included. It recomputes each recorded domain digest and gives no score when one fails.
 
-The engine folder preserves the underlying 0.5.8-development evaluation materials for replay, including the original historical documents. Start with this unified guide. The source runtime and older embedded research examples are distinct. Checksums support file comparison. A retained seal is necessary to detect later changes. No check here authenticates a human, establishes a free-form argument’s truth or guarantees the behavior of a new AI host. No external qualification is claimed.
+The engine folder preserves the underlying 0.5.9-development evaluation materials for replay, including the original historical documents. Start with this unified guide. The source runtime and older embedded research examples are distinct. Checksums support file comparison. A retained seal is necessary to detect later changes. No check here authenticates a human, establishes a free-form argument’s truth or guarantees the behavior of a new AI host. No external qualification is claimed.

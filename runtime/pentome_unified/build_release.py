@@ -55,8 +55,8 @@ demo = subprocess.check_output([sys.executable, '-I', str(here / 'demo_build.py'
 files['examples/Extended.txt'] = demo.encode()
 files.update({'engine/' + k: v for k, v in engine.items()})
 files['BUILD.json'] = (json.dumps(dict(
-    edition='Ω42 Navigator, Core and PenTOME, edition 1.1', date='1 January 2027',
-    status='public release (the Originator\'s ratification of 1 January 2027); ready for scoped external evaluation, not independently qualified',
+    edition='Ω42 Navigator, Core and PenTOME, three-answer review candidate', date='2 January 2027',
+    status='unpublished review candidate, no external qualification',
     core_commit=MAIN, runtime_commit=SOURCE, engine_package=json.loads(engine['VERSION.json'])['package_version'],
     inputs={'navigator/Omega42-Unified-Core.md': sha(core.encode()), 'navigator/Omega42-Unified-PenTOME.md': sha(pen.encode()),
             'bridge.py': sha(files['bridge.py']), 'examples/Classic.txt': sha(files['examples/Classic.txt'])},

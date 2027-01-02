@@ -323,7 +323,7 @@ def fourth_observer(m):
     """Odd moduli >=3. Exact test for losing the m-label optimum at observer 4.
     When 3 divides m a message class holds at most m-2 states: neither m nor m-1 states can satisfy the
     square-sum identity (y-x)^2 + (y+x)^2 = 2x^2 + 2y^2. So at least ceil(m^2/(m-2)) labels are needed
-    (m+3 for m >= 9); at m = 3 and m = 9 that count is attained (CB-953).
+    (m+3 for m >= 9); attained for 3 and 9 (CB-953), and 15, 21 and 27 (translation certificates).
     """
     _check_int("modulus", m, 3)
     if m % 2 == 0:
@@ -332,7 +332,7 @@ def fourth_observer(m):
     largest = m-2 if obstruction else m
     lower = -(-m*m//largest)
     return dict(three=m, four_lower_bound=lower, largest_class_at_most=largest,
-                four_exact=lower if not obstruction or m in (3, 9) else None, twice_sum_mod=obstruction,
+                four_exact=lower if not obstruction or m in (3, 9, 15, 21, 27) else None, twice_sum_mod=obstruction,
                 fourth_supplement=None if obstruction else (1, 3))
 
 
@@ -346,3 +346,26 @@ def same_or_different(u, k=2):
     if u % 3 == 0:
         raise ValueError("u must be a unit")
     return (u - u*u) % m == 0
+
+
+# Ordered by intercept i from 2 through m-1. See the 2 January translation proof.
+_TRANSLATION_SEEDS = {
+ 15:(0,10,8,3,5,11,1,6,12,14,9,7,2),
+ 21:(0,7,4,1,15,19,16,6,8,9,10,12,2,20,3,17,14,11,18),
+ 27:(0,21,17,1,5,3,20,7,13,2,8,9,4,19,23,10,14,11,6,25,22,12,18,16,26)
+}
+
+
+def fourth_label(m, a, b):
+    """Optimal public label for the four successive first-coordinate readers.
+    Explicit translation certificates only. Do not assume m+3 for other moduli.
+    """
+    _check_int("m", m, 1)
+    if m not in _TRANSLATION_SEEDS:
+        raise ValueError("translation certificate available for 15, 21 and 27 only")
+    _check_int("a", a, 0, m-1)
+    _check_int("b", b, 0, m-1)
+    i = (a-b) % m
+    if i >= 2:
+        return (b-_TRANSLATION_SEEDS[m][i-2]) % m
+    return m + (((2*b % m)//(m//3)-i) % 3)
