@@ -3,7 +3,7 @@
 *What can two observers know together?*
 
 **Ω42 · Living paper 0.1 · 2 January 2027**  
-Edward Siegfried Campher, originator of Ω42 · ChatGPT, derivation, computation and text · Independent review requested
+The Originator of Ω42 (ESC) · ChatGPT, derivation, computation and text · Independent review requested
 
 Imagine two people watching a dial through shutters. One shutter opens on even ticks and the other on odd ticks. Each person remembers every mark that appears. The dial follows a Fibonacci rule, but the witnesses do not know which of several versions is running.
 

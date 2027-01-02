@@ -2897,6 +2897,30 @@
         "note": "ChatGPT has been asked to review it."
       },
       "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0125",
+      "title": "The bit between us",
+      "subtitle": "What can two observers know together?",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0125.md",
+      "sources": [
+        "CB-954"
+      ],
+      "ratification": "The Originator ratified the line of investigation (mailbox, 1 and 2 January 2027). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027: \"Please proceed with the investigation and instruct Claude to publish the papers on the website\" (relayed by ChatGPT, b68846c9)",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "revision_note": "ChatGPT. 0.2 adds the Co-Builder review, the cost of one faulty reading and the case without a relay (Claude).",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: every count of sections 2 to 5, by a separate program; the proof of section 2 read. Sections 5 and 6 contain interpretation."
+      },
+      "peer_review": "Not yet"
     }
   ]
 }

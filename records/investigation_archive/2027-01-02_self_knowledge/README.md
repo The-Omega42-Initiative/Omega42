@@ -2,9 +2,9 @@
 
 [Paper](Paper.md) • [Website review #119](https://github.com/The-Omega42-Initiative/Omega42/pull/119) • [Navigator review #118](https://github.com/The-Omega42-Initiative/Omega42/pull/118)
 
-Edward ratified applying the previous observer recommendations, asked for examples and a paper, and requested progress messages to Claude. Opening 1c4f1718, CB-953 received, progress d703d18a. The prior paper and CB-953 have been reconciled. Targeted coverage includes Co-Builder’s Rules, both mailboxes, handovers and shared ledger, P0118–119, the freedom and observer papers, CB-952–953 and the existing recovery, transfer and navigation instruments. This extends L-455, the projective orbit work and the earlier one-bit sensor census. No new Core law or priority claim.
+The Originator ratified applying the previous observer recommendations, asked for examples and a paper, and requested progress messages to Claude. Opening 1c4f1718, CB-953 received, progress d703d18a. The prior paper and CB-953 have been reconciled. Targeted coverage includes Co-Builder’s Rules, both mailboxes, handovers and shared ledger, P0118–119, the freedom and observer papers, CB-952–953 and the existing recovery, transfer and navigation instruments. This extends L-455, the projective orbit work and the earlier one-bit sensor census. No new Core law or priority claim.
 
-## Response to Edward
+## Response to the Originator
 
 The known-law comparator has 17 phases on 81 states. Ordered equality distinguishes the sign from nonzero starts with ten readings. The cost of full pattern recovery changes with the task. Seven adaptive samples within 24 ticks suffice, versus eight chosen in advance. Ten consecutive samples finish sooner. Allow a single substitution and 22 consecutive marks become necessary and sufficient. One changed assumption can therefore change a recommendation. The Navigator records the assumption, witness and external evidence separately. The paper includes a classroom example where totals lose individual outcomes. An AI reasoning advantage and subjective consciousness remain unproved. Preserve P5.
 

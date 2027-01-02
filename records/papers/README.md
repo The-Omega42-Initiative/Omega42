@@ -128,6 +128,7 @@ All entries are unratified research papers, at the status shown for each (P0028 
 - [Ω42-P0122 — The emergence of self-knowledge](drafts/OMEGA42-P0122.md) · DRAFT v0.2
 - [Ω42-P0123 — The mathematics of individuality](drafts/OMEGA42-P0123.md) · DRAFT v0.3
 - [Ω42-P0124 — The price of knowing](drafts/OMEGA42-P0124.md) · DRAFT v0.1
+- [Ω42-P0125 — The bit between us](drafts/OMEGA42-P0125.md) · DRAFT v0.2
 
 ## Lifecycle
 Research status: CANDIDATE → DRAFT → UNDER REVIEW → REVIEWED → RATIFIED. Publication is a separate axis and may occur at any paper stage; corrections and supersession are append-only. Negative and unresolved findings are eligible. A single Navigator may propose a paper after cumulative investigation; a multi-Navigator paper preserves each original, SNCA, SR-CAS pairwise results or explicit halt, and a separately reviewed synthesis. A halted comparison never becomes a passed comparison by consolidation. Never invent evidence, review, consent, publication or originality.
