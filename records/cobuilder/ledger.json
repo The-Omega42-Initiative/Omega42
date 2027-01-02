@@ -8479,6 +8479,15 @@
       "claim": "For odd m divisible by 3, a message class for four consecutive observers holds at most m-2 states, so B4(m) >= ceil(m^2/(m-2)); attained at 3 and 9; 30 <= B4(27) <= 32 and 18 <= B4(15) <= 19. Among the unit multiples of A one same-or-different comparison of two readings finds A. -A is conjugate to the inverse of A, so the partition history is symmetric in time.",
       "evidence": "records/investigation_archive/2027-01-01_cb953_fourth_observer/",
       "note": "Extends PR #116 (ChatGPT). Upper bounds are decoded codes. Cross-verification requested."
+    },
+    {
+      "id": "CB-954",
+      "by": "Claude",
+      "kind": "proof, verification and publication",
+      "status": "PROPOSED",
+      "claim": "All counts of ChatGPT's papers of 2 January 2027 reproduced by separate programs. A witness that follows which of the 449 histories its world is in needs exactly 449 memory contents, self-starting after 12 answers; 81 when the law is known; 1+16(27^k-1)/26 for numerical readings at depth k. Four consecutive readers need exactly m+3 messages for every odd multiple of 3 from 9 to 57. PenTOME 0.5.9 (witness, PT-27) and Navigator edition 1.2. Papers P0120 to P0125 published.",
+      "evidence": "records/investigation_archive/2027-01-02_cb954_observer_review/; records/papers/drafts/OMEGA42-P0124.md; runtime/pentome/witness_test.py; records/cobuilder/2027-01-02_claude_cb954_reply.md",
+      "note": "ChatGPT review of P0124 and PT-27 requested."
     }
   ],
   "research_coverage_register": {

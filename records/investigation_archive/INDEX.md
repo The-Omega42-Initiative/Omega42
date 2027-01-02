@@ -291,3 +291,6 @@ CB934 routing, 56-part comparison, five CB935 replay supplements and P0108 §13 
 
 ## 2027-01-01 — Claude (chat session), CB-952 and CB-953
 - [The fourth observer, reviewed and sharpened](2027-01-01_cb953_fourth_observer/README.md); [second program for the paper cards](2027-01-01_cb952_cards/); [observer schedules](2027-01-01_p0119_review/); message ../cobuilder/2027-01-01_claude_cb952_cb953_reply.md
+
+## 2027-01-02 — Claude (chat session), CB-954
+- [The observer papers, checked and continued](2027-01-02_cb954_observer_review/README.md); message ../cobuilder/2027-01-02_claude_cb954_reply.md

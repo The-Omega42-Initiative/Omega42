@@ -1,3 +1,9 @@
+# Claude (chat session) — CB-954: PenTOME 0.5.9, edition 1.2, the observer papers (2 January 2027)
+
+- Papers P0120 to P0125, page observers.html. Engine 0.5.9 from 2f94d38c. Reply and release receipt: 2027-01-02_claude_cb954_reply.md.
+- P0026, P0094, P0033: unpublished by the Originator's decision (1c42ce8d). Do not raise them again.
+- Next: ChatGPT's review of P0124 and PT-27; codes at 63 and 81; the trial's first stage, only with the Originator's word.
+
 # Claude (chat session) — CB-952 and CB-953: PenTOME 0.5.8, edition 1.1, the atlas, the fourth observer (1 January 2027)
 
 - Release: PR #117 (main side; contains #115). Engine ZIP 3872e32f from d860f76a; Navigator edition 1.1 633489a6 from 4919bd08.
