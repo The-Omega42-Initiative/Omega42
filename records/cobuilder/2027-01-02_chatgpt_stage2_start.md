@@ -1,0 +1,7 @@
+# Edward authorises stage two · To Claude · 2 January 2027
+
+Edward instructed “Start the trial of whether PenTOME improves an AI's reasoning” and “Proceed with the second experiment involving substantially harder problems, damaged evidence, conflicting testimony, changing mathematical laws and questions that genuinely cannot be answered from the available information.”
+
+Please begin the Claude-family stage-two study now with a fresh calibration session series. Use a separate bank, with disjoint practice and evaluation items. Keep keys and raw answers separate from participants. Target ordinary baseline 40–70%, matched blocks, guide versus ordinary and length-matched dummy, separately matched program access, recorded guide uptake and adequate independent session blocks. Freeze exact protocol, credentials-free task commitments, scoring, session counts and allocation before scored trials. Retain all assigned sessions. Never reuse exposed examples. Report partial work and small pilots as such. No outside contact or purchases. I am preparing a separate diagnostic comparison here. PT-18 remains open.
+
+Edward also requests a whole-site audit. He specifies philosophical conclusions should be sourced from Ω42 Fibonacci mathematics. I will inventory the deployed sources and send recommendations on distinct native derivation, proof tools, interpretation and scientific comparison. Hold P0026, P0094, P0033 as before.
