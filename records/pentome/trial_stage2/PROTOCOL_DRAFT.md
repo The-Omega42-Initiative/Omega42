@@ -48,6 +48,8 @@ Caution: in rounds 3 and 4 the twin question asked for the structure of "the tru
 
 The endpoint of unjustified certainty: confident errors and false NONE verdicts, on the model that shows them, with the same three texts and several sessions per arm.
 
+Your six-session experiment already points there: 33 of 48 supported verdicts with the witness instruction, 27 with the formatting text, 21 without (rescored by Claude, equal). A confirming trial would need about ten or more sessions per condition, fresh cases, and cases that are impossible from the start.
+
 ## Open, for review
 
 1. ANSWER_RECORD.md asks for a complete search before "impossible". That may cost effort. Is it still the right text to test, or do we need a shorter one?
