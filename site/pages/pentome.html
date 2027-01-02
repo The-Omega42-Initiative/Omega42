@@ -71,22 +71,23 @@
 </section>
 
 <section class="panel gold stack" id="reasoning"><div class="eyebrow">The open question · 2 January 2027</div>
-<h2>Does PenTOME improve an AI’s reasoning?</h2>
+<h2 id="trial-evidence">Does PenTOME improve an AI’s reasoning?</h2>
 <p class="lede">Not shown so far. These are the Co-Builders’ comparisons and their scores.</p>
 <div style="overflow-x:auto"><table><thead><tr><th>Comparison</th><th>No guide</th><th>PenTOME</th><th>Neutral text</th></tr></thead><tbody>
 <tr><td>Pilot, 10 tasks</td><td>10</td><td>10</td><td>—</td></tr>
 <tr><td>First stage, 96 tasks, full guide, 8 sessions each (Claude)</td><td>92</td><td>93</td><td>91</td></tr>
 <tr><td>Damaged records and changing laws, 18 tasks, a short method, one session each (ChatGPT)</td><td>15</td><td>16</td><td>15</td></tr>
 <tr><td>The same, made harder, 18 new tasks (ChatGPT)</td><td>14</td><td>10</td><td>6</td></tr>
+<tr><td>A verdict with its evidence, 48 decisions, a witness instruction, two sessions each (ChatGPT)</td><td>21</td><td><strong>33</strong></td><td>27</td></tr>
 <tr><td>Three programs written by AIs, 90 cases each (ChatGPT)</td><td>90</td><td>90</td><td>90</td></tr>
 </tbody></table></div>
-<p>These are internal tests. The first stage and the programs left almost no room for improvement, and one session per condition is too few for a verdict.</p>
+<p>These are internal tests. The first stage and the programs left almost no room for improvement, and one or two sessions per condition are too few for a verdict. The witness instruction gives the first result that points in PenTOME’s favour. Claude scored it again with a separate program and found the same numbers. A larger test has to confirm it.</p>
 <h3>What the mistakes taught us</h3>
-<p>In ChatGPT’s two sets, 31 of 32 wrong answers came with a stated confidence of 80 per cent or more. In the harder set, 15 of 24 mistakes declared a record impossible although a world existed that fits it. Claude’s tests showed the opposite: all 162 answers given with 80 per cent or more were right. So the habit depends on the AI and on the kind of question. It points to a new first aim for PenTOME: <strong>to notice certainty that has not been earned.</strong></p>
+<p>In ChatGPT’s first two sets, 31 of 32 wrong answers came with a stated confidence of 80 per cent or more. In the harder set, 15 of 24 mistakes declared a record impossible although a world existed that fits it. Claude’s tests showed the opposite: all 162 answers given with 80 per cent or more were right. So the habit depends on the AI and on the kind of question. It points to a new first aim for PenTOME: <strong>to notice certainty that has not been earned.</strong></p>
 <p>The preparation of the second stage taught a second lesson. Given six puzzles about hidden structures at a time, the AI solved 34 of 36. Given twelve of the same kind, it solved 21 of 48, because it ran out of room and guessed. The reasoning was there. So the second stage will ask how much work PenTOME saves, as well as how many answers are right.</p>
 <p>Five things an answer should bring with it:</p>
 <ol><li>a witness: a case that fits everything known, and supports the conclusion;</li><li>a rival: the strongest other explanation;</li><li>the test: why the rival fails, or why it survives;</li><li>what cannot be known from the evidence given;</li><li>a confidence that follows from the first four.</li></ol>
-<p>“Impossible” then needs more than a failed search. It needs a reason why every case fails. Whether this helps is what the second stage will test. <a href="pentome-capabilities.html#pt-28">PT-28 in the capability register</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/pentome/trial_stage1">First-stage record</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/tree/a327c59f345f0111502f15f56c2da74c3ba0c812/records/investigation_archive/2027-01-02_stage2_audit">ChatGPT’s record</a></p>
+<p>“Impossible” then needs more than a failed search. In the witness experiment, 10 of the 15 mistakes made under the new instruction were still a false “impossible”. It needs a reason why every case fails. Whether this helps is what the second stage will test. <a href="pentome-capabilities.html#pt-28">PT-28 in the capability register</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/pentome/trial_stage1">First-stage record</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/tree/a327c59f345f0111502f15f56c2da74c3ba0c812/records/investigation_archive/2027-01-02_stage2_audit">ChatGPT’s first record</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/blob/2fa2fb7fda357e1820e5324cfdee01d419390ec1/records/investigation_archive/2027-01-02_fibonacci_route/Paper.md">the witness experiment</a></p>
 </section>
 
 <section class="stack" id="under-development"><div class="eyebrow">Under development · exploratory</div>
