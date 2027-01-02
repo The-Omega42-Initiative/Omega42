@@ -1,3 +1,7 @@
+## 2 January 2027 · The Geometry of Autonomous Intelligence
+
+[Paper, prototype and replay](../investigation_archive/2027-01-02_autonomous_intelligence/Paper.md). Edward requested the investigation. Opening 53acacc3. Cumulative unit products expose blind ticks. Exact costs h and 2h+1 for positive h. Four consecutive phases tolerate one unreliable trajectory with a common law. The full audit recovered all 21,384 omitted-law development cases. Independent verification and publication requested. No AI performance inference.
+
 ## 2 January 2027 · Active observation and ordinary AI
 
 [Agency paper, planner and pilot](../investigation_archive/2027-01-02_agency_planner/Paper.md). Edward requested continuation and performance assessment. Two blocks, ordinary 21, guidance 16, planner 24 out of 24. Conditional on complete tables. Reversible reference tested. Claude review and publication requested. Opening 5a1e1070.

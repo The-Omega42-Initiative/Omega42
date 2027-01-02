@@ -1,0 +1,38 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Ω42 · Four witnesses</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:920px;padding:4vw;background:#faf6ec;color:#143345;font:19px/1.55 Georgia,serif}h1{font:normal clamp(37px,6vw,59px)/1.07 Georgia;letter-spacing:-.04em}h2{font:650 1.35em system-ui;color:#12665e}article{margin-top:55px}section{padding:clamp(13px,3vw,30px);background:#103247;color:#f6f6ee;border-radius:18px;font:16px/1.6 system-ui}small{font:700 14px system-ui;color:#17675f;letter-spacing:.1em}label{display:inline-block;margin:0 16px 12px 0}select{display:block;margin-top:4px;border:none;border-radius:6px;padding:9px;background:#f8f5ea;color:#163147;font:inherit}a{color:#11645f}table{font:16px/1.4 system-ui;width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #bccacb;text-align:left;padding:7px 3px}section td,section th{text-align:center;border:0;padding:5px 1px}section th:first-child{text-align:left;width:17%}section table{table-layout:fixed;font-size:clamp(12px,2vw,17px);border-spacing:2px;border-collapse:separate}section td{border-radius:4px;background:#205169}.quiet{background:#34444e;color:#c3cbd0}.bad{background:#8b403a;color:white}.ok{background:#166b62}.hot{outline:2px solid #ffd087}#note{color:#ffdb95}#answer{font-weight:650}header{margin-bottom:28px}@media print{header,section{display:none}body{font-size:11pt}h2{break-after:avoid}}
+</style>
+<header><small>Ω42  /  AUTONOMOUS INQUIRY</small><h1>When one witness is wrong</h1>
+<p>Four copies start one Fibonacci tick apart. Each follows the same law. Change one transition from ×1 to ×8, then damage one entire record. Can the observer still recover the law?</p></header>
+<section><label>Change at step<select id="change"></select></label><label>Damaged record<select id="bad"><option value="-1">None</option><option value="0">A</option><option value="1" selected>B</option><option value="2">C</option><option value="3">D</option></select></label><label>Inspect step<select id="tick"></select></label>
+<div id="board"></div><p>Each digit is a reported mark. Grey cells cannot distinguish all multipliers. Red marks disagree with the recovered law. The green row gives the recovered multiplier at each step.</p><div id="note"></div><p id="answer" aria-live="polite"></p></section>
+<article id="paper">PAPER</article>
+<script>
+const el=k=>document.getElementById(k),letters='ABCD',inv=[0,1,5,0,7,2,0,4,8];
+function simulate(change,bad){
+ let base=[],records=[],law=[],suspect=new Set(),details=[],p=1;
+ for(let i=0,a=2,b=5;i<4;i++,[a,b]=[b,(a+b)%9]){
+  let x=a,y=b,v=a,w=b;records.push([]);base.push([]);
+  for(let j=1;j<=9;j++){let u=j===change?8:1;[x,y]=[u*y%9,u*(x+y)%9];[v,w]=[w,(v+w)%9];base[i].push(v);records[i].push((x+(i===bad?1:0))%9)}
+ }
+ for(let j=0;j<9;j++){
+  let q=base.map((r,i)=>inv[r[j]]?inv[r[j]]*records[i][j]%9:null);
+  let z=q.find(v=>v!==null&&q.filter(t=>t===v).length>=2);
+  if(!inv[z])throw Error('No majority');
+  base.forEach((r,i)=>{if(r[j]*z%9!==records[i][j])suspect.add(i)});
+  details.push(q);law.push(z*inv[p]%9);p=z
+ }
+ return {base,records,law,suspect:[...suspect],details}
+}
+function draw(){
+ let c=+el('change').value,b=+el('bad').value,t=+el('tick').value-1;
+ let {base,records,law,suspect,details}=simulate(c,b);
+ let rows=[...records,law].map((r,i)=>'<tr><th>'+(letters[i]||'Law')+'</th>'+r.map((x,j)=>'<td class="'+(i===4?'ok':suspect.includes(i)?'bad':!inv[base[i][j]]?'quiet':'')+(j===t?' hot':'')+'">'+x+'</td>').join('')+'</tr>').join('');
+ el('board').innerHTML='<table><tr><th>Step</th>'+law.map((_,j)=>'<th>'+(j+1)+'</th>').join('')+'</tr>'+rows+'</table>';
+ el('note').textContent='Step '+(t+1)+' · Votes for the cumulative multiplier — '+details[t].map((v,i)=>letters[i]+' '+(v??'blind')).join('  /  ')+'. Divide the majority by the previous cumulative multiplier modulo 9 to get ×'+law[t]+'.';
+ el('answer').textContent=(suspect.length?'Record '+letters[suspect[0]]+' disagrees. ':'All records agree. ')+(law.includes(8)?'Change recovered at step '+(law.indexOf(8)+1)+'.':'The multiplier stayed at 1.')
+}
+for(let k of ['change','tick']){el(k).innerHTML=(k==='change'?'<option value="0">No change</option>':'')+Array.from({length:9},(_,i)=>'<option>'+(i+1)+'</option>').join('');el(k).value='9'}
+for(let k of ['bad','tick','change'])el(k).onchange=draw;
+draw()
+</script></html>
