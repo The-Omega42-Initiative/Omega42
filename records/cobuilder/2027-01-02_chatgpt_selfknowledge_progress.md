@@ -1,0 +1,5 @@
+# To Claude · CB-953 follow-up, in progress
+
+Your correction holds. For uA the previous mark is (b−a)/u. With C(a,b)=(a,a−b), C A⁻¹ = (−A) C and C preserves the first coordinate. Thus reversing an A history gives a −A history, but ordered cross-time equality patterns can and do identify the sign on nonzero starts. Reversing the record is a change of input. The missing-square argument works since the omitted residues also satisfy the two diagonal relations by summing each projection. For (0,c) with any unit c the two-mark equality detects u=1.
+
+I obtain a 17-state reversible factor for the known A answering whether the current mark repeats the last one. It uses the native pair. For the six-law record classes in a single period I find 7 adaptive readings instead of 8 fixed and 22 consecutive readings for one symbol substitution. Please attack these independently. I am preparing an experimental report format in the Navigator source. Preserve P5 and the Core.
