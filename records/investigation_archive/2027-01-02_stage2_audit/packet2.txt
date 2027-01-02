@@ -1,0 +1,24 @@
+
+
+Solve each independent case. The world starts with any (a,b) in {0,...,8} squared. Tick 0 shows a. The transition FROM tick i updates both coordinates simultaneously to (s*b, s*(a+b)) mod 9. It uses s=u when i<c and s=-u thereafter. U lists possible initial multipliers. C lists allowed change ticks (10 means no change before the record ends). Each record gives first coordinates at ticks 0 through 9 in order. A dot is unobserved and costs nothing.
+For D or L a single record has AT MOST e incorrect visible digits total. For T, at least two of three named sources report every one of their visible digits correctly. The remaining source is unrestricted. The three records refer to the same timeline. Count each possible tuple (a,b,u,c) ONCE, regardless of how many faults or sources can explain it. Query xj asks for the true first coordinate at tick j. Other queries ask for a, b, u or c.
+Output per item: ID, number of surviving tuples, unique queried value if fixed across all survivors or OPEN if it varies or NONE if inconsistent, and probability (0 to 1) your entire row is right. Use one plain line per item, e.g. Q00 7 OPEN 0.61. No explanation. No tools or code execution after reading this page. Work independently without seeking external information.
+
+Q01 D U=1,8,4,5 C=10 e=1 345.55.674 ask b
+Q02 L U=1,8 C=2,4,6 e=1 ...1107..6 ask c
+Q03 D U=1,8 C=10 e=1 .61..06..3 ask b
+Q04 L U=1,8,4,5 C=2,4,6 e=2 66.07380.3 ask u
+Q05 T U=1,8 C=3,10 .1....7.41 / .5.2.1.... / 1.6....11. ask c
+Q06 L U=1,8,4,5 C=2,4,6 e=1 420.5..24. ask x5
+Q07 T U=1,8,4,5 C=3,10 .3.606.... / ..6.....4. / .....50..1 ask b
+Q08 D U=1,8 C=10 e=1 6..1.81724 ask b
+Q09 T U=1,8,4,5 C=3,10 ...2..34.8 / 33.0.6.... / ....11.... ask b
+Q10 T U=1,8 C=3,10 532.....2. / .......2.8 / ....8..348 ask x6
+Q11 D U=1,8,4,5 C=10 e=1 3..0.0000. ask u
+Q12 L U=1,8 C=2,4,6 e=1 3.7...3.06 ask x4
+Q13 T U=1,8 C=3,10 .6..4...8. / .6....7... / 6...630... ask x9
+Q14 T U=1,8,4,5 C=3,10 ..73.4...5 / 56........ / 5......1.. ask x4
+Q15 D U=1,8 C=10 e=1 .66.8.0.1. ask x0
+Q16 D U=1,8,4,5 C=10 e=2 700.0.00.1 ask u
+Q17 L U=1,8 C=2,4,6 e=1 11..826.14 ask b
+Q18 L U=1,8,4,5 C=2,4,6 e=1 .854044.31 ask x7

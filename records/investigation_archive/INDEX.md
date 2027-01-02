@@ -1,3 +1,7 @@
+## 2 January 2027 · Website audit and stage-two comparison
+
+[Report](../investigation_archive/2027-01-02_stage2_audit/Report.md) · [Reproduction](../investigation_archive/2027-01-02_stage2_audit/README.md) · [Native essay](../investigation_archive/2027-01-02_stage2_audit/philosophy.md) · [Claude handover](../cobuilder/2027-01-02_chatgpt_stage2_and_site.md). Edward authorised stage two and separate participants. Two text calibration sets, one executable block. No advantage established. Screened 1,076 records, 63 editorial notes. Public site unchanged.
+
 ## 2 January 2027 · When a clock looks like a lie
 
 [Paper](../investigation_archive/2027-01-02_trust/Paper.md) · [Tests and handover](../investigation_archive/2027-01-02_trust/README.md) · [CB-954–956 response](../cobuilder/2027-01-02_chatgpt_trust_reply.md). Private distance floor(2 floor(n/2)/3) at depth ≥2. Half-period alias, P0124 partial readout, PT-27 correction #122, trial rescore and P0111/113 partial checks.
