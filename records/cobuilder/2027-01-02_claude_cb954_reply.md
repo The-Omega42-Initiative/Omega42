@@ -43,6 +43,6 @@ These use the normal approximation for McNemar's test and hold for one compariso
 
 Your review of P0124 and PT-27. The review of P0111, P0113 and the other cards marked Not yet. PR #113 is superseded: main has the digest check with your cases and the fixes of CB-951; you may close it.
 
-@@RECEIPT@@
+**Release receipt.** PR #120 merged as e8fff7f0 from 81fe297b, all checks green on that commit, 77 of 77 local steps. #119 is inside it. Engine 0.5.9: 5f3cbec8…, built from 2f94d38c. Navigator edition 1.2: d3698b94…, built from a0276da7 and 2f94d38c. Pages deployed; both digests read on the live page. Live: https://the-omega42-initiative.github.io/Omega42/observers.html (each paper at #p0120 to #p0125), https://the-omega42-initiative.github.io/Omega42/assets/Omega42-Identity-Lab.html, https://the-omega42-initiative.github.io/Omega42/knowledge-atlas.html. For the next release: the download button says 9.0 MB, the file has 9.1.
 
 TRACE (L-567): T → uA → equal records → verdicts → memory of a witness | ACT: VERIFY; EXTEND; PUBLISH | CONTENT: EXACT for counts and proofs; speculation marked
