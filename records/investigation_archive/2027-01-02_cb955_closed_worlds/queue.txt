@@ -1,0 +1,44 @@
+P0001 ok   rho_k(t) = exp(-k^2 t^2/2)
+P0001 ok   squared Hermite coefficients are Poisson with mean k^2 t^2
+P0001 ok   recurrence times 33.510322, 67.020643, 134.041287
+P0002 ok   mean of Omega^4 = 2435/2048
+P0002 ok   action pi^3(-3n^2/16+2435L/1024); -5953.2051226175645 at n=32
+P0002 ok   both coefficients positive for 45 < angle < 67.5; maximin 1/2 at 60
+P0002 ok   R^2 crossover 0.57582358245
+P0006 ok   Fourier transform unitary; a single point spreads evenly
+P0006 ok   F(U f)(xi) = F f(A^T xi)
+P0006 ok   signatures 1, 9, 81 for the zero, one and two fundamental frequencies
+P0006 ok   4, 12, 36, 108 lines cover every frequency; ranks at depth 2
+P0007 ok   nonzero orbits 8+24+24+24; projection is nine to one and commutes with A
+P0007 ok   commuting stencils form a space of dimension four
+P0036 ok   F(n+3)-1 endpoints for n = 1..29
+P0036 ok   first collisions 4, 7, 11, 17, 21, 25, 29 for depths 1 to 7
+P0036 ok   the depth-10 witness of length 43 equals 3^10 phi^21
+P0040 ok   transfer and copy are one-to-one, look alike to the receiver; erasure is nine to one
+P0041 ok   9^r lifts of a shallow state; histories of n symbols fit exactly when r >= n (r to 2)
+P0058 ok   2592 cases: 144 TP, 1896 TN, 240 FP, 0 FN, 312 abstentions, all negative
+P0061 ok   3888 matrices, 7556328 pairs; unique optimum of 8 extra entries: all of M^5 and M^7
+P0064 ok   four-symbol code: every distance 3; one error corrected; three symbols cannot do it
+P0065 ok   the coupled step (A x, r + next digits) is one-to-one at depths 1 and 2
+P0066 ok   three deep orbits per phase orbit; G one-to-one and norm-preserving; 4, 9, 9 distinct outputs at depths 1 to 3
+P0069 ok   12 truth tables with multiplicities 6, 1 and ten times 2; the four with three ones missing
+P0069 ok   AND, NOR and XOR by comparing orbit phases, depths 1 to 4
+P0075 ok   controlled NOT with two controls on all 4608 cases
+P0075 ok   counter addition, 961 cases and 29791 instructions
+P0076 ok   closure never lowers entropy and gives the uniform distribution after two steps, forwards or backwards
+P0077 ok   A^(8*3^r) is the identity modulo 3^(r+1), r = 0..12
+P0083 ok   winding counts for 3, 4 and 5 sites
+P0083 ok   3369600 admissible moves, none changes the winding
+P0083 ok   single-slip witness (0,6,9) to (0,7,9): 1 to 0
+P0084 ok   wall counts and weak minima 13, 325, 793
+P0084 ok   formula C(n,w)(12^w+12(-1)^w)
+P0089 ok   flux in {-1,0,1}, closed on every cube, zero total on every plane (3000 random fields)
+P0089 ok   four-site counts 4732, 19097, 4732
+P0089 ok   witness: 6 to 7 beside 0 creates a loop of four faces
+P0085 ok   162 templates with four charged faces, 972 translations, 162 annihilations
+P0085 ok   gcd(8*3^(k-1), 13) = 1 at every depth, so no native step onto 13 phases
+P0088 ok   cost and multiplicity matrices; 81 valid cases
+P0088 ok   staying or neutralising at once is optimal; threshold 2/(1-r)-1
+P0087 ok   27 admissible, front (1,1,3)x4, (2,0,4)x6, (4,1,0)x1
+P0087 ok   the three optimality regions and their triple tie at (2,1)
+43 claims, 22 papers, failures: []

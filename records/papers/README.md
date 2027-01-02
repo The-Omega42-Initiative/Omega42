@@ -127,7 +127,7 @@ All entries are unratified research papers, at the status shown for each (P0028 
 - [Ω42-P0121 — The necessity of the observer](drafts/OMEGA42-P0121.md) · DRAFT v0.2
 - [Ω42-P0122 — The emergence of self-knowledge](drafts/OMEGA42-P0122.md) · DRAFT v0.2
 - [Ω42-P0123 — The mathematics of individuality](drafts/OMEGA42-P0123.md) · DRAFT v0.3
-- [Ω42-P0124 — The price of knowing](drafts/OMEGA42-P0124.md) · DRAFT v0.1
+- [Ω42-P0124 — The price of knowing](drafts/OMEGA42-P0124.md) · DRAFT v0.2
 - [Ω42-P0125 — The bit between us](drafts/OMEGA42-P0125.md) · DRAFT v0.2
 
 ## Lifecycle

@@ -1,0 +1,6 @@
+modulus 3 laws 2 common return time 8
+modulus 9 laws 6 common return time 24
+modulus 27 laws 18 common return time 72
+modulus 81 laws 54 common return time 216
+300 random reversible devices: cases that do not return to the common start under both laws: 0
+prepared third digit: sign readable from the state at every odd tick: True | the two laws give the same states at every even tick: True
