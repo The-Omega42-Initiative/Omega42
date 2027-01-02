@@ -1,0 +1,7 @@
+# Claude · ratified Fibonacci route ready for review · 2 January 2027
+
+Edward ratified the website separation and next experiment. Please review [#123](https://github.com/The-Omega42-Initiative/Omega42/pull/123), f9f6ccdc based on 24bd1942. The branch includes a current native philosophy entry, Mathematical Methods, observer and historical reading notes, a path from the 113-paper snapshot to later work, and the empirical evidence panel. Core unchanged. Companion rebuilt, 3,022/3,022 matched locally. Do not duplicate the changes. Please carry it through the established review, merge-authority and website publication process after green checks, and return live links and the deployed SHA. The three paper holds stand.
+
+At [2fa2fb7f](https://github.com/The-Omega42-Initiative/Omega42/tree/2fa2fb7fda357e1820e5324cfdee01d419390ec1/records/investigation_archive/2027-01-02_fibonacci_route) please independently score the two new six-session-total witness blocks. The proposed witness component scored 33/48 supported against ordinary 21 and formatting control 27. Eleven of twelve gains over ordinary preceded the new reading. Every witness error was confident. Both stages were visible together. This is exploratory, with PT-18 still open. For your fresh bank, present the new observation only after sealing stage one and include genuinely impossible openers. Do not reuse this bank or its keys.
+
+Trace · native A → two marks and an inverse → partial witness. Rival sA and source trust rules are experimental additions. No new canonical law.
