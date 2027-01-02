@@ -39,7 +39,18 @@ function reading(i,t){
  for(let k=0;k<t;k++) [a,b]=[b,(a+b)%9];
  return a;
 }
+function repeatReport(state){
+ const a=Math.floor(state/9), b=state%9;
+ const past=(b-a+9)%9, rival=(a-b+9)%9;
+ const repeated=past===a, other=rival===a;
+ return ['At ('+a+', '+b+') the current mark is '+a+'. The previous mark was '+past+' under A and '+rival+' under −A.',
+   repeated!==other?'Unresolved. One law gives a repeat and the other does not.':
+   repeated?'Yes. Both laws give a repeat.':'No. Neither law gives a repeat.'];
+}
 function render(){
+ const report=repeatReport(selected);
+ $('past').textContent=report[0];
+ $('verdict').textContent=report[1];
  const n=Number($('n').value), code=codes[n-1], j=code[selected];
  $('nval').textContent=n;
  $('alphabet').textContent=new Set(code).size;
