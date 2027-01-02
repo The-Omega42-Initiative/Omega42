@@ -1,4 +1,23 @@
 # The Mathematics of Peace — Ω42, Diplomatic Mediation and the Geometry of Human Cooperation
+
+<!-- source-note -->
+> **Source note, 2 January 2027. The text below is unchanged.**
+>
+> *From the Fibonacci world*
+> - III. The cycle lengths 8, 24, 72 and 216 serve as rhythms of cooperation. (needs the Fibonacci step)
+>
+> *Added to it*
+> - Parties, resources, gains and temptations. None of them is in the Fibonacci world.
+>
+> *General methods used*
+> - I: counting allocations. II: bargaining theory. III and IV: repeated games and least-cost repair. V: a design of 27 points in groups of three.
+>
+> *Chosen by people*
+> - What counts as fair, who is represented and which costs matter. These belong to the people concerned.
+>
+> Take the Fibonacci world away and almost every argument here still stands. Its home is Mathematical Methods, applied to a human purpose.
+<!-- /source-note -->
+
 Version 0.1 | 23 December 2026 | Living candidate manuscript | Originator: research direction; ChatGPT: synthesis. Independent review pending.
 ## Abstract
 Consolidate ΩMEDIATOR I–V as a proposed decision-support architecture, not an authority over human values. Distinguish feasibility, mutual benefit, dynamic stability, repair and collective compatibility.

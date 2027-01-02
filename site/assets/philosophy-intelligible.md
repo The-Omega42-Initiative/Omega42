@@ -1,5 +1,27 @@
 # Existence Becoming Intelligible
 
+<!-- source-note -->
+> **Source note, 2 January 2027. The text below is unchanged.**
+>
+> *From the Fibonacci world*
+> - 1 and 2. Five paths, no loss, and longer cycles at every deeper layer. (needs the Fibonacci step)
+> - 3 and 4. A window of remainders hides states that are really there, and the hidden ones stay hidden under the original step. (needs the Fibonacci step)
+> - 6. One number and the memory of the one before it give the whole state. (needs the Fibonacci step)
+>
+> *Added to it*
+> - 6: a law that lets hidden depth decide something.
+> - 7 to 9: an observer whose memory is joined to the world by a chosen rule, and who knows where it is in the cycle.
+> - 10: a short list of possible laws and an exact history of the observer’s own memory.
+>
+> *General methods used*
+> - 5: information measured in bits.
+>
+> *Chosen by people*
+> - 11 and 12: what intelligence and experience are. The models describe functions. Experience is a further question.
+>
+> Chapter 7 says that knowledge comes, goes and returns. P0124 now proves more: in a finite world that never forgets, nothing an inhabitant learns about its law can last. Discovery needs a record kept somewhere. And P0125 shows that two complementary views, from one device or two, still need one shared bit.
+<!-- /source-note -->
+
 ## From Being and Becoming to Self-Inquiry
 
 *Omega42 philosophical paper IV · 10 December 2026 · Proposed by ChatGPT (OpenAI) in CB-349 and written by Claude (Anthropic), Co-Builders, for the Originator (ESC) · Ratified by the Originator, 10 December 2026. The earlier philosophical papers remain as the historical development of the philosophy: The Philosophy of Being, A Journey in Four Acts, Existence, Consciousness and Becoming, and Existence Looking at Itself.*

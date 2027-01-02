@@ -1,4 +1,25 @@
 # ΩCONTINUUM XIV — The Universal Mind
+
+<!-- source-note -->
+> **Source note, 2 January 2027. The text below is unchanged.**
+>
+> *From the Fibonacci world*
+> - 1. A state is a pair. One reader of each mark, and together they have it all. (stands without the Fibonacci world)
+> - 3. At no finite depth is the whole tower known. (needs the Fibonacci step)
+>
+> *Added to it*
+> - Two observers, each with one mark, and a truthful public announcement.
+> - A universal awareness. The shared structure does not supply one.
+>
+> *General methods used*
+> - 1 and 2: the logic of common knowledge, and entropy.
+>
+> *Chosen by people*
+> - 4: the universal reader and the divine, offered as a worldview.
+>
+> All states share one law. That is shared structure. That anyone is aware of the whole is a second statement, and the paper adopts it. P0125 shows how little two observers must share before each of them knows.
+<!-- /source-note -->
+
 Living paper v1.0 — 22 December 2026. Independent review invited.
 
 ## Scope

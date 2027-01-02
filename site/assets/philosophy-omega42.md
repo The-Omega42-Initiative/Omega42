@@ -1,5 +1,31 @@
 # The Ω42 Philosophy — Being, Becoming, Flourishing
 
+<!-- source-note -->
+> **Source note, 2 January 2027. The text below is unchanged.**
+>
+> *From the Fibonacci world*
+> - I. The 81 states form five paths: three of 24, one of 8 and a still point. (needs the Fibonacci step)
+> - II. The step can be undone, and it turns the sign of the norm a² + ab − b². (needs the Fibonacci step)
+> - III. Two looks at the first mark settle the state when their distance is not a multiple of four. (needs the Fibonacci step)
+> - V. Each state has nine possible continuations one layer down. This is a count. (needs the Fibonacci step)
+> - VI. Any 17 of the 24 marks can be lost and the path still be known. The witness must know the law, trust the order of the marks and read them exactly. (needs the Fibonacci step)
+>
+> *Added to it*
+> - I: the layers below the 81 states, an extension of the original world.
+> - IV: a rule of chance that mixes states. The Fibonacci step contains no chance.
+> - V: the probability 9⁻ᵈ assumes that every continuation is equally likely.
+>
+> *General methods used*
+> - VII: a simulated learning strategy. Its 12.83 per cent saving belongs to that simulation.
+> - VIII: operators on complex numbers.
+> - IX: regret bounds from learning theory.
+>
+> *Chosen by people*
+> - X and XI: dignity, flourishing and care are commitments people make. The step illuminates them and does not issue them.
+>
+> When the law itself is unknown, 24 marks are a different problem. See P0121 and P0124 among the observer papers.
+<!-- /source-note -->
+
 *Existence contemplating, discovering and developing itself*
 
 ## Prelude — the invitation

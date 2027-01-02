@@ -1,4 +1,26 @@
 # ΩCONTINUUM XI — The Eternal Memory
+
+<!-- source-note -->
+> **Source note, 2 January 2027. The text below is unchanged.**
+>
+> *From the Fibonacci world*
+> - 2. A state has nine continuations for each deeper layer, so r layers can hold r symbols of nine and no more. (needs the Fibonacci step)
+> - 2. The step never brings the hidden layers up to a shallow observer. (needs the Fibonacci step)
+>
+> *Added to it*
+> - A writer. The Fibonacci step stores nothing by itself, so the archive needs its own rule for recording.
+> - The layers below the 81 states.
+> - The continuing soul, the scenario in which the paper is set.
+>
+> *General methods used*
+> - 2: the pigeonhole principle and base-three coding.
+>
+> *Chosen by people*
+> - 7: the library and its reader, an image.
+>
+> Capacity says how much could be kept. What keeps an identity is a separate question, and no count of states answers it. P0124 adds that a closed finite world returns to its beginning, with everything it had recorded.
+<!-- /source-note -->
+
 Living paper v1.0 — 22 December 2026. Ω42 Initiative. Independent review invited.
 
 ## Covenant

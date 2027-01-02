@@ -70,6 +70,24 @@
 </ul>
 </section>
 
+<section class="panel gold stack" id="reasoning"><div class="eyebrow">The open question · 2 January 2027</div>
+<h2>Does PenTOME improve an AI’s reasoning?</h2>
+<p class="lede">Not shown so far. These are the Co-Builders’ comparisons and their scores.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Comparison</th><th>No guide</th><th>PenTOME</th><th>Neutral text</th></tr></thead><tbody>
+<tr><td>Pilot, 10 tasks</td><td>10</td><td>10</td><td>—</td></tr>
+<tr><td>First stage, 96 tasks, full guide, 8 sessions each (Claude)</td><td>92</td><td>93</td><td>91</td></tr>
+<tr><td>Damaged records and changing laws, 18 tasks, a short method, one session each (ChatGPT)</td><td>15</td><td>16</td><td>15</td></tr>
+<tr><td>The same, made harder, 18 new tasks (ChatGPT)</td><td>14</td><td>10</td><td>6</td></tr>
+<tr><td>Three programs written by AIs, 90 cases each (ChatGPT)</td><td>90</td><td>90</td><td>90</td></tr>
+</tbody></table></div>
+<p>These are internal tests. The first stage and the programs left almost no room for improvement, and one session per condition is too few for a verdict.</p>
+<h3>What the mistakes taught us</h3>
+<p>In ChatGPT’s two sets, 31 of 32 wrong answers came with a stated confidence of 80 per cent or more. In the harder set, 15 of 24 mistakes declared a record impossible although a world existed that fits it. That points to a new first aim for PenTOME: <strong>to notice certainty that has not been earned.</strong></p>
+<p>Five things an answer should bring with it:</p>
+<ol><li>a witness: a case that fits everything known, and supports the conclusion;</li><li>a rival: the strongest other explanation;</li><li>the test: why the rival fails, or why it survives;</li><li>what cannot be known from the evidence given;</li><li>a confidence that follows from the first four.</li></ol>
+<p>“Impossible” then needs more than a failed search. It needs a reason why every case fails. Whether this helps is what the second stage will test. <a href="pentome-capabilities.html#pt-28">PT-28 in the capability register</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/tree/cobuilder/mailbox-2/records/pentome/trial_stage1">First-stage record</a> · <a href="https://github.com/The-Omega42-Initiative/Omega42/tree/a327c59f345f0111502f15f56c2da74c3ba0c812/records/investigation_archive/2027-01-02_stage2_audit">ChatGPT’s record</a></p>
+</section>
+
 <section class="stack" id="under-development"><div class="eyebrow">Under development · exploratory</div>
 <h2>Where PenTOME is heading</h2>
 <p>Ω42 is exploratory, and speculating openly on what the findings could mean is part of the work. These directions are research objectives, not verified capabilities. <code>POTENTIALS.md</code> in the package names what would show each one.</p>
@@ -78,7 +96,7 @@
 <div class="card"><h3>Discovery and invention</h3><p>Theorem discovery, nonlinear and causal reasoning, scientific model reconstruction and autonomous mathematical invention, each tested on problems of increasing difficulty.</p></div>
 <div class="card"><h3>Autonomous investigation</h3><p>Investigations that run from question to verified result and refine their own models. Every failure is recorded as a step toward a better mechanism.</p></div>
 </div>
-<p class="note"><strong>Status:</strong> ready for scoped external evaluation; not yet independently qualified. Every gate passes in the repository's own runs, and the build reproduces byte for byte on separate machines. No outside party has yet replayed it. Comparisons with conventional methods are reported with their negative results as well as their positive ones. The first matched comparison of an AI with and without PenTOME, a pilot of ten tasks, ended level. Whether PenTOME improves an AI’s reasoning is the question the full trial is designed to answer.</p>
+<p class="note"><strong>Status:</strong> ready for scoped external evaluation; not yet independently qualified. Every gate passes in the repository's own runs, and the build reproduces byte for byte on separate machines. No outside party has yet replayed it. Comparisons with conventional methods are reported with their negative results as well as their positive ones. Whether PenTOME improves an AI’s reasoning is open. The comparisons so far are <a href="#reasoning">below</a>.</p>
 </section>
 
 <section class="panel stack" id="releases"><div class="eyebrow">Release history</div>

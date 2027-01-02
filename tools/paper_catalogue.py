@@ -61,6 +61,10 @@ def edition_rows(ed, e):
                 e(ed["history"]["url"]), (" · ledger " + ", ".join(e(x) for x in ed["history"]["sources"])) if ed["history"]["sources"] else ""))
 
 
+import source_notes
+NOTED = {"OMEGA42-" + ("P0116" if k == "art-of-optimal-living" else k): k for k in source_notes.DOC if k.startswith("P0") or k == "art-of-optimal-living"}   # CB-957
+
+
 def label(c):
     return LABELS.get(c, c.replace("-", " ").capitalize())
 
@@ -104,7 +108,7 @@ def build(root, out):
             + (f' <span class="note">({e(ver["note"])})</span>' if ver.get("note") and ver["status"]!="Not yet" else "") +
             f'</dd><dt>Independent human peer review</dt><dd>{e(p.get("peer_review","Not yet"))}</dd>'
             f'<dt>Public release</dt><dd>Authorized</dd>'
-            + edition_rows(ed, e) + '</dl>'
+            + edition_rows(ed, e) + (f'<dt>Where the ideas come from</dt><dd><a href="sources.html#{NOTED[ident]}">Source note</a></dd>' if ident in NOTED else '') + '</dl>'
             f'<a href="papers/{name}">Read the paper (Markdown)</a> · <a href="submit.html">Question, test or improve this paper</a></article>')
     (Path(out)/"api/papers.json").write_text(json.dumps({"papers":rows},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     if not cards:

@@ -1,4 +1,24 @@
 # ΩCONTINUUM XII — The Recognition of Souls
+
+<!-- source-note -->
+> **Source note, 2 January 2027. The text below is unchanged.**
+>
+> *From the Fibonacci world*
+> - Relative phase. Two travellers on one path keep their distance for ever. At a shallow layer some of that distance is hidden. (needs only a world that returns)
+>
+> *Added to it*
+> - That consciousness continues from one life to another. Everything about souls in the paper rests on this premise.
+> - False recognition: independent records in which every symbol is equally likely.
+>
+> *General methods used*
+> - Repetition codes and their error bounds, from coding theory. They would work in any alphabet.
+>
+> *Chosen by people*
+> - Love as commitment to another’s significance.
+>
+> A distance that never changes is a fact about the path. That a someone continues along it is the added premise.
+<!-- /source-note -->
+
 Living paper v1.0 — 22 December 2026. Independent review invited.
 
 ## Scope

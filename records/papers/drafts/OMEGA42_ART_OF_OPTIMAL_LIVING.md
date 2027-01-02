@@ -1,4 +1,23 @@
 # The Art of Optimal Living
+
+<!-- source-note -->
+> **Source note, 2 January 2027. The text below is unchanged.**
+>
+> *From the Fibonacci world*
+> - 3. Every path returns after 24 steps, so nothing in the world can only ever grow. A direction has to come from somewhere else. (needs only a world that returns)
+>
+> *Added to it*
+> - A person who can act, learn and change course.
+>
+> *General methods used*
+> - 6 and 7: comparing choices by several goals at once. The numbers in the example are invented.
+>
+> *Chosen by people*
+> - 2, 5, 8 and 9: worth, dignity, rest, care and flourishing. You choose the ends and the limits.
+>
+> The one native result is a boundary: the step sets no goal. That is why the rest of the paper is yours to decide.
+<!-- /source-note -->
+
 ## Purpose, conscious participation and human flourishing through the Ω42 lens
 31 December 2026 | Living paper v0.2 | Originator ESC: philosophical direction; ChatGPT: drafting Co-Builder | INTERPRETIVE, with conditional mathematical results | Independent review pending
 
