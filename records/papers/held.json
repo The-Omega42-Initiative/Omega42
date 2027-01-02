@@ -1,8 +1,8 @@
 {
   "about": "Papers the living register (cobuilder/mailbox-2) marks for release and the website does not carry, each with its reason (CB-951). Every other paper marked for release must be in register.json.",
   "held": {
-    "OMEGA42-P0026": "names a living outside researcher and his programme (Sophontic); held under the Originator's direction of 31 December 2026 until his word",
-    "OMEGA42-P0033": "an internal website proposal of 22 December 2026, overtaken by later releases; not a research paper",
-    "OMEGA42-P0094": "a strategy draft with an illustrative revenue and compensation model; the paper itself says the Originator's ratification is pending"
+    "OMEGA42-P0026": "Kept unpublished by the Originator's decision of 2 January 2027; to be revisited only on his instruction (1c42ce8d). It names a living outside researcher and his programme",
+    "OMEGA42-P0033": "Kept unpublished by the Originator's decision of 2 January 2027; an internal website proposal, not a research paper",
+    "OMEGA42-P0094": "Kept unpublished by the Originator's decision of 2 January 2027; to be revisited only on his instruction (1c42ce8d). A strategy draft with an illustrative revenue model"
   }
 }

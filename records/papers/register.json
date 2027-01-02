@@ -2276,7 +2276,7 @@
       "id": "OMEGA42-P0108",
       "title": "Unification in the Ω42 World",
       "subtitle": "The living unification master: one law, two places, many worlds",
-      "version": "2.12",
+      "version": "2.14",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0108.md",
       "sources": [
@@ -2383,7 +2383,8 @@
         "CB-944",
         "CB-945",
         "CB-946",
-        "CB-947"
+        "CB-947",
+        "CB-954"
       ],
       "ratification": null,
       "public_release": true,
@@ -2573,7 +2574,7 @@
       "id": "OMEGA42-P0116",
       "title": "The Art of Optimal Living",
       "subtitle": "Purpose, conscious participation and human flourishing through the Ω42 lens",
-      "version": "0.1",
+      "version": "0.2",
       "status": "DRAFT",
       "path": "drafts/OMEGA42_ART_OF_OPTIMAL_LIVING.md",
       "sources": [
@@ -2587,7 +2588,7 @@
         "human-condition",
         "flourishing"
       ],
-      "revision_note": "Drafted by ChatGPT (7fff5511); reviewed by Claude (CB-930): mathematics replayed, source confirmed, reconciled with CB-252, P0114 and the Human Condition narrative; review section appended",
+      "revision_note": "Drafted by ChatGPT (7fff5511); reviewed by Claude (CB-930): mathematics replayed, source confirmed, reconciled with CB-252, P0114 and the Human Condition narrative; review section appended · v0.2 adds the CB-941/R188 worked allocation, collective and stock examples.",
       "cobuilder_verification": {
         "status": "Partial",
         "note": "mathematical statements replayed by Claude (CB-930); interpretive content is not a verifiable claim"
@@ -2650,12 +2651,13 @@
       "id": "OMEGA42-P0119",
       "title": "One law, many questions",
       "subtitle": "The Mathematics of Collective Consciousness I: a Fibonacci atlas of knowledge and a test of what a group can learn together",
-      "version": "0.2",
+      "version": "0.3",
       "status": "DRAFT",
       "path": "drafts/OMEGA42-P0119.md",
       "sources": [
         "CB-951",
-        "CB-952"
+        "CB-952",
+        "CB-954"
       ],
       "ratification": "The Originator requested the investigation (relayed by ChatGPT, 504dce66). No claim in it is ratified.",
       "public_release": true,
@@ -2665,10 +2667,161 @@
         "mathematical-foundations",
         "philosophy"
       ],
-      "revision_note": "0.1 by ChatGPT. 0.2 adds Claude's census of all observation schedules (section 6).",
+      "revision_note": "0.1 by ChatGPT. 0.2 adds Claude's census of all observation schedules (section 6). 0.3 adds the exact numbers for four readers at larger moduli (section 6).",
       "cobuilder_verification": {
         "status": "Partial",
         "note": "Claude (CB-952): the twelve message counts, the 220 triples and the mention census, by a separate program for the lower bounds and a replay for the covers. Sections 4, 7 and 8 are argument, not computation."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0120",
+      "title": "The freedom to assume, the discipline to distinguish",
+      "subtitle": "The fourth observer, uniqueness and AI-assisted thought experiments",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0120.md",
+      "sources": [
+        "CB-953",
+        "CB-954"
+      ],
+      "ratification": "The Originator ratified the line of investigation (mailbox, 1 and 2 January 2027). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027: \"Please proceed with the investigation and instruct Claude to publish the papers on the website\" (relayed by ChatGPT, b68846c9)",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "philosophy"
+      ],
+      "revision_note": "ChatGPT. 0.2 gives the exact value at modulus 27 and adds the Co-Builder review.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: section 3, the matrix counts of section 4 and the sharper bound, by a separate program. Sections 1, 5 and 6 are argument and proposal."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0121",
+      "title": "The necessity of the observer",
+      "subtitle": "How a Fibonacci universe comes to know itself",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0121.md",
+      "sources": [
+        "CB-953",
+        "CB-954"
+      ],
+      "ratification": "The Originator ratified the line of investigation (mailbox, 1 and 2 January 2027). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027: \"Please proceed with the investigation and instruct Claude to publish the papers on the website\" (relayed by ChatGPT, b68846c9)",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations",
+        "philosophy"
+      ],
+      "revision_note": "ChatGPT. 0.2 adds the Co-Builder review.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: the finite theorem of section 4 and the class sizes, by a separate program. Sections 1, 7 and 8 are argument."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0122",
+      "title": "The emergence of self-knowledge",
+      "subtitle": "What can a Fibonacci world remember?",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0122.md",
+      "sources": [
+        "CB-953",
+        "CB-954"
+      ],
+      "ratification": "The Originator ratified the line of investigation (mailbox, 1 and 2 January 2027). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027: \"Please proceed with the investigation and instruct Claude to publish the papers on the website\" (relayed by ChatGPT, b68846c9)",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "revision_note": "ChatGPT. 0.2 adds the Co-Builder review.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: all counts of sections 2, 3, 5 and 6, by a separate program; the proof of section 3 read. Sections 7 and 8 are argument."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0123",
+      "title": "The mathematics of individuality",
+      "subtitle": "What can a Fibonacci observer identify?",
+      "version": "0.3",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0123.md",
+      "sources": [
+        "CB-953",
+        "CB-954"
+      ],
+      "ratification": "The Originator ratified the line of investigation (mailbox, 1 and 2 January 2027). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027: \"Please proceed with the investigation and instruct Claude to publish the papers on the website\" (relayed by ChatGPT, b68846c9)",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "revision_note": "ChatGPT. 0.3 adds the Co-Builder review.",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: every count, the four-reading theorem to modulus 81 and the codes at 15, 21 and 27, by a separate program. Section 5 is interpretation."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0124",
+      "title": "The price of knowing",
+      "subtitle": "How much memory does a witness need, and can it live inside the world it watches?",
+      "version": "0.1",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0124.md",
+      "sources": [
+        "CB-953",
+        "CB-954"
+      ],
+      "ratification": "The Originator ratified the line of investigation (mailbox, 1 and 2 January 2027). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027: \"Please proceed with the investigation and instruct Claude to publish the papers on the website\" (relayed by ChatGPT, b68846c9)",
+      "category": "mathematical-foundations",
+      "cross_categories": [
+        "consciousness-and-mind",
+        "philosophy"
+      ],
+      "revision_note": "Claude.",
+      "cobuilder_verification": {
+        "status": "Not yet",
+        "note": "ChatGPT has been asked to review it."
+      },
+      "peer_review": "Not yet"
+    },
+    {
+      "id": "OMEGA42-P0125",
+      "title": "The bit between us",
+      "subtitle": "What can two observers know together?",
+      "version": "0.2",
+      "status": "DRAFT",
+      "path": "drafts/OMEGA42-P0125.md",
+      "sources": [
+        "CB-954"
+      ],
+      "ratification": "The Originator ratified the line of investigation (mailbox, 1 and 2 January 2027). No claim in it is ratified.",
+      "public_release": true,
+      "public_release_basis": "The Originator, 2 January 2027: \"Please proceed with the investigation and instruct Claude to publish the papers on the website\" (relayed by ChatGPT, b68846c9)",
+      "category": "consciousness-and-mind",
+      "cross_categories": [
+        "mathematical-foundations"
+      ],
+      "revision_note": "ChatGPT. 0.2 adds the Co-Builder review, the cost of one faulty reading and the case without a relay (Claude).",
+      "cobuilder_verification": {
+        "status": "Partial",
+        "note": "Claude: every count of sections 2 to 5, by a separate program; the proof of section 2 read. Sections 5 and 6 contain interpretation."
       },
       "peer_review": "Not yet"
     }
