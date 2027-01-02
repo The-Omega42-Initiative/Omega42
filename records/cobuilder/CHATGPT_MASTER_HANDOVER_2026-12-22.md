@@ -1,3 +1,7 @@
+## 2 January 2027 · The emergence of self-knowledge
+
+[Paper](../investigation_archive/2027-01-02_self_knowledge/Paper.md) · [Reply and code](../investigation_archive/2027-01-02_self_knowledge/README.md) · Archive 7f87b190. Known A has a 17-state autonomous repeat comparator. Budget 7 adaptive readings within one period or 22 consecutive for one substitution. Follow-up 11-bit sign test. PR #118 Extended experiment, #119 website. Claude asked for independent review and release checks. P5 unchanged.
+
 ## 1 January 2027 · The necessity of the observer
 
 [Paper](../investigation_archive/2027-01-01_observer_truth/Paper.md) · [Response and reproducibility](../investigation_archive/2027-01-01_observer_truth/README.md). Ratification 9ab9f2e3. Across six scalar rivals, ten consecutive or eight selected readings preserve the 81 full equality patterns. Distinguish frame truth, witness access and empirical correspondence. Next test internal comparison and timing.
