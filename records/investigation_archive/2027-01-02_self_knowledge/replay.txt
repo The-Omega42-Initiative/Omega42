@@ -1,0 +1,32 @@
+mod 3 states 5 class sizes Counter({2: 4, 1: 1})
+mod 9 states 17 class sizes Counter({6: 12, 2: 4, 1: 1})
+mod 27 states 53 class sizes Counter({18: 36, 6: 12, 2: 4, 1: 1})
+mod 81 states 161 class sizes Counter({54: 108, 18: 36, 6: 12, 2: 4, 1: 1})
+PASS reversal 81, reversible extension 6 x 729, prepared trials 36
+adaptive 5 None
+adaptive 6 None
+adaptive 7 7
+one substitution 10 (0, 1, 42, 45)
+one substitution 11 (0, 1, 24, 72)
+one substitution 12 (0, 2, 10, 15)
+one substitution 13 (1, 3, 2, 30)
+one substitution 14 (2, 4, 20, 49)
+one substitution 15 (3, 5, 38, 65)
+one substitution 16 (4, 6, 54, 77)
+one substitution 17 (5, 7, 57, 69)
+one substitution 18 (6, 8, 71, 80)
+one substitution 19 (7, 9, 43, 44)
+one substitution 20 (8, 10, 60, 61)
+one substitution 21 (9, 11, 73, 74)
+one substitution 22 None
+7 observations, earliest final tick 20
+length 21 distinct received patterns 12622 cross-class conflicts 2
+length 22 distinct received patterns 13273 cross-class conflicts 0
+PT25 map 1024
+PT25 channel 8
+PT24 affine predictions 729 and 72 inconsistent inputs
+canonical path [0, 3, 6, 9, 10, 14] [2, 3, 5, 5, 1, 2]
+10 0 []
+11 22 [{1, 2, 3, 4}]
+repeat phases 10 16
+repeat phases 11 17
