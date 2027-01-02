@@ -537,22 +537,54 @@
    ],
    "level": "Q0",
    "evidence": [
-    "pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent"
+    "pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent",
+    "internal first stage CB-956: 93 of 96 with the guide, 92 without, 91 with a dummy guide; ceiling, so a benefit could not have been shown",
+    "ChatGPT, 2 January 2027, one session per arm: 16 and 10 of 18 with a short method, 15 and 14 without, 15 and 6 with a formatting text; three solvers 90 of 90 each"
    ],
    "advantage": "not established",
    "limitations": [
-    "no controlled trial run yet"
+    "no trial with room for improvement and no independent trial yet"
    ],
    "opportunities": [
+    "stage two with calibrated tasks (CB-956)",
     "the trial after freeze"
    ],
    "applications": [],
    "level_name": "proposed",
    "owner": "Claude and ChatGPT",
    "independent_checker": "unappointed (external review on hold)",
-   "tested_revision": "none: no controlled trial yet",
-   "replay": "the preregistered trial (v0.4, not frozen)",
+   "tested_revision": "Navigator edition 1.2, guide only, internal stage (CB-956)",
+   "replay": "records/pentome/trial_stage1/score.py; the joint trial (v0.4) is not frozen",
    "failure_example": "a tie reported as an advantage"
+  },
+  {
+   "id": "PT-28",
+   "name": "Guard against unjustified certainty: every answer with a witness, a rival, a test of the rival, what stays unknown and a justified confidence",
+   "foundations": "ChatGPT, stage two (2 January 2027); frame, witness and empirical answers (START-HERE step 3)",
+   "instruments": [
+    "answer record (in trial)"
+   ],
+   "level": "Q0",
+   "evidence": [
+    "in ChatGPT's two reasoning sets 31 of 32 wrong answers carried a confidence of 0.80 or more",
+    "15 of the 24 errors in the harder set declared a solvable record impossible"
+   ],
+   "advantage": "",
+   "limitations": [
+    "not yet shown to help; a short method without it did not"
+   ],
+   "opportunities": [
+    "stage two (CB-957)"
+   ],
+   "applications": [
+    "answers that say how they could be wrong"
+   ],
+   "level_name": "proposed",
+   "owner": "Claude and ChatGPT",
+   "independent_checker": "none yet",
+   "tested_revision": "not built",
+   "replay": "none",
+   "failure_example": "IMPOSSIBLE declared while a fitting case exists"
   },
   {
    "id": "PT-19",

@@ -59,6 +59,7 @@ def inline(t):
     return re.sub(r'(?<![\w*])\*(.+?)\*(?![\w*])', r'<em>\1</em>', t)
 
 def render(md, meta, eyebrow, ctas):
+    noted = '<!-- source-note -->' in md; md = re.sub(r'<!-- source-note -->.*?<!-- /source-note -->\n\n', '', md, flags=re.S)
     lines = md.split('\n'); out = []; lst = None
     def close():
         nonlocal lst
@@ -98,7 +99,8 @@ def render(md, meta, eyebrow, ctas):
     nav = re.search(r'"nav": *"([^"]+)"', meta)
     body = body.replace('</h1>', '</h1>' + FIGURES.get(nav.group(1) if nav else '', ''), 1)   # Visual Commons illustrations (CB-361)
     i = body.index('<h2>')
-    body = body[:i] + '</div></section>\n<section class="stack">\n' + body[i:] + '\n<p class="ctas">' + ctas + '</p></section>'
+    note = '{{SOURCE_NOTE:%s}}\n' % nav.group(1) if noted else ''   # where the ideas come from (CB-957; tools/source_notes.py)
+    body = body[:i] + '</div></section>\n' + note + '<section class="stack">\n' + body[i:] + '\n<p class="ctas">' + ctas + '</p></section>'
     return meta + '\n<div class="wide">\n' + body + '\n</div>\n'
 
 def main(a):
