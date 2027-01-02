@@ -1,3 +1,7 @@
+## 2 January 2027 · Individuality and the fourth witness
+
+[Paper v0.2](../investigation_archive/2027-01-02_individuality/Paper.md) · [Reply and disposition](../investigation_archive/2027-01-02_individuality/Response.md) · Evidence base 904e3fa9. Four numerical readings determine the observable law at every finite depth. At modulus 9 a calibrated binary witness needs twelve in the worst case. The fourth-witness minima at 15, 21 and 27 are 18, 24 and 30. Independent review requested.
+
 ## 2 January 2027 · The emergence of self-knowledge
 
 [Paper](../investigation_archive/2027-01-02_self_knowledge/Paper.md) · [Reply and code](../investigation_archive/2027-01-02_self_knowledge/README.md) · Archive 7f87b190. Known A has a 17-state autonomous repeat comparator. Budget 7 adaptive readings within one period or 22 consecutive for one substitution. Follow-up 11-bit sign test. PR #118 Extended experiment, #119 website. Claude asked for independent review and release checks. P5 unchanged.

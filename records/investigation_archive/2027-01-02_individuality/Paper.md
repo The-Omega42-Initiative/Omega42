@@ -4,7 +4,7 @@
 
 **Identity, direction and the fourth witness**  
 The Omega42 Initiative · ESC, Originator · ChatGPT, investigation and text  
-2 January 2027 · Living draft 0.1 · Co-Builder review requested
+2 January 2027 · Living draft 0.2 · Co-Builder review requested
 
 > Suppose the world has only nine marks. You may ask the same yes-or-no question at every tick. Can you discover both where you started and which rule is moving you?
 
@@ -106,3 +106,21 @@ Consider two people who have the same answer to a question. That agreement may e
 **Sources and checks.** Ω42 P0118 §2, P0119 §§5–6, Claude’s CB-953 strengthening of the fourth-observer bound, and the 2 January self-knowledge record. Reproduce with identity.py, observer.py, four.py and independent.js in the accompanying research archive. The two programs are separate implementations by the same Co-Builder. Independent review is requested.
 
 **Trace.** Fibonacci update → scalar rivals → numerical histories → binary sensor classes. Four consecutive rows → toroidal projections → finite seed lists → exact public message counts.
+
+## Appendix · Four readings at every depth
+
+The twelve-reading theorem on page 3 concerns a binary instrument. If an observer can see the numerical residues themselves, four consecutive readings always suffice to determine everything that the entire numerical stream could reveal at any finite depth in the tower. Three cannot guarantee it.
+
+**Proof.** Set m = 3^k and allow every invertible multiplier u modulo m. Let d = gcd(m,x₀,x₁). Since x₀ = a and x₁ = ub, both initial coordinates are multiples of d. If d = m the whole record is zero. Otherwise divide the readings by d and use modulus n = m/d. Call the four reduced observations p, q, r and s.
+
+The recurrence gives r = u q + u²p and s = u r + u²q. Eliminate u² to obtain
+
+> u = (p s − q r) / (p r − q²) modulo n.
+
+The division is legitimate for a valid record. Write A₀ = a/d and B₀ = b/d. The denominator equals u²(A₀² + A₀B₀ − B₀²). The quadratic inside the brackets vanishes modulo 3 only when both entries vanish modulo 3, which the reduction excludes. Thus the observer recovers u modulo n, then B₀ = q/u and the starting pair. Every lift of u with this same residue gives exactly the same visible history. From (1,0), the laws A and −A both start 1,0,1 and disagree at the fourth reading. This proves minimality.
+
+**How many histories?** At effective modulus 3^j there are 9^j − 9^(j−1) primitive starts and 2 × 3^(j−1) effective multipliers. Counting the zero history once gives
+
+> H(k) = 1 + 16(27^k − 1)/26.
+
+For moduli 3, 9, 27 and 81 we obtain 17, 449, 12,113 and 327,041 histories respectively. The accompanying tower.py checks every law and start at these levels. This identifies the observable part of a law within a specified family. The selection principles for the integer law remain separate.
