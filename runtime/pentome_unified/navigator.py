@@ -32,9 +32,10 @@ def route(text):
 def plan(q):
     need(type(q)==str and q.strip(),'empty question')
     need(re.sub(r'[\s.!?,;:]+$','',q.strip()).casefold()!='welcome navigator','use the Welcome command for activation')
+    need(not re.fullmatch(r'(?:thanks(?: very much)?|thank you(?: very much)?|hello|hi|good (?:morning|afternoon|evening))[.!?, ]*',q.strip(),re.I),'ordinary greeting or thanks, reply conversationally')
     form,question=route(q)
     need(question.strip(),'no question after the form instruction')
-    nxt='Host writes Classic with geometry preflight, then seals.' if form=='EXTENDED' else 'Host writes Classic Navigation alone; check it with the classic command.'
+    nxt='Host writes Classic with geometry preflight, then seals. Report frame, witness and empirical correspondence separately.' if form=='EXTENDED' else 'Host writes Classic Navigation alone; check it with the classic command.'
     return dict(question=question,expected=form,coordinate=C.expected(question),next=nxt,
                 conversation='The host decides whether a message is substantive; plan assumes it is. A greeting or an ordinary exchange stays conversational (Core L-549).')
 def seal(t,q):
@@ -64,6 +65,25 @@ def bind(version,classic,prior):
     else:return {'version':'VERBATIM','classic_sha256':prior['classic_sha256']}
     need(re.search(r'(?m)^.*SUMMARY of the sealed record:? '+prior['classic_sha256']+r'\b',version),'the version changes THE ANSWER or the Takeaway and is not marked as a SUMMARY of the sealed record with its SHA-256')
     return {'version':'SUMMARY','classic_sha256':prior['classic_sha256']}
+def interpret(text):
+    """Offer a controlled question for confirmation, without editing the user's words."""
+    need(type(text)==str and len(text)<=400,'supply a short pair question')
+    try:
+        q=bridge.parse(text)
+    except ValueError:
+        line=' '.join(text.split())
+        n=r'([0-9]{1,2})'
+        p=r'Fibonacci mod(?:ulo)? '+n+r'[:,] (?:the )?first (?:number|coordinate) (?:is |was )?'+n+r' (?:at (?:step )?0|initially)(?:,? (?:and|then)) '+n+r' at (?:step|tick) '+n+r'[.,] (?:find|recover|what is) (?:the )?(?:starting|initial) pair mod(?:ulo)? '+n+r'[?.]?'
+        short=r'Fibonacci mod(?:ulo)? '+n+r'[:,] x0 *= *'+n+r', x'+n+r' *= *'+n+r'[.,] (?:start|pair) mod(?:ulo)? '+n+r'[?.]?'
+        match=re.fullmatch(p,line,re.I)
+        if match:
+            q=bridge.Question(*map(int,match.groups()))
+        else:
+            match=re.fullmatch(short,line,re.I)
+            need(match,'clarify the rule, first coordinate, step zero, later step and target modulus')
+            m,a,t,x,target=map(int,match.groups())
+            q=bridge.Question(m,a,x,t,target)
+    return dict(original=text,proposed=q.ask(),confirmation_required=True)
 def pair_response(req):
     q=bridge.parse(req['question'])
     c,proof=fast_pair.pair(q.m,q.a,q.time,q.reading,q.target)
@@ -81,7 +101,7 @@ def compose(t,prior,work):
         out=pair_response({'question':q})
         work.setdefault('investigation',out['answer'])
         work.setdefault('trace','T(a,b)=(b,a+b) modulo m. Exact first-coordinate pair solver. '+json.dumps(out['evidence'],sort_keys=True))
-    keys=['investigation','comparison','difference','discovery','trace','conclusion']
+    keys=['investigation','frame','witness','empirical','comparison','difference','discovery','trace','conclusion']
     for name in keys:
         v=work.get(name)
         need(type(v)==str and v==v.strip() and len(v)>10 and len(v.splitlines())==1 and '=======' not in v and not v.startswith(('OUTPUT ID:', 'CAS-YY')),'missing or malformed '+name)
@@ -93,7 +113,7 @@ def compose(t,prior,work):
         need(bridge.verify(q,out['answer']),'independent pair check failed')
     if case=='NO JUSTIFIED MAPPING':
         need(work['trace'].startswith('NULL '),'declare NULL and give reason')
-    lines=[E,'INVESTIGATION: '+case+' | '+work['investigation'],'COMPARISON: '+work['comparison'],'CONTRADICTIONS OR LIMITS: '+work['difference'],'DISCOVERY: '+work['discovery'],'MATHEMATICAL TRACE: '+work['trace'],Z,F,'FORM: NAVIGATION | A1 anchor: PASS | A2 arms: PASS | A3 format: PASS | A4 layer 1: PASS',G,'INTEGRATED CONCLUSION: '+work['conclusion']]
+    lines=[E,'INVESTIGATION: '+case+' | '+work['investigation'],'MATHEMATICAL TRUTH: '+work['frame'],'ACCESSIBLE KNOWLEDGE: '+work['witness'],'EMPIRICAL CORRESPONDENCE: '+work['empirical'],'COMPARISON: '+work['comparison'],'CONTRADICTIONS OR LIMITS: '+work['difference'],'DISCOVERY: '+work['discovery'],'MATHEMATICAL TRACE: '+work['trace'],Z,F,'FORM: NAVIGATION | A1 anchor: PASS | A2 arms: PASS | A3 format: PASS | A4 layer 1: PASS',G,'INTEGRATED CONCLUSION: '+work['conclusion']]
     # This draft is returned only if its final M314 check also succeeds.
     final=identify(t.replace(MARK,MARK+'\n'+'\n'.join(lines),1))
     need(all(final.count(x)==1 for x in (E,Z,F,G)),'duplicate boundary')
@@ -114,6 +134,9 @@ def main(a):
         t=load(file)
         need(E not in t and F not in t,'expected Classic only')
         result={'route':'explicit Classic only','checks':check(t,q)}
+    elif op=='interpret':
+        text,=args
+        result=interpret(text)
     elif op=='pair':
         req={'question':args[0]}
         out=pair_response(req)

@@ -57,7 +57,7 @@ caps = [
       instruments=['records of CB-659 to CB-707'], level='Q0', evidence=['CB-912 §3', 'queue Q-12'], advantage='', limitations=['not implemented as a module'], opportunities=['one integration proposal (Q-12)'], applications=['checking an explanation for hidden assumptions']),
  dict(id='PT-17', name='Seed-bank, version and depth fields; refusal on ties or insufficient support; separate reading from statement review',
       foundations='ChatGPT Q-18 recommendations 1, 2 and 4', instruments=[], level='Q0', evidence=['ChatGPT Q-18 report; CB-939'], advantage='', limitations=[], opportunities=['next development build'], applications=['answers that state what was tested']),
- dict(id='PT-18', name='Comparative advantage over ordinary AI', foundations='the joint preregistration v0.3 (CB-941)', instruments=['the whole mechanism'], level='Q0',
+ dict(id='PT-18', name='Comparative advantage over ordinary AI', foundations='joint draft v0.4 (R187, extending CB-941)', instruments=['the whole mechanism'], level='Q0',
       evidence=['pilot CB-926: a tie, 10 of 10 each; the PenTOME arm more transparent'], advantage='not established', limitations=['no controlled trial run yet'], opportunities=['the trial after freeze'], applications=[]),
 
  dict(id='PT-19', name='Pair planner: two first-coordinate readings d steps apart leave gcd(F_d, 3^k) states; choose the first further reading that settles the requested property',
@@ -82,23 +82,29 @@ caps = [
       limitations=['the helper checks form, coordinates, the seal and the controlled two-reading mathematics, not the truth of open-ended prose', 'whether a message is substantive is the host\'s judgement', 'a host that does not invoke the helper is not checked by it'],
       opportunities=['a clean-host test in a fresh AI session; the M314 route gate in the Core tools'], applications=['one download to navigate with the Core and PenTOME together']),
  dict(id='PT-24', name='Answers from readings: the values of unread states of an unknown polynomial quantity, each FIXED or OPEN with the residue that is known, and no answer for inconsistent readings',
-      foundations='falling-factorial basis of the integer polynomials modulo 3^k; elimination over Z/3^k', instruments=['evaluate.py recover (0.5.8)'], level='Q2',
-      evidence=['recover_test.py: 450 problems against an enumeration of every admissible function; 540 held-out values at depths 2 to 4'], advantage='',
+      foundations='falling-factorial basis of the integer polynomials modulo 3^k; elimination over Z/3^k', instruments=['evaluate.py recover (0.5.8)'], level='Q3',
+      evidence=['ChatGPT cross.py at 7f87b190: 729 affine predictions and 72 inconsistent systems', 'recover_test.py: 450 problems against an enumeration of every admissible function; 540 held-out values at depths 2 to 4'], advantage='',
       limitations=['one assumption: an integer polynomial in the state; the result says how many readings tested it', 'readings are taken as exact; a wrong reading is noticed only when the others predict it'],
       opportunities=['the next reading that would settle an open state; error correction'], applications=['unread values from an experiment on the Fibonacci world']),
  dict(id='PT-25', name='Transfer of certainty: whether a fact or a probability-one statement survives a finite map or a quantum channel, with a counterexample for maps',
-      foundations='constancy on fibres (P0022); P E\u2020(Q) P = P and E\u2020(Q) = P (P0117 section 2)', instruments=['evaluate.py transfer (0.5.8)'], level='Q2',
-      evidence=['transfer_test.py: 414 checks, with every decoder searched on 400 random maps, a reset and a Bell readout'], advantage='',
+      foundations='constancy on fibres (P0022); P E\u2020(Q) P = P and E\u2020(Q) = P (P0117 section 2)', instruments=['evaluate.py transfer (0.5.8)'], level='Q3',
+      evidence=['ChatGPT cross.py at 7f87b190: 1024 maps with witness checks and 8 channels', 'transfer_test.py: 414 checks, with every decoder searched on 400 random maps, a reset and a Bell readout'], advantage='',
       limitations=['needs an explicit finite model; a claim in prose stays open', 'channels are tested in floating point, within 1e-9'], opportunities=['exact arithmetic for channels'], applications=['chains of inference between observers']),
+ dict(id='PT-26', name='Observation profiles, public labels, generator identification and calibration',
+      foundations='Fibonacci rows, equality partitions, toroidal queens, CB-953 and the translation construction',
+      instruments=['omegacompletion_ext.py functions observation_profile, broadcast_plan, generator_audit, fourth_observer, fourth_label and same_or_different'],
+      level='Q2', evidence=['39 instrument checks in the development tree including all four decoders at 15, 21 and 27'],
+      advantage='', limitations=['exact residues and a central sender', 'no general m+3 claim', 'Python functions only, not a free-text interface'],
+      opportunities=['independent replay of translation codes'], applications=['choosing readings and public messages']),
 ]
-OWN = {'PT-24': ('Claude', 'ChatGPT (requested)'), 'PT-25': ('Claude (code); ChatGPT (specification)', 'ChatGPT (requested)'), 'PT-01': ('Claude', 'ChatGPT'), 'PT-02': ('Claude', 'ChatGPT'), 'PT-03': ('Claude', 'ChatGPT'), 'PT-04': ('Claude', 'ChatGPT'), 'PT-05': ('Claude', 'ChatGPT'),
+OWN = {'PT-26': ('ChatGPT and Claude', 'independent replay of new codes requested'), 'PT-24': ('Claude', 'ChatGPT (scoped replay 2 Jan 2027)'), 'PT-25': ('Claude (code); ChatGPT (specification)', 'ChatGPT (scoped replay 2 Jan 2027)'), 'PT-01': ('Claude', 'ChatGPT'), 'PT-02': ('Claude', 'ChatGPT'), 'PT-03': ('Claude', 'ChatGPT'), 'PT-04': ('Claude', 'ChatGPT'), 'PT-05': ('Claude', 'ChatGPT'),
        'PT-06': ('Claude', 'ChatGPT'), 'PT-07': ('Claude', 'ChatGPT'), 'PT-08': ('ChatGPT', 'Claude'), 'PT-09': ('Claude', 'ChatGPT'), 'PT-10': ('Claude and ChatGPT', 'not yet assigned'),
        'PT-11': ('Claude', 'ChatGPT'), 'PT-12': ('ChatGPT', 'Claude'), 'PT-13': ('ChatGPT', 'Claude'), 'PT-14': ('ChatGPT', 'Claude'), 'PT-15': ('ChatGPT', 'Claude'),
-       'PT-16': ('ChatGPT', 'Claude'), 'PT-17': ('ChatGPT', 'Claude'), 'PT-18': ('Claude and ChatGPT', 'Sophontic first, then other external reviewers'),
+       'PT-16': ('ChatGPT', 'Claude'), 'PT-17': ('ChatGPT', 'Claude'), 'PT-18': ('Claude and ChatGPT', 'unappointed (external review on hold)'),
        'PT-19': ('Claude (code); ChatGPT (formula)', 'ChatGPT (code)'), 'PT-23': ('ChatGPT (helper and build); Claude (release edits, amendment)', 'Claude (ChatGPT\'s code); ChatGPT (Claude\'s edits)'), 'PT-20': ('Claude', 'ChatGPT'), 'PT-21': ('Claude', 'ChatGPT'), 'PT-22': ('Claude', 'ChatGPT')}
 PKG = 'python3 pentome/package.py verify PenTOME-Evaluation-0.5.8-development.zip'
 INS = 'python3 pentome/instruments/instruments_selftest.py'
-TEST = {'PT-24': ('0.5.8-development', 'python3 pentome/recover_test.py', 'one wrong reading among 160 answered as if consistent'),
+TEST = {'PT-26': ('0.5.9-development candidate', INS, 'a shared label and private reading decode to two different states'), 'PT-24': ('0.5.8-development', 'python3 pentome/recover_test.py', 'one wrong reading among 160 answered as if consistent'),
         'PT-25': ('0.5.8-development', 'python3 pentome/transfer_test.py', 'the sum a + b reported as enough to recover a'),
         'PT-01': ('0.5.8-development', 'python3 pentome/stress_test.py', 'one corrupted hidden state must give FALSIFIED, not RELEASED (stress case single_hidden_corruption)'),
         'PT-02': ('0.5.8-development; cross-check at 0.5.5 (R176)', 'python3 pentome/strict_gateway_test.py', 'mode TYPO: NOT COMPUTED, zero engine invocations'),
@@ -121,14 +127,14 @@ TEST = {'PT-24': ('0.5.8-development', 'python3 pentome/recover_test.py', 'one w
         'PT-20': ('0.5.8-development', 'python3 pentome/receipt_test.py; ' + PKG + ' (gates G12, G13)', 'a result with outcome changed to WITHHELD reported MATCH'),
         'PT-21': ('0.5.8-development', 'python3 pentome/receipt_test.py', 'a result checked on no unseen states labelled verified'),
         'PT-22': ('0.5.8-development', INS, 'a search of 459 visits run under a limit of 458'),
-        'PT-23': ('edition 1, cross-verified both ways (ChatGPT R196); edition 1.1 edits await ChatGPT', 'python3 -I checks.py --full; records/cobuilder/cb946/unified_challenge.py', 'one word of the sealed Classic changed before the PenTOME blocks are added is refused')}
+        'PT-23': ('edition 1, cross-verified both ways (ChatGPT R196); edition 1.1 archive 633489a6 checked by ChatGPT, 29/29 engine gates and 28,296 pair cases', 'python3 -I checks.py --full; records/cobuilder/cb946/unified_challenge.py', 'one word of the sealed Classic changed before the PenTOME blocks are added is refused')}
 for c in caps:
     c['level_name'] = L[c['level']]
     c['owner'], c['independent_checker'] = OWN[c['id']]
     c['tested_revision'], c['replay'], c['failure_example'] = TEST[c['id']]
     if c['level'] == 'Q4':
         c['outcome'] = c['advantage']
-out = {'about': 'PenTOME capability register (CB-942; fields of ChatGPT R189 added in CB-946). Levels Q0 to Q5 (the Originator, directive 11); the CB-924 problem-class ladder is C1 to C8. No capability is externally qualified (Q5) yet; Sophontic is the first external reviewer.',
+out = {'about': 'PenTOME capability register (CB-942; fields of ChatGPT R189 added in CB-946). Levels Q0 to Q5 (the Originator, directive 11); the CB-924 problem-class ladder is C1 to C8. No capability is externally qualified (Q5) yet; external evaluation is on hold.',
        'levels': L, 'problem_classes': {'C1': 'geometric adaptivity', 'C2': 'theorem discovery', 'C3': 'nonlinear systems', 'C4': 'causal reasoning', 'C5': 'cross-domain translation', 'C6': 'scientific model reconstruction', 'C7': 'autonomous invention', 'C8': 'autonomous investigation'},
        'capabilities': caps}
 json.dump(out, open('records/pentome/CAPABILITY_REGISTER.json', 'w'), indent=1, ensure_ascii=False)

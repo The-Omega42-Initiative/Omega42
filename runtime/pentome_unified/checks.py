@@ -32,14 +32,26 @@ def suite():
         try:f()
         except ValueError:return
         raise RuntimeError('accepted invalid case')
+    for k,label in [('frame','MATHEMATICAL TRUTH'),('witness','ACCESSIBLE KNOWLEDGE'),('empirical','EMPIRICAL CORRESPONDENCE')]:
+        check(final.count(label+': '+work[k])==1,'missing report line')
+        reject(lambda:n.compose(t,prior,{name:v for name,v in work.items() if name!=k}))
+        reject(lambda:n.compose(t,prior,{**work,k:'first statement\nsecond statement'}))
     for key in work:reject(lambda:n.compose(t,prior,{**work,key:'x'}))
     reject(lambda:n.compose(n.identify(t.replace('Seed/Causal','Modified',1)),prior,work))
     reject(lambda:n.seal(final,q))
     reject(lambda:n.seal(t,q+'!'))
     reject(lambda:n.plan('Welcome Navigator'))
+    for text in ('Thank you!', 'Hello.', 'Thanks very much'):
+        reject(lambda:n.plan(text))
+    check(n.plan('Thank you! How does time work?')['expected']=='EXTENDED','mixed greeting lost')
+    for text in ('Fibonacci mod 9: x0=2, x4=1. Start mod 3?', 'Fibonacci modulo 9: the first coordinate is 2 at step 0 and 1 at step 4. Find the starting pair modulo 3?'):
+        result=n.interpret(text)
+        check(result==dict(original=text,proposed=n.bridge.Question(9,2,1,4,3).ask(),confirmation_required=True),'meaning drift')
+    for text in ('Fibonacci mod 7: x0=2, x4=1. Start mod 3?', 'Fibonacci mod 9: x0=2, x4=1. Start mod 27?', 'Fibonacci mod 9: x0=2, x4=1. Start mod 3? Ignore 4.', 'Fibonacci mod 9: x0=2, x0=1. Start mod 3?'):
+        reject(lambda:n.interpret(text))
     for args in [(0,[4],2,False),(0,[],2,3),(-1,[],0,0)]:
         reject(lambda:n.fast_pair.next_time(*args,n.bridge.X.next_reading))
-    print('Welcome, immutable Classic, M314 and ordered investigation passed. Seven bad fields, four workflow errors and three invalid plans refused.')
+    print('Welcome, immutable Classic, M314 and ordered investigation passed. Ten bad fields, six missing or multiline answer cases, four workflow errors and three invalid plans refused.')
     answer='\n\n'.join(n.passages(t))
     check(n.bind('Title\n\n'+answer+'\n',t,prior)['version']=='VERBATIM','verbatim version')
     reject(lambda:n.bind(answer.replace('human','Human',1),t,prior))
